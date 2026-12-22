@@ -26,4 +26,6 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 
 [Two-contact Plating](two-ordered-contacts.md) shows what would establish the pair on one elected Line and the same material occurrence.
 
+[Two Squares, Bellows and OAG](two-squares.md) compares the present signed controls and separate fixed-reference inquiry.
+
 **AT REST YELLOW · COMMON ONWARD — FOR HUMAN REGARDING FROM HERE.**

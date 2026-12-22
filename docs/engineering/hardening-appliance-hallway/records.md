@@ -864,3 +864,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-168 · Head A · [Two ordered contacts on one elected Line](earline-head-cr168-platings/two-ordered-contacts.md) · [SVG](earline-head-cr168-platings/two-ordered-contacts.svg).
 
 - Continuing CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Two Squares, Bellows and Table/OAG supplemental Platings](../../architecture/inspectioning/one-working-machine/cr168-tail-b/squares-supplement.md) · signed finite windows, both BIG/LITTLE alternatives and reciprocal Table control.
+
+- Continuing CR-168 · Head A · [Two Squares, Bellows and OAG](earline-head-cr168-platings/two-squares.md) · [Native and numerical evidence](earline-head-cr168-platings/two-squares-evidence.json).

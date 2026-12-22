@@ -1,0 +1,1104 @@
+{
+  "source": {
+    "authority": "1452b9f010cd175faf336234cada3ddd0be6d7f9",
+    "executable": "277d9cbadd44247c5246e97564394be628b4db94",
+    "seal": "03e356429609ce12a2f623da522b338eae709c64",
+    "previousHeadA": "cb501580a7be25874f70ee879c591ba65a9c3b85"
+  },
+  "nativeTableAndGauge": {
+    "reverse": {
+      "offset": {
+        "across": -1.060660171779821,
+        "out_by": -1.499999999999999,
+        "up_by": 1.1006601717798195
+      },
+      "from": "table-support-1",
+      "toward": "table-center",
+      "from_ninth": {
+        "across": 4.03,
+        "out_by": -1.414213562373094,
+        "up_by": 0.10999999999999836
+      },
+      "versus_return": {
+        "across": 1.060660171779821,
+        "out_by": 1.499999999999999,
+        "up_by": -1.1006601717798195
+      },
+      "inverse_residual": 4.440892098500626e-16,
+      "mounted_gauge": null,
+      "inscription_binding": null
+    },
+    "forward": {
+      "offset": {
+        "across": 1.060660171779821,
+        "out_by": 1.499999999999999,
+        "up_by": -1.1006601717798195
+      },
+      "from": "table-center",
+      "toward": "table-support-1",
+      "from_ninth": {
+        "across": 5.090660171779821,
+        "out_by": 0.08578643762690476,
+        "up_by": -0.9906601717798212
+      },
+      "versus_return": {
+        "across": -1.060660171779821,
+        "out_by": -1.499999999999999,
+        "up_by": 1.1006601717798195
+      },
+      "inverse_residual": 4.440892098500626e-16,
+      "mounted_gauge": null,
+      "inscription_binding": null
+    },
+    "marks": [
+      {
+        "id": "table-center",
+        "label": "Finished Table center",
+        "source": "Computatorium.registration/0",
+        "point": [
+          6,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-left",
+        "label": "Left end of ACROSS",
+        "source": "source-world.json#/stock/cb:table/bounds",
+        "point": [
+          4.5,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-diameter-one",
+        "label": "ONE from left along diameter",
+        "source": "source-world.json#/stock/cb:table/bounds · derived",
+        "point": [
+          5.5,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-diameter-two",
+        "label": "TWO from left along diameter",
+        "source": "source-world.json#/stock/cb:table/bounds · derived",
+        "point": [
+          6.5,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-right",
+        "label": "Right end of ACROSS",
+        "source": "source-world.json#/stock/cb:table/bounds",
+        "point": [
+          7.5,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-support-1",
+        "label": "Table support 1",
+        "source": "composition.json#/things/table-supports/paths/0/0",
+        "point": [
+          7.060660171779821,
+          2.98,
+          -0.9393398282201788
+        ]
+      },
+      {
+        "id": "table-support-2",
+        "label": "Table support 2",
+        "source": "composition.json#/things/table-supports/paths/1/0",
+        "point": [
+          4.939339828220179,
+          2.98,
+          -0.9393398282201786
+        ]
+      },
+      {
+        "id": "table-support-3",
+        "label": "Table support 3",
+        "source": "composition.json#/things/table-supports/paths/2/0",
+        "point": [
+          4.939339828220179,
+          2.98,
+          -3.060660171779821
+        ]
+      },
+      {
+        "id": "table-support-4",
+        "label": "Table support 4",
+        "source": "composition.json#/things/table-supports/paths/3/0",
+        "point": [
+          7.060660171779821,
+          2.98,
+          -3.0606601717798214
+        ]
+      }
+    ],
+    "axes": {
+      "out": [
+        0,
+        0.7071067811865469,
+        0.707106781186548
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "across": [
+        1,
+        0,
+        0
+      ]
+    },
+    "zero_comparison": {
+      "offset": {
+        "across": 0.0,
+        "out_by": 0.0,
+        "up_by": 0.0
+      },
+      "from": "table-center",
+      "toward": "table-center",
+      "from_ninth": {
+        "across": 4.03,
+        "out_by": -1.414213562373094,
+        "up_by": 0.10999999999999836
+      },
+      "versus_return": {
+        "across": -0.0,
+        "out_by": -0.0,
+        "up_by": -0.0
+      },
+      "inverse_residual": 0.0,
+      "mounted_gauge": null,
+      "inscription_binding": null
+    },
+    "endpoints": {
+      "A": {
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "toward": [
+          7.060660171779821,
+          2.98,
+          -0.9393398282201788
+        ],
+        "displacement": [
+          1.060660171779821,
+          -0.040000000000000036,
+          1.0606601717798212
+        ],
+        "basis": {
+          "out": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "across": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "B": {
+        "from": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "toward": [
+          10.060660171779821,
+          4.0806601717798205,
+          -2.58
+        ],
+        "displacement": [
+          1.060660171779821,
+          1.060660171779821,
+          0.040000000000000036
+        ],
+        "basis": {
+          "out": [
+            0.0,
+            0.7071067811865479,
+            -0.707106781186547
+          ],
+          "up": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "gauge": {
+      "title": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "fixed": "THREE · invariant Table; SIX · Reliable Reference Arc",
+      "office": "R35 / A04 · FOUR return-inspection",
+      "section": [
+        [
+          3.22,
+          1.73,
+          -3.49
+        ],
+        [
+          3,
+          1.63,
+          -3
+        ]
+      ],
+      "stock": {
+        "bounds": [
+          [
+            2.65,
+            1.1,
+            -3.4
+          ],
+          [
+            3.35,
+            1.75,
+            -3.34
+          ]
+        ],
+        "id": "cb:seat-back",
+        "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+      }
+    }
+  },
+  "ordinaryOag": {
+    "build": "277d9cbadd44247c5246e97564394be628b4db94",
+    "witnesses": [
+      {
+        "mode": "keyboard",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "marks": [
+          "Finished Table center",
+          "Left end of ACROSS",
+          "ONE from left along diameter",
+          "TWO from left along diameter",
+          "Right end of ACROSS",
+          "Table support 1",
+          "Table support 2",
+          "Table support 3",
+          "Table support 4"
+        ],
+        "statusLabels": "ACROSS 1.060660 · UP BY -1.100660 · OUT BY 1.500000 EX-TENTS. Current File and TERM could not be read together. A persistent Table mark address in the authored TERM remains unregistered.",
+        "forward": {
+          "across": 1.060660171779821,
+          "out_by": 1.499999999999999,
+          "up_by": -1.1006601717798195
+        },
+        "reverse": {
+          "across": -1.060660171779821,
+          "out_by": -1.499999999999999,
+          "up_by": 1.1006601717798195
+        },
+        "from": "table-center",
+        "toward": "table-support-1",
+        "inverseResidual": 4.440892098500626e-16,
+        "sameMarksInBothCharts": true,
+        "sameSourceOnSwap": true,
+        "authoredAlongsideVisible": false,
+        "exactReturn": true
+      },
+      {
+        "mode": "touch",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "marks": [
+          "Finished Table center",
+          "Left end of ACROSS",
+          "ONE from left along diameter",
+          "TWO from left along diameter",
+          "Right end of ACROSS",
+          "Table support 1",
+          "Table support 2",
+          "Table support 3",
+          "Table support 4"
+        ],
+        "statusLabels": "ACROSS 1.060660 · UP BY -1.100660 · OUT BY 1.500000 EX-TENTS. Current File and TERM could not be read together. A persistent Table mark address in the authored TERM remains unregistered.",
+        "forward": {
+          "across": 1.060660171779821,
+          "out_by": 1.499999999999999,
+          "up_by": -1.1006601717798195
+        },
+        "reverse": {
+          "across": -1.060660171779821,
+          "out_by": -1.499999999999999,
+          "up_by": 1.1006601717798195
+        },
+        "from": "table-center",
+        "toward": "table-support-1",
+        "inverseResidual": 4.440892098500626e-16,
+        "sameMarksInBothCharts": true,
+        "sameSourceOnSwap": true,
+        "authoredAlongsideVisible": false,
+        "exactReturn": true
+      }
+    ]
+  },
+  "ordinaryTamping": {
+    "build": "277d9cbadd44247c5246e97564394be628b4db94",
+    "witnesses": [
+      {
+        "mode": "keyboard",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "tamp": {
+          "held": {
+            "center": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "held_here": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            "displacement": [
+              0,
+              0,
+              0
+            ],
+            "interval": {
+              "a": [
+                [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                [
+                  3,
+                  2.263044102343151,
+                  -1.2291377518489586
+                ]
+              ],
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "toward": [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ],
+              "extent": 0.9999999999999998
+            },
+            "inverse_residual": 0,
+            "chart": "A",
+            "position": "square"
+          },
+          "pushed": {
+            "center": [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ],
+            "held_here": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            "displacement": [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            "interval": {
+              "a": [
+                [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                [
+                  3,
+                  2.263044102343151,
+                  -1.2291377518489586
+                ]
+              ],
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "toward": [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ],
+              "extent": 0.9999999999999998
+            },
+            "inverse_residual": 0,
+            "chart": "A",
+            "position": "tamp"
+          },
+          "reciprocal": {
+            "center": [
+              6,
+              3.790862248151041,
+              -1.8630441023431512
+            ],
+            "held_here": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "axis": [
+              0,
+              0.8583622481510411,
+              -0.5130441023431511
+            ],
+            "displacement": [
+              0,
+              0.8583622481510411,
+              -0.5130441023431511
+            ],
+            "interval": {
+              "a": [
+                [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                [
+                  3,
+                  2.263044102343151,
+                  -1.2291377518489586
+                ]
+              ],
+              "from": [
+                6,
+                2.9324999999999997,
+                -1.35
+              ],
+              "toward": [
+                6,
+                3.790862248151041,
+                -1.8630441023431512
+              ],
+              "extent": 0.9999999999999998
+            },
+            "inverse_residual": 2.220446049250313e-16,
+            "chart": "B",
+            "position": "tamp"
+          },
+          "pulled": {
+            "center": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "held_here": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            "displacement": [
+              0,
+              0,
+              0
+            ],
+            "interval": {
+              "a": [
+                [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                [
+                  3,
+                  2.263044102343151,
+                  -1.2291377518489586
+                ]
+              ],
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "toward": [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ],
+              "extent": 0.9999999999999998
+            },
+            "inverse_residual": 0,
+            "chart": "A",
+            "position": "square"
+          },
+          "refusal": "TAMPING refuses beyond the registered Square–TAMP OUT interval.",
+          "awayRefusal": "TAMPING refuses beyond the registered Square–TAMP OUT interval."
+        },
+        "exactReturn": true
+      },
+      {
+        "mode": "touch",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "tamp": {
+          "held": {
+            "center": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "held_here": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            "displacement": [
+              0,
+              0,
+              0
+            ],
+            "interval": {
+              "a": [
+                [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                [
+                  3,
+                  2.263044102343151,
+                  -1.2291377518489586
+                ]
+              ],
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "toward": [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ],
+              "extent": 0.9999999999999998
+            },
+            "inverse_residual": 0,
+            "chart": "A",
+            "position": "square"
+          },
+          "pushed": {
+            "center": [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ],
+            "held_here": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            "displacement": [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            "interval": {
+              "a": [
+                [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                [
+                  3,
+                  2.263044102343151,
+                  -1.2291377518489586
+                ]
+              ],
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "toward": [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ],
+              "extent": 0.9999999999999998
+            },
+            "inverse_residual": 0,
+            "chart": "A",
+            "position": "tamp"
+          },
+          "reciprocal": {
+            "center": [
+              6,
+              3.790862248151041,
+              -1.8630441023431512
+            ],
+            "held_here": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "axis": [
+              0,
+              0.8583622481510411,
+              -0.5130441023431511
+            ],
+            "displacement": [
+              0,
+              0.8583622481510411,
+              -0.5130441023431511
+            ],
+            "interval": {
+              "a": [
+                [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                [
+                  3,
+                  2.263044102343151,
+                  -1.2291377518489586
+                ]
+              ],
+              "from": [
+                6,
+                2.9324999999999997,
+                -1.35
+              ],
+              "toward": [
+                6,
+                3.790862248151041,
+                -1.8630441023431512
+              ],
+              "extent": 0.9999999999999998
+            },
+            "inverse_residual": 2.220446049250313e-16,
+            "chart": "B",
+            "position": "tamp"
+          },
+          "pulled": {
+            "center": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "held_here": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            "displacement": [
+              0,
+              0,
+              0
+            ],
+            "interval": {
+              "a": [
+                [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                [
+                  3,
+                  2.263044102343151,
+                  -1.2291377518489586
+                ]
+              ],
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "toward": [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ],
+              "extent": 0.9999999999999998
+            },
+            "inverse_residual": 0,
+            "chart": "A",
+            "position": "square"
+          },
+          "refusal": "TAMPING refuses beyond the registered Square–TAMP OUT interval.",
+          "awayRefusal": "TAMPING refuses beyond the registered Square–TAMP OUT interval."
+        },
+        "exactReturn": true
+      }
+    ]
+  },
+  "bellows": {
+    "source": "161fc1ba5b164e5d2e5464a97fbd65eea2c830d5",
+    "eye": [
+      3.0,
+      1.63,
+      -3.0
+    ],
+    "toward": [
+      3.0,
+      2.4,
+      -1.0
+    ],
+    "rows": [
+      {
+        "angle": 0,
+        "section": {
+          "uv": [
+            0.5,
+            0.4782661290322581
+          ],
+          "t": 0.9825,
+          "inverse_t": 0.01749999999999996,
+          "point": [
+            3.0,
+            2.386525,
+            -1.035
+          ],
+          "forward_hit": true,
+          "vertical_excess": -0.3234750000000002
+        },
+        "opening": {
+          "uv": [
+            0.5,
+            0.40252544529262263
+          ],
+          "t": 0.9949999999999999,
+          "inverse_t": 0.0050000000000001155,
+          "point": [
+            3.0,
+            2.3961499999999996,
+            -1.0100000000000002
+          ],
+          "forward_hit": true,
+          "vertical_excess": -0.0836464376590329
+        }
+      },
+      {
+        "angle": 12,
+        "section": {
+          "uv": [
+            0.46757010422818324,
+            0.5970578203526817
+          ],
+          "t": 1.07815045275151,
+          "inverse_t": -0.07815045275151,
+          "point": [
+            3.0,
+            2.4601758486186625,
+            -0.84369909449698
+          ],
+          "forward_hit": true,
+          "vertical_excess": -0.2498241513813375
+        },
+        "opening": {
+          "uv": [
+            0.39896877498140887,
+            0.886818278433895
+          ],
+          "t": 0.995,
+          "inverse_t": 0.0050000000000000044,
+          "point": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "forward_hit": true,
+          "vertical_excess": -0.015845441019254558
+        }
+      },
+      {
+        "angle": 24,
+        "section": {
+          "uv": [
+            0.36262475700735164,
+            0.7270915152571094
+          ],
+          "t": 1.1828529083888413,
+          "inverse_t": -0.18285290838884127,
+          "point": [
+            3.0,
+            2.5407967394594078,
+            -0.6342941832223175
+          ],
+          "forward_hit": true,
+          "vertical_excess": -0.1692032605405922
+        },
+        "opening": {
+          "uv": [
+            0.13097406449709897,
+            1.2772171613597711
+          ],
+          "t": 0.995,
+          "inverse_t": 0.0050000000000000044,
+          "point": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "forward_hit": false,
+          "vertical_excess": 0.03881040259036794
+        }
+      },
+      {
+        "angle": 36,
+        "section": {
+          "uv": [
+            0.1573206778228859,
+            0.8843096547642864
+          ],
+          "t": 1.3094441376024124,
+          "inverse_t": -0.3094441376024124,
+          "point": [
+            3.0,
+            2.6382719859538577,
+            -0.3811117247951752
+          ],
+          "forward_hit": true,
+          "vertical_excess": -0.07172801404614226
+        },
+        "opening": {
+          "uv": [
+            -0.2619389656606591,
+            1.5839793592044205
+          ],
+          "t": 0.995,
+          "inverse_t": 0.0050000000000000044,
+          "point": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "forward_hit": false,
+          "vertical_excess": 0.08175711028861876
+        }
+      }
+    ]
+  },
+  "historicalNamedSquares": [
+    {
+      "id": "grounded-HERE",
+      "center": [
+        3,
+        0,
+        -3
+      ],
+      "boundary": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "constitutional:HERE",
+      "center": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "boundary": [
+        [
+          1,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1,
+          0.7239117953136975,
+          -3.8042244963020826
+        ]
+      ]
+    },
+    {
+      "id": "monitor-FOUR-projected-HERE",
+      "center": [
+        3,
+        2.4,
+        -1
+      ],
+      "boundary": [
+        [
+          1,
+          0.3999999999999999,
+          -1
+        ],
+        [
+          5,
+          0.3999999999999999,
+          -1
+        ],
+        [
+          5,
+          4.4,
+          -1
+        ],
+        [
+          1,
+          4.4,
+          -1
+        ],
+        [
+          1,
+          0.3999999999999999,
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "field-side",
+      "center": [
+        6,
+        3.9324999999999997,
+        -2.35
+      ],
+      "boundary": [
+        [
+          4,
+          2.906411795313697,
+          -4.066724496302083
+        ],
+        [
+          8,
+          2.906411795313697,
+          -4.066724496302083
+        ],
+        [
+          8,
+          4.958588204686302,
+          -0.6332755036979174
+        ],
+        [
+          4,
+          4.958588204686302,
+          -0.6332755036979174
+        ],
+        [
+          4,
+          2.906411795313697,
+          -4.066724496302083
+        ]
+      ]
+    }
+  ],
+  "developing": {
+    "orderedSquares": [
+      "THIS HERE HERE SQUARE FROM HERE",
+      "THERE Square OVER ACROSS"
+    ],
+    "bellowsBigLittleAlternatives": [
+      [
+        "BIG 24°",
+        "LITTLE 36°"
+      ],
+      [
+        "BIG 36°",
+        "LITTLE 24°"
+      ]
+    ],
+    "mountedTablePivot": null,
+    "measuredFixedArcMetric": null,
+    "fanTransfer": null,
+    "twoOrderedMaterialContacts": null
+  }
+}
