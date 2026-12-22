@@ -1,0 +1,362 @@
+{
+  "entry": {
+    "commit": "657ffe05d8794ba0ebba6d51f08434fb19170673",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr173-two-purchases/entry.json"
+  },
+  "candidate": "4194b24a0f9192a91ffbd76bb19651c2b9d93484",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr173-two-purchases/entry.json",
+    "docs/architecture/inspectioning/one-working-machine/cr168-tail-b/README.md",
+    "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/README.md",
+    "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/crosswalk.md",
+    "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/evidence.json",
+    "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/generate.py",
+    "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/purchases.svg",
+    "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/receiving.md",
+    "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/replay.mjs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "ae7ab8c438c81538ccdc25b4233fa2bfff7a9ed9",
+    "profile": "Source-derived individual SVGs, detached geometry and read-only compiled comparison on separate verified Gobbs executable 0a829369257fc31626ce896aad16e120f4bae614. No native changes."
+  },
+  "register": {
+    "commit": "4194b24a0f9192a91ffbd76bb19651c2b9d93484",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-003": {
+      "standing": "held",
+      "account": "Ordinary chart, cage and selected Door references return. The same-source prepared Elevator/Door join and occupied passage remain unresolved."
+    },
+    "CI-005": {
+      "standing": "held",
+      "account": "Prepared Pocketing and surveyed Door center keep separate A/B frame points. Independent exact inverse and signed projected Monitor-to-bore and finite Table ray refusal preserve their own operands."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING retains its exact source and inherited qualification through CR-156 reciprocal review."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "SIX datum remains at 6. Distinguish historical FOUR roof adjacency from the proposed CR-156 ground-to-4 span."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Preserve distinct ZERO, Groundward axle foot, Seat and Eye."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "Read signed sacral landmarks and prepared Cup; finite PITTONING with actual loaded section remains held."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Do not qualify occupied Cushion displacement from prospective source geometry."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Exact 0a829369 desktop keyboard and portrait touch, two introductory owners, existing Tail B TURN 2 and independent A TURN 1. Understage restoration and BACK are distinct. Correction log clears on re-entry while receipt remains."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Native originating face A and distinct Letter identities survive both charts. Detached leaf reflection and reversal do not transport hand as chart A→B does."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Full owner-local acquired receipt and elected Tail compare equal through independent ordinary corrections and BACK. A reciprocal B input does not elect a Door or transfer the owner."
+    },
+    "CI-029": {
+      "standing": "held",
+      "account": "Finite Table extension fails, and prior two leaf stop, Cross refusal, TIP finite misses and detached Cloth controls carry. No newly supported grip or mounted fit."
+    },
+    "CI-030": {
+      "standing": "held",
+      "account": "One deterministic SVG passes four direct Chromium layout checks. The successor in the retained B portrait replay measures document width 390 CSS px."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its exact source and inherited qualification through CR-156 reciprocal review."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "Bill’s Groundward FOUR source and narrower footprint comparison are distinct. Actual seatedCeiling and measured mounted coupling remain NIL."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "The fixed post and stock axle dimension use the actual Groundward datum."
+    },
+    "CI-060": {
+      "standing": "held",
+      "account": "Ordinary Folder and chart Regarding remain local. No actual reciprocal Pocketing or outside disclosure was elected."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "Inherited Copper source stands, installed same-occurrence source and physical PIN remain held."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The 145-sample inherited native coil and distinct Layering ZERO world coil preserve identified source and curvature. No physical relay is inferred."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The earlier loop remains THROUGH U13. Authored Sail Cloth receiving remains an appointment with no mounted entry and exit witness."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "The Door correction acts on the local PRETEND proposal. Loaded Detent, registered whole-hand transfer, CATCH, carry and consequence are held."
+    },
+    "CI-080": {
+      "standing": "held",
+      "account": "YT TO XT and the Layering ZERO return stop apart from axle stock. First and second installed XT joints remain held."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Retained ordered Coil and Bunting trial source addresses; material and developed extent do not transfer during view operation."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Standing COB Mark, prospective Human Mark, four separate Tip misses in neutral and retained scopes, Civic Ground adverse, both bodily EYES and unauthorized CATCH preserved."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Preserve historical N18/M19, directed half-turn and the four inherited integrated conditions."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Existing RE-STEP guard refuses missing and stale/reciprocal locks. Native material remained unchanged in connected observations."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "ONE Rod last seen with Head A at S. No operative Sounding or consequential native action in the scoped replay."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Twenty source-addressed Card faces, 17 helical indices and both independent ordinary sessions retain separate election and TURN scope."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Owner-local exact Garden Notes descriptor and comparison File retained distinct from World placement."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Owner-local authored File guard and absence of a new acquisition preserved through the reciprocal read."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Preserve File/Slate/TERM readback, source identity and the separate durable inscription hold."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Two independent ordinary Coming-Aboard sessions and exact owner-local Return/reload."
+    },
+    "CI-120": {
+      "standing": "held",
+      "account": "Current digital source and owner-local Going Through controls confer no reciprocal disclosure or executable authorization."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Two ZEROs and independent rays preserve signed ordering and source; exact optical closure remains held."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices retains its exact source and inherited qualification through CR-156 reciprocal review."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Separated typed origins and signed finite optical operands retained. Same-occurrence mounted joint absent."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Same registered center and separate signed edge adjustment under current owner only. Camera and view do not register a material or Cage transport."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "New Direct Door offer before SWIRL on A presentation. Actual visible same-owner chart B offer does not elect and requires a truthful disabled explanation. Native LOCK distinct from local Hold."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Each ordinary correction remains prospective with its own order and earlier receipt. BACK ends transient adjustment list. Only the proposed separate review reference could furnish that prior record without reopening a material consequence."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Same-owner signed A/B source pair where available. Independent A and B ownership remains, and actual reciprocal chart refuses another direct Door election within this bounded component."
+    }
+  },
+  "holds": [
+    "Round ONE only. Gobbs's separate Constructioning remains in its own commission. Human Regarding and withholding remain available. No actual capture, physical support inference, consequential TURN, release, deployment or Human Furnishing."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Deterministic numerical ledger and SVG, four direct layout checks, exact browser assets built from pinned executable, staged field-removal counterexample and complete source link checks.",
+      "evidence": {
+        "commit": "4194b24a0f9192a91ffbd76bb19651c2b9d93484",
+        "path": "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Independent keyboard and portrait touch, two TURN 0 profiles, retained B TURN 2 and separate A TURN 1, same Door and two PULL corrections, held original/COB and receipt, Understage park/return, withheld/inverse/reset/withdraw/BACK, closed local history after re-entry, actual reciprocal B attempted Door no-op.",
+      "evidence": {
+        "commit": "4194b24a0f9192a91ffbd76bb19651c2b9d93484",
+        "path": "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Chronological no-packet/first-Touch pair, exact two registered Door point differences and finite eye/Table miss, retained coincident Tail with distinct authored TERM, source removal comparison and first lost transient inheritance for Head A and Gobbs.",
+      "evidence": {
+        "commit": "4194b24a0f9192a91ffbd76bb19651c2b9d93484",
+        "path": "docs/architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/README.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No hosted appliance operation. Exact publication and role pointer checked through the ordinary GitHub review locality."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Static Tail B index, SVGs, documentation-local renderer and numerical evidence, Hallway index and round records."
+    }
+  }
+}
