@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1066" viewBox="0 0 390 1066" role="img" aria-labelledby="title description">
+<title id="title">Signed depth sections</title>
+<desc id="description">Three elevation cuts with six finite-depth differences and observed reciprocal signs.</desc>
+<style>text{font-family:system-ui,sans-serif}</style>
+<rect x="0.00" y="0.00" width="390.00" height="1066.00" rx="0" fill="#f3f6f7" stroke="none"/>
+<text x="22.00" y="30.00" font-size="13" fill="#075d58" font-weight="650">CR-168   /   ROUND ONE PLATINGS</text>
+<text x="22.00" y="64.00" font-size="25" fill="#162934" font-weight="700">Signed depth sections</text>
+<text x="22.00" y="91.00" font-size="14" fill="#425869" font-weight="450">Civic origin to Layering · A height / B depth</text>
+<rect x="18.00" y="111.00" width="354.00" height="207.00" rx="8" fill="#fff" stroke="#ccd8de"/>
+<text x="30.00" y="139.00" font-size="16" fill="#075d58" font-weight="680">Civic 0 · Layering 18 / 114</text>
+<line x1="40.00" y1="181.00" x2="276.00" y2="181.00" stroke="#ccd8de" stroke-width="1.5"/>
+<line x1="40.00" y1="212.00" x2="276.00" y2="212.00" stroke="#ccd8de" stroke-width="1.5"/>
+<circle cx="242.00" cy="181.00" r="4" stroke="#075d58" fill="#075d58"/>
+<circle cx="242.00" cy="212.00" r="4" stroke="#075d58" fill="#075d58"/>
+<line x1="242.00" y1="181.00" x2="90.39" y2="181.00" stroke="#8a4b00" stroke-width="1.5"/>
+<circle cx="90.39" cy="181.00" r="4" stroke="#8a4b00" fill="#8a4b00"/>
+<line x1="242.00" y1="212.00" x2="44.39" y2="212.00" stroke="#8a4b00" stroke-width="1.5"/>
+<circle cx="44.39" cy="212.00" r="4" stroke="#8a4b00" fill="#8a4b00"/>
+<text x="30.00" y="243.00" font-size="13" fill="#162934" font-weight="450">L18    A -3.295893701   B +3.295893701</text>
+<text x="30.00" y="267.00" font-size="13" fill="#162934" font-weight="450">L114    A -4.295893701   B +4.295893701</text>
+<text x="30.00" y="294.00" font-size="12" fill="#a02932" font-weight="450">FOUR + helix residuals   -1.000283835,  -0.000283835</text>
+<rect x="18.00" y="332.00" width="354.00" height="207.00" rx="8" fill="#fff" stroke="#ccd8de"/>
+<text x="30.00" y="360.00" font-size="16" fill="#075d58" font-weight="680">Civic 7 · Layering 6 / 102</text>
+<line x1="40.00" y1="402.00" x2="276.00" y2="402.00" stroke="#ccd8de" stroke-width="1.5"/>
+<line x1="40.00" y1="433.00" x2="276.00" y2="433.00" stroke="#ccd8de" stroke-width="1.5"/>
+<circle cx="242.00" cy="402.00" r="4" stroke="#075d58" fill="#075d58"/>
+<circle cx="242.00" cy="433.00" r="4" stroke="#075d58" fill="#075d58"/>
+<line x1="242.00" y1="402.00" x2="253.42" y2="402.00" stroke="#8a4b00" stroke-width="1.5"/>
+<circle cx="253.42" cy="402.00" r="4" stroke="#8a4b00" fill="#8a4b00"/>
+<line x1="242.00" y1="433.00" x2="207.42" y2="433.00" stroke="#8a4b00" stroke-width="1.5"/>
+<circle cx="207.42" cy="433.00" r="4" stroke="#8a4b00" fill="#8a4b00"/>
+<text x="30.00" y="464.00" font-size="13" fill="#162934" font-weight="450">L6    A +0.248289534   B -0.248289534</text>
+<text x="30.00" y="488.00" font-size="13" fill="#162934" font-weight="450">L102    A -0.751710466   B +0.751710466</text>
+<text x="30.00" y="515.00" font-size="12" fill="#a02932" font-weight="450">FOUR + helix residuals   -4.047888001,  -3.544467069</text>
+<rect x="18.00" y="553.00" width="354.00" height="207.00" rx="8" fill="#fff" stroke="#ccd8de"/>
+<text x="30.00" y="581.00" font-size="16" fill="#075d58" font-weight="680">Civic 25 · Layering 6 / 102</text>
+<line x1="40.00" y1="623.00" x2="276.00" y2="623.00" stroke="#ccd8de" stroke-width="1.5"/>
+<line x1="40.00" y1="654.00" x2="276.00" y2="654.00" stroke="#ccd8de" stroke-width="1.5"/>
+<circle cx="242.00" cy="623.00" r="4" stroke="#075d58" fill="#075d58"/>
+<circle cx="242.00" cy="654.00" r="4" stroke="#075d58" fill="#075d58"/>
+<line x1="242.00" y1="623.00" x2="167.38" y2="623.00" stroke="#8a4b00" stroke-width="1.5"/>
+<circle cx="167.38" cy="623.00" r="4" stroke="#8a4b00" fill="#8a4b00"/>
+<line x1="242.00" y1="654.00" x2="121.38" y2="654.00" stroke="#8a4b00" stroke-width="1.5"/>
+<circle cx="121.38" cy="654.00" r="4" stroke="#8a4b00" fill="#8a4b00"/>
+<text x="30.00" y="685.00" font-size="13" fill="#162934" font-weight="450">L6    A -1.622280910   B +1.622280910</text>
+<text x="30.00" y="709.00" font-size="13" fill="#162934" font-weight="450">L102    A -2.622280910   B +2.622280910</text>
+<text x="30.00" y="736.00" font-size="12" fill="#a02932" font-weight="450">FOUR + helix residuals   -2.673896625,  -1.673896625</text>
+<rect x="18.00" y="775.00" width="354.00" height="246.00" rx="8" fill="#fff" stroke="#ccd8de"/>
+<text x="30.00" y="803.00" font-size="16" fill="#a02932" font-weight="680">Marked comparison · C0 / L114</text>
+<text x="30.00" y="829.00" font-size="14" fill="#162934" font-weight="450">FOUR remainder  0.295893700739</text>
+<text x="30.00" y="853.00" font-size="14" fill="#162934" font-weight="450">Continuous helix  0.296177535325</text>
+<text x="30.00" y="877.00" font-size="14" fill="#162934" font-weight="450">Sampled chords  0.296125262915</text>
+<text x="30.00" y="907.00" font-size="14" fill="#a02932" font-weight="450">Signed helix residual  -0.000283834587</text>
+<text x="30.00" y="931.00" font-size="14" fill="#162934" font-weight="450">Circular diagnostic  -0.000264259310</text>
+<text x="30.00" y="970.00" font-size="14" fill="#162934" font-weight="450">No fitted 24 → 27 receiver. Whole</text>
+<text x="30.00" y="989.00" font-size="14" fill="#162934" font-weight="450">sampled course inverse in the numerical</text>
+<text x="30.00" y="1008.00" font-size="14" fill="#162934" font-weight="450">record.</text>
+</svg>
