@@ -409,6 +409,12 @@ The earlier XXV-60 phrase “three plan addresses” records three Civic course 
 
 [Reciprocal Build Plan Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/README.md) · [Before/after evidence](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/evidence.json) · [Existing joint register](joints.md#cr-173--cr-168--human-re-sounding-build-plan--xxv) · [Source crosswalk](crosswalk.csv)
 
+## Continuing CR-173 · Two Purchases
+
+[F21 · Two purchases at the bore](F21-two-purchases.svg) carries the continued A-first source, two detachable TABLE routes and the shifted control. [Historical reconstruction and recipient handoff](cr173-two-purchases.md) · [Signed packet and removal comparison](cr173-two-purchases.json) · [Remaining common registration](joints.md#continuing-cr-173--two-purchases)
+
 ## CR-173 / CR-168 · Two Purchases and reciprocal handoff · XXV
 
 [XXV-71 · Finite handoff](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/two-purchases/xxv-71-finite-handoff.svg) carries the named Monitor Pointer and bore, the historical Eye-ray miss, independent oblique and normal tests and the packet removal control FOR XXVI. [Worked Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/two-purchases/README.md) · [Replay data](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/two-purchases/evidence.json) · [Existing joints](joints.md#cr-173--cr-168--two-purchases-and-reciprocal-handoff--xxv) · [Source crosswalk](crosswalk.csv)
+
+[F21 forward offer](cr173-two-purchases.md) and XXV-71 retain separate test footprints. The reciprocal replay independently recovers the F21 shifted lower-face refusal. The supported Wrist trajectory remains the next common operand.
