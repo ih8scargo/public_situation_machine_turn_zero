@@ -2,16 +2,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
   @moduledoc "Signed NINTH Stage, Near Aperture, guide and Lily Pad comparisons."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     AtRestEmbodying,
     AtRestRestep,
+    AtRestStorybooking,
     AtRestTableGauge,
+    Bearingings,
     CardRelationings,
     CivicInstrument,
     ClaspedSections,
     Computatorium,
+    FurnishingSurface,
     GroundwardUpstanding,
     NinthPerch,
-    ProjectioningManifold
+    OrdinaryFraming,
+    ProjectioningManifold,
+    ResponsiveApproach,
+    SensoryRegarding,
+    TheatreStanding,
+    TransverseRegarding,
+    UpstandingRegarding
   }
 
   alias PublicSituationMachineTurnZero.Floatationing.Diorama
@@ -97,7 +107,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
       computers: Map.take(reading.computing, [:real_real, :real_pretend, :pretend_pretend]),
       documents: Map.take(tuple.cubical.groundward, [:source, :folder, :file, :pointer]),
       opening: near,
-      pretending: pretending(tuple, rail.pinning, native_doors),
+      pretending:
+        tuple
+        |> pretending(rail.pinning, native_doors)
+        |> Map.put(:marks, marks(cards, chart)),
       stage: %{
         hub: sign.(rail.pinning),
         roof: sign.(rail.roof),
@@ -142,6 +155,95 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
         physical: nil
       }
     }
+  end
+
+  @doc "Read the standing COB and Human Bar from their own native references."
+  def marks(cards, chart) do
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    reference = Computatorium.reference()
+    curve = TransverseRegarding.locked_curve(reference, pose, proposal, chart)
+
+    arc =
+      Bearingings.arc(Enum.map(curve.approaching, &CardRelationings.native_point(&1, chart)), "A")
+
+    road = FurnishingSurface.road_interval(proposal)
+    fraction = abs(curve.station) / TransverseRegarding.limit()
+    variance = AnchoredProjectioning.variance(arc["developed"], arc["chord"], fraction)
+    standing = CivicInstrument.source()["registration"]["cob"]
+
+    [point, tip] =
+      Enum.map(
+        [false, true],
+        &CardRelationings.point(ResponsiveApproach.cob_base(pose, &1), chart)
+      )
+
+    %{
+      bar: %{
+        source: curve.source,
+        frame: curve.axis_source,
+        grip:
+          CardRelationings.point(
+            TransverseRegarding.move_section(reference, pose, []).grip,
+            chart
+          ),
+        direction: curve.axis,
+        held: curve.held,
+        station: curve.station,
+        lock: curve.lock,
+        preceding: curve.antecedent,
+        term: curve.revision,
+        road: road["registration"],
+        path:
+          FurnishingSurface.digest(:erlang.term_to_binary(curve.approaching, [:deterministic])),
+        measure: mark_measure(arc["chord"], arc["developed"], max(0, variance["particular"]))
+      },
+      cob: %{
+        source: "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+        frame: chart,
+        modeled_anchor: CardRelationings.point(standing["point"], chart),
+        point: point,
+        tip: tip,
+        direction: sub(tip, point),
+        pointer_elected: is_map(pose.pointer)
+      },
+      acquired: acquired_mark(cards, pose, chart)
+    }
+  end
+
+  defp acquired_mark(cards, pose, chart) do
+    with %{} = turn <- TheatreStanding.current_turn(cards),
+         %{"occasion" => occasion} <- OrdinaryFraming.restep_event(cards, turn),
+         %{"identity" => identity, "token" => token} = source <-
+           UpstandingRegarding.source(cards, pose),
+         %{carried: _} = phase <- AtRestStorybooking.phase(turn) do
+      state =
+        source
+        |> UpstandingRegarding.apply(UpstandingRegarding.initial(), "grip", %{"token" => token})
+        |> then(&UpstandingRegarding.apply(source, &1, "face", %{"face" => chart}))
+        |> then(&UpstandingRegarding.apply(source, &1, "elect", %{"wedging" => "SEVEN"}))
+
+      gauge = UpstandingRegarding.read(source, state)["gauge"]
+      chord = get_in(gauge, ~w(particular three reliable))
+      developed = get_in(gauge, ~w(particular four developed))
+
+      %{
+        source: "UpstandingRegarding.read/2 · acquired Road Gauge",
+        identity: Map.take(identity, ~w(turn revision road pocket address)),
+        occasion: occasion,
+        phase: phase,
+        terminal: CardRelationings.point(source["pin"]["point"], chart),
+        chord: chord,
+        developed: developed,
+        measure: mark_measure(chord, developed, gauge && gauge["entered"])
+      }
+    end
+  end
+
+  defp mark_measure(chord, developed, entered) do
+    with %{"ratio" => ratio} = measure <- SensoryRegarding.ratio(chord, developed, entered) do
+      Map.put(measure, "inverse_entered", chord * (1 / ratio - 1))
+    end
   end
 
   defp pretending(tuple, [gx, level, gz] = ground, doors) do

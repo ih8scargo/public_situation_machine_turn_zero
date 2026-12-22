@@ -176,4 +176,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
           do: assert_in_delta(left, right, 1.0e-10)
     end
   end
+
+  test "keeps the standing COB Mark through withheld or opposed independent Human Bar readbacks" do
+    read = fn station ->
+      pose = %{"bar_scan" => station}
+
+      CardMotor.initial()
+      |> Map.put("native", %{"A" => pose})
+      |> AtRestStagePlate.marks("A")
+    end
+
+    zero = read.(0)
+    toward = read.(2)
+    reverse = read.(-2)
+    assert zero.cob == toward.cob
+    assert toward.cob == reverse.cob
+    refute zero.cob.pointer_elected
+    assert zero.acquired == nil
+    assert toward.acquired == nil
+    assert zero.bar.measure["ratio"] == 1
+    refute zero.bar.measure["eligible"]
+    assert toward.bar.station == -reverse.bar.station
+    assert toward.bar.grip != reverse.bar.grip
+    refute toward.bar.path == reverse.bar.path
+    assert_in_delta toward.bar.measure["entered"], reverse.bar.measure["entered"], 1.0e-10
+    assert_in_delta toward.bar.measure["entered"], toward.bar.measure["inverse_entered"], 1.0e-10
+  end
 end

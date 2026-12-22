@@ -8,6 +8,7 @@ const number = n => n == null ? "NIL" : Number(n.toFixed(9))
 const point = p => p?.map(number).join(", ") ?? "NIL"
 const path = p => p.map(point).join(" → ")
 const compare = value => value ? "HIT" : "MISS"
+const lengths = mark => `chord ${number(mark?.chord)} · developed ${number(mark?.developed)} · entered ${number(mark?.entered)} EX-TENTS · ratio ${number(mark?.ratio)} · inverse entered ${number(mark?.inverse_entered)}`
 
 export class AtRestStagePlate {
   constructor(tuple, panel) {
@@ -156,6 +157,7 @@ export class AtRestStagePlate {
     ]
 
     const study = data.pretending
+    const marks = study.marks
     const centers = study.centers
     const purchasing = study.purchases.find(item => item.door === door?.id)
     const cut = purchasing?.finite_extrapolation
@@ -201,6 +203,11 @@ export class AtRestStagePlate {
       `Same seated NINTH S-E-A-M ${path(study.fixed_seam)}. Doll housing (${point(study.doll.from)}) retains its own source ${study.doll.support_source}. Mounted Doll transfer NIL.`,
       `OAG · ${study.gauge.source} · signed filed section ${path(study.gauge.section)}. ${study.gauge.fixed}. Prepared FIVE Screen controls ${study.gauge_control.map(row => row.result.toUpperCase() + " " + number(row.margin)).join(" / ")} EX-TENTS.`,
       `PRETENDING FOR PRETENDING · ${gaugeMark ? "offered reference mark (" + point(gaugeMark) + ")" : "Gauge mark withheld"}. ${selected} Actual same-occurrence OAG mark and residual unavailable.`,
+      `Standing COB Mark · tip (${point(marks.cob.tip)}) from (${point(marks.cob.point)}) · ${marks.cob.pointer_elected ? "elected pointing" : "native standing reference"} · ${marks.cob.source}. The filed Gauge endpoint and the entered acquired reading have their own sources.`,
+      `Human Bar Mark · ${state.pretendingBar ? "comparison elected" : "comparison withheld"} · grip (${point(marks.bar.grip)}) · signed station ${number(marks.bar.station)} · ${marks.bar.lock} lock · TURN ${marks.bar.preceding} · ${lengths(marks.bar.measure)}.`,
+      marks.acquired
+        ? `Acquired Gauge · TURN ${marks.acquired.identity.turn} · receipt terminal (${point(marks.acquired.terminal)}) · ${lengths(marks.acquired.measure ?? marks.acquired)}. Gauge entered extent belongs to its separate native election. Same-occurrence Bar/Gauge join held.`
+        : "Acquired Gauge awaits a qualified owner-local TURN. Same-occurrence Bar/Gauge join held.",
       purchasing && (cut
         ? `Detached CR-170 Tail extension · finite forward Door cut at t ${number(cut.parameter)}, (${point(cut.entry)}). Pointer to Post ${number(cut.pointer_length)} EX-TENTS · down ${number(cut.down)}, horizontal ${number(cut.horizontal)} · ${number(cut.from_down_degrees)}° from down · departure ${number(cut.departure_from_45)}° · turn to up ${number(cut.turn_to_upward_post)}°. Mounted RODDING held.`
         : `${doorAddress} · finite forward Tail extrapolation refused in the same detached specimen.`),
@@ -270,6 +277,8 @@ export class AtRestStagePlate {
       }
       line(data.pretending.gauge.section, 0x95bcde, {dashed: true})
       if (state.gaugeMark) dot(data.pretending.gauge.section[0], 0x95bcde)
+      dot(data.pretending.marks.cob.tip, 0xf3c68b)
+      if (state.pretendingBar) dot(data.pretending.marks.bar.grip, 0x95bcde)
       const purchase = data.pretending.purchases.find(item => item.door === door?.id)
       if (purchase?.finite_extrapolation) line([purchase.finite_extrapolation.entry, purchase.post], 0xefbd79, {dashed: true})
     }

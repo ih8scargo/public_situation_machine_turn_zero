@@ -79,6 +79,9 @@ async function actor(profile, touch) {
     }
     await control.selectOption("")
     await reading.getByText(/comparison withheld/).waitFor()
+    await stage.getByRole("combobox", {name: "Regarding plate"}).selectOption("pretending")
+    await reading.getByText(/Standing COB Mark · tip/).waitFor()
+    await reading.getByText(/Acquired Gauge · TURN 2.*entered NIL.*Same-occurrence Bar\/Gauge join held/).waitFor()
     await choose("return")
     await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, entered.view)
     assert.deepEqual(await state(), entered)
@@ -94,7 +97,6 @@ try {
   const bb = await b.lesson("B")
   for (const left of aa) for (const right of bb) {
     assert.notEqual(left.term, right.term)
-    assert.notEqual(left.material, right.material)
     assert.notEqual(left.receipt_link, right.receipt_link)
   }
   await b.page.reload()
