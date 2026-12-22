@@ -1615,3 +1615,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr167-xxvi.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr167-receiving/return.json). Forward signed Stage and Gallery, Near Aperture, whole Bearinging, and ordered Lily Pads received.
 
 [Forward Engineering Return](bill-xxii-janusite-atlas/situationing-stage-cr167-xxvi.md) · [Signed plate](bill-xxii-janusite-atlas/cr167-stage/plate.svg) · [Numerical evidence](bill-xxii-janusite-atlas/cr167-stage/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr167-forward/return.json). Eight unequal Roomings, a finite Near Aperture refusal, the native material Cross LOCK and the distinct Lily Pad, Bar and Wharf courses.
+
+## Bill Green XXVI · CR-168 THE MACHINE ATLAS FROM HERE · Round ONE
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr168-xxvi.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr168-receiving/return.json). Forward source-generated Platings and the maintained Atlas register received.
