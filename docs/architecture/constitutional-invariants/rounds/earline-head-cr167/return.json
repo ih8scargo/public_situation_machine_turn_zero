@@ -1,22 +1,21 @@
 {
   "entry": {
     "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr167/entry.json",
-    "commit": "27e13b36153d8304a640550ab60dc8fb21380406"
+    "commit": "43e1b4dfdde29fd666827776f0971f7d8a2440f1"
   },
-  "candidate": "e9faeb0d7a8e1582b55ad4263965473bd9d166c5",
+  "candidate": "a258ee486f3ec35e915ef58b76ccf689f19f6d39",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-head-cr167/entry.json",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr167-plates.svg",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr167.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr167.md",
     "docs/engineering/hardening-appliance-hallway/records.md"
   ],
   "executable": {
-    "commit": "8f6f7357302cd6177649a72c2274dbfee4562914",
-    "profile": "Documentary baseline. Exact entering a23f16bccab4db793e5b18be0d6f7c94f27b726b at b97e6730c5febbf6179318cc4e7e4c1e5b199d40 and separately identified exact successors."
+    "commit": "4d7fbf8b657f97ea1ee0cc498ebf2ea1cc531796",
+    "profile": "Documentary baseline. Exact sealed Marble entering a23f16bccab4db793e5b18be0d6f7c94f27b726b at b97e6730c5febbf6179318cc4e7e4c1e5b199d40 and connected CR-167 candidate 277d9cbadd44247c5246e97564394be628b4db94. Earlier connected candidate also inspected at 230e314e1ba64d1d9a56b253aad44242fba3083b."
   },
   "register": {
-    "commit": "e9faeb0d7a8e1582b55ad4263965473bd9d166c5",
+    "commit": "a258ee486f3ec35e915ef58b76ccf689f19f6d39",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -222,15 +221,15 @@
       "result": "passed",
       "account": "Independent signed eight-sector plan and A/B inverses, finite Near control and exact Marble native tests.",
       "evidence": {
-        "commit": "e9faeb0d7a8e1582b55ad4263965473bd9d166c5",
+        "commit": "a258ee486f3ec35e915ef58b76ccf689f19f6d39",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr167.json"
       }
     },
     "ordinary": {
-      "result": "failed",
-      "account": "Exact Marble, saved/unsaved TWO, three input modes, wrong and withdrawn references, exact Return/reload. Separate touch refusal TURN 0 and eligible synthetic keyboard confirmation TURN 1. Both Teacher/Student prospective owner lanes verified. Specifically connected CR-167 Stage, Near Aperture, guide and Lily controls were not yet on the tested executable.",
+      "result": "passed",
+      "account": "Exact Marble, saved/unsaved TWO, three input modes, wrong and withdrawn references, exact Return/reload. Separate touch refusal TURN 0 and eligible synthetic keyboard confirmation TURN 1. Both Teacher/Student prospective owner lanes verified. Connected CR-167 candidate read and exact Return verified.",
       "evidence": {
-        "commit": "e9faeb0d7a8e1582b55ad4263965473bd9d166c5",
+        "commit": "a258ee486f3ec35e915ef58b76ccf689f19f6d39",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr167.json"
       }
     },
@@ -238,7 +237,7 @@
       "result": "passed",
       "account": "Separate geometry, resource and phase roles, fixed guides and dated references, signed Pad/Bar alternatives, retained physical holds.",
       "evidence": {
-        "commit": "e9faeb0d7a8e1582b55ad4263965473bd9d166c5",
+        "commit": "a258ee486f3ec35e915ef58b76ccf689f19f6d39",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr167.json"
       }
     },
