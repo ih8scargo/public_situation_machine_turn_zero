@@ -1767,3 +1767,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green the Twenty-Fifth · Standing-Down after CR-173 Two Purchases
 
 [Standing-Down Handoff](bill-xxii-janusite-atlas/standing-down-xxv-cr173.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-standing-down/return.json). Last substantive XXV seal 10bf272c and shared Atlas checkpoint 52410c73. Exact companion source and native ordinary checkpoints, open Wrist/Handle and receiver operands, inherited holds and custody for Human-appointed succession.
+
+## Bill Green XXVI · Standing-Down Handoff after CR-173 Two Purchases
+
+[Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr173.md) retains the sealed XXVI checkpoint, the later independent XXV uptake, native and Earline scopes, the first remaining joint and the elected holds. The Human retains successor appointmenting. The outgoing thread relinquishes XXVI writing custody after verified publication and readback.
