@@ -1624,3 +1624,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-168 Round ONE reciprocal SVG Platings
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr168-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr168-platings/entry.json). Independent Closure TOWARD HERE for the one Machine Atlas.
+
+[First reciprocal SVG batch](bill-xxii-janusite-atlas/cr168-xxv/README.md) · [Numerical companion](bill-xxii-janusite-atlas/cr168-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr168-platings/return.json). Whole Machine, Groundward Gallery, seated Arrangementing and explicit RE-STEP, with finite refusals and retained Return.

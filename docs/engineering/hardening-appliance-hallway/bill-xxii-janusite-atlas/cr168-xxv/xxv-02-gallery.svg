@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1024" viewBox="0 0 360 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Groundward Gallery</title>
+  <desc id="desc">The unequal wedge bearings and finite ROOMING/01 Door in the same geometry charts. The reverse viewing chart B preserves the Door margin.</desc>
+  <rect width="360" height="1024" fill="#fbfaf5"/>
+  <g font-family="system-ui, sans-serif">
+  <text x="19.00" y="29.00" font-size="14" fill="#174d54" font-weight="700">CR-168 / XXV-02  ·  ROUND ONE</text>
+  <text x="19.00" y="65.00" font-size="27" fill="#132837" font-weight="700">Groundward Gallery</text>
+  <text x="19.00" y="88.00" font-size="14" fill="#263c4a" font-weight="400">Eight native bearings  ·  ROOMING/01</text>
+  <rect x="13" y="109" width="334" height="290" rx="9" fill="#eaf1f2"/>
+  <text x="23.00" y="131.00" font-size="14" fill="#174d54" font-weight="700">Ground plan A · +X right, −Z up</text>
+  <polyline points="184.377,267.879 248.523,360.959 262.141,344.314 274.697,328.967 173.399,386.000 184.377,267.879" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 268.419,336.641" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 173.399,386.000 209.310,374.030 228.121,367.759 87.746,338.415 184.377,267.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 218.715,370.894" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 87.746,338.415 122.975,357.987 140.309,367.617 64.128,220.327 184.377,267.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 131.642,362.802" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 64.128,220.327 75.953,279.453 79.842,298.897 170.986,144.000 184.377,267.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 77.898,289.175" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 170.986,144.000 129.329,173.755 113.194,185.280 257.981,181.284 184.377,267.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 121.261,179.517" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 257.981,181.284 236.265,171.977 218.039,164.166 295.872,240.826 184.377,267.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 227.152,168.071" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 295.872,240.826 281.311,217.945 270.665,201.216 289.504,310.870 184.377,267.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 275.988,209.581" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 289.504,310.870 291.621,287.584 293.416,267.836 248.523,360.959 184.377,267.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="184.377,267.879 292.519,277.710" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="211.782" cy="290.301" r="3.6" fill="#a13c19"/>
+  <text x="272.42" y="332.64" font-size="12" fill="#112f40" font-weight="700">1</text>
+  <text x="222.72" y="366.89" font-size="12" fill="#112f40" font-weight="700">2</text>
+  <text x="135.64" y="358.80" font-size="12" fill="#112f40" font-weight="700">3</text>
+  <text x="81.90" y="285.17" font-size="12" fill="#112f40" font-weight="700">4</text>
+  <text x="125.26" y="175.52" font-size="12" fill="#112f40" font-weight="700">5</text>
+  <text x="231.15" y="164.07" font-size="12" fill="#112f40" font-weight="700">6</text>
+  <text x="279.99" y="205.58" font-size="12" fill="#112f40" font-weight="700">7</text>
+  <text x="296.52" y="273.71" font-size="12" fill="#112f40" font-weight="700">8</text>
+  <rect x="13" y="412" width="334" height="290" rx="9" fill="#eaf1f2"/>
+  <text x="23.00" y="434.00" font-size="14" fill="#174d54" font-weight="700">Reverse plan B · −XB right, −YB up</text>
+  <polyline points="175.623,570.879 111.477,663.959 97.859,647.314 85.303,631.967 186.601,689.000 175.623,570.879" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 91.581,639.641" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 186.601,689.000 150.690,677.030 131.879,670.759 272.254,641.415 175.623,570.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 141.285,673.894" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 272.254,641.415 237.025,660.987 219.691,670.617 295.872,523.327 175.623,570.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 228.358,665.802" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 295.872,523.327 284.047,582.453 280.158,601.897 189.014,447.000 175.623,570.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 282.102,592.175" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 189.014,447.000 230.671,476.755 246.806,488.280 102.019,484.284 175.623,570.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 238.739,482.517" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 102.019,484.284 123.735,474.977 141.961,467.166 64.128,543.826 175.623,570.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 132.848,471.071" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 64.128,543.826 78.689,520.945 89.335,504.216 70.496,613.870 175.623,570.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 84.012,512.581" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 70.496,613.870 68.379,590.584 66.584,570.836 111.477,663.959 175.623,570.879" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="175.623,570.879 67.481,580.710" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="148.218" cy="593.301" r="3.6" fill="#a13c19"/>
+  <text x="95.58" y="635.64" font-size="12" fill="#112f40" font-weight="700">1</text>
+  <text x="145.28" y="669.89" font-size="12" fill="#112f40" font-weight="700">2</text>
+  <text x="232.36" y="661.80" font-size="12" fill="#112f40" font-weight="700">3</text>
+  <text x="286.10" y="588.17" font-size="12" fill="#112f40" font-weight="700">4</text>
+  <text x="242.74" y="478.52" font-size="12" fill="#112f40" font-weight="700">5</text>
+  <text x="136.85" y="467.07" font-size="12" fill="#112f40" font-weight="700">6</text>
+  <text x="88.01" y="508.58" font-size="12" fill="#112f40" font-weight="700">7</text>
+  <text x="71.48" y="576.71" font-size="12" fill="#112f40" font-weight="700">8</text>
+  <text x="20.00" y="733.00" font-size="17" fill="#174d54" font-weight="700">Forward gaps, 01 through 08</text>
+  <text x="20.00" y="756.00" font-size="15" fill="#263c4a" font-weight="400">32.28°  /  47.49°  /  49.64°  /  65.77°</text>
+  <text x="20.00" y="777.00" font-size="15" fill="#263c4a" font-weight="400">58.74°  /  34.33°  /  37.67°  /  34.09°</text>
+  <text x="20.00" y="798.00" font-size="15" fill="#263c4a" font-weight="400">/01 Door · finite margin +0.42</text>
+  <text x="20.00" y="819.00" font-size="15" fill="#263c4a" font-weight="400">Wrong /02 Door · margin -2.485</text>
+  <text x="20.00" y="840.00" font-size="15" fill="#263c4a" font-weight="400">Prepared /01 → Door · 3.10 EX-TENTS</text>
+  <text x="20.00" y="893.00" font-size="17" fill="#174d54" font-weight="700">XXV-02 · YELLOW at /01</text>
+  <text x="20.00" y="916.00" font-size="15" fill="#263c4a" font-weight="400">Burnt orange · prepared /01 Pocketing.</text>
+  <text x="20.00" y="937.00" font-size="15" fill="#263c4a" font-weight="400">Survey Floor, Door and Stage together.</text>
+  <text x="20.00" y="958.00" font-size="15" fill="#263c4a" font-weight="400">XXVI / XXV · recover the supported pose.</text>
+  <text x="20.00" y="979.00" font-size="15" fill="#263c4a" font-weight="400">Native Folder File is owner-local.</text>
+  </g>
+</svg>

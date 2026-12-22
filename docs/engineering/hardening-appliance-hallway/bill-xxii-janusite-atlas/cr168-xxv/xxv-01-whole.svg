@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1460" viewBox="0 0 360 1460" role="img" aria-labelledby="title desc">
+  <title id="title">Whole Machine</title>
+  <desc id="desc">Common datum for the Monitor, HERE Squares, historical Stage, Table bounding stock, Cylinder face, Seat and NINTH in transverse and reciprocal projections.</desc>
+  <rect width="360" height="1460" fill="#fbfaf5"/>
+  <g font-family="system-ui, sans-serif">
+  <text x="19.00" y="29.00" font-size="14" fill="#174d54" font-weight="700">CR-168 / XXV-01  ·  ROUND ONE</text>
+  <text x="19.00" y="65.00" font-size="27" fill="#132837" font-weight="700">Whole Machine</text>
+  <text x="19.00" y="88.00" font-size="14" fill="#263c4a" font-weight="400">Common stock in signed views  ·  A datum</text>
+  <rect x="13" y="109" width="334" height="187" rx="9" fill="#eaf1f2"/>
+  <text x="23.00" y="131.00" font-size="14" fill="#174d54" font-weight="700">Axonometric · inherited and measured</text>
+  <polyline points="149.677,260.306 188.984,237.612 228.291,260.306 188.984,283.000 149.677,260.306" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="149.677,233.073 188.984,210.380 188.984,255.767 149.677,278.461 149.677,233.073" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="149.677,233.073 188.984,210.380 228.291,233.073 188.984,255.767 149.677,233.073" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="149.677,233.073 188.984,210.380 161.190,162.239 121.883,184.932 149.677,233.073" fill="none" stroke="#a13c19" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="185.959,253.353 184.320,254.299 184.320,250.986 185.959,250.039 185.959,253.353" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="208.637,220.819 238.117,203.798 208.637,186.778 179.157,203.798 208.637,220.819" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="208.637,220.365 238.117,203.344 208.637,186.324 179.157,203.344 208.637,220.365" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="208.637,220.819 208.637,220.365" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="238.117,203.798 238.117,203.344" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="208.637,186.778 208.637,186.324" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="179.157,203.798 179.157,203.344" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="189.082,245.271 198.516,239.825 198.516,237.329 189.082,242.775 189.082,245.271 189.082,245.271" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="188.984,260.306 188.984,248.959 188.984,241.811" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="174.244" cy="144.000" r="3.6" fill="#174d54"/>
+  <text x="179.24" y="146.00" font-size="12" fill="#112f40" font-weight="700">NINTH</text>
+  <text x="195.98" y="257.96" font-size="12" fill="#112f40" font-weight="700">Seat</text>
+  <rect x="13" y="309" width="334" height="187" rx="9" fill="#eaf1f2"/>
+  <text x="23.00" y="331.00" font-size="14" fill="#174d54" font-weight="700">Groundward plan · +X right, −Z up</text>
+  <polyline points="113.843,425.424 195.267,425.424 195.267,344.000 113.843,344.000 113.843,425.424" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="113.843,425.424 195.267,425.424 195.267,425.424 113.843,425.424 113.843,425.424" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="113.843,425.424 195.267,425.424 195.267,344.000 113.843,344.000 113.843,425.424" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="113.843,425.424 195.267,425.424 195.267,483.000 113.843,483.000 113.843,425.424" fill="none" stroke="#a13c19" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="156.252,392.676 152.858,392.676 152.858,392.676 156.252,392.676 156.252,392.676" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="185.089,374.534 246.157,374.534 246.157,435.602 185.089,435.602 185.089,374.534" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="185.089,374.534 246.157,374.534 246.157,435.602 185.089,435.602 185.089,374.534" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="185.089,374.534 185.089,374.534" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="246.157,374.534 246.157,374.534" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="246.157,435.602 246.157,435.602" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="185.089,435.602 185.089,435.602" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="144.784,374.738 164.326,374.738 164.326,374.738 144.784,374.738 144.784,374.738 144.784,374.738" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="154.555,384.712 154.555,384.712 154.555,384.712" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="185.089" cy="445.780" r="3.6" fill="#174d54"/>
+  <rect x="13" y="509" width="334" height="187" rx="9" fill="#eaf1f2"/>
+  <text x="23.00" y="531.00" font-size="14" fill="#174d54" font-weight="700">Underside · −X right, −Z up</text>
+  <polyline points="246.157,625.424 164.733,625.424 164.733,544.000 246.157,544.000 246.157,625.424" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="246.157,625.424 164.733,625.424 164.733,625.424 246.157,625.424 246.157,625.424" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="246.157,625.424 164.733,625.424 164.733,544.000 246.157,544.000 246.157,625.424" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="246.157,625.424 164.733,625.424 164.733,683.000 246.157,683.000 246.157,625.424" fill="none" stroke="#a13c19" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="203.748,592.676 207.142,592.676 207.142,592.676 203.748,592.676 203.748,592.676" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="174.911,574.534 113.843,574.534 113.843,635.602 174.911,635.602 174.911,574.534" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="174.911,574.534 113.843,574.534 113.843,635.602 174.911,635.602 174.911,574.534" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="174.911,574.534 174.911,574.534" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="113.843,574.534 113.843,574.534" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="113.843,635.602 113.843,635.602" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="174.911,635.602 174.911,635.602" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="215.216,574.738 195.674,574.738 195.674,574.738 215.216,574.738 215.216,574.738 215.216,574.738" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="205.445,584.712 205.445,584.712 205.445,584.712" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="174.911" cy="645.780" r="3.6" fill="#174d54"/>
+  <rect x="13" y="709" width="334" height="187" rx="9" fill="#eaf1f2"/>
+  <text x="23.00" y="731.00" font-size="14" fill="#174d54" font-weight="700">Section projection · +Z right, +Y up</text>
+  <polyline points="188.482,859.833 188.482,859.833 130.565,859.833 130.565,859.833 188.482,859.833" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="188.482,825.083 188.482,825.083 188.482,883.000 188.482,883.000 188.482,825.083" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="188.482,825.083 188.482,825.083 130.565,825.083 130.565,825.083 188.482,825.083" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="188.482,825.083 188.482,825.083 229.435,784.130 229.435,784.130 188.482,825.083" fill="none" stroke="#a13c19" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="165.188,854.396 165.188,854.396 165.188,850.168 165.188,850.168 165.188,854.396" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.284,816.685 152.284,816.685 195.721,816.685 195.721,816.685 152.284,816.685" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.284,816.106 152.284,816.106 195.721,816.106 195.721,816.106 152.284,816.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.284,816.685 152.284,816.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.284,816.685 152.284,816.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="195.721,816.685 195.721,816.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="195.721,816.685 195.721,816.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.429,833.626 152.429,833.626 152.429,830.441 152.429,830.441 152.429,833.626 152.429,833.626" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="159.523,859.833 159.523,845.354 159.523,836.232" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="202.961" cy="744.000" r="3.6" fill="#174d54"/>
+  <text x="207.96" y="745.00" font-size="12" fill="#112f40" font-weight="700">NINTH</text>
+  <rect x="13" y="909" width="334" height="187" rx="9" fill="#eaf1f2"/>
+  <text x="23.00" y="931.00" font-size="14" fill="#174d54" font-weight="700">Reciprocal section · +YB right, −ZB up</text>
+  <polyline points="188.482,1059.833 188.482,1059.833 130.565,1059.833 130.565,1059.833 188.482,1059.833" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="188.482,1025.083 188.482,1025.083 188.482,1083.000 188.482,1083.000 188.482,1025.083" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="188.482,1025.083 188.482,1025.083 130.565,1025.083 130.565,1025.083 188.482,1025.083" fill="none" stroke="#27669a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="188.482,1025.083 188.482,1025.083 229.435,984.130 229.435,984.130 188.482,1025.083" fill="none" stroke="#a13c19" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="165.188,1054.396 165.188,1054.396 165.188,1050.168 165.188,1050.168 165.188,1054.396" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.284,1016.685 152.284,1016.685 195.721,1016.685 195.721,1016.685 152.284,1016.685" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.284,1016.106 152.284,1016.106 195.721,1016.106 195.721,1016.106 152.284,1016.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.284,1016.685 152.284,1016.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.284,1016.685 152.284,1016.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="195.721,1016.685 195.721,1016.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="195.721,1016.685 195.721,1016.106" fill="none" stroke="#55539b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="152.429,1033.626 152.429,1033.626 152.429,1030.441 152.429,1030.441 152.429,1033.626 152.429,1033.626" fill="none" stroke="#5c6b74" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polyline points="159.523,1059.833 159.523,1045.354 159.523,1036.232" fill="none" stroke="#174d54" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="202.961" cy="944.000" r="3.6" fill="#174d54"/>
+  <text x="20.00" y="1127.00" font-size="17" fill="#174d54" font-weight="700">Datum and offices</text>
+  <text x="20.00" y="1150.00" font-size="15" fill="#263c4a" font-weight="400">HERE Ground edge 4.00 EX-TENTS · Y=0</text>
+  <text x="20.00" y="1171.00" font-size="15" fill="#263c4a" font-weight="400">REAL REAL · Human’s ordinary device</text>
+  <text x="20.00" y="1192.00" font-size="15" fill="#263c4a" font-weight="400">REAL PRETEND · under Seat / Cylinder</text>
+  <text x="20.00" y="1213.00" font-size="15" fill="#263c4a" font-weight="400">PRETEND PRETEND · main Projectioning</text>
+  <text x="20.00" y="1234.00" font-size="15" fill="#263c4a" font-weight="400">Blue · Monitor and reliable HERE</text>
+  <text x="20.00" y="1255.00" font-size="15" fill="#263c4a" font-weight="400">Violet · Table and Cylinder stock</text>
+  <text x="20.00" y="1276.00" font-size="15" fill="#263c4a" font-weight="400">Dashed · inherited Stage and Harbor Sail</text>
+  <text x="20.00" y="1329.00" font-size="17" fill="#174d54" font-weight="700">XXV-01 · YELLOW</text>
+  <text x="20.00" y="1352.00" font-size="15" fill="#263c4a" font-weight="400">Measure the seated support / receiver.</text>
+  <text x="20.00" y="1373.00" font-size="15" fill="#263c4a" font-weight="400">Machine chart inverse preserves stock.</text>
+  <text x="20.00" y="1394.00" font-size="15" fill="#263c4a" font-weight="400">Independent owner B keeps its own pose.</text>
+  <text x="20.00" y="1415.00" font-size="15" fill="#263c4a" font-weight="400">XXVI / XXV · qualify the finite receiver.</text>
+  </g>
+</svg>
