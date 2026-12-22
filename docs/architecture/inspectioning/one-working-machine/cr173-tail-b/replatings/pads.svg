@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 628" role="img" aria-labelledby="title description">
+<title id="title">Two Lily Pad offices</title><desc id="description">Fixed Monitor and Groundward · reciprocal frames · finite controls</desc>
+<rect width="720" height="628" fill="#101f25"/>
+<g font-family="system-ui,sans-serif">
+<text x="28" y="52" font-size="34" fill="#f0f5f4">Two Lily Pad offices</text>
+<text x="29" y="82" font-size="20" fill="#a4def8">Fixed Monitor and Groundward · reciprocal frames · finite controls</text>
+<line x1="29.000" y1="100.000" x2="691.000" y2="100.000" stroke="#536e71" stroke-width="2"/>
+<text x="30" y="133" font-size="21" fill="#f0f5f4">Reciprocal section · native A · Z / Y</text>
+<polyline points="260.000,249.200 260.000,249.200 72.000,249.200 72.000,249.200 260.000,249.200" fill="none" stroke="#a4def8" stroke-width="2"/>
+<polyline points="137.891,379.390 283.395,379.390 283.395,191.390 137.891,191.390 137.891,379.390" fill="none" stroke="#ffd684" stroke-width="2"/>
+<polyline points="261.085,502.583 406.589,502.583 406.589,314.583 261.085,314.583 261.085,502.583" fill="none" stroke="#91aeb1" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="260.000" cy="249.200" r="5" fill="#98e8bd"/>
+<text x="267.0" y="241.2" font-size="18" fill="#98e8bd">W</text>
+<circle cx="166.000" cy="362.000" r="5" fill="#98e8bd"/>
+<text x="146" y="384" font-size="18" fill="#98e8bd">G</text>
+<circle cx="166.000" cy="315.000" r="5" fill="#a4def8"/>
+<text x="119" y="310" font-size="18" fill="#a4def8">Seat</text>
+<circle cx="166.000" cy="285.390" r="5" fill="#a4def8"/>
+<text x="121.0" y="278.39" font-size="18" fill="#a4def8">Eye</text>
+<text x="32" y="415" font-size="18" fill="#a4def8">Blue HERE</text>
+<text x="32" y="445" font-size="18" fill="#ffd684">Gold THERE · filed source</text>
+<text x="32" y="475" font-size="18" fill="#91aeb1">Dashed THERE · prepared translation</text>
+<text x="32" y="520" font-size="18" fill="#f0f5f4">Same-direction pointing appointed. Normals and travel retain each source.</text>
+<text x="359" y="177" font-size="20" fill="#98e8bd">0° Bellows   +0.056354   HIT</text>
+<text x="359" y="225" font-size="20" fill="#98e8bd">12° Bellows   +0.015845   HIT</text>
+<text x="359" y="273" font-size="20" fill="#ffd684">24° Bellows   -0.038810   MISS</text>
+<text x="359" y="321" font-size="20" fill="#ffd684">36° Bellows   -0.081757   MISS</text>
+<text x="359" y="390" font-size="20" fill="#a4def8">THERE corner margins</text>
+<text x="359" y="422" font-size="20" fill="#ffd684">−.807887 and −1.301163</text>
+<text x="359" y="456" font-size="18" fill="#f0f5f4">Valve → Cup / Cloth retains both frames.</text>
+<line x1="29.000" y1="570.000" x2="691.000" y2="570.000" stroke="#536e71" stroke-width="2"/>
+<text x="29" y="602" font-size="18" fill="#98e8bd">TAIL B · CR-173 / CR-168 · ROUND ONE · EARLINE FROM HERE, FROM HERE</text>
+</g></svg>
