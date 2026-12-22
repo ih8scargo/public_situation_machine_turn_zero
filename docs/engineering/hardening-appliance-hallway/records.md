@@ -896,3 +896,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-170 · EARLINE FROM HERE, Head A · [TWO ZEROES, U13, fixed WEDGING and Tail RODDING](earline-head-cr170/README.md) · [Signed Toe, fold and eight-Post controls](earline-head-cr170/evidence.json).
 
 - CR-171 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [PRETENDING FROM HERE Receiving Return](../../architecture/inspectioning/one-working-machine/cr171-tail-b/receiving.md).
+
+- CR-171 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [PRETENDING FROM HERE, signed Purchasing and SEVENTH Return](../../architecture/inspectioning/one-working-machine/cr171-tail-b/README.md) · four signed SVG Platings, fresh touch and keyboard Regarding, and paired Detent and Tone held.
