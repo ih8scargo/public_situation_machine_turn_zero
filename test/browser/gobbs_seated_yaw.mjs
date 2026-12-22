@@ -277,6 +277,36 @@ async function archived(profile, marks, first) {
   assert.ok(await next.isDisabled())
   await course.getByText(/First unsupported physical joint/).waitFor()
   await course.getByText(/transverse frame for this address are unregistered/).waitFor()
+  await tuple.locator('[data-tuple-action="four-points"]').press("Enter")
+  const four = tuple.locator("[data-tuple-four-points]")
+  const fourStatus = four.locator("[data-four-status]")
+  const fourReading = four.locator("[data-four-reading]")
+  await fourStatus.getByText(/principal Thing OVER ACROSS.*Resolved/).waitFor()
+  const fourOriginal = await fourReading.textContent()
+  await four.getByRole("combobox", {name: "Principal Thing"}).selectOption("screen")
+  await fourStatus.getByText(/principal Finite Screen.*Screen interception/).waitFor()
+  await four.getByRole("combobox", {name: "Finite comparison"}).selectOption("outside")
+  await fourReading.getByText(/Finite Screen MISS/).waitFor()
+  const fourAdverse = await fourReading.textContent()
+  await four.getByRole("combobox", {name: "Point assignment"}).selectOption("head_eye")
+  await fourReading.getByText(/FOR Head · filed computational reference/).waitFor()
+  const fourHead = await fourReading.textContent()
+  await actor.open(four.getByText("Locality and phase register", {exact: true}).locator(".."))
+  await four.getByRole("combobox", {name: "Phase", exact: true}).selectOption("Approach")
+  await four.getByRole("combobox", {name: "Joint", exact: true}).selectOption({label: "Bellows 36° finite section"})
+  await four.locator("[data-four-register] dt").getByText(/Bellows 36° finite section · MISS/).waitFor()
+  const fourRegister = await four.locator("[data-four-register]").textContent()
+  await actor.open(four.getByText("TEN Motor Cards and conditionings", {exact: true}).locator(".."))
+  await four.getByRole("combobox", {name: "Motor Card"}).selectOption("9")
+  const motor = await four.locator("[data-four-motor]").textContent()
+  assert.match(motor, /A face.*B face/s)
+  assert.match(motor, /successor NIL/)
+  await actor.open(four.getByText("COB · FOR BE-HOLDING", {exact: true}).locator(".."))
+  await four.getByRole("combobox", {name: "Signed OUT comparison"}).selectOption("model")
+  await four.locator("[data-four-cob]").getByText(/A ROUND ABOUT.*OUT 4\.5/s).waitFor()
+  await four.getByRole("button", {name: "Restore FOUR-point comparison"}).press("Enter")
+  assert.equal(await fourReading.textContent(), fourOriginal)
+  assert.deepEqual(await actor.state(), entering)
   const groundward = tuple.locator("[data-tuple-groundward-gallery]")
   await actor.open(groundward)
   const offsetReading = groundward.locator("[data-groundward-reading]")
@@ -393,7 +423,7 @@ async function archived(profile, marks, first) {
     interval: held.retained.road.geometry.interval,
     purchasingAngle: held.retained.signed_angle,
     sameFileTermLetterAndBudget: true, incrementalDebit: across.retained.reciprocal_debit,
-    exactReturnAndReload: true, forward, reverse, groundward: {firstOffset, winding, zero, reciprocalGround}, leaves: {directed, reflected, behindSeat, reciprocalLeaves}
+    exactReturnAndReload: true, forward, reverse, fourPoints: {fourOriginal, fourAdverse, fourHead, fourRegister, motor}, groundward: {firstOffset, winding, zero, reciprocalGround}, leaves: {directed, reflected, behindSeat, reciprocalLeaves}
   }
 }
 
