@@ -1688,6 +1688,47 @@
             <button type="button" data-tuple-action="address-previous" disabled>Previous authored address</button>
             <button type="button" data-tuple-action="address-next" disabled>Next authored address</button>
             <p data-tuple-address-status role="status"></p>
+            <details data-tuple-curved-leaves>
+              <summary>Two curved leaves through CENTER</summary>
+              <div class="at-rest-draft-actions">
+                <label>Leaf
+                  <select data-leaves-scope>
+                    <option value="both">Both leaves</option>
+                    <option value="issuing">ISSUING FORTH</option>
+                    <option value="returning">RETURNING</option>
+                  </select>
+                </label>
+                <label>Section view
+                  <select data-leaves-section>
+                    <option value="plan">Plan</option>
+                    <option value="longitudinal">Longitudinal through Seat</option>
+                    <option value="transverse">Transverse at station</option>
+                  </select>
+                </label>
+                <label>Hand and travel
+                  <select data-leaves-hand>
+                    <option value="directed">Directed construction</option>
+                    <option value="reverse">Reverse travel through the same leaves</option>
+                    <option value="reflected">Reflected alternative</option>
+                  </select>
+                </label>
+                <label>Station <input type="range" min="0" max="24" step="1" value="0" data-leaves-station /></label>
+                <label>Reference
+                  <select data-leaves-reference>
+                    <option value="slit">Door-shaped CENTER Slit</option>
+                    <option value="slate">Keyboard Slate</option>
+                    <option value="cage">CUBICAL Letter Cage</option>
+                    <option value="screen">Screen</option>
+                  </select>
+                </label>
+              </div>
+              <canvas data-leaves-drawing width="720" height="380" role="img"
+                aria-label="Plan and section comparison of the two curved leaves"
+                style="max-width:100%;height:auto"></canvas>
+              <p data-leaves-reservation role="status"></p>
+              <pre data-leaves-reading aria-label="Signed curved leaf sections and finite aperture readings"
+                tabindex="0" style="white-space:pre-wrap"></pre>
+            </details>
             <details data-tuple-material-details>
               <summary>Trace this Letter through the Appliance</summary>
               <label>Course direction

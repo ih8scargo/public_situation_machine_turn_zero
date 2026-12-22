@@ -277,6 +277,38 @@ async function archived(profile, marks, first) {
   assert.ok(await next.isDisabled())
   await course.getByText(/First unsupported physical joint/).waitFor()
   await course.getByText(/transverse frame for this address are unregistered/).waitFor()
+  const leaves = tuple.locator("[data-tuple-curved-leaves]")
+  await actor.open(leaves)
+  const sections = leaves.locator("[data-leaves-reading]")
+  const reservation = leaves.locator("[data-leaves-reservation]")
+  await reservation.getByText(new RegExp(`Selected ${marks} of ${marks}.*other ${marks - 1} addresses`)).waitFor()
+  await sections.getByText(/ISSUING FORTH.*RETURNING/s).waitFor()
+  const directed = await sections.textContent()
+  const canvas = leaves.getByRole("img", {name: /Plan and section comparison/})
+  assert.ok(await canvas.evaluate(c => c.getContext("2d").getImageData(5, 5, 1, 1).data[3] === 255))
+  await leaves.locator("[data-leaves-reference]").selectOption("slate")
+  await sections.getByText(/Keyboard Slate.*Registered finite reference/s).waitFor()
+  await leaves.locator("[data-leaves-reference]").selectOption("slit")
+  await leaves.locator("[data-leaves-hand]").selectOption("reflected")
+  const reflected = await sections.textContent()
+  assert.match(reflected, /Reflection changes the lateral bow/)
+  assert.notEqual(reflected, directed)
+  await leaves.locator("[data-leaves-hand]").selectOption("reverse")
+  await sections.getByText(/Reverse travel reverses/).waitFor()
+  await leaves.locator("[data-leaves-hand]").selectOption("directed")
+  await leaves.locator("[data-leaves-scope]").selectOption("returning")
+  await leaves.locator("[data-leaves-section]").selectOption("longitudinal")
+  await leaves.locator("[data-leaves-station]").press("End")
+  await sections.getByText(/RETURNING · station 24 of 24 · width 0.6800/).waitFor()
+  await leaves.locator("[data-leaves-section]").selectOption("transverse")
+  await sections.getByText(/ordered section/).waitFor()
+  const behindSeat = await sections.textContent()
+  assert.ok(await actor.page.locator("#at-rest-hook").evaluate(node => {
+    const layer = window.liveSocket.owner(node).getHook(node).appliance.conjointRegard.tupleship.layer
+    return layer.children.some(mesh => mesh.isMesh && mesh.geometry.attributes.position.count === 24 * 6)
+  }))
+  await next.dispatchEvent("click")
+  assert.equal(await address.inputValue(), String(marks))
   const forward = await course.locator("li").allTextContents()
   await previous.press("Enter")
   assert.equal(await address.inputValue(), String(marks - 1))
@@ -292,6 +324,8 @@ async function archived(profile, marks, first) {
   const across = await visible()
   assert.equal(await address.inputValue(), String(marks))
   assert.deepEqual(across.retained.addresses.map(row => row.identity), held.retained.addresses.map(row => row.identity))
+  await sections.getByText(new RegExp(`View ${first === "A" ? "B" : "A"}`)).waitFor()
+  const reciprocalLeaves = await sections.textContent()
   assert.equal(across.retained.term, held.retained.term)
   assert.deepEqual(across.retained.file, held.retained.file)
   assert.deepEqual(across.nativeLetter, held.nativeLetter)
@@ -313,7 +347,7 @@ async function archived(profile, marks, first) {
     interval: held.retained.road.geometry.interval,
     purchasingAngle: held.retained.signed_angle,
     sameFileTermLetterAndBudget: true, incrementalDebit: across.retained.reciprocal_debit,
-    exactReturnAndReload: true, forward, reverse
+    exactReturnAndReload: true, forward, reverse, leaves: {directed, reflected, behindSeat, reciprocalLeaves}
   }
 }
 

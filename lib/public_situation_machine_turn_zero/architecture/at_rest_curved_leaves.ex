@@ -1,0 +1,210 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
+  @moduledoc "Two directed PRETEND leaves anchored to existing, separately signed NINTH references."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    CardThreshold,
+    ProjectioningManifold,
+    TraversalingPurchase
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @source "CR-164 · two directed PRETEND leaves"
+  @steps 24
+  @epsilon 1.0e-9
+
+  def read(tuple) do
+    chart = tuple.chart
+    point = &CardRelationings.point(&1, chart)
+    vector = &sub(point.(&1), point.([0, 0, 0]))
+    medium = TraversalingPurchase.medium()
+    [mouth, neck, cup] = hd(CardThreshold.source()["paths"]["c-voice"])
+    cage = tuple.cage_ray.cage
+    [x, y, z] = CardRelationings.native_point(cage.machine_center, chart)
+    location = fn dx, up, dz -> [x + dx, y + up, z + dz] end
+
+    slit = %{
+      source: @source <> " · door-shaped CENTER comparator",
+      status: :pretend,
+      corners:
+        Enum.map(
+          [
+            location.(-0.45, 1.26, 0),
+            location.(0.45, 1.26, 0),
+            location.(0.45, 1.90, 0),
+            location.(-0.45, 1.90, 0)
+          ],
+          point
+        ),
+      width: 0.90,
+      height: 0.64,
+      mount: nil
+    }
+
+    [_, mouth_y, mouth_z] = mouth
+    [slate_x, slate_y, slate_z] = CardRelationings.native_point(cage.slate.center, chart)
+
+    issuing = [
+      [x - 0.13, mouth_y - 0.068, mouth_z - 0.183],
+      location.(-0.72, 1.53, 0.30),
+      [slate_x + 0.44, slate_y - 0.28, slate_z - 0.52],
+      [slate_x + 0.34, slate_y, slate_z]
+    ]
+
+    returning = [
+      location.(0.20, 1.56, 0),
+      location.(0.20, 1.56, -0.23),
+      location.(0.78, 1.33, -0.72),
+      location.(0.22, 1.25, -0.94)
+    ]
+
+    apertures = %{
+      slit: slit.corners,
+      cage: cage.aperture.corners,
+      slate: cage.slate.corners,
+      screen: cage.screen_reference.corners
+    }
+
+    hands =
+      Map.new(
+        [directed: &Function.identity/1, reflected: fn [px, py, pz] -> [2 * x - px, py, pz] end],
+        fn {id, hand} ->
+          {id,
+           %{
+             issuing: leaf(Enum.map(issuing, hand), {0.12, 0.64}, point, vector, apertures),
+             returning: leaf(Enum.map(returning, hand), {0.16, 0.68}, point, vector, apertures)
+           }}
+        end
+      )
+
+    %{
+      chart: chart,
+      source: @source,
+      posture: :fixed,
+      frame: tuple.frame,
+      references: %{
+        voicing: %{
+          points: Enum.map([mouth, neck, cup], point),
+          source: "CardThreshold.source/0 · c-voice: Mouth, Neck, rear Cup",
+          status: :registered_reference,
+          installed_interface: nil
+        },
+        seat: %{point: point.(medium["seat"]), source: "TraversalingPurchase.medium/0 · seat"},
+        sacral: %{
+          point: point.(medium["sacral"]),
+          source: "TraversalingPurchase.medium/0 · sacral"
+        },
+        center: %{point: cage.machine_center, source: "AtRestCenterRegarding · machine CENTER"},
+        table: %{
+          point: tuple.five_seven.diameter.center,
+          source: tuple.five_seven.diameter.source
+        },
+        cage: cage.aperture,
+        slit: slit,
+        slate: cage.slate,
+        screen: cage.screen_reference,
+        road: Map.take(tuple.cage_ray.road, [:phase, :turn, :oag_arrival])
+      },
+      comparison: %{
+        center_upright: cage.center_upright_trial,
+        stock: cage.clearance,
+        occupied_cap: nil,
+        loading_extent: nil,
+        support: nil
+      },
+      parameters: %{section_height: 0.12, sample_intervals: @steps},
+      hands: hands,
+      physical_twist: nil,
+      physical_transfer: nil
+    }
+  end
+
+  defp leaf([a, b, c, d], {narrow, wide}, sign_point, sign_vector, apertures) do
+    stations =
+      for ordinal <- 0..@steps do
+        t = ordinal / @steps
+        s = 1 - t
+        center = weighted([{a, s ** 3}, {b, 3 * s * s * t}, {c, 3 * s * t * t}, {d, t ** 3}])
+        tangent = unit(weighted([{sub(b, a), s * s}, {sub(c, b), 2 * s * t}, {sub(d, c), t * t}]))
+        lateral = unit(cross([0, 1, 0], tangent))
+        upright = cross(tangent, lateral)
+        width = narrow + t * (wide - narrow)
+        left = sub(center, scale(lateral, width / 2))
+        right = add(center, scale(lateral, width / 2))
+        height = scale(upright, 0.06)
+
+        %{
+          station: ordinal,
+          t: t,
+          width: width,
+          center: sign_point.(center),
+          tangent: sign_vector.(tangent),
+          lateral: sign_vector.(lateral),
+          upright: sign_vector.(upright),
+          left: sign_point.(left),
+          right: sign_point.(right),
+          section:
+            Enum.map(
+              [sub(left, height), sub(right, height), add(right, height), add(left, height)],
+              sign_point
+            )
+        }
+      end
+
+    extent =
+      stations
+      |> Enum.chunk_every(2, 1, :discard)
+      |> Enum.sum_by(fn [first, last] -> norm(sub(last.center, first.center)) end)
+
+    %{
+      stations: stations,
+      developed_sampled: extent,
+      chord: norm(sub(hd(stations).center, List.last(stations).center)),
+      finite: Map.new(apertures, fn {id, corners} -> {id, section_cuts(stations, corners)} end),
+      reverse_finite:
+        Map.new(apertures, fn {id, corners} ->
+          {id, section_cuts(Enum.reverse(stations), corners)}
+        end)
+    }
+  end
+
+  defp weighted(terms) do
+    Enum.reduce(terms, [0, 0, 0], fn {point, weight}, sum -> add(sum, scale(point, weight)) end)
+  end
+
+  defp section_cuts(stations, [a, b, _c, d] = corners) do
+    pairs = Enum.chunk_every(stations, 2, 1, :discard)
+    center = cuts(pairs, & &1.center, corners)
+    edges = Enum.map(0..3, fn i -> cuts(pairs, &Enum.at(&1.section, i), corners) end)
+    width = norm(sub(b, a))
+    height = norm(sub(d, a))
+
+    margins =
+      for [%{uv: [u, v]} | _] <- edges,
+          do: Enum.min([u * width, (1 - u) * width, v * height, (1 - v) * height])
+
+    %{
+      center: center,
+      four_corner_tracks: edges,
+      sampled_edge_clearance: if(length(margins) == 4, do: Enum.min(margins))
+    }
+  end
+
+  defp cuts(pairs, select, corners) do
+    Enum.flat_map(pairs, fn [first, last] ->
+      start = select.(first)
+      finish = select.(last)
+
+      with %{parameter: u} = hit <-
+             ProjectioningManifold.incidence(corners, start, sub(finish, start)),
+           true <- u >= -@epsilon and u <= 1 + @epsilon do
+        [Map.put(hit, :station, first.station)]
+      else
+        _ -> []
+      end
+    end)
+    |> Enum.uniq_by(fn hit -> Enum.map(hit.point, &round(&1 / @epsilon)) end)
+  end
+end

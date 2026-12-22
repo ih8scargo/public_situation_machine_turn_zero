@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     AtRestCageRay,
     AtRestCenterRegarding,
     AtRestConjoint,
+    AtRestCurvedLeaves,
     AtRestFiveSeven,
     AtRestCubicalRegarding,
     AtRestGalleryHandle,
@@ -163,6 +164,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     |> then(&Map.put(&1, :cage_ray, AtRestCageRay.read(reading, &1)))
     |> then(&Map.put(&1, :reciprocal_gallery, AtRestReciprocalGallery.read(reading, &1)))
     |> then(&Map.put(&1, :five_seven, AtRestFiveSeven.read(reading, &1, cards)))
+    |> then(&Map.put(&1, :curved_leaves, AtRestCurvedLeaves.read(&1)))
   end
 
   defp draft_state(%{"text" => text}, phase) do

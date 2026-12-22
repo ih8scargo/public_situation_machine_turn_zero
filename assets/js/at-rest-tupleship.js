@@ -1,5 +1,6 @@
 import {ArrowHelper, Group, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
+import {AtRestCurvedLeaves} from "./at-rest-manifold"
 import {drawBunting} from "./workshop/floatationing/bunting"
 
 export class AtRestTupleship {
@@ -38,6 +39,7 @@ export class AtRestTupleship {
     this.materialDetails = panel.querySelector("[data-tuple-material-details]")
     this.materialDirection = panel.querySelector("[data-tuple-material-direction]")
     this.materialCourse = panel.querySelector("[data-tuple-material-course]")
+    this.curvedLeaves = new AtRestCurvedLeaves(this, panel.querySelector("[data-tuple-curved-leaves]"))
     this.planeDetail = panel.querySelector("[data-tuple-plane-detail]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
@@ -152,8 +154,9 @@ export class AtRestTupleship {
 
   choose(action) {
     if (action === "address-previous" || action === "address-next") {
-      const offset = action === "address-previous" ? -1 : 1
-      this.authoredAddress.selectedIndex += offset
+      const previous = action === "address-previous"
+      if ((previous ? this.addressPrevious : this.addressNext).disabled) return
+      this.authoredAddress.selectedIndex += previous ? -1 : 1
       this.present()
       return
     }
@@ -791,6 +794,10 @@ export class AtRestTupleship {
     this.presentMaterialCourse(occurrence, selected, format)
     this.addressRows.replaceChildren(...addresses.map(row => {
       const tr = document.createElement("tr")
+      if (row === selected) {
+        tr.setAttribute("aria-current", "true")
+        tr.classList.add("font-semibold")
+      }
       for (const value of [row.predecessor ?? "start", row.address, row.successor ?? "end",
         row.authored_head ? "Filed Head" : "Authored order"]) {
         const cell = document.createElement("td")
@@ -802,6 +809,7 @@ export class AtRestTupleship {
   }
 
   presentMaterialCourse(occurrence, mark, format) {
+    this.curvedLeaves.present(this.reading.curved_leaves, occurrence, mark)
     this.materialCourse.replaceChildren()
     if (!mark) return
     const {chart, cage_ray: {cage, longhouse, ray}, reciprocal_gallery: gallery,
@@ -1163,6 +1171,7 @@ export class AtRestTupleship {
     this.materialCourse.replaceChildren()
     this.materialDirection.value = "forward"
     this.materialDetails.open = false
+    this.curvedLeaves.clear()
     this.addressStatus.textContent = ""
     for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation, this.cubeAxis, this.plane, this.corner]) select.replaceChildren()
     delete this.panel.dataset.mode
