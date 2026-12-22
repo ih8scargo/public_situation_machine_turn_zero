@@ -881,3 +881,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-168 · Head A · [HALF FOR HERE, HALF FOR OVER ACROSS and COB Tip](earline-head-cr168-platings/half-cob.md) · [Signed native evidence](earline-head-cr168-platings/half-cob-evidence.json).
 
 - CR-169 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal Harbor Receiving Return](../../architecture/inspectioning/one-working-machine/cr169-tail-b/receiving.md).
+
+- CR-169 · EARLINE FROM HERE, Head A · [EIGHT Roddings, Fore Oblique and Observationing Harbor](earline-head-cr169/README.md) · [Signed per-Door joins and refusals](earline-head-cr169/evidence.json).
