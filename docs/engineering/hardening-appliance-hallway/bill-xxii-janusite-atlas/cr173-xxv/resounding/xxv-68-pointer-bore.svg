@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="620" viewBox="0 0 360 620" role="img" aria-labelledby="title">
+<title id="title">Monitor Pointer to bore</title>
+<rect width="360" height="620" fill="#fbfaf3"/>
+<g font-family="system-ui,sans-serif">
+<text x="16.00" y="26.00" font-size="13" fill="#12676a" font-weight="700">CR-173  /  XXV-68  ·  ROUND ONE</text>
+<text x="16.00" y="58.00" font-size="23" fill="#193347" font-weight="700">Monitor Pointer to bore</text>
+<text x="16.00" y="82.00" font-size="14" fill="#193347" font-weight="400">Same B chart · separate physical references</text>
+<rect x="12" y="100" width="336" height="186" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="122.00" font-size="14" fill="#12676a" font-weight="700">B plan · Pointer, bore and two prepared rays</text>
+<polyline points="52.70,162.78 159.90,162.78 159.90,162.78 52.70,162.78 52.70,162.78" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="307.30,207.00 306.01,193.93 302.20,181.36 296.01,169.78 287.68,159.62 277.52,151.29 265.94,145.10 253.37,141.29 240.30,140.00 227.23,141.29 214.66,145.10 203.08,151.29 192.92,159.62 184.59,169.78 178.40,181.36 174.59,193.93 173.30,207.00 174.59,220.07 178.40,232.64 184.59,244.22 192.92,254.38 203.08,262.71 214.66,268.90 227.23,272.71 240.30,274.00 253.37,272.71 265.94,268.90 277.52,262.71 287.68,254.38 296.01,244.22 302.20,232.64 306.01,220.07 307.30,207.00 307.30,207.00" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="254.59,207.00 254.32,204.21 253.51,201.53 252.18,199.06 250.41,196.89 248.24,195.12 245.77,193.79 243.09,192.98 240.30,192.71 237.51,192.98 234.83,193.79 232.36,195.12 230.19,196.89 228.42,199.06 227.09,201.53 226.28,204.21 226.01,207.00 226.28,209.79 227.09,212.47 228.42,214.94 230.19,217.11 232.36,218.88 234.83,220.21 237.51,221.02 240.30,221.29 243.09,221.02 245.77,220.21 248.24,218.88 250.41,217.11 252.18,214.94 253.51,212.47 254.32,209.79 254.59,207.00 254.59,207.00" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="106.30,251.67 106.30,162.78" fill="none" stroke="#564097" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="106.30,251.67 240.30,207.00" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="106.30" cy="162.78" r="3" fill="#a43e27"/>
+<text x="112.30" y="156.78" font-size="12" fill="#193347" font-weight="700">Pointer</text>
+<circle cx="240.30" cy="207.00" r="3" fill="#a43e27"/>
+<text x="246.30" y="201.00" font-size="12" fill="#193347" font-weight="700">bore</text>
+<rect x="12" y="296" width="336" height="168" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="318.00" font-size="14" fill="#12676a" font-weight="700">B elevation · origin difference and Table cut</text>
+<polyline points="208.77,389.29 143.26,348.01" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="77.09,439.99 316.00,348.01" fill="none" stroke="#564097" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="143.26,348.01 162.63,348.01 181.25,348.01 198.41,348.01 213.45,348.01 225.79,348.01 234.97,348.01 240.61,348.01 242.52,348.01 240.61,348.01 234.97,348.01 225.79,348.01 213.45,348.01 198.41,348.01 181.25,348.01 162.63,348.01 143.26,348.01 123.90,348.01 105.28,348.01 88.11,348.01 73.07,348.01 60.73,348.01 51.56,348.01 45.91,348.01 44.00,348.01 45.91,348.01 51.56,348.01 60.73,348.01 73.07,348.01 88.11,348.01 105.28,348.01 123.90,348.01 143.26,348.01 143.26,348.01" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="316.00" cy="348.01" r="3" fill="#a43e27"/>
+<text x="269.00" y="342.01" font-size="12" fill="#193347" font-weight="700">miss</text>
+<text x="16.00" y="492.00" font-size="16" fill="#12676a" font-weight="700">The origin displacement in B</text>
+<text x="16.00" y="514.00" font-size="14" fill="#193347" font-weight="400">(+3.00000, −.99000, −.62385)</text>
+<text x="16.00" y="533.00" font-size="14" fill="#193347" font-weight="400">Distance 3.220138013 EX-TENTS.</text>
+<text x="16.00" y="552.00" font-size="14" fill="#193347" font-weight="400">Each ordered translation restores its origin.</text>
+<text x="16.00" y="571.00" font-size="14" fill="#193347" font-weight="400">The seated Pointer ray misses the Table rim.</text>
+<text x="16.00" y="590.00" font-size="14" fill="#193347" font-weight="400">A supported successor frame remains open.</text>
+</g>
+</svg>

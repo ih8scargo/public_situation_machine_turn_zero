@@ -1747,3 +1747,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Round ONE · Human RE-SOUNDING Build Plan
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-resounding-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-resounding/entry.json). B-first reference comparison and preserved prior Particular at the Bill Archway.
+
+[Three B-first Platings and Reciprocal Build Plan Return](bill-xxii-janusite-atlas/cr173-xxv/resounding/README.md) · [Signed before/after evidence](bill-xxii-janusite-atlas/cr173-xxv/resounding/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-resounding/return.json). Prior FROM and the original Mark persist through two detached corrections. Exact native missing-LOCK refusal carries. Ordinary same-furnishing correction and qualified material advancement are held.

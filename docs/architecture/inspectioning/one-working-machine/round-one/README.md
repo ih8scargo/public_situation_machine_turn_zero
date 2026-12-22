@@ -388,3 +388,13 @@ The earlier XXV-60 phrase “three plan addresses” records three Civic course 
 | [XXV-67 · Sail Cloth receives the loop](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-67-cloth.svg) | Signed detached Cloth cuts alongside retained U13, original loop and the prepared next opening. |
 
 [Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/README.md) · [Signed data and twelve-stage ledger](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/evidence.json) · [Existing joint register](joints.md#cr-173--cr-168--loaded-at-rest-scoop-and-sail-cloth--xxv) · [Source crosswalk](crosswalk.csv)
+
+## CR-173 / CR-168 · Human RE-SOUNDING Build Plan · XXV
+
+| Plating | Reciprocal B |
+| --- | --- |
+| [XXV-68 · Monitor Pointer and Table bore](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/xxv-68-pointer-bore.svg) | Separate Monitor and bore source origins, signed 3.220138013 difference and finite ray refusals. |
+| [XXV-69 · Correct the Particular twice](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/xxv-69-correct-twice.svg) | Detached preview and both signed corrections preserve prior FROM, owner and original Mark. |
+| [XXV-70 · Return is field by field](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/xxv-70-returns.svg) | Camera Return, proposal reset, withdrawal and BACK retain separate readbacks. Native missing signed LOCK refuses. |
+
+[Reciprocal Build Plan Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/README.md) · [Before/after evidence](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/evidence.json) · [Existing joint register](joints.md#cr-173--cr-168--human-re-sounding-build-plan--xxv) · [Source crosswalk](crosswalk.csv)
