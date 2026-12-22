@@ -1065,3 +1065,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Continuing CR-162 · Seated yaw and Light corrective
 
 - [Receiving Return](gobbs-groundward-standing/seated-yaw-cr162-xxxvi.md#receiving-return) · [Engineering Return](gobbs-groundward-standing/seated-yaw-cr162-xxxvi.md#engineering-return) · [Signed A/B pivot and retained custody evidence](gobbs-groundward-standing/seated-yaw-cr162-a-b.json) · [Hallway Return](returns/gobbs-cr162-seated-yaw-xxxvi.json)
+
+### CR-163 · Conjoint Building THROUGH the SAME Authored Material
+
+- [Receiving Return](gobbs-groundward-standing/same-authored-material-cr163-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr163-same-authored-material-xxxvi.json)

@@ -1,0 +1,7 @@
+# Gobbs · XXXVI · CR-163 · Conjoint Building THROUGH the SAME Authored Material
+
+## Receiving Return
+
+GOBBS continues BOBBINING ROUNDABOUT the Human’s Furnishingmentings THROUGHBY the FIFTH Purchasing Point at the Engineering Hallway. The selected Engineering Cloud workspace recovered the clean appointed native branch at seal `c6a7ee9f3d1b2bdcfcfcb837da9f2f4e82be598f`, executable `7d1d0c15b0d8f269e2bfc2bb2def82e3b8a4f491`. Live governing development `c95077cff36dd7f2788ef89ba1037f25008d011e`, AGENTS blob `9db7f6f6ebaba3a54005d937e17d3a42abc5bf1a` and both Lanternings at `f0dc2eb3561d3a693838a64517a318bc94f0f93f` were read. Entry `22554473bf93603541b92d8322ce18f1179dd408` passed the 138-dependency preflight and Hallway structural check. [CR-163 Human delivery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3672333bbd49e75a4ede636847babe89c1d78597/docs/correspondencing/conjoint-cr163-building-through-the-same-authored-material-2026-12-21.md) · [ZEROETH #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7931995101) · [Entering Return](seated-yaw-cr162-xxxvi.md)
+
+The Human elects independent A/B pose retention within the same Inspectioning. The same authored occurrence is the unit of the course. Each source limitation will be visible in ordinary NINTH. Human-directed Light closure is withdrawn. Physical qualification, measured stock, independent connected Sounding and standalone speech still require their own evidence. The bounded synthetic lane remains under the native forward guard.
