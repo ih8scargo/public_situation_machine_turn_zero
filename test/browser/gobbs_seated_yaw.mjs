@@ -297,7 +297,7 @@ async function archived(profile, marks, first) {
   const down = await airinessReading.textContent()
   assert.match(down, /Principal THIS ONE STANDINGING LANDINGING FROM HERE/)
   assert.match(down, new RegExp(`same authored occurrence ${marks} of ${marks}`))
-  assert.match(down, /Filed SEVENTH/)
+  assert.match(down, /Filed SEVENTH.*prepared fraction (?:NIL|[0-9.]+).*carried fraction [0-9.]+/)
   const viewBeforeGauge = await actor.pose()
   await whereWithin.selectOption("7")
   await direction.selectOption("up")

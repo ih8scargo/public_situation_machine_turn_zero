@@ -83,8 +83,9 @@ export class AtRestAirinessDoll {
     const direct = cut
       ? `Direct Perch-to-Bearinging check at the Doll housing plane: ${cut.between && cut.finite ? "HIT" : "MISS"} · signed t ${signed(cut.parameter)}, point ${point(cut.point)}, edge margin ${signed(cut.margin)} EX-TENTS.`
       : "Direct Perch-to-Bearinging check is parallel to the Doll housing comparison."
-    const phase = data.seventh.carried
-      ? `Filed SEVENTH ${data.seventh.phase}, carried course ${data.seventh.carried.developed.toFixed(9)} EX-TENTS, FROM ${point(data.seventh.carried.signed[0])} TOWARD ${point(data.seventh.carried.signed.at(-1))}.`
+    const {seventh} = data
+    const phase = seventh.carried
+      ? `Filed SEVENTH · ${seventh.fractions.office ?? "same-occurrence read"} · prepared fraction ${number(seventh.fractions.prepared)} · carried fraction ${number(seventh.fractions.carried)} · carried course ${seventh.carried.developed.toFixed(9)} EX-TENTS, FROM ${point(seventh.carried.signed[0])} TOWARD ${point(seventh.carried.signed.at(-1))}.`
       : "SEVENTH carried section awaits the same-occurrence recorded RE-STEP."
     f.reading.textContent = [
       `Principal ${gaze.principal}. OVER ACROSS ${gaze.counterpart}. ALONGSIDE WITH ${gaze.alongside}.`,
@@ -94,7 +95,7 @@ export class AtRestAirinessDoll {
         : `Groundward support reference ${gaze.support.map(point).join(" → ")}. The aim terminates on the appointed circular center.`,
       `Seated S-E-A-M ${data.seam.map(point).join(" → ")}. ${phase}`,
       `Modeled FOUR-point control at FIVE ${point(data.five.target)}, resolved ${point(data.five.resolved)}. Intermediate finite Screen ${data.five.cuts.map(row => row.result.toUpperCase() + " " + signed(row.margin)).join(" / ")} EX-TENTS.`,
-      mark ? `Owner-local ${occurrence.phase} · same authored occurrence ${mark.address} of ${occurrence.addresses.length} · TERM ${occurrence.term} · reciprocal debit ${occurrence.reciprocal_debit ?? "NIL"}.`
+      mark ? `${occurrence.phase} · same authored occurrence ${mark.address} of ${occurrence.addresses.length} · TERM ${occurrence.term} · reciprocal debit ${occurrence.reciprocal_debit ?? "NIL"}.`
         : "No selected authored occurrence in this phase."
     ].join("\n")
     f.variation.textContent = [

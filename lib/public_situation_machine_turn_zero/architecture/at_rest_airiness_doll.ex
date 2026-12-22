@@ -101,7 +101,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAirinessDoll do
   end
 
   defp seventh(%{standing: "recorded", seventh: seventh, index: index}) do
-    %{phase: seventh.phase, turn: index, source: seventh.source, carried: seventh.carried}
+    %{
+      phase: "Recorded SEVENTH",
+      turn: index,
+      fractions: seventh.phase,
+      source: seventh.source,
+      carried: seventh.carried
+    }
   end
 
   defp seventh(turn) do
