@@ -49,4 +49,6 @@ HEAD Holding, deliberate release, TAIL advance and inverse remain one elected mo
 
 At sealed executable `277d9cba`, run the [native source reader](read.exs) with `CR169_NATIVE_OUTPUT` set using `mix run --no-start --no-compile`. Run [compare.py](compare.py) with that JSON, the native checkout and the intended `evidence.json` path, then run `python3 -B generate.py` alongside these Platings. The comparison script checks joins, contrary cases, lengths, states and numerical inverse against the native capture. Thirty-one isolated native tests passed. All three SVGs passed Chromium inscription checks at 390 × 844 and 844 × 390. The result is a detached source exercise without a fresh loaded operation or TURN.
 
+[Continuing CR-169 · 9.47, Footing and TERM](footing.md) adds the paired /06 and /07 elections, both U3 rotation conventions, the Groundward extension and exact fixed-TURN Harbor Return.
+
 **AT REST YELLOW · HUMAN FURNISHING suspended · RE-SOUNDING PENDING UN-BUTTONING. COMMON ONWARD.**
