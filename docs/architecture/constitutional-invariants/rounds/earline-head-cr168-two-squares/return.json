@@ -1,25 +1,25 @@
 {
   "entry": {
     "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr168-two-squares/entry.json",
-    "commit": "389f85f8c543484f82eb02c775394093287820e7"
+    "commit": "ec5839280cebc2908d936da505b3ac7df8751741"
   },
-  "candidate": "b3759f3b58b0a9e54360bda13c22320ce077d1a2",
+  "candidate": "6929d0d73c1af7bf2f8d9568fd156a3139af47e1",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-head-cr168-two-squares/entry.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/README.md",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/bellows-table.svg",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/generate-two-squares.py",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares-evidence.json",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares-oag.svg",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table-evidence.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table-pivots.svg",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table.md",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/generate-fixed-six-table.py",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares.md",
     "docs/engineering/hardening-appliance-hallway/records.md"
   ],
   "executable": {
-    "commit": "f8a13ad33c8955f63044c9e3d96df9b72f7e96ad",
-    "profile": "Documentary. Existing loopback 277d9cbadd44247c5246e97564394be628b4db94 sealed at 03e356429609ce12a2f623da522b338eae709c64 for read-only Regards."
+    "commit": "a7a5b4c49c148412f0c8985a130deaa5f3c9fdb2",
+    "profile": "Documentary continuation. Immutable A04, Round Nine, and sealed Table operands independently recomputed. No native operation exercised."
   },
   "register": {
-    "commit": "b3759f3b58b0a9e54360bda13c22320ce077d1a2",
+    "commit": "6929d0d73c1af7bf2f8d9568fd156a3139af47e1",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -209,7 +209,7 @@
     },
     "CI-130": {
       "standing": "preserved",
-      "account": "Same line chart and inverse preserves finite Bellows HIT/MISS and alternate BIG/LITTLE. Table fixed arc metric and mounted fit unqualified."
+      "account": "Filed gauge-6-x fixed comparator and ordered Table witnesses remain distinct from original arc metric or common supported joint."
     },
     "CI-139": {
       "standing": "held",
@@ -217,41 +217,37 @@
     },
     "CI-141": {
       "standing": "held",
-      "account": "No native advancement, new authority, or inferred loaded contact. Round ONE remains open."
+      "account": "No consequential Turn, material passage, fitted mount, or transition to a later Round."
     }
   },
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "Independent finite Bellows section/window reconstruction and native Table offsets; visually checked both SVGs at 390 CSS px.",
+      "account": "Embedded 25 filed A04 samples and source-derived Table poses. Verifiable 390 and 844 px render, no SVG text clipping.",
       "evidence": {
-        "commit": "b3759f3b58b0a9e54360bda13c22320ce077d1a2",
-        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares-evidence.json"
+        "commit": "6929d0d73c1af7bf2f8d9568fd156a3139af47e1",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table-evidence.json"
       }
     },
     "ordinary": {
-      "result": "passed",
-      "account": "Landscape keyboard and portrait touch show same addressed OAG marks, signed swap and native TAMPING held HERE, endpoint refusals and exact Return. File/TERM absent in exercised readout.",
-      "evidence": {
-        "commit": "b3759f3b58b0a9e54360bda13c22320ce077d1a2",
-        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares-evidence.json"
-      }
+      "result": "unexecuted",
+      "account": "Source-level Plating. Prior exact native OAG and TAMPING remain in the prior seal."
     },
     "independent": {
       "result": "passed",
-      "account": "Both BIG/LITTLE assignments held. Native TAMPING and actual OAG motion, separate Squares and fixed SIX reference kept source-distinct.",
+      "account": "Numerical A/B and compound inverse, native tip, stale pivot and wrong order, distinct edge/CENTER and bore. Original arc metric and common mount held.",
       "evidence": {
-        "commit": "b3759f3b58b0a9e54360bda13c22320ce077d1a2",
-        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares-evidence.json"
+        "commit": "6929d0d73c1af7bf2f8d9568fd156a3139af47e1",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table-evidence.json"
       }
     },
     "hosted": {
       "result": "unexecuted",
-      "account": "Verify the exact SVGs and supplemental index remotely after push."
+      "account": "Verify Markdown, numerical result and SVG after push."
     },
     "protected-archive": {
       "result": "inapplicable",
-      "account": "Documentary Platings and native read-only PRETEND comparisons; no executable changes."
+      "account": "Platings only; source and native executable unchanged."
     }
   },
   "holds": [
