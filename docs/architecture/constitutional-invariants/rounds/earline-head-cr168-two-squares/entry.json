@@ -1,8 +1,8 @@
 {
   "id": "earline-head-cr168-two-squares",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "f8a13ad33c8955f63044c9e3d96df9b72f7e96ad",
-  "scope": "Continuing Round ONE Head A independent inspection of fixed HERE, OAG signed offsets, held TAMPING, two Squares, Table, and Bellows contrary controls.",
+  "baseline": "a7a5b4c49c148412f0c8985a130deaa5f3c9fdb2",
+  "scope": "Continuing Round ONE Head A Platings. Recover fixed SIX at THREE, one ordered Table comparison with EDGE and CENTER, and exact numerical inverse.",
   "authority": {
     "commit": "1452b9f010cd175faf336234cada3ddd0be6d7f9",
     "path": "docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr168-two-squares-bellows-table-six-reference-oag-2026-12-21.md",
@@ -10,11 +10,11 @@
     "sha256": "bf85c5ba4e2c5d1defcc6695f6f7c7c74da891e05df9a8b263eb6b10f3fed270"
   },
   "executable": {
-    "commit": "f8a13ad33c8955f63044c9e3d96df9b72f7e96ad",
-    "profile": "Documentary. Existing loopback 277d9cbadd44247c5246e97564394be628b4db94 sealed at 03e356429609ce12a2f623da522b338eae709c64 for read-only Regards."
+    "commit": "a7a5b4c49c148412f0c8985a130deaa5f3c9fdb2",
+    "profile": "Documentary continuation. Immutable A04, Round Nine, and sealed Table operands independently recomputed. No native operation exercised."
   },
   "register": {
-    "commit": "f8a13ad33c8955f63044c9e3d96df9b72f7e96ad",
+    "commit": "a7a5b4c49c148412f0c8985a130deaa5f3c9fdb2",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -182,7 +182,11 @@
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares-evidence.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/generate-two-squares.py",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares-oag.svg",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/bellows-table.svg"
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/bellows-table.svg",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table.md",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table-evidence.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table-pivots.svg",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/generate-fixed-six-table.py"
   ],
   "witnesses": {
     "local": "Source-generated SVG inscriptions, exact frame and plate-to-source comparisons, explicit YELLOWs.",
