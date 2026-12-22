@@ -1561,3 +1561,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 - [Independent Engineering Return](bill-xxii-janusite-atlas/a-round-about-cr164-xxv.md#independent-engineering-return) · [Signed reach and paired receipts](bill-xxii-janusite-atlas/a-round-about-cr164-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-a-round-about/return.json). Filed COB +4.500 OUT from CENTER is distinct from the +.124742788 Keyboard improvement and two adverse rails. Both local elections establish the informational Eye region, with no new TURN.
 
 [Engineering Return](bill-xxii-janusite-atlas/cob-reach-cr164-xxvi.md) · [Signed reach and matched Slate cuts](bill-xxii-janusite-atlas/cr164-beholding/sections.svg) · [Machine evidence](bill-xxii-janusite-atlas/cr164-beholding/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr164-beholding/return.json). Cross-to-terminal +.50 EX-TENT in both charts, with the mounted extremity and actual accepted reciprocal Relationing held.
+
+## Bill Green XXVI · CR-165 FOUR points from ROOT
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr165-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr165-receiving/entry.json). Upper and lower WEDGING, signed finite controls and phase-specific support received at Traversaling Seat Bearinging Archway.
