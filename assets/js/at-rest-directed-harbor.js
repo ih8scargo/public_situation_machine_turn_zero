@@ -477,7 +477,7 @@ export class DirectedHarbor {
       `FIVE · signed chart ${chart} · Purchasing Surfacing ${point(source.fifth)} · ${source.fifth_source}.`,
       `THIS ENCOUNTERINGMENTING WHARF · Crystal Ball Elevator · ${reference.wharf.authority}.`,
       `Offered Pocketing ${pocket ?? "NIL"}. ${receiving ? `Saved TWO affords a separate receipt election at ${receiving}.` : "Receiving registration unavailable. Current saved TWO and elected Facing remain due."}`,
-      `DOWN from NINTH ${point(source.down_from_ninth.from)} → ${point(source.down_from_ninth.toward)}. Finite FOUR forward ${source.through_four.finite_forward ? "HIT" : "REFUSED"}.`,
+      `DOWN from NINTH ${point(source.down_from_ninth.from)} → ${point(source.down_from_ninth.toward)}. Finite FOUR forward ${source.through_four.finite_forward ? "HIT" : "REFUSED"} · signed t ${source.through_four.incidence?.parameter.toFixed(9) ?? "NIL"}.`,
       `Existing Elevator course · ${source.stations.length} prepared stations · first ${point(source.stations[0].point)} · last ${point(source.stations.at(-1).point)}. ${source.elevator_source}.`,
       "Mounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN."
     ].join("\n") : ""
