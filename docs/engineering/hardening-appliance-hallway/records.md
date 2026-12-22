@@ -1585,3 +1585,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 - [Receiving Return](bill-xxii-janusite-atlas/airiness-gauge-cr165-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr165-airiness-gauge/entry.json). NINTH DOWN/UP reciprocal, particular A04 WHERE WITHIN and the first unsupported Doll and material joints.
 
 - [Independent Engineering Return](bill-xxii-janusite-atlas/airiness-gauge-cr165-xxv.md#independent-engineering-return) · [Signed inverse](bill-xxii-janusite-atlas/airiness-gauge-cr165-xxv.json) · [Seated comparison](bill-xxii-janusite-atlas/airiness-gauge-cr165-xxv.html) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr165-airiness-gauge/return.json). Separate Bearinging targets and two finite Doll refusals. All 25 A04 addresses recover the same source under reciprocal Regard. Sealed ordinary 17/31 verify exact Return with zero debit.
+
+## Bill Green XXV · CR-166 Toe Stitchings and curvature TOWARD HERE
+
+- [Receiving Return](bill-xxii-janusite-atlas/toe-curvature-cr166-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr166-toe-curvature/entry.json). Independent reverse of the same Letter, two Toe addresses, signed curvature, seated projection and COB Return.
