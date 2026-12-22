@@ -187,6 +187,7 @@
         <summary>Come Aboard</summary>
         <div class="at-rest-rehearsal-instrument">
           <button type="button" data-native-iii="touch">TOUCH · Inaugural PUFFING</button>
+          <p id="at-rest-first-touch-purchase" role="status"></p>
           <button type="button" data-native-iii="approach-roundabout" hidden>Regard ROUNDABOUT from the Seat</button>
           <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
             <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
@@ -1740,6 +1741,7 @@
                   </select>
                 </label>
                 <button type="button" data-stage-gauge-mark aria-pressed="false" hidden>Compare the PRETEND Gauge mark</button>
+                <button type="button" data-stage-pretending-bar aria-pressed="false" hidden>Compare the PRETENDING Bar · 27 TO 24</button>
                 <button type="button" data-stage-reset>Restore this Stage comparison</button>
               </div>
               <p data-stage-status role="status"></p>

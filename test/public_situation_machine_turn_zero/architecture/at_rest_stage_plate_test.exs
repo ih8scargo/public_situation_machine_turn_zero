@@ -95,7 +95,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
     assert CardRelationings.point(cut.entry, "B") == hd(b.purchases).finite_extrapolation.entry
     assert_in_delta a.station_24["margin"], -0.15, 1.0e-12
     refute a.station_24["occupiedPassageAvailable"]
-    assert a.station_25_through_27 == nil
+    assert a.bar.forward == [24, 25, 26, 27]
+    assert a.bar.return == [27, 26, 25, 24]
+    assert a.bar.within_six
+    assert a.bar.mounted == nil
+    assert a.bar.occurrence_binding == nil
+    assert_in_delta a.bar.sampled_length, 0.764533695, 1.0e-9
+    assert_in_delta a.bar.circular_length, 0.765763209, 1.0e-9
+    assert Enum.map(a.bar.points, &CardRelationings.point(&1, "B")) == b.bar.points
+    assert_in_delta a.two_halves.developed, 1.0, 1.0e-10
+    assert_in_delta a.two_halves.chord, :math.sqrt(0.5), 1.0e-10
+    assert_in_delta a.remainders.seat_back.length, 0.066900188, 1.0e-9
+    assert_in_delta a.remainders.table_plane_parameter, -12.9, 1.0e-9
+    assert_in_delta a.remainders.seventh_departure, -9.735610317, 1.0e-9
     assert a.gauge.road_binding == nil
     assert a.detents == %{first: nil, second: nil, paired: nil, tone: nil}
   end

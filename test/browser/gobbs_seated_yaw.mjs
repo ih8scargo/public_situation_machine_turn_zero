@@ -692,6 +692,16 @@ async function workingAppliance(profile, touch) {
   assert.match(initial, /Station 24.*-0\.15/)
   assert.match(initial, /same-occurrence closure NIL.*Tone unavailable/)
   assert.match(initial, /Gauge mark withheld/)
+  assert.match(initial, /PRETENDING Bar withheld/)
+  const bar = plate.getByRole("button", {name: "Compare the PRETENDING Bar · 27 TO 24"})
+  if (touch) await press(bar)
+  else await bar.press("Enter")
+  await reading.getByText(/27 TO 24 · PRETEND Bar 27 → 26 → 25 → 24.*0\.765763209/).waitFor()
+  const barReadback = await reading.textContent()
+  assert.match(barReadback, /same-occurrence Bar carrying remain unbound/)
+  assert.deepEqual(await state(), entering)
+  await press(bar)
+  await reading.getByText(/PRETENDING Bar withheld/).waitFor()
   const gauge = plate.getByRole("button", {name: "Compare the PRETEND Gauge mark"})
   if (touch) await press(gauge)
   else await gauge.press("Enter")
@@ -732,7 +742,7 @@ async function workingAppliance(profile, touch) {
   await actor.chooseNinth()
   assert.deepEqual(await state(), entering)
   await actor.context.close()
-  return {input: touch ? "touch" : "keyboard", initial, offered, sixth, seventh, dryReadback, restored: true}
+  return {input: touch ? "touch" : "keyboard", initial, offered, sixth, seventh, dryReadback, barReadback, restored: true}
 }
 
 try {

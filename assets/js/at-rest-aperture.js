@@ -1335,7 +1335,11 @@ class Aperture {
       this.architectureAction(architecture.dataset.architecture, architecture.dataset.value, undefined, event)
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
-    if (native) this.nativeAction(native.dataset.nativeIii)
+    if (native?.dataset.nativeIii === "touch") {
+      const input = event.detail === 0 ? "Keyboard or assistive activation" :
+        event.pointerType === "touch" ? "Touch control" : "Pointer control"
+      this.nativeAction("touch", {}, {input})
+    } else if (native) this.nativeAction(native.dataset.nativeIii)
     const understage = event.target.closest("button[data-understage]")
     if (understage) this.understageAction(understage.dataset.understage)
     if (door) {
@@ -1926,6 +1930,39 @@ class Aperture {
     return parameter >= 0 && parameter <= 1
   }
 
+  firstTouchPurchase(event) {
+    if (this.native.phase !== "rest" || this.context?.standing.identity !== "recognized" ||
+        !this.element("native-iii").open || this.aperture.dataset.renderer !== "three" ||
+        this.hitIds(event)[0] !== "seated-human") return null
+
+    const group = this.meshes.get("seated-human")
+    const hit = this.ray.intersectObject(group, true).find(row => row.point)
+    if (!hit) return null
+    const {origin, direction} = this.ray.ray
+    const {x, y, z} = direction
+    return {
+      input: event.pointerType === "touch" ? "Screen touch" : "Screen pointer",
+      source: this.things.get("seated-human").source,
+      context: this.context,
+      origin: origin.toArray(),
+      point: hit.point.toArray(),
+      direction: direction.toArray(),
+      elevation: Math.atan2(y, Math.hypot(x, z)) * 180 / Math.PI
+    }
+  }
+
+  renderFirstTouch(purchase) {
+    const status = this.element("first-touch-purchase")
+    if (!purchase) {
+      status.textContent = ""
+      return
+    }
+    const coordinates = values => values.map(value => value.toFixed(6)).join(", ")
+    status.textContent = purchase.point
+      ? `${purchase.input} · seated Human source ${purchase.source}. Hit (${coordinates(purchase.point)}) on the registered landmark trace. Presentation ray FROM (${coordinates(purchase.origin)}) along (${coordinates(purchase.direction)}) · signed elevation ${purchase.elevation.toFixed(6)}° from horizontal. Bodily Eye and physical finger angle require separate evidence. No material TURN.`
+      : `${purchase.input} · native first TOUCH accepted. Screen ray and physical contact angle unavailable. No material TURN.`
+  }
+
   pointer(event) {
     if (event.type === "pointerdown") this.roundabout?.release()
     if (this.doorGesture(event) || this.restepGesture(event) || this.purchaseOnOn(event)) return
@@ -1935,7 +1972,8 @@ class Aperture {
     if (event.type === "pointerdown") {
       const label = event.target.closest(".at-rest-labels [data-thing]")
       if (event.button !== 0 || (event.target !== this.canvas && !label)) return
-      this.contacts.set(id, {x, y, originX: x, originY: y, moved: false, thing: label?.dataset.thing})
+      const firstTouch = !label && event.isPrimary ? this.firstTouchPurchase(event) : null
+      this.contacts.set(id, {x, y, originX: x, originY: y, moved: false, thing: label?.dataset.thing, firstTouch})
       if (this.contacts.size > 1) {
         for (const contact of this.contacts.values()) {
           contact.moved = true
@@ -2021,10 +2059,10 @@ class Aperture {
       } else if (this.context?.restep?.prepared && !this.context.restep.token &&
           (contact.thing === "projectioning-cross" || (!contact.thing && this.hitIds(event, true)[0] === "projectioning-cross"))) {
         this.nativeAction("material-lock")
-      } else if (!this.roomingRegard && !contact.thing && this.native.phase === "rest" &&
-          this.context?.standing.identity === "recognized" && this.element("native-iii").open &&
-          this.hitIds(event)[0] === "seated-human") {
-        this.nativeAction("touch")
+      } else if (!this.roomingRegard && contact.firstTouch) {
+        if (contact.firstTouch.context === this.context && this.native.phase === "rest" &&
+            this.element("native-iii").open && this.hitIds(event)[0] === "seated-human")
+          this.nativeAction("touch", {}, contact.firstTouch)
       } else if (contact.thing) this.select(contact.thing)
       else if (!this.tablePlane?.pickThree(event)) this.pick(event)
     }
@@ -3993,7 +4031,7 @@ class Aperture {
     return true
   }
 
-  nativeAction(action, data = {}) {
+  nativeAction(action, data = {}, purchase = null) {
     if (action === "touch" && (!this.context || this.inauguralTouch)) return
     if (action === "approach-roundabout") {
       this.regardInauguralRoundabout()
@@ -4031,6 +4069,7 @@ class Aperture {
     if (this.roomingRegard) return
     this.closeArchitecture()
     if (action === "return") {
+      this.renderFirstTouch(null)
       if (this.successorView) {
         this.model.view = this.successorView
         this.successorView = null
@@ -4048,7 +4087,10 @@ class Aperture {
     const params = {action, ...data}
     if (action === "touch" && !this.nativeView)
       this.nativeView = {...this.model.view, center: this.model.view.center.clone()}
-    if (action === "touch") this.inauguralTouch = true
+    if (action === "touch") {
+      this.renderFirstTouch(null)
+      this.inauguralTouch = true
+    }
     if (action === "pocket") params.address = [0, 0]
     if (action === "successor" && this.native.successor) {
       const address = ["successor-u", "successor-v"].map(id => this.element(id).valueAsNumber)
@@ -4069,6 +4111,8 @@ class Aperture {
       const current=this.context
       if (action === "touch") this.inauguralTouch = false
       if (reply.context) this.acceptReply({context:reply.context})
+      if (action === "touch" && current === entering && !reply.refusal && reply.context &&
+          this.native.phase === "seated") this.renderFirstTouch(purchase)
       if (action==="restep-sweep" && (current===entering || current===this.context)) {
         showDetent(this.element("detent"),claspReceipt(entering,params,reply,this.context))
       }

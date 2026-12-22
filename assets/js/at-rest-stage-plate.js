@@ -1,6 +1,6 @@
 import {marker, stroke} from "./at-rest-architecture"
 
-const initial = () => ({plate: "plan", door: "ROOMING/01", pocket: "", course: "vertical", role: "teacher", gaugeMark: false})
+const initial = () => ({plate: "plan", door: "ROOMING/01", pocket: "", course: "vertical", role: "teacher", gaugeMark: false, pretendingBar: false})
 const number = n => n == null ? "NIL" : Number(n.toFixed(9))
 const point = p => p?.map(number).join(", ") ?? "NIL"
 const path = p => p.map(point).join(" → ")
@@ -26,14 +26,16 @@ export class AtRestStagePlate {
       const action = event.target.closest("[data-stage-jump]")?.dataset.stageJump
       if (action) this.jump(action)
     })
-    const gaugeMark = panel.querySelector("[data-stage-gauge-mark]")
-    this.fields.gaugeMark = gaugeMark
-    tuple.appliance.listen(gaugeMark, "click", () => {
-      if (!tuple.ready()) return
-      const view = this.views[tuple.reading.chart]
-      view.gaugeMark = !view.gaugeMark
-      tuple.present()
-    })
+    for (const [key, selector] of [["gaugeMark", "gauge-mark"], ["pretendingBar", "pretending-bar"]]) {
+      const control = panel.querySelector(`[data-stage-${selector}]`)
+      this.fields[key] = control
+      tuple.appliance.listen(control, "click", () => {
+        if (!tuple.ready()) return
+        const view = this.views[tuple.reading.chart]
+        view[key] = !view[key]
+        tuple.present()
+      })
+    }
     tuple.appliance.listen(panel.querySelector("[data-stage-reset]"), "click", () => {
       if (!tuple.ready()) return
       this.views[tuple.reading.chart] = initial()
@@ -154,8 +156,10 @@ export class AtRestStagePlate {
     const centers = study.centers
     const purchasing = study.purchases.find(item => item.door === door?.id)
     const cut = purchasing?.finite_extrapolation
-    f.gaugeMark.hidden = state.plate !== "pretending"
-    f.gaugeMark.setAttribute("aria-pressed", String(state.gaugeMark))
+    for (const key of ["gaugeMark", "pretendingBar"]) {
+      f[key].hidden = state.plate !== "pretending"
+      f[key].setAttribute("aria-pressed", String(state[key]))
+    }
     const gaugeMark = state.gaugeMark ? study.gauge.section[0] : null
     const references = [
       `Seated Groundward G (${point(centers.seat_ground)}) · Monitor W (${point(centers.monitor)}) · W projected Groundward (${point(centers.monitor_ground)}). Separation ${number(centers.separation)} EX-TENTS.`,
@@ -171,7 +175,13 @@ export class AtRestStagePlate {
       purchasing && (cut
         ? `Detached CR-170 Tail extension · finite forward Door cut at t ${number(cut.parameter)}, (${point(cut.entry)}). Pointer to Post ${number(cut.pointer_length)} EX-TENTS · down ${number(cut.down)}, horizontal ${number(cut.horizontal)} · ${number(cut.from_down_degrees)}° from down · departure ${number(cut.departure_from_45)}° · turn to up ${number(cut.turn_to_upward_post)}°. Mounted RODDING held.`
         : `${doorAddress} · finite forward Tail extrapolation refused in the same detached specimen.`),
-      `Station 24 native Pan refuses occupied passage at signed margin ${number(study.station_24.margin)}. Stations 25–27 and three intervening PRETENDING intervals require native registration. Authored addresses remain separate.`,
+      `Station 24 native Pan refuses occupied passage at signed margin ${number(study.station_24.margin)}. Separate fixed-SIX ${study.bar.source} and authored addresses retain distinct sources.`,
+      `TWO prepared Groundward HALVES ${path(study.two_halves.points)} · developed ${number(study.two_halves.developed)} EX-TENT · endpoint chord ${number(study.two_halves.chord)}. An actual first-touch join to the SEVENTH remains held.`,
+      state.pretendingBar
+        ? `27 TO 24 · PRETEND Bar ${study.bar.return.join(" → ")} · ${path(study.bar.points.slice().reverse())}. Three sampled chords ${number(study.bar.sampled_length)} EX-TENTS · circular measure ${number(study.bar.circular_length)} EX-TENTS. The ONE interpolationing appointment and same-occurrence Bar carrying remain unbound.`
+        : "27 TO 24 · PRETENDING Bar withheld.",
+      `Native interpolation · current prepared ${number(prepared?.prepared_fraction)} · retained receipt election ${number(acquired?.seventh_phase?.prepared)} · actual carried ${number(acquired?.seventh_phase?.carried)}. These phase fields carry no exact Bar binding.`,
+      `Gauge Seat-back ${number(study.remainders.seat_back?.length)} EX-TENT · signed entry/exit ${point(study.remainders.seat_back?.forward)}, inverse ${point(study.remainders.seat_back?.inverse)} · extended Table plane t ${number(study.remainders.table_plane_parameter)}. SEVENTH departure ${number(study.remainders.seventh_departure)}° from 45°.`,
       `SEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.`
     ]
     const assets = {plan: [...plan, ...references], computing, near, guide: guidance, courses, lily, lesson, pretending}
@@ -220,6 +230,12 @@ export class AtRestStagePlate {
     }
     if (state.plate === "pretending") {
       line(data.pretending.fixed_seam, 0x83d8ba)
+      line(data.pretending.two_halves.points, 0xc3a9e4, {dashed: true})
+      if (state.pretendingBar) {
+        const ordered = data.pretending.bar.points.slice().reverse()
+        line(ordered, 0xf3c68b)
+        dot(ordered[0], 0xf3c68b)
+      }
       line(data.pretending.gauge.section, 0x95bcde, {dashed: true})
       if (state.gaugeMark) dot(data.pretending.gauge.section[0], 0x95bcde)
       const purchase = data.pretending.purchases.find(item => item.door === door?.id)

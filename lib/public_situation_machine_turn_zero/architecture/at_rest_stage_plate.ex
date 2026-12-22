@@ -4,11 +4,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestEmbodying,
     AtRestRestep,
+    AtRestTableGauge,
     CardRelationings,
     ClaspedSections,
     Computatorium,
+    GroundwardUpstanding,
     ProjectioningManifold
   }
+
+  alias PublicSituationMachineTurnZero.Floatationing.Diorama
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
@@ -157,8 +161,98 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
       gauge_control: tuple.airiness_doll.five.cuts,
       station_24:
         ClaspedSections.seat_pan(valve.references["Station 24"], tuple.chart)["nativeStation24"],
-      station_25_through_27: nil,
+      bar: pretending_bar(tuple.chart),
+      two_halves: GroundwardUpstanding.plate(tuple.chart).prepared_step,
+      remainders: gauge_remainders(sign),
       detents: %{first: nil, second: nil, paired: nil, tone: nil}
+    }
+  end
+
+  defp pretending_bar(chart) do
+    %{seventh: %{regions: [region | _]}, fixed: %{post: [[x, _, z] | _]}} = Diorama.build()
+    [[_, level, _] | _] = stations = Enum.take(region.points, 4)
+    center = [x, level, z]
+    radius = norm(sub(hd(stations), center))
+    signed = Enum.map(stations, &CardRelationings.point(&1, chart))
+
+    intervals =
+      stations
+      |> Enum.zip(signed)
+      |> Enum.chunk_every(2, 1, :discard)
+      |> Enum.with_index(24)
+      |> Enum.map(fn {[{a, from}, {b, toward}], index} ->
+        sweep = degrees(sub(a, center), sub(b, center))
+
+        %{
+          from: index,
+          toward: index + 1,
+          displacement: sub(toward, from),
+          length: norm(sub(toward, from)),
+          degrees: sweep,
+          arc_length: radius * sweep * :math.pi() / 180
+        }
+      end)
+
+    %{
+      source: "Floatationing.Diorama.build/0 · " <> region.id,
+      points: signed,
+      forward: [24, 25, 26, 27],
+      return: [27, 26, 25, 24],
+      intervals: intervals,
+      sampled_length: Enum.sum_by(intervals, & &1.length),
+      circular_length: Enum.sum_by(intervals, & &1.arc_length),
+      radius: radius,
+      within_six: region.within_six,
+      mounted: nil,
+      occurrence_binding: nil
+    }
+  end
+
+  defp gauge_remainders(sign) do
+    %{
+      stock: %{"bounds" => [[left, low, front], [right, high, back]]},
+      section: [origin, end_point]
+    } =
+      AtRestTableGauge.gauge()
+
+    direction = sub(end_point, origin)
+
+    entries =
+      for z <- [front, back],
+          face = [[left, low, z], [right, low, z], [right, high, z], [left, high, z]],
+          %{inside: true, parameter: t, point: point} <-
+            [ProjectioningManifold.incidence(face, origin, direction)],
+          t >= 0 and t <= 1 do
+        %{parameter: t, point: point}
+      end
+
+    seat_back =
+      case Enum.sort_by(entries, & &1.parameter) do
+        [first, last] ->
+          delta = sub(last.point, first.point)
+
+          %{
+            forward: [first.parameter, last.parameter],
+            inverse: [1 - last.parameter, 1 - first.parameter],
+            signed_displacement: sub(sign.(last.point), sign.(first.point)),
+            length: norm(delta)
+          }
+
+        _ ->
+          nil
+      end
+
+    level = Computatorium.registration().optics.finished_table |> Enum.at(1)
+    t_table = (level - Enum.at(origin, 1)) / Enum.at(direction, 1)
+    seventh_degrees = degrees([1, 0, 1], [1, 1, 1])
+
+    %{
+      seat_back: seat_back,
+      table_plane_parameter: t_table,
+      reverse_table_plane_parameter: 1 - t_table,
+      seventh_degrees: seventh_degrees,
+      seventh_departure: seventh_degrees - 45,
+      one_interpolationing_fit: nil
     }
   end
 
