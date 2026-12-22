@@ -1,0 +1,3273 @@
+{
+  "authority": "9dce8fef43af70b9d41132f4bdeb57733702e27a",
+  "entrant": {
+    "build": "5d4c8f0f6c1b2cd0b16c42298c6ad009b8de1ae7",
+    "results": [
+      {
+        "count": 17,
+        "input": "touch",
+        "order": [
+          "B",
+          "A",
+          "B"
+        ],
+        "retained": {
+          "B": {
+            "turn": 1,
+            "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+              "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+              "69277879f45b8b2be50871e421509df8e58319c151bcc0546df0e7e82b9b5ec6",
+              "1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde",
+              "81c398f82a43f45b97ce473a462f63e5b9be9aeacb5c90cc57df9b216aa955c6",
+              "033641c7d4ff811e3427a667a512f47b4cf7d73ce50a490af420586c45e4fc90",
+              "b822922bc5d2de3ad38b62130fa00f469e1e710c1f2d16bcd39135edc957401b",
+              "8f4ec3947f2cd95b56404fc1e3f4d3233b0b283d0d92e4c85917e53c55f9d030",
+              "a3d70d8fbb599c7e7587cbbe24f7b787cb07a3729ce35154581ee4f2fb7e33df",
+              "9c16d8084f53b1d99543e95dfbe32e9f2c6401f9576fd948462e9f0e9d480808",
+              "d2a21eecb5e4c6f0cf10318a479008cf1434cbf80a472da8f8106967e86a4ad9",
+              "2bf548683e11623c772f52713b734b64625a0c848138d040ff33f2c6ee420079",
+              "d6e262db8a474c27203322754b0d7c979f67d7018b215e74fc41f4886e3d09ff",
+              "db6bf5782280b44885613396d729f133bad79a0abc13f74430d0c507415e529c",
+              "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+              "80d304fc4da50e93f0eddaf52f1f6f7ee4c67c3e10c58773c8242d5b9e8c5013",
+              "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart B · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          },
+          "A": {
+            "turn": 1,
+            "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+              "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+              "69277879f45b8b2be50871e421509df8e58319c151bcc0546df0e7e82b9b5ec6",
+              "1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde",
+              "81c398f82a43f45b97ce473a462f63e5b9be9aeacb5c90cc57df9b216aa955c6",
+              "033641c7d4ff811e3427a667a512f47b4cf7d73ce50a490af420586c45e4fc90",
+              "b822922bc5d2de3ad38b62130fa00f469e1e710c1f2d16bcd39135edc957401b",
+              "8f4ec3947f2cd95b56404fc1e3f4d3233b0b283d0d92e4c85917e53c55f9d030",
+              "a3d70d8fbb599c7e7587cbbe24f7b787cb07a3729ce35154581ee4f2fb7e33df",
+              "9c16d8084f53b1d99543e95dfbe32e9f2c6401f9576fd948462e9f0e9d480808",
+              "d2a21eecb5e4c6f0cf10318a479008cf1434cbf80a472da8f8106967e86a4ad9",
+              "2bf548683e11623c772f52713b734b64625a0c848138d040ff33f2c6ee420079",
+              "d6e262db8a474c27203322754b0d7c979f67d7018b215e74fc41f4886e3d09ff",
+              "db6bf5782280b44885613396d729f133bad79a0abc13f74430d0c507415e529c",
+              "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+              "80d304fc4da50e93f0eddaf52f1f6f7ee4c67c3e10c58773c8242d5b9e8c5013",
+              "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart A · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          }
+        },
+        "joined": {
+          "focus": true,
+          "selected": 4,
+          "nativeSeventh": {
+            "phase": "Recorded SEVENTH",
+            "fractions": {
+              "prepared": null,
+              "office": "new-aperture",
+              "carried": 0
+            },
+            "turn": 1,
+            "source": {
+              "signed": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ]
+              ],
+              "chord": 3.9999999999999996,
+              "reciprocal": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ]
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "developed": 12
+            },
+            "length": 11.999999999999998
+          },
+          "statusDown": "Chart B · Regard DOWN · WHERE WITHIN 13 of 25 · Recorded SEVENTH · TURN 1.",
+          "down": "Principal THIS ONE STANDINGING LANDINGING FROM HERE. OVER ACROSS Bearinging UP OVER ACROSS. ALONGSIDE WITH Seated S-E-A-M, the independent circular Landinging and its Groundward base.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 4.97, 4.02, -3.51 TOWARD 6, 2.02, 0.4 · vertical -3.91 EX-TENTS in native World.\nGroundward support reference 6, 2.02, 0.4 → 6, 2.02, -0.6. The aim terminates on the appointed circular center.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "up": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 8.425, 3.995, -2.375 TOWARD 6, 4.656396103, -3.536396103 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 5.131848885, 4.12, -3.514147747, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "variation": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 7 (position 8 of 25), 26.25°. Fixed SIX reference 10.345309112, 2.356566965, -2.62 · Table surface center 9, 3.02, -2.62.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 9.896872742, 2.57771131, -2.62.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 10.345309112, 2.356566965, -2.62.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 10.793745483, 2.13542262, -2.62.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceB": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 7, fixed SIX 15, 0.663433035, 1.345309112; matched FOUR / SIX / EIGHT 15, 0.44228869, 0.896872742 / 15, 0.663433035, 1.345309112 / 15, 0.88457738, 1.793745483.\nTable plot signed in chart B by basis 1, 0, 0 / 0, 0, -1 / 0, 1, 0.",
+          "upA": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 3, 1, -3 · Perch 1.97, 3.91, -1 · bodily Eye 3, 1.63, -3.\nSigned FROM 5.425, 2.775, -1.025 TOWARD 3, 3.936396103, -0.363603897 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 2.131848885, 3.914147747, -0.9, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 7.584917298, 0.603911795, 0.654525904 TOWARD 4.222773563, 2.656088205, 1.350630416.\nModeled FOUR-point control at FIVE 8, 4.414213562, -0.585786438, resolved 8, 4.414213562, -0.585786438. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "variationA": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 19 (position 20 of 25), 71.25°. Fixed SIX reference 6.482159198, 3.02, -3.420395194 · Table surface center 6, 3.02, -2.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 6.321439465, 3.02, -2.946930129.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 6.482159198, 3.02, -3.420395194.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 6.642878931, 3.02, -3.893860259.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceA": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 19, fixed SIX 15, 1.420395194, 0.482159198; matched FOUR / SIX / EIGHT 15, 0.946930129, 0.321439465 / 15, 1.420395194, 0.482159198 / 15, 1.893860259, 0.642878931.\nTable plot signed in chart A by basis 1, 0, 0 / 0, 1, 0 / 0, 0, 1.",
+          "first_and_last_A04": true,
+          "initialResetA": true,
+          "initialResetB": true,
+          "poseUnchangedInGauge": true
+        },
+        "independentViews": {
+          "A": {
+            "entry": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.35877067027057225,
+              "elevation": 0.48,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -1.3672669071733017,
+                12.699398604151499,
+                13.146045085795473
+              ]
+            },
+            "edited": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.770782821561037,
+              "elevation": 0.27399392435476766,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -8.135396304611136,
+                9.097394135520224,
+                10.51024277687592
+              ]
+            },
+            "restored": true
+          },
+          "B": {
+            "entry": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.3217505543966422,
+              "elevation": 0.7985647826693716,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                4.5,
+                6.5,
+                1.5
+              ]
+            },
+            "edited": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.7337627056871069,
+              "elevation": 1.004570858314604,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                5.442249651489908,
+                7.367302829992648,
+                -0.2915552660695142
+              ]
+            },
+            "restored": true
+          }
+        },
+        "exactConjointReturn": true,
+        "reload": true
+      },
+      {
+        "count": 31,
+        "input": "keyboard",
+        "order": [
+          "B",
+          "A",
+          "B"
+        ],
+        "retained": {
+          "B": {
+            "turn": 1,
+            "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+              "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+              "7577dc3189c8fcf338dc764d32a4e951602d2d55e7d51d5f70235791ec70beb2",
+              "a81cef1f0f9e712a28399ed03f1128a480ca141901201d598f7ae0517a730d7d",
+              "c2e45da824f44fdaffc1454f9c91be8c2ad165e79d46378a10736fd969fcaa03",
+              "e531350a5f846de20cbbc0643f69caa9efbcfe5286ed6109c2c84ab9a85163e4",
+              "c678e12636c125a2e5dd285995f12b6bf57e69d2ec296be827224899f084bbba",
+              "58c51d120a60ed703e5d16fcd9e9482f5efa376c9be478ce165a5fc015e039c7",
+              "f4375a94c3dde5b7c172f6e81a6a24b254e16e7b7ab624b01b33cd7c5d1e6ca1",
+              "81def2f3226b8901d73684a77069fe9c7aba3181347228bf2f1de2e56cb4e006",
+              "21561742eac775c5247a45fc6696d602eb3932ab52015296554ff7bd1caa35c0",
+              "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+              "18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d",
+              "a291a9294b9c23fafb1220056cd86683b88cebb89c59e978b9b2e7c2e992f040",
+              "b119e7d8e8de93d12be9a1ca674b6228a48e00148e468052cc8a95713ac153f6",
+              "6f069d3ec65f94310666ba5b6e070d319aa42a99b7dd7c0b313a6276ea24130d",
+              "85999daacb7320b22ebb79a6783e35853a1cfc1af08cbffde2538017e07c40ca",
+              "95b402caba0227521bfa55b7497ef5405e51887577e2b420357b51ca6db350f0",
+              "6962d49be38887da232a146be83eb7ccfdc4512629df8d6f1932d95089c83f14",
+              "a68be7dd3906e74851321a6186fbc49d11f0a2b87cf6f2729b65f42cdcb8f2dc",
+              "0bc67f61f1b48900cd1ba266d3297431d8481845139efc9413b088e25ce7aa2c",
+              "0173f07e5030bff17790c4c94af3d17b55e32746e13f341741de24ee863d5c47",
+              "7d4af0052b8679d68beaafd550997fcb9d14eb41c1e6ef7d147393633c486ab5",
+              "8c4aa12538a8d10393bdc7072eb1ff917d532e4867926ed3d542737b2e9374a8",
+              "594a427e8f44bc61cab3ee754546a344fb431f95e2c0aacfc8084aa438ecfac2",
+              "93ec23e3a068c481b836444210f28500af1db90945df82e1fcee2206175709b8",
+              "1a4e6a250e7a34ec82e20efcfca7348340c8f785038ceb102eae83c4b3c4999e",
+              "d265355d157da997f1d90da2fec2418bb113e1e376a3175b21a6561c1347e5ad",
+              "04a4f29609488b526fbc48f3629c46e0e6faadf3333e3f62e4560af8b0e1e0df",
+              "5fa1bea6da5af37a3dd578f27e4608baadb19b15d2e19974fb6a0818426e85d4",
+              "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart B · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          },
+          "A": {
+            "turn": 1,
+            "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+              "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+              "7577dc3189c8fcf338dc764d32a4e951602d2d55e7d51d5f70235791ec70beb2",
+              "a81cef1f0f9e712a28399ed03f1128a480ca141901201d598f7ae0517a730d7d",
+              "c2e45da824f44fdaffc1454f9c91be8c2ad165e79d46378a10736fd969fcaa03",
+              "e531350a5f846de20cbbc0643f69caa9efbcfe5286ed6109c2c84ab9a85163e4",
+              "c678e12636c125a2e5dd285995f12b6bf57e69d2ec296be827224899f084bbba",
+              "58c51d120a60ed703e5d16fcd9e9482f5efa376c9be478ce165a5fc015e039c7",
+              "f4375a94c3dde5b7c172f6e81a6a24b254e16e7b7ab624b01b33cd7c5d1e6ca1",
+              "81def2f3226b8901d73684a77069fe9c7aba3181347228bf2f1de2e56cb4e006",
+              "21561742eac775c5247a45fc6696d602eb3932ab52015296554ff7bd1caa35c0",
+              "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+              "18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d",
+              "a291a9294b9c23fafb1220056cd86683b88cebb89c59e978b9b2e7c2e992f040",
+              "b119e7d8e8de93d12be9a1ca674b6228a48e00148e468052cc8a95713ac153f6",
+              "6f069d3ec65f94310666ba5b6e070d319aa42a99b7dd7c0b313a6276ea24130d",
+              "85999daacb7320b22ebb79a6783e35853a1cfc1af08cbffde2538017e07c40ca",
+              "95b402caba0227521bfa55b7497ef5405e51887577e2b420357b51ca6db350f0",
+              "6962d49be38887da232a146be83eb7ccfdc4512629df8d6f1932d95089c83f14",
+              "a68be7dd3906e74851321a6186fbc49d11f0a2b87cf6f2729b65f42cdcb8f2dc",
+              "0bc67f61f1b48900cd1ba266d3297431d8481845139efc9413b088e25ce7aa2c",
+              "0173f07e5030bff17790c4c94af3d17b55e32746e13f341741de24ee863d5c47",
+              "7d4af0052b8679d68beaafd550997fcb9d14eb41c1e6ef7d147393633c486ab5",
+              "8c4aa12538a8d10393bdc7072eb1ff917d532e4867926ed3d542737b2e9374a8",
+              "594a427e8f44bc61cab3ee754546a344fb431f95e2c0aacfc8084aa438ecfac2",
+              "93ec23e3a068c481b836444210f28500af1db90945df82e1fcee2206175709b8",
+              "1a4e6a250e7a34ec82e20efcfca7348340c8f785038ceb102eae83c4b3c4999e",
+              "d265355d157da997f1d90da2fec2418bb113e1e376a3175b21a6561c1347e5ad",
+              "04a4f29609488b526fbc48f3629c46e0e6faadf3333e3f62e4560af8b0e1e0df",
+              "5fa1bea6da5af37a3dd578f27e4608baadb19b15d2e19974fb6a0818426e85d4",
+              "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart A · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          }
+        },
+        "joined": {
+          "focus": true,
+          "selected": 13,
+          "nativeSeventh": {
+            "phase": "Recorded SEVENTH",
+            "fractions": {
+              "prepared": null,
+              "office": "new-aperture",
+              "carried": 0
+            },
+            "turn": 1,
+            "source": {
+              "signed": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ]
+              ],
+              "chord": 3.9999999999999996,
+              "reciprocal": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ]
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "developed": 12
+            },
+            "length": 11.999999999999998
+          },
+          "statusDown": "Chart B · Regard DOWN · WHERE WITHIN 13 of 25 · Recorded SEVENTH · TURN 1.",
+          "down": "Principal THIS ONE STANDINGING LANDINGING FROM HERE. OVER ACROSS Bearinging UP OVER ACROSS. ALONGSIDE WITH Seated S-E-A-M, the independent circular Landinging and its Groundward base.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 4.97, 4.02, -3.51 TOWARD 6, 2.02, 0.4 · vertical -3.91 EX-TENTS in native World.\nGroundward support reference 6, 2.02, 0.4 → 6, 2.02, -0.6. The aim terminates on the appointed circular center.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "up": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 8.425, 3.995, -2.375 TOWARD 6, 4.656396103, -3.536396103 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 5.131848885, 4.12, -3.514147747, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "variation": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 7 (position 8 of 25), 26.25°. Fixed SIX reference 10.345309112, 2.356566965, -2.62 · Table surface center 9, 3.02, -2.62.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 9.896872742, 2.57771131, -2.62.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 10.345309112, 2.356566965, -2.62.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 10.793745483, 2.13542262, -2.62.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceB": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 7, fixed SIX 15, 0.663433035, 1.345309112; matched FOUR / SIX / EIGHT 15, 0.44228869, 0.896872742 / 15, 0.663433035, 1.345309112 / 15, 0.88457738, 1.793745483.\nTable plot signed in chart B by basis 1, 0, 0 / 0, 0, -1 / 0, 1, 0.",
+          "upA": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 3, 1, -3 · Perch 1.97, 3.91, -1 · bodily Eye 3, 1.63, -3.\nSigned FROM 5.425, 2.775, -1.025 TOWARD 3, 3.936396103, -0.363603897 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 2.131848885, 3.914147747, -0.9, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 7.584917298, 0.603911795, 0.654525904 TOWARD 4.222773563, 2.656088205, 1.350630416.\nModeled FOUR-point control at FIVE 8, 4.414213562, -0.585786438, resolved 8, 4.414213562, -0.585786438. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "variationA": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 19 (position 20 of 25), 71.25°. Fixed SIX reference 6.482159198, 3.02, -3.420395194 · Table surface center 6, 3.02, -2.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 6.321439465, 3.02, -2.946930129.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 6.482159198, 3.02, -3.420395194.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 6.642878931, 3.02, -3.893860259.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceA": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 19, fixed SIX 15, 1.420395194, 0.482159198; matched FOUR / SIX / EIGHT 15, 0.946930129, 0.321439465 / 15, 1.420395194, 0.482159198 / 15, 1.893860259, 0.642878931.\nTable plot signed in chart A by basis 1, 0, 0 / 0, 1, 0 / 0, 0, 1.",
+          "first_and_last_A04": true,
+          "initialResetA": true,
+          "initialResetB": true,
+          "poseUnchangedInGauge": true
+        },
+        "independentViews": {
+          "A": {
+            "entry": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.35877067027057225,
+              "elevation": 0.48,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -1.3672669071733017,
+                12.699398604151499,
+                13.146045085795473
+              ]
+            },
+            "edited": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.9870892009885308,
+              "elevation": 0.16584073464102067,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -11.003956659175717,
+                7.10995086034705,
+                7.740049678458416
+              ]
+            },
+            "restored": true
+          },
+          "B": {
+            "entry": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.3217505543966422,
+              "elevation": 0.7985647826693716,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                4.5,
+                6.5,
+                1.5
+              ]
+            },
+            "edited": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.9500690851146008,
+              "elevation": 1.112724048028351,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                5.445527953703246,
+                7.7274415412438096,
+                -1.251429246850349
+              ]
+            },
+            "restored": true
+          }
+        },
+        "exactConjointReturn": true,
+        "reload": true
+      }
+    ]
+  },
+  "entrant_seal": "d913f8873cbf20cf90afecaea688315cd58c3197",
+  "connected": {
+    "build": "7c589b5ffb513077138979a8ec275c8bcd2e59ea",
+    "results": [
+      {
+        "count": 17,
+        "input": "touch",
+        "order": [
+          "B",
+          "A",
+          "B"
+        ],
+        "retained": {
+          "B": {
+            "turn": 1,
+            "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+              "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+              "69277879f45b8b2be50871e421509df8e58319c151bcc0546df0e7e82b9b5ec6",
+              "1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde",
+              "81c398f82a43f45b97ce473a462f63e5b9be9aeacb5c90cc57df9b216aa955c6",
+              "033641c7d4ff811e3427a667a512f47b4cf7d73ce50a490af420586c45e4fc90",
+              "b822922bc5d2de3ad38b62130fa00f469e1e710c1f2d16bcd39135edc957401b",
+              "8f4ec3947f2cd95b56404fc1e3f4d3233b0b283d0d92e4c85917e53c55f9d030",
+              "a3d70d8fbb599c7e7587cbbe24f7b787cb07a3729ce35154581ee4f2fb7e33df",
+              "9c16d8084f53b1d99543e95dfbe32e9f2c6401f9576fd948462e9f0e9d480808",
+              "d2a21eecb5e4c6f0cf10318a479008cf1434cbf80a472da8f8106967e86a4ad9",
+              "2bf548683e11623c772f52713b734b64625a0c848138d040ff33f2c6ee420079",
+              "d6e262db8a474c27203322754b0d7c979f67d7018b215e74fc41f4886e3d09ff",
+              "db6bf5782280b44885613396d729f133bad79a0abc13f74430d0c507415e529c",
+              "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+              "80d304fc4da50e93f0eddaf52f1f6f7ee4c67c3e10c58773c8242d5b9e8c5013",
+              "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart B · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          },
+          "A": {
+            "turn": 1,
+            "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+              "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+              "69277879f45b8b2be50871e421509df8e58319c151bcc0546df0e7e82b9b5ec6",
+              "1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde",
+              "81c398f82a43f45b97ce473a462f63e5b9be9aeacb5c90cc57df9b216aa955c6",
+              "033641c7d4ff811e3427a667a512f47b4cf7d73ce50a490af420586c45e4fc90",
+              "b822922bc5d2de3ad38b62130fa00f469e1e710c1f2d16bcd39135edc957401b",
+              "8f4ec3947f2cd95b56404fc1e3f4d3233b0b283d0d92e4c85917e53c55f9d030",
+              "a3d70d8fbb599c7e7587cbbe24f7b787cb07a3729ce35154581ee4f2fb7e33df",
+              "9c16d8084f53b1d99543e95dfbe32e9f2c6401f9576fd948462e9f0e9d480808",
+              "d2a21eecb5e4c6f0cf10318a479008cf1434cbf80a472da8f8106967e86a4ad9",
+              "2bf548683e11623c772f52713b734b64625a0c848138d040ff33f2c6ee420079",
+              "d6e262db8a474c27203322754b0d7c979f67d7018b215e74fc41f4886e3d09ff",
+              "db6bf5782280b44885613396d729f133bad79a0abc13f74430d0c507415e529c",
+              "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+              "80d304fc4da50e93f0eddaf52f1f6f7ee4c67c3e10c58773c8242d5b9e8c5013",
+              "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart A · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          }
+        },
+        "toe": {
+          "openingFocus": true,
+          "traceToe": "Authenticated address 4 of 17 · glyph \"i\" · occurrence 1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde · File garden-notes · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. Candidate · two ordered Toe registrations and a separate guide.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.464563024, 5.502847622, -10.742857143. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison.",
+          "returnedToe": "Authenticated address 4 of 17 · glyph \"i\" · occurrence 1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde · File garden-notes · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. Candidate · two ordered Toe registrations and a separate guide.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 5.65, 2.02, -0.6. The illustrative Toe points, guide and material retain their coordinates as the COB marker returns, with the Seat and Eye held. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison.",
+          "flat": "Intended flat material coordinates 0.291081513, -0.5, 0 → 1.164326052, -0.5, 0 → 0.727703783, 0.35, 0. This is the source flat wedge presentation; material shape stays in the source.\nComparison FROM 6, 2.02, -1.23. NinthPerch.read/0 · finite NINTH readable flat. Fixed seated Eye.\nVertex 1 · finite MISS · UV -1.78390154, 7.146231862 · signed t 0.783938525.\nVertex 2 · finite MISS · UV -1.316194949, 4.600004696 · signed t 0.589044344.\nVertex 3 · finite MISS · UV -1.443657096, 5.996798191 · signed t 0.638772277.\nProjected centerline-to-chord residual 0.015305783 EX-TENTS. Projected-to-flat triangle ratio residual 0.826811158. Authenticated material-to-flat registration NIL.",
+          "screen": "Intended flat material coordinates 0.291081513, -0.5, 0 → 1.164326052, -0.5, 0 → 0.727703783, 0.35, 0. This is the source flat wedge presentation; material shape stays in the source.\nComparison FROM 6, 2.02, -1.23. ProjectioningManifold.reliable/0#/monitor. Fixed seated Eye.\nVertex 1 · finite MISS · UV 1.213158155, -1.607052894 · signed t 0.783938525.\nVertex 2 · finite MISS · UV 1.014382853, -1.136000869 · signed t 0.589044344.\nVertex 3 · finite MISS · UV 1.068554266, -1.394407665 · signed t 0.638772277.\nProjected centerline-to-chord residual 0.015305783 EX-TENTS. Projected-to-flat triangle ratio residual 0.826811158. Authenticated material-to-flat registration NIL.",
+          "substituted": "Intended flat material coordinates 0.291081513, -0.5, 0 → 1.164326052, -0.5, 0 → 0.727703783, 0.35, 0. This is the source flat wedge presentation; material shape stays in the source.\nComparison FROM 4.97, 4.02, -3.51. NinthPerch.read/0 · finite NINTH readable flat. Substituted Perch origin · adverse control.\nVertex 1 · at substituted origin · UV 0.5, 0.5 · signed t 0.\nVertex 2 · at substituted origin · UV 0.5, 0.5 · signed t 0.\nVertex 3 · at substituted origin · UV 0.5, 0.5 · signed t 0.\nProjected centerline-to-chord residual NIL EX-TENTS. Projected-to-flat triangle ratio residual NIL. Authenticated material-to-flat registration NIL.",
+          "traceA": "Authenticated address 4 of 17 · glyph \"i\" · occurrence 1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde · File garden-notes · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 6.638847342, 10.812112304, -0.448779546 → 6.492999185, 10.651398019, 0.395330116 → 6.560293932, 11.567235673, 0.131006261.\nleading Toe · source address 0.008333333 · signed point 6.638847342, 10.812112304, -0.448779546 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 6.492999185, 10.651398019, 0.395330116 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, -0.184042703, 0.96403175 · transverse -0.03590495, 0.982918249, 0.180506374 · normal 0.98078528, 0, 0.195090322. Upper guide offset 0.75 EX-TENTS. Candidate · two ordered Toe registrations and a separate guide.\nStraight incoming Rail 3, 0, -4 → 3, 1, -4. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 6.464563024, 11.142857143, 0.482847622. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 3, 0, -3 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison.",
+          "planeA": "Intended flat material coordinates 0.291081513, -0.5, 0 → 1.164326052, -0.5, 0 → 0.727703783, 0.35, 0. This is the source flat wedge presentation; material shape stays in the source.\nComparison FROM 3, 1.63, -3. NinthPerch.read/0 · finite NINTH readable flat. Fixed seated Eye.\nVertex 1 · finite MISS · UV -1.78390154, 7.146231862 · signed t 0.783938525.\nVertex 2 · finite MISS · UV -1.316194949, 4.600004696 · signed t 0.589044344.\nVertex 3 · finite MISS · UV -1.443657096, 5.996798191 · signed t 0.638772277.\nProjected centerline-to-chord residual 0.015305783 EX-TENTS. Projected-to-flat triangle ratio residual 0.826811158. Authenticated material-to-flat registration NIL.",
+          "controls": {
+            "swapped": {
+              "status": "View B · Doll holds the two Toe registrations · R · REFUSED · reversed Leading and Trailing order · TURN 1.",
+              "read": "Authenticated address 4 of 17 · glyph \"i\" · occurrence 1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde · File garden-notes · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. REFUSED · reversed Leading and Trailing order.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            },
+            "missing": {
+              "status": "View B · Doll holds the two Toe registrations · R · UNKNOWN · Trailing Toe withheld · TURN 1.",
+              "read": "Authenticated address 4 of 17 · glyph \"i\" · occurrence 1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde · File garden-notes · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\nToe spacing UNKNOWN EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. UNKNOWN · Trailing Toe withheld.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            },
+            "guide": {
+              "status": "View B · Doll holds the two Toe registrations · R · UNKNOWN · roll about the two-Toe chord requires the separate guide or transverse constraint · TURN 1.",
+              "read": "Authenticated address 4 of 17 · glyph \"i\" · occurrence 1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde · File garden-notes · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. UNKNOWN · roll about the two-Toe chord requires the separate guide or transverse constraint.\nA 90° roll about the Toe chord retains both points and displaces the crown 1.202446097 EX-TENTS. No new joint is assigned.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            },
+            "reverse": {
+              "status": "View B · Doll holds the two Toe registrations · R · Adverse read · reversed source direction changes the sign of curvature · TURN 1.",
+              "read": "Authenticated address 4 of 17 · glyph \"i\" · occurrence 1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde · File garden-notes · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. Adverse read · reversed source direction changes the sign of curvature.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent 0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            },
+            "address": {
+              "status": "View B · Doll holds the two Toe registrations · R · REFUSED · authored address does not appoint the ROOM specimen · TURN 1.",
+              "read": "Authenticated address 4 of 17 · glyph \"i\" · occurrence 1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde · File garden-notes · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. REFUSED · authored address does not appoint the ROOM specimen.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            }
+          }
+        },
+        "joined": {
+          "focus": true,
+          "selected": 4,
+          "nativeSeventh": {
+            "phase": "Recorded SEVENTH",
+            "fractions": {
+              "prepared": null,
+              "office": "new-aperture",
+              "carried": 0
+            },
+            "turn": 1,
+            "source": {
+              "signed": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ]
+              ],
+              "chord": 3.9999999999999996,
+              "reciprocal": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ]
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "developed": 12
+            },
+            "length": 11.999999999999998
+          },
+          "statusDown": "Chart B · Regard DOWN · WHERE WITHIN 13 of 25 · Recorded SEVENTH · TURN 1.",
+          "down": "Principal THIS ONE STANDINGING LANDINGING FROM HERE. OVER ACROSS Bearinging UP OVER ACROSS. ALONGSIDE WITH Seated S-E-A-M, the independent circular Landinging and its Groundward base.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 4.97, 4.02, -3.51 TOWARD 6, 2.02, 0.4 · vertical -3.91 EX-TENTS in native World.\nGroundward support reference 6, 2.02, 0.4 → 6, 2.02, -0.6. The aim terminates on the appointed circular center.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "up": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 8.425, 3.995, -2.375 TOWARD 6, 4.656396103, -3.536396103 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 5.131848885, 4.12, -3.514147747, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "variation": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 7 (position 8 of 25), 26.25°. Fixed SIX reference 10.345309112, 2.356566965, -2.62 · Table surface center 9, 3.02, -2.62.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 9.896872742, 2.57771131, -2.62.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 10.345309112, 2.356566965, -2.62.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 10.793745483, 2.13542262, -2.62.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceB": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 7, fixed SIX 15, 0.663433035, 1.345309112; matched FOUR / SIX / EIGHT 15, 0.44228869, 0.896872742 / 15, 0.663433035, 1.345309112 / 15, 0.88457738, 1.793745483.\nTable plot signed in chart B by basis 1, 0, 0 / 0, 0, -1 / 0, 1, 0.",
+          "upA": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 3, 1, -3 · Perch 1.97, 3.91, -1 · bodily Eye 3, 1.63, -3.\nSigned FROM 5.425, 2.775, -1.025 TOWARD 3, 3.936396103, -0.363603897 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 2.131848885, 3.914147747, -0.9, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 7.584917298, 0.603911795, 0.654525904 TOWARD 4.222773563, 2.656088205, 1.350630416.\nModeled FOUR-point control at FIVE 8, 4.414213562, -0.585786438, resolved 8, 4.414213562, -0.585786438. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "variationA": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 19 (position 20 of 25), 71.25°. Fixed SIX reference 6.482159198, 3.02, -3.420395194 · Table surface center 6, 3.02, -2.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 6.321439465, 3.02, -2.946930129.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 6.482159198, 3.02, -3.420395194.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 6.642878931, 3.02, -3.893860259.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceA": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 19, fixed SIX 15, 1.420395194, 0.482159198; matched FOUR / SIX / EIGHT 15, 0.946930129, 0.321439465 / 15, 1.420395194, 0.482159198 / 15, 1.893860259, 0.642878931.\nTable plot signed in chart A by basis 1, 0, 0 / 0, 1, 0 / 0, 0, 1.",
+          "first_and_last_A04": true,
+          "initialResetA": true,
+          "initialResetB": true,
+          "poseUnchangedInGauge": true
+        },
+        "independentViews": {
+          "A": {
+            "entry": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.35877067027057225,
+              "elevation": 0.48,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -1.3672669071733017,
+                12.699398604151499,
+                13.146045085795473
+              ]
+            },
+            "edited": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.770782821561037,
+              "elevation": 0.27399392435476766,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -8.135396304611136,
+                9.097394135520224,
+                10.51024277687592
+              ]
+            },
+            "restored": true
+          },
+          "B": {
+            "entry": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.3217505543966422,
+              "elevation": 0.7985647826693716,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                4.5,
+                6.5,
+                1.5
+              ]
+            },
+            "edited": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.7337627056871069,
+              "elevation": 1.004570858314604,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                5.442249651489908,
+                7.367302829992648,
+                -0.2915552660695142
+              ]
+            },
+            "restored": true
+          }
+        },
+        "exactConjointReturn": true,
+        "reload": true
+      },
+      {
+        "count": 31,
+        "input": "keyboard",
+        "order": [
+          "B",
+          "A",
+          "B"
+        ],
+        "retained": {
+          "B": {
+            "turn": 1,
+            "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+              "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+              "7577dc3189c8fcf338dc764d32a4e951602d2d55e7d51d5f70235791ec70beb2",
+              "a81cef1f0f9e712a28399ed03f1128a480ca141901201d598f7ae0517a730d7d",
+              "c2e45da824f44fdaffc1454f9c91be8c2ad165e79d46378a10736fd969fcaa03",
+              "e531350a5f846de20cbbc0643f69caa9efbcfe5286ed6109c2c84ab9a85163e4",
+              "c678e12636c125a2e5dd285995f12b6bf57e69d2ec296be827224899f084bbba",
+              "58c51d120a60ed703e5d16fcd9e9482f5efa376c9be478ce165a5fc015e039c7",
+              "f4375a94c3dde5b7c172f6e81a6a24b254e16e7b7ab624b01b33cd7c5d1e6ca1",
+              "81def2f3226b8901d73684a77069fe9c7aba3181347228bf2f1de2e56cb4e006",
+              "21561742eac775c5247a45fc6696d602eb3932ab52015296554ff7bd1caa35c0",
+              "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+              "18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d",
+              "a291a9294b9c23fafb1220056cd86683b88cebb89c59e978b9b2e7c2e992f040",
+              "b119e7d8e8de93d12be9a1ca674b6228a48e00148e468052cc8a95713ac153f6",
+              "6f069d3ec65f94310666ba5b6e070d319aa42a99b7dd7c0b313a6276ea24130d",
+              "85999daacb7320b22ebb79a6783e35853a1cfc1af08cbffde2538017e07c40ca",
+              "95b402caba0227521bfa55b7497ef5405e51887577e2b420357b51ca6db350f0",
+              "6962d49be38887da232a146be83eb7ccfdc4512629df8d6f1932d95089c83f14",
+              "a68be7dd3906e74851321a6186fbc49d11f0a2b87cf6f2729b65f42cdcb8f2dc",
+              "0bc67f61f1b48900cd1ba266d3297431d8481845139efc9413b088e25ce7aa2c",
+              "0173f07e5030bff17790c4c94af3d17b55e32746e13f341741de24ee863d5c47",
+              "7d4af0052b8679d68beaafd550997fcb9d14eb41c1e6ef7d147393633c486ab5",
+              "8c4aa12538a8d10393bdc7072eb1ff917d532e4867926ed3d542737b2e9374a8",
+              "594a427e8f44bc61cab3ee754546a344fb431f95e2c0aacfc8084aa438ecfac2",
+              "93ec23e3a068c481b836444210f28500af1db90945df82e1fcee2206175709b8",
+              "1a4e6a250e7a34ec82e20efcfca7348340c8f785038ceb102eae83c4b3c4999e",
+              "d265355d157da997f1d90da2fec2418bb113e1e376a3175b21a6561c1347e5ad",
+              "04a4f29609488b526fbc48f3629c46e0e6faadf3333e3f62e4560af8b0e1e0df",
+              "5fa1bea6da5af37a3dd578f27e4608baadb19b15d2e19974fb6a0818426e85d4",
+              "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart B · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          },
+          "A": {
+            "turn": 1,
+            "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+              "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+              "7577dc3189c8fcf338dc764d32a4e951602d2d55e7d51d5f70235791ec70beb2",
+              "a81cef1f0f9e712a28399ed03f1128a480ca141901201d598f7ae0517a730d7d",
+              "c2e45da824f44fdaffc1454f9c91be8c2ad165e79d46378a10736fd969fcaa03",
+              "e531350a5f846de20cbbc0643f69caa9efbcfe5286ed6109c2c84ab9a85163e4",
+              "c678e12636c125a2e5dd285995f12b6bf57e69d2ec296be827224899f084bbba",
+              "58c51d120a60ed703e5d16fcd9e9482f5efa376c9be478ce165a5fc015e039c7",
+              "f4375a94c3dde5b7c172f6e81a6a24b254e16e7b7ab624b01b33cd7c5d1e6ca1",
+              "81def2f3226b8901d73684a77069fe9c7aba3181347228bf2f1de2e56cb4e006",
+              "21561742eac775c5247a45fc6696d602eb3932ab52015296554ff7bd1caa35c0",
+              "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+              "18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d",
+              "a291a9294b9c23fafb1220056cd86683b88cebb89c59e978b9b2e7c2e992f040",
+              "b119e7d8e8de93d12be9a1ca674b6228a48e00148e468052cc8a95713ac153f6",
+              "6f069d3ec65f94310666ba5b6e070d319aa42a99b7dd7c0b313a6276ea24130d",
+              "85999daacb7320b22ebb79a6783e35853a1cfc1af08cbffde2538017e07c40ca",
+              "95b402caba0227521bfa55b7497ef5405e51887577e2b420357b51ca6db350f0",
+              "6962d49be38887da232a146be83eb7ccfdc4512629df8d6f1932d95089c83f14",
+              "a68be7dd3906e74851321a6186fbc49d11f0a2b87cf6f2729b65f42cdcb8f2dc",
+              "0bc67f61f1b48900cd1ba266d3297431d8481845139efc9413b088e25ce7aa2c",
+              "0173f07e5030bff17790c4c94af3d17b55e32746e13f341741de24ee863d5c47",
+              "7d4af0052b8679d68beaafd550997fcb9d14eb41c1e6ef7d147393633c486ab5",
+              "8c4aa12538a8d10393bdc7072eb1ff917d532e4867926ed3d542737b2e9374a8",
+              "594a427e8f44bc61cab3ee754546a344fb431f95e2c0aacfc8084aa438ecfac2",
+              "93ec23e3a068c481b836444210f28500af1db90945df82e1fcee2206175709b8",
+              "1a4e6a250e7a34ec82e20efcfca7348340c8f785038ceb102eae83c4b3c4999e",
+              "d265355d157da997f1d90da2fec2418bb113e1e376a3175b21a6561c1347e5ad",
+              "04a4f29609488b526fbc48f3629c46e0e6faadf3333e3f62e4560af8b0e1e0df",
+              "5fa1bea6da5af37a3dd578f27e4608baadb19b15d2e19974fb6a0818426e85d4",
+              "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart A · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          }
+        },
+        "toe": {
+          "openingFocus": true,
+          "traceToe": "Authenticated address 13 of 31 · glyph \" \" · occurrence 18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d · File garden-notes · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. Candidate · two ordered Toe registrations and a separate guide.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.464563024, 5.502847622, -10.742857143. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison.",
+          "returnedToe": "Authenticated address 13 of 31 · glyph \" \" · occurrence 18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d · File garden-notes · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. Candidate · two ordered Toe registrations and a separate guide.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 5.65, 2.02, -0.6. The illustrative Toe points, guide and material retain their coordinates as the COB marker returns, with the Seat and Eye held. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison.",
+          "flat": "Intended flat material coordinates 0.291081513, -0.5, 0 → 1.164326052, -0.5, 0 → 0.727703783, 0.35, 0. This is the source flat wedge presentation; material shape stays in the source.\nComparison FROM 6, 2.02, -1.23. NinthPerch.read/0 · finite NINTH readable flat. Fixed seated Eye.\nVertex 1 · finite MISS · UV -1.78390154, 7.146231862 · signed t 0.783938525.\nVertex 2 · finite MISS · UV -1.316194949, 4.600004696 · signed t 0.589044344.\nVertex 3 · finite MISS · UV -1.443657096, 5.996798191 · signed t 0.638772277.\nProjected centerline-to-chord residual 0.015305783 EX-TENTS. Projected-to-flat triangle ratio residual 0.826811158. Authenticated material-to-flat registration NIL.",
+          "screen": "Intended flat material coordinates 0.291081513, -0.5, 0 → 1.164326052, -0.5, 0 → 0.727703783, 0.35, 0. This is the source flat wedge presentation; material shape stays in the source.\nComparison FROM 6, 2.02, -1.23. ProjectioningManifold.reliable/0#/monitor. Fixed seated Eye.\nVertex 1 · finite MISS · UV 1.213158155, -1.607052894 · signed t 0.783938525.\nVertex 2 · finite MISS · UV 1.014382853, -1.136000869 · signed t 0.589044344.\nVertex 3 · finite MISS · UV 1.068554266, -1.394407665 · signed t 0.638772277.\nProjected centerline-to-chord residual 0.015305783 EX-TENTS. Projected-to-flat triangle ratio residual 0.826811158. Authenticated material-to-flat registration NIL.",
+          "substituted": "Intended flat material coordinates 0.291081513, -0.5, 0 → 1.164326052, -0.5, 0 → 0.727703783, 0.35, 0. This is the source flat wedge presentation; material shape stays in the source.\nComparison FROM 4.97, 4.02, -3.51. NinthPerch.read/0 · finite NINTH readable flat. Substituted Perch origin · adverse control.\nVertex 1 · at substituted origin · UV 0.5, 0.5 · signed t 0.\nVertex 2 · at substituted origin · UV 0.5, 0.5 · signed t 0.\nVertex 3 · at substituted origin · UV 0.5, 0.5 · signed t 0.\nProjected centerline-to-chord residual NIL EX-TENTS. Projected-to-flat triangle ratio residual NIL. Authenticated material-to-flat registration NIL.",
+          "traceA": "Authenticated address 13 of 31 · glyph \" \" · occurrence 18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d · File garden-notes · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 6.638847342, 10.812112304, -0.448779546 → 6.492999185, 10.651398019, 0.395330116 → 6.560293932, 11.567235673, 0.131006261.\nleading Toe · source address 0.008333333 · signed point 6.638847342, 10.812112304, -0.448779546 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 6.492999185, 10.651398019, 0.395330116 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, -0.184042703, 0.96403175 · transverse -0.03590495, 0.982918249, 0.180506374 · normal 0.98078528, 0, 0.195090322. Upper guide offset 0.75 EX-TENTS. Candidate · two ordered Toe registrations and a separate guide.\nStraight incoming Rail 3, 0, -4 → 3, 1, -4. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 6.464563024, 11.142857143, 0.482847622. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 3, 0, -3 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison.",
+          "planeA": "Intended flat material coordinates 0.291081513, -0.5, 0 → 1.164326052, -0.5, 0 → 0.727703783, 0.35, 0. This is the source flat wedge presentation; material shape stays in the source.\nComparison FROM 3, 1.63, -3. NinthPerch.read/0 · finite NINTH readable flat. Fixed seated Eye.\nVertex 1 · finite MISS · UV -1.78390154, 7.146231862 · signed t 0.783938525.\nVertex 2 · finite MISS · UV -1.316194949, 4.600004696 · signed t 0.589044344.\nVertex 3 · finite MISS · UV -1.443657096, 5.996798191 · signed t 0.638772277.\nProjected centerline-to-chord residual 0.015305783 EX-TENTS. Projected-to-flat triangle ratio residual 0.826811158. Authenticated material-to-flat registration NIL.",
+          "controls": {
+            "swapped": {
+              "status": "View B · Doll holds the two Toe registrations · R · REFUSED · reversed Leading and Trailing order · TURN 1.",
+              "read": "Authenticated address 13 of 31 · glyph \" \" · occurrence 18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d · File garden-notes · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. REFUSED · reversed Leading and Trailing order.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            },
+            "missing": {
+              "status": "View B · Doll holds the two Toe registrations · R · UNKNOWN · Trailing Toe withheld · TURN 1.",
+              "read": "Authenticated address 13 of 31 · glyph \" \" · occurrence 18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d · File garden-notes · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\nToe spacing UNKNOWN EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. UNKNOWN · Trailing Toe withheld.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            },
+            "guide": {
+              "status": "View B · Doll holds the two Toe registrations · R · UNKNOWN · roll about the two-Toe chord requires the separate guide or transverse constraint · TURN 1.",
+              "read": "Authenticated address 13 of 31 · glyph \" \" · occurrence 18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d · File garden-notes · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. UNKNOWN · roll about the two-Toe chord requires the separate guide or transverse constraint.\nA 90° roll about the Toe chord retains both points and displaces the crown 1.202446097 EX-TENTS. No new joint is assigned.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            },
+            "reverse": {
+              "status": "View B · Doll holds the two Toe registrations · R · Adverse read · reversed source direction changes the sign of curvature · TURN 1.",
+              "read": "Authenticated address 13 of 31 · glyph \" \" · occurrence 18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d · File garden-notes · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. Adverse read · reversed source direction changes the sign of curvature.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent 0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            },
+            "address": {
+              "status": "View B · Doll holds the two Toe registrations · R · REFUSED · authored address does not appoint the ROOM specimen · TURN 1.",
+              "read": "Authenticated address 13 of 31 · glyph \" \" · occurrence 18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d · File garden-notes · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.\nThis exact source records the ordered Toe offices leading → trailing. Mounted coordinates NIL.\nFirst unsupported joint · signed same-occurrence placement from authored Glass mark and COB pointing to the inner Projectioning Crossing and Doll carriage. The illustrative ROOM address is separate. JanusiteInheritance.model/1 · SnailBody.arc_frame/1 · historical ROOM.\nROOM letter janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1. Wedge janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge. Fixed 1 nominal top-to-bottom EX-TENT, conversion held. Curved material coordinates 9.638847342, 4.571220454, -10.412112304 → 9.492999185, 5.415330116, -10.251398019 → 9.560293932, 5.151006261, -11.167235673.\nleading Toe · source address 0.008333333 · signed point 9.638847342, 4.571220454, -10.412112304 · candidate edge residual 0 EX-TENTS.\ntrailing Toe · source address 0.033333333 · signed point 9.492999185, 5.415330116, -10.251398019 · candidate edge residual 0 EX-TENTS.\nToe spacing 0.8715629 EX-TENTS. Carriage tangent -0.191757838, 0.96403175, 0.184042703 · transverse -0.03590495, 0.180506374, -0.982918249 · normal 0.98078528, 0.195090322, 0. Upper guide offset 0.75 EX-TENTS. REFUSED · authored address does not appoint the ROOM specimen.\nStraight incoming Rail 6, 1.02, 0.4 → 6, 1.02, -0.6. COB and Lettering use snail-radial-arc-v1; same exact source samples YES. Signed turn per extent -0.265349483 rad/EX-TENT.\nCOB read point 9.572860664, 5.08782903, -10.823214286. Glass, COB pointing and the Doll carriage retain separate sources. source-world.json#/stock/cb:seat/bounds · seat-side PRETEND reference. Mounted Return NIL.\nRetained finite Doll MISS -3.168151115 EX-TENTS. Curvingable Thing, Inkwell and Mixing remain their own offices. NeedleMixingRegarding.read/3 · separate XT and YT mixing references. Gauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json.\nInvariant HERE center 6, 2.02, 0.4 · 0.04 CUBICAL · AtRestSeamRegarding.read/1 · full-edge CR-153 face order through the CR-158 Grounded HERE comparison."
+            }
+          }
+        },
+        "joined": {
+          "focus": true,
+          "selected": 13,
+          "nativeSeventh": {
+            "phase": "Recorded SEVENTH",
+            "fractions": {
+              "prepared": null,
+              "office": "new-aperture",
+              "carried": 0
+            },
+            "turn": 1,
+            "source": {
+              "signed": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ]
+              ],
+              "chord": 3.9999999999999996,
+              "reciprocal": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ]
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "developed": 12
+            },
+            "length": 11.999999999999998
+          },
+          "statusDown": "Chart B · Regard DOWN · WHERE WITHIN 13 of 25 · Recorded SEVENTH · TURN 1.",
+          "down": "Principal THIS ONE STANDINGING LANDINGING FROM HERE. OVER ACROSS Bearinging UP OVER ACROSS. ALONGSIDE WITH Seated S-E-A-M, the independent circular Landinging and its Groundward base.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 4.97, 4.02, -3.51 TOWARD 6, 2.02, 0.4 · vertical -3.91 EX-TENTS in native World.\nGroundward support reference 6, 2.02, 0.4 → 6, 2.02, -0.6. The aim terminates on the appointed circular center.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "up": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 8.425, 3.995, -2.375 TOWARD 6, 4.656396103, -3.536396103 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 5.131848885, 4.12, -3.514147747, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "variation": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 7 (position 8 of 25), 26.25°. Fixed SIX reference 10.345309112, 2.356566965, -2.62 · Table surface center 9, 3.02, -2.62.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 9.896872742, 2.57771131, -2.62.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 10.345309112, 2.356566965, -2.62.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 10.793745483, 2.13542262, -2.62.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceB": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 7, fixed SIX 15, 0.663433035, 1.345309112; matched FOUR / SIX / EIGHT 15, 0.44228869, 0.896872742 / 15, 0.663433035, 1.345309112 / 15, 0.88457738, 1.793745483.\nTable plot signed in chart B by basis 1, 0, 0 / 0, 0, -1 / 0, 1, 0.",
+          "upA": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 3, 1, -3 · Perch 1.97, 3.91, -1 · bodily Eye 3, 1.63, -3.\nSigned FROM 5.425, 2.775, -1.025 TOWARD 3, 3.936396103, -0.363603897 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 2.131848885, 3.914147747, -0.9, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 7.584917298, 0.603911795, 0.654525904 TOWARD 4.222773563, 2.656088205, 1.350630416.\nModeled FOUR-point control at FIVE 8, 4.414213562, -0.585786438, resolved 8, 4.414213562, -0.585786438. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "variationA": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 19 (position 20 of 25), 71.25°. Fixed SIX reference 6.482159198, 3.02, -3.420395194 · Table surface center 6, 3.02, -2.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 6.321439465, 3.02, -2.946930129.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 6.482159198, 3.02, -3.420395194.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 6.642878931, 3.02, -3.893860259.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceA": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 19, fixed SIX 15, 1.420395194, 0.482159198; matched FOUR / SIX / EIGHT 15, 0.946930129, 0.321439465 / 15, 1.420395194, 0.482159198 / 15, 1.893860259, 0.642878931.\nTable plot signed in chart A by basis 1, 0, 0 / 0, 1, 0 / 0, 0, 1.",
+          "first_and_last_A04": true,
+          "initialResetA": true,
+          "initialResetB": true,
+          "poseUnchangedInGauge": true
+        },
+        "independentViews": {
+          "A": {
+            "entry": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.35877067027057225,
+              "elevation": 0.48,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -1.3672669071733017,
+                12.699398604151499,
+                13.146045085795473
+              ]
+            },
+            "edited": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.9870892009885308,
+              "elevation": 0.16584073464102067,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -11.003956659175717,
+                7.10995086034705,
+                7.740049678458416
+              ]
+            },
+            "restored": true
+          },
+          "B": {
+            "entry": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.3217505543966422,
+              "elevation": 0.7985647826693716,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                4.5,
+                6.5,
+                1.5
+              ]
+            },
+            "edited": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.9500690851146008,
+              "elevation": 1.112724048028351,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                5.445527953703246,
+                7.7274415412438096,
+                -1.251429246850349
+              ]
+            },
+            "restored": true
+          }
+        },
+        "exactConjointReturn": true,
+        "reload": true
+      }
+    ]
+  },
+  "connected_seal": "9957fd1bd7629e829c2c5150c3669f54a6c3735e",
+  "native_workshop": {
+    "optics": {
+      "screen": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "center": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        "corners": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            -1.6,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.6,
+            -1.0
+          ]
+        ],
+        "extent": 4
+      },
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "reads": {
+        "A": {
+          "cross": [
+            3.0,
+            1.63,
+            -2.288269230769231
+          ],
+          "eye": {
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "origin": [
+              3.0,
+              1.63,
+              -3.0
+            ]
+          },
+          "light": {
+            "direction": [
+              -0.32103687352042604,
+              -0.2691058017993423,
+              0.9080294011088863
+            ],
+            "origin": [
+              3,
+              3.63,
+              -1
+            ]
+          },
+          "residual": 4.440892098500626e-16,
+          "sacralRay": {
+            "direction": [
+              0.0,
+              0.5130441023431512,
+              0.8583622481510413
+            ],
+            "origin": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ]
+          },
+          "seat": [
+            3,
+            1,
+            -3
+          ]
+        },
+        "B": {
+          "cross": [
+            6.0,
+            2.7317307692307686,
+            -1.23
+          ],
+          "eye": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ]
+          },
+          "light": {
+            "direction": [
+              -0.3210368735204261,
+              0.9080294011088865,
+              0.2691058017993422
+            ],
+            "origin": [
+              6.0,
+              4.02,
+              -3.23
+            ]
+          },
+          "residual": 4.440892098500626e-16,
+          "sacralRay": {
+            "direction": [
+              0.0,
+              0.8583622481510416,
+              -0.5130441023431511
+            ],
+            "origin": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          },
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        }
+      },
+      "perch": [
+        1.97,
+        3.91,
+        -1.0
+      ]
+    },
+    "candidate": {
+      "acquired": 0,
+      "selected": {
+        "id": "janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1",
+        "address": 0.020833333333333332,
+        "letter": "R",
+        "carriage": {
+          "normal": [
+            0.9807852804032304,
+            0,
+            0.19509032201612825
+          ],
+          "address": 0.020833333333333332,
+          "point": [
+            6.572860664326052,
+            11.223214285714286,
+            0.06782903020161024
+          ],
+          "across": [
+            -0.03590495027576195,
+            0.9829182485416995,
+            0.18050637448415294
+          ],
+          "tangent": [
+            -0.19175783762352894,
+            -0.18404270342428194,
+            0.9640317500094229
+          ]
+        },
+        "joins": "candidate_inner_crossing_stitches",
+        "head?": true,
+        "tail?": false
+      },
+      "source": {
+        "id": "snail-radial-arc-v1",
+        "points": [
+          [
+            6.6428571428571415,
+            11.357142857142858,
+            -0.6428571428571428
+          ],
+          [
+            6.625315790020144,
+            11.290178571428573,
+            -0.285794703085172
+          ],
+          [
+            6.572860664326052,
+            11.223214285714286,
+            0.06782903020161024
+          ],
+          [
+            6.485996937310188,
+            11.15625,
+            0.41460846714125577
+          ],
+          [
+            6.365561154148258,
+            11.089285714285715,
+            0.7512039321871129
+          ],
+          [
+            6.212713177269006,
+            11.022321428571429,
+            1.0743738270089915
+          ],
+          [
+            6.028925016244985,
+            10.955357142857144,
+            1.3810058488571224
+          ],
+          [
+            5.815966651535684,
+            10.888392857142858,
+            1.6681469637389945
+          ],
+          [
+            5.575888988608137,
+            10.821428571428571,
+            1.9330318457509943
+          ],
+          [
+            5.311004106596136,
+            10.754464285714286,
+            2.1731095086785426
+          ],
+          [
+            5.023862991714264,
+            10.6875,
+            2.386067873387844
+          ],
+          [
+            4.717230969866133,
+            10.620535714285715,
+            2.5698560344118646
+          ],
+          [
+            4.394061075044254,
+            10.553571428571429,
+            2.7227040112911163
+          ],
+          [
+            4.057465609998398,
+            10.486607142857142,
+            2.8431397944530463
+          ],
+          [
+            3.710686173058752,
+            10.419642857142858,
+            2.930003521468911
+          ],
+          [
+            3.35706243977197,
+            10.352678571428571,
+            2.982458647163003
+          ],
+          [
+            2.999999999999999,
+            10.285714285714286,
+            3.0
+          ]
+        ],
+        "end_address": 0.16666666666666666
+      },
+      "flat": [
+        [
+          0.2910815130112926,
+          -0.5,
+          0.0
+        ],
+        [
+          1.1643260520451704,
+          -0.5,
+          0.0
+        ]
+      ],
+      "toes": [
+        {
+          "id": "leading",
+          "address": 0.008333333333333333,
+          "point": [
+            6.638847342070811,
+            10.812112304300578,
+            -0.4487795461582365
+          ]
+        },
+        {
+          "id": "trailing",
+          "address": 0.03333333333333333,
+          "point": [
+            6.492999185171035,
+            10.651398018586292,
+            0.3953301161817601
+          ]
+        }
+      ],
+      "cob": {
+        "source_line_id": "snail-radial-arc-v1",
+        "points": [
+          [
+            6.6428571428571415,
+            11.357142857142858,
+            -0.6428571428571428
+          ],
+          [
+            6.625315790020144,
+            11.290178571428573,
+            -0.285794703085172
+          ],
+          [
+            6.572860664326052,
+            11.223214285714286,
+            0.06782903020161024
+          ],
+          [
+            6.485996937310188,
+            11.15625,
+            0.41460846714125577
+          ],
+          [
+            6.365561154148258,
+            11.089285714285715,
+            0.7512039321871129
+          ],
+          [
+            6.212713177269006,
+            11.022321428571429,
+            1.0743738270089915
+          ],
+          [
+            6.028925016244985,
+            10.955357142857144,
+            1.3810058488571224
+          ],
+          [
+            5.815966651535684,
+            10.888392857142858,
+            1.6681469637389945
+          ],
+          [
+            5.575888988608137,
+            10.821428571428571,
+            1.9330318457509943
+          ],
+          [
+            5.311004106596136,
+            10.754464285714286,
+            2.1731095086785426
+          ],
+          [
+            5.023862991714264,
+            10.6875,
+            2.386067873387844
+          ],
+          [
+            4.717230969866133,
+            10.620535714285715,
+            2.5698560344118646
+          ],
+          [
+            4.394061075044254,
+            10.553571428571429,
+            2.7227040112911163
+          ],
+          [
+            4.057465609998398,
+            10.486607142857142,
+            2.8431397944530463
+          ],
+          [
+            3.710686173058752,
+            10.419642857142858,
+            2.930003521468911
+          ],
+          [
+            3.35706243977197,
+            10.352678571428571,
+            2.982458647163003
+          ],
+          [
+            2.999999999999999,
+            10.285714285714286,
+            3.0
+          ]
+        ],
+        "actual_craft": null
+      },
+      "road_samples": [
+        {
+          "normal": [
+            0.996917333733128,
+            0,
+            0.07845909572784494
+          ],
+          "address": 0.008333333333333333,
+          "point": [
+            6.631627430027822,
+            11.303571428571429,
+            -0.3570418655628505
+          ],
+          "across": [
+            -0.014439824085977113,
+            0.9829182485416995,
+            0.18347536119077199
+          ],
+          "tangent": [
+            -0.07711887695497889,
+            -0.18404270342428194,
+            0.9798882396138271
+          ]
+        },
+        {
+          "normal": [
+            0.9807852804032304,
+            0,
+            0.19509032201612825
+          ],
+          "address": 0.020833333333333332,
+          "point": [
+            6.572860664326052,
+            11.223214285714286,
+            0.06782903020161024
+          ],
+          "across": [
+            -0.03590495027576195,
+            0.9829182485416995,
+            0.18050637448415294
+          ],
+          "tangent": [
+            -0.19175783762352894,
+            -0.18404270342428194,
+            0.9640317500094229
+          ]
+        },
+        {
+          "normal": [
+            0.9510565162951535,
+            0,
+            0.3090169943749474
+          ],
+          "address": 0.03333333333333333,
+          "point": [
+            6.46456302364663,
+            11.142857142857142,
+            0.48284762236587997
+          ],
+          "across": [
+            -0.05687232304881144,
+            0.9829182485416995,
+            0.1750350123682397
+          ],
+          "tangent": [
+            -0.3037384428806435,
+            -0.18404270342428194,
+            0.9348108052610027
+          ]
+        }
+      ],
+      "wedge": {
+        "id": "letter-1",
+        "source": "JanusiteInheritance.model/1; SnailBody.arc_frame/1 Toe addresses",
+        "vertices": [
+          [
+            6.628988578244091,
+            10.812358615902758,
+            -0.45043608061414303
+          ],
+          [
+            6.483140421344316,
+            10.651644330188471,
+            0.3936735817258536
+          ],
+          [
+            6.550435167902816,
+            11.567481984306061,
+            0.12934972681515725
+          ],
+          [
+            6.6487061058975305,
+            10.811865992698399,
+            -0.44712301170233
+          ],
+          [
+            6.502857948997755,
+            10.651151706984113,
+            0.39698665063766664
+          ],
+          [
+            6.5701526955562555,
+            11.566989361101703,
+            0.1326627957269703
+          ]
+        ],
+        "points": [
+          [
+            6.638847342070811,
+            10.812112304300578,
+            -0.4487795461582365
+          ],
+          [
+            6.492999185171035,
+            10.651398018586292,
+            0.3953301161817601
+          ],
+          [
+            6.560293931729536,
+            11.567235672703882,
+            0.13100626127106377
+          ]
+        ],
+        "hinge": {
+          "id": "toe-bearing",
+          "endpoints": [
+            [
+              6.638847342070811,
+              10.812112304300578,
+              -0.4487795461582365
+            ],
+            [
+              6.492999185171035,
+              10.651398018586292,
+              0.3953301161817601
+            ]
+          ],
+          "ordering": "Leading TOWARD Trailing"
+        },
+        "material_id": "janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-1/wedge"
+      },
+      "guidance": {
+        "points": [
+          [
+            6.5305913246093485,
+            11.945679555846619,
+            0.2803313510654788
+          ],
+          [
+            6.530370613003332,
+            11.966533081090468,
+            0.28144094323877733
+          ],
+          [
+            6.531210380907661,
+            11.986968849538503,
+            0.2772191448891254
+          ],
+          [
+            6.533053399527437,
+            12.005594197342692,
+            0.26795366459720016
+          ],
+          [
+            6.535774070189456,
+            12.021139837830024,
+            0.2542759295329661
+          ],
+          [
+            6.53918698368422,
+            12.032546361291672,
+            0.23711805473752495
+          ],
+          [
+            6.54305955559717,
+            12.039036432003899,
+            0.2176493210234572
+          ],
+          [
+            6.547127876552164,
+            12.04016776237301,
+            0.19719649041977283
+          ],
+          [
+            6.5511146971993375,
+            12.035863254103967,
+            0.17715338953221232
+          ],
+          [
+            6.55474832230012,
+            12.026416252321766,
+            0.1588859225634726
+          ],
+          [
+            6.557781126308741,
+            12.012470554585958,
+            0.1436389871990567
+          ],
+          [
+            6.560006428643958,
+            11.99497653715088,
+            0.1324516368872976
+          ],
+          [
+            6.561272578629113,
+            11.975126388394505,
+            0.1260862710639711
+          ],
+          [
+            6.56149329023513,
+            11.954272863150656,
+            0.12497667889067254
+          ],
+          [
+            6.560653522330801,
+            11.933837094702621,
+            0.12919847724032446
+          ],
+          [
+            6.558810503711025,
+            11.915211746898432,
+            0.1384639575322497
+          ],
+          [
+            6.556089833049006,
+            11.8996661064111,
+            0.1521416925964837
+          ],
+          [
+            6.552676919554242,
+            11.888259582949452,
+            0.16929956739192492
+          ],
+          [
+            6.548804347641292,
+            11.881769512237225,
+            0.1887683011059927
+          ],
+          [
+            6.544736026686298,
+            11.880638181868115,
+            0.20922113170967702
+          ],
+          [
+            6.540749206039124,
+            11.884942690137157,
+            0.22926423259723758
+          ],
+          [
+            6.537115580938342,
+            11.894389691919358,
+            0.2475316995659773
+          ],
+          [
+            6.534082776929721,
+            11.908335389655166,
+            0.26277863493039316
+          ],
+          [
+            6.531857474594504,
+            11.925829407090244,
+            0.27396598524215227
+          ],
+          [
+            6.5305913246093485,
+            11.945679555846619,
+            0.2803313510654788
+          ]
+        ],
+        "stitch": false,
+        "same_registered_curve": true
+      },
+      "crossing": {
+        "id": "inner-projectioning-stitching-locality",
+        "door": "staging for staging",
+        "manufactured_join": "unproved",
+        "pinning": "staging for standing"
+      },
+      "road_measure": {
+        "length": 5.821630260225852,
+        "measure_basis": "XT TO XT unit candidate comparison; material conversion unproved",
+        "thickness": 0.02,
+        "top_to_bottom": 1
+      },
+      "guide_mid": [
+        6.545931951619231,
+        11.960402972120562,
+        0.20320881106472494
+      ]
+    },
+    "inherited_pointer": {
+      "cage": [
+        {
+          "address": 1,
+          "fraction": [
+            0.0,
+            0.5
+          ],
+          "identity": "local-model-letter-1",
+          "leadingToe": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "physicalStitching": null,
+          "trailingToe": [
+            4.225342032091861,
+            1.664469438073932,
+            -1.997447428288477
+          ]
+        },
+        {
+          "address": 2,
+          "fraction": [
+            0.5,
+            1.0
+          ],
+          "identity": "local-model-letter-2",
+          "leadingToe": [
+            4.225342032091861,
+            1.664469438073932,
+            -1.997447428288477
+          ],
+          "physicalStitching": null,
+          "trailingToe": [
+            4.28974811537874,
+            1.63,
+            -1.9447515419628487
+          ]
+        }
+      ],
+      "head": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "interimTail": [
+        4.28974811537874,
+        1.63,
+        -1.9447515419628487
+      ],
+      "pointerInterval": [
+        1.5,
+        1.6664331697709325
+      ],
+      "preparedSeventh": {
+        "developed": 0.18486077257972255,
+        "path": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1747384971639,
+            1.644635766998013,
+            -2.0388503205022634
+          ],
+          [
+            4.190485710991311,
+            1.655511122989375,
+            -2.0259662364616546
+          ],
+          [
+            4.207572433690966,
+            1.662208134142308,
+            -2.0119861906164824
+          ],
+          [
+            4.225342032091861,
+            1.664469438073932,
+            -1.997447428288477
+          ],
+          [
+            4.2431116304927565,
+            1.662208134142308,
+            -1.9829086659604718
+          ],
+          [
+            4.260198353192411,
+            1.655511122989375,
+            -1.9689286201152998
+          ],
+          [
+            4.275945567019821,
+            1.644635766998013,
+            -1.956044536074691
+          ],
+          [
+            4.28974811537874,
+            1.63,
+            -1.9447515419628487
+          ]
+        ],
+        "profile": [
+          0.060000000000000026,
+          0.010000000000000474
+        ]
+      },
+      "source": "TenthMaterial.Authorship.projection/1 · rooming:pretend/01/pocketing/01/term/1",
+      "term": "rooming:pretend/01/pocketing/01/term/1"
+    },
+    "same_r": [
+      {
+        "curvature": {
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "index": 0,
+          "unit": "radians per trial extent",
+          "source": "doorway:inner-u",
+          "point": [
+            4.8,
+            5.02,
+            -2.65
+          ],
+          "tangent": [
+            0.049067674327415406,
+            0.9987954562051725,
+            0.0
+          ],
+          "basis": "turn between neighboring sampled tangents divided by their two-chord span",
+          "source_course": [
+            [
+              4.8,
+              5.02,
+              -2.65
+            ],
+            [
+              4.803852218662242,
+              5.098413712263648,
+              -2.65
+            ],
+            [
+              4.8153717756774155,
+              5.176072257612902,
+              -2.65
+            ],
+            [
+              4.834447731414232,
+              5.252227741803569,
+              -2.65
+            ],
+            [
+              4.86089637399097,
+              5.326146745892071,
+              -2.65
+            ],
+            [
+              4.894462988521315,
+              5.3971173894607976,
+              -2.65
+            ],
+            [
+              4.934824310157963,
+              5.464456186415681,
+              -2.65
+            ],
+            [
+              4.98159163730981,
+              5.527514627330916,
+              -2.65
+            ],
+            [
+              5.034314575050762,
+              5.585685424949237,
+              -2.65
+            ],
+            [
+              5.092485372669083,
+              5.638408362690189,
+              -2.65
+            ],
+            [
+              5.155543813584318,
+              5.685175689842036,
+              -2.65
+            ],
+            [
+              5.222882610539202,
+              5.725537011478684,
+              -2.65
+            ],
+            [
+              5.293853254107928,
+              5.759103626009029,
+              -2.65
+            ],
+            [
+              5.36777225819643,
+              5.785552268585767,
+              -2.65
+            ],
+            [
+              5.443927742387097,
+              5.804628224322584,
+              -2.65
+            ],
+            [
+              5.521586287736351,
+              5.816147781337757,
+              -2.65
+            ],
+            [
+              5.6,
+              5.819999999999999,
+              -2.65
+            ],
+            [
+              5.678413712263648,
+              5.816147781337757,
+              -2.65
+            ],
+            [
+              5.756072257612902,
+              5.804628224322584,
+              -2.65
+            ],
+            [
+              5.832227741803569,
+              5.785552268585767,
+              -2.65
+            ],
+            [
+              5.906146745892071,
+              5.759103626009029,
+              -2.65
+            ],
+            [
+              5.977117389460798,
+              5.725537011478684,
+              -2.65
+            ],
+            [
+              6.044456186415681,
+              5.685175689842036,
+              -2.65
+            ],
+            [
+              6.107514627330916,
+              5.638408362690189,
+              -2.65
+            ],
+            [
+              6.165685424949237,
+              5.585685424949237,
+              -2.65
+            ],
+            [
+              6.218408362690189,
+              5.527514627330916,
+              -2.65
+            ],
+            [
+              6.265175689842036,
+              5.464456186415681,
+              -2.65
+            ],
+            [
+              6.305537011478684,
+              5.3971173894607976,
+              -2.65
+            ],
+            [
+              6.339103626009029,
+              5.326146745892071,
+              -2.65
+            ],
+            [
+              6.365552268585767,
+              5.252227741803569,
+              -2.65
+            ],
+            [
+              6.384628224322584,
+              5.176072257612902,
+              -2.65
+            ],
+            [
+              6.396147781337757,
+              5.098413712263648,
+              -2.65
+            ],
+            [
+              6.3999999999999995,
+              5.02,
+              -2.65
+            ]
+          ],
+          "analytic_reference": {
+            "curvature": 1.25,
+            "radius": 0.8
+          },
+          "co_registration_translation": [
+            -1.7999999999999998,
+            0.0,
+            -1.5500000000000003
+          ],
+          "local_discrete_curvature": 0.9378766013952882,
+          "physical_mount": "unproved",
+          "placement": "frame_co_registered_at_existing_letter_origin_not_a_new_passage",
+          "relative_frame_degrees": 0.0,
+          "source_course_index": 1
+        },
+        "source_identity": "doorway:letter-R",
+        "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+        "inscription_source": "specimen:R:1",
+        "material_pose": {
+          "origin": [
+            3.0,
+            5.02,
+            -4.2
+          ],
+          "kind": "rigid_frame_transport_not_glyph_bending",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "degrees": 0.0,
+          "applied_to_scene": false,
+          "linear": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "linear_convention": "basis_columns",
+          "source_to_world": "origin + x*linear[0] + y*linear[1] + z*linear[2]"
+        },
+        "Regarding": {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "target": [
+            3.0,
+            5.02,
+            -4.2
+          ],
+          "projection": "orthographic",
+          "eye": [
+            3.0,
+            5.02,
+            -7.2
+          ],
+          "bearing_degrees": 0.0,
+          "pixels_per_trial_extent": 240,
+          "source_material_pose_changed": false
+        },
+        "toe": {
+          "id": "specimen:R:1/leading-toe/end-cap",
+          "source_definition": "CoBuilding.glyph/2: final diagonal stroke [0.17,0.38] TOWARD [0.48,0]",
+          "source_face": [
+            [
+              3.246439862136492,
+              2.0389377822692434,
+              -1.046
+            ],
+            [
+              3.2735601378635075,
+              2.0610622177307563,
+              -1.046
+            ],
+            [
+              3.2735601378635075,
+              2.0610622177307563,
+              -1.034
+            ],
+            [
+              3.246439862136492,
+              2.0389377822692434,
+              -1.034
+            ]
+          ],
+          "source_face_index": 25,
+          "source_normal": [
+            0.6321267274717983,
+            -0.7748650207718728,
+            0.0
+          ],
+          "source_point": [
+            3.26,
+            2.05,
+            -1.04
+          ],
+          "unit_embedding_translation": [
+            -3.0250000000000012,
+            -2.4819999999999993,
+            0.5599999999999996
+          ],
+          "unit_point": [
+            0.23499999999999854,
+            -0.4319999999999995,
+            -0.4800000000000004
+          ],
+          "world_face": [
+            [
+              3.221439862136491,
+              4.576937782269244,
+              -4.686000000000001
+            ],
+            [
+              3.2485601378635063,
+              4.599062217730756,
+              -4.686000000000001
+            ],
+            [
+              3.2485601378635063,
+              4.599062217730756,
+              -4.674
+            ],
+            [
+              3.221439862136491,
+              4.576937782269244,
+              -4.674
+            ]
+          ],
+          "world_normal": [
+            0.6321267274717983,
+            -0.7748650207718728,
+            0.0
+          ],
+          "world_point": [
+            3.2349999999999985,
+            4.588,
+            -4.680000000000001
+          ]
+        },
+        "gate": {
+          "missing": [
+            "registered_wedging_to_letter_material_mount",
+            "source_bound_PITTONING_and_PUFFING_acceptance",
+            "validated_occupied_curvature_passage"
+          ],
+          "acquired_delta": 0,
+          "PUFFING": "unbound_for_unit_letter_curvature",
+          "actual_curvature_standing": false
+        }
+      },
+      {
+        "curvature": {
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "index": 0,
+          "unit": "radians per trial extent",
+          "source": "doorway:inner-u",
+          "point": [
+            4.8,
+            5.02,
+            -2.65
+          ],
+          "tangent": [
+            0.049067674327415406,
+            0.9987954562051725,
+            0.0
+          ],
+          "basis": "turn between neighboring sampled tangents divided by their two-chord span",
+          "source_course": [
+            [
+              4.8,
+              5.02,
+              -2.65
+            ],
+            [
+              4.803852218662242,
+              5.098413712263648,
+              -2.65
+            ],
+            [
+              4.8153717756774155,
+              5.176072257612902,
+              -2.65
+            ],
+            [
+              4.834447731414232,
+              5.252227741803569,
+              -2.65
+            ],
+            [
+              4.86089637399097,
+              5.326146745892071,
+              -2.65
+            ],
+            [
+              4.894462988521315,
+              5.3971173894607976,
+              -2.65
+            ],
+            [
+              4.934824310157963,
+              5.464456186415681,
+              -2.65
+            ],
+            [
+              4.98159163730981,
+              5.527514627330916,
+              -2.65
+            ],
+            [
+              5.034314575050762,
+              5.585685424949237,
+              -2.65
+            ],
+            [
+              5.092485372669083,
+              5.638408362690189,
+              -2.65
+            ],
+            [
+              5.155543813584318,
+              5.685175689842036,
+              -2.65
+            ],
+            [
+              5.222882610539202,
+              5.725537011478684,
+              -2.65
+            ],
+            [
+              5.293853254107928,
+              5.759103626009029,
+              -2.65
+            ],
+            [
+              5.36777225819643,
+              5.785552268585767,
+              -2.65
+            ],
+            [
+              5.443927742387097,
+              5.804628224322584,
+              -2.65
+            ],
+            [
+              5.521586287736351,
+              5.816147781337757,
+              -2.65
+            ],
+            [
+              5.6,
+              5.819999999999999,
+              -2.65
+            ],
+            [
+              5.678413712263648,
+              5.816147781337757,
+              -2.65
+            ],
+            [
+              5.756072257612902,
+              5.804628224322584,
+              -2.65
+            ],
+            [
+              5.832227741803569,
+              5.785552268585767,
+              -2.65
+            ],
+            [
+              5.906146745892071,
+              5.759103626009029,
+              -2.65
+            ],
+            [
+              5.977117389460798,
+              5.725537011478684,
+              -2.65
+            ],
+            [
+              6.044456186415681,
+              5.685175689842036,
+              -2.65
+            ],
+            [
+              6.107514627330916,
+              5.638408362690189,
+              -2.65
+            ],
+            [
+              6.165685424949237,
+              5.585685424949237,
+              -2.65
+            ],
+            [
+              6.218408362690189,
+              5.527514627330916,
+              -2.65
+            ],
+            [
+              6.265175689842036,
+              5.464456186415681,
+              -2.65
+            ],
+            [
+              6.305537011478684,
+              5.3971173894607976,
+              -2.65
+            ],
+            [
+              6.339103626009029,
+              5.326146745892071,
+              -2.65
+            ],
+            [
+              6.365552268585767,
+              5.252227741803569,
+              -2.65
+            ],
+            [
+              6.384628224322584,
+              5.176072257612902,
+              -2.65
+            ],
+            [
+              6.396147781337757,
+              5.098413712263648,
+              -2.65
+            ],
+            [
+              6.3999999999999995,
+              5.02,
+              -2.65
+            ]
+          ],
+          "analytic_reference": {
+            "curvature": 1.25,
+            "radius": 0.8
+          },
+          "co_registration_translation": [
+            -1.7999999999999998,
+            0.0,
+            -1.5500000000000003
+          ],
+          "local_discrete_curvature": 0.9378766013952882,
+          "physical_mount": "unproved",
+          "placement": "frame_co_registered_at_existing_letter_origin_not_a_new_passage",
+          "relative_frame_degrees": 0.0,
+          "source_course_index": 1
+        },
+        "source_identity": "doorway:letter-R",
+        "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+        "inscription_source": "specimen:R:1",
+        "material_pose": {
+          "origin": [
+            3.0,
+            5.02,
+            -4.2
+          ],
+          "kind": "rigid_frame_transport_not_glyph_bending",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "degrees": 0.0,
+          "applied_to_scene": true,
+          "linear": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "linear_convention": "basis_columns",
+          "source_to_world": "origin + x*linear[0] + y*linear[1] + z*linear[2]"
+        },
+        "Regarding": {
+          "normal": [
+            -1.0,
+            0.0,
+            -6.123233995736766e-17
+          ],
+          "target": [
+            3.0,
+            5.02,
+            -4.2
+          ],
+          "projection": "orthographic",
+          "eye": [
+            0.0,
+            5.02,
+            -4.2
+          ],
+          "bearing_degrees": 90,
+          "pixels_per_trial_extent": 240,
+          "source_material_pose_changed": false
+        },
+        "toe": {
+          "id": "specimen:R:1/leading-toe/end-cap",
+          "source_definition": "CoBuilding.glyph/2: final diagonal stroke [0.17,0.38] TOWARD [0.48,0]",
+          "source_face": [
+            [
+              3.246439862136492,
+              2.0389377822692434,
+              -1.046
+            ],
+            [
+              3.2735601378635075,
+              2.0610622177307563,
+              -1.046
+            ],
+            [
+              3.2735601378635075,
+              2.0610622177307563,
+              -1.034
+            ],
+            [
+              3.246439862136492,
+              2.0389377822692434,
+              -1.034
+            ]
+          ],
+          "source_face_index": 25,
+          "source_normal": [
+            0.6321267274717983,
+            -0.7748650207718728,
+            0.0
+          ],
+          "source_point": [
+            3.26,
+            2.05,
+            -1.04
+          ],
+          "unit_embedding_translation": [
+            -3.0250000000000012,
+            -2.4819999999999993,
+            0.5599999999999996
+          ],
+          "unit_point": [
+            0.23499999999999854,
+            -0.4319999999999995,
+            -0.4800000000000004
+          ],
+          "world_face": [
+            [
+              3.221439862136491,
+              4.576937782269244,
+              -4.686000000000001
+            ],
+            [
+              3.2485601378635063,
+              4.599062217730756,
+              -4.686000000000001
+            ],
+            [
+              3.2485601378635063,
+              4.599062217730756,
+              -4.674
+            ],
+            [
+              3.221439862136491,
+              4.576937782269244,
+              -4.674
+            ]
+          ],
+          "world_normal": [
+            0.6321267274717983,
+            -0.7748650207718728,
+            0.0
+          ],
+          "world_point": [
+            3.2349999999999985,
+            4.588,
+            -4.680000000000001
+          ]
+        },
+        "gate": {
+          "missing": [
+            "registered_wedging_to_letter_material_mount",
+            "source_bound_PITTONING_and_PUFFING_acceptance",
+            "validated_occupied_curvature_passage"
+          ],
+          "acquired_delta": 0,
+          "PUFFING": "unbound_for_unit_letter_curvature",
+          "actual_curvature_standing": false
+        }
+      },
+      {
+        "curvature": {
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "index": 16,
+          "unit": "radians per trial extent",
+          "source": "doorway:inner-u",
+          "point": [
+            5.6,
+            5.819999999999999,
+            -2.65
+          ],
+          "tangent": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "basis": "turn between neighboring sampled tangents divided by their two-chord span",
+          "source_course": [
+            [
+              4.8,
+              5.02,
+              -2.65
+            ],
+            [
+              4.803852218662242,
+              5.098413712263648,
+              -2.65
+            ],
+            [
+              4.8153717756774155,
+              5.176072257612902,
+              -2.65
+            ],
+            [
+              4.834447731414232,
+              5.252227741803569,
+              -2.65
+            ],
+            [
+              4.86089637399097,
+              5.326146745892071,
+              -2.65
+            ],
+            [
+              4.894462988521315,
+              5.3971173894607976,
+              -2.65
+            ],
+            [
+              4.934824310157963,
+              5.464456186415681,
+              -2.65
+            ],
+            [
+              4.98159163730981,
+              5.527514627330916,
+              -2.65
+            ],
+            [
+              5.034314575050762,
+              5.585685424949237,
+              -2.65
+            ],
+            [
+              5.092485372669083,
+              5.638408362690189,
+              -2.65
+            ],
+            [
+              5.155543813584318,
+              5.685175689842036,
+              -2.65
+            ],
+            [
+              5.222882610539202,
+              5.725537011478684,
+              -2.65
+            ],
+            [
+              5.293853254107928,
+              5.759103626009029,
+              -2.65
+            ],
+            [
+              5.36777225819643,
+              5.785552268585767,
+              -2.65
+            ],
+            [
+              5.443927742387097,
+              5.804628224322584,
+              -2.65
+            ],
+            [
+              5.521586287736351,
+              5.816147781337757,
+              -2.65
+            ],
+            [
+              5.6,
+              5.819999999999999,
+              -2.65
+            ],
+            [
+              5.678413712263648,
+              5.816147781337757,
+              -2.65
+            ],
+            [
+              5.756072257612902,
+              5.804628224322584,
+              -2.65
+            ],
+            [
+              5.832227741803569,
+              5.785552268585767,
+              -2.65
+            ],
+            [
+              5.906146745892071,
+              5.759103626009029,
+              -2.65
+            ],
+            [
+              5.977117389460798,
+              5.725537011478684,
+              -2.65
+            ],
+            [
+              6.044456186415681,
+              5.685175689842036,
+              -2.65
+            ],
+            [
+              6.107514627330916,
+              5.638408362690189,
+              -2.65
+            ],
+            [
+              6.165685424949237,
+              5.585685424949237,
+              -2.65
+            ],
+            [
+              6.218408362690189,
+              5.527514627330916,
+              -2.65
+            ],
+            [
+              6.265175689842036,
+              5.464456186415681,
+              -2.65
+            ],
+            [
+              6.305537011478684,
+              5.3971173894607976,
+              -2.65
+            ],
+            [
+              6.339103626009029,
+              5.326146745892071,
+              -2.65
+            ],
+            [
+              6.365552268585767,
+              5.252227741803569,
+              -2.65
+            ],
+            [
+              6.384628224322584,
+              5.176072257612902,
+              -2.65
+            ],
+            [
+              6.396147781337757,
+              5.098413712263648,
+              -2.65
+            ],
+            [
+              6.3999999999999995,
+              5.02,
+              -2.65
+            ]
+          ],
+          "analytic_reference": {
+            "curvature": 1.25,
+            "radius": 0.8
+          },
+          "co_registration_translation": [
+            -2.5999999999999996,
+            -0.7999999999999998,
+            -1.5500000000000003
+          ],
+          "local_discrete_curvature": 1.2505021351937131,
+          "physical_mount": "unproved",
+          "placement": "frame_co_registered_at_existing_letter_origin_not_a_new_passage",
+          "relative_frame_degrees": -87.18750000000014,
+          "source_course_index": 17
+        },
+        "source_identity": "doorway:letter-R",
+        "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+        "inscription_source": "specimen:R:1",
+        "material_pose": {
+          "origin": [
+            3.0,
+            5.02,
+            -4.2
+          ],
+          "kind": "rigid_frame_transport_not_glyph_bending",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "degrees": -87.18750000000014,
+          "applied_to_scene": true,
+          "linear": [
+            [
+              0.04906767432741547,
+              -0.9987954562051725,
+              0.0
+            ],
+            [
+              0.9987954562051725,
+              0.04906767432741547,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "linear_convention": "basis_columns",
+          "source_to_world": "origin + x*linear[0] + y*linear[1] + z*linear[2]"
+        },
+        "Regarding": {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "target": [
+            3.0,
+            5.02,
+            -4.2
+          ],
+          "projection": "orthographic",
+          "eye": [
+            3.0,
+            5.02,
+            -7.2
+          ],
+          "bearing_degrees": 0.0,
+          "pixels_per_trial_extent": 240,
+          "source_material_pose_changed": false
+        },
+        "toe": {
+          "id": "specimen:R:1/leading-toe/end-cap",
+          "source_definition": "CoBuilding.glyph/2: final diagonal stroke [0.17,0.38] TOWARD [0.48,0]",
+          "source_face": [
+            [
+              3.246439862136492,
+              2.0389377822692434,
+              -1.046
+            ],
+            [
+              3.2735601378635075,
+              2.0610622177307563,
+              -1.046
+            ],
+            [
+              3.2735601378635075,
+              2.0610622177307563,
+              -1.034
+            ],
+            [
+              3.246439862136492,
+              2.0389377822692434,
+              -1.034
+            ]
+          ],
+          "source_face_index": 25,
+          "source_normal": [
+            0.6321267274717983,
+            -0.7748650207718728,
+            0.0
+          ],
+          "source_point": [
+            3.26,
+            2.05,
+            -1.04
+          ],
+          "unit_embedding_translation": [
+            -3.0250000000000012,
+            -2.4819999999999993,
+            0.5599999999999996
+          ],
+          "unit_point": [
+            0.23499999999999854,
+            -0.4319999999999995,
+            -0.4800000000000004
+          ],
+          "world_face": [
+            [
+              2.568337009152755,
+              4.777086839268978,
+              -4.686000000000001
+            ],
+            [
+              2.591765523619862,
+              4.751084825695706,
+              -4.686000000000001
+            ],
+            [
+              2.591765523619862,
+              4.751084825695706,
+              -4.674
+            ],
+            [
+              2.568337009152755,
+              4.777086839268978,
+              -4.674
+            ]
+          ],
+          "world_normal": [
+            -0.7429146735220321,
+            -0.6693861276316178,
+            0.0
+          ],
+          "world_point": [
+            2.5800512663863087,
+            4.764085832482342,
+            -4.680000000000001
+          ]
+        },
+        "gate": {
+          "missing": [
+            "registered_wedging_to_letter_material_mount",
+            "source_bound_PITTONING_and_PUFFING_acceptance",
+            "validated_occupied_curvature_passage"
+          ],
+          "acquired_delta": 0,
+          "PUFFING": "unbound_for_unit_letter_curvature",
+          "actual_curvature_standing": false
+        }
+      }
+    ]
+  },
+  "independent_geometry": {
+    "charts": {
+      "B": {
+        "toes": [
+          [
+            9.638847342070811,
+            4.571220453841763,
+            -10.412112304300578
+          ],
+          [
+            9.492999185171035,
+            5.415330116181759,
+            -10.251398018586292
+          ]
+        ],
+        "carriage": [
+          9.572860664326052,
+          5.087829030201609,
+          -10.823214285714286
+        ],
+        "signed_body_frame": [
+          [
+            -0.16734094224190046,
+            0.9685011401860546,
+            0.18439780505175543
+          ],
+          [
+            -0.016061391201854545,
+            0.18433228886536807,
+            -0.9827327403695857
+          ],
+          [
+            -0.9857682490130497,
+            -0.16741310802911097,
+            -0.015290863212366479
+          ]
+        ],
+        "guide": [
+          9.545931951619231,
+          5.223208811064724,
+          -11.560402972120562
+        ],
+        "carried_apex": [
+          9.560293931729536,
+          5.151006261271063,
+          -11.167235672703882
+        ],
+        "unconstrained_apex": [
+          8.727733784241584,
+          4.85208224571291,
+          -10.352763665831441
+        ],
+        "fixed_eye": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "screen": [
+          {
+            "point": [
+              8.852632618707052,
+              4.02,
+              -8.428211577892977
+            ],
+            "uv": [
+              2.8526326187070516,
+              -8.428211577892977
+            ],
+            "t": 0.7839385251824451,
+            "margin": -6.428211577892977,
+            "result": "outside"
+          },
+          {
+            "point": [
+              8.05753141264456,
+              4.02,
+              -6.544003475297632
+            ],
+            "uv": [
+              2.0575314126445594,
+              -6.544003475297632
+            ],
+            "t": 0.5890443437202839,
+            "margin": -4.544003475297632,
+            "result": "outside"
+          },
+          {
+            "point": [
+              8.27421706290948,
+              4.02,
+              -7.577630661504816
+            ],
+            "uv": [
+              2.2742170629094804,
+              -7.577630661504816
+            ],
+            "t": 0.6387722773789918,
+            "margin": -5.577630661504816,
+            "result": "outside"
+          }
+        ]
+      },
+      "A": {
+        "toes": [
+          [
+            6.638847342070811,
+            10.812112304300578,
+            -0.4487795461582365
+          ],
+          [
+            6.492999185171035,
+            10.651398018586292,
+            0.3953301161817601
+          ]
+        ],
+        "carriage": [
+          6.572860664326052,
+          11.223214285714286,
+          0.06782903020161024
+        ],
+        "signed_body_frame": [
+          [
+            -0.16734094224190046,
+            -0.18439780505175543,
+            0.9685011401860546
+          ],
+          [
+            -0.016061391201854545,
+            0.9827327403695857,
+            0.18433228886536807
+          ],
+          [
+            -0.9857682490130497,
+            0.015290863212366479,
+            -0.16741310802911097
+          ]
+        ],
+        "guide": [
+          6.545931951619231,
+          11.960402972120562,
+          0.20320881106472494
+        ],
+        "carried_apex": [
+          6.560293931729536,
+          11.567235672703882,
+          0.13100626127106377
+        ],
+        "unconstrained_apex": [
+          5.727733784241584,
+          10.752763665831441,
+          -0.1679177542870899
+        ],
+        "fixed_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "screen": [
+          {
+            "point": [
+              5.852632618707052,
+              8.828211577892976,
+              -1.0
+            ],
+            "uv": [
+              2.8526326187070516,
+              -8.428211577892975
+            ],
+            "t": 0.783938525182445,
+            "margin": -6.428211577892975,
+            "result": "outside"
+          },
+          {
+            "point": [
+              5.0575314126445585,
+              6.944003475297632,
+              -1.0000000000000002
+            ],
+            "uv": [
+              2.0575314126445585,
+              -6.544003475297632
+            ],
+            "t": 0.5890443437202838,
+            "margin": -4.544003475297632,
+            "result": "outside"
+          },
+          {
+            "point": [
+              5.2742170629094804,
+              7.977630661504816,
+              -1.0000000000000002
+            ],
+            "uv": [
+              2.2742170629094804,
+              -7.577630661504816
+            ],
+            "t": 0.6387722773789918,
+            "margin": -5.577630661504816,
+            "result": "outside"
+          }
+        ]
+      }
+    },
+    "source_preserving_comparison": {
+      "guide": "oriented registered guide and carriage permit the finite trial comparison",
+      "toe_chord": 0.8715628999443804,
+      "flat_address_spacing": 0.8732445390338778,
+      "unconstrained_twist_at_fixed_toes": {
+        "degrees": 90,
+        "apex_displacement": 1.202446097021148,
+        "guide_residual": 1.7679616779589926
+      },
+      "missing_toe": "underdetermined: one point, orientation unconstrained",
+      "guide_absent": "underdetermined: both ends fixed, free rotation around their chord",
+      "swapped_toe": {
+        "ordered_direction_dot": -1.0,
+        "pair_scope": "wrong sign for the native declared order"
+      },
+      "wrong_occurrence": "retained /02 File and TERM do not match the workshop ROOM candidate and /01 Pointer",
+      "curvature": {
+        "tangent_turn_radians": 0.231576412905493,
+        "two_chord_span": 0.8727567386778636,
+        "local_turn_per_extent": 0.2653390144615868,
+        "fixed_oriented_normal": [
+          0.03614698937216707,
+          -0.9826851369569276,
+          -0.18172318719214878
+        ],
+        "forward": 0.23157641290549297,
+        "reverse": -0.23157641290549297
+      },
+      "view_preview": {
+        "native_fixed_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "trial_unit_aim": [
+          0.34900017984869725,
+          0.890797124180698,
+          0.2909971787096487
+        ],
+        "native_forward_picture": [
+          [
+            1.4263163093535256,
+            3.599105788946488
+          ],
+          [
+            1.0287657063222793,
+            2.657001737648816
+          ],
+          [
+            1.1371085314547402,
+            3.173815330752408
+          ]
+        ],
+        "pivoted_picture": [
+          [
+            0.036387948273810464,
+            0.022311054034680755
+          ],
+          [
+            -0.03620475791598268,
+            -0.022198731956464816
+          ],
+          [
+            -0.011334957689700283,
+            0.026669317793360976
+          ]
+        ],
+        "material_vertices_before_after_return": [
+          [
+            6.638847342070811,
+            10.812112304300578,
+            -0.4487795461582365
+          ],
+          [
+            6.492999185171035,
+            10.651398018586292,
+            0.3953301161817601
+          ],
+          [
+            6.560293931729536,
+            11.567235672703882,
+            0.13100626127106377
+          ]
+        ],
+        "world_view_orientation_only": true
+      },
+      "COB_return": {
+        "candidate_same_source_line_residual": 0.0,
+        "letter_coordinates_recovered_after_removing_then_restoring_COMPARISON_only": true,
+        "measured_support_after_actual_departure": null,
+        "mounted_pointing_transform": null
+      },
+      "seat_shift_control": {
+        "shift_A": [
+          0.1,
+          0,
+          0
+        ],
+        "fixed_material_aim_from_origin": [
+          {
+            "point": [
+              5.874238766188807,
+              8.828211577892976,
+              -1.0
+            ],
+            "uv": [
+              2.8742387661888067,
+              -8.428211577892975
+            ],
+            "t": 0.783938525182445,
+            "margin": -6.428211577892975,
+            "result": "outside"
+          },
+          {
+            "point": [
+              5.09862697827253,
+              6.944003475297632,
+              -1.0000000000000002
+            ],
+            "uv": [
+              2.09862697827253,
+              -6.544003475297632
+            ],
+            "t": 0.5890443437202838,
+            "margin": -4.544003475297632,
+            "result": "outside"
+          },
+          {
+            "point": [
+              5.310339835171581,
+              7.977630661504816,
+              -1.0000000000000002
+            ],
+            "uv": [
+              2.3103398351715807,
+              -7.577630661504816
+            ],
+            "t": 0.6387722773789918,
+            "margin": -5.577630661504816,
+            "result": "outside"
+          }
+        ]
+      }
+    }
+  },
+  "verification": {
+    "entrant_focused": 22,
+    "additional_source_and_Hailing_focused": 19,
+    "connected_focused": 43
+  }
+}
