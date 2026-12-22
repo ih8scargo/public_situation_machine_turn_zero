@@ -93,7 +93,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
     assert_in_delta cut.from_down_degrees, 44.460822822, 1.0e-8
     assert_in_delta cut.turn_to_upward_post, 135.539177178, 1.0e-8
     assert CardRelationings.point(cut.entry, "B") == hd(b.purchases).finite_extrapolation.entry
-    assert a.station_24["margin"] == -0.15
+    assert_in_delta a.station_24["margin"], -0.15, 1.0e-12
     refute a.station_24["occupiedPassageAvailable"]
     assert a.station_25_through_27 == nil
     assert a.gauge.road_binding == nil

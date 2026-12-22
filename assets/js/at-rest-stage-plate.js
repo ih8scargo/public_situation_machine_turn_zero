@@ -238,10 +238,10 @@ export class AtRestStagePlate {
       return [Math.min(...values) - .5, Math.max(...values) + .5]
     })
     const scale = Math.min(510 / (dimensions[0][1] - dimensions[0][0]), 250 / (dimensions[1][1] - dimensions[1][0]))
-    const centers = dimensions.map(([low, high]) => (low + high) / 2)
+    const layoutCenter = dimensions.map(([low, high]) => (low + high) / 2)
     const view = p => {
       const [x, , z] = native(p)
-      return [280 + scale * (x - centers[0]), 145 + scale * (z - centers[1])]
+      return [280 + scale * (x - layoutCenter[0]), 145 + scale * (z - layoutCenter[1])]
     }
     const shape = (name, attrs) => {
       const node = document.createElementNS("http://www.w3.org/2000/svg", name)
