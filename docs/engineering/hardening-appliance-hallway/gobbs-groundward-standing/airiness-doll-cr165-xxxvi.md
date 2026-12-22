@@ -1,0 +1,11 @@
+# Gobbs · XXXVI · Continuing CR-165 · AIRINESS GAUGE and NINTH Doll Regarding
+
+## Receiving Return
+
+Gobbs continues at the Engineering Hallway. The [hand-delivered supplement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8a2a40d681fa7465a3b8ec575e527b8a015d8b70/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr165-airiness-gauge-ninth-perch-doll-2026-12-21.md) follows the verified FOUR-point executable `e0205e0ec2640f5efbae2f7db8454f20616bcb9f`, seal `7cdacc96af128a684bd4aa9d5cd7f83d7301e239`. The checkpoint `e5da2749547240d92fa21aab4b99bd1598b50faf` named in the PRINT precedes that seal. The prior Groundward Gallery seal is `49f52f94eb436fd78af469b7065ecb4fcd606fae`. [Supplement ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7936429544) · [Original CR-165 Engineering Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7936443605)
+
+Governance was recovered at `c95077cff36dd7f2788ef89ba1037f25008d011e`, with Engineering entrance, Current Standing and M11 at `c26940d8bc9daeb12805e3bbb63d6115c8a4f2b3`. The Hallway Entry and Invariants preflight passed. [Live governance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/AGENTS.md) · [Pinned Current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c26940d8bc9daeb12805e3bbb63d6115c8a4f2b3/docs/engineering/hardening-appliance-hallway/current-standing.md)
+
+The appointed NINTH course joins the Gauge's source-addressed 25 positions, the DOWN Regard toward SIXTH Standinging Landinging and the UP Regard toward Bearinging through the PRETEND Doll. Carry the original CR-165 signed holds and voluntary IF–THEN inquiry. Keep the 25 A04 addresses separate from the authenticated 31 and 17, and the Gauge separate from the unresolved FOUR roles. Gauge mounting, material coupling, a mounted Doll transform, standalone speech and official Gallery Inscriptioning remain held. [Signed Gauge appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/53f01552b2d9ab0f86c64a39e61fa174b141a261/docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md)
+
+**AT REST YELLOW · COMMON ONWARD.**
