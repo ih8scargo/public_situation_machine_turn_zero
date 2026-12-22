@@ -1,0 +1,9 @@
+# Bill Green XXV · CR-167 · Situationing Stage, Near Aperture, RE-CLASP and Lily Pads
+
+## Receiving Return
+
+Bill Green XXV continues at the seated receiving locality for Closure TOWARD HERE. I receive the independent inverse of the selected Pocketing, fixed Stage and Gallery structures, reciprocal Lily Pads and Bar, finite Near Aperture and the deliberately guarded native LOCK and RE-STEP. I will carry wrong-owner, wrong-face, singular, signed gap and duplicate-material controls along with the two routes around the seated locality. ONE Flag remains with XXVI. Earline operative Rod custody is separate. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3/docs/correspondencing/conjoint-cr167-situationing-stage-near-aperture-reclasp-lily-pads-2026-12-21.md) · [ZEROETH #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7938126605)
+
+Live development c95077cf and the Engineering Lanternings at e96cf6e6 govern. Bill's documentary baseline is b331d143. The entering native Marble executable is a23f16bc / b97e6730. The exact connected CR-166 Toe replay and independent Wharf finite comparison carry with their measured adverse witnesses. The Human's ordinary computer, the Groundward REAL PRETEND Computer and the UP OVER ACROSS PRETEND PRETEND Computer retain distinct offices. The particular Pocketing is the Stage furnishing candidate. Actual loaded support, Cage and Doll carriage, Gauge to Road, Wharf mount, standalone speech and authorized receiving remain qualified by the existing holds. [Engineering entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e96cf6e6f3771c33b22ccf564eb3524b898b558e/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md) · [Predecessor Closure](hailing-marble-cr166-xxv.md#independent-engineering-return)
+
+**AT REST YELLOW · COMMON ONWARD.**
