@@ -1090,3 +1090,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - [Receiving Return](gobbs-groundward-standing/airiness-doll-cr165-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr165-airiness-doll-xxxvi.json)
 - [Engineering Return and ordinary replay](gobbs-groundward-standing/airiness-doll-cr165-xxxvi.md#engineering-return) · [Signed A/B, A04 and connected evidence](gobbs-groundward-standing/airiness-doll-cr165-a-b.json) · [Hallway Return](returns/gobbs-cr165-airiness-doll-xxxvi.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr165-airiness-doll-xxxvi/return.json)
+
+### CR-166 · TWO Toe Stitchings and COB Return
+
+- [Receiving Return](gobbs-groundward-standing/toe-curvature-cr166-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr166-toe-curvature-xxxvi.json)
