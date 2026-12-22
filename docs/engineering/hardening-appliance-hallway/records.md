@@ -1099,3 +1099,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Continuing CR-166 · Hailing Marble and THIS ENCOUNTERINGMENTING WHARF
 
 - [Receiving Return](gobbs-groundward-standing/hailing-marble-cr166-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr166-hailing-marble-xxxvi.json)
+- [Engineering Return and ordinary replay](gobbs-groundward-standing/hailing-marble-cr166-xxxvi.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/hailing-marble-cr166-a-b.json) · [Hallway Return](returns/gobbs-cr166-hailing-marble-xxxvi.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr166-hailing-marble-xxxvi/return.json)
