@@ -958,5 +958,9 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Loading the Machine signed Return](earline-head-cr173-scoop/README.md) · twelve seated PRETEND stages, source-addressed Touch and separate Door Regard, Pointer/Wrist, Cloth receipt held and ordinary Return.
 
 - Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Human RE-SOUNDING Receiving Return](../../architecture/inspectioning/one-working-machine/cr173-tail-b/resounding/receiving.md).
+/^>>>>>>> origin/inspection/earline-atlas-native$/d
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [RE-STANDING and Human RE-SOUNDING Receiving Return](earline-head-cr173-restand/receiving.md).
+
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Human RE-SOUNDING and Build Plan signed Return](earline-head-cr173-restand/README.md) · seated Door handoff, field-by-field partial Return, guard, and same-Particular correction comparison.
 
 - Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Human RE-SOUNDING signed ordinary and reciprocal baseline](../../architecture/inspectioning/one-working-machine/cr173-tail-b/resounding/README.md) · [A–I and seven-proposal crosswalk](../../architecture/inspectioning/one-working-machine/cr173-tail-b/resounding/crosswalk.md).
