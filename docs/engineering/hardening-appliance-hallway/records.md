@@ -966,3 +966,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Human RE-SOUNDING signed ordinary and reciprocal baseline](../../architecture/inspectioning/one-working-machine/cr173-tail-b/resounding/README.md) · [A–I and seven-proposal crosswalk](../../architecture/inspectioning/one-working-machine/cr173-tail-b/resounding/crosswalk.md).
 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Independent native RE-SOUNDING successor Receiving Return](earline-head-cr173-successor/receiving.md).
+
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Independent native RE-SOUNDING successor Return](earline-head-cr173-successor/README.md) · matched baseline and successor, direct Touch and two ordinary corrections, separate portrait SWIRL adverse.

@@ -1,0 +1,241 @@
+{
+  "baseline": {
+    "build": "93b55e5f68ff60c9950417eb110e2a65b72e90a0",
+    "baseline": true,
+    "results": [
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 920
+        },
+        "pane": {
+          "width": 670,
+          "scrollWidth": 670,
+          "viewport": 1280,
+          "document": 1280
+        },
+        "leafPane": {
+          "width": 670,
+          "scrollWidth": 670,
+          "viewport": 1280,
+          "document": 1280
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": null,
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "cameraReturned": true,
+          "nativeDoorRetained": true,
+          "regardRevisionAdvanced": true,
+          "turn": 0
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "pane": {
+          "width": 501,
+          "scrollWidth": 501,
+          "viewport": 390,
+          "document": 628
+        },
+        "leafPane": {
+          "width": 501,
+          "scrollWidth": 501,
+          "viewport": 390,
+          "document": 628
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": null,
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "cameraReturned": true,
+          "nativeDoorRetained": true,
+          "regardRevisionAdvanced": true,
+          "turn": 0
+        }
+      }
+    ]
+  },
+  "successor": {
+    "build": "0a829369257fc31626ce896aad16e120f4bae614",
+    "baseline": false,
+    "results": [
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 920
+        },
+        "pane": {
+          "width": 670,
+          "scrollWidth": 670,
+          "viewport": 1280,
+          "document": 1280
+        },
+        "leafPane": {
+          "width": 670,
+          "scrollWidth": 670,
+          "viewport": 1280,
+          "document": 1280
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": {
+          "center": "6.560204, 1.025000, -0.087106",
+          "tip": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000",
+          "displaced": "6.623527, 1.025000, -0.164502 · +0.10 EX-TENT along the ordered Door edge",
+          "adjusted": "6.591865, 1.025000, -0.125804 · +0.05 EX-TENT along the ordered Door edge",
+          "corrected": "6.560204, 1.025000, -0.087106 · 0.00 EX-TENT along the ordered Door edge",
+          "history": [
+            "Preview 0.00 → +0.10 EX-TENT",
+            "PULL +0.10 → +0.05 EX-TENT",
+            "PULL +0.05 → 0.00 EX-TENT"
+          ],
+          "width": [
+            1280,
+            1280
+          ],
+          "nativeCommands": [],
+          "returnedFields": true,
+          "generationAdvanced": true,
+          "understageRestoredCenterAndCorrections": true,
+          "distinguishWithholdInverseResetWithdrawBack": true
+        },
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "cameraReturned": true,
+          "nativeDoorRetained": true,
+          "regardRevisionAdvanced": true,
+          "turn": 0
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "pane": {
+          "width": 332,
+          "scrollWidth": 332,
+          "viewport": 390,
+          "document": 390
+        },
+        "leafPane": {
+          "width": 332,
+          "scrollWidth": 332,
+          "viewport": 390,
+          "document": 390
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": {
+          "center": "6.560204, 1.025000, -0.087106",
+          "tip": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000",
+          "displaced": "6.623527, 1.025000, -0.164502 · +0.10 EX-TENT along the ordered Door edge",
+          "adjusted": "6.591865, 1.025000, -0.125804 · +0.05 EX-TENT along the ordered Door edge",
+          "corrected": "6.560204, 1.025000, -0.087106 · 0.00 EX-TENT along the ordered Door edge",
+          "history": [
+            "Preview 0.00 → +0.10 EX-TENT",
+            "PULL +0.10 → +0.05 EX-TENT",
+            "PULL +0.05 → 0.00 EX-TENT"
+          ],
+          "width": [
+            390,
+            390
+          ],
+          "nativeCommands": [],
+          "returnedFields": true,
+          "generationAdvanced": true,
+          "understageRestoredCenterAndCorrections": true,
+          "distinguishWithholdInverseResetWithdrawBack": true
+        },
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "phase": "within",
+          "selected": "ninth-perch",
+          "turn": 0,
+          "status": "FROM WITHIN · Elect a Gallery Door."
+        }
+      }
+    ]
+  },
+  "freshPortraitRetry": {
+    "build": "0a829369257fc31626ce896aad16e120f4bae614",
+    "baseline": false,
+    "results": [
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "pane": {
+          "width": 332,
+          "scrollWidth": 332,
+          "viewport": 390,
+          "document": 390
+        },
+        "leafPane": {
+          "width": 332,
+          "scrollWidth": 332,
+          "viewport": 390,
+          "document": 390
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": {
+          "center": "6.560204, 1.025000, -0.087106",
+          "tip": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000",
+          "displaced": "6.623527, 1.025000, -0.164502 · +0.10 EX-TENT along the ordered Door edge",
+          "adjusted": "6.591865, 1.025000, -0.125804 · +0.05 EX-TENT along the ordered Door edge",
+          "corrected": "6.560204, 1.025000, -0.087106 · 0.00 EX-TENT along the ordered Door edge",
+          "history": [
+            "Preview 0.00 → +0.10 EX-TENT",
+            "PULL +0.10 → +0.05 EX-TENT",
+            "PULL +0.05 → 0.00 EX-TENT"
+          ],
+          "width": [
+            390,
+            390
+          ],
+          "nativeCommands": [],
+          "returnedFields": true,
+          "generationAdvanced": true,
+          "understageRestoredCenterAndCorrections": true,
+          "distinguishWithholdInverseResetWithdrawBack": true
+        },
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "cameraReturned": true,
+          "nativeDoorRetained": true,
+          "regardRevisionAdvanced": true,
+          "turn": 0
+        }
+      }
+    ]
+  },
+  "signedPointer": {
+    "A": [
+      3,
+      2.39615,
+      -1.01
+    ],
+    "boreA": [
+      6,
+      3.02,
+      -2
+    ],
+    "separation": 3.2201380129584507,
+    "continuedRayCutA": [
+      3.0,
+      3.02,
+      0.6103896103896105
+    ],
+    "t": 1.814266135874176,
+    "reverseT": -0.8142661358741761,
+    "outsideRim": 2.476698871932601
+  }
+}
