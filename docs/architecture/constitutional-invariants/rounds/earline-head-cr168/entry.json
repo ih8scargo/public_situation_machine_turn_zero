@@ -1,7 +1,7 @@
 {
   "id": "earline-head-cr168",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "210df9738daae6c640a0ced5e9db7409ee05b9ec",
+  "baseline": "d173b003175a96521ccc75c8e6bd8270623848cd",
   "scope": "Round ONE only. Independent Head A inspection of contemporary SVG Platings against exact ordinary apertures, signed source, Human Using acceptance registers and retained Return. Produce corrective annotations for the maintained Atlas.",
   "authority": {
     "commit": "3b1632150812b2836c1787f3c04f3233cae6fc03",
@@ -10,11 +10,11 @@
     "sha256": "e2ea0c71cb3d53e748aec5fa0c831751478c6abe0748f31a3e6701d74943db9d"
   },
   "executable": {
-    "commit": "210df9738daae6c640a0ced5e9db7409ee05b9ec",
+    "commit": "d173b003175a96521ccc75c8e6bd8270623848cd",
     "profile": "Documentary Round ONE against read-only existing native candidate 277d9cbadd44247c5246e97564394be628b4db94, sealed at 03e356429609ce12a2f623da522b338eae709c64 and any newly filed Round ONE sheets."
   },
   "register": {
-    "commit": "210df9738daae6c640a0ced5e9db7409ee05b9ec",
+    "commit": "d173b003175a96521ccc75c8e6bd8270623848cd",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
