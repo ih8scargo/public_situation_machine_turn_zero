@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="678" viewBox="0 0 390 678" role="img" aria-labelledby="title description">
+<title id="title">Held Stitch, two W sweeps</title>
+<desc id="description">Side section on the fixed +X W axis with separate first stock contacts and U13 constraint.</desc>
+<style>text{font-family:system-ui,sans-serif}</style>
+<rect x="0.00" y="0.00" width="390.00" height="678.00" rx="0" fill="#f3f6f7" stroke="none"/>
+<text x="22.00" y="30.00" font-size="13" fill="#075d58" font-weight="650">CR-173   /   ROUND ONE PLATINGS</text>
+<text x="22.00" y="64.00" font-size="25" fill="#162934" font-weight="700">Held Stitch, two W sweeps</text>
+<text x="22.00" y="96.00" font-size="14" fill="#425869" font-weight="450">Fixed W axis · side section A · EX-TENTS</text>
+<line x1="295.00" y1="133.00" x2="67.00" y2="133.00" stroke="#075d58" stroke-width="1.5"/>
+<line x1="295.00" y1="133.00" x2="295.00" y2="354.00" stroke="#425869" stroke-width="1.5"/>
+<circle cx="295.00" cy="133.00" r="4" fill="#162934"/>
+<text x="306.00" y="139.00" font-size="13" fill="#162934" font-weight="650">W</text>
+<text x="68.00" y="122.00" font-size="14" fill="#075d58" font-weight="450">HERE · −Z</text>
+<text x="302.00" y="353.00" font-size="13" fill="#425869" font-weight="450">−Y</text>
+<text x="49.00" y="373.00" font-size="13" fill="#425869" font-weight="450">Held faces, separate motion trials</text>
+<line x1="295.00" y1="133.00" x2="74.00" y2="193.00" stroke="#a02932" stroke-width="1.5"/>
+<line x1="295.00" y1="133.00" x2="168.00" y2="314.00" stroke="#8a4b00" stroke-width="1.5"/>
+<text x="78.00" y="212.00" font-size="13" fill="#a02932" font-weight="450">15.154068° · Seat-back</text>
+<text x="73.00" y="335.00" font-size="13" fill="#8a4b00" font-weight="450">35.059427° · cabinet</text>
+<text x="22.00" y="412.00" font-size="16" fill="#075d58" font-weight="650">U13 remains held</text>
+<text x="22.00" y="437.00" font-size="14" fill="#162934" font-weight="450">Its locus is 4.102339 from W. Rigidly</text>
+<text x="22.00" y="456.00" font-size="14" fill="#162934" font-weight="450">carrying it at just 5° would move it</text>
+<text x="22.00" y="475.00" font-size="14" fill="#162934" font-weight="450">.357883.</text>
+<text x="22.00" y="515.00" font-size="16" fill="#a02932" font-weight="650">Same endpoint, different occupied paths</text>
+<text x="22.00" y="540.00" font-size="14" fill="#162934" font-weight="450">The two 90° reference maps close on</text>
+<text x="22.00" y="559.00" font-size="14" fill="#162934" font-weight="450">opposite faces. Their first encounters</text>
+<text x="22.00" y="578.00" font-size="14" fill="#162934" font-weight="450">occur earlier, in different stock.</text>
+</svg>
