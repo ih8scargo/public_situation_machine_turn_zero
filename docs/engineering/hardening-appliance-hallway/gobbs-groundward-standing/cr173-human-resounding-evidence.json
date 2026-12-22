@@ -1,0 +1,264 @@
+{
+  "authority": {
+    "commit": "03d74606fe0b739c5aa515ad5b470d42b7319b61",
+    "path": "docs/correspondencing/conjoint-cr173-re-standing-human-resounding-build-plan-2026-12-22.md",
+    "section": "TWO · Differentiated labor and Lanterning Bug appointments",
+    "sha256": "3d1efebff0010eaadc43bd0422947f34ad5f318a5faaf123dd99d11b7cf31ad8"
+  },
+  "entry": "587b53b208ffadcecb62c94d682b0aace04c3dbc",
+  "before": {
+    "build": "93b55e5f68ff60c9950417eb110e2a65b72e90a0",
+    "baseline": true,
+    "results": [
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 920
+        },
+        "pane": {
+          "width": 670,
+          "scrollWidth": 670,
+          "viewport": 1280,
+          "document": 1280
+        },
+        "leafPane": {
+          "width": 670,
+          "scrollWidth": 670,
+          "viewport": 1280,
+          "document": 1280
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": null,
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "cameraReturned": true,
+          "nativeDoorRetained": true,
+          "regardRevisionAdvanced": true,
+          "turn": 0
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "pane": {
+          "width": 501,
+          "scrollWidth": 501,
+          "viewport": 390,
+          "document": 628
+        },
+        "leafPane": {
+          "width": 501,
+          "scrollWidth": 501,
+          "viewport": 390,
+          "document": 628
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": null,
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "cameraReturned": true,
+          "nativeDoorRetained": true,
+          "regardRevisionAdvanced": true,
+          "turn": 0
+        }
+      }
+    ]
+  },
+  "after": {
+    "build": "0a829369257fc31626ce896aad16e120f4bae614",
+    "baseline": false,
+    "results": [
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 920
+        },
+        "pane": {
+          "width": 670,
+          "scrollWidth": 670,
+          "viewport": 1280,
+          "document": 1280
+        },
+        "leafPane": {
+          "width": 670,
+          "scrollWidth": 670,
+          "viewport": 1280,
+          "document": 1280
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": {
+          "center": "6.560204, 1.025000, -0.087106",
+          "tip": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000",
+          "displaced": "6.623527, 1.025000, -0.164502 · +0.10 EX-TENT along the ordered Door edge",
+          "adjusted": "6.591865, 1.025000, -0.125804 · +0.05 EX-TENT along the ordered Door edge",
+          "corrected": "6.560204, 1.025000, -0.087106 · 0.00 EX-TENT along the ordered Door edge",
+          "history": [
+            "Preview 0.00 → +0.10 EX-TENT",
+            "PULL +0.10 → +0.05 EX-TENT",
+            "PULL +0.05 → 0.00 EX-TENT"
+          ],
+          "width": [
+            1280,
+            1280
+          ],
+          "nativeCommands": [],
+          "returnedFields": true,
+          "generationAdvanced": true,
+          "understageRestoredCenterAndCorrections": true,
+          "distinguishWithholdInverseResetWithdrawBack": true
+        },
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "cameraReturned": true,
+          "nativeDoorRetained": true,
+          "regardRevisionAdvanced": true,
+          "turn": 0
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "pane": {
+          "width": 332,
+          "scrollWidth": 332,
+          "viewport": 390,
+          "document": 390
+        },
+        "leafPane": {
+          "width": 332,
+          "scrollWidth": 332,
+          "viewport": 390,
+          "document": 390
+        },
+        "surveyedDoorHiddenBeforeSwirl": true,
+        "direct": {
+          "center": "6.560204, 1.025000, -0.087106",
+          "tip": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000",
+          "displaced": "6.623527, 1.025000, -0.164502 · +0.10 EX-TENT along the ordered Door edge",
+          "adjusted": "6.591865, 1.025000, -0.125804 · +0.05 EX-TENT along the ordered Door edge",
+          "corrected": "6.560204, 1.025000, -0.087106 · 0.00 EX-TENT along the ordered Door edge",
+          "history": [
+            "Preview 0.00 → +0.10 EX-TENT",
+            "PULL +0.10 → +0.05 EX-TENT",
+            "PULL +0.05 → 0.00 EX-TENT"
+          ],
+          "width": [
+            390,
+            390
+          ],
+          "nativeCommands": [],
+          "returnedFields": true,
+          "generationAdvanced": true,
+          "understageRestoredCenterAndCorrections": true,
+          "distinguishWithholdInverseResetWithdrawBack": true
+        },
+        "swirl": {
+          "sent": true,
+          "doorExposed": true,
+          "cameraReturned": true,
+          "nativeDoorRetained": true,
+          "regardRevisionAdvanced": true,
+          "turn": 0
+        }
+      }
+    ]
+  },
+  "held": {
+    "build": "0a829369257fc31626ce896aad16e120f4bae614",
+    "isolated": false,
+    "evidence": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "buttoningRefused": false,
+        "frozen": {
+          "stands": [
+            9,
+            3,
+            1,
+            0
+          ],
+          "viewA": true,
+          "exactPrepared": true,
+          "signedStringOffices": true,
+          "refusedFrozenAdvance": true,
+          "coalescedUnderstageReturn": true,
+          "refusedForeignScope": true,
+          "refusedWrongView": true,
+          "lawfulSoundingReadiness": true,
+          "standInput": "tap"
+        }
+      }
+    ]
+  },
+  "ownerLocalCorrection": {
+    "build": "0a829369257fc31626ce896aad16e120f4bae614",
+    "evidence": [
+      {
+        "width": 1280,
+        "turn": 2,
+        "tailRetained": true,
+        "exactReceipt": true,
+        "exactCameraAndSelection": true
+      },
+      {
+        "width": 390,
+        "turn": 2,
+        "tailRetained": true,
+        "exactReceipt": true,
+        "exactCameraAndSelection": true
+      }
+    ]
+  },
+  "intermediateOwnerLocalReplay": {
+    "build": "0552ccf043f2e5eec0acffc8616c933627779312",
+    "turns": [
+      2,
+      2
+    ],
+    "sameOwnerChartReturn": true,
+    "independentTerms": true,
+    "exactReturns": {
+      "a": true,
+      "b": true,
+      "pointer": true,
+      "sameOwnerB": true
+    },
+    "ownReload": {
+      "a": true,
+      "b": true
+    },
+    "retainedTipA": [
+      5.321871897609963,
+      2.15,
+      -0.6002866292282119
+    ],
+    "carried": 0,
+    "cageAddressReturn": {
+      "prior": "2",
+      "next": "3",
+      "restored": "2"
+    },
+    "finiteNetOpenings": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "assetBuild": "passed",
+  "localInvariants": "passed",
+  "focusedExUnit": 11,
+  "detentJavaScript": 5
+}

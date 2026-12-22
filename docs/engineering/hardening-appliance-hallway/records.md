@@ -1124,3 +1124,8 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Continuing CR-173 · W S-E-A-M and CATCHING THE COB
 
 - [Receiving Return](gobbs-groundward-standing/cr173-w-seam-cob.md#receiving-return) · [Engineering Return](gobbs-groundward-standing/cr173-w-seam-cob.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/cr173-w-seam-cob-a-b.json) · [Hallway Return](returns/gobbs-cr173-w-seam-cob.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr173-w-seam-cob/return.json)
+
+### Continuing CR-173 · Human RE-SOUNDING
+
+- Ordinary executable `0a829369257fc31626ce896aad16e120f4bae614` verified Direct Door TOUCH, two ordered corrections of the same Particular, owner-local Understage and exact selecting BACK. The existing qualified material boundary remains held.
+- [Engineering Return](gobbs-groundward-standing/cr173-human-resounding.md#engineering-return) · [Signed before/after evidence](gobbs-groundward-standing/cr173-human-resounding-evidence.json) · [Hallway Return](returns/gobbs-cr173-human-resounding.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr173-human-resounding/return.json)
