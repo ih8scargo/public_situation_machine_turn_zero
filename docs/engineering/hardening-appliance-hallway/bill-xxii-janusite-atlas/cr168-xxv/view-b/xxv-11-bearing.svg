@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="893" viewBox="0 0 360 893" role="img" aria-labelledby="title">
+<title id="title">Bearing to Groundward</title>
+<rect width="360" height="893" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-168  /  XXV-11  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Bearing to Groundward</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">YT TOWARD XT · CENTER Axle test</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">A plan · +X right, −Z up</text>
+<polyline points="110.00,279.50 250.00,279.50 250.00,279.50 110.00,279.50 110.00,279.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="110.00,279.50 250.00,279.50 250.00,139.50 110.00,139.50 110.00,279.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="180.00,209.50 180.00,209.50 180.00,209.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="180.00,279.50 180.00,209.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="180.00,209.50 180.00,209.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="180.00,209.50 180.00,209.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="186.00" y="212.50" font-size="12" font-weight="700" fill="#173849">Ground / Axle</text>
+<text x="186.00" y="273.50" font-size="12" font-weight="700" fill="#173849">Monitor</text>
+<rect x="12" y="306" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">A section · +Z right, +Y up</text>
+<polyline points="208.00,428.50 208.00,428.50 208.00,484.50 208.00,484.50 208.00,428.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="208.00,462.10 208.00,462.10 152.00,462.10 152.00,462.10 208.00,462.10" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="180.00,462.10 180.00,448.10 180.00,439.28" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="208.00,456.50 180.00,456.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="180.00,344.50 180.00,428.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="180.00,428.50 180.00,462.10" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="185.00" y="425.50" font-size="12" font-weight="700" fill="#173849">PIN</text>
+<text x="185.00" y="444.28" font-size="12" font-weight="700" fill="#173849">S</text>
+<text x="185.00" y="477.10" font-size="12" font-weight="700" fill="#173849">Ground</text>
+<text x="214.00" y="450.50" font-size="12" font-weight="700" fill="#173849">Monitor</text>
+<rect x="12" y="511" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="532.00" font-size="14" font-weight="700" fill="#14605e">B reverse section · −YB / −ZB</text>
+<polyline points="152.00,633.50 152.00,689.50 152.00,689.50 152.00,633.50 152.00,633.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="152.00,667.10 208.00,667.10 208.00,667.10 152.00,667.10 152.00,667.10" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="180.00,644.28 180.00,653.10 180.00,667.10" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="180.00,661.50 152.00,661.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="180.00,633.50 180.00,549.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="180.00,667.10 180.00,633.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="185.00" y="682.10" font-size="12" font-weight="700" fill="#173849">Ground</text>
+<text x="17.00" y="736.00" font-size="16" font-weight="700" fill="#14605e">Fixed geometry · EX-TENTS</text>
+<text x="17.00" y="758.00" font-size="14" font-weight="400" fill="#173849">Monitor center to Axle · −2.00 along Z.</text>
+<text x="17.00" y="778.00" font-size="14" font-weight="400" fill="#173849">Ground is −.40 Y from that Axle foot.</text>
+<text x="17.00" y="798.00" font-size="14" font-weight="400" fill="#173849">Ground on extended bearing · t=1.40.</text>
+<text x="17.00" y="818.00" font-size="14" font-weight="400" fill="#173849">Bearing parallel to Monitor plane.</text>
+<text x="17.00" y="838.00" font-size="14" font-weight="400" fill="#173849">Direction alone leaves lateral freedom.</text>
+<text x="17.00" y="858.00" font-size="14" font-weight="400" fill="#173849">Mounted CENTER needs a named receiver.</text>
+</g>
+</svg>

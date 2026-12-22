@@ -15,6 +15,8 @@
 
 [XXV-08–10 · TWO Squares, Bellows and the fixed SIX](two-squares/README.md). Reciprocal stock, four finite windows and the ordered Table and Gauge comparisons.
 
+[XXV-11–14 · Reciprocal VIEW B, C1/C2 and Detent](view-b/README.md). Signed Groundward incidence, finite receiver refusals, and historical versus current holding.
+
 ## Shared datum and source custody
 
 All four plates use EX-TENTS and isotropic scale within each orthographic view. Scale varies by panel for phone readability. The geometry charts use B = Q(A) + (3, 5.02, .4), with Q(x,y,z) = (x,z,−y), determinant +1. The inverse uses the transpose against the translated point. Orthographic labels identify the display axes. The axonometric is a schematic linear projection. The preceding CR-167 source names a +25° bearing about −Y relative to its fixed drawing basis. The projections do not elect a new bearing. The maximum chart round-trip on the drawn stock is in the numerical companion, with ordered corner and U13 checks and immutable links to the generating inputs. Independently filed viewing operands retain their own owner-local source and are compared in local coordinates. [Numerical companion](evidence.json) · [Generator](generate.py)
