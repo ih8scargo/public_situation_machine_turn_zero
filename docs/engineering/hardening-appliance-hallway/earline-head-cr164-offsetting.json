@@ -1,0 +1,2655 @@
+{
+  "authority": "72ee1139a42c24b9ea28d735d7d25f0d584f348e",
+  "entering_checkpoint": "43037f322c4c7b1529bfc7cec62959cc84a07ff5",
+  "sealed_two_leaf_executable": "145c5d81d9ade6d46987c4893b3da9cc84d216b0",
+  "sealed_two_leaf_seal": "0752764506b3b34d17b2bbcd24eda2c4caa5fc4d",
+  "native_input_equality_checkpoint_to_sealed": true,
+  "independent_two_Bellows_plane_control": {
+    "source": "twentieth-c-relationings.json#/bellows/0–3",
+    "section_indices": [
+      0,
+      3
+    ],
+    "angles_degrees": [
+      0,
+      36
+    ],
+    "plane_normals_A": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0.5877852522924731,
+        0,
+        0.8090169943749475
+      ]
+    ],
+    "unbounded_plane_intersection_ground_A": [
+      3.9000000000000004,
+      0,
+      -1.035
+    ],
+    "unbounded_plane_intersection_ground_B": [
+      6.9,
+      3.9849999999999994,
+      0.4
+    ],
+    "delta_from_independent_ground_seed_A": [
+      0.9000000000000004,
+      0,
+      1.965
+    ],
+    "unsigned_residual": 2.1613016911111695,
+    "first_section_width_margin_at_section_center_height": -0.5900000000000003,
+    "standing": "Independent infinite-plane intersection diagnostic. Its point on Ground does not fit the finite stocks or qualify a Post."
+  },
+  "historical_anchor_sources": {
+    "architecture_read_source": "9360fd15bc0135c83901158243a61214cac502fc",
+    "vertical_reference_A": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        6,
+        -3
+      ]
+    ],
+    "vertical_reference_B": [
+      [
+        6,
+        2.0199999999999996,
+        0.4
+      ],
+      [
+        6,
+        2.0199999999999996,
+        -5.6
+      ]
+    ],
+    "historical_axle": {
+      "origin": [
+        3,
+        0.12,
+        -3
+      ],
+      "width": 0.1200000000000001,
+      "source": "OneCubicalDoorway.model/2 · doorway:pretend-tc · four v13 floor sections",
+      "bore": 0.2,
+      "axial_interval": [
+        0.12,
+        0.16
+      ]
+    },
+    "separate_PITON": {
+      "source": "R62 · tuple:gimbalizing-piton · SIX Return",
+      "refusal": "The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered.",
+      "mount": null
+    },
+    "Bellows_curve_source": "twentieth-c-relationings.json#/bellows/0–3",
+    "Bellows_sample_centres_A": [
+      [
+        3,
+        2.4,
+        -1.035
+      ],
+      [
+        3.019667159339575,
+        2.4,
+        -0.8478794782640166
+      ],
+      [
+        3.077809088121659,
+        2.4,
+        -0.6689370212317798
+      ],
+      [
+        3.1718847050625474,
+        2.4,
+        -0.5059932729367741
+      ]
+    ],
+    "Bellows_sample_centres_B": [
+      [
+        6.0,
+        3.9849999999999994,
+        -2.0
+      ],
+      [
+        6.0196671593395745,
+        4.172120521735983,
+        -2.0
+      ],
+      [
+        6.0778090881216595,
+        4.35106297876822,
+        -2.0
+      ],
+      [
+        6.171884705062547,
+        4.514006727063226,
+        -2.0
+      ]
+    ],
+    "separate_retained_FIVE_control": {
+      "phase_before": "prospective",
+      "FIVE_before": null,
+      "historical_signed_purchase": 129.43144043187002,
+      "pivot": 9,
+      "scope": "prior 31-address synthetic receipt on entering checkpoint; no advancement in this supplement"
+    }
+  },
+  "orientation_comparison": {
+    "trial_leaf_initial_tangents_A": [
+      [
+        -0.8009623772808483,
+        0.040726900539704194,
+        0.5973278745823276
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    ],
+    "mutual_tangent_dot": -0.5973278745823276,
+    "common_appointed_pointing_trial_A": [
+      [
+        0,
+        0.7071067811865469,
+        0.707106781186548
+      ],
+      [
+        0,
+        0.7071067811865469,
+        0.707106781186548
+      ]
+    ],
+    "mutual_pointing_dot": 0.9999999999999998,
+    "macaroni_endpoints_A": [
+      [
+        3.5,
+        3.0999999999999996,
+        -1.0900000000000003
+      ],
+      [
+        6.9,
+        3.0300000000000007,
+        -2
+      ]
+    ],
+    "macaroni_endpoints_B": [
+      [
+        6.5,
+        3.9299999999999993,
+        -2.6999999999999997
+      ],
+      [
+        9.9,
+        3.0199999999999996,
+        -2.630000000000001
+      ]
+    ],
+    "scope": "Equal pointing imposes its vector constraint. Passage tangents, face normals, hand, pitch and mount require their own registration."
+  },
+  "detached_iteration": {
+    "source_build": "43037f322c4c7b1529bfc2bb2def82e3b8a4f491",
+    "native_inputs": {
+      "fixed_reference_axis_A": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3,
+          6,
+          -3
+        ]
+      ],
+      "historical_helical_station": {
+        "index": 0,
+        "point": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "basis": [
+          [
+            1.0,
+            0,
+            -2.4492935982947064e-16
+          ],
+          [
+            -2.435621963539652e-16,
+            0.10551104075352305,
+            -0.9944181315116437
+          ],
+          [
+            2.5842751666701588e-17,
+            0.9944181315116437,
+            0.10551104075352305
+          ]
+        ],
+        "ray": [
+          0.4954273889074922,
+          -0.868649355217803,
+          -1.466759717853386e-16
+        ],
+        "sample": 96,
+        "ordinal": 0,
+        "degrees": 0
+      },
+      "first_offset_operand_A": [
+        0.0,
+        0.007071067811865284,
+        0.007071067811865506
+      ],
+      "offset_source": "AtRestEmbodying · registered .01 OUT BY comparison; adopted here as detached operand only",
+      "axis_A": [
+        0,
+        1,
+        0
+      ],
+      "axis_B": [
+        0,
+        0,
+        -1
+      ],
+      "historical_native_helix_step": {
+        "up": [
+          0.0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "wedging_elevation_pretend_deg": 45,
+      "cubical_elevation_deg": 35.264389682754654,
+      "native_hip_levels": {
+        "XT": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "YT": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ],
+        "YT_minus_XT": 0.0
+      },
+      "appointed_hip_relation": "YT stands higher and retains differential through centering; exact mounted amount unavailable in this entering fixture",
+      "historic_lily_travel_directions_A": [
+        [
+          -0.9072835893107241,
+          -0.1886901113120246,
+          0.3758091676110432
+        ],
+        [
+          -0.37580916761104327,
+          -0.18869011131202462,
+          -0.9072835893107241
+        ]
+      ],
+      "historic_lily_travel_angle": 87.9596122314331,
+      "illustrative_common_pointing_A": [
+        [
+          0,
+          0.7071067811865469,
+          0.707106781186548
+        ],
+        [
+          0,
+          0.7071067811865469,
+          0.707106781186548
+        ]
+      ],
+      "illustrative_common_pointing_B": [
+        [
+          0,
+          0.707106781186548,
+          -0.7071067811865469
+        ],
+        [
+          0,
+          0.707106781186548,
+          -0.7071067811865469
+        ]
+      ],
+      "lily_pointing_scope": "appointed common pointing illustrated with a fixed OUT vector; mounted end frames and fixed stick transform unregistered",
+      "macaroni_mount": null
+    },
+    "native_axial_reference_check": {
+      "offset_per_quarter_A": [
+        0.0,
+        0.25,
+        1.1102230246251565e-16
+      ],
+      "registered_stations": [
+        {
+          "index": 0,
+          "point": [
+            4.5,
+            -1,
+            -3.0000000000000004
+          ],
+          "basis": [
+            [
+              1.0,
+              0,
+              -2.4492935982947064e-16
+            ],
+            [
+              -2.435621963539652e-16,
+              0.10551104075352305,
+              -0.9944181315116437
+            ],
+            [
+              2.5842751666701588e-17,
+              0.9944181315116437,
+              0.10551104075352305
+            ]
+          ],
+          "ray": [
+            0.4954273889074922,
+            -0.868649355217803,
+            -1.466759717853386e-16
+          ],
+          "sample": 96,
+          "ordinal": 0,
+          "degrees": 0
+        },
+        {
+          "index": 2,
+          "point": [
+            2.9999999999999996,
+            -0.75,
+            -4.5
+          ],
+          "basis": [
+            [
+              -1.8369701987210297e-16,
+              0,
+              -1.0
+            ],
+            [
+              -0.9944181315116437,
+              0.10551104075352305,
+              1.8267164726547394e-16
+            ],
+            [
+              0.10551104075352305,
+              0.9944181315116437,
+              -1.938206375002619e-17
+            ]
+          ],
+          "ray": [
+            -1.5785604700492166e-16,
+            -0.8459953170187581,
+            -0.5331903258521585
+          ],
+          "sample": 72,
+          "ordinal": 2,
+          "degrees": 90
+        },
+        {
+          "index": 4,
+          "point": [
+            1.5,
+            -0.5,
+            -3.0
+          ],
+          "basis": [
+            [
+              -1.0,
+              0,
+              1.2246467991473532e-16
+            ],
+            [
+              1.217810981769826e-16,
+              0.10551104075352305,
+              0.9944181315116437
+            ],
+            [
+              -1.2921375833350794e-17,
+              0.9944181315116437,
+              -0.10551104075352305
+            ]
+          ],
+          "ray": [
+            -0.5757786192909291,
+            -0.8176056393931193,
+            0.0
+          ],
+          "sample": 48,
+          "ordinal": 4,
+          "degrees": 180
+        },
+        {
+          "index": 6,
+          "point": [
+            3.0,
+            -0.25,
+            -1.5
+          ],
+          "basis": [
+            [
+              6.123233995736766e-17,
+              0,
+              1.0
+            ],
+            [
+              0.9944181315116437,
+              0.10551104075352305,
+              -6.08905490884913e-17
+            ],
+            [
+              -0.10551104075352305,
+              0.9944181315116437,
+              6.460687916675397e-18
+            ]
+          ],
+          "ray": [
+            0.0,
+            -0.7816794425127899,
+            0.6236804062602047
+          ],
+          "sample": 24,
+          "ordinal": 6,
+          "degrees": 270
+        },
+        {
+          "index": 8,
+          "point": [
+            4.5,
+            0,
+            -3.0
+          ],
+          "basis": [
+            [
+              1.0,
+              0,
+              -2.4492935982947064e-16
+            ],
+            [
+              -2.435621963539652e-16,
+              0.10551104075352305,
+              -0.9944181315116437
+            ],
+            [
+              2.5842751666701588e-17,
+              0.9944181315116437,
+              0.10551104075352305
+            ]
+          ],
+          "ray": [
+            0.6771543229827597,
+            -0.7358410309745987,
+            0.0
+          ],
+          "sample": 96,
+          "ordinal": 0,
+          "degrees": 360
+        },
+        {
+          "index": 10,
+          "point": [
+            2.9999999999999996,
+            0.25,
+            -4.5
+          ],
+          "basis": [
+            [
+              -1.8369701987210297e-16,
+              0,
+              -1.0
+            ],
+            [
+              -0.9944181315116437,
+              0.10551104075352305,
+              1.8267164726547394e-16
+            ],
+            [
+              0.10551104075352305,
+              0.9944181315116437,
+              -1.938206375002619e-17
+            ]
+          ],
+          "ray": [
+            -2.1787934767831204e-16,
+            -0.6770565308208832,
+            -0.7359310117618296
+          ],
+          "sample": 72,
+          "ordinal": 2,
+          "degrees": 450
+        }
+      ],
+      "detached_native_station_reconstruction": [
+        {
+          "step": 1,
+          "parent": 0,
+          "mode": "detached PRETEND preview",
+          "chart_A": [
+            2.9999999999999996,
+            -0.75,
+            -4.5
+          ],
+          "chart_B": [
+            6.0,
+            0.5199999999999996,
+            1.15
+          ],
+          "before_A": [
+            4.5,
+            -1,
+            -3.0000000000000004
+          ],
+          "origin_A": [
+            3,
+            0,
+            -3
+          ],
+          "origin_B": [
+            6,
+            2.0199999999999996,
+            0.4
+          ],
+          "inherited_from_start_A": [
+            0.0,
+            0,
+            0.0
+          ],
+          "offset_operand_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_B": [
+            0.0,
+            1.1102230246251565e-16,
+            -0.25
+          ],
+          "result_minus_start_A": [
+            -1.5000000000000004,
+            0.25,
+            -1.4999999999999996
+          ],
+          "heading_deg": 90,
+          "relative_height": -0.75,
+          "radius": 1.5,
+          "ground_intersection": null,
+          "native_post": null,
+          "native_purchase": null,
+          "native_trigger": null,
+          "motor_turn_delta": 0,
+          "material_debit": null
+        },
+        {
+          "step": 2,
+          "parent": 1,
+          "mode": "detached PRETEND preview",
+          "chart_A": [
+            1.5,
+            -0.5,
+            -2.9999999999999996
+          ],
+          "chart_B": [
+            4.5,
+            2.02,
+            0.9
+          ],
+          "before_A": [
+            2.9999999999999996,
+            -0.75,
+            -4.5
+          ],
+          "origin_A": [
+            3,
+            0,
+            -3
+          ],
+          "origin_B": [
+            6,
+            2.0199999999999996,
+            0.4
+          ],
+          "inherited_from_start_A": [
+            -1.5000000000000004,
+            0.25,
+            -1.4999999999999996
+          ],
+          "offset_operand_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_B": [
+            0.0,
+            1.1102230246251565e-16,
+            -0.25
+          ],
+          "result_minus_start_A": [
+            -3.0,
+            0.5,
+            8.881784197001252e-16
+          ],
+          "heading_deg": 180,
+          "relative_height": -0.5,
+          "radius": 1.5,
+          "ground_intersection": null,
+          "native_post": null,
+          "native_purchase": null,
+          "native_trigger": null,
+          "motor_turn_delta": 0,
+          "material_debit": null
+        },
+        {
+          "step": 3,
+          "parent": 2,
+          "mode": "detached PRETEND preview",
+          "chart_A": [
+            3.0000000000000004,
+            -0.25,
+            -1.5
+          ],
+          "chart_B": [
+            6.0,
+            3.5199999999999996,
+            0.65
+          ],
+          "before_A": [
+            1.5,
+            -0.5,
+            -2.9999999999999996
+          ],
+          "origin_A": [
+            3,
+            0,
+            -3
+          ],
+          "origin_B": [
+            6,
+            2.0199999999999996,
+            0.4
+          ],
+          "inherited_from_start_A": [
+            -3.0,
+            0.5,
+            8.881784197001252e-16
+          ],
+          "offset_operand_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_B": [
+            0.0,
+            1.1102230246251565e-16,
+            -0.25
+          ],
+          "result_minus_start_A": [
+            -1.4999999999999996,
+            0.75,
+            1.5000000000000004
+          ],
+          "heading_deg": 270,
+          "relative_height": -0.25,
+          "radius": 1.5,
+          "ground_intersection": null,
+          "native_post": null,
+          "native_purchase": null,
+          "native_trigger": null,
+          "motor_turn_delta": 0,
+          "material_debit": null
+        },
+        {
+          "step": 4,
+          "parent": 3,
+          "mode": "detached PRETEND preview",
+          "chart_A": [
+            4.5,
+            0.0,
+            -3.0000000000000004
+          ],
+          "chart_B": [
+            7.5,
+            2.019999999999999,
+            0.4
+          ],
+          "before_A": [
+            3.0000000000000004,
+            -0.25,
+            -1.5
+          ],
+          "origin_A": [
+            3,
+            0,
+            -3
+          ],
+          "origin_B": [
+            6,
+            2.0199999999999996,
+            0.4
+          ],
+          "inherited_from_start_A": [
+            -1.4999999999999996,
+            0.75,
+            1.5000000000000004
+          ],
+          "offset_operand_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_B": [
+            0.0,
+            1.1102230246251565e-16,
+            -0.25
+          ],
+          "result_minus_start_A": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "heading_deg": 360,
+          "relative_height": 0.0,
+          "radius": 1.5,
+          "ground_intersection": null,
+          "native_post": null,
+          "native_purchase": null,
+          "native_trigger": null,
+          "motor_turn_delta": 0,
+          "material_debit": null
+        },
+        {
+          "step": 5,
+          "parent": 4,
+          "mode": "detached PRETEND preview",
+          "chart_A": [
+            2.9999999999999996,
+            0.25,
+            -4.5
+          ],
+          "chart_B": [
+            6.0,
+            0.5199999999999996,
+            0.15000000000000002
+          ],
+          "before_A": [
+            4.5,
+            0.0,
+            -3.0000000000000004
+          ],
+          "origin_A": [
+            3,
+            0,
+            -3
+          ],
+          "origin_B": [
+            6,
+            2.0199999999999996,
+            0.4
+          ],
+          "inherited_from_start_A": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "offset_operand_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_A": [
+            0.0,
+            0.25,
+            1.1102230246251565e-16
+          ],
+          "applied_offset_B": [
+            0.0,
+            1.1102230246251565e-16,
+            -0.25
+          ],
+          "result_minus_start_A": [
+            -1.5000000000000004,
+            1.25,
+            -1.4999999999999996
+          ],
+          "heading_deg": 450,
+          "relative_height": 0.25,
+          "radius": 1.5,
+          "ground_intersection": null,
+          "native_post": null,
+          "native_purchase": null,
+          "native_trigger": null,
+          "motor_turn_delta": 0,
+          "material_debit": null
+        }
+      ],
+      "station_residuals": [
+        0.0,
+        4.440892098500626e-16,
+        4.440892098500626e-16,
+        4.440892098500626e-16,
+        0.0
+      ],
+      "rotation_before_or_after_axial_translation_agrees": true,
+      "selection_scope": "Native model station agreement. No mounted trace or operative trigger follows."
+    },
+    "chosen_order": "rotate previous relative position by +90 about A +Y, translate back to origin, then add world-frame offset",
+    "before_rotation_order": [
+      {
+        "step": 1,
+        "parent": 0,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          3.0070710678118653,
+          -0.9929289321881347,
+          -4.5
+        ],
+        "chart_B": [
+          6.007071067811865,
+          0.5199999999999996,
+          1.3929289321881346
+        ],
+        "before_A": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          0.0,
+          0,
+          0.0
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.007071067811865506,
+          0.007071067811865284,
+          -0.0
+        ],
+        "applied_offset_B": [
+          0.007071067811865506,
+          -0.0,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.4929289321881347,
+          0.007071067811865284,
+          -1.4999999999999996
+        ],
+        "heading_deg": 90,
+        "relative_height": -0.9929289321881347,
+        "radius": 1.500016666574075,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 2,
+        "parent": 1,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          1.5070710678118655,
+          -0.9858578643762694,
+          -3.0070710678118653
+        ],
+        "chart_B": [
+          4.507071067811865,
+          2.0129289321881343,
+          1.3858578643762693
+        ],
+        "before_A": [
+          3.0070710678118653,
+          -0.9929289321881347,
+          -4.5
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -1.4929289321881347,
+          0.007071067811865284,
+          -1.4999999999999996
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.007071067811865506,
+          0.007071067811865284,
+          -0.0
+        ],
+        "applied_offset_B": [
+          0.007071067811865506,
+          -0.0,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -2.9929289321881347,
+          0.014142135623730567,
+          -0.00707106781186484
+        ],
+        "heading_deg": 180,
+        "relative_height": -0.9858578643762694,
+        "radius": 1.4929456777004324,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 3,
+        "parent": 2,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          3.0,
+          -0.9787867965644041,
+          -1.5070710678118655
+        ],
+        "chart_B": [
+          6.0,
+          3.5129289321881343,
+          1.378786796564404
+        ],
+        "before_A": [
+          1.5070710678118655,
+          -0.9858578643762694,
+          -3.0070710678118653
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -2.9929289321881347,
+          0.014142135623730567,
+          -0.00707106781186484
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.007071067811865506,
+          0.007071067811865284,
+          -0.0
+        ],
+        "applied_offset_B": [
+          0.007071067811865506,
+          -0.0,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.5,
+          0.02121320343559585,
+          1.492928932188135
+        ],
+        "heading_deg": 270,
+        "relative_height": -0.9787867965644041,
+        "radius": 1.4929289321881345,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 4,
+        "parent": 3,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          4.5,
+          -0.9717157287525389,
+          -3.0
+        ],
+        "chart_B": [
+          7.5,
+          2.0199999999999996,
+          1.3717157287525388
+        ],
+        "before_A": [
+          3.0,
+          -0.9787867965644041,
+          -1.5070710678118655
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -1.5,
+          0.02121320343559585,
+          1.492928932188135
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.007071067811865506,
+          0.007071067811865284,
+          -0.0
+        ],
+        "applied_offset_B": [
+          0.007071067811865506,
+          -0.0,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          0.0,
+          0.028284271247461135,
+          4.440892098500626e-16
+        ],
+        "heading_deg": 360,
+        "relative_height": -0.9717157287525389,
+        "radius": 1.5,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 5,
+        "parent": 4,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          3.0070710678118653,
+          -0.9646446609406736,
+          -4.5
+        ],
+        "chart_B": [
+          6.007071067811865,
+          0.5199999999999996,
+          1.3646446609406735
+        ],
+        "before_A": [
+          4.5,
+          -0.9717157287525389,
+          -3.0
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          0.0,
+          0.028284271247461135,
+          4.440892098500626e-16
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.007071067811865506,
+          0.007071067811865284,
+          -0.0
+        ],
+        "applied_offset_B": [
+          0.007071067811865506,
+          -0.0,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.4929289321881347,
+          0.03535533905932642,
+          -1.4999999999999996
+        ],
+        "heading_deg": 450,
+        "relative_height": -0.9646446609406736,
+        "radius": 1.500016666574075,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      }
+    ],
+    "after_rotation_order": [
+      {
+        "step": 1,
+        "parent": 0,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          2.9999999999999996,
+          -0.9929289321881347,
+          -4.492928932188135
+        ],
+        "chart_B": [
+          6.0,
+          0.5270710678118649,
+          1.3929289321881346
+        ],
+        "before_A": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          0.0,
+          0,
+          0.0
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.5000000000000004,
+          0.007071067811865284,
+          -1.4929289321881343
+        ],
+        "heading_deg": 90,
+        "relative_height": -0.9929289321881347,
+        "radius": 1.4929289321881347,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 2,
+        "parent": 1,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          1.5070710678118653,
+          -0.9858578643762694,
+          -2.992928932188134
+        ],
+        "chart_B": [
+          4.507071067811865,
+          2.0270710678118657,
+          1.3858578643762693
+        ],
+        "before_A": [
+          2.9999999999999996,
+          -0.9929289321881347,
+          -4.492928932188135
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -1.5000000000000004,
+          0.007071067811865284,
+          -1.4929289321881343
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -2.9929289321881347,
+          0.014142135623730567,
+          0.007071067811866616
+        ],
+        "heading_deg": 180,
+        "relative_height": -0.9858578643762694,
+        "radius": 1.4929456777004326,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 3,
+        "parent": 2,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          3.007071067811866,
+          -0.9787867965644041,
+          -1.4999999999999998
+        ],
+        "chart_B": [
+          6.007071067811866,
+          3.5199999999999996,
+          1.378786796564404
+        ],
+        "before_A": [
+          1.5070710678118653,
+          -0.9858578643762694,
+          -2.992928932188134
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -2.9929289321881347,
+          0.014142135623730567,
+          0.007071067811866616
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.4929289321881338,
+          0.02121320343559585,
+          1.5000000000000007
+        ],
+        "heading_deg": 270,
+        "relative_height": -0.9787867965644041,
+        "radius": 1.5000166665740753,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 4,
+        "parent": 3,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          4.5,
+          -0.9717157287525389,
+          -3.000000000000001
+        ],
+        "chart_B": [
+          7.5,
+          2.0199999999999987,
+          1.3717157287525388
+        ],
+        "before_A": [
+          3.007071067811866,
+          -0.9787867965644041,
+          -1.4999999999999998
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -1.4929289321881338,
+          0.02121320343559585,
+          1.5000000000000007
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          0.0,
+          0.028284271247461135,
+          -4.440892098500626e-16
+        ],
+        "heading_deg": 360,
+        "relative_height": -0.9717157287525389,
+        "radius": 1.5,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 5,
+        "parent": 4,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          2.999999999999999,
+          -0.9646446609406736,
+          -4.492928932188135
+        ],
+        "chart_B": [
+          5.999999999999999,
+          0.5270710678118649,
+          1.3646446609406735
+        ],
+        "before_A": [
+          4.5,
+          -0.9717157287525389,
+          -3.000000000000001
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          0.0,
+          0.028284271247461135,
+          -4.440892098500626e-16
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.5000000000000009,
+          0.03535533905932642,
+          -1.4929289321881343
+        ],
+        "heading_deg": 450,
+        "relative_height": -0.9646446609406736,
+        "radius": 1.4929289321881347,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      }
+    ],
+    "zero_offset": [
+      {
+        "step": 1,
+        "parent": 0,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          2.9999999999999996,
+          -1,
+          -4.5
+        ],
+        "chart_B": [
+          6.0,
+          0.5199999999999996,
+          1.4
+        ],
+        "before_A": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          0.0,
+          0,
+          0.0
+        ],
+        "offset_operand_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_B": [
+          0,
+          0,
+          0
+        ],
+        "result_minus_start_A": [
+          -1.5000000000000004,
+          0,
+          -1.4999999999999996
+        ],
+        "heading_deg": 90,
+        "relative_height": -1,
+        "radius": 1.5,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 2,
+        "parent": 1,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          1.5,
+          -1,
+          -2.9999999999999996
+        ],
+        "chart_B": [
+          4.5,
+          2.02,
+          1.4
+        ],
+        "before_A": [
+          2.9999999999999996,
+          -1,
+          -4.5
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -1.5000000000000004,
+          0,
+          -1.4999999999999996
+        ],
+        "offset_operand_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_B": [
+          0,
+          0,
+          0
+        ],
+        "result_minus_start_A": [
+          -3.0,
+          0,
+          8.881784197001252e-16
+        ],
+        "heading_deg": 180,
+        "relative_height": -1,
+        "radius": 1.5,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 3,
+        "parent": 2,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          3.0000000000000004,
+          -1,
+          -1.5
+        ],
+        "chart_B": [
+          6.0,
+          3.5199999999999996,
+          1.4
+        ],
+        "before_A": [
+          1.5,
+          -1,
+          -2.9999999999999996
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -3.0,
+          0,
+          8.881784197001252e-16
+        ],
+        "offset_operand_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_B": [
+          0,
+          0,
+          0
+        ],
+        "result_minus_start_A": [
+          -1.4999999999999996,
+          0,
+          1.5000000000000004
+        ],
+        "heading_deg": 270,
+        "relative_height": -1,
+        "radius": 1.5,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 4,
+        "parent": 3,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "chart_B": [
+          7.5,
+          2.019999999999999,
+          1.4
+        ],
+        "before_A": [
+          3.0000000000000004,
+          -1,
+          -1.5
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -1.4999999999999996,
+          0,
+          1.5000000000000004
+        ],
+        "offset_operand_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_B": [
+          0,
+          0,
+          0
+        ],
+        "result_minus_start_A": [
+          0.0,
+          0,
+          0.0
+        ],
+        "heading_deg": 360,
+        "relative_height": -1,
+        "radius": 1.5,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 5,
+        "parent": 4,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          2.9999999999999996,
+          -1,
+          -4.5
+        ],
+        "chart_B": [
+          6.0,
+          0.5199999999999996,
+          1.4
+        ],
+        "before_A": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "origin_A": [
+          3,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          0.0,
+          0,
+          0.0
+        ],
+        "offset_operand_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_A": [
+          0,
+          0,
+          0
+        ],
+        "applied_offset_B": [
+          0,
+          0,
+          0
+        ],
+        "result_minus_start_A": [
+          -1.5000000000000004,
+          0,
+          -1.4999999999999996
+        ],
+        "heading_deg": 450,
+        "relative_height": -1,
+        "radius": 1.5,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      }
+    ],
+    "displaced_origin": [
+      {
+        "step": 1,
+        "parent": 0,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          3.2499999999999996,
+          -0.9929289321881347,
+          -4.242928932188135
+        ],
+        "chart_B": [
+          6.25,
+          0.7770710678118649,
+          1.3929289321881346
+        ],
+        "before_A": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "origin_A": [
+          3.25,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6.25,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          0.0,
+          0,
+          0.0
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.2500000000000004,
+          0.007071067811865284,
+          -1.2429289321881343
+        ],
+        "heading_deg": 90,
+        "relative_height": -0.9929289321881347,
+        "radius": 1.2429289321881347,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 2,
+        "parent": 1,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          2.0070710678118653,
+          -0.9858578643762694,
+          -2.992928932188134
+        ],
+        "chart_B": [
+          5.007071067811865,
+          2.0270710678118657,
+          1.3858578643762693
+        ],
+        "before_A": [
+          3.2499999999999996,
+          -0.9929289321881347,
+          -4.242928932188135
+        ],
+        "origin_A": [
+          3.25,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6.25,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -1.2500000000000004,
+          0.007071067811865284,
+          -1.2429289321881343
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -2.4929289321881347,
+          0.014142135623730567,
+          0.007071067811866616
+        ],
+        "heading_deg": 180,
+        "relative_height": -0.9858578643762694,
+        "radius": 1.242949045806117,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 3,
+        "parent": 2,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          3.257071067811866,
+          -0.9787867965644041,
+          -1.7499999999999998
+        ],
+        "chart_B": [
+          6.257071067811866,
+          3.2699999999999996,
+          1.378786796564404
+        ],
+        "before_A": [
+          2.0070710678118653,
+          -0.9858578643762694,
+          -2.992928932188134
+        ],
+        "origin_A": [
+          3.25,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6.25,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -2.4929289321881347,
+          0.014142135623730567,
+          0.007071067811866616
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.2429289321881338,
+          0.02121320343559585,
+          1.2500000000000007
+        ],
+        "heading_deg": 270,
+        "relative_height": -0.9787867965644041,
+        "radius": 1.2500199998400028,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 4,
+        "parent": 3,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          4.5,
+          -0.9717157287525389,
+          -3.000000000000001
+        ],
+        "chart_B": [
+          7.5,
+          2.0199999999999987,
+          1.3717157287525388
+        ],
+        "before_A": [
+          3.257071067811866,
+          -0.9787867965644041,
+          -1.7499999999999998
+        ],
+        "origin_A": [
+          3.25,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6.25,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          -1.2429289321881338,
+          0.02121320343559585,
+          1.2500000000000007
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          0.0,
+          0.028284271247461135,
+          -4.440892098500626e-16
+        ],
+        "heading_deg": 360,
+        "relative_height": -0.9717157287525389,
+        "radius": 1.25,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      },
+      {
+        "step": 5,
+        "parent": 4,
+        "mode": "detached PRETEND preview",
+        "chart_A": [
+          3.249999999999999,
+          -0.9646446609406736,
+          -4.242928932188135
+        ],
+        "chart_B": [
+          6.249999999999999,
+          0.7770710678118649,
+          1.3646446609406735
+        ],
+        "before_A": [
+          4.5,
+          -0.9717157287525389,
+          -3.000000000000001
+        ],
+        "origin_A": [
+          3.25,
+          0,
+          -3
+        ],
+        "origin_B": [
+          6.25,
+          2.0199999999999996,
+          0.4
+        ],
+        "inherited_from_start_A": [
+          0.0,
+          0.028284271247461135,
+          -4.440892098500626e-16
+        ],
+        "offset_operand_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_A": [
+          0.0,
+          0.007071067811865284,
+          0.007071067811865506
+        ],
+        "applied_offset_B": [
+          0.0,
+          0.007071067811865506,
+          -0.007071067811865284
+        ],
+        "result_minus_start_A": [
+          -1.2500000000000009,
+          0.03535533905932642,
+          -1.2429289321881343
+        ],
+        "heading_deg": 450,
+        "relative_height": -0.9646446609406736,
+        "radius": 1.2429289321881347,
+        "ground_intersection": null,
+        "native_post": null,
+        "native_purchase": null,
+        "native_trigger": null,
+        "motor_turn_delta": 0,
+        "material_debit": null
+      }
+    ],
+    "zero_revolution_closure": 0.0,
+    "after_revolution_residual_A": [
+      0.0,
+      0.028284271247461135,
+      -4.440892098500626e-16
+    ],
+    "one_step_order_residual": 0.010000000000000044,
+    "one_step_displaced_origin_residual": 0.3535533905932738,
+    "replay_exact": true,
+    "inverse_baseline_residual": 4.440892098500626e-16,
+    "trigger_inquiry": "Step selection sets off one calculation in this detached harness. The source neither binds this recursion to a seated native event nor elects offset as a Motor operation."
+  },
+  "connected_sealed_two_leaf_baseline": {
+    "build": "145c5d81d9ade6d46987c4893b3da9cc84d216b0",
+    "B": {
+      "chart": "B",
+      "touch": true,
+      "screens": {
+        "ground": {
+          "title": "grounded-HERE · purchase 1 of 4 · Chart A",
+          "selected": "Ordered corner [1.000, 0.000, -1.000] · G [3.000, 0.000, -3.000] · F [3.000, 0.000, -3.175]. Upper EIGHT-by-FOUR appointed. Pairing, rise, stock and attachments open. Coral Table supports · edge 2.121320 · diagonal 3.000. Rigid placement cannot span EIGHT.",
+          "next": "Ordered corner [5.000, 0.000, -1.000] · G [3.000, 0.000, -3.000] · F [3.000, 0.000, -3.175]. Upper EIGHT-by-FOUR appointed. Pairing, rise, stock and attachments open. Coral Table supports · edge 2.121320 · diagonal 3.000. Rigid placement cannot span EIGHT.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        },
+        "gallery": {
+          "title": "ROOMING/01 · Gallery Wedging · Chart A",
+          "selected": "Square FOR Regarding · A z=-2.5 · inside · t 0.171651 · inverse 0.828349 · margins 0.288889 / 0.796151 · plane [3.611, 1.526, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] → [6.560, 1.025, -0.087] · Monitor FOUR outside · t 0.686602 · inverse 0.313398 · plane [5.444, 1.215, -1.000] · margins [-0.444, 1.185] · perpendicular foot [3.000, 1.630, -1.000] · TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/0 · W → opening Δ [3.560, -1.375, 0.913] · A azimuth from −Z 104.382°. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+          "next": "Square FOR Regarding · A z=-2.5 · inside · t 0.114575 · inverse 0.885425 · margins 0.733333 / 0.830682 · plane [3.167, 1.561, -2.500]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] → [4.455, 1.025, 1.364] · Monitor FOUR inside · t 0.458301 · inverse 0.541699 · plane [3.667, 1.353, -1.000] · margins [1.333, 1.047] · perpendicular foot [3.000, 1.630, -1.000] · TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 · W → opening Δ [1.455, -1.375, 2.364] · A azimuth from −Z 148.394°. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        },
+        "macaroni": {
+          "title": "Macaroni Tunnel · 0° · finished Table · Chart A",
+          "selected": "Observationary Netting · twentieth-c-relationings.json#/bellows/0 · center [3.000, 2.400, -1.035] · Δ from finished Table [-3.000, -0.620, 0.965] · TWO → W section inside · t 0.9825 · aperture inside · t 0.9950 · S → W Δ [0.000, 0.770, 2.000] · length 2.143105 · signed plane 68.943° · W → S inside · t 0.0050. Window margins 0.090000 / 0.056354. Bump identity open. Filed transport · center [3.000000, 2.400000, -1.035000] · T [0.000000, 0.000000, 1.000000] · U [1.000000, 0.000000, 0.000000] · V [0.000000, 1.000000, 0.000000] · determinant 1.000000 · roll 0.000000° · inverse 0.00e+0 · station 0.000000. Bellows .62 section · developed 0.565487 · sampled 0.564454 · chord 0.556231 · radius 0.900000. Civic tube developed 26.827700 has its own endpoints. FOUR OVER ACROSS → W → FOUR HERE gives eight straight reference extents · [3.000000, -1.600000, -1.000000] → [3.000000, 2.400000, -1.000000] → [3.000000, 2.400000, -5.000000]. Traveling Eye [3.000000, 1.630000, -3.000000] · direction [0.000000, 0.000000, 1.000000] · finite face · n·d -1.000000 · t 2.000000 · UV [0.500000, 0.192500] · edge margins [2.000000, 0.770000]. Projectioning Light [3.000000, 3.630000, -1.000000] · direction [-0.321037, -0.269106, 0.908029] · rim or outside · n·d -0.908029 · t 0.000000 · UV [0.500000, -0.307500] · edge margins [2.000000, -1.230000]. Reciprocal Eye rim or outside · n·d 0.933225 · t 0.000000 · UV [0.500000, 0.000000] · edge margins [2.000000, 0.000000] · plane separation 0.770000 · Eye to Light 2.000000. No elected common point. The fixed Monitor reference supplies the reciprocal comparison. W [3.000000, 2.400000, -1.000000] · FOUR C [3.000000, 0.400000, -1.000000]. Seat → rear Monitor stock trial [3.000000, 1.000000, -3.000000] → [3.000000, 2.400000, -0.990000] · former post-axis miss 0.175000 · 10 sampled Glass cuts · 10 sampled Monitor stock cuts. The surveyed Seat axle ends in its own stock. A supported Seat-to-Bellows transform and a fitted rear Monitor receiver are still required.",
+          "next": "Observationary Netting · twentieth-c-relationings.json#/bellows/1 · center [3.020, 2.400, -0.848] · Δ from finished Table [-2.980, -0.620, 1.152] · TWO → W section beyond · t 1.0782 · aperture inside · t 0.9950 · S → W Δ [0.000, 0.770, 2.000] · length 2.143105 · signed plane 68.943° · W → S inside · t 0.0050. Window margins 0.071814 / 0.015845. Bump identity open. Filed transport · center [3.019667, 2.400000, -0.847879] · T [0.207912, 0.000000, 0.978148] · U [0.978148, 0.000000, -0.207912] · V [0.000000, 1.000000, 0.000000] · determinant 1.000000 · roll 0.000000° · inverse 0.00e+0 · station 0.188496. Bellows .62 section · developed 0.565487 · sampled 0.564454 · chord 0.556231 · radius 0.900000. Civic tube developed 26.827700 has its own endpoints. FOUR OVER ACROSS → W → FOUR HERE gives eight straight reference extents · [3.000000, -1.600000, -1.000000] → [3.000000, 2.400000, -1.000000] → [3.000000, 2.400000, -5.000000]. Traveling Eye [3.000000, 1.630000, -3.000000] · direction [0.000000, 0.000000, 1.000000] · finite face · n·d -1.000000 · t 2.000000 · UV [0.500000, 0.192500] · edge margins [2.000000, 0.770000]. Projectioning Light [3.000000, 3.630000, -1.000000] · direction [-0.321037, -0.269106, 0.908029] · rim or outside · n·d -0.908029 · t 0.000000 · UV [0.500000, -0.307500] · edge margins [2.000000, -1.230000]. Reciprocal Eye rim or outside · n·d 0.933225 · t 0.000000 · UV [0.500000, 0.000000] · edge margins [2.000000, 0.000000] · plane separation 0.770000 · Eye to Light 2.000000. No elected common point. The fixed Monitor reference supplies the reciprocal comparison. W [3.000000, 2.400000, -1.000000] · FOUR C [3.000000, 0.400000, -1.000000]. Seat → rear Monitor stock trial [3.000000, 1.000000, -3.000000] → [3.000000, 2.400000, -0.990000] · former post-axis miss 0.175000 · 10 sampled Glass cuts · 10 sampled Monitor stock cuts. The surveyed Seat axle ends in its own stock. A supported Seat-to-Bellows transform and a fitted rear Monitor receiver are still required.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        },
+        "embodying-lily": {
+          "title": "Lily Pad LANDINGINGS · Workshop source · Chart A",
+          "selected": "FROM HERE OVER ACROSS TOWARD THERE. Workshop source comparisons 12 → 24 and 36 → 48. Outgoing TWO → THREE. Opposite readings reverse each Workshop segment. The named Motor Card offices have separate source addresses. The installed directional assignment and Snail-to-Harbor receiver remain open.",
+          "next": "FROM THERE OVER ACROSS TOWARD HERE. Workshop source comparisons 24 → 12 and 48 → 36. Returning FIVE → THREE, with FOUR intervening WEDGING. Opposite readings reverse each Workshop segment. The named Motor Card offices have separate source addresses. The installed directional assignment and Snail-to-Harbor receiver remain open.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        },
+        "outreading": {
+          "title": ".72 OAG Regarding · fixed .75 bodily datum · Chart A",
+          "selected": "N18/M19 boundary 18/25 = .72 FOR Regarding. .75 bodily Relationing remains at the fixed Seat. Difference .03. On a hypothetical common FOUR only, 2.88 and 3.00 differ by .12 EX-TENT. Signed OAG axes: ACROSS [1.000000, 0.000000, 0.000000] · UP BY [0.000000, 1.000000, 0.000000] · OUT BY [0.000000, 0.707107, 0.707107]. The drawn Table and Seat are the registered references.",
+          "next": "11 boundary positions. Inherited center index 5 reads as ZERO. r = i − 5 and Return i = r + 5. Signed domain −5 through +5. Positions 0, 5, 10 retain their original addresses. This chart gives ordinal offsets.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        }
+      },
+      "focusAfterAtlasReturn": "#at-rest-ninth-switch:focus {\n      background: #2b414a;\n      border-color: #8ca8ab;\n    }\n\n    /* Keep Understage Storybooking and its con",
+      "first": "- status: authored owner-local draft, 17 addresses. Previous start. Address 1. Next 2. Individual spatial point unregistered. Letter \"B\".",
+      "sections": "View B · CENTER Slit · CR-164 · two directed PRETEND leaves · door-shaped CENTER comparator. PRETEND opening. Ordered corners 5.55, 2.02, -0.86 through 6.45, 2.02, -0.86 through 6.45, 2.02, -1.5 through 5.55, 2.02, -1.5.\nFixed Seat 6, 2.02, -0.6 · TraversalingPurchase.medium/0 · seat. Sacral 6, 1.845, -0.7 · TraversalingPurchase.medium/0 · sacral. CENTER 6, 2.02, 0.4 · AtRestCenterRegarding · machine CENTER. Table 6.750766, 5.002295, -0.625 · CR-161 · Crossing purchase toward ROOMING Table · appointed comparative placement. Diameter datum 9, 3.02, -2.62 · AtRestTableGauge.table_reference/3 · table-left → table-right.\nMouth → Neck → rear Cup 6, 2.063, -1.168 through 6, 1.965, -1.1 through 6, 1.33, -1.41 · CardThreshold.source/0 · c-voice: Mouth, Neck, rear Cup. Chest 6, 2.06, -1.03 · TraversalingPurchase.medium/0 · Human body source; TwoZeroLocalities.read/3 · issuing chart. The PRETEND issuing departure sits 0.234549 EX-TENT from Mouth. The curved departure and Slit mounts are unregistered. Slate IS the Keyboard. Its finite face is upright in A, in a separate plane from the PRETEND Slit.\nCage 7.275128, 2.072957, -0.095552 · twentieth-c-relationings.json#/paths/c-cage. Screen 6, 4.02, 0 · ProjectioningManifold.reliable/0#/monitor. Road prepared Regard, TURN 0. OAG arrival is unregistered.\nISSUING FORTH · station 0 of 24 · width 0.1200 · center 5.87, 1.88, -1.1 · direction -0.800962, 0.597328, -0.040727 · transverse 0.597824, 0.801627, 0 · UP 0.032648, -0.024348, -0.99917 · ordered section 5.832172, 1.833363, -1.04005 through 5.903911, 1.929558, -1.04005 through 5.907828, 1.926637, -1.15995 through 5.836089, 1.830442, -1.15995. Sampled extent 2.473740, chord 2.337076. center inside at UV 0.222168, 0.410182 · signed incidence 0.071531. Sampled edge margin 0.099654 EX-TENT. \nRETURNING · station 0 of 24 · width 0.1600 · center 6.2, 2.02, -1.16 · direction 0, -1, 0 · transverse -1, 0, 0 · UP 0, 0, -1 · ordered section 6.28, 2.02, -1.1 through 6.12, 2.02, -1.1 through 6.12, 2.02, -1.22 through 6.28, 2.02, -1.22. Sampled extent 1.161166, chord 0.990000. center inside at UV 0.722222, 0.46875 · signed incidence -0.030066. Sampled edge margin 0.170000 EX-TENT. \nRegistered Mouth → Slate comparison center inside at UV 0.5, 0.5 · signed incidence 1.922000 · CardThreshold.source/0 · c-mouth-to-slate. Historical placed cap margin -0.840109401 EX-TENT · Bill Green XXVI · CR-163 · Native cap → Cage exit. Those trials retain their own sources.\nVoicing against registered Seat-back depth faces · front center inside at UV 0.5, 0.829437 · signed incidence -0.635000 · rear center inside at UV 0.5, 0.8745 · signed incidence -0.635000. These are finite stock face tests.\nHistorical CENTER/+UP Cage control center outside at UV 3.324615, 4.334152 · signed incidence 0.829652. Ribbon 0.040, opening 0.015, shortage 0.025 in its own comparison. Occupied cap, Loading extent and support remain unregistered.\nReciprocal charts sign the same surface. The two taper directions stand without powered rotation.\nThe Hourglass supplies the narrowing comparison, the bow-tie its opposite widening, the transverse Bar its signed section, and the Spiraling Elevator and globular JANUSITE their curvature references. The Ribbonating passage supplies finite face comparisons. A common mount, stock passage or material operation requires its own evidence. Slit width 0.90 and height 0.64 are PRETEND parameters. Slate source twentieth-c-relationings.json#/paths/c-slate.",
+      "reservation": "The other 16 addresses remain in the ordered reservation before, during and after this Regarding. 0 computational placements in this phase. Measured Stringing supply and gathering, CO-BOBBINING Chaining and tether, and BOBBINGING buoyancy remain unregistered throughout the passage. Reciprocal debit NIL pending filed receipt. The ordered list accounts for all 17 separately from what the opening shows.",
+      "checkedOwner": {
+        "turn": 0,
+        "retainedCount": null,
+        "draftCount": 17
+      },
+      "noGuard": true,
+      "exactReturn": true,
+      "exactReload": true
+    },
+    "A": {
+      "chart": "A",
+      "touch": false,
+      "screens": {
+        "ground": {
+          "title": "grounded-HERE · purchase 1 of 4 · Chart A",
+          "selected": "Ordered corner [1.000, 0.000, -1.000] · G [3.000, 0.000, -3.000] · F [3.000, 0.000, -3.175]. Upper EIGHT-by-FOUR appointed. Pairing, rise, stock and attachments open. Coral Table supports · edge 2.121320 · diagonal 3.000. Rigid placement cannot span EIGHT.",
+          "next": "Ordered corner [5.000, 0.000, -1.000] · G [3.000, 0.000, -3.000] · F [3.000, 0.000, -3.175]. Upper EIGHT-by-FOUR appointed. Pairing, rise, stock and attachments open. Coral Table supports · edge 2.121320 · diagonal 3.000. Rigid placement cannot span EIGHT.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        },
+        "gallery": {
+          "title": "ROOMING/01 · Gallery Wedging · Chart A",
+          "selected": "Square FOR Regarding · A z=-2.5 · inside · t 0.171651 · inverse 0.828349 · margins 0.288889 / 0.796151 · plane [3.611, 1.526, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] → [6.560, 1.025, -0.087] · Monitor FOUR outside · t 0.686602 · inverse 0.313398 · plane [5.444, 1.215, -1.000] · margins [-0.444, 1.185] · perpendicular foot [3.000, 1.630, -1.000] · TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/0 · W → opening Δ [3.560, -1.375, 0.913] · A azimuth from −Z 104.382°. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+          "next": "Square FOR Regarding · A z=-2.5 · inside · t 0.114575 · inverse 0.885425 · margins 0.733333 / 0.830682 · plane [3.167, 1.561, -2.500]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] → [4.455, 1.025, 1.364] · Monitor FOUR inside · t 0.458301 · inverse 0.541699 · plane [3.667, 1.353, -1.000] · margins [1.333, 1.047] · perpendicular foot [3.000, 1.630, -1.000] · TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 · W → opening Δ [1.455, -1.375, 2.364] · A azimuth from −Z 148.394°. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        },
+        "macaroni": {
+          "title": "Macaroni Tunnel · 0° · finished Table · Chart A",
+          "selected": "Observationary Netting · twentieth-c-relationings.json#/bellows/0 · center [3.000, 2.400, -1.035] · Δ from finished Table [-3.000, -0.620, 0.965] · TWO → W section inside · t 0.9825 · aperture inside · t 0.9950 · S → W Δ [0.000, 0.770, 2.000] · length 2.143105 · signed plane 68.943° · W → S inside · t 0.0050. Window margins 0.090000 / 0.056354. Bump identity open. Filed transport · center [3.000000, 2.400000, -1.035000] · T [0.000000, 0.000000, 1.000000] · U [1.000000, 0.000000, 0.000000] · V [0.000000, 1.000000, 0.000000] · determinant 1.000000 · roll 0.000000° · inverse 0.00e+0 · station 0.000000. Bellows .62 section · developed 0.565487 · sampled 0.564454 · chord 0.556231 · radius 0.900000. Civic tube developed 26.827700 has its own endpoints. FOUR OVER ACROSS → W → FOUR HERE gives eight straight reference extents · [3.000000, -1.600000, -1.000000] → [3.000000, 2.400000, -1.000000] → [3.000000, 2.400000, -5.000000]. Traveling Eye [3.000000, 1.630000, -3.000000] · direction [0.000000, 0.000000, 1.000000] · finite face · n·d -1.000000 · t 2.000000 · UV [0.500000, 0.192500] · edge margins [2.000000, 0.770000]. Projectioning Light [3.000000, 3.630000, -1.000000] · direction [-0.321037, -0.269106, 0.908029] · rim or outside · n·d -0.908029 · t 0.000000 · UV [0.500000, -0.307500] · edge margins [2.000000, -1.230000]. Reciprocal Eye rim or outside · n·d 0.933225 · t 0.000000 · UV [0.500000, 0.000000] · edge margins [2.000000, 0.000000] · plane separation 0.770000 · Eye to Light 2.000000. No elected common point. The fixed Monitor reference supplies the reciprocal comparison. W [3.000000, 2.400000, -1.000000] · FOUR C [3.000000, 0.400000, -1.000000]. Seat → rear Monitor stock trial [3.000000, 1.000000, -3.000000] → [3.000000, 2.400000, -0.990000] · former post-axis miss 0.175000 · 10 sampled Glass cuts · 10 sampled Monitor stock cuts. The surveyed Seat axle ends in its own stock. A supported Seat-to-Bellows transform and a fitted rear Monitor receiver are still required.",
+          "next": "Observationary Netting · twentieth-c-relationings.json#/bellows/1 · center [3.020, 2.400, -0.848] · Δ from finished Table [-2.980, -0.620, 1.152] · TWO → W section beyond · t 1.0782 · aperture inside · t 0.9950 · S → W Δ [0.000, 0.770, 2.000] · length 2.143105 · signed plane 68.943° · W → S inside · t 0.0050. Window margins 0.071814 / 0.015845. Bump identity open. Filed transport · center [3.019667, 2.400000, -0.847879] · T [0.207912, 0.000000, 0.978148] · U [0.978148, 0.000000, -0.207912] · V [0.000000, 1.000000, 0.000000] · determinant 1.000000 · roll 0.000000° · inverse 0.00e+0 · station 0.188496. Bellows .62 section · developed 0.565487 · sampled 0.564454 · chord 0.556231 · radius 0.900000. Civic tube developed 26.827700 has its own endpoints. FOUR OVER ACROSS → W → FOUR HERE gives eight straight reference extents · [3.000000, -1.600000, -1.000000] → [3.000000, 2.400000, -1.000000] → [3.000000, 2.400000, -5.000000]. Traveling Eye [3.000000, 1.630000, -3.000000] · direction [0.000000, 0.000000, 1.000000] · finite face · n·d -1.000000 · t 2.000000 · UV [0.500000, 0.192500] · edge margins [2.000000, 0.770000]. Projectioning Light [3.000000, 3.630000, -1.000000] · direction [-0.321037, -0.269106, 0.908029] · rim or outside · n·d -0.908029 · t 0.000000 · UV [0.500000, -0.307500] · edge margins [2.000000, -1.230000]. Reciprocal Eye rim or outside · n·d 0.933225 · t 0.000000 · UV [0.500000, 0.000000] · edge margins [2.000000, 0.000000] · plane separation 0.770000 · Eye to Light 2.000000. No elected common point. The fixed Monitor reference supplies the reciprocal comparison. W [3.000000, 2.400000, -1.000000] · FOUR C [3.000000, 0.400000, -1.000000]. Seat → rear Monitor stock trial [3.000000, 1.000000, -3.000000] → [3.000000, 2.400000, -0.990000] · former post-axis miss 0.175000 · 10 sampled Glass cuts · 10 sampled Monitor stock cuts. The surveyed Seat axle ends in its own stock. A supported Seat-to-Bellows transform and a fitted rear Monitor receiver are still required.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        },
+        "embodying-lily": {
+          "title": "Lily Pad LANDINGINGS · Workshop source · Chart A",
+          "selected": "FROM HERE OVER ACROSS TOWARD THERE. Workshop source comparisons 12 → 24 and 36 → 48. Outgoing TWO → THREE. Opposite readings reverse each Workshop segment. The named Motor Card offices have separate source addresses. The installed directional assignment and Snail-to-Harbor receiver remain open.",
+          "next": "FROM THERE OVER ACROSS TOWARD HERE. Workshop source comparisons 24 → 12 and 48 → 36. Returning FIVE → THREE, with FOUR intervening WEDGING. Opposite readings reverse each Workshop segment. The named Motor Card offices have separate source addresses. The installed directional assignment and Snail-to-Harbor receiver remain open.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        },
+        "outreading": {
+          "title": ".72 OAG Regarding · fixed .75 bodily datum · Chart A",
+          "selected": "N18/M19 boundary 18/25 = .72 FOR Regarding. .75 bodily Relationing remains at the fixed Seat. Difference .03. On a hypothetical common FOUR only, 2.88 and 3.00 differ by .12 EX-TENT. Signed OAG axes: ACROSS [1.000000, 0.000000, 0.000000] · UP BY [0.000000, 1.000000, 0.000000] · OUT BY [0.000000, 0.707107, 0.707107]. The drawn Table and Seat are the registered references.",
+          "next": "11 boundary positions. Inherited center index 5 reads as ZERO. r = i − 5 and Return i = r + 5. Signed domain −5 through +5. Positions 0, 5, 10 retain their original addresses. This chart gives ordinal offsets.",
+          "variants": [
+            "plan",
+            "front",
+            "transverse"
+          ],
+          "exactSelectedTextRestored": true
+        }
+      },
+      "focusAfterAtlasReturn": "#at-rest-ninth-switch:focus {\n      background: #2b414a;\n      border-color: #8ca8ab;\n    }\n\n    /* Keep Understage Storybooking and its con",
+      "first": "- status: retained owner-local occurrence, 31 addresses. Previous start. Address 1. Next 2. Filed authored Head at 4.275128, 0.495552, -2.947043. Letter \"A\".",
+      "sections": "View A · CENTER Slit · CR-164 · two directed PRETEND leaves · door-shaped CENTER comparator. PRETEND opening. Ordered corners 2.55, 1.26, -3 through 3.45, 1.26, -3 through 3.45, 1.9, -3 through 2.55, 1.9, -3.\nFixed Seat 3, 1, -3 · TraversalingPurchase.medium/0 · seat. Sacral 3, 1.1, -3.175 · TraversalingPurchase.medium/0 · sacral. CENTER 3, 0, -3 · AtRestCenterRegarding · machine CENTER. Table 3.750766, 1.025, -0.017705 · CR-161 · Crossing purchase toward ROOMING Table · appointed comparative placement. Diameter datum 6, 3.02, -2 · AtRestTableGauge.table_reference/3 · table-left → table-right.\nMouth → Neck → rear Cup 3, 1.568, -2.957 through 3, 1.5, -3.055 through 3, 1.81, -3.69 · CardThreshold.source/0 · c-voice: Mouth, Neck, rear Cup. Chest 3, 1.43, -2.96 · TraversalingPurchase.medium/0 · Human body source; TwoZeroLocalities.read/3 · issuing chart. The PRETEND issuing departure sits 0.234549 EX-TENT from Mouth. The curved departure and Slit mounts are unregistered. Slate IS the Keyboard. Its finite face is upright in A, in a separate plane from the PRETEND Slit.\nCage 4.275128, 0.495552, -2.947043 · twentieth-c-relationings.json#/paths/c-cage. Screen 3, 0.4, -1 · ProjectioningManifold.reliable/0#/monitor. Road retained owner-local occurrence, TURN 1. OAG arrival is unregistered.\nISSUING FORTH · station 0 of 24 · width 0.1200 · center 2.87, 1.5, -3.14 · direction -0.800962, 0.040727, 0.597328 · transverse 0.597824, 0, 0.801627 · UP 0.032648, 0.99917, -0.024348 · ordered section 2.832172, 1.44005, -3.186637 through 2.903911, 1.44005, -3.090442 through 2.907828, 1.55995, -3.093363 through 2.836089, 1.55995, -3.189558. Sampled extent 2.473740, chord 2.337076. center inside at UV 0.222168, 0.410182 · signed incidence 0.071531. Sampled edge margin 0.099654 EX-TENT. \nRETURNING · station 0 of 24 · width 0.1600 · center 3.2, 1.56, -3 · direction 0, 0, -1 · transverse -1, 0, 0 · UP 0, 1, 0 · ordered section 3.28, 1.5, -3 through 3.12, 1.5, -3 through 3.12, 1.62, -3 through 3.28, 1.62, -3. Sampled extent 1.161166, chord 0.990000. center inside at UV 0.722222, 0.46875 · signed incidence -0.030066. Sampled edge margin 0.170000 EX-TENT. \nRegistered Mouth → Slate comparison center inside at UV 0.5, 0.5 · signed incidence 1.922000 · CardThreshold.source/0 · c-mouth-to-slate. Historical placed cap margin -0.840109401 EX-TENT · Bill Green XXVI · CR-163 · Native cap → Cage exit. Those trials retain their own sources.\nVoicing against registered Seat-back depth faces · front center inside at UV 0.5, 0.829437 · signed incidence -0.635000 · rear center inside at UV 0.5, 0.8745 · signed incidence -0.635000. These are finite stock face tests.\nHistorical CENTER/+UP Cage control center outside at UV 3.324615, 4.334152 · signed incidence 0.829652. Ribbon 0.040, opening 0.015, shortage 0.025 in its own comparison. Occupied cap, Loading extent and support remain unregistered.\nReciprocal charts sign the same surface. The two taper directions stand without powered rotation.\nThe Hourglass supplies the narrowing comparison, the bow-tie its opposite widening, the transverse Bar its signed section, and the Spiraling Elevator and globular JANUSITE their curvature references. The Ribbonating passage supplies finite face comparisons. A common mount, stock passage or material operation requires its own evidence. Slit width 0.90 and height 0.64 are PRETEND parameters. Slate source twentieth-c-relationings.json#/paths/c-slate.",
+      "reservation": "The other 30 addresses remain in the ordered reservation before, during and after this Regarding. 1 computational placement in this phase. Measured Stringing supply and gathering, CO-BOBBINING Chaining and tether, and BOBBINGING buoyancy remain unregistered throughout the passage. Reciprocal debit 0. The ordered list accounts for all 31 separately from what the opening shows.",
+      "checkedOwner": {
+        "turn": 1,
+        "retainedCount": 31
+      },
+      "noGuard": true,
+      "exactReturn": true,
+      "exactReload": true
+    }
+  },
+  "sealed_particular_regarding": {
+    "build": "145c5d81d9ade6d46987c4893b3da9cc84d216b0",
+    "B": {
+      "first": "B",
+      "filedA": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "filedB": {
+        "center": [
+          3,
+          1.63,
+          -3
+        ],
+        "yaw": 0.3217505543966422,
+        "elevation": 0.7985647826693716,
+        "range": 6.79830125840272,
+        "zoom": 1,
+        "eye": [
+          4.5,
+          6.5,
+          1.5
+        ]
+      },
+      "modified": {
+        "center": [
+          3,
+          1.63,
+          -3
+        ],
+        "yaw": 0.7337627056871069,
+        "elevation": 1.004570858314604,
+        "range": 6.79830125840272,
+        "zoom": 1,
+        "eye": [
+          5.442249651489908,
+          7.367302829992648,
+          -0.2915552660695142
+        ]
+      },
+      "retainedFirst": {
+        "center": [
+          3,
+          1.63,
+          -3
+        ],
+        "yaw": 0.7337627056871069,
+        "elevation": 1.004570858314604,
+        "range": 6.79830125840272,
+        "zoom": 1,
+        "eye": [
+          5.442249651489908,
+          7.367302829992648,
+          -0.2915552660695142
+        ]
+      },
+      "changedFirst": {
+        "center": [
+          3,
+          1.63,
+          -3
+        ],
+        "yaw": 0.09857730578097379,
+        "elevation": 1.1247410691076563,
+        "range": 6.79830125840272,
+        "zoom": 1.2,
+        "eye": [
+          3.2886450293346194,
+          7.76312771896265,
+          -0.08138244541488149
+        ]
+      },
+      "changedSecond": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.770782821561037,
+        "elevation": 0.27399392435476766,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -8.135396304611136,
+          9.097394135520224,
+          10.51024277687592
+        ]
+      },
+      "during": {
+        "center": [
+          3,
+          1.63,
+          -3
+        ],
+        "yaw": -0.3134348455094909,
+        "elevation": 1.3307471447528887,
+        "range": 6.79830125840272,
+        "zoom": 1.2,
+        "eye": [
+          2.5016498954878443,
+          8.233368691880166,
+          -1.462447044024315
+        ]
+      },
+      "reset": {
+        "center": [
+          3,
+          1.63,
+          -3
+        ],
+        "yaw": 0.3217505543966422,
+        "elevation": 0.7985647826693716,
+        "range": 6.79830125840272,
+        "zoom": 1,
+        "eye": [
+          4.5,
+          6.5,
+          1.5
+        ]
+      },
+      "pivotReadback": "View B. Signed yaw axis 0.000000, 0.000000, -1.000000. Signed elevation axis -0.935764, 0.352627, 0.000000.\nCurrent camera · Eye 6.288645, 4.938618, -7.363128 · Eye travel 0.000000 · target 6.000000, 2.020000, -1.230000 · direction -0.042458, -0.429316, 0.902156 · yaw 0.098577 rad · elevation 1.124741 rad · range 6.798301 · zoom 1.200000.\nOrbit about fixed target · Eye 6.841776, 4.253817, -7.595405 · Eye travel 0.910416 · target 6.000000, 2.020000, -1.230000 · direction -0.123822, -0.328585, 0.936323 · yaw 0.360377 rad · elevation 1.212008 rad · range 6.798301 · zoom 1.200000.\nLook from fixed Eye · Eye 6.288645, 4.938618, -7.363128 · Eye travel 0.000000 · target 5.446869, 2.704801, -0.997723 · direction -0.123822, -0.328585, 0.936323 · yaw 0.360377 rad · elevation 1.212008 rad · range 6.798301 · zoom 1.200000.\nOrbital OAG PRETENDING · signed reference 6.000000, 2.020000, -1.230000 · East / North / UP 1.000000, 0.000000, 0.000000 / 0.000000, -1.000000, 0.000000 / 0.000000, 0.000000, -1.000000 · target 7.280330, 3.980000, -2.000000. Invariant 1.50 · apparent 1.25 / 1.50 / 1.75 EX-TENTS. Displaced reference 6.250000, 2.020000, -1.230000 · reference travel 0.250000 · fixed-origin inverse residual 0.250000.\nEmbodied Sacral PRETENDING · pivot 6.000000, 1.845000, -0.700000 · signed axis 0.000000, 0.000000, 1.000000 · Eye 6.000000, 2.020000, -1.230000 toward 5.963615, 2.016176, -1.230000 · direction after rotation -0.207912, 0.978148, 0.000000 · Eye travel 0.036584962. Seat 6.000000, 2.020000, -0.600000 and Light 6.000000, 4.020000, -3.230000 stay fixed at 12°. EmbodiedRegarding.read/4 · nearPlane · detached Sacral PRETENDING.",
+      "beforeHome": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": 0.053241481019892456,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          5.38924401242252,
+          12.699398604151499,
+          14.186305548956195
+        ]
+      },
+      "globalHome": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "exactReturn": true,
+      "lateReplyIgnored": true,
+      "freshReloadUsesEntry": true,
+      "disconnectUsesEntry": true,
+      "ordinaryStateUnchanged": true
+    },
+    "A": {
+      "first": "A",
+      "filedA": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "filedB": {
+        "center": [
+          3,
+          1.63,
+          -3
+        ],
+        "yaw": 0.3217505543966422,
+        "elevation": 0.7985647826693716,
+        "range": 6.79830125840272,
+        "zoom": 1,
+        "eye": [
+          4.5,
+          6.5,
+          1.5
+        ]
+      },
+      "modified": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": 0.2695478604473864,
+        "elevation": 0.7941592653589793,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          8.016134925076347,
+          17.43728860030744,
+          10.227103131560408
+        ]
+      },
+      "retainedFirst": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": 0.2695478604473864,
+        "elevation": 0.7941592653589793,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          8.016134925076347,
+          17.43728860030744,
+          10.227103131560408
+        ]
+      },
+      "changedFirst": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.960909262208616,
+        "elevation": 1.0428686837681713,
+        "range": 18.83887161856221,
+        "zoom": 1.2,
+        "eye": [
+          -3.2790511145560695,
+          20.27401317542363,
+          2.9356179762682775
+        ]
+      },
+      "changedSecond": {
+        "center": [
+          3,
+          1.63,
+          -3
+        ],
+        "yaw": -0.30656797632131644,
+        "elevation": 0.4844055173103923,
+        "range": 6.79830125840272,
+        "zoom": 1,
+        "eye": [
+          1.18438961457972,
+          4.795848927470987,
+          2.7356655670274943
+        ]
+      },
+      "during": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -1.5892277929265748,
+        "elevation": 1.3570279491271506,
+        "range": 18.83887161856221,
+        "zoom": 1.2,
+        "eye": [
+          0.5041252366576949,
+          22.410069071302043,
+          -2.5736581715813007
+        ]
+      },
+      "reset": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "pivotReadback": "View A. Signed yaw axis 0.000000, 1.000000, 0.000000. Signed elevation axis -0.765415, 0.000000, -0.643537.\nCurrent camera · Eye -3.279051, 20.274013, 2.935618 · Eye travel 0.000000 · target 4.500000, 4.000000, -2.500000 · direction 0.412926, -0.863853, -0.288532 · yaw -0.960909 rad · elevation 1.042869 rad · range 18.838872 · zoom 1.200000.\nOrbit about fixed target · Eye -0.671130, 21.039191, 3.650485 · Eye travel 2.810300 · target 4.500000, 4.000000, -2.500000 · direction 0.274493, -0.904470, -0.326478 · yaw -0.699110 rad · elevation 1.130135 rad · range 18.838872 · zoom 1.200000.\nLook from fixed Eye · Eye -3.279051, 20.274013, 2.935618 · Eye travel 0.000000 · target 1.892079, 3.234822, -3.214867 · direction 0.274493, -0.904470, -0.326478 · yaw -0.699110 rad · elevation 1.130135 rad · range 18.838872 · zoom 1.200000.\nOrbital OAG PRETENDING · signed reference 3.000000, 1.630000, -3.000000 · East / North / UP 1.000000, 0.000000, 0.000000 / 0.000000, 0.000000, -1.000000 / 0.000000, 1.000000, 0.000000 · target 4.280330, 2.400000, -1.040000. Invariant 1.50 · apparent 1.25 / 1.50 / 1.75 EX-TENTS. Displaced reference 3.250000, 1.630000, -3.000000 · reference travel 0.250000 · fixed-origin inverse residual 0.250000.\nEmbodied Sacral PRETENDING · pivot 3.000000, 1.100000, -3.175000 · signed axis 0.000000, -1.000000, 0.000000 · Eye 3.000000, 1.630000, -3.000000 toward 2.963615, 1.630000, -3.003824 · direction after rotation -0.207912, 0.000000, 0.978148 · Eye travel 0.036584962. Seat 3.000000, 1.000000, -3.000000 and Light 3.000000, 3.630000, -1.000000 stay fixed at 12°. EmbodiedRegarding.read/4 · nearPlane · detached Sacral PRETENDING.",
+      "beforeHome": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": 0.2695478604473864,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          8.949795919696761,
+          12.699398604151499,
+          13.606609328465307
+        ]
+      },
+      "globalHome": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "exactReturn": true,
+      "lateReplyIgnored": true,
+      "freshReloadUsesEntry": true,
+      "disconnectUsesEntry": true,
+      "ordinaryStateUnchanged": true
+    }
+  }
+}
