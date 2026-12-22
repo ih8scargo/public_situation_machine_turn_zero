@@ -1733,3 +1733,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-173 · Two Leaves at SIX and Layering ZERO
 
 [Public Human furnishing and Re-Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7968672113) · [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/48c1548e6d49d707bfbab1ab65c24c8f132386d0/docs/correspondencing/cr173-replatings-two-leaves-at-six-through-five-four-layering-zero-2026-12-22.md) · [Five continued Round ONE Platings](../../architecture/inspectioning/one-working-machine/round-one/cr173-layering-zero.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-layering-zero/return.json). Six signed depth separations, the marked residual, three independent PRETEND Key holds and the sixteen-square U13 layout carry. Actual radius and mounting, occupied passage and loaded CATCH remain held.
+
+## Bill Green XXV · Round ONE · Loaded at Rest, Scoop and Sail Cloth
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-loaded-rest-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-loaded-rest/entry.json). Reciprocal geometry and separately held readiness through the Bill Archway.
