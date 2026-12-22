@@ -1,0 +1,4916 @@
+{
+  "build": "2460c05df4794653f2e67b163b5bcc60ed436119",
+  "seal": "fc6b0668b5fbfab1a32c0211d13a00d99fc1395f",
+  "successor_at_readback": {
+    "branch": "codex/gobbs-atlas-native-fitment",
+    "commit": "8c7044eed89b5b2c823fa42158cf90100daa0ed3",
+    "has_executable_increment": false
+  },
+  "ordinary_retained": {
+    "build": "2460c05df4794653f2e67b163b5bcc60ed436119",
+    "results": [
+      {
+        "count": 17,
+        "first": "B",
+        "exactReturn": true,
+        "receiptUnchangedOnReload": true,
+        "pickerAfterReload": 1,
+        "views": {
+          "B": {
+            "seen": {
+              "1": {
+                "row": {
+                  "position": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "address": 1,
+                  "identity": "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+                  "glyph": "B",
+                  "predecessor": null,
+                  "successor": 2,
+                  "authored_head": true,
+                  "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart B · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence binds the filed computational Head at 7.275128, 2.072957, -0.095552 · twentieth-c-relationings.json#/paths/c-cage/0. Transverse Letter orientation is unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart B · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": true
+              },
+              "2": {
+                "row": {
+                  "position": null,
+                  "address": 2,
+                  "identity": "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+                  "glyph": " ",
+                  "predecessor": 1,
+                  "successor": 3,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart B · address 2 · Letter \" \" · occurrence e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart B · address 2 · Letter \" \" · occurrence e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              },
+              "15": {
+                "row": {
+                  "position": null,
+                  "address": 15,
+                  "identity": "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+                  "glyph": "e",
+                  "predecessor": 14,
+                  "successor": 16,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart B · address 15 · Letter \"e\" · occurrence 974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart B · address 15 · Letter \"e\" · occurrence 974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              },
+              "17": {
+                "row": {
+                  "position": null,
+                  "address": 17,
+                  "identity": "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0",
+                  "glyph": "B",
+                  "predecessor": 16,
+                  "successor": null,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart B · address 17 · Letter \"B\" · occurrence ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart B · address 17 · Letter \"B\" · occurrence ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              }
+            },
+            "scope": {
+              "chart": "B",
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+              },
+              "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+              "turn": 1,
+              "order": [
+                {
+                  "position": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "address": 1,
+                  "identity": "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+                  "glyph": "B",
+                  "predecessor": null,
+                  "successor": 2,
+                  "authored_head": true,
+                  "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 2,
+                  "identity": "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+                  "glyph": " ",
+                  "predecessor": 1,
+                  "successor": 3,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 3,
+                  "identity": "69277879f45b8b2be50871e421509df8e58319c151bcc0546df0e7e82b9b5ec6",
+                  "glyph": "d",
+                  "predecessor": 2,
+                  "successor": 4,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 4,
+                  "identity": "1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde",
+                  "glyph": "i",
+                  "predecessor": 3,
+                  "successor": 5,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 5,
+                  "identity": "81c398f82a43f45b97ce473a462f63e5b9be9aeacb5c90cc57df9b216aa955c6",
+                  "glyph": "s",
+                  "predecessor": 4,
+                  "successor": 6,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 6,
+                  "identity": "033641c7d4ff811e3427a667a512f47b4cf7d73ce50a490af420586c45e4fc90",
+                  "glyph": "t",
+                  "predecessor": 5,
+                  "successor": 7,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 7,
+                  "identity": "b822922bc5d2de3ad38b62130fa00f469e1e710c1f2d16bcd39135edc957401b",
+                  "glyph": "i",
+                  "predecessor": 6,
+                  "successor": 8,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 8,
+                  "identity": "8f4ec3947f2cd95b56404fc1e3f4d3233b0b283d0d92e4c85917e53c55f9d030",
+                  "glyph": "n",
+                  "predecessor": 7,
+                  "successor": 9,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 9,
+                  "identity": "a3d70d8fbb599c7e7587cbbe24f7b787cb07a3729ce35154581ee4f2fb7e33df",
+                  "glyph": "c",
+                  "predecessor": 8,
+                  "successor": 10,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 10,
+                  "identity": "9c16d8084f53b1d99543e95dfbe32e9f2c6401f9576fd948462e9f0e9d480808",
+                  "glyph": "t",
+                  "predecessor": 9,
+                  "successor": 11,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 11,
+                  "identity": "d2a21eecb5e4c6f0cf10318a479008cf1434cbf80a472da8f8106967e86a4ad9",
+                  "glyph": " ",
+                  "predecessor": 10,
+                  "successor": 12,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 12,
+                  "identity": "2bf548683e11623c772f52713b734b64625a0c848138d040ff33f2c6ee420079",
+                  "glyph": "F",
+                  "predecessor": 11,
+                  "successor": 13,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 13,
+                  "identity": "d6e262db8a474c27203322754b0d7c979f67d7018b215e74fc41f4886e3d09ff",
+                  "glyph": "i",
+                  "predecessor": 12,
+                  "successor": 14,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 14,
+                  "identity": "db6bf5782280b44885613396d729f133bad79a0abc13f74430d0c507415e529c",
+                  "glyph": "l",
+                  "predecessor": 13,
+                  "successor": 15,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 15,
+                  "identity": "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+                  "glyph": "e",
+                  "predecessor": 14,
+                  "successor": 16,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 16,
+                  "identity": "80d304fc4da50e93f0eddaf52f1f6f7ee4c67c3e10c58773c8242d5b9e8c5013",
+                  "glyph": " ",
+                  "predecessor": 15,
+                  "successor": 17,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 17,
+                  "identity": "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0",
+                  "glyph": "B",
+                  "predecessor": 16,
+                  "successor": null,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                }
+              ],
+              "adjacencies": 16,
+              "source_face": "A",
+              "head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "direction": [
+                  0.47089314768550494,
+                  0.7665115911219278,
+                  -0.4367145797183427
+                ],
+                "point": [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "tail": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "receiver": {
+                "pivot": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "toward": [
+                  -0.20274205695560443,
+                  -0.9792321779544473,
+                  0
+                ],
+                "corners": [
+                  [
+                    8.903845430046717,
+                    6.022578160019765,
+                    0.77
+                  ],
+                  [
+                    8.0928772022243,
+                    2.1056494482019756,
+                    0.77
+                  ],
+                  [
+                    8.0928772022243,
+                    2.1056494482019756,
+                    -3.23
+                  ],
+                  [
+                    8.903845430046717,
+                    6.022578160019765,
+                    -3.23
+                  ]
+                ]
+              },
+              "road": {
+                "developed": 3.592112571238583,
+                "end_chord": 3.318600685547896,
+                "excess": 0.2735118856906871
+              },
+              "debit": 0,
+              "stringing": {
+                "appointment": {
+                  "appointment": "rooming:pretend/01/pocketing/02",
+                  "extent": 1.5,
+                  "occasion": "newly appointed Pocketing",
+                  "scope": "Human apparatus · taking on, reserving and holding extent"
+                },
+                "road": {
+                  "chord": 3.318600685547896,
+                  "developed": 3.592112571238583,
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                },
+                "returned": null,
+                "issued": null,
+                "gathered": null,
+                "opening_supply": null,
+                "paid_out": null,
+                "released": null,
+                "remaining_supply": null,
+                "secured": null
+              },
+              "chaining": {
+                "used": null,
+                "source": "Globular reservations FOR Projectioning",
+                "returned": null,
+                "reservation": {
+                  "disposition": "retained computational reservation",
+                  "road": {
+                    "developed": 3.592112571238583,
+                    "identity": "ribbon-source-25",
+                    "interval": [
+                      0,
+                      0.44901407140482286
+                    ],
+                    "receivingAddress": [
+                      "rooming:pretend/01/pocketing/02",
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                  }
+                },
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              },
+              "cage": {
+                "relation": "Bobbining stands FROM WITHIN the CUBICAL Letter Cage THROUGHBY the Slate.",
+                "aperture": {
+                  "normal": [
+                    0.4324782882571317,
+                    -0.3530435006180672,
+                    -0.8296522264524588
+                  ],
+                  "depth": 2.493766254378392,
+                  "width": 0.29999999999999977,
+                  "source": "twentieth-c-relationings.json#/paths/c-cage",
+                  "basis": [
+                    [
+                      -0.6323764899122614,
+                      -0.7746612001425189,
+                      0
+                    ],
+                    [
+                      -0.6426993894445756,
+                      0.5246525628118973,
+                      -0.5582805595240425
+                    ],
+                    [
+                      0.4324782882571317,
+                      -0.3530435006180672,
+                      -0.8296522264524588
+                    ]
+                  ],
+                  "center": [
+                    7.27512825676143,
+                    2.07295652509271,
+                    -0.09555216603213146
+                  ],
+                  "corners": [
+                    [
+                      7.466389638664956,
+                      2.110457820692303,
+                      -0.011810082103524966
+                    ],
+                    [
+                      7.276676691691278,
+                      1.8780594606495473,
+                      -0.011810082103524966
+                    ],
+                    [
+                      7.083866874857905,
+                      2.0354552294931167,
+                      -0.17929424996073795
+                    ],
+                    [
+                      7.273579821831583,
+                      2.2678535895358722,
+                      -0.17929424996073795
+                    ]
+                  ],
+                  "height": 0.30000000000000043,
+                  "eye_cut": {
+                    "signed": -0.3530435006180672,
+                    "parameter": 1.1568768203844546,
+                    "point": [
+                      6,
+                      3.176876820384454,
+                      -1.23
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.3373230346211588,
+                      7.2734631188246475
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": -0.6826795835732419,
+                    "parameter": 1.9945598592448965,
+                    "point": [
+                      5.359672738738677,
+                      5.831118994465968,
+                      -2.693252369841119
+                    ],
+                    "inside": false,
+                    "uv": [
+                      -5.166712039283204,
+                      16.010123954066096
+                    ]
+                  }
+                },
+                "slate": {
+                  "normal": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "depth": 3.9849999999999994,
+                  "width": 1.8000000000000007,
+                  "source": "twentieth-c-relationings.json#/paths/c-slate",
+                  "basis": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      -1
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  "center": [
+                    6,
+                    3.9849999999999994,
+                    -2
+                  ],
+                  "corners": [
+                    [
+                      5.1,
+                      3.9849999999999994,
+                      -1.25
+                    ],
+                    [
+                      6.9,
+                      3.9849999999999994,
+                      -1.25
+                    ],
+                    [
+                      6.9,
+                      3.9849999999999994,
+                      -2.75
+                    ],
+                    [
+                      5.1,
+                      3.9849999999999994,
+                      -2.75
+                    ]
+                  ],
+                  "height": 1.5,
+                  "eye_cut": {
+                    "signed": 1,
+                    "parameter": 1.9649999999999999,
+                    "point": [
+                      6,
+                      3.9849999999999994,
+                      -1.23
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5,
+                      -0.013333333333333345
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": 0.9080294011088865,
+                    "parameter": -0.03854500741634368,
+                    "point": [
+                      6.0123743686707645,
+                      3.9849999999999994,
+                      -3.2403726851261365
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5068746492615358,
+                      1.3269151234174243
+                    ]
+                  }
+                },
+                "upright": [
+                  0,
+                  0,
+                  -1
+                ],
+                "clearance": {
+                  "open_axial": 0.015,
+                  "full_edge_excess": 0.025,
+                  "ribbon_thickness": 0.04
+                },
+                "body_relative_screen": [
+                  0,
+                  1.4,
+                  2
+                ],
+                "center_reverse_trial": {
+                  "slate": null,
+                  "screen": null,
+                  "cage": {
+                    "signed": -0.8296522264524588,
+                    "parameter": -1.1377119913257645,
+                    "point": [
+                      6,
+                      2.0199999999999996,
+                      -0.7377119913257646
+                    ],
+                    "inside": false,
+                    "uv": [
+                      3.324614988274771,
+                      4.334152406817945
+                    ]
+                  }
+                },
+                "center_upright_trial": {
+                  "slate": null,
+                  "screen": null,
+                  "cage": {
+                    "signed": 0.8296522264524588,
+                    "parameter": 1.1377119913257645,
+                    "point": [
+                      6,
+                      2.0199999999999996,
+                      -0.7377119913257646
+                    ],
+                    "inside": false,
+                    "uv": [
+                      3.324614988274771,
+                      4.334152406817945
+                    ]
+                  }
+                },
+                "machine_center": [
+                  6,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "mounted_entry_exit": null,
+                "prepared_table": [
+                  6.750766050324938,
+                  5.002295146952696,
+                  -0.625
+                ],
+                "screen_reference": {
+                  "normal": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "depth": -4.02,
+                  "width": 4,
+                  "source": "ProjectioningManifold.reliable/0#/monitor",
+                  "basis": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      -1,
+                      0
+                    ]
+                  ],
+                  "center": [
+                    6,
+                    4.02,
+                    0
+                  ],
+                  "corners": [
+                    [
+                      4,
+                      4.02,
+                      -2
+                    ],
+                    [
+                      8,
+                      4.02,
+                      -2
+                    ],
+                    [
+                      8,
+                      4.02,
+                      2
+                    ],
+                    [
+                      4,
+                      4.02,
+                      2
+                    ]
+                  ],
+                  "height": 4,
+                  "eye_cut": {
+                    "signed": -1,
+                    "parameter": 2,
+                    "point": [
+                      6,
+                      4.02,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.1925
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": -0.9080294011088865,
+                    "parameter": 0,
+                    "point": [
+                      6,
+                      4.02,
+                      -3.23
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5,
+                      -0.3075
+                    ]
+                  }
+                }
+              },
+              "wall": {
+                "center_delta": [
+                  0,
+                  -0.35219805153394645,
+                  1.2181980515339466
+                ],
+                "normal_alignment": 0.7071067811865471,
+                "supported_transform": null
+              },
+              "machine_light": null,
+              "human_directed_light": "withdrawn",
+              "seat": {
+                "eye": [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ],
+                "seat": [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "ninth": [
+                  4.97,
+                  4.02,
+                  -3.5100000000000002
+                ]
+              },
+              "letter": {
+                "id": "inscription-letter-18",
+                "glyph": "N",
+                "hand": 1.0000000000000004,
+                "roll": null
+              },
+              "captured_holdings": false
+            }
+          },
+          "A": {
+            "seen": {
+              "1": {
+                "row": {
+                  "position": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "address": 1,
+                  "identity": "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+                  "glyph": "B",
+                  "predecessor": null,
+                  "successor": 2,
+                  "authored_head": true,
+                  "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart A · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence binds the filed computational Head at 4.275128, 0.495552, -2.947043 · twentieth-c-relationings.json#/paths/c-cage/0. Transverse Letter orientation is unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart A · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": true
+              },
+              "2": {
+                "row": {
+                  "position": null,
+                  "address": 2,
+                  "identity": "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+                  "glyph": " ",
+                  "predecessor": 1,
+                  "successor": 3,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart A · address 2 · Letter \" \" · occurrence e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart A · address 2 · Letter \" \" · occurrence e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              },
+              "15": {
+                "row": {
+                  "position": null,
+                  "address": 15,
+                  "identity": "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+                  "glyph": "e",
+                  "predecessor": 14,
+                  "successor": 16,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart A · address 15 · Letter \"e\" · occurrence 974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart A · address 15 · Letter \"e\" · occurrence 974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              },
+              "17": {
+                "row": {
+                  "position": null,
+                  "address": 17,
+                  "identity": "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0",
+                  "glyph": "B",
+                  "predecessor": 16,
+                  "successor": null,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart A · address 17 · Letter \"B\" · occurrence ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart A · address 17 · Letter \"B\" · occurrence ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              }
+            },
+            "scope": {
+              "chart": "A",
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+              },
+              "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+              "turn": 1,
+              "order": [
+                {
+                  "position": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "address": 1,
+                  "identity": "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+                  "glyph": "B",
+                  "predecessor": null,
+                  "successor": 2,
+                  "authored_head": true,
+                  "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 2,
+                  "identity": "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+                  "glyph": " ",
+                  "predecessor": 1,
+                  "successor": 3,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 3,
+                  "identity": "69277879f45b8b2be50871e421509df8e58319c151bcc0546df0e7e82b9b5ec6",
+                  "glyph": "d",
+                  "predecessor": 2,
+                  "successor": 4,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 4,
+                  "identity": "1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde",
+                  "glyph": "i",
+                  "predecessor": 3,
+                  "successor": 5,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 5,
+                  "identity": "81c398f82a43f45b97ce473a462f63e5b9be9aeacb5c90cc57df9b216aa955c6",
+                  "glyph": "s",
+                  "predecessor": 4,
+                  "successor": 6,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 6,
+                  "identity": "033641c7d4ff811e3427a667a512f47b4cf7d73ce50a490af420586c45e4fc90",
+                  "glyph": "t",
+                  "predecessor": 5,
+                  "successor": 7,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 7,
+                  "identity": "b822922bc5d2de3ad38b62130fa00f469e1e710c1f2d16bcd39135edc957401b",
+                  "glyph": "i",
+                  "predecessor": 6,
+                  "successor": 8,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 8,
+                  "identity": "8f4ec3947f2cd95b56404fc1e3f4d3233b0b283d0d92e4c85917e53c55f9d030",
+                  "glyph": "n",
+                  "predecessor": 7,
+                  "successor": 9,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 9,
+                  "identity": "a3d70d8fbb599c7e7587cbbe24f7b787cb07a3729ce35154581ee4f2fb7e33df",
+                  "glyph": "c",
+                  "predecessor": 8,
+                  "successor": 10,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 10,
+                  "identity": "9c16d8084f53b1d99543e95dfbe32e9f2c6401f9576fd948462e9f0e9d480808",
+                  "glyph": "t",
+                  "predecessor": 9,
+                  "successor": 11,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 11,
+                  "identity": "d2a21eecb5e4c6f0cf10318a479008cf1434cbf80a472da8f8106967e86a4ad9",
+                  "glyph": " ",
+                  "predecessor": 10,
+                  "successor": 12,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 12,
+                  "identity": "2bf548683e11623c772f52713b734b64625a0c848138d040ff33f2c6ee420079",
+                  "glyph": "F",
+                  "predecessor": 11,
+                  "successor": 13,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 13,
+                  "identity": "d6e262db8a474c27203322754b0d7c979f67d7018b215e74fc41f4886e3d09ff",
+                  "glyph": "i",
+                  "predecessor": 12,
+                  "successor": 14,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 14,
+                  "identity": "db6bf5782280b44885613396d729f133bad79a0abc13f74430d0c507415e529c",
+                  "glyph": "l",
+                  "predecessor": 13,
+                  "successor": 15,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 15,
+                  "identity": "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+                  "glyph": "e",
+                  "predecessor": 14,
+                  "successor": 16,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 16,
+                  "identity": "80d304fc4da50e93f0eddaf52f1f6f7ee4c67c3e10c58773c8242d5b9e8c5013",
+                  "glyph": " ",
+                  "predecessor": 15,
+                  "successor": 17,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 17,
+                  "identity": "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0",
+                  "glyph": "B",
+                  "predecessor": 16,
+                  "successor": null,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                }
+              ],
+              "adjacencies": 16,
+              "source_face": "A",
+              "head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "direction": [
+                  0.47089314768550505,
+                  0.43671457971834265,
+                  0.7665115911219273
+                ],
+                "point": [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "tail": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "receiver": {
+                "pivot": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "toward": [
+                  -0.20274205695560443,
+                  0,
+                  -0.9792321779544473
+                ],
+                "corners": [
+                  [
+                    5.903845430046717,
+                    -0.3700000000000001,
+                    1.0025781600197652
+                  ],
+                  [
+                    5.092877202224299,
+                    -0.3700000000000001,
+                    -2.914350551798024
+                  ],
+                  [
+                    5.092877202224299,
+                    3.63,
+                    -2.914350551798024
+                  ],
+                  [
+                    5.903845430046717,
+                    3.63,
+                    1.0025781600197652
+                  ]
+                ]
+              },
+              "road": {
+                "developed": 3.592112571238583,
+                "end_chord": 3.318600685547896,
+                "excess": 0.2735118856906871
+              },
+              "debit": 0,
+              "stringing": {
+                "appointment": {
+                  "appointment": "rooming:pretend/01/pocketing/02",
+                  "extent": 1.5,
+                  "occasion": "newly appointed Pocketing",
+                  "scope": "Human apparatus · taking on, reserving and holding extent"
+                },
+                "road": {
+                  "chord": 3.318600685547896,
+                  "developed": 3.592112571238583,
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                },
+                "returned": null,
+                "issued": null,
+                "gathered": null,
+                "opening_supply": null,
+                "paid_out": null,
+                "released": null,
+                "remaining_supply": null,
+                "secured": null
+              },
+              "chaining": {
+                "used": null,
+                "source": "Globular reservations FOR Projectioning",
+                "returned": null,
+                "reservation": {
+                  "disposition": "retained computational reservation",
+                  "road": {
+                    "developed": 3.592112571238583,
+                    "identity": "ribbon-source-25",
+                    "interval": [
+                      0,
+                      0.44901407140482286
+                    ],
+                    "receivingAddress": [
+                      "rooming:pretend/01/pocketing/02",
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                  }
+                },
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              },
+              "cage": {
+                "relation": "Bobbining stands FROM WITHIN the CUBICAL Letter Cage THROUGHBY the Slate.",
+                "aperture": {
+                  "normal": [
+                    0.43247828825713147,
+                    0.829652226452459,
+                    -0.35304350061806705
+                  ],
+                  "depth": 3.3004706532906765,
+                  "width": 0.29999999999999977,
+                  "source": "twentieth-c-relationings.json#/paths/c-cage",
+                  "basis": [
+                    [
+                      -0.6323764899122614,
+                      0,
+                      -0.7746612001425189
+                    ],
+                    [
+                      -0.6426993894445757,
+                      0.5582805595240422,
+                      0.5246525628118974
+                    ],
+                    [
+                      0.43247828825713147,
+                      0.829652226452459,
+                      -0.35304350061806705
+                    ]
+                  ],
+                  "center": [
+                    4.27512825676143,
+                    0.4955521660321313,
+                    -2.94704347490729
+                  ],
+                  "corners": [
+                    [
+                      4.466389638664956,
+                      0.4118100821035249,
+                      -2.9095421793076968
+                    ],
+                    [
+                      4.276676691691278,
+                      0.4118100821035249,
+                      -3.1419405393504523
+                    ],
+                    [
+                      4.083866874857905,
+                      0.5792942499607378,
+                      -2.984544770506883
+                    ],
+                    [
+                      4.273579821831583,
+                      0.5792942499607378,
+                      -2.7521464104641273
+                    ]
+                  ],
+                  "height": 0.3000000000000004,
+                  "eye_cut": {
+                    "signed": -0.35304350061806705,
+                    "parameter": 1.156876820384456,
+                    "point": [
+                      3,
+                      1.63,
+                      -1.843123179615544
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.3373230346211554,
+                      7.273463118824651
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": -0.6826795835732418,
+                    "parameter": 1.9945598592448988,
+                    "point": [
+                      2.3596727387386767,
+                      3.093252369841118,
+                      0.8111189944659705
+                    ],
+                    "inside": false,
+                    "uv": [
+                      -5.166712039283208,
+                      16.010123954066103
+                    ]
+                  }
+                },
+                "slate": {
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "depth": -1.035,
+                  "width": 1.7999999999999998,
+                  "source": "twentieth-c-relationings.json#/paths/c-slate",
+                  "basis": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ]
+                  ],
+                  "center": [
+                    3,
+                    2.4,
+                    -1.035
+                  ],
+                  "corners": [
+                    [
+                      2.1,
+                      1.65,
+                      -1.035
+                    ],
+                    [
+                      3.9,
+                      1.65,
+                      -1.035
+                    ],
+                    [
+                      3.9,
+                      3.15,
+                      -1.035
+                    ],
+                    [
+                      2.1,
+                      3.15,
+                      -1.035
+                    ]
+                  ],
+                  "height": 1.5,
+                  "eye_cut": {
+                    "signed": 1,
+                    "parameter": 1.965,
+                    "point": [
+                      3,
+                      1.63,
+                      -1.035
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5,
+                      -0.013333333333333345
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": 0.9080294011088865,
+                    "parameter": -0.03854500741634344,
+                    "point": [
+                      3.0123743686707645,
+                      3.6403726851261364,
+                      -1.035
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5068746492615358,
+                      1.3269151234174243
+                    ]
+                  }
+                },
+                "upright": [
+                  0,
+                  1,
+                  0
+                ],
+                "clearance": {
+                  "open_axial": 0.015,
+                  "full_edge_excess": 0.025,
+                  "ribbon_thickness": 0.04
+                },
+                "body_relative_screen": [
+                  0,
+                  1.4,
+                  2
+                ],
+                "center_reverse_trial": {
+                  "slate": null,
+                  "screen": null,
+                  "cage": {
+                    "signed": -0.829652226452459,
+                    "parameter": -1.137711991325764,
+                    "point": [
+                      3,
+                      1.137711991325764,
+                      -3
+                    ],
+                    "inside": false,
+                    "uv": [
+                      3.324614988274771,
+                      4.334152406817945
+                    ]
+                  }
+                },
+                "center_upright_trial": {
+                  "slate": null,
+                  "screen": null,
+                  "cage": {
+                    "signed": 0.829652226452459,
+                    "parameter": 1.137711991325764,
+                    "point": [
+                      3,
+                      1.137711991325764,
+                      -3
+                    ],
+                    "inside": false,
+                    "uv": [
+                      3.324614988274771,
+                      4.334152406817945
+                    ]
+                  }
+                },
+                "machine_center": [
+                  3,
+                  0,
+                  -3
+                ],
+                "mounted_entry_exit": null,
+                "prepared_table": [
+                  3.7507660503249376,
+                  1.025,
+                  -0.017704853047303033
+                ],
+                "screen_reference": {
+                  "normal": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "depth": 1,
+                  "width": 4,
+                  "source": "ProjectioningManifold.reliable/0#/monitor",
+                  "basis": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      -1
+                    ]
+                  ],
+                  "center": [
+                    3,
+                    0.3999999999999999,
+                    -1
+                  ],
+                  "corners": [
+                    [
+                      1,
+                      2.4,
+                      -1
+                    ],
+                    [
+                      5,
+                      2.4,
+                      -1
+                    ],
+                    [
+                      5,
+                      -1.6,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1.6,
+                      -1
+                    ]
+                  ],
+                  "height": 4,
+                  "eye_cut": {
+                    "signed": -1,
+                    "parameter": 2,
+                    "point": [
+                      3,
+                      1.63,
+                      -1
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.1925
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": -0.9080294011088865,
+                    "parameter": 0,
+                    "point": [
+                      3,
+                      3.63,
+                      -1
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5,
+                      -0.3075
+                    ]
+                  }
+                }
+              },
+              "wall": {
+                "center_delta": [
+                  0,
+                  -1.2181980515339466,
+                  -0.35219805153394645
+                ],
+                "normal_alignment": 0.7071067811865474,
+                "supported_transform": null
+              },
+              "machine_light": null,
+              "human_directed_light": "withdrawn",
+              "seat": {
+                "eye": [
+                  3,
+                  1.63,
+                  -3
+                ],
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "ninth": [
+                  1.97,
+                  3.91,
+                  -1
+                ]
+              },
+              "letter": {
+                "id": "inscription-letter-18",
+                "glyph": "N",
+                "hand": 1,
+                "roll": null
+              },
+              "captured_holdings": false
+            }
+          }
+        }
+      },
+      {
+        "count": 31,
+        "first": "B",
+        "exactReturn": true,
+        "receiptUnchangedOnReload": true,
+        "pickerAfterReload": 1,
+        "views": {
+          "B": {
+            "seen": {
+              "1": {
+                "row": {
+                  "position": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "address": 1,
+                  "identity": "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+                  "glyph": "A",
+                  "predecessor": null,
+                  "successor": 2,
+                  "authored_head": true,
+                  "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart B · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence binds the filed computational Head at 7.275128, 2.072957, -0.095552 · twentieth-c-relationings.json#/paths/c-cage/0. Transverse Letter orientation is unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart B · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": true
+              },
+              "2": {
+                "row": {
+                  "position": null,
+                  "address": 2,
+                  "identity": "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+                  "glyph": " ",
+                  "predecessor": 1,
+                  "successor": 3,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart B · address 2 · Letter \" \" · occurrence 9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart B · address 2 · Letter \" \" · occurrence 9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              },
+              "12": {
+                "row": {
+                  "position": null,
+                  "address": 12,
+                  "identity": "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+                  "glyph": "A",
+                  "predecessor": 11,
+                  "successor": 13,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart B · address 12 · Letter \"A\" · occurrence 56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart B · address 12 · Letter \"A\" · occurrence 56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              },
+              "31": {
+                "row": {
+                  "position": null,
+                  "address": 31,
+                  "identity": "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea",
+                  "glyph": "e",
+                  "predecessor": 30,
+                  "successor": null,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart B · address 31 · Letter \"e\" · occurrence 5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart B · address 31 · Letter \"e\" · occurrence 5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              }
+            },
+            "scope": {
+              "chart": "B",
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+              },
+              "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+              "turn": 1,
+              "order": [
+                {
+                  "position": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "address": 1,
+                  "identity": "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+                  "glyph": "A",
+                  "predecessor": null,
+                  "successor": 2,
+                  "authored_head": true,
+                  "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 2,
+                  "identity": "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+                  "glyph": " ",
+                  "predecessor": 1,
+                  "successor": 3,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 3,
+                  "identity": "7577dc3189c8fcf338dc764d32a4e951602d2d55e7d51d5f70235791ec70beb2",
+                  "glyph": "r",
+                  "predecessor": 2,
+                  "successor": 4,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 4,
+                  "identity": "a81cef1f0f9e712a28399ed03f1128a480ca141901201d598f7ae0517a730d7d",
+                  "glyph": "e",
+                  "predecessor": 3,
+                  "successor": 5,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 5,
+                  "identity": "c2e45da824f44fdaffc1454f9c91be8c2ad165e79d46378a10736fd969fcaa03",
+                  "glyph": "p",
+                  "predecessor": 4,
+                  "successor": 6,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 6,
+                  "identity": "e531350a5f846de20cbbc0643f69caa9efbcfe5286ed6109c2c84ab9a85163e4",
+                  "glyph": "e",
+                  "predecessor": 5,
+                  "successor": 7,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 7,
+                  "identity": "c678e12636c125a2e5dd285995f12b6bf57e69d2ec296be827224899f084bbba",
+                  "glyph": "a",
+                  "predecessor": 6,
+                  "successor": 8,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 8,
+                  "identity": "58c51d120a60ed703e5d16fcd9e9482f5efa376c9be478ce165a5fc015e039c7",
+                  "glyph": "t",
+                  "predecessor": 7,
+                  "successor": 9,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 9,
+                  "identity": "f4375a94c3dde5b7c172f6e81a6a24b254e16e7b7ab624b01b33cd7c5d1e6ca1",
+                  "glyph": "e",
+                  "predecessor": 8,
+                  "successor": 10,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 10,
+                  "identity": "81def2f3226b8901d73684a77069fe9c7aba3181347228bf2f1de2e56cb4e006",
+                  "glyph": "d",
+                  "predecessor": 9,
+                  "successor": 11,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 11,
+                  "identity": "21561742eac775c5247a45fc6696d602eb3932ab52015296554ff7bd1caa35c0",
+                  "glyph": " ",
+                  "predecessor": 10,
+                  "successor": 12,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 12,
+                  "identity": "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+                  "glyph": "A",
+                  "predecessor": 11,
+                  "successor": 13,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 13,
+                  "identity": "18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d",
+                  "glyph": " ",
+                  "predecessor": 12,
+                  "successor": 14,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 14,
+                  "identity": "a291a9294b9c23fafb1220056cd86683b88cebb89c59e978b9b2e7c2e992f040",
+                  "glyph": "·",
+                  "predecessor": 13,
+                  "successor": 15,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 15,
+                  "identity": "b119e7d8e8de93d12be9a1ca674b6228a48e00148e468052cc8a95713ac153f6",
+                  "glyph": " ",
+                  "predecessor": 14,
+                  "successor": 16,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 16,
+                  "identity": "6f069d3ec65f94310666ba5b6e070d319aa42a99b7dd7c0b313a6276ea24130d",
+                  "glyph": "s",
+                  "predecessor": 15,
+                  "successor": 17,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 17,
+                  "identity": "85999daacb7320b22ebb79a6783e35853a1cfc1af08cbffde2538017e07c40ca",
+                  "glyph": "a",
+                  "predecessor": 16,
+                  "successor": 18,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 18,
+                  "identity": "95b402caba0227521bfa55b7497ef5405e51887577e2b420357b51ca6db350f0",
+                  "glyph": "m",
+                  "predecessor": 17,
+                  "successor": 19,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 19,
+                  "identity": "6962d49be38887da232a146be83eb7ccfdc4512629df8d6f1932d95089c83f14",
+                  "glyph": "e",
+                  "predecessor": 18,
+                  "successor": 20,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 20,
+                  "identity": "a68be7dd3906e74851321a6186fbc49d11f0a2b87cf6f2729b65f42cdcb8f2dc",
+                  "glyph": " ",
+                  "predecessor": 19,
+                  "successor": 21,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 21,
+                  "identity": "0bc67f61f1b48900cd1ba266d3297431d8481845139efc9413b088e25ce7aa2c",
+                  "glyph": "s",
+                  "predecessor": 20,
+                  "successor": 22,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 22,
+                  "identity": "0173f07e5030bff17790c4c94af3d17b55e32746e13f341741de24ee863d5c47",
+                  "glyph": "i",
+                  "predecessor": 21,
+                  "successor": 23,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 23,
+                  "identity": "7d4af0052b8679d68beaafd550997fcb9d14eb41c1e6ef7d147393633c486ab5",
+                  "glyph": "g",
+                  "predecessor": 22,
+                  "successor": 24,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 24,
+                  "identity": "8c4aa12538a8d10393bdc7072eb1ff917d532e4867926ed3d542737b2e9374a8",
+                  "glyph": "n",
+                  "predecessor": 23,
+                  "successor": 25,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 25,
+                  "identity": "594a427e8f44bc61cab3ee754546a344fb431f95e2c0aacfc8084aa438ecfac2",
+                  "glyph": "e",
+                  "predecessor": 24,
+                  "successor": 26,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 26,
+                  "identity": "93ec23e3a068c481b836444210f28500af1db90945df82e1fcee2206175709b8",
+                  "glyph": "d",
+                  "predecessor": 25,
+                  "successor": 27,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 27,
+                  "identity": "1a4e6a250e7a34ec82e20efcfca7348340c8f785038ceb102eae83c4b3c4999e",
+                  "glyph": " ",
+                  "predecessor": 26,
+                  "successor": 28,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 28,
+                  "identity": "d265355d157da997f1d90da2fec2418bb113e1e376a3175b21a6561c1347e5ad",
+                  "glyph": "F",
+                  "predecessor": 27,
+                  "successor": 29,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 29,
+                  "identity": "04a4f29609488b526fbc48f3629c46e0e6faadf3333e3f62e4560af8b0e1e0df",
+                  "glyph": "i",
+                  "predecessor": 28,
+                  "successor": 30,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 30,
+                  "identity": "5fa1bea6da5af37a3dd578f27e4608baadb19b15d2e19974fb6a0818426e85d4",
+                  "glyph": "l",
+                  "predecessor": 29,
+                  "successor": 31,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 31,
+                  "identity": "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea",
+                  "glyph": "e",
+                  "predecessor": 30,
+                  "successor": null,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                }
+              ],
+              "adjacencies": 30,
+              "source_face": "A",
+              "head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "direction": [
+                  0.47089314768550494,
+                  0.7665115911219278,
+                  -0.4367145797183427
+                ],
+                "point": [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "tail": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "receiver": {
+                "pivot": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "toward": [
+                  -0.20274205695560443,
+                  -0.9792321779544473,
+                  0
+                ],
+                "corners": [
+                  [
+                    8.903845430046717,
+                    6.022578160019765,
+                    0.77
+                  ],
+                  [
+                    8.0928772022243,
+                    2.1056494482019756,
+                    0.77
+                  ],
+                  [
+                    8.0928772022243,
+                    2.1056494482019756,
+                    -3.23
+                  ],
+                  [
+                    8.903845430046717,
+                    6.022578160019765,
+                    -3.23
+                  ]
+                ]
+              },
+              "road": {
+                "developed": 3.592112571238583,
+                "end_chord": 3.318600685547896,
+                "excess": 0.2735118856906871
+              },
+              "debit": 0,
+              "stringing": {
+                "appointment": {
+                  "appointment": "rooming:pretend/01/pocketing/02",
+                  "extent": 1.5,
+                  "occasion": "newly appointed Pocketing",
+                  "scope": "Human apparatus · taking on, reserving and holding extent"
+                },
+                "road": {
+                  "chord": 3.318600685547896,
+                  "developed": 3.592112571238583,
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                },
+                "returned": null,
+                "issued": null,
+                "gathered": null,
+                "opening_supply": null,
+                "paid_out": null,
+                "released": null,
+                "remaining_supply": null,
+                "secured": null
+              },
+              "chaining": {
+                "used": null,
+                "source": "Globular reservations FOR Projectioning",
+                "returned": null,
+                "reservation": {
+                  "disposition": "retained computational reservation",
+                  "road": {
+                    "developed": 3.592112571238583,
+                    "identity": "ribbon-source-25",
+                    "interval": [
+                      0,
+                      0.44901407140482286
+                    ],
+                    "receivingAddress": [
+                      "rooming:pretend/01/pocketing/02",
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                  }
+                },
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              },
+              "cage": {
+                "relation": "Bobbining stands FROM WITHIN the CUBICAL Letter Cage THROUGHBY the Slate.",
+                "aperture": {
+                  "normal": [
+                    0.4324782882571317,
+                    -0.3530435006180672,
+                    -0.8296522264524588
+                  ],
+                  "depth": 2.493766254378392,
+                  "width": 0.29999999999999977,
+                  "source": "twentieth-c-relationings.json#/paths/c-cage",
+                  "basis": [
+                    [
+                      -0.6323764899122614,
+                      -0.7746612001425189,
+                      0
+                    ],
+                    [
+                      -0.6426993894445756,
+                      0.5246525628118973,
+                      -0.5582805595240425
+                    ],
+                    [
+                      0.4324782882571317,
+                      -0.3530435006180672,
+                      -0.8296522264524588
+                    ]
+                  ],
+                  "center": [
+                    7.27512825676143,
+                    2.07295652509271,
+                    -0.09555216603213146
+                  ],
+                  "corners": [
+                    [
+                      7.466389638664956,
+                      2.110457820692303,
+                      -0.011810082103524966
+                    ],
+                    [
+                      7.276676691691278,
+                      1.8780594606495473,
+                      -0.011810082103524966
+                    ],
+                    [
+                      7.083866874857905,
+                      2.0354552294931167,
+                      -0.17929424996073795
+                    ],
+                    [
+                      7.273579821831583,
+                      2.2678535895358722,
+                      -0.17929424996073795
+                    ]
+                  ],
+                  "height": 0.30000000000000043,
+                  "eye_cut": {
+                    "signed": -0.3530435006180672,
+                    "parameter": 1.1568768203844546,
+                    "point": [
+                      6,
+                      3.176876820384454,
+                      -1.23
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.3373230346211588,
+                      7.2734631188246475
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": -0.6826795835732419,
+                    "parameter": 1.9945598592448965,
+                    "point": [
+                      5.359672738738677,
+                      5.831118994465968,
+                      -2.693252369841119
+                    ],
+                    "inside": false,
+                    "uv": [
+                      -5.166712039283204,
+                      16.010123954066096
+                    ]
+                  }
+                },
+                "slate": {
+                  "normal": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "depth": 3.9849999999999994,
+                  "width": 1.8000000000000007,
+                  "source": "twentieth-c-relationings.json#/paths/c-slate",
+                  "basis": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      -1
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ]
+                  ],
+                  "center": [
+                    6,
+                    3.9849999999999994,
+                    -2
+                  ],
+                  "corners": [
+                    [
+                      5.1,
+                      3.9849999999999994,
+                      -1.25
+                    ],
+                    [
+                      6.9,
+                      3.9849999999999994,
+                      -1.25
+                    ],
+                    [
+                      6.9,
+                      3.9849999999999994,
+                      -2.75
+                    ],
+                    [
+                      5.1,
+                      3.9849999999999994,
+                      -2.75
+                    ]
+                  ],
+                  "height": 1.5,
+                  "eye_cut": {
+                    "signed": 1,
+                    "parameter": 1.9649999999999999,
+                    "point": [
+                      6,
+                      3.9849999999999994,
+                      -1.23
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5,
+                      -0.013333333333333345
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": 0.9080294011088865,
+                    "parameter": -0.03854500741634368,
+                    "point": [
+                      6.0123743686707645,
+                      3.9849999999999994,
+                      -3.2403726851261365
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5068746492615358,
+                      1.3269151234174243
+                    ]
+                  }
+                },
+                "upright": [
+                  0,
+                  0,
+                  -1
+                ],
+                "clearance": {
+                  "open_axial": 0.015,
+                  "full_edge_excess": 0.025,
+                  "ribbon_thickness": 0.04
+                },
+                "body_relative_screen": [
+                  0,
+                  1.4,
+                  2
+                ],
+                "center_reverse_trial": {
+                  "slate": null,
+                  "screen": null,
+                  "cage": {
+                    "signed": -0.8296522264524588,
+                    "parameter": -1.1377119913257645,
+                    "point": [
+                      6,
+                      2.0199999999999996,
+                      -0.7377119913257646
+                    ],
+                    "inside": false,
+                    "uv": [
+                      3.324614988274771,
+                      4.334152406817945
+                    ]
+                  }
+                },
+                "center_upright_trial": {
+                  "slate": null,
+                  "screen": null,
+                  "cage": {
+                    "signed": 0.8296522264524588,
+                    "parameter": 1.1377119913257645,
+                    "point": [
+                      6,
+                      2.0199999999999996,
+                      -0.7377119913257646
+                    ],
+                    "inside": false,
+                    "uv": [
+                      3.324614988274771,
+                      4.334152406817945
+                    ]
+                  }
+                },
+                "machine_center": [
+                  6,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "mounted_entry_exit": null,
+                "prepared_table": [
+                  6.750766050324938,
+                  5.002295146952696,
+                  -0.625
+                ],
+                "screen_reference": {
+                  "normal": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "depth": -4.02,
+                  "width": 4,
+                  "source": "ProjectioningManifold.reliable/0#/monitor",
+                  "basis": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      -1,
+                      0
+                    ]
+                  ],
+                  "center": [
+                    6,
+                    4.02,
+                    0
+                  ],
+                  "corners": [
+                    [
+                      4,
+                      4.02,
+                      -2
+                    ],
+                    [
+                      8,
+                      4.02,
+                      -2
+                    ],
+                    [
+                      8,
+                      4.02,
+                      2
+                    ],
+                    [
+                      4,
+                      4.02,
+                      2
+                    ]
+                  ],
+                  "height": 4,
+                  "eye_cut": {
+                    "signed": -1,
+                    "parameter": 2,
+                    "point": [
+                      6,
+                      4.02,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.1925
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": -0.9080294011088865,
+                    "parameter": 0,
+                    "point": [
+                      6,
+                      4.02,
+                      -3.23
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5,
+                      -0.3075
+                    ]
+                  }
+                }
+              },
+              "wall": {
+                "center_delta": [
+                  0,
+                  -0.35219805153394645,
+                  1.2181980515339466
+                ],
+                "normal_alignment": 0.7071067811865471,
+                "supported_transform": null
+              },
+              "machine_light": null,
+              "human_directed_light": "withdrawn",
+              "seat": {
+                "eye": [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ],
+                "seat": [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "ninth": [
+                  4.97,
+                  4.02,
+                  -3.5100000000000002
+                ]
+              },
+              "letter": {
+                "id": "inscription-letter-18",
+                "glyph": "N",
+                "hand": 1.0000000000000004,
+                "roll": null
+              },
+              "captured_holdings": false
+            }
+          },
+          "A": {
+            "seen": {
+              "1": {
+                "row": {
+                  "position": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "address": 1,
+                  "identity": "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+                  "glyph": "A",
+                  "predecessor": null,
+                  "successor": 2,
+                  "authored_head": true,
+                  "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart A · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence binds the filed computational Head at 4.275128, 0.495552, -2.947043 · twentieth-c-relationings.json#/paths/c-cage/0. Transverse Letter orientation is unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart A · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": true
+              },
+              "2": {
+                "row": {
+                  "position": null,
+                  "address": 2,
+                  "identity": "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+                  "glyph": " ",
+                  "predecessor": 1,
+                  "successor": 3,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart A · address 2 · Letter \" \" · occurrence 9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart A · address 2 · Letter \" \" · occurrence 9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              },
+              "12": {
+                "row": {
+                  "position": null,
+                  "address": 12,
+                  "identity": "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+                  "glyph": "A",
+                  "predecessor": 11,
+                  "successor": 13,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart A · address 12 · Letter \"A\" · occurrence 56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart A · address 12 · Letter \"A\" · occurrence 56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              },
+              "31": {
+                "row": {
+                  "position": null,
+                  "address": 31,
+                  "identity": "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea",
+                  "glyph": "e",
+                  "predecessor": 30,
+                  "successor": null,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                "forward": [
+                  "Authored identity · Chart A · address 31 · Letter \"e\" · occurrence 5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea. rooming:pretend/01/pocketing/02.",
+                  "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+                  "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0."
+                ],
+                "reverse": [
+                  "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+                  "Authored identity · Chart A · address 31 · Letter \"e\" · occurrence 5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea. rooming:pretend/01/pocketing/02."
+                ],
+                "marker": false
+              }
+            },
+            "scope": {
+              "chart": "A",
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+              },
+              "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+              "turn": 1,
+              "order": [
+                {
+                  "position": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "address": 1,
+                  "identity": "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+                  "glyph": "A",
+                  "predecessor": null,
+                  "successor": 2,
+                  "authored_head": true,
+                  "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 2,
+                  "identity": "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+                  "glyph": " ",
+                  "predecessor": 1,
+                  "successor": 3,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 3,
+                  "identity": "7577dc3189c8fcf338dc764d32a4e951602d2d55e7d51d5f70235791ec70beb2",
+                  "glyph": "r",
+                  "predecessor": 2,
+                  "successor": 4,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 4,
+                  "identity": "a81cef1f0f9e712a28399ed03f1128a480ca141901201d598f7ae0517a730d7d",
+                  "glyph": "e",
+                  "predecessor": 3,
+                  "successor": 5,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 5,
+                  "identity": "c2e45da824f44fdaffc1454f9c91be8c2ad165e79d46378a10736fd969fcaa03",
+                  "glyph": "p",
+                  "predecessor": 4,
+                  "successor": 6,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 6,
+                  "identity": "e531350a5f846de20cbbc0643f69caa9efbcfe5286ed6109c2c84ab9a85163e4",
+                  "glyph": "e",
+                  "predecessor": 5,
+                  "successor": 7,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 7,
+                  "identity": "c678e12636c125a2e5dd285995f12b6bf57e69d2ec296be827224899f084bbba",
+                  "glyph": "a",
+                  "predecessor": 6,
+                  "successor": 8,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 8,
+                  "identity": "58c51d120a60ed703e5d16fcd9e9482f5efa376c9be478ce165a5fc015e039c7",
+                  "glyph": "t",
+                  "predecessor": 7,
+                  "successor": 9,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 9,
+                  "identity": "f4375a94c3dde5b7c172f6e81a6a24b254e16e7b7ab624b01b33cd7c5d1e6ca1",
+                  "glyph": "e",
+                  "predecessor": 8,
+                  "successor": 10,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 10,
+                  "identity": "81def2f3226b8901d73684a77069fe9c7aba3181347228bf2f1de2e56cb4e006",
+                  "glyph": "d",
+                  "predecessor": 9,
+                  "successor": 11,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 11,
+                  "identity": "21561742eac775c5247a45fc6696d602eb3932ab52015296554ff7bd1caa35c0",
+                  "glyph": " ",
+                  "predecessor": 10,
+                  "successor": 12,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 12,
+                  "identity": "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+                  "glyph": "A",
+                  "predecessor": 11,
+                  "successor": 13,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 13,
+                  "identity": "18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d",
+                  "glyph": " ",
+                  "predecessor": 12,
+                  "successor": 14,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 14,
+                  "identity": "a291a9294b9c23fafb1220056cd86683b88cebb89c59e978b9b2e7c2e992f040",
+                  "glyph": "·",
+                  "predecessor": 13,
+                  "successor": 15,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 15,
+                  "identity": "b119e7d8e8de93d12be9a1ca674b6228a48e00148e468052cc8a95713ac153f6",
+                  "glyph": " ",
+                  "predecessor": 14,
+                  "successor": 16,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 16,
+                  "identity": "6f069d3ec65f94310666ba5b6e070d319aa42a99b7dd7c0b313a6276ea24130d",
+                  "glyph": "s",
+                  "predecessor": 15,
+                  "successor": 17,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 17,
+                  "identity": "85999daacb7320b22ebb79a6783e35853a1cfc1af08cbffde2538017e07c40ca",
+                  "glyph": "a",
+                  "predecessor": 16,
+                  "successor": 18,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 18,
+                  "identity": "95b402caba0227521bfa55b7497ef5405e51887577e2b420357b51ca6db350f0",
+                  "glyph": "m",
+                  "predecessor": 17,
+                  "successor": 19,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 19,
+                  "identity": "6962d49be38887da232a146be83eb7ccfdc4512629df8d6f1932d95089c83f14",
+                  "glyph": "e",
+                  "predecessor": 18,
+                  "successor": 20,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 20,
+                  "identity": "a68be7dd3906e74851321a6186fbc49d11f0a2b87cf6f2729b65f42cdcb8f2dc",
+                  "glyph": " ",
+                  "predecessor": 19,
+                  "successor": 21,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 21,
+                  "identity": "0bc67f61f1b48900cd1ba266d3297431d8481845139efc9413b088e25ce7aa2c",
+                  "glyph": "s",
+                  "predecessor": 20,
+                  "successor": 22,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 22,
+                  "identity": "0173f07e5030bff17790c4c94af3d17b55e32746e13f341741de24ee863d5c47",
+                  "glyph": "i",
+                  "predecessor": 21,
+                  "successor": 23,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 23,
+                  "identity": "7d4af0052b8679d68beaafd550997fcb9d14eb41c1e6ef7d147393633c486ab5",
+                  "glyph": "g",
+                  "predecessor": 22,
+                  "successor": 24,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 24,
+                  "identity": "8c4aa12538a8d10393bdc7072eb1ff917d532e4867926ed3d542737b2e9374a8",
+                  "glyph": "n",
+                  "predecessor": 23,
+                  "successor": 25,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 25,
+                  "identity": "594a427e8f44bc61cab3ee754546a344fb431f95e2c0aacfc8084aa438ecfac2",
+                  "glyph": "e",
+                  "predecessor": 24,
+                  "successor": 26,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 26,
+                  "identity": "93ec23e3a068c481b836444210f28500af1db90945df82e1fcee2206175709b8",
+                  "glyph": "d",
+                  "predecessor": 25,
+                  "successor": 27,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 27,
+                  "identity": "1a4e6a250e7a34ec82e20efcfca7348340c8f785038ceb102eae83c4b3c4999e",
+                  "glyph": " ",
+                  "predecessor": 26,
+                  "successor": 28,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 28,
+                  "identity": "d265355d157da997f1d90da2fec2418bb113e1e376a3175b21a6561c1347e5ad",
+                  "glyph": "F",
+                  "predecessor": 27,
+                  "successor": 29,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 29,
+                  "identity": "04a4f29609488b526fbc48f3629c46e0e6faadf3333e3f62e4560af8b0e1e0df",
+                  "glyph": "i",
+                  "predecessor": 28,
+                  "successor": 30,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 30,
+                  "identity": "5fa1bea6da5af37a3dd578f27e4608baadb19b15d2e19974fb6a0818426e85d4",
+                  "glyph": "l",
+                  "predecessor": 29,
+                  "successor": 31,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                },
+                {
+                  "position": null,
+                  "address": 31,
+                  "identity": "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea",
+                  "glyph": "e",
+                  "predecessor": 30,
+                  "successor": null,
+                  "authored_head": false,
+                  "position_source": null,
+                  "transverse_letter_orientation": null
+                }
+              ],
+              "adjacencies": 30,
+              "source_face": "A",
+              "head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "direction": [
+                  0.47089314768550505,
+                  0.43671457971834265,
+                  0.7665115911219273
+                ],
+                "point": [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "tail": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "receiver": {
+                "pivot": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "toward": [
+                  -0.20274205695560443,
+                  0,
+                  -0.9792321779544473
+                ],
+                "corners": [
+                  [
+                    5.903845430046717,
+                    -0.3700000000000001,
+                    1.0025781600197652
+                  ],
+                  [
+                    5.092877202224299,
+                    -0.3700000000000001,
+                    -2.914350551798024
+                  ],
+                  [
+                    5.092877202224299,
+                    3.63,
+                    -2.914350551798024
+                  ],
+                  [
+                    5.903845430046717,
+                    3.63,
+                    1.0025781600197652
+                  ]
+                ]
+              },
+              "road": {
+                "developed": 3.592112571238583,
+                "end_chord": 3.318600685547896,
+                "excess": 0.2735118856906871
+              },
+              "debit": 0,
+              "stringing": {
+                "appointment": {
+                  "appointment": "rooming:pretend/01/pocketing/02",
+                  "extent": 1.5,
+                  "occasion": "newly appointed Pocketing",
+                  "scope": "Human apparatus · taking on, reserving and holding extent"
+                },
+                "road": {
+                  "chord": 3.318600685547896,
+                  "developed": 3.592112571238583,
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                },
+                "returned": null,
+                "issued": null,
+                "gathered": null,
+                "opening_supply": null,
+                "paid_out": null,
+                "released": null,
+                "remaining_supply": null,
+                "secured": null
+              },
+              "chaining": {
+                "used": null,
+                "source": "Globular reservations FOR Projectioning",
+                "returned": null,
+                "reservation": {
+                  "disposition": "retained computational reservation",
+                  "road": {
+                    "developed": 3.592112571238583,
+                    "identity": "ribbon-source-25",
+                    "interval": [
+                      0,
+                      0.44901407140482286
+                    ],
+                    "receivingAddress": [
+                      "rooming:pretend/01/pocketing/02",
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                  }
+                },
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              },
+              "cage": {
+                "relation": "Bobbining stands FROM WITHIN the CUBICAL Letter Cage THROUGHBY the Slate.",
+                "aperture": {
+                  "normal": [
+                    0.43247828825713147,
+                    0.829652226452459,
+                    -0.35304350061806705
+                  ],
+                  "depth": 3.3004706532906765,
+                  "width": 0.29999999999999977,
+                  "source": "twentieth-c-relationings.json#/paths/c-cage",
+                  "basis": [
+                    [
+                      -0.6323764899122614,
+                      0,
+                      -0.7746612001425189
+                    ],
+                    [
+                      -0.6426993894445757,
+                      0.5582805595240422,
+                      0.5246525628118974
+                    ],
+                    [
+                      0.43247828825713147,
+                      0.829652226452459,
+                      -0.35304350061806705
+                    ]
+                  ],
+                  "center": [
+                    4.27512825676143,
+                    0.4955521660321313,
+                    -2.94704347490729
+                  ],
+                  "corners": [
+                    [
+                      4.466389638664956,
+                      0.4118100821035249,
+                      -2.9095421793076968
+                    ],
+                    [
+                      4.276676691691278,
+                      0.4118100821035249,
+                      -3.1419405393504523
+                    ],
+                    [
+                      4.083866874857905,
+                      0.5792942499607378,
+                      -2.984544770506883
+                    ],
+                    [
+                      4.273579821831583,
+                      0.5792942499607378,
+                      -2.7521464104641273
+                    ]
+                  ],
+                  "height": 0.3000000000000004,
+                  "eye_cut": {
+                    "signed": -0.35304350061806705,
+                    "parameter": 1.156876820384456,
+                    "point": [
+                      3,
+                      1.63,
+                      -1.843123179615544
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.3373230346211554,
+                      7.273463118824651
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": -0.6826795835732418,
+                    "parameter": 1.9945598592448988,
+                    "point": [
+                      2.3596727387386767,
+                      3.093252369841118,
+                      0.8111189944659705
+                    ],
+                    "inside": false,
+                    "uv": [
+                      -5.166712039283208,
+                      16.010123954066103
+                    ]
+                  }
+                },
+                "slate": {
+                  "normal": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "depth": -1.035,
+                  "width": 1.7999999999999998,
+                  "source": "twentieth-c-relationings.json#/paths/c-slate",
+                  "basis": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ]
+                  ],
+                  "center": [
+                    3,
+                    2.4,
+                    -1.035
+                  ],
+                  "corners": [
+                    [
+                      2.1,
+                      1.65,
+                      -1.035
+                    ],
+                    [
+                      3.9,
+                      1.65,
+                      -1.035
+                    ],
+                    [
+                      3.9,
+                      3.15,
+                      -1.035
+                    ],
+                    [
+                      2.1,
+                      3.15,
+                      -1.035
+                    ]
+                  ],
+                  "height": 1.5,
+                  "eye_cut": {
+                    "signed": 1,
+                    "parameter": 1.965,
+                    "point": [
+                      3,
+                      1.63,
+                      -1.035
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5,
+                      -0.013333333333333345
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": 0.9080294011088865,
+                    "parameter": -0.03854500741634344,
+                    "point": [
+                      3.0123743686707645,
+                      3.6403726851261364,
+                      -1.035
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5068746492615358,
+                      1.3269151234174243
+                    ]
+                  }
+                },
+                "upright": [
+                  0,
+                  1,
+                  0
+                ],
+                "clearance": {
+                  "open_axial": 0.015,
+                  "full_edge_excess": 0.025,
+                  "ribbon_thickness": 0.04
+                },
+                "body_relative_screen": [
+                  0,
+                  1.4,
+                  2
+                ],
+                "center_reverse_trial": {
+                  "slate": null,
+                  "screen": null,
+                  "cage": {
+                    "signed": -0.829652226452459,
+                    "parameter": -1.137711991325764,
+                    "point": [
+                      3,
+                      1.137711991325764,
+                      -3
+                    ],
+                    "inside": false,
+                    "uv": [
+                      3.324614988274771,
+                      4.334152406817945
+                    ]
+                  }
+                },
+                "center_upright_trial": {
+                  "slate": null,
+                  "screen": null,
+                  "cage": {
+                    "signed": 0.829652226452459,
+                    "parameter": 1.137711991325764,
+                    "point": [
+                      3,
+                      1.137711991325764,
+                      -3
+                    ],
+                    "inside": false,
+                    "uv": [
+                      3.324614988274771,
+                      4.334152406817945
+                    ]
+                  }
+                },
+                "machine_center": [
+                  3,
+                  0,
+                  -3
+                ],
+                "mounted_entry_exit": null,
+                "prepared_table": [
+                  3.7507660503249376,
+                  1.025,
+                  -0.017704853047303033
+                ],
+                "screen_reference": {
+                  "normal": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "depth": 1,
+                  "width": 4,
+                  "source": "ProjectioningManifold.reliable/0#/monitor",
+                  "basis": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      -1
+                    ]
+                  ],
+                  "center": [
+                    3,
+                    0.3999999999999999,
+                    -1
+                  ],
+                  "corners": [
+                    [
+                      1,
+                      2.4,
+                      -1
+                    ],
+                    [
+                      5,
+                      2.4,
+                      -1
+                    ],
+                    [
+                      5,
+                      -1.6,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1.6,
+                      -1
+                    ]
+                  ],
+                  "height": 4,
+                  "eye_cut": {
+                    "signed": -1,
+                    "parameter": 2,
+                    "point": [
+                      3,
+                      1.63,
+                      -1
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.1925
+                    ]
+                  },
+                  "light_cut": {
+                    "signed": -0.9080294011088865,
+                    "parameter": 0,
+                    "point": [
+                      3,
+                      3.63,
+                      -1
+                    ],
+                    "inside": false,
+                    "uv": [
+                      0.5,
+                      -0.3075
+                    ]
+                  }
+                }
+              },
+              "wall": {
+                "center_delta": [
+                  0,
+                  -1.2181980515339466,
+                  -0.35219805153394645
+                ],
+                "normal_alignment": 0.7071067811865474,
+                "supported_transform": null
+              },
+              "machine_light": null,
+              "human_directed_light": "withdrawn",
+              "seat": {
+                "eye": [
+                  3,
+                  1.63,
+                  -3
+                ],
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "ninth": [
+                  1.97,
+                  3.91,
+                  -1
+                ]
+              },
+              "letter": {
+                "id": "inscription-letter-18",
+                "glyph": "N",
+                "hand": 1,
+                "roll": null
+              },
+              "captured_holdings": false
+            }
+          }
+        }
+      }
+    ]
+  },
+  "connected_browser": {
+    "build": "2460c05df4794653f2e67b163b5bcc60ed436119",
+    "route": "/machine/at-rest",
+    "witnesses": [
+      {
+        "first": "B",
+        "filedA": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "filedB": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.3217505543966422,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ]
+        },
+        "modified": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.7337627056871069,
+          "elevation": 1.004570858314604,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            5.442249651489908,
+            7.367302829992648,
+            -0.2915552660695142
+          ]
+        },
+        "retainedFirst": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.7337627056871069,
+          "elevation": 1.004570858314604,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            5.442249651489908,
+            7.367302829992648,
+            -0.2915552660695142
+          ]
+        },
+        "changedFirst": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.09857756773124504,
+          "elevation": 1.1247410691076563,
+          "range": 6.79830125840272,
+          "zoom": 1.2,
+          "eye": [
+            3.2886457938672695,
+            7.76312771896265,
+            -0.08138252102562538
+          ]
+        },
+        "changedSecond": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.770782821561037,
+          "elevation": 0.27399392435476766,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -8.135396304611136,
+            9.097394135520224,
+            10.51024277687592
+          ]
+        },
+        "during": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": -0.31343458355921966,
+          "elevation": 1.3307471447528887,
+          "range": 6.79830125840272,
+          "zoom": 1.2,
+          "eye": [
+            2.5016502982502753,
+            8.233368691880166,
+            -1.4624469134814226
+          ]
+        },
+        "reset": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.3217505543966422,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ]
+        },
+        "pivotReadback": "View B. Signed yaw axis 0.000000, 0.000000, -1.000000. Signed elevation axis -0.935764, 0.352627, 0.000000.\nCurrent camera · Eye 6.288646, 4.938617, -7.363128 · Eye travel 0.000000 · target 6.000000, 2.020000, -1.230000 · direction -0.042459, -0.429316, 0.902156 · yaw 0.098578 rad · elevation 1.124741 rad · range 6.798301 · zoom 1.200000.\nOrbit about fixed target · Eye 6.841776, 4.253817, -7.595405 · Eye travel 0.910416 · target 6.000000, 2.020000, -1.230000 · direction -0.123822, -0.328585, 0.936323 · yaw 0.360377 rad · elevation 1.212008 rad · range 6.798301 · zoom 1.200000.\nLook from fixed Eye · Eye 6.288646, 4.938617, -7.363128 · Eye travel 0.000000 · target 5.446869, 2.704801, -0.997723 · direction -0.123822, -0.328585, 0.936323 · yaw 0.360377 rad · elevation 1.212008 rad · range 6.798301 · zoom 1.200000.\nOrbital OAG PRETENDING · signed reference 6.000000, 2.020000, -1.230000 · East / North / UP 1.000000, 0.000000, 0.000000 / 0.000000, -1.000000, 0.000000 / 0.000000, 0.000000, -1.000000 · target 7.280330, 3.980000, -2.000000. Invariant 1.50 · apparent 1.25 / 1.50 / 1.75 EX-TENTS. Displaced reference 6.250000, 2.020000, -1.230000 · reference travel 0.250000 · fixed-origin inverse residual 0.250000.\nEmbodied Sacral PRETENDING · pivot 6.000000, 1.845000, -0.700000 · signed axis 0.000000, 0.000000, 1.000000 · Eye 6.000000, 2.020000, -1.230000 toward 5.963615, 2.016176, -1.230000 · direction after rotation -0.207912, 0.978148, 0.000000 · Eye travel 0.036584962. Seat 6.000000, 2.020000, -0.600000 and Light 6.000000, 4.020000, -3.230000 stay fixed at 12°. EmbodiedRegarding.read/4 · nearPlane · detached Sacral PRETENDING.",
+        "beforeHome": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": 0.053241481019892456,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            5.38924401242252,
+            12.699398604151499,
+            14.186305548956195
+          ]
+        },
+        "globalHome": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "exactReturn": true,
+        "lateReplyIgnored": true,
+        "freshReloadUsesEntry": true,
+        "disconnectUsesEntry": true,
+        "ordinaryStateUnchanged": true
+      },
+      {
+        "first": "A",
+        "filedA": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "filedB": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.3217505543966422,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ]
+        },
+        "modified": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": 0.2695478604473864,
+          "elevation": 0.7941592653589793,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            8.016134925076347,
+            17.43728860030744,
+            10.227103131560408
+          ]
+        },
+        "retainedFirst": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": 0.2695478604473864,
+          "elevation": 0.7941592653589793,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            8.016134925076347,
+            17.43728860030744,
+            10.227103131560408
+          ]
+        },
+        "changedFirst": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.960909262208616,
+          "elevation": 1.0428686837681713,
+          "range": 18.83887161856221,
+          "zoom": 1.2,
+          "eye": [
+            -3.2790511145560695,
+            20.27401317542363,
+            2.9356179762682775
+          ]
+        },
+        "changedSecond": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": -0.30656797632131644,
+          "elevation": 0.4844055173103923,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            1.18438961457972,
+            4.795848927470987,
+            2.7356655670274943
+          ]
+        },
+        "during": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -1.5892277929265748,
+          "elevation": 1.3570279491271506,
+          "range": 18.83887161856221,
+          "zoom": 1.2,
+          "eye": [
+            0.5041252366576949,
+            22.410069071302043,
+            -2.5736581715813007
+          ]
+        },
+        "reset": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "pivotReadback": "View A. Signed yaw axis 0.000000, 1.000000, 0.000000. Signed elevation axis -0.765415, 0.000000, -0.643537.\nCurrent camera · Eye -3.279051, 20.274013, 2.935618 · Eye travel 0.000000 · target 4.500000, 4.000000, -2.500000 · direction 0.412926, -0.863853, -0.288532 · yaw -0.960909 rad · elevation 1.042869 rad · range 18.838872 · zoom 1.200000.\nOrbit about fixed target · Eye -0.671130, 21.039191, 3.650485 · Eye travel 2.810300 · target 4.500000, 4.000000, -2.500000 · direction 0.274493, -0.904470, -0.326478 · yaw -0.699110 rad · elevation 1.130135 rad · range 18.838872 · zoom 1.200000.\nLook from fixed Eye · Eye -3.279051, 20.274013, 2.935618 · Eye travel 0.000000 · target 1.892079, 3.234822, -3.214867 · direction 0.274493, -0.904470, -0.326478 · yaw -0.699110 rad · elevation 1.130135 rad · range 18.838872 · zoom 1.200000.\nOrbital OAG PRETENDING · signed reference 3.000000, 1.630000, -3.000000 · East / North / UP 1.000000, 0.000000, 0.000000 / 0.000000, 0.000000, -1.000000 / 0.000000, 1.000000, 0.000000 · target 4.280330, 2.400000, -1.040000. Invariant 1.50 · apparent 1.25 / 1.50 / 1.75 EX-TENTS. Displaced reference 3.250000, 1.630000, -3.000000 · reference travel 0.250000 · fixed-origin inverse residual 0.250000.\nEmbodied Sacral PRETENDING · pivot 3.000000, 1.100000, -3.175000 · signed axis 0.000000, -1.000000, 0.000000 · Eye 3.000000, 1.630000, -3.000000 toward 2.963615, 1.630000, -3.003824 · direction after rotation -0.207912, 0.000000, 0.978148 · Eye travel 0.036584962. Seat 3.000000, 1.000000, -3.000000 and Light 3.000000, 3.630000, -1.000000 stay fixed at 12°. EmbodiedRegarding.read/4 · nearPlane · detached Sacral PRETENDING.",
+        "beforeHome": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": 0.2695478604473864,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            8.949795919696761,
+            12.699398604151499,
+            13.606609328465307
+          ]
+        },
+        "globalHome": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "exactReturn": true,
+        "lateReplyIgnored": true,
+        "freshReloadUsesEntry": true,
+        "disconnectUsesEntry": true,
+        "ordinaryStateUnchanged": true
+      }
+    ],
+    "retained": [
+      {
+        "first": "B",
+        "marks": 17,
+        "turn": 1,
+        "head": [
+          7.27512825676143,
+          2.0729565250927093,
+          -0.09555216603213146
+        ],
+        "tail": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "purchasingAngle": 129.43144043186996,
+        "sameFileTermLetterAndBudget": true,
+        "incrementalDebit": 0,
+        "exactReturnAndReload": true,
+        "forward": [
+          "Authored identity · Chart B · address 17 · Letter \"B\" · occurrence ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0. rooming:pretend/01/pocketing/02.",
+          "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+          "Slate → upright passage → Screen · Slate · twentieth-c-relationings.json#/paths/c-slate · ordered corners 5.1, 3.985, -1.25 through 6.9, 3.985, -1.25 through 6.9, 3.985, -2.75 through 5.1, 3.985, -2.75 · signed normal 0, 1, 0 · no unique incidence on this signed line. Upright Cage opening · twentieth-c-relationings.json#/paths/c-cage · ordered corners 7.46639, 2.110458, -0.01181 through 7.276677, 1.878059, -0.01181 through 7.083867, 2.035455, -0.179294 through 7.27358, 2.267854, -0.179294 · signed normal 0.432478, -0.353044, -0.829652 · finite miss at UV 3.324615, 4.334152 · signed parameter 1.137712. Screen · ProjectioningManifold.reliable/0#/monitor · ordered corners 4, 4.02, -2 through 8, 4.02, -2 through 8, 4.02, 2 through 4, 4.02, 2 · signed normal 0, -1, 0 · no unique incidence on this signed line. CENTER 6, 2.02, 0.4 along 0, 0, -1. A 0.040 Ribbon in the 0.015 comparison opening is short by 0.025 EX-TENT. This comparison supplies no mounted entry, exit or Screen contact for the Letter.",
+          "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1.",
+          "FIVE, SEVEN and ONE Projectioning Crossing · Table diameter 3.00 · 7.5, 3.02, -2.62 → 10.5, 3.02, -2.62 · ideal Vanishing direction 1, 0, 0. FOR HERE 1.50 and FOR OVER ACROSS 1.50. Prepared Table 6.750766, 5.002295, -0.625 · TWO 6, 2.02, -0.6 · THREE 9, 3.02, -2.62. Signed THREE ↔ FOUR 9, 3.02, -2.62 → 6, 4.02, -2, UP -0.62. Loaded support remains unregistered.",
+          "ONE Handle and Gallery Plan Door · Chart B · ROOMING/01 · signed ordered survey 6, 2.02, -1.23 through 7.160936, 2.969857, -1.23 through 8.321872, 3.919713, -1.23 through 9.560204, 4.932894, -1.23. Handle 6, 2.02, -2 → 6, 2.02, -8; issuing YT 6, 2.02, -8 → 6, 2.02, -14; retained terminal 7.500207364 EX-TENTS from P. Prepared FIFTH 11, 4.434214, -4.014214. Crossing→Table trial 6.485819, 4.271859, -0.880854 and Footing 7.28033, 3.98, -2 have separate starts. Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected. The surveyed approach does not register this Letter’s transverse hand or load.",
+          "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. TF · elected Hailing. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. A common loaded section, supported Leading Toe Loops and mechanical RE-CLASPING remain unqualified."
+        ],
+        "reverse": [
+          "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+          "ONE Handle and Gallery Plan Door · Chart B · ROOMING/01 · signed ordered survey 9.560204, 4.932894, -1.23 through 8.321872, 3.919713, -1.23 through 7.160936, 2.969857, -1.23 through 6, 2.02, -1.23. Handle 6, 2.02, -8 → 6, 2.02, -2; issuing YT 6, 2.02, -14 → 6, 2.02, -8; retained terminal 7.500207364 EX-TENTS from P. Prepared FIFTH 11, 4.434214, -4.014214. Crossing→Table trial 6.485819, 4.271859, -0.880854 and Footing 7.28033, 3.98, -2 have separate starts. Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected. The surveyed approach does not register this Letter’s transverse hand or load.",
+          "FIVE, SEVEN and ONE Projectioning Crossing · Table diameter 3.00 · 10.5, 3.02, -2.62 → 7.5, 3.02, -2.62 · ideal Vanishing direction -1, 0, 0. FOR HERE 1.50 and FOR OVER ACROSS 1.50. Prepared Table 6.750766, 5.002295, -0.625 · TWO 6, 2.02, -0.6 · THREE 9, 3.02, -2.62. Signed THREE ↔ FOUR 6, 4.02, -2 → 9, 3.02, -2.62, UP 0.62. Loaded support remains unregistered.",
+          "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 7.275128, 2.072957, -0.095552 toward 8.498361, 4.064114, -1.23; terminal Tail 8.498361, 4.064114, -1.23 ALONGSIDE WITH at TURN 1; reversed Purchasing Angle -129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 8.498361, 4.064114, -1.23 and axis 0, 0, -1.",
+          "Slate → upright passage → Screen · Screen · ProjectioningManifold.reliable/0#/monitor · ordered corners 4, 4.02, -2 through 8, 4.02, -2 through 8, 4.02, 2 through 4, 4.02, 2 · signed normal 0, -1, 0 · no unique incidence on this signed line. Upright Cage opening · twentieth-c-relationings.json#/paths/c-cage · ordered corners 7.46639, 2.110458, -0.01181 through 7.276677, 1.878059, -0.01181 through 7.083867, 2.035455, -0.179294 through 7.27358, 2.267854, -0.179294 · signed normal 0.432478, -0.353044, -0.829652 · finite miss at UV 3.324615, 4.334152 · signed parameter -1.137712. Slate · twentieth-c-relationings.json#/paths/c-slate · ordered corners 5.1, 3.985, -1.25 through 6.9, 3.985, -1.25 through 6.9, 3.985, -2.75 through 5.1, 3.985, -2.75 · signed normal 0, 1, 0 · no unique incidence on this signed line. CENTER 6, 2.02, 0.4 along 0, 0, 1. A 0.040 Ribbon in the 0.015 comparison opening is short by 0.025 EX-TENT. This comparison supplies no mounted entry, exit or Screen contact for the Letter.",
+          "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+          "Authored identity · Chart B · address 17 · Letter \"B\" · occurrence ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0. rooming:pretend/01/pocketing/02."
+        ]
+      },
+      {
+        "first": "A",
+        "marks": 31,
+        "turn": 1,
+        "head": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "purchasingAngle": 129.43144043187002,
+        "sameFileTermLetterAndBudget": true,
+        "incrementalDebit": 0,
+        "exactReturnAndReload": true,
+        "forward": [
+          "Authored identity · Chart A · address 31 · Letter \"e\" · occurrence 5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea. rooming:pretend/01/pocketing/02.",
+          "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+          "Slate → upright passage → Screen · Slate · twentieth-c-relationings.json#/paths/c-slate · ordered corners 2.1, 1.65, -1.035 through 3.9, 1.65, -1.035 through 3.9, 3.15, -1.035 through 2.1, 3.15, -1.035 · signed normal 0, 0, 1 · no unique incidence on this signed line. Upright Cage opening · twentieth-c-relationings.json#/paths/c-cage · ordered corners 4.46639, 0.41181, -2.909542 through 4.276677, 0.41181, -3.141941 through 4.083867, 0.579294, -2.984545 through 4.27358, 0.579294, -2.752146 · signed normal 0.432478, 0.829652, -0.353044 · finite miss at UV 3.324615, 4.334152 · signed parameter 1.137712. Screen · ProjectioningManifold.reliable/0#/monitor · ordered corners 1, 2.4, -1 through 5, 2.4, -1 through 5, -1.6, -1 through 1, -1.6, -1 · signed normal 0, 0, -1 · no unique incidence on this signed line. CENTER 3, 0, -3 along 0, 1, 0. A 0.040 Ribbon in the 0.015 comparison opening is short by 0.025 EX-TENT. This comparison supplies no mounted entry, exit or Screen contact for the Letter.",
+          "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0.",
+          "FIVE, SEVEN and ONE Projectioning Crossing · Table diameter 3.00 · 4.5, 3.02, -2 → 7.5, 3.02, -2 · ideal Vanishing direction 1, 0, 0. FOR HERE 1.50 and FOR OVER ACROSS 1.50. Prepared Table 3.750766, 1.025, -0.017705 · TWO 3, 1, -3 · THREE 6, 3.02, -2. Signed THREE ↔ FOUR 6, 3.02, -2 → 3, 2.4, -1, UP -0.62. Loaded support remains unregistered.",
+          "ONE Handle and Gallery Plan Door · Chart A · ROOMING/01 · signed ordered survey 3, 1.63, -3 through 4.160936, 1.63, -2.050143 through 5.321872, 1.63, -1.100287 through 6.560204, 1.63, -0.087106. Handle 3, 2.4, -3 → 3, 8.4, -3; issuing YT 3, 8.4, -3 → 3, 14.4, -3; retained terminal 7.500207364 EX-TENTS from P. Prepared FIFTH 8, 4.414214, -0.585786. Crossing→Table trial 3.485819, 1.280854, -0.748141 and Footing 4.28033, 2.4, -1.04 have separate starts. Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected. The surveyed approach does not register this Letter’s transverse hand or load.",
+          "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. TF · elected Hailing. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. A common loaded section, supported Leading Toe Loops and mechanical RE-CLASPING remain unqualified."
+        ],
+        "reverse": [
+          "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit.",
+          "ONE Handle and Gallery Plan Door · Chart A · ROOMING/01 · signed ordered survey 6.560204, 1.63, -0.087106 through 5.321872, 1.63, -1.100287 through 4.160936, 1.63, -2.050143 through 3, 1.63, -3. Handle 3, 8.4, -3 → 3, 2.4, -3; issuing YT 3, 14.4, -3 → 3, 8.4, -3; retained terminal 7.500207364 EX-TENTS from P. Prepared FIFTH 8, 4.414214, -0.585786. Crossing→Table trial 3.485819, 1.280854, -0.748141 and Footing 4.28033, 2.4, -1.04 have separate starts. Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected. The surveyed approach does not register this Letter’s transverse hand or load.",
+          "FIVE, SEVEN and ONE Projectioning Crossing · Table diameter 3.00 · 7.5, 3.02, -2 → 4.5, 3.02, -2 · ideal Vanishing direction -1, 0, 0. FOR HERE 1.50 and FOR OVER ACROSS 1.50. Prepared Table 3.750766, 1.025, -0.017705 · TWO 3, 1, -3 · THREE 6, 3.02, -2. Signed THREE ↔ FOUR 3, 2.4, -1 → 6, 3.02, -2, UP 0.62. Loaded support remains unregistered.",
+          "Road and RE-SEATING · This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. Head 4.275128, 0.495552, -2.947043 toward 5.498361, 1.63, -0.955886; terminal Tail 5.498361, 1.63, -0.955886 ALONGSIDE WITH at TURN 1; reversed Purchasing Angle -129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Filed receiver pivot 5.498361, 1.63, -0.955886 and axis 0, 1, 0.",
+          "Slate → upright passage → Screen · Screen · ProjectioningManifold.reliable/0#/monitor · ordered corners 1, 2.4, -1 through 5, 2.4, -1 through 5, -1.6, -1 through 1, -1.6, -1 · signed normal 0, 0, -1 · no unique incidence on this signed line. Upright Cage opening · twentieth-c-relationings.json#/paths/c-cage · ordered corners 4.46639, 0.41181, -2.909542 through 4.276677, 0.41181, -3.141941 through 4.083867, 0.579294, -2.984545 through 4.27358, 0.579294, -2.752146 · signed normal 0.432478, 0.829652, -0.353044 · finite miss at UV 3.324615, 4.334152 · signed parameter -1.137712. Slate · twentieth-c-relationings.json#/paths/c-slate · ordered corners 2.1, 1.65, -1.035 through 3.9, 1.65, -1.035 through 3.9, 3.15, -1.035 through 2.1, 3.15, -1.035 · signed normal 0, 0, 1 · no unique incidence on this signed line. CENTER 3, 0, -3 along 0, -1, 0. A 0.040 Ribbon in the 0.015 comparison opening is short by 0.025 EX-TENT. This comparison supplies no mounted entry, exit or Screen contact for the Letter.",
+          "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible.",
+          "Authored identity · Chart A · address 31 · Letter \"e\" · occurrence 5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea. rooming:pretend/01/pocketing/02."
+        ]
+      }
+    ],
+    "cage": null
+  },
+  "receiving_sections": {
+    "frame": {
+      "direction_to_slate_from_seat_plan_A": [
+        0,
+        0,
+        1
+      ],
+      "behind_seat_A": "z < -3 relative to seated datum",
+      "B_point": "(x+3,z+5.02,.4-y)",
+      "transport_determinant": 1
+    },
+    "registered_references": {
+      "foot": {
+        "A": [
+          3,
+          0,
+          -3
+        ],
+        "B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ]
+      },
+      "seated_reference": {
+        "A": [
+          3,
+          1,
+          -3
+        ],
+        "B": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ]
+      },
+      "sacral": {
+        "A": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ]
+      },
+      "projectioning_crossing_center": {
+        "A": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "B": [
+          6,
+          2.9324999999999997,
+          -1.35
+        ]
+      },
+      "mouth_reference": {
+        "A": [
+          3,
+          1.568,
+          -2.9570000000000003
+        ],
+        "B": [
+          6,
+          2.0629999999999993,
+          -1.1680000000000001
+        ]
+      },
+      "voicing_end": {
+        "A": [
+          3,
+          1.81,
+          -3.69
+        ],
+        "B": [
+          6,
+          1.3299999999999996,
+          -1.4100000000000001
+        ]
+      },
+      "keyboard_slate": {
+        "A": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "B": [
+          6,
+          3.9849999999999994,
+          -2.0
+        ]
+      },
+      "slate_door_address_point": {
+        "A": [
+          2.8200000000000003,
+          2.25,
+          -1.035
+        ],
+        "B": [
+          5.82,
+          3.9849999999999994,
+          -1.85
+        ]
+      },
+      "cage_opening_center": {
+        "A": [
+          4.27512825676143,
+          0.4955521660321313,
+          -2.94704347490729
+        ],
+        "B": [
+          7.27512825676143,
+          2.07295652509271,
+          -0.09555216603213129
+        ]
+      },
+      "computational_receiver": {
+        "A": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "B": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      }
+    },
+    "signed_stock": {
+      "seat": {
+        "A": [
+          [
+            2.65,
+            1.04,
+            -3.35
+          ],
+          [
+            3.35,
+            1.1,
+            -2.65
+          ]
+        ],
+        "B": [
+          [
+            5.65,
+            1.6699999999999995,
+            -0.7000000000000001
+          ],
+          [
+            6.35,
+            2.3699999999999997,
+            -0.64
+          ]
+        ]
+      },
+      "seat-back": {
+        "A": [
+          [
+            2.65,
+            1.1,
+            -3.4
+          ],
+          [
+            3.35,
+            1.75,
+            -3.34
+          ]
+        ],
+        "B": [
+          [
+            5.65,
+            1.6199999999999997,
+            -1.35
+          ],
+          [
+            6.35,
+            1.6799999999999997,
+            -0.7000000000000001
+          ]
+        ]
+      },
+      "table": {
+        "A": [
+          [
+            4.5,
+            2.98,
+            -3.5
+          ],
+          [
+            7.5,
+            3.02,
+            -0.5
+          ]
+        ],
+        "B": [
+          [
+            7.5,
+            1.5199999999999996,
+            -2.62
+          ],
+          [
+            10.5,
+            4.52,
+            -2.58
+          ]
+        ]
+      },
+      "monitor": {
+        "A": [
+          [
+            1.8,
+            1.5,
+            -1.01
+          ],
+          [
+            4.2,
+            3.3,
+            -0.99
+          ]
+        ],
+        "B": [
+          [
+            4.8,
+            4.01,
+            -2.9
+          ],
+          [
+            7.2,
+            4.029999999999999,
+            -1.1
+          ]
+        ]
+      }
+    },
+    "voicing_reference_polyline": {
+      "A": [
+        [
+          3,
+          1.568,
+          -2.9570000000000003
+        ],
+        [
+          3,
+          1.5,
+          -3.055
+        ],
+        [
+          3,
+          1.81,
+          -3.69
+        ]
+      ],
+      "B": [
+        [
+          6,
+          2.0629999999999993,
+          -1.1680000000000001
+        ],
+        [
+          6,
+          1.9649999999999994,
+          -1.1
+        ],
+        [
+          6,
+          1.3299999999999996,
+          -1.4100000000000001
+        ]
+      ],
+      "behind_seat_points_have_registered_coordinates": true,
+      "physical_boxing_origin": null
+    },
+    "seat_back_overlap_on_second_segment": {
+      "A": {
+        "interval": [
+          0.448818897637795,
+          0.543307086614173
+        ],
+        "points": [
+          [
+            3.0,
+            1.6391338582677164,
+            -3.34
+          ],
+          [
+            3.0,
+            1.6684251968503936,
+            -3.4
+          ]
+        ]
+      },
+      "B": {
+        "interval": [
+          0.448818897637795,
+          0.543307086614173
+        ],
+        "points": [
+          [
+            6.0,
+            1.6799999999999997,
+            -1.2391338582677165
+          ],
+          [
+            6.0,
+            1.6199999999999997,
+            -1.2684251968503937
+          ]
+        ]
+      }
+    },
+    "keyboard_slate": {
+      "center": [
+        3,
+        2.4,
+        -1.035
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "native": [
+        [
+          [
+            2.1,
+            1.65,
+            -1.035
+          ],
+          [
+            3.9,
+            1.65,
+            -1.035
+          ],
+          [
+            3.9,
+            3.15,
+            -1.035
+          ],
+          [
+            2.1,
+            3.15,
+            -1.035
+          ],
+          [
+            2.1,
+            1.65,
+            -1.035
+          ]
+        ]
+      ],
+      "squareWitness": [
+        [
+          2.69,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.09,
+          -1.035
+        ]
+      ],
+      "door": [
+        2.8200000000000003,
+        2.25,
+        -1.035
+      ],
+      "monitorPlane": -1,
+      "nearPlane": -1.034,
+      "farPlane": -1.025,
+      "A_normal": [
+        0,
+        0,
+        1
+      ],
+      "B_normal": [
+        0,
+        1,
+        0
+      ],
+      "assembled_slit_outline": null,
+      "mouth_center_line_length": 2.094351450926993
+    },
+    "detached_same_endpoints_curvature_sensitivity": {
+      "comparison": "Head toward computational receiver only, plus or minus X bow; not the appointed manifold or stock-loading proof",
+      "source_head": [
+        4.27512825676143,
+        0.4955521660321313,
+        -2.94704347490729
+      ],
+      "source_receiver": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "results": [
+        {
+          "detached_bow_x_peak": 0,
+          "parameter": 0.9602674259112863,
+          "point_A": [
+            5.449759117976163,
+            1.5849254673870907,
+            -1.035
+          ],
+          "point_B": [
+            8.449759117976164,
+            3.9849999999999994,
+            -1.1849254673870906
+          ],
+          "finite_slate_margin": -1.5497591179761634
+        },
+        {
+          "detached_bow_x_peak": 0.25,
+          "parameter": 0.9602674259112863,
+          "point_A": [
+            5.487913014621162,
+            1.5849254673870907,
+            -1.035
+          ],
+          "point_B": [
+            8.487913014621162,
+            3.9849999999999994,
+            -1.1849254673870906
+          ],
+          "finite_slate_margin": -1.587913014621162
+        },
+        {
+          "detached_bow_x_peak": -0.25,
+          "parameter": 0.9602674259112863,
+          "point_A": [
+            5.411605221331165,
+            1.5849254673870907,
+            -1.035
+          ],
+          "point_B": [
+            8.411605221331165,
+            3.9849999999999994,
+            -1.1849254673870906
+          ],
+          "finite_slate_margin": -1.5116052213311648
+        }
+      ]
+    },
+    "normalized_hand_trial": {
+      "comparison": "dimensionless differential sketch; each t=0 is its own narrow station. No mounting, joined origins, measured widths or sample spacing for authored addresses.",
+      "hands": {
+        "1": {
+          "issuing_from_Seat": [
+            {
+              "t": 0,
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "edge_plus": [
+                0.12126781251816648,
+                0.0,
+                -0.48507125007266594
+              ],
+              "edge_minus": [
+                -0.12126781251816648,
+                0.0,
+                0.48507125007266594
+              ],
+              "width_ratio": 1,
+              "directed_tangent": [
+                4,
+                0,
+                1
+              ]
+            },
+            {
+              "t": 0.25,
+              "center": [
+                0.75,
+                0,
+                0.25
+              ],
+              "edge_plus": [
+                1.0854101966249685,
+                0.0,
+                -0.4208203932499369
+              ],
+              "edge_minus": [
+                0.41458980337503154,
+                0.0,
+                0.9208203932499369
+              ],
+              "width_ratio": 1.5,
+              "directed_tangent": [
+                2.0,
+                0,
+                1
+              ]
+            },
+            {
+              "t": 0.5,
+              "center": [
+                1.0,
+                0,
+                0.5
+              ],
+              "edge_plus": [
+                2.0,
+                0.0,
+                0.5
+              ],
+              "edge_minus": [
+                0.0,
+                0.0,
+                0.5
+              ],
+              "width_ratio": 2.0,
+              "directed_tangent": [
+                0.0,
+                0,
+                1
+              ]
+            },
+            {
+              "t": 0.75,
+              "center": [
+                0.75,
+                0,
+                0.75
+              ],
+              "edge_plus": [
+                1.3090169943749475,
+                0.0,
+                1.868033988749895
+              ],
+              "edge_minus": [
+                0.19098300562505255,
+                0.0,
+                -0.3680339887498949
+              ],
+              "width_ratio": 2.5,
+              "directed_tangent": [
+                -2.0,
+                0,
+                1
+              ]
+            },
+            {
+              "t": 1,
+              "center": [
+                0,
+                0,
+                1
+              ],
+              "edge_plus": [
+                0.36380343755449945,
+                0.0,
+                2.4552137502179976
+              ],
+              "edge_minus": [
+                -0.36380343755449945,
+                0.0,
+                -0.4552137502179978
+              ],
+              "width_ratio": 3,
+              "directed_tangent": [
+                -4,
+                0,
+                1
+              ]
+            }
+          ],
+          "returning_from_Slit": [
+            {
+              "t": 0,
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "edge_plus": [
+                -0.12126781251816648,
+                0.0,
+                0.48507125007266594
+              ],
+              "edge_minus": [
+                0.12126781251816648,
+                0.0,
+                -0.48507125007266594
+              ],
+              "width_ratio": 1,
+              "directed_tangent": [
+                -4,
+                0,
+                -1
+              ]
+            },
+            {
+              "t": 0.25,
+              "center": [
+                -0.75,
+                0,
+                -0.25
+              ],
+              "edge_plus": [
+                -1.0854101966249685,
+                0.0,
+                0.4208203932499369
+              ],
+              "edge_minus": [
+                -0.41458980337503154,
+                0.0,
+                -0.9208203932499369
+              ],
+              "width_ratio": 1.5,
+              "directed_tangent": [
+                -2.0,
+                0,
+                -1
+              ]
+            },
+            {
+              "t": 0.5,
+              "center": [
+                -1.0,
+                0,
+                -0.5
+              ],
+              "edge_plus": [
+                -2.0,
+                0.0,
+                -0.5
+              ],
+              "edge_minus": [
+                0.0,
+                0.0,
+                -0.5
+              ],
+              "width_ratio": 2.0,
+              "directed_tangent": [
+                -0.0,
+                0,
+                -1
+              ]
+            },
+            {
+              "t": 0.75,
+              "center": [
+                -0.75,
+                0,
+                -0.75
+              ],
+              "edge_plus": [
+                -1.3090169943749475,
+                0.0,
+                -1.868033988749895
+              ],
+              "edge_minus": [
+                -0.19098300562505255,
+                0.0,
+                0.3680339887498949
+              ],
+              "width_ratio": 2.5,
+              "directed_tangent": [
+                2.0,
+                0,
+                -1
+              ]
+            },
+            {
+              "t": 1,
+              "center": [
+                0,
+                0,
+                -1
+              ],
+              "edge_plus": [
+                -0.36380343755449945,
+                0.0,
+                -2.4552137502179976
+              ],
+              "edge_minus": [
+                0.36380343755449945,
+                0.0,
+                0.4552137502179978
+              ],
+              "width_ratio": 3,
+              "directed_tangent": [
+                4,
+                0,
+                -1
+              ]
+            }
+          ]
+        },
+        "-1": {
+          "issuing_from_Seat": [
+            {
+              "t": 0,
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "edge_plus": [
+                0.12126781251816648,
+                0.0,
+                0.48507125007266594
+              ],
+              "edge_minus": [
+                -0.12126781251816648,
+                0.0,
+                -0.48507125007266594
+              ],
+              "width_ratio": 1,
+              "directed_tangent": [
+                -4,
+                0,
+                1
+              ]
+            },
+            {
+              "t": 0.25,
+              "center": [
+                -0.75,
+                0,
+                0.25
+              ],
+              "edge_plus": [
+                -0.41458980337503154,
+                0.0,
+                0.9208203932499369
+              ],
+              "edge_minus": [
+                -1.0854101966249685,
+                0.0,
+                -0.4208203932499369
+              ],
+              "width_ratio": 1.5,
+              "directed_tangent": [
+                -2.0,
+                0,
+                1
+              ]
+            },
+            {
+              "t": 0.5,
+              "center": [
+                -1.0,
+                0,
+                0.5
+              ],
+              "edge_plus": [
+                0.0,
+                0.0,
+                0.5
+              ],
+              "edge_minus": [
+                -2.0,
+                0.0,
+                0.5
+              ],
+              "width_ratio": 2.0,
+              "directed_tangent": [
+                -0.0,
+                0,
+                1
+              ]
+            },
+            {
+              "t": 0.75,
+              "center": [
+                -0.75,
+                0,
+                0.75
+              ],
+              "edge_plus": [
+                -0.19098300562505255,
+                0.0,
+                -0.3680339887498949
+              ],
+              "edge_minus": [
+                -1.3090169943749475,
+                0.0,
+                1.868033988749895
+              ],
+              "width_ratio": 2.5,
+              "directed_tangent": [
+                2.0,
+                0,
+                1
+              ]
+            },
+            {
+              "t": 1,
+              "center": [
+                0,
+                0,
+                1
+              ],
+              "edge_plus": [
+                0.36380343755449945,
+                0.0,
+                -0.4552137502179978
+              ],
+              "edge_minus": [
+                -0.36380343755449945,
+                0.0,
+                2.4552137502179976
+              ],
+              "width_ratio": 3,
+              "directed_tangent": [
+                4,
+                0,
+                1
+              ]
+            }
+          ],
+          "returning_from_Slit": [
+            {
+              "t": 0,
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "edge_plus": [
+                -0.12126781251816648,
+                0.0,
+                -0.48507125007266594
+              ],
+              "edge_minus": [
+                0.12126781251816648,
+                0.0,
+                0.48507125007266594
+              ],
+              "width_ratio": 1,
+              "directed_tangent": [
+                4,
+                0,
+                -1
+              ]
+            },
+            {
+              "t": 0.25,
+              "center": [
+                0.75,
+                0,
+                -0.25
+              ],
+              "edge_plus": [
+                0.41458980337503154,
+                0.0,
+                -0.9208203932499369
+              ],
+              "edge_minus": [
+                1.0854101966249685,
+                0.0,
+                0.4208203932499369
+              ],
+              "width_ratio": 1.5,
+              "directed_tangent": [
+                2.0,
+                0,
+                -1
+              ]
+            },
+            {
+              "t": 0.5,
+              "center": [
+                1.0,
+                0,
+                -0.5
+              ],
+              "edge_plus": [
+                0.0,
+                0.0,
+                -0.5
+              ],
+              "edge_minus": [
+                2.0,
+                0.0,
+                -0.5
+              ],
+              "width_ratio": 2.0,
+              "directed_tangent": [
+                0.0,
+                0,
+                -1
+              ]
+            },
+            {
+              "t": 0.75,
+              "center": [
+                0.75,
+                0,
+                -0.75
+              ],
+              "edge_plus": [
+                0.19098300562505255,
+                0.0,
+                0.3680339887498949
+              ],
+              "edge_minus": [
+                1.3090169943749475,
+                0.0,
+                -1.868033988749895
+              ],
+              "width_ratio": 2.5,
+              "directed_tangent": [
+                -2.0,
+                0,
+                -1
+              ]
+            },
+            {
+              "t": 1,
+              "center": [
+                0,
+                0,
+                -1
+              ],
+              "edge_plus": [
+                -0.36380343755449945,
+                0.0,
+                0.4552137502179978
+              ],
+              "edge_minus": [
+                0.36380343755449945,
+                0.0,
+                -2.4552137502179976
+              ],
+              "width_ratio": 3,
+              "directed_tangent": [
+                -4,
+                0,
+                -1
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "separate_prepared_N": {
+    "source": "fc6b0668b5fbfab1a32c0211d13a00d99fc1395f",
+    "address": 2,
+    "face": "inscription-letter-18",
+    "normal_shaft_separation": 2.071845553,
+    "independent_trial": "simple TURN 0 draft lacked the earlier Needle entitlement and was ineligible"
+  },
+  "native_tests": {
+    "passed": 59,
+    "failed": 0
+  },
+  "rod": "last evidenced Head A at S",
+  "fresh_material_turns_in_this_inspection": 0,
+  "standalone_speech": null
+}

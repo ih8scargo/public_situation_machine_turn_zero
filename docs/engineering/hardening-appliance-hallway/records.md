@@ -810,3 +810,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-163 · EARLINE FROM HERE, Head A · [Entering connected Sounding and first Letter interruption](earline-head-cr163.md) · [Signed authored positions, guarded phase and delayed reply evidence](earline-head-cr163.json) · exact entering 7d1d0c15 / c6a7ee9f.
 
 - CR-164 · EARLINE FROM HERE, FROM HERE, Tail B · [Two curved leaves Receiving Return](earline-tail-cr164-two-leaves/receiving.md) · exact entrant 2460c05d / fc6b0668; B first, receiving-side Letter and reservation.
+- CR-164 · EARLINE FROM HERE, FROM HERE, Tail B · [Entering receiving-side Return, both signed Seat sections and the other THIRTY](earline-tail-cr164-two-leaves/README.md) · [Connected and measured evidence](earline-tail-cr164-two-leaves/evidence.json) · exact 2460c05d / fc6b0668, 59 focused tests, no new material TURN. Mounted Slit and two-leaf ordinary construction await successor.
