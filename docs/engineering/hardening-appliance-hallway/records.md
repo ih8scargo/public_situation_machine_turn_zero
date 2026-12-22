@@ -821,3 +821,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-164 · EARLINE FROM HERE, Head A · [Seated Groundward and offset Sounding](earline-head-cr164-offsetting.md) · [Exact owner-local readings, paired slices and deterministic preview](earline-head-cr164-offsetting.json) · checkpoint 43037f32 and sealed entering 145c5d81 / 07527645.
 
 - Continuing CR-164 · EARLINE FROM HERE, FROM HERE, Tail B · [BE-HOLDING A ROUND ABOUT Receiving Return](earline-tail-cr164-be-holding/receiving.md) · B first, independent approaches, absent and unelected controls.
+- Continuing CR-164 · EARLINE FROM HERE, FROM HERE, Tail B · [BE-HOLDING independent approaches, signed COB OUT and offset Return](earline-tail-cr164-be-holding/README.md) · [Signed comparisons and retained evidence](earline-tail-cr164-be-holding/evidence.json) · exact 484ae686 / 49f52f94, 34 focused tests and both informational receives; no new material TURN.
