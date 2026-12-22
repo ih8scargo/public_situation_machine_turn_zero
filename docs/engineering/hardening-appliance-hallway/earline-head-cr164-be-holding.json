@@ -1,0 +1,4601 @@
+{
+  "authority": "28b7ee3cbc36a21b0a03bb81f0d9549bcc3436cb",
+  "entering_executable": "145c5d81d9ade6d46987c4893b3da9cc84d216b0",
+  "entering_seal": "0752764506b3b34d17b2bbcd24eda2c4caa5fc4d",
+  "groundward_checkpoint": "e229f5940ce180282b3c71204cc2d5abdc7ad4f0",
+  "groundward_sealed_executable": "484ae68623f7d7994bdce5d42d2f8c789053c653",
+  "groundward_seal": "49f52f94eb436fd78af469b7065ecb4fcd606fae",
+  "exact_enriched_title": [
+    "THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING",
+    "STANDING UP FROM HERE",
+    "FOR BE-HOLDING",
+    "A ROUND ABOUT",
+    "AROUND ABOUT FROM HERE."
+  ],
+  "measured_OUT": {
+    "build": "e229f5940ce180282b3c71204cc2d5abdc7ad4f0",
+    "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+    "signed_axis_A": [
+      0.0,
+      0.707106781186547,
+      0.7071067811865481
+    ],
+    "signed_axis_B": [
+      0.0,
+      0.7071067811865481,
+      -0.707106781186547
+    ],
+    "signed_up_A": [
+      0,
+      1,
+      0
+    ],
+    "signed_up_B": [
+      0,
+      0,
+      -1
+    ],
+    "from_comparisons": {
+      "pointingable_cross": {
+        "from_A": [
+          3,
+          2.4,
+          -1
+        ],
+        "from_B": [
+          6,
+          4.02,
+          -2.0
+        ],
+        "toward_A": [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ],
+        "toward_B": [
+          6.0,
+          4.3735533905932735,
+          -2.3535533905932735
+        ],
+        "OUT": 0.5000000000000001,
+        "UP_world": 0.3535533905932735,
+        "across": 0.0,
+        "orthogonal_to_OUT_vector_A": [
+          0.0,
+          -5.551115123125783e-17,
+          -5.551115123125783e-17
+        ],
+        "orthogonal_to_OUT_vector_B": [
+          0.0,
+          -5.551115123125783e-17,
+          5.551115123125783e-17
+        ],
+        "orthogonal_to_OUT_norm": 7.850462293418876e-17,
+        "chord": 0.5
+      },
+      "registered_Seat_comparison": {
+        "from_A": [
+          3,
+          1,
+          -3
+        ],
+        "from_B": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "toward_A": [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ],
+        "toward_B": [
+          6.0,
+          4.3735533905932735,
+          -2.3535533905932735
+        ],
+        "OUT": 2.904163056034262,
+        "UP_world": 1.7535533905932734,
+        "across": 0.0,
+        "orthogonal_to_OUT_vector_A": [
+          0.0,
+          -0.2999999999999994,
+          0.29999999999999805
+        ],
+        "orthogonal_to_OUT_vector_B": [
+          0.0,
+          0.29999999999999805,
+          0.2999999999999994
+        ],
+        "orthogonal_to_OUT_norm": 0.4242640687119267,
+        "chord": 2.9349894473463207
+      },
+      "represented_Eye_comparison": {
+        "from_A": [
+          3,
+          1.63,
+          -3
+        ],
+        "from_B": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "toward_A": [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ],
+        "toward_B": [
+          6.0,
+          4.3735533905932735,
+          -2.3535533905932735
+        ],
+        "OUT": 2.4586857838867378,
+        "UP_world": 1.1235533905932735,
+        "across": 0.0,
+        "orthogonal_to_OUT_vector_A": [
+          0.0,
+          -0.6149999999999998,
+          0.614999999999998
+        ],
+        "orthogonal_to_OUT_vector_B": [
+          0.0,
+          0.614999999999998,
+          0.6149999999999998
+        ],
+        "orthogonal_to_OUT_norm": 0.8697413408594519,
+        "chord": 2.607985004536402
+      },
+      "sacral_comparison": {
+        "from_A": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "from_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "toward_A": [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ],
+        "toward_B": [
+          6.0,
+          4.3735533905932735,
+          -2.3535533905932735
+        ],
+        "OUT": 2.957196064623253,
+        "UP_world": 1.6535533905932736,
+        "across": 0.0,
+        "orthogonal_to_OUT_vector_A": [
+          0.0,
+          -0.4374999999999989,
+          0.4374999999999978
+        ],
+        "orthogonal_to_OUT_vector_B": [
+          0.0,
+          0.4374999999999978,
+          0.4374999999999989
+        ],
+        "orthogonal_to_OUT_norm": 0.6187184335382268,
+        "chord": 3.021228403253096
+      },
+      "optical_comparison_chord": 3.54400902933387,
+      "mounted_COB_extremity": null,
+      "mounted_FROM_pair": null,
+      "units": "EX-TENTS"
+    },
+    "clearance_control": {
+      "sampled_rail_margins": [
+        0.11738150507431655,
+        -0.3041952382079889,
+        -0.31011045330009024,
+        0.23781811717989765
+      ],
+      "Keyboard_curve": 0.1004650097877815,
+      "Keyboard_same_endpoint_chord": -0.024277777777777843,
+      "improved_clearance": 0.12474278756555934,
+      "numerical_reference": 0.125,
+      "signed_residual": -0.0002572124344406568
+    },
+    "separate_native_issuing_leaf_extent": 2.473740429965543,
+    "physical_judgment": "Source-bound .50 Cross comparison and alternative origins are recoverable. Actual same-occurrence finite body extremity, supported bearing and appropriate measured FROM are unregistered."
+  },
+  "COB_reference_equality_at_484ae686": true,
+  "prepared_furnished_readings": {
+    "B": {
+      "return": "- status: Returned to your own HERE. The Gallery, TURN and receipt stand.",
+      "views": [
+        {
+          "viewer": "B",
+          "focus": {
+            "name": "- button \"B furnishes toward A\"",
+            "tabStops": 24
+          },
+          "status": "- status: Tuple Ship B toward A · Tuple Ship B from own HERE · ROOMING/01 · TURN 0",
+          "authoredCount": 17,
+          "readOnlyRoad": {
+            "phase": "prepared Regard",
+            "turn": 0,
+            "geometry": null,
+            "order": [],
+            "material_debit": null
+          }
+        },
+        {
+          "viewer": "A",
+          "focus": {
+            "name": "- button \"A regards B approaching\"",
+            "tabStops": 26
+          },
+          "status": "- status: Tuple Ship B toward A · Tuple Ship A regarding from the receiving HERE · ROOMING/01 · TURN 0",
+          "authoredCount": 17,
+          "readOnlyRoad": {
+            "phase": "prepared Regard",
+            "turn": 0,
+            "geometry": null,
+            "order": [],
+            "material_debit": null
+          }
+        }
+      ]
+    },
+    "A": {
+      "return": "- status: Returned to your own HERE. The Gallery, TURN and receipt stand.",
+      "views": [
+        {
+          "viewer": "A",
+          "focus": {
+            "name": "- button \"A furnishes toward B\""
+          },
+          "status": "- status: Tuple Ship A toward B · Tuple Ship A from own HERE · ROOMING/01 · TURN 0",
+          "authoredCount": 31,
+          "readOnlyRoad": {
+            "phase": "prepared Regard",
+            "turn": 0,
+            "geometry": null,
+            "order": [],
+            "material_debit": null
+          }
+        },
+        {
+          "viewer": "B",
+          "focus": {
+            "name": "- button \"B regards A approaching\""
+          },
+          "status": "- status: Tuple Ship A toward B · Tuple Ship B regarding from the receiving HERE · ROOMING/01 · TURN 0",
+          "authoredCount": 31,
+          "readOnlyRoad": {
+            "phase": "prepared Regard",
+            "turn": 0,
+            "geometry": null,
+            "order": [],
+            "material_debit": null
+          }
+        }
+      ]
+    }
+  },
+  "source_authority": {
+    "pre_offer_region_absent_both": true,
+    "independently_guarded_fixture_filings": [
+      {
+        "owner": "B",
+        "pivot": 10,
+        "turn": [
+          0,
+          1
+        ],
+        "addresses": 17
+      },
+      {
+        "owner": "A",
+        "pivot": 9,
+        "turn": [
+          0,
+          1
+        ],
+        "addresses": 31
+      }
+    ],
+    "acts_under_comparison": "Hailing, Regarding, read and Return were informational and performed no Motor advance.",
+    "B_to_A": {
+      "address_count": 17,
+      "ordered_addresses": "a3245dd6175a1aa010a8a53603b498747b32617b3f22c46305632f654a2b9709",
+      "guarded_turn": 1,
+      "plotting_chart": "B",
+      "phase": "visiting",
+      "same_signed_file_backed_term_road_and_corners": true,
+      "metadata_only_before_consent": true,
+      "explicit_receiving_control": true,
+      "exact_visiting_read_after_reload": true,
+      "own_standing_preserved": true,
+      "recipient_light_sight_is_nil": true
+    },
+    "A_to_B": {
+      "address_count": 31,
+      "ordered_addresses": "f82cf8efb0deb141910c2094785e905db1a981dc143f07cf18f7e7fb92ebd0cd",
+      "guarded_turn": 1,
+      "plotting_chart": "B",
+      "phase": "visiting",
+      "same_signed_file_backed_term_road_and_corners": true,
+      "metadata_only_before_consent": true,
+      "explicit_receiving_control": true,
+      "exact_visiting_read_after_reload": true,
+      "own_standing_preserved": true,
+      "recipient_light_sight_is_nil": true
+    }
+  },
+  "checkpoint_ground_A": {
+    "chart": "A",
+    "focus": {
+      "name": "- button \"Read ordered authored addresses\"",
+      "tabStops": 16
+    },
+    "focusReturned": true,
+    "offsets": [
+      "- status: View A · ROOMING/02 · 90° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+      "- status: View A · ROOMING/02 · 180° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+      "- status: View A · ROOMING/02 · 270° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+      "- status: View A · ROOMING/02 · 360° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+      "- status: View A · ROOMING/02 · 450° of the PRETEND comparison · TURN 0 → 0 · debit 0."
+    ],
+    "statusRestored": "- status: View A · ROOMING/02 · 0° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+    "native": {
+      "wedgings": 8,
+      "hip": {
+        "native": {
+          "difference": 0,
+          "XT": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "YT": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "prepared": {
+          "difference": 0.050000000000000044,
+          "XT": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "YT": [
+            2.842418738324553,
+            1.23,
+            -3.0609029099022496
+          ]
+        },
+        "centered": {
+          "displacement": [
+            0,
+            -0.025000000000000133,
+            0
+          ],
+          "XT": [
+            3.187101451878825,
+            1.1549999999999998,
+            -3.121679772085675
+          ],
+          "YT": [
+            2.842418738324553,
+            1.2049999999999998,
+            -3.0609029099022496
+          ]
+        },
+        "comparator": "0.05 EX-TENT PRETEND YT lift",
+        "appointed_order": "YT above XT · YT ready FOR RE-STEPPING",
+        "measured_difference": null
+      },
+      "turn": 0,
+      "physical": null
+    },
+    "note": "Continuing CR-164 · Groundward Gallery and Wedding Ring · e229f5940ce180282b3c71204cc2d5abdc7ad4f0 · A · EX-TENTS. Origin 3, 0, -3. Frame 1, 0, 0 / 0, 1, 0 / 0, 0, 1.\nGround 3, 0, -3 · Table 3, 3, -3 · Seat 3, 1, -3 · Monitor 3, 0.4, -1. SIX roof 3, 6, -3. EIGHT rail 3, 8, -3. Actual room enclosure NIL. Computatorium.vertical_rail/0 · grounded-HERE; structural Table; SIX and EIGHT.\nGround-first ROOMING/01 · CivicInstrument.source/0 · civic-registration.json#/wedgings. Extension 3, -1, -3 → 6.5602036, -1, -0.0871062 bends UP to Ground 6.5602036, 0, -0.0871062 and reaches Table 6.5602036, 3, -0.0871062 then EIGHT 6.5602036, 8, -0.0871062. The vertical comparison plane is perpendicular to the radial extension 0.7739573, 0, 0.6332378. Toward the surveyed opening 6.5602036, 1.025, -0.0871062. Installed Theatre receiver and mounted Post NIL.\nWedding Ring · docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil · native pitch 0, 1, 0. Table-to-EIGHT span 5.000000. Projected rims are bounding comparisons. Installed circular enclosure NIL.\nBellows 0 FOR HERE · sight 3, 1.63, -3 → 3, 2.4, -1.035 · finite comparator 3, 2.4, -1.185 → 3, 2.4, -0.885 · opening 2.91, 2.3397964, -1.01 → 3.09, 2.3397964, -1.01 → 3.09, 2.4797964, -1.01 → 2.91, 2.4797964, -1.01 → 2.91, 2.3397964, -1.01. Signed bearing 0, 0.3648459, 0.9310679.\nBellows 2 FOR THERE · sight 3, 1.63, -3 → 3.0778091, 2.4, -0.668937 · finite comparator 3.0167986, 2.4, -0.8059688 → 3.1388196, 2.4, -0.5319052 · opening 2.9764247, 2.2173396, -1.01 → 3.1564247, 2.2173396, -1.01 → 3.1564247, 2.3573396, -1.01 → 2.9764247, 2.3573396, -1.01 → 2.9764247, 2.2173396, -1.01. Signed bearing 0.0316789, 0.3134952, 0.9490612.\nProjectioning independently drops the prepared FIVE 8, 4.4142136, -0.5857864 to its Post 8, 0, -0.5857864 → 8, 3, -0.5857864 → 8, 8, -0.5857864. Normal 0.0333607, 0, 0.9994434 comes from the horizontal Bellows bearing. COB pointer NIL toward prepared FIVE 8, 4.4142136, -0.5857864. Angle 45.000000°. CardThreshold.source/0 · Bellows0 and Bellows2; FurnishingSurface.fifth_projection/0.\nGuarded Purchasing Angle and operative FIVE support NIL in this state.\nPost residual 1.4397964, 0, -0.4986803 · distance 1.5237112. Ground target→FIVE residual 1.4397964, 3.3892136, -0.4986803. Signed angle between planes -48.7988139° and hand residual 0.0000000. Common mounted origin NIL.\nQuarter WEDGING 90°. PRETEND 45° along 1, 1, 0. CUBICAL 35.264389683° along 1, 1, 1. These elevations use the same signed axes and distinct vectors.\nLittle stick 3, 2.4, -1 → 3, 2.7535534, -0.6464466. Macaroni endpoints 3.5, 3.1, -1.09 → 6.9, 3.03, -2. Its travel tangents 0, 0, -1 and 1, 0, 0. Mounted end-face normals NIL. Lily Pad directions 0, 0.7071068, 0.7071068 and 0, 0.7071068, 0.7071068 · dot 1.000000 (opposed control -1.000000). Terminal travel tangents -0.1669451, 0.4674464, 0.8681147 and -0.9226314, -0.1318045, -0.3624623. Pad mounting and leaf hand NIL.\nNative XT 3.1871015, 1.18, -3.1216798 and YT 2.8424187, 1.18, -3.0609029. YT above XT · YT ready FOR RE-STEPPING. 0.05 EX-TENT PRETEND YT lift, applied to both through centering as a common translation 0, -0.025, 0. Centered XT 3.1871015, 1.155, -3.1216798 and YT 2.8424187, 1.205, -3.0609029. Measured differential NIL.\nSaved offset comparison baseline /0 4.5, -1, -3. First source-derived displacement 0, 0.25, 0. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nNext PRETEND /2 at 90°. Select a WEDGING or PRETEND history row for Regarding. Actual mechanical initiator NIL. no active native lock. Seated and explicit native guarded RE-STEP."
+  },
+  "checkpoint_ground_B": {
+    "chart": "B",
+    "focus": {
+      "name": "- button \"Read ordered authored addresses\"",
+      "tabStops": 112
+    },
+    "focusReturned": true,
+    "offsets": [
+      "- status: View B · ROOMING/02 · 90° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+      "- status: View B · ROOMING/02 · 180° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+      "- status: View B · ROOMING/02 · 270° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+      "- status: View B · ROOMING/02 · 360° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+      "- status: View B · ROOMING/02 · 450° of the PRETEND comparison · TURN 0 → 0 · debit 0."
+    ],
+    "statusRestored": "- status: View B · ROOMING/02 · 0° of the PRETEND comparison · TURN 0 → 0 · debit 0.",
+    "native": {
+      "wedgings": 8,
+      "hip": {
+        "native": {
+          "difference": 0,
+          "XT": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "YT": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "prepared": {
+          "difference": 0.050000000000000044,
+          "XT": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "YT": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.8300000000000001
+          ]
+        },
+        "centered": {
+          "displacement": [
+            0,
+            0,
+            0.02499999999999991
+          ],
+          "XT": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.7549999999999999
+          ],
+          "YT": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.8049999999999999
+          ]
+        },
+        "comparator": "0.05 EX-TENT PRETEND YT lift",
+        "appointed_order": "YT above XT · YT ready FOR RE-STEPPING",
+        "measured_difference": null
+      },
+      "turn": 0,
+      "physical": null
+    },
+    "note": "Continuing CR-164 · Groundward Gallery and Wedding Ring · e229f5940ce180282b3c71204cc2d5abdc7ad4f0 · B · EX-TENTS. Origin 6, 2.02, 0.4. Frame 1, 0, 0 / 0, 0, -1 / 0, 1, 0.\nGround 6, 2.02, 0.4 · Table 6, 2.02, -2.6 · Seat 6, 2.02, -0.6 · Monitor 6, 4.02, 0. SIX roof 6, 2.02, -5.6. EIGHT rail 6, 2.02, -7.6. Actual room enclosure NIL. Computatorium.vertical_rail/0 · grounded-HERE; structural Table; SIX and EIGHT.\nGround-first ROOMING/01 · CivicInstrument.source/0 · civic-registration.json#/wedgings. Extension 6, 2.02, 1.4 → 9.5602036, 4.9328938, 1.4 bends UP to Ground 9.5602036, 4.9328938, 0.4 and reaches Table 9.5602036, 4.9328938, -2.6 then EIGHT 9.5602036, 4.9328938, -7.6. The vertical comparison plane is perpendicular to the radial extension 0.7739573, 0.6332378, 0. Toward the surveyed opening 9.5602036, 4.9328938, -0.625. Installed Theatre receiver and mounted Post NIL.\nWedding Ring · docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil · native pitch 0, 0, -1. Table-to-EIGHT span 5.000000. Projected rims are bounding comparisons. Installed circular enclosure NIL.\nBellows 0 FOR HERE · sight 6, 2.02, -1.23 → 6, 3.985, -2 · finite comparator 6, 3.835, -2 → 6, 4.135, -2 · opening 5.91, 4.01, -1.9397964 → 6.09, 4.01, -1.9397964 → 6.09, 4.01, -2.0797964 → 5.91, 4.01, -2.0797964 → 5.91, 4.01, -1.9397964. Signed bearing 0, 0.9310679, -0.3648459.\nBellows 2 FOR THERE · sight 6, 2.02, -1.23 → 6.0778091, 4.351063, -2 · finite comparator 6.0167986, 4.2140312, -2 → 6.1388196, 4.4880948, -2 · opening 5.9764247, 4.01, -1.8173396 → 6.1564247, 4.01, -1.8173396 → 6.1564247, 4.01, -1.9573396 → 5.9764247, 4.01, -1.9573396 → 5.9764247, 4.01, -1.8173396. Signed bearing 0.0316789, 0.9490612, -0.3134952.\nProjectioning independently drops the prepared FIVE 11, 4.4342136, -4.0142136 to its Post 11, 4.4342136, 0.4 → 11, 4.4342136, -2.6 → 11, 4.4342136, -7.6. Normal 0.0333607, 0.9994434, 0 comes from the horizontal Bellows bearing. COB pointer NIL toward prepared FIVE 11, 4.4342136, -4.0142136. Angle 45.000000°. CardThreshold.source/0 · Bellows0 and Bellows2; FurnishingSurface.fifth_projection/0.\nGuarded Purchasing Angle and operative FIVE support NIL in this state.\nPost residual 1.4397964, -0.4986803, 0 · distance 1.5237112. Ground target→FIVE residual 1.4397964, -0.4986803, -3.3892136. Signed angle between planes -48.7988139° and hand residual 0.0000000. Common mounted origin NIL.\nQuarter WEDGING 90°. PRETEND 45° along 1, 0, -1. CUBICAL 35.264389683° along 1, 1, -1. These elevations use the same signed axes and distinct vectors.\nLittle stick 6, 4.02, -2 → 6, 4.3735534, -2.3535534. Macaroni endpoints 6.5, 3.93, -2.7 → 9.9, 3.02, -2.63. Its travel tangents 0, -1, 0 and 1, 0, 0. Mounted end-face normals NIL. Lily Pad directions 0, 0.7071068, -0.7071068 and 0, 0.7071068, -0.7071068 · dot 1.000000 (opposed control -1.000000). Terminal travel tangents -0.1669451, 0.8681147, -0.4674464 and -0.9226314, -0.3624623, 0.1318045. Pad mounting and leaf hand NIL.\nNative XT 6.1871015, 1.8983202, -0.78 and YT 5.8424187, 1.9590971, -0.78. YT above XT · YT ready FOR RE-STEPPING. 0.05 EX-TENT PRETEND YT lift, applied to both through centering as a common translation 0, 0, 0.025. Centered XT 6.1871015, 1.8983202, -0.755 and YT 5.8424187, 1.9590971, -0.805. Measured differential NIL.\nSaved offset comparison baseline /0 7.5, 2.02, 1.4. First source-derived displacement 0, 0, -0.25. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nNext PRETEND /2 at 90°. Select a WEDGING or PRETEND history row for Regarding. Actual mechanical initiator NIL. no active native lock. Seated and explicit native guarded RE-STEP."
+  },
+  "sealed_region_and_controls": [
+    {
+      "chart": "B",
+      "explicitBiDirectionalRegion": true,
+      "hasCommonRegion": true,
+      "pointingName": "- button \"THIS ONE POINTINGABLE THING\"",
+      "apertureName": null,
+      "bearingName": "- button \"Return to prior Bearing\"",
+      "bearingReturn": true,
+      "ordinaryTitlePresent": 0,
+      "gallery": {
+        "chart": "B",
+        "focus": {
+          "name": "- button \"Read ordered authored addresses\"",
+          "tabStops": 16
+        },
+        "focusReturned": true,
+        "offsets": [
+          "- status: View B · ROOMING/02 · 90° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+          "- status: View B · ROOMING/02 · 180° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+          "- status: View B · ROOMING/02 · 270° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+          "- status: View B · ROOMING/02 · 360° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+          "- status: View B · ROOMING/02 · 450° of the PRETEND comparison · TURN 1 → 1 · debit 0."
+        ],
+        "statusRestored": "- status: View B · ROOMING/02 · 0° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+        "native": {
+          "wedgings": 8,
+          "hip": {
+            "native": {
+              "difference": 0,
+              "XT": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "YT": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            },
+            "prepared": {
+              "difference": 0.050000000000000044,
+              "XT": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "YT": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.8300000000000001
+              ]
+            },
+            "centered": {
+              "displacement": [
+                0,
+                0,
+                0.02499999999999991
+              ],
+              "XT": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.7549999999999999
+              ],
+              "YT": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.8049999999999999
+              ]
+            },
+            "comparator": "0.05 EX-TENT PRETEND YT lift",
+            "appointed_order": "YT above XT · YT ready FOR RE-STEPPING",
+            "measured_difference": null
+          },
+          "turn": 1,
+          "lily": {
+            "source": "AtRestEmbodying.read/1 · pointer and Lily intervals; CivicInstrument.source/0 · card paths/0",
+            "mount": null,
+            "intervals": [
+              [
+                [
+                  3.6010407640085655,
+                  5.621040764008565,
+                  1.0750000000000002
+                ],
+                [
+                  3,
+                  5.869999999999999,
+                  1.2000000000000002
+                ]
+              ],
+              [
+                [
+                  2.398959235991435,
+                  5.621040764008566,
+                  1.3250000000000002
+                ],
+                [
+                  2.15,
+                  5.02,
+                  1.4500000000000002
+                ]
+              ]
+            ],
+            "appointed_pair_dot": 1.0000000000000002,
+            "leaf_terminal_tangents": {
+              "issuing": [
+                -0.1669451408235445,
+                0.8681147322824314,
+                -0.46744639430592416
+              ],
+              "returning": [
+                -0.9226313688465111,
+                -0.3624623234754152,
+                0.1318044812637873
+              ]
+            },
+            "lily_points": [
+              {
+                "pointing": [
+                  0,
+                  0.7071067811865479,
+                  -0.707106781186547
+                ],
+                "point": [
+                  6.5,
+                  3.9299999999999993,
+                  -2.6999999999999997
+                ]
+              },
+              {
+                "pointing": [
+                  0,
+                  0.7071067811865479,
+                  -0.707106781186547
+                ],
+                "point": [
+                  9.9,
+                  3.0199999999999996,
+                  -2.630000000000001
+                ]
+              }
+            ],
+            "opposed_control_dot": -1.0000000000000002,
+            "stick": [
+              [
+                6,
+                4.02,
+                -2
+              ],
+              [
+                6,
+                4.3735533905932735,
+                -2.3535533905932735
+              ]
+            ],
+            "transport_to_historical_pads": null,
+            "tube_endpoints": [
+              [
+                6.5,
+                3.9299999999999993,
+                -2.6999999999999997
+              ],
+              [
+                9.9,
+                3.0199999999999996,
+                -2.630000000000001
+              ]
+            ],
+            "tube_face_normals": null,
+            "tube_tangents": [
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          "offsets": {
+            "modes": {
+              "zero": {
+                "initial": [
+                  7.5,
+                  2.019999999999999,
+                  1.4
+                ],
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      6,
+                      0.5199999999999996,
+                      1.4
+                    ],
+                    "station": 2,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0.25
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      4.5,
+                      2.02,
+                      1.4
+                    ],
+                    "station": 4,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      6,
+                      0.5199999999999996,
+                      1.4
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      6,
+                      0.5199999999999996,
+                      1.4
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      4.5,
+                      2.0199999999999996,
+                      0.8999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0.5
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      6,
+                      3.5199999999999996,
+                      1.4
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      2.02,
+                      1.4
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      2.02,
+                      1.4
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "sample_residual": [
+                      4.440892098500626e-16,
+                      0,
+                      0.75
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      6,
+                      3.5199999999999996,
+                      1.4
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      6,
+                      3.5199999999999996,
+                      1.4
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      7.5,
+                      2.0199999999999996,
+                      0.3999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      6,
+                      0.5199999999999996,
+                      1.4
+                    ],
+                    "station": 10,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      1.25
+                    ]
+                  }
+                ],
+                "order": "rotate_then_offset"
+              },
+              "applied": {
+                "initial": [
+                  7.5,
+                  2.019999999999999,
+                  1.4
+                ],
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "station": 2,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "height_from_start": 0.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      4.5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "station": 4,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.5,
+                    "before": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -0.5
+                    ],
+                    "exact_inverse": [
+                      6,
+                      0.5199999999999996,
+                      1.1499999999999995
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      4.5,
+                      2.0199999999999996,
+                      0.8999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0,
+                      -0.75
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -0.5
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "sample_residual": [
+                      4.440892098500626e-16,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "exact_inverse": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0,
+                      -0.75
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      7.5,
+                      2.0199999999999996,
+                      0.3999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      6,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "station": 10,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      0,
+                      -1.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                ],
+                "order": "rotate_then_offset"
+              },
+              "lateral_before": {
+                "initial": [
+                  7.5,
+                  2.019999999999999,
+                  1.4
+                ],
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      6,
+                      0.2699999999999996,
+                      1.15
+                    ],
+                    "station": 2,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.75,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "cumulative": [
+                      0,
+                      -0.25,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      1.3999999999999995
+                    ],
+                    "height_from_start": 0.2500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "sample_residual": [
+                      0,
+                      -0.25,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      4.25,
+                      1.77,
+                      0.8999999999999999
+                    ],
+                    "station": 4,
+                    "inverse_residual": 0,
+                    "radial": 1.7677669529663689,
+                    "before": [
+                      6,
+                      0.2699999999999996,
+                      1.15
+                    ],
+                    "cumulative": [
+                      -0.25,
+                      -0.25,
+                      -0.5
+                    ],
+                    "exact_inverse": [
+                      6,
+                      0.2699999999999996,
+                      1.15
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0,
+                      -0.25,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      4.5,
+                      2.0199999999999996,
+                      0.8999999999999999
+                    ],
+                    "sample_residual": [
+                      -0.25,
+                      -0.25,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      5.75,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.5206906325745548,
+                    "before": [
+                      4.25,
+                      1.77,
+                      0.8999999999999999
+                    ],
+                    "cumulative": [
+                      -0.24999999999999956,
+                      0,
+                      -0.75
+                    ],
+                    "exact_inverse": [
+                      4.25,
+                      1.77,
+                      0.8999999999999999
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      -0.25,
+                      -0.25,
+                      -0.5
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "sample_residual": [
+                      -0.24999999999999956,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      5.75,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "exact_inverse": [
+                      5.75,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      -0.24999999999999956,
+                      0,
+                      -0.75
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      7.5,
+                      2.0199999999999996,
+                      0.3999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      6,
+                      0.2699999999999996,
+                      0.1499999999999999
+                    ],
+                    "station": 10,
+                    "inverse_residual": 1.1102230246251565e-16,
+                    "radial": 1.75,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      -0.25,
+                      -1.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      -0.25,
+                      0
+                    ]
+                  }
+                ],
+                "order": "offset_then_rotate"
+              },
+              "lateral_after": {
+                "initial": [
+                  7.5,
+                  2.019999999999999,
+                  1.4
+                ],
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      6.25,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "station": 2,
+                    "inverse_residual": 0,
+                    "radial": 1.5206906325745548,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "cumulative": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "height_from_start": 0.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      4.75,
+                      1.77,
+                      0.8999999999999999
+                    ],
+                    "station": 4,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.2747548783981961,
+                    "before": [
+                      6.25,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "cumulative": [
+                      0.25,
+                      -0.25,
+                      -0.5
+                    ],
+                    "exact_inverse": [
+                      6.25,
+                      0.5199999999999996,
+                      1.1499999999999995
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      4.5,
+                      2.0199999999999996,
+                      0.8999999999999999
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      -0.25,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      6,
+                      3.2699999999999996,
+                      0.6499999999999999
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      4.75,
+                      1.77,
+                      0.8999999999999999
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      -0.25,
+                      -0.75
+                    ],
+                    "exact_inverse": [
+                      4.75,
+                      1.77,
+                      0.8999999999999999
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      0.25,
+                      -0.25,
+                      -0.5
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "sample_residual": [
+                      4.440892098500626e-16,
+                      -0.25,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      6,
+                      3.2699999999999996,
+                      0.6499999999999999
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "exact_inverse": [
+                      6,
+                      3.2699999999999996,
+                      0.6499999999999999
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      -0.25,
+                      -0.75
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      7.5,
+                      2.0199999999999996,
+                      0.3999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      6.25,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "station": 10,
+                    "inverse_residual": 0,
+                    "radial": 1.5206906325745548,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "cumulative": [
+                      0.24999999999999956,
+                      0,
+                      -1.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      0,
+                      0
+                    ]
+                  }
+                ],
+                "order": "rotate_then_offset"
+              },
+              "displaced_origin": {
+                "initial": [
+                  7.5,
+                  2.019999999999999,
+                  1.4
+                ],
+                "origin": [
+                  6.25,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      6.25,
+                      0.7699999999999996,
+                      1.15
+                    ],
+                    "station": 2,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "height_from_start": 0.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      0.25,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "station": 4,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.25,
+                    "before": [
+                      6.25,
+                      0.7699999999999996,
+                      1.15
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -0.5
+                    ],
+                    "exact_inverse": [
+                      6.25,
+                      0.7699999999999996,
+                      1.1499999999999995
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      4.5,
+                      2.0199999999999996,
+                      0.8999999999999999
+                    ],
+                    "sample_residual": [
+                      0.5,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      6.25,
+                      3.2699999999999996,
+                      0.6499999999999999
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0,
+                      -0.75
+                    ],
+                    "exact_inverse": [
+                      5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -0.5
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "sample_residual": [
+                      0.25000000000000044,
+                      -0.25,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      6.25,
+                      3.2699999999999996,
+                      0.6499999999999999
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "exact_inverse": [
+                      6.25,
+                      3.2699999999999996,
+                      0.6499999999999999
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0,
+                      -0.75
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      7.5,
+                      2.0199999999999996,
+                      0.3999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      6.25,
+                      0.7699999999999996,
+                      0.1499999999999999
+                    ],
+                    "station": 10,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      0,
+                      -1.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      0.25,
+                      0
+                    ]
+                  }
+                ],
+                "order": "rotate_then_offset"
+              },
+              "opposite_order": {
+                "initial": [
+                  7.5,
+                  2.019999999999999,
+                  1.4
+                ],
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "station": 2,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.5,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      1.4
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      1.3999999999999995
+                    ],
+                    "height_from_start": 0.2500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      4.5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "station": 4,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -0.5
+                    ],
+                    "exact_inverse": [
+                      6,
+                      0.5199999999999996,
+                      1.15
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      4.5,
+                      2.0199999999999996,
+                      0.8999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0,
+                      -0.75
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      2.02,
+                      0.8999999999999999
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -0.5
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "sample_residual": [
+                      4.440892098500626e-16,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "exact_inverse": [
+                      6,
+                      3.5199999999999996,
+                      0.6499999999999999
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0,
+                      -0.75
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      7.5,
+                      2.0199999999999996,
+                      0.3999999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      6,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "station": 10,
+                    "inverse_residual": 1.1102230246251565e-16,
+                    "radial": 1.5,
+                    "before": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      0,
+                      -1.25
+                    ],
+                    "exact_inverse": [
+                      7.5,
+                      2.019999999999999,
+                      0.3999999999999999
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      -0.25
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      6,
+                      0.5199999999999996,
+                      0.1499999999999999
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  }
+                ],
+                "order": "offset_then_rotate"
+              }
+            },
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+            "pivot": [
+              6,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "displacement": [
+              0,
+              0,
+              -0.25
+            ],
+            "baseline": [
+              7.5,
+              2.019999999999999,
+              1.4
+            ],
+            "native_station_ids": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "signed_rotation_degrees": 90
+          },
+          "elevations": {
+            "cubical": {
+              "degrees": 35.264389682754654,
+              "vector": [
+                1,
+                1,
+                -1
+              ]
+            },
+            "pretend": {
+              "degrees": 45,
+              "vector": [
+                1,
+                0,
+                -1
+              ]
+            },
+            "quarter": 90
+          },
+          "projection": {
+            "source": "CardThreshold.source/0 · Bellows0 and Bellows3; FurnishingSurface.fifth_projection/0",
+            "post": [
+              [
+                6.9,
+                3.9849999999999994,
+                0.3999999999999999
+              ],
+              [
+                6.9,
+                3.9849999999999994,
+                -2.6
+              ],
+              [
+                6.9,
+                3.9849999999999994,
+                -7.6
+              ]
+            ],
+            "from": [
+              9,
+              3.0199999999999996,
+              -2.6
+            ],
+            "pointer": null,
+            "plane": [
+              [
+                6.2932372542187895,
+                4.4258389392193545,
+                -1.85
+              ],
+              [
+                7.506762745781211,
+                3.544161060780645,
+                -1.85
+              ],
+              [
+                7.506762745781211,
+                3.544161060780645,
+                -3.35
+              ],
+              [
+                6.2932372542187895,
+                4.4258389392193545,
+                -3.35
+              ]
+            ],
+            "fifth": [
+              11,
+              4.4342135623730945,
+              -4.0142135623730955
+            ],
+            "hand": 1,
+            "selection": "Existing 0° and 36° Bellows planes independently determine the comparison line.",
+            "slices": [
+              {
+                "index": 0,
+                "direction": [
+                  0,
+                  0.9310679007483236,
+                  -0.36484594584030994
+                ],
+                "office": "FOR HERE",
+                "opening": [
+                  [
+                    5.91,
+                    4.01,
+                    -1.9397964376590329
+                  ],
+                  [
+                    6.09,
+                    4.01,
+                    -1.9397964376590329
+                  ],
+                  [
+                    6.09,
+                    4.01,
+                    -2.0797964376590325
+                  ],
+                  [
+                    5.91,
+                    4.01,
+                    -2.0797964376590325
+                  ],
+                  [
+                    5.91,
+                    4.01,
+                    -1.9397964376590329
+                  ]
+                ],
+                "section": [
+                  [
+                    5.6899999999999995,
+                    3.9849999999999994,
+                    -1.69
+                  ],
+                  [
+                    6.3100000000000005,
+                    3.9849999999999994,
+                    -1.69
+                  ],
+                  [
+                    6.3100000000000005,
+                    3.9849999999999994,
+                    -2.31
+                  ],
+                  [
+                    5.6899999999999995,
+                    3.9849999999999994,
+                    -2.31
+                  ],
+                  [
+                    5.6899999999999995,
+                    3.9849999999999994,
+                    -1.69
+                  ]
+                ],
+                "angle": 0,
+                "sight": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ],
+                  [
+                    6,
+                    3.9849999999999994,
+                    -2
+                  ]
+                ],
+                "comparator": [
+                  [
+                    6,
+                    3.835,
+                    -2
+                  ],
+                  [
+                    6,
+                    4.135,
+                    -2
+                  ]
+                ],
+                "post_section": {
+                  "point": [
+                    6.9,
+                    3.9849999999999994,
+                    -2
+                  ],
+                  "margin": -0.5900000000000007
+                }
+              },
+              {
+                "index": 3,
+                "direction": [
+                  0.06570968555123624,
+                  0.9534321144999955,
+                  -0.29436276983481635
+                ],
+                "office": "FOR THERE",
+                "opening": [
+                  [
+                    6.047149013818919,
+                    4.01,
+                    -1.7743928897113816
+                  ],
+                  [
+                    6.227149013818918,
+                    4.01,
+                    -1.7743928897113816
+                  ],
+                  [
+                    6.227149013818918,
+                    4.01,
+                    -1.9143928897113813
+                  ],
+                  [
+                    6.047149013818919,
+                    4.01,
+                    -1.9143928897113813
+                  ],
+                  [
+                    6.047149013818919,
+                    4.01,
+                    -1.7743928897113816
+                  ]
+                ],
+                "section": [
+                  [
+                    5.921089436806314,
+                    4.696220155273892,
+                    -1.69
+                  ],
+                  [
+                    6.422679973318781,
+                    4.331793298852559,
+                    -1.69
+                  ],
+                  [
+                    6.422679973318781,
+                    4.331793298852559,
+                    -2.31
+                  ],
+                  [
+                    5.921089436806314,
+                    4.696220155273892,
+                    -2.31
+                  ],
+                  [
+                    5.921089436806314,
+                    4.696220155273892,
+                    -1.69
+                  ]
+                ],
+                "angle": 36,
+                "sight": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ],
+                  [
+                    6.171884705062547,
+                    4.514006727063226,
+                    -2
+                  ]
+                ],
+                "comparator": [
+                  [
+                    6.083716917218677,
+                    4.392654177906984,
+                    -2
+                  ],
+                  [
+                    6.260052492906418,
+                    4.635359276219468,
+                    -2
+                  ]
+                ],
+                "post_section": {
+                  "point": [
+                    6.9,
+                    3.9849999999999994,
+                    -2
+                  ],
+                  "margin": -0.5900000000000005
+                }
+              }
+            ],
+            "angle_degrees": 45,
+            "plane_normal": [
+              0.5877852522924729,
+              0.8090169943749475,
+              0
+            ],
+            "mounted_receiver": null,
+            "fifth_drop": [
+              11,
+              4.4342135623730945,
+              0.3999999999999999
+            ],
+            "fifth_drop_residual": [
+              4.1,
+              0.44921356237309507,
+              0
+            ],
+            "post_axis": [
+              0,
+              0,
+              -1
+            ],
+            "prepared_fifth": [
+              11,
+              4.4342135623730945,
+              -4.0142135623730955
+            ],
+            "rotation_axis": [
+              1,
+              0,
+              0
+            ],
+            "resolved_purchase": {
+              "signed_degrees": 129.45793926900856,
+              "source": "HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis"
+            }
+          }
+        },
+        "note": "Continuing CR-164 · Groundward Gallery and Wedding Ring · 484ae68623f7d7994bdce5d42d2f8c789053c653 · B · EX-TENTS. Origin 6, 2.02, 0.4. Frame 1, 0, 0 / 0, 0, -1 / 0, 1, 0.\nGround 6, 2.02, 0.4 · Table 6, 2.02, -2.6 · Seat 6, 2.02, -0.6 · Monitor 6, 4.02, 0. SIX roof 6, 2.02, -5.6. EIGHT rail 6, 2.02, -7.6. Actual room enclosure NIL. Computatorium.vertical_rail/0 · grounded-HERE; structural Table; SIX and EIGHT.\nGround-first ROOMING/01 · CivicInstrument.source/0 · civic-registration.json#/wedgings. Extension 6, 2.02, 1.4 → 9.5602036, 4.9328938, 1.4 bends UP to Ground 9.5602036, 4.9328938, 0.4 and reaches Table 9.5602036, 4.9328938, -2.6 then EIGHT 9.5602036, 4.9328938, -7.6. The vertical comparison plane is perpendicular to the radial extension 0.7739573, 0.6332378, 0. Toward the surveyed opening 9.5602036, 4.9328938, -0.625. Installed Theatre receiver and mounted Post NIL.\nWedding Ring · docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil · native pitch 0, 0, -1. Table-to-EIGHT span 5.000000. Projected rims are bounding comparisons. Installed circular enclosure NIL.\nBellows 0 FOR HERE · sight 6, 2.02, -1.23 → 6, 3.985, -2 · finite comparator 6, 3.835, -2 → 6, 4.135, -2 · opening 5.91, 4.01, -1.9397964 → 6.09, 4.01, -1.9397964 → 6.09, 4.01, -2.0797964 → 5.91, 4.01, -2.0797964 → 5.91, 4.01, -1.9397964. Signed bearing 0, 0.9310679, -0.3648459. The paired-plane Post reaches this section at 6.9, 3.985, -2, signed finite margin -0.590000000.\nBellows 3 FOR THERE · sight 6, 2.02, -1.23 → 6.1718847, 4.5140067, -2 · finite comparator 6.0837169, 4.3926542, -2 → 6.2600525, 4.6353593, -2 · opening 6.047149, 4.01, -1.7743929 → 6.227149, 4.01, -1.7743929 → 6.227149, 4.01, -1.9143929 → 6.047149, 4.01, -1.9143929 → 6.047149, 4.01, -1.7743929. Signed bearing 0.0657097, 0.9534321, -0.2943628. The paired-plane Post reaches this section at 6.9, 3.985, -2, signed finite margin -0.590000000.\nThe two Bellows planes independently intersect along Post 6.9, 3.985, 0.4 → 6.9, 3.985, -2.6 → 6.9, 3.985, -7.6 with axis 0, 0, -1. The compared plane normal 0.5877853, 0.809017, 0 comes from the 36° section. Independent prepared FIVE drops to 11, 4.4342136, 0.4 with residual from paired Post 4.1, 0.4492136, 0. COB pointer NIL toward prepared FIVE 11, 4.4342136, -4.0142136. Angle 45.000000°. CardThreshold.source/0 · Bellows0 and Bellows3; FurnishingSurface.fifth_projection/0.\nExisting guarded receiver gives Purchasing Angle 129.457939269° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Angular difference to detached FIVE 84.457939269°.\nPost residual -2.6602036, -0.9478938, 0 · distance 2.8240371. Ground target→FIVE residual 1.4397964, -0.4986803, -3.3892136. Signed angle between planes -14.7105931° and hand residual 0.0000000. Common mounted origin NIL.\nQuarter WEDGING 90°. PRETEND 45° along 1, 0, -1. CUBICAL 35.264389683° along 1, 1, -1. These elevations use the same signed axes and distinct vectors.\nLittle stick 6, 4.02, -2 → 6, 4.3735534, -2.3535534. Macaroni endpoints 6.5, 3.93, -2.7 → 9.9, 3.02, -2.63. Its travel tangents 0, -1, 0 and 1, 0, 0. Mounted end-face normals NIL. Lily Pad directions 0, 0.7071068, -0.7071068 and 0, 0.7071068, -0.7071068 · dot 1.000000 (opposed control -1.000000). Terminal travel tangents -0.1669451, 0.8681147, -0.4674464 and -0.9226314, -0.3624623, 0.1318045. Pad mounting and leaf hand NIL.\nNative XT 6.1871015, 1.8983202, -0.78 and YT 5.8424187, 1.9590971, -0.78. YT above XT · YT ready FOR RE-STEPPING. 0.05 EX-TENT PRETEND YT lift, applied to both through centering as a common translation 0, 0, 0.025. Centered XT 6.1871015, 1.8983202, -0.755 and YT 5.8424187, 1.9590971, -0.805. Measured differential NIL.\nSaved offset comparison baseline /0 7.5, 2.02, 1.4. First source-derived displacement 0, 0, -0.25. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nNext PRETEND /2 at 90°. Select a WEDGING or PRETEND history row for Regarding. Actual mechanical initiator NIL. no active native lock. Seated and explicit native guarded RE-STEP."
+      }
+    },
+    {
+      "chart": "A",
+      "explicitBiDirectionalRegion": true,
+      "hasCommonRegion": true,
+      "pointingName": "- button \"THIS ONE POINTINGABLE THING\"",
+      "apertureName": null,
+      "bearingName": "- button \"Return to prior Bearing\"",
+      "bearingReturn": true,
+      "ordinaryTitlePresent": 0,
+      "gallery": {
+        "chart": "A",
+        "focus": {
+          "name": "- button \"Read ordered authored addresses\"",
+          "tabStops": 16
+        },
+        "focusReturned": true,
+        "offsets": [
+          "- status: View A · ROOMING/02 · 90° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+          "- status: View A · ROOMING/02 · 180° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+          "- status: View A · ROOMING/02 · 270° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+          "- status: View A · ROOMING/02 · 360° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+          "- status: View A · ROOMING/02 · 450° of the PRETEND comparison · TURN 1 → 1 · debit 0."
+        ],
+        "statusRestored": "- status: View A · ROOMING/02 · 0° of the PRETEND comparison · TURN 1 → 1 · debit 0.",
+        "native": {
+          "wedgings": 8,
+          "hip": {
+            "native": {
+              "difference": 0,
+              "XT": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "YT": [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            },
+            "prepared": {
+              "difference": 0.050000000000000044,
+              "XT": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "YT": [
+                2.842418738324553,
+                1.23,
+                -3.0609029099022496
+              ]
+            },
+            "centered": {
+              "displacement": [
+                0,
+                -0.025000000000000133,
+                0
+              ],
+              "XT": [
+                3.187101451878825,
+                1.1549999999999998,
+                -3.121679772085675
+              ],
+              "YT": [
+                2.842418738324553,
+                1.2049999999999998,
+                -3.0609029099022496
+              ]
+            },
+            "comparator": "0.05 EX-TENT PRETEND YT lift",
+            "appointed_order": "YT above XT · YT ready FOR RE-STEPPING",
+            "measured_difference": null
+          },
+          "turn": 1,
+          "lily": {
+            "source": "AtRestEmbodying.read/1 · pointer and Lily intervals; CivicInstrument.source/0 · card paths/0",
+            "mount": null,
+            "intervals": [
+              [
+                [
+                  0.6010407640085654,
+                  -0.675,
+                  0.6010407640085653
+                ],
+                [
+                  5.204748896376251e-17,
+                  -0.8,
+                  0.85
+                ]
+              ],
+              [
+                [
+                  -0.6010407640085653,
+                  -0.925,
+                  0.6010407640085654
+                ],
+                [
+                  -0.85,
+                  -1.05,
+                  1.0409497792752501e-16
+                ]
+              ]
+            ],
+            "appointed_pair_dot": 1.0000000000000002,
+            "leaf_terminal_tangents": {
+              "issuing": [
+                -0.16694514082354464,
+                0.4674463943059242,
+                0.8681147322824313
+              ],
+              "returning": [
+                -0.9226313688465112,
+                -0.1318044812637874,
+                -0.3624623234754154
+              ]
+            },
+            "lily_points": [
+              {
+                "pointing": [
+                  0,
+                  0.707106781186547,
+                  0.7071067811865481
+                ],
+                "point": [
+                  3.5,
+                  3.0999999999999996,
+                  -1.0900000000000003
+                ]
+              },
+              {
+                "pointing": [
+                  0,
+                  0.707106781186547,
+                  0.7071067811865481
+                ],
+                "point": [
+                  6.9,
+                  3.0300000000000007,
+                  -2
+                ]
+              }
+            ],
+            "opposed_control_dot": -1.0000000000000002,
+            "stick": [
+              [
+                3,
+                2.4,
+                -1
+              ],
+              [
+                3,
+                2.7535533905932734,
+                -0.6464466094067259
+              ]
+            ],
+            "transport_to_historical_pads": null,
+            "tube_endpoints": [
+              [
+                3.5,
+                3.0999999999999996,
+                -1.0900000000000003
+              ],
+              [
+                6.9,
+                3.0300000000000007,
+                -2
+              ]
+            ],
+            "tube_face_normals": null,
+            "tube_tangents": [
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          "offsets": {
+            "modes": {
+              "zero": {
+                "initial": [
+                  4.5,
+                  -1,
+                  -3.0000000000000004
+                ],
+                "origin": [
+                  3,
+                  0,
+                  -3
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      2.9999999999999996,
+                      -1,
+                      -4.5
+                    ],
+                    "station": 2,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0,
+                      -0.25,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      1.5,
+                      -1,
+                      -2.9999999999999996
+                    ],
+                    "station": 4,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      2.9999999999999996,
+                      -1,
+                      -4.5
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      2.9999999999999996,
+                      -1,
+                      -4.5
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      1.5,
+                      -0.5,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      -0.5,
+                      4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      3.0000000000000004,
+                      -1,
+                      -1.5
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      1.5,
+                      -1,
+                      -2.9999999999999996
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      1.5,
+                      -1,
+                      -2.9999999999999996
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      3,
+                      -0.25,
+                      -1.5
+                    ],
+                    "sample_residual": [
+                      4.440892098500626e-16,
+                      -0.75,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      3.0000000000000004,
+                      -1,
+                      -1.5
+                    ],
+                    "cumulative": [
+                      0,
+                      0,
+                      -4.440892098500626e-16
+                    ],
+                    "exact_inverse": [
+                      3.0000000000000004,
+                      -1,
+                      -1.5
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      4.5,
+                      0,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      -1,
+                      -4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      2.9999999999999996,
+                      -1,
+                      -4.5
+                    ],
+                    "station": 10,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      0,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 0,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      -4.440892098500626e-16
+                    ],
+                    "new_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      0.25,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0,
+                      -1.25,
+                      0
+                    ]
+                  }
+                ],
+                "order": "rotate_then_offset"
+              },
+              "applied": {
+                "initial": [
+                  4.5,
+                  -1,
+                  -3.0000000000000004
+                ],
+                "origin": [
+                  3,
+                  0,
+                  -3
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      2.9999999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "station": 2,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 0.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      1.5,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "station": 4,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.5,
+                    "before": [
+                      2.9999999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "cumulative": [
+                      0,
+                      0.5000000000000001,
+                      0
+                    ],
+                    "exact_inverse": [
+                      2.9999999999999996,
+                      -0.7499999999999998,
+                      -4.5
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      1.5,
+                      -0.5,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      1.5,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0.7500000000000001,
+                      0
+                    ],
+                    "exact_inverse": [
+                      1.5,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0.5000000000000001,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      3,
+                      -0.25,
+                      -1.5
+                    ],
+                    "sample_residual": [
+                      4.440892098500626e-16,
+                      1.1102230246251565e-16,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "cumulative": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "exact_inverse": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0.7500000000000001,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      4.5,
+                      0,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      -4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      2.9999999999999996,
+                      0.2500000000000001,
+                      -4.5
+                    ],
+                    "station": 10,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      1.25,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      0.25,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      0
+                    ]
+                  }
+                ],
+                "order": "rotate_then_offset"
+              },
+              "lateral_before": {
+                "initial": [
+                  4.5,
+                  -1,
+                  -3.0000000000000004
+                ],
+                "origin": [
+                  3,
+                  0,
+                  -3
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      2.9999999999999996,
+                      -0.7499999999999999,
+                      -4.75
+                    ],
+                    "station": 2,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.75,
+                    "before": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      0,
+                      0.2500000000000001,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      -0.9999999999999998,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 0.2500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      -0.25
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      1.25,
+                      -0.4999999999999999,
+                      -3.2499999999999996
+                    ],
+                    "station": 4,
+                    "inverse_residual": 0,
+                    "radial": 1.7677669529663689,
+                    "before": [
+                      2.9999999999999996,
+                      -0.7499999999999999,
+                      -4.75
+                    ],
+                    "cumulative": [
+                      -0.25,
+                      0.5000000000000001,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      2.9999999999999996,
+                      -0.7499999999999999,
+                      -4.75
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0,
+                      0.2500000000000001,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      1.5,
+                      -0.5,
+                      -3
+                    ],
+                    "sample_residual": [
+                      -0.25,
+                      1.1102230246251565e-16,
+                      -0.24999999999999956
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      2.7500000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.5206906325745548,
+                    "before": [
+                      1.25,
+                      -0.4999999999999999,
+                      -3.2499999999999996
+                    ],
+                    "cumulative": [
+                      -0.24999999999999956,
+                      0.7500000000000001,
+                      0
+                    ],
+                    "exact_inverse": [
+                      1.25,
+                      -0.4999999999999999,
+                      -3.2499999999999996
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      -0.25,
+                      0.5000000000000001,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      3,
+                      -0.25,
+                      -1.5
+                    ],
+                    "sample_residual": [
+                      -0.24999999999999956,
+                      1.1102230246251565e-16,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      2.7500000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "cumulative": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "exact_inverse": [
+                      2.7500000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      -0.24999999999999956,
+                      0.7500000000000001,
+                      0
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      4.5,
+                      0,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      -4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      2.9999999999999996,
+                      0.25000000000000006,
+                      -4.75
+                    ],
+                    "station": 10,
+                    "inverse_residual": 1.1102230246251565e-16,
+                    "radial": 1.75,
+                    "before": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      1.25,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      0,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      0.25,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0,
+                      5.551115123125783e-17,
+                      -0.25
+                    ]
+                  }
+                ],
+                "order": "offset_then_rotate"
+              },
+              "lateral_after": {
+                "initial": [
+                  4.5,
+                  -1,
+                  -3.0000000000000004
+                ],
+                "origin": [
+                  3,
+                  0,
+                  -3
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      3.2499999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "station": 2,
+                    "inverse_residual": 0,
+                    "radial": 1.5206906325745548,
+                    "before": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 0.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      1.75,
+                      -0.4999999999999999,
+                      -3.2499999999999996
+                    ],
+                    "station": 4,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.2747548783981961,
+                    "before": [
+                      3.2499999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "cumulative": [
+                      0.25,
+                      0.5000000000000001,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      3.2499999999999996,
+                      -0.7499999999999998,
+                      -4.5
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      1.5,
+                      -0.5,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      1.1102230246251565e-16,
+                      -0.24999999999999956
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.75
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      1.75,
+                      -0.4999999999999999,
+                      -3.2499999999999996
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0.7500000000000001,
+                      -0.25
+                    ],
+                    "exact_inverse": [
+                      1.75,
+                      -0.4999999999999999,
+                      -3.2499999999999996
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      0.25,
+                      0.5000000000000001,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      3,
+                      -0.25,
+                      -1.5
+                    ],
+                    "sample_residual": [
+                      4.440892098500626e-16,
+                      1.1102230246251565e-16,
+                      -0.25
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.75
+                    ],
+                    "cumulative": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "exact_inverse": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.75
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0.7500000000000001,
+                      -0.25
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      4.5,
+                      0,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      -4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      3.2499999999999996,
+                      0.2500000000000001,
+                      -4.5
+                    ],
+                    "station": 10,
+                    "inverse_residual": 0,
+                    "radial": 1.5206906325745548,
+                    "before": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      0.24999999999999956,
+                      1.25,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "new_offset": [
+                      0.25,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      0.25,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      1.1102230246251565e-16,
+                      0
+                    ]
+                  }
+                ],
+                "order": "rotate_then_offset"
+              },
+              "displaced_origin": {
+                "initial": [
+                  4.5,
+                  -1,
+                  -3.0000000000000004
+                ],
+                "origin": [
+                  3.25,
+                  0,
+                  -3
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      3.2499999999999996,
+                      -0.75,
+                      -4.25
+                    ],
+                    "station": 2,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 0.25,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      0,
+                      0.25
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      2,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "station": 4,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.25,
+                    "before": [
+                      3.2499999999999996,
+                      -0.75,
+                      -4.25
+                    ],
+                    "cumulative": [
+                      0,
+                      0.5000000000000001,
+                      0
+                    ],
+                    "exact_inverse": [
+                      3.2499999999999996,
+                      -0.7499999999999998,
+                      -4.25
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      1.5,
+                      -0.5,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0.5,
+                      1.1102230246251565e-16,
+                      4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      3.2500000000000004,
+                      -0.2499999999999999,
+                      -1.75
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      2,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0.7500000000000001,
+                      0
+                    ],
+                    "exact_inverse": [
+                      2,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0.5000000000000001,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      3,
+                      -0.25,
+                      -1.5
+                    ],
+                    "sample_residual": [
+                      0.25000000000000044,
+                      1.1102230246251565e-16,
+                      -0.25
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      3.2500000000000004,
+                      -0.2499999999999999,
+                      -1.75
+                    ],
+                    "cumulative": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "exact_inverse": [
+                      3.2500000000000004,
+                      -0.2499999999999999,
+                      -1.75
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0.7500000000000001,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      4.5,
+                      0,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      -4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      3.2499999999999996,
+                      0.2500000000000001,
+                      -4.25
+                    ],
+                    "station": 10,
+                    "inverse_residual": 0,
+                    "radial": 1.25,
+                    "before": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      1.25,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      0.25,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0.25,
+                      1.1102230246251565e-16,
+                      0.25
+                    ]
+                  }
+                ],
+                "order": "rotate_then_offset"
+              },
+              "opposite_order": {
+                "initial": [
+                  4.5,
+                  -1,
+                  -3.0000000000000004
+                ],
+                "origin": [
+                  3,
+                  0,
+                  -3
+                ],
+                "steps": [
+                  {
+                    "parent": 0,
+                    "after": [
+                      2.9999999999999996,
+                      -0.7499999999999999,
+                      -4.5
+                    ],
+                    "station": 2,
+                    "inverse_residual": 2.220446049250313e-16,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      -1,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      0,
+                      0.2500000000000001,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      -0.9999999999999998,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 0.2500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 90,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      -0.75,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 2,
+                    "after": [
+                      1.5,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "station": 4,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      2.9999999999999996,
+                      -0.7499999999999999,
+                      -4.5
+                    ],
+                    "cumulative": [
+                      0,
+                      0.5000000000000001,
+                      0
+                    ],
+                    "exact_inverse": [
+                      2.9999999999999996,
+                      -0.7499999999999999,
+                      -4.5
+                    ],
+                    "height_from_start": 0.5000000000000001,
+                    "inherited_offset": [
+                      0,
+                      0.2500000000000001,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 180,
+                    "registered_sample": [
+                      1.5,
+                      -0.5,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 4,
+                    "after": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "station": 6,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      1.5,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "cumulative": [
+                      4.440892098500626e-16,
+                      0.7500000000000001,
+                      0
+                    ],
+                    "exact_inverse": [
+                      1.5,
+                      -0.4999999999999999,
+                      -2.9999999999999996
+                    ],
+                    "height_from_start": 0.7500000000000001,
+                    "inherited_offset": [
+                      0,
+                      0.5000000000000001,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 270,
+                    "registered_sample": [
+                      3,
+                      -0.25,
+                      -1.5
+                    ],
+                    "sample_residual": [
+                      4.440892098500626e-16,
+                      1.1102230246251565e-16,
+                      0
+                    ]
+                  },
+                  {
+                    "parent": 6,
+                    "after": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "station": 8,
+                    "inverse_residual": 0,
+                    "radial": 1.5,
+                    "before": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "cumulative": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "exact_inverse": [
+                      3.0000000000000004,
+                      -0.2499999999999999,
+                      -1.5
+                    ],
+                    "height_from_start": 1,
+                    "inherited_offset": [
+                      4.440892098500626e-16,
+                      0.7500000000000001,
+                      0
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 360,
+                    "registered_sample": [
+                      4.5,
+                      0,
+                      -3
+                    ],
+                    "sample_residual": [
+                      0,
+                      1.1102230246251565e-16,
+                      -4.440892098500626e-16
+                    ]
+                  },
+                  {
+                    "parent": 8,
+                    "after": [
+                      2.9999999999999996,
+                      0.25000000000000006,
+                      -4.5
+                    ],
+                    "station": 10,
+                    "inverse_residual": 1.1102230246251565e-16,
+                    "radial": 1.5,
+                    "before": [
+                      4.5,
+                      1.1102230246251565e-16,
+                      -3.0000000000000004
+                    ],
+                    "cumulative": [
+                      -4.440892098500626e-16,
+                      1.25,
+                      0
+                    ],
+                    "exact_inverse": [
+                      4.5,
+                      0,
+                      -3.0000000000000004
+                    ],
+                    "height_from_start": 1.25,
+                    "inherited_offset": [
+                      0,
+                      1,
+                      -4.440892098500626e-16
+                    ],
+                    "new_offset": [
+                      0,
+                      0.25,
+                      0
+                    ],
+                    "phase_degrees": 450,
+                    "registered_sample": [
+                      2.9999999999999996,
+                      0.25,
+                      -4.5
+                    ],
+                    "sample_residual": [
+                      0,
+                      5.551115123125783e-17,
+                      0
+                    ]
+                  }
+                ],
+                "order": "offset_then_rotate"
+              }
+            },
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+            "pivot": [
+              3,
+              0,
+              -3
+            ],
+            "displacement": [
+              0,
+              0.25,
+              0
+            ],
+            "baseline": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "native_station_ids": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "signed_rotation_degrees": 90
+          },
+          "elevations": {
+            "cubical": {
+              "degrees": 35.264389682754654,
+              "vector": [
+                1,
+                1,
+                1
+              ]
+            },
+            "pretend": {
+              "degrees": 45,
+              "vector": [
+                1,
+                1,
+                0
+              ]
+            },
+            "quarter": 90
+          },
+          "projection": {
+            "source": "CardThreshold.source/0 · Bellows0 and Bellows3; FurnishingSurface.fifth_projection/0",
+            "post": [
+              [
+                3.900000000000001,
+                0,
+                -1.035
+              ],
+              [
+                3.900000000000001,
+                3,
+                -1.035
+              ],
+              [
+                3.900000000000001,
+                8,
+                -1.035
+              ]
+            ],
+            "from": [
+              6,
+              3,
+              -2
+            ],
+            "pointer": null,
+            "plane": [
+              [
+                3.29323725421879,
+                2.25,
+                -0.5941610607806451
+              ],
+              [
+                4.506762745781211,
+                2.25,
+                -1.4758389392193547
+              ],
+              [
+                4.506762745781211,
+                3.75,
+                -1.4758389392193547
+              ],
+              [
+                3.29323725421879,
+                3.75,
+                -0.5941610607806451
+              ]
+            ],
+            "fifth": [
+              8,
+              4.414213562373095,
+              -0.5857864376269051
+            ],
+            "hand": 1,
+            "selection": "Existing 0° and 36° Bellows planes independently determine the comparison line.",
+            "slices": [
+              {
+                "index": 0,
+                "direction": [
+                  0,
+                  0.3648459458403099,
+                  0.9310679007483234
+                ],
+                "office": "FOR HERE",
+                "opening": [
+                  [
+                    2.91,
+                    2.339796437659033,
+                    -1.0100000000000002
+                  ],
+                  [
+                    3.09,
+                    2.339796437659033,
+                    -1.0100000000000002
+                  ],
+                  [
+                    3.09,
+                    2.4797964376590325,
+                    -1.0100000000000002
+                  ],
+                  [
+                    2.91,
+                    2.4797964376590325,
+                    -1.0100000000000002
+                  ],
+                  [
+                    2.91,
+                    2.339796437659033,
+                    -1.0100000000000002
+                  ]
+                ],
+                "section": [
+                  [
+                    2.69,
+                    2.09,
+                    -1.035
+                  ],
+                  [
+                    3.31,
+                    2.09,
+                    -1.035
+                  ],
+                  [
+                    3.31,
+                    2.71,
+                    -1.035
+                  ],
+                  [
+                    2.69,
+                    2.71,
+                    -1.035
+                  ],
+                  [
+                    2.69,
+                    2.09,
+                    -1.035
+                  ]
+                ],
+                "angle": 0,
+                "sight": [
+                  [
+                    3,
+                    1.63,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -1.035
+                  ]
+                ],
+                "comparator": [
+                  [
+                    3,
+                    2.4,
+                    -1.1849999999999998
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -0.8849999999999999
+                  ]
+                ],
+                "post_section": {
+                  "point": [
+                    3.900000000000001,
+                    2.4,
+                    -1.035
+                  ],
+                  "margin": -0.5900000000000007
+                }
+              },
+              {
+                "index": 3,
+                "direction": [
+                  0.06570968555123632,
+                  0.2943627698348166,
+                  0.9534321144999954
+                ],
+                "office": "FOR THERE",
+                "opening": [
+                  [
+                    3.0471490138189186,
+                    2.1743928897113816,
+                    -1.01
+                  ],
+                  [
+                    3.2271490138189183,
+                    2.1743928897113816,
+                    -1.01
+                  ],
+                  [
+                    3.2271490138189183,
+                    2.3143928897113812,
+                    -1.01
+                  ],
+                  [
+                    3.0471490138189186,
+                    2.3143928897113812,
+                    -1.01
+                  ],
+                  [
+                    3.0471490138189186,
+                    2.1743928897113816,
+                    -1.01
+                  ]
+                ],
+                "section": [
+                  [
+                    2.9210894368063136,
+                    2.09,
+                    -0.32377984472610744
+                  ],
+                  [
+                    3.422679973318781,
+                    2.09,
+                    -0.6882067011474408
+                  ],
+                  [
+                    3.422679973318781,
+                    2.71,
+                    -0.6882067011474408
+                  ],
+                  [
+                    2.9210894368063136,
+                    2.71,
+                    -0.32377984472610744
+                  ],
+                  [
+                    2.9210894368063136,
+                    2.09,
+                    -0.32377984472610744
+                  ]
+                ],
+                "angle": 36,
+                "sight": [
+                  [
+                    3,
+                    1.63,
+                    -3
+                  ],
+                  [
+                    3.1718847050625474,
+                    2.4,
+                    -0.5059932729367741
+                  ]
+                ],
+                "comparator": [
+                  [
+                    3.0837169172186765,
+                    2.4,
+                    -0.6273458220930161
+                  ],
+                  [
+                    3.2600524929064183,
+                    2.4,
+                    -0.384640723780532
+                  ]
+                ],
+                "post_section": {
+                  "point": [
+                    3.900000000000001,
+                    2.4,
+                    -1.035
+                  ],
+                  "margin": -0.5900000000000005
+                }
+              }
+            ],
+            "angle_degrees": 45,
+            "plane_normal": [
+              0.587785252292473,
+              0,
+              0.8090169943749476
+            ],
+            "mounted_receiver": null,
+            "fifth_drop": [
+              8,
+              0,
+              -0.5857864376269051
+            ],
+            "fifth_drop_residual": [
+              4.1,
+              0,
+              0.44921356237309484
+            ],
+            "post_axis": [
+              0,
+              1,
+              0
+            ],
+            "prepared_fifth": [
+              8,
+              4.414213562373095,
+              -0.5857864376269051
+            ],
+            "rotation_axis": [
+              1,
+              0,
+              0
+            ],
+            "resolved_purchase": {
+              "signed_degrees": 129.43144043187002,
+              "source": "HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis"
+            }
+          }
+        },
+        "note": "Continuing CR-164 · Groundward Gallery and Wedding Ring · 484ae68623f7d7994bdce5d42d2f8c789053c653 · A · EX-TENTS. Origin 3, 0, -3. Frame 1, 0, 0 / 0, 1, 0 / 0, 0, 1.\nGround 3, 0, -3 · Table 3, 3, -3 · Seat 3, 1, -3 · Monitor 3, 0.4, -1. SIX roof 3, 6, -3. EIGHT rail 3, 8, -3. Actual room enclosure NIL. Computatorium.vertical_rail/0 · grounded-HERE; structural Table; SIX and EIGHT.\nGround-first ROOMING/01 · CivicInstrument.source/0 · civic-registration.json#/wedgings. Extension 3, -1, -3 → 6.5602036, -1, -0.0871062 bends UP to Ground 6.5602036, 0, -0.0871062 and reaches Table 6.5602036, 3, -0.0871062 then EIGHT 6.5602036, 8, -0.0871062. The vertical comparison plane is perpendicular to the radial extension 0.7739573, 0, 0.6332378. Toward the surveyed opening 6.5602036, 1.025, -0.0871062. Installed Theatre receiver and mounted Post NIL.\nWedding Ring · docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil · native pitch 0, 1, 0. Table-to-EIGHT span 5.000000. Projected rims are bounding comparisons. Installed circular enclosure NIL.\nBellows 0 FOR HERE · sight 3, 1.63, -3 → 3, 2.4, -1.035 · finite comparator 3, 2.4, -1.185 → 3, 2.4, -0.885 · opening 2.91, 2.3397964, -1.01 → 3.09, 2.3397964, -1.01 → 3.09, 2.4797964, -1.01 → 2.91, 2.4797964, -1.01 → 2.91, 2.3397964, -1.01. Signed bearing 0, 0.3648459, 0.9310679. The paired-plane Post reaches this section at 3.9, 2.4, -1.035, signed finite margin -0.590000000.\nBellows 3 FOR THERE · sight 3, 1.63, -3 → 3.1718847, 2.4, -0.5059933 · finite comparator 3.0837169, 2.4, -0.6273458 → 3.2600525, 2.4, -0.3846407 · opening 3.047149, 2.1743929, -1.01 → 3.227149, 2.1743929, -1.01 → 3.227149, 2.3143929, -1.01 → 3.047149, 2.3143929, -1.01 → 3.047149, 2.1743929, -1.01. Signed bearing 0.0657097, 0.2943628, 0.9534321. The paired-plane Post reaches this section at 3.9, 2.4, -1.035, signed finite margin -0.590000000.\nThe two Bellows planes independently intersect along Post 3.9, 0, -1.035 → 3.9, 3, -1.035 → 3.9, 8, -1.035 with axis 0, 1, 0. The compared plane normal 0.5877853, 0, 0.809017 comes from the 36° section. Independent prepared FIVE drops to 8, 0, -0.5857864 with residual from paired Post 4.1, 0, 0.4492136. COB pointer NIL toward prepared FIVE 8, 4.4142136, -0.5857864. Angle 45.000000°. CardThreshold.source/0 · Bellows0 and Bellows3; FurnishingSurface.fifth_projection/0.\nExisting guarded receiver gives Purchasing Angle 129.431440432° · HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis. Angular difference to detached FIVE 84.431440432°.\nPost residual -2.6602036, 0, -0.9478938 · distance 2.8240371. Ground target→FIVE residual 1.4397964, 3.3892136, -0.4986803. Signed angle between planes -14.7105931° and hand residual 0.0000000. Common mounted origin NIL.\nQuarter WEDGING 90°. PRETEND 45° along 1, 1, 0. CUBICAL 35.264389683° along 1, 1, 1. These elevations use the same signed axes and distinct vectors.\nLittle stick 3, 2.4, -1 → 3, 2.7535534, -0.6464466. Macaroni endpoints 3.5, 3.1, -1.09 → 6.9, 3.03, -2. Its travel tangents 0, 0, -1 and 1, 0, 0. Mounted end-face normals NIL. Lily Pad directions 0, 0.7071068, 0.7071068 and 0, 0.7071068, 0.7071068 · dot 1.000000 (opposed control -1.000000). Terminal travel tangents -0.1669451, 0.4674464, 0.8681147 and -0.9226314, -0.1318045, -0.3624623. Pad mounting and leaf hand NIL.\nNative XT 3.1871015, 1.18, -3.1216798 and YT 2.8424187, 1.18, -3.0609029. YT above XT · YT ready FOR RE-STEPPING. 0.05 EX-TENT PRETEND YT lift, applied to both through centering as a common translation 0, -0.025, 0. Centered XT 3.1871015, 1.155, -3.1216798 and YT 2.8424187, 1.205, -3.0609029. Measured differential NIL.\nSaved offset comparison baseline /0 4.5, -1, -3. First source-derived displacement 0, 0.25, 0. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nNext PRETEND /2 at 90°. Select a WEDGING or PRETEND history row for Regarding. Actual mechanical initiator NIL. no active native lock. Seated and explicit native guarded RE-STEP."
+      }
+    }
+  ],
+  "reciprocal_region_signed_areas": {
+    "build": "484ae68623f7d7994bdce5d42d2f8c789053c653",
+    "out": {
+      "B": {
+        "eye": {
+          "perch": 4.790271226415097,
+          "passage": 1.317524142757886
+        },
+        "light": {
+          "perch": 4.790271226415097,
+          "passage": null
+        }
+      },
+      "A": {
+        "eye": {
+          "perch": 4.790271226415097,
+          "passage": 1.317524142757886
+        },
+        "light": {
+          "perch": 4.790271226415097,
+          "passage": null
+        }
+      }
+    }
+  },
+  "standalone_speech": "unexecuted"
+}
