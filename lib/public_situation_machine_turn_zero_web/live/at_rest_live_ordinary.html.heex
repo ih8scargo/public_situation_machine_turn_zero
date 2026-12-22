@@ -393,6 +393,23 @@
                 <button type="button" data-docent="furnishing-ex-outcome">Check my outgoing Hailing</button>
                 <button type="button" data-docent="furnishing-ex-withdraw">Withdraw my outgoing Hailing</button>
                 <p data-en-ex-status role="status"></p>
+                <section data-en-ex-marble hidden aria-label="Hailing Marble at FIVE">
+                  <button type="button" data-docent="furnishing-ex-marble" aria-expanded="false" aria-controls="hailing-marble-reading">
+                    <span aria-hidden="true" style="display:inline-block;width:1.25em;height:1.25em;border-radius:50%;vertical-align:middle;background:radial-gradient(circle at 35% 28%, #fff8d4, #dca260 45%, #663f41 87%);border:1px solid #efc892"></span>
+                    Regard this Hailing Marble at FIVE
+                  </button>
+                  <p data-en-ex-marble-status role="status"></p>
+                  <div id="hailing-marble-reading" data-en-ex-marble-reading hidden>
+                    <label>Wharf chart
+                      <select data-en-ex-marble-chart>
+                        <option value="A">A · HERE</option>
+                        <option value="B">B · reciprocal signed chart</option>
+                      </select>
+                    </label>
+                    <pre data-en-ex-marble-approach tabindex="0" aria-label="Signed approach to the Wharf" style="white-space:pre-wrap"></pre>
+                    <button type="button" data-docent="furnishing-ex-marble-return">Return from the Marble</button>
+                  </div>
+                </section>
                 <div data-en-ex-answer hidden>
                   <p>You may Return without answering.</p>
                   <p data-en-ex-choice></p>

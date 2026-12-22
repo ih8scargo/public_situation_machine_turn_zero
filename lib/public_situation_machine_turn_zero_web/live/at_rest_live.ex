@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     ContinuityProduction,
     AtRestDocenting,
     AtRestHarbor,
+    AtRestHailingMarble,
     AtRestInheritedOffices,
     AtRestInscriptioning,
     AtRestNativeIII,
@@ -1438,6 +1439,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              action,
              packet
            ) do
+      reply =
+        AtRestHailingMarble.present(action, reply, socket.assigns.cards, socket.assigns.sources)
+
       case Map.pop(reply, :guard) do
         {nil, read} ->
           {:reply, read, socket}

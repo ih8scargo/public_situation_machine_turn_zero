@@ -1,0 +1,54 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarble do
+  @moduledoc "Read-only FIVE and Crystal Ball Elevator references for an already-authorized Hailing."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestRestep,
+    AtRestStorybooking,
+    HelicalNext,
+    NinthPerch
+  }
+
+  @authority "7ad831bbd6cbb378330a2f1e81dfafa79299c413"
+
+  def present(
+        "metadata",
+        %{metadata: %{purpose: "harbor-regard"}, visitor: %{chart: chart}} = reply,
+        cards,
+        %{"projectioning-crossing" => crossing}
+      )
+      when chart in ["A", "B"] do
+    if reply[:receipt] || reply[:hailingReceived] do
+      reply
+    else
+      reference = HelicalNext.reference()
+      perch = NinthPerch.read()
+
+      charts =
+        Map.new(["A", "B"], fn face ->
+          wharf = NinthPerch.wharf_regard(perch, crossing, face)
+          coil = HelicalNext.regarding(reference, face)
+
+          {face,
+           %{
+             fifth: AtRestStorybooking.following(cards, face).fifth,
+             fifth_source: wharf.outing.tuple_source,
+             down_from_ninth: wharf.down_from_ninth,
+             through_four: wharf.through_four,
+             stations:
+               Enum.map(coil.stations, &Map.take(&1, [:index, :sample, :degrees, :point])),
+             elevator_source: coil.source,
+             installed_join: nil
+           }}
+        end)
+
+      Map.put(reply, :marble, %{
+        authority: @authority,
+        charts: charts,
+        receiving_chart: chart,
+        wharf: AtRestRestep.wharf_receiving()
+      })
+    end
+  end
+
+  def present(_, reply, _, _), do: reply
+end

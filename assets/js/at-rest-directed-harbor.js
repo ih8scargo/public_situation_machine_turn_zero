@@ -1,3 +1,5 @@
+import {marker} from "./at-rest-architecture"
+
 // Keep the ordinary Harbor as the owner of all drawings, focus and Return.
 // The only continuations are short-lived, server-bound preview references.
 export function describeOwn(h) {
@@ -197,6 +199,7 @@ export class DirectedHarbor {
     const listen = (...args) => host.appliance.listen(...args)
     listen(this.panel,"toggle",() => { if (!this.panel.open) this.clear(true) })
     listen(this.part("issued"),"change",()=>this.clear())
+    listen(this.part("marble-chart"), "change", () => this.presentMarble())
     for (const key of ["kind","start","count","bearing","pupil","invitation","section"]) {
       listen(this.part(key),"input",() => {
         this.clear(false,key==="kind")
@@ -215,6 +218,7 @@ export class DirectedHarbor {
     this.request = this.ticket = null
     this.control("revoke").hidden = true
     this.checkedReference = null
+    this.hideMarble()
     this.part("comparison").hidden = this.control("receive-hailing").hidden = true
     this.control("declined").hidden = false
     this.part("choice").textContent = this.part("comparison").textContent = ""
@@ -245,9 +249,19 @@ export class DirectedHarbor {
   operate(key) {
     const {host,part,control} = this
     if (!host.source || !host.element("harbor").open || !this.panel.open || this.request) return
+    if (key === "marble-return") {
+      if (!this.marble?.selected) return
+      this.marble.selected = false
+      this.presentMarble()
+      this.control("marble").focus()
+      return
+    }
+    const marbleSelection = key === "marble"
+    if (marbleSelection && !this.marble) return
+    const marbleChart = this.part("marble-chart").value
     const referenced = key === "recover" || key === "revoke"
     const action = referenced ? (key === "recover" ? "outcome" : "withdraw") :
-      ["returned","declined","receive-hailing"].includes(key) ? "respond" : key
+      ["returned","declined","receive-hailing"].includes(key) ? "respond" : marbleSelection ? "metadata" : key
     const packet = {action,source:host.source,purpose:"harbor-regard"}
     if (referenced) {
       packet.outgoing = part("issued").value
@@ -287,6 +301,7 @@ export class DirectedHarbor {
       if (reply.refusal) {
         this.clear(false,true)
         status.textContent = referenced ? "Current reference unavailable. Read your signed source again." : reply.refusal
+        if (marbleSelection) control("metadata").focus()
         return
       }
       this.ticket = reply.ticket
@@ -408,6 +423,17 @@ export class DirectedHarbor {
           part("choice").textContent += ` Literal comparison · own marks ${own.extent.join("–")} ` +
             `and offered marks ${offered.extent.join("–")} · ${same ? "identical text" : "different text"}.`
         }
+        if (!preview && reply.marble) {
+          this.marble = {
+            reference: reply.marble,
+            pocket: reply.metadata.pocket,
+            receiving: reply.review?.pocket,
+            selected: marbleSelection
+          }
+          part("marble-chart").value = marbleSelection ? marbleChart : reply.marble.receiving_chart
+          this.presentMarble()
+          if (marbleSelection) part("marble-approach").focus({preventScroll: true})
+        }
         control("hail").hidden = !preview
         part("answer").hidden = preview
       } else if (reply.invitation) {
@@ -424,5 +450,51 @@ export class DirectedHarbor {
         if (reply.withdrawn || reply.response) part("invitation").value = ""
       }
     })
+  }
+
+  hideMarble() {
+    this.marble = null
+    this.drawMarble(null)
+    this.part("marble").hidden = this.part("marble-reading").hidden = true
+    this.part("marble-status").textContent = this.part("marble-approach").textContent = ""
+    this.control("marble").setAttribute("aria-expanded", "false")
+  }
+
+  presentMarble() {
+    if (!this.marble) return
+    const {reference, pocket, receiving, selected} = this.marble
+    const chart = this.part("marble-chart").value
+    const source = reference.charts[chart]
+    this.drawMarble(selected ? reference.charts.A.fifth : null)
+    const point = p => p?.map(n => Number(n.toFixed(9))).join(", ") ?? "NIL"
+    this.part("marble").hidden = false
+    this.control("marble").setAttribute("aria-expanded", String(selected))
+    this.part("marble-reading").hidden = !selected
+    this.part("marble-status").textContent = selected
+      ? `Private Regarding rechecked · TOWARD offered Pocketing ${pocket ?? "unregistered"}.`
+      : "Authorized private Hailing present at FIVE · voluntary Marble Regarding available."
+    this.part("marble-approach").textContent = selected ? [
+      `FIVE · signed chart ${chart} · Purchasing Surfacing ${point(source.fifth)} · ${source.fifth_source}.`,
+      `THIS ENCOUNTERINGMENTING WHARF · Crystal Ball Elevator · ${reference.wharf.authority}.`,
+      `Offered Pocketing ${pocket ?? "NIL"}. ${receiving ? `Saved TWO affords a separate receipt election at ${receiving}.` : "Receiving registration unavailable. Current saved TWO and elected Facing remain due."}`,
+      `DOWN from NINTH ${point(source.down_from_ninth.from)} → ${point(source.down_from_ninth.toward)}. Finite FOUR forward ${source.through_four.finite_forward ? "HIT" : "REFUSED"}.`,
+      `Existing Elevator course · ${source.stations.length} prepared stations · first ${point(source.stations[0].point)} · last ${point(source.stations.at(-1).point)}. ${source.elevator_source}.`,
+      "Mounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN."
+    ].join("\n") : ""
+  }
+
+  drawMarble(point) {
+    const {appliance} = this.host
+    if (this.marbleDrawing) {
+      this.marbleDrawing.removeFromParent()
+      this.discard(this.marbleDrawing)
+      this.marbleDrawing = null
+      appliance.invalidate()
+    }
+    if (point && appliance.aperture.dataset.renderer === "three") {
+      this.marbleDrawing = marker(point, 0xf4bd75, .07)
+      appliance.scene.add(this.marbleDrawing)
+      appliance.invalidate()
+    }
   }
 }
