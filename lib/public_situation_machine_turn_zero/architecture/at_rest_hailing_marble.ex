@@ -35,7 +35,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarble do
              down_from_ninth: wharf.down_from_ninth,
              through_four: wharf.through_four,
              stations:
-               Enum.map(coil.stations, &Map.take(&1, [:index, :sample, :degrees, :point])),
+               Enum.map(coil.stations, fn station ->
+                 Map.merge(Map.take(station, [:index, :sample, :degrees]), %{
+                   point: station.point.regarded
+                 })
+               end),
              elevator_source: coil.source,
              installed_join: nil
            }}
