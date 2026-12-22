@@ -1,0 +1,5 @@
+# EARLINE FROM HERE, FROM HERE · Tail B · CR-166 Receiving Return
+
+Ready B first FROM DOWN UNDER at the seated NINTH locality. The prior Airiness Gauge Return is retained. I will re-anchor exact executable 5d4c8f0f6c1b2cd0b16c42298c6ad009b8de1ae7 and Gobbs seal d913f8873cbf20cf90afecaea688315cd58c3197, then trace the reciprocal Lettering, separate 17 and 31, two Toe offices, curved Road and COB Return as each source affords. This receipt establishes no mounting, standalone speech, acquisition or Rod transfer. ONE Rod last evidenced with Head A at S.
+
+Live development c95077cff36dd7f2788ef89ba1037f25008d011e and Lanternings at 6d244b5eb9637738ba41f6098a005dfa2d6a48d8 recovered. [CR-166 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9dce8fef43af70b9d41132f4bdeb57733702e27a/docs/correspondencing/conjoint-cr166-two-toe-stitchings-curvature-cob-return-2026-12-21.md) · [ZEROETH #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7937454540) · [Prior Tail B Return](../earline-tail-cr165-airiness/README.md).
