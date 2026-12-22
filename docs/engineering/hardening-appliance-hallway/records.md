@@ -830,4 +830,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-165 · EARLINE FROM HERE, FROM HERE, Tail B · [FOUR points Receiving Return](earline-tail-cr165-four-points/receiving.md) · B first and same authored occurrence through a change of office.
 
 - CR-165 · EARLINE FROM HERE, FROM HERE, Tail B · [FOUR points Engineering Return](earline-tail-cr165-four-points/README.md) · [YELLOW register](earline-tail-cr165-four-points/register.md) · [TEN Motor Cards](earline-tail-cr165-four-points/motor.md) · [signed evidence](earline-tail-cr165-four-points/evidence.json) · exact 484ae686, B first for both retained receipts, one isolated synthetic advance and zero ordinary readback advance.
-- CR-165 · EARLINE FROM HERE, Head A · [FOUR points and YELLOW Receiving Return](earline-head-cr165-receiving.md) · entering 484ae686 / 49f52f94.
+- CR-165 · EARLINE FROM HERE, Head A · [FOUR points and YELLOW Receiving Return](earline-head-cr165-receiving.md) · [Independent Engineering Return](earline-head-cr165.md) · [Signed evidence and reconciled YELLOW](earline-head-cr165.json) · entering 484ae686 / 49f52f94.
