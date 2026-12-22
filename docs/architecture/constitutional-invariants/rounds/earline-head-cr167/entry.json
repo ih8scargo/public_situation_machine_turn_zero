@@ -1,7 +1,7 @@
 {
   "id": "earline-head-cr167",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "22183216e706c229fd6da27dfecc4f4736a46e70",
+  "baseline": "8f6f7357302cd6177649a72c2274dbfee4562914",
   "scope": "Independent Head A CR-167 Sounding of sealed Marble, particular Pocketing on Stage, signed guide, Near Aperture/Re-STEP and reciprocal Lily Pads.",
   "authority": {
     "commit": "8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3",
@@ -10,11 +10,11 @@
     "sha256": "50344f171be0ea1f38fbab2a5357ee964d5ddfd06a73ce7708f90a2f90c37013"
   },
   "executable": {
-    "commit": "22183216e706c229fd6da27dfecc4f4736a46e70",
+    "commit": "8f6f7357302cd6177649a72c2274dbfee4562914",
     "profile": "Documentary baseline. Exact entering a23f16bccab4db793e5b18be0d6f7c94f27b726b at b97e6730c5febbf6179318cc4e7e4c1e5b199d40 and separately identified exact successors."
   },
   "register": {
-    "commit": "22183216e706c229fd6da27dfecc4f4736a46e70",
+    "commit": "8f6f7357302cd6177649a72c2274dbfee4562914",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -179,7 +179,8 @@
     "docs/engineering/hardening-appliance-hallway/earline-head-cr167-receiving.md",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr167.md",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr167.json",
-    "docs/engineering/hardening-appliance-hallway/records.md"
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr167-plates.svg"
   ],
   "witnesses": {
     "local": "Source-aware common Stage and signed guide, Near Aperture and explicit guard, exact authored order, and paired pad frame.",
