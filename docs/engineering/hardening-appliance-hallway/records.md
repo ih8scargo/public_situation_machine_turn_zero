@@ -1747,3 +1747,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Round ONE · Human RE-SOUNDING Build Plan
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-resounding-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-resounding/entry.json). B-first reference comparison and preserved prior Particular at the Bill Archway.
+
+## Bill Green XXVI · Continuing CR-173 · Human RE-SOUNDING
+
+[Human PRINT and Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7969967854) · [A-first Platings and Build Plan](../../architecture/inspectioning/one-working-machine/round-one/cr173-resounding.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-resounding/return.json). Two distinct geometric centers, archived/proposed Wrist and two held ends. Two synthetic signed corrections preserve the same Particular and Mark. First operative witness is same-owner center registration through the held Seat end with actual LOCK separately demonstrated. Consequential RE-STEP remains held.

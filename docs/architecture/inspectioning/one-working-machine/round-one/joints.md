@@ -238,3 +238,11 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | J168-01, J168-12, J168-22, J168-24 | [XXV-65 · Wrist at prior Pointer](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-65-hand.svg). Independent held-end Return, prepared origin translation and three distinct address holds. | Loaded grip from Seat with actual tangent and finite Table and Hand support. |
 | J168-04, J168-13, J168-20 | [XXV-66 · Time and reserved space](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-66-reservation.svg). Three consecutive excerpted Cages preserve native/projected frames and separate their spatial intervals from TERM. | One File/TERM/TURN and same Character receipt through supported FIRST Cup, Slate and its successor rim. |
 | J168-03, J168-16, J168-35, J168-36 | [XXV-67 · Sail Cloth receives the loop](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-67-cloth.svg). Signed detached Cloth cuts alongside retained U13, original loop and the prepared next opening. | Both mounted EYES and the same ordered preceding and succeeding Cloth and Tail, with loaded clearance and lawful RE-STEP. |
+
+## Continuing CR-173 · Human RE-SOUNDING
+
+| Current witness | Next operative witness |
+| --- | --- |
+| [A26](A26-held-center.svg) · the two centers and original bearing | Gobbs to bind direct TOUCH to the same owner-local Particular, Door center, named seat-held reference and operative LOCK, with the actual Detent separately witnessed. |
+| [F20](F20-hand-table.svg) · archived/proposed Wrist and held stock | A signed supported Wrist and moving-stock attachment through TABLE/FIVE in the same selected occurrence. |
+| [H11](H11-two-corrections.svg) · two fixture corrections and independent branches | Native before/after outreadings through each correction and Return, with retained original Mark, Tail, source data and TURN, then independent Head A and Tail B replay. |
