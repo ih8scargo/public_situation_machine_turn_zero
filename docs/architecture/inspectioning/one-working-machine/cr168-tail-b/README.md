@@ -2,7 +2,11 @@
 
 **EARLINE FROM HERE, FROM HERE · B first FROM DOWN UNDER at seated NINTH.** This first batch supplies independent comparisons for the maintained Atlas register. [Machine Atlas entrance](../README.md) · [Exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b1632150812b2836c1787f3c04f3233cae6fc03/docs/correspondencing/conjoint-cr168-machine-atlas-round-one-platings-2026-12-21.md) · [Receiving Return](receiving.md)
 
-## Current Re-Platings · Projectioning Crossing and the preceding loop
+## Current Re-Platings · ONE Handle, ONE TABLE and TWO ZEROES
+
+[Open Tail B's reciprocal Sounding](../cr173-tail-b/handle/README.md) · [Handle and Table](../cr173-tail-b/handle/handle.svg) · [Two leaves](../cr173-tail-b/handle/leaves.svg) · [CUBICAL Letter Caging](../cr173-tail-b/handle/caging.svg) · [PULL and Return](../cr173-tail-b/handle/return.svg) · [A–I crosswalk](../cr173-tail-b/handle/crosswalk.md).
+
+## Continuing Re-Platings · Projectioning Crossing and the preceding loop
 
 [Open the Tail B Round ONE batch](../cr173-tail-b/replatings/README.md) · [Plan and section](../cr173-tail-b/replatings/plan.svg) · [Three Stitching states](../cr173-tail-b/replatings/loop.svg) · [Two Lily Pad offices](../cr173-tail-b/replatings/pads.svg) · [Hailing and Return](../cr173-tail-b/replatings/return.svg) · [Ordinary NINTH](../cr173-tail-b/replatings/ordinary.svg). The [source and joint crosswalk](../cr173-tail-b/replatings/crosswalk.md) carries these inspections alongside the maintained A–I register.
 
