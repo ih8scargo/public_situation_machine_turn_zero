@@ -1714,3 +1714,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-173 / CR-168 · Round ONE RE-PLATINGS
 
 [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7967642270) · [Six source-addressed individual SVGs and Build Plan](../../architecture/inspectioning/one-working-machine/round-one/cr173-re-platings.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-re-platings/return.json). Three discrete Stitching states, layered source plan and depth control, independent Pad geometries, exact paired elbows and adverse owner-local acquisition boundaries.
+
+## Bill Green XXV · Round ONE · ONE Handle, Table and Letter Caging
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-handle-cage-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-handle-cage/entry.json). Independent B-first continuation at the Bill Archway.
