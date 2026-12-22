@@ -314,3 +314,16 @@ Bill Green XXV returns five B-first Platings to the A–I Atlas. The preceding l
 [RE-PLATINGS Return and Build Plan](cr173-re-platings.md) · [Signed numerical packet](cr173-re-platings.json) · [Current joint register](joints.md#continuing-cr-173--round-one-re-platings)
 
 [Tail B independent RE-PLATINGS and ordinary viewport](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7e85156d5aff17bc372a2e6755dfd2b5ea889a25/docs/architecture/inspectioning/one-working-machine/cr173-tail-b/replatings/README.md)
+
+## CR-173 / CR-168 · ONE Handle, Table and Letter Caging · XXV
+
+B-first comparisons of the prepared Handle, carried Table axis, TWO ZEROES and same-source Letter frames. Each plate has a signed inverse and a stated remaining physical joint.
+
+| Plating | Reciprocal B |
+| --- | --- |
+| [XXV-56 · ONE Handle and ONE Table](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/xxv-56-handle-table.svg) | SIX and reciprocal Table cut retain separate supports. The ordered carried-axis trial restores the original rings. |
+| [XXV-57 · TWO ZEROES and U13](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/xxv-57-two-zeroes.svg) | Four civic Toe proxies, separate leaf returns, neutral withholding and retained loop tests carry. |
+| [XXV-58 · Ordered Letter Caging](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/xxv-58-cage.svg) | Same ordered I11–I13 source identities, exact chart inverse and finite section controls. The projected frame stays separate. |
+| [XXV-59 · PULL, PUSH and Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/xxv-59-pull-plan.svg) | Independent held ends, exact same-end inverse, fixed COB Mark and six depth-separated projected crossings. |
+
+[Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/README.md) · [Signed packet](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/evidence.json) · [Joint register](joints.md#cr-173--cr-168--one-handle-table-and-letter-caging--xxv) · [Source crosswalk](crosswalk.csv)

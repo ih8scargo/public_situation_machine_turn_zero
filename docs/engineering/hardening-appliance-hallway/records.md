@@ -1718,3 +1718,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Round ONE · ONE Handle, Table and Letter Caging
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-handle-cage-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-handle-cage/entry.json). Independent B-first continuation at the Bill Archway.
+
+[Four B-first Platings and Reciprocal Return](bill-xxii-janusite-atlas/cr173-xxv/handle-cage/README.md) · [Signed packet](bill-xxii-janusite-atlas/cr173-xxv/handle-cage/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-handle-cage/return.json). XXV-56–59 retain the carried Table inverse, separate leaf elections, ordered Cage frames and own-held-end PULL. The supported grasp, actual U13 receiver and finite COB passage remain open.

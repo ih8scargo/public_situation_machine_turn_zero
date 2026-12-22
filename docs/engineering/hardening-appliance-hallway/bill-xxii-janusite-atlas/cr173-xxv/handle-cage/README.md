@@ -1,0 +1,63 @@
+# ONE Handle, ONE Table and TWO ZEROES · Reciprocal Return
+
+**Bill Green XXV · Closure TOWARD HERE · Round ONE.** The Human appoints the TWO leaves to be regarded through the TWO ZEROES and asks what one grasp can furnish. This Return recovers reversible Table and Bar courses and the same ordered Letter frames. The mounted grasp, loaded leaf and Cage transmission require a same-occurrence witness. [Human PRINT][print] · [Receiving Return](../../receiving-cr173-handle-cage-xxv.md) · [Living Atlas][atlas] · [Signed evidence](evidence.json)
+
+| Plating | B-first inspection |
+| --- | --- |
+| [XXV-56 · ONE Handle and ONE Table](xxv-56-handle-table.svg) | Plan, elevation, finite stock, bore and the carried-axis inverse. |
+| [XXV-57 · TWO ZEROES and U13](xxv-57-two-zeroes.svg) | Separate leaf elections and restorations, four civic Toe proxies, retained loop and Seat/Hip comparison. |
+| [XXV-58 · Ordered Letter Caging](xxv-58-cage.svg) | Native and projected frames for three consecutive Letters, ordered rims and adverse section controls. |
+| [XXV-59 · PULL, PUSH and Return](xxv-59-pull-plan.svg) | Own held ends, standing COB TIP, retained plan and companion elevation. |
+
+## ONE Handle and Table
+
+The CR-161 prepared B Handle is Q=(6,2.02,−2) → P=(6,2.02,−8), length SIX. In A it is (3,2.40,−3) → (3,8.40,−3). Cast B=(x+3,z+5.02,.40−y), inverse A=(x−3,.40−z,y−5.02). Beginning the inverse at P preserves the original material reference. Issuing YT TOWARD YT extends to B=(6,2.02,−14). The native /01 continuation starts 6.934183441 from P, and the separate /02 gap is 7.500207364. The prepared Table-plane cut at t=−.229166667, or 1.229166667 in reverse, is 1.575342909 beyond the disc. A separate 1.50 trial from the paired Footing ends .293362884 short of the prepared center. The PRINT retains a 1.608228839 minimum from W to fixed Table bounding stock. The two 1.50 halves, structural TWO and numerical Eye miss at 2.0 retain their source offices. [CR-161 Handle](../../gallery-handle-cr161-xxv.md#one-handle-support-and-at-2) · [Human PRINT][print]
+
+The filed native Table upper plane is A Y=3.02, center Y=3.00 and underside 2.98. Pivot A=(6,3.02,−2) casts to B=(9,3.02,−2.62). The bore radius is .32, outer radius 1.50 and stock thickness .04. The center aim reaches the open bore with signed stock margin −.32. The rim aim reaches the nominal edge with outer margin zero. The 12° line retains its filed finite miss. The native ordinary /01 reader separately produces the prepared center A=(3.750766050,1.025,−.017704853). [Table and bore source][table] · [Ordinary Table producer][surface]
+
+The fixed-pivot native-ring trial turns +45° about A +X, then +90° about the carried A axis (0,−√½,−√½). B vectors use (dx,dz,−dy). Chronological Return applies −90° about the carried axis, then −45° about +X, restoring all four rings within 1.09×10⁻¹⁵. Swapping the inverse operations or using the stale second axis departs by up to 1.563527897 on this pivot and ring set. The earlier 2.560577 maximum carries for its own comparison. The transverse grip section, loaded axis pair and signed installed 1.50 contact remain open. [Filed ordered comparison][table]
+
+## TWO ZEROES and the retained opening
+
+FIRST ZERO is HEAD OF STRING UP with civic I11 and first EYE. SECOND is TAIL OF STRING UP FOR DOWN with civic I16 and second EYE. The plate keeps FIRST leading, FIRST trailing, SECOND leading and SECOND trailing in order. The two inner civic proxies at .44 and .60 remain 1.094464459 apart, with chord .508107037 from the civic U13 center. Authored I26 trailing → I27 leading, U13 .50 and outgoing .52, and both optical origins retain their own offices. The prepared XT/YT chart shows YT above XT through the Seat line. The civic pair is level. [CR-170][zeroes] · [W S-E-A-M](../w-seam/README.md)
+
+Prior Stitch furnishes the 25-point Workshop loop, it stands THROUGH the appointed common Stitch, and the next Stitching takes Purchase through it with its own succeeding opening. The centered detached zero-gauge trial retains +.079315589 at t=.50. The .20 displaced trial retains −.118973383 and the equal-plan short-depth trial t=−.25. Actual mounted loop transform, successor rim and material width/thickness remain open. From one starting pose the two W sweep comparisons restore independently. HERE stops at Seat-back at −15.154068°, Monitor at cabinet bar at +35.059427°. Withholding retains both leaves. HEAD OVER TAIL / TAIL UNDER HEAD can describe one occurrence from reciprocal Regarding. Electing a different leaf moves a different material office. The printed heart relation still needs two source-addressed curved rims and their normals at a supported grasp. [Prior loop Return](../replatings/README.md) · [Signed W sweep](../w-seam/evidence.json)
+
+## Same Letter and signed Caging sections
+
+On 93b55e5f, FurnishingSurface.road_registration supplies the Road and its departure basis. InscriptionResolution.transport and cages produce each ordered Letter. AtRestOpening and StandingLandinging read those records. InscriptionResolution source bytes match the cited 03e35642 revision. The run preserves all 25 identities. The plate excerpts I11–I13, intervals [.40,.44], [.44,.48] and [.48,.52]. Each has a native and projected origin, tangent/across/normal, four ordered corners at each sample, side quads and ends, Toe origins, material face and ribbon. The civic I11/I16 cages retain independent frames. [Cage producer][cage] · [NINTH consumer][opening] · [Visible Letter consumer][landing]
+
+Native and ordinary projected origins coincide in the neutral fixture. A detached .50 interpolation through the existing projection producer changes I12's leading origin by B (+.001698627,−.053945099,+.069386641) with all native frames held exactly. The B chart inverse restores the same rim. Rotating the detached I12 section 45° about the tangent at its own origin changes an ordered corner by .541196100. The leading square's .50 half-extent permits the centered zero-gauge t=.50 cut. A short segment at t=−⅓, exact boundary, coplanar tangent, .25 over-edge and collapsed rim each fail strict interior passage. A detached signed B-depth .50 shares the flat address and fails same-origin identity. These are Cage source units. Actual loaded material and swept clearance need a registered section. [Projection producer][projection] · [Signed section tests](evidence.json)
+
+## PRETEND B HERE · What I can elect and return
+
+1. From HERE I can Regard the prepared SIX line, Table and proposed leaves. The ordinary Understage source offers FROM-LOCKED, TOWARD-LOCKED and the Bar Regarding station range. The existing control appoints a signed station. The physical heart-shaped grasp remains an inquiry. [Ordinary control source][controls]
+2. I compare +1 FROM holding B=(6,2.02,−2), and independently −1 TOWARD holding B=(7.160935949,2.969856685,−1.23). They turn +9° and −9° about the named S-E-A-M. Both issue .365010811 of the 1.825054053 developed course and retain 1.460043242 re-rolled. Each same-held-end rotational inverse restores the original geometry. Using the other end to undo PUSH leaves .191872371. The earlier ±27° comparison retains its separate .570892577 maximum. The Bar prefix and Cage frames have different producers. [Bar producer][bar] · [Earlier W/PULL](../w-seam/README.md)
+3. I return to zero with the original FROM lock or withhold. In the pure native fixture, both elections restored exact neutral and −6 and +6 refused. The standing COB retains point B=(6,2.02,−.12) and TIP B=(6,2.52,−.12), with no pointer election. Source antecedent is 0. Saved TURN, TERM and acquired Gauge are NIL. The first nonzero AKIMBO Cross refusal .078538555, four curved TIP misses and CATCH refusal carry in their earlier scope. THE COB ALWAYS MAKES ITS MARK. THE COB NEVER TOUCHES THE GROUND. [Source commands][responsive] · [Exact native inquiry](native.exs) · [Gobbs native Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7967342076)
+4. Independent B-owned PULL needs its own authorized Hailing, saved source, consent, Tail and receipt. The Human's proposed FIRST-furnishes PUSH and SECOND-furnishes PULL retain their candidate Purchase offices. Tail B's attributed ordinary 93b55e5f replay retains both elections, withholding, exact Return and the 562.891 px open detail at 390 px portrait. The ordinary standing listener was unavailable here. The source commands were exercised in an isolated fixture. Local ordinary pointer, keyboard, portrait and BACK ARROW remain unwitnessed. [Tail B witness][tail]
+
+## Remaining Round ONE joints
+
+The smallest Handle/Table/Cage operand is one signed grasp section naming the held end, loaded Table contact and pivot, and the same Letter rim and Toe frame before and after the gesture, with clearance and exact Return. XXVI holds the common register. Gobbs can identify native registration and guards. Earline can inspect the elected ordinary affordance and same-owner readback. Human Regarding retains either leaf and withholding. The actual U13 loop and its successor need the mounted Toe and EYE frames and signed hand. The COB needs separately supported TIP clearance through the Observationary Netting and CATCH qualification. [Existing joints][joints]
+
+The retained plan carries eight pin references, HERE and THERE, both Lily Pad frames and six depth-separated intersections. The marked difference is B depth +4.295893701. FOUR/.04, raw 4.102338989, normalized 1/25, six outward/two inward, 180° Regarding and 135° Projectioning retain their earlier scopes. FIVE/particular Door, File File, owner-local Tails and the 27 TO 24 Gauge/Tone qualification remain indexed. [Prior reciprocal Plan](../replatings/README.md#plan-section-and-the-four04-offices) · [Common Build Plan][prior]
+
+Run [native.exs](native.exs) from the exact executable as shown in its header and pass its JSON output to [generate.py](generate.py). The two focused native suites passed 8 tests. The four SVGs were regenerated deterministically and checked at 360 px portrait and 800 px landscape.
+
+**AT REST · WITHHOLDING REMAINS A COMPLETE OUTCOME · COMMON ONWARD.**
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/028ff4f313e3470aaa0edf4a5bf55c164195ae95/docs/correspondencing/conjoint-cr173-one-handle-table-two-zeroes-pretend-affordmenting-2026-12-22.md
+[atlas]: ../../../../../architecture/inspectioning/one-working-machine/round-one/README.md
+[joints]: ../../../../../architecture/inspectioning/one-working-machine/round-one/joints.md
+[prior]: ../../../../../architecture/inspectioning/one-working-machine/round-one/cr173-re-platings.md
+[zeroes]: ../../../../../architecture/inspectioning/one-working-machine/round-one/cr170.md
+[table]: ../../../../../architecture/inspectioning/one-working-machine/round-one/squares-bellows-oag.md#one-table-ordered-pivots-and-finite-incidence
+[surface]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93b55e5f68ff60c9950417eb110e2a65b72e90a0/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L82-L98
+[cage]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93b55e5f68ff60c9950417eb110e2a65b72e90a0/lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L56-L149
+[opening]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93b55e5f68ff60c9950417eb110e2a65b72e90a0/lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex#L97-L114
+[landing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93b55e5f68ff60c9950417eb110e2a65b72e90a0/lib/public_situation_machine_turn_zero/architecture/standing_landinging.ex#L183-L204
+[projection]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93b55e5f68ff60c9950417eb110e2a65b72e90a0/lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex#L183-L211
+[controls]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93b55e5f68ff60c9950417eb110e2a65b72e90a0/lib/public_situation_machine_turn_zero_web/components/shellhouse_view.ex#L864-L895
+[bar]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93b55e5f68ff60c9950417eb110e2a65b72e90a0/lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex#L36-L80
+[responsive]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93b55e5f68ff60c9950417eb110e2a65b72e90a0/lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex#L131-L143
+[tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7967965131
