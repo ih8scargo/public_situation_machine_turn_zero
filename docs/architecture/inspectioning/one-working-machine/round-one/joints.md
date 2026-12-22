@@ -71,3 +71,15 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | **J168-37 · Ground/Ceiling and later Landinging** · [F08](F08-ground-ceiling-one.svg) | The two prepared Footings collide at their common entry. The mathematical limit has no acquired Floor or Ceiling receipt. | Record supported contact on the authored material, actual Ceiling arrival, qualified securing, completion and admitted subsequent Ground. |
 
 [HEAD/TAIL signed Return](head-tail.md) · [XXV reciprocal companion](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e88e3d4e095d203f72b4eec68c48dbb416a705d9/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/head-tail/README.md)
+
+## Groundward HALFs · COB Tip · ROOMING
+
+| Joint and plate | Filed disposition | Smallest next operand |
+| --- | --- | --- |
+| **J168-38 · One particular HALF changes office** · [B06](B06-groundward-halves.svg) · [G07](G07-same-cob-halves.svg) | Groundward collinear HALFs and native right-angle seated HALFs retain different origins. A detached rigid comparison keeps both HALF lengths. | One tracked authorized material mark, receiver and exact carried frame at the phase where the same elected HALF passes from Projectioning to Groundward Standing. |
+| **J168-39 · Tip Purchasing WITHIN the allowance** · [E05](E05-cob-tip-purchasing.svg) | R58 ±.01 UP have zero ACROSS component. The two earlier directed .01s end at separate Road and Glass sources. The proposed 1.50 is a scalar sum. | A finite oriented actual tip patch with receiver, support, handedness, independent entry and exit clearances and signed transport in the same Holding. |
+| **J168-40 · Sacral THREE and far rim** · [B07](B07-sacral-hips.svg) | Fixed P and two hips return under the native Regarding comparison. The original ray misses the opposite rim by .515385. Detached +1/120 Z gives .50. | Survey the actual loaded bearing surfaces and same-source transfer from the tip before allocating any residual to the two .01 offices. |
+| **J168-41 · ROOMING and 3.50** · [C03](C03-rooming.svg) | 3.50 from both numerical comparisons. Independent UP receivers remain 3.506435 apart in three dimensions with finite Doll and owner misses. | File the measured ROOMING axis and supported Table receiver explicitly, with the source frame for any claimed dimensional correspondence. |
+| **J168-42 · One held return through the Crossing** · [H04](H04-conjoint-half-tip.svg) | Two Circle CENTERs, disjoint disk sections and shared W remain. Straight Ribbon and Bar refusals leave C1/C2 open. | Register actual supported same-COB movement with finite tip and both ordered contacts, qualified release and returned Regard before claiming Groundward acquisition. |
+
+[Signed HALF and Tip Return](half-tip.md)

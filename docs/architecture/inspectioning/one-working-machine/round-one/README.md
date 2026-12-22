@@ -131,6 +131,27 @@ The continuing PRINT appoints HEAD Holding UP OVER and TAIL advancing DOWN UNDER
 
 [head-tail-tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/07c3806c0b32517e0477b751164719afbfbca853/docs/architecture/inspectioning/one-working-machine/cr168-tail-b/two-centers-supplement.md
 
+## HALF FOR HERE, HALF OVER ACROSS and COB Tip
+
+The continuing PRINT distinguishes HALF OUT toward UP BY ONE from the whole ONE OUT PRETEND. The two detached allocation comparisons, actual finite stock and one elected movement retain their signed source frames. [Exact Human PRINT][half-tip-print]
+
+| Plate | Regard |
+| --- | --- |
+| [B06 · Groundward and seated HALFs](B06-groundward-halves.svg) | Two Groundward intervals, native seated right-angle HALFs and reciprocal inverse. |
+| [E05 · COB Tip Purchasing](E05-cob-tip-purchasing.svg) | Historical R58 terminal face and .01 UP offsets, proposed .10 allowances and missing mount. |
+| [B07 · Sacral PITTONING and hips](B07-sacral-hips.svg) | Both signed hip points, three differentiated courses and far-rim refusal. |
+| [C03 · ROOMING and 3.50](C03-rooming.svg) | ROOMING/01, the Table, two independent UP receivers and the spatial comparison. |
+| [G07 · Same COB and one particular HALF](G07-same-cob-halves.svg) | Original, carried and returned extent, with one elected movement and open support. |
+| [H04 · Conjoint signed section](H04-conjoint-half-tip.svg) | Both centers, common Crossing, source HALFs, sacral return and C1/C2 refusal. |
+
+[Signed Return](half-tip.md) · [Exact numerical operands](half-tip-evidence.json) · [Joint register](joints.md#groundward-halfs--cob-tip--rooming) · [XXV-22–26 reciprocal Platings][half-tip-xxv] · [Tail B’s four reciprocal Platings][half-tip-tail]
+
+[half-tip-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9d67708ad02a816c10ed52fd36e6b1e8ec986dac/docs/correspondencing/conjoint-cr168-round-one-half-for-here-half-over-across-cob-tip-2026-12-22.md
+
+[half-tip-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f61119349db0302d813ab80f89a8d49bd5c45076/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/cob-tip/README.md
+
+[half-tip-tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4cdf68bd89932da62aaa30cdee6552586d11fffa/docs/architecture/inspectioning/one-working-machine/cr168-tail-b/half-tip-supplement.md
+
 ## Register and reproduction
 
 - [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The Two Squares supplement adds eight forward Platings, seven held joint dispositions and eight independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)
