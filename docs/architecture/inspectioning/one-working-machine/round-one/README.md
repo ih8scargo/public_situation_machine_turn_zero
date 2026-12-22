@@ -362,3 +362,17 @@ B-first comparisons of the prepared Handle, carried Table axis, TWO ZEROES and s
 | [H09 · U13 enclosure course](H09-u13-enclosure-course.svg) | Sixteen prepared square addresses and the perpendicular HERE and THERE references. |
 
 [Human furnishing and forward Return](cr173-layering-zero.md) · [Signed packet](cr173-layering-zero.json) · [Joint register](joints.md#continuing-cr-173--two-leaves-at-six-and-layering-zero)
+
+## CR-173 / CR-168 · Loaded at Rest, Scoop and Sail Cloth · XXV
+
+The earlier XXV-60 phrase “three plan addresses” records three Civic course addresses. The six strict pairs occupy two flat positions. The current Plating preserves both endpoint controls and the exact prior inverses.
+
+| Plating | Reciprocal B |
+| --- | --- |
+| [XXV-63 · Two projected positions](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-63-crossings.svg) | Six interior cuts group at two projected positions across three Civic addresses. C2 endpoints stay separate. |
+| [XXV-64 · Scoop from Down Under](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-64-scoop.svg) | Prepared presentation shift and four finite OAG refusals retain an independent standing COB Mark. |
+| [XXV-65 · Wrist at prior Pointer](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-65-hand.svg) | Independent held-end Return, prepared origin translation and three distinct address holds. |
+| [XXV-66 · Time and reserved space](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-66-reservation.svg) | Three consecutive excerpted Cages preserve native/projected frames and separate their spatial intervals from TERM. |
+| [XXV-67 · Sail Cloth receives the loop](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/xxv-67-cloth.svg) | Signed detached Cloth cuts alongside retained U13, original loop and the prepared next opening. |
+
+[Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/README.md) · [Signed data and twelve-stage ledger](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/evidence.json) · [Existing joint register](joints.md#cr-173--cr-168--loaded-at-rest-scoop-and-sail-cloth--xxv) · [Source crosswalk](crosswalk.csv)
