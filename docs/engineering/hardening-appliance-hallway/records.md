@@ -932,3 +932,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Projectioning Crossing, preceding loop and reciprocal Re-Platings](../../architecture/inspectioning/one-working-machine/cr173-tail-b/replatings/README.md) · [A–I Build Plan crosswalk](../../architecture/inspectioning/one-working-machine/cr173-tail-b/replatings/crosswalk.md).
 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Round ONE RE-PLATINGS signed Return](earline-head-cr173-replatings/README.md) · preceding loop THROUGH invariant Stitch, projected Crossing and finite section, current ordinary NINTH.
+
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [ONE Handle, ONE Table and TWO ZEROES Receiving Return](earline-head-cr173-handle/receiving.md).
