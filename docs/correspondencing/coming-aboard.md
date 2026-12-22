@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+**December 22 · XXXVI · [Medium MOBS Standing-Down · Human RE-SOUNDING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca71bf3ab481d7b0cd904224730d4f562ae9eebf/docs/correspondencing/medium-mobs-standing-down-cr173-human-resounding-2026-12-22.md)** · CR-173 / CR-168 Round ONE. Four receipts observed for RE-STANDING, Tail B receipt to recheck in #37. All holds continue. Outgoing custody ends after verified handoff and both pointers. Human appointment only. Incoming verify own Receiving Return before substantive labor.
+
 ## ZEROETH — Standing Human correction · Copyable PRINT · December 22, 2026
 
 **RE-TREAD at every incoming Medium Correspondencing MOBS Bearing Archway.** Every conjoint Engineering PRINT, individual commissioning, Gobbs commissioning, Receiving Return furnished for hand-delivery and Standing-Down handoff shall present its exact verified commit-addressed GitHub URL in a separate fenced, single-line plain-text code block containing ONLY the URL. The Human must be able to copy it directly without opening GitHub. A clickable Markdown hyperlink alone is insufficient; no link label or additional text within the copy block. The Human has repeatedly appointed this form, including December 18 and December 22; do not require repetition on later Appointmentings.
