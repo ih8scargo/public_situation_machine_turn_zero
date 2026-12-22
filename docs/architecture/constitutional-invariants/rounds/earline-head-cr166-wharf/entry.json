@@ -1,7 +1,7 @@
 {
   "id": "earline-head-cr166-wharf",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "7efbcf788a7f9de71c0eb45a83228564c8039ef9",
+  "baseline": "dcb438b1c94762ab9c0ac381c7731619230e12ed",
   "scope": "Independent Head A continuing CR-166 Hailing Marble, Crystal Ball Elevator and Wharf ordinary inspection, source isolation, guard and Return.",
   "authority": {
     "commit": "7ad831bbd6cbb378330a2f1e81dfafa79299c413",
@@ -10,11 +10,11 @@
     "sha256": "895093f0a59cabca94ee5b5df6030e87d697d7bdf00b87d4cb472faa0b37e7c5"
   },
   "executable": {
-    "commit": "7efbcf788a7f9de71c0eb45a83228564c8039ef9",
-    "profile": "Documentary baseline. Exact entering 5d4c8f0f6c1b2cd0b16c42298c6ad009b8de1ae7 at d913f8873cbf20cf90afecaea688315cd58c3197 and separately identified exact successor."
+    "commit": "dcb438b1c94762ab9c0ac381c7731619230e12ed",
+    "profile": "Documentary baseline. Exact entering 5d4c8f0f6c1b2cd0b16c42298c6ad009b8de1ae7 at d913f8873cbf20cf90afecaea688315cd58c3197 and separately identified exact successor. Existing Hailing independently checked on 5d4c8f0f and exact CR-166 Toe executable 7c589b5f at seal 9957fd1b."
   },
   "register": {
-    "commit": "7efbcf788a7f9de71c0eb45a83228564c8039ef9",
+    "commit": "dcb438b1c94762ab9c0ac381c7731619230e12ed",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
