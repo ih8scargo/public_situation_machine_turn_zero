@@ -176,6 +176,25 @@ Eight fixed Door and Post references with one elected ROOMING. The native FOUR R
 [cr169-head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce6a05d13b282fdcffcd1f6a4205ab95a9e10ccf/docs/engineering/hardening-appliance-hallway/earline-head-cr169/README.md
 [cr169-tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e33c5618881db63a248b26b62ac645b8eada9458/docs/architecture/inspectioning/one-working-machine/cr169-tail-b/README.md
 
+## Continuing CR-169 · Little ROUNDING Footing and Harbor
+
+The same eight courses develop 9.47 from the prepared Pocketing and 7.97 from the Road threshold. /06 and /07 share nearest Ring station 02. Station 03 keeps its independent winding address. The square presentation follows the filed software Regard while the TERM and source marks retain their own history. [Exact continuing PRINT][cr169-footing-print]
+
+| Plate | Regard |
+| --- | --- |
+| [A15 · One Door course, two starts](A15-course-starts.svg) | All eight signed lengths and the first unsupported tangent turn. |
+| [A16 · Fixed Stanchions](A16-fixed-stanchions.svg) | Successive /06 → /07 → /06 elections above and below, with stations 02 and 03. |
+| [C05 · Same FIFTH](C05-fixed-five.svg) | The structural Table line, eight Post ends and unchanged receiver. |
+| [D01 · Little ROUNDING Footing](D01-footing.svg) | Aperture CENTER, decreasing intervals, collision and two successive signed TERMs. |
+| [E09 · Square Harbor and the same mark](E09-footing-harbor.svg) | Reconstructed native software poses, separate square control and matched marks. |
+| [F10 · Groundward and the remainder](F10-groundward-remainder.svg) | W→P→X, inverse, finite Pan, Valve and the exact receiver comparisons. |
+
+[Forward Return](cr169-footing.md) · [Eight signed routes](cr169-footing-routes.csv) · [Numerical companion](cr169-footing.json) · [Joint register](joints.md#continuing-cr-169--footing-and-harbor) · [XXV-30–33 reciprocal Return][cr169-footing-xxv]
+
+[cr169-footing-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f11fe60bbc8deb1f50802e8929afe9732e0467c2/docs/correspondencing/conjoint-cr169-947-little-rounding-footing-term-harbor-2026-12-22.md
+
+[cr169-footing-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ef0875d4f5b3f8b7cb6461b122b5327a73862a4/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr169-xxv/footing-term/README.md
+
 ## Register and reproduction
 
 - [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The Two Squares supplement adds eight forward Platings, seven held joint dispositions and eight independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)

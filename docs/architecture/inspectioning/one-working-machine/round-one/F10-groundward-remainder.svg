@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1242" width="500" role="img" aria-labelledby="title">
+<title id="title">F10-groundward-remainder Groundward and the remainder</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">F10-groundward-remainder   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Groundward and the</text>
+<text class="h" x="24.00" y="113.00">remainder</text>
+<text class="status" x="24.00" y="156.00">Actual fixed P · W→P→X and reverse</text>
+<text class="status" x="24.00" y="177.00">extension</text>
+<text class="label" x="24.00" y="212.00">Signed YZ section</text>
+<rect class="frame" x="24.00" y="225.00" width="452.00" height="267.00"/>
+<polyline points="448.75,242.00 256.62,356.83" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="256.62,356.83 94.06,454.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<circle cx="95.42" cy="454.00" r="4" fill="#674480"/>
+<circle cx="51.25" cy="454.00" r="4" fill="#674480"/>
+<circle cx="139.58" cy="454.00" r="4" fill="#674480"/>
+<polyline points="241.17,362.13 241.17,362.13" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="303.00,362.13 303.00,362.13" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="241.17,356.83 241.17,356.83" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="303.00,356.83 303.00,356.83" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="241.17,362.13 241.17,356.83" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="303.00,362.13 303.00,356.83" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="241.17,362.13 241.17,356.83" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="303.00,362.13 303.00,356.83" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="241.17,362.13 303.00,362.13" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="241.17,356.83 303.00,356.83" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="241.17,362.13 303.00,362.13" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="241.17,356.83 303.00,356.83" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="236.75,443.40 236.75,443.40" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="307.42,443.40 307.42,443.40" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="236.75,378.92 236.75,378.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="307.42,378.92 307.42,378.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="236.75,443.40 236.75,378.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="307.42,443.40 307.42,378.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="236.75,443.40 236.75,378.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="307.42,443.40 307.42,378.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="236.75,443.40 307.42,443.40" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="236.75,378.92 307.42,378.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="236.75,443.40 307.42,443.40" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="236.75,378.92 307.42,378.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="257.36,356.83 95.42,454.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="255.89,356.83 92.70,454.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,474.00 131.33,474.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="143.33" y="479.00">1 EX-TENT</text>
+<polyline points="24.00,515.00 40.00,515.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="520.00">W to fixed P</text>
+<polyline points="252.00,515.00 268.00,515.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="520.00">Extended Ground cut</text>
+<polyline points="24.00,538.00 40.00,538.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="543.00">Three receiver edges</text>
+<polyline points="252.00,538.00 268.00,538.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="543.00">Pan and chamber stock</text>
+<polyline points="24.00,561.00 40.00,561.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="566.00">Detached ±1/120 trials</text>
+<text class="label" x="24.00" y="609.00">X cuts three receiver comparisons</text>
+<text class="copy" x="24.00" y="635.00">Grounded FOUR / Closure SIX −1/65, World SIX</text>
+<text class="copy" x="24.00" y="658.00">+63/130, Landinging −67/130. Opposite departures</text>
+<text class="copy" x="24.00" y="681.00">from HALF partition ONE. Detached P-depth</text>
+<text class="copy" x="24.00" y="704.00">changes reverse to native P.</text>
+<text class="label" x="24.00" y="737.00">Mixing and finite Valve face</text>
+<rect class="frame" x="24.00" y="750.00" width="452.00" height="212.00"/>
+<polyline points="301.38,924.00 301.38,846.93 301.38,767.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="284.25,846.93 318.51,846.93 318.51,846.93 284.25,846.93 284.25,846.93" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="150.09,889.75 349.91,889.75" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="150.09,889.75 349.91,889.75" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="150.09,872.62 349.91,872.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="150.09,872.62 349.91,872.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="150.09,889.75 150.09,872.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="150.09,889.75 150.09,872.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="349.91,889.75 349.91,872.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="349.91,889.75 349.91,872.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="150.09,889.75 150.09,889.75" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="150.09,872.62 150.09,872.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="349.91,889.75 349.91,889.75" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="349.91,872.62 349.91,872.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,944.00 71.55,944.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="83.55" y="949.00">0.1 EX-TENTS</text>
+<polyline points="24.00,985.00 40.00,985.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="990.00">ONWARD to UPSTANDING</text>
+<polyline points="252.00,985.00 268.00,985.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="990.00">Valve .12 × .02</text>
+<polyline points="24.00,1008.00 40.00,1008.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="1013.00">Occupied Pan</text>
+<text class="label" x="24.00" y="1056.00">No shared fitted foot or tip</text>
+<text class="copy" x="24.00" y="1082.00">Ground extension misses the surveyed box. The</text>
+<text class="copy" x="24.00" y="1105.00">separate .55 Mixing line meets the .06 Pan</text>
+<text class="copy" x="24.00" y="1128.00">thickness before Valve. Valve and R58 share</text>
+<text class="copy" x="24.00" y="1151.00">dimensions and have different directed frames.</text>
+<path d="M24 1180.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1203.00">CR-120 · CR-121 · CR-125 · CR-168 · sealed CR-169 Valve</text>
+<text class="small" x="24.00" y="1221.00">and Seat operands</text>
+</svg>

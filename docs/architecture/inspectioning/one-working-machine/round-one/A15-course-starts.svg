@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1668" width="500" role="img" aria-labelledby="title">
+<title id="title">A15-course-starts One Door course, two starts</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">A15-course-starts   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">One Door course, two</text>
+<text class="h" x="24.00" y="113.00">starts</text>
+<text class="status" x="24.00" y="156.00">All EIGHT surveyed courses · signed</text>
+<text class="status" x="24.00" y="177.00">forward and reverse</text>
+<text class="label" x="24.00" y="212.00">Forward /06 in its own section</text>
+<rect class="frame" x="24.00" y="225.00" width="452.00" height="270.00"/>
+<polyline points="197.68,457.00 248.31,457.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="248.31,457.00 302.32,457.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="302.32,457.00 302.32,442.82 302.32,410.76 302.32,242.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="302.32" cy="242.00" r="4" fill="#674480"/>
+<circle cx="302.32" cy="442.82" r="4" fill="#ac4629"/>
+<circle cx="302.32" cy="410.76" r="4" fill="#ac4629"/>
+<polyline points="43.00,477.00 110.50,477.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="122.50" y="482.00">2 EX-TENTS</text>
+<polyline points="24.00,518.00 40.00,518.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="523.00">Pocketing and Road</text>
+<polyline points="252.00,518.00 268.00,518.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="523.00">Road and Door</text>
+<polyline points="24.00,541.00 40.00,541.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="546.00">Door Post and EIGHT</text>
+<polyline points="252.00,541.00 268.00,541.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="546.00">Terminal in this order</text>
+<polyline points="24.00,564.00 40.00,564.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="569.00">Door top, THREE</text>
+<text class="label" x="24.00" y="612.00">Reverse /06, same surveyed section</text>
+<rect class="frame" x="24.00" y="625.00" width="452.00" height="270.00"/>
+<polyline points="248.31,857.00 197.68,857.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="302.32,857.00 248.31,857.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="302.32,642.00 302.32,810.76 302.32,842.82 302.32,857.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="197.68" cy="857.00" r="4" fill="#674480"/>
+<circle cx="302.32" cy="842.82" r="4" fill="#ac4629"/>
+<circle cx="302.32" cy="810.76" r="4" fill="#ac4629"/>
+<polyline points="43.00,877.00 110.50,877.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="122.50" y="882.00">2 EX-TENTS</text>
+<polyline points="24.00,918.00 40.00,918.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="923.00">Pocketing and Road</text>
+<polyline points="252.00,918.00 268.00,918.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="923.00">Road and Door</text>
+<polyline points="24.00,941.00 40.00,941.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="946.00">Door Post and EIGHT</text>
+<polyline points="252.00,941.00 268.00,941.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="946.00">Terminal in this order</text>
+<polyline points="24.00,964.00 40.00,964.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="969.00">Door top, THREE</text>
+<text class="label" x="24.00" y="1012.00">Read by marked operand</text>
+<text class="copy" x="24.00" y="1038.00">Pocketing→Road 1.50, Road→Door 1.60, Door→top</text>
+<text class="copy" x="24.00" y="1061.00">.42, top→THREE .95, THREE→EIGHT 5.00. Total 9.47</text>
+<text class="copy" x="24.00" y="1084.00">or 7.97. At the Door a vertical Post is tangent</text>
+<text class="copy" x="24.00" y="1107.00">to the finite face.</text>
+<text class="label" x="24.00" y="1140.00">Three detached quarter-turn fits</text>
+<rect class="frame" x="24.00" y="1153.00" width="452.00" height="212.00"/>
+<polyline points="128.33,1327.00 246.08,1327.00 371.67,1327.00 371.67,1294.03" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="338.70,1327.00 343.01,1326.72 347.24,1325.88 351.32,1324.49 355.19,1322.58 358.78,1320.19 362.02,1317.34 364.86,1314.10 367.26,1310.52 369.17,1306.65 370.55,1302.56 371.39,1298.33 371.67,1294.03" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="253.92,1327.00 269.29,1325.99 284.40,1322.99 298.99,1318.04 312.80,1311.22 325.61,1302.67 337.19,1292.51 347.34,1280.93 355.90,1268.12 362.71,1254.31 367.66,1239.73 370.67,1224.62 371.67,1209.25" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="214.67,1327.00 235.17,1325.66 255.31,1321.65 274.76,1315.05 293.17,1305.97 310.25,1294.56 325.69,1281.02 339.23,1265.58 350.64,1248.50 359.72,1230.08 366.33,1210.63 370.33,1190.49 371.67,1170.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,1347.00 121.50,1347.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="133.50" y="1352.00">1 EX-TENT</text>
+<polyline points="24.00,1388.00 40.00,1388.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1393.00">Filed incoming and Post</text>
+<polyline points="252.00,1388.00 268.00,1388.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="1393.00">.42 meets the lip height</text>
+<polyline points="24.00,1411.00 40.00,1411.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="1416.00">Radius 1.50 and TWO</text>
+<text class="label" x="24.00" y="1459.00">Missing support</text>
+<text class="copy" x="24.00" y="1485.00">The .42 construction meets a height only. The</text>
+<text class="copy" x="24.00" y="1508.00">original Curving Bar has .50 PRETEND reach. All</text>
+<text class="copy" x="24.00" y="1531.00">UP from the Door mark exceeds the lip by .08.</text>
+<text class="copy" x="24.00" y="1554.00">The Bar, finite receiver and adjoining support</text>
+<text class="copy" x="24.00" y="1577.00">lack a shared mounting.</text>
+<path d="M24 1606.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1629.00">CR-169 joined course · /06 signed example · eight routes</text>
+<text class="small" x="24.00" y="1647.00">in the companion CSV</text>
+</svg>

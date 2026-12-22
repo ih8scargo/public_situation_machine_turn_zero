@@ -95,3 +95,16 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | **J169-05 · Reciprocal diameter and marked HALF** · [F09](F09-diameter-return.svg) | Separate TWO and 2.175 comparisons hit the signed Axle/Seat and sacral references. Reverse restores the diameter. | Show actual reciprocal Bearing selecting the diameter and one traceable HALF through the loaded support and guarded phase Return. |
 
 [CR-169 signed Return](cr169.md) · [Eight-row course register](cr169-roomings.csv) · [XXV reciprocal companion](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/667db0efc3ffade28c97af52f5215fc544a352b0/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr169-xxv/README.md)
+
+## Continuing CR-169 · Footing and Harbor
+
+| Joined evidence | Still open | Decisive operand |
+| --- | --- | --- |
+| Two starts, same finite Door cut, tangent Post and independent signed return | Door turn and .95 before THREE | Oriented supported turn and registered finite opening at the actual elected Door. The detached .50 all-UP Bar trial overruns .08. |
+| /06 and /07 above and below, original /06 restored, Ring stations 02 and 03 retained | Post to Ring and common FIFTH | Measured shared mounting and matching next receiver in both charts. |
+| W→P→X and both signed detached controls, finite Pan hit and box miss | Transfer to Mixing and the two tip offices | A supported change of direction and mounted same-occurrence tip patch with finite face, bearing and exact inverse. |
+| Valve center to UPSTANDING and signed reverse | Occupied passage before Valve | Preserve Station 24 −.15, .06 Pan and .04 closure. |
+| Same-radius coil, intervening depths and indexed TERM history | Coil 1/2 occupied common entrance and acquisition | Clear oriented finite fold and actual Ground, secure purchase and confirmation witnesses. |
+| Ordinary ROOMING pose, NINTH Flat pose, Harbor FIVE pose and positive native R59 FOUR read | Installed optical transform through the elected Door and recorded portrait visibility | Same-mark calibrated NINTH-to-Door-to-Harbor projection and usable visible square in the actual layout. |
+
+[Forward Return and replay](cr169-footing.md)
