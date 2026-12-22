@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="822" viewBox="0 0 390 822" role="img" aria-labelledby="title description">
+<title id="title">Two CENTERs and Crossing</title>
+<desc id="description">Separate native circle planes, common reference endpoint W, and the finite groundward miss.</desc>
+<style>text{font-family:system-ui,sans-serif}</style>
+<rect x="0.00" y="0.00" width="390.00" height="822.00" rx="0" fill="#f3f6f7" stroke="none"/>
+<text x="22.00" y="30.00" font-size="13" fill="#075d58" font-weight="650">CR-168   /   ROUND ONE PLATINGS</text>
+<text x="22.00" y="64.00" font-size="25" fill="#162934" font-weight="700">Two CENTERs and Crossing</text>
+<text x="22.00" y="90.00" font-size="14" fill="#425869" font-weight="450">World A · side section · EX-TENTS</text>
+<rect x="18.00" y="107.00" width="354.00" height="332.00" rx="6" fill="#fff" stroke="#bcced1"/>
+<line x1="43.00" y1="240.00" x2="344.00" y2="240.00" stroke="#425869" stroke-width="1.5"/>
+<line x1="323.00" y1="131.00" x2="323.00" y2="293.00" stroke="#425869" stroke-width="1.5"/>
+<polyline points="149.14,206.70 362.01,112.30" fill="none" stroke="#8c83a5" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="240.00" y="248.00" font-size="11" fill="#425869" font-weight="450">Ground</text>
+<text x="192.00" y="278.00" font-size="11" fill="#425869" font-weight="450">Dashed violet · native FOUR section</text>
+<polyline points="199.00,165.02 323.00,129.60" fill="none" stroke="#075d58" stroke-width="1.6"/>
+<polyline points="323.00,129.60 188.15,189.40" fill="none" stroke="#8a4b00" stroke-width="1.6"/>
+<polyline points="188.15,189.40 74.05,240.00" fill="none" stroke="#a02932" stroke-width="1.6" stroke-dasharray="4 4"/>
+<rect x="195.00" y="236.00" width="8.00" height="8.00" rx="4" fill="#075d58" stroke="none"/>
+<rect x="319.00" y="185.40" width="8.00" height="8.00" rx="4" fill="#8a4b00" stroke="none"/>
+<rect x="319.00" y="125.60" width="8.00" height="8.00" rx="4" fill="#075d58" stroke="none"/>
+<rect x="195.00" y="161.02" width="8.00" height="8.00" rx="4" fill="#075d58" stroke="none"/>
+<rect x="184.15" y="185.40" width="8.00" height="8.00" rx="4" fill="#8a4b00" stroke="none"/>
+<rect x="70.05" y="236.00" width="8.00" height="8.00" rx="4" fill="#a02932" stroke="none"/>
+<text x="228.00" y="123.00" font-size="12" fill="#075d58" font-weight="700">W · common endpoint</text>
+<text x="117.00" y="159.00" font-size="12" fill="#075d58" font-weight="450">Fixed Eye</text>
+<text x="94.00" y="180.00" font-size="12" fill="#8a4b00" font-weight="450">Sacral P</text>
+<text x="277.00" y="205.00" font-size="12" fill="#8a4b00" font-weight="450">K · Bar plane</text>
+<text x="157.00" y="258.00" font-size="12" fill="#075d58" font-weight="650">G · Ground</text>
+<text x="31.00" y="277.00" font-size="12" fill="#a02932" font-weight="650">Extended MISS</text>
+<line x1="38.00" y1="159.00" x2="38.00" y2="135.00" stroke="#425869" stroke-width="1.5"/>
+<line x1="38.00" y1="159.00" x2="61.00" y2="159.00" stroke="#425869" stroke-width="1.5"/>
+<text x="30.00" y="130.00" font-size="11" fill="#425869" font-weight="450">+Y</text>
+<text x="65.00" y="163.00" font-size="11" fill="#425869" font-weight="450">+Z</text>
+<text x="26.00" y="316.00" font-size="13" fill="#162934" font-weight="600">Across ends at W (t=1). Down starts at W.</text>
+<text x="26.00" y="340.00" font-size="14" fill="#162934" font-weight="450">Down stays in FOUR. Its extended cut</text>
+<text x="26.00" y="359.00" font-size="14" fill="#162934" font-weight="450">misses grounded HERE by .015385.</text>
+<text x="26.00" y="400.00" font-size="13" fill="#162934" font-weight="650">FOUR cuts K. It stays .723912 above Ground.</text>
+<text x="26.00" y="421.00" font-size="13" fill="#a02932" font-weight="650">Common mounted receiver open</text>
+<text x="22.00" y="471.00" font-size="16" fill="#162934" font-weight="650">Original rims · own plane in each panel</text>
+<rect x="18.00" y="487.00" width="172.00" height="186.00" rx="6" fill="#fff" stroke="#bcced1"/>
+<text x="29.00" y="512.00" font-size="14" fill="#075d58" font-weight="650">G · Ground plane</text>
+<polyline points="144.50,578.00 143.72,570.10 141.42,562.50 137.67,555.50 132.64,549.36 132.64,549.36 126.50,544.33 119.50,540.58 111.90,538.28 104.00,537.50 104.00,537.50 96.10,538.28 88.50,540.58 81.50,544.33 75.36,549.36 75.36,549.36 70.33,555.50 66.58,562.50 64.28,570.10 63.50,578.00 63.50,578.00 64.28,585.90 66.58,593.50 70.33,600.50 75.36,606.64 75.36,606.64 81.50,611.67 88.50,615.42 96.10,617.72 104.00,618.50 104.00,618.50 111.90,617.72 119.50,615.42 126.50,611.67 132.64,606.64 132.64,606.64 137.67,600.50 141.42,593.50 143.72,585.90 144.50,578.00" fill="none" stroke="#075d58" stroke-width="1.6"/>
+<rect x="101.00" y="575.00" width="6.00" height="6.00" rx="3" fill="#075d58" stroke="none"/>
+<text x="29.00" y="655.00" font-size="13" fill="#425869" font-weight="450">radius 1.50</text>
+<rect x="200.00" y="487.00" width="172.00" height="186.00" rx="6" fill="#fff" stroke="#bcced1"/>
+<text x="211.00" y="512.00" font-size="14" fill="#8a4b00" font-weight="650">K · Monitor plane</text>
+<polyline points="340.00,578.00 339.74,572.71 338.96,567.47 337.67,562.32 335.89,557.34 333.62,552.54 330.90,548.00 327.74,543.74 324.18,539.82 320.26,536.26 316.00,533.10 311.46,530.38 306.66,528.11 301.68,526.33 296.53,525.04 291.29,524.26 286.00,524.00 280.71,524.26 275.47,525.04 270.32,526.33 265.34,528.11 260.54,530.38 256.00,533.10 251.74,536.26 247.82,539.82 244.26,543.74 241.10,548.00 238.38,552.54 236.11,557.34 234.33,562.32 233.04,567.47 232.26,572.71 232.00,578.00 232.26,583.29 233.04,588.53 234.33,593.68 236.11,598.66 238.38,603.46 241.10,608.00 244.26,612.26 247.82,616.18 251.74,619.74 256.00,622.90 260.54,625.62 265.34,627.89 270.32,629.67 275.47,630.96 280.71,631.74 286.00,632.00 291.29,631.74 296.53,630.96 301.68,629.67 306.66,627.89 311.46,625.62 316.00,622.90 320.26,619.74 324.18,616.18 327.74,612.26 330.90,608.00 333.62,603.46 335.89,598.66 337.67,593.68 338.96,588.53 339.74,583.29 340.00,578.00" fill="none" stroke="#8a4b00" stroke-width="1.6"/>
+<rect x="283.00" y="575.00" width="6.00" height="6.00" rx="3" fill="#8a4b00" stroke="none"/>
+<text x="211.00" y="655.00" font-size="13" fill="#425869" font-weight="450">radius 2.00</text>
+<text x="22.00" y="712.00" font-size="14" fill="#162934" font-weight="450">The Ground rim stops .50 short of the</text>
+<text x="22.00" y="731.00" font-size="14" fill="#162934" font-weight="450">common supporting-plane line.</text>
+<text x="22.00" y="770.00" font-size="14" fill="#162934" font-weight="450">Same A/B sources. HEAD/TAIL mounting held.</text>
+</svg>

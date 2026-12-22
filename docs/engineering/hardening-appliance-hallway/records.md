@@ -873,3 +873,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-168 · Head A · [View B, reciprocal Bearing and Detent](earline-head-cr168-platings/view-b-detent.md) · [Source evidence](earline-head-cr168-platings/view-b-detent-evidence.json).
 
 - Continuing CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Two CENTERs, Crossing and Standing UP BY ONE](../../architecture/inspectioning/one-working-machine/cr168-tail-b/two-centers-supplement.md) · signed finite K cut, absent G contact and detached reciprocal ONE.
+
+- Continuing CR-168 · Head A · [Two Circle CENTERs, common Crossing and STANDING UP BY ONE](earline-head-cr168-platings/two-centers.md) · [Signed source evidence](earline-head-cr168-platings/two-centers-evidence.json).
