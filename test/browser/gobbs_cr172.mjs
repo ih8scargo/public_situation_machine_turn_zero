@@ -44,12 +44,31 @@ async function witness(input) {
   const entering = await material()
   await native.locator(":scope > summary").press("Enter")
   await action("touch").waitFor()
+  const staleRefusal = await hook.evaluate(node => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    const {scope, geometry_revision} = app.context
+    return new Promise(resolve => app.hook.pushEvent("at-rest-native-iii",
+      {action: "touch", scope, geometry_revision, receiver_revision: ["stale-synthetic-control"]},
+      reply => resolve(reply.refusal)))
+  })
+  assert.match(staleRefusal, /signed native context has changed/)
+  assert.deepEqual(await material(), entering)
 
   let cancelled = false
+  const aperture = page.locator("#at-rest-aperture")
+  let previousView = await aperture.getAttribute("data-view")
   if (input === "keyboard") {
     await action("touch").press("Enter")
   } else {
+    const things = page.locator("#at-rest-things")
+    if (await things.getAttribute("open") === null) await things.locator(":scope > summary").press("Enter")
+    await page.locator("#at-rest-choice-seated-human").press("Enter")
+    await page.locator('#at-rest-aperture[data-selected="seated-human"]').waitFor()
+    await page.locator("#at-rest-center").press("Enter")
+    await page.locator("#at-rest-isolate").press("Enter")
+    await page.locator('#at-rest-isolate[aria-pressed="true"]').waitFor()
     await canvas.evaluate(node => node.scrollIntoView({block: "center"}))
+    previousView = await aperture.getAttribute("data-view")
     const target = await hook.evaluate(node => {
       const app = window.liveSocket.owner(node).getHook(node).appliance
       const rect = app.canvas.getBoundingClientRect()
@@ -87,25 +106,28 @@ async function witness(input) {
     /registered landmark trace.*signed elevation/)
   assert.deepEqual(await material(), entering)
   await action("touch").waitFor({state: "hidden"})
+  if (input !== "keyboard") await page.locator("#at-rest-isolate").press("Enter")
   const controls = await hook.evaluate(node => {
     const app = window.liveSocket.owner(node).getHook(node).appliance
     const rect = app.canvas.getBoundingClientRect()
     const source = JSON.parse(app.element("first-touch-purchase").dataset.monitor)
     const cameraRay = app.ray.ray.clone()
-    const at = (u, v, z = source.faces.A.origin[2]) => {
+    const at = (u, v, direction = 1) => {
+      const z = source.faces.A.origin[2]
       const [x, y] = source.faces.A.origin
       const origin = cameraRay.origin.clone().set(x + u * source.dimensions[0], y + v * source.dimensions[1], z - 2)
-      const ray = cameraRay.clone().set(origin, cameraRay.direction.clone().set(0, 0, 1))
+      const ray = cameraRay.clone().set(origin, cameraRay.direction.clone().set(0, 0, direction))
       const event = {clientX: rect.left + rect.width / 2, clientY: rect.top + rect.height / 2}
       return app.firstTouchOffset(event, ray)
     }
-    return {center: at(0, 0), offCenter: at(.25, -.25), repeated: at(.25, -.25), outside: at(.75, 0)}
+    return {center: at(0, 0), offCenter: at(.25, -.25), repeated: at(.25, -.25), outside: at(.75, 0), opposite: at(0, 0, -1)}
   })
   assert.deepEqual(controls.center.uv, [.5, .5])
   assert.deepEqual(controls.offCenter.uv, [.75, .25])
   assert.deepEqual(controls.offCenter, controls.repeated)
   assert.ok(controls.offCenter.inverseResidual < 1e-10)
   assert.match(controls.outside.refusal, /misses the finite Monitor/)
+  assert.match(controls.opposite.refusal, /No forward Monitor face intersection/)
   assert.match(first, input === "keyboard" ? /particular OFFSET unavailable/ : /Monitor UV|Monitor face intersection|misses the finite Monitor/)
 
   if (!touch) {
@@ -130,10 +152,12 @@ async function witness(input) {
 
   await action("return").press("Enter")
   assert.equal(await status.textContent(), "")
+  await page.waitForFunction(enteringView =>
+    document.querySelector("#at-rest-aperture").dataset.view === enteringView, previousView)
   assert.deepEqual(await material(), entering)
   assert.deepEqual(errors, [])
   await context.close()
-  return {input, first, controls, cancelled, swirlAndSeparateDoor: !touch, materialRetained: true}
+  return {input, first, controls, cancelled, staleRefusal, swirlAndSeparateDoor: !touch, materialRetained: true, exactView: true}
 }
 
 try {
