@@ -53,3 +53,7 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 ## CR-173 / CR-168 · Loading the Machine
 
 [Head A seated PRETEND Return](../earline-head-cr173-scoop/README.md) · [SCOOP](../earline-head-cr173-scoop/seat-and-scoop.svg) · [Pointer, Wrist and Hand](../earline-head-cr173-scoop/hand-and-rafting.svg) · [Sail Cloth and Return](../earline-head-cr173-scoop/sail-cloth-and-return.svg) · [Ordinary NINTH](../earline-head-cr173-scoop/ordinary.svg).
+
+## CR-173 / CR-168 · RE-STANDING and Human RE-SOUNDING
+
+[Head A Return](../earline-head-cr173-restand/README.md) · [A–I Build Plan](../earline-head-cr173-restand/build-plan.md) · [Ordinary Door and Return](../earline-head-cr173-restand/ordinary.svg) · [Two detached corrections](../earline-head-cr173-restand/correction.svg) · [Elected RE-SOUNDING](../earline-head-cr173-restand/sounding.svg).

@@ -958,3 +958,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Loading the Machine signed Return](earline-head-cr173-scoop/README.md) · twelve seated PRETEND stages, source-addressed Touch and separate Door Regard, Pointer/Wrist, Cloth receipt held and ordinary Return.
 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [RE-STANDING and Human RE-SOUNDING Receiving Return](earline-head-cr173-restand/receiving.md).
+
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Human RE-SOUNDING and Build Plan signed Return](earline-head-cr173-restand/README.md) · seated Door handoff, field-by-field partial Return, guard, and same-Particular correction comparison.
