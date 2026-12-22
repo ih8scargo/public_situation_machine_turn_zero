@@ -1100,3 +1100,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - [Receiving Return](gobbs-groundward-standing/hailing-marble-cr166-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr166-hailing-marble-xxxvi.json)
 - [Engineering Return and ordinary replay](gobbs-groundward-standing/hailing-marble-cr166-xxxvi.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/hailing-marble-cr166-a-b.json) · [Hallway Return](returns/gobbs-cr166-hailing-marble-xxxvi.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr166-hailing-marble-xxxvi/return.json)
+
+### CR-167 · Situationing Stage and Near Aperture
+
+- [Receiving Return](gobbs-groundward-standing/stage-cr167-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr167-stage-xxxvi.json)
