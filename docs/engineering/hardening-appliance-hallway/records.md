@@ -1089,3 +1089,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Continuing CR-165 · AIRINESS GAUGE and NINTH Doll Regarding
 
 - [Receiving Return](gobbs-groundward-standing/airiness-doll-cr165-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr165-airiness-doll-xxxvi.json)
+- [Engineering Return and ordinary replay](gobbs-groundward-standing/airiness-doll-cr165-xxxvi.md#engineering-return) · [Signed A/B, A04 and connected evidence](gobbs-groundward-standing/airiness-doll-cr165-a-b.json) · [Hallway Return](returns/gobbs-cr165-airiness-doll-xxxvi.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr165-airiness-doll-xxxvi/return.json)
