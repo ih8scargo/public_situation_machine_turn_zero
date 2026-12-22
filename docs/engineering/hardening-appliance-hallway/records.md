@@ -1134,3 +1134,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - Executable `4ec6ac095d5aec6af525903234438cd02fb6e546` exposes the prepared Pocketing center at first TOUCH and preserves separate selected Door, native ROOMING, address, native LOCK, camera Return, Unlock and withdrawal. The before/after ordinary comparison stays at TURN 0.
 - [Worked Return](gobbs-groundward-standing/cr173-two-purchases.md) · [Exact evidence](gobbs-groundward-standing/cr173-two-purchases-evidence.json) · [Hallway Return](returns/gobbs-cr173-two-purchases.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr173-two-purchases/return.json)
+
+### Gobbs · XXXVI Standing-Down after CR-173 TWO PURCHASES
+
+- [Standing-Down Handoff](gobbs-groundward-standing/standing-down-xxxvi-cr173.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-xxxvi-cr173/return.json) · [Gobbs Archway #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35). Carries executable `4ec6ac095d5aec6af525903234438cd02fb6e546` and Engineering seal `be048dbd57ed0d0ad301832daef332292db33f0f`, the open independent replay and the held finite registration.
