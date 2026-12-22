@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAkimbo do
     AtRestWedgingNeedle,
     CardRelationings,
     CardThreshold,
+    CivicInstrument,
     ClaspedSections,
     Computatorium,
     FurnishingSurface,
@@ -14,8 +15,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAkimbo do
     InscriptionResolution,
     ProjectioningManifold,
     ReciprocalRegistration,
-    TransverseCircuit
+    ResponsiveApproach,
+    TransverseCircuit,
+    TransverseRegarding
   }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
@@ -105,7 +110,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAkimbo do
     }
   end
 
-  def seam(reading, %{chart: chart, body: %{points: [left, _, right]}}, marks) do
+  def seam(reading, %{chart: chart, body: %{points: [xt, _, yt]}}, marks, cards) do
     sign = &CardRelationings.point(&1, chart)
     native = &CardRelationings.native_point(&1, chart)
     wedge = AtRestWedgingNeedle.wedge()
@@ -113,7 +118,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAkimbo do
     axis = unit(sub(b, a))
     seat = reading.appointed_body.body.seat
     root = native.(seat)
-    feet = Enum.map([left, right], &add(root, scale(axis, dot(sub(native.(&1), root), axis))))
+    feet = Enum.map([xt, yt], &add(root, scale(axis, dot(sub(native.(&1), root), axis))))
 
     %{center: center, fixed_bearing: bearing} = hd(reading.motor_course.interfaces).reference
     here = ProjectioningManifold.reliable()["here"]["corners"]
@@ -131,8 +136,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAkimbo do
       },
       seat: seat,
       seat_line: Enum.map(feet, sign),
-      hip_elevations: Enum.map([left, right], &(Enum.at(native.(&1), 1) - Enum.at(root, 1))),
-      hip_offices: %{appointment: "YT Hip UP OVER XT Hip", side_binding: nil},
+      hip_elevations: Enum.map([xt, yt], &(Enum.at(native.(&1), 1) - Enum.at(root, 1))),
+      hip_offices: %{
+        appointment: "XT toward YT · YT Hip UP OVER XT Hip",
+        source: "issuecomment-7966872056 · Human handedness correction",
+        points: %{xt: xt, yt: yt},
+        signed_difference: sub(yt, xt),
+        coupled_bar_purchase: nil
+      },
+      bar_course: bar_course(cards, chart),
       registry: %{
         center: center,
         direction: bearing,
@@ -155,6 +167,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAkimbo do
       lip_discrepancy: wedge.lip_discrepancy,
       marks: %{cob: marks.cob, bar: marks.bar, acquired: marks.acquired},
       netting: netting(chart, marks.cob)
+    }
+  end
+
+  defp bar_course(cards, chart) do
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    reference = Computatorium.reference()
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    original = Enum.map(proposal["wedgings"], &CardRelationings.point(&1["center"], chart))
+
+    [push, pull] =
+      for {lock, station, order} <- [{"from", 1, :approaching}, {"toward", -1, :returning}] do
+        elected = %{pose | curvature_lock: lock, bar_scan: station}
+        curve = TransverseRegarding.locked_curve(reference, elected, proposal, chart)
+        path = Map.fetch!(curve, order)
+        inverse_angle = -curve.degrees * :math.pi() / 180
+
+        inverse =
+          Enum.map(path, fn point ->
+            add(curve.held, RoomRibbon.rotate(sub(point, curve.held), curve.axis, inverse_angle))
+          end)
+
+        expected = if(order == :approaching, do: original, else: Enum.reverse(original))
+
+        %{
+          lock: lock,
+          station: station,
+          source: curve.source,
+          axis: curve.axis,
+          degrees: curve.degrees,
+          held: curve.held,
+          path: path,
+          inverse: inverse,
+          residual: Enum.zip_with(inverse, expected, &norm(sub(&1, &2))) |> Enum.max()
+        }
+      end
+
+    %{
+      push: push,
+      pull: pull,
+      exchanged_end_residual:
+        Enum.zip_with(Enum.reverse(push.path), pull.path, &norm(sub(&1, &2))) |> Enum.max()
     }
   end
 
@@ -217,8 +270,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAkimbo do
       flat_reference: hd(sections).opening,
       directed_tip: [from, tip],
       inverse_tip: [tip, from],
+      civic_control: civic_ground_control(sign),
       fitted_clearance: nil,
       capture: nil
+    }
+  end
+
+  defp civic_ground_control(sign) do
+    [path | _] = CivicInstrument.source()["card"]["paths"]
+
+    first_ground =
+      path
+      |> Enum.chunk_every(2, 1, :discard)
+      |> Enum.with_index()
+      |> Enum.find_value(fn {[[_, y, _] = from, [_, z, _] = toward], segment} ->
+        if y > 0 and z <= 0 do
+          t = y / (y - z)
+
+          %{
+            segment: segment,
+            point: sign.(add(from, scale(sub(toward, from), t))),
+            t: t,
+            inverse_t: 1 - t
+          }
+        end
+      end)
+
+    %{
+      source: "civic-registration.json#/card/paths/0",
+      samples: length(path),
+      first_ground: first_ground
     }
   end
 

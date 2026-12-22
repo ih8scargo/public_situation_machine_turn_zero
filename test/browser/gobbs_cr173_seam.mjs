@@ -60,6 +60,12 @@ async function witness(profile, chart, input) {
     const akimbo = name => press(tuple.locator(`[data-tuple-action="akimbo-${name}"]`))
     const reading = async () => JSON.parse(await detail.textContent())
     await open(tuple)
+    await page.waitForFunction(() => {
+      const node = document.querySelector("#at-rest-hook")
+      const app = window.liveSocket.owner(node).getHook(node).appliance
+      const tuple = app.conjointRegard.tupleship
+      return tuple.ready() && !tuple.controls.disabled
+    })
     await akimbo("return")
     await detail.waitFor()
     const neutral = await reading()
@@ -72,12 +78,15 @@ async function witness(profile, chart, input) {
       const push = await reading()
       assert.deepEqual(push.elected.stations, stations)
       assert.deepEqual(push.seam, neutral.seam)
+      assert.equal(push.bar.lock, "from")
       assert.equal(push.sweep.length, 9)
       assert.equal(push.sweep[1].finite_cut, null)
       assert.ok(push.elected.inverse_residual < 1e-9)
       await akimbo("reverse")
       const pull = await reading()
       assert.deepEqual(pull.seam, neutral.seam)
+      assert.equal(pull.bar.lock, "toward")
+      assert.notDeepEqual(pull.bar.path, push.bar.path.slice().reverse())
       assert.deepEqual(pull.sweep, push.sweep.slice().reverse())
       assert.deepEqual([pull.course.from, pull.course.toward], [push.course.toward, push.course.from])
       assert.deepEqual([pull.tamping.before, pull.tamping.after], [push.tamping.after, push.tamping.before])

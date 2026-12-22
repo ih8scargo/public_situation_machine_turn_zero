@@ -220,7 +220,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
   } do
     assert a.seam.w == [3.0, 2.4, -1.0]
     assert a.seam.working_waistband != a.seam.w_seam
-    assert a.seam.hip_offices.side_binding == nil
+    assert a.seam.hip_offices.points.xt == hd(a.body.points)
+    assert a.seam.hip_offices.points.yt == List.last(a.body.points)
+    assert a.seam.hip_offices.coupled_bar_purchase == nil
+    assert a.seam.bar_course.push.station == 1
+    assert a.seam.bar_course.pull.station == -1
+    assert a.seam.bar_course.push.lock == "from"
+    assert a.seam.bar_course.pull.lock == "toward"
+    assert a.seam.bar_course.exchanged_end_residual > 0
+    assert a.seam.bar_course.push.residual < 1.0e-10
+    assert a.seam.bar_course.pull.residual < 1.0e-10
     assert a.seam.registry.normalized_center == 0.50
     assert a.seam.registry.outgoing_boundary == 0.52
     assert a.seam.registry.mounted_stitch == nil
@@ -230,6 +239,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
     assert length(a.seam.diagonals) == 2
     assert Enum.map(a.seam.netting.sections, & &1.angle) == [0, 12, 24, 36]
     assert a.seam.netting.fitted_clearance == nil
+    assert a.seam.netting.civic_control.first_ground.segment == 6
     assert a.seam.netting.inverse_tip == Enum.reverse(a.seam.netting.directed_tip)
     assert Enum.at(a.seam.marks.cob.tip, 1) > 0
 

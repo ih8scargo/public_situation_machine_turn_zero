@@ -181,7 +181,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
       put_in(
         tuple,
         [:akimbo, :seam],
-        AtRestAkimbo.seam(reading, tuple.akimbo, tuple.stage_plate.pretending.marks)
+        AtRestAkimbo.seam(reading, tuple.akimbo, tuple.stage_plate.pretending.marks, cards)
       )
     end)
     |> put_in([:stage_plate, :turn_references], turn_references(cards, chart))
