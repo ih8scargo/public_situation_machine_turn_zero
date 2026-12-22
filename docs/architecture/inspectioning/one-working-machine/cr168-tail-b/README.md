@@ -19,6 +19,10 @@
 
 [Supplement and signed readback](squares-supplement.md) · [Two Squared Regardings](two-squares.svg) · [Four Bellows windows](bellows-reciprocal.svg) · [ONE Table · FOUR Gauge](table-oag.svg). Both BIG/LITTLE assignments remain open. The prepared Table returns exactly while the fixed SIX and proposed OAG gestures retain separate offices.
 
+## Continuing Round ONE · Reciprocal View B
+
+[View B supplement](view-b-supplement.md) · [Groundward Bearing](bearing-groundward.svg) · [View B and Square OVER Circle](view-b-projectioning.svg) · [Two Contacts](view-b-two-contacts.svg) · [Detent](view-b-detent.svg). The Bearing reaches the filed Axle foot on extension. The original circles, finite misses, independently held contacts and deliberate release scope remain registered.
+
 ## Noticingmentings for the common plate register
 
 - **Human, Eye and the three Computers.** The B datum retains NINTH (4.97, 4.02, −3.51), Seat (6, 2.02, −.6), Sacral (6, 1.845, −.7) and the independent Eye (6, 2.02, −1.23). The REAL REAL device holds ordinary resource custody and has a NIL World point. The historical REAL PRETEND and PRETEND PRETEND marks have different coordinates and offices. Use those three offices in the whole-Machine plate and retain the fitted support gaps. The two Folder File offices preserve antecedent authority and the prospective ROOMING selection separately. [Signed operands](witness.json)

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 1040" width="390" height="1040" role="img" aria-labelledby="title description">
+<title id="title">Bearing to Groundward</title>
+<desc id="description">Signed B plan and elevation</desc>
+<style>svg:root{width:100%;max-width:550px;height:auto;display:block;margin:auto}text{font-family:system-ui,sans-serif}</style>
+<rect width="390" height="1040" fill="#faf9f3"/>
+<text x="20.000" y="32.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">CR-168  /  ROUND ONE  /  A–C · TAIL B</text>
+<text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">Bearing to Groundward</text>
+<text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">Signed B plan and elevation</text>
+<rect x="20" y="116" width="350" height="322" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="32.000" y="143.000" font-size="13" font-weight="650" text-anchor="start" fill="#415b5c">+Y′ right · +Z′ down</text>
+<path d="M 163.000 157.000 L 163.000 404.000" stroke="#79530d" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<text x="175.000" y="173.000" font-size="13" font-weight="650" text-anchor="start" fill="#79530d">Monitor y′ = 4.02</text>
+<path d="M 105.000 151.400 L 105.000 325.400" stroke="#146763" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 105.000 325.400 L 105.000 395.000" stroke="#923b2d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="105.000" cy="151.400" r="4" fill="#146763" stroke="#146763"/>
+<circle cx="105.000" cy="325.400" r="4" fill="#146763" stroke="#146763"/>
+<circle cx="105.000" cy="395.000" r="5" fill="#923b2d" stroke="#923b2d"/>
+<path d="M 34.000 395.000 L 353.000 395.000" stroke="#182e30" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="95.000" y="167.400" font-size="13" font-weight="650" text-anchor="end" fill="#146763">−8</text>
+<text x="95.000" y="325.400" font-size="13" font-weight="650" text-anchor="end" fill="#146763">−2</text>
+<text x="173.000" y="267.000" font-size="17" font-weight="700" text-anchor="start" fill="#146763">YT → XT</text>
+<text x="173.000" y="291.000" font-size="13" font-weight="450" text-anchor="start" fill="#146763">finite SIX</text>
+<text x="180.000" y="353.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">Extension only</text>
+<text x="33.000" y="420.000" font-size="14" font-weight="650" text-anchor="start" fill="#182e30">Ground z′ = .40 · foot at (6, 2.02, .40)</text>
+<text x="20.000" y="468.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">YT → XT ends at P, 2.40 short of Ground.</text>
+<text x="20.000" y="488.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Axle-foot extension t = 1.40.</text>
+<text x="20.000" y="508.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">The opposite order gives t = −.40.</text>
+<rect x="20" y="548" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="548" width="4" height="103" rx="0" fill="#923b2d" stroke="none"/>
+<text x="32.000" y="571.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">Reliable Monitor and Axle</text>
+<text x="32.000" y="595.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Axle y′ = 2.02 · Monitor y′ = 4.02.</text>
+<text x="32.000" y="615.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Monitor-to-Axle offset −2.00 along Y′.</text>
+<text x="32.000" y="635.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">The Bearing lies parallel to the Monitor.</text>
+<rect x="20" y="678" width="350" height="83" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="678" width="4" height="83" rx="0" fill="#79530d" stroke="none"/>
+<text x="32.000" y="701.000" font-size="14" font-weight="700" text-anchor="start" fill="#79530d">First missing mounted operand</text>
+<text x="32.000" y="725.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">A signed supported CENTER and datum</text>
+<text x="32.000" y="745.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">on the elected occurrence.</text>
+<rect x="20" y="778" width="350" height="175" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="32.000" y="805.000" font-size="13" font-weight="650" text-anchor="start" fill="#182e30">B Groundward plan · +X′ right / +Y′ down</text>
+<path d="M 102.000 923.000 L 202.000 923.000 L 202.000 823.000 L 102.000 823.000 Z" stroke="#146763" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 152.000 923.000 L 152.000 873.000" stroke="#79530d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="152.000" cy="873.000" r="4" fill="#146763" stroke="#146763"/>
+<circle cx="152.000" cy="923.000" r="4" fill="#79530d" stroke="#79530d"/>
+<text x="218.000" y="868.000" font-size="13" font-weight="650" text-anchor="start" fill="#146763">Axle foot</text>
+<text x="218.000" y="925.000" font-size="13" font-weight="650" text-anchor="start" fill="#79530d">Monitor trace</text>
+<text x="31.000" y="979.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">The X′/Y′ view carries no vertical passage.</text>
+<path d="M 20.000 997.000 L 370.000 997.000" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.000" y="1014.000" font-size="12" font-weight="650" text-anchor="start" fill="#415b5c">EARLINE FROM HERE, FROM HERE</text>
+<text x="370.000" y="1014.000" font-size="12" font-weight="650" text-anchor="end" fill="#415b5c">B FIRST · 277d9cba</text>
+</svg>
