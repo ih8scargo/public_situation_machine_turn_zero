@@ -1,0 +1,7 @@
+# Gobbs · XXXVI · CR-164 · Two curved leaves through the seated locality
+
+## Receiving Return
+
+GOBBS continues at the Engineering Hallway, Constructioning the two directed PRETEND leaves through the seated locality, the CENTER Slit, the separately addressable Keyboard Slate, and the same authored reservation. The recovered branch enters from executable `2460c05df4794653f2e67b163b5bcc60ed436119` and seal `fc6b0668b5fbfab1a32c0211d13a00d99fc1395f`. The live governing development was `c95077cff36dd7f2788ef89ba1037f25008d011e`, AGENTS blob `9db7f6f6ebaba3a54005d937e17d3a42abc5bf1a`, and the two Lanternings were read at `941a048e81d33e7d54b9695d7ca7c39c5beec0a4`. Entry `cb05e920eabf86cb6a40b2098b91a887881972bd` passed the Hallway check and the 138-dependency preflight. [Human CR-164](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fcf3556fd920ecb1063d5e4d44b83695484af381/docs/correspondencing/conjoint-cr164-two-curved-leaves-voicing-slit-slate-2026-12-21.md) · [ZEROETH #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7934972328) · [Entering CR-163](same-authored-material-cr163-xxxvi.md)
+
+The represented body remains fixed and the Human-directed Light requirement stays withdrawn. Independent Sounding on the integrated CR-163 successor, physical support, actual stock, mounted transfer and standalone speech remain separately held.
