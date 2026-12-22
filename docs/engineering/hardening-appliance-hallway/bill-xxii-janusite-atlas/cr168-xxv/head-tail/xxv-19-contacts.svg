@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="688" viewBox="0 0 360 688" role="img" aria-labelledby="title">
+<title id="title">C1 / C2 · one occurrence</title>
+<rect width="360" height="688" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-168  /  XXV-19  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">C1 / C2 · one occurrence</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">STRAIGHT AHEAD · no ordered mounted pair</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">A section · original finite refusal</text>
+<polyline points="75.84,229.68 280.44,141.11" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="280.44,141.11 284.16,139.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="284.16,139.50 284.16,279.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="284.16,279.50 284.16,279.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="290.16" y="132.50" font-size="12" font-weight="700" fill="#173849">Projected</text>
+<text x="290.16" y="283.50" font-size="12" font-weight="700" fill="#173849">Bar</text>
+<rect x="12" y="306" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">B reciprocal · same input and refusal</text>
+<polyline points="280.44,346.11 75.84,434.68" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="284.16,344.50 280.44,346.11" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="284.16,484.50 284.16,344.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="284.16,484.50 284.16,484.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="290.16" y="488.50" font-size="12" font-weight="700" fill="#173849">Bar</text>
+<text x="17.00" y="531.00" font-size="16" font-weight="700" fill="#14605e">Two configured sections still due</text>
+<text x="17.00" y="553.00" font-size="14" font-weight="400" fill="#173849">Bar MISS · 1.315151 EX-TENTS.</text>
+<text x="17.00" y="573.00" font-size="14" font-weight="400" fill="#173849">Rigid common-frame trial preserves gap.</text>
+<text x="17.00" y="593.00" font-size="14" font-weight="400" fill="#173849">Mixing separate phases proves no order.</text>
+<text x="17.00" y="613.00" font-size="14" font-weight="400" fill="#173849">C1→C2 · reverse C2→C1 only if bound.</text>
+<text x="17.00" y="633.00" font-size="14" font-weight="400" fill="#173849">One owner, mark, Holding and revision.</text>
+<text x="17.00" y="653.00" font-size="14" font-weight="400" fill="#173849">Native bound_intervals stays empty.</text>
+</g>
+</svg>

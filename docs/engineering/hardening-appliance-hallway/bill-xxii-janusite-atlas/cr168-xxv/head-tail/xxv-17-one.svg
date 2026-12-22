@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="668" viewBox="0 0 360 668" role="img" aria-labelledby="title">
+<title id="title">ONE · World ZERO and Axle</title>
+<rect width="360" height="668" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-168  /  XXV-17  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">ONE · World ZERO and Axle</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Groundward ONE and vertical ONE</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">G-axis · signed candidate −90°</text>
+<polyline points="215.00,209.50 214.99,208.28 214.96,207.06 214.90,205.84 214.83,204.62 214.73,203.40 214.62,202.18 214.48,200.97 214.32,199.76 214.14,198.55 213.94,197.34 213.71,196.14 213.47,194.95 213.21,193.75 212.92,192.57 212.61,191.38 212.29,190.21 211.94,189.03 211.57,187.87 211.19,186.71 210.78,185.56 210.35,184.41 209.90,183.28 209.44,182.15 208.95,181.03 208.44,179.92 207.92,178.81 207.37,177.72 206.81,176.64 206.22,175.56 205.62,174.50 205.00,173.45 204.36,172.41 203.71,171.38 203.03,170.36 202.34,169.35 201.63,168.36 200.90,167.37 200.16,166.40 199.40,165.45 198.62,164.50 197.83,163.58 197.02,162.66 196.19,161.76 195.35,160.87 194.50,160.00 193.63,159.15 192.74,158.31 191.84,157.48 190.92,156.67 190.00,155.88 189.05,155.10 188.10,154.34 187.13,153.60 186.14,152.87 185.15,152.16 184.14,151.47 183.12,150.79 182.09,150.14 181.05,149.50 180.00,148.88 178.94,148.28 177.86,147.69 176.78,147.13 175.69,146.58 174.58,146.06 173.47,145.55 172.35,145.06 171.22,144.60 170.09,144.15 168.94,143.72 167.79,143.31 166.63,142.93 165.47,142.56 164.29,142.21 163.12,141.89 161.93,141.58 160.75,141.29 159.55,141.03 158.36,140.79 157.16,140.56 155.95,140.36 154.74,140.18 153.53,140.02 152.32,139.88 151.10,139.77 149.88,139.67 148.66,139.60 147.44,139.54 146.22,139.51 145.00,139.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="215.00,209.50 145.00,209.50 145.00,139.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="145.00,209.50 145.00,279.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="220.00" y="213.50" font-size="12" font-weight="700" fill="#173849">ZERO</text>
+<text x="150.00" y="209.50" font-size="12" font-weight="700" fill="#173849">G</text>
+<text x="150.00" y="142.50" font-size="12" font-weight="700" fill="#173849">Seat ONE</text>
+<text x="151.00" y="280.50" font-size="12" font-weight="700" fill="#173849">+90°</text>
+<rect x="12" y="306" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">Inherited hinge at W · different support</text>
+<polyline points="250.00,344.50 250.00,344.50 110.00,344.50 110.00,344.50 250.00,344.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="250.00,344.50 250.00,344.50 250.00,484.50 250.00,484.50 250.00,344.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="250.00" cy="344.50" r="3.2" fill="#a33e21"/>
+<text x="256.00" y="339.50" font-size="12" font-weight="700" fill="#173849">W</text>
+<text x="256.00" y="418.50" font-size="12" font-weight="700" fill="#173849">C</text>
+<text x="148.00" y="356.50" font-size="12" font-weight="700" fill="#173849">HERE</text>
+<text x="17.00" y="531.00" font-size="16" font-weight="700" fill="#14605e">Return and adverse sign</text>
+<text x="17.00" y="553.00" font-size="14" font-weight="400" fill="#173849">G→ZERO +Z rotates into G→Seat +Y.</text>
+<text x="17.00" y="573.00" font-size="14" font-weight="400" fill="#173849">Apply +90° to recover carried ZERO.</text>
+<text x="17.00" y="593.00" font-size="14" font-weight="400" fill="#173849">Opposite sign · 2.00 from Seat ONE.</text>
+<text x="17.00" y="613.00" font-size="14" font-weight="400" fill="#173849">W hinge carries HERE into Monitor FOUR.</text>
+<text x="17.00" y="633.00" font-size="14" font-weight="400" fill="#173849">First XT native fold remains NIL.</text>
+</g>
+</svg>
