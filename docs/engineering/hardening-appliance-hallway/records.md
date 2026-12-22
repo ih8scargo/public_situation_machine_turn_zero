@@ -803,3 +803,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-162 seated-yaw corrective · EARLINE FROM HERE, Head A · [Seated orbit, A/B Return and the Light corrective](earline-head-cr162-seated-yaw.md) · [Baseline camera and candidate evidence](earline-head-cr162-seated-yaw.json) · exact 10429fed8 / a2961cf5, 24 focused native tests.
 
 - CR-163 · EARLINE FROM HERE, FROM HERE, Tail B · [Same Authored Material Receiving Return](earline-tail-cr163-same-authored-material/receiving.md) · exact entering 7d1d0c15 / c6a7ee9f. B-first /02, separate 31, and same-occurrence receiving boundaries.
+
+- CR-163 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr163-receiving.md) · exact entering 7d1d0c15 / c6a7ee9f and elected particular Regardings.
