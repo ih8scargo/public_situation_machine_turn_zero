@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="613" viewBox="0 0 1140 613" role="img" aria-labelledby="title desc">
+<title id="title">Fixed seated Eye and reciprocal camera orbit</title>
+<desc id="desc">Two signed plans show seated Look rotating around one Eye, and a filed reciprocal camera orbiting the same target from two distinct positions. Fixed Table diameter and SEAM are shown in both.</desc>
+<rect width="1140" height="613" fill="#f6f5ee"/>
+<style>text{font:15px sans-serif;fill:#172c31}.headline{font-weight:700;font-size:28px}.panel{font-weight:700;font-size:19px}.small{font-size:13px}.point{font-size:13px;font-weight:650;paint-order:stroke;stroke:#fcfcf8;stroke-width:4;stroke-linejoin:round}</style>
+<defs><marker id="ray" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 L6 4 L1 7" fill="none" stroke="#08757b" stroke-width="1.2"/></marker></defs>
+<text x="27" y="43" class="headline">Seated Look and reciprocal camera orbit</text>
+<text x="28" y="72" class="small">The same fixed references, signed twice. The camera paths shown are external views of the seated locality.</text>
+<rect x="26" y="100" width="535" height="405" fill="#fcfcf8" stroke="#cbd7cd" rx="12"/>
+<text x="43" y="132" class="panel">Signed chart A</text>
+<text x="43" y="156" class="small">+X right, +Z up · Elevation is +Y</text>
+<polyline points="345.50,387.00 528.50,387.00" fill="none" stroke="#967035" stroke-width="5" stroke-linecap="round"/>
+<text x="410" y="411" class="point">Table THREE</text>
+<polyline points="132.00,326.00 376.00,326.00" fill="none" stroke="#9a9b7a" stroke-width="3" stroke-linecap="round"/>
+<text x="124" y="311" class="point">Working SEAM</text>
+<polyline points="345.50,173.50 254.00,448.00" fill="none" stroke="#7e59a5" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polyline points="276.59,159.53 254.00,448.00" fill="none" stroke="#7e59a5" stroke-width="1.6" stroke-linecap="round"/>
+<polyline points="345.50,173.50 342.15,172.41 338.79,171.35 335.41,170.34 332.02,169.37 328.62,168.44 325.21,167.55 321.79,166.70 318.36,165.90 314.92,165.14 311.47,164.42 308.01,163.74 304.54,163.10 301.07,162.51 297.59,161.95 294.10,161.44 290.61,160.98 287.11,160.55 283.61,160.17 280.10,159.83 276.59,159.53" fill="none" stroke="#7e59a5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="345.5" cy="173.5" r="4.2" fill="#7e59a5"/>
+<circle cx="276.58597722190615" cy="159.53444983337863" r="4.2" fill="#7e59a5"/>
+<text x="355.5" y="161.5" class="point">Filed camera</text>
+<text x="161.58597722190615" y="182.53444983337863" class="point">Camera after yaw</text>
+<polyline points="254.00,448.00 254.00,326.00" fill="none" stroke="#08757b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polyline points="254.00,448.00 228.88,329.83" fill="none" stroke="#08757b" stroke-width="2.7" stroke-linecap="round" marker-end="url(#ray)"/>
+<circle cx="254" cy="448" r="6" fill="#08757b"/>
+<text x="264" y="477" class="point">Fixed Eye / B orbit target</text>
+<text x="130" y="356" class="point">Seated Look</text>
+<polyline points="48.00,480.00 109.00,480.00" fill="none" stroke="#172c31" stroke-width="1.2" stroke-linecap="round"/>
+<text x="117" y="484" class="small">1 EX-TENT</text>
+<rect x="579" y="100" width="535" height="405" fill="#fcfcf8" stroke="#cbd7cd" rx="12"/>
+<text x="596" y="132" class="panel">Signed chart B</text>
+<text x="596" y="156" class="small">+X′ right, +Y′ up · Elevation is −Z′</text>
+<polyline points="898.50,387.00 1081.50,387.00" fill="none" stroke="#967035" stroke-width="5" stroke-linecap="round"/>
+<text x="963" y="411" class="point">Table THREE</text>
+<polyline points="685.00,326.00 929.00,326.00" fill="none" stroke="#9a9b7a" stroke-width="3" stroke-linecap="round"/>
+<text x="677" y="311" class="point">Working SEAM</text>
+<polyline points="898.50,173.50 807.00,448.00" fill="none" stroke="#7e59a5" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polyline points="829.59,159.53 807.00,448.00" fill="none" stroke="#7e59a5" stroke-width="1.6" stroke-linecap="round"/>
+<polyline points="898.50,173.50 895.15,172.41 891.79,171.35 888.41,170.34 885.02,169.37 881.62,168.44 878.21,167.55 874.79,166.70 871.36,165.90 867.92,165.14 864.47,164.42 861.01,163.74 857.54,163.10 854.07,162.51 850.59,161.95 847.10,161.44 843.61,160.98 840.11,160.55 836.61,160.17 833.10,159.83 829.59,159.53" fill="none" stroke="#7e59a5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="898.5" cy="173.5" r="4.2" fill="#7e59a5"/>
+<circle cx="829.5859772219061" cy="159.53444983337863" r="4.2" fill="#7e59a5"/>
+<text x="908.5" y="161.5" class="point">Filed camera</text>
+<text x="714.5859772219061" y="182.53444983337863" class="point">Camera after yaw</text>
+<polyline points="807.00,448.00 807.00,326.00" fill="none" stroke="#08757b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polyline points="807.00,448.00 781.88,329.83" fill="none" stroke="#08757b" stroke-width="2.7" stroke-linecap="round" marker-end="url(#ray)"/>
+<circle cx="807" cy="448" r="6" fill="#08757b"/>
+<text x="817" y="477" class="point">Fixed Eye / B orbit target</text>
+<text x="683" y="356" class="point">Seated Look</text>
+<polyline points="601.00,480.00 662.00,480.00" fill="none" stroke="#172c31" stroke-width="1.2" stroke-linecap="round"/>
+<text x="670" y="484" class="small">1 EX-TENT</text>
+<text x="28" y="547" class="small">Seated Look · 12° yaw and 8° elevation · Eye travel 0.000000 EX-TENT</text>
+<text x="28" y="572" class="small">Actual reciprocal yaw · 0.321750554 → 0.078137554 rad · Camera travel 1.152702575 EX-TENTS</text>
+<text x="28" y="596" class="small">Native Sacral PRETEND · a separate +12° body rotation moves Eye 0.036584962 EX-TENT</text>
+</svg>
