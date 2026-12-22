@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="747" viewBox="0 0 360 747" role="img" aria-labelledby="title">
+<title id="title">Groundward TWO HALVES</title>
+<rect width="360" height="747" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-172  /  XXV-41  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Groundward TWO HALVES</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Fixed P and detached ±1/120 controls</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">VIEW B · W, P and Groundward extension</text>
+<polyline points="180.90,279.50 239.23,279.50 268.40,279.50 297.56,279.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="297.56,139.50 170.69,215.33 63.33,279.50" fill="none" stroke="#173849" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="297.56,139.50 171.18,215.33 64.23,279.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="297.56,139.50 170.20,215.33 62.44,279.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="282.56" y="152.50" font-size="12" font-weight="700" fill="#173849">W</text>
+<text x="161.69" y="208.33" font-size="12" font-weight="700" fill="#173849">P</text>
+<rect x="12" y="306" width="336" height="135" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">Ground endpoints · detail at the HERE rim</text>
+<polyline points="179.83,426.50 179.83,344.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="179.30" cy="351.33" r="3.2" fill="#173849"/>
+<circle cx="179.83" cy="385.50" r="3.2" fill="#14605e"/>
+<circle cx="178.78" cy="419.67" r="3.2" fill="#a33e21"/>
+<text x="187.30" y="350.33" font-size="12" font-weight="700" fill="#173849">fixed −1/65</text>
+<text x="187.83" y="384.50" font-size="12" font-weight="700" fill="#173849">toward W · rim</text>
+<text x="186.78" y="418.67" font-size="12" font-weight="700" fill="#173849">away −2/65</text>
+<text x="17.00" y="473.00" font-size="16" font-weight="700" fill="#14605e">The signed remainder survives Return</text>
+<text x="17.00" y="495.00" font-size="14" font-weight="400" fill="#173849">X lies 1/65 past the fixed HERE edge.</text>
+<text x="17.00" y="515.00" font-size="14" font-weight="400" fill="#173849">The positive portions are 63/130 + 67/130.</text>
+<text x="17.00" y="535.00" font-size="14" font-weight="400" fill="#173849">Detach P toward W by 1/120 for a rim hit.</text>
+<text x="17.00" y="555.00" font-size="14" font-weight="400" fill="#173849">Away by 1/120 doubles the deficit.</text>
+<text x="17.00" y="575.00" font-size="14" font-weight="400" fill="#173849">Fixed P, seated HERE and stock stay put.</text>
+<text x="17.00" y="630.00" font-size="16" font-weight="700" fill="#14605e">Three different HALF readings</text>
+<text x="17.00" y="652.00" font-size="14" font-weight="400" fill="#173849">Groundward Z: +.50 and +.50 after ONE.</text>
+<text x="17.00" y="672.00" font-size="14" font-weight="400" fill="#173849">Seated axes: −.50 Z, then +.50 X.</text>
+<text x="17.00" y="692.00" font-size="14" font-weight="400" fill="#173849">A04 radii: 1 → 1.50 → 2.</text>
+<text x="17.00" y="712.00" font-size="14" font-weight="400" fill="#173849">The common mounted transfer is open.</text>
+</g>
+</svg>

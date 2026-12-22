@@ -1680,3 +1680,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-172 · FIRST TOUCH and TWO HALVES
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr172-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr172-two-halves/entry.json). VIEW B first for the Groundward HALF, J06 and SEVENTH, the optional 27 TO 24 course and signed first Purchase.
+
+[Independent CR-172 Closing Return](bill-xxii-janusite-atlas/cr172-xxv/README.md) · [Signed computations](bill-xxii-janusite-atlas/cr172-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr172-two-halves/return.json). XXV-41–43 carry the Emergency Monitor OFFSET recovery, Groundward ±1/120 control, 27 TO 24 and separate actual carry, and the unqualified J06 Collar and paired Detents.
