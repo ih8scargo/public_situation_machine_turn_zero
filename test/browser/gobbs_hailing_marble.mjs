@@ -30,6 +30,7 @@ async function enter(profile, method) {
   await details(page.locator(".phx-connected #steward-profile"))
   const form = page.locator("#steward-credentials")
   await form.locator("#profile_name").fill(profile)
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
   await form.locator('[name="profile[action]"][value="return"]').click()
   await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
