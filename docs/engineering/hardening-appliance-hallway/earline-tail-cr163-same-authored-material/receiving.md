@@ -1,0 +1,7 @@
+# EARLINE FROM HERE, FROM HERE · Tail B · CR-163 Receiving Return
+
+Received at the seated receiving locality. Beginning **FROM DOWN UNDER**, B first, with the retained /02 and the separate 31. I’ll inspect the native Letter address, the first unsupported appearance of the same occurrence, handedness, the timing of the computational Tail, the signed receiver and settled Return. Each owner’s origin requires its own native authorization. ONE Rod remains last evidenced with Head A at S, with no transfer evidenced.
+
+The Human elects per-chart retention within one Inspectioning. Entering executable `7d1d0c15b0d8f269e2bfc2bb2def82e3b8a4f491`, seal `c6a7ee9f3d1b2bdcfcfcb837da9f2f4e82be598f`. Source inquiry and bounded functional inspection are independent of operative Sounding. Human-directed Light closure remains withdrawn. Human Furnishing remains suspended and RE-SOUNDING pending UN-BUTTONING.
+
+Live development `c95077cff36dd7f2788ef89ba1037f25008d011e`, AGENTS blob `9db7f6f6ebaba3a54005d937e17d3a42abc5bf1a`, and both Engineering Lanternings at `f0dc2eb3561d3a693838a64517a318bc94f0f93f`. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3672333bbd49e75a4ede636847babe89c1d78597/docs/correspondencing/conjoint-cr163-building-through-the-same-authored-material-2026-12-21.md) · [ZEROETH #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7931984541) · [Prior Tail B Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7931355844)
