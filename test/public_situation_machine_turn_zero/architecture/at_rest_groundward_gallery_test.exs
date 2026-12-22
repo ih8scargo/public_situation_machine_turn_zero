@@ -38,7 +38,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGalleryTes
   } do
     assert length(a.wedgings) == 8
     assert a.levels.room_boundary == nil
-    assert a.projection.slices |> Enum.map(& &1.index) == [0, 2]
+    assert a.projection.slices |> Enum.map(& &1.index) == [0, 3]
 
     for {g, signed} <- Enum.zip(a.wedgings, b.wedgings) do
       assert g.mount == nil
@@ -48,6 +48,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGalleryTes
       assert g.from_table_to_rail == 5
     end
 
+    [x, y, z] = hd(a.projection.post)
+    assert_in_delta x, 3.90, 1.0e-9
+    assert_in_delta y, 0, 1.0e-9
+    assert_in_delta z, -1.035, 1.0e-9
+    assert_in_delta hd(a.projection.slices).post_section.margin, -0.59, 1.0e-9
+    refute hd(a.projection.post) == a.projection.fifth_drop
     assert a.elevations.quarter == 90
     assert a.elevations.pretend.degrees == 45
     assert_in_delta a.elevations.cubical.degrees, 35.264389683, 1.0e-9

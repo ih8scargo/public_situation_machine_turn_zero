@@ -70,7 +70,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
           |> Map.put(:normal, vector.(ground_course.normal))
           |> Map.put(:face, Enum.map(ground_course.face, point))
           |> Map.update!(:plane, &Enum.map(&1, point))
-          |> Map.put(:comparison, compare(ground_course, projection, point, vector))
+          |> Map.put(:comparison, compare(ground_course, projection, vector))
         end),
       ring: %{
         source: pitch_source,
@@ -135,19 +135,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
     source = FurnishingSurface.fifth_projection()
     following = AtRestStorybooking.following(cards, chart)
     readings = CardThreshold.source()["bellows"]
-    [here, there] = Enum.map([0, 2], &Enum.at(readings, &1))
-    [eye, target] = there["sight"]
-    normal = unit(at_height(sub(target, eye), 0))
-    foot = at_height(source.point, ground)
+    [here, there] = Enum.map([0, 3], &Enum.at(readings, &1))
+    {first_origin, first_normal} = section_plane(here["section"])
+    {second_origin, normal} = section_plane(there["section"])
+    intersection = cross(first_normal, normal)
+    [first, second, vertical] = [cross(normal, @up), cross(@up, first_normal), intersection]
+    determinant = dot(first_normal, first)
+
+    foot =
+      first
+      |> scale(dot(first_normal, first_origin))
+      |> add(scale(second, dot(normal, second_origin)))
+      |> add(scale(vertical, ground))
+      |> scale(1 / determinant)
+
+    line = unit(if dot(intersection, @up) < 0, do: scale(intersection, -1), else: intersection)
+    fifth_foot = at_height(source.point, ground)
 
     %{
       source:
-        "CardThreshold.source/0 · Bellows0 and Bellows2; FurnishingSurface.fifth_projection/0",
+        "CardThreshold.source/0 · Bellows0 and Bellows3; FurnishingSurface.fifth_projection/0",
       slices:
         Enum.map([{"FOR HERE", here}, {"FOR THERE", there}], fn {label, row} ->
           %{
             office: label,
             index: row["index"],
+            angle: row["angle"],
+            post_section: post_section(foot, line, row, point),
             sight: Enum.map(row["sight"], point),
             comparator: Enum.map(row["comparator"], point),
             section: Enum.map(row["section"], point),
@@ -155,21 +169,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
             direction: vector.(unit(sub(List.last(row["sight"]), hd(row["sight"]))))
           }
         end),
-      selection: "Existing Bellows 0 and 2 are paired for this comparison.",
+      selection:
+        "Existing 0° and 36° Bellows planes independently determine the comparison line.",
       from: point.(source.table.center),
       fifth: point.(source.point),
       pointer: following.tip,
       prepared_fifth: following.fifth,
       angle_degrees: degrees(source.angle),
       rotation_axis: vector.(source.axis),
-      post: Enum.map([foot, at_height(foot, table), at_height(foot, top)], point),
+      post: Enum.map([foot, post_at(foot, line, table), post_at(foot, line, top)], point),
+      post_axis: vector.(line),
+      fifth_drop: point.(fifth_foot),
+      fifth_drop_residual: vector.(sub(fifth_foot, foot)),
       plane_normal: vector.(normal),
-      plane: Enum.map(plane(at_height(foot, table), normal), point),
+      plane: Enum.map(plane(post_at(foot, line, table), normal), point),
       hand: dot(cross(cross(@up, normal), @up), normal),
       native_five: source.point,
       native_post: foot,
       native_normal: normal,
       mounted_receiver: nil
+    }
+  end
+
+  defp section_plane([a, b, _, d | _]),
+    do: {a, unit(cross(sub(b, a), sub(d, a)))}
+
+  defp post_at(foot, line, height),
+    do: add(foot, scale(line, (height - Enum.at(foot, 1)) / Enum.at(line, 1)))
+
+  defp post_section(foot, line, row, point) do
+    [a, b, _, d | _] = row["section"]
+    contact = post_at(foot, line, Enum.at(row["reference"], 1))
+    lateral = sub(b, a)
+    up = sub(d, a)
+    relative = sub(contact, a)
+    across = dot(relative, unit(lateral))
+    height = dot(relative, unit(up))
+
+    %{
+      point: point.(contact),
+      margin: Enum.min([across, norm(lateral) - across, height, norm(up) - height])
     }
   end
 
@@ -181,7 +220,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
     [sub(left, height), sub(right, height), add(right, height), add(left, height)]
   end
 
-  defp compare(course, projection, _point, vector) do
+  defp compare(course, projection, vector) do
     [_, _, foot, _, _, target] = course.native
     delta = sub(projection.native_post, foot)
     turn = signed_angle(course.normal, projection.native_normal)

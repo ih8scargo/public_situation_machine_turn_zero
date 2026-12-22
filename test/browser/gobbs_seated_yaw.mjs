@@ -286,6 +286,7 @@ async function archived(profile, marks, first) {
   const offsetReset = groundward.getByRole("button", {name: "Restore comparison baseline"})
   await offsetReading.getByText(/CUBICAL 35\.264389683/).waitFor()
   await offsetReading.getByText(/YT above XT/).waitFor()
+  await offsetReading.getByText(/signed finite margin -0\.590000000/).waitFor()
   await groundward.getByRole("combobox", {name: "WEDGING"}).selectOption("ROOMING/02")
   await groundward.getByRole("combobox", {name: "Groundward view"}).selectOption("under")
   const groundCamera = await actor.pose()

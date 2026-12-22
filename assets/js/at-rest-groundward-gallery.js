@@ -98,6 +98,7 @@ export class AtRestGroundwardGallery {
         [slice.opening, style.projected, "", true]
       ]),
       [[projection.from, projection.fifth], style.projected, "FIVE"],
+      [[projection.fifth, projection.fifth_drop], style.projected, "FIVE drop"],
       [[mode.initial, ...mode.steps.map(entry => entry.after)].slice(0, this.step + 1), style.ledger, "Offset replay"]
     ]
     for (const [points, color, label, closed] of figures)
@@ -122,8 +123,8 @@ export class AtRestGroundwardGallery {
       `Ground ${coords(levels.ground)} · Table ${coords(levels.Table)} · Seat ${coords(levels.Seat)} · Monitor ${coords(levels.Monitor)}. SIX roof ${coords(levels.SIX_roof)}. EIGHT rail ${coords(levels.EIGHT_rail)}. Actual room enclosure NIL. ${levels.source}.`,
       `Ground-first ${ground.id} · ${ground.source}. Extension ${path([underCenter, underPost])} bends UP to Ground ${coords(foot)} and reaches Table ${coords(table)} then EIGHT ${coords(top)}. The vertical comparison plane is perpendicular to the radial extension ${coords(ground.normal)}. Toward the surveyed opening ${coords(target)}. Installed Theatre receiver and mounted Post NIL.`,
       `Wedding Ring · ${ring.source} · native pitch ${coords(ring.native_pitch)}. Table-to-EIGHT span ${ground.from_table_to_rail.toFixed(6)}. Projected rims are bounding comparisons. Installed circular enclosure NIL.`,
-      ...projection.slices.map(slice => `Bellows ${slice.index} ${slice.office} · sight ${path(slice.sight)} · finite comparator ${path(slice.comparator)} · opening ${path(slice.opening)}. Signed bearing ${coords(slice.direction)}.`),
-      `Projectioning independently drops the prepared FIVE ${coords(projection.fifth)} to its Post ${path(projection.post)}. Normal ${coords(projection.plane_normal)} comes from the horizontal Bellows bearing. COB pointer ${coords(projection.pointer)} toward prepared FIVE ${coords(projection.prepared_fifth)}. Angle ${projection.angle_degrees.toFixed(6)}°. ${projection.source}.`,
+      ...projection.slices.map(slice => `Bellows ${slice.index} ${slice.office} · sight ${path(slice.sight)} · finite comparator ${path(slice.comparator)} · opening ${path(slice.opening)}. Signed bearing ${coords(slice.direction)}. The paired-plane Post reaches this section at ${coords(slice.post_section.point)}, signed finite margin ${slice.post_section.margin.toFixed(9)}.`),
+      `The two Bellows planes independently intersect along Post ${path(projection.post)} with axis ${coords(projection.post_axis)}. The compared plane normal ${coords(projection.plane_normal)} comes from the 36° section. Independent prepared FIVE drops to ${coords(projection.fifth_drop)} with residual from paired Post ${coords(projection.fifth_drop_residual)}. COB pointer ${coords(projection.pointer)} toward prepared FIVE ${coords(projection.prepared_fifth)}. Angle ${projection.angle_degrees.toFixed(6)}°. ${projection.source}.`,
       projection.resolved_purchase
         ? `Existing guarded receiver gives Purchasing Angle ${projection.resolved_purchase.signed_degrees.toFixed(9)}° · ${projection.resolved_purchase.source}. Angular difference to detached FIVE ${(projection.resolved_purchase.signed_degrees - projection.angle_degrees).toFixed(9)}°.`
         : "Guarded Purchasing Angle and operative FIVE support NIL in this state.",
