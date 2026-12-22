@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 1026" width="390" height="1026" role="img" aria-labelledby="title description">
+<title id="title">Withhold, open, restore</title>
+<desc id="description">Detached U13 face stock · both independent trials</desc>
+<style>svg:root{width:100%;max-width:550px;height:auto;display:block;margin:auto}text{font-family:system-ui,sans-serif}</style>
+<rect width="390" height="1026" fill="#faf9f3"/>
+<text x="20.000" y="32.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">CR-170  /  ROUND ONE  /  FOLD · TAIL B</text>
+<text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">Withhold, open, restore</text>
+<text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">Detached U13 face stock · both independent trials</text>
+<rect x="20" y="113" width="350" height="151" rx="5" fill="#edf3ed" stroke="#b3c4bd"/>
+<text x="32.000" y="135.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">Withhold · both sides stay offered</text>
+<path d="M 195.000 238.000 L 125.204 230.372 L 125.204 189.849 L 195.000 182.220 Z" stroke="#146763" stroke-width="1.5" fill="#cfe5dd" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 195.000 238.000 L 264.796 245.628 L 264.796 174.592 L 195.000 182.220 Z" stroke="#79530d" stroke-width="1.5" fill="#eaddbc" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 195.000 238.000 L 195.000 182.220" stroke="#182e30" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="195.000" cy="238.000" r="3" fill="#182e30" stroke="#182e30"/>
+<circle cx="195.000" cy="182.220" r="3" fill="#182e30" stroke="#182e30"/>
+<rect x="20" y="279" width="350" height="151" rx="5" fill="#edf3ed" stroke="#b3c4bd"/>
+<text x="32.000" y="301.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">Side 1 only · +90° · then Return</text>
+<path d="M 195.000 404.000 L 264.796 411.628 L 264.796 340.592 L 195.000 348.220 Z" stroke="#79530d" stroke-width="1.5" fill="#eaddbc" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 195.000 404.000 L 125.204 396.372 L 125.204 355.849 L 195.000 348.220 Z" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M 195.000 404.000 L 228.402 360.477 L 228.402 319.954 L 195.000 348.220 Z" stroke="#146763" stroke-width="1.5" fill="#cfe5dd" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 195.000 404.000 L 195.000 348.220" stroke="#182e30" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="195.000" cy="404.000" r="3" fill="#182e30" stroke="#182e30"/>
+<circle cx="195.000" cy="348.220" r="3" fill="#182e30" stroke="#182e30"/>
+<rect x="20" y="445" width="350" height="151" rx="5" fill="#edf3ed" stroke="#b3c4bd"/>
+<text x="32.000" y="467.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">Side 2 only · -90° · then Return</text>
+<path d="M 195.000 570.000 L 125.204 562.372 L 125.204 521.849 L 195.000 514.220 Z" stroke="#146763" stroke-width="1.5" fill="#cfe5dd" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 195.000 570.000 L 264.796 577.628 L 264.796 506.592 L 195.000 514.220 Z" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M 195.000 570.000 L 228.402 541.733 L 228.402 470.697 L 195.000 514.220 Z" stroke="#79530d" stroke-width="1.5" fill="#eaddbc" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 195.000 570.000 L 195.000 514.220" stroke="#182e30" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="195.000" cy="570.000" r="3" fill="#182e30" stroke="#182e30"/>
+<circle cx="195.000" cy="514.220" r="3" fill="#182e30" stroke="#182e30"/>
+<rect x="20" y="616" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="616" width="4" height="103" rx="0" fill="#923b2d" stroke="none"/>
+<text x="32.000" y="639.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">The axis stays fixed in the detached trial</text>
+<text x="32.000" y="663.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Each other side retains all four vertices.</text>
+<text x="32.000" y="683.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Offset axis .02 displaces hinge by .028284.</text>
+<text x="32.000" y="703.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Mounted wedge, thickness and travel remain open.</text>
+<rect x="20" y="750" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="750" width="4" height="103" rx="0" fill="#79530d" stroke="none"/>
+<text x="32.000" y="773.000" font-size="14" font-weight="700" text-anchor="start" fill="#79530d">Separate native HERE / Monitor WEDGING</text>
+<text x="32.000" y="797.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">HERE sweep meets Seat-back at 15.154068°.</text>
+<text x="32.000" y="817.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Monitor sweep meets left bar at 35.059427°.</text>
+<text x="32.000" y="837.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Both geometric quarter-turns invert.</text>
+<text x="22.000" y="901.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">Separate Axle −90° trial · Seat ONE recovered.</text>
+<text x="22.000" y="923.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">Opposite Axle sign · 2.00 MISS and below Ground.</text>
+<text x="22.000" y="945.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">The upward centerline enters the square Axle.</text>
+<path d="M 20.000 983.000 L 370.000 983.000" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.000" y="1000.000" font-size="12" font-weight="650" text-anchor="start" fill="#415b5c">EARLINE FROM HERE, FROM HERE</text>
+<text x="370.000" y="1000.000" font-size="12" font-weight="650" text-anchor="end" fill="#415b5c">B FIRST · 277d9cba</text>
+</svg>
