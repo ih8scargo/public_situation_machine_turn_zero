@@ -155,3 +155,12 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | [F13 · LARGE, MEDIUM and LITTLE](F13-furnishing-a.svg) | Two actual supported Selectioning contacts, same-occurrence Bar mark, separate elected RE-STEP and audible Tone. |
 | [G10 · Two Tails, fixed Seat-back](G10-alongside-tail.svg) | Same Hailing occurrence, supported Framing route and independent owner-local successor receipt at each material TURN. |
 | [F14 · TWO Marks through the OAG](cr173-marks.md) | Signed common-reference, same-occurrence acquired Gauge and actual 27→24 carry. The standing COB remains independently appointed. |
+
+## Continuing CR-173 · W seam and U13
+
+| Established office and adverse comparison | Exact remaining joint |
+| --- | --- |
+| [B11 · Seat, XT/YT and W](B11-seat-w-seam.svg) | Source-supported YT elevation above XT and physical Hip/Seat/Bar mounting. The civic pair is level. |
+| [D05 · Appointed invariant Stitch](D05-u13-flap-sweeps.svg) | Signed common material hinge at U13, both Toe attachments and each Eye registration. The W and Apron stock refusals stand. |
+| [F15 · PUSH and reciprocal PULL comparator](F15-push-pull-bar.svg) | Same Hailing/Cloth occurrence, actual operative signed contact, supported Framing and independent successor B Tail receipt. |
+| [H07 · Observationary Netting](H07-cob-netting.svg) | Finite Tip support and clearance over the whole sourced curved passage, signed same-occasion PINNING, and both OAG Marks through the qualified elected RE-STEP. |
