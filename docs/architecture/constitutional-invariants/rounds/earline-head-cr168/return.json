@@ -1,25 +1,20 @@
 {
   "entry": {
     "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr168/entry.json",
-    "commit": "bed7492af0252bcec4d23984d3fbe04f87c086f8"
+    "commit": "6ef1d4f4a882c9fcc44fe6f7b58fb7825df4593d"
   },
-  "candidate": "7aa702d0f3d0a328ced6842947df6c4d99547e44",
+  "candidate": "d58c1385db85d2d954224a4abbc0f6103a2ed0f0",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-head-cr168/entry.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/README.md",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/aperture-landscape.svg",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/aperture-portrait.svg",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/evidence.json",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/generate.py",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/stage-and-guard.svg",
-    "docs/engineering/hardening-appliance-hallway/records.md"
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/evidence.json"
   ],
   "executable": {
-    "commit": "d173b003175a96521ccc75c8e6bd8270623848cd",
+    "commit": "49195b7f769bf475b5d81d4dffd8e0cf2a9f2636",
     "profile": "Documentary Round ONE against read-only existing native candidate 277d9cbadd44247c5246e97564394be628b4db94, sealed at 03e356429609ce12a2f623da522b338eae709c64 and any newly filed Round ONE sheets."
   },
   "register": {
-    "commit": "7aa702d0f3d0a328ced6842947df6c4d99547e44",
+    "commit": "d58c1385db85d2d954224a4abbc0f6103a2ed0f0",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -225,7 +220,7 @@
       "result": "passed",
       "account": "Three reproducible SVGs from public committed browser measurements and signed finite comparison. 390 px SVG render and text fit passed.",
       "evidence": {
-        "commit": "7aa702d0f3d0a328ced6842947df6c4d99547e44",
+        "commit": "d58c1385db85d2d954224a4abbc0f6103a2ed0f0",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/evidence.json"
       }
     },
@@ -233,7 +228,7 @@
       "result": "failed",
       "account": "Exact NINTH portrait and landscape across resize, root text and browser page scale. Exact focus, Return and reload. The three Flat controls measured 1.02:1 text contrast. Broader Human acceptance remains open. DOWN/UP distinct receivers and the same authored A address were compared without changing standing.",
       "evidence": {
-        "commit": "7aa702d0f3d0a328ced6842947df6c4d99547e44",
+        "commit": "d58c1385db85d2d954224a4abbc0f6103a2ed0f0",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/evidence.json"
       }
     },
@@ -241,7 +236,7 @@
       "result": "passed",
       "account": "Compared separate signed finite Eye MISS, guarded synthetic CR-167 confirmation and current native presentation. Human acceptance and mounted passage remain held.",
       "evidence": {
-        "commit": "7aa702d0f3d0a328ced6842947df6c4d99547e44",
+        "commit": "d58c1385db85d2d954224a4abbc0f6103a2ed0f0",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/evidence.json"
       }
     },
