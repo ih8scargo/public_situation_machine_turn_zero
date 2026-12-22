@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CR-167 · Stage and reciprocal Lily Pads</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#11252b;color:#e8f5ef;font:17px/1.5 system-ui,sans-serif}
+main{max-width:81rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+h1,h2{line-height:1.12;margin:0 0 .6rem}
+h1{font-size:clamp(1.8rem,5vw,3.2rem)}
+h2{font-size:1.18rem}
+p{margin:.55rem 0}
+fieldset{border:1px solid #648c8c;border-radius:.5rem;padding:.7rem;margin:1rem 0}
+fieldset>div{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+button,select{background:#223f46;color:inherit;border:1px solid #769695;border-radius:.3rem;padding:.45rem .7rem;font:inherit;min-height:2.75rem}
+:focus-visible{outline:.18rem solid #ecc375;outline-offset:.1rem}
+button[aria-pressed=true]{background:#b7e8d2;color:#132e27}
+.stage{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1rem}
+@media(max-width:820px){.stage{grid-template-columns:minmax(0,1fr)}}
+canvas{width:100%;height:auto;display:block;background:#162f36;border:1px solid #648c8c;border-radius:.5rem}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:.35rem}
+dd{margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+section{padding:1rem;border:1px solid #648c8c;border-radius:.5rem}
+aside{display:grid;gap:.8rem}
+.note{color:#f0c77e}
+.legend{font-size:.92rem}
+</style>
+<main>
+<h1>CR-167 · Situationing Stage</h1>
+<p>Signed inspection from NINTH. Select a ROOMING to regard its finite Door and particular Pocketing.</p>
+<fieldset>
+  <legend>Independent Regard</legend>
+  <div>
+    <label>HERE <select id="chart"><option>A</option><option>B</option></select></label>
+    <label>ROOMING <select id="room"></select></label>
+    <button data-view="plan">Groundward plan</button>
+    <button data-view="elevation">Elevation</button>
+    <button data-view="side">Side section</button>
+    <button id="return">Restore this HERE</button>
+  </div>
+</fieldset>
+<div class="stage">
+  <div>
+    <canvas id="plot" width="960" height="700" role="img" aria-label="Signed Gallery plan and Stage comparison with the Seat, Door, Pocketing and underlying routes"></canvas>
+    <p class="legend">Mint · selected ROOMING and Door. Amber · selected Pocketing and Near Aperture. Blue · native comparative routes. Dotted white · the prepared Eye course.</p>
+    <p id="status" class="note" role="status"></p>
+  </div>
+  <aside>
+    <section aria-labelledby="pocket-title">
+      <h2 id="pocket-title">The selected occurrence</h2>
+      <dl id="pocket"></dl>
+      <p>The authorized Grounding resource, TOWARD Standing Folder File and particular Pocketing File File have their own source and receipt.</p>
+    </section>
+    <section aria-labelledby="aperture-title">
+      <h2 id="aperture-title">Near Aperture and Return</h2>
+      <dl id="aperture"></dl>
+    </section>
+    <section aria-labelledby="body-title">
+      <h2 id="body-title">Computering locality and reciprocal Pads</h2>
+      <dl id="body"></dl>
+      <p>The REAL REAL Computer is the ordinary device in use. The REAL PRETEND Computer is the Groundward Seat arrangement. The PRETEND PRETEND Computer is the Main Projectioning relation UP OVER ACROSS.</p>
+    </section>
+  </aside>
+</div>
+</main>
+<script id="witness" type="application/json">{"doors":[{"rooming":"ROOMING/01","bearing":[0.773957299203321,0,0.6332377902572627],"yaw_degrees":0.0,"floor":[[3,0,-3],[5.717356518251885,0,0.9430402395075528],[6.294243704427226,0,0.23795590084880286],[6.826163448243326,0,-0.41216823048198653],[2.534941632722929,0,2.003845201350538],[3,0,-3]],"jamb":[[6.294243704427226,0,0.23795590084880286],[6.826163448243326,0,-0.41216823048198653],[6.826163448243326,2.05,-0.41216823048198653],[6.294243704427226,2.05,0.23795590084880286]],"jamb_hit":{"t":4.6,"point":[6.560203576335276,1.63,-0.08710616481659184],"uv":[0.5,0.7951219512195121],"edge_margin":0.4199999999999999,"hit":true},"first_pocketing":[4.1609359488049815,1.63,-2.0501433146141057],"mounted":null},{"rooming":"ROOMING/02","bearing":[0.31622776601683794,0,0.9486832980505138],"yaw_degrees":-32.27564431457763,"floor":[[3,0,-3],[2.534941632722929,0,2.003845201350538],[4.056200738496239,0,1.4967588327594352],[4.85309470885867,0,1.2311275093052914],[-1.0934877303550268,0,-0.011948889248326822],[3,0,-3]],"jamb":[[4.056200738496239,0,1.4967588327594352],[4.85309470885867,0,1.2311275093052914],[4.85309470885867,2.05,1.2311275093052914],[4.056200738496239,2.05,1.4967588327594352]],"jamb_hit":{"t":4.6000000000000005,"point":[4.454647723677454,1.63,1.3639431710323642],"uv":[0.4999999999999997,0.7951219512195122],"edge_margin":0.41999999999999954,"hit":true},"first_pocketing":[3.474341649025257,1.63,-1.5769750529242295],"mounted":null},{"rooming":"ROOMING/03","bearing":[-0.48564293117863205,0,0.8741572761215377],"yaw_degrees":-79.7651972365768,"floor":[[3,0,-3],[-1.0934877303550268,0,-0.011948889248326822],[0.39889646060724687,0,0.8171534390640474],[1.1331885725493385,0,1.2250935012540982],[-2.093978114152094,0,-5.014400808233659],[3,0,-3]],"jamb":[[0.39889646060724687,0,0.8171534390640474],[1.1331885725493385,0,1.2250935012540982],[1.1331885725493385,2.05,1.2250935012540982],[0.39889646060724687,2.05,0.8171534390640474]],"jamb_hit":{"t":4.6,"point":[0.7660425165782927,1.63,1.0211234701590728],"uv":[0.5,0.7951219512195122],"edge_margin":0.4199999999999999,"hit":true},"first_pocketing":[2.271535603232052,1.63,-1.6887640858176933],"mounted":null},{"rooming":"ROOMING/04","bearing":[-0.9805806756909202,0,0.19611613513818404],"yaw_degrees":-129.40066066347944,"floor":[[3,0,-3],[-2.093978114152094,0,-5.014400808233659],[-1.5930398849362701,0,-2.50970966215454],[-1.4283023314201957,0,-1.6860218945741672],[2.432732507322237,0,-8.24776553785818],[3,0,-3]],"jamb":[[-1.5930398849362701,0,-2.50970966215454],[-1.4283023314201957,0,-1.6860218945741672],[-1.4283023314201957,2.05,-1.6860218945741672],[-1.5930398849362701,2.05,-2.50970966215454]],"jamb_hit":{"t":4.6,"point":[-1.510671108178233,1.63,-2.0978657783643535],"uv":[0.5000000000000001,0.7951219512195122],"edge_margin":0.4199999999999998,"hit":true},"first_pocketing":[1.5291289864636197,1.63,-2.7058257972927238],"mounted":null},{"rooming":"ROOMING/05","bearing":[-0.5812381937190965,0,-0.813733471206735],"yaw_degrees":164.82708465447473,"floor":[[3,0,-3],[2.432732507322237,0,-8.24776553785818],[0.6680723667989854,0,-6.9872940089130005],[-0.015463749014672012,0,-6.49905392618896],[6.118013230111298,0,-6.668359513805726],[3,0,-3]],"jamb":[[0.6680723667989854,0,-6.9872940089130005],[-0.015463749014672012,0,-6.49905392618896],[-0.015463749014672012,2.05,-6.49905392618896],[0.6680723667989854,2.05,-6.9872940089130005]],"jamb_hit":{"t":4.6,"point":[0.32630430889215667,1.63,-6.74317396755098],"uv":[0.5,0.7951219512195121],"edge_margin":0.4199999999999999,"hit":true},"first_pocketing":[2.1281427094213554,1.63,-4.2206002068101025],"mounted":null},{"rooming":"ROOMING/06","bearing":[0.39391929857916763,0,-0.9191450300180578],"yaw_degrees":106.09081634885217,"floor":[[3,0,-3],[6.118013230111298,0,-6.668359513805726],[5.198069686071755,0,-7.0626210326798144],[4.425987860856586,0,-7.393513243486316],[7.723150987287433,0,-4.146000181100371],[3,0,-3]],"jamb":[[5.198069686071755,0,-7.0626210326798144],[4.425987860856586,0,-7.393513243486316],[4.425987860856586,2.05,-7.393513243486316],[5.198069686071755,2.05,-7.0626210326798144]],"jamb_hit":{"t":4.599999999999999,"point":[4.812028773464171,1.63,-7.228067138083064],"uv":[0.4999999999999996,0.7951219512195122],"edge_margin":0.4199999999999999,"hit":true},"first_pocketing":[3.5908789478687515,1.63,-4.3787175450270865],"mounted":null},{"rooming":"ROOMING/07","bearing":[0.8436614877321074,0,-0.5368754921931592],"yaw_degrees":71.76059915334885,"floor":[[3,0,-3],[7.723150987287433,0,-4.146000181100371],[7.1063305502888205,0,-5.115289439241047],[6.655355136846566,0,-5.823965088936018],[7.453405252900157,0,-1.1787971028403352],[3,0,-3]],"jamb":[[7.1063305502888205,0,-5.115289439241047],[6.655355136846566,0,-5.823965088936018],[6.655355136846566,2.05,-5.823965088936018],[7.1063305502888205,2.05,-5.115289439241047]],"jamb_hit":{"t":4.6,"point":[6.880842843567693,1.63,-5.469627264088532],"uv":[0.5,0.7951219512195121],"edge_margin":0.4200000000000001,"hit":true},"first_pocketing":[4.265492231598161,1.63,-3.805313238289739],"mounted":null},{"rooming":"ROOMING/08","bearing":[0.9958932064677039,0,0.09053574604251853],"yaw_degrees":34.09497795476556,"floor":[[3,0,-3],[7.453405252900157,0,-1.1787971028403352],[7.543083736413579,0,-2.1652604214879787],[7.6191337630892955,0,-3.0018107149208504],[5.717356518251885,0,0.9430402395075528],[3,0,-3]],"jamb":[[7.543083736413579,0,-2.1652604214879787],[7.6191337630892955,0,-3.0018107149208504],[7.6191337630892955,2.05,-3.0018107149208504],[7.543083736413579,2.05,-2.1652604214879787]],"jamb_hit":{"t":4.6,"point":[7.581108749751437,1.63,-2.5835355682044145],"uv":[0.5,0.7951219512195121],"edge_margin":0.4200000000000001,"hit":true},"first_pocketing":[4.493839809701556,1.63,-2.8641963809362223],"mounted":null}],"seat":[3,1,-3],"eye":[3.0,1.63,-3.0],"perch":[1.97,3.91,-1.0],"nearFace":[[2.94,3.54,-1],[4.64,3.54,-1],[4.64,4.28,-1],[2.94,4.28,-1]],"near":{"A":{"wall":{"t":0.3299999999999987,"point":[3.0,1.63,-2.6700000000000013],"uv":[0.5,-2.624151832403412],"edge_margin":-2.36173664916307,"hit":false,"source":"docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse"},"literal_near":{"t":1.966,"point":[3.0,1.63,-1.034],"uv":[0.5,-0.0923076923076924],"edge_margin":-0.12000000000000009,"hit":false,"source":"twentieth-c-relationings.json#/paths/c-pane-near"},"ninth_near":{"t":2.0,"point":[3.0,1.63,-1.0],"uv":[0.03529411764705886,-2.5810810810810803],"edge_margin":-1.91,"hit":false,"source":"NinthPerch.read/0 \u00b7 front clearance"},"ninth_far":{"t":2.12,"point":[3.0,1.63,-0.8799999999999999],"uv":[0.03529411764705886,-2.5810810810810803],"edge_margin":-1.91,"hit":false,"source":"NinthPerch.read/0 \u00b7 rear clearance"}},"B":{"wall":{"t":0.3299999999999972,"point":[6.0,2.349999999999997,-1.23],"uv":[0.5,-2.6241518324034114],"edge_margin":-2.3617366491630705,"hit":false,"source":"docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse"},"literal_near":{"t":1.9660000000000002,"point":[6.0,3.9859999999999998,-1.23],"uv":[0.5,-0.0923076923076924],"edge_margin":-0.12000000000000009,"hit":false,"source":"twentieth-c-relationings.json#/paths/c-pane-near"},"ninth_near":{"t":2.0,"point":[6.0,4.02,-1.23],"uv":[0.035294117647059114,-2.5810810810810803],"edge_margin":-1.91,"hit":false,"source":"NinthPerch.read/0 \u00b7 front clearance"},"ninth_far":{"t":2.12,"point":[6.0,4.14,-1.23],"uv":[0.035294117647059114,-2.5810810810810803],"edge_margin":-1.91,"hit":false,"source":"NinthPerch.read/0 \u00b7 rear clearance"}}},"pads":[[3.5,3.0999999999999996,-1.0900000000000003],[6.9,3.0300000000000007,-2]],"padGap":3.5203692988094306,"pocket":["rooming:pretend/01/pocketing/01"],"routes":{"UNDER":[[1.4,-0.35,-3],[3,-0.35,-3.0],[3,-0.3403926402016152,-3.117054193209677],[3,-0.31193976625564335,-3.2296100594190538],[3,-0.26573480615127265,-3.3333421398117613],[3,-0.2035533905932738,-3.4242640687119286],[3,-0.12778511650980115,-3.498881767381527],[3,-0.041341716182544924,-3.554327719506772],[3,0.05245483899193583,-3.5884711682419383],[3,0.14999999999999997,-3.6],[3,0.2475451610080641,-3.5884711682419383],[3,0.34134171618254483,-3.554327719506772],[3,0.427785116509801,-3.498881767381527],[3,0.5035533905932738,-3.4242640687119286],[3,0.5657348061512727,-3.3333421398117613],[3,0.6119397662556434,-3.2296100594190538],[3,0.6403926402016152,-3.117054193209677],[3,0.65,-3.0]],"UP":[[3,2.4,-1.015],[4.2,3.6,-1.015]],"UPPER_LOOP":[[4.2,3.6,-1.015],[4.277645713530756,3.6,-1.0252222521132794],[4.3500000000000005,3.6,-1.0551923788646684],[4.412132034355964,3.6,-1.1028679656440357],[4.459807621135332,3.6,-1.165],[4.489777747886721,3.6,-1.2373542864692437],[4.5,3.6,-1.315],[4.489777747886721,3.6,-1.3926457135307562],[4.459807621135332,3.6,-1.4649999999999999],[4.412132034355964,3.6,-1.5271320343559642],[4.3500000000000005,3.6,-1.5748076211353315],[4.277645713530757,3.6,-1.6047777478867205],[4.2,3.6,-1.615],[4.1223542864692435,3.6,-1.6047777478867205],[4.050000000000001,3.6,-1.5748076211353315],[3.987867965644036,3.6,-1.5271320343559642],[3.9401923788646687,3.6,-1.465],[3.9102222521132797,3.6,-1.3926457135307562],[3.9000000000000004,3.6,-1.315],[3.9102222521132797,3.6,-1.237354286469244],[3.9401923788646687,3.6,-1.165],[3.987867965644036,3.6,-1.1028679656440357],[4.05,3.6,-1.0551923788646684],[4.1223542864692435,3.6,-1.0252222521132794],[4.2,3.6,-1.015]],"SIDE_RETURN":[[4.2,3.6,-1.015],[3.0,3.6,-1.7],[3.2536174186209665,3.6,-1.7249791354758004],[3.4974884620746165,3.6,-1.7989566077353272],[3.722241302925483,3.6,-1.919089504006691],[3.9192388155425117,3.6,-2.0807611844574883],[4.080910495993309,3.6,-2.2777586970745167],[4.201043392264673,3.6,-2.502511537925383],[4.275020864524199,3.6,-2.746382581379033],[4.3,3.6,-3.0],[4.275020864524199,3.6,-3.2536174186209665],[4.201043392264673,3.6,-3.4974884620746165],[4.080910495993309,3.6,-3.7222413029254824],[3.9192388155425117,3.6,-3.9192388155425117],[3.722241302925483,3.6,-4.080910495993309],[3.497488462074617,3.6,-4.201043392264673],[3.2536174186209674,3.6,-4.275020864524199],[3.0,3.6,-4.3],[2.746382581379033,3.6,-4.275020864524199],[2.5025115379253835,3.6,-4.201043392264673],[2.2777586970745176,3.6,-4.080910495993309],[2.0807611844574883,3.6,-3.9192388155425117],[1.919089504006691,3.6,-3.722241302925483],[1.7989566077353274,3.6,-3.4974884620746174],[1.7249791354758006,3.6,-3.2536174186209674],[1.7,3.6,-3.0000000000000004],[1.7249791354758004,3.6,-2.746382581379033],[1.7989566077353274,3.6,-2.502511537925383],[1.9190895040066909,3.6,-2.2777586970745176],[2.0807611844574883,3.6,-2.0807611844574883],[2.277758697074517,3.6,-1.919089504006691],[2.5025115379253826,3.6,-1.7989566077353274],[2.7463825813790326,3.6,-1.7249791354758006],[3.0,3.6,-1.7],[1.5,3.6,-3],[1.5,0.6,-6],[1.5,0.12,-5.52],[5.5,3,-4],[6.5,4,-2]]},"guarded":{"count":31,"synthetic_turn":1,"other_owner_at_entering_standing":true,"trace_steps":7,"address":[0,0],"signed_selected_plane":{"A":[[5.903845430046717,-0.3700000000000001,1.0025781600197652],[5.092877202224299,-0.3700000000000001,-2.914350551798024],[5.092877202224299,3.63,-2.914350551798024],[5.903845430046717,3.63,1.0025781600197652]],"B":[[8.903845430046717,6.022578160019765,0.77],[8.0928772022243,2.1056494482019756,0.77],[8.0928772022243,2.1056494482019756,-3.23],[8.903845430046717,6.022578160019765,-3.23]]},"file_scope":"personal"}}</script>
+<script>
+const witness=JSON.parse(document.querySelector("#witness").textContent)
+const get=id=>document.getElementById(id)
+const ctx=get("plot").getContext("2d"), room=get("room"), chart=get("chart")
+const initial=()=>({index:0,view:"plan"})
+const states={A:initial(),B:initial()}
+for(const [i,row] of witness.doors.entries())room.add(new Option(row.rooming,i))
+const sign=([x,y,z])=>chart.value==="A"?[x,y,z]:[x+3,z+5.02,.4-y]
+const point=p=>"("+p.map(v=>(+v.toFixed(6)).toString()).join(", ")+")"
+function list(id,rows){
+  get(id).replaceChildren(...rows.flatMap(([label,value])=>{
+    const a=document.createElement("dt"),b=document.createElement("dd")
+    a.textContent=label
+    b.textContent=Array.isArray(value)?point(value):value
+    return [a,b]
+  }))
+}
+function render(){
+  const state=states[chart.value], row=witness.doors[state.index]
+  const authored=witness.pocket[state.index]
+  room.value=state.index
+  for(const button of document.querySelectorAll("[data-view]"))
+    button.setAttribute("aria-pressed",String(button.dataset.view===state.view))
+  const axes=chart.value==="A"?{plan:[0,2],elevation:[0,1],side:[2,1]}:{plan:[0,1],elevation:[0,2],side:[1,2]}
+  const [x,y]=axes[state.view]
+  const projected=native=>{
+    const p=sign(native)
+    return [p[x],p[y]*(chart.value==="B"&&state.view!=="plan"?-1:1)]
+  }
+  const geometry=witness.doors.flatMap(door=>door.floor).concat([witness.seat,witness.perch],
+    witness.pads,witness.nearFace,...Object.values(witness.routes)).map(projected)
+  const lo=[0,1].map(i=>Math.min(...geometry.map(p=>p[i])))
+  const hi=[0,1].map(i=>Math.max(...geometry.map(p=>p[i])))
+  const scale=Math.min(830/(hi[0]-lo[0]),572/Math.max(1,hi[1]-lo[1]))
+  const pixel=p=>{const [a,b]=projected(p);return [65+(a-lo[0])*scale,625-(b-lo[1])*scale]}
+  function line(path,stroke,width=2,dash=[]){
+    ctx.beginPath();ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.setLineDash(dash)
+    path.forEach((p,i)=>ctx[i?"lineTo":"moveTo"](...pixel(p)));ctx.stroke();ctx.setLineDash([])
+  }
+  function mark(native,label,color){
+    const [x,y]=pixel(native)
+    ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,6,0,Math.PI*2);ctx.fill()
+    ctx.font="18px system-ui";ctx.fillText(label,x+9,y-7)
+  }
+  ctx.clearRect(0,0,960,700)
+  if(state.view==="plan"){
+    for(const door of witness.doors)line(door.floor,"#507d7c",1)
+    line(row.floor,"#b6e4c9",3)
+  }else{
+    for(const [key,route] of Object.entries(witness.routes))
+      line(route,key==="UNDER"?"#77adc8":"#93c0d3",2)
+  }
+  line([...row.jamb,row.jamb[0]],"#b6e4c9",4)
+  line([...witness.nearFace,witness.nearFace[0]],"#e7bd75",2)
+  line([witness.eye,row.first_pocketing,row.jamb_hit.point],"#edf5ec",2,[5,7])
+  mark(witness.seat,"Seat","#e8f5ef");mark(witness.perch,"NINTH","#e8f5ef")
+  mark(row.first_pocketing,"Prepared Pocketing","#e7bd75")
+  if(state.view!=="plan")witness.pads.forEach((p,i)=>mark(p,"Pad "+(i+1),"#97cedd"))
+  list("pocket",[
+    ["ROOMING",row.rooming],["Door bearing",row.yaw_degrees.toFixed(6)+"°"],
+    ["Prepared first Pocketing",sign(row.first_pocketing)],
+    ["Door ray contact",sign(row.jamb_hit.point)],
+    ["Native Pocketing ID",authored??"Own source appointment needed"]])
+  list("aperture",[
+    ["Literal Near margin",witness.near[chart.value].literal_near.edge_margin.toFixed(3)+" EX-TENTS"],
+    ["NINTH Near margin",witness.near[chart.value].ninth_near.edge_margin.toFixed(3)+" EX-TENTS"],
+    ["Synthetic LOCK",witness.guarded.count+" marks · explicit guarded TURN "+witness.guarded.synthetic_turn]])
+  list("body",[
+    ["Seated Eye",sign(witness.eye)],["Groundward Seat",sign(witness.seat)],
+    ["Civic Pad gap",witness.padGap.toFixed(6)+" EX-TENTS"],
+    ["Bar paired election","PRETEND · held"]])
+  get("status").textContent="Prepared Door and Pocketing comparison. A mounted Stage transfer and same-occurrence Near Aperture binding remain open."
+}
+for(const button of document.querySelectorAll("[data-view]"))
+  button.onclick=()=>{states[chart.value].view=button.dataset.view;render()}
+chart.onchange=render
+room.onchange=()=>{states[chart.value].index=Number(room.value);render()}
+get("return").onclick=()=>{states[chart.value]=initial();render()}
+render()
+</script>
+</html>
