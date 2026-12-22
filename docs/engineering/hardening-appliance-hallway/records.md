@@ -1704,3 +1704,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-173 · W S-E-A-M and forward PUSH
 
 [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7966913266) · [Human XT/YT correction for the five Standings](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7966872056) · [Forward Return and four Round ONE Platings](../../architecture/inspectioning/one-working-machine/round-one/cr173-w-seam.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-w-seam/return.json). Signed Hip Points, reliable W and independent working hinge, common U13 Stitch, separate Toe and stock sweeps, reciprocal Bar comparisons and finite Netting refusal.
+
+## Bill Green XXV · Round ONE Replatings · Preceding Loop
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-replatings-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-replatings/entry.json). Independent B-first source comparisons for the living Atlas and its Build Plan.
