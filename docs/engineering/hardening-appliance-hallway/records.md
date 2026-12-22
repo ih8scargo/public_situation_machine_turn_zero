@@ -910,3 +910,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-172 Round ONE · EARLINE FROM HERE, Head A · [First Touch sets the OFFSET and signed Return](earline-head-cr172/README.md) · [First Touch](earline-head-cr172/first-touch.svg), [27 TO 24](earline-head-cr172/bar-return.svg), [occupied stock](earline-head-cr172/stock-remainders.svg) and [signed evidence](earline-head-cr172/evidence.json).
 
 - CR-173 Round ONE · EARLINE FROM HERE, Head A · [GREEN Standing, Purchasing FIVE and two Tails Receiving Return](earline-head-cr173/receiving.md).
+
+- CR-173 Round ONE · EARLINE FROM HERE, Head A · [GREEN Standing, Purchasing FIVE, Two OAG Marks and distinct Tails](earline-head-cr173/README.md) · [Monitor and Marks](earline-head-cr173/monitor.svg), [Purchasing](earline-head-cr173/purchasing-five.svg), [two Tails](earline-head-cr173/two-tails.svg) and [signed evidence](earline-head-cr173/evidence.json).
