@@ -1,25 +1,24 @@
 {
   "entry": {
     "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr168-calibrationing/entry.json",
-    "commit": "d30cfddb6e1ff78b1cd98fbcb7fe5427952faebd"
+    "commit": "3f0c035a2869f3fa1c9811e605b0eeb64dbd49c0"
   },
-  "candidate": "b6681a489b6a3538f1cbb288b913628cc8e5f94c",
+  "candidate": "1cb674ef23a92db722f81dba6ae0ac3f5e4d033a",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-head-cr168-calibrationing/entry.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/README.md",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.md",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.svg",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/generate-calibrationing.py",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/ribbon-contact.svg",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-ordered-contacts.md",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-ordered-contacts.svg",
     "docs/engineering/hardening-appliance-hallway/records.md"
   ],
   "executable": {
-    "commit": "5bcf7d4b82d982095c211ef7aae374489f0c37c8",
-    "profile": "Documentary only. Source-level read of existing 277d9cbadd44247c5246e97564394be628b4db94 sealed at 03e356429609ce12a2f623da522b338eae709c64."
+    "commit": "7d45019693a56ff6fd7d4e0322d0409dcd7f2286",
+    "profile": "Documentary continuation. Exact native source and prior J06 witness, with no native execution or physical trial in this batch."
   },
   "register": {
-    "commit": "b6681a489b6a3538f1cbb288b913628cc8e5f94c",
+    "commit": "1cb674ef23a92db722f81dba6ae0ac3f5e4d033a",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -209,7 +208,7 @@
     },
     "CI-130": {
       "standing": "preserved",
-      "account": "Four distinct signed Collar lines measured in both views. Two finite contacts and installed Ribbon geometry remain open."
+      "account": "Strict same-Line order with bounded uncertainty and registered material tracking. Known J06 count does not establish the contact pair; native interval remains NIL."
     },
     "CI-139": {
       "standing": "held",
@@ -217,41 +216,37 @@
     },
     "CI-141": {
       "standing": "held",
-      "account": "Round ONE Platings. Incoming straight proposal received. No installed twist, authority, physical consequence or further round inferred."
+      "account": "Candidate sections only, no physical contact/advancement or later twist assigned. Round ONE remains open."
     }
   },
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "Native four Collar source comparisons in both charts, maximum endpoint round-trip under 9e-16 EX-TENTS; SVG phone viewport reproduced.",
+      "account": "Reproduced signed-order schematic and validated its 390 px Chromium rendering, including 28 unclipped text elements.",
       "evidence": {
-        "commit": "b6681a489b6a3538f1cbb288b913628cc8e5f94c",
-        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.json"
-      }
-    },
-    "ordinary": {
-      "result": "passed",
-      "account": "Keyboard and touch selections recover signed Groundward ONE and forward/reverse Collar SIX distinctly. The unqualified display names retain a correction. TAMPING center was inspected without election. Retained state unchanged.",
-      "evidence": {
-        "commit": "b6681a489b6a3538f1cbb288b913628cc8e5f94c",
-        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.json"
+        "commit": "1cb674ef23a92db722f81dba6ae0ac3f5e4d033a",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-ordered-contacts.md"
       }
     },
     "independent": {
       "result": "passed",
-      "account": "Corrected straight incoming proposal, distinct terminal, native NIL interval and smallest same-occurrence contact qualification inspected.",
+      "account": "Read exact receiving-course source and J06 adverse fixture. Plated proposed sections, common Line identity, same tracked occurrence, finite contact and inverse order. No mounted contact claimed.",
       "evidence": {
-        "commit": "b6681a489b6a3538f1cbb288b913628cc8e5f94c",
-        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.json"
+        "commit": "1cb674ef23a92db722f81dba6ae0ac3f5e4d033a",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-ordered-contacts.md"
       }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Documentary continuation. Prior ordinary Table, Pointingable and Calibrationing readback stays in the preceding seal."
     },
     "hosted": {
       "result": "unexecuted",
-      "account": "Verify exact links and GitHub issue notice after publication."
+      "account": "Verify committed Markdown and SVG on GitHub after push."
     },
     "protected-archive": {
       "result": "inapplicable",
-      "account": "Round ONE documentary and read-only native comparators."
+      "account": "Documentary Head A addition to Platings; no native or protected archive change."
     }
   },
   "holds": [
