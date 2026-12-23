@@ -1,0 +1,1407 @@
+{
+  "build": "d603aee8f64995e8b24ffb43bba7abf61aaf7ab7",
+  "u13": {
+    "registration": {
+      "id": "inscription-letter-13",
+      "center": [
+        15,
+        3,
+        0
+      ],
+      "office": "CENTER · ZEROETH Bearing FOR Regarding",
+      "zeroeth": {
+        "line": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "source": "u-bearing",
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "tines": [
+        {
+          "endpoints": [
+            [
+              13.8,
+              1.8,
+              0
+            ],
+            [
+              13.8,
+              4.2,
+              0
+            ]
+          ],
+          "office": "left UPSTANDING"
+        },
+        {
+          "endpoints": [
+            [
+              16.2,
+              1.8,
+              0
+            ],
+            [
+              16.2,
+              4.2,
+              0
+            ]
+          ],
+          "office": "right UPSTANDING"
+        }
+      ],
+      "locking": {
+        "direction": [
+          -3,
+          3,
+          0
+        ],
+        "incidence": "coplanar_arrival_at_U13_not_transverse_passage",
+        "half_turn": 180,
+        "angle": 135,
+        "remainder": 45,
+        "operative": null
+      },
+      "normalized_center": 0.5
+    },
+    "workshop": {
+      "A": {
+        "reverse": {
+          "signed": -4.999999999999999,
+          "parameter": 0.4,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ],
+          "inside": true
+        },
+        "forward": {
+          "signed": 4.999999999999999,
+          "parameter": 0.6,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ],
+          "inside": true
+        }
+      },
+      "B": {
+        "reverse": {
+          "signed": -4.999999999999999,
+          "parameter": 0.4,
+          "point": [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ],
+          "inside": true
+        },
+        "forward": {
+          "signed": 4.999999999999999,
+          "parameter": 0.6,
+          "point": [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ],
+          "inside": true
+        }
+      }
+    },
+    "actual_u13_to_here_registration": null,
+    "whole_law_refusal": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+      "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+    ]
+  },
+  "groundward": {
+    "base": [
+      4.5,
+      0,
+      -2.5
+    ],
+    "bounds": [
+      [
+        1.5,
+        0,
+        -5.5
+      ],
+      [
+        7.5,
+        6,
+        0.5
+      ]
+    ],
+    "diameter": 6.0,
+    "height": 6,
+    "mountedGroundwardBinding": null,
+    "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+    "top": [
+      4.5,
+      6,
+      -2.5
+    ]
+  },
+  "rounding": {
+    "bump_candidates": [
+      {
+        "shell": null,
+        "office": "MEDIUM BUMP · XT TOWARD YT or reciprocal YT TOWARD XT"
+      },
+      {
+        "shell": null,
+        "office": "LITTLE BUMP · YT TOWARD YT"
+      }
+    ],
+    "comparison_a": {
+      "title": "THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE",
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b28a795b77b0c7df6f57478b6804eb451603c780/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/registrations.json#landinging",
+      "radius": 1.5,
+      "center": [
+        3,
+        0,
+        -3
+      ],
+      "segments": 8
+    },
+    "comparison_b": {
+      "title": "THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE",
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b28a795b77b0c7df6f57478b6804eb451603c780/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/registrations.json#landinging",
+      "radius": 1.5,
+      "center": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "segments": 8
+    },
+    "invariance": true,
+    "installed_bump_to_rounding_binding": null
+  },
+  "two_directions": [
+    {
+      "ordered_receiver": {
+        "A": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "B": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ]
+      },
+      "receiver_center": {
+        "A": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "B": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      },
+      "source_pathway_and_bearinging_stay_with_origin": true,
+      "origin_bearinging": 50.98675990920441,
+      "retained_road": {
+        "developed": 3.592112571238583,
+        "interval": [
+          0,
+          0.44901407140482286
+        ]
+      },
+      "both_holding_rooms_distinct": true,
+      "center_local_coordinate": [
+        0.5,
+        0.5
+      ],
+      "six_from_center": {
+        "v": 1.6908294215057764,
+        "distance": 1.7044639892619444,
+        "u": 0.21515891350623598
+      },
+      "recipient_retained_here_to_prepared_center_a": [
+        1.3374253673305265,
+        0.0,
+        1.0942571187249763
+      ],
+      "reciprocal_six": {
+        "A": {
+          "scope": "Regarding",
+          "segment": [
+            3,
+            4
+          ],
+          "chart": "A",
+          "hit": {
+            "signed": 0.03867421340919808,
+            "parameter": 0.6253058472707143,
+            "point": [
+              5.454739555438921,
+              3.3208294215057763,
+              -1.1665767273681533
+            ],
+            "uv": [
+              0.553789728376559,
+              0.9227073553764441
+            ],
+            "inside": true
+          },
+          "directed_rail": [
+            [
+              5.425006792168061,
+              3.293929869042751,
+              -1.1909035336806755
+            ],
+            [
+              5.472555944955669,
+              3.336948101769079,
+              -1.1519996813999045
+            ]
+          ],
+          "height": 3.3208294215057763,
+          "radial_clearance": 1.3600166943788934,
+          "law": "SIX · local computational Resolutioning",
+          "inverse_residual": 0.0,
+          "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+          "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+          "oncoming_receiver_normal": [
+            -0.9792321779544475,
+            -0.0,
+            0.2027420569556045
+          ],
+          "ordered_receiver_normal": [
+            0.9792321779544475,
+            0.0,
+            -0.2027420569556045
+          ],
+          "return_a": {
+            "signed": -0.03867421340919808,
+            "parameter": 0.3746941527292858,
+            "point": [
+              5.454739555438921,
+              3.3208294215057763,
+              -1.1665767273681533
+            ],
+            "uv": [
+              0.553789728376559,
+              0.9227073553764441
+            ],
+            "inside": true
+          }
+        },
+        "B": {
+          "scope": "Regarding",
+          "segment": [
+            3,
+            4
+          ],
+          "chart": "B",
+          "hit": {
+            "signed": -0.03867421340919812,
+            "parameter": 0.3746941527292854,
+            "point": [
+              8.454739555438922,
+              3.8534232726318463,
+              -2.9208294215057764
+            ],
+            "uv": [
+              0.5537897283765589,
+              0.9227073553764441
+            ],
+            "inside": true
+          },
+          "directed_rail": [
+            [
+              8.472555944955669,
+              3.868000318600095,
+              -2.936948101769079
+            ],
+            [
+              8.42500679216806,
+              3.8290964663193243,
+              -2.893929869042751
+            ]
+          ],
+          "height": 3.3208294215057763,
+          "radial_clearance": 1.3600166943788927,
+          "law": "SIX · local computational Resolutioning",
+          "inverse_residual": 8.881784197001252e-16,
+          "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+          "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+          "oncoming_receiver_normal": [
+            0.9792321779544475,
+            -0.2027420569556045,
+            0.0
+          ],
+          "ordered_receiver_normal": [
+            0.9792321779544475,
+            -0.2027420569556045,
+            0.0
+          ],
+          "return_a": {
+            "signed": 0.03867421340919812,
+            "parameter": 0.6253058472707135,
+            "point": [
+              5.454739555438921,
+              3.3208294215057763,
+              -1.1665767273681533
+            ],
+            "uv": [
+              0.553789728376559,
+              0.9227073553764441
+            ],
+            "inside": true
+          }
+        }
+      },
+      "mounted_receiver": null
+    },
+    {
+      "ordered_receiver": {
+        "A": [
+          [
+            5.91025129790698,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364036,
+            -0.3700000000000001,
+            -2.9130133360913946
+          ],
+          [
+            5.086471334364036,
+            3.63,
+            -2.9130133360913946
+          ],
+          [
+            5.91025129790698,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "B": [
+          [
+            8.91025129790698,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364036,
+            2.106986663908605,
+            0.77
+          ],
+          [
+            8.086471334364036,
+            2.106986663908605,
+            -3.23
+          ],
+          [
+            8.91025129790698,
+            6.021240944313135,
+            -3.23
+          ]
+        ]
+      },
+      "receiver_center": {
+        "A": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891296
+        ],
+        "B": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      },
+      "source_pathway_and_bearinging_stay_with_origin": true,
+      "origin_bearinging": 51.174230366952585,
+      "retained_road": {
+        "developed": 3.592112571238583,
+        "interval": [
+          0,
+          0.44901407140482286
+        ]
+      },
+      "both_holding_rooms_distinct": true,
+      "center_local_coordinate": [
+        0.5,
+        0.5
+      ],
+      "six_from_center": {
+        "v": 1.6900431732508294,
+        "distance": 1.703794585323476,
+        "u": 0.21603254737622704
+      },
+      "recipient_retained_here_to_prepared_center_a": [
+        1.3374253673305265,
+        0.0,
+        1.094257118724976
+      ],
+      "reciprocal_six": {
+        "A": {
+          "scope": "Regarding",
+          "segment": [
+            3,
+            4
+          ],
+          "chart": "A",
+          "hit": {
+            "signed": 0.038517815203742915,
+            "parameter": 0.6070287539287149,
+            "point": [
+              5.453870495135089,
+              3.3200431732508293,
+              -1.1672877767076524
+            ],
+            "uv": [
+              0.5540081368440568,
+              0.9225107933127074
+            ],
+            "inside": true
+          },
+          "directed_rail": [
+            [
+              5.425006792168061,
+              3.293929869042751,
+              -1.1909035336806755
+            ],
+            [
+              5.472555944955669,
+              3.336948101769079,
+              -1.1519996813999045
+            ]
+          ],
+          "height": 3.3200431732508293,
+          "radial_clearance": 1.361100737811475,
+          "law": "SIX · local computational Resolutioning",
+          "inverse_residual": 0.0,
+          "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+          "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+          "oncoming_receiver_normal": [
+            -0.9785635701011327,
+            -0.0,
+            0.20594499088573587
+          ],
+          "ordered_receiver_normal": [
+            0.9785635701011327,
+            0.0,
+            -0.20594499088573587
+          ],
+          "return_a": {
+            "signed": -0.038517815203742915,
+            "parameter": 0.3929712460712852,
+            "point": [
+              5.453870495135089,
+              3.3200431732508293,
+              -1.1672877767076524
+            ],
+            "uv": [
+              0.5540081368440568,
+              0.9225107933127074
+            ],
+            "inside": true
+          }
+        },
+        "B": {
+          "scope": "Regarding",
+          "segment": [
+            3,
+            4
+          ],
+          "chart": "B",
+          "hit": {
+            "signed": -0.038517815203742964,
+            "parameter": 0.39297124607128475,
+            "point": [
+              8.453870495135089,
+              3.852712223292347,
+              -2.9200431732508294
+            ],
+            "uv": [
+              0.5540081368440568,
+              0.9225107933127074
+            ],
+            "inside": true
+          },
+          "directed_rail": [
+            [
+              8.472555944955669,
+              3.868000318600095,
+              -2.936948101769079
+            ],
+            [
+              8.42500679216806,
+              3.8290964663193243,
+              -2.893929869042751
+            ]
+          ],
+          "height": 3.3200431732508293,
+          "radial_clearance": 1.361100737811475,
+          "law": "SIX · local computational Resolutioning",
+          "inverse_residual": 2.220446049250313e-16,
+          "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+          "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+          "oncoming_receiver_normal": [
+            0.9785635701011327,
+            -0.20594499088573587,
+            0.0
+          ],
+          "ordered_receiver_normal": [
+            0.9785635701011327,
+            -0.20594499088573587,
+            0.0
+          ],
+          "return_a": {
+            "signed": 0.038517815203742964,
+            "parameter": 0.6070287539287141,
+            "point": [
+              5.453870495135089,
+              3.3200431732508293,
+              -1.1672877767076522
+            ],
+            "uv": [
+              0.5540081368440567,
+              0.9225107933127074
+            ],
+            "inside": true
+          }
+        }
+      },
+      "mounted_receiver": null
+    }
+  ],
+  "retained_here": [
+    {
+      "file": {
+        "id": "garden-notes"
+      },
+      "turn": 1,
+      "road": {
+        "developed": 3.592112571238583,
+        "interval": [
+          0,
+          0.44901407140482286
+        ]
+      },
+      "predecessor": 0,
+      "folder": {
+        "id": "personal",
+        "label": "My personal Folder"
+      },
+      "bearinging": 50.98675990920441,
+      "here_a": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "here_b": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "here_source": "rooming:pretend/01/pocketing/01",
+      "current_pin_matches_receipt": true,
+      "current_holding": "personal"
+    },
+    {
+      "file": {
+        "id": "garden-log"
+      },
+      "turn": 1,
+      "road": {
+        "developed": 3.592112571238583,
+        "interval": [
+          0,
+          0.44901407140482286
+        ]
+      },
+      "predecessor": 0,
+      "folder": {
+        "id": "personal",
+        "label": "My personal Folder"
+      },
+      "bearinging": 51.174230366952585,
+      "here_a": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "here_b": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "here_source": "rooming:pretend/01/pocketing/01",
+      "current_pin_matches_receipt": true,
+      "current_holding": "personal"
+    }
+  ],
+  "same_native_world_here_positions": true,
+  "same_native_world_six_contact": false,
+  "independent_same_occurrence_u13_join": null,
+  "connected_signed_pathway": {
+    "matched_receipt_both_directions": true,
+    "results": [
+      {
+        "direction_chart_course": [
+          "A",
+          "B",
+          "A"
+        ],
+        "exact_reload": true,
+        "forward": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "panel_chart_course": [
+          "A",
+          "B",
+          "A"
+        ],
+        "reverse": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "sequence": 9,
+        "side": "a",
+        "stable_view_on_direction": true,
+        "touch": false,
+        "turn": 1,
+        "viewport": [
+          1280,
+          920
+        ]
+      },
+      {
+        "direction_chart_course": [
+          "A",
+          "B",
+          "A"
+        ],
+        "exact_reload": true,
+        "forward": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "panel_chart_course": [
+          "A",
+          "B",
+          "A"
+        ],
+        "reverse": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "sequence": 9,
+        "side": "b",
+        "stable_view_on_direction": true,
+        "touch": true,
+        "turn": 1,
+        "viewport": [
+          390,
+          844
+        ]
+      }
+    ],
+    "exact_owner_rows": true,
+    "cards_and_debit_retained": true,
+    "contact_separation": 0.0013707820006498865
+  },
+  "separate_harbor_witness": {
+    "cases": [
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "here": [
+          {
+            "point_a": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point_b": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "point_a": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point_b": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exact_here_during_hailing": true,
+        "receiving_bearing": {
+          "normal": [
+            0.9792321779544473,
+            -0.20274205695560443,
+            0.0
+          ],
+          "source": "directed optical election",
+          "degrees": 50.98675990920441
+        },
+        "receiving_center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "finite_stop": {
+          "depth": 0.836538461538463,
+          "distance": 1.163461538461537,
+          "side": "before"
+        },
+        "retained_harbor_squares": [
+          [
+            [
+              4.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -4.699999999999999
+            ],
+            [
+              4.0,
+              4.02,
+              -4.699999999999999
+            ]
+          ],
+          [
+            [
+              4.0,
+              4.02,
+              3.3000000000000007
+            ],
+            [
+              8.0,
+              4.02,
+              3.3000000000000007
+            ],
+            [
+              8.0,
+              4.02,
+              -0.7
+            ],
+            [
+              4.0,
+              4.02,
+              -0.7
+            ]
+          ]
+        ],
+        "reseating_office": "RE-SEATING FOR Standing",
+        "bell": {
+          "cause": "Signed Hailing, then the appointed Slumbering Lanterning Bugs, then the eligible Bell occasion.",
+          "title": "THE OBSERVATIONING CLASS BELL IS IN SESSIONING",
+          "source": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#observationing-harbor",
+          "refusal": "A signed Hailing and eligible Bell occasion with the appointed receiver are required.",
+          "qualified_session": null
+        },
+        "direct_opening": {
+          "route": [
+            "NINTH",
+            "SEVENTH",
+            "FIFTH",
+            "TWO"
+          ],
+          "new_occupancy": 0,
+          "accepted_interval": null,
+          "material_receipt": null,
+          "stations": [
+            {
+              "office": "medium_bump",
+              "road_contact": {
+                "developed": 0.0,
+                "disposition": "road_start"
+              }
+            },
+            {
+              "office": "little_bump",
+              "road_contact": {
+                "developed": 3.592112571238583,
+                "disposition": "road_end"
+              }
+            },
+            {
+              "office": "tail",
+              "road_contact": null
+            }
+          ],
+          "calibration": {
+            "source": "d940eebb3b6dd4cda2a17a130f176929230a1f64 · Bill’s calibrated station succession",
+            "stations": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "boundaries": [
+              0.5,
+              2,
+              2.5
+            ],
+            "offices": [
+              "LARGE CURVE · XT TOWARD XT",
+              "BUMP · XT TOWARD YT / reciprocal YT TOWARD XT",
+              "LITTLE BUMP · YT TOWARD YT TOWARD HERE"
+            ]
+          }
+        },
+        "common_forward_point": null
+      },
+      {
+        "turns": [
+          1,
+          1
+        ],
+        "here": [
+          {
+            "point_a": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point_b": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "point_a": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point_b": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exact_here_during_hailing": true,
+        "receiving_bearing": {
+          "normal": [
+            0.9785635701011324,
+            -0.2059449908857358,
+            0.0
+          ],
+          "source": "directed optical election",
+          "degrees": 51.174230366952585
+        },
+        "receiving_center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "finite_stop": {
+          "depth": 0.8381789336856524,
+          "distance": 1.1618210663143476,
+          "side": "before"
+        },
+        "retained_harbor_squares": [
+          [
+            [
+              4.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -4.699999999999999
+            ],
+            [
+              4.0,
+              4.02,
+              -4.699999999999999
+            ]
+          ],
+          [
+            [
+              4.0,
+              4.02,
+              3.3000000000000007
+            ],
+            [
+              8.0,
+              4.02,
+              3.3000000000000007
+            ],
+            [
+              8.0,
+              4.02,
+              -0.7
+            ],
+            [
+              4.0,
+              4.02,
+              -0.7
+            ]
+          ]
+        ],
+        "reseating_office": "RE-SEATING FOR Standing",
+        "bell": {
+          "cause": "Signed Hailing, then the appointed Slumbering Lanterning Bugs, then the eligible Bell occasion.",
+          "title": "THE OBSERVATIONING CLASS BELL IS IN SESSIONING",
+          "source": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#observationing-harbor",
+          "refusal": "A signed Hailing and eligible Bell occasion with the appointed receiver are required.",
+          "qualified_session": null
+        },
+        "direct_opening": null,
+        "common_forward_point": null
+      },
+      {
+        "turns": [
+          1,
+          1
+        ],
+        "here": [
+          {
+            "point_a": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point_b": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "point_a": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point_b": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exact_here_during_hailing": true,
+        "receiving_bearing": {
+          "normal": [
+            0.9785635701011324,
+            -0.2059449908857358,
+            0.0
+          ],
+          "source": "directed optical election",
+          "degrees": 51.174230366952585
+        },
+        "receiving_center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "finite_stop": {
+          "depth": 0.8381789336856524,
+          "distance": 1.1618210663143476,
+          "side": "before"
+        },
+        "retained_harbor_squares": [
+          [
+            [
+              4.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -4.699999999999999
+            ],
+            [
+              4.0,
+              4.02,
+              -4.699999999999999
+            ]
+          ],
+          [
+            [
+              4.0,
+              4.02,
+              3.3000000000000007
+            ],
+            [
+              8.0,
+              4.02,
+              3.3000000000000007
+            ],
+            [
+              8.0,
+              4.02,
+              -0.7
+            ],
+            [
+              4.0,
+              4.02,
+              -0.7
+            ]
+          ]
+        ],
+        "reseating_office": "RE-SEATING FOR Standing",
+        "bell": {
+          "cause": "Signed Hailing, then the appointed Slumbering Lanterning Bugs, then the eligible Bell occasion.",
+          "title": "THE OBSERVATIONING CLASS BELL IS IN SESSIONING",
+          "source": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#observationing-harbor",
+          "refusal": "A signed Hailing and eligible Bell occasion with the appointed receiver are required.",
+          "qualified_session": null
+        },
+        "direct_opening": null,
+        "common_forward_point": null
+      },
+      {
+        "turns": [
+          1,
+          2
+        ],
+        "here": [
+          {
+            "point_a": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point_b": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "point_a": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point_b": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exact_here_during_hailing": true,
+        "receiving_bearing": {
+          "normal": [
+            0.9785635701011324,
+            -0.2059449908857358,
+            0.0
+          ],
+          "source": "directed optical election",
+          "degrees": 51.174230366952585
+        },
+        "receiving_center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "finite_stop": {
+          "depth": 0.8381789336856524,
+          "distance": 1.1618210663143476,
+          "side": "before"
+        },
+        "retained_harbor_squares": [
+          [
+            [
+              4.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -4.699999999999999
+            ],
+            [
+              4.0,
+              4.02,
+              -4.699999999999999
+            ]
+          ],
+          [
+            [
+              4.0,
+              4.02,
+              3.3000000000000007
+            ],
+            [
+              8.0,
+              4.02,
+              3.3000000000000007
+            ],
+            [
+              8.0,
+              4.02,
+              -0.7
+            ],
+            [
+              4.0,
+              4.02,
+              -0.7
+            ]
+          ]
+        ],
+        "reseating_office": null,
+        "bell": {
+          "cause": "Signed Hailing, then the appointed Slumbering Lanterning Bugs, then the eligible Bell occasion.",
+          "title": "THE OBSERVATIONING CLASS BELL IS IN SESSIONING",
+          "source": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#observationing-harbor",
+          "refusal": "A signed Hailing and eligible Bell occasion with the appointed receiver are required.",
+          "qualified_session": null
+        },
+        "direct_opening": null,
+        "common_forward_point": null
+      }
+    ],
+    "turns": [
+      {
+        "point_a": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "point_b": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "own_groundward_source": "rooming:pretend/01/pocketing/01"
+      },
+      {
+        "point_a": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "point_b": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "own_groundward_source": "rooming:pretend/01/pocketing/01"
+      },
+      {
+        "point_a": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "point_b": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "own_groundward_source": "rooming:pretend/01/pocketing/01"
+      }
+    ],
+    "exact_retained_here_through_turns": true,
+    "exact_origin_xt": true,
+    "second_pin_is_first_tail": true,
+    "receipt_pairs": [
+      {
+        "turn": 1,
+        "balance": 1,
+        "pin": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "head": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      {
+        "turn": 2,
+        "balance": 0,
+        "pin": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "head": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      }
+    ],
+    "connected": {
+      "turn": 2,
+      "sequence": 17,
+      "equal": true
+    }
+  },
+  "counts": {
+    "registered_cards": 20,
+    "relevant_cage_candidates": 14,
+    "unique_local_law": 2,
+    "unique_finite_regarding": 2,
+    "approaching": 2,
+    "outgoing": 2,
+    "mounted": 0,
+    "qualified_u13_six_succession": 0,
+    "continuing_conjoint_bar_consumer": 0
+  }
+}
