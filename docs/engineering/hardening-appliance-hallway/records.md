@@ -1880,6 +1880,10 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Successor handoff](bill-xxii-janusite-atlas/cr174-xxv/standing-down.md) · XXV-79 sealed · Gobbs two-purchase replay open.
 
+## Bill Green the Twenty-Fifth FROM HERE · CR-174 successor Receiving
+
+[Receiving Return](bill-xxii-janusite-atlas/cr174-xxv/successor-receiving.md) · Closure TOWARD HERE · documentary entry and [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr174-successor-receiving/return.json). Independent review of Gobbs's same-owner pair remains open. AT REST YELLOW.
+
 ## XXVI · CR-174 · Standing-Down
 
 [Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr174.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr174-standing-down/return.json)
