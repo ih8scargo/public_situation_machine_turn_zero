@@ -1189,3 +1189,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ## Gobbs · CR-179 · Finite Gauge receiving face
 
 [Receiving](gobbs-groundward-standing/cr179-gauge-receiver/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr179-gauge-receiver/entry.json). Continue from the exact filed /02 Road through the finite and reciprocal Gauge read in scope of the same TURN.
+
+[Worked Return](gobbs-groundward-standing/cr179-gauge-receiver/return.md) · [Signed evidence](gobbs-groundward-standing/cr179-gauge-receiver/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr179-gauge-receiver/return.json). Recovered the reciprocal finite R35/A04 Seat-back inspection faces. Both faces miss on the same filed /02 Road, the +0.756992307 EX-TENT signed Gauge-line miss carries, and the complete TURN 1 Standing matches after readback.
