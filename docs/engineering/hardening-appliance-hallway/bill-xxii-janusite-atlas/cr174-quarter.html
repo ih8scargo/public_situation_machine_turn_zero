@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ONE YT · Quarter seam</title>
+<style>
+body{margin:0;background:#fbf7ec;color:#173544;font:17px/1.5 system-ui}main{max-width:960px;margin:auto;padding:24px}h1{font:normal 36px Georgia;margin:6px 0}small,b{letter-spacing:1px}svg{width:100%;display:block;font:16px system-ui;fill:#173544}button{font:inherit;background:#fffdf7;color:inherit;border:1px solid #a09c88;border-radius:6px;padding:5px 12px;cursor:pointer}input{accent-color:#00776c;width:100%;margin:18px 0}output{float:right;font-weight:bold;color:#00776c}a{color:#00685c}p{max-width:80ch}hr{border:0;border-top:1px solid #c9c3ad}
+</style><main><small>XXVI　/　FROM HERE　　•　　CR-174</small><h1>Hold the purchase. Follow ONE YT up.</h1>
+<svg viewBox="0 0 960 380" role="img" aria-label="Groundward right angle and independent quarter seam comparison">
+<defs><marker id="teal" orient="auto" refX="5" refY="3" markerWidth="6" markerHeight="6"><path d="M0 0L6 3 0 6Z" fill="#00776c"/></marker><marker id="rust" orient="auto" refX="5" refY="3" markerWidth="6" markerHeight="6"><path d="M0 0L6 3 0 6Z" fill="#ac4727"/></marker></defs>
+<path d="M405 20V360" stroke="#ccc4b3"/>
+<text x="8" y="35" font-weight="bold">01　GROUNDWARD　/　side</text>
+<text x="430" y="35" font-weight="bold">02　QUARTER SEAM　/　oblique</text>
+<path d="M30 276H357" stroke="#b4ad98" stroke-width="2"/>
+<path d="M289 276H106" stroke="#ac4727" stroke-width="6" marker-end="url(#rust)"/>
+<path d="M100 276V93" stroke="#00776c" stroke-width="6" marker-end="url(#teal)"/>
+<path d="M100 250H126V276" fill="none" stroke="#173544" stroke-width="2"/>
+<circle cx="100" cy="276" r="7" fill="#173544"/>
+<text x="82" y="72">Seat ONE</text><text x="119" y="163" style="fill:#00776c">UP ONE</text><text x="151" y="256" style="fill:#ac4727">XT toward G</text>
+<text x="67" y="308">G · fixed</text><text x="246" y="308">World ZERO</text>
+<text x="8" y="352">One out in reverse, one up from G.</text>
+<path d="M690 110L525 170A165 200 0 0 0 690 310Z" fill="#e9e5d6" opacity=".5" id="sector"/>
+<path d="M525 170L690 110V310" stroke="#9b9582" stroke-dasharray="5 5" fill="none"/>
+<path id="square" fill="#82c8bb" fill-opacity=".23" stroke="#599e91"/>
+<path d="M582 80L798 140" stroke="#ac4727" stroke-width="7" stroke-linecap="round"/>
+<path id="line" stroke="#00776c" stroke-width="6" marker-end="url(#teal)"/>
+<circle id="toe" r="6" fill="#00776c"/><circle cx="690" cy="110" r="6" fill="#173544"/>
+<text x="686" y="89">W</text><text x="805" y="146">fixed seam</text><text x="460" y="180">HERE</text><text x="705" y="316">Monitor</text>
+<text x="430" y="352">Green arrow reads from the free edge toward W.</text>
+</svg>
+<hr><output id="value"></output><label for="angle">Down from HERE</label><input type="range" min="0" max="90" value="90" step=".1" id="angle">
+<button onclick="set(0)">0° · HERE</button> <button onclick="set(45)">45°</button> <button onclick="set(90)">90° · Monitor</button>
+<p id="read"></p><p>XT stays fixed in this local seam comparison. Its physical connection to G remains open. The arrow reads the same YT back toward W. The slider only changes the drawing. Head first, then its own Tail at the next opportunity.</p>
+<hr><small>AT REST YELLOW　/　NO TURN OR STRING ISSUE</small>
+<p><a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab8f1a097b6544b13ed2faca2a7c32c7b1ef0601/docs/machine-instructionings/xt-yt-xt-inscription.txt">Original Inscription</a> · <a href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5f6e8c1a9294ccef4ade385c0334f0f2c50c5951/docs/architecture/inspectioning/one-working-machine/round-one/cr174-yt.md">Signed A30</a></p>
+<script>
+const el=id=>document.getElementById(id);
+function point(t){let a=t*Math.PI/180;return [690-165*Math.cos(a),110+60*Math.cos(a)+200*Math.sin(a)]}
+el('sector').setAttribute('d','M690 110'+Array.from({length:91},(_,i)=>'L'+point(i)).join('')+'Z')
+function set(t){el('angle').value=t;el('value').textContent=t+'°';let [x,y]=point(t),a=t*Math.PI/180;
+el('square').setAttribute('d','M582 80L798 140L'+(x+108)+' '+(y+30)+'L'+(x-108)+' '+(y-30)+'Z')
+el('toe').setAttribute('cx',x);el('toe').setAttribute('cy',y)
+el('line').setAttribute('d','M'+x+' '+y+'L'+(690+.055*(x-690))+' '+(110+.055*(y-110)))
+el('read').textContent='Toward W along ONE YT  ·  '+(4*Math.cos(a)).toFixed(3)+' forward (+Z)  ·  '+(4*Math.sin(a)).toFixed(3)+' up (+Y)  ·  4 EX-TENTS total. The angle to the fixed seam stays 90°.'}
+el('angle').oninput=e=>set(+e.target.value);set(90)
+</script></main>
