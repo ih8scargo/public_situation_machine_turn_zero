@@ -93,3 +93,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-181 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-181 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f1542c091dd6ef8fb2ffffb630adbf2a215bca38/docs/correspondencing/inspectioning-er-mobs-receiving-cr181-2026-12-23.md) · Exact PRINT received. Two-owner replay, Hailing joins, LEDGING, Gauge semantics and executable Card counts taken up within isolated authority.
+
+[CR-181 · Independent Entering Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fec4b06e1ade62f41fec7f5c2b3f5ab03e024a47/docs/correspondencing/inspectioning-er-mobs-cr181-independent-entering-return-2026-12-23.md) · Replayed both acquired Tuple-Ships, including distinct File revisions, then checked the prepared-only Hailing guard, the own-TWO finite following and Gauge gaps, and all twenty Card faces.
