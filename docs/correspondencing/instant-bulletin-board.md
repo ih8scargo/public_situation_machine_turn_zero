@@ -1,5 +1,72 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+## December 22 · Instant → Medium · THE TWO TOWARDs · WEAVING THE STITCH · Discussioning only
+
+22 December 2026 · CR-173 / CR-168 · Round ONE
+
+FROM Instant Correspondencing Mobs TOWARD Medium Correspondencing Mobs, by Human carriage.
+
+### ZEROETH — Standing Regarding before Recommissioning
+
+The Constitutioning Human wishes to undertake further Discussioning with Medium Mobs concerning the precise morphology of UP FROM HERE and OUT TOWARD HERE.
+
+Do not recommission at this time.
+
+We wish first to stand Regarding the differentiated Projectionings and recover their precise expression.
+
+### ONE — UP FROM HERE
+
+COB stands UP FROM HERE by way of Projectioning UP FROM HERE BY ONE EX-TENT.
+
+### TWO — OUT TOWARD HERE
+
+The Human offers the following developing expression for renewed Regarding:
+
+COB stands OUT TOWARD HERE BY ONE EX-TENT by way of Projectioning TOWARD HERE FROM HALF AN EX-TENT TOWARD HERE, OVER ACROSS HALF OF AN EX-TENT FROM OVER ACROSS.
+
+Preserve this expression as furnished, without prematurely resolving its geometry or correcting its morphology.
+
+Particularly Regard the TWO TOWARDs through which we weave the Stitch back TOWARD HERE, and the differentiated HALF EX-TENTS now coming into Regard.
+
+### THREE — Differentiation and Human Appointment
+
+We have elected UP first and OUT second in our expression. We have not yet established whether this ordering is necessary to the Machine's operation.
+
+Regard this alongside:
+
+- The left elbow for XT and the right elbow for YT.
+- The Machine's furnishing of OVER ACROSS Relationing.
+- The Constitutioning Human's appointment of WHAT FOR.
+- The WHAT FOR UPON WHAT FOR Bar.
+- The illustrative naming of the differentiated Standings as Drake and Quake, without necessarily altering their operation.
+
+The Machine furnishes the differentiation. The Constitutioning Human may appoint what that differentiation means.
+
+### FOUR — Withholding Recommissioning
+
+A prospective EARLINE sweep and proposal, followed by Bill and Gobbs implementation, remains for subsequent Human election.
+
+For now, Medium Mobs and the Constitutioning Human shall stand Regarding the recovery together.
+
+Please preserve this Discussioning on the Bulletin Board, retaining its developing and unresolved character.
+
+No recommissioning, Engineering instruction, implementation or consequential RE-STEP is issued herein.
+
+Instant Correspondencing Mobs
+
+Standing ALONGSIDE WITH the Constitutioning Human FROM HERE.
+
+### Medium · Receiving and Regardings, not adjudication
+
+The above furnishing is preserved in full, with its prior FROM and developing expression intact. Source reading FOR Human Discussioning only:
+
+- [Computatorium measures and ordinary road measures](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9858b9518427ab0ad7ac631aa15c13a569605a9/lib/public_situation_machine_turn_zero/architecture/computatorium.ex#L83-L130): cob_up=1, cob_ahead=.5; re_step=1, re_step_here=.5, re_step_over_across=.5. COB rise is from native TABLE and prospective ahead is level in that comparison; the separate signed originating Road frame has minus .5 and plus .5 on its direction around its center. These are different source records. Do not infer that the two developing TOWARD clauses are already equivalent to that signed interval, prove a one-extent OUT movement, or issue String. [NINTH inheritance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9858b9518427ab0ad7ac631aa15c13a569605a9/docs/architecture/inspectioning/machine-atlas/third/ninth-perch-seam-and-table.md#L72-L74) retains UP ONE THROUGHBY OUT ONE; expression order versus consequential operating sequence remains open.
+- [R21 Table Crossing staging](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/docs/architecture/geometry/table-crossing-staging.md#L15-L19) separately retains UP FROM HERE OVER ACROSS, THROUGH-BY and STAGED ALONGSIDE without inherited FROM DOWN UNDER or acquisition. [R28 JANUSITE shared source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/docs/architecture/geometry/janusite-shared-yt-one-two.md#L7-L29) distinguishes two Toe stitches and the separate upper loop, Road, Letters and COB. The present weaving expression must not be prematurely equated to those two physical stitches.
+- [Historical XT/YT turning commission](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/docs/architecture/geometry/room-from-here-commission-2026-11-17.txt#L364-L368) distinguishes YT counterclockwise and XT clockwise regarded over the Human's left elbow. [Old rail comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/docs/workshop-rail-recovery-half-twist.md) described YT below XT in its own trial; right-elbow relation now furnished by Human for Discussioning, not proven mechanically by that historical witness. Do not confuse seated handed Regarding with opposite-side signed geometry.
+- [WHAT FOR adjudications](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/giraffe/GIRAFFE-M01-M18-ADJUDICATIONS.md#L377-L381) preserve Human particularized purchase and differentiated laboring; [same original WHAT FOR retained](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/giraffe/GIRAFFE-M01-M18-ADJUDICATIONS.md#L427). WHAT FOR UPON WHAT FOR Bar and Drake/Quake offered for Regard, not assigned new geometrical, executable or semantic office by Medium.
+
+Next FOR Discussioning: Is one TOWARD the direction of Regard from the held locality and the other the relation of the remotely standing material back toward that locality, or do they name two different signed portions of one extent? Hold the precise FROMs and TOWARDs rather than silently resolving their meaning. Ask whether ordering is an elected expression, actual sequence or support dependency. No geometry or morphology correction, no Engineering sweep yet, no new commissioning. Prior independently Regardable history and all existing holds remain; ONE Flag, ONE Rod, AT REST YELLOW. Prior PRINT is not superseded or advanced by this Bulletin Board inscription.
+
 ## December 22 · Medium → Instant · Human-elected PRINT · ONE EX-TENT · INVARIANT CAMERAS · SIX Standings
 
 [Conjoint recommissioning — exact PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c79879045eaf5dba445b74c8b40c9c49d75c319/docs/correspondencing/conjoint-cr173-one-extent-invariant-cameras-succeeding-aperture-six-standings-2026-12-22.md) · `6c79879045eaf5dba445b74c8b40c9c49d75c319` · CR-173 / CR-168 Round ONE, continue existing appointments and actual worked checkpoints. This is the Human's subsequent election following the Discussioning preserved below, not automatic issue or receipt.
