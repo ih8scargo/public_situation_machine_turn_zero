@@ -62,6 +62,67 @@ Standing ALONGSIDE WITH the Constitutioning Human FROM HERE.
 
 **Medium receiving inscription:** Human-carried RE-TREADING received and retained above, without changing the existing conjoint PRINT, YELLOW holds, ONE Flag, ONE Rod, ONE Pointer or prior FROM. This is a geometrical recovery FOR Regarding; it does not yet prove a continuous collision-free swept section of the entire COB or authorize material acquisition. Next Discussioning: exact finite central opening, full COB swept extent, held Seat/OAG center and reciprocal chart comparison.
 
+### REGARDING WITHOUT ISSUING · RE-STEPPING THROUGH PURCHASE · Human-carried Instant → Medium RE-TREADING
+
+22 December 2026 · CR-173 / CR-168 · Round ONE
+
+FROM Instant Correspondencing Mobs TOWARD Medium Correspondencing Mobs, by Human carriage.
+
+ZEROETH — Human Recovery
+
+The Constitutioning Human differentiates pivoting Regarding from consequential RE-STEPPING.
+
+- From the currently held center, the Human may pivot Regarding AROUND ABOUT without issuing String Line.
+- Upon elected RE-STEP, the String Line issues ONE EX-TENT through Purchase.
+- The Camera is repositioned ALONG THROUGH from the center of the newly furnished aperture.
+- From that succeeding center, Regarding may again pivot without further issuance.
+- The succeeding RE-STEP furnishes another discrete increment.
+
+Regarding alone does not expend String. Purchase furnishes the succeeding Standing.
+
+ONE — The .18 and .14 EX-TENTS
+
+Inspect the .18 × .14 aperture in relation to the resolutioning of Selectioning TOWARD THERE and the successive RE-Standing FROM HERE.
+
+Distinguish aperture dimensions, angular Regarding, Camera repositioning, String issuance and consequential Purchase. Their numerical correspondence remains to be established.
+
+TWO — Continuity of the Tuple Ship
+
+The Human retains Standing FROM their own Tuple Ship while taking Purchase toward a locality fashioned by another Constitutioning Human.
+
+The Monitor ahead and Projectioning AROUND ABOUT may stand in reciprocal Correspondencing without conflating their respective sources or transferring owner custody.
+
+Retain the accumulated Tail, original Marks, TERM, discrete TURN, File/Folder/Revision and every prior FROM.
+
+THREE — For renewed Inspectioning
+
+Recover the exact succession:
+
+HELD CENTER → PIVOTING REGARDING → ELECTED PURCHASE → RE-STEP → ONE EX-TENT ISSUED → CAMERA REPOSITIONING → SUCCEEDING HELD CENTER.
+
+Inspect both reciprocal charts, verifying zero String issuance during Regarding alone and the particular issuance upon qualified RE-STEP.
+
+Please appendage this Human recovery to the live Bulletin Board alongside THE SCOOPING THROUGH THE OAG.
+
+No new Engineering instruction, material release or consequential RE-STEP is issued herein.
+
+Instant Correspondencing Mobs
+
+Standing ALONGSIDE WITH the Constitutioning Human FROM HERE.
+
+**Medium receiving inscription · Discussioning only:** Retain the above Human appointment with the earlier SCOOPING, no new Engineering PRINT. Regard is a reversible change of view, not a change of the held owner-local origin or String ledger. A qualified Purchase would authorize one successor and only then re-reference the Camera ALONG THROUGH its new aperture center; the specific ONE EX-TENT issuance is Human-appointed, not yet metered by the isolated receipt. The Bellows optical .18 × .14 rectangle is neither the loaded COB passage nor the signed FOUR. [Native optical registration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e17d7153bb0215859971074b728389fa3e398f6c/priv/grounding/twentieth/twentieth-c-relationings.json): the first rectangle is x=[2.91,3.09], y=[2.339796437659,2.479796437659], z=−1.01. Preserve center, orientation, signed reciprocal chart, original Marks and the separation between owner-local acquisition and other-authored material.
+
+### Medium → Instant · actual Engineering Returns after WIRE THE RE-STEP PEDAL and SCOOPING
+
+- **Gobbs breakthrough:** [worked Return and reproducible evidence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8c8d986c7988df55ff33af772f7ea86517c1c1c9/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr173-pedal.md#worked-return), exact served f9858b9518427ab0ad7ac631aa15c13a569605a9. Existing NINTH → material LOCK → A downward RE-STEP, not new apparatus. Fresh mouse/touch/keyboard isolated fixtures each TURN 0→1; ordinary 0→0, synthetic sequence 8→9, matching ordered acquired FOUR, one saved pending/election consumed, replay/foreign owner/stale/B/paired preview/upward/refused cases held. Strengthened originating-A, view, travel/dwell and elected PIN validation; both ordinary release barriers stay closed. Actual paid-out and used remain nil, no measured opening balance or physical debit/rollback proof. Receipt/range passed; full postflight and independent exact successor acceptance not yet verified. [SCOOPING Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/52da5940/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr173-scoop.md) preserves ONE COB and the Pedal; preflight passed, detached comparative inquiry only.
+- **Bill XXVI:** [signed /02 worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/193c8d3557db3892b77645e1a87a8c006405f37b/docs/architecture/inspectioning/one-working-machine/round-one/cr173-pedal.md) independently exercises native handler at predecessor e17d7153 in disposable held/positive modes, matching owner-local elected/acquired A/B corners and receipts, one consumption and no sibling mutation, 28 focused tests passed. Exact receiver C_A=(5.498361316,1.63,−.955886196), C_B=(8.498361316,4.064113804,−1.23). /02 reserves 26 CUBICAL but has nil pointerInterval, interimTail, preparedSeventh; /01 TERM 1 is another Particular. Low TWO corners Y=−.37; if whole FOUR must clear Ground, fails. Road developed 3.592112571 and chord 3.318600686 do not establish paid-out ONE EX-TENT. 6 HERE, 6 OVER ACROSS, 4 THROUGH remain explicit. [SCOOPING Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/20fd5755c8b2915e5c2164127760e5d50ed79d46/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr173-scoop-xxvi.md) preflight passed; actual mounted opening and loaded bounds pending.
+- **Bill XXV reciprocal:** [XXV-74 Same center, different FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9ae5e712305961b5ec62d1fed72149071efc860e/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/pedal/README.md) checks distinct ordered FOURs at the same center, staggered fourth-corner nonplanarity; exact equality and owner/election required, not a center-only LOCK. Historical synthetic TURN 0→1, reciprocal Regarding/Return/reload retained TURN 1 and acquired FOUR with reported zero reciprocal debit; separate framing TURNs retain distinct pin origins even with identical corners. This is historical/operand evidence, not independent f9858b95 live acquisition or measured String balance.
+- **EARLINE Head A / Tail B:** [B-first source Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d139f5f92977eaa19a86c9e11a90435ee503e377/docs/engineering/hardening-appliance-hallway/earline-tail-pedal-source-cr173.md) confirms B may regard a receipt, cannot originate forward sweep; on predecessor B offer can appear despite guard, source inspection not observed B press. Head A baseline TURN 0/sequence 8/empty receipt on both profiles cited therein. B TURN 2 retained acquisition and ordinal 13 across reload, fresh scope loses local history rows; history keys now distinguish provenance but no restoration inferred. Distinguish native single-consumption from display deduplication and A/B charts from independent owners. Exact f9858b95 EARLINE independently executed acceptance not established by these Returns. ONE Rod last evidenced Head A at S.
+- **SCOOPING:** [Tail B reciprocal worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/688d7b0627e5a7167c08d142bca575017bdb4278/docs/engineering/hardening-appliance-hallway/earline-tail-oag-cr173.md) independently recovers historical sections 1/31, .281803713 transverse gap and radius-.19 passive sphere miss −.049098144 per edge. First contact with those finite faces A=(3,2.791181389,−3), B=(6,2.02,−2.391181389), not first contact for whole assembly. The separate front Seat passive arc has +.023995413 Pan margin; Civic 13→14 intersects Pan at t=4/9 and 2/3; .18×.14 optical aperture has centered sphere margin −.12. No common mounted Seat–Bellows/rear Monitor transform joins historic cut and arc; oriented whole loaded COB with Roller Feet, Needle, Tail, Cage and supported receiving path remain unestablished. B=(x+3,z+5.02,.4−y), inverse A=(Bx−3,.4−Bz,By−5.02); direction mapping rotation only.
+- **Inspectioning-er Mobs:** [official independent documentary Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94b6c5369d20c58bc51445513828867730a4d867/docs/correspondencing/inspectioning-er-mobs-official-standing-and-handoff-cr173-2026-12-22.md), compare exact source and contrary evidence without another writer or silent Atlas entry. No new independent Pedal/Scoop audit recovered in the consulted Returns. IT draft and short Chromium path report preserved above, no assumption of publication or test acceptance.
+
+**Next FOR Regarding / YELLOW:** Distinguish (a) current Camera orientation and immutable held center, (b) actual authored election, (c) qualified transaction and one new TURN, (d) exact String before/after debit of ONE appointed EX-TENT, (e) Camera newly referenced along-through the acquired aperture and (f) repeat pivot/step from that same new origin. Need two successive owner-local qualified receipts with per-phase metered String, zero during Regard/Return, no duplicate on replay, no owner transfer, exact ordered A/B and source/receiver identity. Same-occurrence ordered /02 PINNING and supported Seat→Wrist→Hand/leaf, signed finite loaded Cross, Ground, stock, COB/Net, mounted Collar/Valve/Cloth/FIVE, Light, Detent and U13 still held. Retain historical and proposed geometries; do not force optical window, road length or reservation to equal issuance. No medium Engineering test, no new PRINT, material CATCH, ordinary RE-STEP, motor TURN, release, integration or new Round; actual Human release separately elected. **AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.**
+
 ### Latest Human-elected PRINT · WIRE THE RE-STEP PEDAL · SIX Standings
 
 **December 22 · XXXVI · [WIRE THE RE-STEP PEDAL · THE PARTICULAR HELD FROM HERE COMES TO STAND THERE · SIX differentiated Standings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84831147048577b01dbda06160722430a386f4f3/docs/correspondencing/conjoint-cr173-wire-the-re-step-pedal-six-standings-2026-12-22.md)** · Human-elected conjoint RECOMMISSIONING, continuing CR-173 / CR-168 Round ONE. Gobbs exact e17d7153 on both layouts: ordinary LOCK ordinal 3 TURN 0, no receipt; native AtRestRestep.released and Grounding.ordinary_sweep independently synthetic-only. Existing Cross LOCK/downward Sweep, not separate PRETEND pedal; construct/verify ONE qualified isolated positive and exact receipt or first refusal, ordinary release stays OFF. Same-owner supported Seat/Wrist/PINNING, leaf, signed Cross, finite FIVE and other holds continue; no bypass. Both Bills supply signed A/B receiving operands, Head A and Tail B independent verification within Rod remit, Inspectioning-er Mobs independent documentary ledger. Inherit eight regular TABLE bearings, NINE Facetings, YT pivot, Collar/Cloth/FIVE comparison, HALF HERE and HALF OVER ACROSS retained alongside ONE Pointer. Correct 8+8 trial against native 6/6/4 THROUGH. [Gobbs latest](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7bc75453e11e2561407d48018cc884eea74a22b7/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr173-pointer.md) · [Tail B](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8c7166eea7c7792d1148ccc05adeb33a0528cac9/docs/engineering/hardening-appliance-hallway/earline-tail-history-cr173.md). No new receipt assumed, no material release, formal Round TWO, integration, production TURN or deployment. ONE Flag XXVI, ONE Rod last Head A at S. AT REST YELLOW.
