@@ -1858,6 +1858,12 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [XXV-77 paired Atlas](bill-xxii-janusite-atlas/cr173-xxv/eight-bars/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-eight-bars/return.json).
 
+## XXV · CR-174 · ONE YT
+
+[Receiving Return](bill-xxii-janusite-atlas/cr174-xxv/receipt.md) · Closure TOWARD HERE.
+
+[XXV-78 worked Return](bill-xxii-janusite-atlas/cr174-xxv/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr174/return.json).
+
 ## XXVI · CR-174 · ONE YT
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr174-yt-xxvi.md) · ONE Flag.
