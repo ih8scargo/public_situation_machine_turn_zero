@@ -1825,3 +1825,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · SCOOPING through OAG
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-scoop-xxvi.md) · Finite opening and Seat.
+
+[XXVI A28 worked SCOOPING Return FOR Gobbs and XXV](../../architecture/inspectioning/one-working-machine/round-one/cr173-scoop.md) · [Plate](../../architecture/inspectioning/one-working-machine/round-one/cr173-scoop.svg) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-scoop/return.json). Mounted GAP unresolved.
