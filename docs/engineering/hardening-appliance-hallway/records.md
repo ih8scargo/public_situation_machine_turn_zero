@@ -1108,3 +1108,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-188 · Tail B Receiving Return](earline-tail-cr188-receiving.md) · B-first File-side custody, reciprocal SIX and held original Letter geometry.
 
 - [CR-188 · Head A Receiving Return at S](earline-head-cr188/receiving.md) · Owned Groundward Purchasing, reciprocal SIX and exact Letter and Bar sources.
+
+- [CR-188 · Tail B File-side Purchasing, reciprocal SIX and retained Letter R](earline-tail-cr188-inspection.md) · Authenticated File provenance, owner-specific finite MEDIUM stop and original Letter R Return.
