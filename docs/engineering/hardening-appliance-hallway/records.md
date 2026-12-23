@@ -2043,3 +2043,7 @@ Exact `d603aee8f` executed both owner directions on the two SIX faces and indepe
 ## XXVI · CR-186 · two HERE Squares and the personal Human Sounding Cup
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr186-xxvi.md) · [Personal Human supplement to CR-186](bill-xxii-janusite-atlas/cr186-human-sounding-cup.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr186-two-here/entry.json). Human Furnishing, natural Bar Regarding, elected interpolation through SEVENTH, Lanterning Bug appointmenting, and Observationing Class Bell Sessioning.
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-186 · retained HERE, U13 and elected PIN
+
+Exact d603aee8f independently reproduced the owner-local CENTER and retained Folder, original furnished TERM/Road/Bearing, three prepared Openings and authenticated TURN 2 stationary refusal. U13 Workshop .6/.4 and actual receipt PIN from prior TAIL are verified operands. The joined U13-through-SIX re-PINNING consumer remains open. [XXV Worked Return](bill-xxii-janusite-atlas/cr186-xxv/README.md) · [Executed evidence](bill-xxii-janusite-atlas/cr186-xxv/evidence.json)
