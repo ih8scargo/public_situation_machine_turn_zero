@@ -20,7 +20,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   alias PublicSituationMachineTurnZero.Workshop.RailRecovery
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, norm: 1, scale: 2, sub: 2]
+    only: [add: 2, cross: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @authority "37c049fd798ce9bf1016d5070f3accc5de9d3247"
   @inscription "THE PUBLIC SITUATION MACHINE"
@@ -76,6 +76,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   def six_local_projection(rail, screen, chart) when chart in ~w(A B) do
     native = &CardRelationings.native_point(&1, chart)
     %{"landinging" => landing, "sourceRevision" => revision} = VolumetricStanding.registration()
+    [lower_from, lower_toward, _, upper_from] = screen
+    normal = unit(cross(sub(lower_toward, lower_from), sub(upper_from, lower_from)))
 
     stops =
       rail
@@ -108,6 +110,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
               segment: [index, index + 1],
               directed_rail: [from, toward],
               hit: hit,
+              ordered_receiver_normal: normal,
+              oncoming_receiver_normal: if(hit.signed < 0, do: normal, else: scale(normal, -1)),
               return_a: recovered,
               inverse_residual: inverse,
               radial_clearance: clearance,

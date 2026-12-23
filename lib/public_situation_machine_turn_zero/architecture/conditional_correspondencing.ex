@@ -185,14 +185,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
   @doc "Select a Motor face within the current already-authorized paired read."
   def motor_view(
         cards,
-        %{tuple_ships: %{id: relation, inward: inward}},
+        %{tuple_ships: %{id: relation} = pair},
         holding,
         %{"ordinal" => ordinal, "chart" => chart} = request
       )
       when chart in ~w(A B) and is_integer(ordinal) and ordinal in 0..9 do
     role = if chart == "A", do: :ft, else: :tf
 
-    with true <- Map.get(request, "receipt", inward.receipt) == inward.receipt,
+    with {:ok, direction, line} <- directed_line(pair, Map.get(request, "direction", "inward")),
+         true <- Map.get(request, "receipt", line.receipt) == line.receipt,
+         true <- Map.get(request, "term", line.term) == line.term,
          {:ok, selection} <- CardMotor.command(cards, role, "card", %{"ordinal" => ordinal}),
          %{card: %{"ordinal" => ^ordinal} = card, counterpart: reciprocal} <-
            CardMotor.view(selection, chart),
@@ -201,27 +203,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
         card:
           Map.take(card, ~w(id ordinal title office standing boundary source register returnTo)),
         chart: chart,
+        direction: direction,
         relation: relation,
-        resolution: resolve_motor_face(card, chart, inward, holding)
+        resolution: resolve_motor_face(card, chart, line, holding)
       }
     else
-      _ -> %{refusal: "Recover the current addressed receipt and reciprocal Motor face."}
+      _ -> %{refusal: "Recover the current directed receipt, TERM and reciprocal Motor face."}
     end
   end
 
   def motor_view(_, _, _, _),
     do: %{refusal: "Elect the chart and ordinal for the current paired Motor read."}
 
+  defp directed_line(
+         %{
+           inward: %{from: peer, toward: here, receipt: incoming} = inward,
+           outward: %{from: here, toward: peer, receipt: outgoing} = outward
+         },
+         direction
+       )
+       when here != peer and incoming != outgoing do
+    case direction do
+      "inward" -> {:ok, direction, inward}
+      "outward" -> {:ok, direction, outward}
+      _ -> :unavailable
+    end
+  end
+
+  defp directed_line(_, _), do: :unavailable
+
   defp resolve_motor_face(
          %{"ordinal" => 6, "object" => "six", "boundary" => [6, 7]} = card,
          chart,
-         inward,
+         line,
          holding
        ) do
     [path | _] = card["paths"]
     sign = &CardRelationings.point(&1, chart)
     rail = Enum.map(path, sign)
-    %{chart: "B", corners: corners} = inward.receiving_geometry
+    %{chart: "B", corners: corners} = line.receiving_geometry
     screen = Enum.map(corners, &sign.(CardRelationings.native_point(&1, "B")))
 
     case ProjectioningLaw.six_local_projection(rail, screen, chart) do
@@ -230,7 +250,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
           law: law,
           finite_receiver: screen,
           occurrence:
-            inward
+            line
             |> Map.take([:receipt, :file, :from, :toward, :turn, :term, :station, :chaining])
             |> Map.put(:holding, holding)
         }

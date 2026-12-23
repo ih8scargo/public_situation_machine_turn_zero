@@ -53,7 +53,7 @@ export class AtRestEnFurnishing {
     for (const name of ["reference", "face"]) {
       appliance.listen(this.element(`helmet-${name}`), "input", () => this.clearHelmet())
     }
-    for (const name of ["pupil", "invitation", "acquired", "paired", "callable", "threshold"]) {
+    for (const name of ["pupil", "invitation", "acquired", "paired", "callable", "threshold", "motor-direction"]) {
       appliance.listen(this.element(`conditioning-${name}`), "input", () => this.clearConditioning())
     }
     appliance.listen(this.element("four-a-action"), "change", () => this.updateFourAChoice())
@@ -828,7 +828,7 @@ export class AtRestEnFurnishing {
     } else if (action === "region") {
       packet.purpose = "paired-eighth"
       packet.pupil = part("pupil").value
-      if (motor) packet.motor = motor
+      if (motor) packet.motor = {...motor, direction: part("motor-direction").value}
     } else {
       packet.invitation = part("invitation").value
     }
@@ -839,8 +839,9 @@ export class AtRestEnFurnishing {
         status.textContent = reply.region ? describeRegion(reply.region) :
           "No current shared region. Each Human must separately offer and receive a paired acquired String."
         if (reply.motor) {
+          const direction = reply.motor.direction === "outward" ? "Outgoing" : "Approaching"
           status.textContent = reply.motor.resolution?.law ?
-            `Motor SIX · chart ${reply.motor.chart} · finite Rail contact FOR Regarding.` :
+            `Motor SIX · ${direction} · chart ${reply.motor.chart} · finite Rail contact FOR Regarding.` :
             reply.motor.resolution?.refusal || reply.motor.refusal
         }
         if (reply.region) {
