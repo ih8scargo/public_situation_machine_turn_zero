@@ -1,0 +1,152 @@
+{
+  "servedCommit": "fc9b1c10cee303c5c1371107b84d191d73069fd9",
+  "route": "/machine/at-rest/pretend/cr176",
+  "restart": "Unchanged Gobbs serve.mjs from detached clean checkout on loopback",
+  "stationSha256": "eb7389428f302329c7c7cd3ead213305fe9371d316ffd1df4a73880cbc88a1ec",
+  "stationBytes": 5929,
+  "occurrence": "CR-176/PRETEND/1",
+  "owner": "seated synthetic Tuple Ship",
+  "nativeSource": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+  "nativeSeal": "ee38fe460d4026696dbb51f8616fdf7ae26d532f",
+  "inheritedNativeEvidenceByteEqual": true,
+  "record": {
+    "turn": 2,
+    "sequence": 14,
+    "string": 0,
+    "markCount": 10,
+    "receiptAndPinAndOriginalFromMatchInherited": true,
+    "history": [
+      {
+        "term": "ZERO",
+        "turn": 0,
+        "balance": 2
+      },
+      {
+        "term": "ONE",
+        "turn": 1,
+        "balance": 1
+      },
+      {
+        "term": "TWO",
+        "turn": 2,
+        "balance": 0
+      }
+    ]
+  },
+  "order": [
+    "ROOMING/01",
+    "ROOMING/02",
+    "ROOMING/03",
+    "ROOMING/04",
+    "ROOMING/05",
+    "ROOMING/06",
+    "ROOMING/07",
+    "ROOMING/08"
+  ],
+  "seat": [
+    3,
+    1,
+    -3
+  ],
+  "camera": [
+    6,
+    6,
+    -2
+  ],
+  "profiles": [
+    {
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "fingerAndBar": true,
+      "viewReversible": true,
+      "withdrawAndReload": true,
+      "stationBytesUnchanged": true,
+      "nonReadRequests": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "fingerAndBar": true,
+      "viewReversible": true,
+      "withdrawAndReload": true,
+      "stationBytesUnchanged": true,
+      "nonReadRequests": 0
+    }
+  ],
+  "five": {
+    "address": "ROOMING/07",
+    "eligibleBug": "ROOMING/07/T",
+    "receiver": "Purchasing Surfacing / Sounding Cup",
+    "point": [
+      8,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "preparedTWO": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "rearCupAlongRegard": -0.69,
+    "measuredReceiverPoints": null,
+    "candidatePlaneCoordinates": [
+      2.535285713229743,
+      1.4428090415820634
+    ],
+    "candidatePlaneSignedDistance": 2.7733409404626834,
+    "installedWharfJoin": null,
+    "actualReceipt": null
+  },
+  "marks": {
+    "fingerAndBar": [
+      6.880842843567693,
+      1.025,
+      -5.469627264088532
+    ],
+    "comparison": {
+      "across": 0.1798173282121276,
+      "up": 1.995,
+      "out": -2.4089670923087114
+    },
+    "reversed": {
+      "across": -0.1798173282121276,
+      "up": -1.995,
+      "out": 2.4089670923087114
+    },
+    "a04": 12,
+    "radial": [
+      -0.4999999999999993,
+      0,
+      0.5000000000000009
+    ]
+  },
+  "obstruction": {
+    "t": 0.7979128437810149,
+    "target": {
+      "t": 1,
+      "uv": [
+        0.5,
+        0.5
+      ]
+    },
+    "margin": -0.5899999999999999
+  },
+  "heldEnds": {
+    "from": [
+      3,
+      2.4,
+      -3
+    ],
+    "toward": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "equalRatio": 0.9680850114748106,
+    "actualCarriedFraction": null
+  },
+  "nativeCurrentOccurrence": null,
+  "qualifiedReceiving": null
+}
