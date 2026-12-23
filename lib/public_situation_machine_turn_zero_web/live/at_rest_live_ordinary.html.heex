@@ -201,6 +201,7 @@
           <section
             :if={@succession}
             id="at-rest-gallery-plan"
+            data-body={Jason.encode!(PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding.read(0, "monitorPlane", nil, "A") |> Map.take(~w(eye light camera quadrangularHeight)) |> Map.put("table", PublicSituationMachineTurnZero.Architecture.Computatorium.registration().optics.structural_table))}
             aria-label="ROUNDABOUT Gallery from NINTH"
             data-reference={Jason.encode!(PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.gallery_reference())}
             hidden
@@ -218,6 +219,25 @@
             </div>
             <div class="gallery-inspect">
               <strong>ROUNDABOUT · PRETEND</strong>
+              <div class="bar-atlas">
+                <strong data-bug></strong>
+                <div data-head></div>
+                <div class="gallery-actions">
+                  <label>Head
+                    <select data-ring>
+                      <option value="T">TABLE</option>
+                      <option value="W">W comparison</option>
+                    </select>
+                  </label>
+                  <label>Chart
+                    <select data-chart>
+                      <option>A</option>
+                      <option>B</option>
+                    </select>
+                  </label>
+                </div>
+                <div>Three UP · three OUT · mounting and clearance unknown</div>
+              </div>
               <div>ONE ahead · TWO to your right</div>
               <output data-plan-readout aria-live="polite"></output>
               <div data-plan-depth hidden></div>
@@ -228,7 +248,8 @@
                 <button type="button" data-regular>Return to regular</button>
               </div>
               <details>
-                <summary>Signed coordinates · A</summary>
+                <summary>Lanterning · signed rays and Door A</summary>
+                <div data-bug-rays></div>
                 <div data-plan-source></div>
               </details>
             </div>

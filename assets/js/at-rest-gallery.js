@@ -1,3 +1,4 @@
+import {lantern, describeBug, across} from "./at-rest-bars.js"
 import {registerDoors, position, monitorPoint, collarFrame} from "./at-rest-gallery-plan.mjs"
 
 const point = values => values.map(v => v.toFixed(6)).join(", ")
@@ -14,12 +15,19 @@ export class GalleryPlan {
     const find = selector => panel.querySelector(selector)
     this.reference = JSON.parse(panel.dataset.reference)
     this.monitor = JSON.parse(app.element("first-touch-purchase").dataset.monitor)
+    this.body = JSON.parse(panel.dataset.body)
+    this.ring = find("[data-ring]")
+    this.side = find("[data-chart]")
+    this.bugs = this.rows.map(row=>lantern(row,this.body.table,this.monitor.center))
+    for (const control of [this.ring,this.side]) app.listen(control,"change",()=>this.draw())
     this.range = find("input")
     this.output = find("output")
     this.depth = find("[data-plan-depth]")
     this.source = find("[data-plan-source]")
     this.buttons = [...panel.querySelectorAll("[data-plan-door]")]
     this.rays = this.buttons.map((button,index) => {
+      button.dataset.bugId = this.bugs[index].id
+      button.title = this.bugs[index].id
       const line = document.createElementNS("http://www.w3.org/2000/svg", "line")
       find("[data-rays]").append(line)
       const choose = () => {
@@ -113,6 +121,13 @@ export class GalleryPlan {
     })
     const row = this.rows[this.index]
     const {door} = row
+    const bug = this.bugs[this.index]
+    const head = bug[this.ring.value]
+    this.panel.querySelector("[data-bug]").textContent = bug.id
+    this.panel.querySelector("[data-head]").textContent = this.side.value+" · "+
+      point(this.side.value==="A"?head:across(head))
+    this.panel.querySelector("[data-bug-rays]").textContent =
+      describeBug(bug,this.body,this.monitor,this.app.context.restep,this.side.value,this.ring.value)
     const {angle,right,forward} = position(row,t)
     const prepared = native.gallery?.prepared
     this.output.textContent = [

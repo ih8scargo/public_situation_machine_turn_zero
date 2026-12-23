@@ -12,7 +12,9 @@ const browser = await chromium.launch({executablePath: process.env.STEERING_CHRO
 const rows = []
 
 try {
-  const released = process.env.PSM_THIRTIETH_SYNTHETIC_RESTEP === "1"
+  const atlas = process.env.PSM_CHECK_BARS === "1"
+  const empty = atlas && process.env.PSM_THIRTIETH_FIXTURE_EXTENTS === "0"
+  const released = !empty && process.env.PSM_THIRTIETH_SYNTHETIC_RESTEP === "1"
   let sibling
   for (const mode of ["sibling","pointer","touch","keyboard","sibling"]) {
     const touch = mode === "touch"
@@ -73,6 +75,9 @@ try {
       await action("material-unlock").waitFor()
     }
     const held = await read()
+    const lanterns = atlas ? await (await import("./gobbs_cr173_bars.mjs")).checkLanterns({
+      page,touch,click,read,open,width:viewport.width,mode
+    }) : undefined
     assert.ok(held.pending_buttoning?.pin)
     assert.deepEqual(held.prepared.plane,before.prepared.plane)
     assert.deepEqual(held.elected_line.charts,held.prepared.signed_corners)
@@ -133,11 +138,17 @@ try {
       assert.ok(!actions.slice(probeCount).includes("restep-sweep"))
       await stroke(.17)
     }
-    await $("restep-status").filter({hasText:released ? /RE-CLASPED/ : /HELD/}).waitFor()
+    await $("restep-status").filter({hasText:released ? /RE-CLASPED/ : empty ? /Insufficient/ : /HELD/}).waitFor()
     const after = await read()
-    if (!released) assert.match(await $("restep-status").textContent(),/pointerInterval.*Y relative to Ground = -0\.37/)
+    if (!released && !empty) assert.match(await $("restep-status").textContent(),/pointerInterval.*Y relative to Ground = -0\.37/)
     assert.equal(actions.slice(probeCount).filter(a=>a==="restep-sweep").length,1)
     if (released) {
+      if (atlas) {
+        assert.deepEqual(after.acquired.isolated_extent,{opening:1,issued:1,remaining:0,
+          unit:"EX-TENT",turn:1,office:"new-aperture",prepared:null,carried:0,physicalPayout:null})
+        assert.ok(after.acquired.seventh_material)
+        assert.match(await $("restep-status").textContent(),/issued 1 · remaining 0/)
+      }
       assert.equal(after.turn,1)
       assert.equal(after.sequence,held.sequence+1)
       assert.equal(after.token,null)
@@ -159,7 +170,8 @@ try {
     assert.equal(restored.sequence,after.sequence)
     assert.deepEqual(restored.acquired,after.acquired)
     assert.deepEqual(errors,[])
-    rows.push({mode,turn:after.turn,sequence:[held.sequence,after.sequence],
+    rows.push({mode,lanterns:mode==="pointer"?lanterns:lanterns?.length,
+      extent:after.acquired?.isolated_extent,turn:after.turn,sequence:[held.sequence,after.sequence],
       expected:held.prepared.plane,acquired:after.acquired?.plane??null, probes:4, duplicateRefused:released, reload:true, actions})
     await writeFile(process.argv[2],JSON.stringify({build,released,rows},null,2))
     await context.close()

@@ -732,3 +732,26 @@
   line-height: 1.45;
 }
 #at-rest-scoop [data-reading] { padding: .6rem; background: #203945; color: #edf6f7; }
+
+#at-rest-gallery-plan [data-bug-id]::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: calc(50% - 3px);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffe29c;
+  box-shadow: 0 0 7px #fdbb5e;
+}
+#at-rest-gallery-plan [data-bug-id][aria-pressed=true]::after { background: #563e17; }
+.bar-atlas { border-inline-start: 2px solid #ffd797; padding-inline-start: .7rem; margin: .6rem 0; }
+.bar-atlas strong { color: #ffda8d; }
+.bar-atlas select { padding: .35rem; background: #183540; color: #eff8f7; border-radius: .3rem; }
+.bar-atlas .gallery-actions { margin-block: .5rem; }
+#at-rest-gallery-plan [data-bug-rays] {
+  white-space: pre-line;
+  font-variant-numeric: tabular-nums;
+  color: #ffdfac;
+  margin-block: .65rem;
+}

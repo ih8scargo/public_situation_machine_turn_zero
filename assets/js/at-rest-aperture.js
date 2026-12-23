@@ -4358,6 +4358,13 @@ class Aperture {
       } else if (acquired?.signed_corners) {
         standing.textContent += " · Filed ordered Cross available in A and B."
       }
+      if (acquired?.isolated_extent) {
+        const {opening, issued, remaining, prepared, carried, office} = acquired.isolated_extent
+        standing.textContent += " · Synthetic SEVENTH · " + office +
+          " · prepared " + (prepared ?? "unstaged") + " · carried " + carried +
+          " · EX-TENT opening " + opening + " · issued " + issued + " · remaining " + remaining +
+          " · one A/B receipt · physical payout unmeasured."
+      }
       if (restep?.seventh_staging) {
         const {prepared, filed, carried_fraction: carried} = restep.seventh_staging
         const phases = [
