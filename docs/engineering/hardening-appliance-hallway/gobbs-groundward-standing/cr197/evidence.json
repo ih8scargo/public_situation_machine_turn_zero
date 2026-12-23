@@ -1,0 +1,116 @@
+{
+  "commission": "8ad5395afc301a53499a6cedce7aa8fc1482e6da",
+  "resolution": {
+    "source": "FurnishingSurface.fifth_projection/0",
+    "extent": 0.01,
+    "origin_address": "structural FIVE point",
+    "bearing_address": "structural FIVE rotated offset",
+    "inverse_residual": 8.881784197001252e-16,
+    "mounted_receiver": null
+  },
+  "charts": {
+    "A": {
+      "from": [
+        8,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.5,
+        0.4999999999999999
+      ],
+      "toward": [
+        8.007071067811866,
+        4.419213562373095,
+        -0.5807864376269051
+      ],
+      "returned": [
+        8,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "displacement": [
+        0.007071067811866172,
+        0.004999999999999893,
+        0.0050000000000000044
+      ]
+    },
+    "B": {
+      "from": [
+        11,
+        4.4342135623730945,
+        -4.0142135623730955
+      ],
+      "direction": [
+        0.7071067811865475,
+        0.5,
+        -0.5
+      ],
+      "toward": [
+        11.007071067811866,
+        4.439213562373094,
+        -4.0192135623730945
+      ],
+      "returned": [
+        11,
+        4.4342135623730945,
+        -4.014213562373095
+      ],
+      "displacement": [
+        0.007071067811866172,
+        0.004999999999999893,
+        -0.004999999999999005
+      ]
+    }
+  },
+  "executable": "efd9d248673800bdbbf9342a3596ff2b69f10157",
+  "relation_counts": {
+    "a": 110,
+    "b": 110
+  },
+  "owners": 2,
+  "saved_rows_equal": true,
+  "acquired_turn": 1,
+  "new_turns": 0,
+  "native_regarding_equal": true,
+  "browser": [
+    {
+      "side": "a",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "keyboard": true,
+      "chartReturn": true,
+      "localReturn": true,
+      "folderOpened": true,
+      "staleRefused": true,
+      "acquiredUnchanged": true
+    },
+    {
+      "side": "b",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "keyboard": false,
+      "chartReturn": true,
+      "localReturn": true,
+      "folderOpened": true,
+      "staleRefused": true,
+      "acquiredUnchanged": true
+    }
+  ],
+  "tests": {
+    "focusedExUnit": 30,
+    "javascript": 336,
+    "scopedInvariants": 138
+  },
+  "limits": {
+    "materialFifth": "held",
+    "sameOccurrenceSecondPin": "held",
+    "followingTurn": "requires the exact first successor",
+    "fullShellNav": "not exercised",
+    "peerAperture": "not exercised",
+    "sound": "held"
+  }
+}
