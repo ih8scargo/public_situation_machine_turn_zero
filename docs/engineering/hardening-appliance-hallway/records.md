@@ -1780,6 +1780,10 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-xxv-after-two-purchases.md) · CR-173 / CR-168 Round ONE · AT REST YELLOW. SIX Standings PRINT awaits Human delivery.
 
+## Bill Green XXV · SIX Standings · Closure TOWARD HERE
+
+[Human delivery and preflight](bill-xxii-janusite-atlas/cr173-xxv/six/receipt.md) · CR-173 / CR-168 · Round ONE.
+
 ## Bill Green XXVI · SIX Standings received
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-section-xxvi.md) · Forward Wrist/leaf section · Round ONE.
