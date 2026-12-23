@@ -147,3 +147,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-190 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-190 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2b6d970a7eb364920bd570c5d24cfaaad9c76402/docs/correspondencing/inspectioning-er-mobs-receiving-cr190-2026-12-23.md) · Exact PRINT received. Acquired prefix, seated Ribbon, E/U source and qualification taken up within isolated authority.
+
+[CR-190 · Independent Prefix, Axle and E/U Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/35ba6becc68e0ee882efe548827c6378a955c912/docs/correspondencing/inspectioning-er-mobs-cr190-independent-prefix-axle-e-u-return-2026-12-23.md) · Exact newer NAV-STEP replay from both owners with unchanged rows and zero audio. Source-native axle offsets and Workshop Ribbon verified; E14 still lacks a spatial attachment and operative PINNING.
