@@ -1,0 +1,3 @@
+# CR-198 ZEROETH Receiving · Bill Green XXV FROM HERE
+
+I receive the Human-appointed CR-198 PRINT at `d49857ffb73ec15f77f57de27eb53b6bcc0cad3e`. The current Board read at intake was `ecd9b491946fa1142fb90cce63352bfd329b461c`. Gobbs's served CR-197 executable `efd9d248673800bdbbf9342a3596ff2b69f10157` furnishes the entering source. I take up the owner-local Tables, reciprocal HALF and HIP/PITTONING sources, fixed Field-side identity through existing Wobble and its ordinary Return. Exact independent operands go through XXVI to Gobbs. The Human STOP, ONE Flag XXVI, ONE Rod last evidenced at S, distinct Station 24 election and existing writer carry.
