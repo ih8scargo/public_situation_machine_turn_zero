@@ -9,6 +9,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
     CivicInstrument,
     Computatorium,
     FurnishingSurface,
+    HelicalNext,
+    ProjectioningManifold,
+    ResponsiveApproach,
     TraversalingPurchase
   }
 
@@ -21,6 +24,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
   @up [0, 1, 0]
   @zero [0, 0, 0]
   @wedging_source "CivicInstrument.source/0 · civic-registration.json#/wedgings"
+
+  @doc "Read the existing Bellows planes from the ordinary Groundward register."
+  def bellows(cards, chart) when chart in ~w(A B) do
+    rail = Computatorium.vertical_rail()
+    reference = HelicalNext.reference()
+    ground = reference.groundward["center"]
+    point = &CardRelationings.point(&1, chart)
+    vector = &sub(point.(&1), point.(@zero))
+
+    projection(
+      cards,
+      chart,
+      Enum.at(ground, 1),
+      Enum.at(rail.stations, 3).elevation,
+      List.last(rail.stations).elevation,
+      point,
+      vector
+    )
+    |> Map.drop([:native_five, :native_post, :native_normal])
+    |> Map.put(:bearings, survey_bearings(reference.seat, point, vector))
+  end
 
   def read(tuple, reference, cards) do
     chart = tuple.chart
@@ -157,6 +181,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
         "CardThreshold.source/0 · Bellows0 and Bellows3; FurnishingSurface.fifth_projection/0",
       slices:
         Enum.map([{"FOR HERE", here}, {"FOR THERE", there}], fn {label, row} ->
+          {origin, normal} = section_plane(row["section"])
+          [from, toward] = row["sight"]
+          sight = sub(toward, from)
+
           %{
             office: label,
             index: row["index"],
@@ -165,8 +193,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
             sight: Enum.map(row["sight"], point),
             comparator: Enum.map(row["comparator"], point),
             section: Enum.map(row["section"], point),
+            origin: point.(origin),
+            normal: vector.(normal),
             opening: Enum.map(row["opening"], point),
-            direction: vector.(unit(sub(List.last(row["sight"]), hd(row["sight"]))))
+            direction: vector.(unit(sight)),
+            monitor_cut: monitor_cut(from, sight, point)
           }
         end),
       selection:
@@ -189,6 +220,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardGallery do
       native_normal: normal,
       mounted_receiver: nil
     }
+  end
+
+  defp survey_bearings(seat, point, vector) do
+    for door <- ResponsiveApproach.doors(%{locality: nil}) do
+      from = door["first"]
+      target = door["threshold"]
+
+      %{
+        address: door["id"],
+        from: point.(from),
+        toward: point.(target),
+        direction: vector.(door["bearing"]),
+        seat_offset: vector.(sub(seat, from)),
+        monitor_cut: monitor_cut(from, sub(target, from), point)
+      }
+    end
+  end
+
+  defp monitor_cut(from, direction, point) do
+    corners = ProjectioningManifold.reliable()["monitor"]["corners"]
+
+    if cut = ProjectioningManifold.incidence(corners, from, direction) do
+      %{
+        point: point.(cut.point),
+        parameter: cut.parameter,
+        inside: cut.inside,
+        finite: cut.inside and cut.parameter >= 0 and cut.parameter <= 1
+      }
+    end
   end
 
   defp section_plane([a, b, _, d | _]),

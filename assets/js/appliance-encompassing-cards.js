@@ -1,4 +1,4 @@
-import {showAcquiredRoad, showFileMark, showFileSurfacing, showLine, showRoadPosition, showWinding} from "./continuity-production.js"
+import {showAcquiredRoad, showFileMark, showFileSurfacing, showLine, showRoadPosition, showSourceSection, showWinding} from "./continuity-production.js"
 import {showConjoint, showStation} from "./conjoint-regard.js"
 import {regard} from "./reciprocal-bearings.js"
 
@@ -55,6 +55,8 @@ export class EncompassingCards {
     })
     on("follow", "click", () => {
       this.follow = true
+      this.item("section-kind").value = "bellows"
+      this.item("section-index").value = "0"
       this.elect({}, false, "follow")
     })
     on("unfollow", "click", () => {
@@ -72,6 +74,11 @@ export class EncompassingCards {
       }
     })
     on("road-position", "input", () => this.moveRoad(Number(this.item("road-position").value)))
+    on("section-kind", "change", () => {
+      this.item("section-index").value = "0"
+      showSourceSection(this.item, this.reading?.line?.sections)
+    })
+    on("section-index", "input", () => showSourceSection(this.item, this.reading?.line?.sections))
     on("file-mark", "input", () => {
       const surface = this.reading?.line?.source_line?.surfacing
       const address = Number(this.item("file-mark").value)
@@ -311,9 +318,10 @@ export class EncompassingCards {
     this.item("unfollow").hidden = true
     this.item("acquired").hidden = true
     this.item("file-surfacing").hidden = true
+    this.item("source-sections").hidden = true
     this.item("human-stop").hidden = true
     this.item("seated").hidden = true
-    for (const name of ["seated-offsets", "seated-center", "interim", "succession", "file-text", "file-detail", "crossing"])
+    for (const name of ["seated-offsets", "seated-center", "interim", "succession", "file-text", "file-detail", "crossing", "collar", "section-reading"])
       this.item(name).replaceChildren()
     for (const name of ["route","confirmation","recurrence","footings"]) this.item(name).replaceChildren()
     this.item("comparison").hidden = true

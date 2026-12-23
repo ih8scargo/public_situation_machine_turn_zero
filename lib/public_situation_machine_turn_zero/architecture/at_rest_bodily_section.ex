@@ -11,7 +11,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBodilySection do
     FurnishingSurface,
     OriginatingStanding,
     ProjectioningManifold,
-    TransverseRegarding
+    TransverseRegarding,
+    TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -23,6 +24,64 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBodilySection do
   @witness_path Path.expand("../../../" <> @witness, __DIR__)
   @external_resource @witness_path
   @archive File.read!(@witness_path) |> Jason.decode!()
+
+  @doc "Read the archived Body points against the existing Table and reliable Monitor."
+  def resurfacing(chart) when chart in ~w(A B) do
+    sign = &CardRelationings.point(&1, chart)
+    table = ClaspedSections.table("A")
+    center = List.replace_at(table.center, 1, table.top)
+    monitor = ProjectioningManifold.reliable()["monitor"]
+    normal = List.last(monitor["basis"])
+    [_, ground, _] = TraversalingPurchase.medium()["zero"]
+
+    rows =
+      @archive["landmarks"]
+      |> Enum.sort_by(fn {id, _} -> id end)
+      |> Enum.map(fn {id, native} ->
+        point = sign.(native)
+        cut = ProjectioningManifold.incidence(monitor["corners"], native, normal)
+        foot = List.replace_at(native, 1, table.top)
+        radius = norm(sub(foot, center))
+
+        %{
+          id: id,
+          point: point,
+          toward_table: ClaspedSections.vector(sub(center, native), chart),
+          table_projection: %{
+            point: sign.(foot),
+            rim_margin: table.radius - radius,
+            bore_margin: radius - table.bore,
+            inside: radius >= table.bore and radius <= table.radius
+          },
+          ground_clearance: Enum.at(native, 1) - ground,
+          monitor:
+            if(cut,
+              do: %{
+                point: sign.(cut.point),
+                signed_distance: cut.parameter,
+                inside: cut.inside,
+                uv: cut.uv
+              }
+            ),
+          inverse_residual: norm(sub(native, CardRelationings.native_point(point, chart)))
+        }
+      end)
+
+    %{
+      source: @witness,
+      scope: @archive["scope"],
+      table: %{
+        source: "ClaspedSections.table/1",
+        center: sign.(center),
+        radius: table.radius,
+        bore: table.bore
+      },
+      monitor_normal: ClaspedSections.vector(normal, chart),
+      rows: rows,
+      installed_transform: nil,
+      contact: nil
+    }
+  end
 
   @doc "Compare both archived limbs to the same existing TAMPING target."
   def bilateral(target, face, chart) when chart in ~w(A B) do

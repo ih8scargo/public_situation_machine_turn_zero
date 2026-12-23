@@ -52,6 +52,37 @@ export function showFileSurfacing(item, surfacing, address) {
   showFileMark(item, surfacing, address)
 }
 
+function cutReading(cut) {
+  if (!cut) return "Monitor directions parallel."
+  return `Monitor at t ${number(cut.parameter)} · ${cut.finite ? "finite comparison meets" : "finite miss"}.`
+}
+
+export function showSourceSection(item, sections) {
+  if (!sections) return
+  const selector = item("section-index")
+  const kind = item("section-kind").value
+  const rows = {
+    bellows: sections.bellows.slices,
+    bearings: sections.bellows.bearings,
+    bunting: sections.bunting.letters,
+    body: sections.body.rows
+  }
+  const options = rows[kind]
+  selector.max = String(options.length - 1)
+  const row = options[Number(selector.value)]
+  const readings = {
+    bellows: () => `Bellows ${row.index} · ${row.angle}° · ${row.office} · plane origin ${point(row.origin)} · normal ${point(row.normal)} · post margin ${number(row.post_section.margin)} EX-TENT. ` + cutReading(row.monitor_cut),
+    bearings: () => `${row.address} · surveyed FROM ${point(row.from)} · TOWARD ${point(row.toward)} · Seat offset ${point(row.seat_offset)}. ` + cutReading(row.monitor_cut),
+    bunting: () => `${row.letter} · ${row.id} · ${row.samples.length} ordered samples · ${point(row.samples[0].point)} → ${point(row.samples.at(-1).point)}. Workshop frame. Owner-frame attachment and physical twist unregistered.`,
+    body: () => `${row.id} ${point(row.point)} · TOWARD finished Table ${point(row.toward_table)} · signed Groundward height ${number(row.ground_clearance)}. ` +
+      `Table projection ${row.table_projection.inside ? "inside" : "outside"} the finite surface · rim margin ${number(row.table_projection.rim_margin)}. ` +
+      (row.monitor ? `Monitor normal projection ${point(row.monitor.point)} · ${row.monitor.inside ? "inside" : "outside"} the finite face.` : "Monitor projection unavailable.") +
+      " Archived Body comparison · installed contact unregistered."
+  }
+  item("source-sections").hidden = false
+  item("section-reading").textContent = readings[kind]()
+}
+
 export function showAcquiredRoad(item, line) {
   const source = line.source_line
   if (!source?.course) return
@@ -79,6 +110,13 @@ export function showAcquiredRoad(item, line) {
       `Head 0 / Tail I finite distances to working Bar ${number(crossing.working.head.residual)} / ${number(crossing.working.tail.residual)}, ` +
       `to registered Bar ${number(crossing.registered.head.residual)} / ${number(crossing.registered.tail.residual)}. ` +
       "Opposite receiver and Crossing LOCK receipt pending."
+  }
+  const collar = source.collar
+  if (collar) {
+    item("collar").textContent = `Retained Collar opened at TURN ${collar.opened_at} · ${collar.cloth.purchases.length} signed Sailcloth points · Cup ${point(collar.cloth.cup)} · Collar ${point(collar.cloth.collar)}. ` +
+      collar.tracks.map(track => `${track.address} ${number(track.extent)}`).join(" · ") +
+      (collar.successor ? ". Consecutive terminal read available." : ". Next acquired PIN pending.") +
+      " Groundward cavity closure and fitted valve remain held."
   }
   const {fifth, phase, seventh, potential_cob_mark, receiver_27} = source.succession
   item("succession").textContent =
@@ -137,6 +175,7 @@ export function showLine(item, line) {
     " · reciprocal " + line.reciprocal.id + " · " + (line.next ? "next " + line.next.id : "last Card") +
     ". Navigation only." + (line.source_line?.course ? "" : " Acquired Road unavailable in this reading.")
   showSeated(item, line.seated)
+  showSourceSection(item, line.sections)
   if (!line.stations) return
   item("confirmation").textContent = standing(line.material)
   item("renewal").hidden = false

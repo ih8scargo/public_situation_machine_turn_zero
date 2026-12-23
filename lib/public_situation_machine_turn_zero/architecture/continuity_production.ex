@@ -11,18 +11,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestAxleRegarding,
+    AtRestBodilySection,
     AtRestFootings,
+    AtRestGroundwardGallery,
     AtRestOagRegarding,
     AtRestRestep,
     AtRestStorybooking,
     CardMotor,
     CardRelationings,
     ClaspedSections,
+    CollarRegistration,
     FurnishingSurface,
     ClosingFraming,
     ConjointDiorama,
     ConjointRegard,
     HeldPurchase,
+    InscriptionResolution,
     OrdinaryFraming,
     ProjectioningManifold,
     ResoundingReadiness,
@@ -31,6 +35,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
     SeventhStaging,
     TerminalBearinging
   }
+
+  @bunting InscriptionResolution.model()
 
   def valid?(nil, _, _), do: true
 
@@ -85,7 +91,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
             )
           end),
         preparation: preparation(cards, chart),
-        material: standing(reading, context)
+        material: standing(reading, context),
+        sections: %{
+          body: AtRestBodilySection.resurfacing(chart),
+          bellows: AtRestGroundwardGallery.bellows(cards, chart),
+          bunting: @bunting
+        }
       })
     else
       line
@@ -201,6 +212,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
           allocation: %{here: 0.5, over_across: 0.5},
           ordered_lines: nil
         },
+        collar: collar(cards, turn, chart),
         interim: interim,
         crossing: AtRestOagRegarding.crossing_preview(cards, interim, chart),
         succession: succession(cards, turn, chart),
@@ -225,6 +237,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   end
 
   def source_line(_, _, _, _, _), do: nil
+
+  defp collar(cards, turn, chart) do
+    turns = cards["traversaling_purchase"]["turns"]
+
+    case CollarRegistration.acquired(turns, turn, chart) do
+      nil ->
+        nil
+
+      reading ->
+        tracks =
+          for address <- ~w(xtToXt xtTowardYt ytTowardYt ytToXt) do
+            [from, toward] = points = reading[address]
+            native = Enum.map(points, &CardRelationings.native_point(&1, chart))
+            returned = Enum.map(native, &CardRelationings.point(&1, chart))
+
+            %{
+              address: address,
+              from: from,
+              toward: toward,
+              direction: sub(toward, from),
+              extent: norm(sub(toward, from)),
+              inverse_residual: Enum.zip_with(points, returned, &norm(sub(&1, &2))) |> Enum.max()
+            }
+          end
+
+        %{
+          opened_at: reading["openedAt"],
+          cloth: reading["cupToCollar"],
+          valve: reading["valve"],
+          tracks: tracks,
+          recurrence: reading["pinning"],
+          crossing: reading["crossing"],
+          successor: TerminalBearinging.read(cards) != nil,
+          mounted_cavity: nil
+        }
+    end
+  end
 
   # This exposes the graphemes only during the current authenticated Line read.
   # Legacy geometry-only calls without a live resource revision keep their old result.
