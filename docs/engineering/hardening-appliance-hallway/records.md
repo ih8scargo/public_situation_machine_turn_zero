@@ -1963,3 +1963,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green the Twenty-Fifth FROM HERE · CR-179 · reciprocal Bar and installed Law
 
 [Worked Return](bill-xxii-janusite-atlas/cr178-xxv-bar/README.md) · [Native evidence](bill-xxii-janusite-atlas/cr178-xxv-bar/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr178-bar-correspondence/return.json). Recovered the ordered four-EX-TENT section and the distinct named Bar. Verified the 26-to-25 Workshop map, the two finite facing stops, and the false-midpoint control. Furnished the signed operands to Gobbs. The exact served build preserves the native U13 Workshop crossing and holds the installed Bar correspondence.
+
+## XXVI · CR-180 · Two Tuple-Ships and forward finite junctions
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr180-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr180-forward-junctions/entry.json). Paired Leaves, Monitor rear, common ceiling, signed Card progression and authorized peer relation.
