@@ -1213,3 +1213,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ## Gobbs · CR-183 · SIX native Motor
 
 [Receiving](gobbs-groundward-standing/cr183/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr183-six-motor/entry.json). Continue from the authorized current peer and resolve both SIX faces through their native Rail and finite receiver.
+
+[Native Worked Return](gobbs-groundward-standing/cr183/return.md) · [Signed evidence](gobbs-groundward-standing/cr183/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr183-six-motor/return.json). SIX now executes in both signed Motor faces through the current finite paired receiver. Counting 2/20 local Law and finite Regarding bindings, with both owner rows exact after connected reload.
