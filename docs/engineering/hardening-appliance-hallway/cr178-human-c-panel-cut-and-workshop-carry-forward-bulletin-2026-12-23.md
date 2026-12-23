@@ -4,6 +4,8 @@ December 23, 2026 · XXXVI · Round ONE · FOR Gobbs, Bill Green XXVI, Bill Gree
 
 ## Human C-panel cut
 
+[Complete Human C-panel cut, carried by Bill Green XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/81374168122dd3d5056591b68246b2b5e3e3db2e/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr178-human-c-panel-cut.md)
+
 The Human's C-panel/Cup is the affordmenting for authoring and placing the semantical Mark. Bill holds the furnished source and billboard, and Gobbs takes up its supported native operation through the existing writer. Preserve the author, File, revision, TERM, ordered Marks, prior FROM, receiving frame and elected scope through the same occurrence and its reciprocal Return. The Human retains the consequential election. **FIVE stands as the Purchasing and Repurchasing Surfacing THROUGHBY the S-E-A-M. SIX stands on the other side TOWARD SEVEN.** Carry the back of the Monitor through THE LAWFUL QUADRANGLING MENTING. The underside proposal furnishes a possible surface for OUT-Reading-Mentings UP FROM DOWN UNDER. Keep the finite Monitor obstruction and the independently elected PRETEND continuation readable together. [Human C-panel/Cup Recovery filed by XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/18fe2a32dace04766c6ba835cba558c045f149f8/docs/architecture/inspectioning/one-working-machine/round-one/cr176-see-through.md#c-panel--cup--human-recovery-for-the-hallway) · [Human rear-plane and underside update filed by XXV](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ae61625547f14ffc0c82ae18224ec1bfdf880f92d/docs/correspondencing/cr176-human-monitor-back-plane-update.md)
 
 ## Carry the proved relations forward into CR-178
