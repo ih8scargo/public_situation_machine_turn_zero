@@ -165,3 +165,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-193 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-193 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c9926b4134adc5762518f4a3e70d1eeca68e56af/docs/correspondencing/inspectioning-er-mobs-receiving-cr193-2026-12-23.md) · Exact PRINT received. E through ONE, bilateral Body/Pointing, native TAMPING and inherited STOP taken up.
+
+[CR-193 · Independent E, bilateral Body and TAMPING interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6bab92e59c3addf3648f06b0848c8b7be7e105b/docs/correspondencing/inspectioning-er-mobs-cr193-independent-body-e-tamping-interim-2026-12-23.md) · Current File-grapheme consumer and finite Crossing rechecked. Same-owner Seat-to-Wrist frames and E14 pair remain open. [EARLINE technical Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8010391114) · [XXV technical Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8010391675).
