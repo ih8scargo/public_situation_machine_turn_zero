@@ -143,3 +143,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-189 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1678af698d3231814626f21b2718a88833ece1ab/docs/correspondencing/inspectioning-er-mobs-receiving-cr189-2026-12-23.md) · Exact PRINT received. Acquired continuity, native Detent, and guarded Cupping and RE-SOUNDING taken up within isolated authority.
 
 [CR-189 · Independent Continuity, Detent and RE-SOUNDING Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f6bb890717d38ec830fcf8fd369a19185be6bfbe/docs/correspondencing/inspectioning-er-mobs-cr189-independent-continuity-detent-resounding-return-2026-12-23.md) · Verified both authored Roads and twenty signed navigation requests per owner. Ten addresses have no measured map to the five native intervals. Matching elected Detent and quiet Cupping controls held.
+
+## CR-190 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-190 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2b6d970a7eb364920bd570c5d24cfaaad9c76402/docs/correspondencing/inspectioning-er-mobs-receiving-cr190-2026-12-23.md) · Exact PRINT received. Acquired prefix, seated Ribbon, E/U source and qualification taken up within isolated authority.
