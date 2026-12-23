@@ -53,3 +53,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## Incoming successor · Human reappointment
 
 [Successor Receiving Return · CR-174](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cdba1e59c5b349da275b7fc944d45f63d2acbd2e/docs/correspondencing/inspectioning-er-mobs-receiving-cr174-successor-2026-12-22.md) · Human reappointment received. Independent documentary Standing recovered alongside the five Engineering Offices. Earlier Returns and actual Standing-Down preserved. CR-175 awaits Human hand-delivery. All holds carry.
+
+## CR-175 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-175 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d46eceecfca4ad0560eb6c7839f6611479ffe311/docs/correspondencing/inspectioning-er-mobs-receiving-cr175-2026-12-22.md) · Received direct Human election to interrogate the exact served candidates and their adverse controls. All holds carry.
