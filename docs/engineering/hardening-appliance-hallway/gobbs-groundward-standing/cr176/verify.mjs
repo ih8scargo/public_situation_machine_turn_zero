@@ -88,7 +88,7 @@ try {
       return result.value
     }
     const el=id=>"document.getElementById("+JSON.stringify(id)+")"
-    const text=id=>evaluate(el(id)+".textContent")
+    const text=id=>evaluate(el(id)+"?.textContent ?? ''")
     async function until(id,pattern) {
       let value
       for(let i=0;i<100;i++){value=await text(id);if(pattern.test(value)) return value;await delay(45)}
