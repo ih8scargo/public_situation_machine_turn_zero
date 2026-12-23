@@ -1001,6 +1001,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · EIGHT BAR and SEVENTH Receiving and worked Return](earline-tail-atlas-bars-cr173.md) · CR-173.
 - [CR-174 · Tail B Receiving Return](earline-tail-receiving-cr174.md) · ONE YT.
 
-- CR-174 · EARLINE FROM HERE · Head A · [EN-VOLUMING Receiving Return](earline-head-cr174-en-voluming.md)
+- CR-174 · EARLINE FROM HERE · Head A · [EN-VOLUMING receipt and independent worked Return](earline-head-cr174-en-voluming.md)
 - [CR-174 · Tail B worked Return · The next Tail opportunity](earline-tail-yt-cr174.md)
 - [CR-174 · Tail B · Same-occurrence XT](earline-tail-xt-cr174.md)
