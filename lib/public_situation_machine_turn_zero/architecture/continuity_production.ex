@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
     ConjointRegard,
     HeldPurchase,
     OrdinaryFraming,
+    ProjectioningManifold,
     ResoundingReadiness,
     RetainedFifth,
     SameMaterialSource,
@@ -142,7 +143,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
          true <- origin["folderPath"] == binding.folder,
          true <- origin["descriptor"]["id"] == binding.file["id"],
          true <- origin["descriptor"]["revision"] == binding.file["revision"],
-         %{cards: ^cards, folder: %{"id" => ^holding}} <- Grounding.diorama_standing(owner),
+         {:ok, %{"cardMotor" => ^cards, "folder" => %{"id" => ^holding}} = standing} <-
+           Grounding.read(owner),
          issuing <- Grounding.zeroeth_issuing(owner, holding, cards, expected),
          issuance <- issuing[chart],
          true <-
@@ -154,6 +156,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
       inverse_a = Enum.map(a, &CardRelationings.native_point(&1, "A"))
       inverse_b = Enum.map(b, &CardRelationings.native_point(&1, "B"))
       course = retained_course(road, chart)
+      interim = interim(turn, chart)
 
       %{
         registration: registration,
@@ -190,9 +193,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         segmentationings: %{first: 0, last: 9, count: 10},
         addresses: segmentation_addresses(chart),
         marks: Enum.map(marks, &Map.take(&1, ~w(identity address))),
+        surfacing: surfacing(standing, expected, marks, course, chart),
         course: course,
         regarding: AtRestOagRegarding.acquired_line(course, chart),
-        interim: interim(turn, chart),
+        interim: interim,
+        crossing: AtRestOagRegarding.crossing_preview(cards, interim, chart),
         succession: succession(cards, turn, chart),
         resounding: Map.drop(ResoundingReadiness.cupping(cards, index), [:prepared]),
         native: path,
@@ -215,6 +220,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   end
 
   def source_line(_, _, _, _, _), do: nil
+
+  # This exposes the graphemes only during the current authenticated Line read.
+  # Legacy geometry-only calls without a live resource revision keep their old result.
+  defp surfacing(
+         %{"scope" => scope, "revision" => revision, "cardMotor" => %{"sequence" => sequence}},
+         [scope, revision, sequence],
+         marks,
+         %{receiver_reference: receiver},
+         chart
+       ) do
+    monitor = ProjectioningManifold.reliable()["monitor"]
+    [_, _, normal] = monitor["basis"]
+
+    %{
+      marks: Enum.map(marks, &Map.take(&1, ~w(identity address mark))),
+      receiver: receiver,
+      glass: %{
+        source: "ProjectioningManifold.reliable/0#/monitor",
+        corners: Enum.map(monitor["corners"], &CardRelationings.point(&1, chart)),
+        normal: ClaspedSections.vector(normal, chart),
+        physical_binding: nil
+      },
+      e14_geometry: nil,
+      mark_distance: nil
+    }
+  end
+
+  defp surfacing(_, _, _, _, _), do: nil
 
   defp interim(%{"reciprocalSuccession" => receipt}, chart) do
     head = get_in(receipt, ~w(headTail head projected point))

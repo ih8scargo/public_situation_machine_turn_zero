@@ -35,6 +35,23 @@ export function showRoadPosition(item, course, index, direction) {
     (direction ? ` · ${direction > 0 ? "PUSH" : "PULL"}` : "")
 }
 
+export function showFileMark(item, surfacing, address) {
+  const row = surfacing.marks[address - 1]
+  item("file-mark").value = String(address)
+  item("file-mark").setAttribute("aria-valuetext", `Grapheme ${address} of ${surfacing.marks.length}`)
+  item("file-detail").textContent = `Address ${row.address} · ${JSON.stringify(row.mark)}. ` +
+    `Signed SIX normal ${point(surfacing.receiver.normal)} · reliable Glass normal ${point(surfacing.glass.normal)}. ` +
+    "Letter-to-plane position and physical Gallery attachment unregistered."
+}
+
+export function showFileSurfacing(item, surfacing, address) {
+  if (!surfacing) return
+  item("file-surfacing").hidden = false
+  item("file-mark").max = String(surfacing.marks.length)
+  item("file-text").textContent = surfacing.marks.map(row => row.mark).join("")
+  showFileMark(item, surfacing, address)
+}
+
 export function showAcquiredRoad(item, line) {
   const source = line.source_line
   if (!source?.course) return
@@ -53,6 +70,13 @@ export function showAcquiredRoad(item, line) {
     (cup.qualified_resounding ? "Separate RE-SOUNDING qualified." : "RE-SOUNDING pending UN-BUTTONING.")
   writeList(item("interim"), (source.interim || []).map(row =>
     `${row.glyph} · temporary ${row.office} reference ${point(row.reference)}`))
+  const crossing = source.crossing
+  if (crossing) {
+    item("crossing").textContent = `Working and registered Bar midpoint gap ${number(crossing.midpoint_distance)} EX-TENT. ` +
+      `Head 0 / Tail I finite distances to working Bar ${number(crossing.working.head.residual)} / ${number(crossing.working.tail.residual)}, ` +
+      `to registered Bar ${number(crossing.registered.head.residual)} / ${number(crossing.registered.tail.residual)}. ` +
+      "Opposite receiver and Crossing LOCK receipt pending."
+  }
   const {fifth, phase, seventh, potential_cob_mark, receiver_27} = source.succession
   item("succession").textContent =
     `FIVE ${point(fifth)} · SIX in the retained receiver frame · SEVENTH prepared ${seventh?.prepared?.fraction ?? phase?.prepared ?? "unfiled"} · filed ${seventh?.filed?.fraction ?? "unfiled"} · carried ${phase?.carried ?? "unavailable"}. ` +
@@ -106,6 +130,7 @@ function standing(material) {
 
 export function showLine(item, line) {
   item("unfollow").hidden = false
+  item("human-stop").hidden = false
   item("route").textContent = "Motor FROM " + line.from.id + " · looking TOWARD " + line.toward.id +
     " · reciprocal " + line.reciprocal.id + " · " + (line.next ? "next " + line.next.id : "last Card") +
     ". Navigation only." + (line.source_line?.course ? "" : " Acquired Road unavailable in this reading.")

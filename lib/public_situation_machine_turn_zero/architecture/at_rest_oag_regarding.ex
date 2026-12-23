@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestOnOn,
     Bearingings,
+    CardMotor,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -58,6 +59,57 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
   end
 
   def acquired_line(nil, _), do: nil
+
+  @doc "Read the existing finite Bar records against the checked interim endpoints."
+  def crossing_preview(cards, [%{reference: head}, %{reference: tail}], chart) do
+    %{
+      bar: %{
+        endpoints: registered,
+        working: %{endpoints: working, source: source},
+        registration: filing
+      }
+    } =
+      CardMotor.originating_bar(cards, chart, nil)
+
+    difference =
+      Enum.zip_with(registered, working, &sub/2)
+      |> Enum.reduce([0, 0, 0], &add/2)
+      |> scale(0.5)
+
+    %{
+      working: %{
+        source: source,
+        endpoints: working,
+        head: endpoint_read(head, working),
+        tail: endpoint_read(tail, working)
+      },
+      registered: %{
+        source: filing,
+        endpoints: registered,
+        head: endpoint_read(head, registered),
+        tail: endpoint_read(tail, registered)
+      },
+      midpoint_delta: difference,
+      midpoint_distance: norm(difference),
+      opposite_receiver: nil,
+      lock_receipt: nil
+    }
+  end
+
+  def crossing_preview(_, _, _), do: nil
+
+  defp endpoint_read(point, [from, toward]) do
+    direction = sub(toward, from)
+    parameter = dot(sub(point, from), direction) / dot(direction, direction)
+    closest = add(from, scale(direction, max(0, min(1, parameter))))
+
+    %{
+      parameter: parameter,
+      within_extent: parameter >= 0 and parameter <= 1,
+      closest: closest,
+      residual: norm(sub(point, closest))
+    }
+  end
 
   def read(%{chart: chart, seam_regarding: seam, motor_course: motor} = reading, cards, sources) do
     [tip, zero | _] = motor.interfaces

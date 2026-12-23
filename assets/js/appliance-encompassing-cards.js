@@ -1,4 +1,4 @@
-import {showAcquiredRoad, showLine, showRoadPosition, showWinding} from "./continuity-production.js"
+import {showAcquiredRoad, showFileMark, showFileSurfacing, showLine, showRoadPosition, showWinding} from "./continuity-production.js"
 import {showConjoint, showStation} from "./conjoint-regard.js"
 import {regard} from "./reciprocal-bearings.js"
 
@@ -72,6 +72,14 @@ export class EncompassingCards {
       }
     })
     on("road-position", "input", () => this.moveRoad(Number(this.item("road-position").value)))
+    on("file-mark", "input", () => {
+      const surface = this.reading?.line?.source_line?.surfacing
+      const address = Number(this.item("file-mark").value)
+      if (!this.roadNav || !this.follow || !this.item("line").open || !Number.isInteger(address) ||
+          !surface?.marks[address - 1]) return
+      this.roadNav.mark = address
+      showFileMark(this.item, surface, address)
+    })
     on("road-push", "click", () => this.moveRoad(this.roadNav?.index + 1))
     on("road-pull", "click", () => this.moveRoad(this.roadNav?.index - 1))
     on("road-zero", "click", () => this.moveRoad(0))
@@ -302,8 +310,11 @@ export class EncompassingCards {
     this.item("renewal").hidden = true
     this.item("unfollow").hidden = true
     this.item("acquired").hidden = true
+    this.item("file-surfacing").hidden = true
+    this.item("human-stop").hidden = true
     this.item("seated").hidden = true
-    for (const name of ["seated-offsets", "seated-center", "interim", "succession"]) this.item(name).replaceChildren()
+    for (const name of ["seated-offsets", "seated-center", "interim", "succession", "file-text", "file-detail", "crossing"])
+      this.item(name).replaceChildren()
     for (const name of ["route","confirmation","recurrence","footings"]) this.item(name).replaceChildren()
     this.item("comparison").hidden = true
     this.item("wedge-extent").value = ""
@@ -420,8 +431,9 @@ export class EncompassingCards {
       return
     }
     const key = JSON.stringify(source.exact_return)
-    if (this.roadNav?.key !== key) this.roadNav = {key, index: 0}
+    if (this.roadNav?.key !== key) this.roadNav = {key, index: 0, mark: 1}
     showAcquiredRoad(this.item, line)
+    showFileSurfacing(this.item, source.surfacing, this.roadNav.mark)
     showRoadPosition(this.item, source.course, this.roadNav.index, 0)
   }
 
