@@ -1,0 +1,1372 @@
+{
+  "build": "d603aee8f64995e8b24ffb43bba7abf61aaf7ab7",
+  "motor_readings": [
+    {
+      "inward": [
+        {
+          "relation": "21c42f80d0480e76659d4cc6d2194c0f9c9a6e366067eaa276f5cdf093ec48d6",
+          "direction": "inward",
+          "chart": "A",
+          "resolution": {
+            "law": {
+              "scope": "Regarding",
+              "segment": [
+                3,
+                4
+              ],
+              "chart": "A",
+              "law": "SIX · local computational Resolutioning",
+              "radial_clearance": 1.3600166943788934,
+              "inverse_residual": 0.0,
+              "hit": {
+                "signed": 0.03867421340919808,
+                "parameter": 0.6253058472707143,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              },
+              "height": 3.3208294215057763,
+              "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+              "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+              "directed_rail": [
+                [
+                  5.425006792168061,
+                  3.293929869042751,
+                  -1.1909035336806755
+                ],
+                [
+                  5.472555944955669,
+                  3.336948101769079,
+                  -1.1519996813999045
+                ]
+              ],
+              "oncoming_receiver_normal": [
+                -0.9792321779544475,
+                -0.0,
+                0.2027420569556045
+              ],
+              "ordered_receiver_normal": [
+                0.9792321779544475,
+                0.0,
+                -0.2027420569556045
+              ],
+              "return_a": {
+                "signed": -0.03867421340919808,
+                "parameter": 0.3746941527292858,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              }
+            },
+            "occurrence": {
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+              "from": "7b4ab9530f69899440bb453895ea7f996436ab81de8c002512a432ca78a7933a",
+              "holding": "personal",
+              "turn": 1,
+              "receipt": "b907106eb360961d2da3461fe722cc156870cf91c830166c64fa98f2ac58c57a",
+              "toward": "a11d6822c58102ce82bbbc720b580b01e69336b258a9af5920f2a9ac989a7729",
+              "station": {
+                "address": [
+                  0.0,
+                  0.0
+                ],
+                "pocketing": "rooming:pretend/01/pocketing/02"
+              },
+              "chaining": {
+                "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "disposition": "retained computational reservation"
+              }
+            },
+            "finite_receiver": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "card": {
+            "boundary": [
+              6,
+              7
+            ],
+            "id": "eighteenth:configuration/here/6",
+            "office": "SIX stands throughout the TURN",
+            "ordinal": 6,
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/across/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            },
+            "standing": "Reliable framing remains present",
+            "title": "Reliable AT REST"
+          }
+        },
+        {
+          "relation": "21c42f80d0480e76659d4cc6d2194c0f9c9a6e366067eaa276f5cdf093ec48d6",
+          "direction": "inward",
+          "chart": "B",
+          "resolution": {
+            "law": {
+              "scope": "Regarding",
+              "segment": [
+                3,
+                4
+              ],
+              "chart": "B",
+              "law": "SIX · local computational Resolutioning",
+              "radial_clearance": 1.3600166943788927,
+              "inverse_residual": 8.881784197001252e-16,
+              "hit": {
+                "signed": -0.03867421340919812,
+                "parameter": 0.3746941527292854,
+                "point": [
+                  8.454739555438922,
+                  3.8534232726318463,
+                  -2.9208294215057764
+                ],
+                "inside": true,
+                "uv": [
+                  0.5537897283765589,
+                  0.9227073553764441
+                ]
+              },
+              "height": 3.3208294215057763,
+              "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+              "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+              "directed_rail": [
+                [
+                  8.472555944955669,
+                  3.868000318600095,
+                  -2.936948101769079
+                ],
+                [
+                  8.42500679216806,
+                  3.8290964663193243,
+                  -2.893929869042751
+                ]
+              ],
+              "oncoming_receiver_normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "ordered_receiver_normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "return_a": {
+                "signed": 0.03867421340919812,
+                "parameter": 0.6253058472707135,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              }
+            },
+            "occurrence": {
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+              "from": "7b4ab9530f69899440bb453895ea7f996436ab81de8c002512a432ca78a7933a",
+              "holding": "personal",
+              "turn": 1,
+              "receipt": "b907106eb360961d2da3461fe722cc156870cf91c830166c64fa98f2ac58c57a",
+              "toward": "a11d6822c58102ce82bbbc720b580b01e69336b258a9af5920f2a9ac989a7729",
+              "station": {
+                "address": [
+                  0.0,
+                  0.0
+                ],
+                "pocketing": "rooming:pretend/01/pocketing/02"
+              },
+              "chaining": {
+                "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "disposition": "retained computational reservation"
+              }
+            },
+            "finite_receiver": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ]
+          },
+          "card": {
+            "boundary": [
+              6,
+              7
+            ],
+            "id": "eighteenth:configuration/across/6",
+            "office": "SIX and invariant Camera persist through this comparison.",
+            "ordinal": 6,
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/here/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            },
+            "standing": "Reliable framing remains present",
+            "title": "Reliable AT REST"
+          }
+        }
+      ],
+      "outward": [
+        {
+          "relation": "21c42f80d0480e76659d4cc6d2194c0f9c9a6e366067eaa276f5cdf093ec48d6",
+          "direction": "outward",
+          "chart": "A",
+          "resolution": {
+            "law": {
+              "scope": "Regarding",
+              "segment": [
+                3,
+                4
+              ],
+              "chart": "A",
+              "law": "SIX · local computational Resolutioning",
+              "radial_clearance": 1.3600166943788934,
+              "inverse_residual": 0.0,
+              "hit": {
+                "signed": 0.03867421340919808,
+                "parameter": 0.6253058472707143,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              },
+              "height": 3.3208294215057763,
+              "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+              "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+              "directed_rail": [
+                [
+                  5.425006792168061,
+                  3.293929869042751,
+                  -1.1909035336806755
+                ],
+                [
+                  5.472555944955669,
+                  3.336948101769079,
+                  -1.1519996813999045
+                ]
+              ],
+              "oncoming_receiver_normal": [
+                -0.9792321779544475,
+                -0.0,
+                0.2027420569556045
+              ],
+              "ordered_receiver_normal": [
+                0.9792321779544475,
+                0.0,
+                -0.2027420569556045
+              ],
+              "return_a": {
+                "signed": -0.03867421340919808,
+                "parameter": 0.3746941527292858,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              }
+            },
+            "occurrence": {
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+              "from": "a11d6822c58102ce82bbbc720b580b01e69336b258a9af5920f2a9ac989a7729",
+              "holding": "personal",
+              "turn": 1,
+              "receipt": "8e09e91a31a02228f0dd051886416249131db7aa92cb0c6936990ca89ebf54fa",
+              "toward": "7b4ab9530f69899440bb453895ea7f996436ab81de8c002512a432ca78a7933a",
+              "station": {
+                "address": [
+                  0.0,
+                  0.0
+                ],
+                "pocketing": "rooming:pretend/01/pocketing/02"
+              },
+              "chaining": {
+                "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "disposition": "retained computational reservation"
+              }
+            },
+            "finite_receiver": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "card": {
+            "boundary": [
+              6,
+              7
+            ],
+            "id": "eighteenth:configuration/here/6",
+            "office": "SIX stands throughout the TURN",
+            "ordinal": 6,
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/across/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            },
+            "standing": "Reliable framing remains present",
+            "title": "Reliable AT REST"
+          }
+        },
+        {
+          "relation": "21c42f80d0480e76659d4cc6d2194c0f9c9a6e366067eaa276f5cdf093ec48d6",
+          "direction": "outward",
+          "chart": "B",
+          "resolution": {
+            "law": {
+              "scope": "Regarding",
+              "segment": [
+                3,
+                4
+              ],
+              "chart": "B",
+              "law": "SIX · local computational Resolutioning",
+              "radial_clearance": 1.3600166943788927,
+              "inverse_residual": 8.881784197001252e-16,
+              "hit": {
+                "signed": -0.03867421340919812,
+                "parameter": 0.3746941527292854,
+                "point": [
+                  8.454739555438922,
+                  3.8534232726318463,
+                  -2.9208294215057764
+                ],
+                "inside": true,
+                "uv": [
+                  0.5537897283765589,
+                  0.9227073553764441
+                ]
+              },
+              "height": 3.3208294215057763,
+              "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+              "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+              "directed_rail": [
+                [
+                  8.472555944955669,
+                  3.868000318600095,
+                  -2.936948101769079
+                ],
+                [
+                  8.42500679216806,
+                  3.8290964663193243,
+                  -2.893929869042751
+                ]
+              ],
+              "oncoming_receiver_normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "ordered_receiver_normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "return_a": {
+                "signed": 0.03867421340919812,
+                "parameter": 0.6253058472707135,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              }
+            },
+            "occurrence": {
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+              "from": "a11d6822c58102ce82bbbc720b580b01e69336b258a9af5920f2a9ac989a7729",
+              "holding": "personal",
+              "turn": 1,
+              "receipt": "8e09e91a31a02228f0dd051886416249131db7aa92cb0c6936990ca89ebf54fa",
+              "toward": "7b4ab9530f69899440bb453895ea7f996436ab81de8c002512a432ca78a7933a",
+              "station": {
+                "address": [
+                  0.0,
+                  0.0
+                ],
+                "pocketing": "rooming:pretend/01/pocketing/02"
+              },
+              "chaining": {
+                "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "disposition": "retained computational reservation"
+              }
+            },
+            "finite_receiver": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ]
+          },
+          "card": {
+            "boundary": [
+              6,
+              7
+            ],
+            "id": "eighteenth:configuration/across/6",
+            "office": "SIX and invariant Camera persist through this comparison.",
+            "ordinal": 6,
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/here/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            },
+            "standing": "Reliable framing remains present",
+            "title": "Reliable AT REST"
+          }
+        }
+      ]
+    },
+    {
+      "inward": [
+        {
+          "relation": "21c42f80d0480e76659d4cc6d2194c0f9c9a6e366067eaa276f5cdf093ec48d6",
+          "direction": "inward",
+          "chart": "A",
+          "resolution": {
+            "law": {
+              "scope": "Regarding",
+              "segment": [
+                3,
+                4
+              ],
+              "chart": "A",
+              "law": "SIX · local computational Resolutioning",
+              "radial_clearance": 1.3600166943788934,
+              "inverse_residual": 0.0,
+              "hit": {
+                "signed": 0.03867421340919808,
+                "parameter": 0.6253058472707143,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              },
+              "height": 3.3208294215057763,
+              "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+              "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+              "directed_rail": [
+                [
+                  5.425006792168061,
+                  3.293929869042751,
+                  -1.1909035336806755
+                ],
+                [
+                  5.472555944955669,
+                  3.336948101769079,
+                  -1.1519996813999045
+                ]
+              ],
+              "oncoming_receiver_normal": [
+                -0.9792321779544475,
+                -0.0,
+                0.2027420569556045
+              ],
+              "ordered_receiver_normal": [
+                0.9792321779544475,
+                0.0,
+                -0.2027420569556045
+              ],
+              "return_a": {
+                "signed": -0.03867421340919808,
+                "parameter": 0.3746941527292858,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              }
+            },
+            "occurrence": {
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+              "from": "a11d6822c58102ce82bbbc720b580b01e69336b258a9af5920f2a9ac989a7729",
+              "holding": "personal",
+              "turn": 1,
+              "receipt": "8e09e91a31a02228f0dd051886416249131db7aa92cb0c6936990ca89ebf54fa",
+              "toward": "7b4ab9530f69899440bb453895ea7f996436ab81de8c002512a432ca78a7933a",
+              "station": {
+                "address": [
+                  0.0,
+                  0.0
+                ],
+                "pocketing": "rooming:pretend/01/pocketing/02"
+              },
+              "chaining": {
+                "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "disposition": "retained computational reservation"
+              }
+            },
+            "finite_receiver": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "card": {
+            "boundary": [
+              6,
+              7
+            ],
+            "id": "eighteenth:configuration/here/6",
+            "office": "SIX stands throughout the TURN",
+            "ordinal": 6,
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/across/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            },
+            "standing": "Reliable framing remains present",
+            "title": "Reliable AT REST"
+          }
+        },
+        {
+          "relation": "21c42f80d0480e76659d4cc6d2194c0f9c9a6e366067eaa276f5cdf093ec48d6",
+          "direction": "inward",
+          "chart": "B",
+          "resolution": {
+            "law": {
+              "scope": "Regarding",
+              "segment": [
+                3,
+                4
+              ],
+              "chart": "B",
+              "law": "SIX · local computational Resolutioning",
+              "radial_clearance": 1.3600166943788927,
+              "inverse_residual": 8.881784197001252e-16,
+              "hit": {
+                "signed": -0.03867421340919812,
+                "parameter": 0.3746941527292854,
+                "point": [
+                  8.454739555438922,
+                  3.8534232726318463,
+                  -2.9208294215057764
+                ],
+                "inside": true,
+                "uv": [
+                  0.5537897283765589,
+                  0.9227073553764441
+                ]
+              },
+              "height": 3.3208294215057763,
+              "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+              "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+              "directed_rail": [
+                [
+                  8.472555944955669,
+                  3.868000318600095,
+                  -2.936948101769079
+                ],
+                [
+                  8.42500679216806,
+                  3.8290964663193243,
+                  -2.893929869042751
+                ]
+              ],
+              "oncoming_receiver_normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "ordered_receiver_normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "return_a": {
+                "signed": 0.03867421340919812,
+                "parameter": 0.6253058472707135,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              }
+            },
+            "occurrence": {
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+              "from": "a11d6822c58102ce82bbbc720b580b01e69336b258a9af5920f2a9ac989a7729",
+              "holding": "personal",
+              "turn": 1,
+              "receipt": "8e09e91a31a02228f0dd051886416249131db7aa92cb0c6936990ca89ebf54fa",
+              "toward": "7b4ab9530f69899440bb453895ea7f996436ab81de8c002512a432ca78a7933a",
+              "station": {
+                "address": [
+                  0.0,
+                  0.0
+                ],
+                "pocketing": "rooming:pretend/01/pocketing/02"
+              },
+              "chaining": {
+                "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "disposition": "retained computational reservation"
+              }
+            },
+            "finite_receiver": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ]
+          },
+          "card": {
+            "boundary": [
+              6,
+              7
+            ],
+            "id": "eighteenth:configuration/across/6",
+            "office": "SIX and invariant Camera persist through this comparison.",
+            "ordinal": 6,
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/here/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            },
+            "standing": "Reliable framing remains present",
+            "title": "Reliable AT REST"
+          }
+        }
+      ],
+      "outward": [
+        {
+          "relation": "21c42f80d0480e76659d4cc6d2194c0f9c9a6e366067eaa276f5cdf093ec48d6",
+          "direction": "outward",
+          "chart": "A",
+          "resolution": {
+            "law": {
+              "scope": "Regarding",
+              "segment": [
+                3,
+                4
+              ],
+              "chart": "A",
+              "law": "SIX · local computational Resolutioning",
+              "radial_clearance": 1.3600166943788934,
+              "inverse_residual": 0.0,
+              "hit": {
+                "signed": 0.03867421340919808,
+                "parameter": 0.6253058472707143,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              },
+              "height": 3.3208294215057763,
+              "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+              "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+              "directed_rail": [
+                [
+                  5.425006792168061,
+                  3.293929869042751,
+                  -1.1909035336806755
+                ],
+                [
+                  5.472555944955669,
+                  3.336948101769079,
+                  -1.1519996813999045
+                ]
+              ],
+              "oncoming_receiver_normal": [
+                -0.9792321779544475,
+                -0.0,
+                0.2027420569556045
+              ],
+              "ordered_receiver_normal": [
+                0.9792321779544475,
+                0.0,
+                -0.2027420569556045
+              ],
+              "return_a": {
+                "signed": -0.03867421340919808,
+                "parameter": 0.3746941527292858,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              }
+            },
+            "occurrence": {
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+              "from": "7b4ab9530f69899440bb453895ea7f996436ab81de8c002512a432ca78a7933a",
+              "holding": "personal",
+              "turn": 1,
+              "receipt": "b907106eb360961d2da3461fe722cc156870cf91c830166c64fa98f2ac58c57a",
+              "toward": "a11d6822c58102ce82bbbc720b580b01e69336b258a9af5920f2a9ac989a7729",
+              "station": {
+                "address": [
+                  0.0,
+                  0.0
+                ],
+                "pocketing": "rooming:pretend/01/pocketing/02"
+              },
+              "chaining": {
+                "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "disposition": "retained computational reservation"
+              }
+            },
+            "finite_receiver": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "card": {
+            "boundary": [
+              6,
+              7
+            ],
+            "id": "eighteenth:configuration/here/6",
+            "office": "SIX stands throughout the TURN",
+            "ordinal": 6,
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/across/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            },
+            "standing": "Reliable framing remains present",
+            "title": "Reliable AT REST"
+          }
+        },
+        {
+          "relation": "21c42f80d0480e76659d4cc6d2194c0f9c9a6e366067eaa276f5cdf093ec48d6",
+          "direction": "outward",
+          "chart": "B",
+          "resolution": {
+            "law": {
+              "scope": "Regarding",
+              "segment": [
+                3,
+                4
+              ],
+              "chart": "B",
+              "law": "SIX · local computational Resolutioning",
+              "radial_clearance": 1.3600166943788927,
+              "inverse_residual": 8.881784197001252e-16,
+              "hit": {
+                "signed": -0.03867421340919812,
+                "parameter": 0.3746941527292854,
+                "point": [
+                  8.454739555438922,
+                  3.8534232726318463,
+                  -2.9208294215057764
+                ],
+                "inside": true,
+                "uv": [
+                  0.5537897283765589,
+                  0.9227073553764441
+                ]
+              },
+              "height": 3.3208294215057763,
+              "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+              "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+              "directed_rail": [
+                [
+                  8.472555944955669,
+                  3.868000318600095,
+                  -2.936948101769079
+                ],
+                [
+                  8.42500679216806,
+                  3.8290964663193243,
+                  -2.893929869042751
+                ]
+              ],
+              "oncoming_receiver_normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "ordered_receiver_normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "return_a": {
+                "signed": 0.03867421340919812,
+                "parameter": 0.6253058472707135,
+                "point": [
+                  5.454739555438921,
+                  3.3208294215057763,
+                  -1.1665767273681533
+                ],
+                "inside": true,
+                "uv": [
+                  0.553789728376559,
+                  0.9227073553764441
+                ]
+              }
+            },
+            "occurrence": {
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+              "from": "7b4ab9530f69899440bb453895ea7f996436ab81de8c002512a432ca78a7933a",
+              "holding": "personal",
+              "turn": 1,
+              "receipt": "b907106eb360961d2da3461fe722cc156870cf91c830166c64fa98f2ac58c57a",
+              "toward": "a11d6822c58102ce82bbbc720b580b01e69336b258a9af5920f2a9ac989a7729",
+              "station": {
+                "address": [
+                  0.0,
+                  0.0
+                ],
+                "pocketing": "rooming:pretend/01/pocketing/02"
+              },
+              "chaining": {
+                "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "disposition": "retained computational reservation"
+              }
+            },
+            "finite_receiver": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ]
+          },
+          "card": {
+            "boundary": [
+              6,
+              7
+            ],
+            "id": "eighteenth:configuration/across/6",
+            "office": "SIX and invariant Camera persist through this comparison.",
+            "ordinal": 6,
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/here/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            },
+            "standing": "Reliable framing remains present",
+            "title": "Reliable AT REST"
+          }
+        }
+      ]
+    }
+  ],
+  "browser": {
+    "results": [
+      {
+        "directions": [
+          "inward",
+          "outward"
+        ],
+        "exact_reload": true,
+        "faces": [
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/across/6"
+        ],
+        "sequence": 9,
+        "side": "a",
+        "viewport": [
+          1280,
+          920
+        ]
+      },
+      {
+        "directions": [
+          "inward",
+          "outward"
+        ],
+        "exact_reload": true,
+        "faces": [
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/across/6"
+        ],
+        "sequence": 9,
+        "side": "b",
+        "viewport": [
+          390,
+          844
+        ]
+      }
+    ]
+  },
+  "exact_rows_after_read": true,
+  "unchanged_cards_during_exchange": true,
+  "controls": [
+    "wrong_scope",
+    "foreign",
+    "stale",
+    "revoked",
+    "replay",
+    "missing_reciprocal",
+    "wrong_direction",
+    "wrong_receipt",
+    "wrong_term",
+    "inward_default",
+    "old_card"
+  ],
+  "turns": [
+    1,
+    1
+  ],
+  "accounts": [
+    {
+      "issued": 1,
+      "opening": 2,
+      "remaining": 1
+    },
+    {
+      "issued": 1,
+      "opening": 2,
+      "remaining": 1
+    }
+  ],
+  "ordered_receiver_edges": [
+    {
+      "receipt": "8e09e91a31a02228f0dd051886416249131db7aa92cb0c6936990ca89ebf54fa",
+      "chart": "A",
+      "lengths": [
+        3.9999999999999996,
+        4.0,
+        3.9999999999999996,
+        4.0
+      ]
+    },
+    {
+      "receipt": "b907106eb360961d2da3461fe722cc156870cf91c830166c64fa98f2ac58c57a",
+      "chart": "A",
+      "lengths": [
+        3.9999999999999996,
+        4.0,
+        3.9999999999999996,
+        4.0
+      ]
+    }
+  ],
+  "canonical_rails_on_both_authorized_receivers": [
+    {
+      "chart": "A",
+      "ordinal": 0,
+      "card": "eighteenth:configuration/here/0",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "A",
+      "ordinal": 1,
+      "card": "eighteenth:configuration/here/1",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "A",
+      "ordinal": 2,
+      "card": "eighteenth:configuration/here/2",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "A",
+      "ordinal": 3,
+      "card": "eighteenth:configuration/here/3",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "A",
+      "ordinal": 4,
+      "card": "eighteenth:configuration/here/4",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "A",
+      "ordinal": 5,
+      "card": "eighteenth:configuration/here/5",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "A",
+      "ordinal": 6,
+      "card": "eighteenth:configuration/here/6",
+      "contacts_on_current_six_screen": [
+        {
+          "signed": 0.03867421340919808,
+          "parameter": 0.6253058472707143,
+          "point": [
+            5.454739555438921,
+            3.3208294215057763,
+            -1.1665767273681533
+          ],
+          "inside": true,
+          "uv": [
+            0.553789728376559,
+            0.9227073553764441
+          ]
+        },
+        {
+          "signed": 0.03867421340919808,
+          "parameter": 0.6253058472707143,
+          "point": [
+            5.454739555438921,
+            3.3208294215057763,
+            -1.1665767273681533
+          ],
+          "inside": true,
+          "uv": [
+            0.553789728376559,
+            0.9227073553764441
+          ]
+        }
+      ]
+    },
+    {
+      "chart": "A",
+      "ordinal": 7,
+      "card": "eighteenth:configuration/here/7",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "A",
+      "ordinal": 8,
+      "card": "eighteenth:configuration/here/8",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "A",
+      "ordinal": 9,
+      "card": "eighteenth:configuration/here/9",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 0,
+      "card": "eighteenth:configuration/across/0",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 1,
+      "card": "eighteenth:configuration/across/1",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 2,
+      "card": "eighteenth:configuration/across/2",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 3,
+      "card": "eighteenth:configuration/across/3",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 4,
+      "card": "eighteenth:configuration/across/4",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 5,
+      "card": "eighteenth:configuration/across/5",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 6,
+      "card": "eighteenth:configuration/across/6",
+      "contacts_on_current_six_screen": [
+        {
+          "signed": -0.03867421340919812,
+          "parameter": 0.3746941527292854,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "inside": true,
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ]
+        },
+        {
+          "signed": -0.03867421340919812,
+          "parameter": 0.3746941527292854,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "inside": true,
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ]
+        }
+      ]
+    },
+    {
+      "chart": "B",
+      "ordinal": 7,
+      "card": "eighteenth:configuration/across/7",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 8,
+      "card": "eighteenth:configuration/across/8",
+      "contacts_on_current_six_screen": []
+    },
+    {
+      "chart": "B",
+      "ordinal": 9,
+      "card": "eighteenth:configuration/across/9",
+      "contacts_on_current_six_screen": []
+    }
+  ],
+  "focused_exunit": {
+    "tests": 19,
+    "failures": 0
+  }
+}
