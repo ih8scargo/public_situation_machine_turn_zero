@@ -1957,3 +1957,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · CR-179 · Sounding Cup and retained Grounding
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr179-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr179-sounding-cup/entry.json). Signed Bar and Letter, N18/M19, half-turn, Cage-to-Gallery and U13 operands. Forward Mark, Bar and OAG through the existing station.
+
+[XXVI Sounding Cup Worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr179-sounding-cup.md) · [Native and connected evidence](../../architecture/inspectioning/one-working-machine/round-one/cr179-sounding-cup.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr179-sounding-cup/return.json). One owner’s pointer and touch pull restored the Mark and saved Standing. The prepared Bar carries distinct N18/M19 stops, and the native Theatre identifies the Z partition. Gobbs’s separate durable acquired-Road run retains the finite Gauge miss.
