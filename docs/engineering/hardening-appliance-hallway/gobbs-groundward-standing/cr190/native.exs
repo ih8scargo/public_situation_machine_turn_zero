@@ -8,6 +8,7 @@ alias PublicSituationMachineTurnZero.Architecture.{
   ContinuityProduction,
   CardRelationings,
   ClaspedSections,
+  Computatorium,
   OperativeAtRest
 }
 
@@ -162,6 +163,8 @@ signed =
         :course,
         :regarding,
         :resounding,
+        :interim,
+        :succession,
         :inverse_residual,
         :turn,
         :pocket
@@ -251,7 +254,14 @@ write = fn name, payload ->
 end
 
 ^rows = Enum.map([profiles["a"], profiles["b"], foreign], row)
-write.("browser-fixture.json", Map.take(entering, ~w(a b)) |> Map.put("build", build))
+
+write.(
+  "browser-fixture.json",
+  Map.merge(Map.take(entering, ~w(a b)), %{
+    "build" => build,
+    "bar" => %{source: sources["transverse-bar"].source, endpoints: Computatorium.reference().bar}
+  })
+)
 
 done = Path.join(scratch, "browser-done.json")
 

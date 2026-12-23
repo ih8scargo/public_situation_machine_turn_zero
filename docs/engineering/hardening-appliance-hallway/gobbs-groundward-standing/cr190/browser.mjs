@@ -256,6 +256,38 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await press("#ninth-course-return")
     await until(query("#ninth-course-open")+'.getAttribute("aria-expanded")==="false"')
     assert.deepEqual(await read(), orig)
+    const paired = await evaluate(`(async () => {
+      const appliance = ${app};
+      const send = data => new Promise(resolve => appliance.sendPreference("at-rest-on-on", data, resolve));
+      const begin = await send({operation:"begin"});
+      if (!begin.token) return {refusal:begin.refusal};
+      const {source, endpoints} = ${JSON.stringify(fixture.bar)};
+      const assign = (side, l, r) => ({operation:"pair", token:begin.token, side, source,
+        contacts:[{id:11, point:endpoints[0], delta:l},{id:22, point:endpoints[1], delta:r}]});
+      const rows = [];
+      for (const chart of ["${firstChart}", "${secondChart}"]) {
+        for (const [l,r] of [[0,0],[0,1],[1,0],[-1,1],[1,1]]) {
+          const reply = await send(assign(chart,l,r));
+          if (!reply.pair) return {refusal:reply.refusal};
+          const {common, differential, seam_preview:view} = reply.pair;
+          rows.push({chart,l,r,common,differential,residual:view.inverse_residual,
+            motion:view.edges.map(edge=>edge.displacement.some(p=>Math.hypot(...p)>1e-12))});
+        }
+      }
+      const wrong = await send({...assign("${firstChart}",0,0), source:"foreign"});
+      const neutral = await send({operation:"return", token:begin.token});
+      return {rows, wrong:!!wrong.refusal, returned:neutral.returned===true};
+    })()`)
+    assert.equal(paired.refusal, undefined)
+    for (const row of paired.rows) {
+      assert.equal(row.common, (row.l+row.r)/2)
+      assert.equal(row.differential, (row.r-row.l)/2)
+      assert.deepEqual(row.motion, [row.l !== 0, row.r !== 0])
+      assert.ok(row.residual < 1e-12)
+    }
+    assert.ok(paired.wrong && paired.returned)
+    assert.equal(await evaluate("window.lineAudioStarts"), 0)
+    assert.deepEqual(await read(), orig)
     await send("Page.reload",{ignoreCache:true})
     await until("!!document.querySelector('.phx-connected #at-rest-hook')")
     if (!await evaluate("!!document.querySelector('#steward-authenticated')")) await signIn()
@@ -269,7 +301,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     assert.equal(exceptions.length, 0, JSON.stringify(exceptions.map(e=>e.text)))
     results.push({side, firstChart, faces, observed, retainedThroughCharts:retained,
       input:touch?"touch range and buttons":"keyboard range and pointer buttons",
-      releasedAtZero:true, reloadedAtZero:true, returnedToNormal:true, audioStarts:0, adverse, firstRegardNoIssue:true, offsets:11, interim:["0","I"]})
+      releasedAtZero:true, reloadedAtZero:true, returnedToNormal:true, audioStarts:0, adverse, firstRegardNoIssue:true, offsets:11, interim:["0","I"], paired})
     ws.close()
   } finally {
     const exited = new Promise(resolve=>chrome.once("exit",resolve))
