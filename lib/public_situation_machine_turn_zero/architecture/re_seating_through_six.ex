@@ -139,14 +139,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
     current = TheatreStanding.current_turn(cards)
     continuation = HeadTailRegistration.read(proposal, road, current)
     head = continuation["head"]
-    tail = continuation["tail"]
+    tail = get_in(current, ["reciprocalSuccession", "headTail", "tail", "point"])
+    terminal = continuation["tail"]["point"]
 
     %{
       chart: chart,
       phase: continuation["acquisition"],
       road: road["registration"],
       head: %{source: head["source"], toward: sign.(head["projected"]["toward"])},
-      tail: %{source: tail["source"], point: sign.(tail["point"])},
+      retained_tail: if(tail, do: sign.(tail)),
+      prospective_terminal: sign.(terminal),
       camera: sign.(Computatorium.reference().camera),
       next_turn: continuation["nextTurn"]
     }
