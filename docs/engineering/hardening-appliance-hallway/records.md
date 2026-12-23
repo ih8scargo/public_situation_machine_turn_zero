@@ -980,3 +980,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-173 / CR-168 Round ONE · EARLINE FROM HERE · Head A at S · [Successor Receiving Return](earline-head-receiving-cr173.md)
 
 - CR-173 · EARLINE FROM HERE · Head A · [SIX Standings Receiving Return](earline-head-six-standings-receiving-cr173.md)
+- [EARLINE FROM HERE, FROM HERE · Tail B · SIX Standings Receiving Return](earline-tail-receiving-cr173.md) · continuing CR-173 / CR-168 Round ONE.
