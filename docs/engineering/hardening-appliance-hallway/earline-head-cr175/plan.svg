@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 645" role="img" aria-labelledby="title desc">
+<title id="title">CR-175 Frozen Gallery and PRETEND readouts</title>
+<desc id="desc">Eight surveyed doors, separate regular bearings, chart A BAR alternatives, and two unfitted Cupping dispositions.</desc>
+<style>text{font:15px sans-serif;fill:#14273d} .heading{font-size:22px;font-weight:700}.small{font-size:12px} .panel{fill:#fff;stroke:#b9c6d2} .ray{stroke:#b5c2cf;stroke-dasharray:4 5}.link{stroke:#afbaca;fill:none} .cup{fill:none;stroke:#226b67;stroke-width:3}</style>
+<rect width="1000" height="645" fill="#f3f6f9"/>
+<text x="30" y="34" class="heading">CR-175 · Head A · From the fixed Seat</text>
+<rect x="28" y="55" width="458" height="398" rx="12" class="panel"/>
+<rect x="514" y="55" width="458" height="398" rx="12" class="panel"/>
+<text x="50" y="87" class="heading">Gallery · surveyed X/Z plan</text>
+<text x="536" y="87" class="heading">RADIATIONING · BAR addresses</text>
+<text x="50" y="111" class="small">+Z up · −X right · dashed rays are regular BAR bearings</text>
+<text x="536" y="111" class="small">Chart A · T and W are alternative loci for each address</text>
+<circle cx="257" cy="264" r="5" fill="#14273d"/><text x="267" y="269">Seat</text>
+<path d="M257 264L161.8 186.1" class="ray"/>
+<circle cx="157.3" cy="182.4" r="6" fill="#226b67"/><text x="157.3" y="172.4" text-anchor="middle">01</text>
+<path d="M257 264L244.8 141.6" class="ray"/>
+<circle cx="216.3" cy="141.8" r="6" fill="#226b67"/><text x="216.3" y="131.8" text-anchor="middle">02</text>
+<path d="M257 264L334.9 168.8" class="ray"/>
+<circle cx="319.6" cy="151.4" r="6" fill="#226b67"/><text x="319.6" y="141.4" text-anchor="middle">03</text>
+<path d="M257 264L379.4 251.8" class="ray"/>
+<circle cx="383.3" cy="238.7" r="6" fill="#226b67"/><text x="383.3" y="228.7" text-anchor="middle">04</text>
+<path d="M257 264L352.2 341.9" class="ray"/>
+<circle cx="331.9" cy="368.8" r="6" fill="#226b67"/><text x="331.9" y="358.8" text-anchor="middle">05</text>
+<path d="M257 264L269.2 386.4" class="ray"/>
+<circle cx="206.3" cy="382.4" r="6" fill="#226b67"/><text x="206.3" y="372.4" text-anchor="middle">06</text>
+<path d="M257 264L179.1 359.2" class="ray"/>
+<circle cx="148.3" cy="333.1" r="6" fill="#226b67"/><text x="148.3" y="323.1" text-anchor="middle">07</text>
+<path d="M257 264L134.6 276.2" class="ray"/>
+<circle cx="128.7" cy="252.3" r="6" fill="#226b67"/><text x="128.7" y="242.3" text-anchor="middle">08</text>
+<text x="50" y="427">Door positions fixed while a Regard changes.</text>
+<circle cx="565" cy="145" r="6" fill="#adc2d0"/><text x="579" y="150">T01</text>
+<circle cx="565" cy="179" r="6" fill="#226b67"/><text x="579" y="184">T02</text>
+<text x="618" y="183" class="small">first projection</text>
+<circle cx="565" cy="213" r="6" fill="#adc2d0"/><text x="579" y="218">T03</text>
+<circle cx="565" cy="247" r="6" fill="#adc2d0"/><text x="579" y="252">T04</text>
+<circle cx="565" cy="281" r="6" fill="#426aae"/><text x="579" y="286">T05</text>
+<text x="618" y="285" class="small">alternate projection</text>
+<circle cx="565" cy="315" r="6" fill="#adc2d0"/><text x="579" y="320">T06</text>
+<circle cx="565" cy="349" r="6" fill="#ae3d2c"/><text x="579" y="354">T07</text>
+<text x="618" y="353" class="small">.50 outside EIGHT</text>
+<circle cx="565" cy="383" r="6" fill="#adc2d0"/><text x="579" y="388">T08</text>
+<circle cx="775" cy="145" r="6" fill="#ae3d2c"/><text x="789" y="150">W01</text>
+<text x="828" y="149" class="small">.50 outside EIGHT</text>
+<circle cx="775" cy="179" r="6" fill="#adc2d0"/><text x="789" y="184">W02</text>
+<circle cx="775" cy="213" r="6" fill="#ae3d2c"/><text x="789" y="218">W03</text>
+<text x="828" y="217" class="small">.50 outside EIGHT</text>
+<circle cx="775" cy="247" r="6" fill="#adc2d0"/><text x="789" y="252">W04</text>
+<circle cx="775" cy="281" r="6" fill="#adc2d0"/><text x="789" y="286">W05</text>
+<circle cx="775" cy="315" r="6" fill="#adc2d0"/><text x="789" y="320">W06</text>
+<circle cx="775" cy="349" r="6" fill="#adc2d0"/><text x="789" y="354">W07</text>
+<circle cx="775" cy="383" r="6" fill="#adc2d0"/><text x="789" y="388">W08</text>
+<text x="536" y="427">Both selections are Regard. Physical light is unevidenced.</text>
+<rect x="28" y="470" width="944" height="155" rx="12" class="panel"/>
+<text x="50" y="505" class="heading">Purchasing Surfacing · two PRETEND Cupping dispositions</text>
+<path class="cup" d="M80 545 Q125 613 171 545 M570 545 Q615 613 661 545"/>
+<path class="link" d="M125 528v38m-4-7 4 7 4-7 M615 528v38m-4-7 4 7 4-7"/>
+<text x="192" y="552">A · Regard the offered Hailing at FIVE</text>
+<text x="192" y="577" class="small">Current metadata → signed Marble readout</text>
+<text x="682" y="552">B · Inspect finite Receiving</text>
+<text x="682" y="577" class="small">Saved TWO + Facing → finite sections</text>
+<text x="50" y="610" class="small">Cup diagrams are schematic. Five point coordinates and the physical join remain unbound.</text>
+</svg>
