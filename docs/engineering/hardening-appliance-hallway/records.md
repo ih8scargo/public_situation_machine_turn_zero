@@ -2107,3 +2107,7 @@ The directed XT inquiry received. B-first exact native replay returns its authen
 ## Bill Green XXV FROM HERE · CR-193 · Bilateral source and finite TAMPING
 
 B-first exact native read returned both owners’ literal graphemes, exact rows and two-sided Bar preview. Archived wrist and aggregate bearings remain source comparisons. Both overreach controls and the finite TAMP OUT edge bound carry. E14, same-owner Wrist/Index registration and supported Tunneling remain held. [XXV Worked Return](bill-xxii-janusite-atlas/cr193-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr193-xxv/receiving.md)
+
+### CR-194 · Bill Green XXV · Groundward Cup, Bunting, Bellows and XT Stop
+
+[Worked Return](bill-xxii-janusite-atlas/cr194-xxv/README.md) records the B-first retained Cup inverse and finite Bellows comparison. The Bunting trial returns its bearing, with open endpoints. Native XT awaits the same owner's second committed PIN receipt and under-seat/sacral registration. Human STOP carries.
