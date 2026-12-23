@@ -1233,3 +1233,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 [Receiving](gobbs-groundward-standing/cr186/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr186-center-staging/entry.json). Carry the served conjoint Bar into prospective RE-SEATING through the exact receiving CENTER and the existing U13 and SIX sources.
 
 [Worked Return](gobbs-groundward-standing/cr186/return.md) · [Signed evidence](gobbs-groundward-standing/cr186/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr186-center-staging/return.json). The two owners recovered the exact staged CENTER and original directed Pathway after reload. The Hailing Screens each give a finite SIX cut. A separate local writer returned qualified PINs at TURNs 1 and 2. The paired Hailing fixture holds at Cross LOCK with TURN 1 retained.
+
+## Gobbs · CR-187 · Lawful plane offices and TWO toward sacral PITTONING
+
+[Receiving](gobbs-groundward-standing/cr187/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr187-janusite-plane-offices/entry.json). Carry the owner-local signed planes and the working Bar from the sealed CR-186 Standing.
