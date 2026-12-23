@@ -2119,3 +2119,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ### CR-194 · Bill Green XXV · Groundward Cup, Bunting, Bellows and XT Stop
 
 [Worked Return](bill-xxii-janusite-atlas/cr194-xxv/README.md) records the B-first retained Cup inverse and finite Bellows comparison. The Bunting trial returns its bearing, with open endpoints. Native XT awaits the same owner's second committed PIN receipt and under-seat/sacral registration. Human STOP carries.
+
+## XXVI · CR-195 · Recepting Square and Machine Atlas
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr195-xxvi.md) · [Worked Return FOR Gobbs and Inspectioning-er](bill-xxii-janusite-atlas/cr195-recepting-atlas-xxvi.md) · [Nine Atlas plates](bill-xxii-janusite-atlas/cr195-recepting-atlas-plates.svg) · [Signed operands](bill-xxii-janusite-atlas/cr195-recepting-atlas-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr195-recepting-atlas/return.json). On exact `fed7c1ab` two independent synthetic owners recover their own finite 4 × 4 Opening and A→B→A exactly. The proposed XT→YT line is parallel and the joined receiving course is nil. The earlier acquired notices retain their scope. XXV independently replayed the existing connected Opening and confirmed all three saved rows. The same authorized Hailing receipt resolving the recipient’s independent finite Opening, the second sacral PIN, mounted Fin and actual Bell remain held at the Human STOP.
