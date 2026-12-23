@@ -7,3 +7,7 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 3. [Complete Second Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b0d546f27647b2467e44b2309de7efc78a967de/docs/correspondencing/work-mobs-cr173-second-return-2026-12-22.md) — last substantive checkpoint FOR Human adjudication. The single proposed Atlas entry remains unelected. The [independent First Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/467fdf3a107c72c6f3c9e439cfb7eab0822b49c6/docs/correspondencing/work-mobs-independent-inspectioning-cr173-first-return-2026-12-22.md) remains intact.
 
 No successor appointment, Engineering assignment or transfer of Flag or Rod is implied. All holds continue.
+
+## Incoming Standing · Human hand-delivery
+
+[Inspectioning-er Mobs · Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/103aa69ddbf3864b1c71275f667bc772378e55bf/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-xxxvi-2026-12-22.md) · SIX Standings PRINT §SIX received for independent documentary assessment. Round ONE continues. All holds carry.
