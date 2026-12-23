@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 650" width="1100" height="650" font-family="DejaVu Sans" font-size="17" fill="#19334a">
+<title>F22 · Two detached sections through the TABLE bore</title>
+<desc>Vertical scale enlarged eight times. The oblique .12 disk overlaps the underside. The centered normal disk clears. No mounted path is established.</desc>
+<rect width="1100" height="650" fill="#f7f6ef"/>
+<text x="42" y="48" font-size="28" font-weight="bold">F22   /   TABLE at the receiving course</text>
+<text x="42" y="82">A frame · EX-TENTS · vertical ×8 · radial cut through axis · horizontal trial disks</text>
+<g id="slab">
+<path fill="#c5cdd0" d="M90 180h40v160H90z M450 180h40v160h-40z"/>
+<path stroke="#587081" stroke-dasharray="5 6" d="M130 180H450 M130 340H450 M290 153V360"/>
+<text x="36" y="185">3.02</text><text x="36" y="345">2.98</text>
+</g>
+<use href="#slab" x="515"/>
+<text x="90" y="134" font-weight="bold">01   Oblique · from Monitor Pointer</text>
+<text x="605" y="134" font-weight="bold">02   Normal · guide below stock</text>
+<path fill="#77c5bb" fill-opacity=".55" stroke="#167971" stroke-width="2" d="M230 180H350L248.7215 340H128.7215Z M745 180H865V340H745Z"/>
+<path stroke="#183951" stroke-width="2" d="M290 180L188.7215 340 M805 180V340"/>
+<path stroke="#ac442b" stroke-width="3" fill="none" d="M129 340L107 375H78 M930 180H980V340H930Z"/>
+<circle cx="129" cy="340" r="5" fill="#ac442b"/>
+<text x="90" y="405" fill="#a23b22">r .12   −.002557001 at underside</text>
+<text x="90" y="435">r .05   +.067442999 at underside</text>
+<text x="605" y="405">r .12   +.20 at both faces</text>
+<text x="605" y="435" fill="#a23b22">+X .30 shift   /   r .05   −.03</text>
+<path stroke="#a3afb4" d="M42 465H1058"/>
+<text x="42" y="505" font-weight="bold">First missing pose   /   Seat → held Wrist → oriented leaf</text>
+<text x="42" y="540">PUSH   +9° about FROM      •      restore neutral      •      PULL   −9° about TOWARD</text>
+<text x="42" y="575">Neither held end supplies the mounted trajectory. Separate .01 reserve from physical contact.</text>
+<text x="42" y="613" fill="#815808">AT REST YELLOW    /    No signed material Cross    /    U13 and Sail Cloth remain separate checks</text>
+</svg>
