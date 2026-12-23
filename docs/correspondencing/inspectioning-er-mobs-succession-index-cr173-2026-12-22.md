@@ -179,3 +179,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-195 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/48a4bf05cd582a5d432b8b6e7b3e87657eefee9b/docs/correspondencing/inspectioning-er-mobs-receiving-cr195-2026-12-23.md) · Exact PRINT received. Recepting Square, owned grant and explicit receive/decline junction taken up.
 
 [CR-195 · Independent Recepting Square and Harbor interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8719e3fe3509e982c32a01803f457c325d86e9be/docs/correspondencing/inspectioning-er-mobs-cr195-independent-recepting-square-harbor-interim-2026-12-23.md) · Native receipt separated from finite Screen fit and material TURN. Earlier reciprocal receipt geometry recomputed. Single matched recipient Opening comparison requested. [EARLINE Receiving and request](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8011477650) · [XXV technical Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8011477997).
+
+## CR-197 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-197 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5fbe64d015b9898975c1ea85d6fd67eee2ea0959/docs/correspondencing/inspectioning-er-mobs-receiving-cr197-2026-12-23.md) · Exact PRINT received. Native signed FIVE and .01 projection, NINTH→Folder, seated outreading and intentional optical MISS taken up.
