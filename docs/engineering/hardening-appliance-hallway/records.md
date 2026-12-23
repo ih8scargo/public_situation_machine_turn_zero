@@ -1178,3 +1178,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-197 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr197-inspection.md).
 
 - [CR-197 · Head A FIVE OUT and retained HEAD at S](earline-head-cr197/README.md) · Signed .01 candidates, finite FOUR refusals, ordinary NINTH Folder, and exact saved TURN.
+
+- **CR-198 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr198-receiving.md).
