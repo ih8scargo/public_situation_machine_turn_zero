@@ -1066,3 +1066,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-182 · Head A worked Return at S](earline-head-cr182/README.md) · Connected selected WEDGING, exact RE-SEATING and Return, and continuing saved TWO boundary.
 
 - [CR-183 · Head A Receiving Return at S](earline-head-cr183/receiving.md) · SIX Motor, authorized peer receiver and unchanged retained Grounding.
+
+- [CR-183 · Tail B Receiving Return](earline-tail-cr183-receiving.md) · Own authorized reciprocal SIX from seated NINTH.
