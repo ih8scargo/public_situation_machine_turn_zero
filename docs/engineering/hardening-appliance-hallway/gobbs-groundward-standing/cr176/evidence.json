@@ -1,0 +1,1379 @@
+{
+  "route": "/machine/at-rest/pretend/cr176",
+  "servedCommit": "fc9b1c10cee303c5c1371107b84d191d73069fd9",
+  "measurements": [
+    {
+      "width": 1280,
+      "height": 920,
+      "access": "pointer and Bar",
+      "obstruction": "Monitor first at t=0.797912844.",
+      "measure": "ACROSS +0.17982 · UP BY +1.99500 · OUT BY -2.40897",
+      "unchangedSnapshot": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "access": "touch and Bar",
+      "obstruction": "Monitor first at t=0.797912844.",
+      "measure": "ACROSS +0.17982 · UP BY +1.99500 · OUT BY -2.40897",
+      "unchangedSnapshot": true
+    }
+  ],
+  "audit": {
+    "occurrence": "CR-176/PRETEND/1",
+    "owner": "seated synthetic Tuple Ship",
+    "nativeSource": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+    "turn": 2,
+    "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+    "string": 0,
+    "marks": {
+      "count": 10,
+      "cubicalReservation": {
+        "digest": "bfe3e3be44f6b5159fceef40b828d01801f0563fc919f71530ee87dfe0789ee5",
+        "extent": 10,
+        "unit": "CUBICAL"
+      },
+      "extentPerMark": 1,
+      "markDerivedExtent": 10,
+      "marks": [
+        {
+          "address": 1,
+          "cumulativeCount": 1,
+          "identity": "b69995fc971683d0ff01519b77004493b07318f435b5523d7756a4f6e4e02319",
+          "mark": "S"
+        },
+        {
+          "address": 2,
+          "cumulativeCount": 2,
+          "identity": "05f796e66227771f595c1cbed7fdfda15baaf5d3aa8de8772cc3d63f83127061",
+          "mark": "t"
+        },
+        {
+          "address": 3,
+          "cumulativeCount": 3,
+          "identity": "bf59689f8808a3d000b622bd0d7550318f1765eb10a5b64f62b2077515a1d9b9",
+          "mark": "a"
+        },
+        {
+          "address": 4,
+          "cumulativeCount": 4,
+          "identity": "0217ebcf62dedf80bfb8e076904a8c31e01a29b4ded1a1adf5f2fdb62d05249f",
+          "mark": "n"
+        },
+        {
+          "address": 5,
+          "cumulativeCount": 5,
+          "identity": "6c85a1ae83b2c2b7688675c5d7609dc34eec88f0204563a77afeaceef105079f",
+          "mark": "d"
+        },
+        {
+          "address": 6,
+          "cumulativeCount": 6,
+          "identity": "9a29fdd2e5f6cc098cca624b76a0982763edd823ccf1e022b6851c226cd9e0ba",
+          "mark": "i"
+        },
+        {
+          "address": 7,
+          "cumulativeCount": 7,
+          "identity": "ad9e4dd3fb42a94412354455fb33d4eb4db400fc8e992f25ea3ab32f82d9fb73",
+          "mark": "n"
+        },
+        {
+          "address": 8,
+          "cumulativeCount": 8,
+          "identity": "57cc4322bb8f4f123bc2458fb6d976fb773d246d58aa71854106381cae7f8b37",
+          "mark": "g"
+        },
+        {
+          "address": 9,
+          "cumulativeCount": 9,
+          "identity": "e8e5c834a59d677862f39ee65201c84c324d52f5826f5f55cdf08eea5cfd7cec",
+          "mark": " "
+        },
+        {
+          "address": 10,
+          "cumulativeCount": 10,
+          "identity": "adf0974f51b3d1cca42014f2282698ed7a3418e76222bcd22155e10c040f7ca1",
+          "mark": "B"
+        }
+      ],
+      "priorMaterial": {
+        "material": "card-pretend/9",
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "turn": 1
+      },
+      "region": {
+        "holding": "personal",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "predecessor": "card-pretend/9",
+        "turn": 1
+      },
+      "reservedMarkAddresses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+      "road": {
+        "developed": 3.592112571238583,
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+      },
+      "source": {
+        "descriptor": {
+          "audience": "Only this signed private Human session",
+          "authority": "Personal originating Standing",
+          "folder": "garden",
+          "id": "garden-notes",
+          "kind": "text",
+          "label": "Garden Notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "scope": "personal",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "path": [
+          "garden"
+        ]
+      },
+      "termOrder": {
+        "count": 1,
+        "digest": "b924e69e4f138e021cafd889c61595447e53bc9e31d11ae279a4364e8adfd7be"
+      }
+    },
+    "originalFrom": [
+      [
+        3,
+        0,
+        -2
+      ],
+      [
+        3,
+        0,
+        -3
+      ]
+    ],
+    "pin": "c48c7aef5b8cb354f4204bf4230b21fcd0e344fe48c8f4014a3cd1006014c22e",
+    "sequence": 14
+  },
+  "bellows": [
+    {
+      "angle": 0,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "target": [
+        3,
+        2.4,
+        -1.035
+      ],
+      "corners": [
+        [
+          2.69,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.71,
+          -1.035
+        ]
+      ],
+      "opening": [
+        [
+          2.91,
+          2.339796437659033,
+          -1.0100000000000002
+        ],
+        [
+          3.09,
+          2.339796437659033,
+          -1.0100000000000002
+        ],
+        [
+          3.09,
+          2.4797964376590325,
+          -1.0100000000000002
+        ],
+        [
+          2.91,
+          2.4797964376590325,
+          -1.0100000000000002
+        ]
+      ],
+      "sectionHit": {
+        "t": 1,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "openingPlaneT": 1.0127226463104324,
+      "obstruction": null,
+      "edgeMargin": -0.5899999999999999,
+      "commonPost": [
+        3.9,
+        2.4,
+        -1.035
+      ],
+      "light": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "direction": [
+          -0.321037,
+          -0.269106,
+          0.908029
+        ],
+        "section": "MISS",
+        "qualified": false,
+        "firstObstruction": null
+      }
+    },
+    {
+      "angle": 12,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "target": [
+        3.019667159339575,
+        2.4,
+        -0.8478794782640166
+      ],
+      "corners": [
+        [
+          2.7164414031120954,
+          2.09,
+          -0.7834268541105112
+        ],
+        [
+          3.3228929155670546,
+          2.09,
+          -0.9123321024175219
+        ],
+        [
+          3.3228929155670546,
+          2.71,
+          -0.9123321024175219
+        ],
+        [
+          2.7164414031120954,
+          2.71,
+          -0.7834268541105112
+        ]
+      ],
+      "opening": [
+        [
+          2.9281856205033465,
+          2.271995441019255,
+          -1.01
+        ],
+        [
+          3.1081856205033462,
+          2.271995441019255,
+          -1.01
+        ],
+        [
+          3.1081856205033462,
+          2.4119954410192546,
+          -1.01
+        ],
+        [
+          2.9281856205033465,
+          2.4119954410192546,
+          -1.01
+        ]
+      ],
+      "sectionHit": {
+        "t": 1,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "openingPlaneT": 0.92466940392111,
+      "obstruction": {
+        "id": "cb:monitor",
+        "t": 0.92466940392111,
+        "point": [
+          3.0181856205033464,
+          2.3419954410192547,
+          -1.01
+        ]
+      },
+      "edgeMargin": -0.5900000000000001,
+      "commonPost": [
+        3.9,
+        2.4,
+        -1.035
+      ],
+      "light": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "direction": [
+          -0.321037,
+          -0.269106,
+          0.908029
+        ],
+        "section": "MISS",
+        "qualified": false,
+        "firstObstruction": null
+      }
+    },
+    {
+      "angle": 24,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "target": [
+        3.077809088121659,
+        2.4,
+        -0.6689370212317798
+      ],
+      "corners": [
+        [
+          2.794609996252453,
+          2.09,
+          -0.5428486618782817
+        ],
+        [
+          3.3610081799908653,
+          2.09,
+          -0.7950253805852778
+        ],
+        [
+          3.3610081799908653,
+          2.71,
+          -0.7950253805852778
+        ],
+        [
+          2.794609996252453,
+          2.71,
+          -0.5428486618782817
+        ]
+      ],
+      "opening": [
+        [
+          2.976424668390522,
+          2.2173395974096324,
+          -1.01
+        ],
+        [
+          3.156424668390522,
+          2.2173395974096324,
+          -1.01
+        ],
+        [
+          3.156424668390522,
+          2.357339597409632,
+          -1.01
+        ],
+        [
+          2.976424668390522,
+          2.357339597409632,
+          -1.01
+        ]
+      ],
+      "sectionHit": {
+        "t": 1,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "openingPlaneT": 0.8536877888436781,
+      "obstruction": {
+        "id": "cb:monitor",
+        "t": 0.8536877888436781,
+        "point": [
+          3.066424668390522,
+          2.287339597409632,
+          -1.01
+        ]
+      },
+      "edgeMargin": -0.5900000000000001,
+      "commonPost": [
+        3.9,
+        2.4,
+        -1.035
+      ],
+      "light": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "direction": [
+          -0.321037,
+          -0.269106,
+          0.908029
+        ],
+        "section": "MISS",
+        "qualified": false,
+        "firstObstruction": null
+      }
+    },
+    {
+      "angle": 36,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "target": [
+        3.1718847050625474,
+        2.4,
+        -0.5059932729367741
+      ],
+      "corners": [
+        [
+          2.9210894368063136,
+          2.09,
+          -0.32377984472610744
+        ],
+        [
+          3.422679973318781,
+          2.09,
+          -0.6882067011474408
+        ],
+        [
+          3.422679973318781,
+          2.71,
+          -0.6882067011474408
+        ],
+        [
+          2.9210894368063136,
+          2.71,
+          -0.32377984472610744
+        ]
+      ],
+      "opening": [
+        [
+          3.0471490138189186,
+          2.1743928897113816,
+          -1.01
+        ],
+        [
+          3.2271490138189183,
+          2.1743928897113816,
+          -1.01
+        ],
+        [
+          3.2271490138189183,
+          2.3143928897113812,
+          -1.01
+        ],
+        [
+          3.0471490138189186,
+          2.3143928897113812,
+          -1.01
+        ]
+      ],
+      "sectionHit": {
+        "t": 1,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "openingPlaneT": 0.7979128437810149,
+      "obstruction": {
+        "id": "cb:monitor",
+        "t": 0.7979128437810149,
+        "point": [
+          3.1371490138189184,
+          2.2443928897113814,
+          -1.01
+        ]
+      },
+      "edgeMargin": -0.5899999999999999,
+      "commonPost": [
+        3.9,
+        2.4,
+        -1.035
+      ],
+      "light": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "direction": [
+          -0.321037,
+          -0.269106,
+          0.908029
+        ],
+        "section": "MISS",
+        "qualified": false,
+        "firstObstruction": null
+      }
+    }
+  ],
+  "gauge": {
+    "baseline": {
+      "part": "ROOMING/07",
+      "address": 12,
+      "pivot": 0,
+      "pair": [
+        "PARTICULAR",
+        "SIX"
+      ],
+      "marks": {
+        "PARTICULAR": {
+          "point": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ],
+          "view": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ]
+        },
+        "FROM": {
+          "point": [
+            3,
+            1.63,
+            -3
+          ],
+          "view": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        "UNSOURCED": null,
+        "FOUR": {
+          "point": [
+            6.707106781186548,
+            3.02,
+            -2.7071067811865475
+          ],
+          "view": [
+            6.707106781186548,
+            3.02,
+            -2.7071067811865475
+          ]
+        },
+        "SIX": {
+          "point": [
+            7.060660171779821,
+            3.02,
+            -3.060660171779821
+          ],
+          "view": [
+            7.060660171779821,
+            3.02,
+            -3.060660171779821
+          ]
+        },
+        "EIGHT": {
+          "point": [
+            7.414213562373096,
+            3.02,
+            -3.414213562373095
+          ],
+          "view": [
+            7.414213562373096,
+            3.02,
+            -3.414213562373095
+          ]
+        }
+      },
+      "registeredDatum": [
+        6,
+        3,
+        -2
+      ],
+      "pivotOrigin": [
+        6,
+        3.02,
+        -2
+      ],
+      "components": {
+        "across": 0.1798173282121276,
+        "up": 1.995,
+        "out": -2.4089670923087114
+      },
+      "missing": null,
+      "chart": "A · +X ACROSS / +Y UP / −Z OUT",
+      "radial": [
+        -0.4999999999999993,
+        0,
+        0.5000000000000009
+      ]
+    },
+    "reversed": {
+      "part": "ROOMING/07",
+      "address": 12,
+      "pivot": 0,
+      "pair": [
+        "SIX",
+        "PARTICULAR"
+      ],
+      "marks": {
+        "PARTICULAR": {
+          "point": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ],
+          "view": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ]
+        },
+        "FROM": {
+          "point": [
+            3,
+            1.63,
+            -3
+          ],
+          "view": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        "UNSOURCED": null,
+        "FOUR": {
+          "point": [
+            6.707106781186548,
+            3.02,
+            -2.7071067811865475
+          ],
+          "view": [
+            6.707106781186548,
+            3.02,
+            -2.7071067811865475
+          ]
+        },
+        "SIX": {
+          "point": [
+            7.060660171779821,
+            3.02,
+            -3.060660171779821
+          ],
+          "view": [
+            7.060660171779821,
+            3.02,
+            -3.060660171779821
+          ]
+        },
+        "EIGHT": {
+          "point": [
+            7.414213562373096,
+            3.02,
+            -3.414213562373095
+          ],
+          "view": [
+            7.414213562373096,
+            3.02,
+            -3.414213562373095
+          ]
+        }
+      },
+      "registeredDatum": [
+        6,
+        3,
+        -2
+      ],
+      "pivotOrigin": [
+        6,
+        3.02,
+        -2
+      ],
+      "components": {
+        "across": -0.1798173282121276,
+        "up": -1.995,
+        "out": 2.4089670923087114
+      },
+      "missing": null,
+      "chart": "A · +X ACROSS / +Y UP / −Z OUT",
+      "radial": [
+        -0.4999999999999993,
+        0,
+        0.5000000000000009
+      ]
+    },
+    "moved": {
+      "part": "ROOMING/07",
+      "address": 12,
+      "pivot": 45,
+      "pair": [
+        "PARTICULAR",
+        "SIX"
+      ],
+      "marks": {
+        "PARTICULAR": {
+          "point": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ],
+          "view": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ]
+        },
+        "FROM": {
+          "point": [
+            3,
+            1.63,
+            -3
+          ],
+          "view": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        "UNSOURCED": null,
+        "FOUR": {
+          "point": [
+            6.707106781186548,
+            3.02,
+            -2.7071067811865475
+          ],
+          "view": [
+            6.707106781186548,
+            3.52,
+            -2.5
+          ]
+        },
+        "SIX": {
+          "point": [
+            7.060660171779821,
+            3.02,
+            -3.060660171779821
+          ],
+          "view": [
+            7.060660171779821,
+            3.7699999999999996,
+            -2.75
+          ]
+        },
+        "EIGHT": {
+          "point": [
+            7.414213562373096,
+            3.02,
+            -3.414213562373095
+          ],
+          "view": [
+            7.414213562373096,
+            4.02,
+            -3
+          ]
+        }
+      },
+      "registeredDatum": [
+        6,
+        3,
+        -2
+      ],
+      "pivotOrigin": [
+        6,
+        3.02,
+        -2
+      ],
+      "components": {
+        "across": 0.1798173282121276,
+        "up": 1.995,
+        "out": -2.4089670923087114
+      },
+      "missing": null,
+      "chart": "A · +X ACROSS / +Y UP / −Z OUT",
+      "radial": [
+        -0.4999999999999992,
+        0,
+        0.5000000000000007
+      ]
+    }
+  },
+  "pulls": [
+    [
+      {
+        "lock": "from",
+        "station": -5,
+        "degrees": -45,
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "path": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            3.2132938822100416,
+            2.6154242175876306,
+            -2.7966517582988795
+          ],
+          [
+            3.454866056623527,
+            2.7419213121413586,
+            -2.5540573327949323
+          ],
+          [
+            3.7061958922045974,
+            2.769798351711313,
+            -2.290816274432596
+          ],
+          [
+            3.9477805441948335,
+            2.696104719128304,
+            -2.027273378902056
+          ],
+          [
+            4.1609359488049815,
+            2.527177881878101,
+            -1.7838776750946155
+          ]
+        ],
+        "fraction": 1,
+        "developed": 1.825054052722123,
+        "chord": 1.6860901518009053,
+        "entered": 0.1389639009212178,
+        "comparisonRatio": 0.9238576519342269,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      },
+      {
+        "lock": "from",
+        "station": -2,
+        "degrees": -18,
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "path": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            3.2132938822100416,
+            2.4996262134677036,
+            -2.721014841763459
+          ],
+          [
+            3.454866056623527,
+            2.502200385537383,
+            -2.4474331467356656
+          ],
+          [
+            3.7061958922045974,
+            2.407530070031385,
+            -2.20022773517495
+          ],
+          [
+            3.9477805441948335,
+            2.2222225917640666,
+            -1.9988655049377284
+          ],
+          [
+            4.1609359488049815,
+            1.9612083404576306,
+            -1.8586895241485202
+          ]
+        ],
+        "fraction": 0.4,
+        "developed": 1.8250540527221233,
+        "chord": 1.6860901518009055,
+        "entered": 0.05558556036848712,
+        "comparisonRatio": 0.9680850114748106,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      },
+      {
+        "lock": "from",
+        "station": 0,
+        "degrees": 0,
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "path": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "fraction": 0,
+        "developed": 1.8250540527221233,
+        "chord": 1.6860901518009055,
+        "entered": 0,
+        "comparisonRatio": 1,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      },
+      {
+        "lock": "from",
+        "station": 2,
+        "degrees": 18,
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "path": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            3.2132938822100416,
+            2.3166159381606777,
+            -2.7157374467901967
+          ],
+          [
+            3.454866056623527,
+            2.1578912014769798,
+            -2.4928921457833866
+          ],
+          [
+            3.7061958922045974,
+            1.9359976121675098,
+            -2.3485445820136164
+          ],
+          [
+            3.9477805441948335,
+            1.6677229637623223,
+            -2.2945601185915003
+          ],
+          [
+            4.1609359488049815,
+            1.3741646244478325,
+            -2.334575695485939
+          ]
+        ],
+        "fraction": 0.4,
+        "developed": 1.825054052722123,
+        "chord": 1.6860901518009055,
+        "entered": 0.05558556036848703,
+        "comparisonRatio": 0.9680850114748107,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      },
+      {
+        "lock": "from",
+        "station": 5,
+        "degrees": 45,
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "path": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            3.2132938822100416,
+            2.1966517582988794,
+            -2.7845757824123694
+          ],
+          [
+            3.454866056623527,
+            1.9540573327949322,
+            -2.6580786878586413
+          ],
+          [
+            3.7061958922045974,
+            1.690816274432596,
+            -2.630201648288687
+          ],
+          [
+            3.9477805441948335,
+            1.427273378902056,
+            -2.703895280871696
+          ],
+          [
+            4.1609359488049815,
+            1.1838776750946156,
+            -2.8728221181218987
+          ]
+        ],
+        "fraction": 1,
+        "developed": 1.8250540527221228,
+        "chord": 1.6860901518009053,
+        "entered": 0.13896390092121758,
+        "comparisonRatio": 0.923857651934227,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      }
+    ],
+    [
+      {
+        "lock": "toward",
+        "station": -5,
+        "degrees": -45,
+        "held": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "path": [
+          [
+            3,
+            1.5028221181218986,
+            -3.2662656395194904
+          ],
+          [
+            3.2132938822100416,
+            1.7182463357095297,
+            -3.06291739781837
+          ],
+          [
+            3.454866056623527,
+            1.8447434302632575,
+            -2.8203229723144227
+          ],
+          [
+            3.7061958922045974,
+            1.8726204698332116,
+            -2.557081913952086
+          ],
+          [
+            3.9477805441948335,
+            1.7989268372502027,
+            -2.293539018421546
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "fraction": 1,
+        "developed": 1.8250540527221237,
+        "chord": 1.6860901518009057,
+        "entered": 0.13896390092121802,
+        "comparisonRatio": 0.9238576519342268,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      },
+      {
+        "lock": "toward",
+        "station": -2,
+        "degrees": -18,
+        "held": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "path": [
+          [
+            3,
+            2.068791659542369,
+            -3.1914537904655855
+          ],
+          [
+            3.2132938822100416,
+            2.168417873010073,
+            -2.9124686322290447
+          ],
+          [
+            3.454866056623527,
+            2.170992045079752,
+            -2.638886937201251
+          ],
+          [
+            3.7061958922045974,
+            2.0763217295737544,
+            -2.391681525640536
+          ],
+          [
+            3.9477805441948335,
+            1.8910142513064359,
+            -2.190319295403314
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "fraction": 0.4,
+        "developed": 1.8250540527221233,
+        "chord": 1.6860901518009055,
+        "entered": 0.05558556036848712,
+        "comparisonRatio": 0.9680850114748106,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      },
+      {
+        "lock": "toward",
+        "station": 0,
+        "degrees": 0,
+        "held": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "path": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            3.2132938822100416,
+            2.4085390044387966,
+            -2.7038831542627566
+          ],
+          [
+            3.454866056623527,
+            2.326445794446238,
+            -2.442896037551524
+          ],
+          [
+            3.7061958922045974,
+            2.1600183007108265,
+            -2.237044456377472
+          ],
+          [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "fraction": 0,
+        "developed": 1.8250540527221233,
+        "chord": 1.6860901518009055,
+        "entered": 0,
+        "comparisonRatio": 1,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      },
+      {
+        "lock": "toward",
+        "station": 2,
+        "degrees": 18,
+        "held": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "path": [
+          [
+            3,
+            2.6558353755521673,
+            -2.7155676191281666
+          ],
+          [
+            3.2132938822100416,
+            2.572451313712845,
+            -2.4313050659183633
+          ],
+          [
+            3.454866056623527,
+            2.4137265770291467,
+            -2.208459764911553
+          ],
+          [
+            3.7061958922045974,
+            2.191832987719677,
+            -2.0641122011417825
+          ],
+          [
+            3.9477805441948335,
+            1.9235583393144895,
+            -2.010127737719667
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "fraction": 0.4,
+        "developed": 1.8250540527221233,
+        "chord": 1.6860901518009055,
+        "entered": 0.05558556036848712,
+        "comparisonRatio": 0.9680850114748106,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      },
+      {
+        "lock": "toward",
+        "station": 5,
+        "degrees": 45,
+        "held": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "path": [
+          [
+            3,
+            2.846122324905384,
+            -2.177321196492207
+          ],
+          [
+            3.2132938822100416,
+            2.642774083204264,
+            -1.9618969789045761
+          ],
+          [
+            3.454866056623527,
+            2.400179657700317,
+            -1.8353998843508483
+          ],
+          [
+            3.7061958922045974,
+            2.136938599337981,
+            -1.807522844780894
+          ],
+          [
+            3.9477805441948335,
+            1.8733957038074402,
+            -1.8812164773639029
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "fraction": 1,
+        "developed": 1.8250540527221233,
+        "chord": 1.6860901518009053,
+        "entered": 0.13896390092121802,
+        "comparisonRatio": 0.9238576519342268,
+        "actualCarriedFraction": null,
+        "sourceRevision": null,
+        "source": "TransverseRegarding.locked_curve/4 · archived signed A lockings",
+        "comparisonPitch": "inverse length ratio",
+        "selectionSound": null,
+        "pairedTone": null,
+        "bell": null
+      }
+    ]
+  ],
+  "eligibility": "synthetic server occurrence",
+  "nativeAuthority": "CR-174 sealed records carried as inherited evidence",
+  "currentNativeReplay": false
+}
