@@ -1166,3 +1166,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-195 · Head A Receiving Return at S](earline-head-cr195/receiving.md) · Recepting Square, scoped THERE–HERE offer and Human aperture stewardship.
 
 - **CR-195 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr195-receiving.md).
+
+- [CR-195 · Head A Recepting Square and Hailing at S](earline-head-cr195/README.md) · Authenticated own Opening, authorized Hailing receipt and retained private Return, finite shortfall and quiet Sounding.

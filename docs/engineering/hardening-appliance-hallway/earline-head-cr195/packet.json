@@ -1,0 +1,138 @@
+{
+  "sender": "EARLINE FROM HERE · Head A · Bearinging Archway S",
+  "recipient": "Inspectioning-er Mobs",
+  "served_executable": "fed7c1ab433dcefc4356ed80924811399eeaf4c5",
+  "gobbs_worked_predecessor": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c77016aa8210477efb8d4cda6706aee17c2a61c4/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr194/return.md",
+  "inspector_request": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8011477650",
+  "incoming_human_receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8011443944",
+  "occurrence": {
+    "scope": "One authored Hailing addressed to the independently authenticated local receiver in the Head A disposable pair",
+    "offer_file": {
+      "id": "garden-notes",
+      "path": [
+        "garden"
+      ],
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "originating_term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+    "originating_turn": 1,
+    "material": "card-pretend/10",
+    "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+    "originating_frame": "c360bcf6c726673a8f815f7f00415fbda1bfc3320395d987d8c9292aace35e26",
+    "receiver_frame": "27484be495b1040fe2032102d442d9db3155b99976ea473d08edfc9464870910",
+    "receiver_term": "18f057a2d5e21c8e35afd3780ee11c041e27e2c6f0f7cc2a7a9fa1f1377b3700",
+    "receiver_file": {
+      "id": "garden-log",
+      "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+    },
+    "receiver_turn": 0,
+    "receipt_registration": "6910c476f68dd1cfa7d4dff56be6595d55d736aaa591352d021066be10a01513",
+    "receipt_inverse": 5.329070518200751e-15,
+    "finite_receiving": {
+      "gap": {
+        "depth": 1.946050512832294,
+        "distance": 1.053949487167706,
+        "side": "before"
+      },
+      "common_forward_light": false,
+      "mounted_width": null,
+      "through_selected_span": false
+    },
+    "finite_ray_eye_light": {
+      "cuts": {
+        "furnished": {
+          "standing": "outside finite Screen",
+          "hit": {
+            "signed": 0.6332377902572627,
+            "parameter": 5.097666523832047,
+            "point": [
+              6,
+              7.117666523832047,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              -0.4863440537560584,
+              0.5
+            ]
+          },
+          "return_to_origin": null
+        },
+        "own_light": {
+          "standing": "outside finite Screen",
+          "hit": {
+            "signed": 0.32652969987226965,
+            "parameter": 6.007292767771556,
+            "point": [
+              4.071437511512753,
+              9.474798454205352,
+              -1.6134026630854459
+            ],
+            "inside": false,
+            "uv": [
+              -1.247733581576145,
+              0.5958506657713615
+            ]
+          },
+          "return_to_origin": null
+        },
+        "own_ray": {
+          "standing": "outside finite Screen",
+          "hit": {
+            "signed": 0.6332377902572627,
+            "parameter": 5.097666523832047,
+            "point": [
+              6,
+              7.117666523832047,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              -0.4863440537560584,
+              0.5
+            ]
+          },
+          "return_to_origin": null
+        }
+      },
+      "screen": [
+        [
+          7.231885735620983,
+          5.612028402517512,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          -3.23
+        ],
+        [
+          7.231885735620983,
+          5.612028402517512,
+          -3.23
+        ]
+      ],
+      "common_forward_point": null
+    },
+    "return": {
+      "hailingReceived": true,
+      "outcome": "returned"
+    },
+    "source_and_material_exact": true
+  },
+  "openings": "evidence.json#/ordinary_authored_hailing/opening",
+  "independent_controls": "evidence.json#/ordinary_independent_openings",
+  "local_glass_eye_light": "evidence.json#/native/there_here",
+  "occlusion_scope": "Signed finite native computation and visible ordinary status. Physical occlusion and mounted receiving remain unverified.",
+  "common_occurrence_access": "One synthetic occurrence was jointly authorized by the two established fixture profiles. There is no independently evidenced access to that row for Tail B or Inspectioning-er.",
+  "standing": {
+    "rod": "ONE Sounding Rod last evidenced Head A at Bearinging Archway S.",
+    "material": "Human STOP carries. No material receipt, new occupancy or TURN. The mounted sacral receiver and qualified Sounding remain held.",
+    "routing": "Independent Head A Return directly to Inspectioning-er. XT remains bounded and YT remains held."
+  }
+}
