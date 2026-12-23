@@ -1,6 +1,7 @@
 alias PublicSituationMachineTurnZero.{Grounding, Repo}
 
 alias PublicSituationMachineTurnZero.Architecture.{
+  AtRestNativeIII,
   AtRestRestep,
   AtRestTableGauge,
   CardRelationings,
@@ -103,7 +104,8 @@ nil = SameMaterialSource.read(native)
 nil = AtRestTableGauge.treadmill_course(native, holding, "forward")
 nil = AtRestTableGauge.treadmill_course(native, holding, "reverse")
 nil = AtRestTableGauge.treadmill_course(native, "foreign", "forward")
-nil = HelicalNext.reference().gauge_station_binding
+helical = HelicalNext.reference()
+nil = helical.gauge_station_binding
 true = nil == AtRestTableGauge.treadmill_tick(nil, %{"distance" => 0, "velocity" => 0, "reverse" => false})
 
 %{prepared: prepared, acquired: nil} = AtRestRestep.read(native, holding, nil)
@@ -112,6 +114,10 @@ true = nil == AtRestTableGauge.treadmill_tick(nil, %{"distance" => 0, "velocity"
 0 = prepared.preceding
 
 source = FurnishingSurface.read(native)
+locative = AtRestNativeIII.locative_receipts(native)
+frame = InauguralComingAboard.successor_candidate(native)
+refuse = fn cards -> AtRestTableGauge.treadmill_course(cards, holding, "forward") end
+nil = refuse.(native)
 snapshot = row.()
 
 resources = fn stored ->
@@ -171,7 +177,15 @@ privately.("native-readback.json", %{
   build: build,
   route: "/machine/at-rest",
   holding: holding,
-  prepared: Map.take(prepared, [:pocket, :address, :preceding, :draft_revision, :reservation, :plane, :signed_corners, :mark_count]),
+  prepared: Map.take(prepared, [:pocket, :address, :preceding, :draft_revision, :reservation, :plane, :signed_corners, :mark_count, :head, :tail, :budget]),
+  readOnlyApproach: %{
+    registeredSeat: helical.seat,
+    registeredEye: helical.eye,
+    referenceSource: helical.source,
+    locative: locative,
+    nextCandidate: frame,
+    originalPreparedHead: prepared.head
+  },
   authoredFile: Map.take(file, ~w(id revision)),
   authoredMarks: source["authoredMarks"],
   proposedOpening: 2,
