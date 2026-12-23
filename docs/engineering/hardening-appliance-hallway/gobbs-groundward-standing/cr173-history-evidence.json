@@ -1,0 +1,276 @@
+{
+  "before": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 920
+      },
+      "build": "4ec6ac095d5aec6af525903234438cd02fb6e546",
+      "baseline": true,
+      "corrections": [
+        "Preview 0.00 → +0.10 EX-TENT",
+        "PULL +0.10 → +0.05 EX-TENT",
+        "PULL +0.05 → 0.00 EX-TENT"
+      ],
+      "recorded": [],
+      "selectionRestored": true,
+      "marks": {
+        "center": "6.560204, 1.025000, -0.087106",
+        "axis": "0.633238, 0.000000, -0.773957",
+        "cob": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000"
+      },
+      "receiverOrdinals": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sameLiveScope": true,
+      "turn": 0,
+      "sequence": 1,
+      "preparedPocket": "rooming:pretend/01/pocketing/01",
+      "activeLogAfterBack": [],
+      "nativeCommands": [],
+      "visibleDoorInB": true,
+      "appJsSHA256": "f5a2bf5e44d44afd0fce09f0ca01307adc49f20bdaa452e4c0f1446c0d615a14"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "build": "4ec6ac095d5aec6af525903234438cd02fb6e546",
+      "baseline": true,
+      "corrections": [
+        "Preview 0.00 → +0.10 EX-TENT",
+        "PULL +0.10 → +0.05 EX-TENT",
+        "PULL +0.05 → 0.00 EX-TENT"
+      ],
+      "recorded": [],
+      "selectionRestored": true,
+      "marks": {
+        "center": "6.560204, 1.025000, -0.087106",
+        "axis": "0.633238, 0.000000, -0.773957",
+        "cob": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000"
+      },
+      "receiverOrdinals": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sameLiveScope": true,
+      "turn": 0,
+      "sequence": 1,
+      "preparedPocket": "rooming:pretend/01/pocketing/01",
+      "activeLogAfterBack": [],
+      "nativeCommands": [],
+      "visibleDoorInB": true,
+      "appJsSHA256": "f5a2bf5e44d44afd0fce09f0ca01307adc49f20bdaa452e4c0f1446c0d615a14"
+    }
+  ],
+  "after": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 920
+      },
+      "build": "0735a49059f2771ab2342e614592757ee7cea3be",
+      "baseline": false,
+      "corrections": [
+        "Preview 0.00 → +0.10 EX-TENT",
+        "PULL +0.10 → +0.05 EX-TENT",
+        "PULL +0.05 → 0.00 EX-TENT"
+      ],
+      "recorded": [
+        "Regard 3 · Hold · 0.00 EX-TENT",
+        "Regard 3 · Preview 0.00 → +0.10 EX-TENT",
+        "Regard 3 · PULL +0.10 → +0.05 EX-TENT",
+        "Regard 3 · PULL +0.05 → 0.00 EX-TENT",
+        "Regard 3 · Withhold · 0.00 EX-TENT",
+        "Regard 4 · BACK · proposal ended at 0.00 EX-TENT",
+        "Regard 5 · Hold · 0.00 EX-TENT",
+        "Regard 5 · Preview 0.00 → +0.10 EX-TENT",
+        "Regard 5 · Inverse +0.10 → 0.00 EX-TENT",
+        "Regard 5 · Preview 0.00 → +0.10 EX-TENT",
+        "Regard 5 · Reset proposal +0.10 → 0.00 EX-TENT",
+        "Regard 5 · Withdraw election · 0.00 EX-TENT",
+        "Regard 6 · BACK · proposal ended at 0.00 EX-TENT"
+      ],
+      "selectionRestored": true,
+      "marks": {
+        "center": "6.560204, 1.025000, -0.087106",
+        "axis": "0.633238, 0.000000, -0.773957",
+        "cob": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000"
+      },
+      "receiverOrdinals": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sameLiveScope": true,
+      "turn": 0,
+      "sequence": 1,
+      "preparedPocket": "rooming:pretend/01/pocketing/01",
+      "activeLogAfterBack": [],
+      "nativeCommands": [],
+      "visibleDoorInB": false,
+      "appJsSHA256": "fe4519199251a80c49c8a3260f891bdf1084bb3a9e02f5e3d8f739aaff6ae65a"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "build": "0735a49059f2771ab2342e614592757ee7cea3be",
+      "baseline": false,
+      "corrections": [
+        "Preview 0.00 → +0.10 EX-TENT",
+        "PULL +0.10 → +0.05 EX-TENT",
+        "PULL +0.05 → 0.00 EX-TENT"
+      ],
+      "recorded": [
+        "Regard 3 · Hold · 0.00 EX-TENT",
+        "Regard 3 · Preview 0.00 → +0.10 EX-TENT",
+        "Regard 3 · PULL +0.10 → +0.05 EX-TENT",
+        "Regard 3 · PULL +0.05 → 0.00 EX-TENT",
+        "Regard 3 · Withhold · 0.00 EX-TENT",
+        "Regard 4 · BACK · proposal ended at 0.00 EX-TENT",
+        "Regard 5 · Hold · 0.00 EX-TENT",
+        "Regard 5 · Preview 0.00 → +0.10 EX-TENT",
+        "Regard 5 · Inverse +0.10 → 0.00 EX-TENT",
+        "Regard 5 · Preview 0.00 → +0.10 EX-TENT",
+        "Regard 5 · Reset proposal +0.10 → 0.00 EX-TENT",
+        "Regard 5 · Withdraw election · 0.00 EX-TENT",
+        "Regard 6 · BACK · proposal ended at 0.00 EX-TENT"
+      ],
+      "selectionRestored": true,
+      "marks": {
+        "center": "6.560204, 1.025000, -0.087106",
+        "axis": "0.633238, 0.000000, -0.773957",
+        "cob": "3.000000, 0.520000, -3.000000 · TIP 3.000000, 0.520000, -2.500000"
+      },
+      "receiverOrdinals": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sameLiveScope": true,
+      "turn": 0,
+      "sequence": 1,
+      "preparedPocket": "rooming:pretend/01/pocketing/01",
+      "activeLogAfterBack": [],
+      "nativeCommands": [],
+      "visibleDoorInB": false,
+      "appJsSHA256": "fe4519199251a80c49c8a3260f891bdf1084bb3a9e02f5e3d8f739aaff6ae65a"
+    }
+  ],
+  "separateSwirl": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 920
+      },
+      "adverse": "The signed SWIRL stopped short of the native locative threshold.",
+      "seated": {
+        "selected": "ninth-perch",
+        "receiverOrdinal": 1,
+        "turn": 0,
+        "sequence": 1,
+        "lock": false,
+        "nativeReceipt": false,
+        "materialPresent": false
+      },
+      "locked": {
+        "selected": "ROOMING/01",
+        "receiverOrdinal": 3,
+        "turn": 0,
+        "sequence": 3,
+        "lock": true,
+        "nativeReceipt": false,
+        "materialPresent": false
+      },
+      "returned": {
+        "selected": "ROOMING/01",
+        "receiverOrdinal": 3,
+        "turn": 0,
+        "sequence": 3,
+        "lock": true,
+        "nativeReceipt": false,
+        "materialPresent": false
+      },
+      "unlocked": {
+        "selected": "ROOMING/01",
+        "receiverOrdinal": 3,
+        "turn": 0,
+        "sequence": 3,
+        "lock": false,
+        "nativeReceipt": false,
+        "materialPresent": false
+      },
+      "withdrawn": {
+        "selected": "ROOMING/01",
+        "receiverOrdinal": 4,
+        "turn": 0,
+        "sequence": 4,
+        "lock": false,
+        "nativeReceipt": false,
+        "materialPresent": false
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "adverse": "The signed SWIRL stopped short of the native locative threshold.",
+      "seated": {
+        "selected": "ninth-perch",
+        "receiverOrdinal": 1,
+        "turn": 0,
+        "sequence": 1,
+        "lock": false,
+        "nativeReceipt": false,
+        "materialPresent": false
+      },
+      "locked": {
+        "selected": "ROOMING/01",
+        "receiverOrdinal": 3,
+        "turn": 0,
+        "sequence": 3,
+        "lock": true,
+        "nativeReceipt": false,
+        "materialPresent": false
+      },
+      "returned": {
+        "selected": "ROOMING/01",
+        "receiverOrdinal": 3,
+        "turn": 0,
+        "sequence": 3,
+        "lock": true,
+        "nativeReceipt": false,
+        "materialPresent": false
+      },
+      "unlocked": {
+        "selected": "ROOMING/01",
+        "receiverOrdinal": 3,
+        "turn": 0,
+        "sequence": 3,
+        "lock": false,
+        "nativeReceipt": false,
+        "materialPresent": false
+      },
+      "withdrawn": {
+        "selected": "ROOMING/01",
+        "receiverOrdinal": 4,
+        "turn": 0,
+        "sequence": 4,
+        "lock": false,
+        "nativeReceipt": false,
+        "materialPresent": false
+      }
+    }
+  ]
+}

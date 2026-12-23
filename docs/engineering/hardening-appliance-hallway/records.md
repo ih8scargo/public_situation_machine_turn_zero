@@ -1142,3 +1142,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Gobbs · XXXVI · Successor Receiving Return after CR-173 TWO PURCHASES](gobbs-groundward-standing/receiving-xxxvi-cr173-successor.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-receiving-xxxvi-cr173/return.json)
 
 - [Gobbs · CR-173 · Accumulated Door corrections](gobbs-groundward-standing/cr173-history.md) · [Hallway Entry](entries/gobbs-cr173-history.json)
+
+- [Gobbs · CR-173 · Worked history Return](gobbs-groundward-standing/cr173-history.md#worked-return--for-both-earline-standings) · [Matched evidence](gobbs-groundward-standing/cr173-history-evidence.json) · [Hallway Return](returns/gobbs-cr173-history.json)
