@@ -101,9 +101,24 @@ if AtRestRestep.synthetic?() do
   {:ok, lock} = AtRestRestep.lock(owner, cards.(profile), holding)
   current = cards.(profile)
 
+  alias PublicSituationMachineTurnZero.Architecture.AtRestExtent
+  alias PublicSituationMachineTurnZero.Grounding.{CoStewardingProfile, Standing}
+
+  row = fn token ->
+    {:ok, id} = CoStewardingProfile.owner(token)
+    Repo.get!(Standing, id, log: false)
+  end
+
+  account = fn ->
+    standing = row.(owner).standing
+    get_in(standing, ["lanes", standing["scope"], "isolatedExtent"])
+  end
+
+  nil = account.()
+
   snapshot = fn ->
     {Grounding.read(owner), Grounding.rooming_fashion(owner, holding, "read", nil),
-     Grounding.read(foreign.token)}
+     Grounding.read(foreign.token), row.(owner), row.(foreign.token)}
   end
 
   before = snapshot.()
@@ -137,17 +152,51 @@ if AtRestRestep.synthetic?() do
 
   {:error, _} = AtRestRestep.sweep(foreign.token, current, holding, lock, swipe)
   ^before = snapshot.()
-  {:ok, _} = AtRestRestep.sweep(owner, current, holding, lock, swipe)
-  after_one = snapshot.()
-  {:error, _} = AtRestRestep.sweep(owner, cards.(profile), holding, lock, swipe)
-  ^after_one = snapshot.()
-  held = AtRestRestep.read(current, holding, lock).prepared
-  filed = AtRestRestep.read(cards.(profile), holding, nil).acquired
-  true = filed.turn == 1 and filed.saved_rooming["pending"] == lock.pending["pending"]
-  true = filed.saved_rooming["predecessor"]["turn"] == held.preceding
-  true = filed.marks["count"] == held.mark_count and filed.tail == held.tail
-  true = filed.budget.term == held.budget.term and filed.reservation == held.reservation
-  nil = filed.budget.stringing.paid_out
-  nil = filed.budget.chaining.used
-  IO.puts("Passed refusal snapshots and single ticket consumption")
+
+  if AtRestExtent.opening() == 0 do
+    {:error, "Insufficient isolated EX-TENT balance."} =
+      AtRestRestep.sweep(owner, current, holding, lock, swipe)
+
+    ^before = snapshot.()
+    IO.puts("Passed empty balance and unchanged rows")
+  else
+    if AtRestExtent.opening() == 1 do
+      {:error, :discard_trial} =
+        Repo.transaction(
+          fn ->
+            {:ok, _} = AtRestRestep.sweep(owner, current, holding, lock, swipe)
+            %{"issued" => 1, "remaining" => 0} = account.()
+            Repo.rollback(:discard_trial)
+          end,
+          timeout: 60000
+        )
+
+      ^before = snapshot.()
+      IO.puts("Passed forced rollback including saved owner and sibling")
+    end
+
+    {:ok, _} = AtRestRestep.sweep(owner, current, holding, lock, swipe)
+    after_one = snapshot.()
+    {:error, _} = AtRestRestep.sweep(owner, cards.(profile), holding, lock, swipe)
+    ^after_one = snapshot.()
+    held = AtRestRestep.read(current, holding, lock).prepared
+    filed = AtRestRestep.read(cards.(profile), holding, nil).acquired
+    true = filed.turn == 1 and filed.saved_rooming["pending"] == lock.pending["pending"]
+    true = filed.saved_rooming["predecessor"]["turn"] == held.preceding
+    true = filed.marks["count"] == held.mark_count and filed.tail == held.tail
+    true = filed.budget.term == held.budget.term and filed.reservation == held.reservation
+    nil = filed.budget.stringing.paid_out
+    nil = filed.budget.chaining.used
+
+    if AtRestExtent.opening() == 1 do
+      %{"opening" => 1, "issued" => 1, "remaining" => 0, "turn" => 1} = account.()
+      true = Map.take(account.(), Map.keys(filed.isolated_extent)) == filed.isolated_extent
+      true = held.signed_corners == filed.signed_corners
+      true = filed.isolated_extent["carried"] == filed.seventh_phase.carried
+      true = held.prepared_fraction == filed.seventh_phase.prepared
+      IO.inspect(filed.seventh_phase, label: "SEVENTH")
+    end
+
+    IO.puts("Passed refusal snapshots and single ticket consumption")
+  end
 end

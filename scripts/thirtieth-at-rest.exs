@@ -36,6 +36,13 @@ Application.put_env(app, :private_machine,
   constitutional_shell: constitutional_shell,
   constitutional_succession: constitutional_succession,
   two_zero_localities: operative,
+  fixture_extents:
+    case System.get_env("PSM_THIRTIETH_FIXTURE_EXTENTS") do
+      nil -> nil
+      "0" -> 0
+      "1" -> 1
+      _ -> raise "Isolated opening must be zero or one EX-TENT"
+    end,
   synthetic_restep:
     operative && String.starts_with?(database, "psm_thirtieth_restep_") &&
       System.get_env("PSM_THIRTIETH_SYNTHETIC_RESTEP") == "1",

@@ -291,6 +291,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
                 :filed
               ),
             saved_rooming: receipt["savedRooming"],
+            isolated_extent: receipt["isolatedExtent"],
             optical: receipt["opticalPurchase"],
             prior_eye_to_tail: receipt["priorEyeToTail"],
             marks: receipt["authoredMarks"],

@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   alias PublicSituationMachineTurnZero.Architecture.{
     Undertaking,
     AtRestStorybooking,
+    AtRestExtent,
     AtRestOpening,
     ConditionalCorrespondencing,
     DirectedHarbor,
@@ -2161,6 +2162,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            operation == "sounding_profile" and is_map_key(data, :bar_session) and next === cards,
          {:ok, next} <- AuthoredOrigin.bind(next, origin, identity),
          next = bind_rooming_receipt(next, pending),
+         {:ok, lane, next} <- AtRestExtent.bind(channel, lane, next, data),
          now = DateTime.utc_now(),
          lane = RoomingFashion.consume_sweep(lane, pending, TheatreStanding.current_turn(next)),
          recorded = Continuity.motor(lane, role, operation, next, now),
