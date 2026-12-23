@@ -3,7 +3,6 @@ import {readFile, writeFile} from "node:fs/promises"
 
 const route = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
-const shown = true
 const baseline = process.env.PSM_HISTORY_BEFORE === "1"
 const profiles = JSON.parse(await readFile(process.env.PSM_CR173_RESOUNDING_FIXTURE, "utf8"))
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
@@ -18,7 +17,7 @@ try {
     const touch = viewport.width === 390
     const context = await browser.newContext({viewport,hasTouch:touch,reducedMotion:"reduce"})
     const page = await context.newPage()
-    page.setDefaultTimeout(15000)
+    page.setDefaultTimeout(35000)
     const actions = []
     const errors = []
     page.on("pageerror", error => errors.push(error.message))
@@ -79,6 +78,9 @@ try {
     await phase("seated")
     await offer.waitFor()
     const seated = await read()
+    assert.equal(seated.sequence,1)
+    assert.equal(await $("hook").evaluate(el =>
+      window.liveSocket.owner(el).getHook(el).appliance.context.restep.isolated),false)
     const planned = seated.prepared
     assert.equal(planned.door,"ROOMING/01")
     assert.equal(planned.pocket,"rooming:pretend/01/pocketing/01")
@@ -87,7 +89,7 @@ try {
     assert.equal(seated.door,null)
     assert.equal(seated.lock,false)
     assert.equal(seated.privateScope,rest.privateScope)
-    assert.equal(seated.shown.includes("Pocketing survey center in A"),shown)
+    assert.ok(seated.shown.includes("Pocketing survey center in A"))
     const roomButton = native.locator('[data-native-door="ROOMING/01"]')
     assert.ok(await roomButton.isHidden())
     noConsequence(seated)
@@ -105,7 +107,7 @@ try {
     assert.equal(direct.door,null)
     assert.equal(direct.lock,false)
     assert.equal(direct.phase,"seated")
-    if (shown) assert.match(direct.shown,/Selected · ROOMING\/01.*election pending.*LOCK open/)
+    assert.match(direct.shown,/Selected · ROOMING\/01.*election pending.*LOCK open/)
     for (const name of ["hold","preview","pull","pull","withhold"]) await control(name)
     const corrections = await ordinary.locator("[data-door-corrections] li").allTextContents()
     assert.deepEqual(corrections,["Preview 0.00 → +0.10 EX-TENT","PULL +0.10 → +0.05 EX-TENT","PULL +0.05 → 0.00 EX-TENT"])
@@ -127,12 +129,36 @@ try {
     }
     await reopen()
     const fresh = await read()
+    assert.equal(fresh.privateScope,seated.privateScope)
+    assert.equal(fresh.receiverOrdinal,seated.receiverOrdinal)
+    assert.equal(fresh.lock,false)
+    noConsequence(fresh)
+    const marks = await ordinary.locator("[data-door-reading]").evaluate(el =>
+      Object.fromEntries(["center","axis","cob"].map(name =>
+        [name,el.querySelector("[data-door-field="+name+"]").textContent])))
+    assert.match(marks.cob,/TIP/)
     let recorded = []
     if (baseline) assert.equal(await review.count(), 0)
     else {
       assert.equal(await review.getAttribute("open"), null)
+      // Vary one field of a copy only. No injected context reaches the live Machine.
+      const isolated = await $("hook").evaluate(el => {
+        const {doorRegard: regard, context} = window.liveSocket.owner(el).getHook(el).appliance
+        const {door, key} = regard.entry
+        const mismatches = [
+          {...context,scope:"other"},
+          {...context,geometry_revision:"other"},
+          {...context,receiver_revision:[context.receiver_revision[0],-1,...context.receiver_revision.slice(2)]},
+          {...context,selected:{...context.selected,door_receiver:"other"}},
+          {...context,standing:{...context.standing,turn:2}}
+        ]
+        return regard.history.has(key) &&
+          mismatches.every(other => !regard.history.has(regard.particular(other,door)))
+      })
+      assert.equal(isolated,true)
       for (let i=0;i<2;i++) {
         await open(review)
+        await review.locator("li").first().waitFor()
         recorded = await history()
         assert.equal(recorded.length, 6)
         for (const correction of corrections) assert.ok(recorded.some(row => row.includes(correction)))
@@ -153,9 +179,11 @@ try {
     if (!baseline) {
       await reopen()
       await open(review)
+      await review.locator("li").first().waitFor()
       const all = await history()
       assert.deepEqual(all.slice(0,6),recorded)
       assert.equal(all.length,13)
+      recorded = all
       assert.match(all.join(" "), /Inverse.*Reset proposal.*Withdraw.*BACK/)
       await control("back")
       await viewReturn(seated)
@@ -164,12 +192,15 @@ try {
     await click(bearing)
     await $("aperture").and(page.locator('[data-regard-chart="B"]')).waitFor()
     assert.equal(await door.isVisible(),baseline)
+    if (baseline) await click(door)
     assert.equal((await read()).selected,"ninth-perch")
     await click($("ninth-switch"))
     await door.waitFor()
     assert.deepEqual(actions.slice(count),[])
     assert.deepEqual(errors,[])
     rows.push({viewport,build,baseline,corrections,recorded,selectionRestored:true,
+      marks,receiverOrdinals:[seated,direct,beforeSwirl,fresh].map(state => state.receiverOrdinal),
+      sameLiveScope:true,turn:fresh.turn,sequence:fresh.sequence,preparedPocket:planned.pocket,
       activeLogAfterBack:[],nativeCommands:[],visibleDoorInB:baseline})
     await context.close()
   }

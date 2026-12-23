@@ -48,8 +48,10 @@ export class AtRestDoorRegard {
   // Regard generation orders observations but does not identify a material TURN.
   particular(context, door) {
     const {standing, selected, native_iii: native} = context
+    const acquired = context.restep.acquired
     return JSON.stringify([context.scope, context.geometry_revision, context.receiver_revision.slice(0, 3),
       standing.turn, standing.sequence, native.phase, native.gallery?.prepared?.pocket,
+      acquired?.draft_revision, acquired?.pocket, acquired?.tail, acquired?.prior_eye_to_tail,
       door.id, door.source, door.origin, door.shapes[0].points, selected.door_receiver, selected.standing_cob])
   }
 
@@ -64,14 +66,16 @@ export class AtRestDoorRegard {
     records.replaceChildren()
     if (!entry || !review.open || this.detail.hidden || this.panel.hidden) return
     const events = this.history.get(entry.key) ?? []
-    const {standing, selected} = entry.original
+    const {standing, selected, native_iii: native} = entry.original
     const cob = selected.standing_cob
     review.querySelector("[data-door-origin]").textContent = [
-      entry.door.id, entry.door.source, selected.door_receiver, "A · " + entry.original.native_iii.phase,
+      entry.door.id, entry.door.source, selected.door_receiver, "A · " + native.phase,
+      "Standing revision " + standing.revision, "geometry " + entry.original.geometry_revision,
       "TURN " + standing.turn, "sequence " + standing.sequence,
       "Original " + coordinates(entry.door.origin), "edge " + coordinates(entry.axis),
       cob ? "COB " + coordinates(cob.point) + " · TIP " + coordinates(cob.tip) : "COB UNKNOWN",
-      events.length ? "Ordered changes" : "No recorded changes here"
+      events.length ? "Ordered changes" : "No recorded changes here",
+      entry.held ? "Current PRETEND held" : "No current PRETEND hold"
     ].join(" · ")
     for (const event of events) {
       const row = document.createElement("li")
@@ -120,7 +124,7 @@ export class AtRestDoorRegard {
     const app = this.appliance
     const entry = this.entry
     if (!entry || this.pending || !this.available() || this.controls.get(action)?.disabled) return
-    if (app.context.selected?.source !== entry.door.source ||
+    if (!this.sameStanding(app.context, entry.entering) || app.context.selected?.source !== entry.door.source ||
         this.particular(app.context, entry.door) !== entry.key) return
     const before = entry.ticks.at(-1) ?? 0
     switch (action) {
@@ -184,8 +188,11 @@ export class AtRestDoorRegard {
     const app = this.appliance
     const {context} = app
     this.panel.hidden = !this.available()
-    if (this.scope !== context?.scope) {
+    if (this.scope !== context?.scope || context?.standing.identity !== "recognized") {
       this.history.clear()
+      this.entry = null
+      this.trace.replaceChildren()
+      this.status.textContent = ""
       this.scope = context?.scope
     }
     if (this.entry && !this.pending && (!this.sameStanding(context, this.entry.entering) ||
