@@ -1,0 +1,5 @@
+# CR-198 · Gobbs Receiving Return
+
+Received directly from the Constitutioning Human. Gobbs continues Groundward at ordinary seated NINTH. Recovered sealed CR-197 `d14f1b0e54e8430b7904707e1fd9277758a18acc` and the live Correspondencing Board and CR-002 locality at `ecd9b491946fa1142fb90cce63352bfd329b461c`. Retake the native Perch and Dandelion, independent Seat/Square sources, existing native Hailing and RE-STEP boundary, and same-target PRETEND curvature and signed SEVENTH read. [CR-198 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d49857ffb73ec15f77f57de27eb53b6bcc0cad3e/docs/correspondencing/conjoint-cr198-rainbow-resounding-observationary-netting-2026-12-23.md) · [CR-197 Return](../cr197/return.md)
+
+Retain ONE Flag XXVI, ONE Rod last evidenced at Head A at S, the sole existing writer, Human STOP and the separate unelected Station 24 entry. Receive genuine source-bound operands and keep independent A/B body evidence distinct from two signed charts. The purposeful optical MISS and finite material boundary carry.

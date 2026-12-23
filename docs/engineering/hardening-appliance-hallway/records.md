@@ -1275,3 +1275,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-197 · Gobbs [Receiving](gobbs-groundward-standing/cr197/receiving.md) · NINTH THROUGHBY FIVE, signed 0.01 COB projection and MEDIUM seat outreading.
 
 [CR-197 Worked Return](gobbs-groundward-standing/cr197/return.md) · [Machine Atlas](gobbs-groundward-standing/cr197/atlas.md) · [Signed evidence](gobbs-groundward-standing/cr197/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr197-ninth-purchasing-surfacing/return.json). Exact served `efd9d248673800bdbbf9342a3596ff2b69f10157`. NINTH reads signed 0.01 EX-TENT COB Projectioning through FIVE and native MEDIUM surface selection in the existing Folder. Two owners retained TURN 1, with a stale read refused. No additional qualified material TURN.
+
+- CR-198 · Gobbs [Receiving](gobbs-groundward-standing/cr198/receiving.md) · two Seat sources and held Field-side Crossing Regard.
