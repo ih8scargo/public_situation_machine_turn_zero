@@ -2055,3 +2055,7 @@ Exact d603aee8f independently reproduced the owner-local CENTER and retained Fol
 ## Bill Green the Twenty-Fifth FROM HERE · CR-186 · inherited native Bar successor
 
 Exact 4f57a6c6b independently exercised Bar on all 20 faces by each authenticated owner. Both connected owners returned through reload, with matched saved rows and earlier owned Hailings. The separate CR-186 native RE-SEATING replay exactly reproduced the entering signed results through TURN 2. The actual U13-through-SIX succession binding remains open. [XXV successor Return](bill-xxii-janusite-atlas/cr186-xxv/bar-successor.md)
+
+## XXVI · CR-187 · outward plane offices and TWO toward sacral
+
+[XXVI Receiving](bill-xxii-janusite-atlas/receiving-cr187-xxvi.md) · [Worked Return FOR Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr187-outward-planes.md) · [Signed evidence](../../architecture/inspectioning/one-working-machine/round-one/cr187-outward-planes.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr187-outward-planes/return.json). Exact `e0bc6ebd` independently replayed both owners’ prepared CENTERs and finite SIX while preserving complete saved rows. The native registered TWO → sacral direction reaches the three hip sections at their common endpoint, while missing the existing Ninth opening and finite Hailing Screen. Station 24 retains the native Pan refusal. Station 27, an occupied pivot sweep and an eligible paired material approach remain open.
