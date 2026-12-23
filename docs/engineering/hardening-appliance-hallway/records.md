@@ -1892,6 +1892,16 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr174-successor-xxvi.md) · ONE Flag FOR Projectioning OVER ACROSS · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr174-successor-receiving/return.json).
 
+## CR-176 · Human update FOR Engineering and Correspondencing Mobs
+
+[The Monitor back plane and the underside](../../correspondencing/cr176-human-monitor-back-plane-update.md) · Rear Surfacing, WEDGINGS and SIDE-SIDE Pocketing, ONE Pointer, FIVE–SIX–SEVEN and owner-local readiness · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr176-human-monitor-update/return.json).
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-176 · Closure TOWARD HERE
+
+[Receiving Return](bill-xxii-janusite-atlas/cr176-xxv/receiving.md) · Reciprocal signed sight, Gauge Marks and pull verification · AT REST YELLOW.
+
+[Worked Return](bill-xxii-janusite-atlas/cr176-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr176-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr176-reciprocal/return.json). Four paired sight readings, OAG reversal and Bar controls. Connected candidate verification awaits the exact served address.
+
 ## Bill Green the Twenty-Fifth FROM HERE · CR-175 · Closure TOWARD HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/cr175-xxv/receiving.md) · Reciprocal Atlas and exact producer verification · AT REST YELLOW.
