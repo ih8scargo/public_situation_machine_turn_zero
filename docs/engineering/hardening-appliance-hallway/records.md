@@ -1861,3 +1861,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · CR-174 · ONE YT
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr174-yt-xxvi.md) · ONE Flag.
+
+[XXVI A30 worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr174-yt.md) · Signed seam and Office correspondence.
