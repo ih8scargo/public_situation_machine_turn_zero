@@ -1132,3 +1132,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-190 · Tail B independent Worked Return](earline-tail-cr190-inspection.md) · B-first axle and prefix, E/U and 0/I boundaries, exact Tail–PIN and connected quiet Return.
 
 - [CR-191 · Head A Receiving Return at S](earline-head-cr191/receiving.md) · Separate Head A evidence for the E/U/PINNING dependency and direct Inspectioning-er handoff.
+
+- [CR-191 · Tail B Receiving Return](earline-tail-cr191-receiving.md) · Human delivery and independent E/U/PINNING source dependency.
