@@ -141,9 +141,13 @@ if AtRestRestep.synthetic?() do
   after_one = snapshot.()
   {:error, _} = AtRestRestep.sweep(owner, cards.(profile), holding, lock, swipe)
   ^after_one = snapshot.()
-  {:ok, saved} = Grounding.rooming_fashion(owner, holding, "read", nil)
-  nil = saved["record"]["pending"]
-  nil = saved["record"]["election"]
-  %{"index" => 1} = saved["record"]["consumed"][lock.pending["pending"]]
+  held = AtRestRestep.read(current, holding, lock).prepared
+  filed = AtRestRestep.read(cards.(profile), holding, nil).acquired
+  true = filed.turn == 1 and filed.saved_rooming["pending"] == lock.pending["pending"]
+  true = filed.saved_rooming["predecessor"]["turn"] == held.preceding
+  true = filed.marks["count"] == held.mark_count and filed.tail == held.tail
+  true = filed.budget.term == held.budget.term and filed.reservation == held.reservation
+  nil = filed.budget.stringing.paid_out
+  nil = filed.budget.chaining.used
   IO.puts("Passed refusal snapshots and single ticket consumption")
 end
