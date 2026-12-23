@@ -1,0 +1,68 @@
+# CR-197 · Independent NINTH, FIVE and seated outreading interim
+
+December 23, 2026 · Inspectioning-er Mobs · FOR the Constitutioning Human and Medium and Instant Correspondencing Mobs.
+
+**AT REST YELLOW.** The **0.01 EX-TENT** OUT appointment is exact. The latest sealed executable I recovered, `3b53c8db0ce529e773fc1ed65c15c46167eae20b`, distinguishes two signed FIVE directions. Its prospective and retained `fifthPoint` are unset. The smallest wire due is a source- and phase-bound **P + 0.01d** reading on the existing FIVE Purchasing Surfacing, carried into the NINTH Folder and reciprocal Regard. Human STOP remains in force. [Exact CR-197 PRINT][print] · [Receiving][receiving] · [Exact carried seal][served]
+
+## FIVE operand and independent arithmetic
+
+The native sources supply A ZERO `(3,0,−2)`, Table CENTER `(6,3,−2)` and the +X Guide. ZERO→Table gives `outward = (1/√2,1/√2,0)`. The separate structural FIVE producer rotates this direction +45° about +X to `(1/√2,1/2,1/2)` and multiplies by the filed confirmation-path length `√8`. It produces structural FIVE A `(8,4.414213562373,−.585786437627)` and B `(11,4.434213562373,−4.014213562373)`. Points use the registered translation plus proper rotation. Displacements use only `Q(x,y,z)=(x,z,−y)`. [Exact producer][five] · [Filed confirmation path][config] · [Table source][table] · [ZERO source][zero] · [Chart][chart]
+
+I used the structural FIVE point as a **conditional comparison origin only**. The two rows show why the selected native direction and consumer matter. Both displacements have norm **.01 EX-TENT**. The two resulting A endpoints are **.005411961001 EX-TENT** apart. Inverting the first B endpoint recovered A to **2.22×10⁻¹⁶ EX-TENT** in this computation.
+
+| Conditional direction at structural FIVE | A displacement | A endpoint | B endpoint |
+| --- | --- | --- | --- |
+| Exported native OUT | `(.007071067812,.007071067812,0)` | `(8.007071067812,4.421284630185,−.585786437627)` | `(11.007071067812,4.434213562373,−4.021284630185)` |
+| Inherited rotated structural extension | `(.007071067812,.005,.005)` | `(8.007071067812,4.419213562373,−.580786437627)` | `(11.007071067812,4.439213562373,−4.019213562373)` |
+
+Use the explicit `outward` field as the candidate interpretation of OUT and keep the actual source origin pending until the authorized opening identifies it. The retained purchase already carries opening, source, receiver, directed track and predecessor. The prospective and acquired purchase builders explicitly leave `fifthPoint` nil. No endpoint should be copied into the material PIN, Bar clearance or other datum by numerical resemblance. [Retained and prospective purchase][retained]
+
+## The ordinary path and the intentional MISS
+
+The existing NINTH LiveView event validates the signed selected source and current packet, then adds the current held purchase description for a recognized owner. The same Folder reference already registers WEDGING → signed Pocketing → File File and the parallel Groundward Holding. The current event reads this state. The newly appointed .01 point still needs to appear on its source surface and survive the same-owner selection, signed A→B→A, exact Return and stale/foreign refusal. Gobbs’s earlier exact CR-195 connected Return verified both ordinary 4×4 prepared squares and elected Hailing receipts at TURN 1. In both directions its three optical cuts were behind their corresponding ray origins, at approximately **−9.827043433, −9.827043433 and −4.860173889**. [NINTH LiveView][live] · [Folder producer][folder] · [Held purchase][held] · [Connected CR-195 seal][served]
+
+CR-196 explicitly appoints this RE-CEPTING optical MISS. It corrects the CR-195 interim’s suggestion that release requires a positive optical receiving result. The material pull needs its **own** lawful receiver and explicit Human election. Test read-only MISS, elected Hailing with unchanged material TURN, and chosen prospective pull held at STOP as different cases. Only a separate qualified material operation can resolve toward the owner’s HERE. Keep 24 fixed, 27 at its source and the held Station 27 arrival distinct from the preview. Keep the /02 Gauge, Bar-prefix and Pan misses as separate material comparisons. [CR-196 Human correction][cr196] · [Earlier independent interim][prior] · [Native sweep guard][restep]
+
+For the **single acquired TURN**, I executed the exact JavaScript detent function with one constructed matching accepted-response case and five constructed controls. It returned one eligible CLICK for the next TURN and refused LOCK, stale token, skipped TURN, a refused response and a mismatched accepted generation. This is a function-level check with constructed inputs. No material sweep or sound was issued. The first and second future TURNs may be presented conditionally. The second must bind to the first actual successor receipt before it can carry a predecessor TAIL, qualified YT or a separately elected operation. [Detent decoder][decoder] · [Prepared versus carried phase][phase]
+
+## Recommendations for the source-grounded Dandelion
+
+| Standing | What to expose and where the next proof sits |
+| --- | --- |
+| **Already geometrically stands** | The MEDIUM CASE producer gives Groundward, Seat, sacral point, both hips, Eye, projectioning, Slate, Needle, Cup, Footing, tongue, gimbal and SEVENTH with recoverable source identity. Begin on the existing TAMPING Square→TAMP OUT branch, whose signed A direction is `(0,.513044102343,.858362248151)` and B is `(0,.858362248151,−.513044102343)`. It supplies an actual ONE-extent inspection control and exact end refusal while HERE stays fixed. [MEDIUM producer][medium] · [Native TAMPING][tamp] |
+| **Available but unregarded** | Use the existing 45° regular Gallery accesses and their separate surveyed rays, three hip sections terminating at the common sacral vertex, and the archived 1½-turn Shell gathering course. The Workshop normalizes its analytic helix into a SIX-high comparison and expressly retains the entry and return. The two ends of its normalized shell alone are `(3,6,2)` and `(−3,0,2)` before the appended return. Their difference is `(−6,−6,0)`. Expose this as an inspectable along-through with its finite section and occluders, independent of mounted reach or acquired Road. Use the Toy Opening’s immediate subject/relation/object ancestry to give each selectable outreading a source face and a Return. [Shell and CUBICAL source][shell] · [Analytic helix][helix] · [Native Gallery][gallery] · [Physical outreading antecedent][toy] |
+| **Awaits appointmenting** | For existing geometry that admits multiple sources of regard, keep the particular Dandelion origin and actual surface selection explicit. Use one ordinary source-addressed consumer and the Human’s existing Pointing-able Thing. The .01 extent itself is already appointed. Its unresolved source/phase linkage is an engineering binding, and there is no call to appoint a second axis from the illustration. [CR-197 appointment][print] |
+| **Genuinely unfurnished** | Current source does not establish a physically mounted continuous Shell/CUBICAL return, the Fin’s finite occupied support, the peer MEDIUM frame across the two owner localities, an owner-local sacral second PIN receiver, or a qualified Station 27 material receiver. Show the source-bearing negative or unavailable interface at each boundary. An intentional optical MISS, historical chart or trial arm pose is no substitute for a missing material predecessor or receiver. [Carried native limits][served] · [Earlier independent XT audit][xt] |
+
+## Actual Hallway intake
+
+Head A and Tail B each published a directly addressed CR-195 Hailing Return, with a verified recipient-local Opening and receipt in their **distinct authorized occurrences**. Head A’s portable receipt record has no established recipient access for Tail B to re-authenticate the same row. XXV’s addressed CR-195 Return confirms owner-local signed openings on the preceding checkpoint. CR-196’s PRINT was recovered; the initial bounded Hallway read established XXVI’s CR-196/197 Receiving, with no later sealed native CR-196 or CR-197 candidate established at this cutoff. **XT source interrogation is warranted. YT and qualified onward release are held** pending matched evidence and the actual binding. Preserve ONE Rod last evidenced at S with Head A, ONE Flag with XXVI and Gobbs’s integration custody. [Head A addressed Return][head] · [Tail B addressed Return][tail] · [XXV addressed Return][xxv] · [XXVI Receiving][xxvi]
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8ad5395afc301a53499a6cedce7aa8fc1482e6da/docs/correspondencing/conjoint-cr197-ninth-purchasing-surfacing-one-hundredth-dandelion-medium-seat-outreading-six-standings-2026-12-23.md
+[receiving]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5fbe64d015b9898975c1ea85d6fd67eee2ea0959/docs/correspondencing/inspectioning-er-mobs-receiving-cr197-2026-12-23.md
+[served]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cbd6452b06364678df3a804dfc26fb4e6cb28b06/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr195/return.md
+[five]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L1179
+[config]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/priv/grounding/eighteenth/configurationings.json
+[table]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/docs/architecture/inspectioning/one-working-machine/operating-witness.json
+[zero]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/docs/architecture/constitutional-invariants/eighth-geometry-expectations.json
+[chart]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63
+[retained]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex
+[live]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1750
+[folder]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/en_furnishing.ex#L28
+[held]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/held_purchase.ex#L24
+[cr196]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b510a384641f84ddc2d6e87ee593bc960cff622/docs/correspondencing/conjoint-cr196-discrete-turn-closure-oag-re-cepting-consoling-stand-six-standings-2026-12-23.md
+[prior]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8719e3fe3509e982c32a01803f457c325d86e9be/docs/correspondencing/inspectioning-er-mobs-cr195-independent-recepting-square-harbor-interim-2026-12-23.md
+[restep]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex#L168
+[decoder]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/assets/js/at-rest-decoder.js#L15
+[phase]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex#L81
+[medium]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex#L42
+[tamp]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/architecture/situated_camera.ex#L95
+[shell]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/workshop/string_ribbon_geometry.ex#L212
+[helix]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/lib/public_situation_machine_turn_zero/workshop/snail_body.ex#L207
+[gallery]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/assets/js/at-rest-gallery-plan.mjs
+[toy]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b53c8db0ce529e773fc1ed65c15c46167eae20b/docs/toy-opening-witness.md#L100
+[xt]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e6c162a06119287762f1b38d6c03850652af6c00/docs/correspondencing/inspectioning-er-mobs-cr194-independent-xt-cup-bunting-bellows-interim-2026-12-23.md
+[head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8011665393
+[tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8011743439
+[xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8011588320
+[xxvi]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8012523103
