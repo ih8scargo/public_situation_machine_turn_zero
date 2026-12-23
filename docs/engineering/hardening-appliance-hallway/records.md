@@ -2119,3 +2119,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ### CR-194 · Bill Green XXV · Groundward Cup, Bunting, Bellows and XT Stop
 
 [Worked Return](bill-xxii-janusite-atlas/cr194-xxv/README.md) records the B-first retained Cup inverse and finite Bellows comparison. The Bunting trial returns its bearing, with open endpoints. Native XT awaits the same owner's second committed PIN receipt and under-seat/sacral registration. Human STOP carries.
+
+### CR-195 · Bill Green XXV · Recepting Square and refusal corrections
+
+[Worked Return](bill-xxii-janusite-atlas/cr195-xxv/README.md) records the independently replayed owner-local Recepting Square and corrections for local saved XT PIN, acquired and reciprocal Hailing, the ordinary signed Bar and connected source sections. The same-occurrence under-seat receiver and newly appointed peer aperture remain YELLOW.
