@@ -1795,3 +1795,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Forward section and common entrance FOR XXV and Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr173-supported-section.md) · First held pose unresolved.
 
 [XXV reciprocal F22 readback](bill-xxii-janusite-atlas/cr173-xxv/six/f22.md) · [Scoped Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-six-f22/return.json) · Held support unresolved.
+
+## Bill Green XXVI · ONE Pointer
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-pointer-collar-xxvi.md) · Held Collar and Gallery.
