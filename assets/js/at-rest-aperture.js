@@ -2250,6 +2250,7 @@ class Aperture {
       toggle.focus({preventScroll:true})
       this.centerNinthView()
     }
+    this.doorRegard?.render()
     this.element("draft-bearing").setAttribute("aria-pressed", String(Boolean(this.reciprocalNinth)))
     if (this.element("signed-locality").open) this.readLocality()
     this.twoOrigins?.refresh()

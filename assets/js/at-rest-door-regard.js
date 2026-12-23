@@ -16,6 +16,10 @@ export class AtRestDoorRegard {
     this.reading = panel.querySelector("[data-door-reading]")
     this.status = panel.querySelector("[data-door-status]")
     this.trace = panel.querySelector("[data-door-corrections]")
+    this.review = panel.querySelector("[data-door-review]")
+    this.records = panel.querySelector("[data-door-records]")
+    this.history = new Map()
+    appliance.listen(this.review, "toggle", () => this.renderReview())
     this.markers = new Group()
     this.controls = new Map([...panel.querySelectorAll("[data-door-correction]")]
       .map(control => [control.dataset.doorCorrection, control]))
@@ -38,6 +42,42 @@ export class AtRestDoorRegard {
     return context && context.scope === entering.scope && context.geometry_revision === entering.geometry_revision &&
       context.standing.turn === entering.standing.turn &&
       entering.receiver_revision.slice(0, 3).every((value, index) => value === context.receiver_revision[index])
+  }
+
+  // The fourth receiver field is the current selection, which BACK restores.
+  // Regard generation orders observations but does not identify a material TURN.
+  particular(context, door) {
+    const {standing, selected, native_iii: native} = context
+    return JSON.stringify([context.scope, context.geometry_revision, context.receiver_revision.slice(0, 3),
+      standing.turn, standing.sequence, native.phase, native.gallery?.prepared?.pocket,
+      door.id, door.source, door.origin, door.shapes[0].points, selected.door_receiver, selected.standing_cob])
+  }
+
+  record(entry, outcome) {
+    const events = this.history.get(entry.key) ?? []
+    events.push({generation: this.appliance.context.generation, outcome})
+    this.history.set(entry.key, events)
+  }
+
+  renderReview() {
+    const {entry, review, records} = this
+    records.replaceChildren()
+    if (!entry || !review.open || this.detail.hidden || this.panel.hidden) return
+    const events = this.history.get(entry.key) ?? []
+    const {standing, selected} = entry.original
+    const cob = selected.standing_cob
+    review.querySelector("[data-door-origin]").textContent = [
+      entry.door.id, entry.door.source, selected.door_receiver, "A · " + entry.original.native_iii.phase,
+      "TURN " + standing.turn, "sequence " + standing.sequence,
+      "Original " + coordinates(entry.door.origin), "edge " + coordinates(entry.axis),
+      cob ? "COB " + coordinates(cob.point) + " · TIP " + coordinates(cob.tip) : "COB UNKNOWN",
+      events.length ? "Ordered changes" : "No recorded changes here"
+    ].join(" · ")
+    for (const event of events) {
+      const row = document.createElement("li")
+      row.textContent = "Regard " + event.generation + " · " + event.outcome
+      records.append(row)
+    }
   }
 
   enter(button) {
@@ -63,7 +103,9 @@ export class AtRestDoorRegard {
         this.status.textContent = "The entering Standing changed. Elect the current Door again."
         return
       }
+      this.review.open = false
       this.entry = {
+        key: this.particular(app.context, door), original: app.context,
         door, entering, view, button, axis: edge.map(value => value / width), limit: Math.floor(width / (2 * step)),
         ticks: [], log: [], held: false
       }
@@ -78,6 +120,8 @@ export class AtRestDoorRegard {
     const app = this.appliance
     const entry = this.entry
     if (!entry || this.pending || !this.available() || this.controls.get(action)?.disabled) return
+    if (app.context.selected?.source !== entry.door.source ||
+        this.particular(app.context, entry.door) !== entry.key) return
     const before = entry.ticks.at(-1) ?? 0
     switch (action) {
       case "hold":
@@ -99,7 +143,7 @@ export class AtRestDoorRegard {
         break
       case "withhold":
         this.status.textContent = "Withheld. The center and current proposal remain available."
-        return
+        break
       case "withdraw":
         entry.held = false
         this.status.textContent = "Election withdrawn. The Door, original Mark and proposal remain available."
@@ -113,6 +157,7 @@ export class AtRestDoorRegard {
             this.status.textContent = "BACK could not restore the entering Standing."
             return
           }
+          this.record(entry, "BACK · proposal ended at " + distance(before) + " EX-TENT")
           this.entry = null
           app.model.view = entry.view
           app.invalidate()
@@ -127,6 +172,10 @@ export class AtRestDoorRegard {
       const label = {preview: "Preview", push: "PUSH", pull: "PULL", inverse: "Inverse", reset: "Reset proposal"}[action]
       entry.log.push(label + " " + distance(before) + " → " + distance(after) + " EX-TENT")
       this.status.textContent = entry.log.at(-1)
+      this.record(entry, entry.log.at(-1))
+    } else {
+      const label = {hold: "Hold", withhold: "Withhold", withdraw: "Withdraw election"}[action]
+      this.record(entry, label + " · " + distance(before) + " EX-TENT")
     }
     this.render()
   }
@@ -135,13 +184,21 @@ export class AtRestDoorRegard {
     const app = this.appliance
     const {context} = app
     this.panel.hidden = !this.available()
-    if (this.entry && !this.pending && !this.sameStanding(context, this.entry.entering)) {
+    if (this.scope !== context?.scope) {
+      this.history.clear()
+      this.scope = context?.scope
+    }
+    if (this.entry && !this.pending && (!this.sameStanding(context, this.entry.entering) ||
+        (context.selected?.source === this.entry.door.source &&
+          this.particular(context, this.entry.door) !== this.entry.key))) {
       this.entry = null
       this.status.textContent = "The owner-local Standing changed. The previous proposal is closed."
     }
     const entry = this.entry
     const currentDoor = entry && context?.selected?.source === entry.door.source
     this.detail.hidden = !currentDoor
+    if (!currentDoor || this.panel.hidden) this.review.open = false
+    this.renderReview()
     if (!currentDoor || this.panel.hidden || !this.panel.open) {
       this.clearMarkers()
       return
