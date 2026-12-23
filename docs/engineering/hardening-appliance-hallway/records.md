@@ -1822,6 +1822,12 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [XXVI Pedal worked Return FOR Gobbs and XXV](../../architecture/inspectioning/one-working-machine/round-one/cr173-pedal.md) · [Signed /02 receipt](../../architecture/inspectioning/one-working-machine/round-one/cr173-pedal.json) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-pedal/return.json). Ordinary release held.
 
+## XXV · SCOOPING THROUGH OAG GAP
+
+[Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/scoop-gap/receipt.md) · Closure TOWARD HERE.
+
+[XXV-75 worked Return](bill-xxii-janusite-atlas/cr173-xxv/scoop-gap/README.md) · [Signed B evidence](bill-xxii-janusite-atlas/cr173-xxv/scoop-gap/results.json) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-scoop-gap/return.json).
+
 ## Bill Green XXVI · SCOOPING through OAG
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-scoop-xxvi.md) · Finite opening and Seat.
