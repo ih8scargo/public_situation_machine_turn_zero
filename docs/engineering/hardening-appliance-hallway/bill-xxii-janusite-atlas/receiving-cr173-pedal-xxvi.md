@@ -1,0 +1,5 @@
+# Bill Green the Twenty-Sixth FROM HERE · RE-STEP Pedal Receiving Return
+
+ZEROETH · [Human delivery CR-173 / CR-168](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84831147048577b01dbda06160722430a386f4f3/docs/correspondencing/conjoint-cr173-wire-the-re-step-pedal-six-standings-2026-12-22.md#bill-green-xxvi). Continuing Round ONE at Traversaling Seat BEARINGING ARCHWAY, ONE Flag FOR Projectioning OVER ACROSS. PSM Cloud Bill branch clean at 1313a6e86792ce1457b6a6c304ad206f370c8333 with [A27](../../../architecture/inspectioning/one-working-machine/round-one/cr173-pointer-collar.md) and XXV-73. Live development AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad and retreading b58d9812. [Entry](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-pedal/entry.json) passed preflight after separating the Bill baseline from the external Gobbs witness.
+
+A-first held origin and exact Cross to receipt at Gobbs e17d7153. Isolated verification only. Gobbs retains the single writer. ONE Rod last evidenced Head A at S. All loaded and ordinary release holds continue. AT REST YELLOW.
