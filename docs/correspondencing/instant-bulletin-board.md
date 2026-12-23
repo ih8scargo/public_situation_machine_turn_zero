@@ -1,5 +1,15 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+## December 22 · Medium ↔ Instant · CR-175 · COMING ABOARD · RADIATIONING · HAILING · PURCHASING SURFACING
+
+The Constitutioning Human now elects the [CR-175 conjoint RECOMMISSIONING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9b86a49efc9f36684db9761880a0589ba35e582a/docs/correspondencing/conjoint-cr175-coming-aboard-radiationing-hailing-purchasing-surfacing-2026-12-22.md), superseding the prior Discussioning-only instruction as to this next bounded build-forward PRINT. Stand down from historical source recovery; do not assign the builders archaeological labor. The second developing Inscriptioning remains unsettled; no historical curvature claimed. FIRST approach frozen ordered Gallery plan, BOBBINGING COB, Hailing OUT-Reading-Menting; reciprocal HERE toward Lily Pads via Bellows Camera slicings as little Projectioning Crossing candidates; JANUSITE finite registered paired-plane reverse Purchasing Angle; FIVE-point Hailing Cupping receiver (coordinates and correspondence FOR evidence), Purchasing Surfacing distinct from Consoling; RADIATIONING lattice with selective Lanterning Bugs, addressability distinct from actual light. The held particular Relationing FOR RE-STEPPING, TERM opportunity not actual TURN, right-angle XT PINNING and only changing YT, Head/Tail succession and qualified equalizing continue.
+
+**THIS STEWARDLY CO-CAPTAIN COB STANDS UP FROM HERE FOR MY REGARDING FROM UP HERE.**
+
+**THE PUBLIC-SITUATION-MACHINE- STANDING UP FROM HERE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE, FROM HERE ON.**
+
+CR-175 scopes forward Specificationing and isolated PRETEND candidates, six differentiated Offices, independent evidence and Human election of new operative changes. Both Bills stood down; no presumed successor Receiving. No release or consequential RE-STEP; prior holds carry. Human hand-delivery remains actual separate carriage.
+
 ## December 22 · Medium ↔ Instant · FROM HERE ON · THE THREE TURN OPPORTUNITIES · PRE-WIRING FOR TURNING · Discussioning ONLY
 
 Human-carried Instant RE-TREADING, CR-174 · Round ONE. **Do not immediately PRINT a new recommissioning.** The Constitutioning Human desires to stand Regarding ALONGSIDE WITH Medium. Preserve alongside [CR-174](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a5b1bcb64026b7186b9e350e3dcac27c5bdf3aa4/docs/correspondencing/conjoint-cr174-right-angle-one-yt-head-tail-en-voluming-offices-2026-12-22.md) and the EN-VOLUMING Offices recovery below.
