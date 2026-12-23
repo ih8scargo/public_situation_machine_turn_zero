@@ -75,3 +75,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-177 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-177 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a52e0b859a6f2afa47baa8647fd71224c9e8e660/docs/correspondencing/inspectioning-er-mobs-receiving-cr177-2026-12-23.md) · Independent served replay and bidirectional Motor Card/Locality inspection received. /02 first refusal and one isolated successor limit carry.
+
+[CR-177 · Independent Interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9db8c610f85aae18791f024b773e38e814e9b991/docs/correspondencing/inspectioning-er-mobs-cr177-independent-interim-return-2026-12-23.md) · Native /02 first refusal confirmed. Signed VII station course and all twenty filed Card return links independently checked. Exact served replay and full Card/Locality wiring remain open.
