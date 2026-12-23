@@ -81,3 +81,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-178 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-178 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/805862567160244cc32f5f9553aae30da423cf44/docs/correspondencing/inspectioning-er-mobs-receiving-cr178-2026-12-23.md) · Re-standing and independent native-verification charge under the public commissioning.
+
+[CR-178 · Independent native U13 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e6cdcfbf2c9a83ec92012eb54713c4ff2b714a46/docs/correspondencing/inspectioning-er-mobs-cr178-independent-native-u13-return-2026-12-23.md) · Replayed the exact computational U13 candidate and its finite refusal in A/B. The installed Law and executive Cage-to-Stationing bindings remain separately open.
