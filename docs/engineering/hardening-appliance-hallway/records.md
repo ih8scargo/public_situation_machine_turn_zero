@@ -1090,3 +1090,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-185 · Head A entering Worked Return at S](earline-head-cr185/README.md) · Connected native signed Card course and two explicit current TURN Hailings, with the conjoint Bar consumer still open.
 
 - [CR-186 · Tail B Receiving Return](earline-tail-cr186-receiving.md) · Two retained HERE references and separately qualified succession.
+
+- [CR-186 · Head A Receiving Return at S](earline-head-cr186/receiving.md) · Two retained HERE Squares, receiving CENTER, U13 and SIX.
