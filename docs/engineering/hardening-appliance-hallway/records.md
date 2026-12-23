@@ -1048,3 +1048,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-180 · Tail B reciprocal Receiving and Return](earline-tail-cr180-inspection.md) · Independent exact successor replay of the two-owner Pathway.
 
 - [CR-180 · Head A worked Return at S](earline-head-cr180/README.md) · Connected bilateral synthetic task and authorized Return, acquired peer relation and signed reloaded receiver.
+
+- [CR-181 · Tail B Receiving Return](earline-tail-cr181-receiving.md) · Own TWO, guarded Hailing, finite following and reciprocal Return.
