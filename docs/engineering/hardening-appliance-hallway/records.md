@@ -1164,3 +1164,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-194 · Head A Groundward Cup and retained XT at S](earline-head-cr194/README.md) · Signed Cup–Collar–Cloth transport, adjacent receipt inverse, finite receiver refusal and quiet Cupping.
 
 - [CR-195 · Head A Receiving Return at S](earline-head-cr195/receiving.md) · Recepting Square, scoped THERE–HERE offer and Human aperture stewardship.
+
+- **CR-195 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr195-receiving.md).
