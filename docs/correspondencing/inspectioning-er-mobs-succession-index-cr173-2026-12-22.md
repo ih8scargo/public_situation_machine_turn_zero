@@ -39,3 +39,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent Return · BAR ONE and one isolated /02](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12e4a72144acde2c0ddaefa87efa1b97df0f269c/docs/correspondencing/inspectioning-er-mobs-cr173-bar-one-02-independent-return-2026-12-22.md) · Detached finite cuts independently checked. Same-occurrence committed candidate evidence remains open. Ordinary release held.
 
 [Receiving Return · CR-174 ONE YT and EN-VOLUMING Offices](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4846a209f260fbaa5bb94b6c66b49ea53847e471/docs/correspondencing/inspectioning-er-mobs-receiving-cr174-one-yt-offices-2026-12-22.md) · §THREE received by Human hand-delivery.
+
+[Independent Return · CR-174 ONE YT and EN-VOLUMING Offices](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b3c0d23bc8225953ff5006363a22f97ad478576f/docs/correspondencing/inspectioning-er-mobs-cr174-one-yt-offices-independent-return-2026-12-22.md) · Later /02 positive scoped, two-turn account guard, right-angle controls and source-addressed Office crosswalk. Ordinary release held.
