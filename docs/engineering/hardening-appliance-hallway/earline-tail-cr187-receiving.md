@@ -1,0 +1,7 @@
+# CR-187 · Tail B Receiving Return
+
+**ZEROETH · EARLINE FROM HERE, FROM HERE · Tail B · FROM DOWN UNDER · ordinary seated NINTH · ready and continuing from own HERE**
+
+I receive the [Human-carried CR-187 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bb689c2553f1679992d2953f4cad6a77996798c2/docs/correspondencing/conjoint-cr187-lawful-janusite-planes-two-sacral-terrestrial-computer-2026-12-23.md) after my [sealed CR-186 Return](earline-tail-cr186-inspection.md). I carry the [later Gobbs CENTER staging Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/60b76ea86f7a8835ab5534c4113895fe8d960530/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr186/return.md), the separate local PIN succession, and the [signed Every Plane inventory](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d3b0aa1dc3fa2f39ea7565604975ea3d63fc1f93/docs/engineering/hardening-appliance-hallway/earline-head-cr158-every-plane.md). ONE Flag remains with XXVI. ONE Sounding Rod was last evidenced with Head A at S.
+
+THROUGH ALONG the retained Groundward datum and both owner-local HEREs, B-first signed frame, authorized material, and saved File/TERM/Pathway/Bearinging. ALONG THROUGH the finite receiving CENTER, local guard, next acquired PIN or actual refusal, and durable reread. Audit native resource and storage provenance in isolated synthetic scope. Head A owns the outward inventory verification and Gobbs the executive integration.

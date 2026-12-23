@@ -1098,3 +1098,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-186 · Head A entering Worked Return at S](earline-head-cr186/README.md) · Retained HERE and furnishing source, live working Bar on both SIX faces, and separate U13 and elected TURN witnesses.
 
 - [CR-187 · Head A Receiving Return at S](earline-head-cr187/receiving.md) · Every Plane reconciliation, outward Janusite offices and native resource boundary.
+
+- [CR-187 · Tail B Receiving Return](earline-tail-cr187-receiving.md) · B-first signed plane, retained source and material boundary.
