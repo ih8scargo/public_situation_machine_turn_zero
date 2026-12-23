@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CR-176 · Seeing THROUGHBY FIVE</title>
+<style>
+:root{color-scheme:dark;--bg:#131b22;--panel:#1d2b33;--line:#455761;--ink:#f5eddc;--mute:#c6d2d5;--aqua:#83ded1;--gold:#ffcf7f;--rose:#ff9b9a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:clamp(16px,4vw,48px)}header{margin-bottom:20px}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:0 0 .5em}
+h1{font-size:clamp(2.25rem,5vw,4rem)}h2{font-size:1.65rem}
+.kicker{color:var(--gold);letter-spacing:.07em;font-size:.84rem}
+p{margin:.4em 0 .8em}a{color:var(--aqua)}
+section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:clamp(13px,2vw,23px);margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid section{margin:0}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 13px;margin:12px 0}
+button,select{color:var(--ink);background:#243843;border:1px solid #788c95;border-radius:6px;padding:6px 9px;font:inherit;max-width:100%}
+button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+svg{width:100%;display:block;border-radius:8px;background:#15232d;border:1px solid var(--line);height:auto}
+svg text{fill:var(--ink);font:13px system-ui;paint-order:stroke;stroke:#15232d;stroke-width:3px;stroke-linejoin:round}
+svg [role=button]{cursor:pointer;outline:none}svg [role=button]:focus{stroke:var(--gold);stroke-width:4px}
+.read{color:var(--aqua);min-height:2em}.muted{color:var(--mute)}.warn{color:var(--rose)}
+dl{margin:.2em 0}dt{font-weight:650}dd{margin:0 0 .65em;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">CR-176 · JANUSITE FLAG OFFICE · DETACHED PRETEND</p>
+<h1>Seeing THROUGHBY FIVE</h1>
+<p>FROM seated ONE, Regarding FROM TWO, through the held Particular TOWARD FIVE. FIVE is the Purchasing and Repurchasing Surfacing through the S-E-A-M.</p>
+</header>
+<section aria-labelledby="encounter">
+<h2 id="encounter">Select a Particular</h2>
+<p class="muted">Point to a Door on the plan or use the Regarding Bar selector. Set your local opening below when you wish to disclose a Particular. The Door and Bellows Mark keep their own source addresses.</p>
+<div class="controls">
+<label for="door">Regarding Bar</label><select id="door"></select>
+<label for="phase">Bellows Mark</label><select id="phase"></select>
+<button id="project" type="button" aria-pressed="false">See through · PRETEND</button>
+<button id="return" type="button">Return to ordinary Regard</button>
+</div>
+<p id="particular" class="read" aria-live="polite"></p>
+<div class="grid">
+<div><h3>Frozen Gallery plan · X/Z</h3><svg id="plan" viewBox="0 0 440 340" aria-label="Ordered Gallery Doors, Seat and TABLE Camera"></svg></div>
+<div><h3>Bellows and Monitor · Z/Y</h3><svg id="side" viewBox="0 0 440 340" role="img" aria-label="Original sight, Monitor obstruction and projected continuation in elevation"></svg></div>
+</div>
+<p id="sight" aria-live="polite"></p>
+</section>
+<div class="grid">
+<section>
+<h2>Oscillationing Airiness Gauge</h2>
+<p class="muted">The filed Eye is the held reference. The selected Bellows section center is the second Mark. Signed directions use the filed oblique OUT basis.</p>
+<div class="controls"><button id="reverse" aria-pressed="false">Reverse the Marks</button>
+<button id="pivot" aria-pressed="false">Pivot plotted copy</button>
+<button id="missing" aria-pressed="false">Withhold depth</button></div>
+<p id="gauge" class="read" aria-live="polite"></p>
+<p id="pivot-status"></p>
+</section>
+<section>
+<h2>Regarding Bar · full pull</h2>
+<div class="controls"><label for="lock">Held end</label><select id="lock"><option value="toward">TOWARD · pull</option><option value="from">FROM · push</option></select>
+<label for="station">Station magnitude</label><select id="station"><option>0</option><option>1</option><option>3</option><option>5</option></select>
+<button id="bar-return">Release / RE-REFERENCE</button></div>
+<svg id="bar" viewBox="0 0 440 160" role="img" aria-label="SEVENTH source curve and signed fold in elevation"></svg>
+<p id="bar-reading" class="read" aria-live="polite"></p>
+<p class="muted">Preview fraction describes the developed source curve. Actual carried fraction and paired Tone are unavailable in this comparison.</p>
+</section>
+<section>
+<h2>Stewardship and VEILING</h2>
+<div class="controls">
+<label for="veil">Local opening</label><select id="veil"><option value="0">Blank</option><option value="1">First intervening</option><option value="2">Second intervening</option><option value="3">Completely open</option></select>
+<label for="term">Comparison TERM</label><select id="term"><option>ZERO</option><option>ONE</option><option>TWO</option></select>
+<button id="withdraw">Withdraw</button>
+</div>
+<p id="steward" aria-live="polite"></p>
+<p class="muted">The four settings can be traversed in either direction. The side-view TERMS and filed Bellows angles can be selected independently.</p>
+</section>
+<section>
+<h2>C-panel / Cup · Billboard</h2>
+<dl>
+<dt>Cupping the Human’s semantical Mark</dt><dd>The Human authors and furnishes. Bill holds and presents the addressed material. Gobbs takes up native fitting through the existing writer.</dd>
+<dt>THREE – SIX – NINE</dt><dd>Bodily THREE has seated and sacral marks. SIX is the RE-STEPPING Framing. NINE encompasses both from UP UPON. <span id="crosswalk"></span></dd>
+</dl>
+<div class="controls"><label for="hail">Hailing comparison</label><select id="hail"><option value="quiet">Quiet</option><option value="relevant">Relevant fixture</option><option value="stale">Stale</option><option value="foreign">Foreign</option><option value="withdrawn">Withdrawn</option></select></div>
+<p id="hailing" aria-live="polite"></p>
+<p class="muted">Bell silent · RE-SOUNDING PENDING UN-BUTTONING</p>
+</section>
+</div>
+<p id="account">Detached readout · TURN 0 · debit 0 · receipt 0</p>
+<p><a href="cr176-see-through.md">Worked Return and source addresses</a> · <a href="cr176-see-through.json">Signed evidence</a></p>
+</main>
+<script id="source-data" type="application/json">{"sources":{"bellows":["ed7687086aa3a02ca5edbce42a83fad18980f74b","priv/grounding/twentieth/twentieth-c-relationings.json"],"continuing":["ed7687086aa3a02ca5edbce42a83fad18980f74b","priv/grounding/twentieth/continuing-relationings.json"],"gallery":["d955736c30fcefe5866790aa8444bf6517dfe44a","docs/architecture/inspectioning/one-working-machine/round-one/cr175-paired-sections.json"],"gauge":["d955736c30fcefe5866790aa8444bf6517dfe44a","docs/architecture/inspectioning/one-working-machine/round-one/squares-evidence.json"],"bar":["d955736c30fcefe5866790aa8444bf6517dfe44a","docs/architecture/inspectioning/one-working-machine/round-one/cr173-one-handle.json"]},"sights":[{"angle":0,"eye":[3.0,1.63,-3.0],"mark":[3.0,2.4,-1.035],"section":[[2.69,2.09,-1.035],[3.31,2.09,-1.035],[3.31,2.71,-1.035],[2.69,2.71,-1.035]],"opening":[[2.91,2.339796437659033,-1.0100000000000002],[3.09,2.339796437659033,-1.0100000000000002],[3.09,2.4797964376590325,-1.0100000000000002],[2.91,2.4797964376590325,-1.0100000000000002]],"sectionT":1.0,"uv":[0.5,0.5],"openingT":1.0127226463104324,"monitorHit":null,"lightDiagnostic":{"t":-0.0038545007416343445,"point":[3.0123743686707645,3.6403726851261364,-1.035],"within_segment":false,"uv":[0.3223743686707645,1.5503726851261366],"normalized_uv":[0.5199586591463943,2.5006011050421555],"size":[0.6200000000000001,0.6200000000000001],"margins":[0.3223743686707645,0.2976256313292356,1.5503726851261366,-0.9303726851261365],"inside":false,"margin":-0.9303726851261365,"delta_from_center":[0.012374368670764468,1.2403726851261365],"basis":[[1.0,0.0,0.0],[0.0,1.0,0.0],[0.0,0.0,1.0]]}},{"angle":12,"eye":[3.0,1.63,-3.0],"mark":[3.019667159339575,2.4,-0.8478794782640166],"section":[[2.7164414031120954,2.09,-0.7834268541105112],[3.3228929155670546,2.09,-0.9123321024175219],[3.3228929155670546,2.71,-0.9123321024175219],[2.7164414031120954,2.71,-0.7834268541105112]],"opening":[[2.9281856205033465,2.271995441019255,-1.01],[3.1081856205033462,2.271995441019255,-1.01],[3.1081856205033462,2.4119954410192546,-1.01],[2.9281856205033465,2.4119954410192546,-1.01]],"sectionT":1.0000000000000002,"uv":[0.5,0.5000000000000007],"openingT":0.92466940392111,"monitorHit":[3.0181856205033464,2.3419954410192547,-1.01],"lightDiagnostic":{"t":0.0186118835272941,"point":[2.9402489910207117,3.5799143416039154,-0.8309986254720279],"within_segment":true,"uv":[0.22880758255780215,1.4899143416039156],"normalized_uv":[0.3690444879964553,2.4030876477482503],"size":[0.6199999999999997,0.6200000000000001],"margins":[0.22880758255780215,0.3911924174421975,1.4899143416039156,-0.8699143416039155],"inside":false,"margin":-0.8699143416039155,"delta_from_center":[-0.08119241744219768,1.1799143416039155],"basis":[[0.9781476007338057,0.0,-0.20791169081775943],[0.0,1.0,0.0],[0.20791169081775943,-0.0,0.9781476007338057]]}},{"angle":24,"eye":[3.0,1.63,-3.0],"mark":[3.077809088121659,2.4,-0.6689370212317798],"section":[[2.794609996252453,2.09,-0.5428486618782817],[3.3610081799908653,2.09,-0.7950253805852778],[3.3610081799908653,2.71,-0.7950253805852778],[2.794609996252453,2.71,-0.5428486618782817]],"opening":[[2.976424668390522,2.2173395974096324,-1.01],[3.156424668390522,2.2173395974096324,-1.01],[3.156424668390522,2.357339597409632,-1.01],[2.976424668390522,2.357339597409632,-1.01]],"sectionT":1.0,"uv":[0.49999999999999983,0.5],"openingT":0.8536877888436781,"monitorHit":[3.066424668390522,2.287339597409632,-1.01],"lightDiagnostic":{"t":0.04779877263033142,"point":[2.846548314766447,3.5013707296629017,-0.5659730911474032],"within_segment":true,"uv":[0.05685356769002018,1.411370729662902],"normalized_uv":[0.09169930272583902,2.2764044026820995],"size":[0.6199999999999999,0.6200000000000001],"margins":[0.05685356769002018,0.5631464323099797,1.411370729662902,-0.7913707296629018],"inside":false,"margin":-0.7913707296629018,"delta_from_center":[-0.25314643230997974,1.1013707296629018],"basis":[[0.9135454576426009,0.0,-0.40673664307580026],[0.0,1.0,0.0],[0.40673664307580026,-0.0,0.9135454576426009]]}},{"angle":36,"eye":[3.0,1.63,-3.0],"mark":[3.1718847050625474,2.4,-0.5059932729367741],"section":[[2.9210894368063136,2.09,-0.32377984472610744],[3.422679973318781,2.09,-0.6882067011474408],[3.422679973318781,2.71,-0.6882067011474408],[2.9210894368063136,2.71,-0.32377984472610744]],"opening":[[3.0471490138189186,2.1743928897113816,-1.01],[3.2271490138189183,2.1743928897113816,-1.01],[3.2271490138189183,2.3143928897113812,-1.01],[3.0471490138189186,2.3143928897113812,-1.01]],"sectionT":1.0000000000000002,"uv":[0.49999999999999967,0.5000000000000007],"openingT":0.7979128437810149,"monitorHit":[3.1371490138189184,2.2443928897113814,-1.01],"lightDiagnostic":{"t":0.09171671055585658,"point":[2.7055555399356996,3.38318501067468,-0.16718530242288476],"within_segment":true,"uv":[-0.2664145479875081,1.29318501067468],"normalized_uv":[-0.4297008838508194,2.085782275281742],"size":[0.6200000000000001,0.6200000000000001],"margins":[-0.2664145479875081,0.8864145479875082,1.29318501067468,-0.67318501067468],"inside":false,"margin":-0.67318501067468,"delta_from_center":[-0.5764145479875081,0.98318501067468],"basis":[[0.8090169943749475,0.0,-0.587785252292473],[0.0,1.0,0.0],[0.5877852522924731,-0.0,0.8090169943749477]]}}],"gauge":{"axes":{"across":[1,0,0],"out":[0,0.7071067811865469,0.707106781186548],"up":[0,1,0]},"records":[{"reference":[3.0,1.63,-3.0],"mark":[3.0,2.4,-1.035],"signed":[0.0,-1.1949999999999967,2.7789296500631298],"reverse":[0.0,1.1949999999999967,-2.7789296500631298],"pivotedCopy":[3.0,0.7850073964820757,-1.0660629534547925],"restored":[3.0,2.4,-1.0350000000000001]},{"reference":[3.0,1.63,-3.0],"mark":[3.019667159339575,2.4,-0.8478794782640166],"signed":[0.01966715933957497,-1.38212052173598,3.043558029700487],"reverse":[-0.01966715933957497,1.38212052173598,-3.043558029700487],"pivotedCopy":[3.019667159339575,0.6526932066633971,-0.9337487636361139],"restored":[3.019667159339575,2.3999999999999995,-0.8478794782640167]},{"reference":[3.0,1.63,-3.0],"mark":[3.077809088121659,2.4,-0.6689370212317798],"signed":[0.0778090881216591,-1.5610629787682169,3.2966208793198413],"reverse":[-0.0778090881216591,1.5610629787682169,-3.2966208793198413],"pivotedCopy":[3.077809088121659,0.5261617818537201,-0.8072173388264368],"restored":[3.077809088121659,2.4,-0.66893702123178]},{"reference":[3.0,1.63,-3.0],"mark":[3.1718847050625474,2.4,-0.5059932729367741],"signed":[0.17188470506254738,-1.724006727063222,3.5270581380625456],"reverse":[-0.17188470506254738,1.724006727063222,-3.5270581380625456],"pivotedCopy":[3.1718847050625474,0.4109431524823677,-0.6919987094550843],"restored":[3.1718847050625474,2.4,-0.5059932729367742]}],"displacedReference":[0.0,0.0,0.25],"displacedChange":[0.0,0.2499999999999996,-0.3535533905932735],"depthUnavailable":null},"bar":{"chord":1.6860901518009055,"developed":1.825054052722123,"axis":[1.0,0.0,0.0],"wrongHeldResidual":0.19187237054635936,"locks":{"from":[{"station":0,"degrees":0.0,"held":[3.0,2.4,-3.0],"path":[[3.0,2.4,-3.0],[3.2132938822100416,2.4085390044387966,-2.7038831542627566],[3.454866056623527,2.326445794446238,-2.442896037551524],[3.7061958922045974,2.1600183007108265,-2.237044456377472],[3.9477805441948335,1.9215560648179282,-2.1028007551440044],[4.1609359488049815,1.63,-2.0501433146141057]],"previewFraction":0.0,"previewPrefix":0.0,"previewReRolled":1.825054052722123,"inverseLengthRatio":1.0,"actualCarriedFraction":null,"pairedTone":null},{"station":1,"degrees":9.0,"held":[3.0,2.4,-3.0],"path":[[3.0,2.4,-3.0],[3.2132938822100416,2.3621109947721832,-2.7061930494201563],[3.454866056623527,2.2402011084353908,-2.4612613245875505],[3.7061958922045974,2.043620331339806,-2.2839791139193513],[3.9477805441948335,1.787093619688665,-2.1886918877169212],[4.1609359488049815,1.4908896552985147,-2.182292164688986]],"previewFraction":0.2,"previewPrefix":0.36501081054442464,"previewReRolled":1.4600432421776985,"inverseLengthRatio":0.9837837347781673,"actualCarriedFraction":null,"pairedTone":null},{"station":3,"degrees":27.0,"held":[3.0,2.4,-3.0],"path":[[3.0,2.4,-3.0],[3.2132938822100416,2.2731740738874917,-2.732281331633588],[3.454866056623527,2.08154281665124,-2.537009645344514],[3.7061958922045974,1.8398001717192862,-2.429151044555282],[3.9477805441948335,1.5663833987563,-2.417798620567095],[4.1609359488049815,1.2826990650956651,-2.5032441810766812]],"previewFraction":0.6,"previewPrefix":1.0950324316332738,"previewReRolled":0.7300216210888493,"inverseLengthRatio":0.9528794432265781,"actualCarriedFraction":null,"pairedTone":null},{"station":5,"degrees":45.0,"held":[3.0,2.4,-3.0],"path":[[3.0,2.4,-3.0],[3.2132938822100416,2.1966517582988794,-2.7845757824123694],[3.454866056623527,1.9540573327949322,-2.6580786878586413],[3.7061958922045974,1.690816274432596,-2.630201648288687],[3.9477805441948335,1.427273378902056,-2.703895280871696],[4.1609359488049815,1.1838776750946156,-2.8728221181218987]],"previewFraction":1.0,"previewPrefix":1.825054052722123,"previewReRolled":0.0,"inverseLengthRatio":0.923857651934227,"actualCarriedFraction":null,"pairedTone":null},{"station":0,"degrees":0.0,"held":[3.0,2.4,-3.0],"path":[[3.0,2.4,-3.0],[3.2132938822100416,2.4085390044387966,-2.7038831542627566],[3.454866056623527,2.326445794446238,-2.442896037551524],[3.7061958922045974,2.1600183007108265,-2.237044456377472],[3.9477805441948335,1.9215560648179282,-2.1028007551440044],[4.1609359488049815,1.63,-2.0501433146141057]],"previewFraction":0.0,"previewPrefix":0.0,"previewReRolled":1.825054052722123,"inverseLengthRatio":1.0,"actualCarriedFraction":null,"pairedTone":null}],"toward":[{"station":0,"degrees":0.0,"held":[4.1609359488049815,1.63,-2.0501433146141057],"path":[[3.0,2.4,-3.0],[3.2132938822100416,2.4085390044387966,-2.7038831542627566],[3.454866056623527,2.326445794446238,-2.442896037551524],[3.7061958922045974,2.1600183007108265,-2.237044456377472],[3.9477805441948335,1.9215560648179282,-2.1028007551440044],[4.1609359488049815,1.63,-2.0501433146141057]],"previewFraction":0.0,"previewPrefix":0.0,"previewReRolled":1.825054052722123,"inverseLengthRatio":1.0,"actualCarriedFraction":null,"pairedTone":null},{"station":-1,"degrees":-9.0,"held":[4.1609359488049815,1.63,-2.0501433146141057],"path":[[3.0,2.2419296998150267,-3.1087602260870755],[3.2132938822100416,2.2966864552918227,-2.81762486468995],[3.454866056623527,2.2564313289252578,-2.547008725080102],[3.7061958922045974,2.1242551157869705,-2.317656522510932],[3.9477805441948335,1.9097290873107853,-2.147761871700096],[4.1609359488049815,1.63,-2.0501433146141057]],"previewFraction":0.2,"previewPrefix":0.36501081054442464,"previewReRolled":1.4600432421776985,"inverseLengthRatio":0.9837837347781673,"actualCarriedFraction":null,"pairedTone":null},{"station":-3,"degrees":-27.0,"held":[4.1609359488049815,1.63,-2.0501433146141057],"path":[[3.0,1.8848491123457516,-3.2460445031363268],[3.2132938822100416,2.0268916557883423,-2.98607908855481],[3.454866056623527,2.0722317416347225,-2.7162683274062447],[3.7061958922045974,2.0173984211215363,-2.4572967245143333],[3.9477805441948335,1.8658723781782864,-2.2294251212420932],[4.1609359488049815,1.63,-2.0501433146141057]],"previewFraction":0.6,"previewPrefix":1.0950324316332738,"previewReRolled":0.7300216210888493,"inverseLengthRatio":0.9528794432265781,"actualCarriedFraction":null,"pairedTone":null},{"station":-5,"degrees":-45.0,"held":[4.1609359488049815,1.63,-2.0501433146141057],"path":[[3.0,1.5028221181218986,-3.2662656395194904],[3.2132938822100416,1.7182463357095297,-3.06291739781837],[3.454866056623527,1.8447434302632575,-2.8203229723144227],[3.7061958922045974,1.8726204698332116,-2.557081913952086],[3.9477805441948335,1.7989268372502027,-2.293539018421546],[4.1609359488049815,1.63,-2.0501433146141057]],"previewFraction":1.0,"previewPrefix":1.825054052722123,"previewReRolled":0.0,"inverseLengthRatio":0.923857651934227,"actualCarriedFraction":null,"pairedTone":null},{"station":0,"degrees":0.0,"held":[4.1609359488049815,1.63,-2.0501433146141057],"path":[[3.0,2.4,-3.0],[3.2132938822100416,2.4085390044387966,-2.7038831542627566],[3.454866056623527,2.326445794446238,-2.442896037551524],[3.7061958922045974,2.1600183007108265,-2.237044456377472],[3.9477805441948335,1.9215560648179282,-2.1028007551440044],[4.1609359488049815,1.63,-2.0501433146141057]],"previewFraction":0.0,"previewPrefix":0.0,"previewReRolled":1.825054052722123,"inverseLengthRatio":1.0,"actualCarriedFraction":null,"pairedTone":null}]}},"threeSixNine":{"three":{"ground":[3,0,-3],"seat":[3,1,-3],"sacral":[3,1.1,-3.175]},"six":[[1.0,2.4,-1.0],[5.0,2.4,-1.0]],"nine":[4.5,8,0],"outBy":[0,0.7071067811865469,0.707106781186548]},"plan":{"doors":[{"id":"ROOMING/01","number":1,"regularDegrees":0,"surveyYaw":50.71059313749964,"center":[6.560203576335276,1.025,-0.08710616481659182],"boundary":[[6.294243704427226,0.0,0.23795590084880286],[6.826163448243326,0.0,-0.41216823048198653],[6.826163448243326,2.05,-0.41216823048198653],[6.294243704427226,2.05,0.23795590084880286]],"post":[[6.560203576335276,0.0,-0.08710616481659184],[6.560203576335276,3,-0.08710616481659184],[6.560203576335276,8,-0.08710616481659184]]},{"id":"ROOMING/02","number":2,"regularDegrees":45,"surveyYaw":18.43494882292201,"center":[4.454647723677454,1.025,1.3639431710323633],"boundary":[[4.056200738496239,0.0,1.4967588327594352],[4.85309470885867,0.0,1.2311275093052914],[4.85309470885867,2.05,1.2311275093052914],[4.056200738496239,2.05,1.4967588327594352]],"post":[[4.454647723677454,0.0,1.3639431710323633],[4.454647723677454,3,1.3639431710323633],[4.454647723677454,8,1.3639431710323633]]},{"id":"ROOMING/03","number":3,"regularDegrees":90,"surveyYaw":330.94539590092285,"center":[0.7660425165782926,1.025,1.0211234701590728],"boundary":[[0.39889646060724687,0.0,0.8171534390640474],[1.1331885725493385,0.0,1.2250935012540982],[1.1331885725493385,2.05,1.2250935012540982],[0.39889646060724687,2.05,0.8171534390640474]],"post":[[0.7660425165782927,0.0,1.0211234701590728],[0.7660425165782927,3,1.0211234701590728],[0.7660425165782927,8,1.0211234701590728]]},{"id":"ROOMING/04","number":4,"regularDegrees":135,"surveyYaw":281.30993247402023,"center":[-1.510671108178233,1.025,-2.0978657783643535],"boundary":[[-1.5930398849362701,0.0,-2.50970966215454],[-1.4283023314201957,0.0,-1.6860218945741672],[-1.4283023314201957,2.05,-1.6860218945741672],[-1.5930398849362701,2.05,-2.50970966215454]],"post":[[-1.510671108178233,0.0,-2.0978657783643535],[-1.510671108178233,3,-2.0978657783643535],[-1.510671108178233,8,-2.0978657783643535]]},{"id":"ROOMING/05","number":5,"regularDegrees":180,"surveyYaw":215.53767779197437,"center":[0.32630430889215667,1.025,-6.74317396755098],"boundary":[[0.6680723667989854,0.0,-6.9872940089130005],[-0.015463749014672012,0.0,-6.49905392618896],[-0.015463749014672012,2.05,-6.49905392618896],[0.6680723667989854,2.05,-6.9872940089130005]],"post":[[0.32630430889215667,0.0,-6.74317396755098],[0.32630430889215667,3,-6.74317396755098],[0.32630430889215667,8,-6.74317396755098]]},{"id":"ROOMING/06","number":6,"regularDegrees":225,"surveyYaw":156.80140948635182,"center":[4.812028773464171,1.025,-7.228067138083065],"boundary":[[5.198069686071755,0.0,-7.0626210326798144],[4.425987860856586,0.0,-7.393513243486316],[4.425987860856586,2.05,-7.393513243486316],[5.198069686071755,2.05,-7.0626210326798144]],"post":[[4.812028773464171,0.0,-7.228067138083065],[4.812028773464171,3,-7.228067138083065],[4.812028773464171,8,-7.228067138083065]]},{"id":"ROOMING/07","number":7,"regularDegrees":270,"surveyYaw":122.47119229084849,"center":[6.880842843567693,1.025,-5.469627264088532],"boundary":[[7.1063305502888205,0.0,-5.115289439241047],[6.655355136846566,0.0,-5.823965088936018],[6.655355136846566,2.05,-5.823965088936018],[7.1063305502888205,2.05,-5.115289439241047]],"post":[[6.880842843567693,0.0,-5.469627264088532],[6.880842843567693,3,-5.469627264088532],[6.880842843567693,8,-5.469627264088532]]},{"id":"ROOMING/08","number":8,"regularDegrees":315,"surveyYaw":84.8055710922652,"center":[7.581108749751437,1.025,-2.5835355682044145],"boundary":[[7.543083736413579,0.0,-2.1652604214879787],[7.6191337630892955,0.0,-3.0018107149208504],[7.6191337630892955,2.05,-3.0018107149208504],[7.543083736413579,2.05,-2.1652604214879787]],"post":[[7.581108749751437,0.0,-2.5835355682044145],[7.581108749751437,3,-2.5835355682044145],[7.581108749751437,8,-2.5835355682044145]]}],"stanchion":[[3,0,-3],[3,6,-3]],"seat":[3,1,-3],"tableCamera":[6,6,-2],"light":{"direction":[-0.32103687352042604,-0.2691058017993423,0.9080294011088863],"origin":[3,3.63,-1]},"eligibleFixture":{"id":"T01","door":"ROOMING/01","center":[6,3,-2],"foot":[6.0,3.0,1.0],"head":[6.0,6.0,1.0],"edges":[{"line":[[6,3,-2],[6.0,3.0,1.0]],"offset":[0.0,0.0,3.0]},{"line":[[6.0,3.0,1.0],[6.0,6.0,1.0]],"offset":[0.0,3.0,0.0]}],"toSurveyDoor":[0.560203576335276,-4.975,-1.0871061648165918],"margin":0.5,"eligible":true,"mount":null,"ward":null,"actualLight":null,"trialCuts":{"eye_to_bug":{"result":"MISS","t":0.9554807493969695,"uv01":[0.04612163654825563,1.543862718716189],"extended":{"A":[5.866442248190909,5.805450874864756,0.8219229975878779],"B":[8.866442248190909,5.8419229975878775,-5.405450874864756]},"signed_cosine":0.3202638952786334},"light_to_bug":{"result":"MISS","t":0.9626096335065822,"uv01":[0.019749885356146704,1.57034620785265],"extended":{"A":[5.887828900519747,5.9113848314106,0.9252192670131645],"B":[8.887828900519747,5.945219267013164,-5.5113848314105995]},"signed_cosine":0.5868761378039675},"toward_door":{"result":"MISS","t":-0.12312595384790721,"uv01":[-0.033514223289577365,1.7456379050983346],"extended":{"A":[5.93102440031471,6.612551620393338,1.1338509834769832],"B":[8.93102440031471,6.153850983476983,-6.212551620393338]},"signed_cosine":0.1500985837086561}}}},"finitePairMiss":0.59}</script>
+<script>
+(() => {
+"use strict";
+const data = JSON.parse(document.getElementById("source-data").textContent);
+const $ = id => document.getElementById(id);
+const text = (id, value) => { $(id).textContent = value; };
+const fmt = (n, digits=6) => (Math.abs(n)<1e-9 ? 0 : n).toFixed(digits);
+const vector = (p, digits=3) => "(" + p.map(n=>fmt(n,digits)).join(", ") + ")";
+const hue = {mint:"#83ded1", red:"#ff9b9a", pale:"#f5eddc", gold:"#ffcf7f", dim:"#667e8a"};
+const selected = id => $(id).getAttribute("aria-pressed")==="true";
+const set = (id, value) => $(id).setAttribute("aria-pressed", value);
+const ns = "http://www.w3.org/2000/svg";
+function shape(svg, name, attrs, words) {
+  const el = document.createElementNS(ns,name);
+  for (const [key,value] of Object.entries(attrs)) el.setAttribute(key,value);
+  if (words!==undefined) el.textContent=words;
+  svg.append(el);
+  return el;
+}
+function line(svg, a, b, color, width=2, dash="") {
+  return shape(svg,"line",{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:color,"stroke-width":width,"stroke-dasharray":dash});
+}
+function label(svg,p,words) { return shape(svg,"text",{x:p[0]+(p[0]>310?-7:7),y:p[1]-8,"text-anchor":p[0]>310?"end":"start"},words); }
+function mark(svg,p,color,r=5) {return shape(svg,"circle",{cx:p[0],cy:p[1],r,fill:color});}
+const plan = ([x,,z]) => [220+(3-x)*29,167-(z+3)*28];
+const side = ([,y,z]) => [58+(z+3.4)*105,292-y*65];
+const gaugeMark = () => Number($("phase").value);
+const activeDoor = () => $("door").value;
+const forecast = () => activeDoor() && Number($("veil").value)>0;
+const localDisclosure = () => Number($("veil").value);
+const node=data.plan.eligibleFixture;
+const minFixture={door:node.door,phase:36,node:node.id,owner:"local",occurrence:"current"};
+let ordinary = null;
+function chooseDoor(id) {
+  $("door").value=id;
+  ordinary=null;
+  set("project",false);
+  render();
+}
+function drawPlan() {
+  const svg=$("plan");
+  svg.replaceChildren();
+  for(const door of data.plan.doors) {
+    const p=plan(door.center);
+    const boundary=door.boundary.map(plan);
+    line(svg,boundary[0],boundary[1],hue.mint,4);
+    const pin=mark(svg,p,hue.dim,6);
+    pin.setAttribute("role","button");
+    pin.setAttribute("tabindex","0");
+    pin.setAttribute("aria-label",door.id);
+    pin.setAttribute("data-door",door.id);
+    const elect=()=>chooseDoor(door.id);
+    pin.addEventListener("click",elect);
+    pin.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();elect();}});
+    label(svg,p,String(door.number).padStart(2,"0"));
+    const angle=door.regularDegrees*Math.PI/180;
+    const seat=plan(data.plan.seat);
+    line(svg,seat,[seat[0]+59*Math.sin(angle),seat[1]-59*Math.cos(angle)],hue.dim,1,"4 4");
+  }
+  const p=plan(data.plan.seat), c=plan(data.plan.tableCamera);
+  mark(svg,p,hue.gold);label(svg,p,"Seat / Stanchion");
+  mark(svg,c,hue.pale);label(svg,[c[0]-5,c[1]+26],"TABLE Camera");
+  shape(svg,"g",{id:"plan-marks","pointer-events":"none"});
+}
+function drawSide(row, read) {
+  const svg=$("side");
+  svg.replaceChildren();
+  const eye=side(row.eye), target=side(row.mark);
+  line(svg,[side(row.opening[0])[0],55],[side(row.opening[0])[0],270],hue.dim,1,"3 4");
+  label(svg,[side(row.opening[0])[0],50],"Monitor");
+  mark(svg,eye,hue.pale);label(svg,eye,"Eye / TWO");
+  const light=side(data.plan.light.origin);mark(svg,light,hue.gold);
+  label(svg,light,"Light (independent)");
+  if (!forecast()) return;
+  const first=row.monitorHit ? side(row.monitorHit) : target;
+  line(svg,eye,first,hue.pale,2);
+  if (row.monitorHit) {
+    mark(svg,first,hue.red,5);
+    label(svg,[first[0],first[1]+24],"Original sight stops");
+  }
+  if (!row.monitorHit || selected("project")) {
+    if(row.monitorHit) line(svg,first,target,hue.mint,2,"5 4");
+    mark(svg,target,hue.mint,5);
+    label(svg,target,selected("project") ? "Projected Mark" : "Section Mark");
+  }
+  if (selected("pivot") && !selected("missing") && (!row.monitorHit || selected("project"))) {
+    const p=side(read.pivotedCopy);line(svg,eye,p,hue.gold,1,"3 4");
+    mark(svg,p,hue.gold,4);label(svg,[p[0]-14,p[1]+20],"Pivoted copy");
+  }
+}
+function renderBar() {
+  const rows=data.bar.locks[$("lock").value];
+  const row=rows.find(item=>Math.abs(item.station)===Number($("station").value));
+  const svg=$("bar"), point=([,y,z])=>[56+(z+3.15)*195,137-(y-1.2)*72];
+  svg.replaceChildren();
+  for(const [path,color,dash] of [[rows[0].path,hue.dim,"4 4"],[row.path,hue.mint,""]]) {
+    for(let i=1;i<path.length;i++)line(svg,point(path[i-1]),point(path[i]),color,2,dash);
+  }
+  const pos=point(row.held);mark(svg,pos,hue.gold);label(svg,pos,"held end");
+  text("bar-reading","Station "+row.station+" · "+fmt(row.degrees,1)+"° · held "+vector(row.held)
+    +" · developed "+fmt(data.bar.developed)+" · prefix "+fmt(row.previewPrefix)
+    +" · remaining "+fmt(row.previewReRolled)+" · comparison "+fmt(row.inverseLengthRatio));
+}
+function render() {
+  const index=gaugeMark(), row=data.sights[index], read=data.gauge.records[index], available=forecast();
+  const visible=available&&(!row.monitorHit||selected("project"));
+  const marks=$("plan-marks");
+  marks.replaceChildren();
+  if (available) {
+    const door = data.plan.doors.find(item=>item.id===activeDoor());
+    const place=plan(door.center);
+    shape(marks,"circle",{cx:place[0],cy:place[1],r:10,fill:"none",stroke:hue.gold,"stroke-width":2});
+  }
+  if (visible) {
+    const eye=plan(read.reference), target=plan(read.mark);
+    line(marks,eye,target,hue.mint,1.5,selected("project")?"4 4":"");
+    mark(marks,target,hue.mint,4);
+    if(selected("pivot")&&!selected("missing")){
+      const copy=plan(read.pivotedCopy);line(marks,eye,copy,hue.gold,1,"4 4");mark(marks,copy,hue.gold,4);
+    }
+  }
+  text("particular",available?activeDoor()+" selected · Bellows "+row.angle+"° signed Mark in common A."
+    :"Quiet · no disclosed Particular.");
+  $("project").disabled=!available;
+  const sight = "Section center HIT t="+fmt(row.sectionT,3)+" · "
+    +(row.monitorHit?"archived Monitor first at t="+fmt(row.openingT,9)+"."
+      :"opening plane beyond endpoint at t="+fmt(row.openingT,9)+".");
+  text("sight",available?sight+(selected("project")?" Dashed continuation is elected PRETEND.":" Ordinary archived Eye comparison.")
+    :"Select a Door to examine the original Eye and the comparison section.");
+  const labels=["ACROSS","UP BY","OUT BY"];
+  text("gauge",!available?"Awaiting a disclosed signed Mark."
+    :!visible?"Section behind the archived Monitor. Elect See through to read the signed Mark."
+    :selected("missing")?"Depth withheld. The signed three-component solve requires both registered points in the same frame."
+    :(selected("reverse")?read.reverse:read.signed).map((n,i)=>labels[i]+" "+fmt(n)).join(" · "));
+  text("pivot-status",!available?"":selected("pivot")?"Plotted copy pivots about the fixed Eye. The Seat, Marks and native read stay fixed."
+    :"Reference "+vector(read.reference)+" · Mark "+vector(read.mark)+".");
+  drawSide(row,read);
+  text("steward","Local "+$("veil").selectedOptions[0].text.toLowerCase()+" · TERM "+$("term").value
+    +" · remote owner aperture unchanged.");
+  const fixture=$("hail").value;
+  const match=available&&activeDoor()===minFixture.door&&row.angle===minFixture.phase;
+  const outcomes={quiet:"Quiet · no Hailing readout.",stale:"Stale occurrence refused.",foreign:"Foreign owner refused.",
+    withdrawn:"Withdrawn · no offer or assent retained here."};
+  text("hailing",fixture!=="relevant"?outcomes[fixture]
+    :match?"Fixture owner/current offer · "+node.id+" only · Purchasing Surfacing readout alongside the Cup. Ward and Bell qualification unproved."
+      :"Unavailable · select "+node.door+" and Bellows 36° for this exact detached fixture.");
+  if(fixture==="relevant"&&match){
+    const p=plan(node.head);mark(marks,p,hue.gold,5);label(marks,p,node.id+" · PRETEND");
+  }
+}
+for(const door of data.plan.doors)$("door").add(new Option(door.id,door.id));
+for(const row of data.sights)$("phase").add(new Option(row.angle+"°",String($("phase").options.length)));
+drawPlan();
+$("door").addEventListener("change",()=>{if(activeDoor())chooseDoor(activeDoor());else render();});
+for(const id of ["phase","term","hail"])$(id).addEventListener("change",render);
+$("veil").addEventListener("change",()=>{if(!localDisclosure()){ordinary=null;set("project",false);$("hail").value="quiet";}render();});
+for(const id of ["reverse","pivot","missing"])$(id).addEventListener("click",()=>{set(id,!selected(id));render();});
+function restoreOrdinary() {
+  if (ordinary) {
+    $("phase").value=ordinary.phase;
+    for (const id of ["reverse","pivot","missing"]) set(id,ordinary[id]);
+  } else {
+    for (const id of ["reverse","pivot","missing"]) set(id,false);
+  }
+  ordinary=null;
+  set("project",false);
+  render();
+}
+$("project").addEventListener("click",()=>{
+  if(selected("project")) return restoreOrdinary();
+  ordinary={phase:$("phase").value,reverse:selected("reverse"),pivot:selected("pivot"),missing:selected("missing")};
+  set("project",true);
+  render();
+});
+$("return").addEventListener("click",restoreOrdinary);
+$("withdraw").addEventListener("click",()=>{$("veil").value="0";$("hail").value="withdrawn";ordinary=null;set("project",false);render();});
+for(const id of ["lock","station"])$(id).addEventListener("change",renderBar);
+$("bar-return").addEventListener("click",()=>{$("station").value="0";renderBar();});
+const relation=data.threeSixNine;
+text("crosswalk","Sacral "+vector(relation.three.sacral)+" · SIX seam "+relation.six.map(p=>vector(p)).join(" to ")
+  +" · NINE "+vector(relation.nine)+" · OUT BY ONE "+vector(relation.outBy)+".");
+render();renderBar();
+})();
+</script>
+</body>
+</html>

@@ -1907,3 +1907,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · CR-176 · Projectioning OVER ACROSS TOWARD HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr176-xxvi.md) · CR-176 and the Human's C-panel/Cup and FIVE Recovery · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr176-see-through/entry.json).
+
+[Worked Return and Human Recovery billboard](../../architecture/inspectioning/one-working-machine/round-one/cr176-see-through.md) · [Paired PRETEND plan/elevation](../../architecture/inspectioning/one-working-machine/round-one/cr176-see-through.html) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr176-see-through/return.json). FIVE is Purchasing and Repurchasing THROUGHBY the S-E-A-M. At 36° the Eye meets the Monitor at .797912844 before the section center at 1. Existing LOCK and qualified sweep retain their own election.
