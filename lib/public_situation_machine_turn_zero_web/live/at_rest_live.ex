@@ -138,6 +138,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         bar_face: {9, "A"},
         originating_bar: nil,
         bar_regarding: nil,
+        sacral_regarding: nil,
         encompassing_reference:
           if(launch[:encompassing_cards],
             do: if(stock, do: stock.card_reference, else: EncompassingCards.reference(sources))
@@ -823,6 +824,38 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        )}
     else
       _ -> {:noreply, assign(socket, :bar_regarding, :stale)}
+    end
+  end
+
+  def handle_event("at-rest-two-toward-sacral", params, socket) do
+    socket = refresh_context(socket)
+
+    %{originating_bar: origin, context: context, cards: cards, identity: identity} =
+      socket.assigns
+
+    with :recognized <- identity,
+         %{face: face, owner_scope: owner_scope, chart: chart, term: term, turn: turn} <- origin,
+         true <- params["face"] == face and params["origin"] == owner_scope,
+         true <- params["generation"] == to_string(context.generation),
+         true <- params["chart"] == chart and params["plane"] == "TWO",
+         true <- params["direction"] == "toward-sacral",
+         true <- params["term"] == (term || "") and params["turn"] == to_string(turn),
+         receiver <-
+           AtRestRegarding.receiver(context.restep.prepared || context.restep.acquired, chart),
+         %{} = reading <- CardMotor.regard_sacral(cards, origin, receiver, params["operation"]) do
+      %{owner: owner, holding_folder: folder, build: build} = socket.assigns
+      custody = perch_groundward(owner, %{"folder" => folder, "cardMotor" => cards}, turn)
+
+      provenance = %{
+        entry: "/machine/at-rest",
+        build: build,
+        owner_scope: owner_scope,
+        custody: custody
+      }
+
+      {:noreply, assign(socket, :sacral_regarding, Map.put(reading, :provenance, provenance))}
+    else
+      _ -> {:noreply, assign(socket, :sacral_regarding, :stale)}
     end
   end
 
@@ -3446,7 +3479,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         })
       end
 
-    assign(socket, originating_bar: origin, bar_regarding: nil)
+    assign(socket, originating_bar: origin, bar_regarding: nil, sacral_regarding: nil)
   end
 
   defp perch_groundward(owner, %{"folder" => %{} = folder} = standing, turn) do

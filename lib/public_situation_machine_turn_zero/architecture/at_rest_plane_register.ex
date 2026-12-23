@@ -27,6 +27,55 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlaneRegister do
   @groups ~w(registered body stock aperture purchasing transmission cubical quadrangling cage coil bunting rail)
   @box_faces [[0, 1, 3, 2], [4, 6, 7, 5], [0, 4, 5, 1], [2, 3, 7, 6], [0, 2, 6, 4], [1, 5, 7, 3]]
 
+  @doc "Carry the native plane offices into the owner-local Motor Regarding."
+  def motor_offices(chart, standing, direction, receiver, pivot) do
+    planes = ReciprocalRegistration.source()["planes"]
+    [ground, constitutional] = registered(planes, chart)
+    a = &CardRelationings.native_point(&1, chart)
+    rotation = signed_roll(planes)
+
+    %{
+      chart: chart,
+      units: "EX-TENT",
+      standing_from: %{
+        plane: ground,
+        holding: standing.holding,
+        term: standing.term,
+        turn: standing.turn,
+        seat: standing.seat,
+        support: "Registered Groundward comparison"
+      },
+      regarding_toward: %{
+        plane: constitutional,
+        direction: direction,
+        ground_to_constitutional: sub(constitutional.frame.origin, ground.frame.origin),
+        ground_to_constitutional_rotation: rotation,
+        inverse_a: [a.(ground.frame.origin), a.(constitutional.frame.origin)]
+      },
+      recepting_framing: recepting(receiver, direction),
+      pivoting: pivot
+    }
+  end
+
+  defp recepting(nil, _), do: %{refusal: "Recover an owner-local finite TWO receiver."}
+
+  defp recepting(receiver, direction) do
+    %{corners: corners, axes: %{receipt_normal: normal, xt: u, yt: v}} = receiver
+    hit = ProjectioningManifold.incidence(corners, direction.from, direction.direction)
+
+    %{
+      source: "AtRestRegarding.receiver/2 · own TWO",
+      phase: receiver.phase,
+      identity: receiver.identity,
+      origin: scale(add(hd(corners), Enum.at(corners, 2)), 0.5),
+      corners: corners,
+      basis: [u, v, normal],
+      incidence: hit,
+      finite: !!(hit && hit.inside && hit.parameter >= 0 && hit.parameter <= 1),
+      mounted: nil
+    }
+  end
+
   def read(reading, tuple) do
     chart = tuple.chart
     machine = tuple.center.frames.machine

@@ -5,11 +5,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     AcquiredTail,
     AuthoredMarkAddresses,
     AnchoredProjectioning,
+    AtRestPlaneRegister,
     AtRestRestep,
     Bearingings,
     CardRelationings,
     ClaspedPassage,
     ClaspedSections,
+    CollarRegistration,
     Computatorium,
     ConjointDiorama,
     ConstitutionalAlignment,
@@ -39,7 +41,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     TraversalingPurchase
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1]
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, sub: 2, norm: 1]
 
   @path Path.expand("../../../priv/grounding/twentieth/card-sources.json", __DIR__)
   @filing_path Path.expand("../../../priv/grounding/eighteenth/configurationings.json", __DIR__)
@@ -186,6 +190,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       chart: chart,
       sequence: cards["sequence"],
       turn: (turn && turn["index"]) || 0,
+      term: get_in(turn, ["reciprocalSuccession", "revision"]),
       source: "priv/grounding/eighteenth/configurationings.json#/things",
       zero: %{
         registration: things["zero"]["filing"],
@@ -260,6 +265,86 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       _ -> {:error, :unregistered_bar_station}
     end
   end
+
+  @doc "Operate the owner-local TWO direction through the native hip sections."
+  def regard_sacral(cards, %{chart: chart, two: two} = origin, receiver, operation)
+      when operation in ["two-to-sacral", "pivot-nine"] do
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    before = EmbodiedRegarding.read(pose.human_pivot, pose.seated_plane, nil, chart)
+
+    next =
+      if operation == "pivot-nine",
+        do: ResponsiveApproach.command(pose, "pivot-human", %{"delta" => 9}),
+        else: pose
+
+    body = EmbodiedRegarding.read(next.human_pivot, next.seated_plane, nil, chart)
+    points = Enum.flat_map(body["hipSections"], & &1["vertices"])
+    base = Enum.flat_map(before["hipSections"], & &1["vertices"])
+    pivot = body["sacral"]
+    degrees = next.human_pivot - pose.human_pivot
+
+    inverse =
+      Enum.zip_with(points, base, fn rotated, initial ->
+        restored =
+          add(
+            pivot,
+            RoomRibbon.rotate(sub(rotated, pivot), body["axis"], -degrees * :math.pi() / 180)
+          )
+
+        norm(sub(restored, initial))
+      end)
+      |> Enum.max()
+
+    pivoting = %{
+      source: "EmbodiedRegarding.read/4 · ResponsiveApproach.command/3",
+      origin: pivot,
+      axis: body["axis"],
+      from_degrees: pose.human_pivot,
+      toward_degrees: next.human_pivot,
+      comparison: degrees,
+      inverse_residual: inverse,
+      retained: Map.take(body, ~w(seat sacral camera)),
+      occupied_sweep: nil
+    }
+
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+
+    collar =
+      CollarRegistration.prospective(proposal, ConstitutionalAlignment.read(cards, chart), chart)
+
+    medium = collar["xtTowardYt"]
+
+    standing = %{
+      holding: proposal["holdingCourse"],
+      term: origin.term,
+      turn: origin.turn,
+      seat: before["seat"]
+    }
+
+    direction = EmbodiedRegarding.toward_sacral(body, two.registered_cross, chart)
+
+    %{
+      operation: operation,
+      direction: direction,
+      planes: AtRestPlaneRegister.motor_offices(chart, standing, direction, receiver, pivoting),
+      medium: %{
+        source: "AtRestReceivingCourse · CollarRegistration.prospective/3 · XT toward YT",
+        directed: medium,
+        returning: collar["ytToXt"],
+        two: medium_incidence(medium, receiver)
+      }
+    }
+  end
+
+  def regard_sacral(_, _, _, _), do: nil
+
+  defp medium_incidence([from, toward], %{corners: corners}) do
+    hit = ProjectioningManifold.incidence(corners, from, sub(toward, from))
+    %{incidence: hit, finite: !!(hit && hit.inside && hit.parameter >= 0 && hit.parameter <= 1)}
+  end
+
+  defp medium_incidence(_, _),
+    do: %{refusal: "Recover the current MEDIUM line and own finite TWO."}
 
   defp card_pointer(card) do
     [origin | rest] = hd(card["paths"])

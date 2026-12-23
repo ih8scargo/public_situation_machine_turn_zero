@@ -2305,6 +2305,46 @@
           <% nil -> %>
         <% end %>
       </output>
+      <div :if={@identity == :recognized} class="at-rest-draft-actions">
+        <button
+          :for={{operation, label} <- [
+            {"two-to-sacral", "Regard from TWO toward sacral PITTONING"},
+            {"pivot-nine", "Compare the seated pivot by +9°"}
+          ]}
+          id={"at-rest-#{operation}"}
+          type="button"
+          phx-click="at-rest-two-toward-sacral"
+          phx-value-face={@originating_bar.face}
+          phx-value-origin={@originating_bar.owner_scope}
+          phx-value-generation={@context.generation}
+          phx-value-chart={@originating_bar.chart}
+          phx-value-plane="TWO"
+          phx-value-direction="toward-sacral"
+          phx-value-term={@originating_bar.term || ""}
+          phx-value-turn={@originating_bar.turn}
+          phx-value-operation={operation}
+        >{label}</button>
+      </div>
+      <output
+        id="at-rest-sacral-regarding"
+        aria-live="polite"
+        data-reading={if is_map(@sacral_regarding), do: Jason.encode!(@sacral_regarding)}
+      >
+        <%= case @sacral_regarding do %>
+          <% %{direction: direction, planes: planes} -> %>
+            TWO → sacral PITTONING · {Float.round(direction.extent, 6)} EX-TENTS.
+            {Enum.count(direction.sections, & &1.incidence)} signed hip sections meet at the common pivot.
+            Pivot comparison {planes.pivoting.comparison}°.
+            <%= if @sacral_regarding.medium.two[:finite] do %>
+              MEDIUM meets the finite TWO.
+            <% else %>
+              MEDIUM has no qualified finite contact at this TWO.
+            <% end %>
+          <% :stale -> %>
+            Recover the current owner, plane and signed Motor face before Regarding.
+          <% nil -> %>
+        <% end %>
+      </output>
     </section>
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
       <PublicSituationMachineTurnZeroWeb.GroundwardReturnView.surface

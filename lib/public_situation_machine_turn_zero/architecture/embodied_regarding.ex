@@ -297,6 +297,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
     end)
   end
 
+  @doc "Regard the finite native hip sections from registered TWO toward their common PITTONING."
+  def toward_sacral(body, from, chart) when chart in ~w(A B) do
+    pivot = body["sacral"]
+    direction = sub(pivot, from)
+    sections = Enum.map(body["hipSections"], &sacral_section(&1, from, direction))
+
+    %{
+      source: "EmbodiedRegarding.read/4 · ordered native hip thirds",
+      from: from,
+      toward: pivot,
+      direction: direction,
+      extent: norm(direction),
+      inverse_a: %{
+        from: CardRelationings.native_point(from, chart),
+        toward: CardRelationings.native_point(pivot, chart)
+      },
+      sections: sections
+    }
+  end
+
+  defp sacral_section(%{"vertices" => [pivot, a, b, pivot]} = section, from, direction) do
+    first = sub(a, pivot)
+    second = sub(b, pivot)
+    normal = unit(cross(first, second))
+    signed = dot(direction, normal)
+    u = unit(first)
+
+    incidence =
+      if abs(signed) > @tolerance do
+        parameter = dot(sub(pivot, from), normal) / signed
+        point = add(from, scale(direction, parameter))
+
+        if norm(sub(point, pivot)) < @tolerance and abs(parameter - 1) < @tolerance do
+          %{parameter: parameter, point: point, signed: signed, locality: "shared finite vertex"}
+        end
+      end
+
+    %{
+      id: section["id"],
+      source: section["materialAddress"],
+      origin: pivot,
+      vertices: [pivot, a, b],
+      basis: [u, cross(normal, u), normal],
+      area: norm(cross(first, second)) / 2,
+      incidence: incidence
+    }
+  end
+
   defp ray(origin, direction), do: %{origin: origin, direction: unit(direction)}
 
   defp resolve(%{origin: eye, direction: u}, %{origin: sacral, direction: v}) do
