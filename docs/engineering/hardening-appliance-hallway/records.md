@@ -1850,6 +1850,8 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-eight-bars-xxvi.md) · A-first.
 
+[XXVI A29 worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr173-eight-bars.md) · Eight BARs and finite paths.
+
 ## XXV · EIGHT BARs and Lanterning
 
 [Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/eight-bars/receipt.md) · Closure TOWARD HERE.
