@@ -1,0 +1,5538 @@
+{
+  "build": "e0bc6ebd04b62e2b5fddaf6fd590cfad4ca5781a",
+  "controls": [
+    "foreign",
+    "wrong_owner",
+    "wrong_chart",
+    "wrong_center",
+    "wrong_registration",
+    "wrong_direction",
+    "wrong_term",
+    "wrong_pathway_receipt",
+    "no_invitation",
+    "held_prospect",
+    "local_writer_replay"
+  ],
+  "browser": {
+    "results": [
+      {
+        "chart_stages": [
+          {
+            "acquisition": null,
+            "bar": {
+              "direction": [
+                2.498361316135508,
+                0.53,
+                0.044113804110870625
+              ],
+              "from": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "held": [
+                3,
+                2.4,
+                -3
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "center": {
+              "corners": [
+                [
+                  5.910251297906979,
+                  -0.3700000000000001,
+                  1.0012409443131354
+                ],
+                [
+                  5.086471334364037,
+                  -0.3700000000000001,
+                  -2.913013336091394
+                ],
+                [
+                  5.086471334364037,
+                  3.63,
+                  -2.913013336091394
+                ],
+                [
+                  5.910251297906979,
+                  3.63,
+                  1.0012409443131354
+                ]
+              ],
+              "native": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "screen": "0343f419a90095e3129cf42d99140c5f1531f00133d618fd93a47d9ef76ac136"
+            },
+            "chart": "A",
+            "direction": {
+              "from": "a5e919f4bf97703e430e4ffd76422382bbaff3789f12b0988b8550f493d90d7c",
+              "toward": "236788f187feb07525db27d94a1409948c2072c3c937dfb94e690c8e99aada0c"
+            },
+            "office": "RE-SEATING FOR STAGING",
+            "path": {
+              "bearing": {
+                "native": 50.98675990920441,
+                "signed": 50.98675990920441
+              },
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+              },
+              "folder": [
+                "garden"
+              ],
+              "material": "card-pretend/9",
+              "receipt": "c979ec0afa84209b1f9674e23f1e3d2dea1bac199feff46dd988c24dbb0fc323",
+              "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35"
+            },
+            "receiving_here": {
+              "center": [
+                3,
+                2.4,
+                -3
+              ],
+              "corners": [
+                [
+                  1,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -5
+                ],
+                [
+                  1,
+                  2.4,
+                  -5
+                ]
+              ],
+              "grounding": "eb29f46db3de47d5c717c0ff46e4cc3b1c307a65612702f33b0635b3f225113c",
+              "holding": "personal",
+              "origin": {
+                "address": [
+                  0,
+                  0
+                ],
+                "door": "ROOMING/01",
+                "pocket": "rooming:pretend/01/pocketing/01"
+              }
+            },
+            "registration": "c3687324f12ad65832f23e45daad2c9bf5339a0c37e2f10db13e4faf1bbc22db",
+            "six": {
+              "card": "eighteenth:configuration/here/6",
+              "cut": {
+                "chart": "A",
+                "directed_rail": [
+                  [
+                    5.425006792168061,
+                    3.293929869042751,
+                    -1.1909035336806755
+                  ],
+                  [
+                    5.472555944955669,
+                    3.336948101769079,
+                    -1.1519996813999045
+                  ]
+                ],
+                "height": 3.3200431732508293,
+                "hit": {
+                  "inside": true,
+                  "parameter": 0.6070287539287175,
+                  "point": [
+                    5.453870495135089,
+                    3.3200431732508293,
+                    -1.1672877767076522
+                  ],
+                  "signed": 0.038517815203742936,
+                  "uv": [
+                    0.5540081368440568,
+                    0.9225107933127074
+                  ]
+                },
+                "inverse_residual": 0,
+                "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+                "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+                "law": "SIX \u00b7 local computational Resolutioning",
+                "oncoming_receiver_normal": [
+                  -0.9785635701011328,
+                  0,
+                  0.20594499088573545
+                ],
+                "ordered_receiver_normal": [
+                  0.9785635701011328,
+                  0,
+                  -0.20594499088573545
+                ],
+                "radial_clearance": 1.361100737811475,
+                "return_a": {
+                  "inside": true,
+                  "parameter": 0.3929712460712836,
+                  "point": [
+                    5.453870495135089,
+                    3.3200431732508293,
+                    -1.1672877767076522
+                  ],
+                  "signed": -0.038517815203742936,
+                  "uv": [
+                    0.5540081368440568,
+                    0.9225107933127074
+                  ]
+                },
+                "scope": "Regarding",
+                "segment": [
+                  3,
+                  4
+                ]
+              },
+              "landinging": {
+                "base": [
+                  4.5,
+                  0,
+                  -2.5
+                ],
+                "diameter": 6,
+                "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+                "top": [
+                  4.5,
+                  6,
+                  -2.5
+                ]
+              }
+            },
+            "succession": {
+              "camera": [
+                6,
+                6,
+                -2
+              ],
+              "chart": "A",
+              "head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "next_turn": 2,
+              "phase": "prospective",
+              "prospective_terminal": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "retained_tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "supplying_here": {
+              "center": [
+                3,
+                2.4,
+                -3
+              ],
+              "corners": [
+                [
+                  1,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -5
+                ],
+                [
+                  1,
+                  2.4,
+                  -5
+                ]
+              ],
+              "grounding": "42a50a65c850e5aa64baed0f17470f61c1fb6f2b77063b7fe0a872153a7d6e22",
+              "holding": "personal",
+              "origin": {
+                "address": [
+                  0,
+                  0
+                ],
+                "door": "ROOMING/01",
+                "pocket": "rooming:pretend/01/pocketing/01"
+              }
+            },
+            "turn": 1,
+            "u13": {
+              "acquired": {
+                "current": {
+                  "extent": 55,
+                  "here": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "length": 3.592112571238583,
+                  "phase": {
+                    "carried": 0,
+                    "office": "new-aperture",
+                    "prepared": null
+                  },
+                  "tail": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "turn": 1
+                },
+                "pin": [
+                  3,
+                  2.4,
+                  -3
+                ],
+                "previous": null,
+                "purchase_from": null
+              },
+              "bearing": {
+                "direction": [
+                  0,
+                  0,
+                  1
+                ],
+                "line": [
+                  [
+                    15,
+                    3,
+                    0
+                  ],
+                  [
+                    15,
+                    3,
+                    2
+                  ]
+                ]
+              },
+              "center_relation": {
+                "displacement": [
+                  -9.501638683864492,
+                  -1.37,
+                  -0.9558861958891294
+                ],
+                "from": [
+                  15,
+                  3,
+                  0
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "source": {
+                "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+                "normalized_center": 0.5,
+                "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding"
+              },
+              "tines": [
+                {
+                  "endpoints": [
+                    [
+                      13.8,
+                      1.8,
+                      0
+                    ],
+                    [
+                      13.8,
+                      4.2,
+                      0
+                    ]
+                  ],
+                  "office": "left UPSTANDING"
+                },
+                {
+                  "endpoints": [
+                    [
+                      16.2,
+                      1.8,
+                      0
+                    ],
+                    [
+                      16.2,
+                      4.2,
+                      0
+                    ]
+                  ],
+                  "office": "right UPSTANDING"
+                }
+              ],
+              "turn": 1,
+              "workshop": {
+                "aperture": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ],
+                "approach": [
+                  [
+                    15,
+                    3,
+                    -3
+                  ],
+                  [
+                    15,
+                    3,
+                    2
+                  ]
+                ],
+                "center": [
+                  15,
+                  3,
+                  0
+                ],
+                "chart": "A",
+                "forward": {
+                  "inside": true,
+                  "parameter": 0.6,
+                  "point": [
+                    15,
+                    3,
+                    0
+                  ],
+                  "signed": 4.999999999999999,
+                  "uv": [
+                    0.5,
+                    0.49999999999999994
+                  ]
+                },
+                "id": "inscription-letter-13",
+                "return_toward_here": [
+                  [
+                    15,
+                    3,
+                    0
+                  ],
+                  [
+                    15,
+                    3,
+                    -3
+                  ]
+                ],
+                "reverse": {
+                  "inside": true,
+                  "parameter": 0.4,
+                  "point": [
+                    15,
+                    3,
+                    0
+                  ],
+                  "signed": -4.999999999999999,
+                  "uv": [
+                    0.5,
+                    0.49999999999999994
+                  ]
+                },
+                "scope": "U13 Workshop computational Projectioning",
+                "source": {
+                  "aperture": "u-aperture",
+                  "entry": "human-entry"
+                }
+              }
+            }
+          },
+          {
+            "acquisition": null,
+            "bar": {
+              "direction": [
+                2.498361316135508,
+                0.044113804110870625,
+                -0.53
+              ],
+              "from": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "held": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": {
+              "corners": [
+                [
+                  8.910251297906978,
+                  6.021240944313135,
+                  0.77
+                ],
+                [
+                  8.086471334364038,
+                  2.1069866639086055,
+                  0.77
+                ],
+                [
+                  8.086471334364038,
+                  2.1069866639086055,
+                  -3.23
+                ],
+                [
+                  8.910251297906978,
+                  6.021240944313135,
+                  -3.23
+                ]
+              ],
+              "native": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "screen": "0343f419a90095e3129cf42d99140c5f1531f00133d618fd93a47d9ef76ac136"
+            },
+            "chart": "B",
+            "direction": {
+              "from": "a5e919f4bf97703e430e4ffd76422382bbaff3789f12b0988b8550f493d90d7c",
+              "toward": "236788f187feb07525db27d94a1409948c2072c3c937dfb94e690c8e99aada0c"
+            },
+            "office": "RE-SEATING FOR STAGING",
+            "path": {
+              "bearing": {
+                "native": 50.98675990920441,
+                "signed": -50.98675990920441
+              },
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+              },
+              "folder": [
+                "garden"
+              ],
+              "material": "card-pretend/9",
+              "receipt": "c979ec0afa84209b1f9674e23f1e3d2dea1bac199feff46dd988c24dbb0fc323",
+              "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35"
+            },
+            "receiving_here": {
+              "center": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "corners": [
+                [
+                  4,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  0.019999999999999574,
+                  -2
+                ],
+                [
+                  4,
+                  0.019999999999999574,
+                  -2
+                ]
+              ],
+              "grounding": "eb29f46db3de47d5c717c0ff46e4cc3b1c307a65612702f33b0635b3f225113c",
+              "holding": "personal",
+              "origin": {
+                "address": [
+                  0,
+                  0
+                ],
+                "door": "ROOMING/01",
+                "pocket": "rooming:pretend/01/pocketing/01"
+              }
+            },
+            "registration": "c3687324f12ad65832f23e45daad2c9bf5339a0c37e2f10db13e4faf1bbc22db",
+            "six": {
+              "card": "eighteenth:configuration/across/6",
+              "cut": {
+                "chart": "B",
+                "directed_rail": [
+                  [
+                    8.472555944955669,
+                    3.868000318600095,
+                    -2.936948101769079
+                  ],
+                  [
+                    8.42500679216806,
+                    3.8290964663193243,
+                    -2.893929869042751
+                  ]
+                ],
+                "height": 3.3200431732508293,
+                "hit": {
+                  "inside": true,
+                  "parameter": 0.3929712460712815,
+                  "point": [
+                    8.453870495135089,
+                    3.8527122232923476,
+                    -2.9200431732508294
+                  ],
+                  "signed": -0.038517815203743,
+                  "uv": [
+                    0.5540081368440567,
+                    0.9225107933127074
+                  ]
+                },
+                "inverse_residual": 0,
+                "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+                "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+                "law": "SIX \u00b7 local computational Resolutioning",
+                "oncoming_receiver_normal": [
+                  0.9785635701011328,
+                  -0.205944990885735,
+                  0
+                ],
+                "ordered_receiver_normal": [
+                  0.9785635701011328,
+                  -0.205944990885735,
+                  0
+                ],
+                "radial_clearance": 1.3611007378114748,
+                "return_a": {
+                  "inside": true,
+                  "parameter": 0.6070287539287194,
+                  "point": [
+                    5.453870495135089,
+                    3.3200431732508293,
+                    -1.167287776707652
+                  ],
+                  "signed": 0.038517815203743,
+                  "uv": [
+                    0.5540081368440567,
+                    0.9225107933127074
+                  ]
+                },
+                "scope": "Regarding",
+                "segment": [
+                  3,
+                  4
+                ]
+              },
+              "landinging": {
+                "base": [
+                  7.5,
+                  2.5199999999999996,
+                  0.3999999999999999
+                ],
+                "diameter": 6,
+                "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+                "top": [
+                  7.5,
+                  2.5199999999999996,
+                  -5.6
+                ]
+              }
+            },
+            "succession": {
+              "camera": [
+                9,
+                3.0199999999999996,
+                -5.6
+              ],
+              "chart": "B",
+              "head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "next_turn": 2,
+              "phase": "prospective",
+              "prospective_terminal": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "retained_tail": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "supplying_here": {
+              "center": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "corners": [
+                [
+                  4,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  0.019999999999999574,
+                  -2
+                ],
+                [
+                  4,
+                  0.019999999999999574,
+                  -2
+                ]
+              ],
+              "grounding": "42a50a65c850e5aa64baed0f17470f61c1fb6f2b77063b7fe0a872153a7d6e22",
+              "holding": "personal",
+              "origin": {
+                "address": [
+                  0,
+                  0
+                ],
+                "door": "ROOMING/01",
+                "pocket": "rooming:pretend/01/pocketing/01"
+              }
+            },
+            "turn": 1,
+            "u13": {
+              "acquired": {
+                "current": {
+                  "extent": 55,
+                  "here": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "length": 3.592112571238583,
+                  "phase": {
+                    "carried": 0,
+                    "office": "new-aperture",
+                    "prepared": null
+                  },
+                  "tail": [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  "turn": 1
+                },
+                "pin": [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                "previous": null,
+                "purchase_from": null
+              },
+              "bearing": {
+                "direction": [
+                  0,
+                  1,
+                  0
+                ],
+                "line": [
+                  [
+                    18,
+                    5.02,
+                    -2.6
+                  ],
+                  [
+                    18,
+                    7.02,
+                    -2.6
+                  ]
+                ]
+              },
+              "center_relation": {
+                "displacement": [
+                  -9.501638683864492,
+                  -0.9558861958891294,
+                  1.37
+                ],
+                "from": [
+                  18,
+                  5.02,
+                  -2.6
+                ],
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "source": {
+                "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+                "normalized_center": 0.5,
+                "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding"
+              },
+              "tines": [
+                {
+                  "endpoints": [
+                    [
+                      16.8,
+                      5.02,
+                      -1.4000000000000001
+                    ],
+                    [
+                      16.8,
+                      5.02,
+                      -3.8000000000000003
+                    ]
+                  ],
+                  "office": "left UPSTANDING"
+                },
+                {
+                  "endpoints": [
+                    [
+                      19.2,
+                      5.02,
+                      -1.4000000000000001
+                    ],
+                    [
+                      19.2,
+                      5.02,
+                      -3.8000000000000003
+                    ]
+                  ],
+                  "office": "right UPSTANDING"
+                }
+              ],
+              "turn": 1,
+              "workshop": {
+                "aperture": [
+                  [
+                    16.8,
+                    5.02,
+                    -1.4000000000000001
+                  ],
+                  [
+                    19.2,
+                    5.02,
+                    -1.4000000000000001
+                  ],
+                  [
+                    19.2,
+                    5.02,
+                    -3.8000000000000003
+                  ],
+                  [
+                    16.8,
+                    5.02,
+                    -3.8000000000000003
+                  ]
+                ],
+                "approach": [
+                  [
+                    18,
+                    2.0199999999999996,
+                    -2.6
+                  ],
+                  [
+                    18,
+                    7.02,
+                    -2.6
+                  ]
+                ],
+                "center": [
+                  18,
+                  5.02,
+                  -2.6
+                ],
+                "chart": "B",
+                "forward": {
+                  "inside": true,
+                  "parameter": 0.6,
+                  "point": [
+                    18,
+                    5.02,
+                    -2.6
+                  ],
+                  "signed": 4.999999999999999,
+                  "uv": [
+                    0.5,
+                    0.49999999999999994
+                  ]
+                },
+                "id": "inscription-letter-13",
+                "return_toward_here": [
+                  [
+                    18,
+                    5.02,
+                    -2.6
+                  ],
+                  [
+                    18,
+                    2.0199999999999996,
+                    -2.6
+                  ]
+                ],
+                "reverse": {
+                  "inside": true,
+                  "parameter": 0.4,
+                  "point": [
+                    18,
+                    5.02,
+                    -2.6
+                  ],
+                  "signed": -4.999999999999999,
+                  "uv": [
+                    0.5,
+                    0.49999999999999994
+                  ]
+                },
+                "scope": "U13 Workshop computational Projectioning",
+                "source": {
+                  "aperture": "u-aperture",
+                  "entry": "human-entry"
+                }
+              }
+            }
+          }
+        ],
+        "exact_reload": true,
+        "sequence": 12,
+        "side": "a",
+        "viewport": [
+          1280,
+          920
+        ]
+      },
+      {
+        "chart_stages": [
+          {
+            "acquisition": null,
+            "bar": {
+              "direction": [
+                2.498361316135508,
+                0.53,
+                0.044113804110870625
+              ],
+              "from": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "held": [
+                3,
+                2.4,
+                -3
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "center": {
+              "corners": [
+                [
+                  5.910251297906979,
+                  -0.3700000000000001,
+                  1.0012409443131354
+                ],
+                [
+                  5.086471334364037,
+                  -0.3700000000000001,
+                  -2.913013336091394
+                ],
+                [
+                  5.086471334364037,
+                  3.63,
+                  -2.913013336091394
+                ],
+                [
+                  5.910251297906979,
+                  3.63,
+                  1.0012409443131354
+                ]
+              ],
+              "native": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "screen": "9b99d3fcf49e1871933b291d8d8bc70e2c1cd1aab80270ec998e7e6851ed6d4c"
+            },
+            "chart": "A",
+            "direction": {
+              "from": "236788f187feb07525db27d94a1409948c2072c3c937dfb94e690c8e99aada0c",
+              "toward": "a5e919f4bf97703e430e4ffd76422382bbaff3789f12b0988b8550f493d90d7c"
+            },
+            "office": "RE-SEATING FOR STAGING",
+            "path": {
+              "bearing": {
+                "native": 50.98675990920441,
+                "signed": 50.98675990920441
+              },
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+              },
+              "folder": [
+                "garden"
+              ],
+              "material": "card-pretend/9",
+              "receipt": "0db3feff28a00197b3f2ded9238ac7f3847adc08c7e704c67d408bd1d2486247",
+              "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82"
+            },
+            "receiving_here": {
+              "center": [
+                3,
+                2.4,
+                -3
+              ],
+              "corners": [
+                [
+                  1,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -5
+                ],
+                [
+                  1,
+                  2.4,
+                  -5
+                ]
+              ],
+              "grounding": "42a50a65c850e5aa64baed0f17470f61c1fb6f2b77063b7fe0a872153a7d6e22",
+              "holding": "personal",
+              "origin": {
+                "address": [
+                  0,
+                  0
+                ],
+                "door": "ROOMING/01",
+                "pocket": "rooming:pretend/01/pocketing/01"
+              }
+            },
+            "registration": "61fa529f85b03a17599262bba09c90fbda8d08014960ac634913a296e2c215c3",
+            "six": {
+              "card": "eighteenth:configuration/here/6",
+              "cut": {
+                "chart": "A",
+                "directed_rail": [
+                  [
+                    5.425006792168061,
+                    3.293929869042751,
+                    -1.1909035336806755
+                  ],
+                  [
+                    5.472555944955669,
+                    3.336948101769079,
+                    -1.1519996813999045
+                  ]
+                ],
+                "height": 3.3200431732508293,
+                "hit": {
+                  "inside": true,
+                  "parameter": 0.6070287539287175,
+                  "point": [
+                    5.453870495135089,
+                    3.3200431732508293,
+                    -1.1672877767076522
+                  ],
+                  "signed": 0.038517815203742936,
+                  "uv": [
+                    0.5540081368440568,
+                    0.9225107933127074
+                  ]
+                },
+                "inverse_residual": 0,
+                "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+                "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+                "law": "SIX \u00b7 local computational Resolutioning",
+                "oncoming_receiver_normal": [
+                  -0.9785635701011328,
+                  0,
+                  0.20594499088573545
+                ],
+                "ordered_receiver_normal": [
+                  0.9785635701011328,
+                  0,
+                  -0.20594499088573545
+                ],
+                "radial_clearance": 1.361100737811475,
+                "return_a": {
+                  "inside": true,
+                  "parameter": 0.3929712460712836,
+                  "point": [
+                    5.453870495135089,
+                    3.3200431732508293,
+                    -1.1672877767076522
+                  ],
+                  "signed": -0.038517815203742936,
+                  "uv": [
+                    0.5540081368440568,
+                    0.9225107933127074
+                  ]
+                },
+                "scope": "Regarding",
+                "segment": [
+                  3,
+                  4
+                ]
+              },
+              "landinging": {
+                "base": [
+                  4.5,
+                  0,
+                  -2.5
+                ],
+                "diameter": 6,
+                "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+                "top": [
+                  4.5,
+                  6,
+                  -2.5
+                ]
+              }
+            },
+            "succession": {
+              "camera": [
+                6,
+                6,
+                -2
+              ],
+              "chart": "A",
+              "head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "next_turn": 2,
+              "phase": "prospective",
+              "prospective_terminal": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "retained_tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "supplying_here": {
+              "center": [
+                3,
+                2.4,
+                -3
+              ],
+              "corners": [
+                [
+                  1,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -5
+                ],
+                [
+                  1,
+                  2.4,
+                  -5
+                ]
+              ],
+              "grounding": "eb29f46db3de47d5c717c0ff46e4cc3b1c307a65612702f33b0635b3f225113c",
+              "holding": "personal",
+              "origin": {
+                "address": [
+                  0,
+                  0
+                ],
+                "door": "ROOMING/01",
+                "pocket": "rooming:pretend/01/pocketing/01"
+              }
+            },
+            "turn": 1,
+            "u13": {
+              "acquired": {
+                "current": {
+                  "extent": 74,
+                  "here": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "length": 3.592112571238583,
+                  "phase": {
+                    "carried": 0,
+                    "office": "new-aperture",
+                    "prepared": null
+                  },
+                  "tail": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "turn": 1
+                },
+                "pin": [
+                  3,
+                  2.4,
+                  -3
+                ],
+                "previous": null,
+                "purchase_from": null
+              },
+              "bearing": {
+                "direction": [
+                  0,
+                  0,
+                  1
+                ],
+                "line": [
+                  [
+                    15,
+                    3,
+                    0
+                  ],
+                  [
+                    15,
+                    3,
+                    2
+                  ]
+                ]
+              },
+              "center_relation": {
+                "displacement": [
+                  -9.501638683864492,
+                  -1.37,
+                  -0.9558861958891294
+                ],
+                "from": [
+                  15,
+                  3,
+                  0
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "source": {
+                "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+                "normalized_center": 0.5,
+                "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding"
+              },
+              "tines": [
+                {
+                  "endpoints": [
+                    [
+                      13.8,
+                      1.8,
+                      0
+                    ],
+                    [
+                      13.8,
+                      4.2,
+                      0
+                    ]
+                  ],
+                  "office": "left UPSTANDING"
+                },
+                {
+                  "endpoints": [
+                    [
+                      16.2,
+                      1.8,
+                      0
+                    ],
+                    [
+                      16.2,
+                      4.2,
+                      0
+                    ]
+                  ],
+                  "office": "right UPSTANDING"
+                }
+              ],
+              "turn": 1,
+              "workshop": {
+                "aperture": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ],
+                "approach": [
+                  [
+                    15,
+                    3,
+                    -3
+                  ],
+                  [
+                    15,
+                    3,
+                    2
+                  ]
+                ],
+                "center": [
+                  15,
+                  3,
+                  0
+                ],
+                "chart": "A",
+                "forward": {
+                  "inside": true,
+                  "parameter": 0.6,
+                  "point": [
+                    15,
+                    3,
+                    0
+                  ],
+                  "signed": 4.999999999999999,
+                  "uv": [
+                    0.5,
+                    0.49999999999999994
+                  ]
+                },
+                "id": "inscription-letter-13",
+                "return_toward_here": [
+                  [
+                    15,
+                    3,
+                    0
+                  ],
+                  [
+                    15,
+                    3,
+                    -3
+                  ]
+                ],
+                "reverse": {
+                  "inside": true,
+                  "parameter": 0.4,
+                  "point": [
+                    15,
+                    3,
+                    0
+                  ],
+                  "signed": -4.999999999999999,
+                  "uv": [
+                    0.5,
+                    0.49999999999999994
+                  ]
+                },
+                "scope": "U13 Workshop computational Projectioning",
+                "source": {
+                  "aperture": "u-aperture",
+                  "entry": "human-entry"
+                }
+              }
+            }
+          },
+          {
+            "acquisition": null,
+            "bar": {
+              "direction": [
+                2.498361316135508,
+                0.044113804110870625,
+                -0.53
+              ],
+              "from": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "held": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": {
+              "corners": [
+                [
+                  8.910251297906978,
+                  6.021240944313135,
+                  0.77
+                ],
+                [
+                  8.086471334364038,
+                  2.1069866639086055,
+                  0.77
+                ],
+                [
+                  8.086471334364038,
+                  2.1069866639086055,
+                  -3.23
+                ],
+                [
+                  8.910251297906978,
+                  6.021240944313135,
+                  -3.23
+                ]
+              ],
+              "native": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "screen": "9b99d3fcf49e1871933b291d8d8bc70e2c1cd1aab80270ec998e7e6851ed6d4c"
+            },
+            "chart": "B",
+            "direction": {
+              "from": "236788f187feb07525db27d94a1409948c2072c3c937dfb94e690c8e99aada0c",
+              "toward": "a5e919f4bf97703e430e4ffd76422382bbaff3789f12b0988b8550f493d90d7c"
+            },
+            "office": "RE-SEATING FOR STAGING",
+            "path": {
+              "bearing": {
+                "native": 50.98675990920441,
+                "signed": -50.98675990920441
+              },
+              "file": {
+                "id": "garden-notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+              },
+              "folder": [
+                "garden"
+              ],
+              "material": "card-pretend/9",
+              "receipt": "0db3feff28a00197b3f2ded9238ac7f3847adc08c7e704c67d408bd1d2486247",
+              "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82"
+            },
+            "receiving_here": {
+              "center": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "corners": [
+                [
+                  4,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  0.019999999999999574,
+                  -2
+                ],
+                [
+                  4,
+                  0.019999999999999574,
+                  -2
+                ]
+              ],
+              "grounding": "42a50a65c850e5aa64baed0f17470f61c1fb6f2b77063b7fe0a872153a7d6e22",
+              "holding": "personal",
+              "origin": {
+                "address": [
+                  0,
+                  0
+                ],
+                "door": "ROOMING/01",
+                "pocket": "rooming:pretend/01/pocketing/01"
+              }
+            },
+            "registration": "61fa529f85b03a17599262bba09c90fbda8d08014960ac634913a296e2c215c3",
+            "six": {
+              "card": "eighteenth:configuration/across/6",
+              "cut": {
+                "chart": "B",
+                "directed_rail": [
+                  [
+                    8.472555944955669,
+                    3.868000318600095,
+                    -2.936948101769079
+                  ],
+                  [
+                    8.42500679216806,
+                    3.8290964663193243,
+                    -2.893929869042751
+                  ]
+                ],
+                "height": 3.3200431732508293,
+                "hit": {
+                  "inside": true,
+                  "parameter": 0.3929712460712815,
+                  "point": [
+                    8.453870495135089,
+                    3.8527122232923476,
+                    -2.9200431732508294
+                  ],
+                  "signed": -0.038517815203743,
+                  "uv": [
+                    0.5540081368440567,
+                    0.9225107933127074
+                  ]
+                },
+                "inverse_residual": 0,
+                "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+                "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+                "law": "SIX \u00b7 local computational Resolutioning",
+                "oncoming_receiver_normal": [
+                  0.9785635701011328,
+                  -0.205944990885735,
+                  0
+                ],
+                "ordered_receiver_normal": [
+                  0.9785635701011328,
+                  -0.205944990885735,
+                  0
+                ],
+                "radial_clearance": 1.3611007378114748,
+                "return_a": {
+                  "inside": true,
+                  "parameter": 0.6070287539287194,
+                  "point": [
+                    5.453870495135089,
+                    3.3200431732508293,
+                    -1.167287776707652
+                  ],
+                  "signed": 0.038517815203743,
+                  "uv": [
+                    0.5540081368440567,
+                    0.9225107933127074
+                  ]
+                },
+                "scope": "Regarding",
+                "segment": [
+                  3,
+                  4
+                ]
+              },
+              "landinging": {
+                "base": [
+                  7.5,
+                  2.5199999999999996,
+                  0.3999999999999999
+                ],
+                "diameter": 6,
+                "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+                "top": [
+                  7.5,
+                  2.5199999999999996,
+                  -5.6
+                ]
+              }
+            },
+            "succession": {
+              "camera": [
+                9,
+                3.0199999999999996,
+                -5.6
+              ],
+              "chart": "B",
+              "head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "next_turn": 2,
+              "phase": "prospective",
+              "prospective_terminal": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "retained_tail": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "supplying_here": {
+              "center": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "corners": [
+                [
+                  4,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  0.019999999999999574,
+                  -2
+                ],
+                [
+                  4,
+                  0.019999999999999574,
+                  -2
+                ]
+              ],
+              "grounding": "eb29f46db3de47d5c717c0ff46e4cc3b1c307a65612702f33b0635b3f225113c",
+              "holding": "personal",
+              "origin": {
+                "address": [
+                  0,
+                  0
+                ],
+                "door": "ROOMING/01",
+                "pocket": "rooming:pretend/01/pocketing/01"
+              }
+            },
+            "turn": 1,
+            "u13": {
+              "acquired": {
+                "current": {
+                  "extent": 74,
+                  "here": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "length": 3.592112571238583,
+                  "phase": {
+                    "carried": 0,
+                    "office": "new-aperture",
+                    "prepared": null
+                  },
+                  "tail": [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  "turn": 1
+                },
+                "pin": [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                "previous": null,
+                "purchase_from": null
+              },
+              "bearing": {
+                "direction": [
+                  0,
+                  1,
+                  0
+                ],
+                "line": [
+                  [
+                    18,
+                    5.02,
+                    -2.6
+                  ],
+                  [
+                    18,
+                    7.02,
+                    -2.6
+                  ]
+                ]
+              },
+              "center_relation": {
+                "displacement": [
+                  -9.501638683864492,
+                  -0.9558861958891294,
+                  1.37
+                ],
+                "from": [
+                  18,
+                  5.02,
+                  -2.6
+                ],
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "source": {
+                "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+                "normalized_center": 0.5,
+                "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding"
+              },
+              "tines": [
+                {
+                  "endpoints": [
+                    [
+                      16.8,
+                      5.02,
+                      -1.4000000000000001
+                    ],
+                    [
+                      16.8,
+                      5.02,
+                      -3.8000000000000003
+                    ]
+                  ],
+                  "office": "left UPSTANDING"
+                },
+                {
+                  "endpoints": [
+                    [
+                      19.2,
+                      5.02,
+                      -1.4000000000000001
+                    ],
+                    [
+                      19.2,
+                      5.02,
+                      -3.8000000000000003
+                    ]
+                  ],
+                  "office": "right UPSTANDING"
+                }
+              ],
+              "turn": 1,
+              "workshop": {
+                "aperture": [
+                  [
+                    16.8,
+                    5.02,
+                    -1.4000000000000001
+                  ],
+                  [
+                    19.2,
+                    5.02,
+                    -1.4000000000000001
+                  ],
+                  [
+                    19.2,
+                    5.02,
+                    -3.8000000000000003
+                  ],
+                  [
+                    16.8,
+                    5.02,
+                    -3.8000000000000003
+                  ]
+                ],
+                "approach": [
+                  [
+                    18,
+                    2.0199999999999996,
+                    -2.6
+                  ],
+                  [
+                    18,
+                    7.02,
+                    -2.6
+                  ]
+                ],
+                "center": [
+                  18,
+                  5.02,
+                  -2.6
+                ],
+                "chart": "B",
+                "forward": {
+                  "inside": true,
+                  "parameter": 0.6,
+                  "point": [
+                    18,
+                    5.02,
+                    -2.6
+                  ],
+                  "signed": 4.999999999999999,
+                  "uv": [
+                    0.5,
+                    0.49999999999999994
+                  ]
+                },
+                "id": "inscription-letter-13",
+                "return_toward_here": [
+                  [
+                    18,
+                    5.02,
+                    -2.6
+                  ],
+                  [
+                    18,
+                    2.0199999999999996,
+                    -2.6
+                  ]
+                ],
+                "reverse": {
+                  "inside": true,
+                  "parameter": 0.4,
+                  "point": [
+                    18,
+                    5.02,
+                    -2.6
+                  ],
+                  "signed": -4.999999999999999,
+                  "uv": [
+                    0.5,
+                    0.49999999999999994
+                  ]
+                },
+                "scope": "U13 Workshop computational Projectioning",
+                "source": {
+                  "aperture": "u-aperture",
+                  "entry": "human-entry"
+                }
+              }
+            }
+          }
+        ],
+        "exact_reload": true,
+        "sequence": 12,
+        "side": "b",
+        "viewport": [
+          390,
+          844
+        ]
+      }
+    ]
+  },
+  "native_staging": {
+    "b": [
+      {
+        "path": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+          "folder": [
+            "garden"
+          ],
+          "bearing": {
+            "native": 50.98675990920441,
+            "signed": 50.98675990920441
+          },
+          "receipt": "0db3feff28a00197b3f2ded9238ac7f3847adc08c7e704c67d408bd1d2486247",
+          "material": "card-pretend/9",
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "direction": {
+          "from": "236788f187feb07525db27d94a1409948c2072c3c937dfb94e690c8e99aada0c",
+          "toward": "a5e919f4bf97703e430e4ffd76422382bbaff3789f12b0988b8550f493d90d7c"
+        },
+        "turn": 1,
+        "office": "RE-SEATING FOR STAGING",
+        "chart": "A",
+        "succession": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "phase": "prospective",
+          "chart": "A",
+          "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "retained_tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "prospective_terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "next_turn": 2
+        },
+        "registration": "61fa529f85b03a17599262bba09c90fbda8d08014960ac634913a296e2c215c3",
+        "u13": {
+          "acquired": {
+            "pin": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "turn": 1,
+              "extent": 74
+            },
+            "previous": null,
+            "purchase_from": null
+          },
+          "source": {
+            "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding",
+            "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+            "normalized_center": 0.5
+          },
+          "turn": 1,
+          "bearing": {
+            "line": [
+              [
+                15,
+                3,
+                0
+              ],
+              [
+                15,
+                3,
+                2
+              ]
+            ],
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "workshop": {
+            "id": "inscription-letter-13",
+            "scope": "U13 Workshop computational Projectioning",
+            "reverse": {
+              "signed": -4.999999999999999,
+              "parameter": 0.4,
+              "point": [
+                15.0,
+                3.0,
+                0.0
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.49999999999999994
+              ]
+            },
+            "source": {
+              "entry": "human-entry",
+              "aperture": "u-aperture"
+            },
+            "forward": {
+              "signed": 4.999999999999999,
+              "parameter": 0.6,
+              "point": [
+                15.0,
+                3.0,
+                0.0
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.49999999999999994
+              ]
+            },
+            "chart": "A",
+            "center": [
+              15,
+              3,
+              0
+            ],
+            "approach": [
+              [
+                15,
+                3,
+                -3
+              ],
+              [
+                15,
+                3,
+                2
+              ]
+            ],
+            "aperture": [
+              [
+                13.8,
+                1.8,
+                0
+              ],
+              [
+                16.2,
+                1.8,
+                0
+              ],
+              [
+                16.2,
+                4.2,
+                0
+              ],
+              [
+                13.8,
+                4.2,
+                0
+              ]
+            ],
+            "return_toward_here": [
+              [
+                15.0,
+                3.0,
+                0.0
+              ],
+              [
+                15,
+                3,
+                -3
+              ]
+            ]
+          },
+          "tines": [
+            {
+              "office": "left UPSTANDING",
+              "endpoints": [
+                [
+                  13.8,
+                  1.8,
+                  0
+                ],
+                [
+                  13.8,
+                  4.2,
+                  0
+                ]
+              ]
+            },
+            {
+              "office": "right UPSTANDING",
+              "endpoints": [
+                [
+                  16.2,
+                  1.8,
+                  0
+                ],
+                [
+                  16.2,
+                  4.2,
+                  0
+                ]
+              ]
+            }
+          ],
+          "center_relation": {
+            "from": [
+              15,
+              3,
+              0
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "displacement": [
+              -9.501638683864492,
+              -1.37,
+              -0.9558861958891294
+            ]
+          }
+        },
+        "center": {
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "screen": "9b99d3fcf49e1871933b291d8d8bc70e2c1cd1aab80270ec998e7e6851ed6d4c",
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ]
+          ]
+        },
+        "bar": {
+          "from": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "direction": [
+            2.498361316135508,
+            0.53,
+            0.044113804110870625
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "held": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "six": {
+          "cut": {
+            "scope": "Regarding",
+            "segment": [
+              3,
+              4
+            ],
+            "chart": "A",
+            "law": "SIX \u00b7 local computational Resolutioning",
+            "inverse_residual": 0.0,
+            "hit": {
+              "signed": 0.038517815203742936,
+              "parameter": 0.6070287539287175,
+              "point": [
+                5.453870495135089,
+                3.3200431732508293,
+                -1.1672877767076522
+              ],
+              "inside": true,
+              "uv": [
+                0.5540081368440568,
+                0.9225107933127074
+              ]
+            },
+            "height": 3.3200431732508293,
+            "directed_rail": [
+              [
+                5.425006792168061,
+                3.293929869042751,
+                -1.1909035336806755
+              ],
+              [
+                5.472555944955669,
+                3.336948101769079,
+                -1.1519996813999045
+              ]
+            ],
+            "ordered_receiver_normal": [
+              0.9785635701011328,
+              0.0,
+              -0.20594499088573545
+            ],
+            "oncoming_receiver_normal": [
+              -0.9785635701011328,
+              -0.0,
+              0.20594499088573545
+            ],
+            "return_a": {
+              "signed": -0.038517815203742936,
+              "parameter": 0.3929712460712836,
+              "point": [
+                5.453870495135089,
+                3.3200431732508293,
+                -1.1672877767076522
+              ],
+              "inside": true,
+              "uv": [
+                0.5540081368440568,
+                0.9225107933127074
+              ]
+            },
+            "radial_clearance": 1.361100737811475,
+            "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e"
+          },
+          "landinging": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ],
+            "diameter": 6.0
+          },
+          "card": "eighteenth:configuration/here/6"
+        },
+        "supplying_here": {
+          "origin": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "holding": "personal",
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "corners": [
+            [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -5.0
+            ],
+            [
+              1.0,
+              2.4,
+              -5.0
+            ]
+          ],
+          "grounding": "eb29f46db3de47d5c717c0ff46e4cc3b1c307a65612702f33b0635b3f225113c"
+        },
+        "receiving_here": {
+          "origin": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "holding": "personal",
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "corners": [
+            [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -5.0
+            ],
+            [
+              1.0,
+              2.4,
+              -5.0
+            ]
+          ],
+          "grounding": "42a50a65c850e5aa64baed0f17470f61c1fb6f2b77063b7fe0a872153a7d6e22"
+        },
+        "acquisition": null
+      },
+      {
+        "path": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+          "folder": [
+            "garden"
+          ],
+          "bearing": {
+            "native": 50.98675990920441,
+            "signed": -50.98675990920441
+          },
+          "receipt": "0db3feff28a00197b3f2ded9238ac7f3847adc08c7e704c67d408bd1d2486247",
+          "material": "card-pretend/9",
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "direction": {
+          "from": "236788f187feb07525db27d94a1409948c2072c3c937dfb94e690c8e99aada0c",
+          "toward": "a5e919f4bf97703e430e4ffd76422382bbaff3789f12b0988b8550f493d90d7c"
+        },
+        "turn": 1,
+        "office": "RE-SEATING FOR STAGING",
+        "chart": "B",
+        "succession": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "phase": "prospective",
+          "chart": "B",
+          "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "retained_tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "prospective_terminal": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "next_turn": 2
+        },
+        "registration": "61fa529f85b03a17599262bba09c90fbda8d08014960ac634913a296e2c215c3",
+        "u13": {
+          "acquired": {
+            "pin": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "turn": 1,
+              "extent": 74
+            },
+            "previous": null,
+            "purchase_from": null
+          },
+          "source": {
+            "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding",
+            "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+            "normalized_center": 0.5
+          },
+          "turn": 1,
+          "bearing": {
+            "line": [
+              [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              [
+                18.0,
+                7.02,
+                -2.6
+              ]
+            ],
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          "workshop": {
+            "id": "inscription-letter-13",
+            "scope": "U13 Workshop computational Projectioning",
+            "reverse": {
+              "signed": -4.999999999999999,
+              "parameter": 0.4,
+              "point": [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.49999999999999994
+              ]
+            },
+            "source": {
+              "entry": "human-entry",
+              "aperture": "u-aperture"
+            },
+            "forward": {
+              "signed": 4.999999999999999,
+              "parameter": 0.6,
+              "point": [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.49999999999999994
+              ]
+            },
+            "chart": "B",
+            "center": [
+              18.0,
+              5.02,
+              -2.6
+            ],
+            "approach": [
+              [
+                18.0,
+                2.0199999999999996,
+                -2.6
+              ],
+              [
+                18.0,
+                7.02,
+                -2.6
+              ]
+            ],
+            "aperture": [
+              [
+                16.8,
+                5.02,
+                -1.4000000000000001
+              ],
+              [
+                19.2,
+                5.02,
+                -1.4000000000000001
+              ],
+              [
+                19.2,
+                5.02,
+                -3.8000000000000003
+              ],
+              [
+                16.8,
+                5.02,
+                -3.8000000000000003
+              ]
+            ],
+            "return_toward_here": [
+              [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              [
+                18.0,
+                2.0199999999999996,
+                -2.6
+              ]
+            ]
+          },
+          "tines": [
+            {
+              "office": "left UPSTANDING",
+              "endpoints": [
+                [
+                  16.8,
+                  5.02,
+                  -1.4000000000000001
+                ],
+                [
+                  16.8,
+                  5.02,
+                  -3.8000000000000003
+                ]
+              ]
+            },
+            {
+              "office": "right UPSTANDING",
+              "endpoints": [
+                [
+                  19.2,
+                  5.02,
+                  -1.4000000000000001
+                ],
+                [
+                  19.2,
+                  5.02,
+                  -3.8000000000000003
+                ]
+              ]
+            }
+          ],
+          "center_relation": {
+            "from": [
+              18.0,
+              5.02,
+              -2.6
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "displacement": [
+              -9.501638683864492,
+              -0.9558861958891294,
+              1.37
+            ]
+          }
+        },
+        "center": {
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "screen": "9b99d3fcf49e1871933b291d8d8bc70e2c1cd1aab80270ec998e7e6851ed6d4c",
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "corners": [
+            [
+              8.910251297906978,
+              6.021240944313135,
+              0.77
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              0.77
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              -3.23
+            ],
+            [
+              8.910251297906978,
+              6.021240944313135,
+              -3.23
+            ]
+          ]
+        },
+        "bar": {
+          "from": [
+            6.0,
+            4.02,
+            -0.7
+          ],
+          "direction": [
+            2.498361316135508,
+            0.044113804110870625,
+            -0.53
+          ],
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "held": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        },
+        "six": {
+          "cut": {
+            "scope": "Regarding",
+            "segment": [
+              3,
+              4
+            ],
+            "chart": "B",
+            "law": "SIX \u00b7 local computational Resolutioning",
+            "inverse_residual": 0.0,
+            "hit": {
+              "signed": -0.038517815203743,
+              "parameter": 0.3929712460712815,
+              "point": [
+                8.453870495135089,
+                3.8527122232923476,
+                -2.9200431732508294
+              ],
+              "inside": true,
+              "uv": [
+                0.5540081368440567,
+                0.9225107933127074
+              ]
+            },
+            "height": 3.3200431732508293,
+            "directed_rail": [
+              [
+                8.472555944955669,
+                3.868000318600095,
+                -2.936948101769079
+              ],
+              [
+                8.42500679216806,
+                3.8290964663193243,
+                -2.893929869042751
+              ]
+            ],
+            "ordered_receiver_normal": [
+              0.9785635701011328,
+              -0.205944990885735,
+              0.0
+            ],
+            "oncoming_receiver_normal": [
+              0.9785635701011328,
+              -0.205944990885735,
+              0.0
+            ],
+            "return_a": {
+              "signed": 0.038517815203743,
+              "parameter": 0.6070287539287194,
+              "point": [
+                5.453870495135089,
+                3.3200431732508293,
+                -1.167287776707652
+              ],
+              "inside": true,
+              "uv": [
+                0.5540081368440567,
+                0.9225107933127074
+              ]
+            },
+            "radial_clearance": 1.3611007378114748,
+            "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e"
+          },
+          "landinging": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ],
+            "diameter": 6.0
+          },
+          "card": "eighteenth:configuration/across/6"
+        },
+        "supplying_here": {
+          "origin": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "holding": "personal",
+          "center": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              0.019999999999999574,
+              -2.0
+            ],
+            [
+              4.0,
+              0.019999999999999574,
+              -2.0
+            ]
+          ],
+          "grounding": "eb29f46db3de47d5c717c0ff46e4cc3b1c307a65612702f33b0635b3f225113c"
+        },
+        "receiving_here": {
+          "origin": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "holding": "personal",
+          "center": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              0.019999999999999574,
+              -2.0
+            ],
+            [
+              4.0,
+              0.019999999999999574,
+              -2.0
+            ]
+          ],
+          "grounding": "42a50a65c850e5aa64baed0f17470f61c1fb6f2b77063b7fe0a872153a7d6e22"
+        },
+        "acquisition": null
+      }
+    ],
+    "a": [
+      {
+        "path": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+          "folder": [
+            "garden"
+          ],
+          "bearing": {
+            "native": 50.98675990920441,
+            "signed": 50.98675990920441
+          },
+          "receipt": "c979ec0afa84209b1f9674e23f1e3d2dea1bac199feff46dd988c24dbb0fc323",
+          "material": "card-pretend/9",
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "direction": {
+          "from": "a5e919f4bf97703e430e4ffd76422382bbaff3789f12b0988b8550f493d90d7c",
+          "toward": "236788f187feb07525db27d94a1409948c2072c3c937dfb94e690c8e99aada0c"
+        },
+        "turn": 1,
+        "office": "RE-SEATING FOR STAGING",
+        "chart": "A",
+        "succession": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "phase": "prospective",
+          "chart": "A",
+          "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "retained_tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "prospective_terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "next_turn": 2
+        },
+        "registration": "c3687324f12ad65832f23e45daad2c9bf5339a0c37e2f10db13e4faf1bbc22db",
+        "u13": {
+          "acquired": {
+            "pin": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "turn": 1,
+              "extent": 55
+            },
+            "previous": null,
+            "purchase_from": null
+          },
+          "source": {
+            "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding",
+            "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+            "normalized_center": 0.5
+          },
+          "turn": 1,
+          "bearing": {
+            "line": [
+              [
+                15,
+                3,
+                0
+              ],
+              [
+                15,
+                3,
+                2
+              ]
+            ],
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "workshop": {
+            "id": "inscription-letter-13",
+            "scope": "U13 Workshop computational Projectioning",
+            "reverse": {
+              "signed": -4.999999999999999,
+              "parameter": 0.4,
+              "point": [
+                15.0,
+                3.0,
+                0.0
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.49999999999999994
+              ]
+            },
+            "source": {
+              "entry": "human-entry",
+              "aperture": "u-aperture"
+            },
+            "forward": {
+              "signed": 4.999999999999999,
+              "parameter": 0.6,
+              "point": [
+                15.0,
+                3.0,
+                0.0
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.49999999999999994
+              ]
+            },
+            "chart": "A",
+            "center": [
+              15,
+              3,
+              0
+            ],
+            "approach": [
+              [
+                15,
+                3,
+                -3
+              ],
+              [
+                15,
+                3,
+                2
+              ]
+            ],
+            "aperture": [
+              [
+                13.8,
+                1.8,
+                0
+              ],
+              [
+                16.2,
+                1.8,
+                0
+              ],
+              [
+                16.2,
+                4.2,
+                0
+              ],
+              [
+                13.8,
+                4.2,
+                0
+              ]
+            ],
+            "return_toward_here": [
+              [
+                15.0,
+                3.0,
+                0.0
+              ],
+              [
+                15,
+                3,
+                -3
+              ]
+            ]
+          },
+          "tines": [
+            {
+              "office": "left UPSTANDING",
+              "endpoints": [
+                [
+                  13.8,
+                  1.8,
+                  0
+                ],
+                [
+                  13.8,
+                  4.2,
+                  0
+                ]
+              ]
+            },
+            {
+              "office": "right UPSTANDING",
+              "endpoints": [
+                [
+                  16.2,
+                  1.8,
+                  0
+                ],
+                [
+                  16.2,
+                  4.2,
+                  0
+                ]
+              ]
+            }
+          ],
+          "center_relation": {
+            "from": [
+              15,
+              3,
+              0
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "displacement": [
+              -9.501638683864492,
+              -1.37,
+              -0.9558861958891294
+            ]
+          }
+        },
+        "center": {
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "screen": "0343f419a90095e3129cf42d99140c5f1531f00133d618fd93a47d9ef76ac136",
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ]
+          ]
+        },
+        "bar": {
+          "from": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "direction": [
+            2.498361316135508,
+            0.53,
+            0.044113804110870625
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "held": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "six": {
+          "cut": {
+            "scope": "Regarding",
+            "segment": [
+              3,
+              4
+            ],
+            "chart": "A",
+            "law": "SIX \u00b7 local computational Resolutioning",
+            "inverse_residual": 0.0,
+            "hit": {
+              "signed": 0.038517815203742936,
+              "parameter": 0.6070287539287175,
+              "point": [
+                5.453870495135089,
+                3.3200431732508293,
+                -1.1672877767076522
+              ],
+              "inside": true,
+              "uv": [
+                0.5540081368440568,
+                0.9225107933127074
+              ]
+            },
+            "height": 3.3200431732508293,
+            "directed_rail": [
+              [
+                5.425006792168061,
+                3.293929869042751,
+                -1.1909035336806755
+              ],
+              [
+                5.472555944955669,
+                3.336948101769079,
+                -1.1519996813999045
+              ]
+            ],
+            "ordered_receiver_normal": [
+              0.9785635701011328,
+              0.0,
+              -0.20594499088573545
+            ],
+            "oncoming_receiver_normal": [
+              -0.9785635701011328,
+              -0.0,
+              0.20594499088573545
+            ],
+            "return_a": {
+              "signed": -0.038517815203742936,
+              "parameter": 0.3929712460712836,
+              "point": [
+                5.453870495135089,
+                3.3200431732508293,
+                -1.1672877767076522
+              ],
+              "inside": true,
+              "uv": [
+                0.5540081368440568,
+                0.9225107933127074
+              ]
+            },
+            "radial_clearance": 1.361100737811475,
+            "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e"
+          },
+          "landinging": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ],
+            "diameter": 6.0
+          },
+          "card": "eighteenth:configuration/here/6"
+        },
+        "supplying_here": {
+          "origin": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "holding": "personal",
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "corners": [
+            [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -5.0
+            ],
+            [
+              1.0,
+              2.4,
+              -5.0
+            ]
+          ],
+          "grounding": "42a50a65c850e5aa64baed0f17470f61c1fb6f2b77063b7fe0a872153a7d6e22"
+        },
+        "receiving_here": {
+          "origin": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "holding": "personal",
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "corners": [
+            [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -5.0
+            ],
+            [
+              1.0,
+              2.4,
+              -5.0
+            ]
+          ],
+          "grounding": "eb29f46db3de47d5c717c0ff46e4cc3b1c307a65612702f33b0635b3f225113c"
+        },
+        "acquisition": null
+      },
+      {
+        "path": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+          "folder": [
+            "garden"
+          ],
+          "bearing": {
+            "native": 50.98675990920441,
+            "signed": -50.98675990920441
+          },
+          "receipt": "c979ec0afa84209b1f9674e23f1e3d2dea1bac199feff46dd988c24dbb0fc323",
+          "material": "card-pretend/9",
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "direction": {
+          "from": "a5e919f4bf97703e430e4ffd76422382bbaff3789f12b0988b8550f493d90d7c",
+          "toward": "236788f187feb07525db27d94a1409948c2072c3c937dfb94e690c8e99aada0c"
+        },
+        "turn": 1,
+        "office": "RE-SEATING FOR STAGING",
+        "chart": "B",
+        "succession": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "phase": "prospective",
+          "chart": "B",
+          "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "retained_tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "prospective_terminal": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "next_turn": 2
+        },
+        "registration": "c3687324f12ad65832f23e45daad2c9bf5339a0c37e2f10db13e4faf1bbc22db",
+        "u13": {
+          "acquired": {
+            "pin": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "turn": 1,
+              "extent": 55
+            },
+            "previous": null,
+            "purchase_from": null
+          },
+          "source": {
+            "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding",
+            "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+            "normalized_center": 0.5
+          },
+          "turn": 1,
+          "bearing": {
+            "line": [
+              [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              [
+                18.0,
+                7.02,
+                -2.6
+              ]
+            ],
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          "workshop": {
+            "id": "inscription-letter-13",
+            "scope": "U13 Workshop computational Projectioning",
+            "reverse": {
+              "signed": -4.999999999999999,
+              "parameter": 0.4,
+              "point": [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.49999999999999994
+              ]
+            },
+            "source": {
+              "entry": "human-entry",
+              "aperture": "u-aperture"
+            },
+            "forward": {
+              "signed": 4.999999999999999,
+              "parameter": 0.6,
+              "point": [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.49999999999999994
+              ]
+            },
+            "chart": "B",
+            "center": [
+              18.0,
+              5.02,
+              -2.6
+            ],
+            "approach": [
+              [
+                18.0,
+                2.0199999999999996,
+                -2.6
+              ],
+              [
+                18.0,
+                7.02,
+                -2.6
+              ]
+            ],
+            "aperture": [
+              [
+                16.8,
+                5.02,
+                -1.4000000000000001
+              ],
+              [
+                19.2,
+                5.02,
+                -1.4000000000000001
+              ],
+              [
+                19.2,
+                5.02,
+                -3.8000000000000003
+              ],
+              [
+                16.8,
+                5.02,
+                -3.8000000000000003
+              ]
+            ],
+            "return_toward_here": [
+              [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              [
+                18.0,
+                2.0199999999999996,
+                -2.6
+              ]
+            ]
+          },
+          "tines": [
+            {
+              "office": "left UPSTANDING",
+              "endpoints": [
+                [
+                  16.8,
+                  5.02,
+                  -1.4000000000000001
+                ],
+                [
+                  16.8,
+                  5.02,
+                  -3.8000000000000003
+                ]
+              ]
+            },
+            {
+              "office": "right UPSTANDING",
+              "endpoints": [
+                [
+                  19.2,
+                  5.02,
+                  -1.4000000000000001
+                ],
+                [
+                  19.2,
+                  5.02,
+                  -3.8000000000000003
+                ]
+              ]
+            }
+          ],
+          "center_relation": {
+            "from": [
+              18.0,
+              5.02,
+              -2.6
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "displacement": [
+              -9.501638683864492,
+              -0.9558861958891294,
+              1.37
+            ]
+          }
+        },
+        "center": {
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "screen": "0343f419a90095e3129cf42d99140c5f1531f00133d618fd93a47d9ef76ac136",
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "corners": [
+            [
+              8.910251297906978,
+              6.021240944313135,
+              0.77
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              0.77
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              -3.23
+            ],
+            [
+              8.910251297906978,
+              6.021240944313135,
+              -3.23
+            ]
+          ]
+        },
+        "bar": {
+          "from": [
+            6.0,
+            4.02,
+            -0.7
+          ],
+          "direction": [
+            2.498361316135508,
+            0.044113804110870625,
+            -0.53
+          ],
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "held": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        },
+        "six": {
+          "cut": {
+            "scope": "Regarding",
+            "segment": [
+              3,
+              4
+            ],
+            "chart": "B",
+            "law": "SIX \u00b7 local computational Resolutioning",
+            "inverse_residual": 0.0,
+            "hit": {
+              "signed": -0.038517815203743,
+              "parameter": 0.3929712460712815,
+              "point": [
+                8.453870495135089,
+                3.8527122232923476,
+                -2.9200431732508294
+              ],
+              "inside": true,
+              "uv": [
+                0.5540081368440567,
+                0.9225107933127074
+              ]
+            },
+            "height": 3.3200431732508293,
+            "directed_rail": [
+              [
+                8.472555944955669,
+                3.868000318600095,
+                -2.936948101769079
+              ],
+              [
+                8.42500679216806,
+                3.8290964663193243,
+                -2.893929869042751
+              ]
+            ],
+            "ordered_receiver_normal": [
+              0.9785635701011328,
+              -0.205944990885735,
+              0.0
+            ],
+            "oncoming_receiver_normal": [
+              0.9785635701011328,
+              -0.205944990885735,
+              0.0
+            ],
+            "return_a": {
+              "signed": 0.038517815203743,
+              "parameter": 0.6070287539287194,
+              "point": [
+                5.453870495135089,
+                3.3200431732508293,
+                -1.167287776707652
+              ],
+              "inside": true,
+              "uv": [
+                0.5540081368440567,
+                0.9225107933127074
+              ]
+            },
+            "radial_clearance": 1.3611007378114748,
+            "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e"
+          },
+          "landinging": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ],
+            "diameter": 6.0
+          },
+          "card": "eighteenth:configuration/across/6"
+        },
+        "supplying_here": {
+          "origin": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "holding": "personal",
+          "center": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              0.019999999999999574,
+              -2.0
+            ],
+            [
+              4.0,
+              0.019999999999999574,
+              -2.0
+            ]
+          ],
+          "grounding": "42a50a65c850e5aa64baed0f17470f61c1fb6f2b77063b7fe0a872153a7d6e22"
+        },
+        "receiving_here": {
+          "origin": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "holding": "personal",
+          "center": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              0.019999999999999574,
+              -2.0
+            ],
+            [
+              4.0,
+              0.019999999999999574,
+              -2.0
+            ]
+          ],
+          "grounding": "eb29f46db3de47d5c717c0ff46e4cc3b1c307a65612702f33b0635b3f225113c"
+        },
+        "acquisition": null
+      }
+    ]
+  },
+  "exact_rows_after_staging": true,
+  "paired_local_lock": {
+    "turn": 1,
+    "refusal": "The signed authored prospect has no eligible material approach."
+  },
+  "isolated_local_writer": {
+    "first": {
+      "balance": 1,
+      "pin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "turn": 1,
+      "xt": {
+        "occasion": 10,
+        "origin": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "computerSource": {
+            "filing": {
+              "entry": "computer",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "registeredAddress": "eighteenth:configuration/here/9"
+          },
+          "confirmation": 4,
+          "cylinderToComputer": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -1
+            ]
+          ],
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "pocketSource": {
+            "cross": [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            "crossing": [
+              3.0,
+              1.75,
+              -2.0875
+            ],
+            "cupBearing": [
+              0,
+              1,
+              0
+            ],
+            "hereToPocketAxes": [
+              [
+                -0.6332377902572627,
+                0,
+                -0.773957299203321
+              ],
+              [
+                0.6643357273170708,
+                0.5130441023431512,
+                -0.5435474132594216
+              ],
+              [
+                0.39707422782169755,
+                -0.8583622481510413,
+                -0.324878913672298
+              ]
+            ],
+            "hereToPocketOrigin": [
+              0.7062360355230303,
+              0.1200000000000001,
+              0.9221705163902478
+            ],
+            "inHereBasis": [
+              1.1609359488049815,
+              -0.0294997238298709,
+              0.12216909689844666
+            ],
+            "localView": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "nativeOrdinates": [
+              0.0,
+              0.0,
+              0
+            ],
+            "pocketBasis": [
+              [
+                -0.6332377902572627,
+                0,
+                0.773957299203321
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                -0.773957299203321,
+                0,
+                -0.6332377902572627
+              ]
+            ],
+            "pocketCenter": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "reciprocal": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "reciprocalReturn": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "recoveredPoint": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "road": "rooming:pretend/01/road/1",
+            "signedApproach": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "source": "rooming:pretend/01/pocketing/01",
+            "sourceAddress": [
+              0.0,
+              0.0
+            ],
+            "sourceTurn": 0
+          },
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "seatOccasion": 1,
+          "zeroToOne": [
+            [
+              3,
+              0,
+              -2
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ]
+        }
+      },
+      "prior": 0,
+      "head_tail": {
+        "acquisition": "qualified computational",
+        "authority": "843f480925670427f964d678850570d2274b9bf2",
+        "carrier": {
+          "chartInverseResidual": 4.440892098500626e-16,
+          "identity": {
+            "cage": "inscription-letter-1",
+            "developedInterval": [
+              0,
+              0.14368450284954332
+            ],
+            "road": "ribbon-source-25",
+            "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "sourceInterval": [
+              0,
+              0.04
+            ],
+            "sourcePurchase": [
+              0,
+              1
+            ]
+          },
+          "nativeToes": [
+            [
+              3.0,
+              2.8609255408575494,
+              -3.1937721491473314
+            ],
+            [
+              3.0917959709832554,
+              2.9037640643574316,
+              -3.0918722130594625
+            ]
+          ],
+          "projectedToes": [
+            [
+              3.0,
+              2.8609255408575494,
+              -3.1937721491473314
+            ],
+            [
+              3.0917959709832554,
+              2.9037640643574316,
+              -3.0918722130594625
+            ]
+          ],
+          "thickness": null,
+          "widthRegistrations": [
+            0.12,
+            0.36
+          ]
+        },
+        "circle": {
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "center": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "radius": 2.0,
+          "root": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "source": "civic-registration.json \u00b7 seated sacral, Transverse Bar and Monitor normal"
+        },
+        "head": {
+          "authoredPredecessor": null,
+          "draftRevision": "dd0563c54ef6f2e0a1fbc1993df06536fd8ba80ae807309bd7eed5e74a46a067",
+          "frame": {
+            "basis": [
+              [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              [
+                -0.4693081143855965,
+                0.8597332918765335,
+                -0.2015156584758992
+              ],
+              [
+                -0.7470003595947414,
+                -0.2648377667565016,
+                0.6097962119140756
+              ]
+            ],
+            "origin": [
+              4.648628436558801,
+              0.6279710494103822,
+              -3.251941580864328
+            ]
+          },
+          "originating": "civic-registration.json#/registration/inscription/letters",
+          "projected": {
+            "direction": [
+              0.47089314768550505,
+              0.43671457971834265,
+              0.7665115911219273
+            ],
+            "point": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+        },
+        "inverse": "A/B/A retains the native section; planar Projectioning requires the original normal coordinate.",
+        "nextTurn": 1,
+        "predecessor": null,
+        "receiving": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "finite": {
+            "contact": {
+              "inside": true,
+              "parameter": 1.0,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "signed": 0.40029172580530936,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "standing": "finite comparative contact"
+          },
+          "frame": {
+            "basis": [
+              [
+                -0.20274205695560443,
+                0.0,
+                -0.9792321779544473
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.9792321779544473,
+                0.0,
+                -0.20274205695560443
+              ]
+            ],
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "precedingPlanePurchase": null,
+          "signedTailPurchase": {
+            "A": 129.43144043187002,
+            "B": 129.43144043186996
+          }
+        },
+        "result": {
+          "material": "card-pretend/10",
+          "revision": "dd0563c54ef6f2e0a1fbc1993df06536fd8ba80ae807309bd7eed5e74a46a067",
+          "turn": 1
+        },
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "fraction": 0.125,
+          "identity": "ribbon-source-25",
+          "receivingAddress": [
+            "rooming:pretend/01/pocketing/02",
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "seam": {
+          "cage": {
+            "contact": {
+              "inside": false,
+              "parameter": -4.504820191508556,
+              "point": [
+                3.0,
+                1.9335870650649132,
+                -1.1296935767129967
+              ],
+              "signed": 0.06197714797496235,
+              "uv": [
+                -1.5048977400511394,
+                9.086094539149308
+              ]
+            },
+            "standing": "refused finite contact"
+          },
+          "commonPoint": null,
+          "crossing": {
+            "contact": {
+              "inside": true,
+              "parameter": 1.0,
+              "point": [
+                3.0,
+                2.4,
+                -1.0
+              ],
+              "signed": 0.02356000236175837,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "standing": "finite comparative contact"
+          },
+          "refusal": "The directed mounted SIXTH and SEVENTH legs and their shared Cage point are unregistered.",
+          "seventhLeg": null,
+          "sixthLeg": null
+        },
+        "tail": {
+          "charts": {
+            "A": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "B": {
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "direction": [
+                0.6385514145359776,
+                0.3357317510046105,
+                0.6924855827824001
+              ],
+              "from": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            }
+          },
+          "direction": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ],
+          "from": [
+            5.039645899706738,
+            2.127460040406896,
+            -1.1970654125734312
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "precedingBendDegrees": 15.969717576977446
+        }
+      },
+      "replay_refused": true
+    },
+    "second": {
+      "balance": 0,
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "turn": 2,
+      "xt": {
+        "occasion": 14,
+        "origin": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "computerSource": {
+            "filing": {
+              "entry": "computer",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "registeredAddress": "eighteenth:configuration/here/9"
+          },
+          "confirmation": 4,
+          "cylinderToComputer": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -1
+            ]
+          ],
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "pocketSource": {
+            "cross": [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            "crossing": [
+              3.0,
+              1.75,
+              -2.0875
+            ],
+            "cupBearing": [
+              0,
+              1,
+              0
+            ],
+            "hereToPocketAxes": [
+              [
+                -0.6332377902572627,
+                0,
+                -0.773957299203321
+              ],
+              [
+                0.6643357273170708,
+                0.5130441023431512,
+                -0.5435474132594216
+              ],
+              [
+                0.39707422782169755,
+                -0.8583622481510413,
+                -0.324878913672298
+              ]
+            ],
+            "hereToPocketOrigin": [
+              0.7062360355230303,
+              0.1200000000000001,
+              0.9221705163902478
+            ],
+            "inHereBasis": [
+              1.1609359488049815,
+              -0.0294997238298709,
+              0.12216909689844666
+            ],
+            "localView": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "nativeOrdinates": [
+              0.0,
+              0.0,
+              0
+            ],
+            "pocketBasis": [
+              [
+                -0.6332377902572627,
+                0,
+                0.773957299203321
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                -0.773957299203321,
+                0,
+                -0.6332377902572627
+              ]
+            ],
+            "pocketCenter": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "reciprocal": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "reciprocalReturn": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "recoveredPoint": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "road": "rooming:pretend/01/road/1",
+            "signedApproach": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "source": "rooming:pretend/01/pocketing/01",
+            "sourceAddress": [
+              0.0,
+              0.0
+            ],
+            "sourceTurn": 0
+          },
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "seatOccasion": 1,
+          "zeroToOne": [
+            [
+              3,
+              0,
+              -2
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ]
+        }
+      },
+      "prior": 1,
+      "head_tail": {
+        "acquisition": "qualified computational",
+        "authority": "843f480925670427f964d678850570d2274b9bf2",
+        "carrier": {
+          "chartInverseResidual": 4.440892098500626e-16,
+          "identity": {
+            "cage": "inscription-letter-1",
+            "developedInterval": [
+              0,
+              0.14368450284954332
+            ],
+            "road": "ribbon-source-25",
+            "roadRegistration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+            "sourceInterval": [
+              0,
+              0.04
+            ],
+            "sourcePurchase": [
+              0,
+              1
+            ]
+          },
+          "nativeToes": [
+            [
+              3.0,
+              2.8609255408575494,
+              -3.1937721491473314
+            ],
+            [
+              3.0917959709832554,
+              2.9037640643574316,
+              -3.0918722130594625
+            ]
+          ],
+          "projectedToes": [
+            [
+              3.0,
+              2.8609255408575494,
+              -3.1937721491473314
+            ],
+            [
+              3.0917959709832554,
+              2.9037640643574316,
+              -3.0918722130594625
+            ]
+          ],
+          "thickness": null,
+          "widthRegistrations": [
+            0.12,
+            0.36
+          ]
+        },
+        "circle": {
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "center": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "radius": 2.0,
+          "root": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "source": "civic-registration.json \u00b7 seated sacral, Transverse Bar and Monitor normal"
+        },
+        "head": {
+          "authoredPredecessor": {
+            "character": "B",
+            "revision": "dd0563c54ef6f2e0a1fbc1993df06536fd8ba80ae807309bd7eed5e74a46a067"
+          },
+          "draftRevision": "82697d90a5ba145525240ff73b262171f13bdcf00fe12c7ee94026eedf2df029",
+          "frame": {
+            "basis": [
+              [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              [
+                -0.4693081143855965,
+                0.8597332918765335,
+                -0.2015156584758992
+              ],
+              [
+                -0.7470003595947414,
+                -0.2648377667565016,
+                0.6097962119140756
+              ]
+            ],
+            "origin": [
+              4.648628436558801,
+              0.6279710494103822,
+              -3.251941580864328
+            ]
+          },
+          "originating": "civic-registration.json#/registration/inscription/letters",
+          "projected": {
+            "direction": [
+              0.47089314768550505,
+              0.43671457971834265,
+              0.7665115911219273
+            ],
+            "point": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+        },
+        "inverse": "A/B/A retains the native section; planar Projectioning requires the original normal coordinate.",
+        "nextTurn": 2,
+        "predecessor": {
+          "material": "card-pretend/10",
+          "revision": "dd0563c54ef6f2e0a1fbc1993df06536fd8ba80ae807309bd7eed5e74a46a067",
+          "turn": 1
+        },
+        "receiving": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "finite": {
+            "contact": {
+              "inside": true,
+              "parameter": 1.0,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "signed": 0.39921254397908795,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "standing": "finite comparative contact"
+          },
+          "frame": {
+            "basis": [
+              [
+                -0.20594499088573556,
+                0.0,
+                -0.9785635701011324
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.9785635701011324,
+                0.0,
+                -0.20594499088573556
+              ]
+            ],
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "precedingPlanePurchase": {
+            "charts": {
+              "A": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "from": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inherited": [
+                  -0.2027420569556045,
+                  0.0,
+                  -0.9792321779544475
+                ],
+                "signedDegrees": 0.18747045774817378,
+                "toward": [
+                  -0.20594499088573562,
+                  0.0,
+                  -0.9785635701011326
+                ]
+              },
+              "B": {
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "from": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "inherited": [
+                  -0.20274205695560443,
+                  -0.9792321779544473,
+                  0.0
+                ],
+                "signedDegrees": 0.18747045774818172,
+                "toward": [
+                  -0.2059449908857358,
+                  -0.9785635701011328,
+                  0.0
+                ]
+              }
+            },
+            "preceding": 1
+          },
+          "signedTailPurchase": {
+            "A": 129.61891088961818,
+            "B": 129.61891088961815
+          }
+        },
+        "result": {
+          "material": "card-pretend/14",
+          "revision": "82697d90a5ba145525240ff73b262171f13bdcf00fe12c7ee94026eedf2df029",
+          "turn": 2
+        },
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "fraction": 0.125,
+          "identity": "ribbon-source-25",
+          "receivingAddress": [
+            "rooming:pretend/01/pocketing/02",
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+        },
+        "seam": {
+          "cage": {
+            "contact": {
+              "inside": false,
+              "parameter": -4.504820191508556,
+              "point": [
+                3.0,
+                1.9335870650649132,
+                -1.1296935767129967
+              ],
+              "signed": 0.06197714797496235,
+              "uv": [
+                -1.5048977400511394,
+                9.086094539149308
+              ]
+            },
+            "standing": "refused finite contact"
+          },
+          "commonPoint": null,
+          "crossing": {
+            "contact": {
+              "inside": true,
+              "parameter": 1.0,
+              "point": [
+                3.0,
+                2.4,
+                -1.0
+              ],
+              "signed": 0.02356000236175837,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "standing": "finite comparative contact"
+          },
+          "refusal": "The directed mounted SIXTH and SEVENTH legs and their shared Cage point are unregistered.",
+          "seventhLeg": null,
+          "sixthLeg": null
+        },
+        "tail": {
+          "charts": {
+            "A": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "B": {
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "direction": [
+                0.6385514145359776,
+                0.3357317510046105,
+                0.6924855827824001
+              ],
+              "from": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            }
+          },
+          "direction": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ],
+          "from": [
+            5.039645899706738,
+            2.127460040406896,
+            -1.1970654125734312
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "precedingBendDegrees": 15.969717576977446
+        }
+      },
+      "replay_refused": true
+    },
+    "zero": {
+      "acquired": null,
+      "source": {
+        "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding",
+        "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+        "normalized_center": 0.5
+      },
+      "turn": 0,
+      "bearing": {
+        "line": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "workshop": {
+        "id": "inscription-letter-13",
+        "scope": "U13 Workshop computational Projectioning",
+        "reverse": {
+          "signed": -4.999999999999999,
+          "parameter": 0.4,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "source": {
+          "entry": "human-entry",
+          "aperture": "u-aperture"
+        },
+        "forward": {
+          "signed": 4.999999999999999,
+          "parameter": 0.6,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "chart": "A",
+        "center": [
+          15,
+          3,
+          0
+        ],
+        "approach": [
+          [
+            15,
+            3,
+            -3
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "aperture": [
+          [
+            13.8,
+            1.8,
+            0
+          ],
+          [
+            16.2,
+            1.8,
+            0
+          ],
+          [
+            16.2,
+            4.2,
+            0
+          ],
+          [
+            13.8,
+            4.2,
+            0
+          ]
+        ],
+        "return_toward_here": [
+          [
+            15.0,
+            3.0,
+            0.0
+          ],
+          [
+            15,
+            3,
+            -3
+          ]
+        ]
+      },
+      "tines": [
+        {
+          "office": "left UPSTANDING",
+          "endpoints": [
+            [
+              13.8,
+              1.8,
+              0
+            ],
+            [
+              13.8,
+              4.2,
+              0
+            ]
+          ]
+        },
+        {
+          "office": "right UPSTANDING",
+          "endpoints": [
+            [
+              16.2,
+              1.8,
+              0
+            ],
+            [
+              16.2,
+              4.2,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "one": {
+      "acquired": {
+        "pin": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "current": {
+          "length": 3.592112571238583,
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "here": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "turn": 1,
+          "extent": 27
+        },
+        "previous": null,
+        "purchase_from": null
+      },
+      "source": {
+        "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding",
+        "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+        "normalized_center": 0.5
+      },
+      "turn": 1,
+      "bearing": {
+        "line": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "workshop": {
+        "id": "inscription-letter-13",
+        "scope": "U13 Workshop computational Projectioning",
+        "reverse": {
+          "signed": -4.999999999999999,
+          "parameter": 0.4,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "source": {
+          "entry": "human-entry",
+          "aperture": "u-aperture"
+        },
+        "forward": {
+          "signed": 4.999999999999999,
+          "parameter": 0.6,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "chart": "A",
+        "center": [
+          15,
+          3,
+          0
+        ],
+        "approach": [
+          [
+            15,
+            3,
+            -3
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "aperture": [
+          [
+            13.8,
+            1.8,
+            0
+          ],
+          [
+            16.2,
+            1.8,
+            0
+          ],
+          [
+            16.2,
+            4.2,
+            0
+          ],
+          [
+            13.8,
+            4.2,
+            0
+          ]
+        ],
+        "return_toward_here": [
+          [
+            15.0,
+            3.0,
+            0.0
+          ],
+          [
+            15,
+            3,
+            -3
+          ]
+        ]
+      },
+      "tines": [
+        {
+          "office": "left UPSTANDING",
+          "endpoints": [
+            [
+              13.8,
+              1.8,
+              0
+            ],
+            [
+              13.8,
+              4.2,
+              0
+            ]
+          ]
+        },
+        {
+          "office": "right UPSTANDING",
+          "endpoints": [
+            [
+              16.2,
+              1.8,
+              0
+            ],
+            [
+              16.2,
+              4.2,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "two": {
+      "acquired": {
+        "pin": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "current": {
+          "length": 3.592112571238583,
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "here": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "turn": 2,
+          "extent": 33
+        },
+        "previous": {
+          "length": 3.592112571238583,
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "here": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "turn": 1,
+          "extent": 27
+        },
+        "purchase_from": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "source": {
+        "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding",
+        "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+        "normalized_center": 0.5
+      },
+      "turn": 2,
+      "bearing": {
+        "line": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "workshop": {
+        "id": "inscription-letter-13",
+        "scope": "U13 Workshop computational Projectioning",
+        "reverse": {
+          "signed": -4.999999999999999,
+          "parameter": 0.4,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "source": {
+          "entry": "human-entry",
+          "aperture": "u-aperture"
+        },
+        "forward": {
+          "signed": 4.999999999999999,
+          "parameter": 0.6,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "chart": "A",
+        "center": [
+          15,
+          3,
+          0
+        ],
+        "approach": [
+          [
+            15,
+            3,
+            -3
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "aperture": [
+          [
+            13.8,
+            1.8,
+            0
+          ],
+          [
+            16.2,
+            1.8,
+            0
+          ],
+          [
+            16.2,
+            4.2,
+            0
+          ],
+          [
+            13.8,
+            4.2,
+            0
+          ]
+        ],
+        "return_toward_here": [
+          [
+            15.0,
+            3.0,
+            0.0
+          ],
+          [
+            15,
+            3,
+            -3
+          ]
+        ]
+      },
+      "tines": [
+        {
+          "office": "left UPSTANDING",
+          "endpoints": [
+            [
+              13.8,
+              1.8,
+              0
+            ],
+            [
+              13.8,
+              4.2,
+              0
+            ]
+          ]
+        },
+        {
+          "office": "right UPSTANDING",
+          "endpoints": [
+            [
+              16.2,
+              1.8,
+              0
+            ],
+            [
+              16.2,
+              4.2,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "two_b": {
+      "acquired": {
+        "pin": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "current": {
+          "length": 3.592112571238583,
+          "tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "here": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "turn": 2,
+          "extent": 33
+        },
+        "previous": {
+          "length": 3.592112571238583,
+          "tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "here": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "turn": 1,
+          "extent": 27
+        },
+        "purchase_from": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      },
+      "source": {
+        "office": "CENTER \u00b7 ZEROETH Bearing FOR Regarding",
+        "authority": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+        "normalized_center": 0.5
+      },
+      "turn": 2,
+      "bearing": {
+        "line": [
+          [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          [
+            18.0,
+            7.02,
+            -2.6
+          ]
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "workshop": {
+        "id": "inscription-letter-13",
+        "scope": "U13 Workshop computational Projectioning",
+        "reverse": {
+          "signed": -4.999999999999999,
+          "parameter": 0.4,
+          "point": [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "source": {
+          "entry": "human-entry",
+          "aperture": "u-aperture"
+        },
+        "forward": {
+          "signed": 4.999999999999999,
+          "parameter": 0.6,
+          "point": [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "chart": "B",
+        "center": [
+          18.0,
+          5.02,
+          -2.6
+        ],
+        "approach": [
+          [
+            18.0,
+            2.0199999999999996,
+            -2.6
+          ],
+          [
+            18.0,
+            7.02,
+            -2.6
+          ]
+        ],
+        "aperture": [
+          [
+            16.8,
+            5.02,
+            -1.4000000000000001
+          ],
+          [
+            19.2,
+            5.02,
+            -1.4000000000000001
+          ],
+          [
+            19.2,
+            5.02,
+            -3.8000000000000003
+          ],
+          [
+            16.8,
+            5.02,
+            -3.8000000000000003
+          ]
+        ],
+        "return_toward_here": [
+          [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          [
+            18.0,
+            2.0199999999999996,
+            -2.6
+          ]
+        ]
+      },
+      "tines": [
+        {
+          "office": "left UPSTANDING",
+          "endpoints": [
+            [
+              16.8,
+              5.02,
+              -1.4000000000000001
+            ],
+            [
+              16.8,
+              5.02,
+              -3.8000000000000003
+            ]
+          ]
+        },
+        {
+          "office": "right UPSTANDING",
+          "endpoints": [
+            [
+              19.2,
+              5.02,
+              -1.4000000000000001
+            ],
+            [
+              19.2,
+              5.02,
+              -3.8000000000000003
+            ]
+          ]
+        }
+      ]
+    },
+    "prior_pin": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "finite_hailing_used_to_acquire": false
+  },
+  "focused_exunit": {
+    "tests": 25,
+    "failures": 0
+  }
+}
