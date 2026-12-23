@@ -2003,3 +2003,7 @@ Closure TOWARD HERE on exact Gobbs `7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e`. T
 ## Bill Green the Twenty-Fifth FROM HERE · CR-182 · exact continuing TWO successor
 
 Exact `ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e` independently replayed. Four native addressed Hailings, three prepared Opening reads, both directions between two already-acquired TURN 1 owners and exact authenticated TURN 2 reload. The TURN 2 full Opening holds at zero prepared Road extent. The original .053949487 source-depth shortfall separately reproduces on the successor. [XXV successor Return](bill-xxii-janusite-atlas/cr182-xxv/successor.md) · [Repeatable evidence](bill-xxii-janusite-atlas/cr182-xxv/successor-evidence.json)
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-183 · signed SIX and native Motor baseline
+
+Exact `ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e`. The two authenticated incoming peer receipts independently supply the finite SIX contact at .625305847271 and reciprocal .374694152729. The point lies within registered SIX, and the separate Cage face is +.036812687279 off the peer plane. Twenty registered native faces read, with zero face-specific Law executions and zero installed Motor finite receivers. The verified source/receiver pair is furnished FOR native wiring. [XXV SIX Return](bill-xxii-janusite-atlas/cr183-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr183-xxv/evidence.json)
