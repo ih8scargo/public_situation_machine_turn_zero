@@ -6,16 +6,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.BarLettering do
     CardRelationings,
     CardThreshold,
     ClaspedSections,
+    Computatorium,
     ReciprocalRegistration,
     ResponsiveApproach,
     SameMaterialSource,
-    SameNeedleAssembly
+    SameNeedleAssembly,
+    VolumetricStanding
   }
 
   alias PublicSituationMachineTurnZero.Workshop.CoBuilding
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [cross: 2, dot: 2, norm: 1, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @font "assets/js/workshop/inspection.js"
   @font_path Path.expand("../../../" <> @font, __DIR__)
@@ -80,8 +82,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.BarLettering do
                Enum.map([door["first"], door["threshold"]], signed),
                Enum.map(door["points"], signed)
              ),
-           six:
-             "Shared Landinging reference. The selected survey requires its own exact qualified receiving occurrence."
+           six: sixth_reference(door, signed)
          },
          purchasing: purchasing(cards, origin),
          guide: %{
@@ -98,18 +99,69 @@ defmodule PublicSituationMachineTurnZero.Architecture.BarLettering do
     end
   end
 
+  defp sixth_reference(door, signed) do
+    %{"landinging" => source, "sourceRevision" => revision} = VolumetricStanding.registration()
+    %{"base" => [x, y, z] = base, "top" => top, "diameter" => diameter} = source
+    [start, finish] = [door["first"], door["threshold"]]
+    direction = sub(finish, start)
+    [dx, _, dz] = direction
+    [sx, _, sz] = start
+    transverse = [dx, 0, dz]
+    relative = [sx - x, 0, sz - z]
+
+    parameter =
+      if norm(transverse) > 1.0e-9,
+        do: -dot(relative, transverse) / dot(transverse, transverse),
+        else: 0.0
+
+    parameter = max(0.0, min(1.0, parameter))
+    closest = add(start, scale(direction, parameter))
+    [cx, cy, cz] = closest
+
+    %{
+      source: source["source"],
+      revision: revision,
+      base: signed.(base),
+      top: signed.(top),
+      diameter: diameter,
+      registered_threshold:
+        Enum.any?(source["doors"], &(&1["id"] == door["id"] and &1["threshold"] == finish)),
+      closest: %{
+        parameter: parameter,
+        point: signed.(closest),
+        height: cy - y,
+        radial_clearance: diameter / 2 - norm([cx - x, 0, cz - z])
+      },
+      disposition:
+        "Signed survey comparison. A receiving occurrence needs its own current receipt."
+    }
+  end
+
   defp purchasing(cards, %{chart: chart} = origin) do
     case SameMaterialSource.read(cards) do
       %{binding: binding, turn: turn} ->
         signed = &CardRelationings.point(&1, chart)
         road = turn["reciprocalSuccession"]["road"]
         ordered = road["path"]
+        tangent = terminal_bearing(ordered)
 
         %{
           custody: Map.take(binding, [:file, :folder, :term, :turn, :material]),
           road: road["registration"],
           from: signed.(hd(ordered)),
           toward: signed.(List.last(ordered)),
+          approach:
+            tangent &&
+              Map.put(
+                tangent,
+                :signed_vector,
+                ClaspedSections.vector(tangent.native_vector, chart)
+              ),
+          working_frame_camera: %{
+            point: signed.(Computatorium.reference().camera),
+            source: "Computatorium.reference/0 · working frame Camera"
+          },
+          stanchion_mount: nil,
           authored_bearing: turn["bearing"],
           signed_bearing: if(chart == "A", do: turn["bearing"], else: -turn["bearing"]),
           ground_zero: origin.zero.ground,
@@ -118,6 +170,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.BarLettering do
 
       _ ->
         %{refusal: "Recover the same owner's qualified acquired Road and File for Purchasing."}
+    end
+  end
+
+  defp terminal_bearing(ordered) do
+    case ordered |> Enum.reverse() |> Enum.dedup() do
+      [toward, from | _] ->
+        [x, y, z] = native = sub(toward, from)
+        horizontal = :math.sqrt(x * x + z * z)
+
+        %{
+          native_vector: native,
+          horizontal_a: if(horizontal > 1.0e-9, do: :math.atan2(x, z) * 180 / :math.pi()),
+          elevation_a: :math.atan2(y, horizontal) * 180 / :math.pi(),
+          source: "Retained authored Road · last distinct ordered segment"
+        }
+
+      _ ->
+        nil
     end
   end
 

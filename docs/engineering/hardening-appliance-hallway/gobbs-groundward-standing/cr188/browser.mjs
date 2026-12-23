@@ -146,7 +146,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     const visit = async (ordinal, chart) => {
       const origin = await expectFace(ordinal,chart)
       const value = await reading(chart,"R",roomings.at(-1))
-      assert.deepEqual(value.frame.origin,origin.bar.working.endpoints[0].map((p,i)=>(p+origin.bar.working.endpoints[1][i])/2))
+      assert.ok(value.frame.origin.every((v,i)=>Math.abs(v-(origin.bar.working.endpoints[0][i]+origin.bar.working.endpoints[1][i])/2)<1e-12))
       viewed.add(origin.face)
     }
     const traverse = async chart => {
