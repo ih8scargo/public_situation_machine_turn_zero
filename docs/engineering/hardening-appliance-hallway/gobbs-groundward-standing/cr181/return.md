@@ -1,0 +1,17 @@
+# Gobbs · CR-181 · Addressed projected Hailing and finite Screen read
+
+**Groundward THROUGHBY FIFTH at ordinary seated NINTH.** One acquired origin and one independently authenticated prepared recipient exchanged the native Harbor Hailing. The prepared and accepted readings identify the same registration, exact Particular and two distinct ROOMINGs. The authorized recipient accepted on the existing two-row writer, then reloaded the same receipt and projected reading. The origin stayed at TURN 1 and the receiver at TURN 0. Their Card Motors and isolated debit records matched before and after. The unrelated Standing stayed equal. The existing guard refused a foreign owner, stale native receiving context and stale browser ticket. [Receiving](receiving.md) · [Native and connected evidence](evidence.json)
+
+## FIVE FROM HERE → addressed TENTH
+
+On served candidate `7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e`, Received Hailing binds the existing structural FIVE projection to the recipient’s addressed TENTH office for Regarding. The same registration appears in the qualified Marble preview, stored Hailing reference and native receipt readback. Both charts carry the filed FIVE point and the actual prepared own TWO Screen. The TENTH label names the appointed Hailing office. No helical station or Motor ordinal has been assigned to it. [Native fixture](native.exs) · [Authenticated Chromium replay](browser.mjs)
+
+## Regard FROM the receiving TWO
+
+The finite test now runs in the receipt through the native receiving Screen. The transported furnishing Ray and receiving Ray each meet its supporting plane at parameter 5.097666524 with U = −.486344054, outside the finite Screen. The independent receiving Light gives parameter 6.007292768 and U = −1.247733582, also outside. No shared forward interior point qualifies on this receipt. A separate exact control reaches one common finite point and returns toward the original ray origins. Reversed, parallel, stopped, outside and unequal forward contacts fail the common-point test. Six focused ExUnit cases passed.
+
+The retained Harbor receiver admits an acquired issuing TURN and a prepared receiving TWO at TURN 0. The opposite-direction Harbor exchange with both owners already acquired remains open. The two acquired CR-180 Pathway directions retain their separate scope. This checkpoint adds one addressed projected Hailing and one native finite Screen evaluation, with zero positive common ray following, zero installed local Card Law bindings and zero appointed Gauge arrivals. The acquired /02 motion miss remains +.756992307 EX-TENT. [CR-180 peer Pathway](../cr180/return.md) · [CR-179 finite Gauge miss](../cr179-gauge-receiver/return.md)
+
+## Finite LEDGING comparison
+
+Bill's native ordinal 2 rail meets the prepared Theatre split at **EIGHT/face/Z/4/3/1**. Replaying the exact filed rail against the native Cage faces gives A parameter .350466867 and reciprocal B parameter .649533133, with zero inverse residual at recorded precision. The finite point A=(3.825000000, 1.846386422, −2.5) is available as a PRETEND comparison with the original Grounding intact. Its identification as the appointed LEDGING for the Hailing course remains open, along with the signed installed receiver and acquired-motion station. [Bill XXVI's prepared rail/Cage correspondence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ff746f71ea913991a5a50a8f864eb4df02fb0ebd/docs/architecture/inspectioning/one-working-machine/round-one/cr180-forward-junctions.md)

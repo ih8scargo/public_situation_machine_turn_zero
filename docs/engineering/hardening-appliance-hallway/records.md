@@ -1201,3 +1201,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ## Gobbs · CR-181 · FIVE → TENTH Hailing and own TWO
 
 [Receiving](gobbs-groundward-standing/cr181/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr181-received-hailing/entry.json). Continue through the existing addressed Harbor receipt and its actual finite receiving Screen.
+
+[Worked Return](gobbs-groundward-standing/cr181/return.md) · [Evidence](gobbs-groundward-standing/cr181/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr181-received-hailing/return.json). The authorized projected Hailing recovered the same registration after acceptance and reload. The native Screen comparison records separate furnishing Ray, receiving Ray and receiving Light misses while both TURNs and debit records remain exact.
