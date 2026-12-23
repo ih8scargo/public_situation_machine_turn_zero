@@ -1040,3 +1040,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-179 · Tail B retained Grounding Return](earline-tail-cr179-inspection.md) · Native U13, one-Holding receipt and signed Gauge miss.
 
 - [CR-179 · Head A worked Return at S](earline-head-cr179/README.md) · Connected seated OAG, fresh isolated first acquisition and reload, precise Cup Mark refusal and signed /02 Gauge miss.
+
+- [CR-180 · Tail B Receiving Return](earline-tail-cr180-receiving.md) · Opposite TF receiving and same-source reciprocal Return.
