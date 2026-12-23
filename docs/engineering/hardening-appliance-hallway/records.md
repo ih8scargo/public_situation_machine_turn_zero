@@ -1783,3 +1783,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · SIX Standings received
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-section-xxvi.md) · Forward Wrist/leaf section · Round ONE.
+
+## Bill Green XXVI · F22 supported section
+
+[Forward section and common entrance FOR XXV and Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr173-supported-section.md) · First held pose unresolved.
