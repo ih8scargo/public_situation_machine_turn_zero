@@ -608,24 +608,21 @@
         "turn": 2,
         "staleRefused": true,
         "exactReturn": true,
-        "nativePurchaseRead": true,
-        "purchaseState": "acquired/current"
+        "nativePurchaseRead": true
       },
       {
         "input": "touch",
         "turn": 0,
         "staleRefused": true,
         "exactReturn": true,
-        "nativePurchaseRead": true,
-        "purchaseState": "acquired/current"
+        "nativePurchaseRead": true
       },
       {
         "input": "keyboard",
         "turn": 2,
         "staleRefused": true,
         "exactReturn": true,
-        "nativePurchaseRead": true,
-        "purchaseState": "acquired/current"
+        "nativePurchaseRead": true
       }
     ],
     "exactReReference": 40,
