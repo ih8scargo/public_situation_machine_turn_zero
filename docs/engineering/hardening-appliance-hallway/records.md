@@ -1074,3 +1074,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-183 · Head A worked Return at S](earline-head-cr183/README.md) · Authenticated SIX A–B–A, exact peer finite Square, deterministic Motor panel and unchanged saved Grounding.
 
 - [CR-184 · Tail B Receiving Return](earline-tail-cr184-receiving.md) · Approaching and separate Outgoing SIX from own HERE, through the current paired guard.
+
+- [CR-184 · Head A Receiving Return at S](earline-head-cr184/receiving.md) · Originating FT OUTGOING, distinct APPROACHING and retained Grounding.
