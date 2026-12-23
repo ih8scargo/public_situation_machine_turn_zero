@@ -90,3 +90,60 @@ profiles =
   end
 
 File.write!(System.fetch_env!("PSM_CR173_RESOUNDING_FIXTURE"), Jason.encode!(profiles))
+
+# Optional adverse path under the already isolated thirtieth launcher.
+if AtRestRestep.synthetic?() do
+  profile = Fixture.profile()
+  foreign = Fixture.profile()
+  {:ok, _} = author.(profile, "Standing A")
+  acquire.(profile)
+  owner = profile.token
+  {:ok, lock} = AtRestRestep.lock(owner, cards.(profile), holding)
+  current = cards.(profile)
+
+  snapshot = fn ->
+    {Grounding.read(owner), Grounding.rooming_fashion(owner, holding, "read", nil),
+     Grounding.read(foreign.token)}
+  end
+
+  before = snapshot.()
+  swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
+
+  for change <- [
+        %{"face" => "B"},
+        %{"token" => "expired"},
+        %{"toward" => [300, 20]},
+        %{"from" => [300, 88]},
+        %{"from" => [300, 125]}
+      ] do
+    {:error, _} = AtRestRestep.sweep(owner, current, holding, lock, Map.merge(swipe, change))
+    ^before = snapshot.()
+  end
+
+  for bad <- [
+        nil,
+        %{lock | pending: nil},
+        put_in(lock.pending["pin"], nil),
+        put_in(lock.pending["pending"], "other"),
+        put_in(lock.pending["pin"], "other"),
+        put_in(lock.command["expected_sequence"], -1),
+        put_in(lock.command["ordinary_source"], nil),
+        put_in(lock.command["expected_elected_line"]["pocket"], "other"),
+        put_in(lock.command["expected_elected_line"]["plane"]["corners"], [])
+      ] do
+    {:error, _} = AtRestRestep.sweep(owner, current, holding, bad, swipe)
+    ^before = snapshot.()
+  end
+
+  {:error, _} = AtRestRestep.sweep(foreign.token, current, holding, lock, swipe)
+  ^before = snapshot.()
+  {:ok, _} = AtRestRestep.sweep(owner, current, holding, lock, swipe)
+  after_one = snapshot.()
+  {:error, _} = AtRestRestep.sweep(owner, cards.(profile), holding, lock, swipe)
+  ^after_one = snapshot.()
+  {:ok, saved} = Grounding.rooming_fashion(owner, holding, "read", nil)
+  nil = saved["record"]["pending"]
+  nil = saved["record"]["election"]
+  %{"index" => 1} = saved["record"]["consumed"][lock.pending["pending"]]
+  IO.puts("Passed refusal snapshots and single ticket consumption")
+end
