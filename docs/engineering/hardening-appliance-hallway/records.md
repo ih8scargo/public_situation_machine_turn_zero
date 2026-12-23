@@ -1172,3 +1172,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-195 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr195-inspection.md).
 
 - **CR-197 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr197-receiving.md).
+
+- [CR-197 · Head A ZEROETH Receiving at S](earline-head-cr197/receiving.md) · Native FIVE, appointed .01 Projectioning and retained author-local HEAD.
