@@ -1833,3 +1833,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-scoop-xxvi.md) · Finite opening and Seat.
 
 [XXVI A28 worked SCOOPING Return FOR Gobbs and XXV](../../architecture/inspectioning/one-working-machine/round-one/cr173-scoop.md) · [Plate](../../architecture/inspectioning/one-working-machine/round-one/cr173-scoop.svg) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-scoop/return.json). Mounted GAP unresolved.
+
+## XXV · ONE EX-TENT and the succeeding aperture
+
+[Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/one-extent/receipt.md) · Closure TOWARD HERE.
