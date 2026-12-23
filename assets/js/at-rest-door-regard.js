@@ -50,8 +50,8 @@ export class AtRestDoorRegard {
     const {standing, selected, native_iii: native} = context
     const acquired = context.restep.acquired
     return JSON.stringify([context.scope, context.geometry_revision, context.receiver_revision.slice(0, 3),
-      standing.turn, standing.sequence, native.phase, native.gallery?.prepared?.pocket,
-      acquired?.draft_revision, acquired?.pocket, acquired?.tail, acquired?.prior_eye_to_tail,
+      standing.revision, standing.turn, standing.sequence, native.phase, native.gallery?.prepared?.pocket,
+      acquired?.authored_origin, acquired?.marks, acquired?.draft_revision, acquired?.pocket, acquired?.tail, acquired?.prior_eye_to_tail,
       door.id, door.source, door.origin, door.shapes[0].points, selected.door_receiver, selected.standing_cob])
   }
 

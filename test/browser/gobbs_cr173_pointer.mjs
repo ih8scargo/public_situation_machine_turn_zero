@@ -36,6 +36,9 @@ export async function checkPlan({page, touch, click, read, open, width}) {
     await page.mouse.up()
   }
   await plan.locator("output").getByText(/ROOMING\/06 · 253.91°/).waitFor()
+  await plan.locator("[data-plan-depth]").waitFor()
+  const resolved = await plan.locator("[data-plan-depth]").textContent()
+  assert.match(resolved,/Fixed Door A/)
   const survey = await plan.locator("output").textContent()
   assert.equal(await range.inputValue(),"100")
   await inspect(7)
@@ -56,5 +59,5 @@ export async function checkPlan({page, touch, click, read, open, width}) {
   if (process.env.GALLERY_CAPTURE) await plan.screenshot({path:process.env.GALLERY_CAPTURE+width+".png"})
   await click(plan.locator("summary"))
   assert.deepEqual(await read(),original)
-  return {survey,source,targets:boxes.map(b=>b.slice(2)),unchanged:true}
+  return {survey,resolved,source,targets:boxes.map(b=>b.slice(2)),unchanged:true}
 }

@@ -16,6 +16,7 @@ export class GalleryPlan {
     this.monitor = JSON.parse(app.element("first-touch-purchase").dataset.monitor)
     this.range = find("input")
     this.output = find("output")
+    this.depth = find("[data-plan-depth]")
     this.source = find("[data-plan-source]")
     this.buttons = [...panel.querySelectorAll("[data-plan-door]")]
     this.rays = this.buttons.map((button,index) => {
@@ -125,6 +126,9 @@ export class GalleryPlan {
     const [x,,z] = door.origin
     const r = Math.hypot(x-ground[0],z-ground[2])
     const diff = door.origin.map((v,i) => v - first[door.id][i])
+    this.depth.hidden = t === 0
+    this.depth.textContent = "Plan right, forward " + point([r*right,r*forward]) +
+      " · Fixed Door A " + point(door.origin)
     this.source.textContent = [
       "PRETEND right, forward · " + point([r*right,r*forward]),
       "Regular " + row.regular + "° · survey " + row.survey.toFixed(6) + "° · A bearing " + row.bearing.toFixed(6) + "°",

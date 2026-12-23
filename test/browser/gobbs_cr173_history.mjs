@@ -145,19 +145,28 @@ try {
     else {
       assert.equal(await review.getAttribute("open"), null)
       // Vary one field of a copy only. No injected context reaches the live Machine.
-      const isolated = await $("hook").evaluate(el => {
+      const isolated = await $("hook").evaluate((el,galleryCheck) => {
         const {doorRegard: regard, context} = window.liveSocket.owner(el).getHook(el).appliance
         const {door, key} = regard.entry
         const mismatches = [
           {...context,scope:"other"},
           {...context,geometry_revision:"other"},
+          ...(galleryCheck ? [{...context,standing:{...context.standing,revision:-1}}] : []),
           {...context,receiver_revision:[context.receiver_revision[0],-1,...context.receiver_revision.slice(2)]},
           {...context,selected:{...context.selected,door_receiver:"other"}},
           {...context,standing:{...context.standing,turn:2}}
         ]
+        if (galleryCheck) {
+          // Synthetic key operands only. Neither copy is a receipt or a native command.
+          const acquired = {authored_origin:{file:"sample"},marks:{count:2}}
+          const makeKey = value => regard.particular({...context,restep:{acquired:value}},door)
+          for (const name of ["authored_origin","marks"]) {
+            if (makeKey(acquired) === makeKey({...acquired,[name]:null})) return false
+          }
+        }
         return regard.history.has(key) &&
           mismatches.every(other => !regard.history.has(regard.particular(other,door)))
-      })
+      },Boolean(gallery))
       assert.equal(isolated,true)
       for (let i=0;i<2;i++) {
         await open(review)
