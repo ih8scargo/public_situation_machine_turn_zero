@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     ConditionalCorrespondencing,
     DirectedHarbor,
     ReceivedHailing,
+    ReSeatingThroughSix,
     CardMotor,
     FurnishingSurface,
     NinthConjoint,
@@ -472,7 +473,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         key when key in ~w(prepare hail) ->
           prepare_harbor(entrance, caller, holding, expected, key, request)
 
-        key when key in ~w(metadata respond withdraw outcome) ->
+        key when key in ~w(metadata respond withdraw outcome stage-center) ->
           consult_harbor(entrance, caller, holding, expected, key, request)
 
         _ ->
@@ -756,7 +757,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            true <-
              not Map.has_key?(request, "outgoing") or
                DirectedHarbor.live?(stored, System.system_time(:millisecond), @pathway_age),
-           {:ok, _, _, toward, _, visitor} = receiving <-
+           {:ok, _, _, toward, toward_saved, visitor} = receiving <-
              current_pathway_room(receiver, recipient),
            true <- toward["identity"] == grant["toward"],
            true <- holding == if(sender, do: frame["holding"], else: toward["holding"]),
@@ -789,10 +790,10 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                hailingReceived: is_binary(stored["acceptance"])
              }}
 
-          incoming when incoming in ["metadata", "respond"] ->
+          incoming when incoming in ["metadata", "respond", "stage-center"] ->
             with true <-
                    is_nil(stored["response"]) or
-                     (incoming == "metadata" and is_binary(stored["acceptance"])),
+                     (incoming in ["metadata", "stage-center"] and is_binary(stored["acceptance"])),
                  {:ok, section} <-
                    ReceivedHailing.offer(
                      is_binary(grant["section"]),
@@ -815,6 +816,18 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               receipt = hailing_seam_disposition(receipt, stored["response"])
 
               cond do
+                incoming == "stage-center" ->
+                  case ReSeatingThroughSix.stage(
+                         receipt,
+                         source,
+                         frame,
+                         {toward, toward_saved, visitor},
+                         request
+                       ) do
+                    {:ok, stage} -> {:ok, %{stage: stage}}
+                    {:error, :unauthorized_pathway} = error -> error
+                  end
+
                 incoming == "metadata" and is_binary(accepted) and is_nil(receipt) ->
                   {:error, :unauthorized_pathway}
 

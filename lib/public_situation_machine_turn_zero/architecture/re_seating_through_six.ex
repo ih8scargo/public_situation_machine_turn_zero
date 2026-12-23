@@ -1,0 +1,156 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
+  @moduledoc "Source-bound CENTER staging within an existing authorized Hailing."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
+    AtRestStorybooking,
+    CardMotor,
+    CardRelationings,
+    ProjectioningLaw,
+    ProjectioningManifold,
+    TheatreStanding
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
+  @epsilon 1.0e-9
+
+  def readiness(cards, chart) when chart in ~w(A B) do
+    law = ProjectioningLaw.read(%{opened_yt_toward_yt: nil})
+    turn = TheatreStanding.current_turn(cards)
+
+    with {:ok, workshop} <- ProjectioningLaw.workshop_projection(law, chart) do
+      pin = if turn, do: AcquiredTail.course(cards, turn, chart)
+
+      %{
+        workshop: workshop,
+        source: Map.take(law.u13, [:authority, :office, :normalized_center]),
+        turn: (turn && turn["index"]) || 0,
+        acquired: if(pin, do: Map.take(pin, [:pin, :current, :previous, :purchase_from]))
+      }
+    end
+  end
+
+  @doc "Stage toward the receiving owner's exact current CENTER from the verified Hailing."
+  def stage(
+        %{registration: registration, projected_hailing: hailing, prepared_screen: screen},
+        %{turn: turn, term: term, file: file, folder: folder},
+        origin,
+        {receiver, saved, cards},
+        %{"chart" => chart, "registration" => registration, "center" => elected}
+      )
+      when chart in ~w(A B) do
+    sign = &CardRelationings.point(&1, chart)
+    native = &CardRelationings.native_point(&1, chart)
+
+    with %{own_two: center, receiving_screen: corners} <- hailing.charts[chart],
+         [x, y, z] when is_number(x) and is_number(y) and is_number(z) <- elected,
+         true <- norm(sub(elected, center)) < @epsilon,
+         true <-
+           norm(sub(center, sign.(CardRelationings.native_point(screen.receiver.origin, "B")))) <
+             @epsilon,
+         %{"revision" => ^term, "road" => %{"registration" => road}, "material" => material} <-
+           turn["reciprocalSuccession"],
+         bearing when is_number(bearing) <- turn["bearing"],
+         %{turn: local_turn} = u13 <- readiness(cards, chart),
+         {:ok, bar} <-
+           CardMotor.regard_bar(cards, CardMotor.originating_bar(cards, chart, nil), "0") do
+      card = CardMotor.face(6, chart)
+      rail = Enum.map(hd(card["paths"]), sign)
+
+      six =
+        case ProjectioningLaw.six_local_projection(rail, corners, chart) do
+          {:ok, cut} ->
+            %{card: card["id"], cut: cut}
+
+          {:error, reason} ->
+            %{card: card["id"], refusal: reason, comparisons: compare(rail, corners, chart)}
+        end
+
+      pathway = retained_pathway(saved, cards, origin, receiver, term, road)
+
+      {:ok,
+       %{
+         office: "RE-SEATING FOR STAGING",
+         chart: chart,
+         registration: registration,
+         direction: %{from: origin["identity"], toward: receiver["identity"]},
+         supplying_here: retained_here(origin, sign),
+         receiving_here: retained_here(receiver, sign),
+         center: %{
+           point: center,
+           native: native.(center),
+           corners: corners,
+           screen: screen.reference
+         },
+         bar: %{
+           from: bar.from,
+           toward: center,
+           direction: sub(center, bar.from),
+           held: bar.curve.held
+         },
+         path: %{
+           receipt: pathway,
+           road: road,
+           file: file,
+           folder: folder,
+           term: term,
+           material: material,
+           bearing: %{native: bearing, signed: if(chart == "A", do: bearing, else: -bearing)}
+         },
+         u13: u13,
+         six: six,
+         turn: local_turn,
+         acquisition: nil
+       }}
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  def stage(_, _, _, _, _), do: {:error, :unauthorized_pathway}
+
+  defp retained_here(frame, sign) do
+    square = ProjectioningManifold.reliable()["here"]
+
+    %{
+      grounding: frame["reservationScope"],
+      holding: frame["holding"],
+      origin: Map.take(frame["anchor"] || %{}, ~w(door pocket address)),
+      center: sign.(square["center"]),
+      corners: Enum.map(square["corners"], sign)
+    }
+  end
+
+  defp retained_pathway(saved, cards, origin, receiver, term, road) do
+    receipts = Map.values(saved["pathwayReceipts"] || %{})
+    from = origin["identity"]
+    toward = receiver["identity"]
+
+    matches =
+      for %{"from" => ^from, "toward" => ^toward, "digest" => ^term} = receipt <- receipts,
+          %{road: ^road, term: ^term, id: id} <- [
+            AtRestStorybooking.visit(cards, receiver, receipt)
+          ],
+          do: id
+
+    case matches do
+      [id] -> id
+      _ -> nil
+    end
+  end
+
+  defp compare(rail, corners, chart) do
+    rail
+    |> Enum.chunk_every(2, 1, :discard)
+    |> Enum.with_index()
+    |> Enum.map(fn {[a, b], index} ->
+      {from, toward} = if chart == "A", do: {a, b}, else: {b, a}
+
+      %{
+        segment: [index, index + 1],
+        hit: ProjectioningManifold.incidence(corners, from, sub(toward, from))
+      }
+    end)
+  end
+end

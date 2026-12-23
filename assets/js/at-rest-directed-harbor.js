@@ -223,6 +223,8 @@ export class DirectedHarbor {
     this.control("declined").hidden = false
     this.part("choice").textContent = this.part("comparison").textContent = ""
     this.control("fashion").hidden = this.control("hail").hidden = this.part("answer").hidden = true
+    this.control("stage-center").hidden = true
+    this.centerReceipt = null
     this.part("status").textContent = this.part("result").textContent = ""
     if (forget) {
       this.part("section").checked = false
@@ -263,12 +265,20 @@ export class DirectedHarbor {
     const action = referenced ? (key === "recover" ? "outcome" : "withdraw") :
       ["returned","declined","receive-hailing"].includes(key) ? "respond" : marbleSelection ? "metadata" : key
     const packet = {action,source:host.source,purpose:"harbor-regard"}
+    const centerReceipt = this.centerReceipt
     if (referenced) {
       packet.outgoing = part("issued").value
       if (!packet.outgoing || (key==="revoke" && this.checkedReference!==packet.outgoing)) return
-    } else if (["metadata","outcome","withdraw","respond"].includes(action)) {
+    } else if (["metadata","outcome","withdraw","respond","stage-center"].includes(action)) {
       packet.invitation = part("invitation").value.trim()
       if (action==="respond") packet.answer = key
+      if (action==="stage-center") {
+        packet.chart = host.element("harbor-chart").value
+        const signed = centerReceipt?.projected_hailing.charts[packet.chart]
+        if (!signed) return
+        packet.registration = centerReceipt.registration
+        packet.center = signed.own_two
+      }
     } else {
       packet.kind = part("kind").value
       packet.chart = host.element("harbor-chart").value
@@ -357,8 +367,18 @@ export class DirectedHarbor {
           "”. Confirm to " + (this.own.selected ? "replace the previous particular" : "keep this particular") +
           " until withdrawn or replaced. No Hailing, receipt or TURN."
         part("result").textContent = JSON.stringify(p,null,2)
+      } else if (reply.stage) {
+        const stage = reply.stage
+        status.textContent = stage.six.cut
+          ? "Staged toward my TWO CENTER · SIX finite Regarding."
+          : "Staged toward my TWO CENTER · " + stage.six.refusal
+        part("result").textContent = JSON.stringify(stage, null, 2)
+        this.centerReceipt = centerReceipt
+        control("stage-center").hidden = false
       } else if (reply.receipt) {
         const r = reply.receipt
+        this.centerReceipt = r
+        control("stage-center").hidden = false
         status.textContent = "Receipt of Hailing · this one Hailing received at my TWO. " +
           (reply.outcome ? "Private answer "+reply.outcome+"." : "No answer sent. Read again to return the Hailing separately.") +
           " No String received or TURN taken."

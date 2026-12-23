@@ -53,6 +53,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     PrimitiveRegistration,
     ProjectioningManifold,
     ProjectioningLaw,
+    ReSeatingThroughSix,
     TheatreStanding,
     TransverseCircuit,
     RoundaboutRegarding,
@@ -814,7 +815,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- params["generation"] == to_string(context.generation),
          station when is_binary(station) <- params["station"],
          {:ok, reading} <- CardMotor.regard_bar(cards, origin, station) do
-      {:noreply, assign(socket, :bar_regarding, reading)}
+      {:noreply,
+       assign(
+         socket,
+         :bar_regarding,
+         Map.put(reading, :u13, ReSeatingThroughSix.readiness(cards, origin.chart))
+       )}
     else
       _ -> {:noreply, assign(socket, :bar_regarding, :stale)}
     end
@@ -1456,7 +1462,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          fields <-
            Map.take(
              params,
-             ~w(purpose kind reference chart binding occasion pupil invitation outgoing start count bearing includeSection extent phase section term recipient)
+             ~w(purpose kind reference chart binding occasion pupil invitation outgoing start count bearing includeSection extent phase section term recipient registration center)
            ),
          {:ok, packet} <- harbor_packet(action, params, fields, scope, previous),
          {:ok, reply} <-
