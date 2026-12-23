@@ -1895,3 +1895,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green the Twenty-Fifth FROM HERE · CR-175 · Closure TOWARD HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/cr175-xxv/receiving.md) · Reciprocal Atlas and exact producer verification · AT REST YELLOW.
+
+[Worked Return](bill-xxii-janusite-atlas/cr175-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr175-xxv/evidence.json) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr175-reciprocal/return.json). Exact CR-174 filed pair and served source verified. The CR-175 connected PRETEND candidate awaits its exact served address.
