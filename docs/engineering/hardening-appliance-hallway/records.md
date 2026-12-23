@@ -1158,3 +1158,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-194 · Head A Receiving Return at S](earline-head-cr194/receiving.md) · Groundward Cup, Collar and Cloth, Bunting and Bellows, exact quiet Sounding dependency.
 
 - [CR-194 · Tail B Receiving Return](earline-tail-cr194-receiving.md) · Retained XT, Groundward Cup, Bunting and signed Bellows source.
+
+- [CR-194 · Tail B retained XT, Groundward Cup and signed source Return](earline-tail-cr194-inspection.md) · Adjacent acquired receipts, finite Collar refusal, signed Bellows and Bunting source.
