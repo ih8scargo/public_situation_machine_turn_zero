@@ -2033,3 +2033,7 @@ Exact `a138a127d` native read verified the two reciprocal outward-to-peer-inward
 ## XXVI · CR-185 · continuing ZERO ONE TWO and the Bar
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr185-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr185-origin-bar/entry.json). Signed conjoint origin and distinct Bar, FIVE projection, addressed TENTH and own TWOs FOR Gobbs.
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-185 · continued origin and Bar baseline
+
+Exact `d603aee8f` executed both owner directions on the two SIX faces and independently retained each signed originating reference and own TWO across all twenty Card reads. Separate authorized FIVE → TENTH → own TWO and withdrawal check passed. The conjoint Bar consumer independent of selection is still due. [XXV Worked Return](bill-xxii-janusite-atlas/cr185-xxv/README.md) · [Executed evidence](bill-xxii-janusite-atlas/cr185-xxv/evidence.json)
