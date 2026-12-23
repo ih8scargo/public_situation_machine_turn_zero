@@ -2049,3 +2049,7 @@ Exact `d603aee8f` executed both owner directions on the two SIX faces and indepe
 ## Bill Green the Twenty-Fifth FROM HERE · CR-186 · retained HERE, U13 and elected PIN
 
 Exact d603aee8f independently reproduced the owner-local CENTER and retained Folder, original furnished TERM/Road/Bearing, three prepared Openings and authenticated TURN 2 stationary refusal. U13 Workshop .6/.4 and actual receipt PIN from prior TAIL are verified operands. The joined U13-through-SIX re-PINNING consumer remains open. [XXV Worked Return](bill-xxii-janusite-atlas/cr186-xxv/README.md) · [Executed evidence](bill-xxii-janusite-atlas/cr186-xxv/evidence.json)
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-186 · inherited native Bar successor
+
+Exact 4f57a6c6b independently exercised Bar on all 20 faces by each authenticated owner. Both connected owners returned through reload, with matched saved rows and earlier owned Hailings. The separate CR-186 native RE-SEATING replay exactly reproduced the entering signed results through TURN 2. The actual U13-through-SIX succession binding remains open. [XXV successor Return](bill-xxii-janusite-atlas/cr186-xxv/bar-successor.md)
