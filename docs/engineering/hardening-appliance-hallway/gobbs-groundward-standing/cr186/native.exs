@@ -3,6 +3,8 @@ alias PublicSituationMachineTurnZero.{Grounding, Repo}
 alias PublicSituationMachineTurnZero.Architecture.{
   AtRestRestep,
   CardRelationings,
+  FurnishingSurface,
+  InauguralComingAboard,
   OperativeAtRest,
   ReSeatingThroughSix,
   TheatreStanding
@@ -191,96 +193,209 @@ true = is_map(browser)
 
 # A separate local writer witness carries genuine PIN lineage. A stopped
 # Hailing does not operate this writer. Recover the current elected local TWO.
-zero = ReSeatingThroughSix.readiness(cards.(foreign), "A")
-%{turn: 0, acquired: nil} = zero
 
-current = login.(entering["b"])
-{:ok, read} = Grounding.rooming_fashion(current.token, holding, "read", nil)
+index = fn profile -> (TheatreStanding.current_turn(cards.(profile)) || %{})["index"] || 0 end
+turn = fn profile -> TheatreStanding.current_turn(cards.(profile)) end
 
-rooming = fn action, fields ->
-  {:ok, fresh} = Grounding.rooming_fashion(current.token, holding, "read", nil)
+room = fn profile ->
+  {:ok, read} = Grounding.rooming_fashion(profile.token, holding, "read", nil)
+  read
+end
+
+operation = fn profile, action, fields ->
+  r = room.(profile)
 
   Grounding.rooming_operation(
-    current.token,
+    profile.token,
     :ft,
     holding,
     nil,
     Map.merge(
-      %{
-        "action" => action,
-        "frame" => fresh["frame"]["identity"],
-        "expected" => fresh["revision"]
-      },
+      %{"action" => action, "frame" => r["frame"]["identity"], "expected" => r["revision"]},
       fields
     )
   )
 end
 
-one = ReSeatingThroughSix.readiness(cards.(current), "A")
-%{turn: 1, acquired: %{pin: previous_pin}} = one
+place = fn profile ->
+  native = cards.(profile)
 
-{:ok, pending} =
-  rooming.("pending", %{"locality" => "two", "draft" => read["record"]["two"]["id"]})
+  {:ok, prospect} =
+    InauguralComingAboard.successor_prospect(
+      native,
+      Map.merge(
+        InauguralComingAboard.successor_candidate(native),
+        %{"address" => [0, 0], "placement" => "from-within"}
+      )
+    )
 
-p = pending["record"]["pending"]
-{:ok, elected} = rooming.("elect", %{"pending" => p["id"], "receiver" => p["preparedReceiver"]})
+  {:ok, _} =
+    Fixture.event(profile.token, "inaugural_successor", %{
+      "lock" => prospect,
+      "face" => "A",
+      "expected_sequence" => native["sequence"],
+      "expected_holding" => holding
+    })
+end
 
-true =
-  elected["record"]["election"]["tailComputation"]["headComparison"] ==
-    p["headComputation"]["comparisonReceipt"]
+prepare = fn profile, text ->
+  current = index.(profile)
 
-{:ok, lock} = AtRestRestep.lock(current.token, cards.(current), holding)
-retained = row.(current)
+  {:ok, _, file} =
+    Grounding.ordinary_resources(profile.token, holding, ["garden"], "garden-notes", 0)
 
-{:error, _} =
-  AtRestRestep.sweep(current.token, cards.(current), holding, lock, %{
-    "token" => lock.token,
-    "face" => "A",
-    "from" => [300, 0],
-    "toward" => [300, 0]
+  {:ok, _} =
+    Fixture.event(profile.token, "ordinary_text", %{
+      "turn" => Integer.to_string(current),
+      "text" => text,
+      "draft_source" => %{"path" => ["garden"], "descriptor" => file}
+    })
+
+  {:ok, _} =
+    AtRestRestep.regard(
+      profile.token,
+      cards.(profile),
+      holding,
+      if(current == 0, do: 9, else: 17)
+    )
+
+  plan = FurnishingSurface.ordinary_proposal(cards.(profile))
+
+  {:ok, _} =
+    Fixture.event(profile.token, "ordinary_square", %{"index" => 3, "bearing" => plan["bearing"]})
+
+  for locality <- ~w(one two) do
+    {:ok, _} =
+      operation.(profile, "save", %{
+        "locality" => locality,
+        "digest" => room.(profile)["stringRevision"]
+      })
+  end
+
+  ^current = index.(profile)
+  room.(profile)
+end
+
+acquire = fn profile ->
+  current = index.(profile)
+  prior = turn.(profile)
+
+  {:ok, staged} =
+    operation.(profile, "pending", %{
+      "locality" => "two",
+      "draft" => room.(profile)["record"]["two"]["id"]
+    })
+
+  head = staged["record"]["pending"]
+  true = is_map(head["headComputation"])
+  true = is_nil(staged["record"]["election"])
+  ^current = index.(profile)
+
+  {:ok, elected} =
+    operation.(profile, "elect", %{
+      "pending" => head["id"],
+      "receiver" => head["preparedReceiver"]
+    })
+
+  tail = elected["record"]["election"]["tailComputation"]
+  true = tail["headComparison"] == head["headComputation"]["comparisonReceipt"]
+  ^current = index.(profile)
+  {:ok, lock} = AtRestRestep.lock(profile.token, cards.(profile), holding)
+  swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
+  {:ok, _} = AtRestRestep.sweep(profile.token, cards.(profile), holding, lock, swipe)
+  result = turn.(profile)
+  true = result["index"] == current + 1
+  receipt = result["reciprocalSuccession"]
+
+  true =
+    receipt["headTail"]["predecessor"] == get_in(prior, ~w(reciprocalSuccession headTail result))
+
+  true =
+    receipt["headTail"]["head"]["projected"]["toward"] == receipt["headTail"]["tail"]["point"]
+
+  %{"issued" => 1, "remaining" => balance} = receipt["isolatedExtent"]
+  true = balance == 1 - current
+  saved = row.(profile)
+  {:error, _} = AtRestRestep.sweep(profile.token, cards.(profile), holding, lock, swipe)
+  ^saved = row.(profile)
+
+  %{
+    turn: result["index"],
+    prior: current,
+    xt: receipt["firstXt"],
+    pin: receipt["pinning"],
+    head_tail: receipt["headTail"],
+    balance: balance,
+    replay_refused: true
+  }
+end
+
+blocked = login.(entering["b"])
+{:ok, before_lock} = Grounding.rooming_fashion(blocked.token, holding, "read", nil)
+
+{:ok, prepared} =
+  operation.(blocked, "pending", %{
+    "locality" => "two",
+    "draft" => before_lock["record"]["two"]["id"]
   })
 
-^retained = row.(current)
+pending = prepared["record"]["pending"]
 
 {:ok, _} =
-  AtRestRestep.sweep(current.token, cards.(current), holding, lock, %{
-    "token" => lock.token,
-    "face" => "A",
-    "from" => [300, 0],
-    "toward" => [300, 54]
+  operation.(blocked, "elect", %{
+    "pending" => pending["id"],
+    "receiver" => pending["preparedReceiver"]
   })
 
-two_receipt = TheatreStanding.current_turn(cards.(current))
-%{"index" => 2, "preceding" => 1} = two_receipt
-two = ReSeatingThroughSix.readiness(cards.(current), "A")
-two_b = ReSeatingThroughSix.readiness(cards.(current), "B")
-%{turn: 2, acquired: %{pin: pin, previous: %{turn: 1}}} = two
+blocked_turn = turn.(blocked)
+{:error, refusal} = AtRestRestep.lock(blocked.token, cards.(blocked), holding)
+^blocked_turn = turn.(blocked)
+
+local = Fixture.profile()
+place.(local)
+%{turn: 0, acquired: nil} = zero = ReSeatingThroughSix.readiness(cards.(local), "A")
+prepare.(local, "B distinct File B · at zero")
+local_first = acquire.(local)
+
+%{turn: 1, acquired: %{pin: previous_pin}} =
+  one = ReSeatingThroughSix.readiness(cards.(local), "A")
+
+prepare.(local, "B continuing independently at one")
+local_second = acquire.(local)
+
+%{turn: 2, acquired: %{pin: pin, previous: %{turn: 1}}} =
+  two =
+  ReSeatingThroughSix.readiness(cards.(local), "A")
+
+two_b = ReSeatingThroughSix.readiness(cards.(local), "B")
 true = norm(sub(pin, CardRelationings.native_point(two_b.acquired.pin, "B"))) < 1.0e-12
-one_turn = one.acquired.current
 
 true =
-  CardRelationings.native_point(two_b.acquired.previous.tail, "B") == one_turn.tail or
-    norm(sub(CardRelationings.native_point(two_b.acquired.previous.tail, "B"), one_turn.tail)) <
-      1.0e-12
+  norm(
+    sub(
+      CardRelationings.native_point(two_b.acquired.previous.tail, "B"),
+      one.acquired.current.tail
+    )
+  ) < 1.0e-12
 
-true = two_receipt["reciprocalSuccession"]["pinning"] == pin
-
-{:error, :unauthorized_pathway} =
-  exchange.(current, "metadata", %{"invitation" => entering["hailing"]["b"]["invitation"]})
+true = turn.(local)["reciprocalSuccession"]["pinning"] == pin
 
 write.("evidence.json", %{
   build: build,
   native_staging: %{a: stages_a, b: stages_b},
   browser: browser,
   exact_rows_after_staging: true,
+  paired_local_lock: %{turn: blocked_turn["index"], refusal: refusal},
   controls:
-    ~w(foreign wrong_owner wrong_chart wrong_center wrong_registration no_invitation stale_after_turn stationary_sweep),
+    ~w(foreign wrong_owner wrong_chart wrong_center wrong_registration no_invitation held_prospect local_writer_replay),
   isolated_local_writer: %{
     zero: zero,
     one: one,
     two: two,
     two_b: two_b,
     prior_pin: previous_pin,
+    first: local_first,
+    second: local_second,
     finite_hailing_used_to_acquire: false
   }
 })

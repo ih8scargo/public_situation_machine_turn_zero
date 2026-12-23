@@ -6,9 +6,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
     AtRestStorybooking,
     CardMotor,
     CardRelationings,
+    Computatorium,
+    FurnishingSurface,
+    HeadTailRegistration,
     ProjectioningLaw,
     ProjectioningManifold,
-    TheatreStanding
+    TheatreStanding,
+    VolumetricStanding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
@@ -21,10 +25,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
 
     with {:ok, workshop} <- ProjectioningLaw.workshop_projection(law, chart) do
       pin = if turn, do: AcquiredTail.course(cards, turn, chart)
+      signed = law.u13.charts[chart]
 
       %{
         workshop: workshop,
         source: Map.take(law.u13, [:authority, :office, :normalized_center]),
+        bearing: signed.zeroeth,
+        tines: signed.tines,
         turn: (turn && turn["index"]) || 0,
         acquired: if(pin, do: Map.take(pin, [:pin, :current, :previous, :purchase_from]))
       }
@@ -34,7 +41,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
   @doc "Stage toward the receiving owner's exact current CENTER from the verified Hailing."
   def stage(
         %{registration: registration, projected_hailing: hailing, prepared_screen: screen},
-        %{turn: turn, term: term, file: file, folder: folder},
+        %{kind: "acquired", turn: turn, term: term, file: file, folder: folder},
         origin,
         {receiver, saved, cards},
         %{"chart" => chart, "registration" => registration, "center" => elected}
@@ -58,6 +65,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
       card = CardMotor.face(6, chart)
       rail = Enum.map(hd(card["paths"]), sign)
 
+      %{"landinging" => landing, "sourceRevision" => landing_revision} =
+        VolumetricStanding.registration()
+
       six =
         case ProjectioningLaw.six_local_projection(rail, corners, chart) do
           {:ok, cut} ->
@@ -68,6 +78,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
         end
 
       pathway = retained_pathway(saved, cards, origin, receiver, term, road)
+
+      center_relation = %{
+        from: u13.workshop.center,
+        toward: center,
+        displacement: sub(center, u13.workshop.center)
+      }
 
       {:ok,
        %{
@@ -98,8 +114,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
            material: material,
            bearing: %{native: bearing, signed: if(chart == "A", do: bearing, else: -bearing)}
          },
-         u13: u13,
-         six: six,
+         u13: Map.put(u13, :center_relation, center_relation),
+         six:
+           Map.put(six, :landinging, %{
+             revision: landing_revision,
+             base: sign.(landing["base"]),
+             top: sign.(landing["top"]),
+             diameter: landing["diameter"]
+           }),
+         succession: prospective_succession(cards, chart, sign),
          turn: local_turn,
          acquisition: nil
        }}
@@ -109,6 +132,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
   end
 
   def stage(_, _, _, _, _), do: {:error, :unauthorized_pathway}
+
+  defp prospective_succession(cards, chart, sign) do
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    road = FurnishingSurface.road_registration(proposal)
+    current = TheatreStanding.current_turn(cards)
+    continuation = HeadTailRegistration.read(proposal, road, current)
+    head = continuation["head"]
+    tail = continuation["tail"]
+
+    %{
+      chart: chart,
+      phase: continuation["acquisition"],
+      road: road["registration"],
+      head: %{source: head["source"], toward: sign.(head["projected"]["toward"])},
+      tail: %{source: tail["source"], point: sign.(tail["point"])},
+      camera: sign.(Computatorium.reference().camera),
+      next_turn: continuation["nextTurn"]
+    }
+  end
 
   defp retained_here(frame, sign) do
     square = ProjectioningManifold.reliable()["here"]
