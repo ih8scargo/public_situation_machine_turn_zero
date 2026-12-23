@@ -35,6 +35,7 @@ function mark(svg,p,title,color=ink) {
 }
 function option(id,key,label=key) { byId(id).add(new Option(label,key)) }
 function hold(id,method) {
+  if(target!==id) releaseComparison=null
   target=id
   holdingMethod=method
   byId("bar-target").value=id
@@ -147,7 +148,7 @@ function render(reading) {
     " · separate rear Cup "+signed(hailing.cupCandidates.rearCupAlongRegard)+" along prepared Regard.":"Sounding Cup · silent · RE-SOUNDING PENDING UN-BUTTONING")
   lastCurve=reading.curve
   set("curve",lastCurve?formatCurve(lastCurve):"Choose a Particular.")
-  set("comparison",releaseComparison&&reading.source?"Held comparison · "+formatCurve(releaseComparison):"")
+  set("comparison",retainedCurve()&&reading.source?"Held comparison · "+formatCurve(retainedCurve()):"")
   plates(reading)
 }
 
@@ -176,10 +177,25 @@ listen("bar-hold","click",()=>hold(value("bar-target"),"Bar"))
 listen("see","click",()=>{press("see",!pressed("see"));update()})
 listen("return","click",()=>{press("see",false);update()})
 listen("reverse","click",()=>{press("reverse",!pressed("reverse"));update()})
-listen("reference","click",()=>{byId("pivot").value=0;press("reverse",false);update()})
+listen("reference","click",()=>{byId("from").value="PARTICULAR";byId("pivot").value=0;press("reverse",false);update()})
 listen("withdraw","click",()=>{byId("veil").value="0";press("see",false);update()})
-listen("release-pull","click",()=>{releaseComparison=lastCurve;byId("pull").value="0";update()})
-listen("reference-pull","click",()=>{if(releaseComparison){byId("lock").value=releaseComparison.lock;byId("pull").value=releaseComparison.station;update()}})
+function retainedCurve() {
+  if(releaseComparison?.target===target && releaseComparison.occurrence===source.audit.occurrence &&
+     value("owner")==="local" && value("veil")!=="0") return releaseComparison.curve
+  return null
+}
+listen("release-pull","click",()=>{
+  if(lastCurve) releaseComparison={target,occurrence:source.audit.occurrence,curve:lastCurve}
+  byId("pull").value="0"
+  update()
+})
+listen("reference-pull","click",()=>{
+  const reference=retainedCurve()
+  if(!reference) return
+  byId("lock").value=reference.lock
+  byId("pull").value=reference.station
+  update()
+})
 for(const id of ["slice","from","toward","veil","hailing","owner","lock"]) listen(id,"change",update)
 for(const id of ["pivot","pull"]) listen(id,"input",update)
 function displacement() {
