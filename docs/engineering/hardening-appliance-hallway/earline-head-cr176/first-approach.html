@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Head A · Projectioning FOR PRETENDING</title>
+<style>
+:root {color-scheme:light; font: 16px/1.5 system-ui, sans-serif; --ink:#152c3c; --quiet:#486477; --accent:#14665e; --paper:#f4f7f8; --line:#becdd4}
+* {box-sizing:border-box}
+body {margin:0; color:var(--ink); background:var(--paper)}
+main {max-width:1100px; margin:auto; padding:28px 20px 44px}
+h1,h2,h3,p {margin:0 0 10px}
+h1 {font:600 clamp(27px,5vw,46px)/1.05 Georgia,serif; max-width:18em}
+h2 {font:600 24px/1.25 Georgia,serif}
+h3 {font-size:1rem}
+header {margin-bottom:20px}
+small,.muted {color:var(--quiet)}
+.layout {display:grid; grid-template-columns:minmax(235px,.75fr) 1.65fr; gap:14px}
+section {background:white; border:1px solid var(--line); border-radius:10px; padding:16px; min-width:0}
+.wide {margin-top:14px}
+button,select,input {font:inherit}
+button,select {min-height:44px; border:1px solid #7a939e; border-radius:6px; padding:6px 10px; background:white; color:var(--ink)}
+button {cursor:pointer}
+button[aria-pressed=true] {background:var(--accent); color:white; border-color:var(--accent)}
+button:disabled {opacity:.58; cursor:default}
+:focus-visible {outline:3px solid #bd642b; outline-offset:3px}
+.controls {display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0}
+.readout {padding:8px 10px; border-left:3px solid var(--accent); background:#eaf3f0; min-height:42px; margin:8px 0}
+.doors {display:grid; grid-template-columns:repeat(4,1fr); gap:7px}
+.doors button {width:100%}
+#bar {width:100%; min-height:34px; display:block; accent-color:var(--accent)}
+svg {width:100%; height:auto; display:block; font:11px system-ui,sans-serif}
+.grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+.figure {border:1px solid var(--line); border-radius:6px; padding:8px}
+.figure h3 {margin:0}
+#ledger {padding:12px 0 0; font-size:.88rem; color:var(--quiet)}
+@media(max-width:740px) {.layout {grid-template-columns:1fr}}
+@media(max-width:430px) {main {padding:19px 12px} section {padding:12px} .grid {gap:6px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<small>EARLINE FROM HERE · Head A · Bearinging Archway S</small>
+<h1>See through by PRETEND Projectioning</h1>
+<p>FROM the seated Eye ALONG THROUGH the held Particular, THROUGH ALONG the registered Bellows slice TOWARD its section. The signed sight and its first obstruction come back TOWARD HERE.</p>
+<small>Detached first approach · original Monitor retained · Bell silent</small>
+</header>
+<div class="layout">
+<section aria-labelledby="gallery-title">
+<h2 id="gallery-title">Frozen Gallery</h2>
+<svg id="gallery" viewBox="0 0 250 210" role="img" aria-label="Surveyed eight-door plan. Chart A, negative X right and positive Z up."></svg>
+<div class="doors" id="doors" aria-label="Point to a ROOMING"></div>
+<label for="bar">Regarding Bar</label>
+<input type="range" id="bar" min="1" max="8" value="1" aria-describedby="bar-help">
+<small id="bar-help">Move one position to hold the same ROOMING as a tap.</small>
+<p id="held" class="readout" role="status">Quiet · no Particular held.</p>
+<small id="fixed"></small>
+</section>
+<section aria-labelledby="bellows-title">
+<h2 id="bellows-title">Original sight and projected section</h2>
+<div class="controls">
+<label for="slice">Bellows slice</label>
+<select id="slice">
+<option value="0">0°</option><option value="1">12°</option><option value="2">24°</option><option value="3" selected>36°</option>
+</select>
+<button id="projection" aria-pressed="false" disabled>See through</button>
+<button id="restore">Return to entry</button>
+</div>
+<div class="grid">
+<div class="figure"><h3>Plan · X/Z</h3><svg id="plan" viewBox="0 0 310 164" role="img" aria-label="Plan of the sight"></svg></div>
+<div class="figure"><h3>Side · Z/Y</h3><svg id="side" viewBox="0 0 310 164" role="img" aria-label="Side view of the same sight"></svg></div>
+</div>
+<p id="obstruction" class="readout" role="status"></p>
+<p id="target" aria-live="polite"></p>
+<small>Common line misses the finite sections by .590 EX-TENT. Separate Light evidence unavailable.</small>
+</section>
+</div>
+<section class="wide" aria-labelledby="gauge-title">
+<h2 id="gauge-title">THIS ONE OSCILLATIONING AIRINESS GAUGE</h2>
+<div class="controls">
+<label for="mark">Second Mark · A04 /12</label>
+<select id="mark"><option>FOUR</option><option>EIGHT</option></select>
+<button id="reverse" aria-pressed="false">Reverse Marks</button>
+<button id="pivot" aria-pressed="false">Pivot view UP</button>
+<button id="reference">Recover SIX</button>
+</div>
+<p id="gauge" class="readout" role="status"></p>
+<div class="grid">
+<div class="figure"><h3>Mark plan · X/Z</h3><svg id="marks-plan" viewBox="0 0 310 140" role="img" aria-label="Gauge Marks in plan"></svg></div>
+<div class="figure"><h3>Mark side · Z/Y</h3><svg id="marks-side" viewBox="0 0 310 140" role="img" aria-label="Gauge Marks in side view"></svg></div>
+</div>
+<small>Native Table surface y=3.02. UP pivots the plotted copy. Actual loaded depth and the operative Airiness law await evidence.</small>
+</section>
+<section class="wide" aria-labelledby="hailing-title">
+<h2 id="hailing-title">Purchasing Surfacing</h2>
+<div class="controls">
+<label for="offer">Retained Hailing example</label>
+<select id="offer"><option value="quiet">Quiet</option><option value="current">Archived authorized example</option><option value="unavailable">Unavailable</option><option value="foreign">Foreign</option><option value="stale">Stale</option><option value="withdrawn">Withdrawn</option></select>
+<label for="bug">Elect BAR Bug</label><button id="bug" aria-pressed="false" disabled>Elect held address</button>
+</div>
+<p id="hailing" class="readout" role="status"></p>
+<p class="muted">Observationing Class Bell · silent. This archived example supplies a FIVE readout. A Bug election affords Regarding; actual Light and the fitted Sounding Cup remain unbound.</p>
+<small>The local specimen uses two independent selections. The native Hailing-to-Bug relation requires its own current authorized occurrence.</small>
+<p id="ledger"></p>
+</section>
+</main>
+<script id="model" type="application/json">
+{
+  "sources": {
+    "bellows": [
+      "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+      "priv/grounding/twentieth/twentieth-c-relationings.json"
+    ],
+    "gauge": [
+      "53f01552b2d9ab0f86c64a39e61fa174b141a261",
+      "docs/architecture/constitutional-invariants/ninth-geometry-witness.json"
+    ],
+    "gallery": [
+      "6cd808784d50df7940621e59e2bdb1e48b063f5f",
+      "docs/engineering/hardening-appliance-hallway/earline-head-cr175/evidence.json"
+    ]
+  },
+  "slices": [
+    {
+      "index": 0,
+      "angle": 0,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "target": [
+        3,
+        2.4,
+        -1.035
+      ],
+      "sectionT": 1,
+      "openingT": 1.0127226463104324,
+      "blocked": false,
+      "monitor": null,
+      "corners": [
+        [
+          2.69,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.71,
+          -1.035
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "angle": 12,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "target": [
+        3.019667159339575,
+        2.4,
+        -0.8478794782640166
+      ],
+      "sectionT": 1.0000000000000002,
+      "openingT": 0.92466940392111,
+      "blocked": true,
+      "monitor": [
+        3.0181856205033464,
+        2.3419954410192547,
+        -1.01
+      ],
+      "corners": [
+        [
+          2.7164414031120954,
+          2.09,
+          -0.7834268541105112
+        ],
+        [
+          3.3228929155670546,
+          2.09,
+          -0.9123321024175219
+        ],
+        [
+          3.3228929155670546,
+          2.71,
+          -0.9123321024175219
+        ],
+        [
+          2.7164414031120954,
+          2.71,
+          -0.7834268541105112
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "angle": 24,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "target": [
+        3.077809088121659,
+        2.4,
+        -0.6689370212317798
+      ],
+      "sectionT": 1,
+      "openingT": 0.8536877888436781,
+      "blocked": true,
+      "monitor": [
+        3.066424668390522,
+        2.287339597409632,
+        -1.01
+      ],
+      "corners": [
+        [
+          2.794609996252453,
+          2.09,
+          -0.5428486618782817
+        ],
+        [
+          3.3610081799908653,
+          2.09,
+          -0.7950253805852778
+        ],
+        [
+          3.3610081799908653,
+          2.71,
+          -0.7950253805852778
+        ],
+        [
+          2.794609996252453,
+          2.71,
+          -0.5428486618782817
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "angle": 36,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "target": [
+        3.1718847050625474,
+        2.4,
+        -0.5059932729367741
+      ],
+      "sectionT": 1,
+      "openingT": 0.7979128437810149,
+      "blocked": true,
+      "monitor": [
+        3.1371490138189184,
+        2.2443928897113814,
+        -1.01
+      ],
+      "corners": [
+        [
+          2.9210894368063136,
+          2.09,
+          -0.32377984472610744
+        ],
+        [
+          3.422679973318781,
+          2.09,
+          -0.6882067011474408
+        ],
+        [
+          3.422679973318781,
+          2.71,
+          -0.6882067011474408
+        ],
+        [
+          2.9210894368063136,
+          2.71,
+          -0.32377984472610744
+        ]
+      ]
+    }
+  ],
+  "marks": {
+    "FOUR": [
+      6.707106781186548,
+      3.02,
+      -2.7071067811865475
+    ],
+    "SIX": [
+      7.060660171779821,
+      3.02,
+      -3.060660171779821
+    ],
+    "EIGHT": [
+      7.414213562373096,
+      3.02,
+      -3.414213562373095
+    ]
+  },
+  "radius": [
+    0.7071067811865497,
+    0,
+    -0.7071067811865479
+  ],
+  "address": 12,
+  "gallery": [
+    {
+      "address": "ROOMING/01",
+      "regular_deg": 0,
+      "survey_deg": 0,
+      "bug_address": "ROOMING/01/BAR/BUG",
+      "door_A": [
+        6.560203576335276,
+        1.025,
+        -0.08710616481659184
+      ],
+      "T_head_A": [
+        6,
+        6,
+        1
+      ],
+      "W_head_A": [
+        3,
+        6,
+        2
+      ],
+      "T_foot_A": [
+        6,
+        3,
+        1
+      ],
+      "W_foot_A": [
+        3,
+        3,
+        2
+      ],
+      "installed_direction": null,
+      "mount": null
+    },
+    {
+      "address": "ROOMING/02",
+      "regular_deg": 45,
+      "survey_deg": 32.275644315,
+      "bug_address": "ROOMING/02/BAR/BUG",
+      "door_A": [
+        4.454647723677454,
+        1.025,
+        1.3639431710323633
+      ],
+      "T_head_A": [
+        3.8786796564403576,
+        6,
+        0.12132034355964283
+      ],
+      "W_head_A": [
+        0.8786796564403576,
+        6,
+        1.1213203435596428
+      ],
+      "T_foot_A": [
+        3.8786796564403576,
+        3,
+        0.12132034355964283
+      ],
+      "W_foot_A": [
+        0.8786796564403576,
+        3,
+        1.1213203435596428
+      ],
+      "installed_direction": null,
+      "mount": null
+    },
+    {
+      "address": "ROOMING/03",
+      "regular_deg": 90,
+      "survey_deg": 79.765197237,
+      "bug_address": "ROOMING/03/BAR/BUG",
+      "door_A": [
+        0.7660425165782927,
+        1.025,
+        1.0211234701590728
+      ],
+      "T_head_A": [
+        3,
+        6,
+        -1.9999999999999998
+      ],
+      "W_head_A": [
+        0,
+        6,
+        -0.9999999999999998
+      ],
+      "T_foot_A": [
+        3,
+        3,
+        -1.9999999999999998
+      ],
+      "W_foot_A": [
+        0,
+        3,
+        -0.9999999999999998
+      ],
+      "installed_direction": null,
+      "mount": null
+    },
+    {
+      "address": "ROOMING/04",
+      "regular_deg": 135,
+      "survey_deg": 129.400660663,
+      "bug_address": "ROOMING/04/BAR/BUG",
+      "door_A": [
+        -1.510671108178233,
+        1.025,
+        -2.0978657783643535
+      ],
+      "T_head_A": [
+        3.878679656440357,
+        6,
+        -4.121320343559642
+      ],
+      "W_head_A": [
+        0.8786796564403572,
+        6,
+        -3.1213203435596424
+      ],
+      "T_foot_A": [
+        3.878679656440357,
+        3,
+        -4.121320343559642
+      ],
+      "W_foot_A": [
+        0.8786796564403572,
+        3,
+        -3.1213203435596424
+      ],
+      "installed_direction": null,
+      "mount": null
+    },
+    {
+      "address": "ROOMING/05",
+      "regular_deg": 180,
+      "survey_deg": 195.172915346,
+      "bug_address": "ROOMING/05/BAR/BUG",
+      "door_A": [
+        0.32630430889215667,
+        1.025,
+        -6.74317396755098
+      ],
+      "T_head_A": [
+        6,
+        6,
+        -5
+      ],
+      "W_head_A": [
+        2.9999999999999996,
+        6,
+        -4
+      ],
+      "T_foot_A": [
+        6,
+        3,
+        -5
+      ],
+      "W_foot_A": [
+        2.9999999999999996,
+        3,
+        -4
+      ],
+      "installed_direction": null,
+      "mount": null
+    },
+    {
+      "address": "ROOMING/06",
+      "regular_deg": 225,
+      "survey_deg": 253.909183651,
+      "bug_address": "ROOMING/06/BAR/BUG",
+      "door_A": [
+        4.812028773464171,
+        1.025,
+        -7.228067138083065
+      ],
+      "T_head_A": [
+        8.121320343559642,
+        6,
+        -4.121320343559643
+      ],
+      "W_head_A": [
+        5.121320343559642,
+        6,
+        -3.121320343559643
+      ],
+      "T_foot_A": [
+        8.121320343559642,
+        3,
+        -4.121320343559643
+      ],
+      "W_foot_A": [
+        5.121320343559642,
+        3,
+        -3.121320343559643
+      ],
+      "installed_direction": null,
+      "mount": null
+    },
+    {
+      "address": "ROOMING/07",
+      "regular_deg": 270,
+      "survey_deg": 288.239400847,
+      "bug_address": "ROOMING/07/BAR/BUG",
+      "door_A": [
+        6.880842843567693,
+        1.025,
+        -5.469627264088532
+      ],
+      "T_head_A": [
+        9,
+        6,
+        -2.0000000000000004
+      ],
+      "W_head_A": [
+        6,
+        6,
+        -1.0000000000000004
+      ],
+      "T_foot_A": [
+        9,
+        3,
+        -2.0000000000000004
+      ],
+      "W_foot_A": [
+        6,
+        3,
+        -1.0000000000000004
+      ],
+      "installed_direction": null,
+      "mount": null
+    },
+    {
+      "address": "ROOMING/08",
+      "regular_deg": 315,
+      "survey_deg": 325.905022045,
+      "bug_address": "ROOMING/08/BAR/BUG",
+      "door_A": [
+        7.581108749751437,
+        1.025,
+        -2.5835355682044145
+      ],
+      "T_head_A": [
+        8.121320343559642,
+        6,
+        0.12132034355964194
+      ],
+      "W_head_A": [
+        5.121320343559643,
+        6,
+        1.121320343559642
+      ],
+      "T_foot_A": [
+        8.121320343559642,
+        3,
+        0.12132034355964194
+      ],
+      "W_foot_A": [
+        5.121320343559643,
+        3,
+        1.121320343559642
+      ],
+      "installed_direction": null,
+      "mount": null
+    }
+  ],
+  "references": {
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "fixed_post_top": [
+      3,
+      6,
+      -3
+    ],
+    "table_eye": [
+      6,
+      6,
+      -2
+    ]
+  },
+  "hailing": {
+    "build": "a23f16bccab4db793e5b18be0d6f7c94f27b726b",
+    "point": [
+      8,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "stations": 17
+  },
+  "finiteMiss": 0.59,
+  "ledger": {
+    "turn": 0,
+    "receipt": null,
+    "debit": 0
+  }
+}
+</script>
+<script>
+"use strict"
+const model = JSON.parse(document.querySelector("#model").textContent)
+const el = id => document.getElementById(id)
+const state = {held:null, projected:false, reversed:false, pivoted:false, bug:false}
+const fixed = n => Math.abs(n) < .0000005 ? "0.000000" : n.toFixed(6)
+const point = p => "(" + p.map(fixed).join(", ") + ")"
+const path = (a,b,color,width=2,dash="") =>
+  `<path d="M${a.join(" ")} L${b.join(" ")}" stroke="${color}" stroke-width="${width}" stroke-dasharray="${dash}" fill="none"/>`
+const label = (p,t) => `<text x="${p[0]}" y="${p[1]}" fill="#152c3c">${t}</text>`
+const mark = (p,color,r=4) => `<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${color}"/>`
+const active = (id,value) => el(id).setAttribute("aria-pressed", String(value))
+
+function hold(index) {
+  if (index !== state.held) {
+    state.held=index
+    state.projected=false
+    state.bug=false
+  }
+  el("bar").value=index+1
+  render()
+}
+const buttons = model.gallery.map((row,index) => {
+  const button=document.createElement("button")
+  button.textContent=row.address.slice(-2)
+  button.setAttribute("aria-label",row.address)
+  button.addEventListener("click",()=>hold(index))
+  el("doors").append(button)
+  return button
+})
+const [seatX,,seatZ] = model.references.seat
+el("gallery").innerHTML = mark([125,104],"#152c3c") + label([133,109],"Seat") +
+  model.gallery.map(({door_A:p,address}) => {
+    const xy=[125-(p[0]-seatX)*17,104-(p[2]-seatZ)*17]
+    return mark(xy,"#14665e",5) + label([xy[0]+7,xy[1]+4],address.slice(-2))
+  }).join("")
+
+function drawSight(id, slice, project) {
+  const from=project(slice.eye), end=project(slice.target)
+  const obstruction=slice.monitor && project(slice.monitor)
+  const stop=obstruction || end
+  let drawing=path(from,stop,"#486477") + mark(from,"#152c3c") + label([from[0]+5,from[1]+15],"Eye")
+  if (obstruction) {
+    drawing+=mark(obstruction,"#b6512e",5) + label([obstruction[0]-21,obstruction[1]+16],"Monitor")
+  }
+  if (!obstruction || state.projected) {
+    drawing+=state.projected ? path(stop,end,"#14665e",2,"5 4") : ""
+    drawing+=mark(end,"#14665e") + label([end[0]-34,end[1]-8],state.projected?"PRETEND":"Section")
+  }
+  el(id).innerHTML=drawing
+}
+
+function drawMarks(id, a, b, project) {
+  const first=project(a), second=project(b)
+  const reference=project(model.marks.SIX)
+  el(id).innerHTML=path(first,second,"#14665e",3) + mark(reference,"#152c3c",5) +
+    mark(second,"#b6512e") + label([reference[0]+7,reference[1]-8],"SIX fixed")
+}
+
+function render() {
+  const door=model.gallery[state.held]
+  buttons.forEach((button,index)=>button.setAttribute("aria-pressed",String(index===state.held)))
+  el("held").textContent=door ? `${door.address} held · Survey ${fixed(door.survey_deg)}° · BAR ${door.regular_deg}°` : "Quiet · no Particular held."
+  el("projection").disabled=!door
+  active("projection",state.projected)
+  el("projection").textContent=state.projected ? "Restore original sight" : "See through"
+  const slice=model.slices[Number(el("slice").value)]
+  const original=slice.blocked ? `Original Eye · Monitor first at t=${slice.openingT.toFixed(9)}.` : `Original Eye · opening plane beyond section at t=${slice.openingT.toFixed(9)}.`
+  el("obstruction").textContent=door ? original : "Point to a ROOMING or move the Bar."
+  el("target").textContent=door ? `Section intersection t=${slice.sectionT.toFixed(9)}${state.projected ? " · projected target PRETEND " + point(slice.target) : " · original sight"}.` : ""
+  if (door) {
+    drawSight("plan",slice,p=>[28+(p[2]+3)*95,106-(p[0]-3)*110])
+    drawSight("side",slice,p=>[28+(p[2]+3)*95,125-(p[1]-1.63)*97])
+  } else {
+    el("plan").textContent=el("side").textContent=""
+  }
+
+  const name=el("mark").value
+  const pivot=p=>state.pivoted ? [p[0],3.02-(p[2]+2),-2] : p
+  const a=model.marks.SIX, b=model.marks[name]
+  const [from,toward]=state.reversed ? [b,a] : [a,b]
+  const [across,up,out]=toward.map((x,i)=>x-from[i])
+  const radial=toward.reduce((sum,x,i)=>sum+(x-from[i])*model.radius[i],0)
+  el("gauge").textContent=`${state.reversed ? name+" → SIX" : "SIX → "+name} · ACROSS ${fixed(across)} · UP BY ${fixed(up)} · OUT BY ${fixed(-out)} · signed radial ${fixed(radial)} EX-TENT`
+  drawMarks("marks-plan",pivot(from),pivot(toward),p=>[28+(p[0]-6)*155,22+(p[2]+3.6)*58])
+  drawMarks("marks-side",pivot(from),pivot(toward),p=>[28+(p[2]+3.6)*150,113-(p[1]-3.02)*65])
+  active("reverse",state.reversed)
+  active("pivot",state.pivoted)
+
+  const offer=el("offer").value
+  const eligible=offer==="current" && Boolean(door)
+  el("bug").disabled=!eligible
+  active("bug",eligible && state.bug)
+  const hailing=offer==="quiet" ? "Quiet · no Hailing readout." :
+    offer!=="current" ? "Unavailable in this fixture · "+offer+"." :
+    `Retained FIVE ${point(model.hailing.point)} · ${model.hailing.stations} prepared Elevator stations.`
+  el("hailing").textContent=hailing+(eligible && state.bug ? " Elected "+door.bug_address+" · T head "+point(door.T_head_A)+"." : "")
+}
+
+el("bar").addEventListener("input",event=>hold(Number(event.target.value)-1))
+el("slice").addEventListener("change",render)
+el("projection").addEventListener("click",()=>{state.projected=!state.projected;render()})
+el("mark").addEventListener("change",render)
+el("reverse").addEventListener("click",()=>{state.reversed=!state.reversed;render()})
+el("pivot").addEventListener("click",()=>{state.pivoted=!state.pivoted;render()})
+el("reference").addEventListener("click",()=>{state.reversed=false;state.pivoted=false;el("mark").value="FOUR";render()})
+el("offer").addEventListener("change",()=>{state.bug=false;render()})
+el("bug").addEventListener("click",()=>{state.bug=!state.bug;render()})
+el("restore").addEventListener("click",()=>{
+  Object.assign(state,{held:null,projected:false,reversed:false,pivoted:false,bug:false})
+  el("bar").value=1
+  el("slice").value=3
+  el("mark").value="FOUR"
+  el("offer").value="quiet"
+  render()
+  buttons[0].focus()
+})
+el("ledger").textContent=`Fixture baseline · TURN ${model.ledger.turn} · receipt nil · debit ${model.ledger.debit}`
+el("fixed").textContent=`Seat A ${model.references.seat.join(", ")} · fixed TABLE Camera A ${model.references.table_eye.join(", ")}`
+render()
+</script>
+</body>
+</html>

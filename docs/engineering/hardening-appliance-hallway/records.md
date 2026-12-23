@@ -1021,3 +1021,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - [CR-176 · Tail B Receiving Return](earline-tail-cr176-receiving.md) · Receiving stewardship and exact Return.
 - [CR-176 · Tail B reciprocal Return](earline-tail-cr176-inspection.md) · Stewardship, signed Gauge restoration and the retained sight refusal.
+
+- CR-176 · EARLINE FROM HERE · Head A at S · [Receiving and worked first approach](earline-head-cr176/README.md) · [Detached demonstration](earline-head-cr176/first-approach.html) · finger/Bar, dual sight, fixed Gallery, Gauge reversal, Hailing and silent Bell.
