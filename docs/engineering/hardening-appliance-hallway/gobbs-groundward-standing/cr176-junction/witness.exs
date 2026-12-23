@@ -16,9 +16,9 @@ alias PublicSituationMachineTurnZero.Grounding.{CoStewardingProfile, Standing}
 alias PublicSituationMachineTurnZeroWeb.Endpoint
 
 app = :public_situation_machine_turn_zero
-database = System.fetch_env!("PSM_TEST_DATABASE")
+database = System.fetch_env!("PSM_DEV_DATABASE")
 "psm_thirtieth_restep_gobbs_bars_yt_junction_" <> _ = database
-true = Mix.env() == :test
+true = Mix.env() == :dev
 port = String.to_integer(System.fetch_env!("GOBBS_JUNCTION_PORT"))
 scratch = System.fetch_env!("GOBBS_JUNCTION_SCRATCH")
 true = Path.type(scratch) == :absolute and File.dir?(scratch)
@@ -29,7 +29,6 @@ System.put_env("PSM_GROUNDWARD_CABINET_ROOT", Path.join(scratch, "cabinet"))
 File.mkdir_p!(System.fetch_env!("PSM_GROUNDWARD_CABINET_ROOT"))
 System.delete_env("PSM_CR058_FIXTURE_FILE")
 
-Application.put_env(app, Repo, Keyword.put(Application.get_env(app, Repo), :pool, DBConnection.ConnectionPool))
 
 {:ok, _} = Application.ensure_all_started(:crypto)
 
