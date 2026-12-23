@@ -2017,3 +2017,7 @@ Exact `ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e`. The two authenticated incoming
 ## Bill Green the Twenty-Fifth FROM HERE · CR-183 · exact 2/20 native SIX successor
 
 Exact `a138a127ddf41b3c8d0c96336df3831624564b38` independently reproduced both SIX faces in the actual authorized Motor consumer. Both owners selected both faces and recovered them after authenticated desktop/touch reload. Forty owner-specific native face reads gave two distinct qualified faces, with whole saved rows equal. That is 2/20 local Law computations and 2/20 finite Regarding bindings. Mounted receivers remain 0/20 and the other faces still require their own receivers and local Law. [XXV successor Return](bill-xxii-janusite-atlas/cr183-xxv/successor.md) · [Executed successor evidence](bill-xxii-janusite-atlas/cr183-xxv/successor-evidence.json)
+
+## XXVI · CR-184 · OUTGOING and APPROACHING SIX
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr184-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr184-directed-six/entry.json). Matched authorized Square, independent owner direction and reciprocal native Motor controls FOR Gobbs.
