@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CR-177 · SIX by FOUR · Reciprocal plate</title>
+<style>
+:root{color-scheme:light;--ink:#182a35;--muted:#405662;--paper:#f8f6f0;--line:#c4cbd0;--teal:#00736c;--blue:#255f92;--amber:#9b4810}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:clamp(14px,4vw,40px)}h1{font:600 clamp(30px,5vw,52px)/1.1 Georgia,serif;margin:.25em 0}h2{font:600 27px/1.2 Georgia,serif;margin:1.3rem 0 .45rem}h3{margin:.1rem 0;font-size:1rem}p{margin:.45rem 0 1rem}a{color:var(--blue)}.muted{color:var(--muted)}.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}.controls label{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}button,select{font:inherit;color:inherit;background:white;border:1px solid #77909e;border-radius:6px;padding:.35em .6em}button[aria-pressed=true]{background:#d7eeea;border-color:var(--teal)}canvas{width:100%;height:auto;background:#fcfdfe;border-bottom:1px solid var(--line);display:block}.read{font-variant-numeric:tabular-nums}.good{color:var(--teal)}.held{color:var(--amber)}.pair{display:grid;grid-template-columns:7em 1fr;gap:3px 12px;margin:10px 0}.pair dd{margin:0;overflow-wrap:anywhere}.pair dt{font-weight:600}@media(max-width:720px){.grid{grid-template-columns:1fr}.pair{grid-template-columns:1fr}.controls{gap:8px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="muted">Bill Green the Twenty-Fifth FROM HERE · Closure TOWARD HERE · CR-177</div><h1>SIX by FOUR</h1><p>Hold one Mark, stand its Surfacing UP and read the same source from both HEREs.</p></header>
+<section aria-labelledby="surface"><h2 id="surface">The Surfacing and its inverse</h2>
+<div class="controls">
+<label>Third measure <input id="depth" type="range" min="0" max=".30" step=".01" value=".18"><output id="measure">0.18 EX-TENT</output></label>
+<button id="hold" type="button">Hold with Bar</button>
+<button id="stand" type="button" aria-pressed="false">Stand UP</button>
+<button id="swap" type="button" aria-pressed="false">Reverse Marks</button>
+<button id="refer" type="button">RE-REFERENCE</button>
+</div>
+<div class="grid">
+<div class="panel"><h3>Plan · A X–Z</h3><canvas id="plan" width="550" height="348" aria-label="Plan of Surfacing, fixed Camera, Monitor, and selected Mark"></canvas></div>
+<div class="panel"><h3>Side · A Z–Y</h3><canvas id="side" width="550" height="348" aria-label="Side view of the same Mark, Monitor bounds and sight"></canvas></div>
+</div>
+<p id="coordinates" class="read" aria-live="polite"></p>
+<p class="muted">The plan collapses height. The edge-on billboard collapses the local V coordinate in plan. A projected read returns to the marked point when its depth and ordered frame travel with it.</p>
+</section>
+<section aria-labelledby="sight"><h2 id="sight">ROOMING/07 · 36°</h2>
+<div class="controls"><button id="see" type="button" aria-pressed="false">SEE THROUGH · PRETEND</button></div>
+<p id="optics" class="read" aria-live="polite"></p>
+</section>
+<section aria-labelledby="cups"><h2 id="cups">Both Cups THROUGHBY FIVE</h2>
+<div class="controls">
+<label>Direction <select id="direction"><option value="out">Human → Gobbs</option><option value="return">Gobbs → Human</option></select></label>
+<label>Originating grant <select id="grant"><option value="0">Blank</option><option value="1">Intervening I</option><option value="2" selected>Intervening II</option><option value="3">Open</option></select></label>
+<label>Receiving request <select id="request"><option value="0">Blank</option><option value="1">Intervening I</option><option value="2">Intervening II</option><option value="3" selected>Open</option></select></label>
+<button id="withdraw" type="button">Withdraw to blank</button>
+</div>
+<div class="panel"><h3 id="cup-heading"></h3><dl id="cup-line" class="pair"></dl><p id="cup-state" aria-live="polite"></p></div>
+<p class="muted">This disclosure comparison is synthetic. The Hallway attests the authored Lines. A shared native Cup Frame, TERM and Mark remain unbound. The FIVE candidate misses the finite compared receiver at UV (2.535286, 1.442809), normal separation +2.773341 EX-TENTS.</p>
+</section>
+<section aria-labelledby="stations"><h2 id="stations">Stations 24 through 27</h2>
+<div class="controls"><label>Station <select id="station"><option>24</option><option>25</option><option>26</option><option>27</option></select></label><button id="walk" type="button">Next toward 27</button><button id="walkback" type="button">Back toward 24</button></div>
+<p id="station-read" class="read" aria-live="polite"></p>
+<p>VII/24 has its own signed frame. Pan 24 retains the −.15 refusal. The /02 Treadmill begin stopped before a ticket at TURN 0 and sequence 7. The signed Gauge-station arrival is independently unbound.</p>
+<p><a href="crosswalk.csv">Ten Cards and twenty faces</a> · <a href="evidence.json">Signed evidence</a> · <a href="README.md">Worked Return</a></p>
+</section>
+</main>
+<script id="signed-evidence" type="application/json">{"board":{"origin":[6,3.02,-2],"spans":[6,4],"flatBasis":[[1,0,0],[0,0,-1],[0,1,0]],"uprightBasis":[[1,0,0],[0,1,0],[0,0,1]],"markLocal":[1.25,-0.75,0.18],"flatA":[7.25,3.2,-1.25],"flatLimitA":[7.25,3.02,-1.25],"uprightA":[7.25,2.27,-1.82],"uprightB":[10.25,3.1999999999999993,-1.87],"incorrectZeroDepthError":0.17999999999999994,"eye":[3,1.63,-3],"section":[3.1718847050625474,2.4,-0.5059932729367741],"fixedCamera":[6,6,-2],"stanchion":[[3,0,-3],[3,6,-3]],"monitorFaces":{"front":[[1.8,1.5,-1.01],[4.2,1.5,-1.01],[4.2,3.3,-1.01],[1.8,3.3,-1.01]],"rear":[[1.8,1.5,-0.99],[4.2,1.5,-0.99],[4.2,3.3,-0.99],[1.8,3.3,-0.99]],"underside":[[1.8,1.5,-1.01],[4.2,1.5,-1.01],[4.2,1.5,-0.99],[1.8,1.5,-0.99]]},"cuts":{"front":{"t":0.7979128437810149,"uv":[0.5571454224245492,0.41355160539521196],"point":[3.1371490138189184,2.2443928897113814,-1.01],"finite":true},"rear":{"t":0.805932068341628,"uv":[0.5577197482780621,0.41698205145725187],"point":[3.1385273958673494,2.2505676926230533,-0.9900000000000002],"finite":true},"underside":{"t":-0.1688311688311687,"uv":[0.4879085434750373,-120.55330354014399],"point":[2.9709805043400896,1.5,-3.421066070802882],"finite":false}},"rearReverse":{"t":0.1940679316583719,"uv":[0.5577197482780621,0.41698205145725187],"point":[3.1385273958673494,2.2505676926230533,-0.99],"finite":true},"rearInB":{"t":0.8059320683416279,"uv":[0.5577197482780623,0.41698205145725187],"point":[6.138527395867349,4.029999999999999,-1.8505676926230534],"finite":true},"rearWrongDirection":{"t":-0.805932068341628,"uv":[0.5577197482780621,0.41698205145725187],"point":[3.1385273958673494,2.2505676926230533,-0.9900000000000002],"finite":false},"rearShifted":{"t":0.805932068341628,"uv":[-0.44228025172193774,0.41698205145725187],"point":[3.1385273958673494,2.2505676926230533,-0.9900000000000002],"finite":false},"coil":{"samples":[96,0],"comparisonOrder":"HelicalNext station 0 then 8","samePlanDifferentHeight":[[4.5,-1,-3.0000000000000004],[4.5,0,-3]],"rise":1}},"stations":{"source":"cb:EIGHT-region-7","indices":[24,25,26,27],"A":[[1.7,3.6,-3.0000000000000004],[1.7249791354758004,3.6,-2.746382581379033],[1.7989566077353274,3.6,-2.502511537925383],[1.9190895040066909,3.6,-2.2777586970745176]],"B":[[4.7,2.019999999999999,-3.2],[4.724979135475801,2.2736174186209666,-3.2],[4.798956607735327,2.5174884620746165,-3.2],[4.919089504006691,2.742241302925482,-3.2]],"reverse":[27,26,25,24],"steps":[[0.02497913547580044,0.0,0.2536174186209674],[0.073977472259527,0.0,0.24387104345364996],[0.12013289627136348,0.0,0.22475284085086544]],"sampled":0.7645336945705725,"developedReference":0.7657632093125104,"nextBoundary28":[2.0807611844574883,3.6,-2.0807611844574883],"panWrongStation24":{"margin":-0.1499999999999999,"occupiedPassageAvailable":false,"point":[3.18,1.04,-3.02],"source":"operating-witness.json#/route/native/refusals/0"},"pan24Offset":2.957093167284386,"wrongChart24Offset":3.396527638633315,"nativeGaugeBinding":null}}</script>
+<script>
+const data = JSON.parse(document.getElementById("signed-evidence").textContent);
+const b = data.board;
+const $ = id => document.getElementById(id);
+const label = (p, decimals=3) => "(" + p.map(x => (Math.abs(x)<1e-10 ? 0 : x).toFixed(decimals)).join(", ") + ")";
+let upright=false, reversed=false, see=false, holdMethod="Reference";
+const depth = () => Number($("depth").value);
+const world = (u,v,w,up) => up ? [b.origin[0]+u,b.origin[1]+v,b.origin[2]+w] :
+                                      [b.origin[0]+u,b.origin[1]+w,b.origin[2]-v];
+const markLocal = [b.markLocal[0], b.markLocal[1]];
+function draw(id, view) {
+  const canvas=$(id), ctx=canvas.getContext("2d");
+  const map=([x,y,z]) => view==="plan" ? [80+40*x,65+42*(-z)] : [270+44*z,291-35*y];
+  function line(points, color, width=2, dash=[]) {
+    ctx.beginPath();ctx.setLineDash(dash);ctx.lineWidth=width;ctx.strokeStyle=color;
+    points.map(map).forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();ctx.setLineDash([]);
+  }
+  function point(p,text,color,dx=7,dy=-6) {
+    const [x,y]=map(p);ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,4,0,Math.PI*2);ctx.fill();
+    ctx.font="13px system-ui";ctx.fillText(text,x+dx,y+dy);
+  }
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.font="13px system-ui";ctx.fillStyle="#405662";
+  ctx.fillText(view==="plan" ? "+X →    −Z ↓" : "+Z →    +Y ↑", 15, 23);
+  const contour = (w,up) => [[-3,-2],[3,-2],[3,2],[-3,2],[-3,-2]].map(([u,v])=>world(u,v,w,up));
+  line(contour(0,false),"#255f92");
+  line(contour(0,true),"#00736c",2);
+  if(depth()>0) line(contour(depth(),upright),"#00736c",1,[4,3]);
+  for(const face of Object.values(b.monitorFaces)) line([...face,face[0]],"#9b4810",2);
+  line(b.stanchion,"#526674",2);
+  point(b.stanchion[1],"Horse Stanchion","#526674",8,16);
+  point(b.fixedCamera,"TABLE Camera","#255f92",10,-8);
+  point(b.origin,"Origin","black",8,17);
+  point(b.eye,"HERE · Eye","#526674",-73,15);
+  point(world(-3,-2,0,false),"Opposite edge","#255f92",5,-7);
+  point(world(3,2,0,false),"HERE edge","#255f92",5,16);
+  point(world(...markLocal,depth(),upright),"Held Mark","#00736c",9,-6);
+  line([b.eye,b.cuts.front.point],"#9b4810",2);
+  if(see) line([b.cuts.front.point,b.section],"#00736c",2,[5,4]);
+}
+function update() {
+  const w=depth();
+  $("measure").textContent=w.toFixed(2)+" EX-TENT";
+  const point=world(...markLocal,w,upright);
+  const signed=[markLocal[0],markLocal[1],w].map(v=>reversed?-v:v);
+  $("coordinates").textContent=holdMethod+" · Mark M1 · "+(reversed?"Mark → origin":"Origin → Mark")+" · local "+label(signed)+
+    " · A "+label(point)+" · inverse with retained depth "+label([...markLocal,w]);
+  $("optics").textContent="First Monitor t=.797912844 · derived rear t=.805932068 · underside refuses (t=−.168831)"+
+    (see?" · projected Bellows center t=1, UV (.5, .5)":" · ordinary Regard");
+  draw("plan","plan");draw("side","side");
+}
+$("depth").addEventListener("input", update);
+$("hold").addEventListener("click",()=>{holdMethod="Bar";update()});
+for (const id of ["plan","side"]) $(id).addEventListener("pointerup", event=>{
+  const [x,y,z]=world(...markLocal,depth(),upright);
+  const target=id==="plan"?[80+40*x,65-42*z]:[270+44*z,291-35*y];
+  const bounds=event.currentTarget.getBoundingClientRect();
+  const px=(event.clientX-bounds.left)*event.currentTarget.width/bounds.width;
+  const py=(event.clientY-bounds.top)*event.currentTarget.height/bounds.height;
+  if(Math.hypot(px-target[0],py-target[1])<16){holdMethod="Pointer";update()}
+});
+$("stand").addEventListener("click",()=>{upright=!upright;$("stand").setAttribute("aria-pressed",upright);update()});
+$("swap").addEventListener("click",()=>{reversed=!reversed;$("swap").setAttribute("aria-pressed",reversed);update()});
+$("see").addEventListener("click",()=>{see=!see;$("see").setAttribute("aria-pressed",see);update()});
+$("refer").addEventListener("click",()=>{
+  upright=false;reversed=false;see=false;holdMethod="Reference";$("depth").value=".18";
+  for(const key of ["stand","swap","see"]) $(key).setAttribute("aria-pressed",false);
+  update();
+});
+const settings=["Blank","Intervening I","Intervening II","Open"];
+const view={out:{grant:2,request:3},return:{grant:1,request:3}};
+const provenance=[
+  ["Furnished","Inspectioning-er Mobs","One seated /02 [0,0] junction","https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7984947372"],
+  ["Appointed","Constitutioning Human","Human's own Cup, hand-delivery and elected one-junction scope","https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5b261e35cacaa1d3acd0246893ec6283984d3cb3/docs/correspondencing/conjoint-cr177-six-by-four-five-reciprocal-cups-2026-12-23.md#two--the-reciprocal-cups"],
+  ["Returned","Gobbs","Own Cup, prepared /02 and first refusal","https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7985374598"]
+];
+function cup() {
+  const direction=$("direction").value, outbound=direction==="out";
+  const state=view[direction], effective=Math.min(state.grant,state.request);
+  $("grant").value=state.grant;$("request").value=state.request;
+  $("cup-heading").textContent=(outbound?"Human’s Cup toward Gobbs":"Gobbs’s Cup toward the Human")+" · FROM DOWN UNDER UP OVER";
+  const list=$("cup-line");list.replaceChildren();
+  if(effective) for(const [kind,author,work,url] of provenance){
+    const term=document.createElement("dt"), value=document.createElement("dd"), link=document.createElement("a");
+    term.textContent=kind;link.href=url;link.textContent=author+" · "+work;value.append(link);list.append(term,value);
+  }
+  $("cup-state").textContent="Origin grant "+settings[state.grant]+" · receiving request "+settings[state.request]+
+    " · effective "+settings[effective]+(effective?" · preceding Lines retained":" · Line read withdrawn");
+}
+$("direction").addEventListener("change",cup);
+for(const key of ["grant","request"]) $(key).addEventListener("change",()=>{
+  view[$("direction").value][key]=Number($(key).value);cup();
+});
+$("withdraw").addEventListener("click",()=>{view[$("direction").value].grant=0;cup()});
+function station() {
+  const n=Number($("station").value), i=n-24;
+  $("station-read").textContent="VII/"+n+" · A "+label(data.stations.A[i],6)+" · B "+label(data.stations.B[i],6);
+  $("walk").disabled=n===27;$("walkback").disabled=n===24;
+}
+$("station").addEventListener("change",station);
+$("walk").addEventListener("click",()=>{$("station").value=Number($("station").value)+1;station()});
+$("walkback").addEventListener("click",()=>{$("station").value=Number($("station").value)-1;station()});
+update();cup();station();
+</script>
+</body>
+</html>
