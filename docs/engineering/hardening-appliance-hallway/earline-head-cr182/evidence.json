@@ -1,0 +1,849 @@
+{
+  "connected": {
+    "build": "7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e",
+    "staged": {
+      "reference": "815e6502ff62fa571e5fefde7aee914396c97d3aacfa55ed11db5600d0800405",
+      "course": "e8f1baaa552b4db49d87f58be7fc6917306dded6552608d7a10ccff0d25d3c1c",
+      "file": "garden-log",
+      "bar": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "reciprocalBar": [
+        [
+          4.8,
+          4.02,
+          -0.7
+        ],
+        [
+          6,
+          4.02,
+          -0.7
+        ],
+        [
+          7.2,
+          4.02,
+          -0.7
+        ]
+      ],
+      "signedCourse": {
+        "reverse": {
+          "signed": [
+            -2.498361316135508,
+            0.77,
+            -2.0441138041108706
+          ],
+          "from": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "toward": [
+            3,
+            2.4,
+            -3
+          ],
+          "in_receiving_axes": [
+            2.220446049250313E-16,
+            0.77,
+            -3.228035085019827
+          ]
+        },
+        "source": "CollarRegistration.prospective/3 · signed station origins in saved TWO",
+        "forward": {
+          "signed": [
+            2.498361316135508,
+            -0.77,
+            2.0441138041108706
+          ],
+          "from": [
+            3,
+            2.4,
+            -3
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "in_receiving_axes": [
+            -2.220446049250313E-16,
+            -0.77,
+            3.228035085019827
+          ]
+        }
+      },
+      "actualTailPinning": null,
+      "receipt": null,
+      "beforeSequence": 6,
+      "stagedSequence": 7,
+      "desktopSelection": true,
+      "exactTouchReread": true
+    },
+    "reseating": {
+      "office": "RE-SEATING FOR Standing",
+      "issuing": {
+        "order": [
+          "THREE",
+          "FOUR"
+        ],
+        "file": "garden-notes",
+        "revision": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+        "condition": {
+          "branch": "single",
+          "count": 2,
+          "if": "seated",
+          "station": "projectioning-cross",
+          "status": "satisfied",
+          "then": "return"
+        },
+        "accounts": {
+          "stringing": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5,
+            "occasion": "newly appointed Pocketing"
+          },
+          "chaining": null,
+          "selected_j06": {
+            "bounds": [
+              3,
+              9
+            ],
+            "extent": 6
+          }
+        }
+      },
+      "receiving": {
+        "order": [
+          "ONE",
+          "TWO"
+        ],
+        "facing": "815e6502ff62fa571e5fefde7aee914396c97d3aacfa55ed11db5600d0800405",
+        "file": "garden-log",
+        "turn": 0
+      },
+      "seam": {
+        "occurrence": "f86cb5c7e7ac0f90b2eee8d4d0aae2963ddf3c1228c861b4ca519a3617917727",
+        "authoredWhatFor": null,
+        "reconciliation": null,
+        "receipt": null,
+        "newOccupancy": 0,
+        "materialDebit": null,
+        "rows": [
+          {
+            "office": "Near Monitor S-E-A-M",
+            "acceptedInterval": null
+          },
+          {
+            "office": "OVER ACROSS Table S-E-A-M through FIVE",
+            "acceptedInterval": null
+          }
+        ]
+      }
+    },
+    "initial": [
+      {
+        "turn": 1,
+        "sequence": 11,
+        "material_present": true,
+        "orderedPlanDoors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "turn": 0,
+        "sequence": 7,
+        "material_present": false,
+        "orderedPlanDoors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "preparedTwo": {
+      "origin": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "chart": "B",
+      "from": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ]
+    },
+    "installedJoin": {
+      "A": {
+        "fifth": [
+          8,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "stations": 17,
+        "installed_join": {
+          "scope": "projected Hailing FOR Regarding",
+          "geometry": {
+            "from_five": [
+              8,
+              4.414213562373095,
+              -0.5857864376269051
+            ],
+            "own_two": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "receiving_screen": [
+              [
+                4.231885735620983,
+                -0.3700000000000001,
+                0.5920284025175127
+              ],
+              [
+                6.764836896650033,
+                -0.3700000000000001,
+                -2.5038007942957714
+              ],
+              [
+                6.764836896650033,
+                3.63,
+                -2.5038007942957714
+              ],
+              [
+                4.231885735620983,
+                3.63,
+                0.5920284025175127
+              ]
+            ]
+          },
+          "registration": "28733846b638114460b05368ec9c4fa9c6a4f68a241ab1069b7f3e08437858da"
+        }
+      },
+      "B": {
+        "fifth": [
+          11,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "stations": 17,
+        "installed_join": {
+          "scope": "projected Hailing FOR Regarding",
+          "geometry": {
+            "from_five": [
+              11,
+              4.4342135623730945,
+              -4.0142135623730955
+            ],
+            "own_two": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "receiving_screen": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -3.23
+              ],
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -3.23
+              ]
+            ]
+          },
+          "registration": "28733846b638114460b05368ec9c4fa9c6a4f68a241ab1069b7f3e08437858da"
+        }
+      }
+    },
+    "receipt": {
+      "registration": "28733846b638114460b05368ec9c4fa9c6a4f68a241ab1069b7f3e08437858da",
+      "inverse": 5.329070518200751E-15,
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.946050512832294,
+          "distance": 1.053949487167706,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "optics": {
+        "order": [
+          "furnishing Ray",
+          "approaching Ray",
+          "approaching Light"
+        ],
+        "signed_transport": {
+          "origin": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "source": "Signed issuing Screen-to-approaching Screen transport",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "inverse_residual": 4.440892098500626E-16
+        },
+        "issuing_ray": {
+          "origin": [
+            3,
+            1.63,
+            -3
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "retained": {
+            "signed": -0.2027420569556045,
+            "parameter": -10.022824006686971,
+            "point": [
+              3,
+              1.63,
+              -13.022824006686971
+            ],
+            "inside": false,
+            "uv": [
+              3.5807141764900163,
+              0.5
+            ]
+          },
+          "toward_purchase": {
+            "signed": 2.03204795561973,
+            "parameter": 1,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "receiving_ray": {
+          "origin": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "retained": {
+            "signed": 0.6332377902572627,
+            "parameter": 5.097666523832047,
+            "point": [
+              6,
+              7.117666523832047,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              -0.4863440537560584,
+              0.5
+            ]
+          },
+          "toward_purchase": {
+            "signed": 3.228035085019828,
+            "parameter": 0.9999999999999999,
+            "point": [
+              8.498361316135508,
+              4.064113804110869,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5000000000000002,
+              0.5
+            ]
+          }
+        },
+        "receiving_light": {
+          "origin": [
+            6,
+            4.02,
+            -3.23
+          ],
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ],
+          "retained": {
+            "signed": 0.32652969987226965,
+            "parameter": 6.007292767771556,
+            "point": [
+              4.071437511512753,
+              9.474798454205352,
+              -1.6134026630854459
+            ],
+            "inside": false,
+            "uv": [
+              -1.247733581576145,
+              0.5958506657713615
+            ]
+          },
+          "toward_purchase": {
+            "signed": 1.9615595045053023,
+            "parameter": 1,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "finite_following": {
+          "cuts": {
+            "furnished": {
+              "standing": "outside finite Screen",
+              "hit": {
+                "signed": 0.6332377902572627,
+                "parameter": 5.097666523832047,
+                "point": [
+                  6,
+                  7.117666523832047,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  -0.4863440537560584,
+                  0.5
+                ]
+              },
+              "return_to_origin": null
+            },
+            "own_light": {
+              "standing": "outside finite Screen",
+              "hit": {
+                "signed": 0.32652969987226965,
+                "parameter": 6.007292767771556,
+                "point": [
+                  4.071437511512753,
+                  9.474798454205352,
+                  -1.6134026630854459
+                ],
+                "inside": false,
+                "uv": [
+                  -1.247733581576145,
+                  0.5958506657713615
+                ]
+              },
+              "return_to_origin": null
+            },
+            "own_ray": {
+              "standing": "outside finite Screen",
+              "hit": {
+                "signed": 0.6332377902572627,
+                "parameter": 5.097666523832047,
+                "point": [
+                  6,
+                  7.117666523832047,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  -0.4863440537560584,
+                  0.5
+                ]
+              },
+              "return_to_origin": null
+            }
+          },
+          "screen": [
+            [
+              7.231885735620983,
+              5.612028402517512,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              -3.23
+            ],
+            [
+              7.231885735620983,
+              5.612028402517512,
+              -3.23
+            ]
+          ],
+          "common_forward_point": null
+        },
+        "receiving_ray_interface": {
+          "fraction": 0.5,
+          "t": 2.0441138041108706,
+          "distance": 2.498361316135508,
+          "forward_hit": false
+        },
+        "receiving_light_interface": {
+          "fraction": 0,
+          "t": 0,
+          "distance": 2.4987507466082888,
+          "forward_hit": false
+        }
+      },
+      "mounted": null,
+      "prospectiveDeparture": null
+    },
+    "projectedHailing": {
+      "scope": "projected Hailing FOR Regarding",
+      "registration": "28733846b638114460b05368ec9c4fa9c6a4f68a241ab1069b7f3e08437858da",
+      "source": "FurnishingSurface.fifth_projection/0",
+      "from": {
+        "office": "FIVE · Purchasing Surfacing",
+        "turn": 1
+      },
+      "toward": {
+        "office": "TENTH · addressed Hailing",
+        "turn": 0,
+        "address": [
+          0,
+          0
+        ],
+        "regarding_from": "own TWO"
+      },
+      "charts": {
+        "A": {
+          "from_five": [
+            8,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "own_two": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "receiving_screen": [
+            [
+              4.231885735620983,
+              -0.3700000000000001,
+              0.5920284025175127
+            ],
+            [
+              6.764836896650033,
+              -0.3700000000000001,
+              -2.5038007942957714
+            ],
+            [
+              6.764836896650033,
+              3.63,
+              -2.5038007942957714
+            ],
+            [
+              4.231885735620983,
+              3.63,
+              0.5920284025175127
+            ]
+          ]
+        },
+        "B": {
+          "from_five": [
+            11,
+            4.4342135623730945,
+            -4.0142135623730955
+          ],
+          "own_two": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "receiving_screen": [
+            [
+              7.231885735620983,
+              5.612028402517512,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              -3.23
+            ],
+            [
+              7.231885735620983,
+              5.612028402517512,
+              -3.23
+            ]
+          ]
+        }
+      },
+      "distinctRoomings": true
+    },
+    "after_receipt_marble_present": false,
+    "outcome": {
+      "returned": true,
+      "sameTerm": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+      "exactDesktopReload": true,
+      "exactTouchRead": true
+    },
+    "controls": {
+      "withdrawnRefused": true,
+      "foreignRefused": true,
+      "wrongHoldingRefused": true,
+      "staleTicketRefused": true,
+      "duplicateReceiptRefused": true,
+      "immutablePlan": true
+    }
+  },
+  "nativeRows": {
+    "standing": {
+      "origin": {
+        "pin": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 1,
+        "account": {
+          "issued": 1,
+          "opening": 2,
+          "remaining": 1
+        },
+        "sequence": 11,
+        "whole_motor_unchanged": true,
+        "saved_authored_records_unchanged": true
+      },
+      "receiver": {
+        "pin": null,
+        "turn": 0,
+        "account": null,
+        "sequence": 7,
+        "whole_motor_unchanged": true,
+        "saved_authored_records_unchanged": true
+      }
+    },
+    "unrelated_row_unchanged": true,
+    "distinct_rooms": true,
+    "stored_hailing_reference_matches": true
+  },
+  "stagingCheck": {
+    "before_sequence": 6,
+    "after_sequence": 7,
+    "material_turn": 0,
+    "unchanged_account": true
+  },
+  "separateContinuing": {
+    "build": "7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e",
+    "turns": [
+      {
+        "index": 1,
+        "pin": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "predecessor": 0,
+        "account": {
+          "carried": 0,
+          "issued": 1,
+          "opening": 2,
+          "physicalPayout": null,
+          "remaining": 1
+        },
+        "sequence": [
+          8,
+          9
+        ],
+        "authored_revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+        "xt_zero_to_one": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "head_and_immediate_tail_agree": true
+      },
+      {
+        "index": 2,
+        "pin": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "predecessor": 1,
+        "account": {
+          "carried": 0,
+          "issued": 1,
+          "opening": 1,
+          "physicalPayout": null,
+          "remaining": 0
+        },
+        "sequence": [
+          11,
+          12
+        ],
+        "authored_revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+        "xt_zero_to_one": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "head_and_immediate_tail_agree": true
+      }
+    ],
+    "controls": [
+      "early TAIL",
+      "wrong PIN",
+      "wrong originating TURN",
+      "foreign owner",
+      "wrong face",
+      "stale LOCK",
+      "transaction rollback",
+      "duplicate sweep"
+    ],
+    "prepared_reception": [
+      {
+        "actual_local_receiver": {
+          "A": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "chart": "A",
+            "own_center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "term": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+            "turn": 0
+          },
+          "B": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "chart": "B",
+            "own_center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "term": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+            "turn": 0
+          }
+        },
+        "address": [
+          0.0,
+          0.0
+        ],
+        "authored_frame_present": true,
+        "current_turn": 0,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "term": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca"
+      },
+      {
+        "actual_local_receiver": {
+          "A": null,
+          "B": null
+        },
+        "address": [
+          0.0,
+          0.0
+        ],
+        "authored_frame_present": true,
+        "current_turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "term": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c"
+      },
+      {
+        "actual_local_receiver": {
+          "A": null,
+          "B": null
+        },
+        "address": [
+          0.0,
+          0.0
+        ],
+        "authored_frame_present": true,
+        "current_turn": 2,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "term": "e63f282c0ba442b7b4da06068033e96574bad81bb84cff19d0a47417ccc9b9d1"
+      }
+    ],
+    "exact_retained_read_order": [
+      2,
+      1,
+      2
+    ],
+    "unsuccessful_third": "Insufficient isolated EX-TENT balance."
+  }
+}
