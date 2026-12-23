@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestStorybooking,
     AtRestExtent,
     AtRestOpening,
+    AtRestReceptingSquare,
     ConditionalCorrespondencing,
     DirectedHarbor,
     ReceivedHailing,
@@ -902,7 +903,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               receiving_opening(source, frame, saved, cards, "B")
             end
 
-          ReceivedHailing.bind_reseating(registration, opening, author, meta)
+          registration
+          |> ReceivedHailing.bind_reseating(opening, author, meta)
+          |> Map.put(
+            :recepting_square,
+            AtRestReceptingSquare.read(opening, cards, source.term)
+          )
         else
           _ -> nil
         end

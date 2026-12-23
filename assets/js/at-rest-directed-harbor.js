@@ -200,6 +200,8 @@ export class DirectedHarbor {
     listen(this.panel,"toggle",() => { if (!this.panel.open) this.clear(true) })
     listen(this.part("issued"),"change",()=>this.clear())
     listen(this.part("marble-chart"), "change", () => this.presentMarble())
+    listen(this.part("recepting"), "toggle", () => this.presentRecepting())
+    listen(this.part("recepting-chart"), "change", () => this.presentRecepting())
     for (const key of ["kind","start","count","bearing","pupil","invitation","section"]) {
       listen(this.part(key),"input",() => {
         this.clear(false,key==="kind")
@@ -219,6 +221,11 @@ export class DirectedHarbor {
     this.control("revoke").hidden = true
     this.checkedReference = null
     this.hideMarble()
+    this.recepting = null
+    this.part("recepting").hidden = true
+    this.part("recepting").open = false
+    this.part("recepting-chart").value = "B"
+    this.presentRecepting()
     this.part("comparison").hidden = this.control("receive-hailing").hidden = true
     this.control("declined").hidden = false
     this.part("choice").textContent = this.part("comparison").textContent = ""
@@ -315,6 +322,11 @@ export class DirectedHarbor {
         return
       }
       this.ticket = reply.ticket
+      const opening = (reply.receipt || reply.review)?.recepting_square
+      if (opening) {
+        this.recepting = {opening, receipt: reply.receipt}
+        part("recepting").hidden = false
+      }
       const h = reply.harbor
       if (h) {
         this.own = h
@@ -470,6 +482,76 @@ export class DirectedHarbor {
         if (reply.withdrawn || reply.response) part("invitation").value = ""
       }
     })
+  }
+
+  presentRecepting() {
+    const panel = this.part("recepting")
+    const reading = this.part("recepting-reading")
+    const appliance = this.host.appliance
+    if (this.receptingDrawing) {
+      this.receptingDrawing.removeFromParent()
+      this.discard(this.receptingDrawing)
+      this.receptingDrawing = null
+      appliance.invalidate()
+    }
+    reading.textContent = ""
+    if (!this.recepting || !panel.open) return
+
+    const {opening, receipt} = this.recepting
+    const chart = this.part("recepting-chart").value
+    const face = opening.charts[chart]
+    if (!face) return
+    const format = point => "[" + coordinate(point) + "]"
+    const medium = opening.medium.bearing
+    const condition = opening.lanterning
+    const offered = receipt?.reseating?.issuing?.condition
+    const optics = receipt?.optical_approach?.finite_following
+    reading.textContent = [
+      receipt ? "Explicit Hailing received at own TWO" : "Prepared aperture · awaiting your election",
+      `${opening.source} · ${opening.reference}`,
+      `File ${opening.file.id} · saved revision ${opening.saved_revision} · TERM ${opening.term} · TURN ${opening.turn}`,
+      `${opening.route.join(" → ")} · ${chart} · ${opening.dimensions.map(n => n.toFixed(6)).join(" × ")} u`,
+      `HERE ${format(face.here)} → TWO ${format(face.origin)}`,
+      ...face.corners.map((point, index) => `Corner ${index + 1} ${format(point)}`),
+      `Basis U ${format(face.basis[0])} · V ${format(face.basis[1])} · normal ${format(face.basis[2])}`,
+      `Inverse residual ${opening.inverse_residual.toExponential(3)}`,
+      `B · ${opening.fifth?.source ?? "Table boundary held"} · ${opening.glass.source}`,
+      ...(opening.fifth ? [`Table depth ${opening.fifth.depth.toFixed(6)} u · entry and exit rim retained`] : []),
+      ...opening.glass.samples.map(sample =>
+        `Glass ${sample.address} · finite ${sample.finite_computation} · material passage ${sample.material_passage}`),
+      `Own MEDIUM B · TWO ${format(medium.from)} → sacral ${format(medium.toward)} · ${medium.extent.toFixed(6)} u`,
+      ...[opening.medium.wall, opening.medium.receiving_face].flatMap((faceRead, index) =>
+        faceRead ? [`MEDIUM ${index === 0 ? "Wall" : "TWO"} · toward ${faceRead.xt_toward_yt.disposition} · return ${faceRead.reverse_regarding.disposition}`] : []),
+      condition ? `Own Lanterning · ${condition.count} · ${condition.status} · antecedent ${condition.antecedent}`
+        : "Own Lanterning · exact TERM condition held",
+      offered && Object.keys(offered).length ? `Offered Lanterning · ${offered.count ?? "held"} · ${offered.status ?? "held"}`
+        : "Offered Lanterning · condition held in its own source",
+      ...Object.entries(optics?.cuts ?? {}).map(([name, cut]) =>
+        `${name} · ${cut.standing}${cut.hit ? " · parameter " + cut.hit.parameter.toFixed(6) : ""}`),
+      ...(optics ? [optics.common_forward_point
+        ? `Common forward point ${format(optics.common_forward_point)}`
+        : "Common forward point held"] : []),
+      ...(receipt?.issuing_tail_in_b ? [`Offered Tail in B ${format(receipt.issuing_tail_in_b)} · Fin and sweep held`] : []),
+      "Peer MEDIUM bearing and C/U purchase await an authorized source. Mounted fit and Sounding held."
+    ].join("\n")
+
+    if (appliance.aperture.dataset.renderer === "three") {
+      const group = this.receptingDrawing = this.stroke(face.corners, 0x76d7cd, {closed: true})
+      group.add(this.stroke([face.here, face.origin], 0xffdc82))
+      const normalTip = face.origin.map((n, i) => n + face.basis[2][i] * opening.dimensions[0] / 2)
+      group.add(this.stroke([face.origin, normalTip], 0xf8f5d3))
+      if (chart === "B") {
+        group.add(this.stroke([medium.from, medium.toward], 0x90b7ff))
+        group.add(this.stroke(opening.glass.front, 0xffdc82, {closed: true}))
+        group.add(this.stroke(opening.glass.back, 0xeaaf75, {closed: true}))
+        for (const boundary of [opening.fifth?.entry, opening.fifth?.exit]) {
+          if (!boundary) continue
+          for (const cut of boundary.rim_cut) group.add(this.stroke(cut.ends, 0xeaaf75))
+        }
+      }
+      appliance.scene.add(group)
+      appliance.invalidate()
+    }
   }
 
   hideMarble() {

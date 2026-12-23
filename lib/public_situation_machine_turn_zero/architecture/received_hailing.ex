@@ -413,6 +413,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       term: b.term,
       frame: b.frame,
       elected_facing: get_in(r, [:reseating, :receiving, :facing, :reference]),
+      recepting_square: r[:recepting_square],
       prepared_receiver: r[:prepared_receiver],
       projected_hailing: projected_hailing(r),
       screen_reference: screen_reference(r),
@@ -512,6 +513,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
           mounted_width: nil
         },
         registration: r.id,
+        recepting_square: r[:recepting_square],
         projected_hailing: projected_hailing(r),
         prepared_screen: prepared_readback(r, b),
         particular: r.particular,
