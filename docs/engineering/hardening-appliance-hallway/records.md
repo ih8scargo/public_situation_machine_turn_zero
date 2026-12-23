@@ -2079,3 +2079,7 @@ B-first native and desktop replay on Gobbs’s exact CR-187 successor returned a
 ## Bill Green XXV FROM HERE · CR-189 · B-first continuity and RE-SOUNDING boundary
 
 The exact entering build returns two authenticated native Roads across ten Motor addresses with five geometric intervals each, complete saved rows exact. The E14 spatial attachment, mounted Copper join, native Key-to-mark relation, same-course Station 27 and FIVE-to-EIGHT re-cupping remain open. Prepared SIX and the existing neutral Bar comparison carry. [XXV worked Return](bill-xxii-janusite-atlas/cr189-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr189-xxv/receiving.md)
+
+## XXVI · CR-190 · axle, E/U and signed two-side Wobble
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr190-xxvi.md) · [Worked Return FOR Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr190-axle-e-u.md) · [Signed evidence](../../architecture/inspectioning/one-working-machine/round-one/cr190-axle-e-u.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr190-axle-e-u/return.json). Exact 897b04f6 independently returned two owners’ thirteen axle-relative operands per chart, the actual/preview Marks and reversible one- or two-sided Bar folds. Native and connected NAV-STEP remained quiet with both owners’ exact saved rows. The existing 0 station is qualified computationally. Interim 0/I placement, actual E14 two-segment PINNING and U correspondence, seated Ribbon/Copper closure, Station 27 and paired consequential acquisition remain open.
