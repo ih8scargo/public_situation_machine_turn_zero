@@ -1,5 +1,7 @@
 # Instant Correspondencing Mobs — compact Coming-Aboard and Standing-Down Archway
 
+[Standing-Up Signs and setup for a fresh chat](standing-up.md)
+
 Conversational complementary Archway · December 16, 2026. Constitutioning Human furnished the Instant → Medium MOBS handoff for this repository inscriptioning. [ONE governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md) remains the repository authority; this Archway is the conversational entrance, not a second policy authority or Engineering gate.
 
 ## ONE — Standing-Up Signs
