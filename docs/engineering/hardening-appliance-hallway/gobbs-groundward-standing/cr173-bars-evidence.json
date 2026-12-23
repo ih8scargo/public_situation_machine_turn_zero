@@ -1,0 +1,900 @@
+{
+  "candidate": "6508c4d3191e3f9fb8485ee9f16c20ca93fc9b32",
+  "A29": {
+    "source": "12d3678249dbca46c084e4e367c5eaba2fde0c53",
+    "segments": 48,
+    "hits": [
+      {
+        "id": "ROOMING/01",
+        "ring": "W",
+        "key": "toward_door",
+        "t": 0.7790838421406322,
+        "uv": [
+          0.1604851392786128,
+          0.6235144713375887
+        ]
+      },
+      {
+        "id": "ROOMING/07",
+        "ring": "T",
+        "key": "eye_to_bug",
+        "t": 0.3582183976700366,
+        "uv": [
+          0.9304125835515742,
+          0.891353599454515
+        ]
+      }
+    ],
+    "face": [
+      [
+        5.903845430046717,
+        -0.3700000000000001,
+        1.0025781600197652
+      ],
+      [
+        5.092877202224299,
+        -0.3700000000000001,
+        -2.914350551798024
+      ],
+      [
+        5.092877202224299,
+        3.63,
+        -2.914350551798024
+      ],
+      [
+        5.903845430046717,
+        3.63,
+        1.0025781600197652
+      ]
+    ]
+  },
+  "checks": 10,
+  "native": [
+    "Two saved rows unchanged after forced rollback",
+    "Zero grant refused",
+    "One persisted /02 issue after rollback, then duplicate refused"
+  ],
+  "lanterns": [
+    {
+      "id": "ROOMING/01/BAR/BUG",
+      "a": "A · ROOMING/01/BAR/BUG · T trial\nFoot 6.000000, 3.000000, 1.000000\nT head 6.000000, 6.000000, 1.000000\nW head 3.000000, 6.000000, 2.000000\nTOWARD 6.000000, 6.000000, 1.000000\nSurvey minus slice 0.000000°\nUpper / lower / Monitor / prospect\nEYE FROM 3.000000, 1.630000, -3.000000\nNative direction 0.000000, 0.000000, 1.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.451770, 0.658078, 0.602360\nReturn -0.451770, -0.658078, -0.602360\nSegment HIT / MISS / MISS / MISS\nLIGHT FROM 3.000000, 3.630000, -1.000000\nNative direction -0.321037, -0.269106, 0.908029\nNative MISS / MISS / MISS / MISS\nToward Bug 0.695293, 0.549281, 0.463528\nReturn -0.695293, -0.549281, -0.463528\nSegment MISS / MISS / MISS / MISS\nA inverse 6.000000, 6.000000, 1.000000\nFixed TABLE Camera 6.000000, 6.000000, -2.000000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified.",
+      "b": "B · ROOMING/01/BAR/BUG · T trial\nFoot 9.000000, 6.020000, -2.600000\nT head 9.000000, 6.020000, -5.600000\nW head 6.000000, 7.020000, -5.600000\nTOWARD 9.000000, 6.020000, -5.600000\nSurvey minus slice 0.000000°\nUpper / lower / Monitor / prospect\nEYE FROM 6.000000, 2.020000, -1.230000\nNative direction 0.000000, 1.000000, 0.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.451770, 0.602360, -0.658078\nReturn -0.451770, -0.602360, 0.658078\nSegment HIT / MISS / MISS / MISS\nLIGHT FROM 6.000000, 4.020000, -3.230000\nNative direction -0.321037, 0.908029, 0.269106\nNative MISS / MISS / MISS / MISS\nToward Bug 0.695293, 0.463528, -0.549281\nReturn -0.695293, -0.463528, 0.549281\nSegment MISS / MISS / MISS / MISS\nA inverse 6.000000, 6.000000, 1.000000\nFixed TABLE Camera 9.000000, 3.020000, -5.600000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified."
+    },
+    {
+      "id": "ROOMING/02/BAR/BUG",
+      "a": "A · ROOMING/02/BAR/BUG · T trial\nFoot 3.878680, 3.000000, 0.121320\nT head 3.878680, 6.000000, 0.121320\nW head 0.878680, 6.000000, 1.121320\nTOWARD 3.878680, 6.000000, 0.121320\nSurvey minus slice -12.724356°\nUpper / lower / Monitor / prospect\nEYE FROM 3.000000, 1.630000, -3.000000\nNative direction 0.000000, 0.000000, 1.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.161473, 0.803064, 0.573598\nReturn -0.161473, -0.803064, -0.573598\nSegment HIT / MISS / MISS / MISS\nLIGHT FROM 3.000000, 3.630000, -1.000000\nNative direction -0.321037, -0.269106, 0.908029\nNative MISS / MISS / MISS / MISS\nToward Bug 0.317763, 0.857081, 0.405511\nReturn -0.317763, -0.857081, -0.405511\nSegment MISS / MISS / MISS / MISS\nA inverse 3.878680, 6.000000, 0.121320\nFixed TABLE Camera 6.000000, 6.000000, -2.000000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified.",
+      "b": "B · ROOMING/02/BAR/BUG · T trial\nFoot 6.878680, 5.141320, -2.600000\nT head 6.878680, 5.141320, -5.600000\nW head 3.878680, 6.141320, -5.600000\nTOWARD 6.878680, 5.141320, -5.600000\nSurvey minus slice -12.724356°\nUpper / lower / Monitor / prospect\nEYE FROM 6.000000, 2.020000, -1.230000\nNative direction 0.000000, 1.000000, 0.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.161473, 0.573598, -0.803064\nReturn -0.161473, -0.573598, 0.803064\nSegment HIT / MISS / MISS / MISS\nLIGHT FROM 6.000000, 4.020000, -3.230000\nNative direction -0.321037, 0.908029, 0.269106\nNative MISS / MISS / MISS / MISS\nToward Bug 0.317763, 0.405511, -0.857081\nReturn -0.317763, -0.405511, 0.857081\nSegment MISS / MISS / MISS / MISS\nA inverse 3.878680, 6.000000, 0.121320\nFixed TABLE Camera 9.000000, 3.020000, -5.600000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified."
+    },
+    {
+      "id": "ROOMING/03/BAR/BUG",
+      "a": "A · ROOMING/03/BAR/BUG · T trial\nFoot 3.000000, 3.000000, -2.000000\nT head 3.000000, 6.000000, -2.000000\nW head 0.000000, 6.000000, -1.000000\nTOWARD 3.000000, 6.000000, -2.000000\nSurvey minus slice -10.234803°\nUpper / lower / Monitor / prospect\nEYE FROM 3.000000, 1.630000, -3.000000\nNative direction 0.000000, 0.000000, 1.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.000000, 0.974803, 0.223067\nReturn 0.000000, -0.974803, -0.223067\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 3.000000, 3.630000, -1.000000\nNative direction -0.321037, -0.269106, 0.908029\nNative MISS / MISS / MISS / MISS\nToward Bug 0.000000, 0.921342, -0.388752\nReturn 0.000000, -0.921342, 0.388752\nSegment MISS / MISS / MISS / MISS\nA inverse 3.000000, 6.000000, -2.000000\nFixed TABLE Camera 6.000000, 6.000000, -2.000000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified.",
+      "b": "B · ROOMING/03/BAR/BUG · T trial\nFoot 6.000000, 3.020000, -2.600000\nT head 6.000000, 3.020000, -5.600000\nW head 3.000000, 4.020000, -5.600000\nTOWARD 6.000000, 3.020000, -5.600000\nSurvey minus slice -10.234803°\nUpper / lower / Monitor / prospect\nEYE FROM 6.000000, 2.020000, -1.230000\nNative direction 0.000000, 1.000000, 0.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.000000, 0.223067, -0.974803\nReturn 0.000000, -0.223067, 0.974803\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 6.000000, 4.020000, -3.230000\nNative direction -0.321037, 0.908029, 0.269106\nNative MISS / MISS / MISS / MISS\nToward Bug 0.000000, -0.388752, -0.921342\nReturn 0.000000, 0.388752, 0.921342\nSegment MISS / MISS / MISS / MISS\nA inverse 3.000000, 6.000000, -2.000000\nFixed TABLE Camera 9.000000, 3.020000, -5.600000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified."
+    },
+    {
+      "id": "ROOMING/04/BAR/BUG",
+      "a": "A · ROOMING/04/BAR/BUG · T trial\nFoot 3.878680, 3.000000, -4.121320\nT head 3.878680, 6.000000, -4.121320\nW head 0.878680, 6.000000, -3.121320\nTOWARD 3.878680, 6.000000, -4.121320\nSurvey minus slice -5.599339°\nUpper / lower / Monitor / prospect\nEYE FROM 3.000000, 1.630000, -3.000000\nNative direction 0.000000, 0.000000, 1.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.191169, 0.950757, -0.243959\nReturn -0.191169, -0.950757, 0.243959\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 3.000000, 3.630000, -1.000000\nNative direction -0.321037, -0.269106, 0.908029\nNative MISS / MISS / MISS / MISS\nToward Bug 0.218772, 0.590078, -0.777140\nReturn -0.218772, -0.590078, 0.777140\nSegment MISS / MISS / MISS / MISS\nA inverse 3.878680, 6.000000, -4.121320\nFixed TABLE Camera 6.000000, 6.000000, -2.000000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified.",
+      "b": "B · ROOMING/04/BAR/BUG · T trial\nFoot 6.878680, 0.898680, -2.600000\nT head 6.878680, 0.898680, -5.600000\nW head 3.878680, 1.898680, -5.600000\nTOWARD 6.878680, 0.898680, -5.600000\nSurvey minus slice -5.599339°\nUpper / lower / Monitor / prospect\nEYE FROM 6.000000, 2.020000, -1.230000\nNative direction 0.000000, 1.000000, 0.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.191169, -0.243959, -0.950757\nReturn -0.191169, 0.243959, 0.950757\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 6.000000, 4.020000, -3.230000\nNative direction -0.321037, 0.908029, 0.269106\nNative MISS / MISS / MISS / MISS\nToward Bug 0.218772, -0.777140, -0.590078\nReturn -0.218772, 0.777140, 0.590078\nSegment MISS / MISS / MISS / MISS\nA inverse 3.878680, 6.000000, -4.121320\nFixed TABLE Camera 9.000000, 3.020000, -5.600000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified."
+    },
+    {
+      "id": "ROOMING/05/BAR/BUG",
+      "a": "A · ROOMING/05/BAR/BUG · T trial\nFoot 6.000000, 3.000000, -5.000000\nT head 6.000000, 6.000000, -5.000000\nW head 3.000000, 6.000000, -4.000000\nTOWARD 6.000000, 6.000000, -5.000000\nSurvey minus slice 15.172915°\nUpper / lower / Monitor / prospect\nEYE FROM 3.000000, 1.630000, -3.000000\nNative direction 0.000000, 0.000000, 1.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.529529, 0.771347, -0.353019\nReturn -0.529529, -0.771347, 0.353019\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 3.000000, 3.630000, -1.000000\nNative direction -0.321037, -0.269106, 0.908029\nNative MISS / MISS / MISS / MISS\nToward Bug 0.542176, 0.428319, -0.722902\nReturn -0.542176, -0.428319, 0.722902\nSegment MISS / MISS / MISS / MISS\nA inverse 6.000000, 6.000000, -5.000000\nFixed TABLE Camera 6.000000, 6.000000, -2.000000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified.",
+      "b": "B · ROOMING/05/BAR/BUG · T trial\nFoot 9.000000, 0.020000, -2.600000\nT head 9.000000, 0.020000, -5.600000\nW head 6.000000, 1.020000, -5.600000\nTOWARD 9.000000, 0.020000, -5.600000\nSurvey minus slice 15.172915°\nUpper / lower / Monitor / prospect\nEYE FROM 6.000000, 2.020000, -1.230000\nNative direction 0.000000, 1.000000, 0.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.529529, -0.353019, -0.771347\nReturn -0.529529, 0.353019, 0.771347\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 6.000000, 4.020000, -3.230000\nNative direction -0.321037, 0.908029, 0.269106\nNative MISS / MISS / MISS / MISS\nToward Bug 0.542176, -0.722902, -0.428319\nReturn -0.542176, 0.722902, 0.428319\nSegment MISS / MISS / MISS / MISS\nA inverse 6.000000, 6.000000, -5.000000\nFixed TABLE Camera 9.000000, 3.020000, -5.600000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified."
+    },
+    {
+      "id": "ROOMING/06/BAR/BUG",
+      "a": "A · ROOMING/06/BAR/BUG · T trial\nFoot 8.121320, 3.000000, -4.121320\nT head 8.121320, 6.000000, -4.121320\nW head 5.121320, 6.000000, -3.121320\nTOWARD 8.121320, 6.000000, -4.121320\nSurvey minus slice 28.909184°\nUpper / lower / Monitor / prospect\nEYE FROM 3.000000, 1.630000, -3.000000\nNative direction 0.000000, 0.000000, 1.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.750364, 0.640282, -0.164293\nReturn -0.750364, -0.640282, 0.164293\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 3.000000, 3.630000, -1.000000\nNative direction -0.321037, -0.269106, 0.908029\nNative MISS / MISS / MISS / MISS\nToward Bug 0.794147, 0.367508, -0.484013\nReturn -0.794147, -0.367508, 0.484013\nSegment MISS / MISS / MISS / MISS\nA inverse 8.121320, 6.000000, -4.121320\nFixed TABLE Camera 6.000000, 6.000000, -2.000000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified.",
+      "b": "B · ROOMING/06/BAR/BUG · T trial\nFoot 11.121320, 0.898680, -2.600000\nT head 11.121320, 0.898680, -5.600000\nW head 8.121320, 1.898680, -5.600000\nTOWARD 11.121320, 0.898680, -5.600000\nSurvey minus slice 28.909184°\nUpper / lower / Monitor / prospect\nEYE FROM 6.000000, 2.020000, -1.230000\nNative direction 0.000000, 1.000000, 0.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.750364, -0.164293, -0.640282\nReturn -0.750364, 0.164293, 0.640282\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 6.000000, 4.020000, -3.230000\nNative direction -0.321037, 0.908029, 0.269106\nNative MISS / MISS / MISS / MISS\nToward Bug 0.794147, -0.484013, -0.367508\nReturn -0.794147, 0.484013, 0.367508\nSegment MISS / MISS / MISS / MISS\nA inverse 8.121320, 6.000000, -4.121320\nFixed TABLE Camera 9.000000, 3.020000, -5.600000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified."
+    },
+    {
+      "id": "ROOMING/07/BAR/BUG",
+      "a": "A · ROOMING/07/BAR/BUG · T trial\nFoot 9.000000, 3.000000, -2.000000\nT head 9.000000, 6.000000, -2.000000\nW head 6.000000, 6.000000, -1.000000\nTOWARD 9.000000, 6.000000, -2.000000\nSurvey minus slice 18.239401°\nUpper / lower / Monitor / prospect\nEYE FROM 3.000000, 1.630000, -3.000000\nNative direction 0.000000, 0.000000, 1.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.801091, 0.583461, 0.133515\nReturn -0.801091, -0.583461, -0.133515\nSegment MISS / MISS / MISS / HIT\nLIGHT FROM 3.000000, 3.630000, -1.000000\nNative direction -0.321037, -0.269106, 0.908029\nNative MISS / MISS / MISS / MISS\nToward Bug 0.919095, 0.363042, -0.153182\nReturn -0.919095, -0.363042, 0.153182\nSegment MISS / MISS / MISS / MISS\nA inverse 9.000000, 6.000000, -2.000000\nFixed TABLE Camera 6.000000, 6.000000, -2.000000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified.",
+      "b": "B · ROOMING/07/BAR/BUG · T trial\nFoot 12.000000, 3.020000, -2.600000\nT head 12.000000, 3.020000, -5.600000\nW head 9.000000, 4.020000, -5.600000\nTOWARD 12.000000, 3.020000, -5.600000\nSurvey minus slice 18.239401°\nUpper / lower / Monitor / prospect\nEYE FROM 6.000000, 2.020000, -1.230000\nNative direction 0.000000, 1.000000, 0.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.801091, 0.133515, -0.583461\nReturn -0.801091, -0.133515, 0.583461\nSegment MISS / MISS / MISS / HIT\nLIGHT FROM 6.000000, 4.020000, -3.230000\nNative direction -0.321037, 0.908029, 0.269106\nNative MISS / MISS / MISS / MISS\nToward Bug 0.919095, -0.153182, -0.363042\nReturn -0.919095, 0.153182, 0.363042\nSegment MISS / MISS / MISS / MISS\nA inverse 9.000000, 6.000000, -2.000000\nFixed TABLE Camera 9.000000, 3.020000, -5.600000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified."
+    },
+    {
+      "id": "ROOMING/08/BAR/BUG",
+      "a": "A · ROOMING/08/BAR/BUG · T trial\nFoot 8.121320, 3.000000, 0.121320\nT head 8.121320, 6.000000, 0.121320\nW head 5.121320, 6.000000, 1.121320\nTOWARD 8.121320, 6.000000, 0.121320\nSurvey minus slice 10.905022°\nUpper / lower / Monitor / prospect\nEYE FROM 3.000000, 1.630000, -3.000000\nNative direction 0.000000, 0.000000, 1.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.690136, 0.588890, 0.420621\nReturn -0.690136, -0.588890, -0.420621\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 3.000000, 3.630000, -1.000000\nNative direction -0.321037, -0.269106, 0.908029\nNative MISS / MISS / MISS / MISS\nToward Bug 0.890130, 0.411927, 0.194895\nReturn -0.890130, -0.411927, -0.194895\nSegment MISS / MISS / MISS / MISS\nA inverse 8.121320, 6.000000, 0.121320\nFixed TABLE Camera 6.000000, 6.000000, -2.000000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified.",
+      "b": "B · ROOMING/08/BAR/BUG · T trial\nFoot 11.121320, 5.141320, -2.600000\nT head 11.121320, 5.141320, -5.600000\nW head 8.121320, 6.141320, -5.600000\nTOWARD 11.121320, 5.141320, -5.600000\nSurvey minus slice 10.905022°\nUpper / lower / Monitor / prospect\nEYE FROM 6.000000, 2.020000, -1.230000\nNative direction 0.000000, 1.000000, 0.000000\nNative HIT / MISS / HIT / MISS\nToward Bug 0.690136, 0.420621, -0.588890\nReturn -0.690136, -0.420621, 0.588890\nSegment MISS / MISS / MISS / MISS\nLIGHT FROM 6.000000, 4.020000, -3.230000\nNative direction -0.321037, 0.908029, 0.269106\nNative MISS / MISS / MISS / MISS\nToward Bug 0.890130, 0.194895, -0.411927\nReturn -0.890130, -0.194895, 0.411927\nSegment MISS / MISS / MISS / MISS\nA inverse 8.121320, 6.000000, 0.121320\nFixed TABLE Camera 9.000000, 3.020000, -5.600000\nEmbodiedRegarding · 0° · monitorPlane. The reverse vector reads the same segment. Physical light and mount unverified."
+    }
+  ],
+  "isolated": {
+    "build": "6508c4d3191e3f9fb8485ee9f16c20ca93fc9b32",
+    "released": true,
+    "rows": [
+      {
+        "mode": "pointer",
+        "lanterns": 8,
+        "extent": {
+          "carried": 0,
+          "issued": 1,
+          "office": "new-aperture",
+          "opening": 1,
+          "physicalPayout": null,
+          "prepared": null,
+          "remaining": 0,
+          "turn": 1,
+          "unit": "EX-TENT"
+        },
+        "turn": 1,
+        "sequence": [
+          8,
+          9
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "probes": 4,
+        "duplicateRefused": true,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      },
+      {
+        "mode": "touch",
+        "lanterns": 8,
+        "extent": {
+          "carried": 0,
+          "issued": 1,
+          "office": "new-aperture",
+          "opening": 1,
+          "physicalPayout": null,
+          "prepared": null,
+          "remaining": 0,
+          "turn": 1,
+          "unit": "EX-TENT"
+        },
+        "turn": 1,
+        "sequence": [
+          8,
+          9
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "probes": 4,
+        "duplicateRefused": true,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      },
+      {
+        "mode": "keyboard",
+        "lanterns": 8,
+        "extent": {
+          "carried": 0,
+          "issued": 1,
+          "office": "new-aperture",
+          "opening": 1,
+          "physicalPayout": null,
+          "prepared": null,
+          "remaining": 0,
+          "turn": 1,
+          "unit": "EX-TENT"
+        },
+        "turn": 1,
+        "sequence": [
+          9,
+          10
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "probes": 4,
+        "duplicateRefused": true,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "material-unlock",
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      }
+    ],
+    "siblingUnchanged": true
+  },
+  "held": {
+    "build": "6508c4d3191e3f9fb8485ee9f16c20ca93fc9b32",
+    "released": false,
+    "rows": [
+      {
+        "mode": "pointer",
+        "lanterns": 8,
+        "turn": 0,
+        "sequence": [
+          8,
+          8
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": null,
+        "probes": 4,
+        "duplicateRefused": false,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      },
+      {
+        "mode": "touch",
+        "lanterns": 8,
+        "turn": 0,
+        "sequence": [
+          8,
+          8
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": null,
+        "probes": 4,
+        "duplicateRefused": false,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      },
+      {
+        "mode": "keyboard",
+        "lanterns": 8,
+        "turn": 0,
+        "sequence": [
+          9,
+          9
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": null,
+        "probes": 4,
+        "duplicateRefused": false,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "material-unlock",
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      }
+    ],
+    "siblingUnchanged": true
+  },
+  "empty": {
+    "build": "6508c4d3191e3f9fb8485ee9f16c20ca93fc9b32",
+    "released": false,
+    "rows": [
+      {
+        "mode": "pointer",
+        "lanterns": 8,
+        "turn": 0,
+        "sequence": [
+          8,
+          8
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": null,
+        "probes": 4,
+        "duplicateRefused": false,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      },
+      {
+        "mode": "touch",
+        "lanterns": 8,
+        "turn": 0,
+        "sequence": [
+          8,
+          8
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": null,
+        "probes": 4,
+        "duplicateRefused": false,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      },
+      {
+        "mode": "keyboard",
+        "lanterns": 8,
+        "turn": 0,
+        "sequence": [
+          9,
+          9
+        ],
+        "expected": {
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ]
+        },
+        "acquired": null,
+        "probes": 4,
+        "duplicateRefused": false,
+        "reload": true,
+        "actions": [
+          "material-lock",
+          "material-unlock",
+          "material-lock",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep",
+          "restep-sweep"
+        ]
+      }
+    ],
+    "siblingUnchanged": true
+  }
+}
