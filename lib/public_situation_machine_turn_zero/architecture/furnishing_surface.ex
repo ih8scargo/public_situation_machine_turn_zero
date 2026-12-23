@@ -1184,6 +1184,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     )
   end
 
+  @doc "The signed FIVE Purchasing Surfacing shared by local Regarding and addressed Hailing."
+  def fifth_projection(chart) when chart in ~w(A B) do
+    five = fifth_projection()
+    point = &CardRelationings.point(&1, chart)
+    vector = &ClaspedSections.vector(&1, chart)
+
+    %{
+      source: "FurnishingSurface.fifth_projection/0",
+      zero: point.(five.zero),
+      table: point.(five.table.center),
+      outward: vector.(five.outward),
+      axis: vector.(five.axis),
+      angle: five.angle,
+      offset: vector.(five.offset),
+      point: point.(five.point)
+    }
+  end
+
   defp fifth_projection(zero, axis) do
     table = ClaspedSections.table("A")
     outward = unit(sub(table.center, zero))

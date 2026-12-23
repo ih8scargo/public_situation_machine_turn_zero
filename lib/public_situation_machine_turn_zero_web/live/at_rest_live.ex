@@ -134,6 +134,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         two_zero_localities: succession && launch[:two_zero_localities] == true,
         ninth_preview: ninth_preview,
         encompassing_cards: if(launch[:encompassing_cards], do: EncompassingCards.index()),
+        bar_face: {9, "A"},
+        originating_bar: nil,
+        bar_regarding: nil,
         encompassing_reference:
           if(launch[:encompassing_cards],
             do: if(stock, do: stock.card_reference, else: EncompassingCards.reference(sources))
@@ -794,10 +797,23 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           reading
         end
 
+      socket = select_bar_face(socket, {reading.ordinal, reading.chart})
       {:reply, %{reading: reading}, socket}
     else
       false -> {:reply, %{refusal: :unappointed_profile}, socket}
       {:error, reason} -> {:reply, %{refusal: reason}, socket}
+    end
+  end
+
+  def handle_event("at-rest-conjoint-bar", params, socket) do
+    socket = refresh_context(socket)
+    %{originating_bar: origin, context: context} = socket.assigns
+
+    if is_map(origin) and params["face"] == origin.face and params["origin"] == origin.owner_scope and
+         params["generation"] == to_string(context.generation) do
+      {:noreply, assign(socket, :bar_regarding, CardMotor.regard_bar(origin))}
+    else
+      {:noreply, assign(socket, :bar_regarding, :stale)}
     end
   end
 
@@ -3368,32 +3384,60 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     sweep_echo = sweep_echo || socket.assigns.applied_sweep_echo
 
-    assign(socket,
-      applied_sweep_echo:
-        if(sweep_echo && Grounding.applied_sweep?(standing, sweep_echo), do: sweep_echo),
-      context: context,
-      restep_read: {restep_key, restep},
-      stage_context: if(socket.assigns.stage_registration, do: stage_context),
-      encompassing_context:
-        if socket.assigns.encompassing_cards do
-          # Draft edits need not advance either sequence or TURN. The local
-          # generation also separates a cleared and re-opened draft.
-          order = get_in(cards, ["furnishing_surface", "authoredMarks", "termOrder", "digest"])
+    socket =
+      assign(socket,
+        applied_sweep_echo:
+          if(sweep_echo && Grounding.applied_sweep?(standing, sweep_echo), do: sweep_echo),
+        context: context,
+        restep_read: {restep_key, restep},
+        stage_context: if(socket.assigns.stage_registration, do: stage_context),
+        encompassing_context:
+          if socket.assigns.encompassing_cards do
+            # Draft edits need not advance either sequence or TURN. The local
+            # generation also separates a cleared and re-opened draft.
+            order = get_in(cards, ["furnishing_surface", "authoredMarks", "termOrder", "digest"])
 
-          stage_context
-          |> Map.merge(Map.take(context, [:scope, :receiver_revision, :generation]))
-          |> Map.put(:draft_order, order)
-        end,
-      standing: readback,
-      identity: identity,
-      holding_folder: standing["folder"],
-      cards: cards,
-      on_on: on_on,
-      conjoint_regard: if(previous == context, do: socket.assigns.conjoint_regard),
-      groundward_reading: groundward_reading,
-      draft_source: draft_source,
-      holding: get_in(standing, ["folder", "id"])
-    )
+            stage_context
+            |> Map.merge(Map.take(context, [:scope, :receiver_revision, :generation]))
+            |> Map.put(:draft_order, order)
+          end,
+        standing: readback,
+        identity: identity,
+        holding_folder: standing["folder"],
+        cards: cards,
+        on_on: on_on,
+        conjoint_regard: if(previous == context, do: socket.assigns.conjoint_regard),
+        groundward_reading: groundward_reading,
+        draft_source: draft_source,
+        holding: get_in(standing, ["folder", "id"])
+      )
+
+    if previous == context, do: socket, else: refresh_originating_bar(socket)
+  end
+
+  defp select_bar_face(%{assigns: %{bar_face: face}} = socket, face), do: socket
+
+  defp select_bar_face(socket, face),
+    do: socket |> assign(:bar_face, face) |> refresh_originating_bar()
+
+  defp refresh_originating_bar(socket) do
+    %{bar_face: {ordinal, chart}, encompassing_context: context, identity: identity} =
+      socket.assigns
+
+    origin =
+      if context && identity != :return_required do
+        %{cards: cards, context: %{restep: restep}} = socket.assigns
+        receiver = AtRestRegarding.receiver(restep.acquired || restep.prepared, chart)
+
+        cards
+        |> CardMotor.originating_bar(chart, receiver)
+        |> Map.merge(%{
+          face: CardMotor.face(ordinal, chart)["id"],
+          owner_scope: context.owner_scope
+        })
+      end
+
+    assign(socket, originating_bar: origin, bar_regarding: nil)
   end
 
   defp perch_groundward(owner, %{"folder" => %{} = folder} = standing, turn) do

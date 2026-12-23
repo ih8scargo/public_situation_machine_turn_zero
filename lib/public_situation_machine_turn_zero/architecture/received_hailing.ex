@@ -442,15 +442,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   def read(_, _), do: nil
 
   defp projected_hailing(%{issuing: a, receiving: b} = registration) do
-    five = FurnishingSurface.fifth_projection().point
-
     charts =
       Map.new(~w(A B), fn chart ->
         sign = &CardRelationings.point(&1, chart)
 
         {chart,
          %{
-           from_five: sign.(five),
+           from_five: FurnishingSurface.fifth_projection(chart).point,
            own_two: sign.(b.plane["center"]),
            receiving_screen: Enum.map(b.plane["corners"], sign)
          }}

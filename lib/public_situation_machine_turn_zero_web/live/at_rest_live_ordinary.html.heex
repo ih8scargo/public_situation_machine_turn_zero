@@ -2251,6 +2251,39 @@
         geometry={@scene.geometry_revision}
         mode="thing"
       />
+      <section
+        :if={@originating_bar}
+        id="at-rest-originating-bar"
+        aria-labelledby="at-rest-originating-bar-title"
+        data-instrument={Jason.encode!(@originating_bar)}
+      >
+        <h3 id="at-rest-originating-bar-title">Bar FOR Regarding</h3>
+        <button
+          id="at-rest-regard-bar"
+          type="button"
+          phx-click="at-rest-conjoint-bar"
+          phx-value-face={@originating_bar.face}
+          phx-value-origin={@originating_bar.owner_scope}
+          phx-value-generation={@context.generation}
+        >
+          Regard through FIVE · chart {@originating_bar.chart}
+        </button>
+        <output
+          id="at-rest-bar-regarding"
+          aria-live="polite"
+          data-reading={if is_map(@bar_regarding), do: Jason.encode!(@bar_regarding)}
+        >
+          <%= case @bar_regarding do %>
+            <% %{extent: extent, toward: point} -> %>
+              FIVE Purchasing Surfacing
+              ({Enum.map_join(point, ", ", &Float.round(&1 * 1.0, 4))}) ·
+              {Float.round(extent, 4)} EX-TENTS from Bar center.
+            <% :stale -> %>
+              Regard again from the current Standing.
+            <% nil -> %>
+          <% end %>
+        </output>
+      </section>
       <output id="at-rest-draft-regarding" hidden aria-live="polite"></output>
       <p>
         Ordinary save requires the signed Holding and confirmed Pocketing.

@@ -9,8 +9,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     Bearingings,
     CardRelationings,
     ClaspedPassage,
+    ClaspedSections,
     ConjointDiorama,
     ConstitutionalAlignment,
+    EmbodiedRegarding,
     FirstXtLineage,
     FurnishingSurface,
     HeadTailRegistration,
@@ -164,6 +166,73 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def side(_), do: "A"
   def face(n, "A"), do: Map.fetch!(@cards, {n, "here"})
   def face(n, "B"), do: Map.fetch!(@cards, {n, "across"})
+
+  @doc "The continuing owner-local instrument, independently of the elected Motor Card."
+  def originating_bar(cards, chart, receiver) when chart in ~w(A B) do
+    sign = &CardRelationings.point(&1, chart)
+    things = @filing["things"]
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    turn = TheatreStanding.current_turn(cards)
+    pin = get_in(turn, ["succession", "pin"]) || get_in(turn, ["plane", "needle", "pin"])
+    body = EmbodiedRegarding.read(pose.human_pivot, pose.seated_plane, pin, chart)
+    five = FurnishingSurface.fifth_projection(chart)
+    bar = things["bar"]
+    cross = things["cross"]
+
+    %{
+      chart: chart,
+      sequence: cards["sequence"],
+      turn: (turn && turn["index"]) || 0,
+      source: "priv/grounding/eighteenth/configurationings.json#/things",
+      zero: %{
+        registration: things["zero"]["filing"],
+        ground: sign.(things["zero"]["point"]),
+        registered_purchase: sign.(things["sacral"]["point"]),
+        pivot: body["sacral"],
+        hip_axis: body["axis"]
+      },
+      one: %{seat: body["seat"], hips: body["hips"], hip_registration: body["hipRegistration"]},
+      two: %{
+        registered_cross: sign.(cross["point"]),
+        resolving_cross: body["cross"],
+        eye: body["eye"],
+        sacral_ray: body["sacralRay"],
+        pivot_degrees: body["degrees"],
+        acquired_pin: body["acquiredPin"],
+        own_plane:
+          if(receiver,
+            do: Map.take(receiver, [:identity, :phase, :corners]),
+            else: %{phase: "prospective bodily plane", plane: body["reReferencedPlane"]}
+          )
+      },
+      bar: %{
+        registration: bar["filing"],
+        endpoints: Enum.map(hd(bar["paths"]), sign),
+        center: sign.(bar["point"]),
+        bearing: ClaspedSections.vector(bar["bearing"], chart)
+      },
+      five: five,
+      tenth: %{
+        office: "Addressed Hailing",
+        election: "Requires current independent Harbor authority"
+      }
+    }
+  end
+
+  @doc "Particularize the registered Bar center toward the actual FIVE projection."
+  def regard_bar(%{bar: %{center: center}, five: %{point: five}, two: two}) do
+    course = sub(five, center)
+    extent = norm(course)
+
+    %{
+      from: center,
+      toward: five,
+      bearing: Enum.map(course, &(&1 / extent)),
+      extent: extent,
+      eye: two.eye,
+      resolving_cross: two.resolving_cross
+    }
+  end
 
   defp card_pointer(card) do
     [origin | rest] = hd(card["paths"])
