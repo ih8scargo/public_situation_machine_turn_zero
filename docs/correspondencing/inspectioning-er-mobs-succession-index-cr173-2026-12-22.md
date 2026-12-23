@@ -71,3 +71,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-176 · Centered seated Regarding and operative OAG inspection](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f5b2ebfc7eb89f5a0725cbb00c9225705c7daf9a/docs/correspondencing/inspectioning-er-mobs-cr176-centered-seated-regarding-return-2026-12-23.md) · Desktop click and touch tap preserve the explicit Monitor obstruction and exact served fixture bytes. Storybooking and workshop recoveries identify the missing Road-to-Gauge station binding and the remaining qualified RE-STEP boundary.
 
 [CR-176 · One seated /02 junction FOR Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8d265cf0897d8212807779563a22966ca5375d84/docs/correspondencing/inspectioning-er-mobs-cr176-one-junction-gobbs-furnishing-2026-12-23.md) · Human-directed single isolated proof from long press through the signed OAG station and RE-SEATING to one qualified RE-STEP. The native station binding remains to be furnished.
+
+## CR-177 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-177 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a52e0b859a6f2afa47baa8647fd71224c9e8e660/docs/correspondencing/inspectioning-er-mobs-receiving-cr177-2026-12-23.md) · Independent served replay and bidirectional Motor Card/Locality inspection received. /02 first refusal and one isolated successor limit carry.
