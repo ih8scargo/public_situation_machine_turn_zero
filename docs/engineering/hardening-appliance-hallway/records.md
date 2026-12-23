@@ -1927,3 +1927,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green the Twenty-Fifth FROM HERE · CR-177 · Closure TOWARD HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/cr177-xxv/receiving.md) · Reciprocal SIX by FOUR, Cups, /02 first refusal and Motor Card station verification.
+
+## XXVI · CR-177 · SIX by FOUR and forward Stationing
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr177-xxvi.md) · ONE Flag FOR Projectioning OVER ACROSS · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr177-six-by-four/entry.json).
