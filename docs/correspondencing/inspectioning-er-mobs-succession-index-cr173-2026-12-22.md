@@ -17,3 +17,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Receiving Return · Pre-referencing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b1384074c112123106deb28ad18f3e5a7bf7dbd/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-pre-referencing-2026-12-22.md) · CR-173 Round ONE, §SIX received by Human hand-delivery.
 
 [Independent Return · Pre-referencing through the held center](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3ca73a7328acd4b00c85d082bac904b4dfcd2575/docs/correspondencing/inspectioning-er-mobs-cr173-pre-referencing-independent-return-2026-12-22.md) · FOR Human adjudication. Signed survey, finite Collar counterexample, F22 six unresolved with either route and owner-local history scope. AT REST YELLOW.
+
+[Receiving Return · RE-STEP Pedal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3c03a1e3a21fee18a0e6df7a1d01acd6059773cd/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-re-step-pedal-2026-12-22.md) · §FOUR received by Human hand-delivery.
