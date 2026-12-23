@@ -976,4 +976,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Standing-Down successor handoff](earline-tail-standing-down-cr173.md) · exact verified checkpoint, independent ordinary witness, newer Gobbs candidate, current holds and outgoing writing custody.
 
 - CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Standing-Down and successor handoff](earline-head-standing-down-cr173.md) · exact independent native checkpoint, current TWO PURCHASES evidence and qualified entry, inherited holds and ONE Rod last evidenced at S.
+
+- CR-173 / CR-168 Round ONE · EARLINE FROM HERE · Head A at S · [Successor Receiving Return](earline-head-receiving-cr173.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · SIX Standings Receiving Return](earline-tail-receiving-cr173.md) · continuing CR-173 / CR-168 Round ONE.
