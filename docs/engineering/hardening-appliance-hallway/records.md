@@ -1161,3 +1161,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Gobbs · XXXVI · Successor Receiving Return after CR-174](gobbs-groundward-standing/receiving-xxxvi-cr174-successor.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-receiving-xxxvi-cr174/return.json)
 
 - [Gobbs · CR-175 Receiving Return](gobbs-groundward-standing/cr175-receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-cr175-receiving/return.json)
+
+- [Gobbs · CR-175 Worked Return](gobbs-groundward-standing/cr175/return.md) · [Detached PRETEND Regarding](gobbs-groundward-standing/cr175/regarding.html) · [Readings](gobbs-groundward-standing/cr175/evidence.json) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-cr175-pretend/return.json)

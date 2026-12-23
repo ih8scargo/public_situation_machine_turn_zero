@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobbs · CR-175 PRETEND Regarding</title>
+<style>
+:root{color-scheme:light;--ink:#1f2c2a;--muted:#4a5d59;--line:#b9c9c1;--paper:#faf9f3;--accent:#006054}
+*{box-sizing:border-box}body{margin:0;background:#e6ede7;color:var(--ink);font:16px/1.52 system-ui,sans-serif}
+main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,3rem)}header{margin-bottom:1.5rem}
+h1,h2,p{margin-top:0}h1{font-size:clamp(1.7rem,4vw,2.65rem);line-height:1.12;margin-bottom:.6rem}
+h2{font-size:1.22rem;margin-bottom:.75rem} h3{font-size:1rem}
+section{background:var(--paper);border:1px solid var(--line);border-radius:.7rem;padding:1rem;margin-bottom:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr));gap:1rem}
+.controls{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1rem}
+button,select{font:inherit;color:inherit;background:white;border:1px solid #647d72;border-radius:.35rem;min-height:44px;padding:.35rem .7rem}
+button[aria-pressed=true]{color:white;background:var(--accent)}button:disabled{opacity:.45}
+:focus-visible{outline:3px solid #8b4600;outline-offset:2px}
+svg{width:100%;max-height:21rem;background:#f0f3ec;border:1px solid var(--line);border-radius:.4rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;border-bottom:1px solid var(--line);padding:.35rem .3rem;font-size:.9rem}
+caption{text-align:left;font-weight:bold;margin:.6rem 0}.muted{color:var(--muted)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2e9;padding:.7rem;border-radius:.3rem;margin:.7rem 0}
+output{font-weight:700;color:var(--accent)}a{color:#004d43}ul{padding-left:1.3rem}
+</style>
+<main><header><h1>Coming Aboard at seated NINTH</h1><p>Gobbs · CR-175 · Detached PRETEND · AT REST YELLOW</p>
+<p id="ledger">Inherited TURN 2 · balance 0. This Regarding records 0 new TURNs, debits and receipts.</p></header>
+<div class="grid">
+<section><h2>Frozen Gallery plan</h2><svg id="plan" viewBox="0 0 324 290" role="img" aria-label="Plan of the eight addresses at NINTH"></svg>
+<p class="muted">Solid spokes show regular BAR headings. Dashed spokes reach the surveyed Door centers in the same orientation. The regular BAR radius is schematic.</p>
+<p id="camera"></p><table><caption>Ordered ROOMING addresses</caption><thead><tr><th>Door</th><th>Regular</th><th>Survey</th><th>Center A</th></tr></thead><tbody id="doors"></tbody></table></section>
+<section><h2>Lanterning address election</h2><label for="node">Address</label>
+<div class="controls"><select id="node"></select><button id="clear-node" type="button">Clear election</button></div>
+<svg id="lattice" viewBox="0 0 324 290" role="img" aria-label="Finite T and W offsets and the elected address"></svg>
+<p class="muted">T anchors at TABLE. W starts from the Monitor’s plan position at TABLE height. Circles and squares mark prepared T/W addresses. The accent marks the selected projection.</p>
+<output id="node-status" aria-live="polite">No address elected.</output><pre id="node-data" hidden></pre></section>
+<section><h2>Hailing OUT-Reading-Menting</h2><label for="fixture">Filed reading replay</label>
+<div class="controls"><select id="fixture"><option value="">Quiet</option><option value="valid">Saved TWO · filed Hailing</option><option value="unavailable">Unavailable receiver</option><option value="foreign">Foreign receiver</option><option value="stale">Stale occurrence</option></select>
+<button id="inspect" type="button" disabled>Regard</button><button id="defer" type="button" disabled>Defer</button><button id="quiet" type="button">Return to quiet</button></div>
+<output id="hailing-status" aria-live="polite">quiet</output><pre id="hailing-data" hidden></pre>
+<p>BOBBINGING affords an offered Hailing. The held readout may be regarded with no receipt election. The existing native Receiving office controls that election separately.</p></section>
+<section><h2>Two cupping dispositions for Regard</h2>
+<p>FIVE points are requested. Their actual coordinates and correspondence remain open.</p>
+<svg id="cups" viewBox="0 0 324 250" role="img" aria-label="Purchasing FIVE descent and prepared TWO approach shown in separate signed comparisons"></svg>
+<ol><li><strong>Purchasing FIVE.</strong> Follow the furnished downward read toward the finite FOUR comparison. Its earlier forward test refused. The Wharf or Collar continuation needs one measured relation.</li>
+<li><strong>Prepared TWO.</strong> Use the existing Near/Monitor comparison as the screen-facing approach. The preserved rear Cup is −.69 along its prepared Regard. The Valve Collar, Looking-FOR-Findinging, rear Seat and rear Computatorium remain candidate correspondences for the Human to regard.</li></ol></section>
+</div>
+<section><h2>Bellows paired sections</h2><svg id="bellows" viewBox="0 0 324 220" role="img" aria-label="Finite Bellows sections in x-z plan, sight lines, and Lily endpoints"></svg><p id="bellows-data"></p>
+<p>The regular Gallery headings, signed Bellows section angle, WEDGING, 90° PINNING and Purchasing Angle retain their separate sources. The reported angle is a detached orientation comparison. The registered rectangles do not share a finite line and the Post falls outside both.</p></section>
+<section><h2>Filed sources</h2><ul id="sources"></ul></section></main>
+<script>
+const data = {"scope":"Detached PRETEND replay of public readings","nativeBuild":"ed7687086aa3a02ca5edbce42a83fad18980f74b","seat":[3,1,-3],"table":[6,3,-2],"tableCamera":[6,6,-2],"monitor":[3,2.4,-1],"eye":[3,1.63,-3],"light":[3,3.63,-1],"plan":[{"id":"ROOMING/01","regular":0,"survey":0,"bearing":50.71059313749964,"centerA":[6.560203576335276,1.025,-0.08710616481659182]},{"id":"ROOMING/02","regular":45,"survey":32.27564431457762,"bearing":18.434948822922024,"centerA":[4.454647723677454,1.025,1.3639431710323633]},{"id":"ROOMING/03","regular":90,"survey":79.7651972365768,"bearing":330.94539590092285,"centerA":[0.7660425165782926,1.025,1.0211234701590728]},{"id":"ROOMING/04","regular":135,"survey":129.4006606634794,"bearing":281.30993247402023,"centerA":[-1.510671108178233,1.025,-2.0978657783643535]},{"id":"ROOMING/05","regular":180,"survey":195.17291534552533,"bearing":215.53767779197437,"centerA":[0.32630430889215667,1.025,-6.74317396755098]},{"id":"ROOMING/06","regular":225,"survey":253.90918365114783,"bearing":156.80140948635176,"centerA":[4.812028773464171,1.025,-7.228067138083065]},{"id":"ROOMING/07","regular":270,"survey":288.23940084665117,"bearing":122.47119229084848,"centerA":[6.880842843567693,1.025,-5.469627264088532]},{"id":"ROOMING/08","regular":315,"survey":325.90502204523443,"bearing":84.80557109226521,"centerA":[7.581108749751437,1.025,-2.5835355682044145]}],"lattice":[{"address":"ROOMING/01/T","bug":"ROOMING/01/BAR/BUG","ring":"T","anchorA":[6,3,-2],"pointA":[6,6,1],"pointB":[9,6.02,-5.6],"comparisonOffset":[0,3,3],"monitorToWAnchor":null,"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":5},{"address":"ROOMING/01/W","bug":"ROOMING/01/BAR/BUG","ring":"W","anchorA":[3,3,-1],"pointA":[3,6,2],"pointB":[6,7.02,-5.6],"comparisonOffset":[0,3,3],"monitorToWAnchor":[0,0.6000000000000001,0],"eye":"MISS","light":"MISS","towardOwnDoor":"HIT","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":5},{"address":"ROOMING/02/T","bug":"ROOMING/02/BAR/BUG","ring":"T","anchorA":[6,3,-2],"pointA":[3.8786796564403576,6,0.12132034355964283],"pointB":[6.878679656440358,5.141320343559642,-5.6],"comparisonOffset":[-2.1213203435596424,3,2.121320343559643],"monitorToWAnchor":null,"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":3.242640687119285},{"address":"ROOMING/02/W","bug":"ROOMING/02/BAR/BUG","ring":"W","anchorA":[3,3,-1],"pointA":[0.8786796564403576,6,1.1213203435596428],"pointB":[3.8786796564403576,6.141320343559642,-5.6],"comparisonOffset":[-2.1213203435596424,3,2.121320343559643],"monitorToWAnchor":[0,0.6000000000000001,0],"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":4.635221825785533},{"address":"ROOMING/03/T","bug":"ROOMING/03/BAR/BUG","ring":"T","anchorA":[6,3,-2],"pointA":[3,6,-1.9999999999999998],"pointB":[6,3.0199999999999996,-5.6],"comparisonOffset":[-3,3,2.220446049250313e-16],"monitorToWAnchor":null,"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":1.0000000000000002},{"address":"ROOMING/03/W","bug":"ROOMING/03/BAR/BUG","ring":"W","anchorA":[3,3,-1],"pointA":[0,6,-0.9999999999999998],"pointB":[3,4.02,-5.6],"comparisonOffset":[-3,3,2.220446049250313e-16],"monitorToWAnchor":[0,0.6000000000000001,0],"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":3.6055512754639896},{"address":"ROOMING/04/T","bug":"ROOMING/04/BAR/BUG","ring":"T","anchorA":[6,3,-2],"pointA":[3.878679656440357,6,-4.121320343559642],"pointB":[6.878679656440357,0.8986796564403576,-5.6],"comparisonOffset":[-2.121320343559643,3,-2.121320343559642],"monitorToWAnchor":null,"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":1.4245831851888668},{"address":"ROOMING/04/W","bug":"ROOMING/04/BAR/BUG","ring":"W","anchorA":[3,3,-1],"pointA":[0.8786796564403572,6,-3.1213203435596424],"pointB":[3.878679656440357,1.8986796564403572,-5.6],"comparisonOffset":[-2.121320343559643,3,-2.1213203435596424],"monitorToWAnchor":[0,0.6000000000000001,0],"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":2.1247867247706136},{"address":"ROOMING/05/T","bug":"ROOMING/05/BAR/BUG","ring":"T","anchorA":[6,3,-2],"pointA":[6,6,-5],"pointB":[9,0.019999999999999574,-5.6],"comparisonOffset":[0,3,-3],"monitorToWAnchor":null,"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":3.6055512754639896},{"address":"ROOMING/05/W","bug":"ROOMING/05/BAR/BUG","ring":"W","anchorA":[3,3,-1],"pointA":[2.9999999999999996,6,-4],"pointB":[6,1.0199999999999996,-5.6],"comparisonOffset":[-4.440892098500626e-16,3,-3],"monitorToWAnchor":[0,0.6000000000000001,0],"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":1},{"address":"ROOMING/06/T","bug":"ROOMING/06/BAR/BUG","ring":"T","anchorA":[6,3,-2],"pointA":[8.121320343559642,6,-4.121320343559643],"pointB":[11.121320343559642,0.8986796564403567,-5.6],"comparisonOffset":[2.121320343559642,3,-2.121320343559643],"monitorToWAnchor":null,"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":5.242640687119286},{"address":"ROOMING/06/W","bug":"ROOMING/06/BAR/BUG","ring":"W","anchorA":[3,3,-1],"pointA":[5.121320343559642,6,-3.121320343559643],"pointB":[8.121320343559642,1.8986796564403567,-5.6],"comparisonOffset":[2.121320343559642,3,-2.121320343559643],"monitorToWAnchor":[0,0.6000000000000001,0],"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":2.1247867247706127},{"address":"ROOMING/07/T","bug":"ROOMING/07/BAR/BUG","ring":"T","anchorA":[6,3,-2],"pointA":[9,6,-2.0000000000000004],"pointB":[12,3.019999999999999,-5.6],"comparisonOffset":[3,3,-4.440892098500626e-16],"monitorToWAnchor":null,"eye":"HIT","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":6.0827625302982185},{"address":"ROOMING/07/W","bug":"ROOMING/07/BAR/BUG","ring":"W","anchorA":[3,3,-1],"pointA":[6,6,-1.0000000000000004],"pointB":[9,4.02,-5.6],"comparisonOffset":[3,3,-4.440892098500626e-16],"monitorToWAnchor":[0,0.6000000000000001,0],"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":3.6055512754639887},{"address":"ROOMING/08/T","bug":"ROOMING/08/BAR/BUG","ring":"T","anchorA":[6,3,-2],"pointA":[8.121320343559642,6,0.12132034355964194],"pointB":[11.121320343559642,5.1413203435596415,-5.6],"comparisonOffset":[2.121320343559642,3,2.121320343559642],"monitorToWAnchor":null,"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":5.99754639402457},{"address":"ROOMING/08/W","bug":"ROOMING/08/BAR/BUG","ring":"W","anchorA":[3,3,-1],"pointA":[5.121320343559643,6,1.121320343559642],"pointB":[8.121320343559642,6.1413203435596415,-5.6],"comparisonOffset":[2.121320343559643,3,2.121320343559642],"monitorToWAnchor":[0,0.6000000000000001,0],"eye":"MISS","light":"MISS","towardOwnDoor":"MISS","emitter":null,"mountedSupport":null,"evidencedLight":false,"radiusFromSeat":4.635221825785533}],"fixedFace":[[5.903845430046717,-0.3700000000000001,1.0025781600197652],[5.092877202224299,-0.3700000000000001,-2.914350551798024],[5.092877202224299,3.63,-2.914350551798024],[5.903845430046717,3.63,1.0025781600197652]],"fixture":{"owner":"synthetic receiver from filed keyboard reading","occurrence":"CR-166 / saved TWO / keyboard","route":"/machine/at-rest","build":"a23f16bccab4db793e5b18be0d6f7c94f27b726b","readout":"FIVE · signed chart A · Purchasing Surfacing 8, 4.414213562, -0.585786438 · priv/tuple/canonical_tuple_positions.md · Purchase Surface.\nTHIS ENCOUNTERINGMENTING WHARF · Crystal Ball Elevator · c3c4e06021f6078fbf9db06bc40a6abd8a849f6d · ONE.\nOffered Pocketing rooming:pretend/01/pocketing/02. Saved TWO affords a separate receipt election at rooming:pretend/01/pocketing/02.\nDOWN from NINTH 4.5, 8, 0 → 4.5, 6.5, 1.5. Finite FOUR forward REFUSED · signed t -0.195107807.\nExisting Elevator course · 17 prepared stations · first 4.5, -1, -3 · last 4.5, 1, -3. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nMounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN.","receiver":"rooming:pretend/01/pocketing/02"},"sourceKeys":{"doors":"cr173-pointer-evidence.json#/survey","registeredCenters":"priv/grounding/eighteenth/responsive-registration.json","lattice":"cr173-bars-evidence.json#/lanterns and /A29/face","section":"groundward-gallery-cr164-a-b.json#/native_comparisons_A_B","hailing":"hailing-marble-cr166-a-b.json#/ordinary/with_saved_two","cuppingRearSupport":"../gobbs-resounding-wharf/verification.json#/local_geometry","custody":"cr174-yt-evidence.json#/chain/steps"},"finite":{"a":[{"origin":[2.69,2.09,-1.035],"u":[1,0,0],"v":[0,1,0],"n":[0,0,1],"extent":[0.6200000000000001,0.6200000000000001]},{"origin":[2.9210894368063136,2.09,-0.32377984472610744],"u":[0.8090169943749475,0,-0.587785252292473],"v":[0,1,0],"n":[0.587785252292473,0,0.8090169943749475],"extent":[0.6200000000000001,0.6200000000000001]}],"b":[{"origin":[5.6899999999999995,3.9849999999999994,-1.69],"u":[1,0,0],"v":[0,0,-1],"n":[0,1,0],"extent":[0.620000000000001,0.6200000000000001]},{"origin":[5.921089436806314,4.696220155273892,-1.69],"u":[0.8090169943749473,-0.5877852522924732,0],"v":[0,0,-1],"n":[0.5877852522924732,0.8090169943749473,0],"extent":[0.6199999999999991,0.6200000000000001]}],"cornersA":[[[2.69,2.09,-1.035],[3.31,2.09,-1.035],[3.31,2.71,-1.035],[2.69,2.71,-1.035],[2.69,2.09,-1.035]],[[2.9210894368063136,2.09,-0.32377984472610744],[3.422679973318781,2.09,-0.6882067011474408],[3.422679973318781,2.71,-0.6882067011474408],[2.9210894368063136,2.71,-0.32377984472610744],[2.9210894368063136,2.09,-0.32377984472610744]]],"comparatorLines":[[[3,2.4,-1.1849999999999998],[3,2.4,-0.8849999999999999]],[[3.0837169172186765,2.4,-0.6273458220930161],[3.2600524929064183,2.4,-0.384640723780532]]],"sights":[[[3,1.63,-3],[3,2.4,-1.035]],[[3,1.63,-3],[3.1718847050625474,2.4,-0.5059932729367741]]],"translationAtoB":[3,5.02,0.4],"axesAtoB":[[1,0,0],[0,0,-1],[0,1,0]],"postMargins":[-0.5900000000000007,-0.5900000000000005],"sightIncidences":["HIT","HIT"],"sectionResidual":5.551115123125783e-16,"trial":{"status":"detached section angle","degrees":36},"adverseSections":["different pivot","reflected basis","nonperpendicular transverse lines","outside finite sections"],"pairedCut":{"status":"outside finite sections"},"lilyIntervals":[[[0.6010407640085654,-0.675,0.6010407640085653],[5.204748896376251e-17,-0.8,0.85]],[[-0.6010407640085653,-0.925,0.6010407640085654],[-0.85,-1.05,1.0409497792752501e-16]]],"lilyEndpoints":[[3.5,3.0999999999999996,-1.0900000000000003],[6.9,3.0300000000000007,-2]],"lilyTerminalTangents":[[0,0,-1],[1,0,0]]},"cupping":{"pointCount":5,"measuredReceiverPoints":null,"purchasingFIVE":[8,4.414213562373095,-0.5857864376269051],"purchasingPlane":[[3.29323725421879,2.25,-0.5941610607806451],[4.506762745781211,2.25,-1.4758389392193547],[4.506762745781211,3.75,-1.4758389392193547],[3.29323725421879,3.75,-0.5941610607806451]],"preparedTWO":[4.1609359488049815,1.63,-2.0501433146141057],"preparedNearFace":[3,2.39615,-1.01],"preparedAxis":[0.6332377902572628,0,-0.773957299203321],"rearCupAlongRegard":-0.69,"localCylinderThreshold":[3,0.5215,-2.60879],"installedWharfJoin":null},"replay":["quiet","available to Regard","unavailable","foreign","stale","quiet"],"inherited":{"turn":2,"balance":0,"priorTurns":[1,2],"newTurns":0,"newDebits":0,"newReceipts":0}};
+const checkAvailability = function availability(input, station) {
+  if (!input) return "quiet"
+  if (input.owner !== station.owner) return "foreign"
+  if (input.occurrence !== station.occurrence || input.build !== station.build) return "stale"
+  if (input.receiver !== station.receiver || !input.readout) return "unavailable"
+  return "available to Regard"
+};
+const id = value => document.getElementById(value);
+const svgNS = "http://www.w3.org/2000/svg";
+function shape(parent, tag, attrs, label) {
+  const element = document.createElementNS(svgNS, tag);
+  for (const [key, value] of Object.entries(attrs)) element.setAttribute(key, value);
+  if (label) element.textContent = label;
+  parent.append(element);
+}
+function line(parent, a, b, stroke, dash = "", width = 1.7) {
+  shape(parent, "line", {x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke,"stroke-width":width,"stroke-dasharray":dash});
+}
+function label(parent, point, text) {
+  shape(parent,"text",{x:point[0], y:point[1], fill:"#223935", "font-size":12},text);
+}
+function dotAt(parent, point, fill, radius = 4) {
+  shape(parent,"circle",{cx:point[0],cy:point[1],r:radius,fill});
+}
+const fixed = document.getElementById("plan");
+const planPoint = (deg, radius) => [162 + radius * Math.sin(deg * Math.PI / 180), 145 - radius * Math.cos(deg * Math.PI / 180)];
+for (const [i, row] of data.plan.entries()) {
+  const regular = planPoint(row.regular, 93), survey = planPoint(row.survey, 23 * Math.hypot(row.centerA[0]-data.seat[0], row.centerA[2]-data.seat[2]));
+  line(fixed, [162,145], regular, "#496b64");
+  line(fixed, [162,145], survey, "#8c5738", "3 4");
+  dotAt(fixed, survey, "#8c5738", 3);
+  label(fixed,[regular[0]+5,regular[1]-3],String(i+1).padStart(2,"0"));
+  const tr = id("doors").insertRow();
+  for (const cell of [row.id, row.regular.toFixed(1)+"°", row.survey.toFixed(2)+"°", row.centerA.map(x=>x.toFixed(2)).join(", ")]) tr.insertCell().textContent = cell;
+}
+dotAt(fixed, [162,145], "#006054", 6);
+label(fixed,[170,161],"NINTH");
+id("camera").textContent = "Registered TABLE Camera A ("+data.tableCamera.join(", ")+"). Seat A ("+data.seat.join(", ")+").";
+const option = (select, value, name) => select.add(new Option(name, value));
+option(id("node"), "", "No address");
+for (const row of data.lattice) option(id("node"), row.address, row.address);
+const position = p => [145 + (p[0]-3)*24, 145-(p[2]+3)*24];
+function drawLattice() {
+  const visual = id("lattice");
+  visual.replaceChildren();
+  const selected = data.lattice.find(row => row.address === id("node").value);
+  for (const row of data.lattice) {
+    const p = position(row.pointA), origin = position(row.anchorA);
+    const active = selected === row;
+    const style = active ? "#006054" : row.ring === "T" ? "#657d76" : "#967155";
+    line(visual, origin, p, style, active ? "" : "2 4", active ? 3 : 1.1);
+    if (row.ring === "T") dotAt(visual, p, style, active ? 6 : 4);
+    else shape(visual,"rect",{x:p[0]-3.5,y:p[1]-3.5,width:7,height:7,fill:style});
+  }
+  label(visual,[15,23],"T / W plan · chart A");
+  const panel = id("node-data"); panel.hidden = !selected;
+  if (!selected) {id("node-status").textContent = "No address elected."; panel.textContent = ""; return;}
+  id("node-status").textContent = selected.address + " · selected for projection";
+  panel.textContent = [
+    selected.bug,
+    "Finite Eye → Bug /02: "+selected.eye,
+    "Finite Light → Bug /02: "+selected.light,
+    "Bug → its surveyed Door through /02: "+selected.towardOwnDoor,
+    "A: "+selected.pointA.map(x=>x.toFixed(5)).join(", "),
+    "B: "+selected.pointB.map(x=>x.toFixed(5)).join(", "),
+    selected.eye === "MISS" && selected.light === "MISS" && selected.towardOwnDoor === "MISS"
+      ? "Unavailable on all three finite comparison segments."
+      : "Finite comparison available for Regarding.",
+    "Actual light: none evidenced. Physical emitter and support: held."
+  ].join("\n");
+}
+id("node").addEventListener("change",drawLattice);
+id("clear-node").addEventListener("click",()=>{id("node").value="";drawLattice();});
+drawLattice();
+let offered = null;
+function offer() {
+  const fixture = data.fixture;
+  const selection = id("fixture").value;
+  const variations = {valid:{}, unavailable:{receiver:null}, foreign:{owner:"foreign synthetic receiver"}, stale:{occurrence:"earlier occurrence"}};
+  offered = selection ? {...fixture, ...variations[selection]} : null;
+  const result = checkAvailability(offered, fixture);
+  id("hailing-status").textContent = result === "available to Regard" ? "offered · available to Regard" : result;
+  id("inspect").disabled = result !== "available to Regard";
+  id("defer").disabled = id("inspect").disabled;
+  id("hailing-data").hidden = true;
+  id("hailing-data").textContent = "";
+}
+id("fixture").addEventListener("change",offer);
+id("inspect").addEventListener("click",()=>{
+  if(checkAvailability(offered, data.fixture) !== "available to Regard") return;
+  id("hailing-status").textContent = "regarded · held";
+  id("hailing-data").textContent = offered.readout;
+  id("hailing-data").hidden = false;
+});
+id("defer").addEventListener("click",()=>{
+  id("hailing-status").textContent = "deferred";
+  id("hailing-data").hidden = true;
+  id("hailing-data").textContent = "";
+});
+id("quiet").addEventListener("click",()=>{id("fixture").value="";offer();});
+const cups = id("cups");
+const elevation = (p, scale, left, bottom, ground) => [left + (p[0]-ground)*scale,bottom-p[1]*scale];
+const down = [[4.5,8,0],[4.5,6.5,1.5]].map(p=>elevation(p,18,50,205,3));
+const five = elevation(data.cupping.purchasingFIVE,18,50,205,3);
+line(cups,down[0],down[1],"#8c5738","",2);dotAt(cups,five,"#8c5738");
+label(cups,[12,28],"Purchasing FIVE");
+label(cups,[down[1][0]+6,down[1][1]],"DOWN");label(cups,[five[0]-10,five[1]+19],"FIVE");
+const to = elevation(data.cupping.preparedTWO,42,222,225,3);
+const from = elevation(data.cupping.preparedNearFace,42,222,225,3);
+line(cups,from,to,"#006054","",2);dotAt(cups,to,"#006054");dotAt(cups,from,"#006054");
+label(cups,[174,28],"Prepared TWO");label(cups,[from[0]-24,from[1]-8],"Near");label(cups,[to[0]+6,to[1]],"TWO");
+line(cups,[158,12],[158,230],"#9aa99e","3 4");
+const cylinder = elevation(data.cupping.localCylinderThreshold,42,222,225,3);
+dotAt(cups,cylinder,"#645272");
+label(cups,[cylinder[0]-43,cylinder[1]+17],"Local Cylinder");
+label(cups,[12,244],"Separate A elevations · schematic origins");
+const bellows = id("bellows");
+const xz = p => [22+(p[0]-2.65)*62, 174-(p[2]+3)*54];
+for (const [i, corners] of data.finite.cornersA.entries()) {
+  const color = i ? "#8c5738" : "#006054";
+  line(bellows,xz(corners[0]),xz(corners[1]),color,"",3);
+  line(bellows,...data.finite.sights[i].map(xz),color,"3 4");
+  label(bellows,[xz(corners[0])[0]+4,xz(corners[0])[1]-7],i?"36° FOR THERE":"0° FOR HERE");
+}
+for(const [i,p] of data.finite.lilyEndpoints.entries()) {
+  dotAt(bellows,xz(p),"#645272");
+  label(bellows,[xz(p)[0]-9,xz(p)[1]+14],"Lily "+(i+1));
+}
+id("bellows-data").textContent = "A/B inverse residual "+data.finite.sectionResidual.toExponential(2)+" · Post margins "+data.finite.postMargins.map(x=>x.toFixed(2)).join(" / ")+" · both own finite sights hit · common finite line absent.";
+const baselineRoot = "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/05591e22030321e8eb1680c61cbcf54aa73dcc59/";
+const hallwayRoot = baselineRoot + "docs/engineering/hardening-appliance-hallway/";
+for(const [name,path] of Object.entries(data.sourceKeys)){
+  const li = document.createElement("li"), link = document.createElement("a");
+  link.textContent = name + " · " + path;
+  link.href = path.startsWith("priv/")
+    ? "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/" + path
+    : path.startsWith("../")
+      ? hallwayRoot + path.slice(3).split("#")[0]
+      : hallwayRoot + "gobbs-groundward-standing/" + path.split("#")[0];
+  li.append(link); id("sources").append(li);
+}
+</script>
+</html>

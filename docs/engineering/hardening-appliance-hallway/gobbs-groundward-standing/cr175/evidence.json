@@ -1,0 +1,1109 @@
+{
+  "scope": "Detached PRETEND replay of public readings",
+  "nativeBuild": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+  "seat": [
+    3,
+    1,
+    -3
+  ],
+  "table": [
+    6,
+    3,
+    -2
+  ],
+  "tableCamera": [
+    6,
+    6,
+    -2
+  ],
+  "monitor": [
+    3,
+    2.4,
+    -1
+  ],
+  "eye": [
+    3,
+    1.63,
+    -3
+  ],
+  "light": [
+    3,
+    3.63,
+    -1
+  ],
+  "plan": [
+    {
+      "id": "ROOMING/01",
+      "regular": 0,
+      "survey": 0,
+      "bearing": 50.71059313749964,
+      "centerA": [
+        6.560203576335276,
+        1.025,
+        -0.08710616481659182
+      ]
+    },
+    {
+      "id": "ROOMING/02",
+      "regular": 45,
+      "survey": 32.27564431457762,
+      "bearing": 18.434948822922024,
+      "centerA": [
+        4.454647723677454,
+        1.025,
+        1.3639431710323633
+      ]
+    },
+    {
+      "id": "ROOMING/03",
+      "regular": 90,
+      "survey": 79.7651972365768,
+      "bearing": 330.94539590092285,
+      "centerA": [
+        0.7660425165782926,
+        1.025,
+        1.0211234701590728
+      ]
+    },
+    {
+      "id": "ROOMING/04",
+      "regular": 135,
+      "survey": 129.4006606634794,
+      "bearing": 281.30993247402023,
+      "centerA": [
+        -1.510671108178233,
+        1.025,
+        -2.0978657783643535
+      ]
+    },
+    {
+      "id": "ROOMING/05",
+      "regular": 180,
+      "survey": 195.17291534552533,
+      "bearing": 215.53767779197437,
+      "centerA": [
+        0.32630430889215667,
+        1.025,
+        -6.74317396755098
+      ]
+    },
+    {
+      "id": "ROOMING/06",
+      "regular": 225,
+      "survey": 253.90918365114783,
+      "bearing": 156.80140948635176,
+      "centerA": [
+        4.812028773464171,
+        1.025,
+        -7.228067138083065
+      ]
+    },
+    {
+      "id": "ROOMING/07",
+      "regular": 270,
+      "survey": 288.23940084665117,
+      "bearing": 122.47119229084848,
+      "centerA": [
+        6.880842843567693,
+        1.025,
+        -5.469627264088532
+      ]
+    },
+    {
+      "id": "ROOMING/08",
+      "regular": 315,
+      "survey": 325.90502204523443,
+      "bearing": 84.80557109226521,
+      "centerA": [
+        7.581108749751437,
+        1.025,
+        -2.5835355682044145
+      ]
+    }
+  ],
+  "lattice": [
+    {
+      "address": "ROOMING/01/T",
+      "bug": "ROOMING/01/BAR/BUG",
+      "ring": "T",
+      "anchorA": [
+        6,
+        3,
+        -2
+      ],
+      "pointA": [
+        6,
+        6,
+        1
+      ],
+      "pointB": [
+        9,
+        6.02,
+        -5.6
+      ],
+      "comparisonOffset": [
+        0,
+        3,
+        3
+      ],
+      "monitorToWAnchor": null,
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 5
+    },
+    {
+      "address": "ROOMING/01/W",
+      "bug": "ROOMING/01/BAR/BUG",
+      "ring": "W",
+      "anchorA": [
+        3,
+        3,
+        -1
+      ],
+      "pointA": [
+        3,
+        6,
+        2
+      ],
+      "pointB": [
+        6,
+        7.02,
+        -5.6
+      ],
+      "comparisonOffset": [
+        0,
+        3,
+        3
+      ],
+      "monitorToWAnchor": [
+        0,
+        0.6000000000000001,
+        0
+      ],
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "HIT",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 5
+    },
+    {
+      "address": "ROOMING/02/T",
+      "bug": "ROOMING/02/BAR/BUG",
+      "ring": "T",
+      "anchorA": [
+        6,
+        3,
+        -2
+      ],
+      "pointA": [
+        3.8786796564403576,
+        6,
+        0.12132034355964283
+      ],
+      "pointB": [
+        6.878679656440358,
+        5.141320343559642,
+        -5.6
+      ],
+      "comparisonOffset": [
+        -2.1213203435596424,
+        3,
+        2.121320343559643
+      ],
+      "monitorToWAnchor": null,
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 3.242640687119285
+    },
+    {
+      "address": "ROOMING/02/W",
+      "bug": "ROOMING/02/BAR/BUG",
+      "ring": "W",
+      "anchorA": [
+        3,
+        3,
+        -1
+      ],
+      "pointA": [
+        0.8786796564403576,
+        6,
+        1.1213203435596428
+      ],
+      "pointB": [
+        3.8786796564403576,
+        6.141320343559642,
+        -5.6
+      ],
+      "comparisonOffset": [
+        -2.1213203435596424,
+        3,
+        2.121320343559643
+      ],
+      "monitorToWAnchor": [
+        0,
+        0.6000000000000001,
+        0
+      ],
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 4.635221825785533
+    },
+    {
+      "address": "ROOMING/03/T",
+      "bug": "ROOMING/03/BAR/BUG",
+      "ring": "T",
+      "anchorA": [
+        6,
+        3,
+        -2
+      ],
+      "pointA": [
+        3,
+        6,
+        -1.9999999999999998
+      ],
+      "pointB": [
+        6,
+        3.0199999999999996,
+        -5.6
+      ],
+      "comparisonOffset": [
+        -3,
+        3,
+        2.220446049250313e-16
+      ],
+      "monitorToWAnchor": null,
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 1.0000000000000002
+    },
+    {
+      "address": "ROOMING/03/W",
+      "bug": "ROOMING/03/BAR/BUG",
+      "ring": "W",
+      "anchorA": [
+        3,
+        3,
+        -1
+      ],
+      "pointA": [
+        0,
+        6,
+        -0.9999999999999998
+      ],
+      "pointB": [
+        3,
+        4.02,
+        -5.6
+      ],
+      "comparisonOffset": [
+        -3,
+        3,
+        2.220446049250313e-16
+      ],
+      "monitorToWAnchor": [
+        0,
+        0.6000000000000001,
+        0
+      ],
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 3.6055512754639896
+    },
+    {
+      "address": "ROOMING/04/T",
+      "bug": "ROOMING/04/BAR/BUG",
+      "ring": "T",
+      "anchorA": [
+        6,
+        3,
+        -2
+      ],
+      "pointA": [
+        3.878679656440357,
+        6,
+        -4.121320343559642
+      ],
+      "pointB": [
+        6.878679656440357,
+        0.8986796564403576,
+        -5.6
+      ],
+      "comparisonOffset": [
+        -2.121320343559643,
+        3,
+        -2.121320343559642
+      ],
+      "monitorToWAnchor": null,
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 1.4245831851888668
+    },
+    {
+      "address": "ROOMING/04/W",
+      "bug": "ROOMING/04/BAR/BUG",
+      "ring": "W",
+      "anchorA": [
+        3,
+        3,
+        -1
+      ],
+      "pointA": [
+        0.8786796564403572,
+        6,
+        -3.1213203435596424
+      ],
+      "pointB": [
+        3.878679656440357,
+        1.8986796564403572,
+        -5.6
+      ],
+      "comparisonOffset": [
+        -2.121320343559643,
+        3,
+        -2.1213203435596424
+      ],
+      "monitorToWAnchor": [
+        0,
+        0.6000000000000001,
+        0
+      ],
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 2.1247867247706136
+    },
+    {
+      "address": "ROOMING/05/T",
+      "bug": "ROOMING/05/BAR/BUG",
+      "ring": "T",
+      "anchorA": [
+        6,
+        3,
+        -2
+      ],
+      "pointA": [
+        6,
+        6,
+        -5
+      ],
+      "pointB": [
+        9,
+        0.019999999999999574,
+        -5.6
+      ],
+      "comparisonOffset": [
+        0,
+        3,
+        -3
+      ],
+      "monitorToWAnchor": null,
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 3.6055512754639896
+    },
+    {
+      "address": "ROOMING/05/W",
+      "bug": "ROOMING/05/BAR/BUG",
+      "ring": "W",
+      "anchorA": [
+        3,
+        3,
+        -1
+      ],
+      "pointA": [
+        2.9999999999999996,
+        6,
+        -4
+      ],
+      "pointB": [
+        6,
+        1.0199999999999996,
+        -5.6
+      ],
+      "comparisonOffset": [
+        -4.440892098500626e-16,
+        3,
+        -3
+      ],
+      "monitorToWAnchor": [
+        0,
+        0.6000000000000001,
+        0
+      ],
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 1
+    },
+    {
+      "address": "ROOMING/06/T",
+      "bug": "ROOMING/06/BAR/BUG",
+      "ring": "T",
+      "anchorA": [
+        6,
+        3,
+        -2
+      ],
+      "pointA": [
+        8.121320343559642,
+        6,
+        -4.121320343559643
+      ],
+      "pointB": [
+        11.121320343559642,
+        0.8986796564403567,
+        -5.6
+      ],
+      "comparisonOffset": [
+        2.121320343559642,
+        3,
+        -2.121320343559643
+      ],
+      "monitorToWAnchor": null,
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 5.242640687119286
+    },
+    {
+      "address": "ROOMING/06/W",
+      "bug": "ROOMING/06/BAR/BUG",
+      "ring": "W",
+      "anchorA": [
+        3,
+        3,
+        -1
+      ],
+      "pointA": [
+        5.121320343559642,
+        6,
+        -3.121320343559643
+      ],
+      "pointB": [
+        8.121320343559642,
+        1.8986796564403567,
+        -5.6
+      ],
+      "comparisonOffset": [
+        2.121320343559642,
+        3,
+        -2.121320343559643
+      ],
+      "monitorToWAnchor": [
+        0,
+        0.6000000000000001,
+        0
+      ],
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 2.1247867247706127
+    },
+    {
+      "address": "ROOMING/07/T",
+      "bug": "ROOMING/07/BAR/BUG",
+      "ring": "T",
+      "anchorA": [
+        6,
+        3,
+        -2
+      ],
+      "pointA": [
+        9,
+        6,
+        -2.0000000000000004
+      ],
+      "pointB": [
+        12,
+        3.019999999999999,
+        -5.6
+      ],
+      "comparisonOffset": [
+        3,
+        3,
+        -4.440892098500626e-16
+      ],
+      "monitorToWAnchor": null,
+      "eye": "HIT",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 6.0827625302982185
+    },
+    {
+      "address": "ROOMING/07/W",
+      "bug": "ROOMING/07/BAR/BUG",
+      "ring": "W",
+      "anchorA": [
+        3,
+        3,
+        -1
+      ],
+      "pointA": [
+        6,
+        6,
+        -1.0000000000000004
+      ],
+      "pointB": [
+        9,
+        4.02,
+        -5.6
+      ],
+      "comparisonOffset": [
+        3,
+        3,
+        -4.440892098500626e-16
+      ],
+      "monitorToWAnchor": [
+        0,
+        0.6000000000000001,
+        0
+      ],
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 3.6055512754639887
+    },
+    {
+      "address": "ROOMING/08/T",
+      "bug": "ROOMING/08/BAR/BUG",
+      "ring": "T",
+      "anchorA": [
+        6,
+        3,
+        -2
+      ],
+      "pointA": [
+        8.121320343559642,
+        6,
+        0.12132034355964194
+      ],
+      "pointB": [
+        11.121320343559642,
+        5.1413203435596415,
+        -5.6
+      ],
+      "comparisonOffset": [
+        2.121320343559642,
+        3,
+        2.121320343559642
+      ],
+      "monitorToWAnchor": null,
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 5.99754639402457
+    },
+    {
+      "address": "ROOMING/08/W",
+      "bug": "ROOMING/08/BAR/BUG",
+      "ring": "W",
+      "anchorA": [
+        3,
+        3,
+        -1
+      ],
+      "pointA": [
+        5.121320343559643,
+        6,
+        1.121320343559642
+      ],
+      "pointB": [
+        8.121320343559642,
+        6.1413203435596415,
+        -5.6
+      ],
+      "comparisonOffset": [
+        2.121320343559643,
+        3,
+        2.121320343559642
+      ],
+      "monitorToWAnchor": [
+        0,
+        0.6000000000000001,
+        0
+      ],
+      "eye": "MISS",
+      "light": "MISS",
+      "towardOwnDoor": "MISS",
+      "emitter": null,
+      "mountedSupport": null,
+      "evidencedLight": false,
+      "radiusFromSeat": 4.635221825785533
+    }
+  ],
+  "fixedFace": [
+    [
+      5.903845430046717,
+      -0.3700000000000001,
+      1.0025781600197652
+    ],
+    [
+      5.092877202224299,
+      -0.3700000000000001,
+      -2.914350551798024
+    ],
+    [
+      5.092877202224299,
+      3.63,
+      -2.914350551798024
+    ],
+    [
+      5.903845430046717,
+      3.63,
+      1.0025781600197652
+    ]
+  ],
+  "fixture": {
+    "owner": "synthetic receiver from filed keyboard reading",
+    "occurrence": "CR-166 / saved TWO / keyboard",
+    "route": "/machine/at-rest",
+    "build": "a23f16bccab4db793e5b18be0d6f7c94f27b726b",
+    "readout": "FIVE · signed chart A · Purchasing Surfacing 8, 4.414213562, -0.585786438 · priv/tuple/canonical_tuple_positions.md · Purchase Surface.\nTHIS ENCOUNTERINGMENTING WHARF · Crystal Ball Elevator · c3c4e06021f6078fbf9db06bc40a6abd8a849f6d · ONE.\nOffered Pocketing rooming:pretend/01/pocketing/02. Saved TWO affords a separate receipt election at rooming:pretend/01/pocketing/02.\nDOWN from NINTH 4.5, 8, 0 → 4.5, 6.5, 1.5. Finite FOUR forward REFUSED · signed t -0.195107807.\nExisting Elevator course · 17 prepared stations · first 4.5, -1, -3 · last 4.5, 1, -3. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nMounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN.",
+    "receiver": "rooming:pretend/01/pocketing/02"
+  },
+  "sourceKeys": {
+    "doors": "cr173-pointer-evidence.json#/survey",
+    "registeredCenters": "priv/grounding/eighteenth/responsive-registration.json",
+    "lattice": "cr173-bars-evidence.json#/lanterns and /A29/face",
+    "section": "groundward-gallery-cr164-a-b.json#/native_comparisons_A_B",
+    "hailing": "hailing-marble-cr166-a-b.json#/ordinary/with_saved_two",
+    "cuppingRearSupport": "../gobbs-resounding-wharf/verification.json#/local_geometry",
+    "custody": "cr174-yt-evidence.json#/chain/steps"
+  },
+  "finite": {
+    "a": [
+      {
+        "origin": [
+          2.69,
+          2.09,
+          -1.035
+        ],
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "v": [
+          0,
+          1,
+          0
+        ],
+        "n": [
+          0,
+          0,
+          1
+        ],
+        "extent": [
+          0.6200000000000001,
+          0.6200000000000001
+        ]
+      },
+      {
+        "origin": [
+          2.9210894368063136,
+          2.09,
+          -0.32377984472610744
+        ],
+        "u": [
+          0.8090169943749475,
+          0,
+          -0.587785252292473
+        ],
+        "v": [
+          0,
+          1,
+          0
+        ],
+        "n": [
+          0.587785252292473,
+          0,
+          0.8090169943749475
+        ],
+        "extent": [
+          0.6200000000000001,
+          0.6200000000000001
+        ]
+      }
+    ],
+    "b": [
+      {
+        "origin": [
+          5.6899999999999995,
+          3.9849999999999994,
+          -1.69
+        ],
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "v": [
+          0,
+          0,
+          -1
+        ],
+        "n": [
+          0,
+          1,
+          0
+        ],
+        "extent": [
+          0.620000000000001,
+          0.6200000000000001
+        ]
+      },
+      {
+        "origin": [
+          5.921089436806314,
+          4.696220155273892,
+          -1.69
+        ],
+        "u": [
+          0.8090169943749473,
+          -0.5877852522924732,
+          0
+        ],
+        "v": [
+          0,
+          0,
+          -1
+        ],
+        "n": [
+          0.5877852522924732,
+          0.8090169943749473,
+          0
+        ],
+        "extent": [
+          0.6199999999999991,
+          0.6200000000000001
+        ]
+      }
+    ],
+    "cornersA": [
+      [
+        [
+          2.69,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.09,
+          -1.035
+        ]
+      ],
+      [
+        [
+          2.9210894368063136,
+          2.09,
+          -0.32377984472610744
+        ],
+        [
+          3.422679973318781,
+          2.09,
+          -0.6882067011474408
+        ],
+        [
+          3.422679973318781,
+          2.71,
+          -0.6882067011474408
+        ],
+        [
+          2.9210894368063136,
+          2.71,
+          -0.32377984472610744
+        ],
+        [
+          2.9210894368063136,
+          2.09,
+          -0.32377984472610744
+        ]
+      ]
+    ],
+    "comparatorLines": [
+      [
+        [
+          3,
+          2.4,
+          -1.1849999999999998
+        ],
+        [
+          3,
+          2.4,
+          -0.8849999999999999
+        ]
+      ],
+      [
+        [
+          3.0837169172186765,
+          2.4,
+          -0.6273458220930161
+        ],
+        [
+          3.2600524929064183,
+          2.4,
+          -0.384640723780532
+        ]
+      ]
+    ],
+    "sights": [
+      [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          3,
+          2.4,
+          -1.035
+        ]
+      ],
+      [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          3.1718847050625474,
+          2.4,
+          -0.5059932729367741
+        ]
+      ]
+    ],
+    "translationAtoB": [
+      3,
+      5.02,
+      0.4
+    ],
+    "axesAtoB": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "postMargins": [
+      -0.5900000000000007,
+      -0.5900000000000005
+    ],
+    "sightIncidences": [
+      "HIT",
+      "HIT"
+    ],
+    "sectionResidual": 5.551115123125783e-16,
+    "trial": {
+      "status": "detached section angle",
+      "degrees": 36
+    },
+    "adverseSections": [
+      "different pivot",
+      "reflected basis",
+      "nonperpendicular transverse lines",
+      "outside finite sections"
+    ],
+    "pairedCut": {
+      "status": "outside finite sections"
+    },
+    "lilyIntervals": [
+      [
+        [
+          0.6010407640085654,
+          -0.675,
+          0.6010407640085653
+        ],
+        [
+          5.204748896376251e-17,
+          -0.8,
+          0.85
+        ]
+      ],
+      [
+        [
+          -0.6010407640085653,
+          -0.925,
+          0.6010407640085654
+        ],
+        [
+          -0.85,
+          -1.05,
+          1.0409497792752501e-16
+        ]
+      ]
+    ],
+    "lilyEndpoints": [
+      [
+        3.5,
+        3.0999999999999996,
+        -1.0900000000000003
+      ],
+      [
+        6.9,
+        3.0300000000000007,
+        -2
+      ]
+    ],
+    "lilyTerminalTangents": [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "cupping": {
+    "pointCount": 5,
+    "measuredReceiverPoints": null,
+    "purchasingFIVE": [
+      8,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "purchasingPlane": [
+      [
+        3.29323725421879,
+        2.25,
+        -0.5941610607806451
+      ],
+      [
+        4.506762745781211,
+        2.25,
+        -1.4758389392193547
+      ],
+      [
+        4.506762745781211,
+        3.75,
+        -1.4758389392193547
+      ],
+      [
+        3.29323725421879,
+        3.75,
+        -0.5941610607806451
+      ]
+    ],
+    "preparedTWO": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "preparedNearFace": [
+      3,
+      2.39615,
+      -1.01
+    ],
+    "preparedAxis": [
+      0.6332377902572628,
+      0,
+      -0.773957299203321
+    ],
+    "rearCupAlongRegard": -0.69,
+    "localCylinderThreshold": [
+      3,
+      0.5215,
+      -2.60879
+    ],
+    "installedWharfJoin": null
+  },
+  "replay": [
+    "quiet",
+    "available to Regard",
+    "unavailable",
+    "foreign",
+    "stale",
+    "quiet"
+  ],
+  "inherited": {
+    "turn": 2,
+    "balance": 0,
+    "priorTurns": [
+      1,
+      2
+    ],
+    "newTurns": 0,
+    "newDebits": 0,
+    "newReceipts": 0
+  }
+}
