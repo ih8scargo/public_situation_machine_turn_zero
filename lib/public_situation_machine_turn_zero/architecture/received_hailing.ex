@@ -25,6 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     ResponsiveApproach,
     SameMaterialCourse,
     StorybookingCourse,
+    TheatreStanding,
     TraversalingPurchase
   }
 
@@ -127,12 +128,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   defp j06_reference(_, _), do: nil
 
   @doc "Recover the saved TWO receiver in the current owner's own local chart."
-  def local_receiver(%{kind: "saved", index: 0} = source, frame, cards, chart)
-      when chart in ~w(A B) do
+  def local_receiver(
+        %{kind: "saved", index: index, term: term, file: file} = source,
+        frame,
+        cards,
+        chart
+      )
+      when chart in ~w(A B) and is_integer(index) and index >= 0 and is_map(file) do
     with %{} = plan <- FurnishingSurface.ordinary_proposal(cards),
-         true <- plan["from"] == source.index,
-         true <- plan["draftDigest"] == source.term and is_map(plan["authoringFrame"]),
+         %{"revision" => ^term, "region" => region} <- plan["authoringFrame"],
+         true <- plan["from"] == index and plan["draftDigest"] == term,
          true <- plan["holdingCourse"] == frame["holding"],
+         true <- region == plan["region"],
+         true <- current_predecessor?(cards, frame, region, index),
+         %{} = descriptor <- get_in(FurnishingSurface.read(cards), ~w(draftSource descriptor)),
+         true <- file == Map.take(descriptor, Map.keys(file)),
          true <- plan["pocket"] == source.pocket and plan["address"] == frame["two"]["address"],
          %{"center" => center, "basis" => basis} = plane <- plan["plane"],
          {fraction, _, _, _, _, seventh} <-
@@ -158,6 +168,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   end
 
   def local_receiver(_, _, _, _), do: nil
+
+  defp current_predecessor?(cards, frame, region, 0) do
+    is_nil(TheatreStanding.current_turn(cards)) and frame["antecedent"]["turn"] == 0 and
+      region["turn"] == 0 and region["holding"] == frame["holding"] and
+      is_nil(region["predecessor"])
+  end
+
+  defp current_predecessor?(cards, frame, region, index) do
+    holding = frame["holding"]
+
+    with %{"index" => ^index, "ship" => ^holding, "reciprocalSuccession" => receipt} <-
+           TheatreStanding.current_turn(cards),
+         %{
+           "material" => material,
+           "revision" => revision,
+           "headTail" => %{
+             "result" => %{"turn" => ^index, "material" => material, "revision" => revision}
+           }
+         } <-
+           receipt do
+      frame["antecedent"] == %{"turn" => index, "material" => material, "revision" => revision} and
+        region["turn"] == index and region["holding"] == holding and
+        region["predecessor"] == material
+    else
+      _ -> false
+    end
+  end
 
   defp signed_screen(b) do
     sign = &CardRelationings.point(&1, "B")
@@ -219,6 +256,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       },
       grant: DirectedHarbor.seal({grant["nonce"], grant["binding"], grant["toward"]})
     }
+
+    receiver =
+      case plan["opticalPurchase"] do
+        %{"directedReceiving" => true} ->
+          Map.put(receiver, :selected_wedging, %{
+            turn: b.turn,
+            term: b.term,
+            pocket: b.pocket,
+            address: b.address,
+            bearing: receiver.bearing,
+            disposition: "prepared for RE-SEATING"
+          })
+
+        _ ->
+          receiver
+      end
 
     Map.put(receiver, :revision, DirectedHarbor.seal(receiver))
   end
@@ -378,7 +431,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     if is_map(a) and is_map(b) and r.id == DirectedHarbor.seal({grant, a, b, r.purchase}) and
          r.particular == grant["binding"] and __MODULE__.binding(a) == grant["section"] do
       if a[:chart] == "A" and b[:chart] == "B" and a.frame == grant["from"] and
-           b.frame == grant["toward"] and a.frame != b.frame and b.turn == 0 and
+           b.frame == grant["toward"] and a.frame != b.frame and is_integer(b.turn) and
+           b.turn >= 0 and
            a.turn > 0 and b.phase.office == "prepared" do
         registered(r, a, b)
       end
@@ -479,6 +533,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         receiving: receiving,
         issuing_gap: depth_gap(issuing.traces, a.section.bounds),
         receiving_gap: receiving_gap,
+        selectioning: selectioning(r, receiving_gap),
         receiving_native: b.seventh,
         frame_comparison: CommonPittoning.compare(issuing.incidence, receiving.incidence),
         issuing_in_b: cut(a, r.purchase, "B"),
@@ -489,12 +544,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       if r[:reseating] do
         reading
         |> Map.put(:reseating, r.reseating)
-        |> Map.put(:seam_accounts, AtRestSeamAccounts.read(r, optics))
+        |> Map.put(:seam_accounts, AtRestSeamAccounts.read(r, optics, receiving_gap))
       else
         reading
       end
     end
   end
+
+  defp selectioning(%{prepared_receiver: receiver}, %{side: "before"} = gap) do
+    %{
+      disposition: "finite stop FOR prospective Selectioning",
+      stopping: gap,
+      selected_wedging: receiver[:selected_wedging],
+      accepted_interval: nil
+    }
+  end
+
+  defp selectioning(_, _), do: nil
 
   defp pretending_departure(
          %{filed_reference: %{source: source, turn: turn}, eighth_turn: %{split: %{} = split}},

@@ -17,10 +17,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWallFacing do
   def read(source, frame, cards, receiver, proposal, facing, chart) do
     term = source.term
     bearing = proposal["bearing"]
+    turn = receiver.turn
 
     with %{"square" => 3, "fourElection" => %{"bearing" => ^bearing, "revision" => ^term}} <-
            FurnishingSurface.read(cards),
-         %{"taken" => true, "turn" => 0} <- SeatEqualization.read(cards),
+         %{"taken" => true, "turn" => ^turn} <- SeatEqualization.read(cards),
          %{first: %{sequence: first}, successor: %{"occasion" => second} = successor} <-
            AtRestNativeIII.locative_receipts(cards),
          true <- same_wedge?(successor, first, frame, receiver),

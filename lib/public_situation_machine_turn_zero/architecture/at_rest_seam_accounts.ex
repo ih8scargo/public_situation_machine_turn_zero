@@ -14,7 +14,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
-  def read(%{reseating: %{issuing: author, receiving: %{facing: wall}}} = registration, optics) do
+  def read(registration, optics, stopping \\ nil)
+
+  def read(
+        %{reseating: %{issuing: author, receiving: %{facing: wall}}} = registration,
+        optics,
+        stopping
+      ) do
     %{id: receipt, issuing: a, receiving: b} = registration
 
     with %{projection: %{}} <- a,
@@ -28,6 +34,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
         occurrence: occurrence,
         hailing_reference: receipt,
         disposition: "Hailing received · prepared seam comparison",
+        stopping: stopping,
         reconciliation: nil,
         originating_appointments: author.appointments,
         authored_what_for: nil,
@@ -79,7 +86,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
     end
   end
 
-  def read(_, _), do: nil
+  def read(_, _, _), do: nil
 
   @doc "Read current local operands without promoting a prepared reference or an archived receipt."
   def local_roots(chart, turn, restep, receiver) when chart in ["A", "B"] do

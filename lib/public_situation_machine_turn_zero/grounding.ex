@@ -885,7 +885,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              %{} = registration <-
                ReceivedHailing.prepare(section, source, frame, cards, grant, author) do
           opening =
-            if is_nil(saved["election"]) and is_nil(cards["piece"]) do
+            if is_nil(saved["election"]) do
               receiving_opening(source, frame, saved, cards, "B")
             end
 
