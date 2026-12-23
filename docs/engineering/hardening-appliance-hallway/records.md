@@ -2104,6 +2104,10 @@ Queued XT source interrogation and withheld YT on the same two filed owner recor
 
 The directed XT inquiry received. B-first exact native replay returns its authenticated File and ordered I preview. E remains unregistered on the ordinary Bar. The finite 0/I segment misses both registered and working Bars, and the native no-LOCK guard refused with both saved rows exact. The two ordered E14 segments and same-occurrence opposite receiver remain open. YT and onward qualification remain held. [XXV worked Return](bill-xxii-janusite-atlas/cr192-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr192-xxv/receiving.md)
 
+## XXVI · CR-193 · E through ONE, bilateral Regarding and TAMPING
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr193-xxvi.md) · [Worked Return FOR Gobbs](bill-xxii-janusite-atlas/cr193-e-bilateral-tamping-xxvi.md) · [Signed evidence](bill-xxii-janusite-atlas/cr193-e-bilateral-tamping-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr193-e-bilateral-tamping/return.json). On exact `2a99951d` the old 0/I references miss the native finite Bars, and ONE TAMPING returns exactly. The archived left/right signed candidate read independently refuses forward finite contact through the registered Crossing plane. ONE/half is an allocation and E14's two ordered segments, signed opposite receiver and same-owner Seat-to-Wrist/Index fit remain open. Inspectioning-er received the XT refusal, with qualified release and YT held at the Human STOP.
+
 ## Bill Green XXV FROM HERE · CR-193 · Bilateral source and finite TAMPING
 
 B-first exact native read returned both owners’ literal graphemes, exact rows and two-sided Bar preview. Archived wrist and aggregate bearings remain source comparisons. Both overreach controls and the finite TAMP OUT edge bound carry. E14, same-owner Wrist/Index registration and supported Tunneling remain held. [XXV Worked Return](bill-xxii-janusite-atlas/cr193-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr193-xxv/receiving.md)

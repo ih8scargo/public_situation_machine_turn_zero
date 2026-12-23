@@ -1,0 +1,395 @@
+{
+  "source": "Archived provisional body witness and the exact published reliable Crossing, with the current chart applied to the archived native A coordinates. No registration to a current owner or actual index articulation.",
+  "target": {
+    "id": "projectioning-crossing",
+    "A": [
+      3,
+      1.75,
+      -2.0875
+    ],
+    "B": [
+      6.0,
+      2.9324999999999997,
+      -1.35
+    ],
+    "A_corners": [
+      [
+        1.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        1.0,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        5.0,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        5.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ]
+    ]
+  },
+  "hands": {
+    "L": {
+      "archive_points_A": {
+        "shoulder": [
+          3.175,
+          1.43,
+          -2.96
+        ],
+        "elbow": [
+          3.175,
+          1.2295607120819532,
+          -2.8191131948729535
+        ],
+        "wrist": [
+          3.175,
+          1.36,
+          -2.6
+        ],
+        "aggregate_tip": [
+          3.175,
+          1.35,
+          -2.5180000000000002
+        ]
+      },
+      "same_points_B": {
+        "shoulder": [
+          6.175,
+          2.0599999999999996,
+          -1.03
+        ],
+        "elbow": [
+          6.175,
+          2.200886805127046,
+          -0.8295607120819533
+        ],
+        "wrist": [
+          6.175,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "aggregate_tip": [
+          6.175,
+          2.5019999999999993,
+          -0.9500000000000002
+        ]
+      },
+      "native_A_B_A_max_residual": 0.0,
+      "segment_lengths": [
+        0.24500000000000002,
+        0.255,
+        0.08260750571225338
+      ],
+      "sum_length_envelope": 0.5826075057122534,
+      "provisional_comparison_basis_A": [
+        [
+          0.0,
+          -0.12105437531104009,
+          0.992645877550526
+        ],
+        [
+          0.0,
+          -0.992645877550526,
+          -0.12105437531104009
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0
+        ]
+      ],
+      "signed_basis_B": [
+        [
+          0.0,
+          0.992645877550526,
+          0.12105437531104009
+        ],
+        [
+          0.0,
+          -0.12105437531104009,
+          0.992645877550526
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "archive_axis_forward_test": {
+        "parameter_extents": -0.11713725001659575,
+        "uv_extents": [
+          1.2674703370389409,
+          2.175
+        ],
+        "plane_point": [
+          3.175,
+          1.3741799766264122,
+          -2.716275808336579
+        ],
+        "finite_forward": false,
+        "inside_plane_face": true,
+        "finite_length": 0.08260750571225338,
+        "reciprocal_parameter_extents": -0.11713725001659579,
+        "round_trip_parameter_error": 4.163336342344337e-17
+      },
+      "candidate_target_direction_A": [
+        -0.2622237861879508,
+        0.5843844377902908,
+        0.767941088121857
+      ],
+      "candidate_target_direction_B": [
+        -0.2622237861879508,
+        0.767941088121857,
+        -0.5843844377902908
+      ],
+      "target_directed_finite_test": {
+        "parameter_extents": 0.6673689009835548,
+        "uv_extents": [
+          1.9999999999999982,
+          2.0000000000000004
+        ],
+        "plane_point": [
+          3.0000000000000004,
+          1.7499999999999991,
+          -2.0875000000000012
+        ],
+        "finite_forward": false,
+        "inside_plane_face": true,
+        "finite_length": 0.08260750571225338,
+        "reciprocal_parameter_extents": 0.6673689009835548,
+        "round_trip_parameter_error": 0.0
+      },
+      "source_wrist_rotation_axis": null,
+      "source_index_joint": null,
+      "actual_support": null
+    },
+    "R": {
+      "archive_points_A": {
+        "shoulder": [
+          2.825,
+          1.43,
+          -2.96
+        ],
+        "elbow": [
+          2.825,
+          1.2295607120819532,
+          -2.8191131948729535
+        ],
+        "wrist": [
+          2.825,
+          1.36,
+          -2.6
+        ],
+        "aggregate_tip": [
+          2.825,
+          1.35,
+          -2.5180000000000002
+        ]
+      },
+      "same_points_B": {
+        "shoulder": [
+          5.825,
+          2.0599999999999996,
+          -1.03
+        ],
+        "elbow": [
+          5.825,
+          2.200886805127046,
+          -0.8295607120819533
+        ],
+        "wrist": [
+          5.825,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "aggregate_tip": [
+          5.825,
+          2.5019999999999993,
+          -0.9500000000000002
+        ]
+      },
+      "native_A_B_A_max_residual": 0.0,
+      "segment_lengths": [
+        0.24500000000000002,
+        0.255,
+        0.08260750571225338
+      ],
+      "sum_length_envelope": 0.5826075057122534,
+      "provisional_comparison_basis_A": [
+        [
+          0.0,
+          -0.12105437531104009,
+          0.992645877550526
+        ],
+        [
+          0.0,
+          -0.992645877550526,
+          -0.12105437531104009
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0
+        ]
+      ],
+      "signed_basis_B": [
+        [
+          0.0,
+          0.992645877550526,
+          0.12105437531104009
+        ],
+        [
+          0.0,
+          -0.12105437531104009,
+          0.992645877550526
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "archive_axis_forward_test": {
+        "parameter_extents": -0.11713725001659575,
+        "uv_extents": [
+          1.2674703370389409,
+          1.8250000000000002
+        ],
+        "plane_point": [
+          2.825,
+          1.3741799766264122,
+          -2.716275808336579
+        ],
+        "finite_forward": false,
+        "inside_plane_face": true,
+        "finite_length": 0.08260750571225338,
+        "reciprocal_parameter_extents": -0.11713725001659579,
+        "round_trip_parameter_error": 4.163336342344337e-17
+      },
+      "candidate_target_direction_A": [
+        0.2622237861879508,
+        0.5843844377902908,
+        0.767941088121857
+      ],
+      "candidate_target_direction_B": [
+        0.2622237861879508,
+        0.767941088121857,
+        -0.5843844377902908
+      ],
+      "target_directed_finite_test": {
+        "parameter_extents": 0.6673689009835548,
+        "uv_extents": [
+          1.9999999999999982,
+          1.9999999999999996
+        ],
+        "plane_point": [
+          2.9999999999999996,
+          1.7499999999999991,
+          -2.0875000000000012
+        ],
+        "finite_forward": false,
+        "inside_plane_face": true,
+        "finite_length": 0.08260750571225338,
+        "reciprocal_parameter_extents": 0.6673689009835548,
+        "round_trip_parameter_error": 0.0
+      },
+      "source_wrist_rotation_axis": null,
+      "source_index_joint": null,
+      "actual_support": null
+    }
+  },
+  "isolated_perturbation": {
+    "changed": "left candidate direction only",
+    "right_result_exact": true,
+    "basis_and_original_source_preserved": true
+  },
+  "parallel_height_control": {
+    "A_up": [
+      0,
+      1,
+      0
+    ],
+    "B_up": [
+      0,
+      0,
+      -1
+    ],
+    "both_archived_tips_A_height": 1.35,
+    "tip_separation": 0.34999999999999964,
+    "scope": "Equal-height archived landmark control, separate from owner-local supporting Landingings."
+  },
+  "E_ONE": {
+    "total": 1.0,
+    "for_here": 0.5,
+    "for_over_across": 0.5,
+    "segment_length_assignment": null,
+    "ordered_endpoints": null,
+    "mounted_support": null
+  },
+  "execution": {
+    "build": "2a99951db28d0df9616845ee38265df1bcc78647",
+    "native": {
+      "tests": 36,
+      "failures": 0,
+      "seed": 193,
+      "custom_assertions": "New finite endpoint parameters and exact reciprocal distances, missing opposite receiver and LOCK, native ONE Tamping away/toward and boundary, unelected Horn and retained Body section."
+    },
+    "client_unit": {
+      "tests": 17,
+      "failures": 0,
+      "files": [
+        "at-rest-bars.test",
+        "crossing_geometry_test",
+        "at_rest_gallery_test",
+        "at_rest_embodying_test",
+        "groundward-local-file"
+      ]
+    },
+    "connected": "Fresh full browser trial not exercised. Gobbs's keyboard, pointer, touch and exact File evidence from CR-192 is attributed.",
+    "compared_sources": {
+      "body": "e4131b805e4a64642c4e7734697cf418113f96ee/docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "body_transform": "2a99951db28d0df9616845ee38265df1bcc78647/priv/grounding/twentieth/lawful-relationings.json#/chart",
+      "file_surfacing": "0f4228727ecb64dbdbf3609e0069d4957916b3b1/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr192/return.md"
+    }
+  },
+  "tamping": {
+    "A_from": [
+      3,
+      1.75,
+      -2.0875
+    ],
+    "A_toward": [
+      3,
+      2.263044102343151,
+      -1.229137751848959
+    ],
+    "A_axis": [
+      0,
+      0.513044102343151,
+      0.858362248151041
+    ],
+    "B_axis": [
+      0,
+      0.858362248151041,
+      -0.513044102343151
+    ],
+    "native_extent": 1,
+    "out_and_back": true,
+    "off_interval": "refused",
+    "joint": null,
+    "horn_without_election": null
+  },
+  "actual_receiving": {
+    "XXVI_Human": 8010285970,
+    "CR192_Earline_pair_independent_receiving": 8010391114,
+    "XT_XXV_refusal_independent_receiving": 8010391675,
+    "Gobbs_Human": 8010419391
+  }
+}
