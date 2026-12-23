@@ -29,3 +29,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Receiving Return · ONE EX-TENT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/557f5d4e92dd1b4897356d67018a7dbe00a82407/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-one-extent-2026-12-22.md) · §THREE received by Human hand-delivery.
 
 [Independent Return · ONE EX-TENT and the succeeding aperture](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5a7267d1b9869f4e4bcb22d44d7054a80bab0e74/docs/correspondencing/inspectioning-er-mobs-cr173-one-extent-independent-return-2026-12-22.md) · FOR Human adjudication. Isolated receipt, accounting, fixed Camera consumer and occupied OAG scope. AT REST YELLOW.
+
+[Receiving Return · EIGHT BAR Standings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2190fe3b18413fda3551ae2bc72291f1f0f599ad/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-eight-bars-2026-12-22.md) · §FOUR received by Human hand-delivery.
