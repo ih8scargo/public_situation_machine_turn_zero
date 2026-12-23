@@ -340,7 +340,10 @@ try {
     assert.deepEqual([opticalApproach.furnishing.turn, opticalApproach.approaching.turn], [1, 0])
     assert.equal(opticalApproach.approaching.phase.office, "prepared")
     assert.ok(opticalApproach.furnished_ray_in_approaching_chart.inverse_residual < 1e-9)
-    assert.equal(opticalApproach.finite_following, null)
+    assert.equal(opticalApproach.finite_following.common_forward_point, null)
+    assert.deepEqual(opticalApproach.finite_following.screen, receiving.screen)
+    assert.equal(receipt.projected_hailing.registration, receipt.registration)
+    assert.equal(receipt.projected_hailing.toward.regarding_from, "own TWO")
     assert.equal(opticalApproach.approaching.ray_interface.forward_hit, false)
     assert.equal(opticalApproach.approaching.light_interface.forward_hit, false)
     const eighth = incidence.eighth_turn

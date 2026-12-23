@@ -361,6 +361,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       frame: b.frame,
       elected_facing: get_in(r, [:reseating, :receiving, :facing, :reference]),
       prepared_receiver: r[:prepared_receiver],
+      projected_hailing: projected_hailing(r),
       screen_reference: screen_reference(r),
       standing: standing(r, "awaiting election"),
       wharf_receiving: AtRestRestep.wharf_receiving(),
@@ -385,6 +386,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   end
 
   def read(_, _), do: nil
+
+  defp projected_hailing(%{issuing: a, receiving: b} = registration) do
+    five = FurnishingSurface.fifth_projection().point
+
+    charts =
+      Map.new(~w(A B), fn chart ->
+        sign = &CardRelationings.point(&1, chart)
+
+        {chart,
+         %{
+           from_five: sign.(five),
+           own_two: sign.(b.plane["center"]),
+           receiving_screen: Enum.map(b.plane["corners"], sign)
+         }}
+      end)
+
+    %{
+      scope: "projected Hailing FOR Regarding",
+      registration: registration.id,
+      particular: registration.particular,
+      source: "FurnishingSurface.fifth_projection/0",
+      from: %{office: "FIVE · Purchasing Surfacing", rooming: a.frame, turn: a.turn},
+      toward: %{
+        office: "TENTH · addressed Hailing",
+        rooming: b.frame,
+        turn: b.turn,
+        pocket: b.pocket,
+        address: b.address,
+        regarding_from: "own TWO"
+      },
+      charts: charts
+    }
+  end
 
   defp registered(r, a, b) do
     # Transport actual points, never the near/far coordinates of B's own File.
@@ -426,6 +460,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
           mounted_width: nil
         },
         registration: r.id,
+        projected_hailing: projected_hailing(r),
         prepared_screen: prepared_readback(r, b),
         particular: r.particular,
         bounds: a.section.bounds,
@@ -492,6 +527,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       end)
       |> Enum.max()
 
+    furnished = %{origin: start, direction: sub(finish, start)}
+    following = finite_following(receiving.screen, furnished, receiving.rays)
+
     %{
       order: ["furnishing Ray", "approaching Ray", "approaching Light"],
       furnishing: %{
@@ -503,12 +541,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         first_offered_occurrence: List.first(a.section.identities),
         offered_screen: issuing.screen
       },
-      furnished_ray_in_approaching_chart: %{
-        source: "Signed issuing Screen-to-approaching Screen transport",
-        origin: start,
-        direction: sub(finish, start),
-        inverse_residual: inverse
-      },
+      furnished_ray_in_approaching_chart:
+        Map.merge(furnished, %{
+          source: "Signed issuing Screen-to-approaching Screen transport",
+          inverse_residual: inverse
+        }),
       approaching: %{
         turn: receiving.turn,
         phase: receiving.phase,
@@ -519,10 +556,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         ray_interface: get_in(receiving, [:seams, :readings, "eye", :interface]),
         light_interface: get_in(receiving, [:seams, :readings, "light", :interface])
       },
-      finite_following: nil,
-      required:
-        "Common finite forward course for the independently retained Rays and approaching Light."
+      finite_following: following
     }
+  end
+
+  @doc "Test the three retained rays against the same addressed finite Screen."
+  def finite_following(screen, furnished, %{"eye" => eye, "light" => light}) do
+    cuts = %{
+      furnished: screen_cut(screen, furnished),
+      own_ray: screen_cut(screen, eye),
+      own_light: screen_cut(screen, light)
+    }
+
+    shared =
+      case cuts do
+        %{
+          furnished: %{standing: "forward interior", hit: %{point: p}},
+          own_ray: %{standing: "forward interior", hit: %{point: q}},
+          own_light: %{standing: "forward interior", hit: %{point: r}}
+        } ->
+          if norm(sub(p, q)) < @epsilon and norm(sub(p, r)) < @epsilon, do: p
+
+        _ ->
+          nil
+      end
+
+    %{screen: screen, cuts: cuts, common_forward_point: shared}
+  end
+
+  defp screen_cut(screen, %{origin: origin, direction: direction}) do
+    hit = ProjectioningManifold.incidence(screen, origin, direction)
+
+    standing =
+      cond do
+        norm(direction) < @epsilon -> "stopped"
+        is_nil(hit) -> "parallel"
+        hit.parameter <= @epsilon -> "behind or at origin"
+        not hit.inside -> "outside finite Screen"
+        true -> "forward interior"
+      end
+
+    return_line = if standing == "forward interior", do: [hit.point, origin]
+    %{standing: standing, hit: hit, return_to_origin: return_line}
   end
 
   defp ray_endpoints(%{"origin" => from, "direction" => direction}),

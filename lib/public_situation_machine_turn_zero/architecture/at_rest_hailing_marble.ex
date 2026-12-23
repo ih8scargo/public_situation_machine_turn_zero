@@ -41,7 +41,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarble do
                  })
                end),
              elevator_source: coil.source,
-             installed_join: nil
+             installed_join:
+               case get_in(reply, [:review, :projected_hailing]) do
+                 %{registration: reference, scope: scope, charts: charts} ->
+                   %{registration: reference, scope: scope, geometry: Map.fetch!(charts, face)}
+
+                 _ ->
+                   nil
+               end
            }}
         end)
 

@@ -5,7 +5,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarbleTest do
     AtRestHailingMarble,
     AtRestScene,
     CardMotor,
-    CardRelationings
+    CardRelationings,
+    ReceivedHailing
   }
 
   setup_all do
@@ -45,6 +46,57 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarbleTest do
           {"respond", reply}
         ] do
       assert AtRestHailingMarble.present(action, result, context.cards, context.sources) == result
+    end
+  end
+
+  test "binds the offered join only from the registered receiving review", context do
+    geometry_a = %{from_five: [1, 2, 3], own_two: [2, 1, 3]}
+    geometry_b = %{from_five: [4, 8.02, -1.6], own_two: [5, 8.02, -0.6]}
+    scope = "projected Hailing FOR Regarding"
+
+    reply = %{
+      metadata: %{purpose: "harbor-regard"},
+      visitor: %{chart: "B"},
+      review: %{
+        projected_hailing: %{
+          registration: "current",
+          scope: scope,
+          charts: %{"A" => geometry_a, "B" => geometry_b}
+        }
+      }
+    }
+
+    shown = AtRestHailingMarble.present("metadata", reply, context.cards, context.sources)
+
+    assert shown.marble.charts["A"].installed_join ==
+             %{registration: "current", scope: scope, geometry: geometry_a}
+
+    assert shown.marble.charts["B"].installed_join.geometry == geometry_b
+  end
+
+  test "finite following requires a common forward interior cut from all three rays" do
+    screen = [[-1, -1, 0], [1, -1, 0], [1, 1, 0], [-1, 1, 0]]
+    furnished = %{origin: [0, 0, -1], direction: [0, 0, 1]}
+    eye = %{origin: [0, 0, -2], direction: [0, 0, 1]}
+    light = %{origin: [0.5, 0, -1], direction: [-0.5, 0, 1]}
+
+    assert %{common_forward_point: [0.0, 0.0, 0.0], cuts: cuts} =
+             ReceivedHailing.finite_following(screen, furnished, %{"eye" => eye, "light" => light})
+
+    assert cuts.own_ray.return_to_origin == [[0.0, 0.0, 0.0], eye.origin]
+
+    for {changed, reason} <- [
+          {%{eye | direction: [0, 0, -1]}, "behind or at origin"},
+          {%{eye | direction: [1, 0, 0]}, "parallel"},
+          {%{eye | direction: [0, 0, 0]}, "stopped"},
+          {%{eye | origin: [2, 0, -2]}, "outside finite Screen"},
+          {%{eye | origin: [0.5, 0, -2]}, "forward interior"}
+        ] do
+      reading =
+        ReceivedHailing.finite_following(screen, furnished, %{"eye" => changed, "light" => light})
+
+      assert reading.cuts.own_ray.standing == reason
+      assert reading.common_forward_point == nil
     end
   end
 end
