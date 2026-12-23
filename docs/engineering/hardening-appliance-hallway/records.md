@@ -1977,3 +1977,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Receiving Return](bill-xxii-janusite-atlas/cr180-xxv/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr180-reciprocal/entry.json). Exact CR-180 received. Carry the two signed A–B–A courses, the separate addressed FT/TF pathway, its reciprocal Return, and the current Card, Bar and finite-receiver checks.
 
 [XXV Worked Return and exact replay](bill-xxii-janusite-atlas/cr180-xxv/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr180-reciprocal/return.json). Verified Gobbs’s exact peer binding with two authorized Standings, two directed receipts and one reciprocal ID. Both A–B–A courses, oriented receiving faces, fixed PIN, exact rows and browser reload passed. The twenty Card faces retain zero installed local Law bindings and zero per-face finite receivers.
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-181 · reciprocal Hailing
+
+[Receiving Return](bill-xxii-janusite-atlas/cr181-xxv/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr181-reciprocal-hailing/entry.json). Received the signed FIVE-to-TENTH inquiry, receiving own TWO, finite reciprocal following, LEDGING and the separate Gauge and Bar checks.
