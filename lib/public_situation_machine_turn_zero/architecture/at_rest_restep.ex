@@ -32,7 +32,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   alias PublicSituationMachineTurnZero.Workshop.HereWedging
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
-  @held "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective."
+  @held "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective. Missing loaded Seat-to-Wrist support at this receiver."
   @stale "Recover the current signed Cross LOCK on the originating Face."
   @unbound_pair "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return."
 
@@ -183,7 +183,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     if upper_sweep?(from, toward) do
       with {:ok, prospect} <- eligibility(cards, holding),
            ^held <- command(cards, holding, prospect),
-           :ok <- released() do
+           :ok <- released(),
+           :ok <- elected_receiver(pending) do
         Grounding.ordinary_sweep(
           owner,
           Map.put(held, "pending_rooming", pending),
@@ -1035,6 +1036,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         nil
     end
   end
+
+  # A missing ticket must never enter the unticketed surface path. Grounding
+  # compares the complete ticket with the saved election under the writer lock.
+  defp elected_receiver(%{"pin" => pin}) when is_binary(pin) and pin != "", do: :ok
+
+  defp elected_receiver(_),
+    do: {:error, "Recover the saved ROOMING receiver election and PINNING reference."}
 
   defp released, do: if(synthetic?(), do: :ok, else: {:error, @held})
 end

@@ -4058,7 +4058,9 @@ class Aperture {
     const point = [600 * (event.clientX - rect.left) / rect.width, 600 * (event.clientY - rect.top) / rect.height]
     if (type === "pointerdown") {
       if (point[1] > 108) return false
-      const swipe = {id, point, context: this.context}
+      if (this.reciprocalNinth || this.onOnDrag?.pair) return false
+      const swipe = {id, point, context: this.context, view: this.aperture.dataset.view,
+        started: event.timeStamp}
       this.restepContact = swipe
       swipe.timer = setTimeout(() => {
         if (this.restepContact !== swipe) return
@@ -4071,7 +4073,11 @@ class Aperture {
         clearTimeout(contact.timer)
     } else {
       this.cancelRestepGesture()
-      if (type === "pointerup" && !contact.held && contact.context === this.context) {
+      if (type === "pointerup" && !contact.held && contact.context === this.context &&
+          event.timeStamp - contact.started < 650 && !this.reciprocalNinth &&
+          contact.view === this.aperture.dataset.view && !this.architecture && !this.roomingRegard &&
+          point[1] - contact.point[1] >= 32 &&
+          point[1] - contact.point[1] > Math.abs(point[0] - contact.point[0])) {
         this.nativeAction("restep-sweep", {from: contact.point, toward: point})
       }
     }
@@ -4335,7 +4341,7 @@ class Aperture {
     if (standing) {
       const acquired = restep?.acquired
       standing.textContent = restep?.token
-        ? "Cross locked · sweep down from the top of the Monitor TOWARD HERE."
+        ? "Cross locked · Face A · sweep down promptly from the top of the Monitor TOWARD HERE, or activate RE-STEP with Enter. Long press opens Regarding."
         : acquired ? `COMMON ONWARD · RE-CLASPED at TURN ${acquired.turn} · ${acquired.pocket}`
         : restep?.prepared ? "Prospective standing · elect the Projectioning Cross when ready."
         : ""
