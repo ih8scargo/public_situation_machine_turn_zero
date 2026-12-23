@@ -113,3 +113,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-184 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ea40d7d25d4a9a910d10d782ac95c9b952634ca6/docs/correspondencing/inspectioning-er-mobs-receiving-cr184-2026-12-23.md) · Exact PRINT received. Incoming and outgoing SIX, retained Standing, native counts and actual owner/receipt direction taken up under isolated authority.
 
 [CR-184 · Independent SIX Direction Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9d6e5f76fa9f3017133a778b61d631c689e61e1d/docs/correspondencing/inspectioning-er-mobs-cr184-independent-six-direction-return-2026-12-23.md) · Verified both owners’ inward SIX, exact material rows and all twenty requests per owner. Matched the outgoing Pathway records and measured the native Motor direction refusal.
+
+## CR-185 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-185 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/22504b5cc458bb7362747c749b93421c5270dfe9/docs/correspondencing/inspectioning-er-mobs-receiving-cr185-2026-12-23.md) · Exact PRINT received. Continuing ZERO/ONE/TWO, Bar availability and exercise, and both authorized SIX directions taken up under isolated authority.
