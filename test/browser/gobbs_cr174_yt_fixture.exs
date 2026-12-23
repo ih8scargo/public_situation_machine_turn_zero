@@ -147,10 +147,11 @@ steps = if grant == 2, do: [1, 2, 3], else: [1]
     ^prior = turn.()
     current = cards.(profile)
     {:ok, lock} = AtRestRestep.lock(owner, current, holding)
+    current = cards.(profile)
     swipe = %{"token" => lock.token, "face" => "A", "from" => [300, 0], "toward" => [300, 54]}
     sweep = fn -> AtRestRestep.sweep(owner, current, holding, lock, swipe) end
     pre = row.()
-    history = lane.()["continuity"]
+    history = lane.()["continuity"] || []
 
     for bad <- [
           put_in(lock.pending["pin"], "other"),
@@ -171,6 +172,9 @@ steps = if grant == 2, do: [1, 2, 3], else: [1]
     ^pre = row.()
 
     base = %{
+      sequenceBefore: current["sequence"],
+      roomRevisions: [saved["revision"], reloaded["revision"], e["revision"]],
+      pin: election["pinReference"],
       attempt: i,
       prior: prior["index"] || 0,
       revisions: [before.revision, head.revision, pre.revision],
@@ -203,6 +207,8 @@ steps = if grant == 2, do: [1, 2, 3], else: [1]
         true = Map.take(r["savedRooming"], Map.keys(lock.pending)) == lock.pending
         true = r["savedRooming"]["head"] == tail["headComparison"]
         true = r["headTail"]["predecessor"] == prior["reciprocalSuccession"]["headTail"]["result"]
+        true = r["savedRooming"]["authoredRevision"] == r["revision"]
+        true = r["authoredMarks"]["revision"] == r["revision"]
         true = r["faceA"] == lock.command["expected_elected_line"]["plane"]["corners"]
         true = r["faceB"] == Enum.map(r["faceA"], &CardRelationings.point(&1, "B"))
         true = r["headTail"]["head"]["projected"]["toward"] == r["headTail"]["tail"]["point"]
@@ -219,14 +225,19 @@ steps = if grant == 2, do: [1, 2, 3], else: [1]
         nil = room["election"]
         consumed = room["consumed"][pending["id"]]
         ^i = consumed["index"]
-        [event | ^history] = l["continuity"]
+        [custody, event | ^history] = l["continuity"]
         ^i = event["turn"]
+        ^i = custody["turn"]
+        "surface_open" = event["operation"]
+        "preserve" = custody["operation"]
 
         Map.merge(base, %{
           revision: after_row.revision,
+          sequenceAfter: l["cardMotor"]["sequence"],
           account: account,
           consumed: consumed,
-          continuity: Map.take(event, ~w(turn operation occasion material face)),
+          continuity:
+            Enum.map([event, custody], &Map.take(&1, ~w(turn operation occasion material face))),
           receipt:
             Map.take(
               r,
@@ -235,6 +246,11 @@ steps = if grant == 2, do: [1, 2, 3], else: [1]
         })
       else
         {:error, reason} = sweep.()
+
+        if is_integer(grant),
+          do: "Insufficient isolated EX-TENT balance." = reason,
+          else: true = String.contains?(reason, "pointerInterval")
+
         ^pre = row.()
 
         Map.merge(base, %{
@@ -255,6 +271,12 @@ views =
       Enum.at(lane.()["cardMotor"]["traversaling_purchase"]["turns"], i - 1)[
         "reciprocalSuccession"
       ]
+
+    for {a, b} <- Enum.zip(r["faceA"], r["faceB"]) do
+      true =
+        Enum.zip(a, CardRelationings.native_point(b, "B"))
+        |> Enum.all?(fn {x, y} -> abs(x - y) < 1.0e-12 end)
+    end
 
     true = r == Map.merge(r, Enum.at(results, i - 1).receipt)
     Map.take(r, ~w(turn faceB faceA material revision isolatedExtent))
