@@ -198,6 +198,40 @@
               <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
             <% end %>
           </div>
+          <section
+            :if={@succession}
+            id="at-rest-gallery-plan"
+            aria-label="ROUNDABOUT Gallery from NINTH"
+            data-reference={Jason.encode!(PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.gallery_reference())}
+            hidden
+          >
+            <div class="gallery-compass">
+              <svg viewBox="-150 -150 300 300" aria-hidden="true">
+                <circle r="110" fill="none" stroke="#66838a" />
+                <circle r="70" fill="none" stroke="#46616b" stroke-dasharray="2 5" />
+                <g data-rays></g>
+                <path d="M-27 -45 H27 M0 0 V-45" stroke="#f5c77d" stroke-width="2" />
+                <text y="17">NINTH</text>
+                <text y="-51">Monitor</text>
+              </svg>
+              <button :for={n <- 1..8} type="button" data-plan-door={n} aria-label={"Regard ROOMING #{n}"}>{n}</button>
+            </div>
+            <div class="gallery-inspect">
+              <strong>ROUNDABOUT · PRETEND</strong>
+              <div>ONE ahead · TWO to your right</div>
+              <output data-plan-readout aria-live="polite"></output>
+              <div>Long press a number or choose Survey. The Seat stays here.</div>
+              <input type="range" min="0" max="100" value="0" aria-label="Regular to surveyed bearings" />
+              <div class="gallery-actions">
+                <button type="button" data-resolve>Survey</button>
+                <button type="button" data-regular>Return to regular</button>
+              </div>
+              <details>
+                <summary>Signed coordinates · A</summary>
+                <div data-plan-source></div>
+              </details>
+            </div>
+          </section>
           <details :if={@succession} id="at-rest-door-regard" class="at-rest-door-regard" hidden>
             <summary>Direct Door TOUCH</summary>
             <div class="at-rest-native-doors" aria-label="Direct Door TOUCH">

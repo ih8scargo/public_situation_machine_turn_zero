@@ -662,3 +662,56 @@
 .at-rest-conjoint :is([data-conjoint-computering], [data-conjoint-filing]) dd {
   margin: 0 0 .35rem;
 }
+
+#at-rest-gallery-plan:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .8rem;
+  inline-size: min(100%, 42rem);
+  min-inline-size: 0;
+  background: #10232d;
+  color: #e7f3f1;
+  padding: .6rem;
+  border: 1px solid #48626a;
+  border-radius: .85rem;
+}
+#at-rest-gallery-plan .gallery-compass {
+  position: relative;
+  inline-size: min(100%, 19rem);
+  aspect-ratio: 1;
+  margin-inline: auto;
+}
+.gallery-compass svg { inline-size: 100%; display: block; }
+.gallery-compass line { stroke: #56747d; }
+.gallery-compass text { text-anchor: middle; font-size: 12px; fill: #ffd797; }
+#at-rest-gallery-plan .gallery-compass button {
+  position: absolute;
+  translate: -50% -50%;
+  border-radius: 50%;
+  padding: 0;
+  inline-size: 44px;
+  block-size: 44px;
+  color: #e8f5f4;
+  background: #223e49;
+  border: 1px solid #71939a;
+  touch-action: manipulation;
+  user-select: none;
+}
+#at-rest-gallery-plan .gallery-compass button[aria-pressed=true] {
+  background: #ffd797;
+  color: #10232d;
+  font-weight: 750;
+}
+#at-rest-gallery-plan :focus-visible { outline: 3px solid #8befe1; outline-offset: 2px; }
+.gallery-inspect { flex: 1 1 15rem; min-inline-size: 0; overflow-wrap: anywhere; font-size: .88rem; }
+.gallery-inspect output, .gallery-inspect [data-plan-source] {
+  display: block;
+  white-space: pre-line;
+  font-variant-numeric: tabular-nums;
+  margin-block: .5rem;
+  color: #a2e6dc;
+}
+.gallery-inspect input { inline-size: 100%; min-block-size: 44px; accent-color: #f6cd88; }
+.gallery-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.gallery-actions button { min-block-size: 44px; }

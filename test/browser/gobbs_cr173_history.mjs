@@ -94,6 +94,9 @@ try {
     assert.ok(await roomButton.isHidden())
     noConsequence(seated)
 
+    const plan = $("gallery-plan")
+    const gallery = process.env.PSM_CHECK_GALLERY === "1" ?
+      await (await import("./gobbs_cr173_pointer.mjs")).checkPlan({page,touch,click,read,open,width:viewport.width}) : undefined
     const ordinary = $("door-regard")
     const count = actions.length
     await open(ordinary)
@@ -192,13 +195,29 @@ try {
     await click(bearing)
     await $("aperture").and(page.locator('[data-regard-chart="B"]')).waitFor()
     assert.equal(await door.isVisible(),baseline)
+    if (gallery) assert.ok(await plan.isHidden())
     if (baseline) await click(door)
     assert.equal((await read()).selected,"ninth-perch")
     await click($("ninth-switch"))
     await door.waitFor()
     assert.deepEqual(actions.slice(count),[])
     assert.deepEqual(errors,[])
-    rows.push({viewport,build,baseline,corrections,recorded,selectionRestored:true,
+    if (gallery) {
+      await page.reload()
+      await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+      await open($("things"))
+      await click($("choice-ninth-perch"))
+      await selected("ninth-perch")
+      await open(native)
+      await open(ordinary)
+      await reopen()
+      await open(review)
+      await review.getByText(/No recorded changes here/).waitFor()
+      assert.notEqual((await read()).privateScope,seated.privateScope)
+      assert.deepEqual(await history(),[])
+      gallery.reload = "new live scope, no recovered record"
+    }
+    rows.push({viewport,build,baseline,gallery,corrections,recorded,selectionRestored:true,
       marks,receiverOrdinals:[seated,direct,beforeSwirl,fresh].map(state => state.receiverOrdinal),
       sameLiveScope:true,turn:fresh.turn,sequence:fresh.sequence,preparedPocket:planned.pocket,
       activeLogAfterBack:[],nativeCommands:[],visibleDoorInB:baseline})

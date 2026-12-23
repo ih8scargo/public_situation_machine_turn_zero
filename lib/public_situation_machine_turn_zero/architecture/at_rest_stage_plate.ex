@@ -21,6 +21,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     SensoryRegarding,
     TheatreStanding,
     TransverseRegarding,
+    TraversalingPurchase,
     UpstandingRegarding
   }
 
@@ -31,6 +32,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
 
   @authority "8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3"
   @monitor_comparison "e2aa3086d3e46d34f8999681a03bd5011acad336 · CR-172 XXV finite face"
+
+  def gallery_reference do
+    [shaft] = TraversalingPurchase.medium()["machinePiece"]["fittings"]["collar"]
+
+    %{
+      shaft: shaft,
+      ground: ResponsiveApproach.source()["origin"],
+      first: Map.new(ResponsiveApproach.source()["doors"], &{&1["id"], &1["first"]})
+    }
+  end
 
   def first_touch_monitor do
     monitor = CivicInstrument.source()["registration"]["monitor"]

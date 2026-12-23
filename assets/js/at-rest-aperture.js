@@ -3,6 +3,7 @@ import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {AtRestDocenting} from "./at-rest-docenting"
+import {GalleryPlan} from "./at-rest-gallery"
 import {AtRestDoorRegard} from "./at-rest-door-regard"
 import {AtRestConjoint} from "./at-rest-conjoint"
 import {AtRestRoomingFashion} from "./at-rest-rooming-fashion"
@@ -256,6 +257,8 @@ class Aperture {
     this.openRetained = new Set()
     this.rehearsal = {phase: "rest", step: 0}
     this.native = {phase: "rest"}
+    const plan = this.element("gallery-plan")
+    if (plan) this.galleryPlan = new GalleryPlan(this, plan)
     const doorRegard = this.element("door-regard")
     if (doorRegard) this.doorRegard = new AtRestDoorRegard(this, doorRegard)
     this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
@@ -2251,6 +2254,7 @@ class Aperture {
       this.centerNinthView()
     }
     this.doorRegard?.render()
+    this.galleryPlan?.sync()
     this.element("draft-bearing").setAttribute("aria-pressed", String(Boolean(this.reciprocalNinth)))
     if (this.element("signed-locality").open) this.readLocality()
     this.twoOrigins?.refresh()
@@ -4385,6 +4389,7 @@ class Aperture {
       ].join(" · ")
       this.element("mixing-sources").textContent = `${mixing.floor} · ${mixing.region}`
     }
+    this.galleryPlan?.sync()
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))
     this.renderNativeCross(native.prospect || native.receipt ? native.table : null)
