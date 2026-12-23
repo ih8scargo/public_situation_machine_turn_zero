@@ -1,0 +1,669 @@
+{
+  "build": "1c14a0d00bdc383b69f250a23ddd0e4634d78df7",
+  "exact_rows": true,
+  "owners": [
+    {
+      "owner": "b",
+      "charts": [
+        {
+          "chart": "B",
+          "bar_clearances": {
+            "registered": {
+              "head": [
+                1.0313034403172625,
+                2.724618156815368
+              ],
+              "tail": [
+                1.540983881723128,
+                1.5101616254395622
+              ],
+              "segment_minimum": 1.4782248000407308
+            },
+            "working": {
+              "head": [
+                1.0313034403172625,
+                2.04009306947784
+              ],
+              "tail": [
+                1.540983881723128,
+                1.4030638385156466
+              ],
+              "segment_minimum": 1.0954688581844758
+            }
+          },
+          "entry": {
+            "apparent_width": 0.2880729375995742,
+            "source_width": 0.3571428571428571
+          },
+          "prefix_bar_gap": 2.2098953361585494,
+          "letter_return_residual": 3.8037545540175316e-16,
+          "letter_order_count": 150,
+          "hip_vertex": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "medium_in_plane_extent": 2.0,
+          "binding": null
+        },
+        {
+          "chart": "A",
+          "bar_clearances": {
+            "registered": {
+              "head": [
+                1.0313034403172625,
+                2.724618156815368
+              ],
+              "tail": [
+                1.540983881723128,
+                1.5101616254395622
+              ],
+              "segment_minimum": 1.4782248000407316
+            },
+            "working": {
+              "head": [
+                1.0313034403172625,
+                2.04009306947784
+              ],
+              "tail": [
+                1.540983881723128,
+                1.4030638385156466
+              ],
+              "segment_minimum": 1.0954688581844767
+            }
+          },
+          "entry": {
+            "apparent_width": 0.2880729375995736,
+            "source_width": 0.3571428571428571
+          },
+          "prefix_bar_gap": 2.2098953361585494,
+          "letter_return_residual": 1.789373782233265e-16,
+          "letter_order_count": 150,
+          "hip_vertex": [
+            3.0,
+            1.0999999999999999,
+            -3.175
+          ],
+          "medium_in_plane_extent": 2.0,
+          "binding": null
+        }
+      ],
+      "stop": "Recover the current signed Cross LOCK on the originating Face.",
+      "hailing": {
+        "refusal": "unauthorized_pathway"
+      },
+      "turn": 1,
+      "marks": 74,
+      "file_exact": true,
+      "twist": {
+        "degrees": 180,
+        "applied": false,
+        "supported_cup": null,
+        "receiving_axis": null
+      }
+    },
+    {
+      "owner": "a",
+      "charts": [
+        {
+          "chart": "B",
+          "bar_clearances": {
+            "registered": {
+              "head": [
+                1.0313034403172625,
+                2.724618156815368
+              ],
+              "tail": [
+                1.540983881723128,
+                1.5101616254395622
+              ],
+              "segment_minimum": 1.4782248000407308
+            },
+            "working": {
+              "head": [
+                1.0313034403172625,
+                2.04009306947784
+              ],
+              "tail": [
+                1.540983881723128,
+                1.4030638385156466
+              ],
+              "segment_minimum": 1.0954688581844758
+            }
+          },
+          "entry": {
+            "apparent_width": 0.2880729375995742,
+            "source_width": 0.3571428571428571
+          },
+          "prefix_bar_gap": 2.2098953361585494,
+          "letter_return_residual": 3.8037545540175316e-16,
+          "letter_order_count": 150,
+          "hip_vertex": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "medium_in_plane_extent": 2.0,
+          "binding": null
+        },
+        {
+          "chart": "A",
+          "bar_clearances": {
+            "registered": {
+              "head": [
+                1.0313034403172625,
+                2.724618156815368
+              ],
+              "tail": [
+                1.540983881723128,
+                1.5101616254395622
+              ],
+              "segment_minimum": 1.4782248000407316
+            },
+            "working": {
+              "head": [
+                1.0313034403172625,
+                2.04009306947784
+              ],
+              "tail": [
+                1.540983881723128,
+                1.4030638385156466
+              ],
+              "segment_minimum": 1.0954688581844767
+            }
+          },
+          "entry": {
+            "apparent_width": 0.2880729375995736,
+            "source_width": 0.3571428571428571
+          },
+          "prefix_bar_gap": 2.2098953361585494,
+          "letter_return_residual": 1.789373782233265e-16,
+          "letter_order_count": 150,
+          "hip_vertex": [
+            3.0,
+            1.0999999999999999,
+            -3.175
+          ],
+          "medium_in_plane_extent": 2.0,
+          "binding": null
+        }
+      ],
+      "stop": "Recover the current signed Cross LOCK on the originating Face.",
+      "hailing": {
+        "refusal": "unauthorized_pathway"
+      },
+      "turn": 1,
+      "marks": 55,
+      "file_exact": true,
+      "twist": {
+        "degrees": 180,
+        "applied": false,
+        "supported_cup": null,
+        "receiving_axis": null
+      }
+    }
+  ],
+  "source_controls": {
+    "offsets": [
+      {
+        "delta_a": [
+          1.0,
+          0,
+          -1.0
+        ],
+        "delta_b": [
+          1.0,
+          -1.0,
+          0.0
+        ],
+        "face": "EIGHT/2/5/5/face/Y/1",
+        "four_roof_a": [
+          2.5,
+          6,
+          -0.5
+        ],
+        "four_roof_b": [
+          5.5,
+          4.52,
+          -5.6
+        ],
+        "label": "lower-left",
+        "length": 1.4142135623730951,
+        "lower_ninth_fixed_eye": [
+          {
+            "inside": false,
+            "parameter": 0.8,
+            "point": [
+              2.6,
+              5.126,
+              -1.0
+            ],
+            "signed": 2.5,
+            "uv": [
+              -0.19999999999999993,
+              2.143243243243243
+            ]
+          },
+          {
+            "inside": false,
+            "parameter": 0.8480000000000001,
+            "point": [
+              2.576,
+              5.3357600000000005,
+              -0.8799999999999999
+            ],
+            "signed": 2.5,
+            "uv": [
+              -0.21411764705882347,
+              2.4267027027027024
+            ]
+          }
+        ],
+        "native_interface": "EIGHT/face/Y/6/2/5",
+        "pinned_wall_forward": {
+          "inside": false,
+          "parameter": -4.523076923076925,
+          "point": [
+            -3.0230769230769248,
+            6.0,
+            5.023076923076925
+          ],
+          "signed": -0.5130441023431512,
+          "uv": [
+            -1.0057692307692312,
+            2.570972057075405
+          ]
+        },
+        "pinned_wall_reverse": {
+          "inside": false,
+          "parameter": 5.523076923076925,
+          "point": [
+            -3.0230769230769248,
+            6.0,
+            5.023076923076925
+          ],
+          "signed": 0.5130441023431512,
+          "uv": [
+            -1.0057692307692312,
+            2.570972057075405
+          ]
+        },
+        "reciprocal_delta_a": [
+          -1.0,
+          0,
+          1.0
+        ],
+        "reciprocal_face": "EIGHT/2/6/5/face/Y/-1",
+        "six_anchor_a": [
+          1.5,
+          6,
+          0.5
+        ],
+        "six_anchor_b": [
+          4.5,
+          5.52,
+          -5.6
+        ]
+      },
+      {
+        "delta_a": [
+          -1.0,
+          0,
+          -1.0
+        ],
+        "delta_b": [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        "face": "EIGHT/5/5/5/face/Y/1",
+        "four_roof_a": [
+          6.5,
+          6,
+          -0.5
+        ],
+        "four_roof_b": [
+          9.5,
+          4.52,
+          -5.6
+        ],
+        "label": "lower-right",
+        "length": 1.4142135623730951,
+        "lower_ninth_fixed_eye": [
+          {
+            "inside": false,
+            "parameter": 0.8,
+            "point": [
+              5.800000000000001,
+              5.126,
+              -1.0
+            ],
+            "signed": 2.5,
+            "uv": [
+              1.682352941176471,
+              2.143243243243243
+            ]
+          },
+          {
+            "inside": false,
+            "parameter": 0.8480000000000001,
+            "point": [
+              5.968,
+              5.3357600000000005,
+              -0.8799999999999999
+            ],
+            "signed": 2.5,
+            "uv": [
+              1.7811764705882354,
+              2.4267027027027024
+            ]
+          }
+        ],
+        "native_interface": "EIGHT/face/Y/6/5/5",
+        "pinned_wall_forward": {
+          "inside": false,
+          "parameter": -4.523076923076925,
+          "point": [
+            12.023076923076925,
+            6.0,
+            5.023076923076925
+          ],
+          "signed": -0.5130441023431512,
+          "uv": [
+            2.755769230769231,
+            2.570972057075405
+          ]
+        },
+        "pinned_wall_reverse": {
+          "inside": false,
+          "parameter": 5.523076923076925,
+          "point": [
+            12.023076923076925,
+            6.0,
+            5.023076923076925
+          ],
+          "signed": 0.5130441023431512,
+          "uv": [
+            2.755769230769231,
+            2.570972057075405
+          ]
+        },
+        "reciprocal_delta_a": [
+          1.0,
+          0,
+          1.0
+        ],
+        "reciprocal_face": "EIGHT/5/6/5/face/Y/-1",
+        "six_anchor_a": [
+          7.5,
+          6,
+          0.5
+        ],
+        "six_anchor_b": [
+          10.5,
+          5.52,
+          -5.6
+        ]
+      },
+      {
+        "delta_a": [
+          -1.0,
+          0,
+          1.0
+        ],
+        "delta_b": [
+          -1.0,
+          1.0,
+          0.0
+        ],
+        "face": "EIGHT/5/5/2/face/Y/1",
+        "four_roof_a": [
+          6.5,
+          6,
+          -4.5
+        ],
+        "four_roof_b": [
+          9.5,
+          0.5199999999999996,
+          -5.6
+        ],
+        "label": "upper-right",
+        "length": 1.4142135623730951,
+        "lower_ninth_fixed_eye": [
+          {
+            "inside": false,
+            "parameter": -1.3333333333333333,
+            "point": [
+              -1.666666666666666,
+              -4.196666666666666,
+              -1.0
+            ],
+            "signed": -1.5,
+            "uv": [
+              -2.709803921568627,
+              -10.454954954954951
+            ]
+          },
+          {
+            "inside": false,
+            "parameter": -1.4133333333333333,
+            "point": [
+              -1.9466666666666663,
+              -4.546266666666667,
+              -0.8799999999999999
+            ],
+            "signed": -1.5,
+            "uv": [
+              -2.874509803921569,
+              -10.927387387387386
+            ]
+          }
+        ],
+        "native_interface": "EIGHT/face/Y/6/5/2",
+        "pinned_wall_forward": {
+          "inside": false,
+          "parameter": 10.523076923076925,
+          "point": [
+            -3.0230769230769248,
+            6.0,
+            5.023076923076925
+          ],
+          "signed": 0.5130441023431512,
+          "uv": [
+            -1.0057692307692312,
+            2.570972057075405
+          ]
+        },
+        "pinned_wall_reverse": {
+          "inside": false,
+          "parameter": -9.523076923076925,
+          "point": [
+            -3.0230769230769248,
+            6.0,
+            5.023076923076925
+          ],
+          "signed": -0.5130441023431512,
+          "uv": [
+            -1.0057692307692312,
+            2.570972057075405
+          ]
+        },
+        "reciprocal_delta_a": [
+          1.0,
+          0,
+          -1.0
+        ],
+        "reciprocal_face": "EIGHT/5/6/2/face/Y/-1",
+        "six_anchor_a": [
+          7.5,
+          6,
+          -5.5
+        ],
+        "six_anchor_b": [
+          10.5,
+          -0.4800000000000004,
+          -5.6
+        ]
+      },
+      {
+        "delta_a": [
+          1.0,
+          0,
+          1.0
+        ],
+        "delta_b": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "face": "EIGHT/2/5/2/face/Y/1",
+        "four_roof_a": [
+          2.5,
+          6,
+          -4.5
+        ],
+        "four_roof_b": [
+          5.5,
+          0.5199999999999996,
+          -5.6
+        ],
+        "label": "upper-left",
+        "length": 1.4142135623730951,
+        "lower_ninth_fixed_eye": [
+          {
+            "inside": false,
+            "parameter": -1.3333333333333333,
+            "point": [
+              3.6666666666666665,
+              -4.196666666666666,
+              -1.0
+            ],
+            "signed": -1.5,
+            "uv": [
+              0.42745098039215684,
+              -10.454954954954951
+            ]
+          },
+          {
+            "inside": false,
+            "parameter": -1.4133333333333333,
+            "point": [
+              3.7066666666666666,
+              -4.546266666666667,
+              -0.8799999999999999
+            ],
+            "signed": -1.5,
+            "uv": [
+              0.45098039215686275,
+              -10.927387387387386
+            ]
+          }
+        ],
+        "native_interface": "EIGHT/face/Y/6/2/2",
+        "pinned_wall_forward": {
+          "inside": false,
+          "parameter": 10.523076923076925,
+          "point": [
+            12.023076923076925,
+            6.0,
+            5.023076923076925
+          ],
+          "signed": 0.5130441023431512,
+          "uv": [
+            2.755769230769231,
+            2.570972057075405
+          ]
+        },
+        "pinned_wall_reverse": {
+          "inside": false,
+          "parameter": -9.523076923076925,
+          "point": [
+            12.023076923076925,
+            6.0,
+            5.023076923076925
+          ],
+          "signed": -0.5130441023431512,
+          "uv": [
+            2.755769230769231,
+            2.570972057075405
+          ]
+        },
+        "reciprocal_delta_a": [
+          -1.0,
+          0,
+          -1.0
+        ],
+        "reciprocal_face": "EIGHT/2/6/2/face/Y/-1",
+        "six_anchor_a": [
+          1.5,
+          6,
+          -5.5
+        ],
+        "six_anchor_b": [
+          4.5,
+          -0.4800000000000004,
+          -5.6
+        ]
+      }
+    ],
+    "wedge": {
+      "projectioning": 135,
+      "reverse": -135,
+      "regarding": 180
+    },
+    "triangle_diagonal": 8.485281374238571,
+    "triangle_sides_retain_length": true,
+    "E_display_bitmap": [
+      "11111",
+      "11000",
+      "11000",
+      "11110",
+      "11000",
+      "11000",
+      "11111"
+    ],
+    "E_has_live_ordinary_registration": false,
+    "references": {
+      "baseline": [
+        [
+          3.0,
+          1.0,
+          -3.0
+        ],
+        [
+          6.0,
+          3.02,
+          -2.0
+        ]
+      ],
+      "seat_only": [
+        [
+          3.0,
+          2.0,
+          -3.0
+        ],
+        [
+          6.0,
+          3.02,
+          -2.0
+        ]
+      ],
+      "table_only": [
+        [
+          3.0,
+          1.0,
+          -3.0
+        ],
+        [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      ]
+    }
+  },
+  "focused_tests": {
+    "passed": 41,
+    "failed": 0
+  }
+}
