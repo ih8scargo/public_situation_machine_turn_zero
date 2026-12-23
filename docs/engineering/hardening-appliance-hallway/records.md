@@ -2127,3 +2127,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ### CR-195 · Bill Green XXV · Recepting Square and refusal corrections
 
 [Worked Return](bill-xxii-janusite-atlas/cr195-xxv/README.md) records the independently replayed owner-local Recepting Square and corrections for local saved XT PIN, acquired and reciprocal Hailing, the ordinary signed Bar and connected source sections. The same-occurrence under-seat receiver and newly appointed peer aperture remain YELLOW.
+
+## XXVI · CR-197 · FIVE and OUT-Reading-Mentings
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr197-xxvi.md) records the CR-196 intentional optical MISS, the CR-197 .01 appointment and the forward source inquiry.
