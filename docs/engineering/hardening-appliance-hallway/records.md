@@ -2131,3 +2131,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ## XXVI · CR-197 · FIVE and OUT-Reading-Mentings
 
 [Receiving](bill-xxii-janusite-atlas/receiving-cr197-xxvi.md) records the CR-196 intentional optical MISS, the CR-197 .01 appointment and the forward source inquiry.
+
+[Worked Return FOR Gobbs and Inspectioning-er](bill-xxii-janusite-atlas/cr197-one-hundredth-outreading-xxvi.md) · [Arrow and Dandelion Plating](bill-xxii-janusite-atlas/cr197-five-arrow.svg) · [Source graph](bill-xxii-janusite-atlas/cr197-seat-source-graph.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr197-one-hundredth-outreading/return.json). On exact `3b53c8db` both proposed .01 FIVE endpoints are reversible and remain .005411961001 EX-TENT apart. The distinct Embodying .01 already stands in PRETEND. Two independent native Folder readbacks retained their full Standing rows. All 32 reciprocal survey cuts remain outside the finite Door approach, and the second Workshop coil refuses occupied common-aperture contact. The own occurrence-bound ultimate FIVE endpoint and consuming plane remain held.
