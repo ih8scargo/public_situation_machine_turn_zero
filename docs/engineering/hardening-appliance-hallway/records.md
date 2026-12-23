@@ -1124,3 +1124,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-189 · Tail B independent Worked Return](earline-tail-cr189-inspection.md) · B-first retained Line and Copper, independently held receiver and quiet detent checks.
 
 - [CR-190 · Head A Receiving Return at S](earline-head-cr190/receiving.md) · Seated Ribbon and Agar, axle-relative offsets, E/U and guarded acquired NAV-STEP.
+
+- [CR-190 · Tail B Receiving Return](earline-tail-cr190-receiving.md) · Own CR-189 continuation, E/U and the independent receiver.
