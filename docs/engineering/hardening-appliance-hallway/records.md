@@ -1837,3 +1837,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXV · ONE EX-TENT and the succeeding aperture
 
 [Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/one-extent/receipt.md) · Closure TOWARD HERE.
+
+[XXV-76 worked Return](bill-xxii-janusite-atlas/cr173-xxv/one-extent/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-one-extent/return.json).
