@@ -1849,3 +1849,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXV · EIGHT BARs and Lanterning
 
 [Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/eight-bars/receipt.md) · Closure TOWARD HERE.
+
+[XXV-77 paired Atlas](bill-xxii-janusite-atlas/cr173-xxv/eight-bars/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-eight-bars/return.json).
