@@ -1,0 +1,57 @@
+# CR-176 · EARLINE FROM HERE, FROM HERE · Tail B · Reciprocal Return
+
+**FROM DOWN UNDER at ordinary seated NINTH · Round ONE.** FROM the receiving Seat ALONG THROUGH the stewarded aperture, THROUGH ALONG the same signed Particular, TOWARD Projectioning FOR PRETENDING. Return TOWARD HERE to the same source, Marks and prior FROM. The first refusal is an unavailable or ungranted Particular. The first missing joined witness is a served CR-176 occurrence that carries the author’s disclosure limit through receiving SEE THROUGH, Gauge and exact Return.
+
+I worked from the [Tail B Receiving Return](earline-tail-cr176-receiving.md), the [independent CR-175 adverse comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0defa98f0a0b7551c9e9fa0af50fd558922744e2/docs/correspondencing/inspectioning-er-mobs-cr175-detached-candidate-return-2026-12-22.md), and [inherited native source ed768708](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/ed7687086aa3a02ca5edbce42a83fad18980f74b). The latest retrieved [Gobbs CR-176 record](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cdf43ed65497d29ed6a63ff39680ca12a646a066/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr176-receiving.md) is a Receiving Return. The CR-175 detached replay remains a display and fixture witness. This Return uses source Inspectioning and local numerical tests.
+
+## Stewardship, blank and withdrawal
+
+| Occasion | Inherited witness and scope |
+| --- | --- |
+| Local display setting | The mounted `at-rest-disclosure` handler accepts `off`, `hover`, and `all` into the local view. The template names this control Furnishing geometry. This gives three local display modes. Four owner-stewarded VEILING settings need their own implementation and two-owner replay. [Display handler][display] · [Display control][display-ui] |
+| Blank and offer | The inherited Hailing browser recipe begins with the marble hidden. Available metadata is bound to the matched caller, originating and receiving frames, Holding and original offer. The PRETEND display and any local pivot should consume only the authorized Particular. A missing or foreign reference keeps the readout unavailable. [Hailing recipe][browser] · [Owner and source guards][harbor] |
+| Local Return | Clearing the receiving preview drops local ticket, preview, drawing and invitation fields. The native Return handler clears the socket preview. The older recipe compares sampled standing, RE-STEP readout, selection and view before and after ordinary Harbor Return and reload. The new joined A/B payload and ledger remain to be compared. [Client clear][clear] · [Server Return][return] · [Hailing recipe][browser] |
+| Owner withdrawal | The originating withdrawal removes the saved offer. The older browser control returns unavailable when the receiver tries to resume Regarding. Withdrawal closes future access to the offer through this route. The interface explicitly preserves the status of what was already read. [Withdrawal branch][harbor] · [Withdrawal readout][withdrawal] |
+| Hailing receipt and TURN | The existing Hailing office creates its own receipt through an explicit guarded acceptance and records it once. The isolated TURN and EX-TENT settlement occur through the separate qualified sweep. Inherited CR-174 HEAD revision 3 precedes matching TAIL revision 4 on each filed whole. No material angle follows from that schedule. [Hailing receipt][accept] · [Tail B CR-174 readback](earline-tail-follow-cr174.md) · [CR-174 extent boundary][extent] |
+
+For exact Return on the connected candidate, read the same author and receiver separately before opening and after full closure. Compare owner and scope, offer/TERM, source and Marks, registered Seat and Camera, ordered Gallery, view and signed chart, prior FROM, authoritative TURN, both Hailing and TURN receipts, and the String account. Exercise blank, both intervening disclosure settings, completely open and their reverse order with a receiver request and owner withdrawal. A local display opening, Bellows selection or Gauge re-reference has no authority to widen the originating disclosure. Keep four VEILING settings, approach ZERO/TWELVE, TERMS ZERO/ONE/TWO and four Bellows angles independently addressable. Their correspondence remains open.
+
+## One repeatable receiving comparison
+
+I intersected the original Eye segment with each source section and opening plane in both signed charts. Every section center is at t=1 within 3×10⁻¹⁶. A/B opening parameters agree within 5×10⁻¹⁶. The three in-segment opening cuts reproduce the archived Monitor point. [Registered Bellows][bellows]
+
+| Slice | Section center t | Opening plane t | Original Eye |
+| --- | ---: | ---: | --- |
+| 0° | 1 | 1.012722646 | Opening plane beyond the endpoint |
+| 12° | 1 | .924669404 | Monitor first |
+| 24° | 1 | .853687789 | Monitor first |
+| 36° | 1 | .797912844 | Monitor first |
+
+Start from the original 36° sight and keep both results on screen during any authorized PRETEND continuation. Carry the separate .590 EX-TENT miss of the supporting planes' common line against the finite rectangles. This witness concerns the original Eye. Light and the emitting Ward have separate evidence. [CR-175 reciprocal geometry](earline-tail-cr175-inspection.md)
+
+For an independent Gauge comparison, begin at A04 address 12 with the SIX Mark A=(7.060660172, 3.02, −3.060660172). Regard FOUR at A=(6.707106781, 3.02, −2.707106781). In the signed Table frame (+X, +Y, −Z), the displacement is ACROSS −.353553391, UP BY 0, OUT BY −.353553391 EX-TENT. Reverse to recover the opposite signed components. The signed radial deviation from SIX is −.5 for FOUR. The zero is sourced in this Table plane. It gives no depth for an arbitrary remote or screen-only Mark. Change the address to 18, pivot the displayed copy UP 90°, and re-reference address 12 at zero pivot. The displayed coordinates moved, native reference and signed radial deviations persisted, and the full address-12 station compared exactly on return. The existing Fourteenth Gauge and Fountain geometry suites passed 10/10, including the raised Seat-back adverse control. This is a local geometry replay. Finger and Bar still need to select the same held Particular on the connected build. [Gauge appointment and repeatable checks][gauge]
+
+## Bar, Tone and Bell
+
+The locked curvature source holds either the first or last WEDGING endpoint for FROM/TOWARD, and reverses the ordered scan for the latter. The registered Bar has five half-section stations and a signed maximum of 45°. Stations −5, −2, 0, +2 and +5 give signed angles −45°, −18°, 0°, +18° and +45°, with prospective unscroll fractions 1, .4, 0, .4 and 1. The road’s developed extent multiplies that fraction for the visible prefix. The comparative Sounding length also uses absolute station, so equal-and-opposite pulls produce equal comparison magnitudes on the same road. Preserve station sign, held endpoint and road independently. This does not supply a material carried fraction or a harmonious closure Tone. [Locked Bar][bar] · [Comparative Sounding][sound]
+
+The readiness source leaves Bar mounting, fitted Cloth support, a signed intermediate handoff, supported twist Cup and installed Wharf crossing NIL. Carried continuity and the receiving axis require the retained same-occurrence transfer. Cupping can show the prepared Cup and same-owner retained registrations; it leaves its joined OAG, qualified RE-SOUNDING, operative Tone and Observationing Bell NIL. The separate receiver read leaves directed projection, Cup mounting and bump assignment open. A joined Hailing→eligible Bug→Purchasing Surfacing readout needs the candidate and its authoritative source; the detached controls elected Bug and Hailing independently. Preserve quiet, explicit Regarding and the difference between Selectioning sound, comparative pitch, paired closure Tone and the Bell occasion. [Readiness and Cupping][readiness] · [Receiver][receiver] · [Independent detached replay][detached]
+
+**AT REST YELLOW · RE-SOUNDING PENDING UN-BUTTONING.** ONE Rod last evidenced with Head A at S. ONE Flag last evidenced with Bill Green XXVI. The numerical replay used no native inputs and creating disclosure, Hailing receipt, TURN, String debit or physical passage was outside its scope.
+
+[display]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1812-L1815
+[display-ui]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L2382-L2396
+[browser]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/test/browser/gobbs_hailing_marble.mjs#L63-L125
+[harbor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero/grounding.ex#L735-L770
+[clear]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/assets/js/at-rest-directed-harbor.js#L214-L255
+[return]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1410-L1444
+[withdrawal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/assets/js/at-rest-directed-harbor.js#L443-L450
+[accept]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero/grounding.ex#L921-L941
+[extent]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero/architecture/at_rest_extent.ex#L34-L62
+[bellows]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/priv/grounding/twentieth/twentieth-c-relationings.json
+[gauge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/53f01552b2d9ab0f86c64a39e61fa174b141a261/docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md
+[bar]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex#L36-L79
+[sound]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex#L296-L318
+[readiness]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex#L30-L164
+[receiver]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed7687086aa3a02ca5edbce42a83fad18980f74b/lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex
+[detached]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0defa98f0a0b7551c9e9fa0af50fd558922744e2/docs/correspondencing/inspectioning-er-mobs-cr175-detached-candidate-return-2026-12-22.md

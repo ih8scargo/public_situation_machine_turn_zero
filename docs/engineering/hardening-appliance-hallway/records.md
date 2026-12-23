@@ -1020,3 +1020,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-175 · EARLINE FROM HERE · Head A at S · [Receiving and worked Return](earline-head-cr175/README.md) · [Frozen Gallery and Purchasing Surfacing plate](earline-head-cr175/plan.svg) · read-only native-source checks, signed retained geometry and PRETEND Cupping dispositions.
 
 - [CR-176 · Tail B Receiving Return](earline-tail-cr176-receiving.md) · Receiving stewardship and exact Return.
+- [CR-176 · Tail B reciprocal Return](earline-tail-cr176-inspection.md) · Stewardship, signed Gauge restoration and the retained sight refusal.
