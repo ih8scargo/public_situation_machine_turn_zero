@@ -4,7 +4,7 @@ from math import atan,atan2,cos,degrees,dist,hypot,isclose,radians,sin,sqrt,tan
 from pathlib import Path
 base=Path(__file__)
 def source(name):
-    return json.loads(base.with_name(name+'.json').read_text())
+    return json.loads((base.parent / (name+'.json')).read_text())
 def ab(p):
     x,y,z=p
     B=[x+3,z+5.02,.4-y]
@@ -110,3 +110,33 @@ out=dict(gallery=gallery,old=old,offset=loaded['scoop']['source_offset'],tip=deg
          held=controls,wedges=wedges)
 print({k:v for k,v in out.items() if k in ('tip','angles','slopes','reach','slant','alternative_regular','uv','perpendicular','parallel','wedges')})
 base.with_suffix('.json').write_text(json.dumps(out,indent=2)+'\n')
+
+# Additional reciprocal checks after XXV-73. Keep the early packet unchanged.
+W=[3,2.4,-1]
+five=loaded['FIVE']['A'][0]
+dx,dy,dz=[y-x for x,y in zip(W,five)]
+up,outward,across=dy-dz,sqrt(2)*dz,dx
+assert dist([across,up+outward/sqrt(2),outward/sqrt(2)],[dx,dy,dz])<1e-12
+print('OAG',up,outward,across,'span',dist(W,five),'4-unit deficit',dist(W,five)-4)
+for h in hips:
+    for sign in (-1,1):
+        # Independent pitch about a common line through midpoint parallel to X.
+        cy,cz=[sum(pair)/2 for pair in list(zip(*hips))[1:]]
+        v=tip(0,h[2]-cz,h[1]-cy,sign*radians(45))
+        assert dist(tip(*v,-sign*radians(45)),[0,h[2]-cz,h[1]-cy])<1e-12
+        print('trial pitch',sign*45,cy+v[2])
+handle=source('cr173-one-handle')
+cages={x['index']:x for x in handle['motion']['original_Civic_Cages']}
+assert all(len(x['native']['faces'])==34 for x in cages.values())
+toes=[cages[i]['native'][key] for i in (11,16) for key in ('leadingToe','trailingToe')]
+assert toes==handle['leaves']['civic_toes']['A']
+assert cages[13]['interval']==[.48,.52]
+assert dist(cages[13]['native']['centerline'][4],handle['leaves']['U13']['A'][0])<1e-10
+print('Civic Toes and U13 checked')
+bar=source('../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/evidence')['hand']['bar_courses']['push']['held_B']
+print('Bar head in B',bar)
+for head in [bar,ab(W)['B']]:
+    x,y,z=[t-h for h,t in zip(head,ab(five)['B'])]
+    u,o,k=-z-y,sqrt(2)*y,x
+    assert dist([k,o/sqrt(2),-u-o/sqrt(2)],[x,y,z])<1e-12
+    print('dual from B',u,o,k,'span',hypot(x,y,z))
