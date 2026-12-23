@@ -1044,3 +1044,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-180 · Tail B Receiving Return](earline-tail-cr180-receiving.md) · Opposite TF receiving and same-source reciprocal Return.
 
 - [CR-180 · Head A Receiving Return at S](earline-head-cr180/receiving.md) · Two separately authenticated Standings, originating FT and native reciprocal Return.
+
+- [CR-180 · Tail B reciprocal Receiving and Return](earline-tail-cr180-inspection.md) · Independent exact successor replay of the two-owner Pathway.
