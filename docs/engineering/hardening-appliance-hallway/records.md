@@ -2111,3 +2111,7 @@ The directed XT inquiry received. B-first exact native replay returns its authen
 ## Bill Green XXV FROM HERE · CR-193 · Bilateral source and finite TAMPING
 
 B-first exact native read returned both owners’ literal graphemes, exact rows and two-sided Bar preview. Archived wrist and aggregate bearings remain source comparisons. Both overreach controls and the finite TAMP OUT edge bound carry. E14, same-owner Wrist/Index registration and supported Tunneling remain held. [XXV Worked Return](bill-xxii-janusite-atlas/cr193-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr193-xxv/receiving.md)
+
+## XXVI · CR-194 · Groundward Cup, Bunting, Bellows and XT TO XT
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr194-xxvi.md) · [Worked Return FOR Gobbs](bill-xxii-janusite-atlas/cr194-cup-bunting-recurrence-xxvi.md) · [Signed evidence](bill-xxii-janusite-atlas/cr194-cup-bunting-recurrence-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr194-cup-bunting-recurrence/return.json). On exact `a2e85106` the four signed Cloth points inverse, both Bellows sections refuse the post at −.59 margin, and all eight survey rays hit their Door planes past the selected interval. All 25 Bunting identities and 225 trial samples carry. The isolated /01 prior TAIL is the next PIN with the original receipt exact. Tail B furnished an independent saved /02 pair. Same-owner Earline attestation, under-seat sacral second PIN, mounted Cup closure and Bunting-to-owner mount are held. The Human STOP carries.
