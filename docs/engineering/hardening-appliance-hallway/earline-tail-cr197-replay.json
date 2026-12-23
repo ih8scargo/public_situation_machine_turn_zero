@@ -1,0 +1,634 @@
+{
+  "build": "3b53c8db0ce529e773fc1ed65c15c46167eae20b",
+  "folder": {
+    "groundward": {
+      "scope": "Current Groundward Holding",
+      "alongside": "Groundward EN-STANDING-MENTING Folder",
+      "through": "WEDGING \u2192 signed Pocketing \u2192 File File"
+    },
+    "authority": "328a9e19fba4af57ceec87394b14f18dac2bf907",
+    "locality": "ROUNDABOUT NINTH \u00b7 Consoling Surfacing"
+  },
+  "charts": [
+    {
+      "groundward": {
+        "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/686e3f6207386ecbf9008106e1edee3f9e0aa760/docs/correspondencing/gobbs-thirty-third-weaving-resounding-addendum-2026-12-14.md",
+        "turn": 2,
+        "same_file_term": true,
+        "signed_read": "B",
+        "held_state": "acquired",
+        "locality": "ROUNDABOUT NINTH \u00b7 Consoling Surfacing"
+      },
+      "chart": "B",
+      "retained": {
+        "prior_tail": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "next_pin": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "filed_return": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "filed_return_inverse": 0.0,
+        "finite_sacral_return": null,
+        "original_current_tail": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "exact_forward_frame": {
+          "head": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "terminal": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "forward_columns": [
+            [
+              0.9999946470888885,
+              -0.003271970899724558,
+              0.0
+            ],
+            [
+              0.003271970899724058,
+              0.9999946470888882,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "head_basis": [
+            [
+              -0.20594499088573537,
+              -0.9785635701011319,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.9785635701011324,
+              -0.2059449908857358,
+              0.0
+            ]
+          ],
+          "inverse_columns": [
+            [
+              0.9999946470888885,
+              0.003271970899724058,
+              0.0
+            ],
+            [
+              -0.003271970899724558,
+              0.9999946470888882,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "return_residual": 1.3322676295501878e-15,
+          "signed_degrees": 0.18747045774816762,
+          "terminal_basis": [
+            [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ]
+          ]
+        }
+      },
+      "structural_five": {
+        "offset": [
+          2.0,
+          1.414213562373095,
+          -1.4142135623730951
+        ],
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "zero": [
+          6.0,
+          3.0199999999999996,
+          0.3999999999999999
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "outward": [
+          0.7071067811865475,
+          0.0,
+          -0.7071067811865475
+        ],
+        "angle": 0.7853981633974483
+      },
+      "structural_extent": 2.8284271247461903,
+      "panel": {
+        "source": "FurnishingSurface.fifth_projection/0 \u00b7 RetainedFifth.read/3",
+        "actual_fifth": null,
+        "actual_support": null,
+        "surrounding_four": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ]
+      },
+      "registered_pointable": {
+        "line": [
+          [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          [
+            6.0,
+            4.3735533905932735,
+            -2.3535533905932735
+          ]
+        ],
+        "source": "CivicInstrument.source/0 \u00b7 Cross; Computatorium.axes/0 \u00b7 OUT; responsive-registration.json#/pointer",
+        "direction": [
+          0.0,
+          0.707106781186548,
+          -0.7071067811865471
+        ],
+        "extent": 0.5,
+        "cosine_to_five": 0.7071067811865475
+      },
+      "conditional_only": {
+        "length": 0.010000000000000385,
+        "from": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "direction": [
+          0.7071067811865475,
+          0.4999999999999999,
+          -0.5
+        ],
+        "toward": [
+          11.007071067811866,
+          4.439213562373094,
+          -4.019213562373095
+        ],
+        "displacement": [
+          0.0070710678118654745,
+          0.004999999999999999,
+          -0.005
+        ],
+        "return_to_origin": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "inverse_residual": 0.0,
+        "finite_four": {
+          "signed": 0.005889764407977609,
+          "parameter": -402.6973111234888,
+          "point": [
+            8.152500005389921,
+            2.4207270067556506,
+            -2.0007270067556515
+          ],
+          "inside": true,
+          "uv": [
+            0.9198467139915548,
+            0.6926817516889129
+          ]
+        },
+        "within_segment": false
+      }
+    },
+    {
+      "groundward": {
+        "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/686e3f6207386ecbf9008106e1edee3f9e0aa760/docs/correspondencing/gobbs-thirty-third-weaving-resounding-addendum-2026-12-14.md",
+        "turn": 2,
+        "same_file_term": true,
+        "signed_read": "A",
+        "held_state": "acquired",
+        "locality": "ROUNDABOUT NINTH \u00b7 Consoling Surfacing"
+      },
+      "chart": "A",
+      "retained": {
+        "prior_tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "next_pin": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "filed_return": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "filed_return_inverse": 0.0,
+        "finite_sacral_return": null,
+        "original_current_tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "exact_forward_frame": {
+          "head": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "forward_columns": [
+            [
+              0.9999946470888885,
+              0.0,
+              -0.0032719708997242247
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0032719708997242247,
+              0.0,
+              0.9999946470888885
+            ]
+          ],
+          "head_basis": [
+            [
+              -0.20594499088573556,
+              0.0,
+              -0.9785635701011324
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9785635701011324,
+              0.0,
+              -0.20594499088573556
+            ]
+          ],
+          "inverse_columns": [
+            [
+              0.9999946470888885,
+              0.0,
+              0.0032719708997242247
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.0032719708997242247,
+              0.0,
+              0.9999946470888885
+            ]
+          ],
+          "return_residual": 8.881784197001252e-16,
+          "signed_degrees": 0.18747045774817228,
+          "terminal_basis": [
+            [
+              -0.20274205695560443,
+              0.0,
+              -0.9792321779544473
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9792321779544473,
+              0.0,
+              -0.20274205695560443
+            ]
+          ]
+        }
+      },
+      "structural_five": {
+        "offset": [
+          2.0000000000000004,
+          1.4142135623730951,
+          1.414213562373095
+        ],
+        "table": [
+          6,
+          3,
+          -2
+        ],
+        "zero": [
+          3,
+          0,
+          -2
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "point": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "outward": [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        "angle": 0.7853981633974483
+      },
+      "structural_extent": 2.8284271247461903,
+      "panel": {
+        "source": "FurnishingSurface.fifth_projection/0 \u00b7 RetainedFifth.read/3",
+        "actual_fifth": null,
+        "actual_support": null,
+        "surrounding_four": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ]
+      },
+      "registered_pointable": {
+        "line": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3.0,
+            2.7535533905932734,
+            -0.6464466094067259
+          ]
+        ],
+        "source": "CivicInstrument.source/0 \u00b7 Cross; Computatorium.axes/0 \u00b7 OUT; responsive-registration.json#/pointer",
+        "direction": [
+          0.0,
+          0.707106781186547,
+          0.7071067811865481
+        ],
+        "extent": 0.5,
+        "cosine_to_five": 0.7071067811865475
+      },
+      "conditional_only": {
+        "length": 0.01000000000000044,
+        "from": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "direction": [
+          0.7071067811865476,
+          0.5,
+          0.4999999999999999
+        ],
+        "toward": [
+          8.007071067811866,
+          4.419213562373095,
+          -0.5807864376269051
+        ],
+        "displacement": [
+          0.007071067811865476,
+          0.005,
+          0.004999999999999999
+        ],
+        "return_to_origin": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "inverse_residual": 0.0,
+        "finite_four": {
+          "signed": 0.005889764407977609,
+          "parameter": -402.6973111234888,
+          "point": [
+            5.152500005389921,
+            2.400727006755651,
+            -2.599272993244349
+          ],
+          "inside": true,
+          "uv": [
+            0.9198467139915548,
+            0.6926817516889128
+          ]
+        },
+        "within_segment": false
+      }
+    }
+  ],
+  "occurrence_receipts": [
+    {
+      "file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "term": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+      "turn": 1,
+      "receipt_sha256": "a36f558a0ec231d0d017eb1d10b970c00b56f11e8c23bfba91110bc0da5fe3e9",
+      "groundward_frame": {
+        "address": [
+          0.0,
+          0.0
+        ],
+        "chart": "A",
+        "phase": "ACQUIRED BY RE-STEP FROM DOWN UNDER FROM HERE",
+        "source": "rooming:pretend/01/pocketing/02"
+      }
+    },
+    {
+      "file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "term": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38",
+      "turn": 2,
+      "receipt_sha256": "688290887c8229a3f2870ef77a3bac5fb3f065ba7398570a2cb2872ac32c65cf",
+      "groundward_frame": {
+        "address": [
+          0.0,
+          0.0
+        ],
+        "chart": "A",
+        "phase": "ACQUIRED BY RE-STEP FROM DOWN UNDER FROM HERE",
+        "source": "rooming:pretend/01/pocketing/02"
+      }
+    }
+  ],
+  "exact_b_a_b": true,
+  "vector_forward_error": 2.4288142098534e-16,
+  "endpoint_back_error": 1.1102230246251565e-16,
+  "ninth_rail": {
+    "source": "NinthPerch.read/0 \u00b7 Computatorium.vertical_rail/0 \u00b7 CardRelationings.point/2",
+    "from": [
+      1.97,
+      3.91,
+      -1.0
+    ],
+    "direction": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "toward": [
+      3,
+      0,
+      -3
+    ],
+    "fromB": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+    ],
+    "residual": 2.220446049250313e-16,
+    "away": [
+      3,
+      1.63,
+      -3
+    ],
+    "directionB": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "towardB": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+    ]
+  },
+  "same_fixture_as_cr194": true,
+  "saved_rows_unchanged": 4,
+  "ordinary_inputs": "read-only",
+  "mounted_second_pin": null,
+  "registered_ultimate_point": null,
+  "joined_pointable_to_five": null,
+  "no_new_turn": true,
+  "ordinary_connected": {
+    "build": "3b53c8db0ce529e773fc1ed65c15c46167eae20b",
+    "connected": [
+      {
+        "input": "pointer",
+        "turn": 2,
+        "staleRefused": true,
+        "exactReturn": true,
+        "nativePurchaseRead": true,
+        "purchaseState": "acquired/current"
+      },
+      {
+        "input": "touch",
+        "turn": 0,
+        "staleRefused": true,
+        "exactReturn": true,
+        "nativePurchaseRead": true,
+        "purchaseState": "acquired/current"
+      },
+      {
+        "input": "keyboard",
+        "turn": 2,
+        "staleRefused": true,
+        "exactReturn": true,
+        "nativePurchaseRead": true,
+        "purchaseState": "acquired/current"
+      }
+    ],
+    "exactReReference": 40,
+    "scope": "existing NINTH Consoling Surfacing and EN-Furnishing controls only"
+  }
+}
