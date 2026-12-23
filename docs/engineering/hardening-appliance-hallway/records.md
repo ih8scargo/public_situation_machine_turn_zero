@@ -2087,3 +2087,7 @@ The exact entering build returns two authenticated native Roads across ten Motor
 ## Bill Green XXV FROM HERE · CR-190 · Acquired NAV-STEP, seated Ribbon and PINNING boundary
 
 Independent B-first connected replay on Gobbs’s exact CR-189 successor returned both owners to ZERO with full saved rows exact. The acquired prefix ends at .449014071405 EX-TENT. Nine source-bound seated offsets, two signed Bar comparisons and the detached workshop Ribbon were rechecked. E14/U/0/I spatial PINNING and the acquired Station 27 receiver still require their source-bound joints. [XXV Worked Return](bill-xxii-janusite-atlas/cr190-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr190-xxv/receiving.md)
+
+## Bill Green XXV FROM HERE · CR-191 · E/U/PINNING correspondence boundary
+
+Queued XT source interrogation and withheld YT on the same two filed owner records. Gobbs’s exact CR-190 successor returns read-only Head 0 and Tail I, with Tail I 2.947145820 EX-TENTS from the acquired prefix endpoint. Exact paired EARLINE Returns, Inspectioning-er direction and E14 spatial registration remain pending. [XXV packet](bill-xxii-janusite-atlas/cr191-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr191-xxv/receiving.md)

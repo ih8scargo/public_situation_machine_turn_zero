@@ -1,0 +1,109 @@
+{
+  "older_executable": "897b04f660e37d99ee05ad5ded0bf4c4739d99ea",
+  "older_independent_return": "d35b893a579d0fdb912d3526c460461dd4081e75",
+  "later_executable": "1c14a0d00bdc383b69f250a23ddd0e4634d78df7",
+  "later_builder_seal": "db06f0c6a69112c4360785bd55ebdb41db110d13",
+  "comparison_scope": "Filed native readback only. Both route evaluations use the later exact source and the same owner records/gates.",
+  "earlier_exact_rows": true,
+  "later_builder_report_exact_rows": true,
+  "owners": [
+    {
+      "owner": "b",
+      "marks": 74,
+      "addresses_exact": true,
+      "ordered_course_exact": true,
+      "acquired_interval": [
+        0,
+        0.44901407140482286
+      ],
+      "filed_length": 3.592112571238583,
+      "finite_bar_miss": 2.2098953361585494,
+      "interim": [
+        {
+          "glyph": "0",
+          "A": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "B": [
+            7.27512825676143,
+            2.0729565250927093,
+            -0.09555216603213146
+          ],
+          "inverse_residual": 1.1102230246251565e-16
+        },
+        {
+          "glyph": "I",
+          "A": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "B": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "inverse_residual": 0.0
+        }
+      ],
+      "tail_I_to_acquired_endpoint": 2.947145820162469,
+      "tail_I_matches_filed_endpoint": true,
+      "carried_fraction": 0,
+      "ordered_E14_segments": null,
+      "U17_bar_binding": null,
+      "mark_distance_binding": null,
+      "receiver_27": null
+    },
+    {
+      "owner": "a",
+      "marks": 55,
+      "addresses_exact": true,
+      "ordered_course_exact": true,
+      "acquired_interval": [
+        0,
+        0.44901407140482286
+      ],
+      "filed_length": 3.592112571238583,
+      "finite_bar_miss": 2.2098953361585494,
+      "interim": [
+        {
+          "glyph": "0",
+          "A": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "B": [
+            7.27512825676143,
+            2.0729565250927093,
+            -0.09555216603213146
+          ],
+          "inverse_residual": 1.1102230246251565e-16
+        },
+        {
+          "glyph": "I",
+          "A": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "B": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "inverse_residual": 0.0
+        }
+      ],
+      "tail_I_to_acquired_endpoint": 2.947145820162469,
+      "tail_I_matches_filed_endpoint": true,
+      "carried_fraction": 0,
+      "ordered_E14_segments": null,
+      "U17_bar_binding": null,
+      "mark_distance_binding": null,
+      "receiver_27": null
+    }
+  ]
+}
