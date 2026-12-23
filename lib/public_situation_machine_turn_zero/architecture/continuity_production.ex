@@ -121,7 +121,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   def source_line(cards, %{holding: holding} = context, chart)
       when chart in ["A", "B"] and is_binary(holding) do
     owner = context[:owner]
-    receiver = context[:receiver_revision]
+    receiver = context[:receiver_revision] || get_in(context, [:context, :receiver_revision])
     source_line(cards, holding, chart, owner, if(is_list(receiver), do: Enum.take(receiver, 3)))
   end
 
