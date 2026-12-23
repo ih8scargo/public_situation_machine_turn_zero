@@ -1,0 +1,2645 @@
+{
+  "build": "440046f974c00d9ca79f605d7573520a12c727f7",
+  "gobbs_seal": "e25214328b22c92b314f165dc3769450959955b8",
+  "exact_saved_rows": true,
+  "extension": {
+    "letter": "H",
+    "definition": {
+      "family": "Workshop display cell faces",
+      "depth": 0.08,
+      "source": "assets/js/workshop/inspection.js#letterBodies · H",
+      "height": 0.5
+    },
+    "served": false
+  },
+  "native": [
+    {
+      "side": "a",
+      "chart": "A",
+      "purchasing": {
+        "authored_bearing": 50.98675990920441,
+        "signed_bearing": 50.98675990920441,
+        "approach": {
+          "source": "Retained authored Road · last distinct ordered segment",
+          "signed_vector": [
+            0.45871541642877034,
+            -0.4974600404068963,
+            0.24117921668430187
+          ],
+          "native_vector": [
+            0.45871541642877034,
+            -0.4974600404068963,
+            0.24117921668430187
+          ],
+          "elevation_a": -43.82718776981433,
+          "horizontal_a": 62.26591261483406
+        },
+        "from": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "ground_zero": [
+          3,
+          0,
+          -3
+        ],
+        "traversaling_zero": [
+          3,
+          0,
+          -2
+        ],
+        "stanchion_mount": null,
+        "turn": 1
+      },
+      "no_letter_sources": 0,
+      "guide": {
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "curvature": {
+          "samples": [
+            {
+              "chord": 1.4229557341127508,
+              "angle_radians": 0.27823828771855824,
+              "radians_per_ex_tent": 0.19553544853736923
+            },
+            {
+              "chord": 1.422921874664762,
+              "angle_radians": 0.27823751084623166,
+              "radians_per_ex_tent": 0.19553955547403748
+            },
+            {
+              "chord": 1.4228019230083653,
+              "angle_radians": 0.28045297856219836,
+              "radians_per_ex_tent": 0.19711315681188424
+            },
+            {
+              "chord": 1.422903706615748,
+              "angle_radians": 0.27872415233186737,
+              "radians_per_ex_tent": 0.1958840580960945
+            }
+          ],
+          "method": "Discrete tangent change divided by outer chord"
+        },
+        "station": 0,
+        "held": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "developed": 3.592112571238583
+      },
+      "letters": [
+        {
+          "letter": "C",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · C",
+            "height": 0.5
+          },
+          "inverse_residual": 1.958932212760709E-16,
+          "source_paths": 36,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "I",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · I",
+            "height": 0.5
+          },
+          "inverse_residual": 1.789373782233265E-16,
+          "source_paths": 30,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "T",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · T",
+            "height": 0.5
+          },
+          "inverse_residual": 1.789373782233265E-16,
+          "source_paths": 22,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "M",
+          "definition": {
+            "family": "Workshop source strokes",
+            "source": "CoBuilding.letter_strokes/1",
+            "stock_study": {
+              "strap_depth": 0.012,
+              "strap_width": 0.035
+            }
+          },
+          "inverse_residual": 5.551115123125783E-17,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "W",
+          "definition": {
+            "family": "Provisional PRETEND strokes",
+            "source": "CR-188 exploratory ordered strokes · W"
+          },
+          "inverse_residual": 1.1102230246251565E-16,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "V",
+          "definition": {
+            "family": "Provisional PRETEND strokes",
+            "source": "CR-188 exploratory ordered strokes · V"
+          },
+          "inverse_residual": 0.0,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "R",
+          "definition": {
+            "family": "Workshop source strokes",
+            "source": "CoBuilding.letter_strokes/1",
+            "stock_study": {
+              "strap_depth": 0.012,
+              "strap_width": 0.035
+            }
+          },
+          "inverse_residual": 2.0014830212433605E-16,
+          "source_paths": 3,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        }
+      ],
+      "roomings": [
+        {
+          "rooming": "ROOMING/01",
+          "bearing_a": 50.71059313749964,
+          "signed_corners": [
+            [
+              6.294243704427226,
+              0,
+              0.23795590084880286
+            ],
+            [
+              6.826163448243326,
+              0,
+              -0.41216823048198653
+            ],
+            [
+              6.826163448243326,
+              2.05,
+              -0.41216823048198653
+            ],
+            [
+              6.294243704427226,
+              2.05,
+              0.23795590084880286
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "height": 1.63,
+              "radial_clearance": 2.4366746338046177
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.3039541393234861
+        },
+        {
+          "rooming": "ROOMING/02",
+          "bearing_a": 18.43494882292201,
+          "signed_corners": [
+            [
+              4.056200738496239,
+              0,
+              1.4967588327594352
+            ],
+            [
+              4.85309470885867,
+              0,
+              1.2311275093052914
+            ],
+            [
+              4.85309470885867,
+              2.05,
+              1.2311275093052914
+            ],
+            [
+              4.056200738496239,
+              2.05,
+              1.4967588327594352
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666667,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                3.474341649025257,
+                1.63,
+                -1.5769750529242295
+              ],
+              "height": 1.63,
+              "radial_clearance": 1.6201630147555626
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.4553679830642467
+        },
+        {
+          "rooming": "ROOMING/03",
+          "bearing_a": -29.054604099077146,
+          "signed_corners": [
+            [
+              0.39889646060724687,
+              0,
+              0.8171534390640474
+            ],
+            [
+              1.1331885725493385,
+              0,
+              1.2250935012540982
+            ],
+            [
+              1.1331885725493385,
+              2.05,
+              1.2250935012540982
+            ],
+            [
+              0.39889646060724687,
+              2.05,
+              0.8171534390640474
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                2.271535603232052,
+                1.63,
+                -1.6887640858176933
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.6284694233213992
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.41959549253833817
+        },
+        {
+          "rooming": "ROOMING/04",
+          "bearing_a": -78.69006752597979,
+          "signed_corners": [
+            [
+              -1.5930398849362701,
+              0,
+              -2.50970966215454
+            ],
+            [
+              -1.4283023314201957,
+              0,
+              -1.6860218945741672
+            ],
+            [
+              -1.4283023314201957,
+              2.05,
+              -1.6860218945741672
+            ],
+            [
+              -1.5930398849362701,
+              2.05,
+              -2.50970966215454
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                1.5291289864636197,
+                1.63,
+                -2.7058257972927238
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.02200758263190572
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.09413574486632834
+        },
+        {
+          "rooming": "ROOMING/05",
+          "bearing_a": -144.46232220802563,
+          "signed_corners": [
+            [
+              0.6680723667989854,
+              0,
+              -6.9872940089130005
+            ],
+            [
+              -0.015463749014672012,
+              0,
+              -6.49905392618896
+            ],
+            [
+              -0.015463749014672012,
+              2.05,
+              -6.49905392618896
+            ],
+            [
+              0.6680723667989854,
+              2.05,
+              -6.9872940089130005
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                2.1281427094213554,
+                1.63,
+                -4.2206002068101025
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.06978292979068934
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.3905920661792328
+        },
+        {
+          "rooming": "ROOMING/06",
+          "bearing_a": 156.80140948635182,
+          "signed_corners": [
+            [
+              5.198069686071755,
+              0,
+              -7.0626210326798144
+            ],
+            [
+              4.425987860856586,
+              0,
+              -7.393513243486316
+            ],
+            [
+              4.425987860856586,
+              2.05,
+              -7.393513243486316
+            ],
+            [
+              5.198069686071755,
+              2.05,
+              -7.0626210326798144
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                3.5908789478687515,
+                1.63,
+                -4.3787175450270865
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.9128774110223352
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.44118961440866783
+        },
+        {
+          "rooming": "ROOMING/07",
+          "bearing_a": 122.47119229084849,
+          "signed_corners": [
+            [
+              7.1063305502888205,
+              0,
+              -5.115289439241047
+            ],
+            [
+              6.655355136846566,
+              0,
+              -5.823965088936018
+            ],
+            [
+              6.655355136846566,
+              2.05,
+              -5.823965088936018
+            ],
+            [
+              7.1063305502888205,
+              2.05,
+              -5.115289439241047
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                4.265492231598161,
+                1.63,
+                -3.805313238289739
+              ],
+              "height": 1.63,
+              "radial_clearance": 1.6737886505178536
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.2577002362527165
+        },
+        {
+          "rooming": "ROOMING/08",
+          "bearing_a": 84.8055710922652,
+          "signed_corners": [
+            [
+              7.543083736413579,
+              0,
+              -2.1652604214879787
+            ],
+            [
+              7.6191337630892955,
+              0,
+              -3.0018107149208504
+            ],
+            [
+              7.6191337630892955,
+              2.05,
+              -3.0018107149208504
+            ],
+            [
+              7.543083736413579,
+              2.05,
+              -2.1652604214879787
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.026071788481876548,
+              "point": [
+                4.532786885245901,
+                1.63,
+                -2.860655737704918
+              ],
+              "height": 1.63,
+              "radial_clearance": 2.637857015829926
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.04345715810040889
+        }
+      ]
+    },
+    {
+      "side": "a",
+      "chart": "B",
+      "purchasing": {
+        "authored_bearing": 50.98675990920441,
+        "signed_bearing": -50.98675990920441,
+        "approach": {
+          "source": "Retained authored Road · last distinct ordered segment",
+          "signed_vector": [
+            0.45871541642877034,
+            0.24117921668430142,
+            0.4974600404068963
+          ],
+          "native_vector": [
+            0.45871541642877034,
+            -0.4974600404068963,
+            0.24117921668430187
+          ],
+          "elevation_a": -43.82718776981433,
+          "horizontal_a": 62.26591261483406
+        },
+        "from": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "toward": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "ground_zero": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "traversaling_zero": [
+          6.0,
+          3.0199999999999996,
+          0.3999999999999999
+        ],
+        "stanchion_mount": null,
+        "turn": 1
+      },
+      "no_letter_sources": 0,
+      "guide": {
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "curvature": {
+          "samples": [
+            {
+              "chord": 1.4229557341127508,
+              "angle_radians": 0.2782382877185582,
+              "radians_per_ex_tent": 0.1955354485373692
+            },
+            {
+              "chord": 1.4229218746647618,
+              "angle_radians": 0.27823751084623183,
+              "radians_per_ex_tent": 0.19553955547403765
+            },
+            {
+              "chord": 1.4228019230083648,
+              "angle_radians": 0.28045297856219803,
+              "radians_per_ex_tent": 0.19711315681188407
+            },
+            {
+              "chord": 1.422903706615748,
+              "angle_radians": 0.2787241523318675,
+              "radians_per_ex_tent": 0.19588405809609458
+            }
+          ],
+          "method": "Discrete tangent change divided by outer chord"
+        },
+        "station": 0,
+        "held": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "developed": 3.592112571238583
+      },
+      "letters": [
+        {
+          "letter": "C",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · C",
+            "height": 0.5
+          },
+          "inverse_residual": 3.8037545540175316E-16,
+          "source_paths": 36,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "I",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · I",
+            "height": 0.5
+          },
+          "inverse_residual": 3.8037545540175316E-16,
+          "source_paths": 30,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "T",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · T",
+            "height": 0.5
+          },
+          "inverse_residual": 3.8037545540175316E-16,
+          "source_paths": 22,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "M",
+          "definition": {
+            "family": "Workshop source strokes",
+            "source": "CoBuilding.letter_strokes/1",
+            "stock_study": {
+              "strap_depth": 0.012,
+              "strap_width": 0.035
+            }
+          },
+          "inverse_residual": 5.551115123125783E-17,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "W",
+          "definition": {
+            "family": "Provisional PRETEND strokes",
+            "source": "CR-188 exploratory ordered strokes · W"
+          },
+          "inverse_residual": 1.1102230246251565E-16,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "V",
+          "definition": {
+            "family": "Provisional PRETEND strokes",
+            "source": "CR-188 exploratory ordered strokes · V"
+          },
+          "inverse_residual": 0.0,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "R",
+          "definition": {
+            "family": "Workshop source strokes",
+            "source": "CoBuilding.letter_strokes/1",
+            "stock_study": {
+              "strap_depth": 0.012,
+              "strap_width": 0.035
+            }
+          },
+          "inverse_residual": 4.440892098500626E-16,
+          "source_paths": 3,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        }
+      ],
+      "roomings": [
+        {
+          "rooming": "ROOMING/01",
+          "bearing_a": 50.71059313749964,
+          "signed_corners": [
+            [
+              9.294243704427226,
+              5.257955900848803,
+              0.3999999999999999
+            ],
+            [
+              9.826163448243326,
+              4.607831769518013,
+              0.3999999999999999
+            ],
+            [
+              9.826163448243326,
+              4.607831769518013,
+              -1.65
+            ],
+            [
+              9.294243704427226,
+              5.257955900848803,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 2.4366746338046177
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.30395413932348636
+        },
+        {
+          "rooming": "ROOMING/02",
+          "bearing_a": 18.43494882292201,
+          "signed_corners": [
+            [
+              7.056200738496239,
+              6.516758832759435,
+              0.3999999999999999
+            ],
+            [
+              7.85309470885867,
+              6.251127509305291,
+              0.3999999999999999
+            ],
+            [
+              7.85309470885867,
+              6.251127509305291,
+              -1.65
+            ],
+            [
+              7.056200738496239,
+              6.516758832759435,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666667,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                6.474341649025257,
+                3.44302494707577,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 1.6201630147555626
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.45536798306424703
+        },
+        {
+          "rooming": "ROOMING/03",
+          "bearing_a": -29.054604099077146,
+          "signed_corners": [
+            [
+              3.3988964606072467,
+              5.837153439064047,
+              0.3999999999999999
+            ],
+            [
+              4.133188572549338,
+              6.245093501254098,
+              0.3999999999999999
+            ],
+            [
+              4.133188572549338,
+              6.245093501254098,
+              -1.65
+            ],
+            [
+              3.3988964606072467,
+              5.837153439064047,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                5.271535603232052,
+                3.3312359141823062,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.6284694233213992
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.4195954925383385
+        },
+        {
+          "rooming": "ROOMING/04",
+          "bearing_a": -78.69006752597979,
+          "signed_corners": [
+            [
+              1.4069601150637299,
+              2.5102903378454595,
+              0.3999999999999999
+            ],
+            [
+              1.5716976685798043,
+              3.3339781054258326,
+              0.3999999999999999
+            ],
+            [
+              1.5716976685798043,
+              3.3339781054258326,
+              -1.65
+            ],
+            [
+              1.4069601150637299,
+              2.5102903378454595,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                4.52912898646362,
+                2.314174202707276,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.02200758263190572
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.09413574486632845
+        },
+        {
+          "rooming": "ROOMING/05",
+          "bearing_a": -144.46232220802563,
+          "signed_corners": [
+            [
+              3.6680723667989854,
+              -1.9672940089130009,
+              0.3999999999999999
+            ],
+            [
+              2.984536250985328,
+              -1.4790539261889606,
+              0.3999999999999999
+            ],
+            [
+              2.984536250985328,
+              -1.4790539261889606,
+              -1.65
+            ],
+            [
+              3.6680723667989854,
+              -1.9672940089130009,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                5.128142709421356,
+                0.7993997931898971,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.06978292979068934
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.39059206617923303
+        },
+        {
+          "rooming": "ROOMING/06",
+          "bearing_a": 156.80140948635182,
+          "signed_corners": [
+            [
+              8.198069686071754,
+              -2.042621032679815,
+              0.3999999999999999
+            ],
+            [
+              7.425987860856586,
+              -2.3735132434863164,
+              0.3999999999999999
+            ],
+            [
+              7.425987860856586,
+              -2.3735132434863164,
+              -1.65
+            ],
+            [
+              8.198069686071754,
+              -2.042621032679815,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                6.5908789478687515,
+                0.641282454972913,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.9128774110223352
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.4411896144086683
+        },
+        {
+          "rooming": "ROOMING/07",
+          "bearing_a": 122.47119229084849,
+          "signed_corners": [
+            [
+              10.10633055028882,
+              -0.09528943924104727,
+              0.3999999999999999
+            ],
+            [
+              9.655355136846566,
+              -0.8039650889360184,
+              0.3999999999999999
+            ],
+            [
+              9.655355136846566,
+              -0.8039650889360184,
+              -1.65
+            ],
+            [
+              10.10633055028882,
+              -0.09528943924104727,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                7.265492231598161,
+                1.2146867617102606,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 1.6737886505178536
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.25770023625271676
+        },
+        {
+          "rooming": "ROOMING/08",
+          "bearing_a": 84.8055710922652,
+          "signed_corners": [
+            [
+              10.543083736413578,
+              2.854739578512021,
+              0.3999999999999999
+            ],
+            [
+              10.619133763089295,
+              2.018189285079149,
+              0.3999999999999999
+            ],
+            [
+              10.619133763089295,
+              2.018189285079149,
+              -1.65
+            ],
+            [
+              10.543083736413578,
+              2.854739578512021,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666655,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.026071788481876548,
+              "point": [
+                7.532786885245901,
+                2.1593442622950816,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 2.637857015829926
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.0434571581004089
+        }
+      ]
+    },
+    {
+      "side": "b",
+      "chart": "A",
+      "purchasing": {
+        "authored_bearing": 51.174230366952585,
+        "signed_bearing": 51.174230366952585,
+        "approach": {
+          "source": "Retained authored Road · last distinct ordered segment",
+          "signed_vector": [
+            0.45871541642877034,
+            -0.4974600404068963,
+            0.24117921668430187
+          ],
+          "native_vector": [
+            0.45871541642877034,
+            -0.4974600404068963,
+            0.24117921668430187
+          ],
+          "elevation_a": -43.82718776981433,
+          "horizontal_a": 62.26591261483406
+        },
+        "from": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "ground_zero": [
+          3,
+          0,
+          -3
+        ],
+        "traversaling_zero": [
+          3,
+          0,
+          -2
+        ],
+        "stanchion_mount": null,
+        "turn": 1
+      },
+      "no_letter_sources": 0,
+      "guide": {
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "curvature": {
+          "samples": [
+            {
+              "chord": 1.4229557341127508,
+              "angle_radians": 0.27823828771855824,
+              "radians_per_ex_tent": 0.19553544853736923
+            },
+            {
+              "chord": 1.422921874664762,
+              "angle_radians": 0.27823751084623166,
+              "radians_per_ex_tent": 0.19553955547403748
+            },
+            {
+              "chord": 1.4228019230083653,
+              "angle_radians": 0.28045297856219836,
+              "radians_per_ex_tent": 0.19711315681188424
+            },
+            {
+              "chord": 1.422903706615748,
+              "angle_radians": 0.27872415233186737,
+              "radians_per_ex_tent": 0.1958840580960945
+            }
+          ],
+          "method": "Discrete tangent change divided by outer chord"
+        },
+        "station": 0,
+        "held": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "developed": 3.592112571238583
+      },
+      "letters": [
+        {
+          "letter": "C",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · C",
+            "height": 0.5
+          },
+          "inverse_residual": 1.958932212760709E-16,
+          "source_paths": 36,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "I",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · I",
+            "height": 0.5
+          },
+          "inverse_residual": 1.789373782233265E-16,
+          "source_paths": 30,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "T",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · T",
+            "height": 0.5
+          },
+          "inverse_residual": 1.789373782233265E-16,
+          "source_paths": 22,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "M",
+          "definition": {
+            "family": "Workshop source strokes",
+            "source": "CoBuilding.letter_strokes/1",
+            "stock_study": {
+              "strap_depth": 0.012,
+              "strap_width": 0.035
+            }
+          },
+          "inverse_residual": 5.551115123125783E-17,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "W",
+          "definition": {
+            "family": "Provisional PRETEND strokes",
+            "source": "CR-188 exploratory ordered strokes · W"
+          },
+          "inverse_residual": 1.1102230246251565E-16,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "V",
+          "definition": {
+            "family": "Provisional PRETEND strokes",
+            "source": "CR-188 exploratory ordered strokes · V"
+          },
+          "inverse_residual": 0.0,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "R",
+          "definition": {
+            "family": "Workshop source strokes",
+            "source": "CoBuilding.letter_strokes/1",
+            "stock_study": {
+              "strap_depth": 0.012,
+              "strap_width": 0.035
+            }
+          },
+          "inverse_residual": 2.0014830212433605E-16,
+          "source_paths": 3,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        }
+      ],
+      "roomings": [
+        {
+          "rooming": "ROOMING/01",
+          "bearing_a": 50.71059313749964,
+          "signed_corners": [
+            [
+              6.294243704427226,
+              0,
+              0.23795590084880286
+            ],
+            [
+              6.826163448243326,
+              0,
+              -0.41216823048198653
+            ],
+            [
+              6.826163448243326,
+              2.05,
+              -0.41216823048198653
+            ],
+            [
+              6.294243704427226,
+              2.05,
+              0.23795590084880286
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "height": 1.63,
+              "radial_clearance": 2.4366746338046177
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.3039541393234861
+        },
+        {
+          "rooming": "ROOMING/02",
+          "bearing_a": 18.43494882292201,
+          "signed_corners": [
+            [
+              4.056200738496239,
+              0,
+              1.4967588327594352
+            ],
+            [
+              4.85309470885867,
+              0,
+              1.2311275093052914
+            ],
+            [
+              4.85309470885867,
+              2.05,
+              1.2311275093052914
+            ],
+            [
+              4.056200738496239,
+              2.05,
+              1.4967588327594352
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666667,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                3.474341649025257,
+                1.63,
+                -1.5769750529242295
+              ],
+              "height": 1.63,
+              "radial_clearance": 1.6201630147555626
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.4553679830642467
+        },
+        {
+          "rooming": "ROOMING/03",
+          "bearing_a": -29.054604099077146,
+          "signed_corners": [
+            [
+              0.39889646060724687,
+              0,
+              0.8171534390640474
+            ],
+            [
+              1.1331885725493385,
+              0,
+              1.2250935012540982
+            ],
+            [
+              1.1331885725493385,
+              2.05,
+              1.2250935012540982
+            ],
+            [
+              0.39889646060724687,
+              2.05,
+              0.8171534390640474
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                2.271535603232052,
+                1.63,
+                -1.6887640858176933
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.6284694233213992
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.41959549253833817
+        },
+        {
+          "rooming": "ROOMING/04",
+          "bearing_a": -78.69006752597979,
+          "signed_corners": [
+            [
+              -1.5930398849362701,
+              0,
+              -2.50970966215454
+            ],
+            [
+              -1.4283023314201957,
+              0,
+              -1.6860218945741672
+            ],
+            [
+              -1.4283023314201957,
+              2.05,
+              -1.6860218945741672
+            ],
+            [
+              -1.5930398849362701,
+              2.05,
+              -2.50970966215454
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                1.5291289864636197,
+                1.63,
+                -2.7058257972927238
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.02200758263190572
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.09413574486632834
+        },
+        {
+          "rooming": "ROOMING/05",
+          "bearing_a": -144.46232220802563,
+          "signed_corners": [
+            [
+              0.6680723667989854,
+              0,
+              -6.9872940089130005
+            ],
+            [
+              -0.015463749014672012,
+              0,
+              -6.49905392618896
+            ],
+            [
+              -0.015463749014672012,
+              2.05,
+              -6.49905392618896
+            ],
+            [
+              0.6680723667989854,
+              2.05,
+              -6.9872940089130005
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                2.1281427094213554,
+                1.63,
+                -4.2206002068101025
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.06978292979068934
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.3905920661792328
+        },
+        {
+          "rooming": "ROOMING/06",
+          "bearing_a": 156.80140948635182,
+          "signed_corners": [
+            [
+              5.198069686071755,
+              0,
+              -7.0626210326798144
+            ],
+            [
+              4.425987860856586,
+              0,
+              -7.393513243486316
+            ],
+            [
+              4.425987860856586,
+              2.05,
+              -7.393513243486316
+            ],
+            [
+              5.198069686071755,
+              2.05,
+              -7.0626210326798144
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                3.5908789478687515,
+                1.63,
+                -4.3787175450270865
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.9128774110223352
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.44118961440866783
+        },
+        {
+          "rooming": "ROOMING/07",
+          "bearing_a": 122.47119229084849,
+          "signed_corners": [
+            [
+              7.1063305502888205,
+              0,
+              -5.115289439241047
+            ],
+            [
+              6.655355136846566,
+              0,
+              -5.823965088936018
+            ],
+            [
+              6.655355136846566,
+              2.05,
+              -5.823965088936018
+            ],
+            [
+              7.1063305502888205,
+              2.05,
+              -5.115289439241047
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                4.265492231598161,
+                1.63,
+                -3.805313238289739
+              ],
+              "height": 1.63,
+              "radial_clearance": 1.6737886505178536
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.2577002362527165
+        },
+        {
+          "rooming": "ROOMING/08",
+          "bearing_a": 84.8055710922652,
+          "signed_corners": [
+            [
+              7.543083736413579,
+              0,
+              -2.1652604214879787
+            ],
+            [
+              7.6191337630892955,
+              0,
+              -3.0018107149208504
+            ],
+            [
+              7.6191337630892955,
+              2.05,
+              -3.0018107149208504
+            ],
+            [
+              7.543083736413579,
+              2.05,
+              -2.1652604214879787
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.026071788481876548,
+              "point": [
+                4.532786885245901,
+                1.63,
+                -2.860655737704918
+              ],
+              "height": 1.63,
+              "radial_clearance": 2.637857015829926
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ]
+          },
+          "apparent_r_width": 0.04345715810040889
+        }
+      ]
+    },
+    {
+      "side": "b",
+      "chart": "B",
+      "purchasing": {
+        "authored_bearing": 51.174230366952585,
+        "signed_bearing": -51.174230366952585,
+        "approach": {
+          "source": "Retained authored Road · last distinct ordered segment",
+          "signed_vector": [
+            0.45871541642877034,
+            0.24117921668430142,
+            0.4974600404068963
+          ],
+          "native_vector": [
+            0.45871541642877034,
+            -0.4974600404068963,
+            0.24117921668430187
+          ],
+          "elevation_a": -43.82718776981433,
+          "horizontal_a": 62.26591261483406
+        },
+        "from": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "toward": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "ground_zero": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "traversaling_zero": [
+          6.0,
+          3.0199999999999996,
+          0.3999999999999999
+        ],
+        "stanchion_mount": null,
+        "turn": 1
+      },
+      "no_letter_sources": 0,
+      "guide": {
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "curvature": {
+          "samples": [
+            {
+              "chord": 1.4229557341127508,
+              "angle_radians": 0.2782382877185582,
+              "radians_per_ex_tent": 0.1955354485373692
+            },
+            {
+              "chord": 1.4229218746647618,
+              "angle_radians": 0.27823751084623183,
+              "radians_per_ex_tent": 0.19553955547403765
+            },
+            {
+              "chord": 1.4228019230083648,
+              "angle_radians": 0.28045297856219803,
+              "radians_per_ex_tent": 0.19711315681188407
+            },
+            {
+              "chord": 1.422903706615748,
+              "angle_radians": 0.2787241523318675,
+              "radians_per_ex_tent": 0.19588405809609458
+            }
+          ],
+          "method": "Discrete tangent change divided by outer chord"
+        },
+        "station": 0,
+        "held": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "developed": 3.592112571238583
+      },
+      "letters": [
+        {
+          "letter": "C",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · C",
+            "height": 0.5
+          },
+          "inverse_residual": 3.8037545540175316E-16,
+          "source_paths": 36,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "I",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · I",
+            "height": 0.5
+          },
+          "inverse_residual": 3.8037545540175316E-16,
+          "source_paths": 30,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "T",
+          "definition": {
+            "family": "Workshop display cell faces",
+            "depth": 0.08,
+            "source": "assets/js/workshop/inspection.js#letterBodies · T",
+            "height": 0.5
+          },
+          "inverse_residual": 3.8037545540175316E-16,
+          "source_paths": 22,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "M",
+          "definition": {
+            "family": "Workshop source strokes",
+            "source": "CoBuilding.letter_strokes/1",
+            "stock_study": {
+              "strap_depth": 0.012,
+              "strap_width": 0.035
+            }
+          },
+          "inverse_residual": 5.551115123125783E-17,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "W",
+          "definition": {
+            "family": "Provisional PRETEND strokes",
+            "source": "CR-188 exploratory ordered strokes · W"
+          },
+          "inverse_residual": 1.1102230246251565E-16,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "V",
+          "definition": {
+            "family": "Provisional PRETEND strokes",
+            "source": "CR-188 exploratory ordered strokes · V"
+          },
+          "inverse_residual": 0.0,
+          "source_paths": 1,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        },
+        {
+          "letter": "R",
+          "definition": {
+            "family": "Workshop source strokes",
+            "source": "CoBuilding.letter_strokes/1",
+            "stock_study": {
+              "strap_depth": 0.012,
+              "strap_width": 0.035
+            }
+          },
+          "inverse_residual": 4.440892098500626E-16,
+          "source_paths": 3,
+          "material_deformation": null,
+          "guide_equals_no_letter": true
+        }
+      ],
+      "roomings": [
+        {
+          "rooming": "ROOMING/01",
+          "bearing_a": 50.71059313749964,
+          "signed_corners": [
+            [
+              9.294243704427226,
+              5.257955900848803,
+              0.3999999999999999
+            ],
+            [
+              9.826163448243326,
+              4.607831769518013,
+              0.3999999999999999
+            ],
+            [
+              9.826163448243326,
+              4.607831769518013,
+              -1.65
+            ],
+            [
+              9.294243704427226,
+              5.257955900848803,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 2.4366746338046177
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.30395413932348636
+        },
+        {
+          "rooming": "ROOMING/02",
+          "bearing_a": 18.43494882292201,
+          "signed_corners": [
+            [
+              7.056200738496239,
+              6.516758832759435,
+              0.3999999999999999
+            ],
+            [
+              7.85309470885867,
+              6.251127509305291,
+              0.3999999999999999
+            ],
+            [
+              7.85309470885867,
+              6.251127509305291,
+              -1.65
+            ],
+            [
+              7.056200738496239,
+              6.516758832759435,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666667,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                6.474341649025257,
+                3.44302494707577,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 1.6201630147555626
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.45536798306424703
+        },
+        {
+          "rooming": "ROOMING/03",
+          "bearing_a": -29.054604099077146,
+          "signed_corners": [
+            [
+              3.3988964606072467,
+              5.837153439064047,
+              0.3999999999999999
+            ],
+            [
+              4.133188572549338,
+              6.245093501254098,
+              0.3999999999999999
+            ],
+            [
+              4.133188572549338,
+              6.245093501254098,
+              -1.65
+            ],
+            [
+              3.3988964606072467,
+              5.837153439064047,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                5.271535603232052,
+                3.3312359141823062,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.6284694233213992
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.4195954925383385
+        },
+        {
+          "rooming": "ROOMING/04",
+          "bearing_a": -78.69006752597979,
+          "signed_corners": [
+            [
+              1.4069601150637299,
+              2.5102903378454595,
+              0.3999999999999999
+            ],
+            [
+              1.5716976685798043,
+              3.3339781054258326,
+              0.3999999999999999
+            ],
+            [
+              1.5716976685798043,
+              3.3339781054258326,
+              -1.65
+            ],
+            [
+              1.4069601150637299,
+              2.5102903378454595,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666664,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                4.52912898646362,
+                2.314174202707276,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.02200758263190572
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.09413574486632845
+        },
+        {
+          "rooming": "ROOMING/05",
+          "bearing_a": -144.46232220802563,
+          "signed_corners": [
+            [
+              3.6680723667989854,
+              -1.9672940089130009,
+              0.3999999999999999
+            ],
+            [
+              2.984536250985328,
+              -1.4790539261889606,
+              0.3999999999999999
+            ],
+            [
+              2.984536250985328,
+              -1.4790539261889606,
+              -1.65
+            ],
+            [
+              3.6680723667989854,
+              -1.9672940089130009,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                5.128142709421356,
+                0.7993997931898971,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.06978292979068934
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.39059206617923303
+        },
+        {
+          "rooming": "ROOMING/06",
+          "bearing_a": 156.80140948635182,
+          "signed_corners": [
+            [
+              8.198069686071754,
+              -2.042621032679815,
+              0.3999999999999999
+            ],
+            [
+              7.425987860856586,
+              -2.3735132434863164,
+              0.3999999999999999
+            ],
+            [
+              7.425987860856586,
+              -2.3735132434863164,
+              -1.65
+            ],
+            [
+              8.198069686071754,
+              -2.042621032679815,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                6.5908789478687515,
+                0.641282454972913,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 0.9128774110223352
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.4411896144086683
+        },
+        {
+          "rooming": "ROOMING/07",
+          "bearing_a": 122.47119229084849,
+          "signed_corners": [
+            [
+              10.10633055028882,
+              -0.09528943924104727,
+              0.3999999999999999
+            ],
+            [
+              9.655355136846566,
+              -0.8039650889360184,
+              0.3999999999999999
+            ],
+            [
+              9.655355136846566,
+              -0.8039650889360184,
+              -1.65
+            ],
+            [
+              10.10633055028882,
+              -0.09528943924104727,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.066666666666666,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.0,
+              "point": [
+                7.265492231598161,
+                1.2146867617102606,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 1.6737886505178536
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.25770023625271676
+        },
+        {
+          "rooming": "ROOMING/08",
+          "bearing_a": 84.8055710922652,
+          "signed_corners": [
+            [
+              10.543083736413578,
+              2.854739578512021,
+              0.3999999999999999
+            ],
+            [
+              10.619133763089295,
+              2.018189285079149,
+              0.3999999999999999
+            ],
+            [
+              10.619133763089295,
+              2.018189285079149,
+              -1.65
+            ],
+            [
+              10.543083736413578,
+              2.854739578512021,
+              -1.65
+            ]
+          ],
+          "finite": "outside_segment",
+          "parameter": 2.0666666666666655,
+          "six": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "disposition": "Signed survey comparison. A receiving occurrence needs its own current receipt.",
+            "closest": {
+              "parameter": 0.026071788481876548,
+              "point": [
+                7.532786885245901,
+                2.1593442622950816,
+                -1.23
+              ],
+              "height": 1.63,
+              "radial_clearance": 2.637857015829926
+            },
+            "diameter": 6.0,
+            "registered_threshold": true,
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ]
+          },
+          "apparent_r_width": 0.0434571581004089
+        }
+      ]
+    }
+  ],
+  "browser": [
+    {
+      "side": "a",
+      "touch": false,
+      "keyboard": true,
+      "unique_faces": 20,
+      "exact_reload": true,
+      "unloaded": true,
+      "rereferenced": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "charts": [
+        {
+          "chart": "a",
+          "letters": [
+            "C",
+            "I",
+            "T",
+            "M",
+            "W",
+            "V",
+            "R"
+          ],
+          "roomings": 8
+        },
+        {
+          "chart": "b",
+          "letters": [
+            "C",
+            "I",
+            "T",
+            "M",
+            "W",
+            "V",
+            "R"
+          ],
+          "roomings": 8
+        }
+      ]
+    },
+    {
+      "side": "b",
+      "touch": true,
+      "keyboard": false,
+      "unique_faces": 20,
+      "exact_reload": true,
+      "unloaded": true,
+      "rereferenced": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "charts": [
+        {
+          "chart": "a",
+          "letters": [
+            "C",
+            "I",
+            "T",
+            "M",
+            "W",
+            "V",
+            "R"
+          ],
+          "roomings": 8
+        },
+        {
+          "chart": "b",
+          "letters": [
+            "C",
+            "I",
+            "T",
+            "M",
+            "W",
+            "V",
+            "R"
+          ],
+          "roomings": 8
+        }
+      ]
+    }
+  ],
+  "center": [
+    {
+      "side": "a",
+      "chart": "A",
+      "bearing": {
+        "native": 51.174230366952585,
+        "signed": 51.174230366952585
+      },
+      "contact": true
+    },
+    {
+      "side": "a",
+      "chart": "B",
+      "bearing": {
+        "native": 51.174230366952585,
+        "signed": -51.174230366952585
+      },
+      "contact": true
+    },
+    {
+      "side": "b",
+      "chart": "A",
+      "bearing": {
+        "native": 50.98675990920441,
+        "signed": 50.98675990920441
+      },
+      "contact": true
+    },
+    {
+      "side": "b",
+      "chart": "B",
+      "bearing": {
+        "native": 50.98675990920441,
+        "signed": -50.98675990920441
+      },
+      "contact": true
+    }
+  ]
+}
