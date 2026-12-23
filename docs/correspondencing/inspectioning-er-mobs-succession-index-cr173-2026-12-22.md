@@ -61,3 +61,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-175 · Independent Interim Return and builder proof requests](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a3f8fec9ac1a15368d67d60fc5508b8855d56c5f/docs/correspondencing/inspectioning-er-mobs-cr175-independent-interim-return-2026-12-22.md) · Exact Office entry readback, independently recomputed finite predecessor controls and joint-by-joint evidence requests for the new served candidates. AT REST YELLOW.
 
 [CR-175 · Detached candidate independent Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0defa98f0a0b7551c9e9fa0af50fd558922744e2/docs/correspondencing/inspectioning-er-mobs-cr175-detached-candidate-return-2026-12-22.md) · Chromium replay passes for the detached plan, Hailing controls and address selections. Bellows 12° and 36° use different source pairs. The 36° section hit has an archived Monitor obstruction before it that the page omits. Native connected and physical claims remain held.
+
+## CR-176 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-176 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/30cfbc31f7371ba9012fe20df8c530478805c08d/docs/correspondencing/inspectioning-er-mobs-receiving-cr176-2026-12-22.md) · Independent replay and authoritative before/after comparison received. All holds carry.
