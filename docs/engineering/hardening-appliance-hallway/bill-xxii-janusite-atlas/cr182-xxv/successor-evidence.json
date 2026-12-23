@@ -1,0 +1,306 @@
+{
+  "continuing": {
+    "checks": [
+      {
+        "issuing_turn": 1,
+        "receiving_turn": 0,
+        "signed_stop": {
+          "depth": 0.836538461538463,
+          "side": "before",
+          "distance": 1.163461538461537
+        },
+        "saved_file_term_and_owner_frame_match": true,
+        "adverse_frame_holding_term_revision_refused": true,
+        "prepared_road_developed": 3.592112571238583,
+        "opening_bound": true,
+        "all_three_cuts": {
+          "furnished": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.20274205695560535,
+              "parameter": -10.022824006686925,
+              "point": [
+                6.00000000000001,
+                -8.002824006686925,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                3.580714176490005,
+                0.5
+              ]
+            }
+          },
+          "own_light": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.4984653854180746,
+              "parameter": -4.890072893399656,
+              "point": [
+                7.569893712984009,
+                -0.42032996077248974,
+                -4.545946986835544
+              ],
+              "inside": false,
+              "uv": [
+                1.6448877666201371,
+                1.3289867467088858
+              ]
+            }
+          },
+          "own_ray": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.2027420569556045,
+              "parameter": -10.022824006686971,
+              "point": [
+                6.0,
+                -8.002824006686971,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                3.5807141764900163,
+                0.5
+              ]
+            }
+          }
+        }
+      },
+      {
+        "issuing_turn": 1,
+        "receiving_turn": 1,
+        "signed_stop": {
+          "depth": 0.8381789336856524,
+          "side": "before",
+          "distance": 1.1618210663143476
+        },
+        "saved_file_term_and_owner_frame_match": true,
+        "adverse_frame_holding_term_revision_refused": true,
+        "prepared_road_developed": 3.592112571238583,
+        "opening_bound": true,
+        "all_three_cuts": {
+          "furnished": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.2059449908857348,
+              "parameter": -9.827043432612532,
+              "point": [
+                6.000000000000002,
+                -7.807043432612522,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                3.5328017513201857,
+                0.5
+              ]
+            }
+          },
+          "own_light": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.501159095821603,
+              "parameter": -4.860173889374284,
+              "point": [
+                7.560295030210329,
+                -0.39318078605357965,
+                -4.537900991384294
+              ],
+              "inside": false,
+              "uv": [
+                1.6387340399622168,
+                1.3269752478460735
+              ]
+            }
+          },
+          "own_ray": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.205944990885735,
+              "parameter": -9.827043432612529,
+              "point": [
+                6.0,
+                -7.807043432612529,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                3.532801751320188,
+                0.5
+              ]
+            }
+          }
+        }
+      },
+      {
+        "issuing_turn": 1,
+        "receiving_turn": 1,
+        "signed_stop": {
+          "depth": 0.8381789336856524,
+          "side": "before",
+          "distance": 1.1618210663143476
+        },
+        "saved_file_term_and_owner_frame_match": true,
+        "adverse_frame_holding_term_revision_refused": true,
+        "prepared_road_developed": 3.592112571238583,
+        "opening_bound": true,
+        "all_three_cuts": {
+          "furnished": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.2059449908857348,
+              "parameter": -9.827043432612532,
+              "point": [
+                6.000000000000002,
+                -7.807043432612522,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                3.5328017513201857,
+                0.5
+              ]
+            }
+          },
+          "own_light": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.501159095821603,
+              "parameter": -4.860173889374284,
+              "point": [
+                7.560295030210329,
+                -0.39318078605357965,
+                -4.537900991384294
+              ],
+              "inside": false,
+              "uv": [
+                1.6387340399622168,
+                1.3269752478460735
+              ]
+            }
+          },
+          "own_ray": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.205944990885735,
+              "parameter": -9.827043432612529,
+              "point": [
+                6.0,
+                -7.807043432612529,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                3.532801751320188,
+                0.5
+              ]
+            }
+          }
+        }
+      },
+      {
+        "issuing_turn": 1,
+        "receiving_turn": 2,
+        "signed_stop": {
+          "depth": 0.8381789336856524,
+          "side": "before",
+          "distance": 1.1618210663143476
+        },
+        "saved_file_term_and_owner_frame_match": true,
+        "adverse_frame_holding_term_revision_refused": true,
+        "prepared_road_developed": 0,
+        "opening_bound": false,
+        "all_three_cuts": {
+          "furnished": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.2059449908857348,
+              "parameter": -9.827043432612532,
+              "point": [
+                6.000000000000002,
+                -7.807043432612522,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                3.5328017513201857,
+                0.5
+              ]
+            }
+          },
+          "own_light": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.501159095821603,
+              "parameter": -4.860173889374284,
+              "point": [
+                7.560295030210329,
+                -0.39318078605357965,
+                -4.537900991384294
+              ],
+              "inside": false,
+              "uv": [
+                1.6387340399622168,
+                1.3269752478460735
+              ]
+            }
+          },
+          "own_ray": {
+            "standing": "behind or at origin",
+            "hit": {
+              "signed": -0.205944990885735,
+              "parameter": -9.827043432612529,
+              "point": [
+                6.0,
+                -7.807043432612529,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                3.532801751320188,
+                0.5
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "executable": "ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e",
+    "final_balances_a_and_b": [
+      1,
+      0
+    ],
+    "b_xt_lineage_and_prior_tail_pin_equal": true,
+    "authenticated_turn_2_reload": {
+      "equal": true,
+      "sequence": 17,
+      "turn": 2
+    }
+  },
+  "retained_original_stop": {
+    "forward": {
+      "depth": 1.9460505128322954,
+      "side": "before",
+      "distance": 0.05394948716770464
+    },
+    "interval": [
+      2,
+      10
+    ],
+    "reciprocal": {
+      "depth": 10.053949487167705,
+      "side": "after",
+      "distance": 0.053949487167704646
+    },
+    "accepted_interval": null,
+    "executable": "ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e",
+    "selectioning_readback": "finite stop FOR prospective Selectioning",
+    "selected_wedging": null,
+    "finite_common_forward_point": null
+  },
+  "focused_exunit": {
+    "tests": 18,
+    "failures": 0
+  }
+}

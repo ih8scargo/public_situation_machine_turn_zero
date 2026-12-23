@@ -1999,3 +1999,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green the Twenty-Fifth FROM HERE · CR-182 · continuing TWO and signed stopping
 
 Closure TOWARD HERE on exact Gobbs `7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e`. The receiving owner’s filed J06 stop is .053949487 source-depth units before [2, 10], with reciprocal reversal and independent winding control. The same-address selected Wedging produces a new prepared comparison at 50.710593137° and still stops 1.161041793 short. Two acquired TURN 1 owners reached reverse Harbor metadata. The recipient’s saved current proposal did not produce local TWO or Opening, and refusal kept the complete rows equal. The first ordered Bar-to-Cage measure is still unbound. [CR-182 Worked Return](bill-xxii-janusite-atlas/cr182-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr182-xxv/evidence.json)
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-182 · exact continuing TWO successor
+
+Exact `ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e` independently replayed. Four native addressed Hailings, three prepared Opening reads, both directions between two already-acquired TURN 1 owners and exact authenticated TURN 2 reload. The TURN 2 full Opening holds at zero prepared Road extent. The original .053949487 source-depth shortfall separately reproduces on the successor. [XXV successor Return](bill-xxii-janusite-atlas/cr182-xxv/successor.md) · [Repeatable evidence](bill-xxii-janusite-atlas/cr182-xxv/successor-evidence.json)
