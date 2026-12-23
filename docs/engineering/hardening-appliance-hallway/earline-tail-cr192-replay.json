@@ -1,0 +1,172 @@
+{
+  "scope": "Public synthetic evidence. Authenticated fixture access must be arranged separately.",
+  "measurements": [
+    {
+      "line": {
+        "holding": "personal",
+        "turn": 1,
+        "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "material": "card-pretend/9",
+        "authored_revision": "23347002c0a6e37e8181c68bf93aa12ae5f0bf1450a6b7c0c67075f15a6ce4ed",
+        "file_id": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "head": [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "chart": "B",
+      "medium": "parallel",
+      "bar_misses": [
+        1.4782248000407316,
+        1.0954688581844767
+      ],
+      "receiver_hit": {
+        "signed": 0.7941378504064937,
+        "parameter": 1.0,
+        "point": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "line": {
+        "holding": "personal",
+        "turn": 1,
+        "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "material": "card-pretend/9",
+        "authored_revision": "23347002c0a6e37e8181c68bf93aa12ae5f0bf1450a6b7c0c67075f15a6ce4ed",
+        "file_id": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "head": [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "chart": "A",
+      "medium": "parallel",
+      "bar_misses": [
+        1.4782248000407316,
+        1.0954688581844767
+      ],
+      "receiver_hit": {
+        "signed": 0.7941378504064937,
+        "parameter": 1.0,
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "junction": "CR-192 /02 E14, temporary 0/I and finite Crossing comparator",
+  "executable": "1c14a0d00bdc383b69f250a23ddd0e4634d78df7",
+  "locator": "Tail B's existing CR-190/191 disposable acquired witness, B-first owner",
+  "b_first": {
+    "exact_return": {
+      "holding": "personal",
+      "turn": 1,
+      "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+      "material": "card-pretend/9",
+      "authored_revision": "23347002c0a6e37e8181c68bf93aa12ae5f0bf1450a6b7c0c67075f15a6ce4ed",
+      "file_id": "garden-notes",
+      "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "owner_bound_row_sha256": "85da44069d76ca3dc0e37fe4fb687a2e2ff870c9dab175fafbe090f5c35275c4",
+    "native_receipt_sha256": "cae325091afb3623f6f3c221adab849a221b076fc15afcfc37d31092b50fe4f5",
+    "groundward_b": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+    ],
+    "road_ordered_native": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3.459013423462734,
+        2.614208282968721,
+        -2.490463056130661
+      ],
+      [
+        3.9788823931769075,
+        2.6392377215706224,
+        -1.9953320975813427
+      ],
+      [
+        4.519750077955546,
+        2.4731790671944003,
+        -1.552563716375612
+      ],
+      [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    ],
+    "prefix_interval": [
+      0,
+      0.44901407140482286
+    ],
+    "prefix_b": [
+      [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      [
+        6.286862409322673,
+        2.33843730027459,
+        -2.133870385937132
+      ]
+    ],
+    "receiver_b": {
+      "normal": [
+        0.9792321779544473,
+        -0.20274205695560443,
+        0.0
+      ],
+      "center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ]
+    },
+    "authored_bearing_a": 50.98675990920441,
+    "aperture": "rooming:pretend/01/pocketing/02"
+  },
+  "unchanged_acquired_rows": 2,
+  "acquired_turns_during_replay": 0
+}
