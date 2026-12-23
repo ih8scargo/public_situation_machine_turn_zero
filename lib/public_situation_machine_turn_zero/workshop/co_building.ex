@@ -1548,20 +1548,18 @@ defmodule PublicSituationMachineTurnZero.Workshop.CoBuilding do
     |> Enum.sort_by(&(-&1.depth))
   end
 
+  @doc "The ordered source strokes shared by the Workshop stock study and ordinary Regarding."
+  def letter_strokes("R"),
+    do: [
+      [[0, 0], [0, 0.7]],
+      [[0, 0.7], [0.45, 0.7], [0.45, 0.38], [0, 0.38]],
+      [[0.17, 0.38], [0.48, 0]]
+    ]
+
+  def letter_strokes("M"), do: [[[0, 0], [0, 0.7], [0.25, 0.3], [0.5, 0.7], [0.5, 0]]]
+
   defp glyph(letter, f) do
-    strokes =
-      case letter do
-        "R" ->
-          [
-            [[0, 0], [0, 0.7]],
-            [[0, 0.7], [0.45, 0.7], [0.45, 0.38], [0, 0.38]],
-            [[0.17, 0.38], [0.48, 0]]
-          ]
-
-        "M" ->
-          [[[0, 0], [0, 0.7], [0.25, 0.3], [0.5, 0.7], [0.5, 0]]]
-      end
-
+    strokes = letter_strokes(letter)
     normal = M.unit(M.cross(M.sub(f.([1, 0]), f.([0, 0])), M.sub(f.([0, 1]), f.([0, 0]))))
 
     cells =

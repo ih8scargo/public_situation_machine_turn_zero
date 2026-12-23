@@ -39,6 +39,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestTableGauge,
     NativeNeedleLoading,
     BoundedStageOne,
+    BarLettering,
     CardRelationings,
     CardThreshold,
     SituatedCamera,
@@ -139,6 +140,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         originating_bar: nil,
         bar_regarding: nil,
         sacral_regarding: nil,
+        bar_lettering: nil,
         encompassing_reference:
           if(launch[:encompassing_cards],
             do: if(stock, do: stock.card_reference, else: EncompassingCards.reference(sources))
@@ -856,6 +858,44 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       {:noreply, assign(socket, :sacral_regarding, Map.put(reading, :provenance, provenance))}
     else
       _ -> {:noreply, assign(socket, :sacral_regarding, :stale)}
+    end
+  end
+
+  def handle_event("at-rest-bar-lettering", params, socket) do
+    socket = refresh_context(socket)
+
+    %{originating_bar: origin, context: context, cards: cards, identity: identity} =
+      socket.assigns
+
+    with :recognized <- identity,
+         %{face: face, owner_scope: owner_scope, chart: chart, term: term, turn: turn} <- origin,
+         true <- params["face"] == face and params["origin"] == owner_scope,
+         true <- params["generation"] == to_string(context.generation),
+         true <- params["term"] == (term || "") and params["turn"] == to_string(turn),
+         true <- params["chart"] == chart and params["plane"] == "working-bar",
+         false <- Map.has_key?(params, "bearing") or Map.has_key?(params, "source_file"),
+         operation when operation in ["regard", "unload"] <- params["operation"] do
+      selected = if operation == "unload", do: "", else: params["letter"]
+
+      case BarLettering.read(cards, origin, selected, params["rooming"]) do
+        {:ok, reading} ->
+          %{owner: owner, holding_folder: folder, build: build} = socket.assigns
+          custody = perch_groundward(owner, %{"folder" => folder, "cardMotor" => cards}, turn)
+
+          provenance = %{
+            entry: "/machine/at-rest",
+            build: build,
+            owner_scope: owner_scope,
+            custody: custody
+          }
+
+          {:noreply, assign(socket, :bar_lettering, Map.put(reading, :provenance, provenance))}
+
+        {:error, _} ->
+          {:noreply, assign(socket, :bar_lettering, :stale)}
+      end
+    else
+      _ -> {:noreply, assign(socket, :bar_lettering, :stale)}
     end
   end
 
@@ -3479,7 +3519,26 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         })
       end
 
-    assign(socket, originating_bar: origin, bar_regarding: nil, sacral_regarding: nil)
+    lettering =
+      with %{letter: letter, regarding: %{rooming: rooming}, provenance: provenance} <-
+             socket.assigns.bar_lettering,
+           true <- is_map(origin) and identity == :recognized,
+           true <- socket.assigns.originating_bar[:owner_scope] == origin.owner_scope,
+           true <- socket.assigns.originating_bar[:generation] == context.generation,
+           {:ok, replay} <- BarLettering.read(socket.assigns.cards, origin, letter, rooming) do
+        Map.put(replay, :provenance, provenance)
+      else
+        _ -> nil
+      end
+
+    origin = if origin, do: Map.put(origin, :generation, context.generation)
+
+    assign(socket,
+      originating_bar: origin,
+      bar_regarding: nil,
+      sacral_regarding: nil,
+      bar_lettering: lettering
+    )
   end
 
   defp perch_groundward(owner, %{"folder" => %{} = folder} = standing, turn) do
@@ -3493,6 +3552,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     do: %{folder: nil, file: nil, file_status: :no_holding}
 
   defp plane_point(point), do: Enum.map_join(point, ", ", &Float.round(&1 * 1.0, 6))
+
+  defp letter_plot_points(points),
+    do: Enum.map_join(points, " ", &Enum.map_join(&1, ",", fn value -> Float.round(value, 7) end))
 
   defp current_cabinet_file(_owner, _holding, nil, _turn), do: {nil, :unacquired}
 

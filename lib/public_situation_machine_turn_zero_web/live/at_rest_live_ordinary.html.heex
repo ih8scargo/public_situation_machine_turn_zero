@@ -2379,6 +2379,80 @@
           </dd>
         </dl>
       </details>
+      <section
+        :if={@identity == :recognized}
+        id="at-rest-bar-lettering"
+        aria-labelledby="at-rest-bar-lettering-title"
+        data-reading={if is_map(@bar_lettering), do: Jason.encode!(@bar_lettering)}
+      >
+        <h3 id="at-rest-bar-lettering-title">Lettering upon the Bar</h3>
+        <% letter_read = if is_map(@bar_lettering), do: @bar_lettering %>
+        <form id="at-rest-bar-lettering-form" phx-submit="at-rest-bar-lettering" class="at-rest-draft-actions">
+          <input type="hidden" name="face" value={@originating_bar.face} />
+          <input type="hidden" name="origin" value={@originating_bar.owner_scope} />
+          <input type="hidden" name="generation" value={@context.generation} />
+          <input type="hidden" name="chart" value={@originating_bar.chart} />
+          <input type="hidden" name="term" value={@originating_bar.term || ""} />
+          <input type="hidden" name="turn" value={@originating_bar.turn} />
+          <input type="hidden" name="plane" value="working-bar" />
+          <label>
+            Letter
+            <select name="letter" id="at-rest-bar-letter">
+              <option value="">No Letter</option>
+              <option :for={letter <- BarLettering.letters()} value={letter} selected={letter_read && letter_read.letter == letter}>
+                {letter}
+              </option>
+            </select>
+          </label>
+          <label>
+            Regard toward
+            <select name="rooming" id="at-rest-letter-rooming">
+              <option :for={rooming <- BarLettering.roomings()} value={rooming} selected={letter_read && letter_read.regarding.rooming == rooming}>
+                {rooming}
+              </option>
+            </select>
+          </label>
+          <button type="submit" name="operation" value="regard">Regard on the Bar</button>
+          <button type="submit" name="operation" value="unload">Unload Letter</button>
+        </form>
+        <p :if={@bar_lettering == :stale} role="status">Recover the current owner, Bar and signed ROOMING.</p>
+        <div :if={letter_read} role="status">
+          <p>
+            {letter_read.definition.family} · {letter_read.regarding.rooming} ·
+            {Float.round(letter_read.regarding.bearing_a, 6)}° in native A.
+          </p>
+          <p :if={letter_read.purchasing[:authored_bearing]}>
+            Acquired Purchasing bearing
+            {Float.round(letter_read.purchasing.authored_bearing * 1.0, 6)}° in native A ·
+            TURN {letter_read.purchasing.custody.turn}.
+          </p>
+          <svg
+            :if={letter_read.letter != ""}
+            width="220"
+            height="190"
+            viewBox="-0.65 -0.85 1.3 1.1"
+            role="img"
+            aria-label={"Projected source geometry for " <> letter_read.letter}
+          >
+            <polyline
+              :for={path <- letter_read.geometry.projected}
+              points={letter_plot_points(path)}
+              fill={if letter_read.definition.family == "Workshop display cell faces", do: "currentColor", else: "none"}
+              stroke="currentColor"
+              stroke-width="0.008"
+            />
+          </svg>
+          <details>
+            <summary>Source and apparent width</summary>
+            <p :if={letter_read.definition.source}>{letter_read.definition.source}</p>
+            <p :if={letter_read.geometry.projection.apparent_width}>
+              Source width {Float.round(letter_read.geometry.projection.source_width, 6)} EX-TENTS ·
+              apparent width {Float.round(letter_read.geometry.projection.apparent_width, 6)} EX-TENTS.
+            </p>
+            <p>{letter_read.regarding.six}</p>
+          </details>
+        </div>
+      </section>
     </section>
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
       <PublicSituationMachineTurnZeroWeb.GroundwardReturnView.surface
