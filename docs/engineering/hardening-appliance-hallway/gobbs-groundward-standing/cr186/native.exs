@@ -126,6 +126,15 @@ stage_witness = fn side, other ->
       {:error, :unauthorized_pathway} =
         exchange.(own, "stage-center", Map.delete(request, "invitation"))
 
+      for {field, value} <- [
+            {"direction", "outward"},
+            {"term", "wrong"},
+            {"pathway_receipt", "wrong"}
+          ] do
+        {:error, :unauthorized_pathway} =
+          exchange.(own, "stage-center", Map.put(request, field, value))
+      end
+
       true = stage.center.point == center and stage.bar.toward == center
       true = stage.supplying_here.grounding != stage.receiving_here.grounding
       true = stage.turn == 1 and is_nil(stage.acquisition)
@@ -387,7 +396,7 @@ write.("evidence.json", %{
   exact_rows_after_staging: true,
   paired_local_lock: %{turn: blocked_turn["index"], refusal: refusal},
   controls:
-    ~w(foreign wrong_owner wrong_chart wrong_center wrong_registration no_invitation held_prospect local_writer_replay),
+    ~w(foreign wrong_owner wrong_chart wrong_center wrong_registration wrong_direction wrong_term wrong_pathway_receipt no_invitation held_prospect local_writer_replay),
   isolated_local_writer: %{
     zero: zero,
     one: one,

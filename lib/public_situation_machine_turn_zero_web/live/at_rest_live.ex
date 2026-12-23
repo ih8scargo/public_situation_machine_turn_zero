@@ -1462,7 +1462,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          fields <-
            Map.take(
              params,
-             ~w(purpose kind reference chart binding occasion pupil invitation outgoing start count bearing includeSection extent phase section term recipient registration center)
+             ~w(purpose kind reference chart binding occasion pupil invitation outgoing start count bearing includeSection extent phase section term recipient registration center direction pathway_receipt)
            ),
          {:ok, packet} <- harbor_packet(action, params, fields, scope, previous),
          {:ok, reply} <-

@@ -44,13 +44,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
         %{kind: "acquired", turn: turn, term: term, file: file, folder: folder},
         origin,
         {receiver, saved, cards},
-        %{"chart" => chart, "registration" => registration, "center" => elected}
+        %{"chart" => chart, "registration" => registration, "center" => elected} = request
       )
       when chart in ~w(A B) do
     sign = &CardRelationings.point(&1, chart)
     native = &CardRelationings.native_point(&1, chart)
 
-    with %{own_two: center, receiving_screen: corners} <- hailing.charts[chart],
+    with true <- Map.get(request, "direction", "inward") == "inward",
+         true <- Map.get(request, "term", term) == term,
+         %{own_two: center, receiving_screen: corners} <- hailing.charts[chart],
          [x, y, z] when is_number(x) and is_number(y) and is_number(z) <- elected,
          true <- norm(sub(elected, center)) < @epsilon,
          true <-
@@ -58,6 +60,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
              @epsilon,
          %{"revision" => ^term, "road" => %{"registration" => road}, "material" => material} <-
            turn["reciprocalSuccession"],
+         pathway <- retained_pathway(saved, cards, origin, receiver, term, road),
+         true <- Map.get(request, "pathway_receipt", pathway) == pathway,
          bearing when is_number(bearing) <- turn["bearing"],
          %{turn: local_turn} = u13 <- readiness(cards, chart),
          {:ok, bar} <-
@@ -76,8 +80,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
           {:error, reason} ->
             %{card: card["id"], refusal: reason, comparisons: compare(rail, corners, chart)}
         end
-
-      pathway = retained_pathway(saved, cards, origin, receiver, term, road)
 
       center_relation = %{
         from: u13.workshop.center,
