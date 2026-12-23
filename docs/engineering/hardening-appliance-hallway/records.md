@@ -1197,3 +1197,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 [Receiving](gobbs-groundward-standing/cr180/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr180-tuple-ships/entry.json). Carry the native paired acquired Pathway through separate owners with one reciprocal signed read.
 
 [Native Worked Return](gobbs-groundward-standing/cr180/return.md) · [Signed evidence](gobbs-groundward-standing/cr180/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr180-tuple-ships/return.json). Two authorized acquired Pathways in opposite directions share one reciprocal relation. Each native read carries its exact File, receiving address, signed corners, Stringing reservation and Chaining Road. The connected reads preserved both Standings.
+
+## Gobbs · CR-181 · FIVE → TENTH Hailing and own TWO
+
+[Receiving](gobbs-groundward-standing/cr181/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr181-received-hailing/entry.json). Continue through the existing addressed Harbor receipt and its actual finite receiving Screen.
