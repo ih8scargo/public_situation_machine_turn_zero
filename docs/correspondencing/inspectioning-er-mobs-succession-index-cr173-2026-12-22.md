@@ -33,3 +33,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Receiving Return · EIGHT BAR Standings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2190fe3b18413fda3551ae2bc72291f1f0f599ad/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-eight-bars-2026-12-22.md) · §FOUR received by Human hand-delivery.
 
 [Independent Return · EIGHT BAR Standings, Lanterning and SEVENTH THUNK](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c7a1ea0af7de20c54dccef5e05a867fdd6057f01/docs/correspondencing/inspectioning-er-mobs-cr173-eight-bars-independent-return-2026-12-22.md) · FOR Human adjudication. Six Standing checkpoints, T/W controls, finite signed optics and exact carried/receipt/accounting distinctions. AT REST YELLOW.
+
+[Receiving Return · BAR ONE and isolated /02](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a6f6e0023d8d3fa6bd1f5b993f098ad8adab4769/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-bar-one-02-2026-12-22.md) · Received direct Human election. Ordinary release held.
