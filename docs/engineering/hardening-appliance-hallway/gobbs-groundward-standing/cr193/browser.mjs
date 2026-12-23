@@ -323,6 +323,18 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await command("chart")
     const returnedA = await position("tamp","A")
     assert.deepEqual(returnedA.bilateral, outward.bilateral)
+    const tampingRefusals = await evaluate(`(async () => {
+      const appliance = ${app};
+      const send = fields => new Promise(resolve => appliance.sendPreference("at-rest-tamping", {
+        revision: appliance.root.dataset.build, source: appliance.context.selected.source,
+        action: "chart", token: appliance.tamping.token, ...fields
+      }, resolve));
+      const replies = await Promise.all([send({source:"wrong-Pointing-source"}),send({token:"stale"})]);
+      return replies.map(reply=>reply.refusal);
+    })()`)
+    assert.match(tampingRefusals[0], /signed Pointing-able Thing/)
+    assert.match(tampingRefusals[1], /election is stale/)
+    assert.deepEqual((await position("tamp","A")).bilateral, outward.bilateral)
     await command("toward")
     assert.deepEqual((await position("square","A")).bilateral,square.bilateral)
     await command("return")
@@ -346,7 +358,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     assert.equal(exceptions.length, 0, JSON.stringify(exceptions.map(e=>e.text)))
     results.push({side, firstChart, faces, observed, retainedThroughCharts:retained,
       input:touch?"touch range and buttons":"keyboard range and pointer buttons",
-      releasedAtZero:true, reloadedAtZero:true, returnedToNormal:true, audioStarts:0, adverse, retainedMark, authoredGlyphs:first.surfacing.marks.length, humanStopVisible:true, bilateral:{independent:true, faces:"A–B–A", overtravelRefused:true, normalReturned:true}})
+      releasedAtZero:true, reloadedAtZero:true, returnedToNormal:true, audioStarts:0, adverse, retainedMark, authoredGlyphs:first.surfacing.marks.length, humanStopVisible:true, bilateral:{independent:true, faces:"A–B–A", overtravelRefused:true, normalReturned:true, tampingRefusals}})
     ws.close()
   } finally {
     const exited = new Promise(resolve=>chrome.once("exit",resolve))
