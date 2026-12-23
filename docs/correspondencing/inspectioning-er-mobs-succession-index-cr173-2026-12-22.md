@@ -49,3 +49,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## Actual outgoing cessation · CR-174 / CR-173
 
 [Final Standing-Down Handoff · Inspectioning-er Mobs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7b9ca7023eac389d7bb20644256133653ebb2ba/docs/correspondencing/inspectioning-er-mobs-standing-down-cr174-2026-12-22.md) · Human-directed cessation acknowledged. Recover this exact handoff on Human reappointment. Holds carry.
+
+## Incoming successor · Human reappointment
+
+[Successor Receiving Return · CR-174](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cdba1e59c5b349da275b7fc944d45f63d2acbd2e/docs/correspondencing/inspectioning-er-mobs-receiving-cr174-successor-2026-12-22.md) · Human reappointment received. Independent documentary Standing recovered alongside the five Engineering Offices. Earlier Returns and actual Standing-Down preserved. CR-175 awaits Human hand-delivery. All holds carry.
