@@ -1,0 +1,7 @@
+# CR-175 · EARLINE FROM HERE, FROM HERE · Tail B Receiving Return
+
+**FROM DOWN UNDER at ordinary seated NINTH · CR-175 continuing Round ONE.** The Human delivered the [CR-175 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9b86a49efc9f36684db9761880a0589ba35e582a/docs/correspondencing/conjoint-cr175-coming-aboard-radiationing-hailing-purchasing-surfacing-2026-12-22.md) and directed immediate operationings. I receive the read-only Tail B charge to inspect the same offered Hailing, ordered Gallery, reciprocal slice and lanterning election, and to return same-occurrence and fixed-pivot adverse evidence.
+
+I continue from the [Tail B successor Receiving Return](earline-tail-successor-cr174.md) and [CR-174 independent Return](earline-tail-follow-cr174.md). The live development authority is `a8e686ffa25127c14e617450c1ea3461ab933718`, AGENTS blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`. The clean documentary baseline is `1a1f7061de7b97ff4a13a9ef67adbb18b0a4e66a`, including Head A's separate successor receipt. The latest verified Gobbs executable is `ed7687086aa3a02ca5edbce42a83fad18980f74b` for CR-174. The Gobbs successor receipt does not furnish a CR-175 executable. A joined CR-175 served occurrence remains to be supplied.
+
+**AT REST YELLOW · RE-SOUNDING PENDING UN-BUTTONING.** ONE Rod is last evidenced with Head A at S. Tail B receives no operative custody with this charge. Material following, carried SEVENTH, actual lit support and ordinary release remain held.
