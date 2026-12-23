@@ -1,0 +1,844 @@
+{
+  "scope": "independent isolated Tail B synthetic pair; receipt metadata kept local",
+  "build": "fed7c1ab433dcefc4356ed80924811399eeaf4c5",
+  "tail": {
+    "inverse": 0.0,
+    "supported_return": null,
+    "chart_a": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "chart_b": [
+      8.498361316135508,
+      4.06411380411087,
+      -1.23
+    ],
+    "prior": null,
+    "fitted_end": null,
+    "proposed_twist": 30.0,
+    "same_endpoints": true,
+    "out_of_range_refused": true,
+    "wrong_material_refused": true,
+    "mounted_fin": null,
+    "occupied_clearance": null
+  },
+  "receiver": {
+    "charts": [
+      {
+        "receiver": {
+          "origin": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "basis": [
+            [
+              0.6332377902572627,
+              0.0,
+              -0.773957299203321
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ]
+          ],
+          "corners": [
+            [
+              4.231885735620983,
+              -0.3700000000000001,
+              0.5920284025175127
+            ],
+            [
+              6.764836896650033,
+              -0.3700000000000001,
+              -2.5038007942957714
+            ],
+            [
+              6.764836896650033,
+              3.63,
+              -2.5038007942957714
+            ],
+            [
+              4.231885735620983,
+              3.63,
+              0.5920284025175127
+            ]
+          ],
+          "inverse_residual": 0.0
+        },
+        "chart": "A",
+        "tone": null,
+        "route": [
+          "NINTH",
+          "SEVENTH",
+          "FIFTH",
+          "TWO"
+        ],
+        "material_receipt": null,
+        "new_occupancy": 0
+      },
+      {
+        "receiver": {
+          "origin": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "basis": [
+            [
+              0.6332377902572626,
+              -0.773957299203321,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.773957299203321,
+              0.6332377902572626,
+              0.0
+            ]
+          ],
+          "corners": [
+            [
+              7.231885735620983,
+              5.612028402517512,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              -3.23
+            ],
+            [
+              7.231885735620983,
+              5.612028402517512,
+              -3.23
+            ]
+          ],
+          "inverse_residual": 0.0
+        },
+        "chart": "B",
+        "tone": null,
+        "route": [
+          "NINTH",
+          "SEVENTH",
+          "FIFTH",
+          "TWO"
+        ],
+        "material_receipt": null,
+        "new_occupancy": 0
+      }
+    ],
+    "round_trip": 0.0,
+    "frame_sha256": "313f0244930c4934b034d153e5ee2dcc444f6f908edb5e155255ca98adad670c",
+    "file_sha256": "63ca36ef239fc2baf78d02491f2cd699858925c689bd6186190bd09874139d0d",
+    "saved_revision_sha256": "23e30127cf84b76d0a51a0024efb893612e4f439cf2405bec17b3693164f7420",
+    "frame_matches_signed_preview": true,
+    "authored_source_present": true,
+    "origin_harbor_selection_present": true,
+    "source_and_holding_refused": true,
+    "installed_glass_holds": {
+      "shared_e_receiver": null,
+      "installed_fold": null,
+      "joined_five_incidence": null
+    }
+  },
+  "grant": {
+    "finite": {
+      "common_forward_light": false,
+      "through_selected_span": false,
+      "mounted_width": null
+    },
+    "accepted": true,
+    "prior_turns": [
+      1,
+      0
+    ],
+    "exact_receipt": "32667bd413c175ef97e1c2b64c0a69ee968e83a8365348c0666083bab46b3f83",
+    "offered_particular": "c134261e4b1c1e9ea9fae12f9f5576bfcaa136f55be17431a1714f7aaf781a05",
+    "originating_source_sha256": "f46562a796f9ded01dfdb3b37a5bad0ec68a672e13fddda5268bbfb7fe5fec53",
+    "originating_file_sha256": "349d8c572795afcff05c9891631499f32b501bd6a0466a202356954762c7c1e8",
+    "originating_frame_sha256": "d5830926366f1424db3f41de6505a6967d6c46915c3dcad6f6d337cd95e3977c",
+    "origin_term_receipt": "89d9598bb42061a6c59b91f91afaf654dc9343dd09b99353cc0eb625feb1964c",
+    "recipient_term_sha256": "392c76e3978734b164bf0169f0784794550a06699610beee8b2e5595f4967863",
+    "finite_rays": [
+      {
+        "chart": "A",
+        "furnishing": [
+          {
+            "position": "beyond",
+            "parameter": -0.14543269230769226,
+            "inside": true
+          },
+          {
+            "position": "beyond",
+            "parameter": -0.14543269230769235,
+            "inside": true
+          },
+          {
+            "position": "beyond",
+            "parameter": -0.35456730769230776,
+            "inside": true
+          },
+          {
+            "position": "beyond",
+            "parameter": -0.35456730769230765,
+            "inside": true
+          }
+        ],
+        "eye_inside": true,
+        "light_inside": true,
+        "eye_forward": 1.0,
+        "light_forward": 1.0
+      },
+      {
+        "chart": "B",
+        "furnishing": [
+          {
+            "position": "beyond",
+            "parameter": -0.16103291647867055,
+            "inside": true
+          },
+          {
+            "position": "beyond",
+            "parameter": -0.00674368589596308,
+            "inside": true
+          },
+          {
+            "position": "beyond",
+            "parameter": -0.3389670835213292,
+            "inside": true
+          },
+          {
+            "position": "beyond",
+            "parameter": -0.4932563141040366,
+            "inside": true
+          }
+        ],
+        "eye_inside": true,
+        "light_inside": true,
+        "eye_forward": 0.9999999999999999,
+        "light_forward": 1.0
+      }
+    ],
+    "reread_exact": true,
+    "duplicate_refused": true,
+    "no_receiver_refused": true,
+    "stale_guard_refused": true,
+    "sender_and_foreign_refused": true,
+    "wrong_purpose_refused": true,
+    "declined": true,
+    "returned_unelected": true,
+    "withdrawal_refused": true,
+    "expiry_boundary": true,
+    "ordered_offered_points": 8,
+    "max_inverse": 3.972054645195637e-15,
+    "after_turns": [
+      1,
+      0
+    ],
+    "cards_unchanged": true
+  },
+  "medium": {
+    "options": [
+      1,
+      2,
+      3
+    ],
+    "inaugural": 2,
+    "owner_local": [
+      {
+        "direction": {
+          "source": "EmbodiedRegarding.read/4 \u00b7 ordered native hip thirds",
+          "from": [
+            3,
+            2.4,
+            -1
+          ],
+          "direction": [
+            0,
+            -1.3,
+            -2.175
+          ],
+          "toward": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "extent": 2.533895222774612,
+          "sections": [
+            {
+              "id": "hip-section-1",
+              "origin": [
+                3.0,
+                1.0999999999999999,
+                -3.175
+              ],
+              "source": "/registration/hips \u00b7 third/0",
+              "vertices": [
+                [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                [
+                  3.0722072140274013,
+                  1.18,
+                  -3.101420818024533
+                ]
+              ],
+              "basis": [
+                [
+                  0.889447912241794,
+                  0.3803061508332234,
+                  0.25347513299558894
+                ],
+                [
+                  -0.44126916556001083,
+                  0.5701683981777839,
+                  0.6929570847068034
+                ],
+                [
+                  0.11901233101946061,
+                  -0.7281999926928026,
+                  0.6749524692209938
+                ]
+              ],
+              "incidence": {
+                "signed": -0.5213616300550182,
+                "parameter": 1.0,
+                "point": [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "locality": "shared finite vertex"
+              },
+              "area": 0.006809026892458421
+            },
+            {
+              "id": "hip-section-2",
+              "origin": [
+                3.0,
+                1.0999999999999999,
+                -3.175
+              ],
+              "source": "/registration/hips \u00b7 third/1",
+              "vertices": [
+                [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  3.0722072140274013,
+                  1.18,
+                  -3.101420818024533
+                ],
+                [
+                  2.957312976175977,
+                  1.18,
+                  -3.0811618639633913
+                ]
+              ],
+              "basis": [
+                [
+                  0.5533521504465779,
+                  0.6130713202551665,
+                  0.5638660779624314
+                ],
+                [
+                  -0.8244012752667612,
+                  0.3063793839715552,
+                  0.4759140788164899
+                ],
+                [
+                  0.1190123310194602,
+                  -0.7281999926928023,
+                  0.6749524692209942
+                ]
+              ],
+              "incidence": {
+                "signed": -0.5213616300550191,
+                "parameter": 1.0,
+                "point": [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "locality": "shared finite vertex"
+              },
+              "area": 0.006809026892458444
+            },
+            {
+              "id": "hip-section-3",
+              "origin": [
+                3.0,
+                1.0999999999999999,
+                -3.175
+              ],
+              "source": "/registration/hips \u00b7 third/2",
+              "vertices": [
+                [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  2.957312976175977,
+                  1.18,
+                  -3.0811618639633913
+                ],
+                [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              ],
+              "basis": [
+                [
+                  -0.32712737566947,
+                  0.613071320255167,
+                  0.7191183743780937
+                ],
+                [
+                  -0.9374559963821875,
+                  -0.3063793839715547,
+                  -0.16525110566737788
+                ],
+                [
+                  0.11901233101946068,
+                  -0.7281999926928022,
+                  0.6749524692209942
+                ]
+              ],
+              "incidence": {
+                "signed": -0.5213616300550193,
+                "parameter": 1.0,
+                "point": [
+                  3.0,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "locality": "shared finite vertex"
+              },
+              "area": 0.006809026892458417
+            }
+          ],
+          "inverse_a": {
+            "from": [
+              3,
+              2.4,
+              -1
+            ],
+            "toward": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ]
+          }
+        },
+        "turn": 1,
+        "chart": "A",
+        "medium": {
+          "source": "AtRestReceivingCourse \u00b7 CollarRegistration.prospective/3 \u00b7 XT toward YT",
+          "two": {
+            "line": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.0,
+                8.4,
+                -3.0
+              ]
+            ],
+            "finite": false,
+            "disposition": "parallel",
+            "coplanar_interval": null,
+            "incidence": null,
+            "signed_depths": [
+              -2.03204795561973,
+              -2.03204795561973
+            ]
+          },
+          "returning": [
+            [
+              3.0,
+              8.4,
+              -3.0
+            ],
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ],
+          "directed": [
+            [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            [
+              3.0,
+              8.4,
+              -3.0
+            ]
+          ]
+        },
+        "frame_phase": "acquired",
+        "installed_receiver": null
+      },
+      {
+        "direction": {
+          "source": "EmbodiedRegarding.read/4 \u00b7 ordered native hip thirds",
+          "from": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "direction": [
+            0.0,
+            -2.175,
+            1.3
+          ],
+          "toward": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "extent": 2.533895222774612,
+          "sections": [
+            {
+              "id": "hip-section-1",
+              "origin": [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              "source": "/registration/hips \u00b7 third/0",
+              "vertices": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                [
+                  6.072207214027401,
+                  1.9185791819754665,
+                  -0.78
+                ]
+              ],
+              "basis": [
+                [
+                  0.889447912241794,
+                  0.25347513299558894,
+                  -0.3803061508332234
+                ],
+                [
+                  -0.44126916556001095,
+                  0.6929570847068028,
+                  -0.5701683981777844
+                ],
+                [
+                  0.11901233101946024,
+                  0.6749524692209943,
+                  0.7281999926928021
+                ]
+              ],
+              "incidence": {
+                "signed": -0.5213616300550197,
+                "parameter": 1.0,
+                "point": [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                "locality": "shared finite vertex"
+              },
+              "area": 0.0068090268924584415
+            },
+            {
+              "id": "hip-section-2",
+              "origin": [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              "source": "/registration/hips \u00b7 third/1",
+              "vertices": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  6.072207214027401,
+                  1.9185791819754665,
+                  -0.78
+                ],
+                [
+                  5.957312976175977,
+                  1.9388381360366083,
+                  -0.78
+                ]
+              ],
+              "basis": [
+                [
+                  0.5533521504465757,
+                  0.5638660779624326,
+                  -0.6130713202551678
+                ],
+                [
+                  -0.8244012752667629,
+                  0.47591407881648906,
+                  -0.306379383971553
+                ],
+                [
+                  0.1190123310194611,
+                  0.6749524692209941,
+                  0.7281999926928024
+                ]
+              ],
+              "incidence": {
+                "signed": -0.5213616300550188,
+                "parameter": 1.0,
+                "point": [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                "locality": "shared finite vertex"
+              },
+              "area": 0.006809026892458394
+            },
+            {
+              "id": "hip-section-3",
+              "origin": [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              "source": "/registration/hips \u00b7 third/2",
+              "vertices": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  5.957312976175977,
+                  1.9388381360366083,
+                  -0.78
+                ],
+                [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              ],
+              "basis": [
+                [
+                  -0.32712737566946687,
+                  0.7191183743780943,
+                  -0.6130713202551676
+                ],
+                [
+                  -0.9374559963821885,
+                  -0.165251105667376,
+                  0.3063793839715521
+                ],
+                [
+                  0.11901233101946015,
+                  0.6749524692209937,
+                  0.7281999926928027
+                ]
+              ],
+              "incidence": {
+                "signed": -0.5213616300550178,
+                "parameter": 1.0,
+                "point": [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                "locality": "shared finite vertex"
+              },
+              "area": 0.0068090268924584476
+            }
+          ],
+          "inverse_a": {
+            "from": [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            "toward": [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          }
+        },
+        "turn": 0,
+        "chart": "B",
+        "medium": {
+          "source": "AtRestReceivingCourse \u00b7 CollarRegistration.prospective/3 \u00b7 XT toward YT",
+          "two": {
+            "line": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ]
+            ],
+            "finite": false,
+            "disposition": "parallel",
+            "coplanar_interval": null,
+            "incidence": null,
+            "signed_depths": [
+              -3.2280350850198274,
+              -3.2280350850198274
+            ]
+          },
+          "returning": [
+            [
+              6.0,
+              2.0199999999999996,
+              -8.0
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ]
+          ],
+          "directed": [
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -8.0
+            ]
+          ]
+        },
+        "frame_phase": "prepared",
+        "installed_receiver": null
+      }
+    ],
+    "joined_prepared_course": null,
+    "paired_bug_receipt": null
+  },
+  "prior_separate_occurrence": {
+    "served_build": "fed7c1ab433dcefc4356ed80924811399eeaf4c5",
+    "originating_return": "994e4378dc57dad7d6bd9015a847ef4e9b9ac59b",
+    "row_hash": "1ae9aedde99c0437c4dfa24de66bbe8e21d1a6ffcdcb8846132aaa65055e9a65",
+    "receipts": [
+      {
+        "turn": 1,
+        "receipt_sha256": "a36f558a0ec231d0d017eb1d10b970c00b56f11e8c23bfba91110bc0da5fe3e9"
+      },
+      {
+        "turn": 2,
+        "receipt_sha256": "688290887c8229a3f2870ef77a3bac5fb3f065ba7398570a2cb2872ac32c65cf"
+      }
+    ],
+    "terminal_pin": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "unchanged_rows": 4
+  },
+  "ordinary_connected": {
+    "scope": "same isolated pair with separately issued LiveView invitations",
+    "opened": "/machine/at-rest",
+    "harness": "focused Hailing and Return assertions from test/browser/cr109.mjs",
+    "touch_and_pointer": {
+      "build": "fed7c1ab433dcefc4356ed80924811399eeaf4c5",
+      "resume": false,
+      "controls": {
+        "unanswered": true,
+        "withdrawn": true,
+        "declined": true,
+        "stale": true,
+        "altered": true,
+        "replay": true,
+        "wrongActor": true,
+        "wrongPurpose": true
+      },
+      "connected": {
+        "input": [
+          "pointer",
+          "touch"
+        ],
+        "unchangedTurns": [
+          1,
+          0
+        ],
+        "nativeHailing": true,
+        "materialReceipts": 0,
+        "sameViewOnReturn": true,
+        "finiteForward": false,
+        "inverse": 5.4025784115714076e-15
+      }
+    },
+    "keyboard_reentry": {
+      "build": "fed7c1ab433dcefc4356ed80924811399eeaf4c5",
+      "resume": true,
+      "separateAnswer": true,
+      "connected": {
+        "input": [
+          "pointer",
+          "keyboard"
+        ],
+        "unchangedTurns": [
+          1,
+          0
+        ],
+        "nativeHailing": true,
+        "materialReceipts": 0,
+        "sameViewOnReturn": true,
+        "finiteForward": false,
+        "inverse": 5.4025784115714076e-15
+      }
+    }
+  }
+}
