@@ -1895,3 +1895,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green the Twenty-Fifth FROM HERE · CR-175 · Closure TOWARD HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/cr175-xxv/receiving.md) · Reciprocal Atlas and exact producer verification · AT REST YELLOW.
+
+## XXVI · CR-175 · JANUSITE Flag Office
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr175-xxvi.md) · Oriented sections, frozen Gallery and selective lattice · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr175-paired-sections/entry.json).
