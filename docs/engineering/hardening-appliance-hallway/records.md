@@ -2087,3 +2087,7 @@ The exact entering build returns two authenticated native Roads across ten Motor
 ## Bill Green XXV FROM HERE · CR-190 · Acquired NAV-STEP, seated Ribbon and PINNING boundary
 
 Independent B-first connected replay on Gobbs’s exact CR-189 successor returned both owners to ZERO with full saved rows exact. The acquired prefix ends at .449014071405 EX-TENT. Nine source-bound seated offsets, two signed Bar comparisons and the detached workshop Ribbon were rechecked. E14/U/0/I spatial PINNING and the acquired Station 27 receiver still require their source-bound joints. [XXV Worked Return](bill-xxii-janusite-atlas/cr190-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr190-xxv/receiving.md)
+
+## XXVI · CR-191 · E / U / PINNING correspondence
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr191-xxvi.md) · [Matched XT/YT Worked Return FOR Gobbs](bill-xxii-janusite-atlas/cr191-e-u-routing-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr191-e-u-routing/return.json). Both documentary passes use Gobbs's exact `1c14a0d0`, the same authenticated synthetic Owner A on personal /02 TURN 1 and the retained finite Bar miss. XT is the default candidate and held at paired Earline intake. YT is withheld on the same source. The first engineering operand remains the two occurrence-bound ordered E14 segments and retained signed Bar pivot. No qualified route consequence was witnessed.
