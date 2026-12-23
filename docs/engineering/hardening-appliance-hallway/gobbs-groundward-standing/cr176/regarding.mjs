@@ -185,6 +185,19 @@ for(const id of ["pivot","pull"]) listen(id,"input",update)
 function displacement() {
   const standing=source.threeSixNine
   const active=pressed("displace")
+  const plate=byId("three-six-nine")
+  plate.replaceChildren()
+  draw(plate,"rect",{x:13,y:15,width:345,height:145,rx:14,fill:"none",stroke:ink,"stroke-width":2})
+  draw(plate,"rect",{x:43,y:73,width:121,height:63,rx:8,fill:"none",stroke:comparison})
+  draw(plate,"rect",{x:189,y:55,width:146,height:81,rx:8,fill:"none",stroke:projection})
+  draw(plate,"text",{x:24,y:34,fill:ink,"font-size":13},"NINE · encompassing")
+  mark(plate,[63,115],"THREE · Seat",comparison)
+  mark(plate,[275,105],"SIX · Framing",projection)
+  edge(plate,[63,115],[275,105],ink,"4 4")
+  if(active) {
+    mark(plate,[113,94],"OUT BY ONE",refusal)
+    edge(plate,[113,94],[275,105],refusal,"4 4")
+  }
   set("displaced",(active?"Displaced FROM (+1,0,0)":"Registered FROM")+
     " · comparison +X separation "+(active?standing.displacedOut:standing.originalOut)+
     " · THROUGH-ALONG source and original A coordinates fixed. No mounted coupling inferred.")
