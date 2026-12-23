@@ -5,21 +5,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   source and destination of a purchase may be different.
   """
   alias PublicSituationMachineTurnZero.Grounding
+  alias PublicSituationMachineTurnZero.Workshop.SnailBody
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, scale: 2, sub: 2]
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFootings,
+    AtRestOagRegarding,
     AtRestRestep,
     AtRestStorybooking,
     CardMotor,
     CardRelationings,
+    ClaspedSections,
     FurnishingSurface,
     ClosingFraming,
     ConjointDiorama,
     ConjointRegard,
     HeldPurchase,
     OrdinaryFraming,
+    ResoundingReadiness,
     RetainedFifth,
     SameMaterialSource
   }
@@ -117,12 +121,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
 
   def source_line(cards, holding, chart, owner, expected)
       when chart in ["A", "B"] and is_binary(holding) and is_binary(owner) do
-    with %{binding: binding, turn: %{"ship" => ^holding, "index" => index} = turn} <-
+    with %{binding: binding, marks: marks, turn: %{"ship" => ^holding, "index" => index} = turn} <-
            SameMaterialSource.read(cards),
          true <- binding.turn == index,
          true <- binding.material == get_in(turn, ["reciprocalSuccession", "material"]),
          true <- binding.term == get_in(turn, ["reciprocalSuccession", "revision"]),
-         %{"path" => [_ | _] = path, "registration" => registration} <-
+         %{"path" => [_ | _] = path, "registration" => registration} = road <-
            FurnishingSurface.acquired_road(turn),
          %{"authoredOrigin" => origin} <- turn["reciprocalSuccession"],
          true <- origin["holding"] == holding,
@@ -142,6 +146,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
       b = Enum.map(path, &CardRelationings.point(&1, "B"))
       inverse_a = Enum.map(a, &CardRelationings.native_point(&1, "A"))
       inverse_b = Enum.map(b, &CardRelationings.native_point(&1, "B"))
+      course = retained_course(road, chart)
 
       %{
         registration: registration,
@@ -176,6 +181,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
             )
         },
         segmentationings: %{first: 0, last: 9, count: 10},
+        addresses: segmentation_addresses(chart),
+        marks: Enum.map(marks, &Map.take(&1, ~w(identity address))),
+        course: course,
+        regarding: AtRestOagRegarding.acquired_line(course, chart),
+        resounding: Map.drop(ResoundingReadiness.cupping(cards, index), [:prepared]),
         native: path,
         projected: %{a: a, b: b},
         returned: %{a: inverse_a, b: inverse_b},
@@ -196,6 +206,77 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   end
 
   def source_line(_, _, _, _, _), do: nil
+
+  defp segmentation_addresses(chart) do
+    for index <- 0..9 do
+      %{
+        index: index,
+        address: CardMotor.face(index, chart)["id"],
+        predecessor: if(index > 0, do: CardMotor.face(index - 1, chart)["id"]),
+        reciprocal: CardMotor.face(index, if(chart == "A", do: "B", else: "A"))["id"]
+      }
+    end
+  end
+
+  defp retained_course(
+         %{
+           "path" => path,
+           "interval" => [zero, limit],
+           "receivingFrame" => %{"basis" => [_, _, normal], "center" => center}
+         },
+         chart
+       )
+       when zero == 0 and is_number(limit) and limit > 0 do
+    full = Enum.dedup(path)
+    knots = full |> SnailBody.prefix(limit) |> Enum.dedup()
+    {intervals, end_distance} = signed_intervals(knots, chart)
+
+    # The filed path describes the whole Road. NAV-STEP uses only its registered prefix.
+    if intervals != [] and abs(end_distance - limit) <= 1.0e-9 do
+      {filed, developed} = signed_intervals(full, chart)
+
+      %{
+        interval: [zero, limit],
+        zero: CardRelationings.point(hd(knots), chart),
+        intervals: intervals,
+        filed: %{intervals: filed, developed: developed},
+        receiver_reference: %{
+          center: CardRelationings.point(center, chart),
+          normal: ClaspedSections.vector(normal, chart)
+        },
+        mark_distance_binding: nil
+      }
+    end
+  end
+
+  defp retained_course(_, _), do: nil
+
+  defp signed_intervals(path, chart) do
+    path
+    |> Enum.chunk_every(2, 1, :discard)
+    |> Enum.with_index(1)
+    |> Enum.map_reduce(0, fn {[from, toward], index}, distance ->
+      delta = sub(toward, from)
+      extent = norm(delta)
+      next = distance + extent
+      tangent = ClaspedSections.vector(scale(delta, 1 / extent), chart)
+      signed = CardRelationings.point(toward, chart)
+
+      row = %{
+        index: index,
+        predecessor: index - 1,
+        from: CardRelationings.point(from, chart),
+        point: signed,
+        extent: extent,
+        distance: next,
+        tangent: tangent,
+        reverse_tangent: scale(tangent, -1),
+        inverse_residual: norm(sub(toward, CardRelationings.native_point(signed, chart)))
+      }
+
+      {row, next}
+    end)
+  end
 
   defp max_residual(native, a, b) do
     Enum.zip_with([native, a, b], fn [original, returned_a, returned_b] ->

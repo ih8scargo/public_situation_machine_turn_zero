@@ -95,6 +95,27 @@
           <button type="button" id="ninth-course-unfollow" hidden>Release reading</button>
         </div>
         <p id="ninth-course-route" role="status"></p>
+        <div id="ninth-course-acquired" hidden>
+          <h3>Acquired Road · NAV-STEP</h3>
+          <p id="ninth-course-acquired-source"></p>
+          <label for="ninth-course-road-position">Position along the retained Road</label>
+          <input
+            id="ninth-course-road-position"
+            type="range"
+            min="0"
+            max="0"
+            step="1"
+            value="0"
+            style="touch-action: pan-y"
+          />
+          <div class="ninth-course-actions">
+            <button type="button" id="ninth-course-road-pull">PULL toward ZERO</button>
+            <button type="button" id="ninth-course-road-push">PUSH along the Road</button>
+            <button type="button" id="ninth-course-road-zero">Return to ZERO</button>
+          </div>
+          <p id="ninth-course-road-reading" role="status"></p>
+          <p id="ninth-course-road-regarding"></p>
+        </div>
         <div id="ninth-course-renewal" hidden>
           <p id="ninth-course-confirmation"></p>
           <label for="ninth-course-winding">Prepared helix · station</label>

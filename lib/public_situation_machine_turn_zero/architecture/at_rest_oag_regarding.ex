@@ -11,7 +11,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     ProjectioningManifold,
     SeamContacts,
     SeventhReference,
-    TransverseRegarding
+    TransverseRegarding,
+    TraversalingPurchase
   }
 
   alias PublicSituationMachineTurnZero.Workshop.{BearingRegistrationStudy, MaterialRibbon}
@@ -20,6 +21,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
   @authority "1782ba199180b277d5523bf4a90ac797ee473cd5"
   @stations_source "796f32226e0d0100975ac71136027cf0d746c907 · December 17 Body and Bar addendum"
   @directions ~w(xt-to-xt xt-toward-yt yt-toward-yt)
+
+  @doc "Compare the source Bar and the two SEAM references to the acquired interval."
+  def acquired_line(%{zero: zero, intervals: intervals}, chart) do
+    path =
+      Enum.map(
+        [zero | Enum.map(intervals, & &1.point)],
+        &CardRelationings.native_point(&1, chart)
+      )
+
+    groundward = Enum.find(Computatorium.joining_lines(), &(&1.id == "groundward-cubical"))
+    monitor = TraversalingPurchase.seam()
+
+    %{
+      e14: %{lexical_address: 14, binding: nil},
+      bar: SeamContacts.finite_course(Computatorium.reference().bar, path, chart),
+      groundward: %{
+        reference: Enum.map(groundward.points, &CardRelationings.point(&1, chart)),
+        source: groundward.source,
+        mounted_seam: nil,
+        ribbon_closure: nil
+      },
+      monitor: %{
+        line: Enum.map(monitor["line"], &CardRelationings.point(&1, chart)),
+        discrepancy: monitor["discrepancy"]
+      }
+    }
+  end
+
+  def acquired_line(nil, _), do: nil
 
   def read(%{chart: chart, seam_regarding: seam, motor_course: motor} = reading, cards, sources) do
     [tip, zero | _] = motor.interfaces

@@ -1,4 +1,4 @@
-import {showLine, showWinding} from "./continuity-production.js"
+import {showAcquiredRoad, showLine, showRoadPosition, showWinding} from "./continuity-production.js"
 import {showConjoint, showStation} from "./conjoint-regard.js"
 import {regard} from "./reciprocal-bearings.js"
 
@@ -59,9 +59,22 @@ export class EncompassingCards {
     })
     on("unfollow", "click", () => {
       this.follow = false
+      this.roadNav = null
       this.item("winding").value = "0"
       this.elect({}, false, "follow")
     })
+    on("line", "toggle", () => {
+      if (this.item("line").open) return
+      this.roadNav = null
+      if (this.follow) {
+        this.follow = false
+        this.elect()
+      }
+    })
+    on("road-position", "input", () => this.moveRoad(Number(this.item("road-position").value)))
+    on("road-push", "click", () => this.moveRoad(this.roadNav?.index + 1))
+    on("road-pull", "click", () => this.moveRoad(this.roadNav?.index - 1))
+    on("road-zero", "click", () => this.moveRoad(0))
     on("winding", "input", () => showWinding(this.item, this.reading?.line))
     on("zero", "click", () => {
       this.item("winding").value = "8"
@@ -125,6 +138,7 @@ export class EncompassingCards {
       if (!this.entry || !this.reading) return
       const current = JSON.stringify(JSON.parse(main.dataset.encompassingContext || "null"))
       if (current === this.comparisonScope) return
+      this.roadNav = null
       this.invalidate()
       this.resetConjoint()
       this.clearReading()
@@ -157,6 +171,7 @@ export class EncompassingCards {
     this.item("open").setAttribute("aria-expanded", "false")
     this.item("approach").open = false
     this.follow = false
+    this.roadNav = null
     this.item("line").open = false
     this.item("winding").value = "0"
     this.item("bearings").open = false
@@ -286,6 +301,7 @@ export class EncompassingCards {
     delete this.root.dataset.reading
     this.item("renewal").hidden = true
     this.item("unfollow").hidden = true
+    this.item("acquired").hidden = true
     for (const name of ["route","confirmation","recurrence","footings"]) this.item(name).replaceChildren()
     this.item("comparison").hidden = true
     this.item("wedge-extent").value = ""
@@ -341,6 +357,7 @@ export class EncompassingCards {
     if (scope !== this.comparisonScope) {
       this.comparisonScope = scope
       this.comparisons.clear()
+      this.roadNav = null
     }
     const token = ++this.token
     const signed = {...context, ...state, source: card.charts[state.chart], elected: true}
@@ -377,7 +394,10 @@ export class EncompassingCards {
       this.item("status").textContent =
         state.mode === "pretending" ? "PRETENDING FOR PRETENDING" : "Native Thing · " + reading.title
       this.show(reading)
-      if (reading.line) showLine(this.item, reading.line)
+      if (reading.line) {
+        showLine(this.item, reading.line)
+        this.readRoad(reading.line)
+      }
       if (reading.bearings) {
         regard(this.item, reading, station ?? reading.bearings.gallery.length-1)
         this.item(reading.bearings.line).setAttribute("aria-pressed","true")
@@ -389,6 +409,28 @@ export class EncompassingCards {
     }
     const request = this.comparisons.has(state.chart) ? {...signed, comparison_chart: state.chart} : signed
     this.read(request, reply => receive(reply, true))
+  }
+
+  readRoad(line) {
+    const source = line.source_line
+    if (!source?.course) {
+      this.roadNav = null
+      return
+    }
+    const key = JSON.stringify(source.exact_return)
+    if (this.roadNav?.key !== key) this.roadNav = {key, index: 0}
+    showAcquiredRoad(this.item, line)
+    showRoadPosition(this.item, source.course, this.roadNav.index, 0)
+  }
+
+  moveRoad(index) {
+    const course = this.reading?.line?.source_line?.course
+    if (!course || !this.roadNav || !this.follow || !this.item("line").open ||
+        !Number.isInteger(index) || index < 0 || index > course.intervals.length) return
+    const direction = Math.sign(index - this.roadNav.index)
+    if (!direction) return
+    this.roadNav.index = index
+    showRoadPosition(this.item, course, index, direction)
   }
 
   showOperativeSeam(seam) {
