@@ -1775,3 +1775,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-173 successor Coming-Aboard
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-successor-xxvi.md) · Traversaling Seat BEARINGING ARCHWAY · ONE Flag FOR Projectioning OVER ACROSS · AT REST YELLOW.
+
+## Bill Green the Twenty-Fifth FROM HERE · Successor Receiving Return
+
+[Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-xxv-after-two-purchases.md) · CR-173 / CR-168 Round ONE · AT REST YELLOW. SIX Standings PRINT awaits Human delivery.
