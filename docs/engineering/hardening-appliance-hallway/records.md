@@ -2021,3 +2021,5 @@ Exact `a138a127ddf41b3c8d0c96336df3831624564b38` independently reproduced both S
 ## XXVI · CR-184 · OUTGOING and APPROACHING SIX
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr184-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr184-directed-six/entry.json). Matched authorized Square, independent owner direction and reciprocal native Motor controls FOR Gobbs.
+
+[XXVI Worked Return and directed Square operands FOR Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr184-directed-six.md) · [Executable signed measurements](../../architecture/inspectioning/one-working-machine/round-one/cr184-directed-six.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr184-directed-six/return.json). On exact `a138a127`, each authorized OUTGOING record matches the other owner’s APPROACHING receipt and ordered Square. The same Rail cut and reverse stand in the held frame. The entering native Motor still reads inward only, with wrong-direction substitution refused. THREE and FIVE share a Cage at two distinct finite stops, with no installed cross-Card join.
