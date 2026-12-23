@@ -25,3 +25,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Receiving Return · SCOOPing through the OAG](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d11105ee180756c86032b1dd7f81a840dac28f2b/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-scooping-oag-2026-12-22.md) · §FOUR received by Human hand-delivery.
 
 [Independent Return · SCOOPing through the OAG](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7b9663e27edcf88c14c7d15fcdae4656ef6fa797/docs/correspondencing/inspectioning-er-mobs-cr173-scooping-oag-independent-return-2026-12-22.md) · FOR Human adjudication. Historical closed-stock refusal, local Pan clearance and missing mounted finite bridge. AT REST YELLOW.
+
+[Receiving Return · ONE EX-TENT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/557f5d4e92dd1b4897356d67018a7dbe00a82407/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-one-extent-2026-12-22.md) · §THREE received by Human hand-delivery.
