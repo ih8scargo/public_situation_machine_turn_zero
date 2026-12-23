@@ -1030,3 +1030,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-177 · EARLINE FROM HERE · Head A at S · [Receiving and worked encounter](earline-head-cr177/README.md) · [SIX-by-FOUR demonstration](earline-head-cr177/seated-encounter.html) · held Mark, reciprocal Cups, signed VII and twenty Motor-face readbacks.
 
 - [CR-178 · Tail B Receiving Return](earline-tail-cr178-receiving.md) · Reciprocal Caging and exact receiving Return.
+- [CR-178 · Tail B native reciprocal Return](earline-tail-cr178-inspection.md) · Three signed Cage interfaces, native B receiving and twenty Card Returns.
