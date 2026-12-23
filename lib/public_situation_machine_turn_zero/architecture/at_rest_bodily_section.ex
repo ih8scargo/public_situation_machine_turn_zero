@@ -50,6 +50,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBodilySection do
     extent = norm(hand_axis)
     across = unit(cross(forearm, hand_axis))
     forward = unit(hand_axis)
+    extension = unit(forearm)
     up = unit(cross(forward, across))
     axes = [across, up, forward]
     transported = Enum.map(landmarks, &CardRelationings.point(&1, chart))
@@ -60,6 +61,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBodilySection do
       landmarks: Map.new(Enum.zip(names, transported)),
       direction_basis: Enum.map(axes, &ClaspedSections.vector(&1, chart)),
       segment_extents: Enum.map([arm, forearm, hand_axis], &norm/1),
+      forearm_comparison_degrees:
+        :math.acos(max(-1, min(1, dot(forward, extension)))) * 180 / :math.pi(),
       archive_reach: reach,
       shoulder_to_target: norm(sub(target, shoulder)),
       reach_margin: reach - norm(sub(target, shoulder)),
@@ -68,7 +71,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBodilySection do
       digit_articulation: nil,
       poses: %{
         filed: aim(wrist, forward, extent, face, chart),
-        forearm: aim(wrist, unit(forearm), extent, face, chart)
+        forearm: aim(wrist, extension, extent, face, chart)
       }
     }
   end
