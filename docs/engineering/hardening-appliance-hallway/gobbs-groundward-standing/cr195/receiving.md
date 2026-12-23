@@ -1,0 +1,5 @@
+# CR-195 · Gobbs Receiving Return
+
+Received directly from the Constitutioning Human. Gobbs continues Groundward THROUGHBY FIFTH at ordinary seated NINTH. Recovered exact CR-194 sealed Return `c77016aa8210477efb8d4cda6706aee17c2a61c4` and executable `fed7c1ab433dcefc4356ed80924811399eeaf4c5`. CR-002 locality recovered at `d9f842e7c3499a1d1f09a474882f50f814c8cf3f`. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/095a5d28601cc6e3730932ec804c376b01806cef/docs/correspondencing/conjoint-cr195-recepting-square-there-here-engaging-menting-medium-lanterning-machine-atlas-six-standings-2026-12-23.md) · [CR-194 Return](../cr194/return.md)
+
+Take up the native signed Recepting Square, separate MEDIUM bearings, guarded Harbor preview, deliberate Receipt and Return, and the continuing Machine Atlas. Preserve the predecessor's acquired Road and signed /02 miss, independent owner custody, quiet Sounding, Human STOP, the unmounted Fin and under-seat second PIN, and the held same-occurrence EARLINE route. Carry exact Bill and independent inputs as their authored evidence arrives.

@@ -1267,3 +1267,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-194 · Gobbs [Receiving](gobbs-groundward-standing/cr194/receiving.md) · native Collar, Bunting, Bellows and Body readings through the acquired Line.
 
 [CR-194 Worked Return](gobbs-groundward-standing/cr194/return.md) · [Signed evidence](gobbs-groundward-standing/cr194/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr194-embodied-source-sections/return.json). Exact executable `fed7c1ab433dcefc4356ed80924811399eeaf4c5`. Retained Collar and signed tracks, two Bellows, eight surveyed bearings, 25 Bunting letters and 29 archived Body references. Cup closure, physical contact and under-seat second PIN remain held.
+
+- CR-195 · Gobbs [Receiving](gobbs-groundward-standing/cr195/receiving.md) · authorized Recepting Square, independent MEDIUM, and continuing Machine Atlas.
