@@ -2095,3 +2095,7 @@ Independent B-first connected replay on Gobbs’s exact CR-189 successor returne
 ## Bill Green XXV FROM HERE · CR-191 · E/U/PINNING correspondence boundary
 
 Queued XT source interrogation and withheld YT on the same two filed owner records. Gobbs’s exact CR-190 successor returns read-only Head 0 and Tail I, with Tail I 2.947145820 EX-TENTS from the acquired prefix endpoint. Exact paired EARLINE Returns, Inspectioning-er direction and E14 spatial registration remain pending. [XXV packet](bill-xxii-janusite-atlas/cr191-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr191-xxv/receiving.md)
+
+## XXVI · CR-192 · Letter THROUGH SIX and finite Crossing
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr192-xxvi.md) · [Worked Return FOR Gobbs](bill-xxii-janusite-atlas/cr192-letter-crossing-xxvi.md) · [Executed evidence](bill-xxii-janusite-atlas/cr192-letter-crossing-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr192-letter-crossing/return.json). On exact `1c14a0d0`, one isolated authorized /01 File retained nine ordered graphemes and its original rows across A–B–A; foreign owner, stale and missing File, and no-lock sweep refused. The separate filed /02 0→I chord misses Registry and Working Bars by 1.478224800041 and 1.095468858184 EX-TENTS. The same-occurrence E14 segments, signed pivot and opposite receiver remain held. XT Closure is queued with the Human STOP retained. YT and qualified onward forwarding remain held.

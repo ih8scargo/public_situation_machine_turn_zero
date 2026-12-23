@@ -1,0 +1,310 @@
+{
+  "commission": "CR-192",
+  "executed_build": "1c14a0d00bdc383b69f250a23ddd0e4634d78df7",
+  "filed_evidence_source": {
+    "seal": "db06f0c6a69112c4360785bd55ebdb41db110d13",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr190/evidence.json",
+    "owner_occurrence": "owners.a.a, authenticated synthetic Owner A, personal /02 TURN 1",
+    "source_fingerprint": "d2b9f68ff84c41b79106762408fcfa37e26ec6a5191d47af39d40f5ce595e74a",
+    "scope": "Public filed 0/I geometry only. This is not the fixture for the fresh authorized /01 File exercise."
+  },
+  "comparisons": {
+    "crossing": {
+      "center": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "legs": [
+        "XT TOWARD XT",
+        "XT TOWARD YT",
+        "YT TOWARD YT",
+        "YT TOWARD XT"
+      ],
+      "diagonals": {
+        "a": {
+          "unit_diagonal": 1.4142135623730951,
+          "chord": 5.65685424949238,
+          "halves": [
+            {
+              "from": [
+                1.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "direction": [
+                2.0,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "office": "HALF FOR HERE",
+              "toward": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "extent": 2.82842712474619
+            },
+            {
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "direction": [
+                2.0,
+                1.0260882046863022,
+                1.7167244963020827
+              ],
+              "office": "HALF FOR OVER ACROSS",
+              "toward": [
+                5.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "extent": 2.82842712474619
+            }
+          ]
+        },
+        "b": {
+          "unit_diagonal": 1.4142135623730951,
+          "chord": 5.65685424949238,
+          "halves": [
+            {
+              "from": [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "direction": [
+                2.0,
+                -1.0260882046863022,
+                -1.7167244963020827
+              ],
+              "office": "HALF FOR HERE",
+              "toward": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "extent": 2.82842712474619
+            },
+            {
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "direction": [
+                2.0,
+                -1.0260882046863025,
+                -1.7167244963020827
+              ],
+              "office": "HALF FOR OVER ACROSS",
+              "toward": [
+                5.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "extent": 2.82842712474619
+            }
+          ]
+        }
+      },
+      "edge_extent": 4
+    },
+    "bars": {
+      "operands": {
+        "registry": {
+          "contacts": {
+            "0": {
+              "parameter": 1.0,
+              "distance": 2.724618156815368
+            },
+            "I": {
+              "parameter": 1.0,
+              "distance": 1.5101616254395622
+            }
+          },
+          "chord": {
+            "address": "/stations/0→1",
+            "parameter": 0.8810738361307585,
+            "from": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.352886900866113,
+              1.495084470996431,
+              -1.1926868927430763
+            ],
+            "residual": 1.4782248000407316,
+            "closest": [
+              4.2,
+              2.4,
+              -1.0
+            ]
+          },
+          "ends": [
+            [
+              1.8,
+              2.4,
+              -1
+            ],
+            [
+              4.2,
+              2.4,
+              -1
+            ]
+          ]
+        },
+        "working": {
+          "contacts": {
+            "0": {
+              "parameter": 1.0,
+              "distance": 2.04009306947784
+            },
+            "I": {
+              "parameter": 1.0,
+              "distance": 1.4030638385156466
+            }
+          },
+          "chord": {
+            "address": "/stations/0→1",
+            "parameter": 0.6625221284572952,
+            "from": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.0855472268572735,
+              1.247148959616292,
+              -1.6278577163189418
+            ],
+            "residual": 1.0954688581844767,
+            "closest": [
+              4.2,
+              1.0999999999999999,
+              -1.0
+            ]
+          },
+          "ends": [
+            [
+              1.8,
+              1.0999999999999999,
+              -1
+            ],
+            [
+              4.2,
+              1.0999999999999999,
+              -1
+            ]
+          ]
+        }
+      },
+      "working_minus_registry": [
+        0.0,
+        -1.3,
+        0
+      ]
+    },
+    "file": {
+      "text": "ECITMWVRE",
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "marks": 9,
+      "chart_order": [
+        "A",
+        "B",
+        "A"
+      ],
+      "expected_graphemes": [
+        "E",
+        "C",
+        "I",
+        "T",
+        "M",
+        "W",
+        "V",
+        "R",
+        "E"
+      ],
+      "repeated_E_distinct_occurrences": true,
+      "cabinet_empty_before_explicit_fixture_acquisition": true,
+      "file_bytes_and_both_owner_rows_unchanged_after_preview": true,
+      "exact_receipt_fields": [
+        "file",
+        "term",
+        "material",
+        "observedTurn",
+        "inscription",
+        "road"
+      ],
+      "inverse_tolerance_extents": 1e-12,
+      "refused": [
+        "different authenticated owner",
+        "stale resource revision/sequence",
+        "missing File",
+        "material sweep without lock",
+        "working Bar E definition"
+      ],
+      "supported_display_control": "Working Bar C is display only.",
+      "distinct_fixture_scope": "Authorized synthetic /01 Cabinet, Harbor and ordinary drafting. The /02 ContinuityProduction Line did not adopt it.",
+      "seat_table_independence": "Two Seat range reads change the signed Seat comparison without changing Table reading. Reversed Table marks leave the Seat result exact. Reread restores the original Seat reference. No occupied placement."
+    }
+  },
+  "method": {
+    "file": "Use test/browser/appliance_observationing_harbor_fixture.exs on the detached build with a separate native test database and temporary Cabinet. Read current Standing before and after signed Cabinet/Harbor A–B–A, table and seat comparisons, and refused sweep. Compare exact row, bytes, material receipt fields and grapheme sequence.",
+    "bar": "Take signed working endpoints from FurnishingSurface.geometry(0) and registered endpoints from CardMotor.originating_bar/3. Use the pinned Owner A 0 and I. Clamp each endpoint's orthogonal projection to the finite Bar. Use SeamContacts.finite_course/3 on their ordered chord. Compare in A and B and verify reversing the chord preserves the residual and flips the chord parameter.",
+    "crossing": "Select AtRestScene.read/0 projectioning-crossing. Compare ProjectioningManifold.crossing_regard/2 in each chart and inverse every circuit point. Preserve distinct mounted and common-square bindings.",
+    "restep": "Call AtRestRestep.sweep/5 with a valid downward vector and absent lock using the isolated File owner. It refuses before any material write. Separately read the native non-synthetic release and saved receiver guards and the connected paired-preview refusal."
+  },
+  "verification": {
+    "isolated_custom_exunit": {
+      "tests": 3,
+      "failures": 0,
+      "seed": 192
+    },
+    "existing_targeted_node": {
+      "tests": 25,
+      "failures": 0,
+      "files": [
+        "crossing_geometry_test",
+        "at-rest-bars.test",
+        "at_rest_gallery_test",
+        "at_rest_wall_test",
+        "at_rest_embodying_test",
+        "groundward-local-file",
+        "cr143",
+        "cr143_framing"
+      ]
+    },
+    "connected_scope": "Scoped existing LiveView coverage. Gobbs's exact real browser keyboard/touch/Release evidence remains separately attributed. No fresh full browser trial.",
+    "combined_focused_exunit": {
+      "tests": 64,
+      "failures": 0,
+      "seed": 192,
+      "includes_isolated_custom_exunit": true
+    }
+  },
+  "held": [
+    "same-occurrence two ordered E14 segments",
+    "retained signed pivot and opposite finite receiver on that occurrence",
+    "Gallery File-to-surface association",
+    "actual Station 27",
+    "explicit Human election before consequential RE-STEP",
+    "matched Earline routing and qualified onward release"
+  ]
+}
