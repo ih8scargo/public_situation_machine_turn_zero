@@ -77,3 +77,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-177 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a52e0b859a6f2afa47baa8647fd71224c9e8e660/docs/correspondencing/inspectioning-er-mobs-receiving-cr177-2026-12-23.md) · Independent served replay and bidirectional Motor Card/Locality inspection received. /02 first refusal and one isolated successor limit carry.
 
 [CR-177 · Independent Interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9db8c610f85aae18791f024b773e38e814e9b991/docs/correspondencing/inspectioning-er-mobs-cr177-independent-interim-return-2026-12-23.md) · Native /02 first refusal confirmed. Signed VII station course and all twenty filed Card return links independently checked. Exact served replay and full Card/Locality wiring remain open.
+
+## CR-178 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-178 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b20afc69d232f2337a5ccc3f34d90851a4e9572a/docs/correspondencing/inspectioning-er-mobs-receiving-cr178-2026-12-23.md) · Independent native reconciliation and verification received. [Human C-panel cut and Workshop carry-forward](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3f83ec14599c8a718a7ce4f9b8688b6008450a35/docs/engineering/hardening-appliance-hallway/cr178-human-c-panel-cut-and-workshop-carry-forward-bulletin-2026-12-23.md) furnished for the Engineering Hallway.
