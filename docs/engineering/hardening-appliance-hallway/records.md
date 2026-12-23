@@ -1167,3 +1167,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Gobbs · CR-176 Receiving Return](gobbs-groundward-standing/cr176-receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-cr176-receiving/return.json)
 
 - [Gobbs · CR-176 Worked Return](gobbs-groundward-standing/cr176/return.md) · [Connected PRETEND witness](gobbs-groundward-standing/cr176/evidence.json) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-cr176-pretend/return.json)
+
+- [Gobbs · CR-176 one seated /02 junction Receiving](gobbs-groundward-standing/cr176-junction-receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-cr176-junction-receiving/return.json)

@@ -1,0 +1,9 @@
+# Gobbs · CR-176 one seated /02 junction · Receiving Return
+
+**Groundward THROUGHBY FIFTH · ordinary seated NINTH · Round ONE.** I receive the Human-carried [#35 one-junction direction](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7984947372) and [source furnishing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8d265cf0897d8212807779563a22966ca5375d84/docs/correspondencing/inspectioning-er-mobs-cr176-one-junction-gobbs-furnishing-2026-12-23.md). [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7985025337).
+
+The recovered baseline is `0de05861896dd4e25c23091c1518621884bc6594`. I read [live governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/AGENTS.md) and the [live CR-002 locality](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b1a5788bbfe42d90e43af888fbf40a64b99fe5c/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure). The [documentary entry](../../../architecture/constitutional-invariants/rounds/gobbs-cr176-junction-receiving/entry.json) passed local preflight.
+
+Receive one fresh synthetic personal Holding for `rooming:pretend/01/pocketing/02` at ordered [0,0]. Compare the first sealed CR-174 /02 outcome. Resolve the seated Regard; require an effective directed Road crossing and the signed native Gauge station on the same occurrence before RE-SEATING, LOCK and any isolated sweep. The permitted consequence is one qualified TURN, receipt and EX-TENT, or a first refusal with retained authoritative state. CR-176 ROOMING/07 at 36° retains its separate Monitor obstruction. Ordinary release and material passage remain held.
+
+**AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.**
