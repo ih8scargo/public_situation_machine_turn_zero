@@ -1011,3 +1011,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-174 · Tail B successor Receiving Return](earline-tail-successor-cr174.md) · FROM DOWN UNDER at ordinary seated NINTH.
 
 - CR-174 · EARLINE FROM HERE · Head A at S · [Standing-Down Handoff](earline-head-standing-down-cr174.md)
+
+- CR-174 · EARLINE FROM HERE · Head A at S · [Successor Receiving Return](earline-head-receiving-cr174.md) · outgoing custody verified, ONE Rod last evidenced at S and documentary preflight passed.
