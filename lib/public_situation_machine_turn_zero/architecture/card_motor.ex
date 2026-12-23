@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     CardRelationings,
     ClaspedPassage,
     ClaspedSections,
+    Computatorium,
     ConjointDiorama,
     ConstitutionalAlignment,
     EmbodiedRegarding,
@@ -34,6 +35,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     TheatreMotor,
     TheatreStanding,
     TwoArrows,
+    TransverseRegarding,
     TraversalingPurchase
   }
 
@@ -176,6 +178,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     pin = get_in(turn, ["succession", "pin"]) || get_in(turn, ["plane", "needle", "pin"])
     body = EmbodiedRegarding.read(pose.human_pivot, pose.seated_plane, pin, chart)
     five = FurnishingSurface.fifth_projection(chart)
+    reference = Computatorium.reference()
     bar = things["bar"]
     cross = things["cross"]
 
@@ -209,7 +212,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         registration: bar["filing"],
         endpoints: Enum.map(hd(bar["paths"]), sign),
         center: sign.(bar["point"]),
-        bearing: ClaspedSections.vector(bar["bearing"], chart)
+        bearing: ClaspedSections.vector(bar["bearing"], chart),
+        working: %{
+          source: "Computatorium.reference/0 · FurnishingSurface.geometry/1",
+          endpoints: Enum.map(reference.bar, sign),
+          seam: Enum.map(reference.seam, sign)
+        }
       },
       five: five,
       tenth: %{
@@ -219,19 +227,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     }
   end
 
-  @doc "Particularize the registered Bar center toward the actual FIVE projection."
-  def regard_bar(%{bar: %{center: center}, five: %{point: five}, two: two}) do
-    course = sub(five, center)
-    extent = norm(course)
+  @doc "Exercise the existing working Bar curve in the current owner-local prospect."
+  def regard_bar(cards, %{chart: chart, five: %{point: five}, two: two}, station) do
+    with {index, ""} <- Integer.parse(station),
+         true <- abs(index) <= TransverseRegarding.limit() do
+      reference = Computatorium.reference()
+      proposal = FurnishingSurface.ordinary_proposal(cards)
 
-    %{
-      from: center,
-      toward: five,
-      bearing: Enum.map(course, &(&1 / extent)),
-      extent: extent,
-      eye: two.eye,
-      resolving_cross: two.resolving_cross
-    }
+      pose =
+        cards
+        |> get_in(["native", "A"])
+        |> ResponsiveApproach.restore()
+        |> ResponsiveApproach.command("bar-regarding", %{"station" => station})
+
+      curve = TransverseRegarding.locked_curve(reference, pose, proposal, chart)
+      grip = TransverseRegarding.move_section(reference, pose, []).grip
+      from = CardRelationings.point(grip, chart)
+      course = sub(five, from)
+      extent = norm(course)
+
+      {:ok,
+       %{
+         from: from,
+         toward: five,
+         bearing: Enum.map(course, &(&1 / extent)),
+         extent: extent,
+         eye: two.eye,
+         resolving_cross: two.resolving_cross,
+         curve: curve
+       }}
+    else
+      _ -> {:error, :unregistered_bar_station}
+    end
   end
 
   defp card_pointer(card) do

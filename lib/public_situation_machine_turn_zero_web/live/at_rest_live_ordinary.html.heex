@@ -2251,43 +2251,54 @@
         geometry={@scene.geometry_revision}
         mode="thing"
       />
-      <section
-        :if={@originating_bar}
-        id="at-rest-originating-bar"
-        aria-labelledby="at-rest-originating-bar-title"
-        data-instrument={Jason.encode!(@originating_bar)}
-      >
-        <h3 id="at-rest-originating-bar-title">Bar FOR Regarding</h3>
+      <output id="at-rest-draft-regarding" hidden aria-live="polite"></output>
+      <p>
+        Ordinary save requires the signed Holding and confirmed Pocketing.
+      </p>
+    </section>
+    <section
+      :if={@originating_bar}
+      id="at-rest-originating-bar"
+      class="at-rest-ninth-draft"
+      aria-labelledby="at-rest-originating-bar-title"
+      data-instrument={Jason.encode!(@originating_bar)}
+    >
+      <h3 id="at-rest-originating-bar-title">Bar FOR Regarding · chart {@originating_bar.chart}</h3>
+      <div class="at-rest-draft-actions">
         <button
-          id="at-rest-regard-bar"
+          :for={{station, label} <- [
+            {-1, "Regard one station left"},
+            {0, "Regard from center"},
+            {1, "Regard one station right"}
+          ]}
+          id={"at-rest-regard-bar-#{station}"}
           type="button"
           phx-click="at-rest-conjoint-bar"
           phx-value-face={@originating_bar.face}
           phx-value-origin={@originating_bar.owner_scope}
           phx-value-generation={@context.generation}
+          phx-value-station={station}
         >
-          Regard through FIVE · chart {@originating_bar.chart}
+          {label}
         </button>
-        <output
-          id="at-rest-bar-regarding"
-          aria-live="polite"
-          data-reading={if is_map(@bar_regarding), do: Jason.encode!(@bar_regarding)}
-        >
-          <%= case @bar_regarding do %>
-            <% %{extent: extent, toward: point} -> %>
-              FIVE Purchasing Surfacing
-              ({Enum.map_join(point, ", ", &Float.round(&1 * 1.0, 4))}) ·
-              {Float.round(extent, 4)} EX-TENTS from Bar center.
-            <% :stale -> %>
-              Regard again from the current Standing.
-            <% nil -> %>
-          <% end %>
-        </output>
-      </section>
-      <output id="at-rest-draft-regarding" hidden aria-live="polite"></output>
-      <p>
-        Ordinary save requires the signed Holding and confirmed Pocketing.
-      </p>
+      </div>
+      <output
+        id="at-rest-bar-regarding"
+        aria-live="polite"
+        data-reading={if is_map(@bar_regarding), do: Jason.encode!(@bar_regarding)}
+      >
+        <%= case @bar_regarding do %>
+          <% %{extent: extent, toward: point, curve: curve} -> %>
+            {curve.degrees}° · {Float.round(curve.road.unscrolled * 1.0, 4)}
+            EX-TENTS regarded from the held endpoint.
+            FIVE Purchasing Surfacing
+            ({Enum.map_join(point, ", ", &Float.round(&1 * 1.0, 4))}) ·
+            {Float.round(extent, 4)} EX-TENTS from the working Bar grip.
+          <% :stale -> %>
+            Regard again from the current Standing.
+          <% nil -> %>
+        <% end %>
+      </output>
     </section>
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
       <PublicSituationMachineTurnZeroWeb.GroundwardReturnView.surface

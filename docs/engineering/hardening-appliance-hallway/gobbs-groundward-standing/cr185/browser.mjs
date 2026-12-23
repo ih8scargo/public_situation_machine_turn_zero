@@ -126,7 +126,7 @@ for(const [side,other,width,height,touch] of [["a","b",1280,920,false],["b","a",
     }
     const chooser = "#ninth-course"
     const bar = "#at-rest-originating-bar"
-    const regardButton = "#at-rest-regard-bar"
+    const regardButton = "#at-rest-regard-bar-1"
     const output = "#at-rest-bar-regarding"
     const instrument = () => evaluate(`JSON.parse(${query(bar)}.dataset.instrument)`)
     const press = async selector => {
@@ -179,10 +179,15 @@ for(const [side,other,width,height,touch] of [["a","b",1280,920,false],["b","a",
       assert.notEqual(received.projected_hailing.from.rooming, received.projected_hailing.toward.rooming)
       return received
     }
-    const exercise = async origin => {
-      await press(regardButton)
-      const reading = await until(parse(output))
-      assert.deepEqual(reading.from, origin.bar.center)
+    const exercise = async (origin, station = 1) => {
+      await press(`#at-rest-regard-bar-${station}`)
+      const reading = await until(`(() => {
+        const result = ${parse(output)};
+        return result?.curve?.station === ${station} ? result : null;
+      })()`)
+      assert.notDeepEqual(reading.from, origin.bar.center)
+      assert.equal(reading.curve.degrees, station * 9)
+      assert.equal(reading.curve.road.fraction, Math.abs(station) / 5)
       assert.deepEqual(reading.toward, origin.five.point)
       assert.deepEqual(reading.eye, origin.two.eye)
       assert.ok(reading.extent > 0)
@@ -217,7 +222,12 @@ for(const [side,other,width,height,touch] of [["a","b",1280,920,false],["b","a",
     const before = await read()
     const resting = await instrument()
     assert.equal(resting.chart, "A")
-    await exercise(resting)
+    const negative = await exercise(resting, -1)
+    const center = await exercise(resting, 0)
+    const positive = await exercise(resting)
+    assert.deepEqual(negative.curve.held, positive.curve.held)
+    assert.deepEqual(center.curve.held, positive.curve.held)
+    assert.notDeepEqual(negative.curve.approaching.at(-1), positive.curve.approaching.at(-1))
     const initialHailing = await hailing()
     await openMotor()
     const forwardBackA = await traverse("A")
@@ -258,7 +268,7 @@ for(const [side,other,width,height,touch] of [["a","b",1280,920,false],["b","a",
     assert.deepEqual(exceptions, [])
     results.push({
       side, viewport:[width,height], touch, exact_reload:true, unique_faces:exercised.size,
-      availability:[...baseline.entries()], exercises:[...exercised.entries()],
+      availability:[...baseline.entries()], exercises:[...exercised.entries()], initial_working_stations:[negative,center,positive],
       path:[...forwardBackA, ...forwardBackB], hailing:initialHailing.registration,
       six_directions:Object.keys(six), sequence:after.sequence
     })

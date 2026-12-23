@@ -807,11 +807,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   def handle_event("at-rest-conjoint-bar", params, socket) do
     socket = refresh_context(socket)
-    %{originating_bar: origin, context: context} = socket.assigns
+    %{originating_bar: origin, context: context, cards: cards} = socket.assigns
 
-    if is_map(origin) and params["face"] == origin.face and params["origin"] == origin.owner_scope and
-         params["generation"] == to_string(context.generation) do
-      {:noreply, assign(socket, :bar_regarding, CardMotor.regard_bar(origin))}
+    with %{face: face, owner_scope: owner_scope} <- origin,
+         true <- params["face"] == face and params["origin"] == owner_scope,
+         true <- params["generation"] == to_string(context.generation),
+         station when is_binary(station) <- params["station"],
+         {:ok, reading} <- CardMotor.regard_bar(cards, origin, station) do
+      {:noreply, assign(socket, :bar_regarding, reading)}
     else
       {:noreply, assign(socket, :bar_regarding, :stale)}
     end
@@ -3427,7 +3430,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     origin =
       if context && identity != :return_required do
         %{cards: cards, context: %{restep: restep}} = socket.assigns
-        receiver = AtRestRegarding.receiver(restep.acquired || restep.prepared, chart)
+        receiver = AtRestRegarding.receiver(restep.prepared || restep.acquired, chart)
 
         cards
         |> CardMotor.originating_bar(chart, receiver)

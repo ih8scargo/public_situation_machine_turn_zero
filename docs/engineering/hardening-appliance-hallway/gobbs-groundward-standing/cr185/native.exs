@@ -471,6 +471,17 @@ signed_origins =
     true = abs(norm(sub(right, left)) - 2.4) < 1.0e-12
     true = here.bar.center == here.two.registered_cross
     true = here.zero.ground != here.one.seat and here.one.seat != here.bar.center
+    working = here.bar.working.endpoints
+    [working_left, working_right] = working
+    true = abs(norm(sub(working_right, working_left)) - 2.4) < 1.0e-12
+    true = abs(norm(sub(working_left, left)) - 1.3) < 1.0e-12
+    {:error, :unregistered_bar_station} = CardMotor.regard_bar(native, here, "6")
+    {:ok, positive} = CardMotor.regard_bar(native, here, "1")
+    {:ok, negative} = CardMotor.regard_bar(native, here, "-1")
+    {:ok, reciprocal} = CardMotor.regard_bar(native, across, "1")
+    true = positive.curve.held == negative.curve.held
+    true = positive.curve.degrees == -negative.curve.degrees
+    true = norm(sub(positive.from, CardRelationings.native_point(reciprocal.from, "B"))) < 1.0e-12
     charts
   end
 
