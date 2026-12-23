@@ -1,0 +1,504 @@
+{
+  "build": "4f57a6c6bb1191b55a23b8592b8563c667c591d2",
+  "same_two_owners": true,
+  "acquisitions": {
+    "a": [
+      {
+        "turn": 1,
+        "prior": 0,
+        "balance": 1,
+        "replay_refused": true,
+        "tail_point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "pin": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "exercise": {
+          "workshop": {
+            "charts": [
+              {
+                "reverse": 0.4,
+                "forward": 0.6,
+                "chart": "A",
+                "center": [
+                  15,
+                  3,
+                  0
+                ]
+              },
+              {
+                "reverse": 0.4,
+                "forward": 0.6,
+                "chart": "B",
+                "center": [
+                  18.0,
+                  5.02,
+                  -2.6
+                ]
+              }
+            ],
+            "whole_law_held": [
+              "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+              "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+              "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+              "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+              "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+            ]
+          },
+          "turn": 0,
+          "acquired_pin_present": false,
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "receiver_prepared": true
+        }
+      }
+    ],
+    "b": [
+      {
+        "turn": 1,
+        "prior": 0,
+        "balance": 1,
+        "replay_refused": true,
+        "tail_point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "pin": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "exercise": {
+          "workshop": {
+            "charts": [
+              {
+                "reverse": 0.4,
+                "forward": 0.6,
+                "chart": "A",
+                "center": [
+                  15,
+                  3,
+                  0
+                ]
+              },
+              {
+                "reverse": 0.4,
+                "forward": 0.6,
+                "chart": "B",
+                "center": [
+                  18.0,
+                  5.02,
+                  -2.6
+                ]
+              }
+            ],
+            "whole_law_held": [
+              "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+              "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+              "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+              "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+              "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+            ]
+          },
+          "turn": 0,
+          "acquired_pin_present": false,
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "receiver_prepared": true
+        }
+      },
+      {
+        "turn": 2,
+        "prior": 1,
+        "balance": 0,
+        "replay_refused": true,
+        "tail_point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "pin": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "exercise": {
+          "workshop": {
+            "charts": [
+              {
+                "reverse": 0.4,
+                "forward": 0.6,
+                "chart": "A",
+                "center": [
+                  15,
+                  3,
+                  0
+                ]
+              },
+              {
+                "reverse": 0.4,
+                "forward": 0.6,
+                "chart": "B",
+                "center": [
+                  18.0,
+                  5.02,
+                  -2.6
+                ]
+              }
+            ],
+            "whole_law_held": [
+              "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+              "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+              "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+              "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+              "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+            ]
+          },
+          "turn": 1,
+          "acquired_pin_present": true,
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "receiver_prepared": true
+        }
+      }
+    ]
+  },
+  "native_hailing_invariance": true,
+  "exact_connected_reload": {
+    "independent_bar_owner_scopes": true,
+    "results": [
+      {
+        "camera_steady_during_hailing": true,
+        "chart_course": [
+          "A",
+          "B",
+          "A"
+        ],
+        "exact_hailing_before_after": true,
+        "exact_reload": true,
+        "selected_faces": [
+          {
+            "card": "eighteenth:configuration/here/6",
+            "chart": "A",
+            "ordinal": 6,
+            "regarding": {
+              "acquired_pin": [
+                3,
+                2.4,
+                -3
+              ],
+              "bar_source": "Computatorium.reference/0 · FurnishingSurface.geometry/1",
+              "camera_held": true,
+              "chart": "A",
+              "station": 1
+            },
+            "returnTo": "eighteenth:configuration/across/6"
+          },
+          {
+            "card": "eighteenth:configuration/across/6",
+            "chart": "B",
+            "ordinal": 6,
+            "regarding": {
+              "acquired_pin": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "bar_source": "Computatorium.reference/0 · FurnishingSurface.geometry/1",
+              "camera_held": true,
+              "chart": "B",
+              "station": 1
+            },
+            "returnTo": "eighteenth:configuration/here/6"
+          }
+        ],
+        "sequence": 13,
+        "side": "a",
+        "touch": false,
+        "turn": 1,
+        "viewport": [
+          1280,
+          920
+        ]
+      },
+      {
+        "camera_steady_during_hailing": true,
+        "chart_course": [
+          "A",
+          "B",
+          "A"
+        ],
+        "exact_hailing_before_after": true,
+        "exact_reload": true,
+        "selected_faces": [
+          {
+            "card": "eighteenth:configuration/here/6",
+            "chart": "A",
+            "ordinal": 6,
+            "regarding": {
+              "acquired_pin": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "bar_source": "Computatorium.reference/0 · FurnishingSurface.geometry/1",
+              "camera_held": true,
+              "chart": "A",
+              "station": 1
+            },
+            "returnTo": "eighteenth:configuration/across/6"
+          },
+          {
+            "card": "eighteenth:configuration/across/6",
+            "chart": "B",
+            "ordinal": 6,
+            "regarding": {
+              "acquired_pin": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "bar_source": "Computatorium.reference/0 · FurnishingSurface.geometry/1",
+              "camera_held": true,
+              "chart": "B",
+              "station": 1
+            },
+            "returnTo": "eighteenth:configuration/here/6"
+          }
+        ],
+        "sequence": 17,
+        "side": "b",
+        "touch": true,
+        "turn": 2,
+        "viewport": [
+          390,
+          844
+        ]
+      }
+    ]
+  },
+  "retained_origins": true,
+  "retained_furnishing_source_path_and_bearing": true,
+  "distinct_owner_sources": true,
+  "exact_rows_after_read": true,
+  "comparison": [
+    {
+      "own_two": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "common_forward_point": null,
+      "issuing_turn": 1,
+      "receiving_turn": 0,
+      "here_reference": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "ward": "prepared for RE-SEATING",
+      "exact_chart_inverse": true,
+      "actual_hailing_tail_pin": null,
+      "opening_prepared": true,
+      "six_comparison": [
+        {
+          "signed": 0.03867421340919808,
+          "parameter": 0.6253058472707143,
+          "chart": "A",
+          "point": [
+            5.454739555438921,
+            3.3208294215057763,
+            -1.1665767273681533
+          ],
+          "clearance": 1.3600166943788934
+        },
+        {
+          "signed": -0.03867421340919812,
+          "parameter": 0.3746941527292854,
+          "chart": "B",
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "clearance": 1.3600166943788927
+        }
+      ]
+    },
+    {
+      "own_two": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "common_forward_point": null,
+      "issuing_turn": 1,
+      "receiving_turn": 1,
+      "here_reference": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "ward": "prepared for RE-SEATING",
+      "exact_chart_inverse": true,
+      "actual_hailing_tail_pin": null,
+      "opening_prepared": true,
+      "six_comparison": [
+        {
+          "signed": 0.038517815203742936,
+          "parameter": 0.6070287539287175,
+          "chart": "A",
+          "point": [
+            5.453870495135089,
+            3.3200431732508293,
+            -1.1672877767076522
+          ],
+          "clearance": 1.361100737811475
+        },
+        {
+          "signed": -0.038517815203743,
+          "parameter": 0.3929712460712815,
+          "chart": "B",
+          "point": [
+            8.453870495135089,
+            3.8527122232923476,
+            -2.9200431732508294
+          ],
+          "clearance": 1.3611007378114748
+        }
+      ]
+    },
+    {
+      "own_two": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "common_forward_point": null,
+      "issuing_turn": 1,
+      "receiving_turn": 1,
+      "here_reference": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "ward": "prepared for RE-SEATING",
+      "exact_chart_inverse": true,
+      "actual_hailing_tail_pin": null,
+      "opening_prepared": true,
+      "six_comparison": [
+        {
+          "signed": 0.038517815203742936,
+          "parameter": 0.6070287539287175,
+          "chart": "A",
+          "point": [
+            5.453870495135089,
+            3.3200431732508293,
+            -1.1672877767076522
+          ],
+          "clearance": 1.361100737811475
+        },
+        {
+          "signed": -0.038517815203743,
+          "parameter": 0.3929712460712815,
+          "chart": "B",
+          "point": [
+            8.453870495135089,
+            3.8527122232923476,
+            -2.9200431732508294
+          ],
+          "clearance": 1.3611007378114748
+        }
+      ]
+    },
+    {
+      "own_two": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "common_forward_point": null,
+      "issuing_turn": 1,
+      "receiving_turn": 2,
+      "here_reference": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "ward": "prepared for RE-SEATING",
+      "exact_chart_inverse": true,
+      "actual_hailing_tail_pin": null,
+      "opening_prepared": false,
+      "six_comparison": [
+        {
+          "signed": 0.038517815203742936,
+          "parameter": 0.6070287539287175,
+          "chart": "A",
+          "point": [
+            5.453870495135089,
+            3.3200431732508293,
+            -1.1672877767076522
+          ],
+          "clearance": 1.361100737811475
+        },
+        {
+          "signed": -0.038517815203743,
+          "parameter": 0.3929712460712815,
+          "chart": "B",
+          "point": [
+            8.453870495135089,
+            3.8527122232923476,
+            -2.9200431732508294
+          ],
+          "clearance": 1.3611007378114748
+        }
+      ]
+    }
+  ],
+  "workshop_after_turn_two": {
+    "charts": [
+      {
+        "reverse": 0.4,
+        "forward": 0.6,
+        "chart": "A",
+        "center": [
+          15,
+          3,
+          0
+        ]
+      },
+      {
+        "reverse": 0.4,
+        "forward": 0.6,
+        "chart": "B",
+        "center": [
+          18.0,
+          5.02,
+          -2.6
+        ]
+      }
+    ],
+    "whole_law_held": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+      "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+    ]
+  }
+}
