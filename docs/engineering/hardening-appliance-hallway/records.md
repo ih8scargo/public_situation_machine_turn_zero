@@ -1253,3 +1253,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-190 · Gobbs [Receiving](gobbs-groundward-standing/cr190/receiving.md) · seated axle, Ribbon and ordinary Bar Regarding.
 
 [CR-190 Worked Return](gobbs-groundward-standing/cr190/return.md) · [Signed evidence](gobbs-groundward-standing/cr190/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr190-seated-ribbon/return.json). Exact executable `1c14a0d00bdc383b69f250a23ddd0e4634d78df7`. Eleven seated offsets, two interim references, signed paired Bar without issue, and quiet ordinary Return for both owners. Exact E/U attachment, fitted Ribbon and same-course Station 27 remain open.
+
+- CR-191 · Gobbs [Receiving and E/U/PINNING routing Return](gobbs-groundward-standing/cr191/receiving.md) · XT queued, YT withheld, exact CR-190 served executable retained.
