@@ -1,0 +1,2911 @@
+{
+  "sources": {
+    "world": [
+      "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+      "docs/architecture/inspectioning/machine-atlas/source-world.json"
+    ],
+    "coil": [
+      "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+    ],
+    "sixByFourRefs": [
+      "689d131317b598d255daec239464ac915d81090b",
+      "docs/architecture/inspectioning/one-working-machine/round-one/cr173-eight-bars.json"
+    ],
+    "bellows": [
+      "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+      "priv/grounding/twentieth/twentieth-c-relationings.json"
+    ],
+    "diorama": [
+      "621953e4adc7a9d8f26f24c6fc0bf655521ef706",
+      "docs/architecture/inspectioning/one-working-machine/round-one/cr171.json"
+    ],
+    "configuration": [
+      "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+      "priv/grounding/eighteenth/configurationings.json"
+    ],
+    "lawful": [
+      "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+      "priv/grounding/twentieth/lawful-relationings.json"
+    ],
+    "catalogue": [
+      "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+      "priv/grounding/twentieth/card-sources.json"
+    ],
+    "cups": [
+      "fc9b1c10cee303c5c1371107b84d191d73069fd9",
+      "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr175/evidence.json"
+    ],
+    "road": [
+      "6013332ed5144dd78393527532f4a4f411764567",
+      "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr176-junction/evidence.json"
+    ],
+    "reference": [
+      "ee38fe460d4026696dbb51f8616fdf7ae26d532f",
+      "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr174-yt-evidence.json"
+    ]
+  },
+  "plate": {
+    "origin": [
+      0.0,
+      2.4,
+      -0.75
+    ],
+    "spans": [
+      6,
+      4
+    ],
+    "area": 24,
+    "flatBasis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "uprightBasis": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "flatCorners": [
+      [
+        0.0,
+        2.4,
+        -0.75
+      ],
+      [
+        6.0,
+        2.4,
+        -0.75
+      ],
+      [
+        6.0,
+        2.4,
+        -4.75
+      ],
+      [
+        0.0,
+        2.4,
+        -4.75
+      ]
+    ],
+    "uprightCorners": [
+      [
+        0.0,
+        2.4,
+        -0.75
+      ],
+      [
+        6.0,
+        2.4,
+        -0.75
+      ],
+      [
+        6.0,
+        6.4,
+        -0.75
+      ],
+      [
+        0.0,
+        6.4,
+        -0.75
+      ]
+    ],
+    "exampleMarks": [
+      {
+        "id": "M0",
+        "local": [
+          0.75,
+          0.75,
+          0.0
+        ],
+        "flat": [
+          0.75,
+          2.4,
+          -1.5
+        ],
+        "upright": [
+          0.75,
+          3.15,
+          -0.75
+        ]
+      },
+      {
+        "id": "M1",
+        "local": [
+          0.75,
+          0.75,
+          0.125
+        ],
+        "flat": [
+          0.75,
+          2.525,
+          -1.5
+        ],
+        "upright": [
+          0.75,
+          3.15,
+          -0.625
+        ]
+      },
+      {
+        "id": "M2",
+        "local": [
+          3.0,
+          2.0,
+          0.25
+        ],
+        "flat": [
+          3.0,
+          2.65,
+          -2.75
+        ],
+        "upright": [
+          3.0,
+          4.4,
+          -0.5
+        ]
+      },
+      {
+        "id": "M3",
+        "local": [
+          6.0,
+          4.0,
+          0.4
+        ],
+        "flat": [
+          6.0,
+          2.8,
+          -4.75
+        ],
+        "upright": [
+          6.0,
+          6.4,
+          -0.35
+        ]
+      }
+    ],
+    "eye": [
+      3.0,
+      1.63,
+      -3.0
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "camera": [
+      6,
+      6,
+      -2
+    ],
+    "stanchion": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        6,
+        -3
+      ]
+    ],
+    "gallery": [
+      {
+        "id": "ROOMING/01",
+        "surveyYaw": 50.71059313749964,
+        "regular": 0,
+        "center": [
+          6.560203576335276,
+          1.025,
+          -0.08710616481659182
+        ]
+      },
+      {
+        "id": "ROOMING/02",
+        "surveyYaw": 18.43494882292201,
+        "regular": 45,
+        "center": [
+          4.454647723677454,
+          1.025,
+          1.3639431710323633
+        ]
+      },
+      {
+        "id": "ROOMING/03",
+        "surveyYaw": 330.94539590092285,
+        "regular": 90,
+        "center": [
+          0.7660425165782926,
+          1.025,
+          1.0211234701590728
+        ]
+      },
+      {
+        "id": "ROOMING/04",
+        "surveyYaw": 281.30993247402023,
+        "regular": 135,
+        "center": [
+          -1.510671108178233,
+          1.025,
+          -2.0978657783643535
+        ]
+      },
+      {
+        "id": "ROOMING/05",
+        "surveyYaw": 215.53767779197437,
+        "regular": 180,
+        "center": [
+          0.32630430889215667,
+          1.025,
+          -6.74317396755098
+        ]
+      },
+      {
+        "id": "ROOMING/06",
+        "surveyYaw": 156.80140948635182,
+        "regular": 225,
+        "center": [
+          4.812028773464171,
+          1.025,
+          -7.228067138083065
+        ]
+      },
+      {
+        "id": "ROOMING/07",
+        "surveyYaw": 122.47119229084849,
+        "regular": 270,
+        "center": [
+          6.880842843567693,
+          1.025,
+          -5.469627264088532
+        ]
+      },
+      {
+        "id": "ROOMING/08",
+        "surveyYaw": 84.8055710922652,
+        "regular": 315,
+        "center": [
+          7.581108749751437,
+          1.025,
+          -2.5835355682044145
+        ]
+      }
+    ],
+    "lattice": [
+      {
+        "id": "T07",
+        "center": [
+          6,
+          3,
+          -2
+        ],
+        "foot": [
+          9.0,
+          3,
+          -2.0000000000000004
+        ],
+        "head": [
+          9.0,
+          6,
+          -2.0000000000000004
+        ],
+        "margin": -0.5,
+        "eligible": false,
+        "installed": null
+      },
+      {
+        "id": "W07",
+        "center": [
+          3,
+          3,
+          -1
+        ],
+        "foot": [
+          6.0,
+          3,
+          -1.0000000000000004
+        ],
+        "head": [
+          6.0,
+          6,
+          -1.0000000000000004
+        ],
+        "margin": 2,
+        "eligible": true,
+        "installed": null
+      }
+    ],
+    "monitor": {
+      "bounds": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          3.3,
+          -0.99
+        ]
+      ],
+      "front": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          3.3,
+          -1.01
+        ],
+        [
+          1.8,
+          3.3,
+          -1.01
+        ]
+      ],
+      "rear": [
+        [
+          1.8,
+          1.5,
+          -0.99
+        ],
+        [
+          4.2,
+          1.5,
+          -0.99
+        ],
+        [
+          4.2,
+          3.3,
+          -0.99
+        ],
+        [
+          1.8,
+          3.3,
+          -0.99
+        ]
+      ],
+      "underside": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -0.99
+        ],
+        [
+          1.8,
+          1.5,
+          -0.99
+        ]
+      ]
+    },
+    "optical": {
+      "address": "ROOMING/07 \u00b7 Bellows 36\u00b0",
+      "ray": [
+        [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        [
+          3.1718847050625474,
+          2.4,
+          -0.5059932729367741
+        ]
+      ],
+      "front": {
+        "kind": "HIT",
+        "t": 0.7979128437810149,
+        "reverseT": 0.20208715621898513,
+        "uv": [
+          0.5571454224245492,
+          0.4135516053952119
+        ],
+        "point": [
+          3.1371490138189184,
+          2.2443928897113814,
+          -1.01
+        ],
+        "finiteFace": true,
+        "finiteSegment": true
+      },
+      "rear": {
+        "kind": "HIT",
+        "t": 0.805932068341628,
+        "reverseT": 0.1940679316583719,
+        "uv": [
+          0.5577197482780621,
+          0.4169820514572519
+        ],
+        "point": [
+          3.1385273958673494,
+          2.2505676926230533,
+          -0.9900000000000002
+        ],
+        "finiteFace": true,
+        "finiteSegment": true
+      },
+      "underside": {
+        "kind": "MISS",
+        "t": -0.1688311688311687,
+        "reverseT": 1.1688311688311688,
+        "uv": [
+          0.48790854347503726,
+          -120.55330354014397
+        ],
+        "point": [
+          2.9709805043400896,
+          1.5,
+          -3.421066070802882
+        ],
+        "finiteFace": false,
+        "finiteSegment": false
+      },
+      "target": {
+        "kind": "HIT",
+        "t": 1.0000000000000002,
+        "reverseT": -0.0,
+        "uv": [
+          0.49999999999999967,
+          0.5000000000000007
+        ],
+        "point": [
+          3.1718847050625474,
+          2.4000000000000004,
+          -0.5059932729367738
+        ],
+        "finiteFace": true,
+        "finiteSegment": true
+      }
+    },
+    "five": {
+      "point": [
+        8,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "plane": [
+        [
+          3.29323725421879,
+          2.25,
+          -0.5941610607806451
+        ],
+        [
+          4.506762745781211,
+          2.25,
+          -1.4758389392193547
+        ],
+        [
+          4.506762745781211,
+          3.75,
+          -1.4758389392193547
+        ],
+        [
+          3.29323725421879,
+          3.75,
+          -0.5941610607806451
+        ]
+      ],
+      "priorPointPlacement": {
+        "uv": [
+          2.535285713229743,
+          1.4428090415820634
+        ],
+        "signedNormal": 2.7733409404626834
+      },
+      "directedCandidate": {
+        "kind": "MISS",
+        "t": 0.4330941353584641,
+        "reverseT": 0.5669058646415359,
+        "uv": [
+          1.5428051866986487,
+          0.3905510436328565
+        ],
+        "point": [
+          5.165470676792321,
+          2.8358265654492847,
+          -1.954418264633347
+        ],
+        "finiteFace": false,
+        "finiteSegment": true
+      },
+      "preparedTWO": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "rearCupAlongRegard": -0.69,
+      "measuredCupPoints": null,
+      "nativeReceiver": null
+    }
+  },
+  "helix": {
+    "stations": [
+      {
+        "index": 0,
+        "winding": 0,
+        "ordinal": 0,
+        "sample": 96,
+        "degrees": 0,
+        "A": [
+          4.5,
+          -1.0,
+          -3.0000000000000004
+        ],
+        "B": [
+          7.5,
+          2.019999999999999,
+          1.4
+        ]
+      },
+      {
+        "index": 1,
+        "winding": 0,
+        "ordinal": 1,
+        "sample": 84,
+        "degrees": 45,
+        "A": [
+          4.060660171779821,
+          -0.875,
+          -4.060660171779822
+        ],
+        "B": [
+          7.060660171779821,
+          0.9593398282201777,
+          1.275
+        ]
+      },
+      {
+        "index": 2,
+        "winding": 0,
+        "ordinal": 2,
+        "sample": 72,
+        "degrees": 90,
+        "A": [
+          2.9999999999999996,
+          -0.75,
+          -4.5
+        ],
+        "B": [
+          6.0,
+          0.5199999999999996,
+          1.15
+        ]
+      },
+      {
+        "index": 3,
+        "winding": 0,
+        "ordinal": 3,
+        "sample": 60,
+        "degrees": 135,
+        "A": [
+          1.9393398282201784,
+          -0.625,
+          -4.060660171779821
+        ],
+        "B": [
+          4.939339828220178,
+          0.9593398282201786,
+          1.025
+        ]
+      },
+      {
+        "index": 4,
+        "winding": 0,
+        "ordinal": 4,
+        "sample": 48,
+        "degrees": 180,
+        "A": [
+          1.5,
+          -0.5,
+          -3.0
+        ],
+        "B": [
+          4.5,
+          2.0199999999999996,
+          0.9
+        ]
+      },
+      {
+        "index": 5,
+        "winding": 0,
+        "ordinal": 5,
+        "sample": 36,
+        "degrees": 225,
+        "A": [
+          1.9393398282201788,
+          -0.375,
+          -1.9393398282201786
+        ],
+        "B": [
+          4.939339828220179,
+          3.080660171779821,
+          0.775
+        ]
+      },
+      {
+        "index": 6,
+        "winding": 0,
+        "ordinal": 6,
+        "sample": 24,
+        "degrees": 270,
+        "A": [
+          3.0,
+          -0.25,
+          -1.5
+        ],
+        "B": [
+          6.0,
+          3.5199999999999996,
+          0.65
+        ]
+      },
+      {
+        "index": 7,
+        "winding": 0,
+        "ordinal": 7,
+        "sample": 12,
+        "degrees": 315,
+        "A": [
+          4.060660171779821,
+          -0.125,
+          -1.9393398282201788
+        ],
+        "B": [
+          7.060660171779821,
+          3.0806601717798205,
+          0.525
+        ]
+      },
+      {
+        "index": 8,
+        "winding": 1,
+        "ordinal": 0,
+        "sample": 96,
+        "degrees": 360,
+        "A": [
+          4.5,
+          0.0,
+          -3.0
+        ],
+        "B": [
+          7.5,
+          2.0199999999999996,
+          0.4
+        ]
+      },
+      {
+        "index": 9,
+        "winding": 1,
+        "ordinal": 1,
+        "sample": 84,
+        "degrees": 405,
+        "A": [
+          4.060660171779821,
+          0.125,
+          -4.060660171779821
+        ],
+        "B": [
+          7.060660171779821,
+          0.9593398282201786,
+          0.275
+        ]
+      },
+      {
+        "index": 10,
+        "winding": 1,
+        "ordinal": 2,
+        "sample": 72,
+        "degrees": 450,
+        "A": [
+          2.9999999999999996,
+          0.25,
+          -4.5
+        ],
+        "B": [
+          6.0,
+          0.5199999999999996,
+          0.15000000000000002
+        ]
+      },
+      {
+        "index": 11,
+        "winding": 1,
+        "ordinal": 3,
+        "sample": 60,
+        "degrees": 495,
+        "A": [
+          1.9393398282201784,
+          0.375,
+          -4.060660171779821
+        ],
+        "B": [
+          4.939339828220178,
+          0.9593398282201786,
+          0.025000000000000022
+        ]
+      },
+      {
+        "index": 12,
+        "winding": 1,
+        "ordinal": 4,
+        "sample": 48,
+        "degrees": 540,
+        "A": [
+          1.5,
+          0.5,
+          -2.9999999999999996
+        ],
+        "B": [
+          4.5,
+          2.02,
+          -0.09999999999999998
+        ]
+      },
+      {
+        "index": 13,
+        "winding": 1,
+        "ordinal": 5,
+        "sample": 36,
+        "degrees": 585,
+        "A": [
+          1.9393398282201788,
+          0.625,
+          -1.9393398282201781
+        ],
+        "B": [
+          4.939339828220179,
+          3.0806601717798214,
+          -0.22499999999999998
+        ]
+      },
+      {
+        "index": 14,
+        "winding": 1,
+        "ordinal": 6,
+        "sample": 24,
+        "degrees": 630,
+        "A": [
+          3.0,
+          0.75,
+          -1.4999999999999996
+        ],
+        "B": [
+          6.0,
+          3.52,
+          -0.35
+        ]
+      },
+      {
+        "index": 15,
+        "winding": 1,
+        "ordinal": 7,
+        "sample": 12,
+        "degrees": 675,
+        "A": [
+          4.060660171779821,
+          0.875,
+          -1.9393398282201784
+        ],
+        "B": [
+          7.060660171779821,
+          3.0806601717798214,
+          -0.475
+        ]
+      },
+      {
+        "index": 16,
+        "winding": 2,
+        "ordinal": 0,
+        "sample": 96,
+        "degrees": 720,
+        "A": [
+          4.5,
+          1.0,
+          -2.9999999999999996
+        ],
+        "B": [
+          7.5,
+          2.02,
+          -0.6
+        ]
+      }
+    ],
+    "pitch": [
+      0.0,
+      1.0,
+      4.440892098500626e-16
+    ],
+    "stationOffset": [
+      0.0,
+      0.125,
+      5.551115123125783e-17
+    ],
+    "actualGaugeBinding": null
+  },
+  "VII": {
+    "chartSource": "cb:EIGHT-region-7 \u00b7 fixed SIX",
+    "law": "SEVENTH SEGMENTATIONING \u00b7 ABSORPTIONING ENABLEMENTING \u00b7 STANDING TOWARD VARIANCE FROM THE REFERENCE ARC",
+    "forward": [
+      {
+        "index": 24,
+        "A": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "B": [
+          4.7,
+          2.019999999999999,
+          -3.2
+        ]
+      },
+      {
+        "index": 25,
+        "A": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "B": [
+          4.724979135475801,
+          2.2736174186209666,
+          -3.2
+        ]
+      },
+      {
+        "index": 26,
+        "A": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "B": [
+          4.798956607735327,
+          2.5174884620746165,
+          -3.2
+        ]
+      },
+      {
+        "index": 27,
+        "A": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "B": [
+          4.919089504006691,
+          2.742241302925482,
+          -3.2
+        ]
+      }
+    ],
+    "reverse": [
+      {
+        "index": 27,
+        "A": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "B": [
+          4.919089504006691,
+          2.742241302925482,
+          -3.2
+        ]
+      },
+      {
+        "index": 26,
+        "A": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "B": [
+          4.798956607735327,
+          2.5174884620746165,
+          -3.2
+        ]
+      },
+      {
+        "index": 25,
+        "A": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "B": [
+          4.724979135475801,
+          2.2736174186209666,
+          -3.2
+        ]
+      },
+      {
+        "index": 24,
+        "A": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "B": [
+          4.7,
+          2.019999999999999,
+          -3.2
+        ]
+      }
+    ],
+    "forwardDeltas": [
+      [
+        0.02497913547580044,
+        0.0,
+        0.2536174186209674
+      ],
+      [
+        0.073977472259527,
+        0.0,
+        0.24387104345364996
+      ],
+      [
+        0.12013289627136348,
+        0.0,
+        0.22475284085086544
+      ]
+    ],
+    "reverseDeltas": [
+      [
+        -0.12013289627136348,
+        0.0,
+        -0.22475284085086544
+      ],
+      [
+        -0.073977472259527,
+        0.0,
+        -0.24387104345364996
+      ],
+      [
+        -0.02497913547580044,
+        0.0,
+        -0.2536174186209674
+      ]
+    ],
+    "boundary28": {
+      "index": 28,
+      "A": [
+        2.0807611844574883,
+        3.6,
+        -2.0807611844574883
+      ],
+      "B": [
+        5.080761184457488,
+        2.9392388155425113,
+        -3.2
+      ]
+    },
+    "chordLength": 0.7645336945705725,
+    "developedCircular": 0.7657632093125104,
+    "pan24": {
+      "margin": -0.1499999999999999,
+      "occupiedPassageAvailable": false,
+      "point": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "source": "operating-witness.json#/route/native/refusals/0"
+    },
+    "nativeCardBinding": null
+  },
+  "cards": {
+    "faces": [
+      {
+        "id": "eighteenth:configuration/here/0",
+        "face": "A",
+        "locality": "rail-line/0",
+        "ordinal": 0,
+        "title": "Originating Needle Purchase",
+        "previous": null,
+        "next": "eighteenth:configuration/here/1",
+        "counterpart": "eighteenth:configuration/across/0",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "entry": "rail-line/0",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "FROM HERE",
+        "localityBoundary": [
+          0,
+          1
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.6999999999999998
+            ],
+            [
+              6.380393222300873,
+              2.1562308182461685,
+              -1.0441458618106276
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.38039322230087214,
+          0.3441458618106277,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": true,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 6.956251993938429,
+          "reverseT": -5.956251993938428,
+          "uv": [
+            1.6025462962962937,
+            1.107758520792132
+          ],
+          "point": [
+            5.6461111111111055,
+            3.4939653374258377,
+            -1.0099999999999998
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/1",
+        "face": "A",
+        "locality": "rail-line/1",
+        "ordinal": 1,
+        "title": "Seated locality",
+        "previous": "eighteenth:configuration/here/0",
+        "next": "eighteenth:configuration/here/2",
+        "counterpart": "eighteenth:configuration/across/1",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "entry": "rail-line/1",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "UP UPON",
+        "localityBoundary": [
+          1,
+          2
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ],
+            [
+              3.7607864446017443,
+              1.788291723621255,
+              -2.552538363507663
+            ]
+          ],
+          "B": [
+            [
+              6.380393222300873,
+              2.1562308182461685,
+              -1.0441458618106276
+            ],
+            [
+              6.760786444601744,
+              2.4674616364923367,
+              -1.388291723621255
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.38039322230087214,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 5.956251993938437,
+          "reverseT": -4.956251993938437,
+          "uv": [
+            1.6025462962962953,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111109,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/2",
+        "face": "A",
+        "locality": "rail-line/2",
+        "ordinal": 2,
+        "title": "Opening to the Projectioning Cross",
+        "previous": "eighteenth:configuration/here/1",
+        "next": "eighteenth:configuration/here/3",
+        "counterpart": "eighteenth:configuration/across/2",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "entry": "rail-line/2",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "TOWARD",
+        "localityBoundary": [
+          2,
+          3
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              3.7607864446017443,
+              1.788291723621255,
+              -2.552538363507663
+            ],
+            [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ]
+          ],
+          "B": [
+            [
+              6.760786444601744,
+              2.4674616364923367,
+              -1.388291723621255
+            ],
+            [
+              7.141179666902617,
+              2.7786924547385055,
+              -1.732437585431883
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.3441458618106279,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 4.95625199393843,
+          "reverseT": -3.95625199393843,
+          "uv": [
+            1.6025462962962949,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111108,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/3",
+        "face": "A",
+        "locality": "rail-line/3",
+        "ordinal": 3,
+        "title": "SEAM TOWARD Fashioning",
+        "previous": "eighteenth:configuration/here/2",
+        "next": "eighteenth:configuration/here/4",
+        "counterpart": "eighteenth:configuration/across/3",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "entry": "rail-line/3",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "ALONG THROUGH",
+        "localityBoundary": [
+          3,
+          4
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ],
+            [
+              4.5215728892034885,
+              2.4765834472425103,
+              -1.9300767270153258
+            ]
+          ],
+          "B": [
+            [
+              7.141179666902617,
+              2.7786924547385055,
+              -1.732437585431883
+            ],
+            [
+              7.5215728892034885,
+              3.0899232729846737,
+              -2.0765834472425104
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 3.9562519939384355,
+          "reverseT": -2.9562519939384355,
+          "uv": [
+            1.6025462962962946,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111107,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/4",
+        "face": "A",
+        "locality": "rail-line/4",
+        "ordinal": 4,
+        "title": "Intervening reciprocal Relationing",
+        "previous": "eighteenth:configuration/here/3",
+        "next": "eighteenth:configuration/here/5",
+        "counterpart": "eighteenth:configuration/across/4",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "entry": "rail-line/4",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "OVER ACROSS",
+        "localityBoundary": [
+          4,
+          5
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              4.5215728892034885,
+              2.4765834472425103,
+              -1.9300767270153258
+            ],
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ]
+          ],
+          "B": [
+            [
+              7.5215728892034885,
+              3.0899232729846737,
+              -2.0765834472425104
+            ],
+            [
+              7.901966111504361,
+              3.4011540912308424,
+              -2.420729309053138
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 2.9562519939384315,
+          "reverseT": -1.9562519939384315,
+          "uv": [
+            1.6025462962962949,
+            1.107758520792132
+          ],
+          "point": [
+            5.646111111111108,
+            3.4939653374258377,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/5",
+        "face": "A",
+        "locality": "rail-line/5",
+        "ordinal": 5,
+        "title": "Reciprocal Regarding",
+        "previous": "eighteenth:configuration/here/4",
+        "next": "eighteenth:configuration/here/6",
+        "counterpart": "eighteenth:configuration/across/5",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "entry": "rail-line/5",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING",
+        "localityBoundary": [
+          5,
+          6
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.282359333805234,
+              3.164875170863766,
+              -1.3076150905229886
+            ]
+          ],
+          "B": [
+            [
+              7.901966111504361,
+              3.4011540912308424,
+              -2.420729309053138
+            ],
+            [
+              8.282359333805234,
+              3.712384909477011,
+              -2.764875170863766
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.34414586181062834,
+          0.3112308182461685
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 1.9562519939384329,
+          "reverseT": -0.9562519939384329,
+          "uv": [
+            1.6025462962962953,
+            1.1077585207921334
+          ],
+          "point": [
+            5.646111111111109,
+            3.49396533742584,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/6",
+        "face": "A",
+        "locality": "rail-line/6",
+        "ordinal": 6,
+        "title": "Reliable AT REST",
+        "previous": "eighteenth:configuration/here/5",
+        "next": "eighteenth:configuration/here/7",
+        "counterpart": "eighteenth:configuration/across/6",
+        "source": {
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "entry": "rail-line/6",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "THROUGHBY",
+        "localityBoundary": [
+          6,
+          7
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              5.282359333805234,
+              3.164875170863766,
+              -1.3076150905229886
+            ],
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ]
+          ],
+          "B": [
+            [
+              8.282359333805234,
+              3.712384909477011,
+              -2.764875170863766
+            ],
+            [
+              8.662752556106106,
+              4.023615727723179,
+              -3.1090210326743937
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461685
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 0.9562519939384329,
+          "reverseT": 0.04374800606156711,
+          "uv": [
+            1.6025462962962953,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111109,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": true
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/7",
+        "face": "A",
+        "locality": "rail-line/7",
+        "ordinal": 7,
+        "title": "Particular Deformationing",
+        "previous": "eighteenth:configuration/here/6",
+        "next": "eighteenth:configuration/here/8",
+        "counterpart": "eighteenth:configuration/across/7",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "entry": "rail-line/7",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "UP OVER ACROSS",
+        "localityBoundary": [
+          7,
+          8
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              6.043145778406978,
+              3.853166894485021,
+              -0.6851534540306519
+            ]
+          ],
+          "B": [
+            [
+              8.662752556106106,
+              4.023615727723179,
+              -3.1090210326743937
+            ],
+            [
+              9.043145778406977,
+              4.334846545969348,
+              -3.453166894485021
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": -0.04374800606156714,
+          "reverseT": 1.0437480060615671,
+          "uv": [
+            1.6025462962962953,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111109,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/8",
+        "face": "A",
+        "locality": "rail-line/8",
+        "ordinal": 8,
+        "title": "Bow String",
+        "previous": "eighteenth:configuration/here/7",
+        "next": "eighteenth:configuration/here/9",
+        "counterpart": "eighteenth:configuration/across/8",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "entry": "rail-line/8",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "ROUNDABOUT",
+        "localityBoundary": [
+          8,
+          9
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              6.043145778406978,
+              3.853166894485021,
+              -0.6851534540306519
+            ],
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ]
+          ],
+          "B": [
+            [
+              9.043145778406977,
+              4.334846545969348,
+              -3.453166894485021
+            ],
+            [
+              9.423539000707851,
+              4.646077364215516,
+              -3.7973127562956486
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": -1.0437480060615656,
+          "reverseT": 2.043748006061566,
+          "uv": [
+            1.6025462962962949,
+            1.1077585207921332
+          ],
+          "point": [
+            5.646111111111108,
+            3.4939653374258395,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/here/9",
+        "face": "A",
+        "locality": "rail-line/9",
+        "ordinal": 9,
+        "title": "NINTH Perch and doorway",
+        "previous": "eighteenth:configuration/here/8",
+        "next": null,
+        "counterpart": "eighteenth:configuration/across/9",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "entry": "rail-line/9",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "DOWN UNDER",
+        "localityBoundary": [
+          9,
+          10
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.803932223008722,
+            4.541458618106276,
+            -0.06269181753831443
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.803932223008722,
+              4.541458618106276,
+              -0.06269181753831443
+            ]
+          ],
+          "B": [
+            [
+              9.423539000707851,
+              4.646077364215516,
+              -3.7973127562956486
+            ],
+            [
+              9.803932223008722,
+              4.957308182461685,
+              -4.141458618106276
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": -2.043748006061566,
+          "reverseT": 3.043748006061566,
+          "uv": [
+            1.6025462962962957,
+            1.1077585207921332
+          ],
+          "point": [
+            5.64611111111111,
+            3.4939653374258395,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/0",
+        "face": "B",
+        "locality": "rail-line/0",
+        "ordinal": 0,
+        "title": "Groundward ancestry",
+        "previous": null,
+        "next": "eighteenth:configuration/across/1",
+        "counterpart": "eighteenth:configuration/here/0",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "entry": "rail-line/0",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "FROM HERE",
+        "localityBoundary": [
+          0,
+          1
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.6999999999999998
+            ],
+            [
+              6.380393222300873,
+              2.1562308182461685,
+              -1.0441458618106276
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.38039322230087214,
+          0.3441458618106277,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": true,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 6.956251993938429,
+          "reverseT": -5.956251993938428,
+          "uv": [
+            1.6025462962962937,
+            1.107758520792132
+          ],
+          "point": [
+            5.6461111111111055,
+            3.4939653374258377,
+            -1.0099999999999998
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/1",
+        "face": "B",
+        "locality": "rail-line/1",
+        "ordinal": 1,
+        "title": "Seated bearing",
+        "previous": "eighteenth:configuration/across/0",
+        "next": "eighteenth:configuration/across/2",
+        "counterpart": "eighteenth:configuration/here/1",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "entry": "rail-line/1",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "UP UPON",
+        "localityBoundary": [
+          1,
+          2
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ],
+            [
+              3.7607864446017443,
+              1.788291723621255,
+              -2.552538363507663
+            ]
+          ],
+          "B": [
+            [
+              6.380393222300873,
+              2.1562308182461685,
+              -1.0441458618106276
+            ],
+            [
+              6.760786444601744,
+              2.4674616364923367,
+              -1.388291723621255
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.38039322230087214,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 5.956251993938437,
+          "reverseT": -4.956251993938437,
+          "uv": [
+            1.6025462962962953,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111109,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/2",
+        "face": "B",
+        "locality": "rail-line/2",
+        "ordinal": 2,
+        "title": "Projectioning Cross",
+        "previous": "eighteenth:configuration/across/1",
+        "next": "eighteenth:configuration/across/3",
+        "counterpart": "eighteenth:configuration/here/2",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "entry": "rail-line/2",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "TOWARD",
+        "localityBoundary": [
+          2,
+          3
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              3.7607864446017443,
+              1.788291723621255,
+              -2.552538363507663
+            ],
+            [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ]
+          ],
+          "B": [
+            [
+              6.760786444601744,
+              2.4674616364923367,
+              -1.388291723621255
+            ],
+            [
+              7.141179666902617,
+              2.7786924547385055,
+              -1.732437585431883
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.3441458618106279,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 4.95625199393843,
+          "reverseT": -3.95625199393843,
+          "uv": [
+            1.6025462962962949,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111108,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/3",
+        "face": "B",
+        "locality": "rail-line/3",
+        "ordinal": 3,
+        "title": "Particular Table readback",
+        "previous": "eighteenth:configuration/across/2",
+        "next": "eighteenth:configuration/across/4",
+        "counterpart": "eighteenth:configuration/here/3",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "entry": "rail-line/3",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "ALONG THROUGH",
+        "localityBoundary": [
+          3,
+          4
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ],
+            [
+              4.5215728892034885,
+              2.4765834472425103,
+              -1.9300767270153258
+            ]
+          ],
+          "B": [
+            [
+              7.141179666902617,
+              2.7786924547385055,
+              -1.732437585431883
+            ],
+            [
+              7.5215728892034885,
+              3.0899232729846737,
+              -2.0765834472425104
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 3.9562519939384355,
+          "reverseT": -2.9562519939384355,
+          "uv": [
+            1.6025462962962946,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111107,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/4",
+        "face": "B",
+        "locality": "rail-line/4",
+        "ordinal": 4,
+        "title": "Transverse reference",
+        "previous": "eighteenth:configuration/across/3",
+        "next": "eighteenth:configuration/across/5",
+        "counterpart": "eighteenth:configuration/here/4",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "entry": "rail-line/4",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "OVER ACROSS",
+        "localityBoundary": [
+          4,
+          5
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              4.5215728892034885,
+              2.4765834472425103,
+              -1.9300767270153258
+            ],
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ]
+          ],
+          "B": [
+            [
+              7.5215728892034885,
+              3.0899232729846737,
+              -2.0765834472425104
+            ],
+            [
+              7.901966111504361,
+              3.4011540912308424,
+              -2.420729309053138
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 2.9562519939384315,
+          "reverseT": -1.9562519939384315,
+          "uv": [
+            1.6025462962962949,
+            1.107758520792132
+          ],
+          "point": [
+            5.646111111111108,
+            3.4939653374258377,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/5",
+        "face": "B",
+        "locality": "rail-line/5",
+        "ordinal": 5,
+        "title": "Return THROUGH FOUR",
+        "previous": "eighteenth:configuration/across/4",
+        "next": "eighteenth:configuration/across/6",
+        "counterpart": "eighteenth:configuration/here/5",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "entry": "rail-line/5",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING",
+        "localityBoundary": [
+          5,
+          6
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.282359333805234,
+              3.164875170863766,
+              -1.3076150905229886
+            ]
+          ],
+          "B": [
+            [
+              7.901966111504361,
+              3.4011540912308424,
+              -2.420729309053138
+            ],
+            [
+              8.282359333805234,
+              3.712384909477011,
+              -2.764875170863766
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.34414586181062834,
+          0.3112308182461685
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 1.9562519939384329,
+          "reverseT": -0.9562519939384329,
+          "uv": [
+            1.6025462962962953,
+            1.1077585207921334
+          ],
+          "point": [
+            5.646111111111109,
+            3.49396533742584,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/6",
+        "face": "B",
+        "locality": "rail-line/6",
+        "ordinal": 6,
+        "title": "Reliable AT REST",
+        "previous": "eighteenth:configuration/across/5",
+        "next": "eighteenth:configuration/across/7",
+        "counterpart": "eighteenth:configuration/here/6",
+        "source": {
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "entry": "rail-line/6",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "THROUGHBY",
+        "localityBoundary": [
+          6,
+          7
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              5.282359333805234,
+              3.164875170863766,
+              -1.3076150905229886
+            ],
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ]
+          ],
+          "B": [
+            [
+              8.282359333805234,
+              3.712384909477011,
+              -2.764875170863766
+            ],
+            [
+              8.662752556106106,
+              4.023615727723179,
+              -3.1090210326743937
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461685
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": 0.9562519939384329,
+          "reverseT": 0.04374800606156711,
+          "uv": [
+            1.6025462962962953,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111109,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": true
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/7",
+        "face": "B",
+        "locality": "rail-line/7",
+        "ordinal": 7,
+        "title": "SEVEN Projectioning",
+        "previous": "eighteenth:configuration/across/6",
+        "next": "eighteenth:configuration/across/8",
+        "counterpart": "eighteenth:configuration/here/7",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "entry": "rail-line/7",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "UP OVER ACROSS",
+        "localityBoundary": [
+          7,
+          8
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              6.043145778406978,
+              3.853166894485021,
+              -0.6851534540306519
+            ]
+          ],
+          "B": [
+            [
+              8.662752556106106,
+              4.023615727723179,
+              -3.1090210326743937
+            ],
+            [
+              9.043145778406977,
+              4.334846545969348,
+              -3.453166894485021
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": -0.04374800606156714,
+          "reverseT": 1.0437480060615671,
+          "uv": [
+            1.6025462962962953,
+            1.107758520792133
+          ],
+          "point": [
+            5.646111111111109,
+            3.493965337425839,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/8",
+        "face": "B",
+        "locality": "rail-line/8",
+        "ordinal": 8,
+        "title": "Bow String inquiry",
+        "previous": "eighteenth:configuration/across/7",
+        "next": "eighteenth:configuration/across/9",
+        "counterpart": "eighteenth:configuration/here/8",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "entry": "rail-line/8",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "ROUNDABOUT",
+        "localityBoundary": [
+          8,
+          9
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              6.043145778406978,
+              3.853166894485021,
+              -0.6851534540306519
+            ],
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ]
+          ],
+          "B": [
+            [
+              9.043145778406977,
+              4.334846545969348,
+              -3.453166894485021
+            ],
+            [
+              9.423539000707851,
+              4.646077364215516,
+              -3.7973127562956486
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": -1.0437480060615656,
+          "reverseT": 2.043748006061566,
+          "uv": [
+            1.6025462962962949,
+            1.1077585207921332
+          ],
+          "point": [
+            5.646111111111108,
+            3.4939653374258395,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      },
+      {
+        "id": "eighteenth:configuration/across/9",
+        "face": "B",
+        "locality": "rail-line/9",
+        "ordinal": 9,
+        "title": "Perch and resource inquiry",
+        "previous": "eighteenth:configuration/across/8",
+        "next": null,
+        "counterpart": "eighteenth:configuration/here/9",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "entry": "rail-line/9",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "bearing": "DOWN UNDER",
+        "localityBoundary": [
+          9,
+          10
+        ],
+        "sharedSourceEndpoints": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.803932223008722,
+            4.541458618106276,
+            -0.06269181753831443
+          ]
+        ],
+        "displayedPathEndpoints": {
+          "A": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.803932223008722,
+              4.541458618106276,
+              -0.06269181753831443
+            ]
+          ],
+          "B": [
+            [
+              9.423539000707851,
+              4.646077364215516,
+              -3.7973127562956486
+            ],
+            [
+              9.803932223008722,
+              4.957308182461685,
+              -4.141458618106276
+            ]
+          ]
+        },
+        "displayedDeltaA": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "sameEndpointsAsFiledLaw": false,
+        "finiteMonitorDiagnostic": {
+          "kind": "MISS",
+          "t": -2.043748006061566,
+          "reverseT": 3.043748006061566,
+          "uv": [
+            1.6025462962962957,
+            1.1077585207921332
+          ],
+          "point": [
+            5.64611111111111,
+            3.4939653374258395,
+            -1.01
+          ],
+          "finiteFace": false,
+          "finiteSegment": false
+        },
+        "productionReceiverBinding": null,
+        "consumer": "CardMotor.face/view \u2192 CardRelationings.account/geometry",
+        "installedLawBinding": null
+      }
+    ],
+    "byLocality": {
+      "rail-line/0": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0"
+      ],
+      "rail-line/1": [
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1"
+      ],
+      "rail-line/2": [
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2"
+      ],
+      "rail-line/3": [
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3"
+      ],
+      "rail-line/4": [
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4"
+      ],
+      "rail-line/5": [
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5"
+      ],
+      "rail-line/6": [
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6"
+      ],
+      "rail-line/7": [
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7"
+      ],
+      "rail-line/8": [
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8"
+      ],
+      "rail-line/9": [
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ]
+    },
+    "localityCount": 10,
+    "faceCount": 20,
+    "wrongChartResidual": 3.9598800486883436,
+    "lawBoundary": {
+      "source": "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+      "obligations": [
+        "CI-085",
+        "CI-086"
+      ],
+      "signedOpenFaces": null,
+      "clearForwardLine": null,
+      "signedCageMount": null
+    },
+    "nativeGeometry": {
+      "source": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+      "stockSource": [
+        "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+        "docs/architecture/inspectioning/machine-atlas/source-world.json"
+      ]
+    },
+    "geometryScope": "finite front Monitor chord diagnostic, independently of native consumer",
+    "control": "same ordinal across A/B has different face IDs; Pan24, VII24, helical 0\u201316 and rail-line/0\u20139 are separate namespaces"
+  },
+  "road": {
+    "occurrence": "fresh isolated native /01 Pocketing /02",
+    "address": [
+      0.0,
+      0.0
+    ],
+    "pocket": "rooming:pretend/01/pocketing/02",
+    "preparedRoad": 3.592112571238583,
+    "preparedInterval": [
+      0,
+      0.44901407140482286
+    ],
+    "projectedHead": {
+      "kind": "HIT",
+      "t": 0.9999999999999999,
+      "reverseT": -0.0,
+      "uv": [
+        0.5000000000000002,
+        0.49999999999999994
+      ],
+      "point": [
+        5.498361316135508,
+        1.6299999999999997,
+        -0.9558861958891296
+      ],
+      "finiteFace": true,
+      "finiteSegment": true
+    },
+    "preparedHeadLine": [
+      [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    ],
+    "preparedPlane": [
+      [
+        5.903845430046717,
+        -0.3700000000000001,
+        1.0025781600197652
+      ],
+      [
+        5.092877202224299,
+        -0.3700000000000001,
+        -2.914350551798024
+      ],
+      [
+        5.092877202224299,
+        3.63,
+        -2.914350551798024
+      ],
+      [
+        5.903845430046717,
+        3.63,
+        1.0025781600197652
+      ]
+    ],
+    "firstRefusal": "No acquired directed Road in the current TURN 0 Holding.",
+    "sequence": 7,
+    "turn": 0,
+    "rowRevision": 1,
+    "markCount": 10,
+    "acquiredReceipt": null,
+    "station": {
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "station": "toy-box/rail/gauge/gauge",
+      "purpose": "read-prepared-gauge",
+      "thing": "gauge"
+    },
+    "nativeArrival": null,
+    "effectiveTick": null,
+    "controls": {
+      "currentMaterial": null,
+      "sameHoldingForwardCourse": null,
+      "sameHoldingReverseCourse": null,
+      "foreignHoldingCourse": null,
+      "scrubOrStoppedTickWithoutCourse": null,
+      "registeredHelicalGaugeBinding": null
+    },
+    "filedFirstCR174": {
+      "turn": 1,
+      "issued": 1,
+      "roomRevisions": [
+        2,
+        3,
+        4
+      ],
+      "preSweepSequence": 8
+    }
+  },
+  "cups": [
+    {
+      "fromOwner": "Constitutioning Human",
+      "toOwner": "Gobbs",
+      "office": "Human Cup \u00b7 appointment",
+      "source": "5b261e35cacaa1d3acd0246893ec6283984d3cb3",
+      "file": "Conjoint CR-177 PRINT",
+      "preceding": "Inspectioning-er one-junction furnishing",
+      "precedingRevision": "8d265cf0897d8212807779563a22966ca5375d84",
+      "electedScope": "One isolated /02 read and qualified election if available",
+      "nativeTerm": null,
+      "nativeMark": null,
+      "nativeReceivingFrame": null
+    },
+    {
+      "fromOwner": "Gobbs",
+      "toOwner": "Constitutioning Human",
+      "office": "Gobbs Cup \u00b7 furnishing back",
+      "source": "6013332ed5144dd78393527532f4a4f411764567",
+      "file": "Native /02 first-refusal Return",
+      "preceding": "Gobbs one-junction Receiving",
+      "precedingRevision": "f36a39f3d86299745d4bdeb7044bc01bfbc1d2c8",
+      "electedScope": "Return the prepared /02 and first refusal",
+      "nativeTerm": null,
+      "nativeMark": null,
+      "nativeReceivingFrame": null
+    }
+  ]
+}

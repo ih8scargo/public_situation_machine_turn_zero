@@ -1931,3 +1931,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · CR-177 · SIX by FOUR and forward Stationing
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr177-xxvi.md) · ONE Flag FOR Projectioning OVER ACROSS · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr177-six-by-four/entry.json).
+
+[Worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr177-six-by-four.md) · [SIX-by-FOUR plate](../../architecture/inspectioning/one-working-machine/round-one/cr177-six-by-four.html) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr177-six-by-four/return.json). Reciprocal Cups, finite FIVE refusal, VII 24–27 in both directions and twenty signed Card faces. Native /02 first refusal precedes the Treadmill ticket; Gauge arrival remains held.
