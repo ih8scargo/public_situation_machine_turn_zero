@@ -2123,3 +2123,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ## XXVI · CR-195 · Recepting Square and Machine Atlas
 
 [Receiving](bill-xxii-janusite-atlas/receiving-cr195-xxvi.md) · [Worked Return FOR Gobbs and Inspectioning-er](bill-xxii-janusite-atlas/cr195-recepting-atlas-xxvi.md) · [Nine Atlas plates](bill-xxii-janusite-atlas/cr195-recepting-atlas-plates.svg) · [Signed operands](bill-xxii-janusite-atlas/cr195-recepting-atlas-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr195-recepting-atlas/return.json). On exact `fed7c1ab` two independent synthetic owners recover their own finite 4 × 4 Opening and A→B→A exactly. The proposed XT→YT line is parallel and the joined receiving course is nil. The earlier acquired notices retain their scope. XXV independently replayed the existing connected Opening and confirmed all three saved rows. The same authorized Hailing receipt resolving the recipient’s independent finite Opening, the second sacral PIN, mounted Fin and actual Bell remain held at the Human STOP.
+
+### CR-195 · Bill Green XXV · Recepting Square and refusal corrections
+
+[Worked Return](bill-xxii-janusite-atlas/cr195-xxv/README.md) records the independently replayed owner-local Recepting Square and corrections for local saved XT PIN, acquired and reciprocal Hailing, the ordinary signed Bar and connected source sections. The same-occurrence under-seat receiver and newly appointed peer aperture remain YELLOW.
