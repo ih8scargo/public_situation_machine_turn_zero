@@ -1060,3 +1060,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-182 · Tail B Receiving Return](earline-tail-cr182-receiving.md) · Continuing own TWO, signed stop, staged RE-SEATING and the existing locked writer.
 
 - [CR-182 · Head A Receiving Return at S](earline-head-cr182/receiving.md) · Source-preserving Hailing, WEDGING, prospective RE-SEATING and continuing TURN.
+
+- [CR-182 · Tail B continuing TWO and elected TAIL Return](earline-tail-cr182-inspection.md) · Signed Hailing stop, current-TURN WEDGING, one isolated local issue and exact later Harbor refusal.
