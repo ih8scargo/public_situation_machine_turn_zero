@@ -1259,3 +1259,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-192 · Gobbs [Receiving](gobbs-groundward-standing/cr192/receiving.md) · owner-local authored surfacing, finite Crossing comparison and Human STOP.
 
 [CR-192 Worked Return](gobbs-groundward-standing/cr192/return.md) · [Exact evidence](gobbs-groundward-standing/cr192/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr192-authored-surfacing/return.json). Served executable `2a99951db28d0df9616845ee38265df1bcc78647`. Two authorized File surfaces, reciprocal exact read, finite Crossing misses and visible Human STOP. Matched Earline occurrence, E14 installation and qualified onward release remain held.
+
+- CR-193 · Gobbs [Receiving](gobbs-groundward-standing/cr193/receiving.md) · bilateral Body comparison within the existing TAMPING and acquired Line.
