@@ -1,0 +1,1579 @@
+{
+  "seats": {
+    "pairedSeats": {
+      "A": {
+        "native": [
+          3,
+          1,
+          -3
+        ],
+        "chart_B": [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        "returned": [
+          3,
+          1.0,
+          -3.0
+        ]
+      },
+      "B": {
+        "native": [
+          3,
+          1,
+          1
+        ],
+        "chart_B": [
+          6,
+          6.02,
+          -0.6
+        ],
+        "returned": [
+          3,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "pairedEyes": {
+      "A": {
+        "native": [
+          3,
+          1.63,
+          -3
+        ],
+        "chart_B": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "returned": [
+          3,
+          1.63,
+          -3.0
+        ]
+      },
+      "B": {
+        "native": [
+          3,
+          1.63,
+          1
+        ],
+        "chart_B": [
+          6,
+          6.02,
+          -1.23
+        ],
+        "returned": [
+          3,
+          1.63,
+          1.0
+        ]
+      }
+    }
+  },
+  "cards": [
+    {
+      "id": "eighteenth:configuration/here/0",
+      "previous": null,
+      "other": "eighteenth:configuration/across/0",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "entry": "rail-line/0",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "sacral",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        "chart_B": [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        "returned": [
+          3.3803932223008726,
+          1.4441458618106275,
+          -2.863769181753831
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/1",
+      "previous": "eighteenth:configuration/here/0",
+      "other": "eighteenth:configuration/across/1",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/1",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "seat",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "chart_B": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "returned": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/2",
+      "previous": "eighteenth:configuration/here/1",
+      "other": "eighteenth:configuration/across/2",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/2",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "cross",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "chart_B": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "returned": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/3",
+      "previous": "eighteenth:configuration/here/2",
+      "other": "eighteenth:configuration/across/3",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "entry": "rail-line/3",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "seam",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        "chart_B": [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        "returned": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/4",
+      "previous": "eighteenth:configuration/here/3",
+      "other": "eighteenth:configuration/across/4",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/4",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "here-square",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        "chart_B": [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        "returned": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/5",
+      "previous": "eighteenth:configuration/here/4",
+      "other": "eighteenth:configuration/across/5",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "entry": "rail-line/5",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "five",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        "chart_B": [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        "returned": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229884
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/6",
+      "previous": "eighteenth:configuration/here/5",
+      "other": "eighteenth:configuration/across/6",
+      "source": {
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "entry": "rail-line/6",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "six",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        "chart_B": [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        "returned": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768206
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/7",
+      "previous": "eighteenth:configuration/here/6",
+      "other": "eighteenth:configuration/across/7",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "entry": "rail-line/7",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "seven",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        "chart_B": [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        "returned": [
+          6.043145778406977,
+          3.853166894485021,
+          -0.6851534540306519
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/8",
+      "previous": "eighteenth:configuration/here/7",
+      "other": "eighteenth:configuration/across/8",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "entry": "rail-line/8",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "glass",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "chart_B": [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        "returned": [
+          6.423539000707851,
+          4.1973127562956485,
+          -0.37392263578448315
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/9",
+      "previous": "eighteenth:configuration/here/8",
+      "other": "eighteenth:configuration/across/9",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "entry": "rail-line/9",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "understage",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ],
+        "chart_B": [
+          9.803932223008722,
+          4.957308182461685,
+          -4.141458618106276
+        ],
+        "returned": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/0",
+      "previous": null,
+      "other": "eighteenth:configuration/here/0",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "entry": "rail-line/0",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "sacral",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        "chart_B": [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        "returned": [
+          3.3803932223008726,
+          1.4441458618106275,
+          -2.863769181753831
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/1",
+      "previous": "eighteenth:configuration/across/0",
+      "other": "eighteenth:configuration/here/1",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/1",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "seat",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "chart_B": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "returned": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/2",
+      "previous": "eighteenth:configuration/across/1",
+      "other": "eighteenth:configuration/here/2",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/2",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "cross",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "chart_B": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "returned": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/3",
+      "previous": "eighteenth:configuration/across/2",
+      "other": "eighteenth:configuration/here/3",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "entry": "rail-line/3",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "seam",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        "chart_B": [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        "returned": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/4",
+      "previous": "eighteenth:configuration/across/3",
+      "other": "eighteenth:configuration/here/4",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/4",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "here-square",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        "chart_B": [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        "returned": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/5",
+      "previous": "eighteenth:configuration/across/4",
+      "other": "eighteenth:configuration/here/5",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "entry": "rail-line/5",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "five",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        "chart_B": [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        "returned": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229884
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/6",
+      "previous": "eighteenth:configuration/across/5",
+      "other": "eighteenth:configuration/here/6",
+      "source": {
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "entry": "rail-line/6",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "six",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        "chart_B": [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        "returned": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768206
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/7",
+      "previous": "eighteenth:configuration/across/6",
+      "other": "eighteenth:configuration/here/7",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "entry": "rail-line/7",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "seven",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        "chart_B": [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        "returned": [
+          6.043145778406977,
+          3.853166894485021,
+          -0.6851534540306519
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/8",
+      "previous": "eighteenth:configuration/across/7",
+      "other": "eighteenth:configuration/here/8",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "entry": "rail-line/8",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "glass",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "chart_B": [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        "returned": [
+          6.423539000707851,
+          4.1973127562956485,
+          -0.37392263578448315
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/9",
+      "previous": "eighteenth:configuration/across/8",
+      "other": "eighteenth:configuration/here/9",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "entry": "rail-line/9",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "thing": "understage",
+      "start": {
+        "native": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart_B": [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        "returned": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "end": {
+        "native": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ],
+        "chart_B": [
+          9.803932223008722,
+          4.957308182461685,
+          -4.141458618106276
+        ],
+        "returned": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ]
+      }
+    }
+  ],
+  "heads": [
+    {
+      "id": "PRETEND/T/01",
+      "T_B": [
+        9.0,
+        6.02,
+        -5.6
+      ],
+      "T_A": [
+        6.0,
+        6.0,
+        1.0
+      ],
+      "W_B": [
+        6.0,
+        7.02,
+        -5.6
+      ],
+      "W_A": [
+        3.0,
+        6.0,
+        2.0
+      ],
+      "survey_offset": 0.0,
+      "foot_B": [
+        9.0,
+        6.02,
+        -2.6
+      ],
+      "bug_trial": {
+        "origin": [
+          9.0,
+          6.02,
+          -5.6
+        ],
+        "target": [
+          6,
+          4.02,
+          -2
+        ],
+        "direction": [
+          -3.0,
+          -2.0,
+          3.5999999999999996
+        ],
+        "reverse": [
+          3.0,
+          2.0,
+          -3.5999999999999996
+        ],
+        "forward": {
+          "t": 1.0,
+          "margin": 0.9,
+          "hit": true
+        },
+        "back": {
+          "t": 0.0,
+          "margin": 0.9,
+          "hit": true
+        }
+      },
+      "opposite_view": [
+        0.0,
+        -1.0,
+        0
+      ]
+    },
+    {
+      "id": "PRETEND/T/02",
+      "T_B": [
+        6.878679656440358,
+        5.141320343559643,
+        -5.6
+      ],
+      "T_A": [
+        3.878679656440358,
+        6.0,
+        0.12132034355964372
+      ],
+      "W_B": [
+        3.878679656440358,
+        6.141320343559643,
+        -5.6
+      ],
+      "W_A": [
+        0.8786796564403581,
+        6.0,
+        1.1213203435596437
+      ],
+      "survey_offset": -12.724355685422367,
+      "foot_B": [
+        6.878679656440358,
+        5.141320343559643,
+        -2.6
+      ],
+      "bug_trial": {
+        "origin": [
+          6.878679656440358,
+          5.141320343559643,
+          -5.6
+        ],
+        "target": [
+          6,
+          4.02,
+          -2
+        ],
+        "direction": [
+          -0.8786796564403581,
+          -1.1213203435596437,
+          3.5999999999999996
+        ],
+        "reverse": [
+          0.8786796564403581,
+          1.1213203435596437,
+          -3.5999999999999996
+        ],
+        "forward": {
+          "t": 1.0,
+          "margin": 0.9,
+          "hit": true
+        },
+        "back": {
+          "t": 0.0,
+          "margin": 0.9,
+          "hit": true
+        }
+      },
+      "opposite_view": [
+        0.7071067811865475,
+        -0.7071067811865476,
+        0
+      ]
+    },
+    {
+      "id": "PRETEND/T/03",
+      "T_B": [
+        6.0,
+        3.02,
+        -5.6
+      ],
+      "T_A": [
+        3.0,
+        6.0,
+        -1.9999999999999996
+      ],
+      "W_B": [
+        3.0,
+        4.02,
+        -5.6
+      ],
+      "W_A": [
+        0.0,
+        6.0,
+        -1.0
+      ],
+      "survey_offset": -10.234802763423204,
+      "foot_B": [
+        6.0,
+        3.02,
+        -2.6
+      ],
+      "bug_trial": {
+        "origin": [
+          6.0,
+          3.02,
+          -5.6
+        ],
+        "target": [
+          6,
+          4.02,
+          -2
+        ],
+        "direction": [
+          0.0,
+          0.9999999999999996,
+          3.5999999999999996
+        ],
+        "reverse": [
+          0.0,
+          -0.9999999999999996,
+          -3.5999999999999996
+        ],
+        "forward": {
+          "t": 1.0,
+          "margin": 0.9,
+          "hit": true
+        },
+        "back": {
+          "t": -0.0,
+          "margin": 0.9,
+          "hit": true
+        }
+      },
+      "opposite_view": [
+        1.0,
+        -6.123233995736766e-17,
+        0
+      ]
+    },
+    {
+      "id": "PRETEND/T/04",
+      "T_B": [
+        6.878679656440357,
+        0.8986796564403576,
+        -5.6
+      ],
+      "T_A": [
+        3.878679656440357,
+        6.0,
+        -4.121320343559642
+      ],
+      "W_B": [
+        3.878679656440357,
+        1.8986796564403576,
+        -5.6
+      ],
+      "W_A": [
+        0.8786796564403572,
+        6.0,
+        -3.121320343559642
+      ],
+      "survey_offset": -5.599339336520586,
+      "foot_B": [
+        6.878679656440357,
+        0.8986796564403576,
+        -2.6
+      ],
+      "bug_trial": {
+        "origin": [
+          6.878679656440357,
+          0.8986796564403576,
+          -5.6
+        ],
+        "target": [
+          6,
+          4.02,
+          -2
+        ],
+        "direction": [
+          -0.8786796564403572,
+          3.121320343559642,
+          3.5999999999999996
+        ],
+        "reverse": [
+          0.8786796564403572,
+          -3.121320343559642,
+          -3.5999999999999996
+        ],
+        "forward": {
+          "t": 1.0,
+          "margin": 0.9,
+          "hit": true
+        },
+        "back": {
+          "t": -0.0,
+          "margin": 0.9,
+          "hit": true
+        }
+      },
+      "opposite_view": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0
+      ]
+    },
+    {
+      "id": "PRETEND/T/05",
+      "T_B": [
+        9.0,
+        0.020000000000000018,
+        -5.6
+      ],
+      "T_A": [
+        6.0,
+        6.0,
+        -5.0
+      ],
+      "W_B": [
+        6.0,
+        1.02,
+        -5.6
+      ],
+      "W_A": [
+        3.0,
+        6.0,
+        -3.9999999999999996
+      ],
+      "survey_offset": 15.172915345525269,
+      "foot_B": [
+        9.0,
+        0.020000000000000018,
+        -2.6
+      ],
+      "bug_trial": {
+        "origin": [
+          9.0,
+          0.020000000000000018,
+          -5.6
+        ],
+        "target": [
+          6,
+          4.02,
+          -2
+        ],
+        "direction": [
+          -3.0,
+          3.9999999999999996,
+          3.5999999999999996
+        ],
+        "reverse": [
+          3.0,
+          -3.9999999999999996,
+          -3.5999999999999996
+        ],
+        "forward": {
+          "t": 1.0,
+          "margin": 0.9,
+          "hit": true
+        },
+        "back": {
+          "t": -0.0,
+          "margin": 0.9,
+          "hit": true
+        }
+      },
+      "opposite_view": [
+        1.2246467991473532e-16,
+        1.0,
+        0
+      ]
+    },
+    {
+      "id": "PRETEND/T/06",
+      "T_B": [
+        11.121320343559642,
+        0.8986796564403572,
+        -5.6
+      ],
+      "T_A": [
+        8.121320343559642,
+        6.0,
+        -4.121320343559642
+      ],
+      "W_B": [
+        8.121320343559642,
+        1.8986796564403572,
+        -5.6
+      ],
+      "W_A": [
+        5.121320343559642,
+        6.0,
+        -3.1213203435596424
+      ],
+      "survey_offset": 28.909183651147828,
+      "foot_B": [
+        11.121320343559642,
+        0.8986796564403572,
+        -2.6
+      ],
+      "bug_trial": {
+        "origin": [
+          11.121320343559642,
+          0.8986796564403572,
+          -5.6
+        ],
+        "target": [
+          6,
+          4.02,
+          -2
+        ],
+        "direction": [
+          -5.121320343559642,
+          3.1213203435596424,
+          3.5999999999999996
+        ],
+        "reverse": [
+          5.121320343559642,
+          -3.1213203435596424,
+          -3.5999999999999996
+        ],
+        "forward": {
+          "t": 1.0,
+          "margin": 0.9,
+          "hit": true
+        },
+        "back": {
+          "t": -0.0,
+          "margin": 0.9,
+          "hit": true
+        }
+      },
+      "opposite_view": [
+        -0.7071067811865475,
+        0.7071067811865477,
+        0
+      ]
+    },
+    {
+      "id": "PRETEND/T/07",
+      "T_B": [
+        12.0,
+        3.0199999999999996,
+        -5.6
+      ],
+      "T_A": [
+        9.0,
+        6.0,
+        -2.0
+      ],
+      "W_B": [
+        9.0,
+        4.02,
+        -5.6
+      ],
+      "W_A": [
+        6.0,
+        6.0,
+        -1.0
+      ],
+      "survey_offset": 18.239400846651165,
+      "foot_B": [
+        12.0,
+        3.0199999999999996,
+        -2.6
+      ],
+      "bug_trial": {
+        "origin": [
+          12.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "target": [
+          6,
+          4.02,
+          -2
+        ],
+        "direction": [
+          -6.0,
+          1.0,
+          3.5999999999999996
+        ],
+        "reverse": [
+          6.0,
+          -1.0,
+          -3.5999999999999996
+        ],
+        "forward": {
+          "t": 1.0,
+          "margin": 0.9,
+          "hit": true
+        },
+        "back": {
+          "t": -0.0,
+          "margin": 0.9,
+          "hit": true
+        }
+      },
+      "opposite_view": [
+        -1.0,
+        1.8369701987210297e-16,
+        0
+      ]
+    },
+    {
+      "id": "PRETEND/T/08",
+      "T_B": [
+        11.121320343559642,
+        5.1413203435596415,
+        -5.6
+      ],
+      "T_A": [
+        8.121320343559642,
+        6.0,
+        0.12132034355964194
+      ],
+      "W_B": [
+        8.121320343559642,
+        6.1413203435596415,
+        -5.6
+      ],
+      "W_A": [
+        5.121320343559642,
+        6.0,
+        1.121320343559642
+      ],
+      "survey_offset": 10.905022045234432,
+      "foot_B": [
+        11.121320343559642,
+        5.1413203435596415,
+        -2.6
+      ],
+      "bug_trial": {
+        "origin": [
+          11.121320343559642,
+          5.1413203435596415,
+          -5.6
+        ],
+        "target": [
+          6,
+          4.02,
+          -2
+        ],
+        "direction": [
+          -5.121320343559642,
+          -1.121320343559642,
+          3.5999999999999996
+        ],
+        "reverse": [
+          5.121320343559642,
+          1.121320343559642,
+          -3.5999999999999996
+        ],
+        "forward": {
+          "t": 1.0,
+          "margin": 0.9,
+          "hit": true
+        },
+        "back": {
+          "t": 0.0,
+          "margin": 0.9,
+          "hit": true
+        }
+      },
+      "opposite_view": [
+        -0.7071067811865477,
+        -0.7071067811865474,
+        0
+      ]
+    }
+  ],
+  "native_rays": {
+    "human-bearing": {
+      "origin": [
+        6,
+        2.0199999999999996,
+        -1.23
+      ],
+      "target": [
+        6,
+        3.3199999999999994,
+        -1.23
+      ],
+      "direction": [
+        0,
+        1.2999999999999998,
+        0.0
+      ],
+      "reverse": [
+        0,
+        -1.2999999999999998,
+        0.0
+      ],
+      "forward": {
+        "t": 1.5384615384615388,
+        "margin": 0.13,
+        "hit": false
+      },
+      "back": {
+        "t": -0.5384615384615387,
+        "margin": 0.13,
+        "hit": false
+      }
+    },
+    "main-projection": {
+      "origin": [
+        6,
+        4.02,
+        -3.23
+      ],
+      "target": [
+        5.91,
+        4.274558441227157,
+        -3.1545584412271577
+      ],
+      "direction": [
+        -0.08999999999999986,
+        0.2545584412271573,
+        0.07544155877284231
+      ],
+      "reverse": [
+        0.08999999999999986,
+        -0.2545584412271573,
+        -0.07544155877284231
+      ],
+      "forward": {
+        "t": 0.0,
+        "margin": -0.32999999999999996,
+        "hit": false
+      },
+      "back": {
+        "t": 1.0,
+        "margin": -0.32999999999999996,
+        "hit": false
+      }
+    }
+  },
+  "wrong_plane": 0.00964002956991206,
+  "contact": [
+    2.791181388689284,
+    3.1546958036663786
+  ]
+}
