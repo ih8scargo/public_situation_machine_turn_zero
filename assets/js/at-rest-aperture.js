@@ -1,3 +1,4 @@
+import {mountScoop} from "./at-rest-scoop.js"
 import {parkedBearing, recoverBearing, claspReceipt, showDetent} from "./at-rest-decoder.js"
 import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
@@ -250,6 +251,8 @@ class Aperture {
     this.things = new Map(this.data.things.map(thing => [thing.id, thing]))
     this.model = viewModel(this.data)
     this.abort = new AbortController()
+    const scoop = this.element("scoop")
+    if (scoop) mountScoop(scoop, this.abort.signal)
     this.contacts = new Map()
     this.offsets = new Map()
     this.placements = new Map()
