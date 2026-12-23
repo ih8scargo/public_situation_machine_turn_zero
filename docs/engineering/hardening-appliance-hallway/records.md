@@ -1263,3 +1263,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-193 · Gobbs [Receiving](gobbs-groundward-standing/cr193/receiving.md) · bilateral Body comparison within the existing TAMPING and acquired Line.
 
 [CR-193 Worked Return](gobbs-groundward-standing/cr193/return.md) · [Signed evidence](gobbs-groundward-standing/cr193/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr193-bilateral-tamping/return.json). Served executable `a2e851060f902dd8b09001943b49eb85d3ce62e4`. Independent archived hand previews through existing ONE TAMPING, finite reach misses, exact ordinary Return. Fitted wrists and digits, E14 spatial attachment and matched Earline attestation remain held.
+
+- CR-194 · Gobbs [Receiving](gobbs-groundward-standing/cr194/receiving.md) · native Collar, Bunting, Bellows and Body readings through the acquired Line.
