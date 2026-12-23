@@ -106,3 +106,28 @@ test("archived edges and all 180 finite stock faces bind to the same transferred
     {contours:[a.slice(1),b]},{contours:[b,a]},{contours:[a.map(s.toB),b.map(s.toB)]}])
     assert.throws(()=>checkSource({...binding,...change}))
 })
+
+test("no other retained cell can precede or extend the centered contact interval",()=>{
+  const faces=piece("footing:first").faces
+  for (let i=0;i<30;i++) {
+    const vertices=faces.slice(6*i,6*i+6).flat()
+    if (i!==0 && i!==29) {
+      const gaps=[0,2].map(k=>{
+        const values=vertices.map(p=>p[k]-s.center[k])
+        return Math.max(0,Math.min(...values),-Math.max(...values))
+      })
+      assert.ok(Math.hypot(...gaps)>s.radius)
+      continue
+    }
+    // Supporting planes at entry and exit separate each complete adjacent
+    // cell (even its convex hull) from all earlier and later sphere centers.
+    for (const [j,y] of s.gapContact.entries()) {
+      const p=[3,y,-3]
+      const q=s.cuts[i===0?0:1].nearest(p)
+      near(distance(q,p),s.radius)
+      assert.ok(j===0?q[1]>y:q[1]<y)
+      for (const v of vertices)
+        assert.ok(q.reduce((sum,x,k)=>sum+(x-p[k])*(v[k]-x),0)>=-1e-12)
+    }
+  }
+})
