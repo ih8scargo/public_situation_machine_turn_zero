@@ -1,6 +1,6 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestExtent do
   @moduledoc """
-  A one-issue synthetic account per locked Groundward lane. No client amount,
+  A bounded synthetic account per locked Groundward lane. No client amount,
   physical payout, separate writer or second charge for the reciprocal chart.
   """
 
@@ -19,7 +19,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestExtent do
 
     if AtRestRestep.synthetic?() and
          String.starts_with?(launch[:database], "psm_thirtieth_restep_gobbs_bars_") do
-      launch[:fixture_extents] || :missing
+      case launch[:fixture_extents] do
+        2 ->
+          if String.starts_with?(launch[:database], "psm_thirtieth_restep_gobbs_bars_yt_"),
+            do: 2,
+            else: :missing
+
+        value ->
+          value || :missing
+      end
     end
   end
 
@@ -28,7 +36,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestExtent do
   def bind(:ordinary_sweep, lane, cards, command) do
     case {opening(), Map.has_key?(lane, @account)} do
       {nil, false} -> {:ok, lane, cards}
-      {amount, _} when amount in [0, 1] -> issue(lane, cards, command, amount)
+      {amount, _} when amount in [0, 1, 2] -> issue(lane, cards, command, amount)
       _ -> {:error, "Recover the original isolated EX-TENT fixture."}
     end
   end
@@ -68,11 +76,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestExtent do
          %{prepared: prepared, carried: carried, office: office} <-
            AtRestStorybooking.phase(turn),
          {:ok, _} <- AtRestStorybooking.replay(turn),
-         :ok <- available(lane, amount) do
+         {:ok, balance} <- available(lane, amount, receipt) do
       issue = %{
-        "opening" => amount,
+        "opening" => balance,
         "issued" => 1,
-        "remaining" => amount - 1,
+        "remaining" => balance - 1,
         "unit" => "EX-TENT",
         "physicalPayout" => nil,
         "turn" => index,
@@ -81,6 +89,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestExtent do
         "office" => office
       }
 
+      issue = if amount == 2, do: Map.put(issue, "receipt", pending), else: issue
       account = Map.merge(issue, %{"pending" => pending, "term" => term, "material" => material})
 
       updated =
@@ -95,6 +104,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestExtent do
     end
   end
 
-  defp available(lane, 1) when not is_map_key(lane, @account), do: :ok
-  defp available(_, _), do: {:error, "Insufficient isolated EX-TENT balance."}
+  defp available(lane, 1, _) when not is_map_key(lane, @account), do: {:ok, 1}
+
+  # Only a fresh chain may open. The second issue must continue the exact
+  # filed whole in the locked lane, including its consumed ticket.
+  defp available(lane, 2, %{"turn" => 1}) when not is_map_key(lane, @account) do
+    if is_nil(TheatreStanding.current_turn(lane["cardMotor"])), do: {:ok, 2}, else: empty()
+  end
+
+  defp available(lane, 2, %{"turn" => 2, "savedRooming" => saved}) do
+    with %{"reciprocalSuccession" => prior} <- TheatreStanding.current_turn(lane["cardMotor"]),
+         %{"turn" => 1, "opening" => 2, "issued" => 1, "remaining" => 1, "receipt" => id} = issue <-
+           prior[@account],
+         true <-
+           is_binary(id) and id == prior["savedRooming"]["pending"] and id != saved["pending"],
+         true <-
+           Map.take(saved["predecessor"], ~w(turn material revision)) ==
+             prior["headTail"]["result"],
+         true <-
+           lane[@account] ==
+             Map.merge(issue, %{
+               "pending" => id,
+               "term" => prior["revision"],
+               "material" => prior["material"]
+             }) do
+      {:ok, 1}
+    else
+      _ -> empty()
+    end
+  end
+
+  defp available(_, _, _), do: empty()
+  defp empty, do: {:error, "Insufficient isolated EX-TENT balance."}
 end

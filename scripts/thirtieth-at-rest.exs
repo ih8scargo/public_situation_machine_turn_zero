@@ -38,10 +38,21 @@ Application.put_env(app, :private_machine,
   two_zero_localities: operative,
   fixture_extents:
     case System.get_env("PSM_THIRTIETH_FIXTURE_EXTENTS") do
-      nil -> nil
-      "0" -> 0
-      "1" -> 1
-      _ -> raise "Isolated opening must be zero or one EX-TENT"
+      nil ->
+        nil
+
+      "0" ->
+        0
+
+      "1" ->
+        1
+
+      "2" ->
+        "psm_thirtieth_restep_gobbs_bars_yt_" <> _ = database
+        2
+
+      _ ->
+        raise "Unsupported isolated opening"
     end,
   synthetic_restep:
     operative && String.starts_with?(database, "psm_thirtieth_restep_") &&
