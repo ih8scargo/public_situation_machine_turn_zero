@@ -1037,3 +1037,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-179 · Tail B Receiving Return](earline-tail-cr179-receiving.md) · Retained Grounding and the opposite Cup.
 
 - [CR-179 · Head A Receiving Return at S](earline-head-cr179/receiving.md) · Seated Sounding Cup and the exact acquired-Road/Gauge replay scope.
+- [CR-179 · Tail B retained Grounding Return](earline-tail-cr179-inspection.md) · Native U13, one-Holding receipt and signed Gauge miss.
