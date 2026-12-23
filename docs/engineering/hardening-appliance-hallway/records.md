@@ -1237,3 +1237,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ## Gobbs · CR-187 · Lawful plane offices and TWO toward sacral PITTONING
 
 [Receiving](gobbs-groundward-standing/cr187/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr187-janusite-plane-offices/entry.json). Carry the owner-local signed planes and the working Bar from the sealed CR-186 Standing.
+
+[Worked Return](gobbs-groundward-standing/cr187/return.md) · [Signed evidence](gobbs-groundward-standing/cr187/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr187-janusite-plane-offices/return.json). Both owners operated TWO toward their own sacral PITTONING on twenty signed faces. The prepared TWO furnishes a finite coplanar MEDIUM interval and a distinct signed miss on the sacral course. Cross LOCK retains the paired acquisition refusal.
