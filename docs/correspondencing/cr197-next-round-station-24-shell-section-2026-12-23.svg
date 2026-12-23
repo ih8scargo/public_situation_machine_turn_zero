@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="730" viewBox="0 0 1160 730" role="img" aria-labelledby="title desc">
+<title id="title">Station 24 · one sectional Regarding</title>
+<desc id="desc">Schematic for the ordinary seated view. Proposed globular staging is above the source Square and the Gallery bowl read is below. The optional projection is drawn dashed. The seated reference, Cup side and FIVE tip have separate source callouts. The inset magnifies the difference between the two one-hundredth bearings.</desc>
+<defs>
+ <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#006c67"/></marker>
+ <style>
+ text{font-family:system-ui,sans-serif;fill:#17252b}.title{font-size:31px;font-weight:650}.sub{font-size:15px;fill:#495a63}.label{font-size:16px;font-weight:620}.body{font-size:14px;fill:#344850}.note{font-size:13px;fill:#52626b}.native{stroke:#006c67;stroke-width:2.5;fill:none}.preview{stroke:#946021;stroke-width:2;stroke-dasharray:7 6;fill:none}.leader{stroke:#75838a;stroke-width:1.25;fill:none}.guide{stroke:#b0bbbb;stroke-width:1;stroke-dasharray:3 6;fill:none}
+ </style>
+</defs>
+<rect width="1160" height="730" fill="#fcfbf7"/>
+<text x="42" y="56" class="title">Station 24 · one sectional Regarding</text>
+<text x="43" y="86" class="sub">Seated HERE stays fixed. This schematic arranges the reading offices; it does not assert a measured envelope.</text>
+<path d="M43 108H1117" stroke="#d4dbd9"/>
+<path d="M820 137V661" stroke="#d4dbd9"/>
+<path class="guide" d="M438 122V635"/>
+<ellipse class="preview" cx="440" cy="196" rx="166" ry="64"/>
+<path class="preview" d="M280 197C318 226 538 226 600 197M440 132C386 158 386 236 440 260M440 132C494 158 494 236 440 260" opacity=".6"/>
+<path class="leader" d="M548 156L628 142H785"/>
+<text x="620" y="126" class="label">Globular staging · above</text>
+<text x="620" y="166" class="body">Proposed presentation envelope</text>
+
+<path d="M338 278L495 261L600 347L441 370Z" fill="#b88244" opacity=".08"/>
+<path class="preview" d="M338 278L495 261L600 347L441 370Z"/>
+<path class="leader" d="M596 326L664 293H791"/>
+<text x="634" y="269" class="label">Optional projected square</text>
+<text x="634" y="316" class="body">One side elected at a time</text>
+
+<path d="M238 360L463 321L659 413L429 464Z" fill="#cde8df"/>
+<path class="native" d="M238 360L463 321L659 413L429 464Z"/>
+<path class="native" d="M238 360L659 413" opacity=".5"/>
+<path class="leader" d="M491 425L630 463H790"/>
+<text x="619" y="446" class="label">Square · through the section</text>
+<text x="619" y="486" class="body">Diamond in this Regard</text>
+
+<path class="preview" d="M222 480C250 548 331 594 440 602C549 594 630 548 658 480"/>
+<path class="native" d="M222 480C275 530 603 530 658 480M222 480C275 435 603 435 658 480" opacity=".75"/>
+<path class="guide" d="M255 516C291 553 580 553 627 516"/>
+<path class="leader" d="M348 572L223 618H55"/>
+<text x="54" y="599" class="label">Roundabout Gallery · DOWN UNDER</text>
+<text x="54" y="641" class="body">Signed stations and Wobbling read</text>
+<text x="54" y="664" class="body">Bowl contour shown schematically</text>
+
+<circle cx="173" cy="392" r="7" fill="#006c67"/>
+<path class="leader" d="M173 392H75"/>
+<text x="55" y="368" class="label">Seated HERE</text>
+<text x="55" y="420" class="body">Fixed Stanchion read</text>
+<circle cx="194" cy="341" r="6" fill="#006c67"/>
+<path class="leader" d="M194 341L137 310H64"/>
+<text x="54" y="289" class="label">CUP · signed side</text>
+<path class="native" marker-end="url(#arrow)" d="M180 392L316 405"/>
+
+<text x="850" y="154" class="label">At the FIVE tip</text>
+<text x="850" y="180" class="body">0.01 EX-TENT · inset magnified</text>
+<path class="leader" d="M869 335H1100"/>
+<path d="M874 333L1076 234" stroke="#006c67" stroke-width="3" fill="none"/>
+<path d="M874 333L1100 295" class="preview"/>
+<circle cx="874" cy="333" r="5" fill="#17252b"/>
+<circle cx="1076" cy="234" r="5" fill="#006c67"/>
+<circle cx="1100" cy="295" r="5" fill="#946021"/>
+<text x="854" y="361" class="body">P · structural FIVE</text>
+<text x="850" y="215" class="body">Rotated bearing · served</text>
+<text x="850" y="284" class="body">Exported OUT · comparison</text>
+<text x="850" y="401" class="label">Signed difference</text>
+<text x="850" y="424" class="body">0.005411961001 EX-TENT</text>
+
+<text x="850" y="486" class="label">Read both ways</text>
+<text x="850" y="511" class="body">FROM Standing · TOWARD Standing</text>
+<text x="850" y="535" class="body">Reciprocal chart · exact Return</text>
+<text x="850" y="572" class="label">Human STOP</text>
+<text x="850" y="597" class="body">Regard or decline at the same HERE.</text>
+<text x="850" y="620" class="body">RE-STEP has a separate election.</text>
+<path d="M850 658H880" class="native"/><text x="890" y="663" class="note">Source-backed office</text>
+<path d="M850 684H880" class="preview"/><text x="890" y="689" class="note">Proposed or schematic</text>
+</svg>
