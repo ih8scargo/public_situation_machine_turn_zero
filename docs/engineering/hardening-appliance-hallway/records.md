@@ -2039,3 +2039,7 @@ Exact `a138a127d` native read verified the two reciprocal outward-to-peer-inward
 ## Bill Green the Twenty-Fifth FROM HERE · CR-185 · continued origin and Bar baseline
 
 Exact `d603aee8f` executed both owner directions on the two SIX faces and independently retained each signed originating reference and own TWO across all twenty Card reads. Separate authorized FIVE → TENTH → own TWO and withdrawal check passed. The conjoint Bar consumer independent of selection is still due. [XXV Worked Return](bill-xxii-janusite-atlas/cr185-xxv/README.md) · [Executed evidence](bill-xxii-janusite-atlas/cr185-xxv/evidence.json)
+
+## XXVI · CR-186 · two HERE Squares and the personal Human Sounding Cup
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr186-xxvi.md) · [Personal Human supplement to CR-186](bill-xxii-janusite-atlas/cr186-human-sounding-cup.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr186-two-here/entry.json). Human Furnishing, natural Bar Regarding, elected interpolation through SEVENTH, Lanterning Bug appointmenting, and Observationing Class Bell Sessioning.
