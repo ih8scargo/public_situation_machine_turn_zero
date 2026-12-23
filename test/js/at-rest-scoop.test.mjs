@@ -64,3 +64,45 @@ test("continuous Pan minimum, protrusion adverse and detached endpoints",()=>{
   }
   assert.ok(distance(s.seatPoint(1),s.cutPoint(0))>1)
 })
+
+const archive="docs/architecture/inspectioning/machine-atlas/third/conjoint/layering-zero.json"
+const {pieces}=read(archive)
+const piece=id=>pieces.find(p=>p.id===id)
+const binding={
+  revision:"7232e717c0185f251ee58904d0aefd6066d33e3a",
+  source:"footing:first",
+  datum:piece("footing:halfway-bearing").paths[1][0],
+  contours:piece("footing:opening").paths
+}
+
+// Independent comparison against archived ordered edges. A reciprocal view
+// cannot be silently substituted for the A source or change the face winding.
+function checkSource({revision,source,datum,contours}) {
+  assert.equal(revision,binding.revision)
+  assert.equal(source,"footing:first")
+  assert.deepEqual(datum,s.center)
+  assert.equal(contours.length,2)
+  contours.forEach((path,i)=>{
+    assert.equal(path.length,5)
+    path.forEach((p,k)=>{
+      assert.equal(p.length,3)
+      same(p,s.cuts[i].corners[k%4])
+    })
+  })
+}
+
+test("archived edges and all 180 finite stock faces bind to the same transferred A source",async()=>{
+  const {execFileSync}=await import("node:child_process")
+  checkSource({...binding,revision:execFileSync("git",["hash-object",archive],{encoding:"utf8"}).trim()})
+  const faces=piece(binding.source).faces
+  assert.equal(faces.length,180)
+  const winding=[[0,3,2,1],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]]
+  for (let i=1;i<31;i++) {
+    const v=[...s.section(i).corners,...s.section(i+1).corners]
+    winding.forEach((ids,j)=>ids.forEach((k,n)=>same(faces[6*(i-1)+j][n],v[k])))
+  }
+  const [a,b]=binding.contours
+  for(const change of [{revision:"stale"},{source:"footing:blocked"},{datum:null},
+    {contours:[a.slice(1),b]},{contours:[b,a]},{contours:[a.map(s.toB),b.map(s.toB)]}])
+    assert.throws(()=>checkSource({...binding,...change}))
+})

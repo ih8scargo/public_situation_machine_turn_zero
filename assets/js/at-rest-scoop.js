@@ -137,7 +137,7 @@ function plate(canvas,gap,t,view,reverse,margin) {
   ctx.stroke()
   ctx.fillStyle="#fff"
   ctx.font="bold 20px sans-serif"
-  ctx.fillText((reverse?"B ← ":"A → ")+(reverse?label.replace(/[YZ]/g,c=>c==="Y"?"−Z":"Y"):label),18,30)
+  ctx.fillText((reverse?"B ← ":"A → ")+(reverse?view==="volume"?"XYZ":"−"+label.replace(/[YZ]/g,c=>c==="Y"?"−Z":"Y"):label),18,30)
   ctx.fillText((gap?"CUT":"PAN")+"  "+signed(margin),391,30)
 }
 

@@ -40,6 +40,7 @@ try {
     const panel=$("scoop")
     await open(panel)
     const notes=panel.locator("[data-reading]")
+    assert.equal(await notes.evaluate(el=>getComputedStyle(el).position),"static")
     await notes.filter({hasText:/0.023995/}).waitFor()
     const range=panel.locator("input")
     await range.press("End")
