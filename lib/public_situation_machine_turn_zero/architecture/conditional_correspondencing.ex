@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
     ReciprocalWedging,
     ResoundingReadiness,
     ResponsiveApproach,
+    SameMaterialSource,
     TheatreMotor
   }
 
@@ -124,11 +125,57 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
          %{"paired" => true, "id" => bid} <- ba,
          ^ab <- get_in(bsaved, ["pathwayReceipts", aid]),
          ^ba <- get_in(asaved, ["pathwayReceipts", bid]),
-         %{optics: %{wedging: %{} = here}} <- AtRestStorybooking.visit(acards, a, ba),
-         %{optics: %{wedging: %{} = there}} <- AtRestStorybooking.visit(bcards, b, ab) do
-      {:ok, %{region: ReciprocalWedging.common(here, there), outward: aid, inward: bid}}
+         %{optics: %{wedging: %{} = here}} = local <- AtRestStorybooking.visit(acards, a, ba),
+         %{optics: %{wedging: %{} = there}} = peer <- AtRestStorybooking.visit(bcards, b, ab) do
+      region = %{region: ReciprocalWedging.common(here, there), outward: aid, inward: bid}
+
+      with {:ok, outward} <- retained_line(acards, ab, peer),
+           {:ok, inward} <- retained_line(bcards, ba, local) do
+        relation =
+          [aid, bid]
+          |> Enum.sort()
+          |> :erlang.term_to_binary([:deterministic])
+          |> FurnishingSurface.digest()
+
+        {:ok, Map.put(region, :tuple_ships, %{id: relation, outward: outward, inward: inward})}
+      else
+        _ -> {:ok, region}
+      end
     else
       _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  # Both source-addressed receipts have already passed the existing paired Pathway guard.
+  # Carry only the acquired reservation and finite addressed receiver, never a private pose.
+  defp retained_line(cards, receipt, visit) do
+    with %{binding: binding, turn: turn} <- SameMaterialSource.read(cards),
+         %{
+           "term" => term,
+           "pocket" => pocket,
+           "result" => %{"turn" => index, "revision" => term},
+           "stringing" => stringing,
+           "chaining" => %{"road" => %{"registration" => road}} = chaining
+         } <- get_in(turn, ["reciprocalSuccession", "stringingCustody"]),
+         true <- term == binding.term and pocket == binding.pocket and index == binding.turn,
+         true <- road == binding.road["registration"] and road == visit.road,
+         true <- visit.term == term and visit.turn == index,
+         %{corners: [_, _, _, _] = corners, axes: axes} <- visit.receiver do
+      {:ok,
+       %{
+         receipt: receipt["id"],
+         file: receipt["file"],
+         from: receipt["from"],
+         toward: receipt["toward"],
+         term: term,
+         turn: index,
+         stringing: Map.take(stringing, ~w(appointment extent)),
+         chaining: %{road: road, disposition: chaining["disposition"]},
+         station: %{pocketing: pocket, address: visit.address},
+         receiving_geometry: %{chart: visit.chart, corners: corners, axes: axes}
+       }}
+    else
+      _ -> :unavailable
     end
   end
 end
