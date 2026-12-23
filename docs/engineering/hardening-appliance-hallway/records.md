@@ -1247,3 +1247,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 [Worked Return](gobbs-groundward-standing/cr188/return.md) · [Signed evidence](gobbs-groundward-standing/cr188/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr188-referencing-lettering-bar/return.json). The ordinary working Bar now affords seven source-scoped Letter choices and eight signed ROOMING references. The connected preview recovered exact underlying rows and source geometry.
 
 - CR-189 · Gobbs [Receiving](gobbs-groundward-standing/cr189/receiving.md) · acquired Road continuity and read-only seated NAV-STEP.
+
+[CR-189 Worked Return](gobbs-groundward-standing/cr189/return.md) · [Signed evidence](gobbs-groundward-standing/cr189/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr189-acquired-line-nav/return.json). Exact executable `897b04f660e37d99ee05ad5ded0bf4c4739d99ea`. Five filed intervals, one acquired prefix for read-only navigation. Two owners, both charts, saved rows and quiet Return. E14, Key, Groundward mounted seam, Station 27 and qualified RE-SOUNDING remain held.

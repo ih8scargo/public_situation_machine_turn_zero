@@ -1,0 +1,1524 @@
+{
+  "browser": {
+    "results": [
+      {
+        "adverse": [
+          "foreign_owner",
+          "stale_revision",
+          "stale_draft",
+          "stale_turn",
+          "missing_election",
+          "unregistered_ordinal",
+          "wrong_line_source"
+        ],
+        "audioStarts": 0,
+        "faces": [
+          "eighteenth:configuration/here/0",
+          "eighteenth:configuration/here/1",
+          "eighteenth:configuration/here/2",
+          "eighteenth:configuration/here/3",
+          "eighteenth:configuration/here/4",
+          "eighteenth:configuration/here/5",
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/here/7",
+          "eighteenth:configuration/here/8",
+          "eighteenth:configuration/here/9",
+          "eighteenth:configuration/across/0",
+          "eighteenth:configuration/across/1",
+          "eighteenth:configuration/across/2",
+          "eighteenth:configuration/across/3",
+          "eighteenth:configuration/across/4",
+          "eighteenth:configuration/across/5",
+          "eighteenth:configuration/across/6",
+          "eighteenth:configuration/across/7",
+          "eighteenth:configuration/across/8",
+          "eighteenth:configuration/across/9"
+        ],
+        "firstChart": "A",
+        "input": "keyboard range and pointer buttons",
+        "observed": [
+          1,
+          0
+        ],
+        "releasedAtZero": true,
+        "reloadedAtZero": true,
+        "retainedThroughCharts": 1,
+        "returnedToNormal": true,
+        "side": "a"
+      },
+      {
+        "adverse": [
+          "foreign_owner",
+          "stale_revision",
+          "stale_draft",
+          "stale_turn",
+          "missing_election",
+          "unregistered_ordinal",
+          "wrong_line_source"
+        ],
+        "audioStarts": 0,
+        "faces": [
+          "eighteenth:configuration/across/0",
+          "eighteenth:configuration/across/1",
+          "eighteenth:configuration/across/2",
+          "eighteenth:configuration/across/3",
+          "eighteenth:configuration/across/4",
+          "eighteenth:configuration/across/5",
+          "eighteenth:configuration/across/6",
+          "eighteenth:configuration/across/7",
+          "eighteenth:configuration/across/8",
+          "eighteenth:configuration/across/9",
+          "eighteenth:configuration/here/0",
+          "eighteenth:configuration/here/1",
+          "eighteenth:configuration/here/2",
+          "eighteenth:configuration/here/3",
+          "eighteenth:configuration/here/4",
+          "eighteenth:configuration/here/5",
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/here/7",
+          "eighteenth:configuration/here/8",
+          "eighteenth:configuration/here/9"
+        ],
+        "firstChart": "B",
+        "input": "touch range and buttons",
+        "observed": [
+          1,
+          0
+        ],
+        "releasedAtZero": true,
+        "reloadedAtZero": true,
+        "retainedThroughCharts": 1,
+        "returnedToNormal": true,
+        "side": "b"
+      }
+    ]
+  },
+  "build": "897b04f660e37d99ee05ad5ded0bf4c4739d99ea",
+  "exact_saved_rows": true,
+  "owners": {
+    "a": {
+      "a": {
+        "addresses": [
+          {
+            "address": "eighteenth:configuration/here/0",
+            "index": 0,
+            "predecessor": null,
+            "reciprocal": "eighteenth:configuration/across/0"
+          },
+          {
+            "address": "eighteenth:configuration/here/1",
+            "index": 1,
+            "predecessor": "eighteenth:configuration/here/0",
+            "reciprocal": "eighteenth:configuration/across/1"
+          },
+          {
+            "address": "eighteenth:configuration/here/2",
+            "index": 2,
+            "predecessor": "eighteenth:configuration/here/1",
+            "reciprocal": "eighteenth:configuration/across/2"
+          },
+          {
+            "address": "eighteenth:configuration/here/3",
+            "index": 3,
+            "predecessor": "eighteenth:configuration/here/2",
+            "reciprocal": "eighteenth:configuration/across/3"
+          },
+          {
+            "address": "eighteenth:configuration/here/4",
+            "index": 4,
+            "predecessor": "eighteenth:configuration/here/3",
+            "reciprocal": "eighteenth:configuration/across/4"
+          },
+          {
+            "address": "eighteenth:configuration/here/5",
+            "index": 5,
+            "predecessor": "eighteenth:configuration/here/4",
+            "reciprocal": "eighteenth:configuration/across/5"
+          },
+          {
+            "address": "eighteenth:configuration/here/6",
+            "index": 6,
+            "predecessor": "eighteenth:configuration/here/5",
+            "reciprocal": "eighteenth:configuration/across/6"
+          },
+          {
+            "address": "eighteenth:configuration/here/7",
+            "index": 7,
+            "predecessor": "eighteenth:configuration/here/6",
+            "reciprocal": "eighteenth:configuration/across/7"
+          },
+          {
+            "address": "eighteenth:configuration/here/8",
+            "index": 8,
+            "predecessor": "eighteenth:configuration/here/7",
+            "reciprocal": "eighteenth:configuration/across/8"
+          },
+          {
+            "address": "eighteenth:configuration/here/9",
+            "index": 9,
+            "predecessor": "eighteenth:configuration/here/8",
+            "reciprocal": "eighteenth:configuration/across/9"
+          }
+        ],
+        "course": {
+          "filed": {
+            "developed": 3.592112571238583,
+            "intervals": [
+              {
+                "distance": 0.7184750577292802,
+                "extent": 0.7184750577292802,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "index": 1,
+                "inverse_residual": 0.0,
+                "point": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "predecessor": 0,
+                "reverse_tangent": [
+                  -0.6388717583508503,
+                  -0.2981429635786108,
+                  -0.7091922515441466
+                ],
+                "tangent": [
+                  0.6388717583508503,
+                  0.2981429635786108,
+                  0.7091922515441466
+                ]
+              },
+              {
+                "distance": 1.4368376991454173,
+                "extent": 0.7183626414161371,
+                "from": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "index": 2,
+                "inverse_residual": 0.0,
+                "point": [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                "predecessor": 1,
+                "reverse_tangent": [
+                  -0.7236859766111098,
+                  -0.03484234446345914,
+                  -0.689249315044066
+                ],
+                "tangent": [
+                  0.7236859766111098,
+                  0.03484234446345914,
+                  0.689249315044066
+                ]
+              },
+              {
+                "distance": 2.1552784889998002,
+                "extent": 0.7184407898543829,
+                "from": [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                "index": 3,
+                "inverse_residual": 0.0,
+                "point": [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                "predecessor": 2,
+                "reverse_tangent": [
+                  -0.7528354353157821,
+                  0.2311375644607814,
+                  -0.6162907054532261
+                ],
+                "tangent": [
+                  0.7528354353157821,
+                  -0.2311375644607814,
+                  0.6162907054532261
+                ]
+              },
+              {
+                "distance": 2.8737437664930647,
+                "extent": 0.7184652774932644,
+                "from": [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                "index": 4,
+                "inverse_residual": 0.0,
+                "point": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "predecessor": 3,
+                "reverse_tangent": [
+                  -0.7236199688941343,
+                  0.4811910020115693,
+                  -0.4948023445788772
+                ],
+                "tangent": [
+                  0.7236199688941343,
+                  -0.4811910020115693,
+                  0.4948023445788772
+                ]
+              },
+              {
+                "distance": 3.592112571238583,
+                "extent": 0.7183688047455183,
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "index": 5,
+                "inverse_residual": 0.0,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "predecessor": 4,
+                "reverse_tangent": [
+                  -0.6385514145359777,
+                  0.6924855827823999,
+                  -0.3357317510046103
+                ],
+                "tangent": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ]
+              }
+            ]
+          },
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "intervals": [
+            {
+              "distance": 0.44901407140482275,
+              "extent": 0.44901407140482275,
+              "from": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "index": 1,
+              "inverse_residual": 0.0,
+              "point": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ],
+              "predecessor": 0,
+              "reverse_tangent": [
+                -0.6388717583508501,
+                -0.29814296357861114,
+                -0.7091922515441464
+              ],
+              "tangent": [
+                0.6388717583508501,
+                0.29814296357861114,
+                0.7091922515441464
+              ]
+            }
+          ],
+          "mark_distance_binding": null,
+          "receiver_reference": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "normal": [
+              0.9792321779544473,
+              0.0,
+              -0.20274205695560443
+            ]
+          },
+          "zero": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "inverse_residual": 2.220446049250313e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "regarding": {
+          "bar": {
+            "contacts": [],
+            "distinctContacts": 0,
+            "nearest": {
+              "address": "/stations/0→1",
+              "closest": [
+                3.2868624093226733,
+                1.0999999999999999,
+                -1.0
+              ],
+              "from": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "parameter": 1,
+              "point": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ],
+              "residual": 2.2098953361585494,
+              "toward": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ]
+            }
+          },
+          "e14": {
+            "binding": null,
+            "lexical_address": 14
+          },
+          "groundward": {
+            "mounted_seam": null,
+            "reference": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                6,
+                0.0,
+                -2
+              ]
+            ],
+            "ribbon_closure": null,
+            "source": "responsive-registration.json#/screens/cabinet"
+          },
+          "monitor": {
+            "discrepancy": 0.7330523886126938,
+            "line": [
+              [
+                1.0,
+                2.4000000000000004,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4000000000000004,
+                -1.0
+              ]
+            ]
+          }
+        },
+        "resounding": {
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null,
+          "retained": [
+            {
+              "bearing": 101.69735304670405,
+              "opened_at": 1,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "turn": 1
+            }
+          ]
+        },
+        "turn": 1
+      },
+      "b": {
+        "addresses": [
+          {
+            "address": "eighteenth:configuration/across/0",
+            "index": 0,
+            "predecessor": null,
+            "reciprocal": "eighteenth:configuration/here/0"
+          },
+          {
+            "address": "eighteenth:configuration/across/1",
+            "index": 1,
+            "predecessor": "eighteenth:configuration/across/0",
+            "reciprocal": "eighteenth:configuration/here/1"
+          },
+          {
+            "address": "eighteenth:configuration/across/2",
+            "index": 2,
+            "predecessor": "eighteenth:configuration/across/1",
+            "reciprocal": "eighteenth:configuration/here/2"
+          },
+          {
+            "address": "eighteenth:configuration/across/3",
+            "index": 3,
+            "predecessor": "eighteenth:configuration/across/2",
+            "reciprocal": "eighteenth:configuration/here/3"
+          },
+          {
+            "address": "eighteenth:configuration/across/4",
+            "index": 4,
+            "predecessor": "eighteenth:configuration/across/3",
+            "reciprocal": "eighteenth:configuration/here/4"
+          },
+          {
+            "address": "eighteenth:configuration/across/5",
+            "index": 5,
+            "predecessor": "eighteenth:configuration/across/4",
+            "reciprocal": "eighteenth:configuration/here/5"
+          },
+          {
+            "address": "eighteenth:configuration/across/6",
+            "index": 6,
+            "predecessor": "eighteenth:configuration/across/5",
+            "reciprocal": "eighteenth:configuration/here/6"
+          },
+          {
+            "address": "eighteenth:configuration/across/7",
+            "index": 7,
+            "predecessor": "eighteenth:configuration/across/6",
+            "reciprocal": "eighteenth:configuration/here/7"
+          },
+          {
+            "address": "eighteenth:configuration/across/8",
+            "index": 8,
+            "predecessor": "eighteenth:configuration/across/7",
+            "reciprocal": "eighteenth:configuration/here/8"
+          },
+          {
+            "address": "eighteenth:configuration/across/9",
+            "index": 9,
+            "predecessor": "eighteenth:configuration/across/8",
+            "reciprocal": "eighteenth:configuration/here/9"
+          }
+        ],
+        "course": {
+          "filed": {
+            "developed": 3.592112571238583,
+            "intervals": [
+              {
+                "distance": 0.7184750577292802,
+                "extent": 0.7184750577292802,
+                "from": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "index": 1,
+                "inverse_residual": 0.0,
+                "point": [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                "predecessor": 0,
+                "reverse_tangent": [
+                  -0.6388717583508505,
+                  -0.7091922515441471,
+                  0.2981429635786106
+                ],
+                "tangent": [
+                  0.6388717583508505,
+                  0.7091922515441471,
+                  -0.2981429635786106
+                ]
+              },
+              {
+                "distance": 1.4368376991454173,
+                "extent": 0.7183626414161371,
+                "from": [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                "index": 2,
+                "inverse_residual": 2.220446049250313e-16,
+                "point": [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                "predecessor": 1,
+                "reverse_tangent": [
+                  -0.7236859766111099,
+                  -0.6892493150440657,
+                  0.03484234446345935
+                ],
+                "tangent": [
+                  0.7236859766111099,
+                  0.6892493150440657,
+                  -0.03484234446345935
+                ]
+              },
+              {
+                "distance": 2.1552784889998002,
+                "extent": 0.7184407898543829,
+                "from": [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                "index": 3,
+                "inverse_residual": 2.220446049250313e-16,
+                "point": [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                "predecessor": 2,
+                "reverse_tangent": [
+                  -0.7528354353157822,
+                  -0.6162907054532258,
+                  -0.2311375644607816
+                ],
+                "tangent": [
+                  0.7528354353157822,
+                  0.6162907054532258,
+                  0.2311375644607816
+                ]
+              },
+              {
+                "distance": 2.8737437664930647,
+                "extent": 0.7184652774932644,
+                "from": [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                "index": 4,
+                "inverse_residual": 0.0,
+                "point": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "predecessor": 3,
+                "reverse_tangent": [
+                  -0.723619968894134,
+                  -0.4948023445788774,
+                  -0.48119100201156906
+                ],
+                "tangent": [
+                  0.723619968894134,
+                  0.4948023445788774,
+                  0.48119100201156906
+                ]
+              },
+              {
+                "distance": 3.592112571238583,
+                "extent": 0.7183688047455183,
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "index": 5,
+                "inverse_residual": 0.0,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "predecessor": 4,
+                "reverse_tangent": [
+                  -0.6385514145359776,
+                  -0.3357317510046105,
+                  -0.6924855827824001
+                ],
+                "tangent": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ]
+              }
+            ]
+          },
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "intervals": [
+            {
+              "distance": 0.44901407140482275,
+              "extent": 0.44901407140482275,
+              "from": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "index": 1,
+              "inverse_residual": 4.440892098500626e-16,
+              "point": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ],
+              "predecessor": 0,
+              "reverse_tangent": [
+                -0.6388717583508501,
+                -0.7091922515441462,
+                0.29814296357861103
+              ],
+              "tangent": [
+                0.6388717583508501,
+                0.7091922515441462,
+                -0.29814296357861103
+              ]
+            }
+          ],
+          "mark_distance_binding": null,
+          "receiver_reference": {
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "normal": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ]
+          },
+          "zero": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        },
+        "inverse_residual": 2.220446049250313e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "regarding": {
+          "bar": {
+            "contacts": [],
+            "distinctContacts": 0,
+            "nearest": {
+              "address": "/stations/0→1",
+              "closest": [
+                6.286862409322673,
+                4.02,
+                -0.7
+              ],
+              "from": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "parameter": 1,
+              "point": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ],
+              "residual": 2.2098953361585494,
+              "toward": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ]
+            }
+          },
+          "e14": {
+            "binding": null,
+            "lexical_address": 14
+          },
+          "groundward": {
+            "mounted_seam": null,
+            "reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "ribbon_closure": null,
+            "source": "responsive-registration.json#/screens/cabinet"
+          },
+          "monitor": {
+            "discrepancy": 0.7330523886126938,
+            "line": [
+              [
+                4.0,
+                4.02,
+                -2.0000000000000004
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0000000000000004
+              ]
+            ]
+          }
+        },
+        "resounding": {
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null,
+          "retained": [
+            {
+              "bearing": 101.69735304670405,
+              "opened_at": 1,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "turn": 1
+            }
+          ]
+        },
+        "turn": 1
+      },
+      "full_course_knots": 6,
+      "mark_fingerprint": "182757df6e7286d52a9c0da609e307a6a79b9cb935e5727f1fa9a77488687de7",
+      "marks": 55,
+      "source_fingerprint": "d2b9f68ff84c41b79106762408fcfa37e26ec6a5191d47af39d40f5ce595e74a"
+    },
+    "b": {
+      "a": {
+        "addresses": [
+          {
+            "address": "eighteenth:configuration/here/0",
+            "index": 0,
+            "predecessor": null,
+            "reciprocal": "eighteenth:configuration/across/0"
+          },
+          {
+            "address": "eighteenth:configuration/here/1",
+            "index": 1,
+            "predecessor": "eighteenth:configuration/here/0",
+            "reciprocal": "eighteenth:configuration/across/1"
+          },
+          {
+            "address": "eighteenth:configuration/here/2",
+            "index": 2,
+            "predecessor": "eighteenth:configuration/here/1",
+            "reciprocal": "eighteenth:configuration/across/2"
+          },
+          {
+            "address": "eighteenth:configuration/here/3",
+            "index": 3,
+            "predecessor": "eighteenth:configuration/here/2",
+            "reciprocal": "eighteenth:configuration/across/3"
+          },
+          {
+            "address": "eighteenth:configuration/here/4",
+            "index": 4,
+            "predecessor": "eighteenth:configuration/here/3",
+            "reciprocal": "eighteenth:configuration/across/4"
+          },
+          {
+            "address": "eighteenth:configuration/here/5",
+            "index": 5,
+            "predecessor": "eighteenth:configuration/here/4",
+            "reciprocal": "eighteenth:configuration/across/5"
+          },
+          {
+            "address": "eighteenth:configuration/here/6",
+            "index": 6,
+            "predecessor": "eighteenth:configuration/here/5",
+            "reciprocal": "eighteenth:configuration/across/6"
+          },
+          {
+            "address": "eighteenth:configuration/here/7",
+            "index": 7,
+            "predecessor": "eighteenth:configuration/here/6",
+            "reciprocal": "eighteenth:configuration/across/7"
+          },
+          {
+            "address": "eighteenth:configuration/here/8",
+            "index": 8,
+            "predecessor": "eighteenth:configuration/here/7",
+            "reciprocal": "eighteenth:configuration/across/8"
+          },
+          {
+            "address": "eighteenth:configuration/here/9",
+            "index": 9,
+            "predecessor": "eighteenth:configuration/here/8",
+            "reciprocal": "eighteenth:configuration/across/9"
+          }
+        ],
+        "course": {
+          "filed": {
+            "developed": 3.592112571238583,
+            "intervals": [
+              {
+                "distance": 0.7184750577292802,
+                "extent": 0.7184750577292802,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "index": 1,
+                "inverse_residual": 0.0,
+                "point": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "predecessor": 0,
+                "reverse_tangent": [
+                  -0.6388717583508503,
+                  -0.2981429635786108,
+                  -0.7091922515441466
+                ],
+                "tangent": [
+                  0.6388717583508503,
+                  0.2981429635786108,
+                  0.7091922515441466
+                ]
+              },
+              {
+                "distance": 1.4368376991454173,
+                "extent": 0.7183626414161371,
+                "from": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "index": 2,
+                "inverse_residual": 0.0,
+                "point": [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                "predecessor": 1,
+                "reverse_tangent": [
+                  -0.7236859766111098,
+                  -0.03484234446345914,
+                  -0.689249315044066
+                ],
+                "tangent": [
+                  0.7236859766111098,
+                  0.03484234446345914,
+                  0.689249315044066
+                ]
+              },
+              {
+                "distance": 2.1552784889998002,
+                "extent": 0.7184407898543829,
+                "from": [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                "index": 3,
+                "inverse_residual": 0.0,
+                "point": [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                "predecessor": 2,
+                "reverse_tangent": [
+                  -0.7528354353157821,
+                  0.2311375644607814,
+                  -0.6162907054532261
+                ],
+                "tangent": [
+                  0.7528354353157821,
+                  -0.2311375644607814,
+                  0.6162907054532261
+                ]
+              },
+              {
+                "distance": 2.8737437664930647,
+                "extent": 0.7184652774932644,
+                "from": [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                "index": 4,
+                "inverse_residual": 0.0,
+                "point": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "predecessor": 3,
+                "reverse_tangent": [
+                  -0.7236199688941343,
+                  0.4811910020115693,
+                  -0.4948023445788772
+                ],
+                "tangent": [
+                  0.7236199688941343,
+                  -0.4811910020115693,
+                  0.4948023445788772
+                ]
+              },
+              {
+                "distance": 3.592112571238583,
+                "extent": 0.7183688047455183,
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "index": 5,
+                "inverse_residual": 0.0,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "predecessor": 4,
+                "reverse_tangent": [
+                  -0.6385514145359777,
+                  0.6924855827823999,
+                  -0.3357317510046103
+                ],
+                "tangent": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ]
+              }
+            ]
+          },
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "intervals": [
+            {
+              "distance": 0.44901407140482275,
+              "extent": 0.44901407140482275,
+              "from": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "index": 1,
+              "inverse_residual": 0.0,
+              "point": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ],
+              "predecessor": 0,
+              "reverse_tangent": [
+                -0.6388717583508501,
+                -0.29814296357861114,
+                -0.7091922515441464
+              ],
+              "tangent": [
+                0.6388717583508501,
+                0.29814296357861114,
+                0.7091922515441464
+              ]
+            }
+          ],
+          "mark_distance_binding": null,
+          "receiver_reference": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "normal": [
+              0.9792321779544473,
+              0.0,
+              -0.20274205695560443
+            ]
+          },
+          "zero": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "inverse_residual": 2.220446049250313e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "regarding": {
+          "bar": {
+            "contacts": [],
+            "distinctContacts": 0,
+            "nearest": {
+              "address": "/stations/0→1",
+              "closest": [
+                3.2868624093226733,
+                1.0999999999999999,
+                -1.0
+              ],
+              "from": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "parameter": 1,
+              "point": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ],
+              "residual": 2.2098953361585494,
+              "toward": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ]
+            }
+          },
+          "e14": {
+            "binding": null,
+            "lexical_address": 14
+          },
+          "groundward": {
+            "mounted_seam": null,
+            "reference": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                6,
+                0.0,
+                -2
+              ]
+            ],
+            "ribbon_closure": null,
+            "source": "responsive-registration.json#/screens/cabinet"
+          },
+          "monitor": {
+            "discrepancy": 0.7330523886126938,
+            "line": [
+              [
+                1.0,
+                2.4000000000000004,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4000000000000004,
+                -1.0
+              ]
+            ]
+          }
+        },
+        "resounding": {
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null,
+          "retained": [
+            {
+              "bearing": 101.69735304670405,
+              "opened_at": 1,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "turn": 1
+            }
+          ]
+        },
+        "turn": 1
+      },
+      "b": {
+        "addresses": [
+          {
+            "address": "eighteenth:configuration/across/0",
+            "index": 0,
+            "predecessor": null,
+            "reciprocal": "eighteenth:configuration/here/0"
+          },
+          {
+            "address": "eighteenth:configuration/across/1",
+            "index": 1,
+            "predecessor": "eighteenth:configuration/across/0",
+            "reciprocal": "eighteenth:configuration/here/1"
+          },
+          {
+            "address": "eighteenth:configuration/across/2",
+            "index": 2,
+            "predecessor": "eighteenth:configuration/across/1",
+            "reciprocal": "eighteenth:configuration/here/2"
+          },
+          {
+            "address": "eighteenth:configuration/across/3",
+            "index": 3,
+            "predecessor": "eighteenth:configuration/across/2",
+            "reciprocal": "eighteenth:configuration/here/3"
+          },
+          {
+            "address": "eighteenth:configuration/across/4",
+            "index": 4,
+            "predecessor": "eighteenth:configuration/across/3",
+            "reciprocal": "eighteenth:configuration/here/4"
+          },
+          {
+            "address": "eighteenth:configuration/across/5",
+            "index": 5,
+            "predecessor": "eighteenth:configuration/across/4",
+            "reciprocal": "eighteenth:configuration/here/5"
+          },
+          {
+            "address": "eighteenth:configuration/across/6",
+            "index": 6,
+            "predecessor": "eighteenth:configuration/across/5",
+            "reciprocal": "eighteenth:configuration/here/6"
+          },
+          {
+            "address": "eighteenth:configuration/across/7",
+            "index": 7,
+            "predecessor": "eighteenth:configuration/across/6",
+            "reciprocal": "eighteenth:configuration/here/7"
+          },
+          {
+            "address": "eighteenth:configuration/across/8",
+            "index": 8,
+            "predecessor": "eighteenth:configuration/across/7",
+            "reciprocal": "eighteenth:configuration/here/8"
+          },
+          {
+            "address": "eighteenth:configuration/across/9",
+            "index": 9,
+            "predecessor": "eighteenth:configuration/across/8",
+            "reciprocal": "eighteenth:configuration/here/9"
+          }
+        ],
+        "course": {
+          "filed": {
+            "developed": 3.592112571238583,
+            "intervals": [
+              {
+                "distance": 0.7184750577292802,
+                "extent": 0.7184750577292802,
+                "from": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "index": 1,
+                "inverse_residual": 0.0,
+                "point": [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                "predecessor": 0,
+                "reverse_tangent": [
+                  -0.6388717583508505,
+                  -0.7091922515441471,
+                  0.2981429635786106
+                ],
+                "tangent": [
+                  0.6388717583508505,
+                  0.7091922515441471,
+                  -0.2981429635786106
+                ]
+              },
+              {
+                "distance": 1.4368376991454173,
+                "extent": 0.7183626414161371,
+                "from": [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                "index": 2,
+                "inverse_residual": 2.220446049250313e-16,
+                "point": [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                "predecessor": 1,
+                "reverse_tangent": [
+                  -0.7236859766111099,
+                  -0.6892493150440657,
+                  0.03484234446345935
+                ],
+                "tangent": [
+                  0.7236859766111099,
+                  0.6892493150440657,
+                  -0.03484234446345935
+                ]
+              },
+              {
+                "distance": 2.1552784889998002,
+                "extent": 0.7184407898543829,
+                "from": [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                "index": 3,
+                "inverse_residual": 2.220446049250313e-16,
+                "point": [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                "predecessor": 2,
+                "reverse_tangent": [
+                  -0.7528354353157822,
+                  -0.6162907054532258,
+                  -0.2311375644607816
+                ],
+                "tangent": [
+                  0.7528354353157822,
+                  0.6162907054532258,
+                  0.2311375644607816
+                ]
+              },
+              {
+                "distance": 2.8737437664930647,
+                "extent": 0.7184652774932644,
+                "from": [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                "index": 4,
+                "inverse_residual": 0.0,
+                "point": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "predecessor": 3,
+                "reverse_tangent": [
+                  -0.723619968894134,
+                  -0.4948023445788774,
+                  -0.48119100201156906
+                ],
+                "tangent": [
+                  0.723619968894134,
+                  0.4948023445788774,
+                  0.48119100201156906
+                ]
+              },
+              {
+                "distance": 3.592112571238583,
+                "extent": 0.7183688047455183,
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "index": 5,
+                "inverse_residual": 0.0,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "predecessor": 4,
+                "reverse_tangent": [
+                  -0.6385514145359776,
+                  -0.3357317510046105,
+                  -0.6924855827824001
+                ],
+                "tangent": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ]
+              }
+            ]
+          },
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "intervals": [
+            {
+              "distance": 0.44901407140482275,
+              "extent": 0.44901407140482275,
+              "from": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "index": 1,
+              "inverse_residual": 4.440892098500626e-16,
+              "point": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ],
+              "predecessor": 0,
+              "reverse_tangent": [
+                -0.6388717583508501,
+                -0.7091922515441462,
+                0.29814296357861103
+              ],
+              "tangent": [
+                0.6388717583508501,
+                0.7091922515441462,
+                -0.29814296357861103
+              ]
+            }
+          ],
+          "mark_distance_binding": null,
+          "receiver_reference": {
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "normal": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ]
+          },
+          "zero": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        },
+        "inverse_residual": 2.220446049250313e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "regarding": {
+          "bar": {
+            "contacts": [],
+            "distinctContacts": 0,
+            "nearest": {
+              "address": "/stations/0→1",
+              "closest": [
+                6.286862409322673,
+                4.02,
+                -0.7
+              ],
+              "from": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "parameter": 1,
+              "point": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ],
+              "residual": 2.2098953361585494,
+              "toward": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ]
+            }
+          },
+          "e14": {
+            "binding": null,
+            "lexical_address": 14
+          },
+          "groundward": {
+            "mounted_seam": null,
+            "reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "ribbon_closure": null,
+            "source": "responsive-registration.json#/screens/cabinet"
+          },
+          "monitor": {
+            "discrepancy": 0.7330523886126938,
+            "line": [
+              [
+                4.0,
+                4.02,
+                -2.0000000000000004
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0000000000000004
+              ]
+            ]
+          }
+        },
+        "resounding": {
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null,
+          "retained": [
+            {
+              "bearing": 101.69735304670405,
+              "opened_at": 1,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "turn": 1
+            }
+          ]
+        },
+        "turn": 1
+      },
+      "full_course_knots": 6,
+      "mark_fingerprint": "6ed4edfe1e97200af2352c6e9a75f60e932c2cc0747fa12e1e8508b507436bf0",
+      "marks": 74,
+      "source_fingerprint": "faa15ac43709402e09dbedd0a62129ce4951c7b305d0297535b4b623c2ddb5ee"
+    }
+  },
+  "verification": {
+    "focused_elixir": {
+      "failures": 0,
+      "tests": 37
+    },
+    "javascript": {
+      "failures": 0,
+      "tests": 336
+    },
+    "local_gate": "passed",
+    "standard_verify": "stopped after repository-wide formatting modified the pre-existing ordinary template outside the CR-189 entry. The generated formatting was restored."
+  }
+}

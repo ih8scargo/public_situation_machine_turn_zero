@@ -229,7 +229,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     assert.equal(await value(), 0)
     await press("#ninth-course-road-push")
     await press("#ninth-course-unfollow")
-    await until(query("#ninth-course-acquired")+".hidden")
+    await until(`${parse(chooser)}?.ordinal === 9 && !${parse(chooser)}.line && ${query("#ninth-course-acquired")}.hidden`)
     await press("#ninth-course-follow")
     await lineRead(9, firstChart)
     assert.equal(await value(), 0)
