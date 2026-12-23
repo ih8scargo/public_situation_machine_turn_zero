@@ -1,0 +1,4268 @@
+{
+  "chart": {
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "native": [
+      3,
+      2.4,
+      -1
+    ],
+    "source": "seventeenth-c-quarter.mjs · proper −90° X image and ONE UP",
+    "table": [
+      6,
+      4.02,
+      -2
+    ]
+  },
+  "cards": [
+    {
+      "id": "eighteenth:configuration/here/0",
+      "next": "eighteenth:configuration/here/1",
+      "title": "Originating Needle Purchase",
+      "relation": "registered read-only subject",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 0,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.047549152787609,
+            1.1430182327263283,
+            -3.1360961477192286
+          ],
+          [
+            3.095098305575218,
+            1.1860364654526567,
+            -3.097192295438458
+          ],
+          [
+            3.142647458362827,
+            1.2290546981789852,
+            -3.0582884431576867
+          ],
+          [
+            3.1901966111504363,
+            1.2720729309053136,
+            -3.0193845908769155
+          ],
+          [
+            3.237745763938045,
+            1.3150911636316422,
+            -2.9804807385961443
+          ],
+          [
+            3.285294916725654,
+            1.3581093963579707,
+            -2.9415768863153735
+          ],
+          [
+            3.3328440695132633,
+            1.401127629084299,
+            -2.9026730340346023
+          ],
+          [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        ],
+        "anchor": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "subjectBoundary": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/0",
+      "occupying": "sacral",
+      "declaredObject": "sacral",
+      "office": "FROM DOWN UNDER through sacral PITTONING",
+      "standing": "Origin retained; fitted departure YELLOW",
+      "indexedInterval": [
+        0,
+        1
+      ],
+      "previous": null,
+      "reciprocalReturn": "eighteenth:configuration/across/0",
+      "authoredSource": {
+        "entry": "rail-line/0",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/0",
+      "next": "eighteenth:configuration/across/1",
+      "title": "Groundward ancestry",
+      "relation": "reciprocal read",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 0,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            6.047549152787608,
+            1.883903852280771,
+            -0.7430182327263284
+          ],
+          [
+            6.095098305575219,
+            1.9228077045615417,
+            -0.7860364654526568
+          ],
+          [
+            6.142647458362827,
+            1.961711556842313,
+            -0.8290546981789852
+          ],
+          [
+            6.190196611150436,
+            2.000615409123084,
+            -0.8720729309053137
+          ],
+          [
+            6.237745763938046,
+            2.0395192614038553,
+            -0.9150911636316423
+          ],
+          [
+            6.285294916725654,
+            2.078423113684626,
+            -0.9581093963579708
+          ],
+          [
+            6.332844069513263,
+            2.1173269659653973,
+            -1.0011276290842992
+          ],
+          [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ]
+        ],
+        "anchor": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "subjectBoundary": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/0",
+      "occupying": "sacral",
+      "declaredObject": "sacral",
+      "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+      "standing": "Origin retained; fitted departure YELLOW",
+      "indexedInterval": [
+        0,
+        1
+      ],
+      "previous": null,
+      "reciprocalReturn": "eighteenth:configuration/here/0",
+      "authoredSource": {
+        "entry": "rail-line/0",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/1",
+      "next": "eighteenth:configuration/here/2",
+      "title": "Seated locality",
+      "relation": "registered read-only subject",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 1,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ],
+          [
+            3.4279423750884814,
+            1.487164094536956,
+            -2.8248653294730603
+          ],
+          [
+            3.4754915278760903,
+            1.5301823272632844,
+            -2.785961477192289
+          ],
+          [
+            3.5230406806636996,
+            1.5732005599896128,
+            -2.747057624911518
+          ],
+          [
+            3.5705898334513084,
+            1.6162187927159413,
+            -2.708153772630747
+          ],
+          [
+            3.6181389862389173,
+            1.6592370254422697,
+            -2.669249920349976
+          ],
+          [
+            3.6656881390265266,
+            1.7022552581685981,
+            -2.630346068069205
+          ],
+          [
+            3.7132372918141354,
+            1.7452734908949266,
+            -2.591442215788434
+          ],
+          [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        ],
+        "anchor": [
+          2.9999999999999996,
+          1.227777777777778,
+          -3.2061111111111127
+        ],
+        "subjectBoundary": [
+          [
+            2.65,
+            1.04,
+            -3.35
+          ],
+          [
+            2.65,
+            1.1,
+            -3.35
+          ],
+          [
+            2.65,
+            1.1,
+            -2.65
+          ],
+          [
+            2.65,
+            1.04,
+            -2.65
+          ],
+          [
+            2.65,
+            1.04,
+            -3.35
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/1",
+      "occupying": "seat",
+      "declaredObject": "seat",
+      "office": "ACROSS ONE · UP ONE · ONE ON ONE",
+      "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+      "indexedInterval": [
+        1,
+        2
+      ],
+      "previous": "eighteenth:configuration/here/0",
+      "reciprocalReturn": "eighteenth:configuration/across/1",
+      "authoredSource": {
+        "entry": "rail-line/1",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/1",
+      "next": "eighteenth:configuration/across/2",
+      "title": "Seated bearing",
+      "relation": "reciprocal read",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 1,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ],
+          [
+            6.427942375088481,
+            2.1951346705269392,
+            -1.087164094536956
+          ],
+          [
+            6.47549152787609,
+            2.2340385228077104,
+            -1.1301823272632845
+          ],
+          [
+            6.5230406806637,
+            2.2729423750884816,
+            -1.173200559989613
+          ],
+          [
+            6.570589833451308,
+            2.3118462273692524,
+            -1.2162187927159414
+          ],
+          [
+            6.618138986238917,
+            2.3507500796500236,
+            -1.2592370254422698
+          ],
+          [
+            6.665688139026527,
+            2.389653931930795,
+            -1.3022552581685982
+          ],
+          [
+            6.713237291814135,
+            2.4285577842115655,
+            -1.3452734908949266
+          ],
+          [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ]
+        ],
+        "anchor": [
+          6.0,
+          1.8138888888888869,
+          -0.8277777777777782
+        ],
+        "subjectBoundary": [
+          [
+            5.65,
+            1.6699999999999995,
+            -0.6400000000000001
+          ],
+          [
+            5.65,
+            1.6699999999999995,
+            -0.7000000000000002
+          ],
+          [
+            5.65,
+            2.3699999999999997,
+            -0.7000000000000002
+          ],
+          [
+            5.65,
+            2.3699999999999997,
+            -0.6400000000000001
+          ],
+          [
+            5.65,
+            1.6699999999999995,
+            -0.6400000000000001
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/1",
+      "occupying": "seat",
+      "declaredObject": "seat",
+      "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+      "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+      "indexedInterval": [
+        1,
+        2
+      ],
+      "previous": "eighteenth:configuration/across/0",
+      "reciprocalReturn": "eighteenth:configuration/here/1",
+      "authoredSource": {
+        "entry": "rail-line/1",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/2",
+      "next": "eighteenth:configuration/here/3",
+      "title": "Opening to the Projectioning Cross",
+      "relation": "registered read-only subject",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 2,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ],
+          [
+            3.8083355973893536,
+            1.8313099563475834,
+            -2.5136345112268916
+          ],
+          [
+            3.855884750176963,
+            1.874328189073912,
+            -2.474730658946121
+          ],
+          [
+            3.9034339029645717,
+            1.9173464218002405,
+            -2.4358268066653497
+          ],
+          [
+            3.9509830557521806,
+            1.960364654526569,
+            -2.3969229543845785
+          ],
+          [
+            3.99853220853979,
+            2.003382887252897,
+            -2.3580191021038077
+          ],
+          [
+            4.046081361327399,
+            2.046401119979226,
+            -2.3191152498230365
+          ],
+          [
+            4.093630514115008,
+            2.0894193527055545,
+            -2.2802113975422653
+          ],
+          [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        ],
+        "anchor": [
+          3,
+          2.4,
+          -1
+        ],
+        "subjectBoundary": [
+          [
+            2,
+            1.4,
+            -1
+          ],
+          [
+            4,
+            1.4,
+            -1
+          ],
+          [
+            4,
+            3.4,
+            -1
+          ],
+          [
+            2,
+            3.4,
+            -1
+          ],
+          [
+            2,
+            1.4,
+            -1
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/2",
+      "occupying": "cross",
+      "declaredObject": "cross",
+      "office": "FROM TWO toward the particular Pocketing",
+      "standing": "Cross and aperture charts retained",
+      "indexedInterval": [
+        2,
+        3
+      ],
+      "previous": "eighteenth:configuration/here/1",
+      "reciprocalReturn": "eighteenth:configuration/across/2",
+      "authoredSource": {
+        "entry": "rail-line/2",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/2",
+      "next": "eighteenth:configuration/across/3",
+      "title": "Projectioning Cross",
+      "relation": "reciprocal read",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 2,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ],
+          [
+            6.808335597389354,
+            2.506365488773108,
+            -1.4313099563475835
+          ],
+          [
+            6.855884750176963,
+            2.5452693410538787,
+            -1.4743281890739122
+          ],
+          [
+            6.903433902964572,
+            2.58417319333465,
+            -1.5173464218002406
+          ],
+          [
+            6.950983055752181,
+            2.623077045615421,
+            -1.560364654526569
+          ],
+          [
+            6.99853220853979,
+            2.661980897896192,
+            -1.6033828872528972
+          ],
+          [
+            7.046081361327399,
+            2.700884750176963,
+            -1.6464011199792261
+          ],
+          [
+            7.093630514115008,
+            2.7397886024577343,
+            -1.6894193527055545
+          ],
+          [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ]
+        ],
+        "anchor": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "subjectBoundary": [
+          [
+            5.0,
+            4.02,
+            -1.0
+          ],
+          [
+            7.0,
+            4.02,
+            -1.0
+          ],
+          [
+            7.0,
+            4.02,
+            -3.0
+          ],
+          [
+            5.0,
+            4.02,
+            -3.0
+          ],
+          [
+            5.0,
+            4.02,
+            -1.0
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/2",
+      "occupying": "cross",
+      "declaredObject": "cross",
+      "office": "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW.",
+      "standing": "Cross and aperture charts retained",
+      "indexedInterval": [
+        2,
+        3
+      ],
+      "previous": "eighteenth:configuration/across/1",
+      "reciprocalReturn": "eighteenth:configuration/here/2",
+      "authoredSource": {
+        "entry": "rail-line/2",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/3",
+      "next": "eighteenth:configuration/here/4",
+      "title": "SEAM TOWARD Fashioning",
+      "relation": "registered read-only subject",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 3,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ],
+          [
+            4.188728819690226,
+            2.175455818158211,
+            -2.2024036929807234
+          ],
+          [
+            4.2362779724778346,
+            2.2184740508845397,
+            -2.163499840699952
+          ],
+          [
+            4.283827125265444,
+            2.2614922836108677,
+            -2.1245959884191814
+          ],
+          [
+            4.331376278053053,
+            2.3045105163371966,
+            -2.0856921361384098
+          ],
+          [
+            4.3789254308406615,
+            2.3475287490635246,
+            -2.046788283857639
+          ],
+          [
+            4.426474583628271,
+            2.3905469817898535,
+            -2.007884431576868
+          ],
+          [
+            4.47402373641588,
+            2.4335652145161824,
+            -1.9689805792960968
+          ],
+          [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        ],
+        "anchor": [
+          3,
+          2.4,
+          -1
+        ],
+        "subjectBoundary": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/3",
+      "occupying": "seam",
+      "declaredObject": "seam",
+      "office": "FROM TWO TOWARD THREE · Table at TWO AND A HALF",
+      "standing": "Tuple address and World Table kept separately",
+      "indexedInterval": [
+        3,
+        4
+      ],
+      "previous": "eighteenth:configuration/here/2",
+      "reciprocalReturn": "eighteenth:configuration/across/3",
+      "authoredSource": {
+        "entry": "rail-line/3",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/3",
+      "next": "eighteenth:configuration/across/4",
+      "title": "Particular Table readback",
+      "relation": "reciprocal read",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 3,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ],
+          [
+            7.188728819690226,
+            2.817596307019276,
+            -1.775455818158211
+          ],
+          [
+            7.2362779724778346,
+            2.8565001593000474,
+            -1.8184740508845398
+          ],
+          [
+            7.283827125265444,
+            2.895404011580818,
+            -1.8614922836108678
+          ],
+          [
+            7.331376278053053,
+            2.93430786386159,
+            -1.9045105163371967
+          ],
+          [
+            7.3789254308406615,
+            2.9732117161423606,
+            -1.9475287490635247
+          ],
+          [
+            7.426474583628271,
+            3.0121155684231318,
+            -1.9905469817898536
+          ],
+          [
+            7.47402373641588,
+            3.051019420703903,
+            -2.0335652145161824
+          ],
+          [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ]
+        ],
+        "anchor": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "subjectBoundary": [
+          [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          [
+            8.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/3",
+      "occupying": "seam",
+      "declaredObject": "seam",
+      "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+      "standing": "Tuple address and World Table kept separately",
+      "indexedInterval": [
+        3,
+        4
+      ],
+      "previous": "eighteenth:configuration/across/2",
+      "reciprocalReturn": "eighteenth:configuration/here/3",
+      "authoredSource": {
+        "entry": "rail-line/3",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/4",
+      "next": "eighteenth:configuration/here/5",
+      "title": "Intervening reciprocal Relationing",
+      "relation": "registered read-only subject",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 4,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ],
+          [
+            4.569122041991098,
+            2.519601679968839,
+            -1.8911728747345546
+          ],
+          [
+            4.616671194778707,
+            2.562619912695167,
+            -1.8522690224537837
+          ],
+          [
+            4.664220347566316,
+            2.605638145421496,
+            -1.8133651701730125
+          ],
+          [
+            4.711769500353926,
+            2.648656378147824,
+            -1.7744613178922415
+          ],
+          [
+            4.759318653141534,
+            2.6916746108741525,
+            -1.7355574656114705
+          ],
+          [
+            4.806867805929143,
+            2.734692843600481,
+            -1.6966536133306993
+          ],
+          [
+            4.854416958716753,
+            2.7777110763268094,
+            -1.6577497610499283
+          ],
+          [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        ],
+        "anchor": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "subjectBoundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/4",
+      "occupying": "here-square",
+      "declaredObject": "here-square",
+      "office": "FROM FIVE THROUGH FOUR TOWARD THREE",
+      "standing": "Perpendicular FOURs stay differentiated",
+      "indexedInterval": [
+        4,
+        5
+      ],
+      "previous": "eighteenth:configuration/here/3",
+      "reciprocalReturn": "eighteenth:configuration/across/4",
+      "authoredSource": {
+        "entry": "rail-line/4",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/4",
+      "next": "eighteenth:configuration/across/5",
+      "title": "Transverse reference",
+      "relation": "reciprocal read",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 4,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ],
+          [
+            7.569122041991098,
+            3.128827125265445,
+            -2.1196016799688393
+          ],
+          [
+            7.616671194778707,
+            3.167730977546216,
+            -2.1626199126951673
+          ],
+          [
+            7.664220347566316,
+            3.206634829826987,
+            -2.205638145421496
+          ],
+          [
+            7.711769500353926,
+            3.245538682107758,
+            -2.248656378147824
+          ],
+          [
+            7.759318653141534,
+            3.2844425343885293,
+            -2.2916746108741526
+          ],
+          [
+            7.806867805929143,
+            3.3233463866693,
+            -2.334692843600481
+          ],
+          [
+            7.854416958716753,
+            3.3622502389500712,
+            -2.3777110763268094
+          ],
+          [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ]
+        ],
+        "anchor": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        "subjectBoundary": [
+          [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/4",
+      "occupying": "here-square",
+      "declaredObject": "here-square",
+      "office": "The several FOURs retain separate signed relations. Material interface YELLOW.",
+      "standing": "Perpendicular FOURs stay differentiated",
+      "indexedInterval": [
+        4,
+        5
+      ],
+      "previous": "eighteenth:configuration/across/3",
+      "reciprocalReturn": "eighteenth:configuration/here/4",
+      "authoredSource": {
+        "entry": "rail-line/4",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/5",
+      "next": "eighteenth:configuration/here/6",
+      "title": "Reciprocal Regarding",
+      "relation": "registered read-only subject",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 5,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ],
+          [
+            4.94951526429197,
+            2.8637475417794667,
+            -1.5799420564883861
+          ],
+          [
+            4.99706441707958,
+            2.9067657745057947,
+            -1.5410382042076152
+          ],
+          [
+            5.044613569867188,
+            2.9497840072321235,
+            -1.502134351926844
+          ],
+          [
+            5.092162722654797,
+            2.9928022399584515,
+            -1.463230499646073
+          ],
+          [
+            5.139711875442407,
+            3.0358204726847804,
+            -1.424326647365302
+          ],
+          [
+            5.187261028230015,
+            3.078838705411109,
+            -1.3854227950845308
+          ],
+          [
+            5.234810181017624,
+            3.1218569381374373,
+            -1.3465189428037598
+          ],
+          [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        ],
+        "anchor": [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        "subjectBoundary": [
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            3,
+            1.75,
+            -2.0875
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/5",
+      "occupying": "five",
+      "declaredObject": "five",
+      "office": "Recover the material fashioned FROM TWO INTO THREE",
+      "standing": "A/B bound readbacks; fitted purchase YELLOW",
+      "indexedInterval": [
+        5,
+        6
+      ],
+      "previous": "eighteenth:configuration/here/4",
+      "reciprocalReturn": "eighteenth:configuration/across/5",
+      "authoredSource": {
+        "entry": "rail-line/5",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/5",
+      "next": "eighteenth:configuration/across/6",
+      "title": "Return THROUGH FOUR",
+      "relation": "reciprocal read",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 5,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ],
+          [
+            7.94951526429197,
+            3.440057943511613,
+            -2.4637475417794668
+          ],
+          [
+            7.99706441707958,
+            3.4789617957923844,
+            -2.5067657745057947
+          ],
+          [
+            8.044613569867188,
+            3.5178656480731556,
+            -2.5497840072321236
+          ],
+          [
+            8.092162722654798,
+            3.5567695003539264,
+            -2.5928022399584516
+          ],
+          [
+            8.139711875442407,
+            3.5956733526346976,
+            -2.6358204726847805
+          ],
+          [
+            8.187261028230015,
+            3.6345772049154688,
+            -2.678838705411109
+          ],
+          [
+            8.234810181017625,
+            3.6734810571962395,
+            -2.7218569381374373
+          ],
+          [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ]
+        ],
+        "anchor": [
+          4.0,
+          4.649224496302082,
+          -2.3760882046863023
+        ],
+        "subjectBoundary": [
+          [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/5",
+      "occupying": "five",
+      "declaredObject": "five",
+      "office": "Exact inherited material address and Bearing survive reciprocal Regarding.",
+      "standing": "A/B bound readbacks; fitted purchase YELLOW",
+      "indexedInterval": [
+        5,
+        6
+      ],
+      "previous": "eighteenth:configuration/across/4",
+      "reciprocalReturn": "eighteenth:configuration/here/5",
+      "authoredSource": {
+        "entry": "rail-line/5",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/6",
+      "next": "eighteenth:configuration/here/7",
+      "title": "Reliable AT REST",
+      "relation": "registered read-only subject",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 6,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ],
+          [
+            5.329908486592842,
+            3.207893403590094,
+            -1.2687112382422177
+          ],
+          [
+            5.377457639380452,
+            3.250911636316422,
+            -1.2298073859614467
+          ],
+          [
+            5.425006792168061,
+            3.293929869042751,
+            -1.1909035336806755
+          ],
+          [
+            5.472555944955669,
+            3.336948101769079,
+            -1.1519996813999045
+          ],
+          [
+            5.520105097743279,
+            3.379966334495408,
+            -1.1130958291191333
+          ],
+          [
+            5.567654250530888,
+            3.422984567221736,
+            -1.0741919768383625
+          ],
+          [
+            5.615203403318497,
+            3.4660027999480647,
+            -1.0352881245575913
+          ],
+          [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        ],
+        "anchor": [
+          4.5,
+          2.6666666666666665,
+          -2.833333333333333
+        ],
+        "subjectBoundary": [
+          [
+            1.5,
+            0,
+            -5.5
+          ],
+          [
+            1.5,
+            6,
+            -5.5
+          ],
+          [
+            1.5,
+            6,
+            0.5
+          ],
+          [
+            1.5,
+            0,
+            0.5
+          ],
+          [
+            1.5,
+            0,
+            -5.5
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/6",
+      "occupying": "six",
+      "declaredObject": "six",
+      "office": "SIX stands throughout the TURN",
+      "standing": "Reliable framing remains present",
+      "indexedInterval": [
+        6,
+        7
+      ],
+      "previous": "eighteenth:configuration/here/5",
+      "reciprocalReturn": "eighteenth:configuration/across/6",
+      "authoredSource": {
+        "entry": "rail-line/6",
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/6",
+      "next": "eighteenth:configuration/across/7",
+      "title": "Reliable AT REST",
+      "relation": "reciprocal read",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 6,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ],
+          [
+            8.329908486592842,
+            3.751288761757782,
+            -2.807893403590094
+          ],
+          [
+            8.377457639380452,
+            3.7901926140385527,
+            -2.850911636316422
+          ],
+          [
+            8.42500679216806,
+            3.8290964663193243,
+            -2.893929869042751
+          ],
+          [
+            8.472555944955669,
+            3.868000318600095,
+            -2.936948101769079
+          ],
+          [
+            8.52010509774328,
+            3.9069041708808663,
+            -2.979966334495408
+          ],
+          [
+            8.567654250530888,
+            3.945808023161637,
+            -3.022984567221736
+          ],
+          [
+            8.615203403318496,
+            3.9847118754424082,
+            -3.066002799948065
+          ],
+          [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ]
+        ],
+        "anchor": [
+          7.5,
+          2.1866666666666665,
+          -2.2666666666666666
+        ],
+        "subjectBoundary": [
+          [
+            4.5,
+            -0.4800000000000004,
+            0.3999999999999999
+          ],
+          [
+            4.5,
+            -0.4800000000000004,
+            -5.6
+          ],
+          [
+            4.5,
+            5.52,
+            -5.6
+          ],
+          [
+            4.5,
+            5.52,
+            0.3999999999999999
+          ],
+          [
+            4.5,
+            -0.4800000000000004,
+            0.3999999999999999
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/6",
+      "occupying": "six",
+      "declaredObject": "six",
+      "office": "SIX and invariant Camera persist through this comparison.",
+      "standing": "Reliable framing remains present",
+      "indexedInterval": [
+        6,
+        7
+      ],
+      "previous": "eighteenth:configuration/across/5",
+      "reciprocalReturn": "eighteenth:configuration/here/6",
+      "authoredSource": {
+        "entry": "rail-line/6",
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/7",
+      "next": "eighteenth:configuration/here/8",
+      "title": "Particular Deformationing",
+      "relation": "registered read-only subject",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 7,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ],
+          [
+            5.710301708893715,
+            3.5520392654007216,
+            -0.9574804199960489
+          ],
+          [
+            5.757850861681323,
+            3.5950574981270496,
+            -0.9185765677152782
+          ],
+          [
+            5.805400014468933,
+            3.6380757308533784,
+            -0.879672715434507
+          ],
+          [
+            5.852949167256542,
+            3.6810939635797073,
+            -0.8407688631537358
+          ],
+          [
+            5.900498320044151,
+            3.7241121963060353,
+            -0.8018650108729646
+          ],
+          [
+            5.94804747283176,
+            3.767130429032364,
+            -0.7629611585921938
+          ],
+          [
+            5.995596625619369,
+            3.810148661758692,
+            -0.7240573063114231
+          ],
+          [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        ],
+        "anchor": [
+          4.5,
+          1.5999999999999996,
+          -1.5900000000000003
+        ],
+        "subjectBoundary": [
+          [
+            3.5,
+            -0.40000000000000024,
+            -2.5900000000000003
+          ],
+          [
+            5.5,
+            -0.40000000000000024,
+            -0.5900000000000003
+          ],
+          [
+            5.5,
+            3.5999999999999996,
+            -0.5900000000000003
+          ],
+          [
+            3.5,
+            3.5999999999999996,
+            -2.5900000000000003
+          ],
+          [
+            3.5,
+            -0.40000000000000024,
+            -2.5900000000000003
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/7",
+      "occupying": "seven",
+      "declaredObject": "seven",
+      "office": "SEVEN restored THROUGHBY Projectioning",
+      "standing": "Exact inherited interpolation; loaded law YELLOW",
+      "indexedInterval": [
+        7,
+        8
+      ],
+      "previous": "eighteenth:configuration/here/6",
+      "reciprocalReturn": "eighteenth:configuration/across/7",
+      "authoredSource": {
+        "entry": "rail-line/7",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/7",
+      "next": "eighteenth:configuration/across/8",
+      "title": "SEVEN Projectioning",
+      "relation": "reciprocal read",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 7,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ],
+          [
+            8.710301708893715,
+            4.062519580003951,
+            -3.1520392654007217
+          ],
+          [
+            8.757850861681323,
+            4.101423432284721,
+            -3.1950574981270496
+          ],
+          [
+            8.805400014468933,
+            4.140327284565492,
+            -3.2380757308533785
+          ],
+          [
+            8.852949167256542,
+            4.179231136846264,
+            -3.2810939635797074
+          ],
+          [
+            8.90049832004415,
+            4.218134989127035,
+            -3.3241121963060354
+          ],
+          [
+            8.94804747283176,
+            4.257038841407805,
+            -3.3671304290323643
+          ],
+          [
+            8.995596625619369,
+            4.295942693688577,
+            -3.4101486617586922
+          ],
+          [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ]
+        ],
+        "anchor": [
+          7.5,
+          3.4299999999999993,
+          -1.1999999999999997
+        ],
+        "subjectBoundary": [
+          [
+            6.5,
+            2.4299999999999993,
+            0.8000000000000003
+          ],
+          [
+            8.5,
+            4.43,
+            0.8000000000000003
+          ],
+          [
+            8.5,
+            4.43,
+            -3.1999999999999997
+          ],
+          [
+            6.5,
+            2.4299999999999993,
+            -3.1999999999999997
+          ],
+          [
+            6.5,
+            2.4299999999999993,
+            0.8000000000000003
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/7",
+      "occupying": "seven",
+      "declaredObject": "seven",
+      "office": "Same interpolated and rigid corners through the proper Table map.",
+      "standing": "Exact inherited interpolation; loaded law YELLOW",
+      "indexedInterval": [
+        7,
+        8
+      ],
+      "previous": "eighteenth:configuration/across/6",
+      "reciprocalReturn": "eighteenth:configuration/here/7",
+      "authoredSource": {
+        "entry": "rail-line/7",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": null,
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/8",
+      "next": "eighteenth:configuration/here/9",
+      "title": "Bow String",
+      "relation": "native subject refinement of archived ninth object",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 8,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ],
+          [
+            6.090694931194587,
+            3.896185127211349,
+            -0.6462496017498807
+          ],
+          [
+            6.138244083982196,
+            3.939203359937678,
+            -0.6073457494691095
+          ],
+          [
+            6.185793236769806,
+            3.9822215926640068,
+            -0.5684418971883383
+          ],
+          [
+            6.233342389557414,
+            4.025239825390335,
+            -0.5295380449075675
+          ],
+          [
+            6.280891542345023,
+            4.068258058116663,
+            -0.4906341926267963
+          ],
+          [
+            6.328440695132633,
+            4.111276290842992,
+            -0.4517303403460251
+          ],
+          [
+            6.375989847920241,
+            4.1542945235693205,
+            -0.41282648806525435
+          ],
+          [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        ],
+        "anchor": [
+          3,
+          1.63,
+          -2.59
+        ],
+        "subjectBoundary": [
+          [
+            3,
+            1.63,
+            -2.59
+          ],
+          [
+            3.035625,
+            1.63,
+            -2.5437499999999997
+          ],
+          [
+            3.0675000000000003,
+            1.63,
+            -2.4975
+          ],
+          [
+            3.095625,
+            1.63,
+            -2.45125
+          ],
+          [
+            3.12,
+            1.63,
+            -2.405
+          ],
+          [
+            3.140625,
+            1.63,
+            -2.35875
+          ],
+          [
+            3.1575,
+            1.63,
+            -2.3125
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -2.26625
+          ],
+          [
+            3.18,
+            1.63,
+            -2.2199999999999998
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.17375
+          ],
+          [
+            3.1875000000000004,
+            1.63,
+            -2.1275
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.08125
+          ],
+          [
+            3.1799999999999997,
+            1.63,
+            -2.035
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -1.98875
+          ],
+          [
+            3.1575,
+            1.63,
+            -1.9425000000000001
+          ],
+          [
+            3.1406250000000004,
+            1.63,
+            -1.8962500000000002
+          ],
+          [
+            3.12,
+            1.63,
+            -1.85
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/8",
+      "occupying": "bow-string",
+      "declaredObject": "ninth",
+      "office": "Curvature, closure and centerline standing THROUGH EIGHT",
+      "standing": "Native Closure Bow; loaded transfer YELLOW",
+      "indexedInterval": [
+        8,
+        9
+      ],
+      "previous": "eighteenth:configuration/here/7",
+      "reciprocalReturn": "eighteenth:configuration/across/8",
+      "authoredSource": {
+        "entry": "rail-line/8",
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": {
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "slice",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/8",
+      "next": "eighteenth:configuration/across/9",
+      "title": "Bow String inquiry",
+      "relation": "native subject refinement of archived ninth object",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 8,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ],
+          [
+            9.090694931194587,
+            4.3737503982501185,
+            -3.496185127211349
+          ],
+          [
+            9.138244083982196,
+            4.41265425053089,
+            -3.539203359937678
+          ],
+          [
+            9.185793236769806,
+            4.451558102811662,
+            -3.582221592664007
+          ],
+          [
+            9.233342389557414,
+            4.490461955092432,
+            -3.625239825390335
+          ],
+          [
+            9.280891542345023,
+            4.529365807373203,
+            -3.668258058116663
+          ],
+          [
+            9.328440695132633,
+            4.568269659653975,
+            -3.7112762908429917
+          ],
+          [
+            9.375989847920241,
+            4.607173511934745,
+            -3.7542945235693206
+          ],
+          [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ]
+        ],
+        "anchor": [
+          6.0,
+          2.4299999999999997,
+          -1.23
+        ],
+        "subjectBoundary": [
+          [
+            6.0,
+            2.4299999999999997,
+            -1.23
+          ],
+          [
+            6.035625,
+            2.47625,
+            -1.23
+          ],
+          [
+            6.067500000000001,
+            2.5224999999999995,
+            -1.23
+          ],
+          [
+            6.095625,
+            2.5687499999999996,
+            -1.23
+          ],
+          [
+            6.12,
+            2.6149999999999998,
+            -1.23
+          ],
+          [
+            6.140625,
+            2.6612499999999994,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            2.7074999999999996,
+            -1.23
+          ],
+          [
+            6.170625,
+            2.7537499999999997,
+            -1.23
+          ],
+          [
+            6.18,
+            2.8,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.8462499999999995,
+            -1.23
+          ],
+          [
+            6.1875,
+            2.8924999999999996,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.9387499999999998,
+            -1.23
+          ],
+          [
+            6.18,
+            2.9849999999999994,
+            -1.23
+          ],
+          [
+            6.170625,
+            3.0312499999999996,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            3.0774999999999997,
+            -1.23
+          ],
+          [
+            6.140625,
+            3.1237499999999994,
+            -1.23
+          ],
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/8",
+      "occupying": "bow-string",
+      "declaredObject": "ninth",
+      "office": "Native curved Closure Bow behind the comparison. Loaded reciprocal Bow YELLOW.",
+      "standing": "Native Closure Bow; loaded transfer YELLOW",
+      "indexedInterval": [
+        8,
+        9
+      ],
+      "previous": "eighteenth:configuration/across/7",
+      "reciprocalReturn": "eighteenth:configuration/here/8",
+      "authoredSource": {
+        "entry": "rail-line/8",
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": {
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "slice",
+          "next"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/here/9",
+      "next": null,
+      "title": "NINTH Perch and doorway",
+      "relation": "native subject refinement of archived ninth object",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 9,
+      "chart": "A",
+      "geometry": {
+        "rail": [
+          [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ],
+          [
+            6.47108815349546,
+            4.2403309890219765,
+            -0.3350187835037124
+          ],
+          [
+            6.518637306283068,
+            4.283349221748305,
+            -0.2961149312229412
+          ],
+          [
+            6.5661864590706776,
+            4.326367454474634,
+            -0.25721107894217
+          ],
+          [
+            6.613735611858287,
+            4.369385687200962,
+            -0.2183072266613988
+          ],
+          [
+            6.661284764645895,
+            4.412403919927291,
+            -0.1794033743806276
+          ],
+          [
+            6.7088339174335045,
+            4.455422152653619,
+            -0.14049952209985683
+          ],
+          [
+            6.756383070221114,
+            4.498440385379948,
+            -0.10159566981908563
+          ],
+          [
+            6.803932223008722,
+            4.541458618106276,
+            -0.06269181753831443
+          ]
+        ],
+        "anchor": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "subjectBoundary": [
+          [
+            2.82,
+            3.54,
+            -1
+          ],
+          [
+            1.12,
+            3.54,
+            -1
+          ],
+          [
+            1.12,
+            4.28,
+            -1
+          ],
+          [
+            2.82,
+            4.28,
+            -1
+          ],
+          [
+            2.82,
+            3.54,
+            -1
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/9",
+      "occupying": "ninth-perch",
+      "declaredObject": "ninth",
+      "office": "Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER",
+      "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+      "indexedInterval": [
+        9,
+        10
+      ],
+      "previous": "eighteenth:configuration/here/8",
+      "reciprocalReturn": "eighteenth:configuration/across/9",
+      "authoredSource": {
+        "entry": "rail-line/9",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "slice",
+          "apron",
+          "file"
+        ]
+      }
+    },
+    {
+      "id": "eighteenth:configuration/across/9",
+      "next": null,
+      "title": "Perch and resource inquiry",
+      "relation": "native subject refinement of archived ninth object",
+      "law": {
+        "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+        "obligations": [
+          "CI-085",
+          "CI-086"
+        ],
+        "installedReceiver": null,
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "phase": null,
+          "clear_forward_line": null,
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "localBinding": null
+      },
+      "ordinal": 9,
+      "chart": "B",
+      "geometry": {
+        "rail": [
+          [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ],
+          [
+            9.47108815349546,
+            4.684981216496287,
+            -3.8403309890219766
+          ],
+          [
+            9.518637306283068,
+            4.723885068777058,
+            -3.8833492217483054
+          ],
+          [
+            9.566186459070678,
+            4.76278892105783,
+            -3.9263674544746343
+          ],
+          [
+            9.613735611858287,
+            4.801692773338601,
+            -3.9693856872009623
+          ],
+          [
+            9.661284764645895,
+            4.840596625619372,
+            -4.012403919927291
+          ],
+          [
+            9.708833917433505,
+            4.879500477900143,
+            -4.05542215265362
+          ],
+          [
+            9.756383070221114,
+            4.918404330180914,
+            -4.0984403853799485
+          ],
+          [
+            9.803932223008722,
+            4.957308182461685,
+            -4.141458618106276
+          ]
+        ],
+        "anchor": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "subjectBoundary": [
+          [
+            5.82,
+            4.02,
+            -3.14
+          ],
+          [
+            4.12,
+            4.02,
+            -3.14
+          ],
+          [
+            4.12,
+            4.02,
+            -3.8800000000000003
+          ],
+          [
+            5.82,
+            4.02,
+            -3.8800000000000003
+          ],
+          [
+            5.82,
+            4.02,
+            -3.14
+          ]
+        ],
+        "inverseResidual": 0.0
+      },
+      "rail": "rail-line/9",
+      "occupying": "ninth-perch",
+      "declaredObject": "ninth",
+      "office": "Native NINTH Flat and read-only resource ancestry. Opposite Door mount YELLOW.",
+      "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+      "indexedInterval": [
+        9,
+        10
+      ],
+      "previous": "eighteenth:configuration/across/8",
+      "reciprocalReturn": "eighteenth:configuration/here/9",
+      "authoredSource": {
+        "entry": "rail-line/9",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "subjectSource": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+      "consumers": {
+        "card": "CardMotor.view/2",
+        "geometry": "CardMotor.native_subject/1",
+        "account": "CardRelationings.account/2",
+        "threshold": "CardThreshold.read/3",
+        "thresholdReady": false,
+        "finiteReceiver": null,
+        "signedReturn": "CardMotor.command/4 · return",
+        "operations": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "slice",
+          "apron"
+        ]
+      }
+    }
+  ],
+  "nativeWitnessBuild": "b00bc012d73ae1083568bae2849e2ab84cf9556a",
+  "traversals": [
+    {
+      "direction": "forward",
+      "chart": "A",
+      "cards": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/here/9"
+      ]
+    },
+    {
+      "direction": "reverse",
+      "chart": "A",
+      "cards": [
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/here/0"
+      ]
+    },
+    {
+      "direction": "forward",
+      "chart": "B",
+      "cards": [
+        "eighteenth:configuration/across/0",
+        "eighteenth:configuration/across/1",
+        "eighteenth:configuration/across/2",
+        "eighteenth:configuration/across/3",
+        "eighteenth:configuration/across/4",
+        "eighteenth:configuration/across/5",
+        "eighteenth:configuration/across/6",
+        "eighteenth:configuration/across/7",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/across/9"
+      ]
+    },
+    {
+      "direction": "reverse",
+      "chart": "B",
+      "cards": [
+        "eighteenth:configuration/across/9",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/across/7",
+        "eighteenth:configuration/across/6",
+        "eighteenth:configuration/across/5",
+        "eighteenth:configuration/across/4",
+        "eighteenth:configuration/across/3",
+        "eighteenth:configuration/across/2",
+        "eighteenth:configuration/across/1",
+        "eighteenth:configuration/across/0"
+      ]
+    }
+  ],
+  "sceneLocalities": [
+    {
+      "id": "cob",
+      "label": "COB",
+      "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob"
+    },
+    {
+      "id": "here",
+      "label": "HERE",
+      "source": "ProjectioningManifold.reliable/0 · here"
+    },
+    {
+      "id": "working-seam",
+      "label": "Working S-E-A-M · THREE",
+      "source": "Computatorium.reference/0 · seam"
+    },
+    {
+      "id": "transverse-bar",
+      "label": "Transverse Bar",
+      "source": "Computatorium.reference/0 · bar"
+    },
+    {
+      "id": "projectioning-cross",
+      "label": "TWO Projectioning Cross",
+      "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+    },
+    {
+      "id": "projectioning-crossing",
+      "label": "FOUR Projectioning Crossing",
+      "source": "CardThreshold.source/0 · historical HERE frame"
+    },
+    {
+      "id": "table",
+      "label": "RE-Surfacing Table",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+    },
+    {
+      "id": "groundward-cylinder",
+      "label": "Groundward Cylinder",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder"
+    },
+    {
+      "id": "six",
+      "label": "SIX Landinging",
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six · VolumetricStanding.registration/0"
+    },
+    {
+      "id": "eight",
+      "label": "EIGHT CUBICAL envelope",
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/eight"
+    },
+    {
+      "id": "letter-cage",
+      "label": "CUBICAL Letter Cage",
+      "source": "CardThreshold.source/0 · paths/c-cage"
+    },
+    {
+      "id": "gallery-floor",
+      "label": "Gallery Floor",
+      "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+    },
+    {
+      "id": "tunneling-reference",
+      "label": "Tunneling reference",
+      "source": "priv/grounding/eighteenth/civic-registration.json#/card/paths"
+    },
+    {
+      "id": "rail",
+      "label": "RAIL LINE",
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0"
+    },
+    {
+      "id": "doll-source",
+      "label": "THIS ONE CO-SITUATIONING DOLL",
+      "source": "Workshop.CoBuilding.model/1 · doll-source"
+    },
+    {
+      "id": "ninth-perch",
+      "label": "NINTH Presentationing Surface",
+      "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+    },
+    {
+      "id": "reciprocal-five",
+      "label": "Structural FIVE · finite miss comparison",
+      "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative"
+    },
+    {
+      "id": "lanterning-passages",
+      "label": "Lanterning · elected optical passages",
+      "source": "CivicInstrument.source/0 · Cross; NinthPerch.read/0 · the separate Eye and aimed Light"
+    },
+    {
+      "id": "seat",
+      "label": "Traversaling Seat",
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+    },
+    {
+      "id": "seated-human",
+      "label": "Seated Human",
+      "source": "EmbodiedRegarding.read/4 · seated landmarks"
+    },
+    {
+      "id": "regarding-eye",
+      "label": "Eye · Ray FOR Regarding",
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+    },
+    {
+      "id": "un-vanishing",
+      "label": "UN-VANISHING Point · embodied reference",
+      "source": "StringingStanding.read/3 · unVanishing/chestLandmark"
+    },
+    {
+      "id": "projectioning-light",
+      "label": "Projectioning Light",
+      "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection"
+    },
+    {
+      "id": "seat-back",
+      "label": "Back of the Traversaling Seat",
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat-back"
+    },
+    {
+      "id": "seat-underside",
+      "label": "Traversaling Seat Pan · DOWN UNDER",
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+    },
+    {
+      "id": "seat-cushion",
+      "label": "Seat Cushion · supporting Relationings",
+      "source": "SeatEqualization.read/1 · airCourse/cushionTrial"
+    },
+    {
+      "id": "mixing-down-under",
+      "label": "Mixing Region · DOWN UNDER",
+      "source": "nineteenth-registration.json#/mixing"
+    },
+    {
+      "id": "seat-axle",
+      "label": "Seat-side square Axle",
+      "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle"
+    },
+    {
+      "id": "left-xt-hip",
+      "label": "Left XT hip corner",
+      "source": "Full PITTONING · f412118 · FOUR HERE hip-corner registration"
+    },
+    {
+      "id": "right-yt-hip",
+      "label": "Right YT hip corner",
+      "source": "Full PITTONING · f412118 · FOUR HERE hip-corner registration"
+    },
+    {
+      "id": "ROOMING/01",
+      "label": "ROOMING/01",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/0"
+    },
+    {
+      "id": "ROOMING/02",
+      "label": "ROOMING/02",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/1"
+    },
+    {
+      "id": "ROOMING/03",
+      "label": "ROOMING/03",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/2"
+    },
+    {
+      "id": "ROOMING/04",
+      "label": "ROOMING/04",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/3"
+    },
+    {
+      "id": "ROOMING/05",
+      "label": "ROOMING/05",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/4"
+    },
+    {
+      "id": "ROOMING/06",
+      "label": "ROOMING/06",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/5"
+    },
+    {
+      "id": "ROOMING/07",
+      "label": "ROOMING/07",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/6"
+    },
+    {
+      "id": "ROOMING/08",
+      "label": "ROOMING/08",
+      "source": "priv/grounding/eighteenth/responsive-registration.json#/doors/7"
+    },
+    {
+      "id": "gauge",
+      "label": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
+    },
+    {
+      "id": "paired-flats",
+      "label": "FROM and TOWARD · paired reliable Flats",
+      "source": "ProjectioningManifold.reliable/0 · FurnishingSurface.coupled_corner/4"
+    },
+    {
+      "id": "bodily-cob",
+      "label": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+      "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+    },
+    {
+      "id": "pointingable",
+      "label": "THIS ONE POINTINGABLE THING",
+      "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+    },
+    {
+      "id": "waistband",
+      "label": "Waistband Affordmentings",
+      "source": "TransverseRegarding.waistband/3 · inaugural proposal at zero station"
+    },
+    {
+      "id": "prepared-pinning",
+      "label": "PINNING · YT TOWARD YT FROM THERE, STANDING FROM HERE",
+      "source": "Thirtieth PINNING · 93caf75 · CardThreshold and CollarRegistration"
+    }
+  ],
+  "helical": {
+    "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+    "stations": [
+      {
+        "index": 0,
+        "ordinal": 0,
+        "point": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "degrees": 0,
+        "basis": [
+          [
+            1.0,
+            0,
+            -2.4492935982947064e-16
+          ],
+          [
+            -2.435621963539652e-16,
+            0.10551104075352305,
+            -0.9944181315116437
+          ],
+          [
+            2.5842751666701588e-17,
+            0.9944181315116437,
+            0.10551104075352305
+          ]
+        ],
+        "ray": [
+          0.4954273889074922,
+          -0.868649355217803,
+          -1.466759717853386e-16
+        ],
+        "sample": 96
+      },
+      {
+        "index": 1,
+        "ordinal": 1,
+        "point": [
+          4.060660171779821,
+          -0.875,
+          -4.060660171779822
+        ],
+        "degrees": 45,
+        "basis": [
+          [
+            0.7071067811865474,
+            0,
+            -0.7071067811865477
+          ],
+          [
+            -0.7031598041267394,
+            0.10551104075352305,
+            -0.703159804126739
+          ],
+          [
+            0.07460757240686634,
+            0.9944181315116436,
+            0.0746075724068663
+          ]
+        ],
+        "ray": [
+          0.3632690771201467,
+          -0.8579458929422958,
+          -0.363269077120147
+        ],
+        "sample": 84
+      },
+      {
+        "index": 2,
+        "ordinal": 2,
+        "point": [
+          2.9999999999999996,
+          -0.75,
+          -4.5
+        ],
+        "degrees": 90,
+        "basis": [
+          [
+            -1.8369701987210297e-16,
+            0,
+            -1.0
+          ],
+          [
+            -0.9944181315116437,
+            0.10551104075352305,
+            1.8267164726547394e-16
+          ],
+          [
+            0.10551104075352305,
+            0.9944181315116437,
+            -1.938206375002619e-17
+          ]
+        ],
+        "ray": [
+          -1.5785604700492166e-16,
+          -0.8459953170187581,
+          -0.5331903258521585
+        ],
+        "sample": 72
+      },
+      {
+        "index": 3,
+        "ordinal": 3,
+        "point": [
+          1.9393398282201784,
+          -0.625,
+          -4.060660171779821
+        ],
+        "degrees": 135,
+        "basis": [
+          [
+            -0.7071067811865477,
+            0,
+            -0.7071067811865475
+          ],
+          [
+            -0.7031598041267391,
+            0.10551104075352305,
+            0.7031598041267394
+          ],
+          [
+            0.07460757240686632,
+            0.9944181315116436,
+            -0.07460757240686634
+          ]
+        ],
+        "ray": [
+          -0.3916295575958467,
+          -0.8326179071065928,
+          -0.3916295575958465
+        ],
+        "sample": 60
+      },
+      {
+        "index": 4,
+        "ordinal": 4,
+        "point": [
+          1.5,
+          -0.5,
+          -3.0
+        ],
+        "degrees": 180,
+        "basis": [
+          [
+            -1.0,
+            0,
+            1.2246467991473532e-16
+          ],
+          [
+            1.217810981769826e-16,
+            0.10551104075352305,
+            0.9944181315116437
+          ],
+          [
+            -1.2921375833350794e-17,
+            0.9944181315116437,
+            -0.10551104075352305
+          ]
+        ],
+        "ray": [
+          -0.5757786192909291,
+          -0.8176056393931193,
+          0.0
+        ],
+        "sample": 48
+      },
+      {
+        "index": 5,
+        "ordinal": 5,
+        "point": [
+          1.9393398282201788,
+          -0.375,
+          -1.9393398282201786
+        ],
+        "degrees": 225,
+        "basis": [
+          [
+            -0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          [
+            0.7031598041267393,
+            0.10551104075352305,
+            0.7031598041267391
+          ],
+          [
+            -0.07460757240686633,
+            0.9944181315116436,
+            -0.07460757240686632
+          ]
+        ],
+        "ray": [
+          -0.4235860265747706,
+          -0.8007182751637405,
+          0.42358602657477074
+        ],
+        "sample": 36
+      },
+      {
+        "index": 6,
+        "ordinal": 6,
+        "point": [
+          3.0,
+          -0.25,
+          -1.5
+        ],
+        "degrees": 270,
+        "basis": [
+          [
+            6.123233995736766e-17,
+            0,
+            1.0
+          ],
+          [
+            0.9944181315116437,
+            0.10551104075352305,
+            -6.08905490884913e-17
+          ],
+          [
+            -0.10551104075352305,
+            0.9944181315116437,
+            6.460687916675397e-18
+          ]
+        ],
+        "ray": [
+          0.0,
+          -0.7816794425127899,
+          0.6236804062602047
+        ],
+        "sample": 24
+      },
+      {
+        "index": 7,
+        "ordinal": 7,
+        "point": [
+          4.060660171779821,
+          -0.125,
+          -1.9393398282201788
+        ],
+        "degrees": 315,
+        "basis": [
+          [
+            0.7071067811865476,
+            0,
+            0.7071067811865475
+          ],
+          [
+            0.7031598041267391,
+            0.10551104075352305,
+            -0.7031598041267393
+          ],
+          [
+            -0.07460757240686632,
+            0.9944181315116436,
+            0.07460757240686633
+          ]
+        ],
+        "ray": [
+          0.459421841431687,
+          -0.7601731008336428,
+          0.4594218414316871
+        ],
+        "sample": 12
+      },
+      {
+        "index": 8,
+        "ordinal": 0,
+        "point": [
+          4.5,
+          0,
+          -3.0
+        ],
+        "degrees": 360,
+        "basis": [
+          [
+            1.0,
+            0,
+            -2.4492935982947064e-16
+          ],
+          [
+            -2.435621963539652e-16,
+            0.10551104075352305,
+            -0.9944181315116437
+          ],
+          [
+            2.5842751666701588e-17,
+            0.9944181315116437,
+            0.10551104075352305
+          ]
+        ],
+        "ray": [
+          0.6771543229827597,
+          -0.7358410309745987,
+          0.0
+        ],
+        "sample": 96
+      },
+      {
+        "index": 9,
+        "ordinal": 1,
+        "point": [
+          4.060660171779821,
+          0.125,
+          -4.060660171779821
+        ],
+        "degrees": 405,
+        "basis": [
+          [
+            0.7071067811865474,
+            0,
+            -0.7071067811865477
+          ],
+          [
+            -0.7031598041267394,
+            0.10551104075352305,
+            -0.703159804126739
+          ],
+          [
+            0.07460757240686634,
+            0.9944181315116436,
+            0.0746075724068663
+          ]
+        ],
+        "ray": [
+          0.4991673622622628,
+          -0.7082823511173137,
+          -0.4991673622622628
+        ],
+        "sample": 84
+      },
+      {
+        "index": 10,
+        "ordinal": 2,
+        "point": [
+          2.9999999999999996,
+          0.25,
+          -4.5
+        ],
+        "degrees": 450,
+        "basis": [
+          [
+            -1.8369701987210297e-16,
+            0,
+            -1.0
+          ],
+          [
+            -0.9944181315116437,
+            0.10551104075352305,
+            1.8267164726547394e-16
+          ],
+          [
+            0.10551104075352305,
+            0.9944181315116437,
+            -1.938206375002619e-17
+          ]
+        ],
+        "ray": [
+          -2.1787934767831204e-16,
+          -0.6770565308208832,
+          -0.7359310117618296
+        ],
+        "sample": 72
+      },
+      {
+        "index": 11,
+        "ordinal": 3,
+        "point": [
+          1.9393398282201784,
+          0.375,
+          -4.060660171779821
+        ],
+        "degrees": 495,
+        "basis": [
+          [
+            -0.7071067811865477,
+            0,
+            -0.7071067811865475
+          ],
+          [
+            -0.7031598041267391,
+            0.10551104075352305,
+            0.7031598041267394
+          ],
+          [
+            0.07460757240686632,
+            0.9944181315116436,
+            -0.07460757240686634
+          ]
+        ],
+        "ray": [
+          -0.5423243722476665,
+          -0.6416919436398976,
+          -0.542324372247666
+        ],
+        "sample": 60
+      },
+      {
+        "index": 12,
+        "ordinal": 4,
+        "point": [
+          1.5,
+          0.5,
+          -2.9999999999999996
+        ],
+        "degrees": 540,
+        "basis": [
+          [
+            -1.0,
+            0,
+            1.2246467991473532e-16
+          ],
+          [
+            1.217810981769826e-16,
+            0.10551104075352305,
+            0.9944181315116437
+          ],
+          [
+            -1.2921375833350794e-17,
+            0.9944181315116437,
+            -0.10551104075352305
+          ]
+        ],
+        "ray": [
+          -0.7987202330004001,
+          -0.601702575526968,
+          2.3646869144293705e-16
+        ],
+        "sample": 48
+      },
+      {
+        "index": 13,
+        "ordinal": 5,
+        "point": [
+          1.9393398282201788,
+          0.625,
+          -1.9393398282201781
+        ],
+        "degrees": 585,
+        "basis": [
+          [
+            -0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          [
+            0.7031598041267393,
+            0.10551104075352305,
+            0.7031598041267391
+          ],
+          [
+            -0.07460757240686633,
+            0.9944181315116436,
+            -0.07460757240686632
+          ]
+        ],
+        "ray": [
+          -0.5874430850294694,
+          -0.5566158852405478,
+          0.5874430850294697
+        ],
+        "sample": 36
+      },
+      {
+        "index": 14,
+        "ordinal": 6,
+        "point": [
+          3.0,
+          0.75,
+          -1.4999999999999996
+        ],
+        "degrees": 630,
+        "basis": [
+          [
+            6.123233995736766e-17,
+            0,
+            1.0
+          ],
+          [
+            0.9944181315116437,
+            0.10551104075352305,
+            -6.08905490884913e-17
+          ],
+          [
+            -0.10551104075352305,
+            0.9944181315116437,
+            6.460687916675397e-18
+          ]
+        ],
+        "ray": [
+          0.0,
+          -0.5060146113828584,
+          0.8625249057662362
+        ],
+        "sample": 24
+      },
+      {
+        "index": 15,
+        "ordinal": 7,
+        "point": [
+          4.060660171779821,
+          0.875,
+          -1.9393398282201784
+        ],
+        "degrees": 675,
+        "basis": [
+          [
+            0.7071067811865476,
+            0,
+            0.7071067811865475
+          ],
+          [
+            0.7031598041267391,
+            0.10551104075352305,
+            -0.7031598041267393
+          ],
+          [
+            -0.07460757240686632,
+            0.9944181315116436,
+            0.07460757240686633
+          ]
+        ],
+        "ray": [
+          0.6316111411113196,
+          -0.4495939644258061,
+          0.63161114111132
+        ],
+        "sample": 12
+      },
+      {
+        "index": 16,
+        "ordinal": 0,
+        "point": [
+          4.5,
+          1,
+          -2.9999999999999996
+        ],
+        "degrees": 720,
+        "basis": [
+          [
+            1.0,
+            0,
+            -2.4492935982947064e-16
+          ],
+          [
+            -2.435621963539652e-16,
+            0.10551104075352305,
+            -0.9944181315116437
+          ],
+          [
+            2.5842751666701588e-17,
+            0.9944181315116437,
+            0.10551104075352305
+          ]
+        ],
+        "ray": [
+          0.9219821056073614,
+          -0.3872324843550917,
+          2.729615365167134e-16
+        ],
+        "sample": 96
+      }
+    ],
+    "gauge_station_binding": null
+  },
+  "authoredLaw": {
+    "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+    "obligations": [
+      "CI-085",
+      "CI-086"
+    ],
+    "gallery": {
+      "transform": "Rail Line only",
+      "signed_cage_mount": null
+    },
+    "opening": {
+      "address": [
+        18,
+        19
+      ],
+      "phase": null,
+      "clear_forward_line": null,
+      "registered_boundary": 0.72,
+      "signed_open_faces": null
+    },
+    "extent_correspondence": {
+      "bar_extents": 26,
+      "letter_extents": 25,
+      "ordered_signed_measure": null
+    }
+  },
+  "requiredLawOperands": [
+    "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+    "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+    "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+    "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+    "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+  ]
+}
