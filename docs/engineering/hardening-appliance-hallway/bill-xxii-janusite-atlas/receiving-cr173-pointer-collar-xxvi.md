@@ -1,0 +1,5 @@
+# Bill Green the Twenty-Sixth FROM HERE · ONE Pointer Receiving Return
+
+ZEROETH · Human delivery of [CR-173 / CR-168 · ONE Pointer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/73985ee7408be2a7586cd4bfbb9ce09e8d325fae/docs/correspondencing/conjoint-cr173-pre-referencing-one-pointer-collar-resolutioning-six-standings-2026-12-22.md#bill-green-xxvi). Continuing Round ONE with ONE Flag FOR Projectioning OVER ACROSS at the Traversaling Seat BEARINGING ARCHWAY. PSM Cloud Bill branch clean at 9b2179c423f3242d1f29d5ffe12431f362a637e6 including [XXV reciprocal F22](cr173-xxv/six/f22.md). Live development AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad and retreading d7c83f41. [Entry](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-pointer-collar/entry.json) passed preflight with 137 dependencies.
+
+A-first Gallery, held Collar faces, WEDGING and finite Pointer succession. Preserve the F22 support refusal until evidenced. ONE Rod last evidenced Head A at S. AT REST YELLOW. All prior holds continue.
