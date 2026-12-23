@@ -1,0 +1,1029 @@
+{
+  "sources": {
+    "optics": [
+      "20ac3882a56f51274ea9259bd360e5cdac40c013",
+      "docs/engineering/hardening-appliance-hallway/earline-head-cr176/evidence.json"
+    ],
+    "gallery": [
+      "6cd808784d50df7940621e59e2bdb1e48b063f5f",
+      "docs/engineering/hardening-appliance-hallway/earline-head-cr175/evidence.json"
+    ],
+    "junction": [
+      "6013332ed5144dd78393527532f4a4f411764567",
+      "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr176-junction/evidence.json"
+    ],
+    "firstFiled": [
+      "6013332ed5144dd78393527532f4a4f411764567",
+      "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr174-yt-evidence.json"
+    ],
+    "station": [
+      "621953e4adc7a9d8f26f24c6fc0bf655521ef706",
+      "docs/architecture/inspectioning/one-working-machine/round-one/cr171.json"
+    ],
+    "five": [
+      "689d131317b598d255daec239464ac915d81090b",
+      "docs/architecture/inspectioning/one-working-machine/round-one/cr176-five-readback.json"
+    ],
+    "stock": [
+      "6013332ed5144dd78393527532f4a4f411764567",
+      "docs/architecture/inspectioning/machine-atlas/source-world.json"
+    ],
+    "motor": [
+      "6013332ed5144dd78393527532f4a4f411764567",
+      "priv/grounding/eighteenth/configurationings.json"
+    ],
+    "relations": [
+      "6013332ed5144dd78393527532f4a4f411764567",
+      "priv/grounding/twentieth/lawful-relationings.json"
+    ]
+  },
+  "origin": [
+    0,
+    3.02,
+    -5
+  ],
+  "extents": [
+    6,
+    4
+  ],
+  "billboardOrigin": [
+    0,
+    3.02,
+    -1
+  ],
+  "markTable": [
+    {
+      "id": "SIX/FIRST",
+      "u": 1.25,
+      "v": 1.25
+    },
+    {
+      "id": "FOUR/02",
+      "u": 4.25,
+      "v": 0.75
+    },
+    {
+      "id": "FOUR/03",
+      "u": 5.25,
+      "v": 1.5
+    },
+    {
+      "id": "FOUR/04",
+      "u": 4.75,
+      "v": 2.75
+    },
+    {
+      "id": "FOUR/05",
+      "u": 3.75,
+      "v": 3.5
+    },
+    {
+      "id": "FOUR/06",
+      "u": 2.5,
+      "v": 3.1
+    },
+    {
+      "id": "FOUR/07",
+      "u": 2.25,
+      "v": 2.75
+    },
+    {
+      "id": "FOUR/08",
+      "u": 0.75,
+      "v": 3.4
+    }
+  ],
+  "gallery": [
+    {
+      "address": "ROOMING/01",
+      "survey_deg": 0,
+      "regular_deg": 0,
+      "door_A": [
+        6.560203576335276,
+        1.025,
+        -0.08710616481659184
+      ]
+    },
+    {
+      "address": "ROOMING/02",
+      "survey_deg": 32.275644315,
+      "regular_deg": 45,
+      "door_A": [
+        4.454647723677454,
+        1.025,
+        1.3639431710323633
+      ]
+    },
+    {
+      "address": "ROOMING/03",
+      "survey_deg": 79.765197237,
+      "regular_deg": 90,
+      "door_A": [
+        0.7660425165782927,
+        1.025,
+        1.0211234701590728
+      ]
+    },
+    {
+      "address": "ROOMING/04",
+      "survey_deg": 129.400660663,
+      "regular_deg": 135,
+      "door_A": [
+        -1.510671108178233,
+        1.025,
+        -2.0978657783643535
+      ]
+    },
+    {
+      "address": "ROOMING/05",
+      "survey_deg": 195.172915346,
+      "regular_deg": 180,
+      "door_A": [
+        0.32630430889215667,
+        1.025,
+        -6.74317396755098
+      ]
+    },
+    {
+      "address": "ROOMING/06",
+      "survey_deg": 253.909183651,
+      "regular_deg": 225,
+      "door_A": [
+        4.812028773464171,
+        1.025,
+        -7.228067138083065
+      ]
+    },
+    {
+      "address": "ROOMING/07",
+      "survey_deg": 288.239400847,
+      "regular_deg": 270,
+      "door_A": [
+        6.880842843567693,
+        1.025,
+        -5.469627264088532
+      ]
+    },
+    {
+      "address": "ROOMING/08",
+      "survey_deg": 325.905022045,
+      "regular_deg": 315,
+      "door_A": [
+        7.581108749751437,
+        1.025,
+        -2.5835355682044145
+      ]
+    }
+  ],
+  "stock": {
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "tableCamera": [
+      6,
+      6,
+      -2
+    ],
+    "fixedPost": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        6,
+        -3
+      ]
+    ],
+    "monitor": [
+      [
+        1.8,
+        1.5,
+        -1.01
+      ],
+      [
+        4.2,
+        3.3,
+        -0.99
+      ]
+    ]
+  },
+  "optical": {
+    "address": "ROOMING/07",
+    "door": [
+      6.880842843567693,
+      1.025,
+      -5.469627264088532
+    ],
+    "angle": 36,
+    "eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "hit": [
+      3.1371490138189184,
+      2.2443928897113814,
+      -1.01
+    ],
+    "target": [
+      3.1718847050625474,
+      2.4,
+      -0.5059932729367741
+    ],
+    "monitorT": 0.7979128437810149,
+    "sectionT": 1
+  },
+  "coil": {
+    "from": [
+      4.5,
+      -1,
+      -3.0000000000000004
+    ],
+    "to": [
+      4.5,
+      1.1102230246251565e-16,
+      -3.0000000000000004
+    ],
+    "addresses": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ]
+  },
+  "five": {
+    "uv": [
+      2.535285713229743,
+      1.4428090415820634
+    ],
+    "distance": 2.7733409404626834,
+    "measuredPoints": null,
+    "installedReceiver": null
+  },
+  "junction": {
+    "build": "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+    "address": [
+      0,
+      0
+    ],
+    "road": 3.592112571238583,
+    "turn": 0,
+    "sequence": 7,
+    "revision": 1,
+    "marks": 10,
+    "receipt": null,
+    "refusal": "No acquired directed Road in the current TURN 0 Holding.",
+    "gauge": "toy-box/rail/gauge/gauge",
+    "arrival": null,
+    "locative": {
+      "fromA": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "towardA": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "fromB": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "towardB": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ]
+    },
+    "separateFirstFiling": {
+      "turn": 1,
+      "issue": 1,
+      "before": 8,
+      "after": 9,
+      "pinning": [
+        3,
+        2.4,
+        -3
+      ]
+    }
+  },
+  "station": {
+    "nodes": [
+      {
+        "id": "cb:EIGHT-region-7/24",
+        "index": 24,
+        "A": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "B": [
+          4.7,
+          2.019999999999999,
+          -3.2
+        ]
+      },
+      {
+        "id": "cb:EIGHT-region-7/25",
+        "index": 25,
+        "A": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "B": [
+          4.724979135475801,
+          2.2736174186209666,
+          -3.2
+        ]
+      },
+      {
+        "id": "cb:EIGHT-region-7/26",
+        "index": 26,
+        "A": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "B": [
+          4.798956607735327,
+          2.5174884620746165,
+          -3.2
+        ]
+      },
+      {
+        "id": "cb:EIGHT-region-7/27",
+        "index": 27,
+        "A": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "B": [
+          4.919089504006691,
+          2.742241302925482,
+          -3.2
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "from": "cb:EIGHT-region-7/24",
+        "toward": "cb:EIGHT-region-7/25",
+        "A": [
+          0.02497913547580044,
+          0,
+          0.2536174186209674
+        ],
+        "B": [
+          0.02497913547580044,
+          0.2536174186209674,
+          0
+        ],
+        "length": 0.25484456485685825
+      },
+      {
+        "from": "cb:EIGHT-region-7/25",
+        "toward": "cb:EIGHT-region-7/26",
+        "A": [
+          0.073977472259527,
+          0,
+          0.24387104345364996
+        ],
+        "B": [
+          0.07397747225952678,
+          0.24387104345364996,
+          0
+        ],
+        "length": 0.25484456485685764
+      },
+      {
+        "from": "cb:EIGHT-region-7/26",
+        "toward": "cb:EIGHT-region-7/27",
+        "A": [
+          0.12013289627136348,
+          0,
+          0.22475284085086544
+        ],
+        "B": [
+          0.1201328962713637,
+          0.22475284085086544,
+          0
+        ],
+        "length": 0.25484456485685664
+      }
+    ],
+    "law": "SEVENTH SEGMENTATIONING · ABSORPTIONING ENABLEMENTING · STANDING TOWARD VARIANCE FROM THE REFERENCE ARC",
+    "panRefusal": {
+      "margin": -0.1499999999999999,
+      "occupiedPassageAvailable": false,
+      "point": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "source": "operating-witness.json#/route/native/refusals/0"
+    }
+  },
+  "cards": [
+    {
+      "id": "eighteenth:configuration/here/0",
+      "ordinal": 0,
+      "chart": "A",
+      "register": "rail-line/0",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "entry": "rail-line/0",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "FROM DOWN UNDER through sacral PITTONING",
+      "object": "sacral",
+      "entering": 0,
+      "succeeding": 1,
+      "pathFrom": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "pathToward": [
+        3.380393222300872,
+        1.4441458618106275,
+        -2.863769181753831
+      ],
+      "previous": null,
+      "reciprocal": "eighteenth:configuration/across/0",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/1",
+      "ordinal": 1,
+      "chart": "A",
+      "register": "rail-line/1",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/1",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "ACROSS ONE · UP ONE · ONE ON ONE",
+      "object": "seat",
+      "entering": 1,
+      "succeeding": 2,
+      "pathFrom": [
+        3.380393222300872,
+        1.4441458618106275,
+        -2.863769181753831
+      ],
+      "pathToward": [
+        3.7607864446017443,
+        1.788291723621255,
+        -2.552538363507663
+      ],
+      "previous": "eighteenth:configuration/here/0",
+      "reciprocal": "eighteenth:configuration/across/1",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/2",
+      "ordinal": 2,
+      "chart": "A",
+      "register": "rail-line/2",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/2",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "FROM TWO toward the particular Pocketing",
+      "object": "cross",
+      "entering": 2,
+      "succeeding": 3,
+      "pathFrom": [
+        3.7607864446017443,
+        1.788291723621255,
+        -2.552538363507663
+      ],
+      "pathToward": [
+        4.141179666902617,
+        2.132437585431883,
+        -2.241307545261494
+      ],
+      "previous": "eighteenth:configuration/here/1",
+      "reciprocal": "eighteenth:configuration/across/2",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/3",
+      "ordinal": 3,
+      "chart": "A",
+      "register": "rail-line/3",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "entry": "rail-line/3",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "FROM TWO TOWARD THREE · Table at TWO AND A HALF",
+      "object": "seam",
+      "entering": 3,
+      "succeeding": 4,
+      "pathFrom": [
+        4.141179666902617,
+        2.132437585431883,
+        -2.241307545261494
+      ],
+      "pathToward": [
+        4.5215728892034885,
+        2.4765834472425103,
+        -1.9300767270153258
+      ],
+      "previous": "eighteenth:configuration/here/2",
+      "reciprocal": "eighteenth:configuration/across/3",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/4",
+      "ordinal": 4,
+      "chart": "A",
+      "register": "rail-line/4",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/4",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "FROM FIVE THROUGH FOUR TOWARD THREE",
+      "object": "here-square",
+      "entering": 4,
+      "succeeding": 5,
+      "pathFrom": [
+        4.5215728892034885,
+        2.4765834472425103,
+        -1.9300767270153258
+      ],
+      "pathToward": [
+        4.901966111504361,
+        2.820729309053138,
+        -1.6188459087691571
+      ],
+      "previous": "eighteenth:configuration/here/3",
+      "reciprocal": "eighteenth:configuration/across/4",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/5",
+      "ordinal": 5,
+      "chart": "A",
+      "register": "rail-line/5",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "entry": "rail-line/5",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Recover the material fashioned FROM TWO INTO THREE",
+      "object": "five",
+      "entering": 5,
+      "succeeding": 6,
+      "pathFrom": [
+        4.901966111504361,
+        2.820729309053138,
+        -1.6188459087691571
+      ],
+      "pathToward": [
+        5.282359333805234,
+        3.164875170863766,
+        -1.3076150905229886
+      ],
+      "previous": "eighteenth:configuration/here/4",
+      "reciprocal": "eighteenth:configuration/across/5",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/6",
+      "ordinal": 6,
+      "chart": "A",
+      "register": "rail-line/6",
+      "source": {
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "entry": "rail-line/6",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "SIX stands throughout the TURN",
+      "object": "six",
+      "entering": 6,
+      "succeeding": 7,
+      "pathFrom": [
+        5.282359333805234,
+        3.164875170863766,
+        -1.3076150905229886
+      ],
+      "pathToward": [
+        5.662752556106106,
+        3.5090210326743936,
+        -0.9963842722768201
+      ],
+      "previous": "eighteenth:configuration/here/5",
+      "reciprocal": "eighteenth:configuration/across/6",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/7",
+      "ordinal": 7,
+      "chart": "A",
+      "register": "rail-line/7",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "entry": "rail-line/7",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "SEVEN restored THROUGHBY Projectioning",
+      "object": "seven",
+      "entering": 7,
+      "succeeding": 8,
+      "pathFrom": [
+        5.662752556106106,
+        3.5090210326743936,
+        -0.9963842722768201
+      ],
+      "pathToward": [
+        6.043145778406978,
+        3.853166894485021,
+        -0.6851534540306519
+      ],
+      "previous": "eighteenth:configuration/here/6",
+      "reciprocal": "eighteenth:configuration/across/7",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/8",
+      "ordinal": 8,
+      "chart": "A",
+      "register": "rail-line/8",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "entry": "rail-line/8",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Curvature, closure and centerline standing THROUGH EIGHT",
+      "object": "ninth",
+      "entering": 8,
+      "succeeding": 9,
+      "pathFrom": [
+        6.043145778406978,
+        3.853166894485021,
+        -0.6851534540306519
+      ],
+      "pathToward": [
+        6.4235390007078506,
+        4.1973127562956485,
+        -0.37392263578448315
+      ],
+      "previous": "eighteenth:configuration/here/7",
+      "reciprocal": "eighteenth:configuration/across/8",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/9",
+      "ordinal": 9,
+      "chart": "A",
+      "register": "rail-line/9",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "entry": "rail-line/9",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER",
+      "object": "ninth",
+      "entering": 9,
+      "succeeding": 10,
+      "pathFrom": [
+        6.4235390007078506,
+        4.1973127562956485,
+        -0.37392263578448315
+      ],
+      "pathToward": [
+        6.803932223008722,
+        4.541458618106276,
+        -0.06269181753831443
+      ],
+      "previous": "eighteenth:configuration/here/8",
+      "reciprocal": "eighteenth:configuration/across/9",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/0",
+      "ordinal": 0,
+      "chart": "B",
+      "register": "rail-line/0",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "entry": "rail-line/0",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+      "object": "sacral",
+      "entering": 0,
+      "succeeding": 1,
+      "pathFrom": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "pathToward": [
+        3.380393222300872,
+        1.4441458618106275,
+        -2.863769181753831
+      ],
+      "previous": null,
+      "reciprocal": "eighteenth:configuration/here/0",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/1",
+      "ordinal": 1,
+      "chart": "B",
+      "register": "rail-line/1",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/1",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+      "object": "seat",
+      "entering": 1,
+      "succeeding": 2,
+      "pathFrom": [
+        3.380393222300872,
+        1.4441458618106275,
+        -2.863769181753831
+      ],
+      "pathToward": [
+        3.7607864446017443,
+        1.788291723621255,
+        -2.552538363507663
+      ],
+      "previous": "eighteenth:configuration/across/0",
+      "reciprocal": "eighteenth:configuration/here/1",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/2",
+      "ordinal": 2,
+      "chart": "B",
+      "register": "rail-line/2",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/2",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW.",
+      "object": "cross",
+      "entering": 2,
+      "succeeding": 3,
+      "pathFrom": [
+        3.7607864446017443,
+        1.788291723621255,
+        -2.552538363507663
+      ],
+      "pathToward": [
+        4.141179666902617,
+        2.132437585431883,
+        -2.241307545261494
+      ],
+      "previous": "eighteenth:configuration/across/1",
+      "reciprocal": "eighteenth:configuration/here/2",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/3",
+      "ordinal": 3,
+      "chart": "B",
+      "register": "rail-line/3",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "entry": "rail-line/3",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+      "object": "seam",
+      "entering": 3,
+      "succeeding": 4,
+      "pathFrom": [
+        4.141179666902617,
+        2.132437585431883,
+        -2.241307545261494
+      ],
+      "pathToward": [
+        4.5215728892034885,
+        2.4765834472425103,
+        -1.9300767270153258
+      ],
+      "previous": "eighteenth:configuration/across/2",
+      "reciprocal": "eighteenth:configuration/here/3",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/4",
+      "ordinal": 4,
+      "chart": "B",
+      "register": "rail-line/4",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/4",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "The several FOURs retain separate signed relations. Material interface YELLOW.",
+      "object": "here-square",
+      "entering": 4,
+      "succeeding": 5,
+      "pathFrom": [
+        4.5215728892034885,
+        2.4765834472425103,
+        -1.9300767270153258
+      ],
+      "pathToward": [
+        4.901966111504361,
+        2.820729309053138,
+        -1.6188459087691571
+      ],
+      "previous": "eighteenth:configuration/across/3",
+      "reciprocal": "eighteenth:configuration/here/4",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/5",
+      "ordinal": 5,
+      "chart": "B",
+      "register": "rail-line/5",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "entry": "rail-line/5",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Exact inherited material address and Bearing survive reciprocal Regarding.",
+      "object": "five",
+      "entering": 5,
+      "succeeding": 6,
+      "pathFrom": [
+        4.901966111504361,
+        2.820729309053138,
+        -1.6188459087691571
+      ],
+      "pathToward": [
+        5.282359333805234,
+        3.164875170863766,
+        -1.3076150905229886
+      ],
+      "previous": "eighteenth:configuration/across/4",
+      "reciprocal": "eighteenth:configuration/here/5",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/6",
+      "ordinal": 6,
+      "chart": "B",
+      "register": "rail-line/6",
+      "source": {
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "entry": "rail-line/6",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "SIX and invariant Camera persist through this comparison.",
+      "object": "six",
+      "entering": 6,
+      "succeeding": 7,
+      "pathFrom": [
+        5.282359333805234,
+        3.164875170863766,
+        -1.3076150905229886
+      ],
+      "pathToward": [
+        5.662752556106106,
+        3.5090210326743936,
+        -0.9963842722768201
+      ],
+      "previous": "eighteenth:configuration/across/5",
+      "reciprocal": "eighteenth:configuration/here/6",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/7",
+      "ordinal": 7,
+      "chart": "B",
+      "register": "rail-line/7",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "entry": "rail-line/7",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Same interpolated and rigid corners through the proper Table map.",
+      "object": "seven",
+      "entering": 7,
+      "succeeding": 8,
+      "pathFrom": [
+        5.662752556106106,
+        3.5090210326743936,
+        -0.9963842722768201
+      ],
+      "pathToward": [
+        6.043145778406978,
+        3.853166894485021,
+        -0.6851534540306519
+      ],
+      "previous": "eighteenth:configuration/across/6",
+      "reciprocal": "eighteenth:configuration/here/7",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/8",
+      "ordinal": 8,
+      "chart": "B",
+      "register": "rail-line/8",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "entry": "rail-line/8",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Native curved Closure Bow behind the comparison. Loaded reciprocal Bow YELLOW.",
+      "object": "ninth",
+      "entering": 8,
+      "succeeding": 9,
+      "pathFrom": [
+        6.043145778406978,
+        3.853166894485021,
+        -0.6851534540306519
+      ],
+      "pathToward": [
+        6.4235390007078506,
+        4.1973127562956485,
+        -0.37392263578448315
+      ],
+      "previous": "eighteenth:configuration/across/7",
+      "reciprocal": "eighteenth:configuration/here/8",
+      "viiStationJoin": null,
+      "receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/9",
+      "ordinal": 9,
+      "chart": "B",
+      "register": "rail-line/9",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "entry": "rail-line/9",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Native NINTH Flat and read-only resource ancestry. Opposite Door mount YELLOW.",
+      "object": "ninth",
+      "entering": 9,
+      "succeeding": 10,
+      "pathFrom": [
+        6.4235390007078506,
+        4.1973127562956485,
+        -0.37392263578448315
+      ],
+      "pathToward": [
+        6.803932223008722,
+        4.541458618106276,
+        -0.06269181753831443
+      ],
+      "previous": "eighteenth:configuration/across/8",
+      "reciprocal": "eighteenth:configuration/here/9",
+      "viiStationJoin": null,
+      "receiver": null
+    }
+  ],
+  "registers": [
+    "rail-line/0",
+    "rail-line/1",
+    "rail-line/2",
+    "rail-line/3",
+    "rail-line/4",
+    "rail-line/5",
+    "rail-line/6",
+    "rail-line/7",
+    "rail-line/8",
+    "rail-line/9"
+  ]
+}

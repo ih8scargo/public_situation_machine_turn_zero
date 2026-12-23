@@ -1026,3 +1026,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - [CR-177 · Tail B Receiving Return](earline-tail-cr177-receiving.md) · Opposite-Seat authorship and receiving address.
 - [CR-177 · Tail B opposite-Seat Return](earline-tail-cr177-inspection.md) · Reciprocal Cups, /02 first refusal and twenty signed Card faces.
+
+- CR-177 · EARLINE FROM HERE · Head A at S · [Receiving and worked encounter](earline-head-cr177/README.md) · [SIX-by-FOUR demonstration](earline-head-cr177/seated-encounter.html) · held Mark, reciprocal Cups, signed VII and twenty Motor-face readbacks.
