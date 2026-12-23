@@ -1,0 +1,601 @@
+{
+  "entry": {
+    "commit": "d7b7554ae63bb8b320144fee9e52312d8c47c5f6",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-standing-down-xxxvi-cr174/entry.json"
+  },
+  "candidate": "986553967d1aa3b1bcbda62a44a2cc1d6418fee3",
+  "executable": {
+    "commit": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+    "profile": "standing-down-readback"
+  },
+  "register": {
+    "commit": "986553967d1aa3b1bcbda62a44a2cc1d6418fee3",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-standing-down-xxxvi-cr174/entry.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/standing-down-xxxvi-cr174.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The bilateral prototype reads finite sections and reversible contacts while preserving the .75 body, .72 Regarding and independent Eye and Light. Authored and mounted admission remain held."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-011": {
+      "standing": "held",
+      "account": "The bilateral prototype reads finite sections and reversible contacts while preserving the .75 body, .72 Regarding and independent Eye and Light. Authored and mounted admission remain held."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The bilateral prototype reads finite sections and reversible contacts while preserving the .75 body, .72 Regarding and independent Eye and Light. Authored and mounted admission remain held."
+    },
+    "CI-015": {
+      "standing": "held",
+      "account": "The bilateral prototype reads finite sections and reversible contacts while preserving the .75 body, .72 Regarding and independent Eye and Light. Authored and mounted admission remain held."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "The JANUSITE Collar and its registered particular purchase angle remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "The Projectioning Crossing and its inherited TURN succession remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-053": {
+      "standing": "held",
+      "account": "The bilateral prototype reads finite sections and reversible contacts while preserving the .75 body, .72 Regarding and independent Eye and Light. Authored and mounted admission remain held."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Its central bore, axle correspondence and directed PIVOTING remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "JANUSITE width, thickness, developed material measure and conservation remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Source Registrationing, separate signed square comparisons and lexical readback are witnessed. Operative same-occurrence mounting, protected succession and qualification retain their required evidence."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Source Registrationing, separate signed square comparisons and lexical readback are witnessed. Operative same-occurrence mounting, protected succession and qualification retain their required evidence."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Source Registrationing, separate signed square comparisons and lexical readback are witnessed. Operative same-occurrence mounting, protected succession and qualification retain their required evidence."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "The bilateral prototype reads finite sections and reversible contacts while preserving the .75 body, .72 Regarding and independent Eye and Light. Authored and mounted admission remain held."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The bilateral prototype reads finite sections and reversible contacts while preserving the .75 body, .72 Regarding and independent Eye and Light. Authored and mounted admission remain held."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The same surveyed A center appears from the existing native packet. The view affects neither material curvature nor the finite qualified Cross."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Native inaugural LOCK and its surviving Return are displayed separately from the held material RE-STEP, Detent and acquisition."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Both exact earlier material histories carry independently. No succeeding elected Tail or mounted Sail Cloth transfer was acquired."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The outgoing Standing-Down readback carries the exact last Engineering Return with its source, evidence and scope."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Recovered the matching branch and clean operative checkpoint, dated predecessor evidence and indexed the bounded Standing-Down Handoff.",
+      "evidence": {
+        "commit": "986553967d1aa3b1bcbda62a44a2cc1d6418fee3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/standing-down-xxxvi-cr174.md"
+      }
+    },
+    "ordinary": {
+      "result": "inapplicable",
+      "account": "Documentary succession carries the served native pair and connected final readback without new execution."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read A30, XXV-78, Head Atlas, Tail XT and the dated independent limitation. Independent same-owner pair replay remains open.",
+      "evidence": {
+        "commit": "986553967d1aa3b1bcbda62a44a2cc1d6418fee3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/standing-down-xxxvi-cr174.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted range and exact branch artifact, Hallway index and #35 pointer are verified after publication of the immutable seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The bounded handoff adds Markdown and Invariants readback records. Operative sources, governing Registry and safeguards retain their inherited bytes.",
+      "evidence": {
+        "commit": "986553967d1aa3b1bcbda62a44a2cc1d6418fee3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/standing-down-xxxvi-cr174.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release.",
+    "Carry CR-131 SIX and the complete inherited CR-130 SIX holds, including ordered support and stock clearance, paired .01, WIDTH/PINNING, A04, actual load, independent receiving, IA-03, verification and Human acceptance.",
+    "Carry CR-132 SEVEN. IA-03 needs independently Sounded qualification. Preserve IA-01 evidence, bounded IA-02 and external refusal. No actual receipt, load, integration or release.",
+    "Preserve CR-133 EIGHT. Keep computational projection above closure distinct from material passage, and existing Workshop studies separate from installed supports. No automatic TURN.",
+    "Keep the reliable 1.30 reference, Table and Pocketing WHERE and Pointing TOWARD WHERE source-bound. CR-134 mounting, unstated Pocketing identities, supported Pointing, conditional physical passage and LOAD remain held until exact operands qualify.",
+    "Preserve CR-135 inaugural ancestry, fixed Seat, source-keyed ordered Pocketings, PRETEND MISS as Regarding, consequential refusal and finite support. Actual third appointment, supported K–W and elected YT purchase, second XT, TWELVE, WIDTH, PINNING, occupied passage and LOAD require their respective exact evidence.",
+    "Preserve CR-136. The paired .01 Road and Glass purchases keep distinct terminals and frames. A common physical .04 join, actual Valve exit and Collar entry, occupied support and LOAD require exact native evidence and release.",
+    "Preserve CR-137 seated ZERO and World ZERO, both owners’ source custody, distinct Stringing and Chaining budgets, finite SEAM adverse evidence and one guarded executive TURN. Unregistered balances, payout, mounted support, physical crossing, securing and LOAD require their exact source and qualification.",
+    "Preserve CR-138. Reciprocal flat Table, transverse COB Regarding, SEVENTH material particularization and EIGHTH SEAM retain their own source identities. Common physical Ray/Light passage, supported Valve exit and Collar entry, K-to-W, actual finite SEAM receipt, /03 admission, WIDTH, PINNING and LOAD require exact signed support.",
+    "Preserve CR-139 purposeful NIL. A mounted attachment, actual next Pocketing, common finite SEAM, physical stock, supported occupation and LOAD require exact native evidence and release.",
+    "Preserve CR-140. The .01/.07 and proposed triangles furnish comparison only. Actual matched attachment, supported pull, more Pocketings, loaded passage and LOAD remain held.",
+    "Preserve CR-141. An additional ordinary Pocketing needs the same ROOMING, exact admitted predecessor and signed finite receiving authority. Actual supported FIVE-to-old-Tail, P1 origin and thickness, P5 occupied Collar/Horn and LOAD remain held unless their own exact proofs qualify.",
+    "Preserve the CR-141 address, signed stylesheet and owner-local holds. CR-142 exploration supplies no physical axle, permanent Digiting mapping, /03, capture, material receipt or load authority.",
+    "Preserve CR-142 geometry and signed Return, the native address guard, and all material holds. Paired-Bar read remains reversible and has no authority to promote itself to an ordinary receipt.",
+    "Preserve CR-143 exact comparison and ordinary Return. No appointment of a moved paired line, mark or payout, no fitted Fold/FIVE, /03 or automatic recurrence.",
+    "Preserve exact CR-144 Cross lock, filed result and native holds. No moved pair admitted without its own supported directed source. NINTH Table references do not write an Inscription or issue material, capture or TURN.",
+    "Preserve all CR-146 holds. .72 is reference-only and .75 is the bodily datum. U election, permanent inscription, moved Cross and mounted FIVE require their own exact qualified source. No TURN from Regarding.",
+    "Carry CR-147 and CR-146 holds, original body and .75 seating, .72 Regarding only, no new physical mounting or executive input, finite and authored source required for any durable formation. No TURN from PRETEND.",
+    "Apply CR-149 forward. Appointed U13 stays fixed and U5 serves as contrary witness. Integrated Projectioning qualification and exact mounted U13 Return stay held. CR-148, CR-147 and CR-146 holds carry. No TURN from Regarding.",
+    "CR-150 actual CENTER and Bearing mount, operative 135° LOCKING, face-local Resolutioning transforms, physical lexical correspondence and protected CI-085→CI-088 succession remain held pending exact qualification.",
+    "Carry CR-151. Every operative Resolutioning and receiver remains NIL without source-authenticated same-occurrence support, independent Bearing, transverse axis and two ordered contacts. Preserve the separate LOCKING and consequential passage holds.",
+    "CR-152 keeps all operative joins NIL pending source-authenticated same-occurrence finite supports, loaded Needle/XT and valid succession. Folder and File provenance carries no World position. No consequential motor TURN is elected.",
+    "CR-153 holds physical SEAM and Weddinging Ring fit, dimensional election, all sixteen operative slots and actual Folder support. The authorized Folder representation is a signed PRETEND comparison.",
+    "CR-154 lexical N│E, physical Bar alignment, Ribbon clearance, E-address receipt and Motor advance remain held absent one authorized measured occurrence. Preview azimuth is an unelected axis convention.",
+    "CR-155 Registrationing, Invitationing and Resounding Gagings are synthetic read-only. Real location confirmation, publication, reciprocal release, finite passage, supported FIFTH curvature and consequential TURN remain held.",
+    "CR-156 FOUR, PANE and discrete Bobbining remain bounded PRETEND readings. Actual seatedCeiling, supported PANE and YT-through-XT receiver, mounted material continuity, occupied sweep and consequential TURN require their exact authorized occurrence.",
+    "CR-157 independent owner-local presentation carries the inherited Tunnel. Crystal Ball mount, physical Elevator, shared source appointment, reciprocal disclosure, Registry and consequential TURN remain held.",
+    "CR-158 digital center transport and Bunting presentation preserve the same filed source. Mounted central joint, physical twist, same-occurrence Door/Flat and authored Bunting binding remain held.",
+    "CR-158 addendum .04 CUBICAL is an elected PRETEND dimension on the Grounded HERE comparison. Installed Axis/Hourglass/Collar, authored Segmentationing and supported .04 passage require same-occurrence survey and remain held.",
+    "CR-158 Every Plane scope registers signed static and prepared comparisons. An elected and measured Body Model transform, through-corner occupied sweep, helical interpolation election and physical receivers remain separately held.",
+    "CR-158 AKIMBO holds preserve unresolved mounted Handle, actual same-occurrence posing and support, and fitted pointing issue. Only the existing deliberate source-bound synthetic RE-STEP is in witness scope.",
+    "CR-158 transverse appointment preserves mounted Handle, same-occurrence SEVENTH receiving face, whole occupied Ribbon sweep and actual Cornering and LOAD as held.",
+    "CR-159 P is appointed for PRETEND only. Preserve the original acquired terminal, support/occupation, accessible exact Return, loaded Furnishing and all CR-158 holds.",
+    "CR-160 preserves independently authorized FT and TF, authored source and same receipt. Physical 180-degree Toe Loop twist, fitted supported Head/Tail and mounting remain separately held.",
+    "CR-161 holds actual opposed body mount, signed Gallery/Harbor transfer, supported Handle cross-section and the unsupported opening and return path to architectural TWO. Neither owner implies authorization over the other.",
+    "Cage/Slate/Screen loaded continuity, Longhouse Wall-to-Near mounting, physical Ray through Light to TWO, and mechanical RE-CLASPING retain distinct fitment requirements.",
+    "Common surveyed structure and four PRETEND positions do not confer a new fitted receiver, mounted twist, B-face sweep, physical support or a transfer across owner-local Holdings.",
+    "The two 1.50 allocations stay invariant. Apparent OAG extents, authored addresses and geometric Road lengths retain separate units. Mounted territorial transitions, letter positions and physical balances require independent support.",
+    "The Human elects independent A/B retention within one Inspectioning. Human-directed Light closure is withdrawn. Machine-side seam, Light FOR Regarding, physical support and RE-CLASPING retain their own qualifications.",
+    "PRETEND leaf dimensions and Slit establish an inspectable comparator. Occupied cap, Loading extent, permitted support, gathering, stock, material transfer and power remain unregistered.",
+    "YT stands higher in the appointed inaugural Standing. PRETEND centering and offset inspection leave the consequential native guard intact. The measured Hip differential and installed Gallery and Ring remain unregistered.",
+    "PRETEND leaf dimensions and Slit establish an inspectable comparator. Occupied cap, Loading extent, permitted support, gathering, stock, material transfer and power remain unregistered.",
+    "FOUR identities remain open. The two modeled Eye rays and lower WEDGING are signed PRETEND comparisons. No anatomical measure, pair election, withdrawal of fitted holds or executive mechanism is inferred.",
+    "PRETEND leaf dimensions and Slit establish an inspectable comparator. Occupied cap, Loading extent, permitted support, gathering, stock, material transfer and power remain unregistered.",
+    "Keep original CR-165 FOUR assignments and finite phase register. Preserve the Gauge support, mounted Doll transform, installed coupling, and official Gallery Inscriptioning as held.",
+    "Preserve differentiated source identities, exact two Toe offices and distinct guide. Mounted Rail-to-crossing, Toe placement, sustaining carriage, physical COB Return and exact material-to-flat relation remain held without same-occurrence evidence.",
+    "Preserve the authorized metadata and receipt guards, privacy and current saved TWO and Facing. Marble selection only rechecks the existing regard. Actual material acquisition, FIVE-to-Wharf mounted continuity, occupied Elevator fit and shared curvature remain held.",
+    "Actual device and File have no virtual mount. Whole guide-to-Toe, Stage installation, material Bar to FOR/FOUR and U13/Registry remain held. Existing LOCK and deliberate RE-STEP authority carry; previews elect no writer or receipt.",
+    "Mounted O2/O3, same-occurrence finite OAG mark and paired SEVENTH Detent closure and audible Tone remain held.",
+    "No qualified binding of 27 TO 24 to an acquired occurrence, signed physical finger angle, first-contact-to-SEVENTH transfer, or paired DETENT Tone.",
+    "Two physical Tail mounts, actual owner-local Hailing-to-loaded Framing transfer, Purchasing FIVE support and conjoint inverse Detent engagement and Tone remain held.",
+    "U13 common Stitch is invariant by appointment. Historical and live WEDGING, owner separation, existing Marks, physical mounting, finite COB TIP through curved Netting and capture authority retain their original qualifications.",
+    "Direct Door TOUCH and two successive local corrections are PRETEND Regarding. Retain exact owner, original Particular, and acquisition guard. No mounted composite SCOOP, loaded Detent, consequential RE-STEP or motor.",
+    "Expose the previously furnished Pocketing center and actual election state without altering original Door, local PRETEND correction, native LOCK or material. Preserve all published holds and no new acquisition or release.",
+    "Independent owner-local review only. Renewed operation requires fresh Human election. Preserve all Marks, receipts, signed material refusals and holds.",
+    "Keep pre-reference and survey separate. ONE Pointer appointed. Mounted Wrist, receipt binding and all material passage remain held. No per-Letter re-curving required.",
+    "Ordinary consequential release OFF. Isolated qualified synthetic sweep only. Loaded Wrist, PINNING, signed receiver and UN-BUTTONING remain held.",
+    "Detached passive envelope only. No mounted OAG identity, loaded interval, joined sweep, receiving support, CATCH or ordinary TURN.",
+    "Synthetic one EX-TENT fixture only. No physical debit, ordinary release, mounted BAR, optical propagation or installed THUNK.",
+    "Bounded single owner two-unit synthetic chain only. No independent YT/XT writer, half debit, physical PIN, payout or ordinary release."
+  ]
+}
