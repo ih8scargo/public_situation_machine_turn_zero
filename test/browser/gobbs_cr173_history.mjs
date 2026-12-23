@@ -127,6 +127,11 @@ try {
       await click(door)
       await selected("ROOMING/01")
       await center.waitFor()
+      // Selection replies precede the next camera frame. Compare only after centering.
+      await page.waitForFunction(expected => {
+        const view = JSON.parse(document.querySelector("#at-rest-aperture").dataset.view)
+        return view.center.every((value,i) => Math.abs(value-expected[i]) < 1e-6)
+      }, (await center.textContent()).split(",").map(Number))
       assert.deepEqual(await ordinary.locator("[data-door-corrections] li").allTextContents(), [])
       assert.ok(await ordinary.locator('[data-door-correction="pull"]').isDisabled())
     }
