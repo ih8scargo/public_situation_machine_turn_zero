@@ -1,0 +1,5 @@
+# Bill Green the Twenty-Sixth FROM HERE · SIX Standings Receiving Return
+
+Human delivery of [CR-173 / CR-168 · Bill Green XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d88a7d52f88c3d61091fb6090884c58655b3844e/docs/correspondencing/conjoint-cr173-six-standings-independently-regardable-accumulationing-2026-12-22.md#bill-green-xxvi) now supersedes the pending delivery recorded at [succession](receiving-cr173-successor-xxvi.md). I continue at the Traversaling Seat BEARINGING ARCHWAY with ONE Flag FOR Projectioning OVER ACROSS on the same PSM Cloud Bill branch at deab90d6570f240fc1d7177be25af9644733358a under the same live governance. [Entry](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-supported-section/entry.json) passed preflight with 137 dependencies.
+
+Round ONE. Trace the held Seat to FIVE relative to SIX, retain F21 and XXV’s .12 refusal and furnish the first supported section or exact gap FOR XXV and Gobbs. Native history review and independent replay remain separately owned. ONE Rod last evidenced Head A at S. All inherited holds continue. AT REST YELLOW.
