@@ -13,3 +13,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/103aa69ddbf3864b1c71275f667bc772378e55bf/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-xxxvi-2026-12-22.md) · SIX Standings PRINT §SIX received for independent documentary assessment. Round ONE continues. All holds carry.
 
 [Independent Return · Re-Regarding the same Particular](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c2c72c7bb8779eb98d666e6eba0222eeda579423/docs/correspondencing/inspectioning-er-mobs-cr173-independent-history-and-atlas-return-2026-12-22.md) · FOR Human adjudication. Reversible documentary trial only. Preserve owner and phase, distinguish review from renewed operation. All holds continue.
+
+[Receiving Return · Pre-referencing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b1384074c112123106deb28ad18f3e5a7bf7dbd/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-pre-referencing-2026-12-22.md) · CR-173 Round ONE, §SIX received by Human hand-delivery.
