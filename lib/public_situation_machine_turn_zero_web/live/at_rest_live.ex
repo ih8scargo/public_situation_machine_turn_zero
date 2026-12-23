@@ -816,7 +816,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          {:ok, reading} <- CardMotor.regard_bar(cards, origin, station) do
       {:noreply, assign(socket, :bar_regarding, reading)}
     else
-      {:noreply, assign(socket, :bar_regarding, :stale)}
+      _ -> {:noreply, assign(socket, :bar_regarding, :stale)}
     end
   end
 
