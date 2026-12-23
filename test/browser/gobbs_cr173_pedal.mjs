@@ -135,6 +135,7 @@ try {
     }
     await $("restep-status").filter({hasText:released ? /RE-CLASPED/ : /HELD/}).waitFor()
     const after = await read()
+    if (!released) assert.match(await $("restep-status").textContent(),/pointerInterval.*Y relative to Ground = -0\.37/)
     assert.equal(actions.slice(probeCount).filter(a=>a==="restep-sweep").length,1)
     if (released) {
       assert.equal(after.turn,1)
