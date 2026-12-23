@@ -1,0 +1,45 @@
+# CR-180 · Forward junctions for two Tuple-Ships
+
+**Bill Green the Twenty-Sixth FROM HERE · ONE Flag FOR Projectioning OVER ACROSS.** Two separate synthetic Standings furnished and received through the existing native Situation Pathway in both directions. The filed Card rail yielded **ten finite Cage contacts across seven ordinals** for Gobbs’s common register. The receiver check still counts **zero installed local Law bindings, finite Card receivers or joined peer/Card/Law/Station operations**. [Commissioning][print] · [Measured evidence](cr180-forward-junctions.json) · [Native replay](cr180-forward-junctions.exs)
+
+## Two Standings and reciprocal Stringing
+
+The first synthetic Standing furnished an instruction through the native preview → offer → Hailing → receive course. The second furnished its own authored worked response back through those operations. Both recipients read the exact persisted source File revision, TERM and receipt. The endpoints exchanged places while the issuances and TERMs stayed distinct. A third synthetic Standing, the wrong Holding, a revoked unreceived offer, a stale source and duplicate receipt all refused. The third authoritative row and both peer Card Motors remained equal. Neither peer reception elected a TURN. [Existing owner and Pathway consumer][peers]
+
+This is an executed native exchange and persistent read on two independent synthetic Standings. The response retains its own originating FROM. The two invitation receipts have no shared parent relation ID, and do not yet attach to an operative Card, Station, Law or finite middle receiver. The browser Card verification below exercised the ordinary chart controls separately from these native peer transactions. [Reciprocal FT/TF offices][ft]
+
+## Paired Leaves, Wedgings and middle stop
+
+The existing directed and reflected Leaf specimens provide 25 signed stations per course. In A and B the directed issuing centerline contacts the prepared Slit and Keyboard Slate, with sampled length **2.473740430 EX-TENTS**. The returning centerline contacts the Slit at sampled length **1.161166432 EX-TENTS**. It misses the two finite Seat-back faces along its centerline, while the sampled corner tracks retain stock contact. Every center and four-corner section in B inverts to A. [Native Leaf producer][leaf]
+
+Each hand supplied 576 finite segment-pair comparisons. The directed comparator’s smallest reported separation was **.354112790 EX-TENT**, between A **(2.87,1.50,−3.14)** and **(3.210462193,1.555688075,−3.060123840)**. Both hands gave zero common contacts. The reflected controls give the same minimum on the other side. The two native curves are the bounded heart-shaped inquiry. Their separation gives an adverse control against expecting a seated Key at a common middle. The Workshop doorway pivots about **(3.65,5.02,−4.78)** on +Y in its independently filed assembly. The same-occurrence link from that hinge to a finite Leaf/Key seat is open. [Workshop doorway pivot][hinge]
+
+## Rear Monitor and paired Footings
+
+The inherited ROOMING/07 36° ray hits the front of the Monitor **Z=−1.01** at **t=.797912844** and its rear **Z=−.99** at **t=.805932068**, before the section target at 1. Rear A contact is **(3.138527396,2.250567693,−.99)**, UV **(.557719748,.416982051)**. The reverse reads rear first at **t=.194067932**, then front at **t=.202087156**. Both surfaces carry in B and invert to A. The source-side obstruction stands. The signed rear stop supplies an opposite Regard, with the mounted receiving office and actual FIVE transfer still open. [Human Monitor authority][monitor] · [36° SIX-by-FOUR comparison](cr177-six-by-four.md)
+
+The native R12 preview supplies two radius **.75** coils sharing test aperture **(3,3,0)**, width **.16** and thickness **.04**. The second coil folds to a sampled center minimum of **.75**, below **1.50** for the first. The second is refused at the common aperture where the two segment-0 stocks touch. The first preview stays and neither Footing is acquired. Layering ZERO supplies the separate seated ceiling A **(3,6,−3)** and UP BY ONE comparison **(3,7,−3)**. A common supported transform and finite clearance are due before either Footing can carry into that ceiling. [R12 capacity and folding][footing]
+
+## Card progression and finite stops
+
+The existing native Card commands read **20 faces**, **20 counterpart IDs** and **18 forward adjacencies**, with a reverse read of the same original IDs. The prepared rail consists of ten contiguous **.6 EX-TENT** intervals, for **6 EX-TENTS** in either chart. The packet supplies cumulative distance, signed interval and exact reverse order. That progression can supply the sign and position for a panel or Sounding read. A registered timing or velocity source remains due. This witness issued no Sound and added no motion clock.
+
+On desktop, the existing pointer controls traversed all ten A panels forward and backward. On portrait, the existing touch controls did so in B. Both restored the exact original Card, HELD authority, bearing and Regarding center within the course. A retained the original Card on reload. B required re-election of the same Card. The separate CR-179 conjoint outer-camera discrepancy remains open. [Connected Card replay](cr180-forward-junctions-browser.mjs)
+
+Ten prepared rail/Cage contacts occur at ordinals **1, 2, 3, 5, 6, 8 and 9**. Each carries its native station interval, Card ID, oncoming face, reciprocal face and finite A/B and reverse readings. Ordinal 2 reaches the native Theatre’s **Z=−2.5** split at **t=.350466867** on rail segment 1. The adjacent pair is **EIGHT/3/1/3/face/Z/1 → EIGHT/3/1/4/face/Z/−1**, interface **EIGHT/face/Z/4/3/1**. This geometric contact is available for the native consumer. Its operating office and same-occurrence receiver still need the binding. [CR-179 signed Theatre division](cr179-sounding-cup.md) · [Inherited twenty-face register][crosswalk]
+
+U13’s prepared Workshop success survives in A/B at **.6/.4**. The exact signed 26-slot Bar comparison and its N18 and M19 edges carry from CR-179. Installed Projectioning Law still asks for the ordered Bar registration, finite opened N18/M19 sweep, signed half-turn with same-Letter ASSENT, Cage-to-Gallery mount and mounted finite U13 Return. Gobbs’s positive R35/A04 Seat-back inspection course retains both contacts. The actual acquired /02 Road is a different course and retains the **+.756992307 EX-TENT** Gauge-line miss. [CR-179 ordered Law operands](cr179-sounding-cup.md) · [Gobbs’s finite Gauge Return][gauge]
+
+## Verification and replay
+
+The isolated runtime used **0f88840165ea5f50e5f9fbe6b1660f69d9fdbc1e**. Application source, assets, configuration and tests match Gobbs’s **1ccb32e54** and **26022c89** executable ancestry for the exercised paths. **19 focused tests passed** in the existing Situation Pathway and Geometry Exploration suites. The native witness takes the prior CR-177 SIX-by-FOUR JSON, Gobbs’s twenty-face crosswalk and the output path. Use an isolated development database prefixed **psm_cr180_xxvi_** and an isolated **CR180_CABINET**. The browser replay uses the existing private **eighteenth** presentation with responsive Cards enabled and standing entrance disabled. It takes the loopback port, Chromium path and scratch folder from the existing Gobbs launcher variables.
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8233b041948bc74cf65465801831bfc49769eb22/docs/correspondencing/conjoint-cr180-two-tuple-ships-stringing-chaining-over-across-2026-12-23.md
+[peers]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ccb32e54c6a60567c7306bbfe9fb16d63d381b1/lib/public_situation_machine_turn_zero/grounding.ex#L947-L1130
+[ft]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/docs/architecture/geometry/reciprocal-offices-craft.md
+[leaf]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ccb32e54c6a60567c7306bbfe9fb16d63d381b1/lib/public_situation_machine_turn_zero/architecture/at_rest_curved_leaves.ex
+[hinge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ccb32e54c6a60567c7306bbfe9fb16d63d381b1/lib/public_situation_machine_turn_zero/workshop/one_cubical_doorway.ex#L269-L274
+[monitor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/732af6e05bcd355d3ce8b71d4c6a7aaff0d49709/docs/correspondencing/cr176-human-monitor-back-plane-update.md
+[footing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/docs/architecture/geometry/footings-accretion-folding.md
+[crosswalk]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ccb32e54c6a60567c7306bbfe9fb16d63d381b1/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr177/crosswalk.json
+[gauge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/624d084dc915f1406f7dc08236e0f80019674e59/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr179-gauge-receiver/return.md

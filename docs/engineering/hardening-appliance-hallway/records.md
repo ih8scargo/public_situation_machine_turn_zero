@@ -1967,3 +1967,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · CR-180 · Two Tuple-Ships and forward finite junctions
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr180-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr180-forward-junctions/entry.json). Paired Leaves, Monitor rear, common ceiling, signed Card progression and authorized peer relation.
+
+[XXVI Worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr180-forward-junctions.md) · [Native and connected operands](../../architecture/inspectioning/one-working-machine/round-one/cr180-forward-junctions.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr180-forward-junctions/return.json). Two authorized synthetic peer receipts, paired Leaves and finite rear Monitor, and ten reciprocal finite Card/Cage contacts across seven ordinals. Desktop and portrait reverse the native Card course. Installed local Law and finite Card receivers remain open.
