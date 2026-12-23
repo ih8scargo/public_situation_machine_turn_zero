@@ -1042,3 +1042,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-179 · Head A worked Return at S](earline-head-cr179/README.md) · Connected seated OAG, fresh isolated first acquisition and reload, precise Cup Mark refusal and signed /02 Gauge miss.
 
 - [CR-180 · Tail B Receiving Return](earline-tail-cr180-receiving.md) · Opposite TF receiving and same-source reciprocal Return.
+
+- [CR-180 · Head A Receiving Return at S](earline-head-cr180/receiving.md) · Two separately authenticated Standings, originating FT and native reciprocal Return.
