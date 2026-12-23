@@ -1,0 +1,166 @@
+{
+  "junction": "CR-191 · E14 ordered segments / signed Bar pivot / U13 / PINNING",
+  "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fbbb4093765b9f310ef869a659659dd7e20101df/docs/correspondencing/conjoint-cr191-earline-dependency-xt-yt-hallway-configurationing-six-standings-2026-12-23.md#five--first-paired-experimental-junction-e--u--pinning",
+  "served_baseline": "1c14a0d00bdc383b69f250a23ddd0e4634d78df7",
+  "inherited_gobbs_seal": "db06f0c6a69112c4360785bd55ebdb41db110d13",
+  "sender": "EARLINE FROM HERE · Head A · Bearinging Archway S",
+  "recipient": "Inspectioning-er Mobs",
+  "appointed_delivery": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37",
+  "head_a": {
+    "exact_return": "README.md",
+    "native_evidence": "evidence.json",
+    "disposition": "Independently witnessed unqualified E14/U/PINNING joint and held Sounding.",
+    "owner_occurrences": [
+      {
+        "fixture_owner": "a",
+        "holding": "personal",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "folder": {
+          "id": "garden",
+          "label": "Garden Situationing"
+        },
+        "file": {
+          "id": "garden-notes",
+          "label": "Garden Notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        },
+        "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+        "turn": 1,
+        "road_registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "purchasing_bearing_a": 50.98675990920441,
+        "receiver_A": {
+          "normal": [
+            0.9792321779544473,
+            0.0,
+            -0.20274205695560443
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "receiver_B": {
+          "normal": [
+            0.9792321779544473,
+            -0.20274205695560443,
+            0.0
+          ],
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        }
+      },
+      {
+        "fixture_owner": "b",
+        "holding": "personal",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "folder": {
+          "id": "plans",
+          "label": "Garden observations"
+        },
+        "file": {
+          "id": "garden-log",
+          "label": "Garden observations File",
+          "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+        },
+        "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+        "turn": 1,
+        "road_registration": "d32c09127e4fe1ae6246c92300bc5920a559baac82d536c494666b0ca9ffe736",
+        "purchasing_bearing_a": 51.174230366952585,
+        "receiver_A": {
+          "normal": [
+            0.9785635701011326,
+            0.0,
+            -0.2059449908857356
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "receiver_B": {
+          "normal": [
+            0.9785635701011328,
+            -0.2059449908857358,
+            0.0
+          ],
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        }
+      }
+    ]
+  },
+  "tail_b": {
+    "human_receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6093b9189e4f73772af97525882c2001d1220d02/docs/engineering/hardening-appliance-hallway/earline-tail-cr191-receiving.md",
+    "inherited_worked": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9481cf09634301f0a6fc36b5d015bc2cdc74ec22/docs/engineering/hardening-appliance-hallway/earline-tail-cr190-inspection.md",
+    "same_junction_technical_return": null,
+    "disposition": "Pending at the Head A publication snapshot."
+  },
+  "actual_prior_events": [
+    {
+      "kind": "Head A Human Receiving posted",
+      "at_utc": "2026-12-23T21:24:37Z",
+      "link": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8009391589"
+    },
+    {
+      "kind": "Inspectioning-er request addressed to Head A and Tail B",
+      "at_utc": "2026-12-23T21:25:58Z",
+      "link": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8009431653"
+    }
+  ],
+  "head_a_technical_delivery": {
+    "record": "The directly addressed issue comment supplies its own immutable link and observed publication timestamp.",
+    "in_reply_to": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8009431653",
+    "recipient_technical_acknowledgment_at_seal": null
+  },
+  "consumers": {
+    "line": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1c14a0d00bdc383b69f250a23ddd0e4634d78df7/lib/public_situation_machine_turn_zero/architecture/continuity_production.ex#L120-L252",
+    "finite_bar_and_E_U": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1c14a0d00bdc383b69f250a23ddd0e4634d78df7/lib/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding.ex#L25-L60",
+    "next_pinning_guard": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1c14a0d00bdc383b69f250a23ddd0e4634d78df7/lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex#L73-L105",
+    "cupping": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1c14a0d00bdc383b69f250a23ddd0e4634d78df7/lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex#L133-L159",
+    "horn_refusals": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1c14a0d00bdc383b69f250a23ddd0e4634d78df7/lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex#L318-L337"
+  },
+  "retained": {
+    "source_and_signed_inverse": true,
+    "saved_rows_exact": true,
+    "new_material_turns": 0,
+    "audio_starts": 0,
+    "carried_seventh_fraction": 0,
+    "acquired_prefix_ex_tent": 0.44901407140482286,
+    "finite_bar_prefix_nearest_miss_ex_tent": 2.2098953361585494,
+    "temporary_references_on_read_and_release": "0 and I show authenticated Head and chained Tail. View Release clears both."
+  },
+  "first_unqualified_joint": "Two ordered E14 endpoints attached to each exact owner Road occurrence, with authoritative signed Bar pivot, a named finite receiver and inverse. U17 Bar correspondence, qualified U13/PINNING and authored mark distance remain separate.",
+  "station_27": null,
+  "resounding": {
+    "duplicate": "The same Letter refuses a duplicate roll.",
+    "approaching_same_receiver": "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor.",
+    "wrong_receiving_locality": "The Horn refuses the wrong receiving locality."
+  },
+  "inherited_closure": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d35b893a579d0fdb912d3526c460461dd4081e75/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr190-xxv/README.md",
+  "same_input_route_comparison": {
+    "xt": {
+      "nominal_edges_per_earline": 4,
+      "status": "Default investigation queued. Onward qualification held pending both independent technical Returns and Inspectioning-er’s judgment."
+    },
+    "yt": {
+      "nominal_edges_per_earline": 3,
+      "status": "Withheld on the same read-only evidence. This joint has neither the requisite Closure nor exact applicable Directioning."
+    },
+    "actual_complete_edges": null,
+    "measured_latency_to_qualified_operand_seconds": null,
+    "actual_integration": null,
+    "independently_witnessed_new_consequence": null
+  },
+  "gobbs_current_documentary_return": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1aacc712a39652e36abe68b58e48cbbdbf33eb48/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr191/receiving.md",
+  "integration_custody": "Gobbs",
+  "sounding_rod_custody": "Last evidenced Head A at Bearinging Archway S",
+  "flag_custody": "Bill Green XXVI"
+}

@@ -1134,3 +1134,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-191 · Head A Receiving Return at S](earline-head-cr191/receiving.md) · Separate Head A evidence for the E/U/PINNING dependency and direct Inspectioning-er handoff.
 
 - [CR-191 · Tail B Receiving Return](earline-tail-cr191-receiving.md) · Human delivery and independent E/U/PINNING source dependency.
+
+- [CR-191 · Head A E/U/PINNING dependency at S](earline-head-cr191/README.md) · Addressed to Inspectioning-er Mobs with exact owner and receiver, signed prefix miss, temporary 0/I and held Horn.
