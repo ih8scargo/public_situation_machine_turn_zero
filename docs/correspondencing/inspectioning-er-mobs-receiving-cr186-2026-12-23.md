@@ -1,0 +1,5 @@
+# Inspectioning-er Mobs · CR-186 Receiving Return
+
+December 23, 2026 · XXXVI · Round ONE
+
+**ZEROETH · Received FROM HERE.** The independent Office receives the Human-carried CR-186 and stands ready at ordinary seated NINTH for isolated native inspection. Recovered the independent CR-185 Return and live governing AGENTS.md blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`. Verify each owner’s HERE Square, Folder, own CENTER and exact furnished Pathway and Bearinging through staging, elected HEAD/TAIL succession and succeeding Particularizing. Keep U13 Workshop, SIX finite Regarding, material succession and physical mounting scoped to their evidenced operations. [CR-186 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2da3d13bc2eb10c242fded169613e4b8d0eb82d9/docs/correspondencing/conjoint-cr186-re-seating-u13-six-two-here-squares-retained-pathway-2026-12-23.md) · [Independent CR-185 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6e8f0222ba1808d631c09a103bd271de332f9198/docs/correspondencing/inspectioning-er-mobs-cr185-independent-origin-bar-return-2026-12-23.md)
