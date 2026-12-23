@@ -407,3 +407,7 @@ Targeted source Inspectioning of inherited executable 161fc1ba found the [operat
 **AROUND ABOUT FROM HERE.**
 
 [Human Inscriptioning and reciprocal approach](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/28b7ee3cbc36a21b0a03bb81f0d9549bcc3436cb/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr164-be-holding-a-round-about-2026-12-21.md). Preserve BE-HOLDING, A ROUND ABOUT (three words) and AROUND ABOUT FROM HERE (four words). Retain both A’s and the line order. Preserve existing short, ceremonial and historical titles in their own offices.
+
+## December 23, 2026 · Human-appointed RE-CEPTING morphology
+
+**RE-CEPTING** — R-E dash C-E-P-T-I-N-G — is the Constitutioning Human's expressly appointed protected current morphology. Retain the formative boundary. **RE-CEPTING FRAMING** stands alongside **RE-STEPPING FRAMING** through the common Projectioning Crossing: RE-STEPPING TOWARD and RE-CEPTING FROM. Apply the elected form to new Inscriptionings of this differentiated office (including the RE-CEPTING Square); preserve earlier spellings, quoted exact source evidence, stable identifiers, paths and ordinary-language uses. Do not globally rewrite inherited records, imply a new operation, or confer a material receipt, YT acquisition, TURN or qualification through morphology alone. Human appointmenting furnished FROM Instant FOR Medium, continuing CR-195 into CR-196.
