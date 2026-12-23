@@ -1140,3 +1140,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-191 · Tail B E14/U/PINNING dependency Return](earline-tail-cr191-inspection.md) · Matched owner occurrences, temporary Head/Tail and the unbound finite E14 source.
 
 - [CR-192 · Head A Receiving Return at S](earline-head-cr192/receiving.md) · Letter and File surfacing, finite Crossing and Human stop.
+
+- [CR-192 · Tail B Receiving Return](earline-tail-cr192-receiving.md) · Own File and Letter Return, explicit Human STOP and finite Crossing boundary.
