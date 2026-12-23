@@ -1,0 +1,1472 @@
+{
+  "law": {
+    "integrated_first_refusal": "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+    "signed_measure_installed": false,
+    "u13_workshop_positive": {
+      "oncoming": 0.6,
+      "reciprocal": 0.4
+    }
+  },
+  "executable": "ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e",
+  "owner_readbacks": [
+    {
+      "address": [
+        0.0,
+        0.0
+      ],
+      "holding": "personal",
+      "turn": 1,
+      "saved_inbox_file_matches_peer_return": true,
+      "distinct_inward_outward_receipts": true,
+      "own_and_peer_terms_distinct": true,
+      "exact_saved_incoming_file_term_road_frame": true,
+      "pocketing": "rooming:pretend/01/pocketing/02",
+      "account_remaining": 1
+    },
+    {
+      "address": [
+        0.0,
+        0.0
+      ],
+      "holding": "personal",
+      "turn": 1,
+      "saved_inbox_file_matches_peer_return": true,
+      "distinct_inward_outward_receipts": true,
+      "own_and_peer_terms_distinct": true,
+      "exact_saved_incoming_file_term_road_frame": true,
+      "pocketing": "rooming:pretend/01/pocketing/02",
+      "account_remaining": 1
+    }
+  ],
+  "native_register_and_selection": [
+    {
+      "id": "eighteenth:configuration/here/0",
+      "chart": "A",
+      "account_office": "FROM HERE",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/1",
+      "chart": "A",
+      "account_office": "UP UPON",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/2",
+      "chart": "A",
+      "account_office": "TOWARD",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/3",
+      "chart": "A",
+      "account_office": "ALONG THROUGH",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/4",
+      "chart": "A",
+      "account_office": "OVER ACROSS",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/5",
+      "chart": "A",
+      "account_office": "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/6",
+      "chart": "A",
+      "account_office": "THROUGHBY",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/7",
+      "chart": "A",
+      "account_office": "UP OVER ACROSS",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/8",
+      "chart": "A",
+      "account_office": "ROUNDABOUT",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/here/9",
+      "chart": "A",
+      "account_office": "DOWN UNDER",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/0",
+      "chart": "B",
+      "account_office": "FROM HERE",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/1",
+      "chart": "B",
+      "account_office": "UP UPON",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/2",
+      "chart": "B",
+      "account_office": "TOWARD",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/3",
+      "chart": "B",
+      "account_office": "ALONG THROUGH",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/4",
+      "chart": "B",
+      "account_office": "OVER ACROSS",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/5",
+      "chart": "B",
+      "account_office": "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/6",
+      "chart": "B",
+      "account_office": "THROUGHBY",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/7",
+      "chart": "B",
+      "account_office": "UP OVER ACROSS",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/8",
+      "chart": "B",
+      "account_office": "ROUNDABOUT",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    },
+    {
+      "id": "eighteenth:configuration/across/9",
+      "chart": "B",
+      "account_office": "DOWN UNDER",
+      "view_fields": [
+        "account",
+        "authority",
+        "card",
+        "cob",
+        "counterpart",
+        "equalization",
+        "eye",
+        "floor",
+        "from",
+        "handle",
+        "history",
+        "optics",
+        "previous",
+        "regarding",
+        "side",
+        "state",
+        "steady",
+        "subject",
+        "threshold_c",
+        "toward",
+        "zeroeth"
+      ],
+      "account_fields": [
+        "accepted",
+        "bearing",
+        "filing",
+        "folder",
+        "from",
+        "groundward",
+        "id",
+        "office",
+        "pittoning",
+        "poses",
+        "previous",
+        "reciprocal",
+        "refused",
+        "seat",
+        "source",
+        "thing",
+        "toward",
+        "turn"
+      ],
+      "local_law": null,
+      "finite_receiver": null
+    }
+  ],
+  "selected_four_face_observations": [
+    [
+      {
+        "id": "eighteenth:configuration/here/6",
+        "ordinal": 6,
+        "side": "A",
+        "bearing": "THROUGHBY",
+        "authority": "HELD",
+        "subject": "six"
+      },
+      {
+        "id": "eighteenth:configuration/across/6",
+        "ordinal": 6,
+        "side": "B",
+        "bearing": "THROUGHBY",
+        "authority": "HELD",
+        "subject": "six"
+      }
+    ],
+    [
+      {
+        "id": "eighteenth:configuration/here/6",
+        "ordinal": 6,
+        "side": "A",
+        "bearing": "THROUGHBY",
+        "authority": "HELD",
+        "subject": "six"
+      },
+      {
+        "id": "eighteenth:configuration/across/6",
+        "ordinal": 6,
+        "side": "B",
+        "bearing": "THROUGHBY",
+        "authority": "HELD",
+        "subject": "six"
+      }
+    ]
+  ],
+  "measured_from_each_actual_finite_receiver": [
+    {
+      "segment": [
+        3,
+        4
+      ],
+      "landinging": {
+        "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+        "bounds": [
+          [
+            1.5,
+            0,
+            -5.5
+          ],
+          [
+            7.5,
+            6,
+            0.5
+          ]
+        ],
+        "radius": 3.0,
+        "radial": 1.6399833056211066,
+        "radial_clearance": 1.3600166943788934,
+        "height": 3.3208294215057763,
+        "containment": true
+      },
+      "station_interval": [
+        6,
+        7
+      ],
+      "a_endpoints": [
+        [
+          5.425006792168061,
+          3.293929869042751,
+          -1.1909035336806755
+        ],
+        [
+          5.472555944955669,
+          3.336948101769079,
+          -1.1519996813999045
+        ]
+      ],
+      "b_return_endpoints": [
+        [
+          8.472555944955669,
+          3.868000318600095,
+          -2.936948101769079
+        ],
+        [
+          8.42500679216806,
+          3.8290964663193243,
+          -2.893929869042751
+        ]
+      ],
+      "a_receiver": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "b_receiver": [
+        [
+          8.903845430046717,
+          6.022578160019765,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          -3.23
+        ],
+        [
+          8.903845430046717,
+          6.022578160019765,
+          -3.23
+        ]
+      ],
+      "a_contact": {
+        "signed": 0.03867421340919808,
+        "parameter": 0.6253058472707143,
+        "point": [
+          5.454739555438921,
+          3.3208294215057763,
+          -1.1665767273681533
+        ],
+        "uv": [
+          0.553789728376559,
+          0.9227073553764441
+        ],
+        "inside": true
+      },
+      "b_contact": {
+        "signed": 0.03867421340919812,
+        "parameter": 0.6253058472707135,
+        "point": [
+          8.454739555438922,
+          3.8534232726318463,
+          -2.9208294215057764
+        ],
+        "uv": [
+          0.5537897283765589,
+          0.9227073553764441
+        ],
+        "inside": true
+      },
+      "b_return": {
+        "signed": -0.03867421340919812,
+        "parameter": 0.3746941527292854,
+        "point": [
+          8.454739555438922,
+          3.8534232726318463,
+          -2.9208294215057764
+        ],
+        "uv": [
+          0.5537897283765589,
+          0.9227073553764441
+        ],
+        "inside": true
+      },
+      "inverse_residual": 8.881784197001252E-16,
+      "negative": {
+        "wrong_winding_signed": -0.03867421340919812,
+        "stopped_parameter": 1.2506116945414285,
+        "behind_parameter": -0.6253058472707143,
+        "scrub_no_incidence": true,
+        "parallel_no_incidence": true,
+        "outside_rejected": true,
+        "ordinal_five_no_finite_contact": true
+      },
+      "separate_cage": {
+        "interface": "EIGHT/face/X/5/3/5",
+        "contact": {
+          "signed": 0.04754915278761018,
+          "parameter": 0.5771723245399644,
+          "point": [
+            5.5,
+            3.3617770351493355,
+            -1.1295454545454524
+          ],
+          "uv": [
+            0.36177703514933546,
+            0.3704545454545476
+          ],
+          "inside": true
+        },
+        "ordered_pair": [
+          "EIGHT/4/3/5/face/X/1",
+          "EIGHT/5/3/5/face/X/-1"
+        ],
+        "segment_index": 4,
+        "signed_distance_from_peer_plane": 0.03681268727897352
+      }
+    },
+    {
+      "segment": [
+        3,
+        4
+      ],
+      "landinging": {
+        "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+        "bounds": [
+          [
+            1.5,
+            0,
+            -5.5
+          ],
+          [
+            7.5,
+            6,
+            0.5
+          ]
+        ],
+        "radius": 3.0,
+        "radial": 1.6399833056211066,
+        "radial_clearance": 1.3600166943788934,
+        "height": 3.3208294215057763,
+        "containment": true
+      },
+      "station_interval": [
+        6,
+        7
+      ],
+      "a_endpoints": [
+        [
+          5.425006792168061,
+          3.293929869042751,
+          -1.1909035336806755
+        ],
+        [
+          5.472555944955669,
+          3.336948101769079,
+          -1.1519996813999045
+        ]
+      ],
+      "b_return_endpoints": [
+        [
+          8.472555944955669,
+          3.868000318600095,
+          -2.936948101769079
+        ],
+        [
+          8.42500679216806,
+          3.8290964663193243,
+          -2.893929869042751
+        ]
+      ],
+      "a_receiver": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "b_receiver": [
+        [
+          8.903845430046717,
+          6.022578160019765,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          -3.23
+        ],
+        [
+          8.903845430046717,
+          6.022578160019765,
+          -3.23
+        ]
+      ],
+      "a_contact": {
+        "signed": 0.03867421340919808,
+        "parameter": 0.6253058472707143,
+        "point": [
+          5.454739555438921,
+          3.3208294215057763,
+          -1.1665767273681533
+        ],
+        "uv": [
+          0.553789728376559,
+          0.9227073553764441
+        ],
+        "inside": true
+      },
+      "b_contact": {
+        "signed": 0.03867421340919812,
+        "parameter": 0.6253058472707135,
+        "point": [
+          8.454739555438922,
+          3.8534232726318463,
+          -2.9208294215057764
+        ],
+        "uv": [
+          0.5537897283765589,
+          0.9227073553764441
+        ],
+        "inside": true
+      },
+      "b_return": {
+        "signed": -0.03867421340919812,
+        "parameter": 0.3746941527292854,
+        "point": [
+          8.454739555438922,
+          3.8534232726318463,
+          -2.9208294215057764
+        ],
+        "uv": [
+          0.5537897283765589,
+          0.9227073553764441
+        ],
+        "inside": true
+      },
+      "inverse_residual": 8.881784197001252E-16,
+      "negative": {
+        "wrong_winding_signed": -0.03867421340919812,
+        "stopped_parameter": 1.2506116945414285,
+        "behind_parameter": -0.6253058472707143,
+        "scrub_no_incidence": true,
+        "parallel_no_incidence": true,
+        "outside_rejected": true,
+        "ordinal_five_no_finite_contact": true
+      },
+      "separate_cage": {
+        "interface": "EIGHT/face/X/5/3/5",
+        "contact": {
+          "signed": 0.04754915278761018,
+          "parameter": 0.5771723245399644,
+          "point": [
+            5.5,
+            3.3617770351493355,
+            -1.1295454545454524
+          ],
+          "uv": [
+            0.36177703514933546,
+            0.3704545454545476
+          ],
+          "inside": true
+        },
+        "ordered_pair": [
+          "EIGHT/4/3/5/face/X/1",
+          "EIGHT/5/3/5/face/X/-1"
+        ],
+        "segment_index": 4,
+        "signed_distance_from_peer_plane": 0.03681268727897352
+      }
+    }
+  ],
+  "native_local_law_executions": 0,
+  "native_installed_finite_receivers": 0,
+  "row_turn_pin_file_and_debit_unchanged_on_read": true,
+  "connected_peer_reload_count": 2,
+  "registered_faces": 20,
+  "inherited_cage_evidence_faces": 14,
+  "focused_exunit": {
+    "tests": 19,
+    "failures": 0
+  },
+  "ordered_bar_replay": {
+    "executable": "ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e",
+    "workshop_gap": [
+      18,
+      19
+    ],
+    "compact_boundary": {
+      "edges": [
+        [
+          1.6,
+          1.5999999999999999,
+          3.3800000000000003
+        ],
+        [
+          1.6,
+          1.5999999999999999,
+          3.02
+        ]
+      ],
+      "point": [
+        1.6,
+        1.5999999999999999,
+        3.2
+      ],
+      "purchase": 18,
+      "tangent": [
+        0,
+        1,
+        6.123233995736766E-17
+      ]
+    },
+    "signed_measure": null
+  }
+}
