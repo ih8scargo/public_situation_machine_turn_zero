@@ -1185,3 +1185,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 [Receiving](gobbs-groundward-standing/cr178-road-gauge/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr178-road-gauge/entry.json). Carry the same isolated Holding through the existing writer, then into the native Gauge ticket line.
 
 [Worked Return](gobbs-groundward-standing/cr178-road-gauge/return.md) · [Evidence](gobbs-groundward-standing/cr178-road-gauge/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr178-road-gauge/return.json). HEAD, matching TAIL and LOCK filed TURN 1 on the same /02 Holding. The authenticated Gauge issued one effective tick and the signed finite comparison missed by +0.756992307 EX-TENT.
+
+## Gobbs · CR-179 · Finite Gauge receiving face
+
+[Receiving](gobbs-groundward-standing/cr179-gauge-receiver/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr179-gauge-receiver/entry.json). Continue from the exact filed /02 Road through the finite and reciprocal Gauge read in scope of the same TURN.
