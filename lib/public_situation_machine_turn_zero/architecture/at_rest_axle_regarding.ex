@@ -119,7 +119,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAxleRegarding do
     cuts =
       for {face, index} <- Enum.with_index(cabinet.faces),
           %{point: p, parameter: t, inside: inside} <-
-            [ProjectioningManifold.incidence(face, center, direction)] do
+            [ProjectioningManifold.incidence(Enum.take(face, 4), center, direction)] do
         %{
           face: index,
           point: sign.(p),
