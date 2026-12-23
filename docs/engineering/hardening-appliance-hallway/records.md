@@ -1159,3 +1159,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Gobbs · XXXVI · Standing-Down Handoff after CR-174](gobbs-groundward-standing/standing-down-xxxvi-cr174.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-xxxvi-cr174/return.json) · served ed768708 · engineering seal ee38fe46
 
 - [Gobbs · XXXVI · Successor Receiving Return after CR-174](gobbs-groundward-standing/receiving-xxxvi-cr174-successor.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-receiving-xxxvi-cr174/return.json)
+
+- [Gobbs · CR-175 Receiving Return](gobbs-groundward-standing/cr175-receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-cr175-receiving/return.json)
