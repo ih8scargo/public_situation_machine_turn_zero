@@ -22,6 +22,10 @@ export class AtRestEnFurnishing {
     this.exchange = new DirectedHarbor(this,stroke,discard)
     this.drawn = new Map()
     this.active = new Set()
+    for (const field of ["purchasing-chart", "purchasing-relation"]) {
+      appliance.listen(this.element(field), "change", () => this.renderOverlays())
+    }
+    appliance.listen(this.element("purchasing"), "toggle", () => this.renderOverlays())
     const dependencies = this.element("dependencies")
     appliance.listen(dependencies, "toggle", () => {
       if (!dependencies.open) this.leaveDependencies(true)
@@ -138,6 +142,16 @@ export class AtRestEnFurnishing {
         this.element("controls").hidden = false
         this.element("zero").focus({preventScroll: true})
         return this.status("Configure a private reference or elect an overlay.")
+      case "purchasing": {
+        if (!this.reading?.purchasing_surfacing) return
+        this.element("intent").hidden = true
+        this.element("controls").hidden = false
+        const plate = this.element("purchasing")
+        plate.open = true
+        this.renderOverlays()
+        this.element("purchasing-relation").focus({preventScroll: true})
+        return
+      }
       case "continue":
         if (!this.reading) return
         this.element("intent").hidden = false
@@ -348,6 +362,10 @@ export class AtRestEnFurnishing {
       this.status(this.question())
       this.element("confirm").focus({preventScroll: true})
       this.element("folder").textContent = reading.folder
+      const purchasing = reading.purchasing_surfacing
+      this.element("purchasing").hidden = this.element("purchasing-open").hidden = !purchasing
+      this.element("purchasing-relation").replaceChildren(...(purchasing?.charts.A.relations ?? [])
+        .map((relation, index) => new Option(relation.name, String(index))))
       this.element("celestial").textContent = reading.celestial.title
       this.element("groundward").textContent = `${reading.groundward.alongside} · ${reading.groundward.through}`
       this.element("terrestrial-computer").textContent = reading.terrestrial_computer
@@ -1080,6 +1098,7 @@ export class AtRestEnFurnishing {
       const radians = this.localZero * Math.PI / 180
       desired.set(`local/${this.localZero}`, {path:[[x,y,z], [x + Math.cos(radians),y,z - Math.sin(radians)]], color:0xeebc83})
     }
+    this.renderPurchasing(desired)
     for (const [key, mesh] of this.drawn) {
       if (desired.has(key)) continue
       this.appliance.scene.remove(mesh)
@@ -1089,7 +1108,7 @@ export class AtRestEnFurnishing {
     if (this.appliance.renderer && this.appliance.aperture.dataset.renderer === "three") {
       for (const [key, {path, color}] of desired) {
         if (this.drawn.has(key)) continue
-        const mesh = stroke(path, color)
+        const mesh = path.length === 1 ? marker(path[0], color, 0.007) : stroke(path, color)
         this.appliance.scene.add(mesh)
         this.drawn.set(key, mesh)
       }
@@ -1106,6 +1125,45 @@ export class AtRestEnFurnishing {
     this.element("overlay-status").textContent = selections.length
       ? `${this.partial ? "Partial" : "Full"} Regarding · ${selections.map(([id]) => id).join(" + ")} · ${desired.size} displayed paths${cartridge}`
       : "Overlay Bank at its entering selection."
+  }
+
+  renderPurchasing(desired) {
+    const output = this.element("purchasing-reading")
+    output.textContent = ""
+    const purchase = this.reading.purchasing_surfacing
+    if (!purchase || !this.element("purchasing").open) return
+    const chart = this.element("purchasing-chart").value
+    const frame = purchase.charts[chart]
+    const index = this.element("purchasing-relation").value
+    const relation = frame?.relations[index]
+    if (!relation) return
+    const {resolution, horizons} = purchase
+    const point = p => "[" + p.map(value => Number(value.toFixed(9))).join(", ") + "]"
+    const next = horizons.next
+    const finite = relation.finite
+    const first = relation.paths[0][0]
+    const last = relation.paths.at(-1).at(-1)
+    output.textContent = [
+      purchase.route.join(" → ") + " · " + chart,
+      purchase.standing.join(" · "),
+      `${resolution.source} · ${resolution.origin_address} → COB OUT ${resolution.extent.toFixed(2)} EX-TENT`,
+      `${point(frame.from)} → ${point(frame.toward)}`,
+      `Signed OUT ${point(frame.direction)} · displacement ${point(frame.displacement)} · return ${point(frame.returned)}`,
+      `A→B→A residual ${resolution.inverse_residual.toExponential(3)}`,
+      `${relation.name} · ${relation.phase} · ${relation.source}`,
+      `Own Seat ${point(frame.seat)} · source offset ${point(relation.seat_offset)}`,
+      first === last ? `Source point ${point(first)}` : `Ordered endpoints ${point(first)} → ${point(last)} · developed ${relation.extent.toFixed(9)} u`,
+      ...(relation.axis ? [`Signed axis or normal ${point(relation.axis)}`] : []),
+      ...(finite ? [`Monitor parameter ${finite.parameter.toFixed(9)} · ${finite.finite ? "finite encounter" : "MISS"}`] : []),
+      horizons.current,
+      next ? `Prepared TURN ${next.preceding + 1} · ${next.pocket} · TERM ${next.draft_revision}` : "Next TURN preparation held",
+      horizons.following,
+      "Regarding only. Material election requires the native seated guard."
+    ].join("\n")
+
+    desired.set(`purchase/${chart}/out`, {path: [frame.from, frame.toward], color: 0xffcf89})
+    relation.paths.forEach((path, n) =>
+      desired.set(`purchase/${chart}/${index}/${n}`, {path, color: 0x8ed0c4}))
   }
 
   reset(message) {
@@ -1153,6 +1211,11 @@ export class AtRestEnFurnishing {
     for (const key of ["overlay-status", "reference", "placement", "positions", "received", "status"]) this.element(key).textContent = ""
     this.element("subtract").replaceChildren()
     this.element("withdraw").disabled = true
+    this.element("purchasing").open = false
+    this.element("purchasing").hidden = this.element("purchasing-open").hidden = true
+    this.element("purchasing-chart").value = "A"
+    this.element("purchasing-reading").textContent = ""
+    this.element("purchasing-relation").replaceChildren()
     this.element("controls").hidden = this.element("intent").hidden = true
   }
 }

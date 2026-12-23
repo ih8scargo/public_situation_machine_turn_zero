@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SameMaterialCourse,
     SameMaterialGeometry,
     SameMaterialSource,
+    AtRestPurchasingSurfacing,
     HeldPurchase,
     ReciprocalBearings,
     ConjointRegard,
@@ -1762,7 +1763,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       reading =
         if socket.assigns.identity == :recognized do
           held = HeldPurchase.current(socket.assigns.cards, "A", socket.assigns.context.restep)
-          Map.put(reference, :purchase_reading, HeldPurchase.describe(held))
+
+          reference
+          |> Map.put(:purchase_reading, HeldPurchase.describe(held))
+          |> Map.put(
+            :purchasing_surfacing,
+            AtRestPurchasingSurfacing.read(socket.assigns.cards, socket.assigns.context.restep)
+          )
         else
           reference
         end
