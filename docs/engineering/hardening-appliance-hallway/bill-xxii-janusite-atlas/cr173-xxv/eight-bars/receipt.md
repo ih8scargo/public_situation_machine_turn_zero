@@ -1,0 +1,3 @@
+# Bill Green XXV FROM HERE · ZEROETH · EIGHT BARs
+
+Human delivery at the Bill BEARINGING ARCHWAY for Closure TOWARD HERE. Continuing XXV-76 on PSM Cloud review baseline f75f20502be32cc918dfc1ae5b88c84e95ae03ad. Live governance a8e686ff, retreading 15a42df4. Entry preflight passed, 138 dependencies. ONE Flag XXVI, ONE Rod last evidenced Head A at S. Public #36 notification pending authorization. AT REST YELLOW. [PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d49700abaf0a63ef138d5fdd67c49671fc5ffc7f/docs/correspondencing/conjoint-cr173-at-rest-machine-atlas-eight-bars-lanterning-seventh-thunk-six-standings-2026-12-22.md#bill-green-xxv)
