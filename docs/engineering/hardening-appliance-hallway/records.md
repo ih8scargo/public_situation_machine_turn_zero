@@ -1993,3 +1993,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · CR-182 · WHAT FOR UPON WHAT FOR PITTONING Bar
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr182-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr182-pittoning/entry.json). Signed Bar, finite stopping, opposed Square Standings and source-bound prospective WEDGING.
+
+[XXVI Worked Return and signed operands FOR Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr182-pittoning.md) · [Native measurements](../../architecture/inspectioning/one-working-machine/round-one/cr182-pittoning.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr182-pittoning/return.json). The six-unit Hailing Bar crosses the two opposed prepared Square faces at .4/.6. The native 9° prospective WEDGING supplies two local center hits, while all four unchanged offered traces remain short by 1.163461538 source-depth units. The previous .053949487 stop carries. The installed PITTONING joint, accepted transfer interval and Tail PINNING remain open.
