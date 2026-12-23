@@ -1825,3 +1825,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXV · SCOOPING THROUGH OAG GAP
 
 [Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/scoop-gap/receipt.md) · Closure TOWARD HERE.
+
+[XXV-75 worked Return](bill-xxii-janusite-atlas/cr173-xxv/scoop-gap/README.md) · [Signed B evidence](bill-xxii-janusite-atlas/cr173-xxv/scoop-gap/results.json) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-scoop-gap/return.json).
