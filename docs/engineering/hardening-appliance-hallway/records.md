@@ -2035,3 +2035,7 @@ Exact `a138a127d` native read verified the two reciprocal outward-to-peer-inward
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr185-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr185-origin-bar/entry.json). Signed conjoint origin and distinct Bar, FIVE projection, addressed TENTH and own TWOs FOR Gobbs.
 
 [XXVI Worked Return and native origin operands FOR Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr185-origin-bar.md) · [Signed measurements](../../architecture/inspectioning/one-working-machine/round-one/cr185-origin-bar.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr185-origin-bar/return.json). The entering native Bar and pointed prospect exercised on all twenty signed face copies for each owner. Both TURN 1 authorized FIVE-to-TENTH Hailings read back exactly after the comparisons. The TWO rail reaches its opposed Cage and misses both current Hailing Screens.
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-185 · continued origin and Bar baseline
+
+Exact `d603aee8f` executed both owner directions on the two SIX faces and independently retained each signed originating reference and own TWO across all twenty Card reads. Separate authorized FIVE → TENTH → own TWO and withdrawal check passed. The conjoint Bar consumer independent of selection is still due. [XXV Worked Return](bill-xxii-janusite-atlas/cr185-xxv/README.md) · [Executed evidence](bill-xxii-janusite-atlas/cr185-xxv/evidence.json)
