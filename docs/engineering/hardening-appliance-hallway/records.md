@@ -1004,3 +1004,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-174 · EARLINE FROM HERE · Head A · [EN-VOLUMING receipt and independent worked Return](earline-head-cr174-en-voluming.md)
 - [CR-174 · Tail B worked Return · The next Tail opportunity](earline-tail-yt-cr174.md)
 - [CR-174 · Tail B · Same-occurrence XT](earline-tail-xt-cr174.md)
+
+- CR-174 · EARLINE FROM HERE · Head A · [Same-owner two-turn Receiving Return](earline-head-cr174-two-turns.md)
