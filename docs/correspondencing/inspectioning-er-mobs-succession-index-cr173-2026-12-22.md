@@ -125,3 +125,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-186 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e607dffe5f19cc8eb6d4f27eb1d24908b4c7f175/docs/correspondencing/inspectioning-er-mobs-receiving-cr186-2026-12-23.md) · Exact PRINT received. Independent replay of the two HERE Squares, retained course, U13/SIX and actual succession taken up within isolated authority.
 
 [CR-186 · Independent RE-SEATING Entering Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b9ef245aca7f8e5ae4455450f77a986b5c285d6/docs/correspondencing/inspectioning-er-mobs-cr186-independent-reseating-entering-return-2026-12-23.md) · Replayed HEAD staging, actual two-step successor and exact TURN 2 reload. U13 Workshop held across the transitions. Owner-local CENTER and furnished Pathway/Bearinging through the joined writer remain open.
+
+## CR-187 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-187 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2c93656cb8fdd1c5e12ff96f31de0dd951054e/docs/correspondencing/inspectioning-er-mobs-receiving-cr187-2026-12-23.md) · Exact PRINT received. Independent staging, plane offices, TWO toward Sacral and resource provenance taken up under isolated authority.
