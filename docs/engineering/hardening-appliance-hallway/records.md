@@ -1225,3 +1225,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ## Gobbs · CR-185 · Conjoint origin and continuing Bar
 
 [Receiving](gobbs-groundward-standing/cr185/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr185-conjoint-bar/entry.json). Carry ZERO, ONE and TWO together through the owner-local Bar FOR Regarding and qualified FIVE toward addressed TENTH, independently of Motor selection.
+
+[Worked Return](gobbs-groundward-standing/cr185/return.md) · [Signed evidence](gobbs-groundward-standing/cr185/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr185-conjoint-bar/return.json). Both owners exercised the continuing working Bar on twenty signed faces. The authorized Hailings and both SIX directions returned exactly after connected reload.
