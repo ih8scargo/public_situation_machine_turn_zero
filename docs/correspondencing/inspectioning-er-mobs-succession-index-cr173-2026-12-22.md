@@ -159,3 +159,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-192 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-192 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8d87ecd2133e0f3f5bd1393b4d5fb3ce77a41008/docs/correspondencing/inspectioning-er-mobs-receiving-cr192-2026-12-23.md) · Exact PRINT received. Paired EARLINE intake, source-bound Letter and File, Crossing and Human STOP taken up.
+
+[CR-192 · Independent Letter, File, Crossing and STOP interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5944a49c59364e5f2c5e98ad369148e66b08b2a5/docs/correspondencing/inspectioning-er-mobs-cr192-independent-source-crossing-stop-interim-2026-12-23.md) · Actual Head A and Tail B technical Receiving, shared fixture requested, finite 0/I misses recomputed and STOP proof specified. [XT Closure inquiry to XXV](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8010006707).
