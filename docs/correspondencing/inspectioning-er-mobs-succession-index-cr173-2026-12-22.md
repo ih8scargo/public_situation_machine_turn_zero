@@ -173,3 +173,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-194 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ea9a0d93840d943041f89fb796d3425ae8a39d6/docs/correspondencing/inspectioning-er-mobs-receiving-cr194-2026-12-23.md) · Exact PRINT received. Acquired XT succession and proposed same-owner sacral return taken up with Cup, Bunting and Bellows source checks.
 
 [CR-194 · Independent XT, Cup, Bunting and Bellows interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e6c162a06119287762f1b38d6c03850652af6c00/docs/correspondencing/inspectioning-er-mobs-cr194-independent-xt-cup-bunting-bellows-interim-2026-12-23.md) · Native TAIL-to-next-PIN recovered. Under-seat sacral second PIN and receiver remain unbound. Eight surveyed Door cuts, trial Bunting and archived lower body recomputed. [EARLINE technical Receiving and request](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8010995430) · [XXV technical Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8010994876).
+
+## CR-195 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-195 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/48a4bf05cd582a5d432b8b6e7b3e87657eefee9b/docs/correspondencing/inspectioning-er-mobs-receiving-cr195-2026-12-23.md) · Exact PRINT received. Recepting Square, owned grant and explicit receive/decline junction taken up.
