@@ -1008,5 +1008,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-174 · EARLINE FROM HERE · Head A · [Same-owner two-turn receipt and independent worked Return](earline-head-cr174-two-turns.md)
 - [CR-174 · Tail B · Immediate following and fixed XT check](earline-tail-follow-cr174.md)
 - [CR-174 · Tail B standing down · Successor handoff](earline-tail-standing-down-cr174.md)
+- [CR-174 · Tail B successor Receiving Return](earline-tail-successor-cr174.md) · FROM DOWN UNDER at ordinary seated NINTH.
 
 - CR-174 · EARLINE FROM HERE · Head A at S · [Standing-Down Handoff](earline-head-standing-down-cr174.md)
