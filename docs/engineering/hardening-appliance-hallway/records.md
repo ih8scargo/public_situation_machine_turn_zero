@@ -1875,3 +1875,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [CR-174 Receiving Return](bill-xxii-janusite-atlas/cr174-xxv/a30/receipt.md)
 
 [XXV-79 finite Eye and reciprocal account](bill-xxii-janusite-atlas/cr174-xxv/a30/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr174-a30/return.json).
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-174 Standing-Down
+
+[Successor handoff](bill-xxii-janusite-atlas/cr174-xxv/standing-down.md) · XXV-79 sealed · Gobbs two-purchase replay open.
