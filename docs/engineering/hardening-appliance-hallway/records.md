@@ -1140,3 +1140,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Standing-Down Handoff](gobbs-groundward-standing/standing-down-xxxvi-cr173.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-xxxvi-cr173/return.json) · [Gobbs Archway #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35). Carries executable `4ec6ac095d5aec6af525903234438cd02fb6e546` and Engineering seal `be048dbd57ed0d0ad301832daef332292db33f0f`, the open independent replay and the held finite registration.
 
 - [Gobbs · XXXVI · Successor Receiving Return after CR-173 TWO PURCHASES](gobbs-groundward-standing/receiving-xxxvi-cr173-successor.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-receiving-xxxvi-cr173/return.json)
+
+- [Gobbs · CR-173 · Accumulated Door corrections](gobbs-groundward-standing/cr173-history.md) · [Hallway Entry](entries/gobbs-cr173-history.json)
