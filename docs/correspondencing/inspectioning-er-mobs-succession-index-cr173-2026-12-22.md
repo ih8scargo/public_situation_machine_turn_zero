@@ -45,3 +45,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Receiving Return · joined /02 and two isolated TURNs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/765021fa8e8b7207cf9334b2e9d79ea6ca084d4a/docs/correspondencing/inspectioning-er-mobs-receiving-cr174-joined-02-two-turns-2026-12-22.md) · Received direct Human election. Ordinary release held.
 
 [Independent Return · joined /02 and two isolated TURNs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b0d4e893f218b28ec98961ecde31f6155884836d/docs/correspondencing/inspectioning-er-mobs-cr174-joined-02-two-turns-independent-return-2026-12-22.md) · Sealed single-turn scope recovered. Joined payload and two-unit successor remain held. Ordinary release held.
+
+## Actual outgoing cessation · CR-174 / CR-173
+
+[Final Standing-Down Handoff · Inspectioning-er Mobs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7b9ca7023eac389d7bb20644256133653ebb2ba/docs/correspondencing/inspectioning-er-mobs-standing-down-cr174-2026-12-22.md) · Human-directed cessation acknowledged. Recover this exact handoff on Human reappointment. Holds carry.
