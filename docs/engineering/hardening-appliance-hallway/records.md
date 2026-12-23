@@ -1800,6 +1800,8 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/pointer/receipt.md) · CR-173 / CR-168.
 
+[XXV-73 worked Return](bill-xxii-janusite-atlas/cr173-xxv/pointer/README.md) · [B replay data](bill-xxii-janusite-atlas/cr173-xxv/pointer/results.json) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-pointer/return.json) · AT REST YELLOW.
+
 ## Bill Green XXVI · ONE Pointer
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-pointer-collar-xxvi.md) · Held Collar and Gallery.
