@@ -1106,3 +1106,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-187 · Head A entering Worked Return at S](earline-head-cr187/README.md) · Signed Every Plane reconciliation, outward OAG and TWO→sacral geometry, exact connected CENTER and paired LOCK refusal.
 
 - [CR-188 · Tail B Receiving Return](earline-tail-cr188-receiving.md) · B-first File-side custody, reciprocal SIX and held original Letter geometry.
+
+- [CR-188 · Head A Receiving Return at S](earline-head-cr188/receiving.md) · Owned Groundward Purchasing, reciprocal SIX and exact Letter and Bar sources.
