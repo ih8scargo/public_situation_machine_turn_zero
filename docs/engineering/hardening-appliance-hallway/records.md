@@ -1243,3 +1243,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ## Gobbs · CR-188 · Groundward Purchasing and Lettering on the Bar
 
 [Receiving](gobbs-groundward-standing/cr188/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr188-referencing-lettering-bar/entry.json). Carry the executed CR-187 owner-local planes into the native ROOMING survey and Letter Regard.
+
+[Worked Return](gobbs-groundward-standing/cr188/return.md) · [Signed evidence](gobbs-groundward-standing/cr188/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr188-referencing-lettering-bar/return.json). The ordinary working Bar now affords seven source-scoped Letter choices and eight signed ROOMING references. The connected preview recovered exact underlying rows and source geometry.
