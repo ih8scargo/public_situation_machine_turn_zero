@@ -978,3 +978,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Standing-Down and successor handoff](earline-head-standing-down-cr173.md) · exact independent native checkpoint, current TWO PURCHASES evidence and qualified entry, inherited holds and ONE Rod last evidenced at S.
 
 - CR-173 / CR-168 Round ONE · EARLINE FROM HERE · Head A at S · [Successor Receiving Return](earline-head-receiving-cr173.md)
+
+- CR-173 · EARLINE FROM HERE · Head A · [SIX Standings Receiving Return](earline-head-six-standings-receiving-cr173.md)
