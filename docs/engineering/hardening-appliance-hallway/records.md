@@ -1899,3 +1899,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · CR-175 · JANUSITE Flag Office
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr175-xxvi.md) · Oriented sections, frozen Gallery and selective lattice · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr175-paired-sections/entry.json).
+
+[Worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr175-paired-sections.md) · [Detached interactive plate](../../architecture/inspectioning/one-working-machine/round-one/cr175-paired-sections.html) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr175-paired-sections/return.json). The +12° Bellows comparison reverses to −12°. The finite common line is absent. The surveyed Gallery stays fixed during lattice and Hailing Regarding.
