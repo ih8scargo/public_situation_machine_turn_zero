@@ -318,7 +318,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
         }
       ]
     }
-    |> with_motor_course(law.u13, body, current)
+    |> with_motor_course(law, body, current)
     |> then(&Map.put(&1, :seam_regarding, AtRestSeamRegarding.read(&1)))
     |> then(&Map.put(&1, :oag_regarding, AtRestOagRegarding.read(&1, cards, sources)))
     |> then(&Map.put(&1, :fifth_regarding, AtRestFifthRegarding.read(&1, cards)))
@@ -326,11 +326,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     |> then(&Map.put(&1, :tupleship, AtRestTupleship.read(&1, cards, basis, phase_context)))
   end
 
-  defp with_motor_course(reading, u13, body, current) do
+  defp with_motor_course(reading, law, body, current) do
     %{chart: chart, conjoint_zero: zero, workshop_fitment: workshop, groundward: groundward} =
       reading
 
-    u13_chart = get_in(u13, [:charts, chart]) || %{}
+    u13_chart = get_in(law.u13, [:charts, chart]) || %{}
+
+    workshop_projection =
+      case ProjectioningLaw.workshop_projection(law, chart) do
+        {:ok, passage} -> %{passage: passage}
+        {:error, reasons} -> %{refusal: reasons}
+      end
+
     trial = workshop.active_fitment.conjoint_investigation
     directed = zero.directed_invariance
     [world_zero, _, _] = Computatorium.native_world()["fixed"]["zero_one"]
@@ -345,7 +352,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
           center: u13_chart[:center],
           fixed_bearing: get_in(u13_chart, [:zeroeth, :direction]),
           tines: u13_chart[:tines],
-          faces: AtRestOutreading.face_references(chart, u13),
+          faces: AtRestOutreading.face_references(chart, law.u13),
+          workshop_projection: workshop_projection,
           actual_return: get_in(u13_chart, [:mounting, :actual_return])
         },
         "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver."

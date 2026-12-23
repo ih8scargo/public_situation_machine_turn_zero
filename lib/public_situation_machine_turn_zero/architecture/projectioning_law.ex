@@ -59,12 +59,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   end
 
   @doc "Require native source identity before evaluating the incomplete installed qualification."
-  def require_integrated(%{catalogue: %{refusal: refusal}}), do: {:error, [refusal]}
+  def require_integrated(law) do
+    with :ok <- require_registered_sources(law), do: integrated_requirements()
+  end
 
-  def require_integrated(%{catalogue: %{letters: [_ | _]}, u13: %{refusal: refusal}}),
+  @doc "Execute the bounded U13 Workshop projection in the current signed chart."
+  def workshop_projection(law, chart) do
+    with :ok <- require_registered_sources(law) do
+      ProjectioningLawU13.project_workshop(law.u13, chart)
+    end
+  end
+
+  defp require_registered_sources(%{catalogue: %{refusal: refusal}}), do: {:error, [refusal]}
+
+  defp require_registered_sources(%{catalogue: %{letters: [_ | _]}, u13: %{refusal: refusal}}),
     do: {:error, [refusal]}
 
-  def require_integrated(%{catalogue: %{letters: [_ | _]} = catalogue, u13: u13}) do
+  defp require_registered_sources(%{catalogue: %{letters: [_ | _]} = catalogue, u13: u13}) do
     if ProjectioningLawU13.registered?(u13) do
       require_catalogue_geometry(catalogue)
     else
@@ -75,10 +86,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
     end
   end
 
-  def require_integrated(%{catalogue: %{letters: [_ | _]}}),
+  defp require_registered_sources(%{catalogue: %{letters: [_ | _]}}),
     do: {:error, ["The appointed U13 geometric offices are unregistered."]}
 
-  defp require_catalogue_geometry(%{geometry: %{refused: []}}), do: integrated_requirements()
+  defp require_registered_sources(_),
+    do: {:error, ["The ordered native letter catalogue is required."]}
+
+  defp require_catalogue_geometry(%{geometry: %{refused: []}}), do: :ok
 
   defp require_catalogue_geometry(%{geometry: %{refused: [_ | _] = ids}}),
     do: {:error, ["The authored Cage geometry differs at " <> Enum.join(ids, ", ") <> "."]}

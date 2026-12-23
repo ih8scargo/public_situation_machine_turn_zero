@@ -44,6 +44,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     assert gallery =~ "Cage-to-Gallery"
     assert u13 =~ "Mounted U13 maximum UP height"
 
+    assert {:ok, %{id: "inscription-letter-13"}} = ProjectioningLaw.workshop_projection(law, "A")
+    assert {:error, [_]} = ProjectioningLaw.workshop_projection(law, "C")
+
     letters = InscriptionResolution.letters()
     [first, second | remaining] = letters
 
@@ -57,6 +60,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
                phase |> ProjectioningLaw.read(changed) |> ProjectioningLaw.require_integrated()
 
       assert refusal =~ "ordered native 25-letter"
+
+      assert {:error, [^refusal]} =
+               phase
+               |> ProjectioningLaw.read(changed)
+               |> ProjectioningLaw.workshop_projection("A")
     end
   end
 
@@ -115,6 +123,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
       refute ProjectioningLawU13.registered?(held)
       assert {:error, [refusal]} = ProjectioningLaw.require_integrated(%{law | u13: held})
       assert refusal =~ "U13"
+      assert {:error, [^refusal]} = ProjectioningLaw.workshop_projection(%{law | u13: held}, "A")
     end
 
     displaced = put_in(letters, [Access.at(12), "samples", Access.at(4), "point"], [3, 3, 3])
@@ -150,6 +159,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
       assert law.catalogue.geometry == %{standing: "REFUSED", refused: [id]}
       assert {:error, [refusal]} = ProjectioningLaw.require_integrated(law)
       assert refusal =~ id
+      assert {:error, [^refusal]} = ProjectioningLaw.workshop_projection(law, "B")
     end
   end
 

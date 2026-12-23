@@ -106,6 +106,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
 
   def read(%{refusal: refusal}, _), do: %{refusal: refusal}
 
+  def project_workshop(reading, chart) when chart in ["A", "B"] do
+    project = &CardRelationings.point(&1, chart)
+    aperture = item("u-aperture")["points"] |> Enum.map(project)
+    [here, center, beyond] = item("human-entry")["points"] |> Enum.map(project)
+    direction = sub(beyond, here)
+
+    with %{inside: true, parameter: forward_t} = forward <-
+           ProjectioningManifold.incidence(aperture, here, direction),
+         %{inside: true, parameter: reverse_t} = reverse <-
+           ProjectioningManifold.incidence(aperture, beyond, sub(here, beyond)),
+         true <- forward_t > 0 and forward_t < 1 and reverse_t > 0 and reverse_t < 1,
+         true <- near?(forward.point, reverse.point) and near?(center, forward.point),
+         true <- abs(forward_t + reverse_t - 1) < 1.0e-9 and forward.signed * reverse.signed < 0 do
+      {:ok,
+       %{
+         scope: "U13 Workshop computational Projectioning",
+         id: reading.id,
+         chart: chart,
+         source: %{aperture: item("u-aperture")["id"], entry: item("human-entry")["id"]},
+         aperture: aperture,
+         approach: [here, beyond],
+         forward: forward,
+         reverse: reverse,
+         return_toward_here: [forward.point, here],
+         center: center
+       }}
+    else
+      _ ->
+        {:error,
+         ["The signed U13 Workshop segment must meet the same finite CENTER in both directions."]}
+    end
+  end
+
+  def project_workshop(_, _),
+    do: {:error, ["Use the registered A or B chart for U13 Workshop Projectioning."]}
+
   @doc "Validate the bounded registered offices independently of integrated mounting."
   def registered?(%{
         id: @u,

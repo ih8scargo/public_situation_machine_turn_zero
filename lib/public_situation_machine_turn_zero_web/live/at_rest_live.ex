@@ -557,7 +557,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           current: Map.take(glass, [:source, :front, :back, :eye, :light, :stock_depth, :samples])
         })
 
-      {:reply, %{reading: reading, law: law, missing: missing}, socket}
+      workshop_projection =
+        case ProjectioningLaw.workshop_projection(law, chart) do
+          {:ok, passage} -> %{passage: passage}
+          {:error, reasons} -> %{refusal: reasons}
+        end
+
+      {:reply,
+       %{reading: reading, law: law, missing: missing, workshop_projection: workshop_projection},
+       socket}
     else
       _ ->
         {:reply, %{refusal: "Recover the current signed native-basis source and View A."}, socket}

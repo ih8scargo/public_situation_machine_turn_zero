@@ -109,6 +109,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert tip_a.reference.center == [15, 3, 0]
     assert tip_b.reference.center == CardRelationings.point(tip_a.reference.center, "B")
 
+    assert %{passage: passage_a} = tip_a.reference.workshop_projection
+    assert %{passage: passage_b} = tip_b.reference.workshop_projection
+    assert passage_a.id == "inscription-letter-13"
+    assert_in_delta passage_a.forward.parameter, 0.6, 1.0e-12
+    assert_in_delta passage_a.reverse.parameter, 0.4, 1.0e-12
+    assert passage_a.forward.signed > 0 and passage_a.reverse.signed < 0
+    assert passage_a.return_toward_here == [[15.0, 3.0, 0.0], [15, 3, -3]]
+
+    assert passage_b.return_toward_here ==
+             Enum.map(passage_a.return_toward_here, &CardRelationings.point(&1, "B"))
+
+    assert tip_a.reference.actual_return.finite_line == nil
+
     assert Enum.all?(tip_a.reference.faces ++ tip_b.reference.faces, fn face ->
              is_nil(face.mounted_receiver) and
                Enum.all?(face.candidates, &is_nil(&1.resolutioning))
