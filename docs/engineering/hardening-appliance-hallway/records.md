@@ -1130,3 +1130,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-190 · Head A Entering Worked Return at S](earline-head-cr190/README.md) · Seated Ribbon, signed axle offsets, exact File pointers, paired seam and quiet first Regarding and acquired NAV-STEP.
 
 - [CR-190 · Tail B independent Worked Return](earline-tail-cr190-inspection.md) · B-first axle and prefix, E/U and 0/I boundaries, exact Tail–PIN and connected quiet Return.
+
+- [CR-191 · Head A Receiving Return at S](earline-head-cr191/receiving.md) · Separate Head A evidence for the E/U/PINNING dependency and direct Inspectioning-er handoff.
