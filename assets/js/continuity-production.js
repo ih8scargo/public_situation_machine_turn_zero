@@ -130,7 +130,6 @@ function standing(material) {
 
 export function showLine(item, line) {
   item("unfollow").hidden = false
-  item("human-stop").hidden = false
   item("route").textContent = "Motor FROM " + line.from.id + " · looking TOWARD " + line.toward.id +
     " · reciprocal " + line.reciprocal.id + " · " + (line.next ? "next " + line.next.id : "last Card") +
     ". Navigation only." + (line.source_line?.course ? "" : " Acquired Road unavailable in this reading.")

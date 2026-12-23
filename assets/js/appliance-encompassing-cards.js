@@ -409,6 +409,7 @@ export class EncompassingCards {
       this.show(reading)
       if (reading.line) {
         showLine(this.item, reading.line)
+        this.item("human-stop").hidden = false
         this.readRoad(reading.line)
       }
       if (reading.bearings) {
