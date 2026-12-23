@@ -1,0 +1,6071 @@
+{
+  "build": "a2e851060f902dd8b09001943b49eb85d3ce62e4",
+  "authoritative_rows_equal": true,
+  "owners": {
+    "a": {
+      "turns": [
+        1
+      ],
+      "cloth": {
+        "fitted_support": null,
+        "disposition": "retained signed comparison",
+        "native_through": {
+          "addresses": [
+            "/route/ribbon/15",
+            "/route/ribbon/16",
+            "/route/ribbon/17"
+          ],
+          "collarPlane": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forwardInsideSection": false,
+            "intersection": null,
+            "origin": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "parameter": null,
+            "signedIncidence": 0.0
+          },
+          "valve": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forwardInsideSection": true,
+            "intersection": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "origin": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "parameter": 0.27,
+            "signedIncidence": 1.0
+          }
+        },
+        "seat_pan_margin": -0.1499999999999999
+      },
+      "cupping": {
+        "prepared": {
+          "source": "THIS ONE CONSTITUTIONING HUMAN",
+          "cup": [
+            3,
+            1.81,
+            -3.69
+          ]
+        },
+        "observationing_bell": null,
+        "qualified_resounding": null,
+        "retained": [
+          {
+            "turn": 1,
+            "sail_cloth": "/piece/fittings/sail/0/0\u20133",
+            "projected_footing": {
+              "index": 1,
+              "receiving": [
+                5.238784560940042,
+                -0.3299999999999992,
+                -2.2096266143957113
+              ],
+              "section": "snail:coil/12"
+            },
+            "bearing": 101.69735304670405,
+            "opened_at": 1
+          }
+        ],
+        "oag": null,
+        "operative_tone": null
+      },
+      "charts": {
+        "A": {
+          "sail": {
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "source": "/piece/fittings/sail/0/0\u20133",
+            "purchases": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "mounted_screen": null
+          },
+          "cup": {
+            "apertureNormalIncidence": 0.9999999999999999,
+            "approach": [
+              0.9792321779544473,
+              0.0,
+              -0.20274205695560443
+            ],
+            "axis": [
+              -0.0,
+              1.0,
+              0.0
+            ],
+            "collar": [
+              2.25,
+              1.275,
+              -1.425
+            ],
+            "collarBasis": [
+              [
+                -0.20274205695560446,
+                0.0,
+                -0.9792321779544474
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.9792321779544474,
+                0.0,
+                -0.20274205695560446
+              ]
+            ],
+            "collarSource": "/piece/fittings/collar/0",
+            "cup": [
+              3,
+              1.81,
+              -3.69
+            ],
+            "cupBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "cupSource": "/tongue/cup/center",
+            "inverseResidual": 0.0,
+            "nativeCollarAxis": [
+              -0.5345224838248479,
+              0.8017837257372732,
+              -0.2672612419124259
+            ],
+            "purchases": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "recovered": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "sailclothSource": "/piece/fittings/sail/0/0\u20133",
+            "signedDegrees": 101.69735304670405,
+            "transported": [
+              [
+                2.543162622929579,
+                1.275,
+                -0.9955169659729862
+              ],
+              [
+                2.348530248252199,
+                1.275,
+                -1.9355798568092555
+              ],
+              [
+                2.348530248252199,
+                1.4949999999999997,
+                -1.9355798568092555
+              ],
+              [
+                2.543162622929579,
+                1.4949999999999997,
+                -0.9955169659729862
+              ]
+            ]
+          },
+          "crossing": {
+            "initial": [
+              3,
+              3.63,
+              -1
+            ],
+            "pocket": [
+              3.0,
+              1.75,
+              -2.0875
+            ],
+            "threeTowardTwo": [
+              [
+                6,
+                3.02,
+                -2
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "twoTowardThree": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ]
+          },
+          "axle": {
+            "base": [
+              [
+                2.94,
+                0,
+                -3.06
+              ],
+              [
+                2.94,
+                0,
+                -2.94
+              ],
+              [
+                3.06,
+                0,
+                -2.94
+              ],
+              [
+                3.06,
+                0,
+                -3.06
+              ],
+              [
+                2.94,
+                0,
+                -3.06
+              ]
+            ],
+            "source": "source-world.json#/stock/cb:square-axle",
+            "extent": [
+              0.1200000000000001,
+              0.94,
+              0.1200000000000001
+            ],
+            "foot": [
+              3.0,
+              0,
+              -3.0
+            ]
+          },
+          "origins": {
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0.0
+              }
+            },
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "aperture": null,
+              "basis": null,
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0.0
+              }
+            }
+          },
+          "gallery": {
+            "origin": [
+              3,
+              0,
+              -3
+            ],
+            "levels": {
+              "source": "Computatorium.vertical_rail/0 \u00b7 grounded-HERE; structural Table; SIX and EIGHT",
+              "ground": [
+                3,
+                0,
+                -3
+              ],
+              "EIGHT_rail": [
+                3,
+                8,
+                -3
+              ],
+              "Monitor": [
+                3.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              "SIX_roof": [
+                3,
+                6,
+                -3
+              ],
+              "Seat": [
+                3,
+                1,
+                -3
+              ],
+              "Table": [
+                3,
+                3,
+                -3
+              ],
+              "room_boundary": null
+            },
+            "elevations": {
+              "cubical": {
+                "degrees": 35.264389682754654,
+                "vector": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "pretend": {
+                "degrees": 45.0,
+                "vector": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              "quarter": 90
+            },
+            "hips": {
+              "native": {
+                "difference": 0.0,
+                "XT": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "YT": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              },
+              "prepared": {
+                "difference": 0.050000000000000044,
+                "XT": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "YT": [
+                  2.842418738324553,
+                  1.23,
+                  -3.0609029099022496
+                ]
+              },
+              "centered": {
+                "displacement": [
+                  0.0,
+                  -0.025000000000000133,
+                  0.0
+                ],
+                "XT": [
+                  3.187101451878825,
+                  1.1549999999999998,
+                  -3.121679772085675
+                ],
+                "YT": [
+                  2.842418738324553,
+                  1.2049999999999998,
+                  -3.0609029099022496
+                ]
+              },
+              "comparator": "0.05 EX-TENT PRETEND YT lift",
+              "appointed_order": "YT above XT \u00b7 YT ready FOR RE-STEPPING",
+              "measured_difference": null
+            }
+          },
+          "gallery_wedgings": [
+            {
+              "id": "ROOMING/01",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.7739572992033209,
+                0.0,
+                0.6332377902572627
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 2.220446049250313e-16,
+                "post_distance": 2.824037143935203,
+                "post_residual": [
+                  -2.660203576335275,
+                  0.0,
+                  -0.9478938351834081
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -14.710593137499648,
+                "target_to_FIVE": [
+                  1.439796423664724,
+                  3.389213562373095,
+                  -0.49868027281031324
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/02",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.31622776601683794,
+                0.0,
+                0.9486832980505139
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": -2.220446049250313e-16,
+                "post_distance": 2.462227129089311,
+                "post_residual": [
+                  -0.5546477236774536,
+                  0.0,
+                  -2.3989431710323634
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 17.56505117707798,
+                "target_to_FIVE": [
+                  3.5453522763225456,
+                  3.389213562373095,
+                  -1.9497296086592684
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/03",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.4856429311786321,
+                0.0,
+                0.8741572761215377
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 3.748244019862356,
+                "post_residual": [
+                  3.133957483421708,
+                  0.0,
+                  -2.056123470159073
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 65.05460409907714,
+                "target_to_FIVE": [
+                  7.233957483421707,
+                  3.389213562373095,
+                  -1.6069099077859779
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/04",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.9805806756909203,
+                0.0,
+                0.19611613513818404
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": -4.440892098500626e-16,
+                "post_distance": 5.514077030990112,
+                "post_residual": [
+                  5.410671108178233,
+                  0.0,
+                  1.0628657783643536
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 114.69006752597977,
+                "target_to_FIVE": [
+                  9.510671108178233,
+                  3.389213562373095,
+                  1.5120793407374484
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/05",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.5812381937190965,
+                0.0,
+                -0.8137334712067349
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 6.734578749741477,
+                "post_residual": [
+                  3.573695691107844,
+                  0.0,
+                  5.70817396755098
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -179.5376777919744,
+                "target_to_FIVE": [
+                  7.673695691107843,
+                  3.389213562373095,
+                  6.157387529924075
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/06",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.39391929857916763,
+                0.0,
+                -0.9191450300180579
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 6.2598623835058005,
+                "post_residual": [
+                  -0.9120287734641699,
+                  0.0,
+                  6.193067138083065
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -120.80140948635184,
+                "target_to_FIVE": [
+                  3.1879712265358293,
+                  3.389213562373095,
+                  6.64228070045616
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/07",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.8436614877321075,
+                0.0,
+                -0.5368754921931593
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 5.343345677517604,
+                "post_residual": [
+                  -2.9808428435676926,
+                  0.0,
+                  4.434627264088532
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -86.4711922908485,
+                "target_to_FIVE": [
+                  1.1191571564323066,
+                  3.389213562373095,
+                  4.883840826461627
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/08",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.9958932064677039,
+                0.0,
+                0.09053574604251859
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 3.99356032050234,
+                "post_residual": [
+                  -3.6811087497514365,
+                  0.0,
+                  1.5485355682044146
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -48.805571092265204,
+                "target_to_FIVE": [
+                  0.41889125024856266,
+                  3.389213562373095,
+                  1.9977491305775095
+                ]
+              }
+            }
+          ]
+        },
+        "B": {
+          "sail": {
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "source": "/piece/fittings/sail/0/0\u20133",
+            "purchases": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "mounted_screen": null
+          },
+          "cup": {
+            "apertureNormalIncidence": 0.9999999999999999,
+            "approach": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "collar": [
+              5.25,
+              3.5949999999999998,
+              -0.875
+            ],
+            "collarBasis": [
+              [
+                -0.20274205695560443,
+                -0.9792321779544473,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.9792321779544473,
+                -0.20274205695560443,
+                0.0
+              ]
+            ],
+            "collarSource": "/piece/fittings/collar/0",
+            "cup": [
+              6.0,
+              1.3299999999999996,
+              -1.4100000000000001
+            ],
+            "cupBasis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "cupSource": "/tongue/cup/center",
+            "inverseResidual": 0.0,
+            "nativeCollarAxis": [
+              -0.5345224838248477,
+              -0.2672612419124256,
+              -0.8017837257372733
+            ],
+            "purchases": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "recovered": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "sailclothSource": "/piece/fittings/sail/0/0\u20133",
+            "signedDegrees": 101.69735304670405,
+            "transported": [
+              [
+                5.543162622929579,
+                4.024483034027013,
+                -0.875
+              ],
+              [
+                5.3485302482521995,
+                3.0844201431907443,
+                -0.875
+              ],
+              [
+                5.3485302482521995,
+                3.0844201431907443,
+                -1.0949999999999998
+              ],
+              [
+                5.543162622929579,
+                4.024483034027013,
+                -1.0949999999999998
+              ]
+            ]
+          },
+          "crossing": {
+            "initial": [
+              6.0,
+              4.02,
+              -3.23
+            ],
+            "pocket": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "threeTowardTwo": [
+              [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "twoTowardThree": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ]
+            ]
+          },
+          "axle": {
+            "base": [
+              [
+                5.9399999999999995,
+                1.9599999999999995,
+                0.3999999999999999
+              ],
+              [
+                5.9399999999999995,
+                2.0799999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0600000000000005,
+                2.0799999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0600000000000005,
+                1.9599999999999995,
+                0.3999999999999999
+              ],
+              [
+                5.9399999999999995,
+                1.9599999999999995,
+                0.3999999999999999
+              ]
+            ],
+            "source": "source-world.json#/stock/cb:square-axle",
+            "extent": [
+              0.1200000000000001,
+              0.94,
+              0.1200000000000001
+            ],
+            "foot": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          },
+          "origins": {
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  6.0,
+                  2.0599999999999996,
+                  -1.03
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0.0
+              }
+            },
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "aperture": null,
+              "basis": null,
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  9.0,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0.0
+              }
+            }
+          },
+          "gallery": {
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "levels": {
+              "source": "Computatorium.vertical_rail/0 \u00b7 grounded-HERE; structural Table; SIX and EIGHT",
+              "ground": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "EIGHT_rail": [
+                6.0,
+                2.0199999999999996,
+                -7.6
+              ],
+              "Monitor": [
+                6.0,
+                4.02,
+                0.0
+              ],
+              "SIX_roof": [
+                6.0,
+                2.0199999999999996,
+                -5.6
+              ],
+              "Seat": [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "Table": [
+                6.0,
+                2.0199999999999996,
+                -2.6
+              ],
+              "room_boundary": null
+            },
+            "elevations": {
+              "cubical": {
+                "degrees": 35.264389682754654,
+                "vector": [
+                  1.0,
+                  1.0,
+                  -1.0
+                ]
+              },
+              "pretend": {
+                "degrees": 45.0,
+                "vector": [
+                  1.0,
+                  0.0,
+                  -1.0
+                ]
+              },
+              "quarter": 90
+            },
+            "hips": {
+              "native": {
+                "difference": 0.0,
+                "XT": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                "YT": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              },
+              "prepared": {
+                "difference": 0.050000000000000044,
+                "XT": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                "YT": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.8300000000000001
+                ]
+              },
+              "centered": {
+                "displacement": [
+                  0.0,
+                  0.0,
+                  0.02499999999999991
+                ],
+                "XT": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.7549999999999999
+                ],
+                "YT": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.8049999999999999
+                ]
+              },
+              "comparator": "0.05 EX-TENT PRETEND YT lift",
+              "appointed_order": "YT above XT \u00b7 YT ready FOR RE-STEPPING",
+              "measured_difference": null
+            }
+          },
+          "gallery_wedgings": [
+            {
+              "id": "ROOMING/01",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.773957299203321,
+                0.6332377902572626,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 2.220446049250313e-16,
+                "post_distance": 2.824037143935203,
+                "post_residual": [
+                  -2.6602035763352756,
+                  -0.9478938351834083,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -14.710593137499648,
+                "target_to_FIVE": [
+                  1.439796423664724,
+                  -0.49868027281031324,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/02",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.316227766016838,
+                0.948683298050514,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": -2.220446049250313e-16,
+                "post_distance": 2.462227129089311,
+                "post_residual": [
+                  -0.5546477236774536,
+                  -2.3989431710323634,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 17.56505117707798,
+                "target_to_FIVE": [
+                  3.5453522763225456,
+                  -1.9497296086592684,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/03",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.48564293117863233,
+                0.8741572761215375,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 3.748244019862356,
+                "post_residual": [
+                  3.1339574834217085,
+                  -2.056123470159073,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 65.05460409907714,
+                "target_to_FIVE": [
+                  7.233957483421708,
+                  -1.6069099077859779,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/04",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.9805806756909203,
+                0.19611613513818416,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": -4.440892098500626e-16,
+                "post_distance": 5.514077030990112,
+                "post_residual": [
+                  5.410671108178233,
+                  1.0628657783643538,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 114.69006752597977,
+                "target_to_FIVE": [
+                  9.510671108178233,
+                  1.5120793407374489,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/05",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.5812381937190967,
+                -0.813733471206735,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 6.734578749741477,
+                "post_residual": [
+                  3.5736956911078437,
+                  5.70817396755098,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -179.5376777919744,
+                "target_to_FIVE": [
+                  7.673695691107843,
+                  6.157387529924076,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/06",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.3939192985791675,
+                -0.9191450300180577,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 6.2598623835058005,
+                "post_residual": [
+                  -0.9120287734641699,
+                  6.193067138083066,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -120.80140948635184,
+                "target_to_FIVE": [
+                  3.1879712265358293,
+                  6.64228070045616,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/07",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.8436614877321076,
+                -0.5368754921931593,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 5.343345677517604,
+                "post_residual": [
+                  -2.980842843567693,
+                  4.434627264088533,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -86.4711922908485,
+                "target_to_FIVE": [
+                  1.1191571564323066,
+                  4.883840826461627,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/08",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.995893206467704,
+                0.09053574604251846,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 3.99356032050234,
+                "post_residual": [
+                  -3.681108749751436,
+                  1.5485355682044144,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -48.805571092265204,
+                "target_to_FIVE": [
+                  0.41889125024856266,
+                  1.9977491305775095,
+                  -3.389213562373095
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "b": {
+      "turns": [
+        1
+      ],
+      "cloth": {
+        "fitted_support": null,
+        "disposition": "retained signed comparison",
+        "native_through": {
+          "addresses": [
+            "/route/ribbon/15",
+            "/route/ribbon/16",
+            "/route/ribbon/17"
+          ],
+          "collarPlane": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forwardInsideSection": false,
+            "intersection": null,
+            "origin": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "parameter": null,
+            "signedIncidence": 0.0
+          },
+          "valve": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forwardInsideSection": true,
+            "intersection": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "origin": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "parameter": 0.27,
+            "signedIncidence": 1.0
+          }
+        },
+        "seat_pan_margin": -0.1499999999999999
+      },
+      "cupping": {
+        "prepared": {
+          "source": "THIS ONE CONSTITUTIONING HUMAN",
+          "cup": [
+            3,
+            1.81,
+            -3.69
+          ]
+        },
+        "observationing_bell": null,
+        "qualified_resounding": null,
+        "retained": [
+          {
+            "turn": 1,
+            "sail_cloth": "/piece/fittings/sail/0/0\u20133",
+            "projected_footing": {
+              "index": 1,
+              "receiving": [
+                5.238784560940042,
+                -0.3299999999999992,
+                -2.2096266143957113
+              ],
+              "section": "snail:coil/12"
+            },
+            "bearing": 101.69735304670405,
+            "opened_at": 1
+          }
+        ],
+        "oag": null,
+        "operative_tone": null
+      },
+      "charts": {
+        "A": {
+          "sail": {
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "source": "/piece/fittings/sail/0/0\u20133",
+            "purchases": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "mounted_screen": null
+          },
+          "cup": {
+            "apertureNormalIncidence": 0.9999999999999999,
+            "approach": [
+              0.9792321779544473,
+              0.0,
+              -0.20274205695560443
+            ],
+            "axis": [
+              -0.0,
+              1.0,
+              0.0
+            ],
+            "collar": [
+              2.25,
+              1.275,
+              -1.425
+            ],
+            "collarBasis": [
+              [
+                -0.20274205695560446,
+                0.0,
+                -0.9792321779544474
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.9792321779544474,
+                0.0,
+                -0.20274205695560446
+              ]
+            ],
+            "collarSource": "/piece/fittings/collar/0",
+            "cup": [
+              3,
+              1.81,
+              -3.69
+            ],
+            "cupBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "cupSource": "/tongue/cup/center",
+            "inverseResidual": 0.0,
+            "nativeCollarAxis": [
+              -0.5345224838248479,
+              0.8017837257372732,
+              -0.2672612419124259
+            ],
+            "purchases": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "recovered": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "sailclothSource": "/piece/fittings/sail/0/0\u20133",
+            "signedDegrees": 101.69735304670405,
+            "transported": [
+              [
+                2.543162622929579,
+                1.275,
+                -0.9955169659729862
+              ],
+              [
+                2.348530248252199,
+                1.275,
+                -1.9355798568092555
+              ],
+              [
+                2.348530248252199,
+                1.4949999999999997,
+                -1.9355798568092555
+              ],
+              [
+                2.543162622929579,
+                1.4949999999999997,
+                -0.9955169659729862
+              ]
+            ]
+          },
+          "crossing": {
+            "initial": [
+              3,
+              3.63,
+              -1
+            ],
+            "pocket": [
+              3.0,
+              1.75,
+              -2.0875
+            ],
+            "threeTowardTwo": [
+              [
+                6,
+                3.02,
+                -2
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "twoTowardThree": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ]
+          },
+          "axle": {
+            "base": [
+              [
+                2.94,
+                0,
+                -3.06
+              ],
+              [
+                2.94,
+                0,
+                -2.94
+              ],
+              [
+                3.06,
+                0,
+                -2.94
+              ],
+              [
+                3.06,
+                0,
+                -3.06
+              ],
+              [
+                2.94,
+                0,
+                -3.06
+              ]
+            ],
+            "source": "source-world.json#/stock/cb:square-axle",
+            "extent": [
+              0.1200000000000001,
+              0.94,
+              0.1200000000000001
+            ],
+            "foot": [
+              3.0,
+              0,
+              -3.0
+            ]
+          },
+          "origins": {
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0.0
+              }
+            },
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "aperture": null,
+              "basis": null,
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0.0
+              }
+            }
+          },
+          "gallery": {
+            "origin": [
+              3,
+              0,
+              -3
+            ],
+            "levels": {
+              "source": "Computatorium.vertical_rail/0 \u00b7 grounded-HERE; structural Table; SIX and EIGHT",
+              "ground": [
+                3,
+                0,
+                -3
+              ],
+              "EIGHT_rail": [
+                3,
+                8,
+                -3
+              ],
+              "Monitor": [
+                3.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              "SIX_roof": [
+                3,
+                6,
+                -3
+              ],
+              "Seat": [
+                3,
+                1,
+                -3
+              ],
+              "Table": [
+                3,
+                3,
+                -3
+              ],
+              "room_boundary": null
+            },
+            "elevations": {
+              "cubical": {
+                "degrees": 35.264389682754654,
+                "vector": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "pretend": {
+                "degrees": 45.0,
+                "vector": [
+                  1,
+                  1,
+                  0
+                ]
+              },
+              "quarter": 90
+            },
+            "hips": {
+              "native": {
+                "difference": 0.0,
+                "XT": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "YT": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              },
+              "prepared": {
+                "difference": 0.050000000000000044,
+                "XT": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "YT": [
+                  2.842418738324553,
+                  1.23,
+                  -3.0609029099022496
+                ]
+              },
+              "centered": {
+                "displacement": [
+                  0.0,
+                  -0.025000000000000133,
+                  0.0
+                ],
+                "XT": [
+                  3.187101451878825,
+                  1.1549999999999998,
+                  -3.121679772085675
+                ],
+                "YT": [
+                  2.842418738324553,
+                  1.2049999999999998,
+                  -3.0609029099022496
+                ]
+              },
+              "comparator": "0.05 EX-TENT PRETEND YT lift",
+              "appointed_order": "YT above XT \u00b7 YT ready FOR RE-STEPPING",
+              "measured_difference": null
+            }
+          },
+          "gallery_wedgings": [
+            {
+              "id": "ROOMING/01",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.7739572992033209,
+                0.0,
+                0.6332377902572627
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 2.220446049250313e-16,
+                "post_distance": 2.824037143935203,
+                "post_residual": [
+                  -2.660203576335275,
+                  0.0,
+                  -0.9478938351834081
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -14.710593137499648,
+                "target_to_FIVE": [
+                  1.439796423664724,
+                  3.389213562373095,
+                  -0.49868027281031324
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/02",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.31622776601683794,
+                0.0,
+                0.9486832980505139
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": -2.220446049250313e-16,
+                "post_distance": 2.462227129089311,
+                "post_residual": [
+                  -0.5546477236774536,
+                  0.0,
+                  -2.3989431710323634
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 17.56505117707798,
+                "target_to_FIVE": [
+                  3.5453522763225456,
+                  3.389213562373095,
+                  -1.9497296086592684
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/03",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.4856429311786321,
+                0.0,
+                0.8741572761215377
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 3.748244019862356,
+                "post_residual": [
+                  3.133957483421708,
+                  0.0,
+                  -2.056123470159073
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 65.05460409907714,
+                "target_to_FIVE": [
+                  7.233957483421707,
+                  3.389213562373095,
+                  -1.6069099077859779
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/04",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.9805806756909203,
+                0.0,
+                0.19611613513818404
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": -4.440892098500626e-16,
+                "post_distance": 5.514077030990112,
+                "post_residual": [
+                  5.410671108178233,
+                  0.0,
+                  1.0628657783643536
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 114.69006752597977,
+                "target_to_FIVE": [
+                  9.510671108178233,
+                  3.389213562373095,
+                  1.5120793407374484
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/05",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.5812381937190965,
+                0.0,
+                -0.8137334712067349
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 6.734578749741477,
+                "post_residual": [
+                  3.573695691107844,
+                  0.0,
+                  5.70817396755098
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -179.5376777919744,
+                "target_to_FIVE": [
+                  7.673695691107843,
+                  3.389213562373095,
+                  6.157387529924075
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/06",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.39391929857916763,
+                0.0,
+                -0.9191450300180579
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 6.2598623835058005,
+                "post_residual": [
+                  -0.9120287734641699,
+                  0.0,
+                  6.193067138083065
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -120.80140948635184,
+                "target_to_FIVE": [
+                  3.1879712265358293,
+                  3.389213562373095,
+                  6.64228070045616
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/07",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.8436614877321075,
+                0.0,
+                -0.5368754921931593
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 5.343345677517604,
+                "post_residual": [
+                  -2.9808428435676926,
+                  0.0,
+                  4.434627264088532
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -86.4711922908485,
+                "target_to_FIVE": [
+                  1.1191571564323066,
+                  3.389213562373095,
+                  4.883840826461627
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/08",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.9958932064677039,
+                0.0,
+                0.09053574604251859
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 3.99356032050234,
+                "post_residual": [
+                  -3.6811087497514365,
+                  0.0,
+                  1.5485355682044146
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -48.805571092265204,
+                "target_to_FIVE": [
+                  0.41889125024856266,
+                  3.389213562373095,
+                  1.9977491305775095
+                ]
+              }
+            }
+          ]
+        },
+        "B": {
+          "sail": {
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "source": "/piece/fittings/sail/0/0\u20133",
+            "purchases": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "mounted_screen": null
+          },
+          "cup": {
+            "apertureNormalIncidence": 0.9999999999999999,
+            "approach": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "collar": [
+              5.25,
+              3.5949999999999998,
+              -0.875
+            ],
+            "collarBasis": [
+              [
+                -0.20274205695560443,
+                -0.9792321779544473,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.9792321779544473,
+                -0.20274205695560443,
+                0.0
+              ]
+            ],
+            "collarSource": "/piece/fittings/collar/0",
+            "cup": [
+              6.0,
+              1.3299999999999996,
+              -1.4100000000000001
+            ],
+            "cupBasis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "cupSource": "/tongue/cup/center",
+            "inverseResidual": 0.0,
+            "nativeCollarAxis": [
+              -0.5345224838248477,
+              -0.2672612419124256,
+              -0.8017837257372733
+            ],
+            "purchases": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "recovered": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "sailclothSource": "/piece/fittings/sail/0/0\u20133",
+            "signedDegrees": 101.69735304670405,
+            "transported": [
+              [
+                5.543162622929579,
+                4.024483034027013,
+                -0.875
+              ],
+              [
+                5.3485302482521995,
+                3.0844201431907443,
+                -0.875
+              ],
+              [
+                5.3485302482521995,
+                3.0844201431907443,
+                -1.0949999999999998
+              ],
+              [
+                5.543162622929579,
+                4.024483034027013,
+                -1.0949999999999998
+              ]
+            ]
+          },
+          "crossing": {
+            "initial": [
+              6.0,
+              4.02,
+              -3.23
+            ],
+            "pocket": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "threeTowardTwo": [
+              [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "twoTowardThree": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ]
+            ]
+          },
+          "axle": {
+            "base": [
+              [
+                5.9399999999999995,
+                1.9599999999999995,
+                0.3999999999999999
+              ],
+              [
+                5.9399999999999995,
+                2.0799999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0600000000000005,
+                2.0799999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0600000000000005,
+                1.9599999999999995,
+                0.3999999999999999
+              ],
+              [
+                5.9399999999999995,
+                1.9599999999999995,
+                0.3999999999999999
+              ]
+            ],
+            "source": "source-world.json#/stock/cb:square-axle",
+            "extent": [
+              0.1200000000000001,
+              0.94,
+              0.1200000000000001
+            ],
+            "foot": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          },
+          "origins": {
+            "human": {
+              "required": "Signed internal issue point, body basis and embodied-to-axial transform.",
+              "standing": "held",
+              "office": "FROM WITHIN the Constitutioning Human through the lungs and chest",
+              "embodied_to_axial": null,
+              "issue_basis": null,
+              "issue_point": null,
+              "landmark": {
+                "native": [
+                  3,
+                  1.43,
+                  -2.96
+                ],
+                "signed": [
+                  6.0,
+                  2.0599999999999996,
+                  -1.03
+                ],
+                "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+                "inverse_residual": 0.0
+              }
+            },
+            "machine": {
+              "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+              "aperture": null,
+              "basis": null,
+              "standing": "held",
+              "axial_comparison": {
+                "boreRadius": 0.32,
+                "exteriorControl": false,
+                "referenceRayThroughBore": true,
+                "referenceSpan": 0.9999999999999996,
+                "reverseControl": false,
+                "reverseParameter": -0.9999999999999996
+              },
+              "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+              "common_mount": null,
+              "pupil": null,
+              "table_reference": {
+                "native": [
+                  6,
+                  3.02,
+                  -2
+                ],
+                "signed": [
+                  9.0,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                "source": "AtRestTableGauge.table/0#finished_table",
+                "inverse_residual": 0.0
+              }
+            }
+          },
+          "gallery": {
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "levels": {
+              "source": "Computatorium.vertical_rail/0 \u00b7 grounded-HERE; structural Table; SIX and EIGHT",
+              "ground": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "EIGHT_rail": [
+                6.0,
+                2.0199999999999996,
+                -7.6
+              ],
+              "Monitor": [
+                6.0,
+                4.02,
+                0.0
+              ],
+              "SIX_roof": [
+                6.0,
+                2.0199999999999996,
+                -5.6
+              ],
+              "Seat": [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "Table": [
+                6.0,
+                2.0199999999999996,
+                -2.6
+              ],
+              "room_boundary": null
+            },
+            "elevations": {
+              "cubical": {
+                "degrees": 35.264389682754654,
+                "vector": [
+                  1.0,
+                  1.0,
+                  -1.0
+                ]
+              },
+              "pretend": {
+                "degrees": 45.0,
+                "vector": [
+                  1.0,
+                  0.0,
+                  -1.0
+                ]
+              },
+              "quarter": 90
+            },
+            "hips": {
+              "native": {
+                "difference": 0.0,
+                "XT": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                "YT": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              },
+              "prepared": {
+                "difference": 0.050000000000000044,
+                "XT": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                "YT": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.8300000000000001
+                ]
+              },
+              "centered": {
+                "displacement": [
+                  0.0,
+                  0.0,
+                  0.02499999999999991
+                ],
+                "XT": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.7549999999999999
+                ],
+                "YT": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.8049999999999999
+                ]
+              },
+              "comparator": "0.05 EX-TENT PRETEND YT lift",
+              "appointed_order": "YT above XT \u00b7 YT ready FOR RE-STEPPING",
+              "measured_difference": null
+            }
+          },
+          "gallery_wedgings": [
+            {
+              "id": "ROOMING/01",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.773957299203321,
+                0.6332377902572626,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 2.220446049250313e-16,
+                "post_distance": 2.824037143935203,
+                "post_residual": [
+                  -2.6602035763352756,
+                  -0.9478938351834083,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -14.710593137499648,
+                "target_to_FIVE": [
+                  1.439796423664724,
+                  -0.49868027281031324,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/02",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.316227766016838,
+                0.948683298050514,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": -2.220446049250313e-16,
+                "post_distance": 2.462227129089311,
+                "post_residual": [
+                  -0.5546477236774536,
+                  -2.3989431710323634,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 17.56505117707798,
+                "target_to_FIVE": [
+                  3.5453522763225456,
+                  -1.9497296086592684,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/03",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.48564293117863233,
+                0.8741572761215375,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 3.748244019862356,
+                "post_residual": [
+                  3.1339574834217085,
+                  -2.056123470159073,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 65.05460409907714,
+                "target_to_FIVE": [
+                  7.233957483421708,
+                  -1.6069099077859779,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/04",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.9805806756909203,
+                0.19611613513818416,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": -4.440892098500626e-16,
+                "post_distance": 5.514077030990112,
+                "post_residual": [
+                  5.410671108178233,
+                  1.0628657783643538,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": 114.69006752597977,
+                "target_to_FIVE": [
+                  9.510671108178233,
+                  1.5120793407374489,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/05",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                -0.5812381937190967,
+                -0.813733471206735,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 6.734578749741477,
+                "post_residual": [
+                  3.5736956911078437,
+                  5.70817396755098,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -179.5376777919744,
+                "target_to_FIVE": [
+                  7.673695691107843,
+                  6.157387529924076,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/06",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.3939192985791675,
+                -0.9191450300180577,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 6.2598623835058005,
+                "post_residual": [
+                  -0.9120287734641699,
+                  6.193067138083066,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -120.80140948635184,
+                "target_to_FIVE": [
+                  3.1879712265358293,
+                  6.64228070045616,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/07",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.8436614877321076,
+                -0.5368754921931593,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 5.343345677517604,
+                "post_residual": [
+                  -2.980842843567693,
+                  4.434627264088533,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -86.4711922908485,
+                "target_to_FIVE": [
+                  1.1191571564323066,
+                  4.883840826461627,
+                  -3.389213562373095
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/08",
+              "source": "CivicInstrument.source/0 \u00b7 civic-registration.json#/wedgings",
+              "normal": [
+                0.995893206467704,
+                0.09053574604251846,
+                0.0
+              ],
+              "mount": null,
+              "comparison": {
+                "hand_residual": 0.0,
+                "post_distance": 3.99356032050234,
+                "post_residual": [
+                  -3.681108749751436,
+                  1.5485355682044144,
+                  0.0
+                ],
+                "shared_registration": null,
+                "signed_plane_degrees": -48.805571092265204,
+                "target_to_FIVE": [
+                  0.41889125024856266,
+                  1.9977491305775095,
+                  -3.389213562373095
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "bunting": {
+    "first": {
+      "edges": [
+        [
+          0.0,
+          -0.18,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ]
+      ],
+      "point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "purchase": 0.0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "last": {
+      "edges": [
+        [
+          3.2,
+          3.2,
+          3.3800000000000003
+        ],
+        [
+          3.2,
+          3.2,
+          3.02
+        ]
+      ],
+      "point": [
+        3.2,
+        3.2,
+        3.2
+      ],
+      "purchase": 25.0,
+      "tangent": [
+        1.0,
+        6.123233995736766e-17,
+        0.0
+      ]
+    },
+    "samples": 225,
+    "geometry": {
+      "half_width": 0.18,
+      "radius": 1.6,
+      "spatial_closure": false,
+      "status": "trial arc embedding; not metric calibration or an appointed twist"
+    },
+    "twist": {
+      "angle": null,
+      "handedness": null,
+      "letter_id": "inscription-letter-18",
+      "purchase": 18,
+      "relation": "situation-n-twist",
+      "status": "purchase established; physical twist unresolved"
+    },
+    "relations": [
+      {
+        "bearing": "XT toward XT",
+        "id": "the-public-bend",
+        "through": null,
+        "words": [
+          "THE",
+          "PUBLIC"
+        ]
+      },
+      {
+        "bearing": "XT toward YT",
+        "id": "public-situation-face",
+        "through": "the-public-bend",
+        "words": [
+          "PUBLIC",
+          "SITUATION"
+        ]
+      },
+      {
+        "bearing": null,
+        "id": "situation-n-twist",
+        "through": "public-situation-face",
+        "words": [
+          "SITUATION"
+        ]
+      },
+      {
+        "bearing": "YT toward YT",
+        "id": "machine-return",
+        "through": "situation-n-twist",
+        "words": [
+          "MACHINE"
+        ]
+      }
+    ],
+    "gap": 5.542562584220408,
+    "forward_sample_length": 7.539640290821614,
+    "reverse_sample_length": 7.539640290821611,
+    "shared_boundaries": 24,
+    "bearing_return": "XT toward XT"
+  },
+  "medium": {
+    "footing": {
+      "coil": {
+        "contact": [
+          4.2803300858899105,
+          1.5293595512902538,
+          -1.2150000000000007
+        ],
+        "footprintMargin": 0.06450179112211352,
+        "id": "Little ROUNDING Footing /12",
+        "index": 1,
+        "parent": "THIS ONE STANDINGING LANDINGING FROM HERE",
+        "phase": -45,
+        "platform": [
+          [
+            4.1553300858899105,
+            1.5293595512902538,
+            -1.3400000000000007
+          ],
+          [
+            4.4053300858899105,
+            1.5293595512902538,
+            -1.3400000000000007
+          ],
+          [
+            4.4053300858899105,
+            1.5293595512902538,
+            -1.0900000000000007
+          ],
+          [
+            4.1553300858899105,
+            1.5293595512902538,
+            -1.0900000000000007
+          ]
+        ],
+        "section": "snail:coil/12",
+        "station": 12,
+        "support": "Derived bearing plane through lowest finite vertex. Native floor support still requires a seated mount."
+      },
+      "comparison": [
+        [
+          3,
+          3.3,
+          -1
+        ],
+        [
+          3,
+          4.007106781186548,
+          -0.29289321881345265
+        ]
+      ],
+      "delta": 0.09999999999999998,
+      "framing": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "native": [
+        [
+          3,
+          3.3,
+          -1
+        ],
+        [
+          3,
+          3.936396103067893,
+          -0.3636038969321074
+        ]
+      ]
+    },
+    "groundward": [
+      3,
+      0,
+      -3
+    ],
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "soundCup": [
+      3,
+      1.81,
+      -3.69
+    ],
+    "zero": [
+      3,
+      0,
+      -2
+    ]
+  },
+  "valve": {
+    "native_margin": -0.1499999999999999,
+    "flap": {
+      "outline": [
+        [
+          3.12,
+          1.19,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.19,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.19,
+          -3.0300000000000007
+        ],
+        [
+          3.12,
+          1.19,
+          -3.0300000000000007
+        ]
+      ],
+      "site": [
+        3.18,
+        1.19,
+        -3.02
+      ],
+      "lower_edges": [
+        [
+          3.12,
+          1.0,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.0,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.0,
+          -3.0300000000000007
+        ],
+        [
+          3.12,
+          1.0,
+          -3.0300000000000007
+        ]
+      ]
+    }
+  },
+  "body": {
+    "hip": {
+      "point": [
+        3,
+        1.18,
+        -3.09
+      ],
+      "axle_offset": [
+        0.0,
+        1.18,
+        -0.08999999999999986
+      ],
+      "signed": [
+        6,
+        1.9299999999999997,
+        -0.7799999999999999
+      ],
+      "archived_half_turn": [
+        3.0,
+        1.18,
+        -2.91
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.18,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.84,
+            "crossing": {
+              "point": [
+                3.0,
+                3.02,
+                -3.09
+              ],
+              "incidence": 1.84,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.8400000000000003,
+            "crossing": {
+              "point": [
+                6.0,
+                1.9299999999999997,
+                -2.62
+              ],
+              "incidence": 1.8400000000000003,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                3.0,
+                1.18,
+                -1.0
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.305
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                6.0,
+                4.02,
+                -0.7799999999999999
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.30500000000000005
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "chest": {
+      "point": [
+        3,
+        1.43,
+        -2.96
+      ],
+      "axle_offset": [
+        0.0,
+        1.43,
+        0.040000000000000036
+      ],
+      "signed": [
+        6,
+        2.0599999999999996,
+        -1.0299999999999998
+      ],
+      "archived_half_turn": [
+        3.0,
+        1.43,
+        -3.04
+      ],
+      "inverse_residual": 2.220446049250313e-16,
+      "ground_elevation": 1.43,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.59,
+            "crossing": {
+              "point": [
+                3.0,
+                3.02,
+                -2.96
+              ],
+              "incidence": 1.59,
+              "parameter": 1.0,
+              "uv": [
+                0.18000000000000002,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.5900000000000003,
+            "crossing": {
+              "point": [
+                6.0,
+                2.0599999999999996,
+                -2.62
+              ],
+              "incidence": 1.5900000000000003,
+              "parameter": 1.0,
+              "uv": [
+                0.18000000000000002,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.96,
+            "crossing": {
+              "point": [
+                3.0,
+                1.43,
+                -1.0
+              ],
+              "incidence": -1.96,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.2425
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.96,
+            "crossing": {
+              "point": [
+                6.0,
+                4.02,
+                -1.0299999999999998
+              ],
+              "incidence": -1.96,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.24250000000000005
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "neck": {
+      "point": [
+        3,
+        1.5,
+        -3.055
+      ],
+      "axle_offset": [
+        0.0,
+        1.5,
+        -0.05500000000000016
+      ],
+      "signed": [
+        6,
+        1.9649999999999994,
+        -1.1
+      ],
+      "archived_half_turn": [
+        3.0,
+        1.5,
+        -2.945
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.5,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.52,
+            "crossing": {
+              "point": [
+                3.0,
+                3.02,
+                -3.055
+              ],
+              "incidence": 1.52,
+              "parameter": 1.0,
+              "uv": [
+                0.1483333333333333,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.52,
+            "crossing": {
+              "point": [
+                6.0,
+                1.9649999999999994,
+                -2.62
+              ],
+              "incidence": 1.52,
+              "parameter": 1.0,
+              "uv": [
+                0.1483333333333333,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.055,
+            "crossing": {
+              "point": [
+                3.0,
+                1.5,
+                -1.0
+              ],
+              "incidence": -2.055,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.22499999999999998
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.055,
+            "crossing": {
+              "point": [
+                6.0,
+                4.02,
+                -1.1
+              ],
+              "incidence": -2.055,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.22499999999999998
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "head": {
+      "point": [
+        3,
+        1.6,
+        -3.0450000000000004
+      ],
+      "axle_offset": [
+        0.0,
+        1.6,
+        -0.04500000000000037
+      ],
+      "signed": [
+        6,
+        1.9749999999999992,
+        -1.2000000000000002
+      ],
+      "archived_half_turn": [
+        3.0,
+        1.6,
+        -2.9549999999999996
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.6,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.42,
+            "crossing": {
+              "point": [
+                3.0,
+                3.02,
+                -3.0450000000000004
+              ],
+              "incidence": 1.42,
+              "parameter": 1.0,
+              "uv": [
+                0.15166666666666653,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.42,
+            "crossing": {
+              "point": [
+                6.0,
+                1.9749999999999992,
+                -2.62
+              ],
+              "incidence": 1.42,
+              "parameter": 1.0,
+              "uv": [
+                0.15166666666666653,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.0450000000000004,
+            "crossing": {
+              "point": [
+                3.0,
+                1.6,
+                -1.0
+              ],
+              "incidence": -2.0450000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.19999999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.0450000000000004,
+            "crossing": {
+              "point": [
+                6.0,
+                4.02,
+                -1.2000000000000002
+              ],
+              "incidence": -2.0450000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.19999999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "mouth": {
+      "point": [
+        3,
+        1.568,
+        -2.9570000000000003
+      ],
+      "axle_offset": [
+        0.0,
+        1.568,
+        0.042999999999999705
+      ],
+      "signed": [
+        6,
+        2.0629999999999993,
+        -1.1680000000000001
+      ],
+      "archived_half_turn": [
+        3.0,
+        1.568,
+        -3.0429999999999997
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.568,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.452,
+            "crossing": {
+              "point": [
+                3.0,
+                3.02,
+                -2.9570000000000003
+              ],
+              "incidence": 1.452,
+              "parameter": 1.0,
+              "uv": [
+                0.1809999999999999,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.452,
+            "crossing": {
+              "point": [
+                6.0,
+                2.0629999999999993,
+                -2.62
+              ],
+              "incidence": 1.452,
+              "parameter": 1.0,
+              "uv": [
+                0.1809999999999999,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.9570000000000003,
+            "crossing": {
+              "point": [
+                3.0,
+                1.568,
+                -1.0
+              ],
+              "incidence": -1.9570000000000003,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.20799999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.9570000000000003,
+            "crossing": {
+              "point": [
+                6.0,
+                4.02,
+                -1.1680000000000001
+              ],
+              "incidence": -1.9570000000000003,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.20799999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "back": {
+      "point": [
+        3,
+        1.3399999999999999,
+        -3.08
+      ],
+      "axle_offset": [
+        0.0,
+        1.3399999999999999,
+        -0.08000000000000007
+      ],
+      "signed": [
+        6,
+        1.9399999999999995,
+        -0.9399999999999998
+      ],
+      "archived_half_turn": [
+        3.0,
+        1.3399999999999999,
+        -2.92
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.3399999999999999,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.6800000000000002,
+            "crossing": {
+              "point": [
+                3.0,
+                3.02,
+                -3.08
+              ],
+              "incidence": 1.6800000000000002,
+              "parameter": 1.0,
+              "uv": [
+                0.13999999999999999,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.6800000000000002,
+            "crossing": {
+              "point": [
+                6.0,
+                1.9399999999999995,
+                -2.62
+              ],
+              "incidence": 1.6800000000000002,
+              "parameter": 1.0,
+              "uv": [
+                0.13999999999999999,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.08,
+            "crossing": {
+              "point": [
+                3.0,
+                1.3399999999999999,
+                -1.0
+              ],
+              "incidence": -2.08,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.265
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.08,
+            "crossing": {
+              "point": [
+                6.0,
+                4.02,
+                -0.9399999999999998
+              ],
+              "incidence": -2.08,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.265
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "eye": {
+      "point": [
+        3,
+        1.63,
+        -3
+      ],
+      "axle_offset": [
+        0.0,
+        1.63,
+        0.0
+      ],
+      "signed": [
+        6,
+        2.0199999999999996,
+        -1.23
+      ],
+      "archived_half_turn": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.63,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.3900000000000001,
+            "crossing": {
+              "point": [
+                3.0,
+                3.02,
+                -3.0
+              ],
+              "incidence": 1.3900000000000001,
+              "parameter": 1.0,
+              "uv": [
+                0.16666666666666666,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.3900000000000001,
+            "crossing": {
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -2.62
+              ],
+              "incidence": 1.3900000000000001,
+              "parameter": 1.0,
+              "uv": [
+                0.16666666666666666,
+                -0.5
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.0,
+            "crossing": {
+              "point": [
+                3.0,
+                1.63,
+                -1.0
+              ],
+              "incidence": -2.0,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.1925
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.0,
+            "crossing": {
+              "point": [
+                6.0,
+                4.02,
+                -1.23
+              ],
+              "incidence": -2.0,
+              "parameter": 1.0,
+              "uv": [
+                0.5,
+                0.1925
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lhip": {
+      "point": [
+        3.175,
+        1.18,
+        -3.09
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        1.18,
+        -0.08999999999999986
+      ],
+      "signed": [
+        6.175,
+        1.9299999999999997,
+        -0.7799999999999999
+      ],
+      "archived_half_turn": [
+        2.825,
+        1.18,
+        -2.91
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.18,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.84,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -3.09
+              ],
+              "incidence": 1.84,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.8400000000000003,
+            "crossing": {
+              "point": [
+                6.175,
+                1.9299999999999997,
+                -2.62
+              ],
+              "incidence": 1.8400000000000003,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                3.175,
+                1.18,
+                -1.0
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.305
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                -0.7799999999999999
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.30500000000000005
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lknee": {
+      "point": [
+        3.175,
+        0.7853753470121125,
+        -2.7513683664301434
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        0.7853753470121125,
+        0.24863163356985662
+      ],
+      "signed": [
+        6.175,
+        2.268631633569856,
+        -0.3853753470121125
+      ],
+      "archived_half_turn": [
+        2.825,
+        0.7853753470121125,
+        -3.2486316335698566
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 0.7853753470121125,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -2.2346246529878875,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -2.7513683664301434
+              ],
+              "incidence": 2.2346246529878875,
+              "parameter": 1.0,
+              "uv": [
+                0.24954387785661888,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -2.2346246529878875,
+            "crossing": {
+              "point": [
+                6.175,
+                2.268631633569856,
+                -2.62
+              ],
+              "incidence": 2.2346246529878875,
+              "parameter": 1.0,
+              "uv": [
+                0.24954387785661888,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.7513683664301434,
+            "crossing": {
+              "point": [
+                3.175,
+                0.7853753470121125,
+                -1.0
+              ],
+              "incidence": -1.7513683664301434,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.40365616324697184
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.7513683664301434,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                -0.3853753470121125
+              ],
+              "incidence": -1.7513683664301434,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.40365616324697184
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lankle": {
+      "point": [
+        3.175,
+        0.245,
+        -2.57
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        0.245,
+        0.43000000000000016
+      ],
+      "signed": [
+        6.175,
+        2.4499999999999997,
+        0.15500000000000003
+      ],
+      "archived_half_turn": [
+        2.825,
+        0.245,
+        -3.43
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 0.245,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -2.775,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -2.57
+              ],
+              "incidence": 2.775,
+              "parameter": 1.0,
+              "uv": [
+                0.31000000000000005,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          },
+          "B": {
+            "signed_gap": -2.7750000000000004,
+            "crossing": {
+              "point": [
+                6.175,
+                2.4499999999999997,
+                -2.62
+              ],
+              "incidence": 2.7750000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.31000000000000005,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 2.220446049250313e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.5699999999999998,
+            "crossing": {
+              "point": [
+                3.175,
+                0.245,
+                -1.0
+              ],
+              "incidence": -1.5699999999999998,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.53875
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.5699999999999998,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                0.15500000000000003
+              ],
+              "incidence": -1.5699999999999998,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.5387500000000001
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lshoulder": {
+      "point": [
+        3.175,
+        1.43,
+        -2.96
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        1.43,
+        0.040000000000000036
+      ],
+      "signed": [
+        6.175,
+        2.0599999999999996,
+        -1.0299999999999998
+      ],
+      "archived_half_turn": [
+        2.825,
+        1.43,
+        -3.04
+      ],
+      "inverse_residual": 2.220446049250313e-16,
+      "ground_elevation": 1.43,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.59,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -2.96
+              ],
+              "incidence": 1.59,
+              "parameter": 1.0,
+              "uv": [
+                0.18000000000000002,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.5900000000000003,
+            "crossing": {
+              "point": [
+                6.175,
+                2.0599999999999996,
+                -2.62
+              ],
+              "incidence": 1.5900000000000003,
+              "parameter": 1.0,
+              "uv": [
+                0.18000000000000002,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.96,
+            "crossing": {
+              "point": [
+                3.175,
+                1.43,
+                -1.0
+              ],
+              "incidence": -1.96,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.2425
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.96,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                -1.0299999999999998
+              ],
+              "incidence": -1.96,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.24250000000000005
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lelbow": {
+      "point": [
+        3.175,
+        1.2295607120819532,
+        -2.8191131948729535
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        1.2295607120819532,
+        0.18088680512704647
+      ],
+      "signed": [
+        6.175,
+        2.200886805127046,
+        -0.8295607120819531
+      ],
+      "archived_half_turn": [
+        2.825,
+        1.2295607120819532,
+        -3.1808868051270465
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.2295607120819532,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.7904392879180469,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -2.8191131948729535
+              ],
+              "incidence": 1.7904392879180469,
+              "parameter": 1.0,
+              "uv": [
+                0.22696226837568215,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.7904392879180469,
+            "crossing": {
+              "point": [
+                6.175,
+                2.200886805127046,
+                -2.62
+              ],
+              "incidence": 1.7904392879180469,
+              "parameter": 1.0,
+              "uv": [
+                0.22696226837568215,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.8191131948729535,
+            "crossing": {
+              "point": [
+                3.175,
+                1.2295607120819532,
+                -1.0
+              ],
+              "incidence": -1.8191131948729535,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.2926098219795117
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.8191131948729535,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                -0.8295607120819531
+              ],
+              "incidence": -1.8191131948729535,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.2926098219795117
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lwrist": {
+      "point": [
+        3.175,
+        1.36,
+        -2.6
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        1.36,
+        0.3999999999999999
+      ],
+      "signed": [
+        6.175,
+        2.4199999999999995,
+        -0.9600000000000001
+      ],
+      "archived_half_turn": [
+        2.825,
+        1.36,
+        -3.4
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.36,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.66,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -2.6
+              ],
+              "incidence": 1.66,
+              "parameter": 1.0,
+              "uv": [
+                0.3,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.6600000000000001,
+            "crossing": {
+              "point": [
+                6.175,
+                2.4199999999999995,
+                -2.62
+              ],
+              "incidence": 1.6600000000000001,
+              "parameter": 1.0,
+              "uv": [
+                0.3,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.6,
+            "crossing": {
+              "point": [
+                3.175,
+                1.36,
+                -1.0
+              ],
+              "incidence": -1.6,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.25999999999999995
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.6,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                -0.9600000000000001
+              ],
+              "incidence": -1.6,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.26
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lfingers": {
+      "point": [
+        3.175,
+        1.35,
+        -2.5180000000000002
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        1.35,
+        0.48199999999999976
+      ],
+      "signed": [
+        6.175,
+        2.5019999999999993,
+        -0.9500000000000001
+      ],
+      "archived_half_turn": [
+        2.825,
+        1.35,
+        -3.4819999999999998
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.35,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.67,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -2.5180000000000002
+              ],
+              "incidence": 1.67,
+              "parameter": 1.0,
+              "uv": [
+                0.32733333333333325,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.67,
+            "crossing": {
+              "point": [
+                6.175,
+                2.5019999999999993,
+                -2.62
+              ],
+              "incidence": 1.67,
+              "parameter": 1.0,
+              "uv": [
+                0.32733333333333325,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.5180000000000002,
+            "crossing": {
+              "point": [
+                3.175,
+                1.35,
+                -1.0
+              ],
+              "incidence": -1.5180000000000002,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.26249999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.5180000000000002,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                -0.9500000000000001
+              ],
+              "incidence": -1.5180000000000002,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.26249999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Ltoe": {
+      "point": [
+        3.175,
+        0.21,
+        -2.4349999999999996
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        0.21,
+        0.5650000000000004
+      ],
+      "signed": [
+        6.175,
+        2.585,
+        0.19000000000000003
+      ],
+      "archived_half_turn": [
+        2.825,
+        0.21,
+        -3.5650000000000004
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 0.21,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -2.81,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -2.4349999999999996
+              ],
+              "incidence": 2.81,
+              "parameter": 1.0,
+              "uv": [
+                0.35500000000000015,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 2.7755575615628914e-17
+          },
+          "B": {
+            "signed_gap": -2.81,
+            "crossing": {
+              "point": [
+                6.175,
+                2.585,
+                -2.62
+              ],
+              "incidence": 2.81,
+              "parameter": 1.0,
+              "uv": [
+                0.35500000000000015,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 8.326672684688674e-17
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.4349999999999996,
+            "crossing": {
+              "point": [
+                3.175,
+                0.21,
+                -1.0
+              ],
+              "incidence": -1.4349999999999996,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.5475
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.4349999999999996,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                0.19000000000000003
+              ],
+              "incidence": -1.4349999999999996,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.5475
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Leye": {
+      "point": [
+        3.035,
+        1.63,
+        -3
+      ],
+      "axle_offset": [
+        0.03500000000000014,
+        1.63,
+        0.0
+      ],
+      "signed": [
+        6.035,
+        2.0199999999999996,
+        -1.23
+      ],
+      "archived_half_turn": [
+        2.965,
+        1.63,
+        -3.0
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.63,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.3900000000000001,
+            "crossing": {
+              "point": [
+                3.035,
+                3.02,
+                -3.0
+              ],
+              "incidence": 1.3900000000000001,
+              "parameter": 1.0,
+              "uv": [
+                0.16666666666666666,
+                -0.4883333333333333
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.3900000000000001,
+            "crossing": {
+              "point": [
+                6.035,
+                2.0199999999999996,
+                -2.62
+              ],
+              "incidence": 1.3900000000000001,
+              "parameter": 1.0,
+              "uv": [
+                0.16666666666666666,
+                -0.4883333333333333
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.0,
+            "crossing": {
+              "point": [
+                3.035,
+                1.63,
+                -1.0
+              ],
+              "incidence": -2.0,
+              "parameter": 1.0,
+              "uv": [
+                0.50875,
+                0.1925
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.0,
+            "crossing": {
+              "point": [
+                6.035,
+                4.02,
+                -1.23
+              ],
+              "incidence": -2.0,
+              "parameter": 1.0,
+              "uv": [
+                0.50875,
+                0.1925
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lear": {
+      "point": [
+        3.074,
+        1.6,
+        -3.0450000000000004
+      ],
+      "axle_offset": [
+        0.07399999999999984,
+        1.6,
+        -0.04500000000000037
+      ],
+      "signed": [
+        6.074,
+        1.9749999999999992,
+        -1.2000000000000002
+      ],
+      "archived_half_turn": [
+        2.926,
+        1.6,
+        -2.9549999999999996
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.6,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.42,
+            "crossing": {
+              "point": [
+                3.074,
+                3.02,
+                -3.0450000000000004
+              ],
+              "incidence": 1.42,
+              "parameter": 1.0,
+              "uv": [
+                0.15166666666666653,
+                -0.4753333333333334
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.42,
+            "crossing": {
+              "point": [
+                6.074,
+                1.9749999999999992,
+                -2.62
+              ],
+              "incidence": 1.42,
+              "parameter": 1.0,
+              "uv": [
+                0.15166666666666653,
+                -0.4753333333333334
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.0450000000000004,
+            "crossing": {
+              "point": [
+                3.074,
+                1.6,
+                -1.0
+              ],
+              "incidence": -2.0450000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.5185,
+                0.19999999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.0450000000000004,
+            "crossing": {
+              "point": [
+                6.074,
+                4.02,
+                -1.2000000000000002
+              ],
+              "incidence": -2.0450000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.5185,
+                0.19999999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Lseat": {
+      "point": [
+        3.175,
+        1.0999999999999999,
+        -3.09
+      ],
+      "axle_offset": [
+        0.17499999999999982,
+        1.0999999999999999,
+        -0.08999999999999986
+      ],
+      "signed": [
+        6.175,
+        1.9299999999999997,
+        -0.6999999999999998
+      ],
+      "archived_half_turn": [
+        2.825,
+        1.0999999999999999,
+        -2.91
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.0999999999999999,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.9200000000000002,
+            "crossing": {
+              "point": [
+                3.175,
+                3.02,
+                -3.09
+              ],
+              "incidence": 1.9200000000000002,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.9200000000000004,
+            "crossing": {
+              "point": [
+                6.175,
+                1.9299999999999997,
+                -2.62
+              ],
+              "incidence": 1.9200000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.4416666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                3.175,
+                1.0999999999999999,
+                -1.0
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.325
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                6.175,
+                4.02,
+                -0.6999999999999998
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.54375,
+                0.32500000000000007
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rhip": {
+      "point": [
+        2.825,
+        1.18,
+        -3.09
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        1.18,
+        -0.08999999999999986
+      ],
+      "signed": [
+        5.825,
+        1.9299999999999997,
+        -0.7799999999999999
+      ],
+      "archived_half_turn": [
+        3.175,
+        1.18,
+        -2.91
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.18,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.84,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -3.09
+              ],
+              "incidence": 1.84,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.8400000000000003,
+            "crossing": {
+              "point": [
+                5.825,
+                1.9299999999999997,
+                -2.62
+              ],
+              "incidence": 1.8400000000000003,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                2.825,
+                1.18,
+                -1.0
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.305
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                -0.7799999999999999
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.30500000000000005
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rknee": {
+      "point": [
+        2.825,
+        0.7853753470121125,
+        -2.7513683664301434
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        0.7853753470121125,
+        0.24863163356985662
+      ],
+      "signed": [
+        5.825,
+        2.268631633569856,
+        -0.3853753470121125
+      ],
+      "archived_half_turn": [
+        3.175,
+        0.7853753470121125,
+        -3.2486316335698566
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 0.7853753470121125,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -2.2346246529878875,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -2.7513683664301434
+              ],
+              "incidence": 2.2346246529878875,
+              "parameter": 1.0,
+              "uv": [
+                0.24954387785661888,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -2.2346246529878875,
+            "crossing": {
+              "point": [
+                5.825,
+                2.268631633569856,
+                -2.62
+              ],
+              "incidence": 2.2346246529878875,
+              "parameter": 1.0,
+              "uv": [
+                0.24954387785661888,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.7513683664301434,
+            "crossing": {
+              "point": [
+                2.825,
+                0.7853753470121125,
+                -1.0
+              ],
+              "incidence": -1.7513683664301434,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.40365616324697184
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.7513683664301434,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                -0.3853753470121125
+              ],
+              "incidence": -1.7513683664301434,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.40365616324697184
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rankle": {
+      "point": [
+        2.825,
+        0.245,
+        -2.57
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        0.245,
+        0.43000000000000016
+      ],
+      "signed": [
+        5.825,
+        2.4499999999999997,
+        0.15500000000000003
+      ],
+      "archived_half_turn": [
+        3.175,
+        0.245,
+        -3.43
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 0.245,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -2.775,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -2.57
+              ],
+              "incidence": 2.775,
+              "parameter": 1.0,
+              "uv": [
+                0.31000000000000005,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          },
+          "B": {
+            "signed_gap": -2.7750000000000004,
+            "crossing": {
+              "point": [
+                5.825,
+                2.4499999999999997,
+                -2.62
+              ],
+              "incidence": 2.7750000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.31000000000000005,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 2.220446049250313e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.5699999999999998,
+            "crossing": {
+              "point": [
+                2.825,
+                0.245,
+                -1.0
+              ],
+              "incidence": -1.5699999999999998,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.53875
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.5699999999999998,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                0.15500000000000003
+              ],
+              "incidence": -1.5699999999999998,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.5387500000000001
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rshoulder": {
+      "point": [
+        2.825,
+        1.43,
+        -2.96
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        1.43,
+        0.040000000000000036
+      ],
+      "signed": [
+        5.825,
+        2.0599999999999996,
+        -1.0299999999999998
+      ],
+      "archived_half_turn": [
+        3.175,
+        1.43,
+        -3.04
+      ],
+      "inverse_residual": 2.220446049250313e-16,
+      "ground_elevation": 1.43,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.59,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -2.96
+              ],
+              "incidence": 1.59,
+              "parameter": 1.0,
+              "uv": [
+                0.18000000000000002,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.5900000000000003,
+            "crossing": {
+              "point": [
+                5.825,
+                2.0599999999999996,
+                -2.62
+              ],
+              "incidence": 1.5900000000000003,
+              "parameter": 1.0,
+              "uv": [
+                0.18000000000000002,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.96,
+            "crossing": {
+              "point": [
+                2.825,
+                1.43,
+                -1.0
+              ],
+              "incidence": -1.96,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.2425
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.96,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                -1.0299999999999998
+              ],
+              "incidence": -1.96,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.24250000000000005
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Relbow": {
+      "point": [
+        2.825,
+        1.2295607120819532,
+        -2.8191131948729535
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        1.2295607120819532,
+        0.18088680512704647
+      ],
+      "signed": [
+        5.825,
+        2.200886805127046,
+        -0.8295607120819531
+      ],
+      "archived_half_turn": [
+        3.175,
+        1.2295607120819532,
+        -3.1808868051270465
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.2295607120819532,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.7904392879180469,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -2.8191131948729535
+              ],
+              "incidence": 1.7904392879180469,
+              "parameter": 1.0,
+              "uv": [
+                0.22696226837568215,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.7904392879180469,
+            "crossing": {
+              "point": [
+                5.825,
+                2.200886805127046,
+                -2.62
+              ],
+              "incidence": 1.7904392879180469,
+              "parameter": 1.0,
+              "uv": [
+                0.22696226837568215,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.8191131948729535,
+            "crossing": {
+              "point": [
+                2.825,
+                1.2295607120819532,
+                -1.0
+              ],
+              "incidence": -1.8191131948729535,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.2926098219795117
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.8191131948729535,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                -0.8295607120819531
+              ],
+              "incidence": -1.8191131948729535,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.2926098219795117
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rwrist": {
+      "point": [
+        2.825,
+        1.36,
+        -2.6
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        1.36,
+        0.3999999999999999
+      ],
+      "signed": [
+        5.825,
+        2.4199999999999995,
+        -0.9600000000000001
+      ],
+      "archived_half_turn": [
+        3.175,
+        1.36,
+        -3.4
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.36,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.66,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -2.6
+              ],
+              "incidence": 1.66,
+              "parameter": 1.0,
+              "uv": [
+                0.3,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.6600000000000001,
+            "crossing": {
+              "point": [
+                5.825,
+                2.4199999999999995,
+                -2.62
+              ],
+              "incidence": 1.6600000000000001,
+              "parameter": 1.0,
+              "uv": [
+                0.3,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.6,
+            "crossing": {
+              "point": [
+                2.825,
+                1.36,
+                -1.0
+              ],
+              "incidence": -1.6,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.25999999999999995
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.6,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                -0.9600000000000001
+              ],
+              "incidence": -1.6,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.26
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rfingers": {
+      "point": [
+        2.825,
+        1.35,
+        -2.5180000000000002
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        1.35,
+        0.48199999999999976
+      ],
+      "signed": [
+        5.825,
+        2.5019999999999993,
+        -0.9500000000000001
+      ],
+      "archived_half_turn": [
+        3.175,
+        1.35,
+        -3.4819999999999998
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.35,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.67,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -2.5180000000000002
+              ],
+              "incidence": 1.67,
+              "parameter": 1.0,
+              "uv": [
+                0.32733333333333325,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.67,
+            "crossing": {
+              "point": [
+                5.825,
+                2.5019999999999993,
+                -2.62
+              ],
+              "incidence": 1.67,
+              "parameter": 1.0,
+              "uv": [
+                0.32733333333333325,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.5180000000000002,
+            "crossing": {
+              "point": [
+                2.825,
+                1.35,
+                -1.0
+              ],
+              "incidence": -1.5180000000000002,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.26249999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.5180000000000002,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                -0.9500000000000001
+              ],
+              "incidence": -1.5180000000000002,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.26249999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rtoe": {
+      "point": [
+        2.825,
+        0.21,
+        -2.4349999999999996
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        0.21,
+        0.5650000000000004
+      ],
+      "signed": [
+        5.825,
+        2.585,
+        0.19000000000000003
+      ],
+      "archived_half_turn": [
+        3.175,
+        0.21,
+        -3.5650000000000004
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 0.21,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -2.81,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -2.4349999999999996
+              ],
+              "incidence": 2.81,
+              "parameter": 1.0,
+              "uv": [
+                0.35500000000000015,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 2.7755575615628914e-17
+          },
+          "B": {
+            "signed_gap": -2.81,
+            "crossing": {
+              "point": [
+                5.825,
+                2.585,
+                -2.62
+              ],
+              "incidence": 2.81,
+              "parameter": 1.0,
+              "uv": [
+                0.35500000000000015,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 8.326672684688674e-17
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 1.4349999999999996,
+            "crossing": {
+              "point": [
+                2.825,
+                0.21,
+                -1.0
+              ],
+              "incidence": -1.4349999999999996,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.5475
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 1.4349999999999996,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                0.19000000000000003
+              ],
+              "incidence": -1.4349999999999996,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.5475
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Reye": {
+      "point": [
+        2.965,
+        1.63,
+        -3
+      ],
+      "axle_offset": [
+        -0.03500000000000014,
+        1.63,
+        0.0
+      ],
+      "signed": [
+        5.965,
+        2.0199999999999996,
+        -1.23
+      ],
+      "archived_half_turn": [
+        3.035,
+        1.63,
+        -3.0
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.63,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.3900000000000001,
+            "crossing": {
+              "point": [
+                2.965,
+                3.02,
+                -3.0
+              ],
+              "incidence": 1.3900000000000001,
+              "parameter": 1.0,
+              "uv": [
+                0.16666666666666666,
+                -0.5116666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.3900000000000001,
+            "crossing": {
+              "point": [
+                5.965,
+                2.0199999999999996,
+                -2.62
+              ],
+              "incidence": 1.3900000000000001,
+              "parameter": 1.0,
+              "uv": [
+                0.16666666666666666,
+                -0.5116666666666667
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.0,
+            "crossing": {
+              "point": [
+                2.965,
+                1.63,
+                -1.0
+              ],
+              "incidence": -2.0,
+              "parameter": 1.0,
+              "uv": [
+                0.49124999999999996,
+                0.1925
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.0,
+            "crossing": {
+              "point": [
+                5.965,
+                4.02,
+                -1.23
+              ],
+              "incidence": -2.0,
+              "parameter": 1.0,
+              "uv": [
+                0.49124999999999996,
+                0.1925
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rear": {
+      "point": [
+        2.926,
+        1.6,
+        -3.0450000000000004
+      ],
+      "axle_offset": [
+        -0.07399999999999984,
+        1.6,
+        -0.04500000000000037
+      ],
+      "signed": [
+        5.926,
+        1.9749999999999992,
+        -1.2000000000000002
+      ],
+      "archived_half_turn": [
+        3.074,
+        1.6,
+        -2.9549999999999996
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.6,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.42,
+            "crossing": {
+              "point": [
+                2.926,
+                3.02,
+                -3.0450000000000004
+              ],
+              "incidence": 1.42,
+              "parameter": 1.0,
+              "uv": [
+                0.15166666666666653,
+                -0.5246666666666666
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.42,
+            "crossing": {
+              "point": [
+                5.926,
+                1.9749999999999992,
+                -2.62
+              ],
+              "incidence": 1.42,
+              "parameter": 1.0,
+              "uv": [
+                0.15166666666666653,
+                -0.5246666666666666
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.0450000000000004,
+            "crossing": {
+              "point": [
+                2.926,
+                1.6,
+                -1.0
+              ],
+              "incidence": -2.0450000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.48150000000000004,
+                0.19999999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.0450000000000004,
+            "crossing": {
+              "point": [
+                5.926,
+                4.02,
+                -1.2000000000000002
+              ],
+              "incidence": -2.0450000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.48150000000000004,
+                0.19999999999999996
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    },
+    "Rseat": {
+      "point": [
+        2.825,
+        1.0999999999999999,
+        -3.09
+      ],
+      "axle_offset": [
+        -0.17499999999999982,
+        1.0999999999999999,
+        -0.08999999999999986
+      ],
+      "signed": [
+        5.825,
+        1.9299999999999997,
+        -0.6999999999999998
+      ],
+      "archived_half_turn": [
+        3.175,
+        1.0999999999999999,
+        -2.91
+      ],
+      "inverse_residual": 0.0,
+      "ground_elevation": 1.0999999999999999,
+      "projections": {
+        "table": {
+          "A": {
+            "signed_gap": -1.9200000000000002,
+            "crossing": {
+              "point": [
+                2.825,
+                3.02,
+                -3.09
+              ],
+              "incidence": 1.9200000000000002,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": -1.9200000000000004,
+            "crossing": {
+              "point": [
+                5.825,
+                1.9299999999999997,
+                -2.62
+              ],
+              "incidence": 1.9200000000000004,
+              "parameter": 1.0,
+              "uv": [
+                0.13666666666666671,
+                -0.5583333333333332
+              ],
+              "hit": false
+            },
+            "inverse_residual": 1.1102230246251565e-16
+          }
+        },
+        "monitor": {
+          "A": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                2.825,
+                1.0999999999999999,
+                -1.0
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.325
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "signed_gap": 2.09,
+            "crossing": {
+              "point": [
+                5.825,
+                4.02,
+                -0.6999999999999998
+              ],
+              "incidence": -2.09,
+              "parameter": 1.0,
+              "uv": [
+                0.45625000000000004,
+                0.32500000000000007
+              ],
+              "hit": true
+            },
+            "inverse_residual": 0.0
+          }
+        }
+      }
+    }
+  },
+  "archived_contact_patches": {
+    "L": [
+      [
+        3.1149999999999998,
+        1.0999999999999999,
+        -3.15
+      ],
+      [
+        3.235,
+        1.0999999999999999,
+        -3.15
+      ],
+      [
+        3.235,
+        1.0999999999999999,
+        -3.03
+      ],
+      [
+        3.1149999999999998,
+        1.0999999999999999,
+        -3.03
+      ]
+    ],
+    "R": [
+      [
+        2.765,
+        1.0999999999999999,
+        -3.15
+      ],
+      [
+        2.8850000000000002,
+        1.0999999999999999,
+        -3.15
+      ],
+      [
+        2.8850000000000002,
+        1.0999999999999999,
+        -3.03
+      ],
+      [
+        2.765,
+        1.0999999999999999,
+        -3.03
+      ]
+    ]
+  },
+  "bellows": {
+    "slices": [
+      {
+        "degrees": 0,
+        "sight": [
+          [
+            3,
+            1.63,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -1.035
+          ]
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "post_section": {
+          "point": [
+            3.900000000000001,
+            2.4,
+            -1.035
+          ],
+          "margin": -0.5900000000000007
+        },
+        "crossings_t_in_filed_sight": {
+          "opening": {
+            "point": [
+              3.0,
+              2.4097964376590326,
+              -1.0100000000000002
+            ],
+            "incidence": 1.9649999999999999,
+            "parameter": 1.0127226463104324,
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "hit_on_filed_segment": false
+          },
+          "reliable_monitor": {
+            "point": [
+              3.0,
+              2.4137150127226463,
+              -1.0
+            ],
+            "incidence": -1.965,
+            "parameter": 1.0178117048346056,
+            "uv": [
+              0.5,
+              -0.0034287531806616034
+            ],
+            "hit_on_filed_segment": false
+          }
+        },
+        "stock_intervals_t_in_filed_sight": {
+          "cb:glass": [
+            1.0005089058524173,
+            1.005089058524173
+          ],
+          "cb:monitor": [
+            1.0127226463104326,
+            1.0229007633587786
+          ]
+        }
+      },
+      {
+        "degrees": 36,
+        "sight": [
+          [
+            3,
+            1.63,
+            -3
+          ],
+          [
+            3.1718847050625474,
+            2.4,
+            -0.5059932729367741
+          ]
+        ],
+        "normal": [
+          0.587785252292473,
+          -0.0,
+          0.8090169943749476
+        ],
+        "post_section": {
+          "point": [
+            3.900000000000001,
+            2.4,
+            -1.035
+          ],
+          "margin": -0.5900000000000005
+        },
+        "crossings_t_in_filed_sight": {
+          "opening": {
+            "point": [
+              3.1371490138189184,
+              2.2443928897113814,
+              -1.0099999999999998
+            ],
+            "incidence": 2.4940067270632253,
+            "parameter": 0.797912843781015,
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "hit_on_filed_segment": true
+          },
+          "reliable_monitor": {
+            "point": [
+              3.137838204843134,
+              2.2474802911672174,
+              -1.0
+            ],
+            "incidence": -2.494006727063226,
+            "parameter": 0.8019224560613215,
+            "uv": [
+              0.5344595512107835,
+              0.038129927208195635
+            ],
+            "hit_on_filed_segment": true
+          }
+        },
+        "stock_intervals_t_in_filed_sight": {
+          "cb:glass": [
+            0.7882897743082791,
+            0.791898425360555
+          ],
+          "cb:monitor": [
+            0.7979128437810149,
+            0.805932068341628
+          ]
+        }
+      }
+    ],
+    "post_A": [
+      [
+        3.900000000000001,
+        0.0,
+        -1.035
+      ],
+      [
+        3.900000000000001,
+        3.0,
+        -1.035
+      ],
+      [
+        3.900000000000001,
+        8.0,
+        -1.035
+      ]
+    ],
+    "post_axis_A": [
+      0.0,
+      1.0,
+      -0.0
+    ],
+    "fifth_A": [
+      8.0,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "fifth_drop_A": [
+      8.0,
+      0,
+      -0.5857864376269051
+    ],
+    "drop_to_post": 4.1245354677369335
+  }
+}
