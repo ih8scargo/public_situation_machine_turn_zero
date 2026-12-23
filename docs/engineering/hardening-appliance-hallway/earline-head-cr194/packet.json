@@ -1,0 +1,309 @@
+{
+  "sender": "EARLINE FROM HERE · Head A · Bearinging Archway S",
+  "recipient": "Inspectioning-er Mobs",
+  "work": "CR-194 · one acquired Cup–Collar–Cloth joint, with a separately authenticated retained XT recurrence",
+  "served_executable": "a2e851060f902dd8b09001943b49eb85d3ce62e4",
+  "gobbs_executable_seal": "ba50aa17d2418a95fa2ad0fac758178009a5e084",
+  "human_receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8010946804",
+  "incoming_technical_request": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8010995430",
+  "tail_b_distinct_return": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8011104744",
+  "selected": {
+    "evidence": "evidence.json#/head_a_dependency/owners/0",
+    "file": {
+      "id": "garden-notes",
+      "label": "Garden Notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+    "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+    "material": "card-pretend/9",
+    "turn": 1,
+    "occurrence": "rooming:pretend/01/pocketing/02",
+    "consumer": "CollarRegistration.acquired/3",
+    "ordered_cloth": 4,
+    "acquired_receiver_scope": "Owner-local acquired source and reversible Collar transport",
+    "finite_valve_parameter": 0.27,
+    "first_cavity_closure_missing": "The finite valve route is parallel to the Collar plane. The matched attachment and ordered same-occurrence rim/Cloth join remain unset."
+  },
+  "adjacent_head_a_fixture": {
+    "evidence": "evidence.json#/adjacent_cr182_head_a_chain",
+    "source": "Head A retained CR-182 authorized two-TURN synthetic chain; distinct from any CR-191 A-first or CR-194 /02 occurrence",
+    "turns": [
+      1,
+      2
+    ],
+    "file": {
+      "id": "garden-notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "terms": [
+      "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+      "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c"
+    ],
+    "road_registrations": [
+      "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+      "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+    ],
+    "terminal_to_head": {
+      "head": {
+        "bearing": 51.174230366952585,
+        "material": "card-pretend/12",
+        "revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+        "turn": 2
+      },
+      "terminal": {
+        "bearing": 50.98675990920441,
+        "material": "card-pretend/9",
+        "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+        "turn": 1
+      },
+      "mounted_terminal": null,
+      "landing_receipt": null,
+      "road": {
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+        "remainder": 3.14309849983376
+      },
+      "charts": {
+        "A": {
+          "head": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "forward_columns": [
+            [
+              0.9999946470888885,
+              0.0,
+              -0.0032719708997242247
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0032719708997242247,
+              0.0,
+              0.9999946470888885
+            ]
+          ],
+          "head_basis": [
+            [
+              -0.20594499088573556,
+              0.0,
+              -0.9785635701011324
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9785635701011324,
+              0.0,
+              -0.20594499088573556
+            ]
+          ],
+          "inverse_columns": [
+            [
+              0.9999946470888885,
+              0.0,
+              0.0032719708997242247
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.0032719708997242247,
+              0.0,
+              0.9999946470888885
+            ]
+          ],
+          "return_residual": 8.881784197001252e-16,
+          "signed_degrees": 0.18747045774817228,
+          "terminal_basis": [
+            [
+              -0.20274205695560443,
+              0.0,
+              -0.9792321779544473
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.9792321779544473,
+              0.0,
+              -0.20274205695560443
+            ]
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "B": {
+          "head": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "terminal": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "forward_columns": [
+            [
+              0.9999946470888885,
+              -0.003271970899724558,
+              0.0
+            ],
+            [
+              0.003271970899724058,
+              0.9999946470888882,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "head_basis": [
+            [
+              -0.20594499088573537,
+              -0.9785635701011319,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.9785635701011324,
+              -0.2059449908857358,
+              0.0
+            ]
+          ],
+          "inverse_columns": [
+            [
+              0.9999946470888885,
+              0.003271970899724058,
+              0.0
+            ],
+            [
+              -0.003271970899724558,
+              0.9999946470888882,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "return_residual": 1.3322676295501878e-15,
+          "signed_degrees": 0.18747045774816762,
+          "terminal_basis": [
+            [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ]
+          ],
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "terminal_address": [
+        1,
+        "rooming:pretend/01/pocketing/02",
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "head_address": [
+        2,
+        "rooming:pretend/01/pocketing/02",
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "saved_second_pin": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "originating_xt_to_xt": [
+      [
+        3,
+        0,
+        -2
+      ],
+      [
+        3,
+        0,
+        -3
+      ]
+    ],
+    "first_missing_second_pin_operand": "Source-bound transform from retained local HEAD/PIN to the finite sacral/Groundward receiver. Mounted terminal and landing receipt remain unset.",
+    "same_occurrence_across_offices": "No shared authenticated adjacent read evidenced. Tail B's independently authenticated adjacent chain has its own owner and receipts.",
+    "row_unchanged": true
+  },
+  "matched_original_a_first": {
+    "evidence": "evidence.json#/matched_original_head_a_a_first",
+    "locator": "Head A · CR-191 original A-first synthetic /02 TURN ONE · exact served baseline",
+    "file": {
+      "id": "garden-notes",
+      "path": [
+        "garden"
+      ],
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+    "turn": 1,
+    "owner_bound_snapshot_sha256": "26baf49bfb39a0463821e7232bc34fa5dc763135d777eb477c8cc799c46f539d",
+    "saved_receipt_sha256": "8550e39c99425f63913fabaf1642c847a21eed343934bf2bad6027e2b255f4b4",
+    "saved_exact_line_return_sha256": "d2b9f68ff84c41b79106762408fcfa37e26ec6a5191d47af39d40f5ce595e74a",
+    "exact_before_after": true,
+    "different_owner_refused": true
+  },
+  "routing": {
+    "XT": "Bounded inquiry for the signed finite second-PIN receiver through the CR-191 Hallway. No joint technical receipt has been evidenced.",
+    "YT": "Held, pending independently sufficient source and authority.",
+    "custody": "ONE Sounding Rod last evidenced at Bearinging Archway S with Head A.",
+    "election": "Human STOP carries. Current Cross LOCK refused. Actual Horn phase and independently assenting receiver remain absent.",
+    "ordinary": "The connected test retained one Cupping per selected TURN ONE owner and started no audio. No TURN was created. Ordinary release and physical support remain held."
+  }
+}
