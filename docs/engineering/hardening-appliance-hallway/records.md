@@ -1814,6 +1814,8 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/pedal/receipt.md) · Closure TOWARD HERE.
 
+[XXV-74 worked Return FOR Gobbs](bill-xxii-janusite-atlas/cr173-xxv/pedal/README.md) · [B and A operands](bill-xxii-janusite-atlas/cr173-xxv/pedal/results.json) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-pedal/return.json).
+
 ## Bill Green XXVI · RE-STEP Pedal
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-pedal-xxvi.md) · A-first signed election.
