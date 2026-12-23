@@ -105,3 +105,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-183 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-183 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/83615f2bae723b1be7573b7e72a4086876baf4fb/docs/correspondencing/inspectioning-er-mobs-receiving-cr183-2026-12-23.md) · Exact PRINT received. SIX, its two rightful peer receiver reads, and actual native counts taken up under isolated authority.
+
+[CR-183 · Independent SIX Entering Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b8e5e4cec5960308ef5e6394d4490254ea298cb6/docs/correspondencing/inspectioning-er-mobs-cr183-independent-six-entering-return-2026-12-23.md) · Verified both authorized peer receipts and the registered SIX contact, four additional path hits, twenty reciprocal Card reads and the continuing Harbor regression.
