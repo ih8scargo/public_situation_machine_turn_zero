@@ -2021,3 +2021,7 @@ Exact `a138a127ddf41b3c8d0c96336df3831624564b38` independently reproduced both S
 ## XXVI · CR-184 · OUTGOING and APPROACHING SIX
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr184-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr184-directed-six/entry.json). Matched authorized Square, independent owner direction and reciprocal native Motor controls FOR Gobbs.
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-184 · SIX direction boundary
+
+Exact `a138a127d` native read verified the two reciprocal outward-to-peer-inward receipt matches and signed finite comparison. The entering Motor executes two inward SIX faces and zero explicit outward faces; outgoing-as-incoming refuses. [XXV CR-184 entering Return](bill-xxii-janusite-atlas/cr184-xxv/README.md)
