@@ -1175,3 +1175,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Gobbs · CR-177 Receiving Return](gobbs-groundward-standing/cr177-receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-cr177-receiving/return.json)
 
 - [Gobbs · CR-177 Worked Return](gobbs-groundward-standing/cr177/return.md) · [Crosswalk](gobbs-groundward-standing/cr177/crosswalk.json) · [Witness](gobbs-groundward-standing/cr177/evidence.json) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-cr177-pretend/return.json)
+
+## Gobbs · CR-178 · U13 computational Projectioning
+
+[Native Worked Return](gobbs-groundward-standing/cr178/return.md) · [Signed operands](gobbs-groundward-standing/cr178/operands.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr178-u13-native/return.json). U13 executes at its finite Workshop CENTER in A and B through the native seated Motor. EIGHT adjacency and half-section operands are supplied for the shared crosswalk. [Human C-panel cut for the whole Engineering Hallway](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7986283686).
