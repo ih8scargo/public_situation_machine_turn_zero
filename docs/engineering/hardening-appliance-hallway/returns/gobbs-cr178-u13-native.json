@@ -1,0 +1,67 @@
+{
+  "office": "Gobbs · CR-178 · U13 native computational Projectioning",
+  "entry": {
+    "commit": "b52792b80cabc5c5236500f0129b063b8e684f9d",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr178-u13-native.json"
+  },
+  "candidate": "0f88840165ea5f50e5f9fbe6b1660f69d9fdbc1e",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Carry the existing fitment through the computational read with its existing custody and guard."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Carry the existing fitment through the computational read with its existing custody and guard."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "unresolved",
+      "account": "The finite Workshop projection executes. Mounted FOUR/FIVE passage stays held."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Carry the existing fitment through the computational read with its existing custody and guard."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Carry the existing fitment through the computational read with its existing custody and guard."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "Carry the existing fitment through the computational read with its existing custody and guard."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Carry the existing fitment through the computational read with its existing custody and guard."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Carry the existing fitment through the computational read with its existing custody and guard."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "passed",
+      "account": "Native signed passage at the U13 Workshop CENTER in both charts, contrary identity and chart refusal, and exhaustive native EIGHT reciprocal read replay.",
+      "evidence": {
+        "commit": "1aa54ffc9bc26e6558b940edf7a210833264b29e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr178/return.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "Native Elixir consumer verified. Connected browser and encompassing acceptance follow on the same build."
+    }
+  ]
+}
