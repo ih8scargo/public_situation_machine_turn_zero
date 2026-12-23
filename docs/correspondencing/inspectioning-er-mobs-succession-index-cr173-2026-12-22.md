@@ -80,4 +80,4 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 
 ## CR-178 · Human hand-delivery
 
-[Inspectioning-er Mobs · CR-178 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b20afc69d232f2337a5ccc3f34d90851a4e9572a/docs/correspondencing/inspectioning-er-mobs-receiving-cr178-2026-12-23.md) · Independent native reconciliation and verification received. [Human C-panel cut and Workshop carry-forward](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3f83ec14599c8a718a7ce4f9b8688b6008450a35/docs/engineering/hardening-appliance-hallway/cr178-human-c-panel-cut-and-workshop-carry-forward-bulletin-2026-12-23.md) furnished for the Engineering Hallway.
+[Inspectioning-er Mobs · CR-178 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/805862567160244cc32f5f9553aae30da423cf44/docs/correspondencing/inspectioning-er-mobs-receiving-cr178-2026-12-23.md) · Re-standing and independent native-verification charge under the public commissioning.
