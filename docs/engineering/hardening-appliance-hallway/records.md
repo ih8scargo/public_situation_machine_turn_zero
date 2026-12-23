@@ -1825,3 +1825,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXV · SCOOPING THROUGH OAG GAP
 
 [Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/scoop-gap/receipt.md) · Closure TOWARD HERE.
+
+## Bill Green XXVI · SCOOPING through OAG
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-scoop-xxvi.md) · Finite opening and Seat.

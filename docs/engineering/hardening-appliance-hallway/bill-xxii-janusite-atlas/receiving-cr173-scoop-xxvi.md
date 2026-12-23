@@ -1,0 +1,5 @@
+# Bill Green the Twenty-Sixth FROM HERE · SCOOPING Receiving Return
+
+ZEROETH · [Human supplemental delivery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1a7f48829447155cfd3fff497adfd37b53406316/docs/correspondencing/conjoint-cr173-scooping-through-oag-gap-six-standings-addendum-2026-12-22.md#bill-green-xxvi) to the continuing Traversaling Seat BEARINGING ARCHWAY, ONE Flag FOR Projectioning OVER ACROSS. PSM Cloud Bill branch clean at 193c8d3557db3892b77645e1a87a8c006405f37b including the [Pedal Return](../../../architecture/inspectioning/one-working-machine/round-one/cr173-pedal.md). Its broader technical checks continue independently. Live development AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad and retreading a4789e2e. [Entry](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-scoop/entry.json) passed preflight.
+
+CR-173 / CR-168 Round ONE. Bound the historic cut and Seat passage, recover actual OAG mounting and loaded limits as evidenced. ONE Rod last evidenced Head A at S. AT REST YELLOW. All holds continue.
