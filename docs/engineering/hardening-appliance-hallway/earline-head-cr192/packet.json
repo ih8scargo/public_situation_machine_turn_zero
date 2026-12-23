@@ -1,0 +1,62 @@
+{
+  "junction": "CR-192 Letter / File Surfacing / Crossing and Human STOP",
+  "sender": "EARLINE FROM HERE · Head A · Bearinging Archway S",
+  "recipient": "Inspectioning-er Mobs",
+  "served": "1c14a0d00bdc383b69f250a23ddd0e4634d78df7",
+  "seal": "db06f0c6a69112c4360785bd55ebdb41db110d13",
+  "commanding_print": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/66e38d763ef3199eb5291e3c442437d2ce50574b/docs/correspondencing/conjoint-cr192-letter-resolutioning-file-surfacing-crossing-pinning-six-standings-2026-12-23.md",
+  "inspector_technical_receiving_and_matched_request": {
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8009956358",
+    "published_at_utc": "2026-12-23T21:43:08Z",
+    "disposition": "Both CR-191 Returns received as independent refusals on distinct occurrences; one matched authenticated synthetic occurrence requested."
+  },
+  "head_a_human_receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8009959159",
+  "tail_b_human_receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3aa15ddaba55966c7b9be975edfc276affd9c865/docs/engineering/hardening-appliance-hallway/earline-tail-cr192-receiving.md",
+  "matched_original": {
+    "locator": "Head A · CR-191 original A-first synthetic /02 TURN ONE · exact served baseline",
+    "build": "1c14a0d00bdc383b69f250a23ddd0e4634d78df7",
+    "owner_bound_snapshot_sha256": "26baf49bfb39a0463821e7232bc34fa5dc763135d777eb477c8cc799c46f539d",
+    "saved_receipt_sha256": "8550e39c99425f63913fabaf1642c847a21eed343934bf2bad6027e2b255f4b4",
+    "saved_exact_line_return_sha256": "d2b9f68ff84c41b79106762408fcfa37e26ec6a5191d47af39d40f5ce595e74a",
+    "holding": "personal",
+    "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+    "turn": 1,
+    "file": {
+      "id": "garden-notes",
+      "path": [
+        "garden"
+      ],
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "road_registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+    "exact_before_after": true,
+    "different_owner_refused": true,
+    "portable_exact_source_readback": "evidence.json#/matched_original_head_a_a_first",
+    "authorized_native_recipe": "native-readback.exs; EARLINE_CR192_MATCHED_ONLY=1 selects the original CR-191 fixture retained in the authorized Head A workspace.",
+    "recipient_authenticated_access": "No cross-office grant or recipient access verified. The published source readback and identity do not grant authorization to the owner row.",
+    "tail_b_same_owner_authenticated_read": null,
+    "inspector_same_owner_authenticated_read": null
+  },
+  "native_observation": {
+    "letter": "Workshop E renders 22 front cells across 78 display faces. Ordinary Bar E load, ordered E14 segments and E14 pivot/receiver binding remain unregistered.",
+    "file": "One isolated owner-local authored draft persisted in the ordinary Slate surface. The acquired source, File revision and receipt stayed exact; peer and control rows unchanged.",
+    "crossing": "Registered and working Bar figures are distinct. Both temporary endpoints miss both candidate finite bars. Opposite mounting and installed Crossing are absent.",
+    "stop": "Recover the current signed Cross LOCK on the originating Face.",
+    "sounding": "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor."
+  },
+  "route": {
+    "xt": "Investigation queued; source-grounded Closure and paired matched native evidence pending.",
+    "yt": "Withheld at the same boundary.",
+    "new_turns": 0,
+    "actual_integration": null,
+    "technical_acknowledgment_of_this_delivery_at_seal": null,
+    "xt_closure_inquiry": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8010006707"
+  },
+  "tail_b_independent_cr192_delivery": {
+    "return": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1d986cc5833f1313953ff9e685b4fdf09203d382/docs/engineering/hardening-appliance-hallway/earline-tail-cr192-inspection.md",
+    "delivery": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8010092118",
+    "published_at_utc": "2026-12-23T21:47:33Z",
+    "standing": "Independent B-first occurrence; same-owner authenticated access to either office’s retained row is still unestablished."
+  },
+  "inspector_cr192_interim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5944a49c59364e5f2c5e98ad369148e66b08b2a5/docs/correspondencing/inspectioning-er-mobs-cr192-independent-source-crossing-stop-interim-2026-12-23.md"
+}
