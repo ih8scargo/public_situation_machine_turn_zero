@@ -2128,6 +2128,10 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 
 [Worked Return](bill-xxii-janusite-atlas/cr195-xxv/README.md) records the independently replayed owner-local Recepting Square and corrections for local saved XT PIN, acquired and reciprocal Hailing, the ordinary signed Bar and connected source sections. The same-occurrence under-seat receiver and newly appointed peer aperture remain YELLOW.
 
+## XXVI · CR-197 · FIVE and OUT-Reading-Mentings
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr197-xxvi.md) records the CR-196 intentional optical MISS, the CR-197 .01 appointment and the forward source inquiry.
+
 ### CR-197 · Bill Green XXV · native FIVE and conditional .01 Closure
 
 [Worked Return](bill-xxii-janusite-atlas/cr197-xxv/README.md) carries exact structural FIVE, the reciprocal .01 comparison and the native NINTH/FOLDER read. The same-occurrence COB origin/OUT attachment to the finite FIVE consumer and the receipt-dependent following horizon remain YELLOW. Human STOP and the intentional optical MISS carry.
