@@ -1082,3 +1082,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-184 · Head A worked Return at S](earline-head-cr184/README.md) · Connected Outgoing and Approaching SIX, independent Squares, signed chart Returns and exact retained Standing.
 
 - [CR-185 · Head A Receiving Return at S](earline-head-cr185/receiving.md) · Retained originating ZERO, ONE and TWO, operative Bar and explicit FIVE toward TENTH.
+
+- [CR-185 · Tail B Receiving Return](earline-tail-cr185-receiving.md) · Continuing own origin and addressed Hailing across native Card selection.
