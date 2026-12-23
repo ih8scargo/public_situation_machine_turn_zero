@@ -1084,3 +1084,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-185 · Head A Receiving Return at S](earline-head-cr185/receiving.md) · Retained originating ZERO, ONE and TWO, operative Bar and explicit FIVE toward TENTH.
 
 - [CR-185 · Tail B Receiving Return](earline-tail-cr185-receiving.md) · Continuing own origin and addressed Hailing across native Card selection.
+
+- [CR-185 · Tail B continuing Standing across the Motor](earline-tail-cr185-inspection.md) · All signed selections, current addressed Hailing, both SIX directions and the remaining combined Bar consumer.
