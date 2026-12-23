@@ -206,6 +206,14 @@ export class AtRestTamping {
     this.panel = panel
     this.output = panel.querySelector("output")
     this.measures = panel.querySelector("pre")
+    this.hands = panel.querySelector("#at-rest-tamping-hands")
+    this.handTarget = panel.querySelector("#at-rest-tamping-hand-target")
+    this.handInputs = Array.from(this.hands.querySelectorAll("[data-hand]"))
+    for (const input of this.handInputs) app.listen(input, "click", () => {
+      if (!this.token || !this.bilateral) return
+      input.value = input.value === "filed" ? "forearm" : "filed"
+      this.paintHand(input)
+    })
     app.listen(panel, "click", event => {
       const action = event.target.closest("[data-tamping]")?.dataset.tamping
       if (action) this.request(action)
@@ -266,6 +274,12 @@ export class AtRestTamping {
     this.app.invalidate()
     this.panel.dataset.position = reading.position
     this.panel.dataset.chart = reading.chart
+    this.bilateral = reading.bilateral
+    this.hands.hidden = !this.bilateral
+    if (this.bilateral) {
+      this.handTarget.textContent = `Shared TAMPING target ${this.handPoint(this.bilateral.target)}. Archived synthetic Body comparison. Individual Index geometry and installed wrist support are unregistered.`
+      for (const input of this.handInputs) this.paintHand(input)
+    }
     const reference = measureSampledOutline(reading.native_reference_boundary)
     const elected = measureSampledOutline(reading.native_boundary)
     this.measures.textContent = JSON.stringify({...reading, outline_measures: {reference, elected}}, null, 2)
@@ -302,6 +316,27 @@ export class AtRestTamping {
     this.app.invalidate()
   }
 
+  handPoint(point) {
+    return "[" + point.map(n => Number(n.toFixed(6))).join(", ") + "]"
+  }
+
+  paintHand(input) {
+    const side = input.dataset.hand
+    input.setAttribute("aria-pressed", String(input.value === "forearm"))
+    const hand = this.bilateral?.[side]
+    const pose = hand?.poses[input.value]
+    const output = this.panel.querySelector(`#at-rest-tamping-${side}-reading`)
+    if (!pose) {
+      output.replaceChildren()
+      return
+    }
+    const cut = pose.cut
+    const incidence = cut?.finite ? "Finite comparison meets plane." :
+      cut ? "Finite hand interval misses the plane opening." : "Hand direction is parallel to the plane."
+    output.textContent = `Wrist ${this.handPoint(pose.origin)} · signed direction ${this.handPoint(pose.direction)} · ` +
+      `aggregate extent ${pose.extent.toFixed(6)} · archived shoulder reach margin ${hand.reach_margin.toFixed(6)}. ${incidence}`
+  }
+
   clear() {
     this.pending = null
     this.token = null
@@ -310,6 +345,13 @@ export class AtRestTamping {
     delete this.panel.dataset.chart
     this.output.textContent = ""
     this.measures.textContent = ""
+    this.bilateral = null
+    this.hands.hidden = true
+    this.handTarget.replaceChildren()
+    for (const input of this.handInputs) {
+      input.value = "filed"
+      this.paintHand(input)
+    }
     this.panel.querySelector('[data-tamping="elect"]').disabled = false
     for (const button of this.panel.querySelectorAll("[data-tamping-move]")) button.disabled = true
   }

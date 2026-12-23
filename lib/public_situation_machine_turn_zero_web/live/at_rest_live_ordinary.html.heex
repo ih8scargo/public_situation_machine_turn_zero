@@ -190,8 +190,13 @@
           <p
             id="at-rest-first-touch-purchase"
             role="status"
-            data-monitor={Jason.encode!(PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.first_touch_monitor())}
-          ></p>
+            data-monitor={
+              Jason.encode!(
+                PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.first_touch_monitor()
+              )
+            }
+          >
+          </p>
           <button type="button" data-native-iii="approach-roundabout" hidden>Regard ROUNDABOUT from the Seat</button>
           <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
             <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
@@ -202,13 +207,25 @@
             :if={@succession}
             id="at-rest-gallery-plan"
             data-body={
-              PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
+              PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding.read(
+                0,
+                "monitorPlane",
+                nil,
+                "A"
+              )
               |> Map.take(~w(eye light camera quadrangularHeight))
-              |> Map.put("table", PublicSituationMachineTurnZero.Architecture.Computatorium.registration().optics.structural_table)
+              |> Map.put(
+                "table",
+                PublicSituationMachineTurnZero.Architecture.Computatorium.registration().optics.structural_table
+              )
               |> Jason.encode!()
             }
             aria-label="ROUNDABOUT Gallery from NINTH"
-            data-reference={Jason.encode!(PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.gallery_reference())}
+            data-reference={
+              Jason.encode!(
+                PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.gallery_reference()
+              )
+            }
             hidden
           >
             <div class="gallery-compass">
@@ -220,7 +237,12 @@
                 <text y="17">NINTH</text>
                 <text y="-51">Monitor</text>
               </svg>
-              <button :for={n <- 1..8} type="button" data-plan-door={n} aria-label={"Regard ROOMING #{n}"}>{n}</button>
+              <button
+                :for={n <- 1..8}
+                type="button"
+                data-plan-door={n}
+                aria-label={"Regard ROOMING #{n}"}
+              >{n}</button>
             </div>
             <div class="gallery-inspect">
               <strong>ROUNDABOUT · PRETEND</strong>
@@ -228,13 +250,15 @@
                 <strong data-bug></strong>
                 <div data-head></div>
                 <div class="gallery-actions">
-                  <label>Head
+                  <label>
+                    Head
                     <select data-ring>
                       <option value="T">TABLE</option>
                       <option value="W">W comparison</option>
                     </select>
                   </label>
-                  <label>Chart
+                  <label>
+                    Chart
                     <select data-chart>
                       <option>A</option>
                       <option>B</option>
@@ -248,7 +272,13 @@
               <div data-material-cross></div>
               <div data-plan-depth hidden></div>
               <div>Long press a number or choose Survey. The Seat stays here.</div>
-              <input type="range" min="0" max="100" value="0" aria-label="Regular to surveyed bearings" />
+              <input
+                type="range"
+                min="0"
+                max="100"
+                value="0"
+                aria-label="Regular to surveyed bearings"
+              />
               <div class="gallery-actions">
                 <button type="button" data-resolve>Survey</button>
                 <button type="button" data-regular>Return to regular</button>
@@ -289,7 +319,9 @@
                 <button type="button" data-door-correction="withdraw">Withdraw election</button>
                 <button type="button" data-door-correction="back">BACK to entering view and selection</button>
               </div>
-              <div>Correction history ends on reload or change of owner. BACK keeps it in this view.</div>
+              <div>
+                Correction history ends on reload or change of owner. BACK keeps it in this view.
+              </div>
               <details data-door-review>
                 <summary>RE-REGARD correction history</summary>
                 <p>
@@ -359,13 +391,15 @@
           <p>One passive COB · radius .19 from the Civic circles. Scrub either trial separately.
             The translucent band is the swept envelope. The cross marks the datum.</p>
           <div class="scoop-controls">
-            <label>Trial
+            <label>
+              Trial
               <select data-trial>
                 <option value="seat">Seat rim</option>
                 <option value="cut">Archived gap</option>
               </select>
             </label>
-            <label>View
+            <label>
+              View
               <select data-plane>
                 <option value="volume">Volume</option>
                 <option value="plan">Plan</option>
@@ -373,7 +407,8 @@
                 <option value="section">Transverse</option>
               </select>
             </label>
-            <label>Side
+            <label>
+              Side
               <select data-side>
                 <option>A</option>
                 <option>B</option>
@@ -381,8 +416,8 @@
             </label>
           </div>
           <canvas width="640" height="500" aria-label="Swept sphere and finite stock" role="img"></canvas>
-          <label>Passage
-            <input type="range" min="0" max="1000" value="500" step="1" />
+          <label>
+            Passage <input type="range" min="0" max="1000" value="500" step="1" />
           </label>
           <output aria-live="polite"></output>
           <p data-reading></p>
@@ -551,19 +586,33 @@
                   Stage toward my TWO CENTER
                 </button>
                 <section data-en-ex-marble hidden aria-label="Hailing Marble at FIVE">
-                  <button type="button" data-docent="furnishing-ex-marble" aria-expanded="false" aria-controls="hailing-marble-reading">
-                    <span aria-hidden="true" style="display:inline-block;width:1.25em;height:1.25em;border-radius:50%;vertical-align:middle;background:radial-gradient(circle at 35% 28%, #fff8d4, #dca260 45%, #663f41 87%);border:1px solid #efc892"></span>
+                  <button
+                    type="button"
+                    data-docent="furnishing-ex-marble"
+                    aria-expanded="false"
+                    aria-controls="hailing-marble-reading"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style="display:inline-block;width:1.25em;height:1.25em;border-radius:50%;vertical-align:middle;background:radial-gradient(circle at 35% 28%, #fff8d4, #dca260 45%, #663f41 87%);border:1px solid #efc892"
+                    ></span>
                     Regard this Hailing Marble at FIVE
                   </button>
                   <p data-en-ex-marble-status role="status"></p>
                   <div id="hailing-marble-reading" data-en-ex-marble-reading hidden>
-                    <label>Wharf chart
+                    <label>
+                      Wharf chart
                       <select data-en-ex-marble-chart>
                         <option value="A">A · HERE</option>
                         <option value="B">B · reciprocal signed chart</option>
                       </select>
                     </label>
-                    <pre data-en-ex-marble-approach tabindex="0" aria-label="Signed approach to the Wharf" style="white-space:pre-wrap"></pre>
+                    <pre
+                      data-en-ex-marble-approach
+                      tabindex="0"
+                      aria-label="Signed approach to the Wharf"
+                      style="white-space:pre-wrap"
+                    ></pre>
                     <button type="button" data-docent="furnishing-ex-marble-return">Return from the Marble</button>
                   </div>
                 </section>
@@ -1435,6 +1484,31 @@
           <button type="button" data-tamping="return" data-tamping-move disabled>Return TAMPING Regard</button>
         </div>
         <output role="status" id="at-rest-tamping-status"></output>
+        <div id="at-rest-tamping-hands" hidden>
+          <p id="at-rest-tamping-hand-target"></p>
+          <div class="at-rest-draft-actions">
+            <button
+              type="button"
+              id="at-rest-tamping-left"
+              data-hand="left"
+              value="filed"
+              aria-pressed="false"
+            >
+              Left hand · compare forearm direction
+            </button>
+            <button
+              type="button"
+              id="at-rest-tamping-right"
+              data-hand="right"
+              value="filed"
+              aria-pressed="false"
+            >
+              Right hand · compare forearm direction
+            </button>
+          </div>
+          <p id="at-rest-tamping-left-reading" role="status"></p>
+          <p id="at-rest-tamping-right-reading" role="status"></p>
+        </div>
         <details>
           <summary>Signed center, HERE and independent Rays</summary>
           <pre id="at-rest-tamping-measures" tabindex="0"></pre>
@@ -1561,7 +1635,13 @@
             <button type="button" data-seated-yaw-reset disabled>Reset this view to entry</button>
             <button type="button" data-seated-yaw-pivots disabled>Read fixed Eye, camera orbit, OAG and Sacral pivots</button>
             <p data-seated-yaw-status role="status"></p>
-            <pre data-seated-yaw-reading aria-label="Signed pivot comparison" tabindex="0" hidden style="white-space:pre-wrap"></pre>
+            <pre
+              data-seated-yaw-reading
+              aria-label="Signed pivot comparison"
+              tabindex="0"
+              hidden
+              style="white-space:pre-wrap"
+            ></pre>
           </details>
 
           <button
@@ -1756,16 +1836,19 @@
               <button type="button" data-tuple-action="toe-curvature">Inspect Toe Stitchings and COB Return</button>
               <button type="button" data-tuple-action="airiness-doll">Regard DOWN or UP with the AIRINESS GAUGE</button>
               <button type="button" data-tuple-action="four-points">Inspect FOUR points and supporting relations</button>
-
             </div>
-            <label>Body and Gallery view
+            <label>
+              Body and Gallery view
               <select data-tuple-survey-view>
                 <option value="plan">Plan</option>
                 <option value="elevation">Elevation</option>
                 <option value="transverse">Transverse</option>
               </select>
             </label>
-            <div class="at-rest-draft-actions" aria-label="Two Bodies, surveyed Gallery and ONE Handle">
+            <div
+              class="at-rest-draft-actions"
+              aria-label="Two Bodies, surveyed Gallery and ONE Handle"
+            >
               <button type="button" data-tuple-action="survey-out">Regard surveyed Gallery from HERE</button>
               <button type="button" data-tuple-action="survey-back">Regard reciprocal Gallery toward HERE</button>
               <button type="button" data-tuple-action="survey-handle">Read ONE Handle and issuing YT</button>
@@ -1787,7 +1870,10 @@
               <button type="button" data-tuple-action="approach">Approach this station</button>
               <button type="button" data-tuple-action="preview-return">Return from preview</button>
             </div>
-            <div class="at-rest-draft-actions" aria-label="AKIMBO Hip–Sacral THREE and prepared Pointing">
+            <div
+              class="at-rest-draft-actions"
+              aria-label="AKIMBO Hip–Sacral THREE and prepared Pointing"
+            >
               <button type="button" data-tuple-action="akimbo-left">Regard one further EX-TENT from LEFT</button>
               <button type="button" data-tuple-action="akimbo-right">Regard one further EX-TENT from RIGHT</button>
               <button type="button" data-tuple-action="akimbo-reverse">Regard reciprocal Passageing</button>
@@ -1801,14 +1887,16 @@
               <button type="button" data-tuple-action="reseating-harbor">Find your Observationing Harbor</button>
               <button type="button" data-tuple-action="reseating-return">Decline and Return to your own HERE</button>
             </div>
-            <label>NINTH Crossing reading
+            <label>
+              NINTH Crossing reading
               <select data-tuple-crossing-view>
                 <option value="plan">Plan</option>
                 <option value="elevation">Elevation</option>
                 <option value="transverse">Transverse</option>
               </select>
             </label>
-            <label>NINTH WHERE reference
+            <label>
+              NINTH WHERE reference
               <select data-tuple-crossing-target>
                 <option value="p">Appointed COB PINNING P</option>
                 <option value="fashioning">Current prepared Fashioning Square</option>
@@ -1863,9 +1951,16 @@
             aria-label="Signed surveyed Gallery and two separately rooted body comparisons"
             style="display:none;width:100%;background:#152c30"
           ></svg>
-          <pre data-tuple-survey-details aria-label="Signed Gallery, Body and Handle reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
+          <pre
+            data-tuple-survey-details
+            aria-label="Signed Gallery, Body and Handle reading"
+            tabindex="0"
+            hidden
+            style="white-space:pre-wrap"
+          ></pre>
           <div data-tuple-address-reading hidden>
-            <label>Read from
+            <label>
+              Read from
               <select data-tuple-address-phase>
                 <option value="current_draft">Current authored draft</option>
                 <option value="retained">Retained occurrence</option>
@@ -1878,7 +1973,8 @@
             <details data-tuple-stage-plate>
               <summary>NINTH · Situationing Stage and Near Aperture</summary>
               <div class="at-rest-draft-actions">
-                <label>Regarding plate
+                <label>
+                  Regarding plate
                   <select data-stage-plate data-stage-choice="plate">
                     <option value="plan">Whole Diorama · Groundward Gallery plan</option>
                     <option value="computing">Three Computers and two Folder Files</option>
@@ -1890,22 +1986,27 @@
                     <option value="pretending">PRETENDING · Gauge, Purchasing and SEVENTH</option>
                   </select>
                 </label>
-                <label>Gallery ROOMING comparison <select data-stage-door data-stage-choice="door"></select></label>
-                <label>Stage Pocketing preview <select data-stage-pocket data-stage-choice="pocket"></select></label>
-                <label>Return comparison
+                <label>Gallery ROOMING comparison
+                <select data-stage-door data-stage-choice="door"></select></label>
+                <label>Stage Pocketing preview
+                <select data-stage-pocket data-stage-choice="pocket"></select></label>
+                <label>
+                  Return comparison
                   <select data-stage-course data-stage-choice="course">
                     <option value="vertical">Inherited vertical helix</option>
                     <option value="lateral">Side course at Table level</option>
                   </select>
                 </label>
-                <label>Lesson office
+                <label>
+                  Lesson office
                   <select data-stage-role data-stage-choice="role">
                     <option value="teacher">Teacher · Furnishing Traversaling</option>
                     <option value="student">Student · Traversaling Furnishing</option>
                   </select>
                 </label>
                 <label data-stage-regarding-control hidden>
-                  Monitor Regarding <select data-stage-regarding data-stage-choice="regarding"></select>
+                  Monitor Regarding
+                  <select data-stage-regarding data-stage-choice="regarding"></select>
                 </label>
                 <label data-stage-extent-control hidden>
                   Radial reference
@@ -1923,8 +2024,19 @@
                 <button type="button" data-stage-reset>Restore this Stage comparison</button>
               </div>
               <p data-stage-status role="status"></p>
-              <svg data-stage-diagram viewBox="0 0 560 290" aria-label="Surveyed Gallery Floor and spokes with independent Groundward origins" role="img" style="width:100%;background:#182a30"></svg>
-              <pre data-stage-reading tabindex="0" aria-label="Signed Situationing Stage plate" style="white-space:pre-wrap"></pre>
+              <svg
+                data-stage-diagram
+                viewBox="0 0 560 290"
+                aria-label="Surveyed Gallery Floor and spokes with independent Groundward origins"
+                role="img"
+                style="width:100%;background:#182a30"
+              ></svg>
+              <pre
+                data-stage-reading
+                tabindex="0"
+                aria-label="Signed Situationing Stage plate"
+                style="white-space:pre-wrap"
+              ></pre>
               <div class="at-rest-draft-actions">
                 <button type="button" data-stage-jump="rooming">Go to native ROOMING</button>
                 <button type="button" data-stage-jump="near">Focus the Near Aperture</button>
@@ -1937,15 +2049,18 @@
             <details data-tuple-toe-curvature>
               <summary>TWO Toe Stitchings · COB Return</summary>
               <div class="at-rest-draft-actions">
-                <label>ROOM comparison Letter <select data-toes-letter data-toes-choice="letter"></select></label>
-                <label>COB and Doll office
+                <label>ROOM comparison Letter
+                <select data-toes-letter data-toes-choice="letter"></select></label>
+                <label>
+                  COB and Doll office
                   <select data-toes-office data-toes-choice="office">
                     <option value="trace">COB traces the Glass</option>
                     <option value="stitch">Doll at inner Projectioning Crossing</option>
                     <option value="return">COB returns ALONGSIDE WITH</option>
                   </select>
                 </label>
-                <label>Toe and guide comparison
+                <label>
+                  Toe and guide comparison
                   <select data-toes-control data-toes-choice="control">
                     <option value="filed">Ordered candidate</option>
                     <option value="missing">Withhold Trailing Toe</option>
@@ -1955,7 +2070,8 @@
                     <option value="address">Mismatched authored address</option>
                   </select>
                 </label>
-                <label>Projection comparison
+                <label>
+                  Projection comparison
                   <select data-toes-receiver data-toes-choice="receiver">
                     <option value="fixed_eye">Seated Eye to NINTH flat</option>
                     <option value="changed_receiver">Seated Eye to Screen</option>
@@ -1965,45 +2081,83 @@
                 <button type="button" data-toes-reset>Restore this Toe comparison</button>
               </div>
               <p data-toes-status role="status"></p>
-              <pre data-toes-reading tabindex="0" aria-label="Signed Toe, carriage and COB course" style="white-space:pre-wrap"></pre>
-              <pre data-toes-projection tabindex="0" aria-label="Flat and curved material projection" style="white-space:pre-wrap"></pre>
+              <pre
+                data-toes-reading
+                tabindex="0"
+                aria-label="Signed Toe, carriage and COB course"
+                style="white-space:pre-wrap"
+              ></pre>
+              <pre
+                data-toes-projection
+                tabindex="0"
+                aria-label="Flat and curved material projection"
+                style="white-space:pre-wrap"
+              ></pre>
             </details>
             <details data-tuple-airiness-doll>
               <summary>NINTH · Seated Regarding and AIRINESS GAUGE</summary>
               <div class="at-rest-draft-actions">
-                <label>Direction of Regarding
+                <label>
+                  Direction of Regarding
                   <select data-airiness-direction>
                     <option value="down">DOWN toward SIXTH Standinging Landinging</option>
                     <option value="up">UP toward Bearinging THROUGHBY the Doll</option>
                   </select>
                 </label>
                 <label>Gauge WHERE WITHIN <select data-airiness-address></select></label>
-                <button type="button" data-airiness-source aria-expanded="false" aria-controls="ninth-airiness-source">Read the selected Gauge source</button>
+                <button
+                  type="button"
+                  data-airiness-source
+                  aria-expanded="false"
+                  aria-controls="ninth-airiness-source"
+                >Read the selected Gauge source</button>
                 <button type="button" data-airiness-reset>Restore this chart's inaugural Regard</button>
               </div>
               <p data-airiness-status role="status"></p>
-              <pre data-airiness-reading tabindex="0" aria-label="Seated direction and supporting geometry" style="white-space:pre-wrap"></pre>
-              <pre data-airiness-variation tabindex="0" aria-label="Selected signed Gauge variation" style="white-space:pre-wrap"></pre>
-              <pre id="ninth-airiness-source" data-airiness-antecedent tabindex="0" aria-label="Native Gauge and Regarding sources" hidden style="white-space:pre-wrap"></pre>
+              <pre
+                data-airiness-reading
+                tabindex="0"
+                aria-label="Seated direction and supporting geometry"
+                style="white-space:pre-wrap"
+              ></pre>
+              <pre
+                data-airiness-variation
+                tabindex="0"
+                aria-label="Selected signed Gauge variation"
+                style="white-space:pre-wrap"
+              ></pre>
+              <pre
+                id="ninth-airiness-source"
+                data-airiness-antecedent
+                tabindex="0"
+                aria-label="Native Gauge and Regarding sources"
+                hidden
+                style="white-space:pre-wrap"
+              ></pre>
               <button type="button" data-tuple-action="four-points">Read the related FOUR-point and phase register</button>
             </details>
             <details data-tuple-four-points>
               <summary>FOUR points standing in Relationing</summary>
               <div class="at-rest-draft-actions">
-                <label>Point assignment
+                <label>
+                  Point assignment
                   <select data-four-candidate>
                     <option value="eyes_hips">Two modeled Eyes and two prepared Hips</option>
-                    <option value="head_eye">Eye, FOR Head, Sacral and derived intersection</option>
+                    <option value="head_eye">
+                      Eye, FOR Head, Sacral and derived intersection
+                    </option>
                   </select>
                 </label>
-                <label>Principal Thing
+                <label>
+                  Principal Thing
                   <select data-four-principal>
                     <option value="thing">Thing OVER ACROSS</option>
                     <option value="screen">Finite Screen</option>
                     <option value="head">FOR Head</option>
                   </select>
                 </label>
-                <label>Finite comparison
+                <label>
+                  Finite comparison
                   <select data-four-case>
                     <option value="thing">Working Table through the Screen</option>
                     <option value="five">FIVE and finite Screen challenge</option>
@@ -2019,8 +2173,12 @@
                 <button type="button" data-four-reset>Restore FOUR-point comparison</button>
               </div>
               <p data-four-status role="status"></p>
-              <pre data-four-reading tabindex="0" aria-label="Signed FOUR-point and finite relation reading"
-                style="white-space:pre-wrap"></pre>
+              <pre
+                data-four-reading
+                tabindex="0"
+                aria-label="Signed FOUR-point and finite relation reading"
+                style="white-space:pre-wrap"
+              ></pre>
               <details>
                 <summary>Locality and phase register</summary>
                 <div class="at-rest-draft-actions">
@@ -2032,34 +2190,45 @@
               <details>
                 <summary>TEN Motor Cards and conditionings</summary>
                 <label>Motor Card <select data-four-card></select></label>
-                <pre data-four-motor tabindex="0" aria-label="Both Motor Card faces and existing conditions"
-                  style="white-space:pre-wrap"></pre>
+                <pre
+                  data-four-motor
+                  tabindex="0"
+                  aria-label="Both Motor Card faces and existing conditions"
+                  style="white-space:pre-wrap"
+                ></pre>
               </details>
               <details>
                 <summary>COB · FOR BE-HOLDING</summary>
-                <label>Signed OUT comparison
+                <label>
+                  Signed OUT comparison
                   <select data-four-cob-choice>
                     <option value="cross">Civic Cross to prepared terminal</option>
                     <option value="model">Ground CENTER to surveyed model</option>
                     <option value="keyboard">Keyboard clearance gain</option>
                   </select>
                 </label>
-                <pre data-four-cob tabindex="0" aria-label="COB Inscriptioning and signed OUT reading"
-                  style="white-space:pre-wrap"></pre>
+                <pre
+                  data-four-cob
+                  tabindex="0"
+                  aria-label="COB Inscriptioning and signed OUT reading"
+                  style="white-space:pre-wrap"
+                ></pre>
               </details>
             </details>
             <details data-tuple-groundward-gallery>
               <summary>Groundward Gallery and Wedding Ring</summary>
               <div class="at-rest-draft-actions">
                 <label>WEDGING <select data-groundward-wedging></select></label>
-                <label>Groundward view
+                <label>
+                  Groundward view
                   <select data-groundward-view>
                     <option value="plan">Ground plan</option>
                     <option value="under">FROM DOWN UNDER</option>
                     <option value="section">Full-height section</option>
                   </select>
                 </label>
-                <label>Offset comparison
+                <label>
+                  Offset comparison
                   <select data-groundward-mode>
                     <option value="applied">Rotate, then apply inherited first offset</option>
                     <option value="zero">Zero offset</option>
@@ -2075,39 +2244,53 @@
                 <button type="button" data-groundward-forward>Next PRETEND quarter</button>
                 <button type="button" data-groundward-reset>Restore comparison baseline</button>
               </div>
-              <canvas data-groundward-drawing width="760" height="380" role="img"
+              <canvas
+                data-groundward-drawing
+                width="760"
+                height="380"
+                role="img"
                 aria-label="Signed Groundward Gallery plan and cutaway"
-                style="max-width:100%;height:auto"></canvas>
+                style="max-width:100%;height:auto"
+              ></canvas>
               <p data-groundward-status role="status"></p>
-              <pre data-groundward-reading aria-label="Signed Post, Bellows and offset history"
-                tabindex="0" style="white-space:pre-wrap"></pre>
+              <pre
+                data-groundward-reading
+                aria-label="Signed Post, Bellows and offset history"
+                tabindex="0"
+                style="white-space:pre-wrap"
+              ></pre>
             </details>
             <details data-tuple-curved-leaves>
               <summary>Two curved leaves through CENTER</summary>
               <div class="at-rest-draft-actions">
-                <label>Leaf
+                <label>
+                  Leaf
                   <select data-leaves-scope>
                     <option value="both">Both leaves</option>
                     <option value="issuing">ISSUING FORTH</option>
                     <option value="returning">RETURNING</option>
                   </select>
                 </label>
-                <label>Section view
+                <label>
+                  Section view
                   <select data-leaves-section>
                     <option value="plan">Plan</option>
                     <option value="longitudinal">Longitudinal through Seat</option>
                     <option value="transverse">Transverse at station</option>
                   </select>
                 </label>
-                <label>Hand and travel
+                <label>
+                  Hand and travel
                   <select data-leaves-hand>
                     <option value="directed">Directed construction</option>
                     <option value="reverse">Reverse travel through the same leaves</option>
                     <option value="reflected">Reflected alternative</option>
                   </select>
                 </label>
-                <label>Station <input type="range" min="0" max="24" step="1" value="0" data-leaves-station /></label>
-                <label>Reference
+                <label>Station
+                <input type="range" min="0" max="24" step="1" value="0" data-leaves-station /></label>
+                <label>
+                  Reference
                   <select data-leaves-reference>
                     <option value="slit">Door-shaped CENTER Slit</option>
                     <option value="slate">Keyboard Slate</option>
@@ -2118,16 +2301,26 @@
                   </select>
                 </label>
               </div>
-              <canvas data-leaves-drawing width="720" height="380" role="img"
+              <canvas
+                data-leaves-drawing
+                width="720"
+                height="380"
+                role="img"
                 aria-label="Plan and section comparison of the two curved leaves"
-                style="max-width:100%;height:auto"></canvas>
+                style="max-width:100%;height:auto"
+              ></canvas>
               <p data-leaves-reservation role="status"></p>
-              <pre data-leaves-reading aria-label="Signed curved leaf sections and finite aperture readings"
-                tabindex="0" style="white-space:pre-wrap"></pre>
+              <pre
+                data-leaves-reading
+                aria-label="Signed curved leaf sections and finite aperture readings"
+                tabindex="0"
+                style="white-space:pre-wrap"
+              ></pre>
             </details>
             <details data-tuple-material-details>
               <summary>Trace this Letter through the Appliance</summary>
-              <label>Course direction
+              <label>
+                Course direction
                 <select data-tuple-material-direction>
                   <option value="forward">Cage toward Road</option>
                   <option value="reverse">Road toward Cage</option>
@@ -2138,13 +2331,31 @@
             <details>
               <summary>All ordered addresses</summary>
               <table>
-                <thead><tr><th scope="col">Previous</th><th scope="col">Address</th><th scope="col">Next</th><th scope="col">Witness</th></tr></thead>
+                <thead>
+                  <tr>
+                    <th scope="col">Previous</th><th scope="col">Address</th><th scope="col">
+                      Next
+                    </th><th scope="col">Witness</th>
+                  </tr>
+                </thead>
                 <tbody data-tuple-address-rows></tbody>
               </table>
             </details>
           </div>
-          <pre data-tuple-crossing-details aria-label="Signed NINTH Crossing reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
-          <pre data-tuple-reseating-details aria-label="Signed RE-SEATING and Purchasing reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
+          <pre
+            data-tuple-crossing-details
+            aria-label="Signed NINTH Crossing reading"
+            tabindex="0"
+            hidden
+            style="white-space:pre-wrap"
+          ></pre>
+          <pre
+            data-tuple-reseating-details
+            aria-label="Signed RE-SEATING and Purchasing reading"
+            tabindex="0"
+            hidden
+            style="white-space:pre-wrap"
+          ></pre>
           <pre data-tuple-plane-detail hidden style="white-space:pre-wrap"></pre>
           <canvas
             data-tuple-bunting
@@ -2266,14 +2477,18 @@
       aria-labelledby="at-rest-originating-bar-title"
       data-instrument={Jason.encode!(@originating_bar)}
     >
-      <h3 id="at-rest-originating-bar-title">Bar FOR Regarding · chart {@originating_bar.chart}</h3>
+      <h3 id="at-rest-originating-bar-title">
+        Bar FOR Regarding · chart {@originating_bar.chart}
+      </h3>
       <div class="at-rest-draft-actions">
         <button
-          :for={{station, label} <- [
-            {-1, "Regard one station left"},
-            {0, "Regard from center"},
-            {1, "Regard one station right"}
-          ]}
+          :for={
+            {station, label} <- [
+              {-1, "Regard one station left"},
+              {0, "Regard from center"},
+              {1, "Regard one station right"}
+            ]
+          }
           id={"at-rest-regard-bar-#{station}"}
           type="button"
           phx-click="at-rest-conjoint-bar"
@@ -2292,11 +2507,9 @@
       >
         <%= case @bar_regarding do %>
           <% %{extent: extent, toward: point, curve: curve} -> %>
-            {curve.degrees}° · {Float.round(curve.road.unscrolled * 1.0, 4)}
-            EX-TENTS regarded from the held endpoint.
+            {curve.degrees}° · {Float.round(curve.road.unscrolled * 1.0, 4)} EX-TENTS regarded from the held endpoint.
             FIVE Purchasing Surfacing
-            ({Enum.map_join(point, ", ", &Float.round(&1 * 1.0, 4))}) ·
-            {Float.round(extent, 4)} EX-TENTS from the working Bar grip.
+            ({Enum.map_join(point, ", ", &Float.round(&1 * 1.0, 4))}) · {Float.round(extent, 4)} EX-TENTS from the working Bar grip.
             <span :if={@bar_regarding.u13}>
               U13 CENTER · TURN {@bar_regarding.u13.turn}.
             </span>
@@ -2307,10 +2520,12 @@
       </output>
       <div :if={@identity == :recognized} class="at-rest-draft-actions">
         <button
-          :for={{operation, label} <- [
-            {"two-to-sacral", "Regard from TWO toward sacral PITTONING"},
-            {"pivot-nine", "Compare the seated pivot by +9°"}
-          ]}
+          :for={
+            {operation, label} <- [
+              {"two-to-sacral", "Regard from TWO toward sacral PITTONING"},
+              {"pivot-nine", "Compare the seated pivot by +9°"}
+            ]
+          }
           id={"at-rest-#{operation}"}
           type="button"
           phx-click="at-rest-two-toward-sacral"
@@ -2332,8 +2547,10 @@
       >
         <%= case @sacral_regarding do %>
           <% %{direction: direction, planes: planes} -> %>
-            TWO → sacral PITTONING · {Float.round(direction.extent, 6)} EX-TENTS.
-            {Enum.count(direction.sections, & &1.incidence)} signed hip sections meet at the common pivot.
+            TWO → sacral PITTONING · {Float.round(direction.extent, 6)} EX-TENTS. {Enum.count(
+              direction.sections,
+              & &1.incidence
+            )} signed hip sections meet at the common pivot.
             Pivot comparison {planes.pivoting.comparison}°.
             <%= case @sacral_regarding.medium.two do %>
               <% %{coplanar_interval: %{extent: extent}} -> %>
@@ -2356,8 +2573,9 @@
           <dd>{plane_point(offices.standing_from.plane.frame.origin)}</dd>
           <dt>Regarding TOWARD · Constitutional HERE</dt>
           <dd>
-            {plane_point(offices.regarding_toward.direction.from)}
-            → {plane_point(offices.regarding_toward.direction.toward)}
+            {plane_point(offices.regarding_toward.direction.from)} → {plane_point(
+              offices.regarding_toward.direction.toward
+            )}
           </dd>
           <dt>Recepting Framing · own TWO</dt>
           <dd>
@@ -2387,7 +2605,11 @@
       >
         <h3 id="at-rest-bar-lettering-title">Lettering upon the Bar</h3>
         <% letter_read = if is_map(@bar_lettering), do: @bar_lettering %>
-        <form id="at-rest-bar-lettering-form" phx-submit="at-rest-bar-lettering" class="at-rest-draft-actions">
+        <form
+          id="at-rest-bar-lettering-form"
+          phx-submit="at-rest-bar-lettering"
+          class="at-rest-draft-actions"
+        >
           <input type="hidden" name="face" value={@originating_bar.face} />
           <input type="hidden" name="origin" value={@originating_bar.owner_scope} />
           <input type="hidden" name="generation" value={@context.generation} />
@@ -2399,7 +2621,11 @@
             Letter
             <select name="letter" id="at-rest-bar-letter">
               <option value="">No Letter</option>
-              <option :for={letter <- BarLettering.letters()} value={letter} selected={letter_read && letter_read.letter == letter}>
+              <option
+                :for={letter <- BarLettering.letters()}
+                value={letter}
+                selected={letter_read && letter_read.letter == letter}
+              >
                 {letter}
               </option>
             </select>
@@ -2407,7 +2633,11 @@
           <label>
             Regard toward
             <select name="rooming" id="at-rest-letter-rooming">
-              <option :for={rooming <- BarLettering.roomings()} value={rooming} selected={letter_read && letter_read.regarding.rooming == rooming}>
+              <option
+                :for={rooming <- BarLettering.roomings()}
+                value={rooming}
+                selected={letter_read && letter_read.regarding.rooming == rooming}
+              >
                 {rooming}
               </option>
             </select>
@@ -2415,15 +2645,21 @@
           <button type="submit" name="operation" value="regard">Regard on the Bar</button>
           <button type="submit" name="operation" value="unload">Unload Letter</button>
         </form>
-        <p :if={@bar_lettering == :stale} role="status">Recover the current owner, Bar and signed ROOMING.</p>
+        <p :if={@bar_lettering == :stale} role="status">
+          Recover the current owner, Bar and signed ROOMING.
+        </p>
         <div :if={letter_read} role="status">
           <p>
-            {letter_read.definition.family} · {letter_read.regarding.rooming} ·
-            {Float.round(letter_read.regarding.bearing_a, 6)}° in native A.
+            {letter_read.definition.family} · {letter_read.regarding.rooming} · {Float.round(
+              letter_read.regarding.bearing_a,
+              6
+            )}° in native A.
           </p>
           <p :if={letter_read.purchasing[:authored_bearing]}>
-            Acquired Purchasing bearing
-            {Float.round(letter_read.purchasing.authored_bearing * 1.0, 6)}° in native A ·
+            Acquired Purchasing bearing {Float.round(
+              letter_read.purchasing.authored_bearing * 1.0,
+              6
+            )}° in native A ·
             TURN {letter_read.purchasing.custody.turn}.
           </p>
           <svg
@@ -2437,7 +2673,11 @@
             <polyline
               :for={path <- letter_read.geometry.projected}
               points={letter_plot_points(path)}
-              fill={if letter_read.definition.family == "Workshop display cell faces", do: "currentColor", else: "none"}
+              fill={
+                if letter_read.definition.family == "Workshop display cell faces",
+                  do: "currentColor",
+                  else: "none"
+              }
               stroke="currentColor"
               stroke-width="0.008"
             />

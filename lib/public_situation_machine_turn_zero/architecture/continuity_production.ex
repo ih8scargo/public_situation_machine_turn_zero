@@ -196,6 +196,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         surfacing: surfacing(standing, expected, marks, course, chart),
         course: course,
         regarding: AtRestOagRegarding.acquired_line(course, chart),
+        e_appointment: %{
+          extent: 1,
+          allocation: %{here: 0.5, over_across: 0.5},
+          ordered_lines: nil
+        },
         interim: interim,
         crossing: AtRestOagRegarding.crossing_preview(cards, interim, chart),
         succession: succession(cards, turn, chart),

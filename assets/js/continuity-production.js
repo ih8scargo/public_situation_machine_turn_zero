@@ -64,7 +64,10 @@ export function showAcquiredRoad(item, line) {
     (address.predecessor ? ` after ${address.predecessor}` : "") +
     ` · ${source.segmentationings.count} Card addresses · ${source.marks.length} retained authored marks. ` +
     `Acquired extent ${number(source.course.interval[1])} of ${number(source.course.filed.developed)} EX-TENT filed. Mark distances unregistered.`
-  item("road-regarding").textContent = `FOR RECEPTING FRAMING · signed receiver normal ${point(source.course.receiver_reference.normal)}. E14 needs two ordered segments attached to this Road and Bar pivot. U17 Bar binding pending. ` +
+  const e = source.e_appointment
+  item("road-regarding").textContent = `FOR RECEPTING FRAMING · signed receiver normal ${point(source.course.receiver_reference.normal)}. ` +
+    (e ? `E14 appointment ${e.extent} EX-TENT · ${e.allocation.here} HERE · ${e.allocation.over_across} OVER ACROSS. ` : "") +
+    "E14 needs two ordered segments attached to this Road and Bar pivot. U17 Bar binding pending. " +
     (nearest ? `Finite Bar comparison ${number(nearest.residual)} EX-TENT at ${nearest.address}. ` : "") +
     `Groundward SEAM mount pending. Local Monitor SEAM read separately. ${cup.retained.length} retained Cupping records. ` +
     (cup.qualified_resounding ? "Separate RE-SOUNDING qualified." : "RE-SOUNDING pending UN-BUTTONING.")

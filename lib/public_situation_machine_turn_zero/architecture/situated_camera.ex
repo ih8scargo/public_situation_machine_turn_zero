@@ -162,6 +162,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
       displacement: sub(project.(frame.where), project.(square.where)),
       inverse_residual:
         norm(sub(frame.where, CardRelationings.native_point(project.(frame.where), chart))),
+      bilateral: AtRestBodilySection.bilateral(frame.where, face, chart),
       regarding: tamp_ray(reference.optics.eye, face),
       projectioning: tamp_ray(reference.optics.light, face),
       independent_camera: read(Computatorium.reference(), reference.situated, chart),

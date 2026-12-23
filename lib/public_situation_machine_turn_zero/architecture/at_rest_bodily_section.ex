@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBodilySection do
     CardRelationings,
     CardMotor,
     CardThreshold,
+    ClaspedSections,
     CollarRegistration,
     Computatorium,
     FurnishingSurface,
@@ -14,10 +15,87 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBodilySection do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, norm: 1, scale: 2, sub: 2]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @authority "199f5e34a5354eaaef663561bc6de62da796a9a5"
   @body "Bodily Standing · " <> @authority <> " · specifications"
+  @witness "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json"
+  @witness_path Path.expand("../../../" <> @witness, __DIR__)
+  @external_resource @witness_path
+  @archive File.read!(@witness_path) |> Jason.decode!()
+
+  @doc "Compare both archived limbs to the same existing TAMPING target."
+  def bilateral(target, face, chart) when chart in ~w(A B) do
+    sign = &CardRelationings.point(&1, chart)
+
+    %{
+      source: @witness,
+      scope: @archive["scope"],
+      originating_eye: sign.(@archive["landmarks"]["eye"]),
+      target: sign.(target),
+      left: hand("L", target, face, chart),
+      right: hand("R", target, face, chart),
+      installed_seat_to_wrist: nil,
+      contact: nil
+    }
+  end
+
+  defp hand(side, target, face, chart) do
+    names = ~w(shoulder elbow wrist fingers)
+    landmarks = Enum.map(names, &@archive["landmarks"][side <> &1])
+    [shoulder, elbow, wrist, tip] = landmarks
+    arm = sub(elbow, shoulder)
+    forearm = sub(wrist, elbow)
+    hand_axis = sub(tip, wrist)
+    extent = norm(hand_axis)
+    across = unit(cross(forearm, hand_axis))
+    forward = unit(hand_axis)
+    up = unit(cross(forward, across))
+    axes = [across, up, forward]
+    transported = Enum.map(landmarks, &CardRelationings.point(&1, chart))
+    returned = Enum.map(transported, &CardRelationings.native_point(&1, chart))
+    reach = @archive["hands"]["grip to held Needle"]["outer_reach"]
+
+    %{
+      landmarks: Map.new(Enum.zip(names, transported)),
+      direction_basis: Enum.map(axes, &ClaspedSections.vector(&1, chart)),
+      segment_extents: Enum.map([arm, forearm, hand_axis], &norm/1),
+      archive_reach: reach,
+      shoulder_to_target: norm(sub(target, shoulder)),
+      reach_margin: reach - norm(sub(target, shoulder)),
+      inverse_residual: Enum.zip_with(landmarks, returned, &norm(sub(&1, &2))) |> Enum.max(),
+      index_origin: nil,
+      digit_articulation: nil,
+      poses: %{
+        filed: aim(wrist, forward, extent, face, chart),
+        forearm: aim(wrist, unit(forearm), extent, face, chart)
+      }
+    }
+  end
+
+  # FOREARM extends the archived forearm direction by the filed hand extent.
+  # This is a bounded PRETEND comparator. The wrist origin never moves.
+  defp aim(wrist, axis, extent, face, chart) do
+    sign = &CardRelationings.point(&1, chart)
+    tip = add(wrist, scale(axis, extent))
+    cut = ProjectioningManifold.incidence(face, wrist, axis)
+
+    %{
+      origin: sign.(wrist),
+      endpoint: sign.(tip),
+      direction: ClaspedSections.vector(axis, chart),
+      extent: extent,
+      cut:
+        if(cut,
+          do: %{
+            point: sign.(cut.point),
+            parameter: cut.parameter,
+            inside: cut.inside,
+            finite: cut.inside and cut.parameter >= 0 and cut.parameter <= extent
+          }
+        )
+    }
+  end
 
   def read do
     table = Computatorium.registration().optics.structural_table
