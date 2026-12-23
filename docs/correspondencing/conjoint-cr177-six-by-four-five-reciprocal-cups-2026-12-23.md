@@ -42,7 +42,17 @@ Begin with the existing Understage disclosure for seated /01/pocketing/02 at [0,
 
 Carry the existing one-junction limit. Only through the authorized isolated writer and actual qualified election may the trial reach TURN 1 with one receipt and ONE EX-TENT, followed by authoritative reload. No second TURN for the reciprocal illustration. Preserve XT PINNING, one changing YT, HEAD before TAIL. A held projection, Return view or Hailing incurs zero debit.
 
-## FOUR · SIX differentiated Returns
+## FOUR · Every Stationing Locality THROUGHBY Projectioning Law and Projectioning geometry
+
+**Human direction to all SIX. Look for every opportunity to wire each Stationing Locality to both the Projectioning Law and the Projectioning geometry. Check every Motor Card in both directions.** Carry this through the build itself and each Office's Return.
+
+Start with recovered 24 and 27. Walk 24 → 25 → 26 → 27 and 27 → 26 → 25 → 24. Compare with the [signed VII station course](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/621953e4adc7a9d8f26f24c6fc0bf655521ef706/docs/architecture/inspectioning/one-working-machine/round-one/cr171.md). Keep chart and source identity explicit, including the distinct Pan 24 refusal. Verify each endpoint and intervening station before extending the sweep across the whole registered inventory.
+
+Gobbs, furnish a shared crosswalk and wire every supported connection within the authorized build. Starting from each Motor Card and face, show its Stationing Locality, entering and succeeding address, applicable law and source, signed frame, offset, projection and finite receiver, actual consumer and Return. Then start from every Locality and recover its Cards. Account for the inherited ten Cards and twenty faces against the live inventory. Mark intentional shared or inactive relations, missing bindings and conflicting assignments. Never manufacture a match from equal numbers.
+
+XXVI trace forward geometry, XXV check inverse and wrong-station controls, Head A show the local Mark on both surfaces, Tail B confirm the receiving address and prior FROM. Inspectioning-er independently reconcile the inventories and challenge a swapped Card, wrong face and same-number wrong chart. Show where law, geometry and Motor agree, where the wiring ends and what the Human sees there. Keep signed evidence for any remaining gap, especially the /02 Gauge arrival.
+
+## FIVE · SIX differentiated Returns
 
 Continue inscribing your THROUGH-ALONGS alongside your Office. Show FROM where, what stands in between, TOWARD where and what comes back.
 
