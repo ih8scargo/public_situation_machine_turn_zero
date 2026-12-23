@@ -1102,3 +1102,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-187 · Tail B Receiving Return](earline-tail-cr187-receiving.md) · B-first signed plane, retained source and material boundary.
 
 - [CR-187 · Tail B signed planes, retained source and receiving boundary](earline-tail-cr187-inspection.md) · B-first CENTER, independent Groundward resource and exact local-versus-furnished LOCK boundary.
+
+- [CR-187 · Head A entering Worked Return at S](earline-head-cr187/README.md) · Signed Every Plane reconciliation, outward OAG and TWO→sacral geometry, exact connected CENTER and paired LOCK refusal.
