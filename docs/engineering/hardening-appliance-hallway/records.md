@@ -1799,3 +1799,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · ONE Pointer
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-pointer-collar-xxvi.md) · Held Collar and Gallery.
+
+[XXVI signed Pointer and Collar operands FOR XXV, Gobbs and EARLINE](../../architecture/inspectioning/one-working-machine/round-one/cr173-pointer-collar.json) · [Replay](../../architecture/inspectioning/one-working-machine/round-one/cr173-pointer-collar.py). PRETEND only.
