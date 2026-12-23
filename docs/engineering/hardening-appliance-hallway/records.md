@@ -1207,3 +1207,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ## Gobbs · CR-182 · Continuing saved TWO and Harbor
 
 [Receiving](gobbs-groundward-standing/cr182/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr182-continuing-two/entry.json). Carry the CR-181 native Hailing registration into the current saved TURN through each owner's own signed prepared TWO.
+
+[Worked Return](gobbs-groundward-standing/cr182/return.md) · [Signed evidence](gobbs-groundward-standing/cr182/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr182-continuing-two/return.json). The two owners completed native Hailing at recipient TURN 0, in both directions at TURN 1, and through exact reload at TURN 2. The final Opening holds at zero prepared Road length while the selected WEDGING and measured stop remain readable.
