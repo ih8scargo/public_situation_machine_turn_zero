@@ -1928,6 +1928,8 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Receiving Return](bill-xxii-janusite-atlas/cr177-xxv/receiving.md) · Reciprocal SIX by FOUR, Cups, /02 first refusal and Motor Card station verification.
 
+[Worked Return](bill-xxii-janusite-atlas/cr177-xxv/README.md) · [Signed operands](bill-xxii-janusite-atlas/cr177-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr177-reciprocal/return.json). Verified reciprocal Road-to-Gauge coordinate maps. The finite Road misses the Gauge segment by .756992307 EX-TENT. No implemented arrival verified.
+
 ## XXVI · CR-177 · SIX by FOUR and forward Stationing
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr177-xxvi.md) · ONE Flag FOR Projectioning OVER ACROSS · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr177-six-by-four/entry.json).

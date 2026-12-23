@@ -1,0 +1,1634 @@
+{
+  "board": {
+    "origin": [
+      6,
+      3.02,
+      -2
+    ],
+    "spans": [
+      6,
+      4
+    ],
+    "flatBasis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "uprightBasis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "markLocal": [
+      1.25,
+      -0.75,
+      0.18
+    ],
+    "flatA": [
+      7.25,
+      3.2,
+      -1.25
+    ],
+    "flatLimitA": [
+      7.25,
+      3.02,
+      -1.25
+    ],
+    "uprightA": [
+      7.25,
+      2.27,
+      -1.82
+    ],
+    "uprightB": [
+      10.25,
+      3.1999999999999993,
+      -1.87
+    ],
+    "incorrectZeroDepthError": 0.17999999999999994,
+    "eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "section": [
+      3.1718847050625474,
+      2.4,
+      -0.5059932729367741
+    ],
+    "fixedCamera": [
+      6,
+      6,
+      -2
+    ],
+    "stanchion": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        6,
+        -3
+      ]
+    ],
+    "monitorFaces": {
+      "front": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          3.3,
+          -1.01
+        ],
+        [
+          1.8,
+          3.3,
+          -1.01
+        ]
+      ],
+      "rear": [
+        [
+          1.8,
+          1.5,
+          -0.99
+        ],
+        [
+          4.2,
+          1.5,
+          -0.99
+        ],
+        [
+          4.2,
+          3.3,
+          -0.99
+        ],
+        [
+          1.8,
+          3.3,
+          -0.99
+        ]
+      ],
+      "underside": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -0.99
+        ],
+        [
+          1.8,
+          1.5,
+          -0.99
+        ]
+      ]
+    },
+    "cuts": {
+      "front": {
+        "t": 0.7979128437810149,
+        "uv": [
+          0.5571454224245492,
+          0.41355160539521196
+        ],
+        "point": [
+          3.1371490138189184,
+          2.2443928897113814,
+          -1.01
+        ],
+        "finite": true
+      },
+      "rear": {
+        "t": 0.805932068341628,
+        "uv": [
+          0.5577197482780621,
+          0.41698205145725187
+        ],
+        "point": [
+          3.1385273958673494,
+          2.2505676926230533,
+          -0.9900000000000002
+        ],
+        "finite": true
+      },
+      "underside": {
+        "t": -0.1688311688311687,
+        "uv": [
+          0.4879085434750373,
+          -120.55330354014399
+        ],
+        "point": [
+          2.9709805043400896,
+          1.5,
+          -3.421066070802882
+        ],
+        "finite": false
+      }
+    },
+    "rearReverse": {
+      "t": 0.1940679316583719,
+      "uv": [
+        0.5577197482780621,
+        0.41698205145725187
+      ],
+      "point": [
+        3.1385273958673494,
+        2.2505676926230533,
+        -0.99
+      ],
+      "finite": true
+    },
+    "rearInB": {
+      "t": 0.8059320683416279,
+      "uv": [
+        0.5577197482780623,
+        0.41698205145725187
+      ],
+      "point": [
+        6.138527395867349,
+        4.029999999999999,
+        -1.8505676926230534
+      ],
+      "finite": true
+    },
+    "rearWrongDirection": {
+      "t": -0.805932068341628,
+      "uv": [
+        0.5577197482780621,
+        0.41698205145725187
+      ],
+      "point": [
+        3.1385273958673494,
+        2.2505676926230533,
+        -0.9900000000000002
+      ],
+      "finite": false
+    },
+    "rearShifted": {
+      "t": 0.805932068341628,
+      "uv": [
+        -0.44228025172193774,
+        0.41698205145725187
+      ],
+      "point": [
+        3.1385273958673494,
+        2.2505676926230533,
+        -0.9900000000000002
+      ],
+      "finite": false
+    },
+    "coil": {
+      "samples": [
+        96,
+        0
+      ],
+      "comparisonOrder": "HelicalNext station 0 then 8",
+      "samePlanDifferentHeight": [
+        [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        [
+          4.5,
+          0,
+          -3
+        ]
+      ],
+      "rise": 1
+    }
+  },
+  "stations": {
+    "source": "cb:EIGHT-region-7",
+    "indices": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "A": [
+      [
+        1.7,
+        3.6,
+        -3.0000000000000004
+      ],
+      [
+        1.7249791354758004,
+        3.6,
+        -2.746382581379033
+      ],
+      [
+        1.7989566077353274,
+        3.6,
+        -2.502511537925383
+      ],
+      [
+        1.9190895040066909,
+        3.6,
+        -2.2777586970745176
+      ]
+    ],
+    "B": [
+      [
+        4.7,
+        2.019999999999999,
+        -3.2
+      ],
+      [
+        4.724979135475801,
+        2.2736174186209666,
+        -3.2
+      ],
+      [
+        4.798956607735327,
+        2.5174884620746165,
+        -3.2
+      ],
+      [
+        4.919089504006691,
+        2.742241302925482,
+        -3.2
+      ]
+    ],
+    "reverse": [
+      27,
+      26,
+      25,
+      24
+    ],
+    "steps": [
+      [
+        0.02497913547580044,
+        0.0,
+        0.2536174186209674
+      ],
+      [
+        0.073977472259527,
+        0.0,
+        0.24387104345364996
+      ],
+      [
+        0.12013289627136348,
+        0.0,
+        0.22475284085086544
+      ]
+    ],
+    "sampled": 0.7645336945705725,
+    "developedReference": 0.7657632093125104,
+    "nextBoundary28": [
+      2.0807611844574883,
+      3.6,
+      -2.0807611844574883
+    ],
+    "panWrongStation24": {
+      "margin": -0.1499999999999999,
+      "occupiedPassageAvailable": false,
+      "point": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "source": "operating-witness.json#/route/native/refusals/0"
+    },
+    "pan24Offset": 2.957093167284386,
+    "wrongChart24Offset": 3.396527638633315,
+    "nativeGaugeBinding": null
+  },
+  "motor": {
+    "faces": [
+      {
+        "card": 0,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/0",
+        "locality": "sacral",
+        "register": "rail-line/0",
+        "locality_id": "sacral",
+        "filed_title": "Originating Needle Purchase",
+        "previous": null,
+        "next": "eighteenth:configuration/here/1",
+        "counterpart": "eighteenth:configuration/across/0",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "entering": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "succeeding": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        "signed_offset": [
+          0.38039322230087214,
+          0.3441458618106277,
+          0.3112308182461687
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 4.965068306494546e-16
+      },
+      {
+        "card": 0,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/0",
+        "locality": "sacral",
+        "register": "rail-line/0",
+        "locality_id": "sacral",
+        "filed_title": "Groundward ancestry",
+        "previous": null,
+        "next": "eighteenth:configuration/across/1",
+        "counterpart": "eighteenth:configuration/here/0",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "entering": [
+          6,
+          1.8449999999999998,
+          -0.7
+        ],
+        "succeeding": [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.3112308182461687,
+          -0.3441458618106277
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 4.965068306494546e-16
+      },
+      {
+        "card": 1,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/1",
+        "locality": "seat",
+        "register": "rail-line/1",
+        "locality_id": "seat",
+        "filed_title": "Seated locality",
+        "previous": "eighteenth:configuration/here/0",
+        "next": "eighteenth:configuration/here/2",
+        "counterpart": "eighteenth:configuration/across/1",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entering": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        "succeeding": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "signed_offset": [
+          0.38039322230087214,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 4.440892098500626e-16
+      },
+      {
+        "card": 1,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/1",
+        "locality": "seat",
+        "register": "rail-line/1",
+        "locality_id": "seat",
+        "filed_title": "Seated bearing",
+        "previous": "eighteenth:configuration/across/0",
+        "next": "eighteenth:configuration/across/2",
+        "counterpart": "eighteenth:configuration/here/1",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entering": [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        "succeeding": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "signed_offset": [
+          0.3803932223008717,
+          0.3112308182461683,
+          -0.34414586181062745
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 4.440892098500626e-16
+      },
+      {
+        "card": 2,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/2",
+        "locality": "cross",
+        "register": "rail-line/2",
+        "locality_id": "cross",
+        "filed_title": "Opening to the Projectioning Cross",
+        "previous": "eighteenth:configuration/here/1",
+        "next": "eighteenth:configuration/here/3",
+        "counterpart": "eighteenth:configuration/across/2",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entering": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "succeeding": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.3441458618106279,
+          0.3112308182461687
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 4.965068306494546e-16
+      },
+      {
+        "card": 2,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/2",
+        "locality": "cross",
+        "register": "rail-line/2",
+        "locality_id": "cross",
+        "filed_title": "Projectioning Cross",
+        "previous": "eighteenth:configuration/across/1",
+        "next": "eighteenth:configuration/across/3",
+        "counterpart": "eighteenth:configuration/here/2",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entering": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "succeeding": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.3112308182461687,
+          -0.3441458618106279
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 4.965068306494546e-16
+      },
+      {
+        "card": 3,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/3",
+        "locality": "seam",
+        "register": "rail-line/3",
+        "locality_id": "seam",
+        "filed_title": "SEAM TOWARD Fashioning",
+        "previous": "eighteenth:configuration/here/2",
+        "next": "eighteenth:configuration/here/4",
+        "counterpart": "eighteenth:configuration/across/3",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "entering": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "succeeding": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        "signed_offset": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 2.220446049250313e-16
+      },
+      {
+        "card": 3,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/3",
+        "locality": "seam",
+        "register": "rail-line/3",
+        "locality_id": "seam",
+        "filed_title": "Particular Table readback",
+        "previous": "eighteenth:configuration/across/2",
+        "next": "eighteenth:configuration/across/4",
+        "counterpart": "eighteenth:configuration/here/3",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "entering": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "succeeding": [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        "signed_offset": [
+          0.3803932223008717,
+          0.3112308182461683,
+          -0.34414586181062745
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 2.220446049250313e-16
+      },
+      {
+        "card": 4,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/4",
+        "locality": "here-square",
+        "register": "rail-line/4",
+        "locality_id": "here-square",
+        "filed_title": "Intervening reciprocal Relationing",
+        "previous": "eighteenth:configuration/here/3",
+        "next": "eighteenth:configuration/here/5",
+        "counterpart": "eighteenth:configuration/across/4",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entering": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        "succeeding": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 2.220446049250313e-16
+      },
+      {
+        "card": 4,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/4",
+        "locality": "here-square",
+        "register": "rail-line/4",
+        "locality_id": "here-square",
+        "filed_title": "Transverse reference",
+        "previous": "eighteenth:configuration/across/3",
+        "next": "eighteenth:configuration/across/5",
+        "counterpart": "eighteenth:configuration/here/4",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entering": [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        "succeeding": [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.3112308182461687,
+          -0.34414586181062745
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 2.220446049250313e-16
+      },
+      {
+        "card": 5,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/5",
+        "locality": "five",
+        "register": "rail-line/5",
+        "locality_id": "five",
+        "filed_title": "Reciprocal Regarding",
+        "previous": "eighteenth:configuration/here/4",
+        "next": "eighteenth:configuration/here/6",
+        "counterpart": "eighteenth:configuration/across/5",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "entering": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        "succeeding": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.34414586181062834,
+          0.3112308182461685
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 9.155133597044475e-16
+      },
+      {
+        "card": 5,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/5",
+        "locality": "five",
+        "register": "rail-line/5",
+        "locality_id": "five",
+        "filed_title": "Return THROUGH FOUR",
+        "previous": "eighteenth:configuration/across/4",
+        "next": "eighteenth:configuration/across/6",
+        "counterpart": "eighteenth:configuration/here/5",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "entering": [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        "succeeding": [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.3112308182461687,
+          -0.34414586181062834
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 9.155133597044475e-16
+      },
+      {
+        "card": 6,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/6",
+        "locality": "six",
+        "register": "rail-line/6",
+        "locality_id": "six",
+        "filed_title": "Reliable AT REST",
+        "previous": "eighteenth:configuration/here/5",
+        "next": "eighteenth:configuration/here/7",
+        "counterpart": "eighteenth:configuration/across/6",
+        "source": "docs/architecture/geometry/six-extent-framing.md",
+        "entering": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        "succeeding": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461685
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 9.155133597044475e-16
+      },
+      {
+        "card": 6,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/6",
+        "locality": "six",
+        "register": "rail-line/6",
+        "locality_id": "six",
+        "filed_title": "Reliable AT REST",
+        "previous": "eighteenth:configuration/across/5",
+        "next": "eighteenth:configuration/across/7",
+        "counterpart": "eighteenth:configuration/here/6",
+        "source": "docs/architecture/geometry/six-extent-framing.md",
+        "entering": [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        "succeeding": [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.31123081824616783,
+          -0.34414586181062745
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 9.155133597044475e-16
+      },
+      {
+        "card": 7,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/7",
+        "locality": "seven",
+        "register": "rail-line/7",
+        "locality_id": "seven",
+        "filed_title": "Particular Deformationing",
+        "previous": "eighteenth:configuration/here/6",
+        "next": "eighteenth:configuration/here/8",
+        "counterpart": "eighteenth:configuration/across/7",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "entering": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        "succeeding": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        "signed_offset": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461683
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 9.930136612989092e-16
+      },
+      {
+        "card": 7,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/7",
+        "locality": "seven",
+        "register": "rail-line/7",
+        "locality_id": "seven",
+        "filed_title": "SEVEN Projectioning",
+        "previous": "eighteenth:configuration/across/6",
+        "next": "eighteenth:configuration/across/8",
+        "counterpart": "eighteenth:configuration/here/7",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "entering": [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        "succeeding": [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        "signed_offset": [
+          0.3803932223008708,
+          0.3112308182461687,
+          -0.34414586181062745
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 9.930136612989092e-16
+      },
+      {
+        "card": 8,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/8",
+        "locality": "ninth",
+        "register": "rail-line/8",
+        "locality_id": "ninth",
+        "filed_title": "Bow String",
+        "previous": "eighteenth:configuration/here/7",
+        "next": "eighteenth:configuration/here/9",
+        "counterpart": "eighteenth:configuration/across/8",
+        "source": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "entering": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        "succeeding": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "signed_offset": [
+          0.3803932223008726,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 9.485749680535094e-16
+      },
+      {
+        "card": 8,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/8",
+        "locality": "ninth",
+        "register": "rail-line/8",
+        "locality_id": "ninth",
+        "filed_title": "Bow String inquiry",
+        "previous": "eighteenth:configuration/across/7",
+        "next": "eighteenth:configuration/across/9",
+        "counterpart": "eighteenth:configuration/here/8",
+        "source": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "entering": [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        "succeeding": [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        "signed_offset": [
+          0.38039322230087436,
+          0.3112308182461687,
+          -0.34414586181062745
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 9.485749680535094e-16
+      },
+      {
+        "card": 9,
+        "chart": "A",
+        "face": "eighteenth:configuration/here/9",
+        "locality": "ninth",
+        "register": "rail-line/9",
+        "locality_id": "ninth",
+        "filed_title": "NINTH Perch and doorway",
+        "previous": "eighteenth:configuration/here/8",
+        "next": null,
+        "counterpart": "eighteenth:configuration/across/9",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "entering": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "succeeding": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ],
+        "signed_offset": [
+          0.3803932223008717,
+          0.34414586181062745,
+          0.3112308182461687
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 1.2560739669470201e-15
+      },
+      {
+        "card": 9,
+        "chart": "B",
+        "face": "eighteenth:configuration/across/9",
+        "locality": "ninth",
+        "register": "rail-line/9",
+        "locality_id": "ninth",
+        "filed_title": "Perch and resource inquiry",
+        "previous": "eighteenth:configuration/across/8",
+        "next": null,
+        "counterpart": "eighteenth:configuration/here/9",
+        "source": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "entering": [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        "succeeding": [
+          9.803932223008722,
+          4.957308182461685,
+          -4.141458618106276
+        ],
+        "signed_offset": [
+          0.3803932223008708,
+          0.3112308182461687,
+          -0.344145861810627
+        ],
+        "frame": "native A; B=(x+3,z+5.02,.4-y)",
+        "finite_geometry": "filed probe path and ordered face",
+        "receiver": "fitted receiver unbound",
+        "law": "ProjectioningLaw.read is separate; per-face station-law binding unproved",
+        "consumer": "CardMotor.view: active source, previous and counterpart",
+        "return": "CardMotor regarding Return; counterpart uses exact returnTo",
+        "max_inverse": 1.2560739669470201e-15
+      }
+    ],
+    "localityToFaces": {
+      "sacral": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0"
+      ],
+      "seat": [
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1"
+      ],
+      "cross": [
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2"
+      ],
+      "seam": [
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3"
+      ],
+      "here-square": [
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4"
+      ],
+      "five": [
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5"
+      ],
+      "six": [
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6"
+      ],
+      "seven": [
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7"
+      ],
+      "ninth": [
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ]
+    },
+    "otherFiledThings": [
+      "apron",
+      "axle",
+      "bar",
+      "bridge",
+      "cage",
+      "cob",
+      "computer",
+      "eye",
+      "gallery-door",
+      "gallery-floor",
+      "glass",
+      "here-approaching",
+      "human",
+      "landinging",
+      "lower-door",
+      "main-projection",
+      "mixing",
+      "next-approaching",
+      "pan",
+      "pointing",
+      "pp-computer",
+      "rail",
+      "rp-computer",
+      "staging-projection",
+      "table",
+      "table-camera",
+      "understage",
+      "wall",
+      "zero"
+    ],
+    "maxAdjacentResidual": 0.0,
+    "signedSamples": 1100,
+    "maxChartResidual": 1.2560739669470201e-15
+  },
+  "junction": {
+    "nativeBuild": "3f39f8df6a424f528c6796a1d8fda2e52177bc00",
+    "route": "/machine/at-rest",
+    "holding": "personal",
+    "file": {
+      "id": "garden-notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "previewRevision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+    "pocket": "rooming:pretend/01/pocketing/02",
+    "address": [
+      0.0,
+      0.0
+    ],
+    "marks": 10,
+    "beforeAfterEqual": true,
+    "turn": 0,
+    "sequence": 7,
+    "revision": 1,
+    "receipt": null,
+    "account": null,
+    "firstRefusal": "No acquired directed Road in the current TURN 0 Holding.",
+    "gauge": {
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "station": "toy-box/rail/gauge/gauge",
+      "purpose": "read-prepared-gauge",
+      "thing": "gauge"
+    },
+    "gaugeBinding": null,
+    "predecessorComparison": {
+      "turn": 1,
+      "motor": [
+        8,
+        9
+      ],
+      "issued": 1,
+      "roomingRevisions": [
+        2,
+        3,
+        4
+      ],
+      "separateOccurrence": true
+    }
+  },
+  "roadGauge": {
+    "road": "ribbon-source-25",
+    "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+    "referenceTurn": 1,
+    "receivingAddress": [
+      "rooming:pretend/01/pocketing/02",
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "pathA": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3.459013423462734,
+        2.614208282968721,
+        -2.490463056130661
+      ],
+      [
+        3.9788823931769075,
+        2.6392377215706224,
+        -1.9953320975813427
+      ],
+      [
+        4.519750077955546,
+        2.4731790671944003,
+        -1.552563716375612
+      ],
+      [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    ],
+    "pathB": [
+      [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      [
+        6.459013423462734,
+        2.5295369438693385,
+        -2.214208282968721
+      ],
+      [
+        6.9788823931769075,
+        3.024667902418657,
+        -2.2392377215706225
+      ],
+      [
+        7.519750077955546,
+        3.4674362836243873,
+        -2.0731790671944004
+      ],
+      [
+        8.039645899706738,
+        3.8229345874265683,
+        -1.7274600404068963
+      ],
+      [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ]
+    ],
+    "developed": 3.592112571238583,
+    "gaugeOriginA": [
+      3.22,
+      1.73,
+      -3.49
+    ],
+    "gaugeTowardA": [
+      3,
+      1.63,
+      -3
+    ],
+    "gaugeFrameA": [
+      [
+        -0.4026711482107206,
+        -0.1830323400957821,
+        0.8968584664693319
+      ],
+      [
+        0.9122695335844623,
+        -0.0,
+        0.40959040283384035
+      ],
+      [
+        -0.07496828991145185,
+        0.9831068927024476,
+        0.1669748275300518
+      ]
+    ],
+    "transforms": [
+      {
+        "scope": "begin-forward",
+        "roadOriginA": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "roadFrameA": [
+          [
+            0.6388717583508503,
+            0.2981429635786108,
+            0.7091922515441466
+          ],
+          [
+            0.7429821687551529,
+            0.0,
+            -0.6693112108069682
+          ],
+          [
+            -0.1995504279463778,
+            0.9545212272488043,
+            -0.2215149056787248
+          ]
+        ],
+        "matrix": [
+          [
+            0.32422004635039237,
+            -0.8994549091077979,
+            -0.2930225725544576
+          ],
+          [
+            0.8733015810076207,
+            0.403656548096204,
+            -0.272774155279871
+          ],
+          [
+            0.3636285331958145,
+            -0.16745822661469922,
+            0.9163689389022963
+          ]
+        ],
+        "translation": [
+          0.40541663331215744,
+          -2.7755575615628914e-17,
+          0.7569923073808846
+        ],
+        "directionSign": 1
+      },
+      {
+        "scope": "begin-reverse",
+        "roadOriginA": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "roadFrameA": [
+          [
+            0.6385514145359779,
+            -0.6924855827824,
+            0.33573175100461033
+          ],
+          [
+            0.4653687169481757,
+            0.0,
+            -0.8851169172973753
+          ],
+          [
+            0.6129307043052343,
+            0.721431713773743,
+            0.32226112716455524
+          ]
+        ],
+        "matrix": [
+          [
+            0.17072488876753047,
+            -0.9812151566882582,
+            -0.08983222495603169
+          ],
+          [
+            0.7200435042465241,
+            0.06200630764423298,
+            0.6911530726291497
+          ],
+          [
+            -0.6725997058783926,
+            -0.18268014149755157,
+            0.7171036198170626
+          ]
+        ],
+        "translation": [
+          1.3736142870160453,
+          3.116428309060389,
+          0.15401767444160752
+        ],
+        "directionSign": -1
+      }
+    ],
+    "comparison": "Rigid coordinate re-expression only. No relocation or fitted coupling.",
+    "finiteSegments": [
+      {
+        "segment": [
+          0,
+          1
+        ],
+        "startExtent": 0,
+        "endExtent": 0.7184750577292802,
+        "roadT": 0,
+        "gaugeT": 0.7420435510887773,
+        "roadA": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "gaugeA": [
+          3.056750418760469,
+          1.6557956448911222,
+          -3.1263986599664992
+        ],
+        "distance": 0.7569923073808847,
+        "roadExtent": 0.0,
+        "reverseRoadT": 1,
+        "reverseGaugeT": 0.2579564489112227
+      },
+      {
+        "segment": [
+          1,
+          2
+        ],
+        "startExtent": 0.7184750577292802,
+        "endExtent": 1.4368376991454173,
+        "roadT": 0,
+        "gaugeT": 1,
+        "roadA": [
+          3.459013423462734,
+          2.614208282968721,
+          -2.490463056130661
+        ],
+        "gaugeA": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "distance": 1.1995779109132192,
+        "roadExtent": 0.7184750577292802,
+        "reverseRoadT": 1,
+        "reverseGaugeT": 0
+      },
+      {
+        "segment": [
+          2,
+          3
+        ],
+        "startExtent": 1.4368376991454173,
+        "endExtent": 2.1552784889998002,
+        "roadT": 0,
+        "gaugeT": 1,
+        "roadA": [
+          3.9788823931769075,
+          2.6392377215706224,
+          -1.9953320975813427
+        ],
+        "gaugeA": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "distance": 1.728041988049803,
+        "roadExtent": 1.4368376991454173,
+        "reverseRoadT": 1,
+        "reverseGaugeT": 0
+      },
+      {
+        "segment": [
+          3,
+          4
+        ],
+        "startExtent": 2.1552784889998002,
+        "endExtent": 2.8737437664930647,
+        "roadT": 0,
+        "gaugeT": 1,
+        "roadA": [
+          4.519750077955546,
+          2.4731790671944003,
+          -1.552563716375612
+        ],
+        "gaugeA": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "distance": 2.261783153609799,
+        "roadExtent": 2.1552784889998002,
+        "reverseRoadT": 1,
+        "reverseGaugeT": 0
+      },
+      {
+        "segment": [
+          4,
+          5
+        ],
+        "startExtent": 2.8737437664930647,
+        "endExtent": 3.592112571238583,
+        "roadT": 0,
+        "gaugeT": 1,
+        "roadA": [
+          5.039645899706738,
+          2.127460040406896,
+          -1.1970654125734312
+        ],
+        "gaugeA": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "distance": 2.7673443975282783,
+        "roadExtent": 2.8737437664930647,
+        "reverseRoadT": 1,
+        "reverseGaugeT": 0
+      }
+    ],
+    "nearest": {
+      "segment": [
+        0,
+        1
+      ],
+      "startExtent": 0,
+      "endExtent": 0.7184750577292802,
+      "roadT": 0,
+      "gaugeT": 0.7420435510887773,
+      "roadA": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "gaugeA": [
+        3.056750418760469,
+        1.6557956448911222,
+        -3.1263986599664992
+      ],
+      "distance": 0.7569923073808847,
+      "roadExtent": 0.0,
+      "reverseRoadT": 1,
+      "reverseGaugeT": 0.2579564489112227
+    },
+    "gaugeOwnSeatBackCuts": [
+      {
+        "t": 0.18367346938775564,
+        "uv": [
+          0.7565597667638482,
+          0.9409733124018839
+        ],
+        "point": [
+          3.179591836734694,
+          1.7116326530612245,
+          -3.4
+        ],
+        "finite": true
+      },
+      {
+        "t": 0.30612244897959245,
+        "uv": [
+          0.7180758017492711,
+          0.9221350078492934
+        ],
+        "point": [
+          3.15265306122449,
+          1.6993877551020407,
+          -3.34
+        ],
+        "finite": true
+      }
+    ],
+    "roadSeatBackCrossings": 0,
+    "firstTickComparison": [
+      {
+        "roadT": 0,
+        "gaugeT": 0.7420435510887773,
+        "roadA": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "gaugeA": [
+          3.056750418760469,
+          1.6557956448911222,
+          -3.1263986599664992
+        ],
+        "distance": 0.7569923073808847
+      },
+      {
+        "roadT": 1,
+        "gaugeT": 1,
+        "roadA": [
+          5.498341361403804,
+          1.6300216401744618,
+          -0.9558966875063483
+        ],
+        "gaugeA": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "distance": 3.228012997296762
+      }
+    ],
+    "stationArrival": null
+  },
+  "five": {
+    "address": "ROOMING/07",
+    "eligibleBug": "ROOMING/07/T",
+    "receiver": "Purchasing Surfacing / Sounding Cup",
+    "point": [
+      8,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "preparedTWO": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "rearCupAlongRegard": -0.69,
+    "measuredReceiverPoints": null,
+    "candidatePlaneCoordinates": [
+      2.535285713229743,
+      1.4428090415820634
+    ],
+    "candidatePlaneSignedDistance": 2.7733409404626834,
+    "installedWharfJoin": null,
+    "actualReceipt": null
+  }
+}
