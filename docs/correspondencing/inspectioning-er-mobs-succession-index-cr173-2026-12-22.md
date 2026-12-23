@@ -65,3 +65,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-176 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-176 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/30cfbc31f7371ba9012fe20df8c530478805c08d/docs/correspondencing/inspectioning-er-mobs-receiving-cr176-2026-12-22.md) · Independent replay and authoritative before/after comparison received. All holds carry.
+
+[CR-176 · Independent Interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/753b8b7349d2055f7ca1d95c118b6003b5e7b973/docs/correspondencing/inspectioning-er-mobs-cr176-independent-interim-return-2026-12-22.md) · Pinned Gauge suites passed, signed A04/12 reversal and Exact Return reproduced, and opposite pull, Monitor obstruction and nil readiness controls carried. Exact served CR-176 replay remains open.
