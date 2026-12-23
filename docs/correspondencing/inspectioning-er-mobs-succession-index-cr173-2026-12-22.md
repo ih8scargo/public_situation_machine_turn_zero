@@ -195,3 +195,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-198 · Human hand-delivery
 
 [Independent CR-198 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2d68675aeb07a4f34988d85f9ddc6bfcd81e3105/docs/correspondencing/inspectioning-er-mobs-receiving-cr198-2026-12-23.md) · Exact PRINT received. Center Rainbow, held Field-side reference, RE-SOUNDING and separate Netting election taken up.
+
+[CR-198 · Independent Rainbow, held Crossing and Netting interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f99fdef0c6262503336a9f6e70782744cb75d5e8/docs/correspondencing/inspectioning-er-mobs-cr198-independent-rainbow-held-crossing-netting-interim-2026-12-23.md) · Fixed Field-side reference and signed changing cut recomputed on the filed Bar comparison. Native prospective Netting and held consequent receipt separated. [EARLINE request](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8013755277) · [XXV XT inquiry](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8013755817).
