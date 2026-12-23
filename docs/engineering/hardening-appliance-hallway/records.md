@@ -1249,3 +1249,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-189 · Gobbs [Receiving](gobbs-groundward-standing/cr189/receiving.md) · acquired Road continuity and read-only seated NAV-STEP.
 
 [CR-189 Worked Return](gobbs-groundward-standing/cr189/return.md) · [Signed evidence](gobbs-groundward-standing/cr189/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr189-acquired-line-nav/return.json). Exact executable `897b04f660e37d99ee05ad5ded0bf4c4739d99ea`. Five filed intervals, one acquired prefix for read-only navigation. Two owners, both charts, saved rows and quiet Return. E14, Key, Groundward mounted seam, Station 27 and qualified RE-SOUNDING remain held.
+
+- CR-190 · Gobbs [Receiving](gobbs-groundward-standing/cr190/receiving.md) · seated axle, Ribbon and ordinary Bar Regarding.
