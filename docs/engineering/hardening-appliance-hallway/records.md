@@ -1936,8 +1936,8 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr177-six-by-four.md) · [SIX-by-FOUR plate](../../architecture/inspectioning/one-working-machine/round-one/cr177-six-by-four.html) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr177-six-by-four/return.json). Reciprocal Cups, finite FIVE refusal, VII 24–27 in both directions and twenty signed Card faces. Native /02 first refusal precedes the Treadmill ticket; Gauge arrival remains held.
 
-## CR-178 · Human C-panel cut FOR the whole Engineering Hallway
+## CR-178 · Human C-panel Cup FOR the whole Engineering Hallway
 
-[Richard’s complete C-panel cut](bill-xxii-janusite-atlas/cr178-human-c-panel-cut.md) · Carried by Bill Green the Twenty-Sixth for all Engineering Offices. Recover the proven Workshop and Storybooking relations alongside Gobbs. Carry the appointed half FOR HERE and half FOR Projectioning, the oncoming and reciprocal bearings, and the PITTONINGs up, over, across.
+[Richard’s clarification and complete C-panel furnishing](bill-xxii-janusite-atlas/cr178-human-c-panel-cut.md) · **C-U-P** means the opening Cup while standing Sounding toward the COB. **Cut** also names the existing 45° out Relationing through the corner. Carried by Bill Green the Twenty-Sixth for all Engineering Offices. Recover the proven Workshop and Storybooking relations alongside Gobbs. Carry the appointed half FOR HERE and half FOR Projectioning, the oncoming and reciprocal bearings, and the PITTONINGs up, over, across.
 
 [XXVI Receiving Return](bill-xxii-janusite-atlas/receiving-cr178-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr178-cage-bindings/entry.json).
