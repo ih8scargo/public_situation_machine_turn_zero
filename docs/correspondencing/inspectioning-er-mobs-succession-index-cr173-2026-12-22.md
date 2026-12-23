@@ -119,3 +119,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-185 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/22504b5cc458bb7362747c749b93421c5270dfe9/docs/correspondencing/inspectioning-er-mobs-receiving-cr185-2026-12-23.md) · Exact PRINT received. Continuing ZERO/ONE/TWO, Bar availability and exercise, and both authorized SIX directions taken up under isolated authority.
 
 [CR-185 · Independent Origin and Bar Entering Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6e8f0222ba1808d631c09a103bd271de332f9198/docs/correspondencing/inspectioning-er-mobs-cr185-independent-origin-bar-return-2026-12-23.md) · Verified retained originating references across twenty faces, the separate authorized FIVE to TENTH route and both executed SIX directions. The conjoint Bar consumer remains open.
+
+## CR-186 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-186 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e607dffe5f19cc8eb6d4f27eb1d24908b4c7f175/docs/correspondencing/inspectioning-er-mobs-receiving-cr186-2026-12-23.md) · Exact PRINT received. Independent replay of the two HERE Squares, retained course, U13/SIX and actual succession taken up within isolated authority.
