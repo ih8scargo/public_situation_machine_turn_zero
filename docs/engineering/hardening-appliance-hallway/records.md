@@ -984,4 +984,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · SIX Standings worked Return](earline-tail-six-cr173.md) · CR-173 · ordinary LOCK and ended correction history.
 - [EARLINE FROM HERE, FROM HERE · Tail B · PRE-REFERENCING receipt](earline-tail-pre-reference-cr173.md) · CR-173.
 
-- CR-173 · EARLINE FROM HERE · Head A · [Roundabout Gallery Receiving Return](earline-head-pre-reference-cr173.md)
+- CR-173 · EARLINE FROM HERE · Head A · [Roundabout Gallery receipt and independent worked Return](earline-head-pre-reference-cr173.md)
