@@ -1114,3 +1114,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-188 · Head A entering Worked Return at S](earline-head-cr188/README.md) · Distinct File bearings, exact reciprocal SIX and signed Bar controls, source Letter geometry and native refusal boundaries.
 
 - [CR-188 · Head A native successor cross-read at S](earline-head-cr188/native-crossread.md) · Distinct authored Bearings, seven live Letter choices and eight signed ROOMING re-references per owner.
+
+- [CR-189 · Head A Receiving Return at S](earline-head-cr189/receiving.md) · E-Merging-Menting, Groundward Copper and paired Bar, Cupping and guarded RE-SOUNDING.
