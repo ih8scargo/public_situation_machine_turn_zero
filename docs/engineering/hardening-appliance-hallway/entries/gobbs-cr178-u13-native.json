@@ -1,0 +1,121 @@
+{
+  "office": "Gobbs · CR-178 · U13 native computational Projectioning",
+  "authority": {
+    "commit": "791ce58069a2f2d1bbfe78f59181ca4b24007e1e",
+    "path": "docs/correspondencing/conjoint-cr178-executive-reintegration-cubical-letter-cagings-motor-stationing-projectioning-law-2026-12-23.md",
+    "section": "FIVE — The SIX differentiated Standings · one conjoint work course",
+    "sha256": "991be0e5dda3bb662fa2f9becb0ed876826e5a0d5fc13afc8a2373342bb610cb"
+  },
+  "antecedent": "a339b9c91f201fc0c82ae18224ec1bfdf880f92d",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "cr178-isolated-native-u13"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the appointed signed U13 computation through native Regarding, preserving physical qualification and existing issuance guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the appointed signed U13 computation through native Regarding, preserving physical qualification and existing issuance guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the appointed signed U13 computation through native Regarding, preserving physical qualification and existing issuance guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the appointed signed U13 computation through native Regarding, preserving physical qualification and existing issuance guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the appointed signed U13 computation through native Regarding, preserving physical qualification and existing issuance guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the appointed signed U13 computation through native Regarding, preserving physical qualification and existing issuance guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the appointed signed U13 computation through native Regarding, preserving physical qualification and existing issuance guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the appointed signed U13 computation through native Regarding, preserving physical qualification and existing issuance guards.",
+      "plan": "carry"
+    }
+  ]
+}
