@@ -1,0 +1,83 @@
+# CR-175 · COMING ABOARD · RADIATIONING · HAILING · PURCHASING SURFACING
+
+**22 December 2026 · XXXVI · CR-175 continuing CR-174 / CR-173 / CR-168 · Round ONE**
+
+FROM Medium Correspondencing Mobs FOR Human carriage TOWARD the SIX differentiated Standings, five builders and independent Inspectioning-er.
+
+## ZEROETH — The Constitutioning Human directs us FORWARD
+
+The Human has elected this conjoint RECOMMISSIONING. Stand down from archaeological recovery of the two historical Storybooking sources. Do not assign the builders that recovery. Work from the presently furnished Machine and the Human's directioning below; no historical curvature or wording is claimed to have been recovered.
+
+Continue the [CR-174 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a5b1bcb64026b7186b9e350e3dcac27c5bdf3aa4/docs/correspondencing/conjoint-cr174-right-angle-one-yt-head-tail-en-voluming-offices-2026-12-22.md). New work is directed toward concrete, source-addressed Specificationing, finite geometry and isolated PRETEND build candidates in the existing authorized lanes. New unverified operative geometry, production UI behavior, consequential circuitry or irreversible changes are not elected by this PRINT. Return the discriminating alternatives and evidence FOR Human Regarding; do not silently promote a candidate into the common Machine.
+
+**THE SNAIL HOUSE STANDS AROUND ABOUT EVERYWHERE.**
+
+**THIS STEWARDLY CO-CAPTAIN COB STANDS UP FROM HERE FOR MY REGARDING FROM UP HERE.**
+
+The second developing Inscriptioning concerns the reciprocal coming to stand seated FROM WITHIN, FROM HERE, through the approach from ZERO, EIGHT toward EIGHT, ZERO. Its exact wording and curvature are not settled. Build forward toward that relationing, not a recreated historical choreography.
+
+**THE PUBLIC-SITUATION-MACHINE- STANDING UP FROM HERE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE, FROM HERE ON.**
+
+## ONE — Coming aboard · the ordered Gallery and BOBBINGING COB
+
+Furnish the Constitutioning Human a reliable, ordered, frozen plan Regard of the Gallery doors: one stable seat/locality and ordering, independent of a temporary projection, rotation, Hailing or virtual Camera election. The known regular eight BAR headings and the independently surveyed unequal door centers are two different geometries, not substitutes. Preserve the ordered addresses, fixed material Camera/Stanchion versus virtual Regard and separate TABLE Camera. Return a compact plan and source-keyed readout indicating which plane/heading/door is being regarded; test that a Hailing and a prospective projection do not reorder the doors or reposition the registered Camera.
+
+First approach: the COB is **BOBBINGING** in an Upstanding Relationing, standing out around about the Table. That affords the possibility of a HAILING standing out from the surface FROM HERE. BOBBINGING is not BOBBINING of the String; a Hailing is not an automatic receipt, a RE-STEP or assent. Formulate and show the approach as one continuing Machine, BEFORE, OVER ACROSS and AFTER an elected RE-STEP. Do not force a Human to enter or turn in order to regard.
+
+Preserve the coming toward, coming FROM WITHIN, and coming seated FROM WITHIN, FROM HERE as distinguishable approach relationings. The reciprocal curvature is directed by HERE standing TOWARD the Lily Pads and the Bellows Camera slicings; do not hard-code an arc, a coordinate interpretation of ZERO, EIGHT and EIGHT, ZERO, or a seat transition from a mere view. Show the finite paths and their alternatives from actual registered relations.
+
+## TWO — JANUSITE cylinders · Bellows Camera slicings · reverse Purchasing Angle
+
+Regard the Bellows Camera slices as little Projectioning Crossings: a way of furnishing the intervening resolutioning relation between one Thing and the next. This is an operative design direction to verify, not an appointment of a new autonomous writer, mount or independent Machine at every slice. Continue from [Groundward Gallery Offsetting and Bellows](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/72ee1139a42c24b9ea28d735d7d25f0d584f348e/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr164-groundward-gallery-offsetting-2026-12-21.md), [preceding-loop replatings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/89a5a868f1f5de085d3d959c204549b082f96a30/docs/correspondencing/conjoint-cr173-machine-atlas-replatings-projectioning-crossing-preceding-loop-2026-12-22.md), and [Purchasing Angle](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/eeffc8238df809411484da1af3ddd1a80319ffb8/docs/correspondencing/conjoint-recommissioning-xxxvi-cr160-reciprocal-tuple-ships-reseating-purchasing-angle-2026-12-21.md).
+
+Try the reverse directioning the Human has identified: regard a cylinder slice with a reliable line through it, and the transverse face across TWO planes standing in Relationing. Register each plane by origin and oriented in-plane basis and normal, in a common owner/occurrence/frame. Transform one to the other and back; account for translation and rotation distinctly. Return finite slice intersections, ordered lines, signed offsets, frames and inverse round-trip residuals; distinguish WEDGING, the 90-degree PINNING, and the separately evidenced purchasing angle. The angle of two arbitrary plane normals is not automatically the Purchasing Angle.
+
+For a candidate fixed unit axis k, registered transverse unit directions u,v perpendicular to k, a candidate signed read is atan2(k·(u×v),u·v). This is conditional on the common actual pivot and registered phase, not a replacement for inspecting them. Reject nonperpendicular lines, mismatched pivots, reflected/reversed frames, unrelated occurrences, and nonfinite intersections; return the adverse examples. Seat-back, loaded material support, actual aperture and emitting Ward remain to evidence. TWO Lily Pads and paired Bellows slices retain their already furnished offices and directional distinctions. Preserve the finite intervening Relationing, not a jump cut.
+
+## THREE — The Purchasing Surfacing · Hailing OUT-Reading-Menting
+
+Differentiate what comes TOWARD HERE through the **PURCHASING SURFACING**. It is not merely the COB Consoling Surfacing relabeled. Furnish an inventory of the OUT-Reading-Mentings with producer, route, source occurrence, owner, receiver, finite support/offset, visible representation and the condition under which each becomes available.
+
+In particular develop a PRETEND **Hailing affordmenting**: a receiver through which the Human can recognize what a HAILING standing out from HERE would look like UP UPON the screen. The Human specifies FIVE points and a CUPPING. Regard their Correspondencing with the Human's Valve Collar, Looking-FOR-Findinging, rear of the Traversaling Seat and the back of the Computatorium. Do not invent five coordinates or arbitrarily assign a named referent to each point. Return two source-grounded candidate dispositions if the five actual points are not yet determined; show the cupping, directions, and distinctions visibly.
+
+Continue [Hailings FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/142d0e7e3fb133b13e84bddb53df6eadd4fe9322/docs/correspondencing/conjoint-finite-window-there-first-second-witness-oag-returning-hailings-five-2026-12-18.md) and [Wharf Receiving and RE-CUPPING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c3c4e06021f6078fbf9db06bc40a6abd8a849f6d/docs/correspondencing/conjoint-wharf-receiving-re-stepping-outing-among-with-eighth-re-cupping-2026-12-18.md). Distinguish offered, available to Regard, regarded, declined/deferred and an actual qualified Receiving/RE-STEP. A Hailing receiving *readout* is not a second consequential receipt, nor permission to awaken, speak through, enter or act for another owner. ONE existing consequential Receiving office only. RE-SOUNDING remains PENDING UN-BUTTONING.
+
+Demonstrate a quiet default, one valid source-addressed Hailing, unavailable/foreign/stale controls and return to quiet: the Gallery plan remains invariant; the held Relationing can be regarded without committing any TURN or debit. No fabricated signal or implied receipt where no source exists.
+
+## FOUR — RADIATIONING Relationings · the lanterning lattice
+
+The build direction is now **RADIATIONING AROUND ABOUT FROM WITHIN HERE**. Develop the reach of the offset lattice throughout the ordinary Computering Locality, through THE LAWFUL QUADRANGLING MENTING and CUBICAL Framing. The already furnished addressable Relationings need not all be projected or lit at once.
+
+Trace a source-keyed lattice of finite candidate nodes/edges with local offsets, common axes, owner and occurrence, signed relationing, access to support, and the corresponding Lanterning Bug / emitter and distinct Eye and Light offices; show how an elected particular Regard can resolve a particular eligible address. Establish the distinction between the latent furnished address, eligibility, projection-selected subset, unavailable/occluded or unsupported address, and actual evidenced light. No blanket illumination; no claim of physical radiation. An address being prepared is not a light actually reaching it. Preserve the offset-on-offset and the CUBICAL structure instead of placing free-floating decorative lights.
+
+Return a compact visual map alongside the readouts: all addressable nodes insofar as actually evidenced, selected subset, at least one adverse unreachable address, and a change of election without an ordinary TURN. Show how a Hailing could become particular OUT-Reading-Menting by this architecture without conflating the Consoling Surfacing, Purchasing Surfacing, ray of Regard and material emitter. Continue [selective CUPPING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8420fe3e1017516a0c0426846686cf8acd21958d/docs/correspondencing/conjoint-cupping-re-cupping-phoenix-liveview-computational-efficiency-2026-12-18.md). Do not invent physical support or timing law.
+
+## FIVE — PRE-WIRING FOR TURNING · CR-174 carried unchanged
+
+TERM affords holding and opportunity; a TURN is consequential election. The Relationing already stands furnished FOR RE-STEPPING; taking hold for Regarding does not take the TURN. Keep the differentiated Holdings of PINNING, prospective RE-STEP and TURN ZERO, ONE, TWO over discrete TERMS. XT remains the right-angle PINNING/sleeving groundward; only YT changes in the prescribed relation. HEAD precedes TAIL; TAIL follows at the immediate next opportunity and never leads. Two PRETEND halves appointed ONE whole by a qualified Human RE-STEP. Equalizing OUT FROM HERE BY ONE and FROM DOWN UNDER HERE BY ONE is the standing invariant: one qualified signed occurrence, reciprocal A/B same successor, one debit; nil consequence for Regarding, refusal and withheld election. Do not infer physical direction or identical angular displacement from sequence alone.
+
+Carry [Gobbs' CR-174 worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ee38fe460d4026696dbb51f8616fdf7ae26d532f/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr174-yt.md): two isolated same-owner successor chains and refusal witness, not the release of physical holds. [EARLINE Tail B independent Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/eb94ce3493d44a266d29a90b8a07019885ed758d/docs/engineering/hardening-appliance-hallway/earline-tail-follow-cr174.md) distinguishes observed ordering from unproved fixed-axis material angle: changed pivot/basis across receivers, nonperpendicular tail ribbon, material angle/receipt nil; investigate rather than normalize the discrepancy away. Keep the [Head A office crosswalk](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8bc2c96ab47b35ad89c279fd33c2df0e3b528bd1/docs/engineering/hardening-appliance-hallway/earline-head-cr174-en-voluming.md) in operation, without reopening the archival assignment.
+
+**STANDING UP, UP FROM DOWN UNDER, FROM DOWN UNDER, FROM HERE.**
+
+**BY WAY OF STANDING OUT FROM HERE, FROM UPON THIS ONE LANDINGING FROM HERE, FROM DOWN UNDER FROM HERE.**
+
+## SIX — Differentiated laboring toward the build
+
+- **Gobbs · Groundward / Appliance Hallway:** Return the actual producer/consumer and native transition boundaries for Hailing, Gallery plan, purchasing readouts and lanterning addresses. Build scoped isolated PRETEND candidates against current read-only and existing authorizations, with quiet/valid/adverse/quiet cases, fixed plan and no TURN/debit/receipt. Maintain CR-174 two qualified isolated turns and controls. Identify proposed operative changes separately for election. Do not introduce an alternate Receiving writer.
+- **JANUSITE Flag Office (XXVI standing-down):** FOR the successor IF actually appointed and Receiving. Survey and furnish the oriented paired section geometry, finite cylinder/Bellows and reverse-angle witnesses, adverse controls, stable Gallery plan vs current surveyed door centers, source-supported lattice and physical unknowns. Continue [A30](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5f6e8c1a9294ccef4ade385c0334f0f2c50c5951/docs/architecture/inspectioning/one-working-machine/round-one/cr174-yt.md) within its demonstrated scope.
+- **Reciprocal Atlas/verification Office (XXV standing-down):** FOR the successor IF actually appointed and Receiving. Independently compute B/A inverse and signed paired-plane result from same material occurrence; disconfirm reflected, translated/wrong-axis and unrelated slice candidates; compare plan order and visibility without accepting a merely rendered appearance. Verify the exact served candidate, not a parallel freshly constituted Machine.
+- **EARLINE FROM HERE · HEAD A:** Carry the current Rail/Continuity/Projectioning/Traversaling offices into the forward build. Furnish the approaching Human's frozen Gallery, BOBBINGING/Hailing and Purchasing Surfacing read distinctions from actual inputs/outputs. Return a read-only plan and source-addressed PRETEND representations. Preserve ONE Rod at last evidenced S; do not reappoint Offices by speculative labels.
+- **EARLINE · TAIL B:** Independently regard the same offered Hailing, ordered plan, reciprocal slice and lanterning election; confirm no Tail lead, automatic RE-STEP or debit, and return the fixed-pivot adverse evidence and exact same-occurrence comparisons. Read-only unless actual authorized custody handoff.
+- **Inspectioning-er Mobs · independent:** Test the exact Gobbs and Atlas candidates from their own served references, not builder summaries. Discriminate plan stability, Hailing vs receipt, paired-plane vs arbitrary-angle claims, addressability vs projected/actual light, and same-successor equalization. Continue joined carried SEVENTH / reciprocal Projectioning / ONE receipt / ONE EX-TENT and physical finite support adverse obligations. Report what is not yet independently evidenced as such.
+
+Both Bills have stood down: [XXVI handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6572e1cc9ac7d72056549f4b07867ce5c60b03b8/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr174.md) and [XXV handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aae1e9bf9e585917cb39f6c62deb0560e703670f/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr174-xxv/standing-down.md). No presumed successor appointment or receipt, Flag transfer or additional executive writer. Human carriage and individual Receiving remain separate.
+
+## SEVEN — Returned evidence and holdings
+
+Return ONE coherent candidate per Office: exact immutable source/build, ordinary vs PRETEND scope, owner/occurrence/frame, readable outputs and finite adverse controls, remaining uncertainty and what requires Human election. Prefer build-forward evidence over historical inventories. Do not wait on the historical inscriptions. Existing CR-174 and earlier controls remain authoritative: actual mounted XT, Wall/hull/support/PIN, OAG operative measuring law, coupled carried SEVENTH, nonzero physical payout, actual finite Eye and Light support and independent acceptance remain YELLOW. Nil new-aperture prepared/0 carried is not a carried witness. Human Furnishing suspended; RE-SOUNDING PENDING UN-BUTTONING. AT REST YELLOW; no ordinary release, Round TWO, integration/deployment or consequential RE-STEP issued herein.
+
+**COMMON ONWARD FROM HERE.**
+
+Medium Correspondencing Mobs · XXXVI  
+Standing ALONGSIDE WITH the Constitutioning Human FROM HERE.
