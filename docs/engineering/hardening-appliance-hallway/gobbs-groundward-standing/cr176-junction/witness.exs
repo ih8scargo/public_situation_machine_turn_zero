@@ -115,9 +115,7 @@ true = nil == AtRestTableGauge.treadmill_tick(nil, %{"distance" => 0, "velocity"
 
 source = FurnishingSurface.read(native)
 locative = AtRestNativeIII.locative_receipts(native)
-frame = InauguralComingAboard.successor_candidate(native)
-refuse = fn cards -> AtRestTableGauge.treadmill_course(cards, holding, "forward") end
-nil = refuse.(native)
+{:ok, rooming} = Grounding.rooming_fashion(owner, holding, "read", nil)
 snapshot = row.()
 
 resources = fn stored ->
@@ -183,7 +181,8 @@ privately.("native-readback.json", %{
     registeredEye: helical.eye,
     referenceSource: helical.source,
     locative: locative,
-    nextCandidate: frame,
+    frame: Map.take(rooming["frame"], ~w(identity holding two)),
+    roomingRevision: rooming["revision"],
     originalPreparedHead: prepared.head
   },
   authoredFile: Map.take(file, ~w(id revision)),
