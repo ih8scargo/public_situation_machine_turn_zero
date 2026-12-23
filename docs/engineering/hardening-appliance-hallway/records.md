@@ -2059,3 +2059,7 @@ Exact 4f57a6c6b independently exercised Bar on all 20 faces by each authenticate
 ## XXVI · CR-187 · outward plane offices and TWO toward sacral
 
 [XXVI Receiving](bill-xxii-janusite-atlas/receiving-cr187-xxvi.md) · [Worked Return FOR Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr187-outward-planes.md) · [Signed evidence](../../architecture/inspectioning/one-working-machine/round-one/cr187-outward-planes.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr187-outward-planes/return.json). Exact `e0bc6ebd` independently replayed both owners’ prepared CENTERs and finite SIX while preserving complete saved rows. The native registered TWO → sacral direction reaches the three hip sections at their common endpoint, while missing the existing Ninth opening and finite Hailing Screen. Station 24 retains the native Pan refusal. Station 27, an occupied pivot sweep and an eligible paired material approach remain open.
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-187 · B-first receiving planes
+
+Exact e0bc6ebd0 independently replays B-first authenticated CENTER staging and finite SIX, both chart inverses, same-pivot THREE hip sections and registered TWO toward sacral at a shared vertex. Native working Bar aims toward FIVE and has no exercised TWO-to-sacral consumer on this revision. Paired Cross LOCK refuses and retains TURN 1. [XXV Worked Return](bill-xxii-janusite-atlas/cr187-xxv/README.md) · [Executed evidence](bill-xxii-janusite-atlas/cr187-xxv/evidence.json)
