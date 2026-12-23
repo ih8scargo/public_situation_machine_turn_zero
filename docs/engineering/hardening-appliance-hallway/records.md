@@ -1050,3 +1050,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-180 · Head A worked Return at S](earline-head-cr180/README.md) · Connected bilateral synthetic task and authorized Return, acquired peer relation and signed reloaded receiver.
 
 - [CR-181 · Tail B Receiving Return](earline-tail-cr181-receiving.md) · Own TWO, guarded Hailing, finite following and reciprocal Return.
+
+- [CR-181 · Head A Receiving Return at S](earline-head-cr181/receiving.md) · FT Hailing, rightful TWO, exact receipt and Return, and the appointed LEDGING inquiry.
