@@ -1,0 +1,578 @@
+{
+  "build": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+  "bellows": [
+    {
+      "angle": 0,
+      "centerA": [
+        3,
+        2.4,
+        -1.035
+      ],
+      "centerB": [
+        6,
+        3.9849999999999994,
+        -2.0
+      ],
+      "section": {
+        "t": 1.0,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "point": [
+          3.0,
+          2.4,
+          -1.035
+        ],
+        "finite": true
+      },
+      "opening": {
+        "t": 1.0127226463104324,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "point": [
+          3.0,
+          2.4097964376590326,
+          -1.0100000000000002
+        ],
+        "finite": false
+      },
+      "reverseOpening": {
+        "t": -0.012722646310432411,
+        "uv": [
+          0.5,
+          0.5000000000000032
+        ],
+        "point": [
+          3.0,
+          2.409796437659033,
+          -1.0100000000000002
+        ],
+        "finite": false
+      },
+      "monitor": null,
+      "commonWithZero": null,
+      "pretendTarget": {
+        "A": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "B": [
+          6,
+          3.9849999999999994,
+          -2.0
+        ],
+        "actualLight": null
+      }
+    },
+    {
+      "angle": 12,
+      "centerA": [
+        3.019667159339575,
+        2.4,
+        -0.8478794782640166
+      ],
+      "centerB": [
+        6.0196671593395745,
+        4.172120521735983,
+        -2.0
+      ],
+      "section": {
+        "t": 1.0000000000000002,
+        "uv": [
+          0.49999999999999983,
+          0.5000000000000008
+        ],
+        "point": [
+          3.019667159339575,
+          2.4000000000000004,
+          -0.8478794782640162
+        ],
+        "finite": true
+      },
+      "opening": {
+        "t": 0.9246694039211101,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "point": [
+          3.0181856205033464,
+          2.3419954410192547,
+          -1.0099999999999998
+        ],
+        "finite": true
+      },
+      "reverseOpening": {
+        "t": 0.07533059607889005,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "point": [
+          3.0181856205033464,
+          2.3419954410192547,
+          -1.01
+        ],
+        "finite": true
+      },
+      "monitor": [
+        3.0181856205033464,
+        2.3419954410192547,
+        -1.01
+      ],
+      "commonWithZero": {
+        "supportingPointA": [
+          3.900000000000001,
+          0,
+          -1.035
+        ],
+        "axisA": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "overrun": [
+          0.5900000000000006,
+          0.5900000000000009
+        ]
+      },
+      "pretendTarget": {
+        "A": [
+          3.019667159339575,
+          2.4,
+          -0.8478794782640166
+        ],
+        "B": [
+          6.0196671593395745,
+          4.172120521735983,
+          -2.0
+        ],
+        "actualLight": null
+      }
+    },
+    {
+      "angle": 24,
+      "centerA": [
+        3.077809088121659,
+        2.4,
+        -0.6689370212317798
+      ],
+      "centerB": [
+        6.0778090881216595,
+        4.35106297876822,
+        -2.0
+      ],
+      "section": {
+        "t": 1.0,
+        "uv": [
+          0.49999999999999983,
+          0.5
+        ],
+        "point": [
+          3.077809088121659,
+          2.4,
+          -0.6689370212317796
+        ],
+        "finite": true
+      },
+      "opening": {
+        "t": 0.8536877888436782,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "point": [
+          3.066424668390522,
+          2.287339597409632,
+          -1.0099999999999998
+        ],
+        "finite": true
+      },
+      "reverseOpening": {
+        "t": 0.14631221115632176,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "point": [
+          3.066424668390522,
+          2.287339597409632,
+          -1.01
+        ],
+        "finite": true
+      },
+      "monitor": [
+        3.066424668390522,
+        2.287339597409632,
+        -1.01
+      ],
+      "commonWithZero": {
+        "supportingPointA": [
+          3.9,
+          0,
+          -1.035
+        ],
+        "axisA": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "overrun": [
+          0.5899999999999999,
+          0.5900000000000002
+        ]
+      },
+      "pretendTarget": {
+        "A": [
+          3.077809088121659,
+          2.4,
+          -0.6689370212317798
+        ],
+        "B": [
+          6.0778090881216595,
+          4.35106297876822,
+          -2.0
+        ],
+        "actualLight": null
+      }
+    },
+    {
+      "angle": 36,
+      "centerA": [
+        3.1718847050625474,
+        2.4,
+        -0.5059932729367741
+      ],
+      "centerB": [
+        6.171884705062547,
+        4.514006727063226,
+        -2.0
+      ],
+      "section": {
+        "t": 1.0000000000000002,
+        "uv": [
+          0.4999999999999997,
+          0.5000000000000008
+        ],
+        "point": [
+          3.1718847050625474,
+          2.4000000000000004,
+          -0.5059932729367738
+        ],
+        "finite": true
+      },
+      "opening": {
+        "t": 0.797912843781015,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "point": [
+          3.1371490138189184,
+          2.2443928897113814,
+          -1.0099999999999998
+        ],
+        "finite": true
+      },
+      "reverseOpening": {
+        "t": 0.20208715621898513,
+        "uv": [
+          0.49999999999999745,
+          0.5
+        ],
+        "point": [
+          3.137149013818918,
+          2.2443928897113814,
+          -1.01
+        ],
+        "finite": true
+      },
+      "monitor": [
+        3.1371490138189184,
+        2.2443928897113814,
+        -1.01
+      ],
+      "commonWithZero": {
+        "supportingPointA": [
+          3.9000000000000004,
+          0,
+          -1.035
+        ],
+        "axisA": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "overrun": [
+          0.5900000000000004,
+          0.5900000000000004
+        ]
+      },
+      "pretendTarget": {
+        "A": [
+          3.1718847050625474,
+          2.4,
+          -0.5059932729367741
+        ],
+        "B": [
+          6.171884705062547,
+          4.514006727063226,
+          -2.0
+        ],
+        "actualLight": null
+      }
+    }
+  ],
+  "gauge": {
+    "address": 8,
+    "degrees": 30.0,
+    "referenceA": [
+      7.299038105676658,
+      3.02,
+      -2.75
+    ],
+    "markA": [
+      7.732050807568878,
+      3.02,
+      -3
+    ],
+    "referenceB": [
+      10.299038105676658,
+      2.2699999999999996,
+      -2.62
+    ],
+    "markB": [
+      10.732050807568879,
+      2.0199999999999996,
+      -2.62
+    ],
+    "acrossUpOutA": [
+      0.43301270189221963,
+      0.0,
+      -0.25
+    ],
+    "oppositeA": [
+      -0.43301270189221963,
+      -0.0,
+      0.25
+    ],
+    "signedDeltaB": [
+      0.43301270189221963,
+      -0.25,
+      -0.0
+    ],
+    "reverseRadial": -0.5,
+    "displayMarkA": [
+      7.732050807568878,
+      4.02,
+      -2.0
+    ],
+    "wrongOutByOnePivotA": [
+      6,
+      3.02,
+      -1
+    ],
+    "wrongReturnError": 1.4142135623730954,
+    "originalReferenceA": [
+      7.299038105676658,
+      3.02,
+      -2.75
+    ],
+    "planeOnlyDepth": null
+  },
+  "bar": {
+    "rows": [
+      {
+        "lock": "from",
+        "station": 0,
+        "degrees": 0.0,
+        "heldA": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "heldB": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "developed": 1.8250540527221233,
+        "unscrolled": 0.0,
+        "comparisonFraction": 0.0,
+        "nativeCarriedFraction": null,
+        "inverseLengthRatio": 1.0,
+        "inverseResidual": 0.0,
+        "wrongHeldEndResidual": 0.0
+      },
+      {
+        "lock": "from",
+        "station": 1,
+        "degrees": 9.0,
+        "heldA": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "heldB": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "developed": 1.8250540527221233,
+        "unscrolled": 0.3650108105444247,
+        "comparisonFraction": 0.2,
+        "nativeCarriedFraction": null,
+        "inverseLengthRatio": 0.9837837347781673,
+        "inverseResidual": 0.0,
+        "wrongHeldEndResidual": 0.19187237054635908
+      },
+      {
+        "lock": "from",
+        "station": 3,
+        "degrees": 27.0,
+        "heldA": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "heldB": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "developed": 1.8250540527221233,
+        "unscrolled": 1.095032431633274,
+        "comparisonFraction": 0.6,
+        "nativeCarriedFraction": null,
+        "inverseLengthRatio": 0.9528794432265781,
+        "inverseResidual": 0.0,
+        "wrongHeldEndResidual": 0.5708925770883362
+      },
+      {
+        "lock": "from",
+        "station": 5,
+        "degrees": 45.0,
+        "heldA": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "heldB": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "developed": 1.8250540527221233,
+        "unscrolled": 1.8250540527221233,
+        "comparisonFraction": 1.0,
+        "nativeCarriedFraction": null,
+        "inverseLengthRatio": 0.9238576519342269,
+        "inverseResidual": 4.440892098500626e-16,
+        "wrongHeldEndResidual": 0.9358555136985621
+      },
+      {
+        "lock": "toward",
+        "station": 0,
+        "degrees": 0.0,
+        "heldA": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "heldB": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "developed": 1.8250540527221233,
+        "unscrolled": 0.0,
+        "comparisonFraction": 0.0,
+        "nativeCarriedFraction": null,
+        "inverseLengthRatio": 1.0,
+        "inverseResidual": 0.0,
+        "wrongHeldEndResidual": 0.0
+      },
+      {
+        "lock": "toward",
+        "station": -1,
+        "degrees": -9.0,
+        "heldA": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "heldB": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "developed": 1.8250540527221233,
+        "unscrolled": 0.3650108105444247,
+        "comparisonFraction": 0.2,
+        "nativeCarriedFraction": null,
+        "inverseLengthRatio": 0.9837837347781673,
+        "inverseResidual": 0.0,
+        "wrongHeldEndResidual": 0.19187237054635936
+      },
+      {
+        "lock": "toward",
+        "station": -3,
+        "degrees": -27.0,
+        "heldA": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "heldB": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "developed": 1.8250540527221233,
+        "unscrolled": 1.095032431633274,
+        "comparisonFraction": 0.6,
+        "nativeCarriedFraction": null,
+        "inverseLengthRatio": 0.9528794432265781,
+        "inverseResidual": 4.440892098500626e-16,
+        "wrongHeldEndResidual": 0.5708925770883362
+      },
+      {
+        "lock": "toward",
+        "station": -5,
+        "degrees": -45.0,
+        "heldA": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "heldB": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "developed": 1.8250540527221233,
+        "unscrolled": 1.8250540527221233,
+        "comparisonFraction": 1.0,
+        "nativeCarriedFraction": null,
+        "inverseLengthRatio": 0.9238576519342269,
+        "inverseResidual": 4.440892098500626e-16,
+        "wrongHeldEndResidual": 0.9358555136985622
+      }
+    ],
+    "chord": 1.6860901518009055,
+    "releaseToOriginalMarks": true
+  },
+  "occurrence": {
+    "samePocketAddress": true,
+    "substitution": "refused by source identity",
+    "samePending": false,
+    "samePin": false,
+    "sameTerm": false,
+    "sameFrame": false,
+    "toneAndBell": null
+  }
+}
