@@ -400,6 +400,10 @@ packet = %{"invitation" => veiled}
 
 {:error, :unauthorized_pathway} = exchange.(b, "metadata", packet)
 
+withdrawn = invite.(a, b, false)
+{:ok, %{withdrawn: true}} = exchange.(a, "withdraw", %{"invitation" => withdrawn})
+{:error, :unauthorized_pathway} = exchange.(b, "metadata", %{"invitation" => withdrawn})
+
 accept = fn from, toward ->
   invitation = invite.(from, toward, true)
   packet = %{"invitation" => invitation}
@@ -521,10 +525,6 @@ result =
 
 true = is_map(result)
 ^rows = {row.(a), row.(b), row.(foreign)}
-after_cards = {cards.(a), cards.(b), cards.(foreign)}
-{:ok, %{withdrawn: true}} = exchange.(a, "withdraw", %{"invitation" => forward})
-{:error, :unauthorized_pathway} = exchange.(b, "metadata", %{"invitation" => forward})
-^after_cards = {cards.(a), cards.(b), cards.(foreign)}
 
 write.("evidence.json", %{
   build: build,

@@ -167,7 +167,7 @@ for(const [side,other,width,height,touch] of [["a","b",1280,920,false],["b","a",
       await open("[data-en-harbor]")
       await open("[data-en-exchange]")
       await evaluate(`${query("[data-en-ex-invitation]")}.value = ${JSON.stringify(fixture.hailing[side].invitation)}`)
-      await press('[data-docent="furnishing-ex-metadata"]')
+      await activate('[data-docent="furnishing-ex-metadata"]')
       const received = await until(`(() => {
         const record = ${query("[data-en-ex-result]")}.textContent;
         if (!record) return null;
