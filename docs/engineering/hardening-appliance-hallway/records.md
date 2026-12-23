@@ -1126,3 +1126,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-190 · Head A Receiving Return at S](earline-head-cr190/receiving.md) · Seated Ribbon and Agar, axle-relative offsets, E/U and guarded acquired NAV-STEP.
 
 - [CR-190 · Tail B Receiving Return](earline-tail-cr190-receiving.md) · Own CR-189 continuation, E/U and the independent receiver.
+
+- [CR-190 · Head A Entering Worked Return at S](earline-head-cr190/README.md) · Seated Ribbon, signed axle offsets, exact File pointers, paired seam and quiet first Regarding and acquired NAV-STEP.
