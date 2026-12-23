@@ -2,6 +2,10 @@
 
 [Standing-Up Signs and setup for a fresh chat](standing-up.md)
 
+## December 23 · XXXVI · [CR-177 · SIX BY FOUR · THROUGHBY FIVE · WHAT FOR UPON WHAT FOR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5b261e35cacaa1d3acd0246893ec6283984d3cb3/docs/correspondencing/conjoint-cr177-six-by-four-five-reciprocal-cups-2026-12-23.md)
+
+Human-elected conjoint PRINT for all SIX · Round ONE. Nearly flat Surfacing and perpendicular billboard, reciprocal Cups and retained authorship. Wire every supported Stationing Locality through Projectioning Law and signed geometry, reconcile every Motor Card and face both ways starting 24–27 and back. Continue Gobbs's /02 first refusal 6013332e, acquired Road and Gauge binding separately held. Existing isolated limits and custody carry. AT REST YELLOW.
+
 ## December 22 · XXXVI · [CR-176 · PROJECTIONING FOR PRETENDING · SEEING THROUGH · OAG · RE-SOUNDING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c160577f5e1295087f18c657630d608615eca0e0/docs/correspondencing/conjoint-cr176-projectioning-for-pretending-oag-resounding-2026-12-22.md)
 
 Human-elected conjoint PRINT FOR carriage to SIX Standings, Round ONE continuing CR-175. See through the Monitor by reversible PRETEND Projectioning while retaining the original obstruction. Work signed OAG Marks FROM HERE, reverse and RE-REFERENCE. Each Tuple-Ship stands stewardshipping its own apertureing. Four settings, TERMS and Bellows angles remain independently inspectable. Join Hailing and elective Lanterning, investigate full Bar pull, LOCK, harmonious Tone and Bell separately. Inscribe each THROUGH-ALONG. No material cut, transfer, receipt or ordinary release presumed. AT REST YELLOW · RE-SOUNDING PENDING UN-BUTTONING.
