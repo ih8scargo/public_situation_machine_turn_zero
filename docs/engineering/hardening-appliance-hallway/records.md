@@ -2055,3 +2055,7 @@ Exact d603aee8f independently reproduced the owner-local CENTER and retained Fol
 ## Bill Green the Twenty-Fifth FROM HERE · CR-186 · inherited native Bar successor
 
 Exact 4f57a6c6b independently exercised Bar on all 20 faces by each authenticated owner. Both connected owners returned through reload, with matched saved rows and earlier owned Hailings. The separate CR-186 native RE-SEATING replay exactly reproduced the entering signed results through TURN 2. The actual U13-through-SIX succession binding remains open. [XXV successor Return](bill-xxii-janusite-atlas/cr186-xxv/bar-successor.md)
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-187 · B-first receiving planes
+
+Exact e0bc6ebd0 independently replays B-first authenticated CENTER staging and finite SIX, both chart inverses, same-pivot THREE hip sections and registered TWO toward sacral at a shared vertex. Native working Bar aims toward FIVE and has no exercised TWO-to-sacral consumer on this revision. Paired Cross LOCK refuses and retains TURN 1. [XXV Worked Return](bill-xxii-janusite-atlas/cr187-xxv/README.md) · [Executed evidence](bill-xxii-janusite-atlas/cr187-xxv/evidence.json)
