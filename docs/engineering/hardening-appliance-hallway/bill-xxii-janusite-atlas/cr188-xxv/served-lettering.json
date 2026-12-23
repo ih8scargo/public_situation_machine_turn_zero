@@ -1,0 +1,1098 @@
+{
+  "build": "7aa10cfa670d3ba9a57735985e5036441bd9ba8d",
+  "native_rows_exact": true,
+  "comparisons": [
+    {
+      "owner": "b",
+      "chart": "B",
+      "letters": [
+        {
+          "letter": "C",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 C",
+          "points": 180,
+          "inverse_residual": 3.8037545540175316e-16,
+          "distance_residual": 7.494005416219807e-16
+        },
+        {
+          "letter": "I",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 I",
+          "points": 150,
+          "inverse_residual": 3.8037545540175316e-16,
+          "distance_residual": 7.494005416219807e-16
+        },
+        {
+          "letter": "T",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 T",
+          "points": 110,
+          "inverse_residual": 3.8037545540175316e-16,
+          "distance_residual": 7.494005416219807e-16
+        },
+        {
+          "letter": "M",
+          "family": "Workshop source strokes",
+          "source": "CoBuilding.letter_strokes/1",
+          "points": 5,
+          "inverse_residual": 5.551115123125783e-17,
+          "distance_residual": 5.551115123125783e-17
+        },
+        {
+          "letter": "W",
+          "family": "Provisional PRETEND strokes",
+          "source": "CR-188 exploratory ordered strokes \u00b7 W",
+          "points": 5,
+          "inverse_residual": 1.1102230246251565e-16,
+          "distance_residual": 2.220446049250313e-16
+        },
+        {
+          "letter": "V",
+          "family": "Provisional PRETEND strokes",
+          "source": "CR-188 exploratory ordered strokes \u00b7 V",
+          "points": 3,
+          "inverse_residual": 0.0,
+          "distance_residual": 0.0
+        },
+        {
+          "letter": "R",
+          "family": "Workshop source strokes",
+          "source": "CoBuilding.letter_strokes/1",
+          "points": 8,
+          "inverse_residual": 4.440892098500626e-16,
+          "distance_residual": 4.440892098500626e-16
+        }
+      ],
+      "rooms": [
+        {
+          "room": "ROOMING/01",
+          "bearing": [
+            0.773957299203321,
+            0.6332377902572626,
+            0.0
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.5000000000000002,
+            0.7951219512195122
+          ],
+          "r_width": 0.30395413932348636
+        },
+        {
+          "room": "ROOMING/02",
+          "bearing": [
+            0.316227766016838,
+            0.948683298050514,
+            0.0
+          ],
+          "parameter": 2.066666666666667,
+          "reverse": -1.0666666666666669,
+          "uv": [
+            0.5,
+            0.7951219512195122
+          ],
+          "r_width": 0.45536798306424703
+        },
+        {
+          "room": "ROOMING/03",
+          "bearing": [
+            -0.4856429311786319,
+            0.8741572761215375,
+            0.0
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.066666666666666,
+          "uv": [
+            0.5000000000000009,
+            0.7951219512195122
+          ],
+          "r_width": 0.4195954925383385
+        },
+        {
+          "room": "ROOMING/04",
+          "bearing": [
+            -0.9805806756909203,
+            0.19611613513818416,
+            0.0
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666664,
+          "uv": [
+            0.49999999999999956,
+            0.7951219512195122
+          ],
+          "r_width": 0.09413574486632845
+        },
+        {
+          "room": "ROOMING/05",
+          "bearing": [
+            -0.5812381937190967,
+            -0.813733471206735,
+            0.0
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.49999999999999994,
+            0.7951219512195122
+          ],
+          "r_width": 0.39059206617923303
+        },
+        {
+          "room": "ROOMING/06",
+          "bearing": [
+            0.3939192985791675,
+            -0.9191450300180577,
+            0.0
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.49999999999999883,
+            0.7951219512195122
+          ],
+          "r_width": 0.4411896144086683
+        },
+        {
+          "room": "ROOMING/07",
+          "bearing": [
+            0.8436614877321071,
+            -0.5368754921931593,
+            0.0
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.066666666666666,
+          "uv": [
+            0.5,
+            0.7951219512195122
+          ],
+          "r_width": 0.25770023625271676
+        },
+        {
+          "room": "ROOMING/08",
+          "bearing": [
+            0.995893206467704,
+            0.09053574604251846,
+            0.0
+          ],
+          "parameter": 2.0666666666666655,
+          "reverse": -1.0666666666666655,
+          "uv": [
+            0.5000000000000008,
+            0.7951219512195122
+          ],
+          "r_width": 0.0434571581004089
+        }
+      ],
+      "guide": {
+        "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+        "curvature": {
+          "samples": [
+            {
+              "chord": 1.4229557341127508,
+              "angle_radians": 0.2782382877185582,
+              "radians_per_ex_tent": 0.1955354485373692
+            },
+            {
+              "chord": 1.4229218746647618,
+              "angle_radians": 0.27823751084623183,
+              "radians_per_ex_tent": 0.19553955547403765
+            },
+            {
+              "chord": 1.4228019230083648,
+              "angle_radians": 0.28045297856219803,
+              "radians_per_ex_tent": 0.19711315681188407
+            },
+            {
+              "chord": 1.422903706615748,
+              "angle_radians": 0.2787241523318675,
+              "radians_per_ex_tent": 0.19588405809609458
+            }
+          ],
+          "method": "Discrete tangent change divided by outer chord"
+        },
+        "station": 0,
+        "held": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "developed": 3.592112571238583
+      },
+      "turn": 1,
+      "authored_bearing": 50.98675990920441,
+      "signed_bearing": -50.98675990920441,
+      "horizontal": 62.26591261483406,
+      "elevation": -43.82718776981433,
+      "stanchion_mount": null
+    },
+    {
+      "owner": "b",
+      "chart": "A",
+      "letters": [
+        {
+          "letter": "C",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 C",
+          "points": 180,
+          "inverse_residual": 1.958932212760709e-16,
+          "distance_residual": 3.3306690738754696e-16
+        },
+        {
+          "letter": "I",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 I",
+          "points": 150,
+          "inverse_residual": 1.789373782233265e-16,
+          "distance_residual": 3.3306690738754696e-16
+        },
+        {
+          "letter": "T",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 T",
+          "points": 110,
+          "inverse_residual": 1.789373782233265e-16,
+          "distance_residual": 3.3306690738754696e-16
+        },
+        {
+          "letter": "M",
+          "family": "Workshop source strokes",
+          "source": "CoBuilding.letter_strokes/1",
+          "points": 5,
+          "inverse_residual": 5.551115123125783e-17,
+          "distance_residual": 5.551115123125783e-17
+        },
+        {
+          "letter": "W",
+          "family": "Provisional PRETEND strokes",
+          "source": "CR-188 exploratory ordered strokes \u00b7 W",
+          "points": 5,
+          "inverse_residual": 1.1102230246251565e-16,
+          "distance_residual": 2.220446049250313e-16
+        },
+        {
+          "letter": "V",
+          "family": "Provisional PRETEND strokes",
+          "source": "CR-188 exploratory ordered strokes \u00b7 V",
+          "points": 3,
+          "inverse_residual": 0.0,
+          "distance_residual": 0.0
+        },
+        {
+          "letter": "R",
+          "family": "Workshop source strokes",
+          "source": "CoBuilding.letter_strokes/1",
+          "points": 8,
+          "inverse_residual": 2.0014830212433605e-16,
+          "distance_residual": 2.220446049250313e-16
+        }
+      ],
+      "rooms": [
+        {
+          "room": "ROOMING/01",
+          "bearing": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.5000000000000004,
+            0.7951219512195122
+          ],
+          "r_width": 0.3039541393234861
+        },
+        {
+          "room": "ROOMING/02",
+          "bearing": [
+            0.31622776601683794,
+            0,
+            0.9486832980505138
+          ],
+          "parameter": 2.0666666666666673,
+          "reverse": -1.0666666666666669,
+          "uv": [
+            0.5000000000000009,
+            0.7951219512195122
+          ],
+          "r_width": 0.4553679830642467
+        },
+        {
+          "room": "ROOMING/03",
+          "bearing": [
+            -0.48564293117863205,
+            0,
+            0.8741572761215377
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.066666666666666,
+          "uv": [
+            0.5000000000000001,
+            0.7951219512195122
+          ],
+          "r_width": 0.41959549253833817
+        },
+        {
+          "room": "ROOMING/04",
+          "bearing": [
+            -0.9805806756909202,
+            0,
+            0.19611613513818404
+          ],
+          "parameter": 2.066666666666667,
+          "reverse": -1.0666666666666667,
+          "uv": [
+            0.4999999999999999,
+            0.7951219512195122
+          ],
+          "r_width": 0.09413574486632834
+        },
+        {
+          "room": "ROOMING/05",
+          "bearing": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.49999999999999994,
+            0.7951219512195122
+          ],
+          "r_width": 0.3905920661792328
+        },
+        {
+          "room": "ROOMING/06",
+          "bearing": [
+            0.39391929857916763,
+            0,
+            -0.9191450300180578
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.49999999999999944,
+            0.7951219512195122
+          ],
+          "r_width": 0.44118961440866783
+        },
+        {
+          "room": "ROOMING/07",
+          "bearing": [
+            0.8436614877321074,
+            0,
+            -0.5368754921931592
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.066666666666666,
+          "uv": [
+            0.5,
+            0.7951219512195122
+          ],
+          "r_width": 0.2577002362527165
+        },
+        {
+          "room": "ROOMING/08",
+          "bearing": [
+            0.9958932064677039,
+            0,
+            0.09053574604251853
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.5000000000000008,
+            0.7951219512195122
+          ],
+          "r_width": 0.04345715810040889
+        }
+      ],
+      "guide": {
+        "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+        "curvature": {
+          "samples": [
+            {
+              "chord": 1.4229557341127508,
+              "angle_radians": 0.27823828771855824,
+              "radians_per_ex_tent": 0.19553544853736923
+            },
+            {
+              "chord": 1.422921874664762,
+              "angle_radians": 0.27823751084623166,
+              "radians_per_ex_tent": 0.19553955547403748
+            },
+            {
+              "chord": 1.4228019230083653,
+              "angle_radians": 0.28045297856219836,
+              "radians_per_ex_tent": 0.19711315681188424
+            },
+            {
+              "chord": 1.422903706615748,
+              "angle_radians": 0.27872415233186737,
+              "radians_per_ex_tent": 0.1958840580960945
+            }
+          ],
+          "method": "Discrete tangent change divided by outer chord"
+        },
+        "station": 0,
+        "held": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "developed": 3.592112571238583
+      },
+      "turn": 1,
+      "authored_bearing": 50.98675990920441,
+      "signed_bearing": 50.98675990920441,
+      "horizontal": 62.26591261483406,
+      "elevation": -43.82718776981433,
+      "stanchion_mount": null
+    },
+    {
+      "owner": "a",
+      "chart": "B",
+      "letters": [
+        {
+          "letter": "C",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 C",
+          "points": 180,
+          "inverse_residual": 3.8037545540175316e-16,
+          "distance_residual": 7.494005416219807e-16
+        },
+        {
+          "letter": "I",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 I",
+          "points": 150,
+          "inverse_residual": 3.8037545540175316e-16,
+          "distance_residual": 7.494005416219807e-16
+        },
+        {
+          "letter": "T",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 T",
+          "points": 110,
+          "inverse_residual": 3.8037545540175316e-16,
+          "distance_residual": 7.494005416219807e-16
+        },
+        {
+          "letter": "M",
+          "family": "Workshop source strokes",
+          "source": "CoBuilding.letter_strokes/1",
+          "points": 5,
+          "inverse_residual": 5.551115123125783e-17,
+          "distance_residual": 5.551115123125783e-17
+        },
+        {
+          "letter": "W",
+          "family": "Provisional PRETEND strokes",
+          "source": "CR-188 exploratory ordered strokes \u00b7 W",
+          "points": 5,
+          "inverse_residual": 1.1102230246251565e-16,
+          "distance_residual": 2.220446049250313e-16
+        },
+        {
+          "letter": "V",
+          "family": "Provisional PRETEND strokes",
+          "source": "CR-188 exploratory ordered strokes \u00b7 V",
+          "points": 3,
+          "inverse_residual": 0.0,
+          "distance_residual": 0.0
+        },
+        {
+          "letter": "R",
+          "family": "Workshop source strokes",
+          "source": "CoBuilding.letter_strokes/1",
+          "points": 8,
+          "inverse_residual": 4.440892098500626e-16,
+          "distance_residual": 4.440892098500626e-16
+        }
+      ],
+      "rooms": [
+        {
+          "room": "ROOMING/01",
+          "bearing": [
+            0.773957299203321,
+            0.6332377902572626,
+            0.0
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.5000000000000002,
+            0.7951219512195122
+          ],
+          "r_width": 0.30395413932348636
+        },
+        {
+          "room": "ROOMING/02",
+          "bearing": [
+            0.316227766016838,
+            0.948683298050514,
+            0.0
+          ],
+          "parameter": 2.066666666666667,
+          "reverse": -1.0666666666666669,
+          "uv": [
+            0.5,
+            0.7951219512195122
+          ],
+          "r_width": 0.45536798306424703
+        },
+        {
+          "room": "ROOMING/03",
+          "bearing": [
+            -0.4856429311786319,
+            0.8741572761215375,
+            0.0
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.066666666666666,
+          "uv": [
+            0.5000000000000009,
+            0.7951219512195122
+          ],
+          "r_width": 0.4195954925383385
+        },
+        {
+          "room": "ROOMING/04",
+          "bearing": [
+            -0.9805806756909203,
+            0.19611613513818416,
+            0.0
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666664,
+          "uv": [
+            0.49999999999999956,
+            0.7951219512195122
+          ],
+          "r_width": 0.09413574486632845
+        },
+        {
+          "room": "ROOMING/05",
+          "bearing": [
+            -0.5812381937190967,
+            -0.813733471206735,
+            0.0
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.49999999999999994,
+            0.7951219512195122
+          ],
+          "r_width": 0.39059206617923303
+        },
+        {
+          "room": "ROOMING/06",
+          "bearing": [
+            0.3939192985791675,
+            -0.9191450300180577,
+            0.0
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.49999999999999883,
+            0.7951219512195122
+          ],
+          "r_width": 0.4411896144086683
+        },
+        {
+          "room": "ROOMING/07",
+          "bearing": [
+            0.8436614877321071,
+            -0.5368754921931593,
+            0.0
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.066666666666666,
+          "uv": [
+            0.5,
+            0.7951219512195122
+          ],
+          "r_width": 0.25770023625271676
+        },
+        {
+          "room": "ROOMING/08",
+          "bearing": [
+            0.995893206467704,
+            0.09053574604251846,
+            0.0
+          ],
+          "parameter": 2.0666666666666655,
+          "reverse": -1.0666666666666655,
+          "uv": [
+            0.5000000000000008,
+            0.7951219512195122
+          ],
+          "r_width": 0.0434571581004089
+        }
+      ],
+      "guide": {
+        "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+        "curvature": {
+          "samples": [
+            {
+              "chord": 1.4229557341127508,
+              "angle_radians": 0.2782382877185582,
+              "radians_per_ex_tent": 0.1955354485373692
+            },
+            {
+              "chord": 1.4229218746647618,
+              "angle_radians": 0.27823751084623183,
+              "radians_per_ex_tent": 0.19553955547403765
+            },
+            {
+              "chord": 1.4228019230083648,
+              "angle_radians": 0.28045297856219803,
+              "radians_per_ex_tent": 0.19711315681188407
+            },
+            {
+              "chord": 1.422903706615748,
+              "angle_radians": 0.2787241523318675,
+              "radians_per_ex_tent": 0.19588405809609458
+            }
+          ],
+          "method": "Discrete tangent change divided by outer chord"
+        },
+        "station": 0,
+        "held": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "developed": 3.592112571238583
+      },
+      "turn": 1,
+      "authored_bearing": 50.98675990920441,
+      "signed_bearing": -50.98675990920441,
+      "horizontal": 62.26591261483406,
+      "elevation": -43.82718776981433,
+      "stanchion_mount": null
+    },
+    {
+      "owner": "a",
+      "chart": "A",
+      "letters": [
+        {
+          "letter": "C",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 C",
+          "points": 180,
+          "inverse_residual": 1.958932212760709e-16,
+          "distance_residual": 3.3306690738754696e-16
+        },
+        {
+          "letter": "I",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 I",
+          "points": 150,
+          "inverse_residual": 1.789373782233265e-16,
+          "distance_residual": 3.3306690738754696e-16
+        },
+        {
+          "letter": "T",
+          "family": "Workshop display cell faces",
+          "source": "assets/js/workshop/inspection.js#letterBodies \u00b7 T",
+          "points": 110,
+          "inverse_residual": 1.789373782233265e-16,
+          "distance_residual": 3.3306690738754696e-16
+        },
+        {
+          "letter": "M",
+          "family": "Workshop source strokes",
+          "source": "CoBuilding.letter_strokes/1",
+          "points": 5,
+          "inverse_residual": 5.551115123125783e-17,
+          "distance_residual": 5.551115123125783e-17
+        },
+        {
+          "letter": "W",
+          "family": "Provisional PRETEND strokes",
+          "source": "CR-188 exploratory ordered strokes \u00b7 W",
+          "points": 5,
+          "inverse_residual": 1.1102230246251565e-16,
+          "distance_residual": 2.220446049250313e-16
+        },
+        {
+          "letter": "V",
+          "family": "Provisional PRETEND strokes",
+          "source": "CR-188 exploratory ordered strokes \u00b7 V",
+          "points": 3,
+          "inverse_residual": 0.0,
+          "distance_residual": 0.0
+        },
+        {
+          "letter": "R",
+          "family": "Workshop source strokes",
+          "source": "CoBuilding.letter_strokes/1",
+          "points": 8,
+          "inverse_residual": 2.0014830212433605e-16,
+          "distance_residual": 2.220446049250313e-16
+        }
+      ],
+      "rooms": [
+        {
+          "room": "ROOMING/01",
+          "bearing": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.5000000000000004,
+            0.7951219512195122
+          ],
+          "r_width": 0.3039541393234861
+        },
+        {
+          "room": "ROOMING/02",
+          "bearing": [
+            0.31622776601683794,
+            0,
+            0.9486832980505138
+          ],
+          "parameter": 2.0666666666666673,
+          "reverse": -1.0666666666666669,
+          "uv": [
+            0.5000000000000009,
+            0.7951219512195122
+          ],
+          "r_width": 0.4553679830642467
+        },
+        {
+          "room": "ROOMING/03",
+          "bearing": [
+            -0.48564293117863205,
+            0,
+            0.8741572761215377
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.066666666666666,
+          "uv": [
+            0.5000000000000001,
+            0.7951219512195122
+          ],
+          "r_width": 0.41959549253833817
+        },
+        {
+          "room": "ROOMING/04",
+          "bearing": [
+            -0.9805806756909202,
+            0,
+            0.19611613513818404
+          ],
+          "parameter": 2.066666666666667,
+          "reverse": -1.0666666666666667,
+          "uv": [
+            0.4999999999999999,
+            0.7951219512195122
+          ],
+          "r_width": 0.09413574486632834
+        },
+        {
+          "room": "ROOMING/05",
+          "bearing": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.49999999999999994,
+            0.7951219512195122
+          ],
+          "r_width": 0.3905920661792328
+        },
+        {
+          "room": "ROOMING/06",
+          "bearing": [
+            0.39391929857916763,
+            0,
+            -0.9191450300180578
+          ],
+          "parameter": 2.0666666666666664,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.49999999999999944,
+            0.7951219512195122
+          ],
+          "r_width": 0.44118961440866783
+        },
+        {
+          "room": "ROOMING/07",
+          "bearing": [
+            0.8436614877321074,
+            0,
+            -0.5368754921931592
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.066666666666666,
+          "uv": [
+            0.5,
+            0.7951219512195122
+          ],
+          "r_width": 0.2577002362527165
+        },
+        {
+          "room": "ROOMING/08",
+          "bearing": [
+            0.9958932064677039,
+            0,
+            0.09053574604251853
+          ],
+          "parameter": 2.066666666666666,
+          "reverse": -1.0666666666666662,
+          "uv": [
+            0.5000000000000008,
+            0.7951219512195122
+          ],
+          "r_width": 0.04345715810040889
+        }
+      ],
+      "guide": {
+        "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+        "curvature": {
+          "samples": [
+            {
+              "chord": 1.4229557341127508,
+              "angle_radians": 0.27823828771855824,
+              "radians_per_ex_tent": 0.19553544853736923
+            },
+            {
+              "chord": 1.422921874664762,
+              "angle_radians": 0.27823751084623166,
+              "radians_per_ex_tent": 0.19553955547403748
+            },
+            {
+              "chord": 1.4228019230083653,
+              "angle_radians": 0.28045297856219836,
+              "radians_per_ex_tent": 0.19711315681188424
+            },
+            {
+              "chord": 1.422903706615748,
+              "angle_radians": 0.27872415233186737,
+              "radians_per_ex_tent": 0.1958840580960945
+            }
+          ],
+          "method": "Discrete tangent change divided by outer chord"
+        },
+        "station": 0,
+        "held": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "developed": 3.592112571238583
+      },
+      "turn": 1,
+      "authored_bearing": 50.98675990920441,
+      "signed_bearing": 50.98675990920441,
+      "horizontal": 62.26591261483406,
+      "elevation": -43.82718776981433,
+      "stanchion_mount": null
+    }
+  ],
+  "hailing": [
+    {
+      "owner": "b",
+      "chart": "B",
+      "parameter": 0.3929712460712867,
+      "reverse": 0.6070287539287134,
+      "signed": -0.038517815203743,
+      "contact": [
+        8.453870495135089,
+        3.8527122232923476,
+        -2.9200431732508294
+      ],
+      "uv": [
+        0.5540081368440567,
+        0.9225107933127074
+      ]
+    },
+    {
+      "owner": "b",
+      "chart": "A",
+      "parameter": 0.6070287539287141,
+      "reverse": 0.392971246071286,
+      "signed": 0.038517815203742936,
+      "contact": [
+        5.453870495135089,
+        3.3200431732508293,
+        -1.1672877767076522
+      ],
+      "uv": [
+        0.5540081368440568,
+        0.9225107933127074
+      ]
+    },
+    {
+      "owner": "a",
+      "chart": "B",
+      "parameter": 0.3929712460712867,
+      "reverse": 0.6070287539287134,
+      "signed": -0.038517815203743,
+      "contact": [
+        8.453870495135089,
+        3.8527122232923476,
+        -2.9200431732508294
+      ],
+      "uv": [
+        0.5540081368440567,
+        0.9225107933127074
+      ]
+    },
+    {
+      "owner": "a",
+      "chart": "A",
+      "parameter": 0.6070287539287141,
+      "reverse": 0.392971246071286,
+      "signed": 0.038517815203742936,
+      "contact": [
+        5.453870495135089,
+        3.3200431732508293,
+        -1.1672877767076522
+      ],
+      "uv": [
+        0.5540081368440568,
+        0.9225107933127074
+      ]
+    }
+  ],
+  "historical_to_prepared_01": [
+    {
+      "id": "ROOMING/01",
+      "parameter": 1.076011695006609,
+      "uv": [
+        0.5000000000000001,
+        0.5
+      ],
+      "reverse": -0.07601169500660895
+    },
+    {
+      "id": "ROOMING/02",
+      "parameter": 5.9138769080928695,
+      "uv": [
+        -3.2777502136789827,
+        0.5
+      ],
+      "reverse": -4.9138769080928695
+    },
+    {
+      "id": "ROOMING/03",
+      "parameter": -1.0295292054834597,
+      "uv": [
+        1.711986958976912,
+        0.5
+      ],
+      "reverse": 2.02952920548346
+    },
+    {
+      "id": "ROOMING/04",
+      "parameter": -0.6746440833248155,
+      "uv": [
+        1.1236282571057474,
+        0.5
+      ],
+      "reverse": 1.6746440833248155
+    },
+    {
+      "id": "ROOMING/05",
+      "parameter": -1.6815052183011263,
+      "uv": [
+        -0.026480213773284876,
+        0.5
+      ],
+      "reverse": 2.681505218301126
+    },
+    {
+      "id": "ROOMING/06",
+      "parameter": 1.1737077667270992,
+      "uv": [
+        1.8490530781274537,
+        0.5
+      ],
+      "reverse": -0.17370776672709934
+    },
+    {
+      "id": "ROOMING/07",
+      "parameter": 0.7206270494152427,
+      "uv": [
+        1.3187446650265149,
+        0.5
+      ],
+      "reverse": 0.2793729505847573
+    },
+    {
+      "id": "ROOMING/08",
+      "parameter": 0.7057333685002338,
+      "uv": [
+        0.9732527271699429,
+        0.5
+      ],
+      "reverse": 0.2942666314997661
+    }
+  ],
+  "separate_owner_road_registrations": false,
+  "custody_controls": {
+    "same_owner_across_charts": true,
+    "shared_catalog_descriptor": true,
+    "shared_road_registration": true,
+    "independent_terms": true
+  },
+  "connected": [
+    {
+      "side": "b",
+      "unique_faces": 20,
+      "exact_reload": true,
+      "keyboard": true,
+      "touch": false,
+      "sequence": 13,
+      "rereferenced": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "unloaded": true
+    },
+    {
+      "side": "a",
+      "unique_faces": 20,
+      "exact_reload": true,
+      "keyboard": true,
+      "touch": false,
+      "sequence": 12,
+      "rereferenced": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/03",
+        "ROOMING/04",
+        "ROOMING/05",
+        "ROOMING/06",
+        "ROOMING/07",
+        "ROOMING/08"
+      ],
+      "unloaded": true
+    }
+  ],
+  "exact_connected_rows": true,
+  "focused_tests": {
+    "passed": 6,
+    "failed": 0
+  }
+}

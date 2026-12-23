@@ -1,0 +1,1150 @@
+{
+  "build": "1aa2a51a8834669d1adf13a7939070fd54ac58ba",
+  "groundward": [
+    {
+      "holding": "personal",
+      "side": "b",
+      "acquired_office": "acquired",
+      "own_descriptor_exact": true,
+      "catalog_descriptor_also_readable_in_peer_Holding": true,
+      "controls": [
+        "revision",
+        "folder",
+        "peer_invitation",
+        "swapped_receiver"
+      ]
+    },
+    {
+      "holding": "personal",
+      "side": "a",
+      "acquired_office": "acquired",
+      "own_descriptor_exact": true,
+      "catalog_descriptor_also_readable_in_peer_Holding": true,
+      "controls": [
+        "revision",
+        "folder",
+        "peer_invitation",
+        "swapped_receiver"
+      ]
+    }
+  ],
+  "exact_native_rows": true,
+  "two_toward_sacral": [
+    {
+      "owner": "b",
+      "chart": "B",
+      "source": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "target": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      "vector": [
+        0.0,
+        -2.175,
+        1.3
+      ],
+      "extent": 2.533895222774612,
+      "inverse_A": {
+        "from": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "toward": [
+          3.0,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "hip_sections": [
+        {
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            [
+              6.072207214027401,
+              1.9185791819754665,
+              -0.78
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550197,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          }
+        },
+        {
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.072207214027401,
+              1.9185791819754665,
+              -0.78
+            ],
+            [
+              5.957312976175977,
+              1.9388381360366083,
+              -0.78
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550188,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          }
+        },
+        {
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              5.957312976175977,
+              1.9388381360366083,
+              -0.78
+            ],
+            [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550178,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "ordered": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -3.23
+          ]
+        ],
+        "parameters": [
+          0.0,
+          0.3333333333333333
+        ],
+        "extent": 2.0
+      },
+      "pivot_inverse_residual": 2.220446049250313e-16
+    },
+    {
+      "owner": "b",
+      "chart": "A",
+      "source": [
+        3,
+        2.4,
+        -1
+      ],
+      "target": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "vector": [
+        0,
+        -1.3,
+        -2.175
+      ],
+      "extent": 2.533895222774612,
+      "inverse_A": {
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "hip_sections": [
+        {
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            [
+              3.0722072140274013,
+              1.18,
+              -3.101420818024533
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550182,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          }
+        },
+        {
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3.0722072140274013,
+              1.18,
+              -3.101420818024533
+            ],
+            [
+              2.957312976175977,
+              1.18,
+              -3.0811618639633913
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550191,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          }
+        },
+        {
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              2.957312976175977,
+              1.18,
+              -3.0811618639633913
+            ],
+            [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550193,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "ordered": [
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          [
+            5.498361316135508,
+            3.63,
+            -0.9558861958891294
+          ]
+        ],
+        "parameters": [
+          0.0,
+          0.3333333333333333
+        ],
+        "extent": 2.0
+      },
+      "pivot_inverse_residual": 4.440892098500626e-16
+    },
+    {
+      "owner": "a",
+      "chart": "B",
+      "source": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "target": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      "vector": [
+        0.0,
+        -2.175,
+        1.3
+      ],
+      "extent": 2.533895222774612,
+      "inverse_A": {
+        "from": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "toward": [
+          3.0,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "hip_sections": [
+        {
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            [
+              6.072207214027401,
+              1.9185791819754665,
+              -0.78
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550197,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          }
+        },
+        {
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.072207214027401,
+              1.9185791819754665,
+              -0.78
+            ],
+            [
+              5.957312976175977,
+              1.9388381360366083,
+              -0.78
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550188,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          }
+        },
+        {
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              5.957312976175977,
+              1.9388381360366083,
+              -0.78
+            ],
+            [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550178,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "ordered": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -3.23
+          ]
+        ],
+        "parameters": [
+          0.0,
+          0.3333333333333333
+        ],
+        "extent": 2.0
+      },
+      "pivot_inverse_residual": 2.220446049250313e-16
+    },
+    {
+      "owner": "a",
+      "chart": "A",
+      "source": [
+        3,
+        2.4,
+        -1
+      ],
+      "target": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "vector": [
+        0,
+        -1.3,
+        -2.175
+      ],
+      "extent": 2.533895222774612,
+      "inverse_A": {
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "hip_sections": [
+        {
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            [
+              3.0722072140274013,
+              1.18,
+              -3.101420818024533
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550182,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          }
+        },
+        {
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3.0722072140274013,
+              1.18,
+              -3.101420818024533
+            ],
+            [
+              2.957312976175977,
+              1.18,
+              -3.0811618639633913
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550191,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          }
+        },
+        {
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              2.957312976175977,
+              1.18,
+              -3.0811618639633913
+            ],
+            [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ]
+          ],
+          "incidence": {
+            "signed": -0.5213616300550193,
+            "parameter": 1.0,
+            "locality": "shared finite vertex",
+            "point": [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "ordered": [
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          [
+            5.498361316135508,
+            3.63,
+            -0.9558861958891294
+          ]
+        ],
+        "parameters": [
+          0.0,
+          0.3333333333333333
+        ],
+        "extent": 2.0
+      },
+      "pivot_inverse_residual": 4.440892098500626e-16
+    }
+  ],
+  "signed_geometry": {
+    "historical_receivers": [
+      {
+        "id": "ROOMING/01",
+        "degrees": 50.71059313749964,
+        "direction_b": [
+          0.773957299203321,
+          0.6332377902572627,
+          0.0
+        ],
+        "cross": [
+          0.4999999999999995,
+          0.7951219512195122,
+          4.6000000000000005
+        ],
+        "reverse": [
+          0.5000000000000001,
+          0.7951219512195122,
+          0.40000000000000085
+        ],
+        "displaced": [
+          1.5000000000000002,
+          0.7951219512195122,
+          4.6
+        ]
+      },
+      {
+        "id": "ROOMING/02",
+        "degrees": 18.43494882292201,
+        "direction_b": [
+          0.31622776601683794,
+          0.9486832980505138,
+          0.0
+        ],
+        "cross": [
+          0.5,
+          0.7951219512195122,
+          4.6
+        ],
+        "reverse": [
+          0.5000000000000003,
+          0.7951219512195122,
+          0.40000000000000036
+        ],
+        "displaced": [
+          1.5,
+          0.7951219512195122,
+          4.6
+        ]
+      },
+      {
+        "id": "ROOMING/03",
+        "degrees": -29.054604099077146,
+        "direction_b": [
+          -0.48564293117863205,
+          0.8741572761215377,
+          0.0
+        ],
+        "cross": [
+          0.5000000000000003,
+          0.7951219512195122,
+          4.6
+        ],
+        "reverse": [
+          0.5000000000000003,
+          0.7951219512195122,
+          0.40000000000000036
+        ],
+        "displaced": [
+          1.5000000000000002,
+          0.7951219512195122,
+          4.599999999999999
+        ]
+      },
+      {
+        "id": "ROOMING/04",
+        "degrees": -78.69006752597979,
+        "direction_b": [
+          -0.9805806756909202,
+          0.19611613513818404,
+          0.0
+        ],
+        "cross": [
+          0.5000000000000002,
+          0.7951219512195122,
+          4.6
+        ],
+        "reverse": [
+          0.5000000000000002,
+          0.7951219512195122,
+          0.40000000000000024
+        ],
+        "displaced": [
+          1.5,
+          0.7951219512195122,
+          4.6
+        ]
+      },
+      {
+        "id": "ROOMING/05",
+        "degrees": -144.46232220802563,
+        "direction_b": [
+          -0.5812381937190965,
+          -0.813733471206735,
+          0.0
+        ],
+        "cross": [
+          0.5000000000000002,
+          0.7951219512195122,
+          4.6
+        ],
+        "reverse": [
+          0.5000000000000001,
+          0.7951219512195122,
+          0.40000000000000097
+        ],
+        "displaced": [
+          1.5000000000000002,
+          0.7951219512195122,
+          4.6
+        ]
+      },
+      {
+        "id": "ROOMING/06",
+        "degrees": 156.80140948635182,
+        "direction_b": [
+          0.39391929857916763,
+          -0.9191450300180578,
+          0.0
+        ],
+        "cross": [
+          0.5000000000000001,
+          0.7951219512195122,
+          4.599999999999999
+        ],
+        "reverse": [
+          0.49999999999999967,
+          0.7951219512195122,
+          0.4000000000000012
+        ],
+        "displaced": [
+          1.4999999999999993,
+          0.7951219512195122,
+          4.599999999999999
+        ]
+      },
+      {
+        "id": "ROOMING/07",
+        "degrees": 122.47119229084849,
+        "direction_b": [
+          0.8436614877321075,
+          -0.5368754921931592,
+          0.0
+        ],
+        "cross": [
+          0.4999999999999998,
+          0.7951219512195122,
+          4.6
+        ],
+        "reverse": [
+          0.49999999999999883,
+          0.7951219512195122,
+          0.4000000000000018
+        ],
+        "displaced": [
+          1.4999999999999998,
+          0.7951219512195122,
+          4.6
+        ]
+      },
+      {
+        "id": "ROOMING/08",
+        "degrees": 84.8055710922652,
+        "direction_b": [
+          0.9958932064677039,
+          0.09053574604251853,
+          0.0
+        ],
+        "cross": [
+          0.5000000000000002,
+          0.7951219512195122,
+          4.6
+        ],
+        "reverse": [
+          0.5000000000000001,
+          0.7951219512195122,
+          0.4
+        ],
+        "displaced": [
+          1.5000000000000002,
+          0.7951219512195122,
+          4.599999999999999
+        ]
+      }
+    ],
+    "letter_comparisons": {
+      "W": "unrecovered",
+      "V": "unrecovered",
+      "no_letter": "no geometry",
+      "C": {
+        "bitmap": [
+          "01111",
+          "11000",
+          "11000",
+          "11000",
+          "11000",
+          "11000",
+          "01111"
+        ],
+        "cells": 18,
+        "display_width": 0.3571428571428571,
+        "edge_on_width": 0.08
+      },
+      "I": {
+        "bitmap": [
+          "11111",
+          "00100",
+          "00100",
+          "00100",
+          "00100",
+          "00100",
+          "11111"
+        ],
+        "cells": 15,
+        "display_width": 0.3571428571428571,
+        "edge_on_width": 0.08
+      },
+      "T": {
+        "bitmap": [
+          "11111",
+          "00100",
+          "00100",
+          "00100",
+          "00100",
+          "00100",
+          "00100"
+        ],
+        "cells": 11,
+        "display_width": 0.3571428571428571,
+        "edge_on_width": 0.08
+      },
+      "M": {
+        "bitmap": [
+          "10001",
+          "11011",
+          "11111",
+          "11111",
+          "11011",
+          "11011",
+          "11011"
+        ],
+        "cells": 28,
+        "display_width": 0.3571428571428571,
+        "edge_on_width": 0.08
+      },
+      "R": {
+        "identity": "doorway:letter-R",
+        "vertices": 112,
+        "poses": 9,
+        "maximum_inverse_residual": 5.551115123125783e-16
+      },
+      "material_strokes": {
+        "R": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.7
+            ]
+          ],
+          [
+            [
+              0,
+              0.7
+            ],
+            [
+              0.45,
+              0.7
+            ],
+            [
+              0.45,
+              0.38
+            ],
+            [
+              0,
+              0.38
+            ]
+          ],
+          [
+            [
+              0.17,
+              0.38
+            ],
+            [
+              0.48,
+              0
+            ]
+          ]
+        ],
+        "M": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.7
+            ],
+            [
+              0.25,
+              0.3
+            ],
+            [
+              0.5,
+              0.7
+            ],
+            [
+              0.5,
+              0
+            ]
+          ]
+        ]
+      },
+      "M_half_turn_PRETEND": [
+        [
+          0.5,
+          0.7
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.25,
+          0.39999999999999997
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.7
+        ]
+      ],
+      "guide": {
+        "radius": 0.8,
+        "analytic_curvature": 1.25,
+        "discrete_chord_curvature": 1.2505021351937131
+      }
+    },
+    "executed_six": [
+      {
+        "owner": "b",
+        "chart": "B",
+        "parameter": 0.3929712460712867,
+        "reverse": 0.6070287539287134,
+        "signed": -0.038517815203743,
+        "contact": [
+          8.453870495135089,
+          3.8527122232923476,
+          -2.9200431732508294
+        ],
+        "uv": [
+          0.5540081368440567,
+          0.9225107933127074
+        ]
+      },
+      {
+        "owner": "b",
+        "chart": "A",
+        "parameter": 0.6070287539287141,
+        "reverse": 0.392971246071286,
+        "signed": 0.038517815203742936,
+        "contact": [
+          5.453870495135089,
+          3.3200431732508293,
+          -1.1672877767076522
+        ],
+        "uv": [
+          0.5540081368440568,
+          0.9225107933127074
+        ]
+      },
+      {
+        "owner": "a",
+        "chart": "B",
+        "parameter": 0.3929712460712867,
+        "reverse": 0.6070287539287134,
+        "signed": -0.038517815203743,
+        "contact": [
+          8.453870495135089,
+          3.8527122232923476,
+          -2.9200431732508294
+        ],
+        "uv": [
+          0.5540081368440567,
+          0.9225107933127074
+        ]
+      },
+      {
+        "owner": "a",
+        "chart": "A",
+        "parameter": 0.6070287539287141,
+        "reverse": 0.392971246071286,
+        "signed": 0.038517815203742936,
+        "contact": [
+          5.453870495135089,
+          3.3200431732508293,
+          -1.1672877767076522
+        ],
+        "uv": [
+          0.5540081368440568,
+          0.9225107933127074
+        ]
+      }
+    ]
+  },
+  "connected": [
+    {
+      "side": "b",
+      "unique_faces": 20,
+      "exact_reload": true,
+      "keyboard": true,
+      "touch": false,
+      "sequence": 13,
+      "paths": [
+        [
+          "eighteenth:configuration/here/0",
+          "eighteenth:configuration/here/1",
+          "eighteenth:configuration/here/2",
+          "eighteenth:configuration/here/3",
+          "eighteenth:configuration/here/4",
+          "eighteenth:configuration/here/5",
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/here/7",
+          "eighteenth:configuration/here/8",
+          "eighteenth:configuration/here/9"
+        ],
+        [
+          "eighteenth:configuration/across/0",
+          "eighteenth:configuration/across/1",
+          "eighteenth:configuration/across/2",
+          "eighteenth:configuration/across/3",
+          "eighteenth:configuration/across/4",
+          "eighteenth:configuration/across/5",
+          "eighteenth:configuration/across/6",
+          "eighteenth:configuration/across/7",
+          "eighteenth:configuration/across/8",
+          "eighteenth:configuration/across/9"
+        ]
+      ],
+      "working_bar": [
+        {
+          "chart": "A",
+          "fold": -9,
+          "station": -1
+        },
+        {
+          "chart": "A",
+          "fold": 9,
+          "station": 1
+        },
+        {
+          "chart": "B",
+          "fold": -9,
+          "station": -1
+        },
+        {
+          "chart": "B",
+          "fold": 9,
+          "station": 1
+        }
+      ]
+    },
+    {
+      "side": "a",
+      "unique_faces": 20,
+      "exact_reload": true,
+      "keyboard": true,
+      "touch": false,
+      "sequence": 12,
+      "paths": [
+        [
+          "eighteenth:configuration/here/0",
+          "eighteenth:configuration/here/1",
+          "eighteenth:configuration/here/2",
+          "eighteenth:configuration/here/3",
+          "eighteenth:configuration/here/4",
+          "eighteenth:configuration/here/5",
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/here/7",
+          "eighteenth:configuration/here/8",
+          "eighteenth:configuration/here/9"
+        ],
+        [
+          "eighteenth:configuration/across/0",
+          "eighteenth:configuration/across/1",
+          "eighteenth:configuration/across/2",
+          "eighteenth:configuration/across/3",
+          "eighteenth:configuration/across/4",
+          "eighteenth:configuration/across/5",
+          "eighteenth:configuration/across/6",
+          "eighteenth:configuration/across/7",
+          "eighteenth:configuration/across/8",
+          "eighteenth:configuration/across/9"
+        ]
+      ],
+      "working_bar": [
+        {
+          "chart": "A",
+          "fold": -9,
+          "station": -1
+        },
+        {
+          "chart": "A",
+          "fold": 9,
+          "station": 1
+        },
+        {
+          "chart": "B",
+          "fold": -9,
+          "station": -1
+        },
+        {
+          "chart": "B",
+          "fold": 9,
+          "station": 1
+        }
+      ]
+    }
+  ],
+  "exact_connected_rows": true,
+  "connected_guard_controls": [
+    "owner",
+    "chart",
+    "face",
+    "plane",
+    "direction",
+    "term",
+    "turn",
+    "generation",
+    "invalid_pivot"
+  ],
+  "focused_tests": {
+    "passed": 46,
+    "failed": 0
+  }
+}
