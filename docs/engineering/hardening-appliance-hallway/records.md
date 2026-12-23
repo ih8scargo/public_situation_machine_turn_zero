@@ -1861,3 +1861,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXV · CR-174 · ONE YT
 
 [Receiving Return](bill-xxii-janusite-atlas/cr174-xxv/receipt.md) · Closure TOWARD HERE.
+
+## XXVI · CR-174 · ONE YT
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr174-yt-xxvi.md) · ONE Flag.
