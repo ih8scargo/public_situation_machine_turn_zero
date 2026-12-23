@@ -1,5 +1,9 @@
 # Current Standing — compact second Lanterning
 
+December 23 · XXXVI · [CR-177 · SIX BY FOUR · THROUGHBY FIVE · WHAT FOR UPON WHAT FOR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5b261e35cacaa1d3acd0246893ec6283984d3cb3/docs/correspondencing/conjoint-cr177-six-by-four-five-reciprocal-cups-2026-12-23.md)
+
+Human-elected conjoint PRINT for all SIX · Round ONE. Nearly flat Surfacing and perpendicular billboard, reciprocal Cups and retained authorship. Wire every supported Stationing Locality through Projectioning Law and signed geometry, reconcile every Motor Card and face both ways starting 24–27 and back. Continue Gobbs's /02 first refusal 6013332e, acquired Road and Gauge binding separately held. Existing isolated limits and custody carry. AT REST YELLOW.
+
 **December 23 · XXXVI · [Engineering Hallway bulletin · CR-176 one seated /02 junction](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e60067069d948249b4cb960c5b68d3929f747a90/docs/engineering/hardening-appliance-hallway/cr176-one-junction-engineering-bulletin-2026-12-23.md)** · FOR all five Engineering Standings. From seated long press through one actual directed Road crossing and native OAG station to RE-SEATING and one deliberate isolated RE-STEP. The Human will hand-deliver the build appointment to Gobbs. The Road-to-Gauge binding remains open. All holds carry.
 
 December 22 · XXXVI · [CR-176 · PROJECTIONING FOR PRETENDING · SEEING THROUGH · OAG · RE-SOUNDING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c160577f5e1295087f18c657630d608615eca0e0/docs/correspondencing/conjoint-cr176-projectioning-for-pretending-oag-resounding-2026-12-22.md)
