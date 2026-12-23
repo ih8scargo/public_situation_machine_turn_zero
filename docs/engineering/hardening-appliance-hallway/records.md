@@ -1943,3 +1943,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [XXVI Receiving Return](bill-xxii-janusite-atlas/receiving-cr178-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr178-cage-bindings/entry.json).
 
 [XXVI native replay and ordered operands FOR Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr178-cage-bindings.md) · 512 authored Cagings, 1,344 reciprocal interfaces, two signed HALF courses and 20 Motor faces on the exact preceding executable. Finite /02 Road-to-Gauge miss .756992307 EX-TENT. [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr178-cage-bindings/return.json).
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-178 · Closure TOWARD HERE
+
+[Workshop and reciprocal Return](bill-xxii-janusite-atlas/cr178-xxv/README.md) · [Native evidence](bill-xxii-janusite-atlas/cr178-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr178-reciprocal/return.json). Signed FOUR diagonals, 512 Cages, 1,344 reciprocal interfaces, twenty Card faces and prepared Stationing. Gobbs’s first CR-178 executable passed an independent U13 finite crossing through the conjoint Motor reader. The filed /02 Road retains its .756992307 EX-TENT finite miss. The Return names each native stopping point FOR Gobbs.
