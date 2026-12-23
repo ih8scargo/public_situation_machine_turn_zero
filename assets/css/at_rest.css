@@ -520,6 +520,7 @@
 .at-rest-build dt { color: var(--muted); }
 
 .at-rest-help #at-rest-theatre-status,
+.at-rest-help #at-rest-restep-status,
 .at-rest-help #at-rest-native-status,
 .at-rest-help #at-rest-rehearsal-status,
 .at-rest-help #at-rest-ribbon-status,
@@ -755,3 +756,4 @@
   color: #ffdfac;
   margin-block: .65rem;
 }
+#at-rest-gallery-plan [data-material-cross] { color: #ffe0a1; overflow-wrap: anywhere; }

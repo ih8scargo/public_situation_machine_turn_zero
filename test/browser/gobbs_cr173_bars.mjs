@@ -7,6 +7,7 @@ export async function checkLanterns({page,touch,click,read,open,width,mode}) {
   const plan=page.locator("#at-rest-gallery-plan")
   const before=await read()
   const inspect=plan.locator("details")
+  assert.match(await plan.locator("[data-material-cross]").textContent(),/LOCK .*pocketing\/02 .*zero issued/)
   const initial=await plan.locator("[data-bug-rays]").textContent()
   if (mode!=="keyboard") await checkPlan({page,touch,click,read,open,width})
   await open(inspect)

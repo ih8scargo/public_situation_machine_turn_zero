@@ -130,10 +130,15 @@ export class GalleryPlan {
       describeBug(bug,this.body,this.monitor,this.app.context.restep,this.side.value,this.ring.value)
     const {angle,right,forward} = position(row,t)
     const prepared = native.gallery?.prepared
+    const material = this.app.context.restep
+    const cross = material?.token ? "LOCK · "+material.prepared.pocket+" · zero issued" :
+      material?.acquired ? "Filed TURN "+material.acquired.turn+" · "+material.acquired.pocket :
+      material?.prepared ? "Prospective · "+material.prepared.pocket : "No material Cross"
+    this.panel.querySelector("[data-material-cross]").textContent = cross
     this.output.textContent = [
       door.id + " · " + angle.toFixed(2) + "° clockwise",
-      "Selected " + (selected ?? "none") + " · elected " + (native.door?.id ?? "none"),
-      "Pocketing " + (prepared?.pocket ?? "unprepared") + (native.token ? " · LOCK" : "")
+      "Selected " + (selected ?? "none") + " · Door elected " + (native.door?.id ?? "none"),
+      "Door preview · " + (prepared?.pocket ?? "none") + (native.token ? " · LOCK" : "")
     ].join("\n")
     this.range.setAttribute("aria-valuetext", t===0 ? "Regular" : t===1 ? "Survey" : this.range.value+"% toward survey")
     const {ground,shaft,first} = this.reference

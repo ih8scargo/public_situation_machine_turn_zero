@@ -201,7 +201,12 @@
           <section
             :if={@succession}
             id="at-rest-gallery-plan"
-            data-body={Jason.encode!(PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding.read(0, "monitorPlane", nil, "A") |> Map.take(~w(eye light camera quadrangularHeight)) |> Map.put("table", PublicSituationMachineTurnZero.Architecture.Computatorium.registration().optics.structural_table))}
+            data-body={
+              PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
+              |> Map.take(~w(eye light camera quadrangularHeight))
+              |> Map.put("table", PublicSituationMachineTurnZero.Architecture.Computatorium.registration().optics.structural_table)
+              |> Jason.encode!()
+            }
             aria-label="ROUNDABOUT Gallery from NINTH"
             data-reference={Jason.encode!(PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.gallery_reference())}
             hidden
@@ -240,6 +245,7 @@
               </div>
               <div>ONE ahead · TWO to your right</div>
               <output data-plan-readout aria-live="polite"></output>
+              <div data-material-cross></div>
               <div data-plan-depth hidden></div>
               <div>Long press a number or choose Survey. The Seat stays here.</div>
               <input type="range" min="0" max="100" value="0" aria-label="Regular to surveyed bearings" />
@@ -347,7 +353,7 @@
           <ul></ul>
         </div>
         <output id="at-rest-detent" aria-live="polite" aria-atomic="true"></output>
-        <p id="at-rest-restep-status" role="status"></p>
+        <p id="at-rest-restep-status" role="status" aria-atomic="true"></p>
         <details id="at-rest-scoop">
           <summary>OAG · SCOOPING over the Seat · PRETEND</summary>
           <p>One passive COB · radius .19 from the Civic circles. Scrub either trial separately.

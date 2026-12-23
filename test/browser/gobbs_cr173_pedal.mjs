@@ -140,6 +140,10 @@ try {
     }
     await $("restep-status").filter({hasText:released ? /RE-CLASPED/ : empty ? /Insufficient/ : /HELD/}).waitFor()
     const after = await read()
+    if (atlas) {
+      assert.equal(await $("restep-status").evaluate(el=>getComputedStyle(el).position),"static")
+      if (released) assert.match(await $("gallery-plan").locator("[data-material-cross]").textContent(),/Filed TURN 1/)
+    }
     if (!released && !empty) assert.match(await $("restep-status").textContent(),/pointerInterval.*Y relative to Ground = -0\.37/)
     assert.equal(actions.slice(probeCount).filter(a=>a==="restep-sweep").length,1)
     if (released) {
