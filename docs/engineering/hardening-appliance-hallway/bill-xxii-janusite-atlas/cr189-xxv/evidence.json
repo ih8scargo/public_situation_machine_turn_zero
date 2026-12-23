@@ -1,0 +1,1627 @@
+{
+  "build": "440046f974c00d9ca79f605d7573520a12c727f7",
+  "rows_exact": true,
+  "independent_owner_terms": true,
+  "owners": [
+    {
+      "side": "b",
+      "turn": 1,
+      "addresses": {
+        "A": [
+          {
+            "return": "eighteenth:configuration/across/0",
+            "next": "eighteenth:configuration/here/1",
+            "ordinal": 0,
+            "face": "eighteenth:configuration/here/0"
+          },
+          {
+            "return": "eighteenth:configuration/across/1",
+            "next": "eighteenth:configuration/here/2",
+            "ordinal": 1,
+            "face": "eighteenth:configuration/here/1"
+          },
+          {
+            "return": "eighteenth:configuration/across/2",
+            "next": "eighteenth:configuration/here/3",
+            "ordinal": 2,
+            "face": "eighteenth:configuration/here/2"
+          },
+          {
+            "return": "eighteenth:configuration/across/3",
+            "next": "eighteenth:configuration/here/4",
+            "ordinal": 3,
+            "face": "eighteenth:configuration/here/3"
+          },
+          {
+            "return": "eighteenth:configuration/across/4",
+            "next": "eighteenth:configuration/here/5",
+            "ordinal": 4,
+            "face": "eighteenth:configuration/here/4"
+          },
+          {
+            "return": "eighteenth:configuration/across/5",
+            "next": "eighteenth:configuration/here/6",
+            "ordinal": 5,
+            "face": "eighteenth:configuration/here/5"
+          },
+          {
+            "return": "eighteenth:configuration/across/6",
+            "next": "eighteenth:configuration/here/7",
+            "ordinal": 6,
+            "face": "eighteenth:configuration/here/6"
+          },
+          {
+            "return": "eighteenth:configuration/across/7",
+            "next": "eighteenth:configuration/here/8",
+            "ordinal": 7,
+            "face": "eighteenth:configuration/here/7"
+          },
+          {
+            "return": "eighteenth:configuration/across/8",
+            "next": "eighteenth:configuration/here/9",
+            "ordinal": 8,
+            "face": "eighteenth:configuration/here/8"
+          },
+          {
+            "return": "eighteenth:configuration/across/9",
+            "next": null,
+            "ordinal": 9,
+            "face": "eighteenth:configuration/here/9"
+          }
+        ],
+        "B": [
+          {
+            "return": "eighteenth:configuration/here/0",
+            "next": "eighteenth:configuration/across/1",
+            "ordinal": 0,
+            "face": "eighteenth:configuration/across/0"
+          },
+          {
+            "return": "eighteenth:configuration/here/1",
+            "next": "eighteenth:configuration/across/2",
+            "ordinal": 1,
+            "face": "eighteenth:configuration/across/1"
+          },
+          {
+            "return": "eighteenth:configuration/here/2",
+            "next": "eighteenth:configuration/across/3",
+            "ordinal": 2,
+            "face": "eighteenth:configuration/across/2"
+          },
+          {
+            "return": "eighteenth:configuration/here/3",
+            "next": "eighteenth:configuration/across/4",
+            "ordinal": 3,
+            "face": "eighteenth:configuration/across/3"
+          },
+          {
+            "return": "eighteenth:configuration/here/4",
+            "next": "eighteenth:configuration/across/5",
+            "ordinal": 4,
+            "face": "eighteenth:configuration/across/4"
+          },
+          {
+            "return": "eighteenth:configuration/here/5",
+            "next": "eighteenth:configuration/across/6",
+            "ordinal": 5,
+            "face": "eighteenth:configuration/across/5"
+          },
+          {
+            "return": "eighteenth:configuration/here/6",
+            "next": "eighteenth:configuration/across/7",
+            "ordinal": 6,
+            "face": "eighteenth:configuration/across/6"
+          },
+          {
+            "return": "eighteenth:configuration/here/7",
+            "next": "eighteenth:configuration/across/8",
+            "ordinal": 7,
+            "face": "eighteenth:configuration/across/7"
+          },
+          {
+            "return": "eighteenth:configuration/here/8",
+            "next": "eighteenth:configuration/across/9",
+            "ordinal": 8,
+            "face": "eighteenth:configuration/across/8"
+          },
+          {
+            "return": "eighteenth:configuration/here/9",
+            "next": null,
+            "ordinal": 9,
+            "face": "eighteenth:configuration/across/9"
+          }
+        ]
+      },
+      "signed_road": [
+        {
+          "indices": [
+            0,
+            1
+          ],
+          "A": [
+            [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            [
+              3.459013423462734,
+              2.614208282968721,
+              -2.490463056130661
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            [
+              6.459013423462734,
+              2.5295369438693385,
+              -2.214208282968721
+            ]
+          ],
+          "length": 0.7184750577292802,
+          "toward_A": [
+            0.6388717583508502,
+            0.2981429635786108,
+            0.7091922515441466
+          ],
+          "toward_B": [
+            0.6388717583508502,
+            0.7091922515441466,
+            -0.2981429635786108
+          ],
+          "range": [
+            0.0,
+            0.7184750577292802
+          ]
+        },
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "A": [
+            [
+              3.459013423462734,
+              2.614208282968721,
+              -2.490463056130661
+            ],
+            [
+              3.9788823931769075,
+              2.6392377215706224,
+              -1.9953320975813427
+            ]
+          ],
+          "B": [
+            [
+              6.459013423462734,
+              2.5295369438693385,
+              -2.214208282968721
+            ],
+            [
+              6.9788823931769075,
+              3.024667902418657,
+              -2.2392377215706225
+            ]
+          ],
+          "length": 0.7183626414161371,
+          "toward_A": [
+            0.7236859766111097,
+            0.03484234446345914,
+            0.6892493150440658
+          ],
+          "toward_B": [
+            0.7236859766111097,
+            0.6892493150440662,
+            -0.03484234446345914
+          ],
+          "range": [
+            0.7184750577292802,
+            1.4368376991454173
+          ]
+        },
+        {
+          "indices": [
+            2,
+            3
+          ],
+          "A": [
+            [
+              3.9788823931769075,
+              2.6392377215706224,
+              -1.9953320975813427
+            ],
+            [
+              4.519750077955546,
+              2.4731790671944003,
+              -1.552563716375612
+            ]
+          ],
+          "B": [
+            [
+              6.9788823931769075,
+              3.024667902418657,
+              -2.2392377215706225
+            ],
+            [
+              7.519750077955546,
+              3.4674362836243873,
+              -2.0731790671944004
+            ]
+          ],
+          "length": 0.7184407898543829,
+          "toward_A": [
+            0.7528354353157821,
+            -0.23113756446078143,
+            0.6162907054532261
+          ],
+          "toward_B": [
+            0.7528354353157821,
+            0.6162907054532255,
+            0.23113756446078143
+          ],
+          "range": [
+            1.4368376991454173,
+            2.1552784889998002
+          ]
+        },
+        {
+          "indices": [
+            3,
+            4
+          ],
+          "A": [
+            [
+              4.519750077955546,
+              2.4731790671944003,
+              -1.552563716375612
+            ],
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ]
+          ],
+          "B": [
+            [
+              7.519750077955546,
+              3.4674362836243873,
+              -2.0731790671944004
+            ],
+            [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ]
+          ],
+          "length": 0.7184652774932644,
+          "toward_A": [
+            0.7236199688941343,
+            -0.48119100201156934,
+            0.49480234457887723
+          ],
+          "toward_B": [
+            0.7236199688941343,
+            0.4948023445788775,
+            0.48119100201156934
+          ],
+          "range": [
+            2.1552784889998002,
+            2.8737437664930647
+          ]
+        },
+        {
+          "indices": [
+            4,
+            5
+          ],
+          "A": [
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "B": [
+            [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          ],
+          "length": 0.7183688047455183,
+          "toward_A": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ],
+          "toward_B": [
+            0.6385514145359777,
+            0.3357317510046103,
+            0.6924855827823999
+          ],
+          "range": [
+            2.8737437664930647,
+            3.592112571238583
+          ]
+        }
+      ],
+      "address_count": 10,
+      "geometric_interval_count": 5,
+      "length": 3.592112571238583,
+      "inverse_residual": 2.220446049250313e-16,
+      "exact_own_return": true,
+      "e14_bound": false,
+      "pairs": [
+        [
+          {
+            "side": "B",
+            "station": 0,
+            "common": 0.0,
+            "differential": 0.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": 1.0,
+            "differential": 0.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": -1.0,
+            "differential": 0.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": 0.0,
+            "differential": 1.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": 0.0,
+            "differential": -1.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": 0.0,
+            "differential": 0.0
+          }
+        ],
+        [
+          {
+            "side": "A",
+            "station": 0,
+            "common": 0.0,
+            "differential": 0.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": 1.0,
+            "differential": 0.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": -1.0,
+            "differential": 0.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": 0.0,
+            "differential": 1.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": 0.0,
+            "differential": -1.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": 0.0,
+            "differential": 0.0
+          }
+        ]
+      ],
+      "copper": {
+        "native_profile": {
+          "source": "snail-radial-arc-v1",
+          "station": 96,
+          "tangent": [
+            2.407455373800229e-16,
+            -0.1840427034242819,
+            0.9829182485416993
+          ],
+          "stations": 145,
+          "radial": [
+            1.0,
+            0,
+            -2.4492935982947064e-16
+          ],
+          "purchases": 6,
+          "binormal": [
+            4.507746153099449e-17,
+            0.9829182485416993,
+            0.1840427034242819
+          ],
+          "units": "Native reference units",
+          "analytic_developed_length": 8.150282364316192,
+          "sampled_developed_length": 8.148877000031305,
+          "windings": 1.5
+        },
+        "physical_pin": null,
+        "seat_return": null,
+        "mounted_groundward_join": null
+      },
+      "copper_frame_determinants": [
+        0.9999999999999999,
+        0.9999999999999998,
+        -0.9999999999999999
+      ],
+      "station_24": {
+        "A": {
+          "point": [
+            3.18,
+            1.04,
+            -3.02
+          ],
+          "margin": -0.1499999999999999
+        },
+        "B": {
+          "point": [
+            6.18,
+            1.9999999999999996,
+            -0.6400000000000001
+          ],
+          "margin": -0.1499999999999999
+        }
+      },
+      "detached_bar": {
+        "A": {
+          "return": [
+            27,
+            26,
+            25,
+            24
+          ],
+          "source": "Floatationing.Diorama.build/0 \u00b7 cb:EIGHT-region-7",
+          "forward": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "points": [
+            [
+              1.7,
+              3.6,
+              -3.0000000000000004
+            ],
+            [
+              1.7249791354758004,
+              3.6,
+              -2.746382581379033
+            ],
+            [
+              1.7989566077353274,
+              3.6,
+              -2.502511537925383
+            ],
+            [
+              1.9190895040066909,
+              3.6,
+              -2.2777586970745176
+            ]
+          ],
+          "mounted": null,
+          "radius": 1.3,
+          "intervals": [
+            {
+              "length": 0.25484456485685825,
+              "from": 24,
+              "toward": 25,
+              "degrees": 11.250000000000073,
+              "displacement": [
+                0.02497913547580044,
+                0.0,
+                0.2536174186209674
+              ],
+              "arc_length": 0.25525440310417236
+            },
+            {
+              "length": 0.25484456485685764,
+              "from": 25,
+              "toward": 26,
+              "degrees": 11.249999999999941,
+              "displacement": [
+                0.073977472259527,
+                0.0,
+                0.24387104345364996
+              ],
+              "arc_length": 0.25525440310416936
+            },
+            {
+              "length": 0.2548445648568567,
+              "from": 26,
+              "toward": 27,
+              "degrees": 11.249999999999941,
+              "displacement": [
+                0.12013289627136348,
+                0.0,
+                0.22475284085086544
+              ],
+              "arc_length": 0.25525440310416936
+            }
+          ],
+          "within_six": true,
+          "circular_length": 0.7657632093125111,
+          "occurrence_binding": null,
+          "sampled_length": 0.7645336945705725
+        },
+        "B": {
+          "return": [
+            27,
+            26,
+            25,
+            24
+          ],
+          "source": "Floatationing.Diorama.build/0 \u00b7 cb:EIGHT-region-7",
+          "forward": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "points": [
+            [
+              4.7,
+              2.019999999999999,
+              -3.2
+            ],
+            [
+              4.724979135475801,
+              2.2736174186209666,
+              -3.2
+            ],
+            [
+              4.798956607735327,
+              2.5174884620746165,
+              -3.2
+            ],
+            [
+              4.919089504006691,
+              2.742241302925482,
+              -3.2
+            ]
+          ],
+          "mounted": null,
+          "radius": 1.3,
+          "intervals": [
+            {
+              "length": 0.25484456485685825,
+              "from": 24,
+              "toward": 25,
+              "degrees": 11.250000000000073,
+              "displacement": [
+                0.02497913547580044,
+                0.2536174186209674,
+                0.0
+              ],
+              "arc_length": 0.25525440310417236
+            },
+            {
+              "length": 0.2548445648568576,
+              "from": 25,
+              "toward": 26,
+              "degrees": 11.249999999999941,
+              "displacement": [
+                0.07397747225952678,
+                0.24387104345364996,
+                0.0
+              ],
+              "arc_length": 0.25525440310416936
+            },
+            {
+              "length": 0.2548445648568568,
+              "from": 26,
+              "toward": 27,
+              "degrees": 11.249999999999941,
+              "displacement": [
+                0.1201328962713637,
+                0.22475284085086544,
+                0.0
+              ],
+              "arc_length": 0.25525440310416936
+            }
+          ],
+          "within_six": true,
+          "circular_length": 0.7657632093125111,
+          "occurrence_binding": null,
+          "sampled_length": 0.7645336945705726
+        }
+      },
+      "cupping": {
+        "oag": null,
+        "qualified_resounding": null,
+        "operative_tone": null,
+        "observationing_bell": null
+      },
+      "retained_collar_turns": [
+        1
+      ],
+      "seventh_observation": null,
+      "five": {
+        "b": [
+          10.305752794152564,
+          3.4552509313841875,
+          -3.1962937759963377
+        ],
+        "a": [
+          7.305752794152563,
+          3.5962937759963376,
+          -1.564749068615812
+        ],
+        "source": "NinthPerch.read/0#/optics/five_control/from",
+        "structural_table": [
+          6,
+          3,
+          -2
+        ]
+      },
+      "five_comparison": {
+        "directed_projection": null,
+        "glass": {
+          "signed": -0.3742069548463747,
+          "parameter": 0.06680795125858445,
+          "point": [
+            6.057802343851267,
+            4.0777022109466134,
+            -1.025
+          ],
+          "inside": false,
+          "uv": [
+            2.4111264649070425,
+            1.790540162266626
+          ]
+        },
+        "four": {
+          "signed": 0.5118978096702699,
+          "parameter": 0.5324316784804899,
+          "point": [
+            6.460660720424083,
+            3.922295864063446,
+            -1.1992396370679281
+          ],
+          "inside": false,
+          "uv": [
+            -0.020456860360012527,
+            0.4484872838416947
+          ]
+        }
+      },
+      "hailing": [
+        {
+          "chart": "B",
+          "turn": 1,
+          "parameter": 0.3929712460712815,
+          "uv": [
+            0.5540081368440567,
+            0.9225107933127074
+          ],
+          "acquired": false
+        },
+        {
+          "chart": "A",
+          "turn": 1,
+          "parameter": 0.6070287539287175,
+          "uv": [
+            0.5540081368440568,
+            0.9225107933127074
+          ],
+          "acquired": false
+        }
+      ]
+    },
+    {
+      "side": "a",
+      "turn": 1,
+      "addresses": {
+        "A": [
+          {
+            "return": "eighteenth:configuration/across/0",
+            "next": "eighteenth:configuration/here/1",
+            "ordinal": 0,
+            "face": "eighteenth:configuration/here/0"
+          },
+          {
+            "return": "eighteenth:configuration/across/1",
+            "next": "eighteenth:configuration/here/2",
+            "ordinal": 1,
+            "face": "eighteenth:configuration/here/1"
+          },
+          {
+            "return": "eighteenth:configuration/across/2",
+            "next": "eighteenth:configuration/here/3",
+            "ordinal": 2,
+            "face": "eighteenth:configuration/here/2"
+          },
+          {
+            "return": "eighteenth:configuration/across/3",
+            "next": "eighteenth:configuration/here/4",
+            "ordinal": 3,
+            "face": "eighteenth:configuration/here/3"
+          },
+          {
+            "return": "eighteenth:configuration/across/4",
+            "next": "eighteenth:configuration/here/5",
+            "ordinal": 4,
+            "face": "eighteenth:configuration/here/4"
+          },
+          {
+            "return": "eighteenth:configuration/across/5",
+            "next": "eighteenth:configuration/here/6",
+            "ordinal": 5,
+            "face": "eighteenth:configuration/here/5"
+          },
+          {
+            "return": "eighteenth:configuration/across/6",
+            "next": "eighteenth:configuration/here/7",
+            "ordinal": 6,
+            "face": "eighteenth:configuration/here/6"
+          },
+          {
+            "return": "eighteenth:configuration/across/7",
+            "next": "eighteenth:configuration/here/8",
+            "ordinal": 7,
+            "face": "eighteenth:configuration/here/7"
+          },
+          {
+            "return": "eighteenth:configuration/across/8",
+            "next": "eighteenth:configuration/here/9",
+            "ordinal": 8,
+            "face": "eighteenth:configuration/here/8"
+          },
+          {
+            "return": "eighteenth:configuration/across/9",
+            "next": null,
+            "ordinal": 9,
+            "face": "eighteenth:configuration/here/9"
+          }
+        ],
+        "B": [
+          {
+            "return": "eighteenth:configuration/here/0",
+            "next": "eighteenth:configuration/across/1",
+            "ordinal": 0,
+            "face": "eighteenth:configuration/across/0"
+          },
+          {
+            "return": "eighteenth:configuration/here/1",
+            "next": "eighteenth:configuration/across/2",
+            "ordinal": 1,
+            "face": "eighteenth:configuration/across/1"
+          },
+          {
+            "return": "eighteenth:configuration/here/2",
+            "next": "eighteenth:configuration/across/3",
+            "ordinal": 2,
+            "face": "eighteenth:configuration/across/2"
+          },
+          {
+            "return": "eighteenth:configuration/here/3",
+            "next": "eighteenth:configuration/across/4",
+            "ordinal": 3,
+            "face": "eighteenth:configuration/across/3"
+          },
+          {
+            "return": "eighteenth:configuration/here/4",
+            "next": "eighteenth:configuration/across/5",
+            "ordinal": 4,
+            "face": "eighteenth:configuration/across/4"
+          },
+          {
+            "return": "eighteenth:configuration/here/5",
+            "next": "eighteenth:configuration/across/6",
+            "ordinal": 5,
+            "face": "eighteenth:configuration/across/5"
+          },
+          {
+            "return": "eighteenth:configuration/here/6",
+            "next": "eighteenth:configuration/across/7",
+            "ordinal": 6,
+            "face": "eighteenth:configuration/across/6"
+          },
+          {
+            "return": "eighteenth:configuration/here/7",
+            "next": "eighteenth:configuration/across/8",
+            "ordinal": 7,
+            "face": "eighteenth:configuration/across/7"
+          },
+          {
+            "return": "eighteenth:configuration/here/8",
+            "next": "eighteenth:configuration/across/9",
+            "ordinal": 8,
+            "face": "eighteenth:configuration/across/8"
+          },
+          {
+            "return": "eighteenth:configuration/here/9",
+            "next": null,
+            "ordinal": 9,
+            "face": "eighteenth:configuration/across/9"
+          }
+        ]
+      },
+      "signed_road": [
+        {
+          "indices": [
+            0,
+            1
+          ],
+          "A": [
+            [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            [
+              3.459013423462734,
+              2.614208282968721,
+              -2.490463056130661
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            [
+              6.459013423462734,
+              2.5295369438693385,
+              -2.214208282968721
+            ]
+          ],
+          "length": 0.7184750577292802,
+          "toward_A": [
+            0.6388717583508502,
+            0.2981429635786108,
+            0.7091922515441466
+          ],
+          "toward_B": [
+            0.6388717583508502,
+            0.7091922515441466,
+            -0.2981429635786108
+          ],
+          "range": [
+            0.0,
+            0.7184750577292802
+          ]
+        },
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "A": [
+            [
+              3.459013423462734,
+              2.614208282968721,
+              -2.490463056130661
+            ],
+            [
+              3.9788823931769075,
+              2.6392377215706224,
+              -1.9953320975813427
+            ]
+          ],
+          "B": [
+            [
+              6.459013423462734,
+              2.5295369438693385,
+              -2.214208282968721
+            ],
+            [
+              6.9788823931769075,
+              3.024667902418657,
+              -2.2392377215706225
+            ]
+          ],
+          "length": 0.7183626414161371,
+          "toward_A": [
+            0.7236859766111097,
+            0.03484234446345914,
+            0.6892493150440658
+          ],
+          "toward_B": [
+            0.7236859766111097,
+            0.6892493150440662,
+            -0.03484234446345914
+          ],
+          "range": [
+            0.7184750577292802,
+            1.4368376991454173
+          ]
+        },
+        {
+          "indices": [
+            2,
+            3
+          ],
+          "A": [
+            [
+              3.9788823931769075,
+              2.6392377215706224,
+              -1.9953320975813427
+            ],
+            [
+              4.519750077955546,
+              2.4731790671944003,
+              -1.552563716375612
+            ]
+          ],
+          "B": [
+            [
+              6.9788823931769075,
+              3.024667902418657,
+              -2.2392377215706225
+            ],
+            [
+              7.519750077955546,
+              3.4674362836243873,
+              -2.0731790671944004
+            ]
+          ],
+          "length": 0.7184407898543829,
+          "toward_A": [
+            0.7528354353157821,
+            -0.23113756446078143,
+            0.6162907054532261
+          ],
+          "toward_B": [
+            0.7528354353157821,
+            0.6162907054532255,
+            0.23113756446078143
+          ],
+          "range": [
+            1.4368376991454173,
+            2.1552784889998002
+          ]
+        },
+        {
+          "indices": [
+            3,
+            4
+          ],
+          "A": [
+            [
+              4.519750077955546,
+              2.4731790671944003,
+              -1.552563716375612
+            ],
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ]
+          ],
+          "B": [
+            [
+              7.519750077955546,
+              3.4674362836243873,
+              -2.0731790671944004
+            ],
+            [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ]
+          ],
+          "length": 0.7184652774932644,
+          "toward_A": [
+            0.7236199688941343,
+            -0.48119100201156934,
+            0.49480234457887723
+          ],
+          "toward_B": [
+            0.7236199688941343,
+            0.4948023445788775,
+            0.48119100201156934
+          ],
+          "range": [
+            2.1552784889998002,
+            2.8737437664930647
+          ]
+        },
+        {
+          "indices": [
+            4,
+            5
+          ],
+          "A": [
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "B": [
+            [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          ],
+          "length": 0.7183688047455183,
+          "toward_A": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ],
+          "toward_B": [
+            0.6385514145359777,
+            0.3357317510046103,
+            0.6924855827823999
+          ],
+          "range": [
+            2.8737437664930647,
+            3.592112571238583
+          ]
+        }
+      ],
+      "address_count": 10,
+      "geometric_interval_count": 5,
+      "length": 3.592112571238583,
+      "inverse_residual": 2.220446049250313e-16,
+      "exact_own_return": true,
+      "e14_bound": false,
+      "pairs": [
+        [
+          {
+            "side": "B",
+            "station": 0,
+            "common": 0.0,
+            "differential": 0.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": 1.0,
+            "differential": 0.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": -1.0,
+            "differential": 0.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": 0.0,
+            "differential": 1.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": 0.0,
+            "differential": -1.0
+          },
+          {
+            "side": "B",
+            "station": 0,
+            "common": 0.0,
+            "differential": 0.0
+          }
+        ],
+        [
+          {
+            "side": "A",
+            "station": 0,
+            "common": 0.0,
+            "differential": 0.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": 1.0,
+            "differential": 0.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": -1.0,
+            "differential": 0.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": 0.0,
+            "differential": 1.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": 0.0,
+            "differential": -1.0
+          },
+          {
+            "side": "A",
+            "station": 0,
+            "common": 0.0,
+            "differential": 0.0
+          }
+        ]
+      ],
+      "copper": {
+        "native_profile": {
+          "source": "snail-radial-arc-v1",
+          "station": 96,
+          "tangent": [
+            2.407455373800229e-16,
+            -0.1840427034242819,
+            0.9829182485416993
+          ],
+          "stations": 145,
+          "radial": [
+            1.0,
+            0,
+            -2.4492935982947064e-16
+          ],
+          "purchases": 6,
+          "binormal": [
+            4.507746153099449e-17,
+            0.9829182485416993,
+            0.1840427034242819
+          ],
+          "units": "Native reference units",
+          "analytic_developed_length": 8.150282364316192,
+          "sampled_developed_length": 8.148877000031305,
+          "windings": 1.5
+        },
+        "physical_pin": null,
+        "seat_return": null,
+        "mounted_groundward_join": null
+      },
+      "copper_frame_determinants": [
+        0.9999999999999999,
+        0.9999999999999998,
+        -0.9999999999999999
+      ],
+      "station_24": {
+        "A": {
+          "point": [
+            3.18,
+            1.04,
+            -3.02
+          ],
+          "margin": -0.1499999999999999
+        },
+        "B": {
+          "point": [
+            6.18,
+            1.9999999999999996,
+            -0.6400000000000001
+          ],
+          "margin": -0.1499999999999999
+        }
+      },
+      "detached_bar": {
+        "A": {
+          "return": [
+            27,
+            26,
+            25,
+            24
+          ],
+          "source": "Floatationing.Diorama.build/0 \u00b7 cb:EIGHT-region-7",
+          "forward": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "points": [
+            [
+              1.7,
+              3.6,
+              -3.0000000000000004
+            ],
+            [
+              1.7249791354758004,
+              3.6,
+              -2.746382581379033
+            ],
+            [
+              1.7989566077353274,
+              3.6,
+              -2.502511537925383
+            ],
+            [
+              1.9190895040066909,
+              3.6,
+              -2.2777586970745176
+            ]
+          ],
+          "mounted": null,
+          "radius": 1.3,
+          "intervals": [
+            {
+              "length": 0.25484456485685825,
+              "from": 24,
+              "toward": 25,
+              "degrees": 11.250000000000073,
+              "displacement": [
+                0.02497913547580044,
+                0.0,
+                0.2536174186209674
+              ],
+              "arc_length": 0.25525440310417236
+            },
+            {
+              "length": 0.25484456485685764,
+              "from": 25,
+              "toward": 26,
+              "degrees": 11.249999999999941,
+              "displacement": [
+                0.073977472259527,
+                0.0,
+                0.24387104345364996
+              ],
+              "arc_length": 0.25525440310416936
+            },
+            {
+              "length": 0.2548445648568567,
+              "from": 26,
+              "toward": 27,
+              "degrees": 11.249999999999941,
+              "displacement": [
+                0.12013289627136348,
+                0.0,
+                0.22475284085086544
+              ],
+              "arc_length": 0.25525440310416936
+            }
+          ],
+          "within_six": true,
+          "circular_length": 0.7657632093125111,
+          "occurrence_binding": null,
+          "sampled_length": 0.7645336945705725
+        },
+        "B": {
+          "return": [
+            27,
+            26,
+            25,
+            24
+          ],
+          "source": "Floatationing.Diorama.build/0 \u00b7 cb:EIGHT-region-7",
+          "forward": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "points": [
+            [
+              4.7,
+              2.019999999999999,
+              -3.2
+            ],
+            [
+              4.724979135475801,
+              2.2736174186209666,
+              -3.2
+            ],
+            [
+              4.798956607735327,
+              2.5174884620746165,
+              -3.2
+            ],
+            [
+              4.919089504006691,
+              2.742241302925482,
+              -3.2
+            ]
+          ],
+          "mounted": null,
+          "radius": 1.3,
+          "intervals": [
+            {
+              "length": 0.25484456485685825,
+              "from": 24,
+              "toward": 25,
+              "degrees": 11.250000000000073,
+              "displacement": [
+                0.02497913547580044,
+                0.2536174186209674,
+                0.0
+              ],
+              "arc_length": 0.25525440310417236
+            },
+            {
+              "length": 0.2548445648568576,
+              "from": 25,
+              "toward": 26,
+              "degrees": 11.249999999999941,
+              "displacement": [
+                0.07397747225952678,
+                0.24387104345364996,
+                0.0
+              ],
+              "arc_length": 0.25525440310416936
+            },
+            {
+              "length": 0.2548445648568568,
+              "from": 26,
+              "toward": 27,
+              "degrees": 11.249999999999941,
+              "displacement": [
+                0.1201328962713637,
+                0.22475284085086544,
+                0.0
+              ],
+              "arc_length": 0.25525440310416936
+            }
+          ],
+          "within_six": true,
+          "circular_length": 0.7657632093125111,
+          "occurrence_binding": null,
+          "sampled_length": 0.7645336945705726
+        }
+      },
+      "cupping": {
+        "oag": null,
+        "qualified_resounding": null,
+        "operative_tone": null,
+        "observationing_bell": null
+      },
+      "retained_collar_turns": [
+        1
+      ],
+      "seventh_observation": null,
+      "five": {
+        "b": [
+          10.305752794152564,
+          3.4552509313841875,
+          -3.1962937759963377
+        ],
+        "a": [
+          7.305752794152563,
+          3.5962937759963376,
+          -1.564749068615812
+        ],
+        "source": "NinthPerch.read/0#/optics/five_control/from",
+        "structural_table": [
+          6,
+          3,
+          -2
+        ]
+      },
+      "five_comparison": {
+        "directed_projection": null,
+        "glass": {
+          "signed": -0.3742069548463747,
+          "parameter": 0.06680795125858445,
+          "point": [
+            6.057802343851267,
+            4.0777022109466134,
+            -1.025
+          ],
+          "inside": false,
+          "uv": [
+            2.4111264649070425,
+            1.790540162266626
+          ]
+        },
+        "four": {
+          "signed": 0.5118978096702699,
+          "parameter": 0.5324316784804899,
+          "point": [
+            6.460660720424083,
+            3.922295864063446,
+            -1.1992396370679281
+          ],
+          "inside": false,
+          "uv": [
+            -0.020456860360012527,
+            0.4484872838416947
+          ]
+        }
+      },
+      "hailing": [
+        {
+          "chart": "B",
+          "turn": 1,
+          "parameter": 0.3929712460712815,
+          "uv": [
+            0.5540081368440567,
+            0.9225107933127074
+          ],
+          "acquired": false
+        },
+        {
+          "chart": "A",
+          "turn": 1,
+          "parameter": 0.6070287539287175,
+          "uv": [
+            0.5540081368440568,
+            0.9225107933127074
+          ],
+          "acquired": false
+        }
+      ]
+    }
+  ],
+  "table_comparison": [
+    {
+      "extent": 1,
+      "A": [
+        7.0,
+        4.02,
+        -2.0
+      ],
+      "B": [
+        10.0,
+        3.0199999999999996,
+        -3.6199999999999997
+      ],
+      "table_foot_uv": [
+        0.8333333333333334,
+        0.5
+      ],
+      "inside_finite_table": true
+    },
+    {
+      "extent": 2,
+      "A": [
+        8.0,
+        4.02,
+        -2.0
+      ],
+      "B": [
+        11.0,
+        3.0199999999999996,
+        -3.6199999999999997
+      ],
+      "table_foot_uv": [
+        1.1666666666666667,
+        0.5
+      ],
+      "inside_finite_table": false
+    },
+    {
+      "extent": 2.999,
+      "A": [
+        8.999,
+        4.02,
+        -2.0
+      ],
+      "B": [
+        11.999,
+        3.0199999999999996,
+        -3.6199999999999997
+      ],
+      "table_foot_uv": [
+        1.499666666666667,
+        0.5
+      ],
+      "inside_finite_table": false
+    },
+    {
+      "extent": 3,
+      "A": [
+        9.0,
+        4.02,
+        -2.0
+      ],
+      "B": [
+        12.0,
+        3.0199999999999996,
+        -3.6199999999999997
+      ],
+      "table_foot_uv": [
+        1.5,
+        0.5
+      ],
+      "inside_finite_table": false
+    },
+    {
+      "extent": 3.001,
+      "A": [
+        9.001,
+        4.02,
+        -2.0
+      ],
+      "B": [
+        12.001,
+        3.0199999999999996,
+        -3.6199999999999997
+      ],
+      "table_foot_uv": [
+        1.500333333333333,
+        0.5
+      ],
+      "inside_finite_table": false
+    }
+  ],
+  "local_monitor_seam": {
+    "actualPinning": null,
+    "common": [
+      3.0,
+      2.4000000000000004,
+      -1.0
+    ],
+    "line": [
+      [
+        1.0,
+        2.4000000000000004,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4000000000000004,
+        -1.0
+      ]
+    ]
+  },
+  "score_preview": [
+    {
+      "text": "AB",
+      "tick": 0,
+      "span": 2,
+      "words": 1,
+      "hz": 300.0,
+      "marks": [
+        1,
+        2
+      ],
+      "notes": 1,
+      "frame": 1,
+      "octave": 0,
+      "ratio": [
+        3,
+        2
+      ]
+    }
+  ],
+  "decoder": {
+    "controls": 13,
+    "duplicate_suppressed": true,
+    "same_context_normal_return": true,
+    "stale_bearing_refused": true
+  },
+  "focused_tests": {
+    "passed": 40,
+    "failed": 0
+  }
+}
