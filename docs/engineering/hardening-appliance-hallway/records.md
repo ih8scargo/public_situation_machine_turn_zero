@@ -1056,3 +1056,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-181 · Tail B Hailing from own TWO](earline-tail-cr181-inspection.md) · Authorized Return, reference-only receipt retention, finite miss and reverse refusal.
 
 - [CR-181 · Head A worked Return at S](earline-head-cr181/README.md) · Connected FIVE-to-TENTH and own TWO, native finite Screen miss, authored Return and LEDGING edge comparison.
+
+- [CR-182 · Tail B Receiving Return](earline-tail-cr182-receiving.md) · Continuing own TWO, signed stop, staged RE-SEATING and the existing locked writer.
