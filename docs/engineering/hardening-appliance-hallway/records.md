@@ -1981,3 +1981,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green the Twenty-Fifth FROM HERE · CR-181 · reciprocal Hailing
 
 [Receiving Return](bill-xxii-janusite-atlas/cr181-xxv/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr181-reciprocal-hailing/entry.json). Received the signed FIVE-to-TENTH inquiry, receiving own TWO, finite reciprocal following, LEDGING and the separate Gauge and Bar checks.
+
+[XXV Worked Return and replay](bill-xxii-janusite-atlas/cr181-xxv/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr181-reciprocal-hailing/return.json). The exact served build retains one addressed FIVE→TENTH Hailing through receipt and reload and reads the rightful owner's TWO. The three actual lines miss the finite Screen. The separate positive control returns to all three origins. Prepared LEDGING comparisons, the /02 miss and the first installed Bar/Law refusal carry.
