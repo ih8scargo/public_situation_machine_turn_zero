@@ -1152,3 +1152,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-193 · Tail B Receiving Return](earline-tail-cr193-receiving.md) · Reciprocal wrist and hand source, TAMPING and explicit Human STOP.
 
 - [CR-193 · Tail B bilateral Wrist, Pointing and TAMPING Return](earline-tail-cr193-inspection.md) · Signed bilateral archive, finite reach refusal, one native PUSH/PULL and held Wrist attachment.
+
+- [CR-193 · Head A bilateral Body and TAMPING at S](earline-head-cr193/README.md) · Signed archival reach, independently held Bar edges, native one-extent TAMPING and matched original row.
