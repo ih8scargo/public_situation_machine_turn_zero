@@ -1221,3 +1221,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 [Receiving](gobbs-groundward-standing/cr184/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr184-six-directions/entry.json). Continue the two SIX faces through independently selected outgoing and approaching paired receipts.
 
 [Worked Return](gobbs-groundward-standing/cr184/return.md) · [Signed evidence](gobbs-groundward-standing/cr184/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr184-six-directions/return.json). Both SIX faces resolve in each direction. Each owner's Outgoing result matches the peer's Approaching result on the same receipt, and both owners reload with exact saved Standing. Native directional coverage is 2/20 each way.
+
+## Gobbs · CR-185 · Conjoint origin and continuing Bar
+
+[Receiving](gobbs-groundward-standing/cr185/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr185-conjoint-bar/entry.json). Carry ZERO, ONE and TWO together through the owner-local Bar FOR Regarding and qualified FIVE toward addressed TENTH, independently of Motor selection.
