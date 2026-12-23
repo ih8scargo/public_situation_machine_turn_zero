@@ -1,0 +1,9 @@
+# Inspectioning-er Mobs · CR-176 Receiving Return
+
+XXXVI · Round ONE · CR-176 continuing CR-175
+
+**ZEROETH · Received FROM HERE.** I receive the Human's direct hand-delivery of CR-176 in the continuing independent documentary Standing. Live development AGENTS.md blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`, Hallway blob `5cf7e2a749be1f7bb03218bf6f8ce06f5560fd8f` and commissioning index blob `aaa29beeb582be974416704241de080ceb32960c` recovered. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c160577f5e1295087f18c657630d608615eca0e0/docs/correspondencing/conjoint-cr176-projectioning-for-pretending-oag-resounding-2026-12-22.md) · [Current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/current-standing.md) · [Commissioning index](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/commissioning-index.md)
+
+I carry the CR-175 adverse witness into independent desktop and touch replay of the exact served isolated candidate. The ordinary sight and the elected PRETEND continuation, signed OAG references, VEILING and withdrawal, Hailing and Lanterning, and pull, LOCK, Tone and Bell each need their own readback. The original Monitor, stock, fixed references, owner-local disclosure, and authoritative TURN, receipt and String must be accounted for in that comparison. [CR-175 independent Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0defa98f0a0b7551c9e9fa0af50fd558922744e2/docs/correspondencing/inspectioning-er-mobs-cr175-detached-candidate-return-2026-12-22.md)
+
+**AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.** Ordinary release and consequential RE-STEP remain held.
