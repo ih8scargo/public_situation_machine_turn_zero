@@ -1,0 +1,517 @@
+{
+  "build": "96006d563060d6f899ff23da2aa2b8f7f28a2540",
+  "exact_rows_after_read": true,
+  "unchanged_cards_during_exchange": true,
+  "paired_relation_stable": true,
+  "two_distinct_peer_receipts": true,
+  "independent_source_directions": true,
+  "turns": [
+    1,
+    1
+  ],
+  "accounts": [
+    {
+      "issued": 1,
+      "opening": 2,
+      "remaining": 1
+    },
+    {
+      "issued": 1,
+      "opening": 2,
+      "remaining": 1
+    }
+  ],
+  "native_controls": [
+    "wrong_scope",
+    "foreign",
+    "stale",
+    "revoked",
+    "replay",
+    "missing_reciprocal"
+  ],
+  "namespace": "isolated connected native replay",
+  "connected_read_count": 2,
+  "prepared_finite_receiver_comparisons": [
+    {
+      "direction": "outward",
+      "chart": "A",
+      "corners": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "appointment": {
+        "address": [
+          0.0,
+          0.0
+        ],
+        "pocketing": "rooming:pretend/01/pocketing/02"
+      },
+      "reservation": 1.5,
+      "finite_card_rail_contacts": [
+        {
+          "reverse": {
+            "signed": -0.03867421340919808,
+            "parameter": 0.3746941527292858,
+            "point": [
+              5.454739555438921,
+              3.3208294215057763,
+              -1.1665767273681533
+            ],
+            "inside": true,
+            "uv": [
+              0.553789728376559,
+              0.9227073553764441
+            ]
+          },
+          "segment": 3,
+          "card": "eighteenth:configuration/here/6",
+          "hit": {
+            "signed": 0.03867421340919808,
+            "parameter": 0.6253058472707143,
+            "point": [
+              5.454739555438921,
+              3.3208294215057763,
+              -1.1665767273681533
+            ],
+            "inside": true,
+            "uv": [
+              0.553789728376559,
+              0.9227073553764441
+            ]
+          }
+        }
+      ],
+      "signed_card_cage_stop_plane_gaps": [
+        {
+          "interface": "EIGHT/face/X/3/1/3",
+          "card": "eighteenth:configuration/here/1",
+          "signed_distance": -1.5898919390662045
+        },
+        {
+          "interface": "EIGHT/face/Z/4/3/1",
+          "card": "eighteenth:configuration/here/2",
+          "signed_distance": -1.325552437285114
+        },
+        {
+          "interface": "EIGHT/face/Y/2/3/4",
+          "card": "eighteenth:configuration/here/2",
+          "signed_distance": -1.1874508943552913
+        },
+        {
+          "interface": "EIGHT/face/X/4/2/4",
+          "card": "eighteenth:configuration/here/3",
+          "signed_distance": -0.7765396258936155
+        },
+        {
+          "interface": "EIGHT/face/Z/5/4/2",
+          "card": "eighteenth:configuration/here/5",
+          "signed_distance": -0.33145516562972854
+        },
+        {
+          "interface": "EIGHT/face/Y/3/4/5",
+          "card": "eighteenth:configuration/here/5",
+          "signed_distance": -0.2884317818028392
+        },
+        {
+          "interface": "EIGHT/face/X/5/3/5",
+          "card": "eighteenth:configuration/here/6",
+          "signed_distance": 0.03681268727897352
+        },
+        {
+          "interface": "EIGHT/face/Y/4/5/5",
+          "card": "eighteenth:configuration/here/8",
+          "signed_distance": 0.6105873307496131
+        },
+        {
+          "interface": "EIGHT/face/Z/6/5/4",
+          "card": "eighteenth:configuration/here/8",
+          "signed_distance": 0.6626421060256569
+        },
+        {
+          "interface": "EIGHT/face/X/6/4/6",
+          "card": "eighteenth:configuration/here/9",
+          "signed_distance": 0.8501650004515628
+        }
+      ]
+    },
+    {
+      "direction": "outward",
+      "chart": "B",
+      "corners": [
+        [
+          8.903845430046717,
+          6.022578160019765,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          -3.23
+        ],
+        [
+          8.903845430046717,
+          6.022578160019765,
+          -3.23
+        ]
+      ],
+      "appointment": {
+        "address": [
+          0.0,
+          0.0
+        ],
+        "pocketing": "rooming:pretend/01/pocketing/02"
+      },
+      "reservation": 1.5,
+      "finite_card_rail_contacts": [
+        {
+          "reverse": {
+            "signed": -0.03867421340919812,
+            "parameter": 0.3746941527292854,
+            "point": [
+              8.454739555438922,
+              3.8534232726318463,
+              -2.9208294215057764
+            ],
+            "inside": true,
+            "uv": [
+              0.5537897283765589,
+              0.9227073553764441
+            ]
+          },
+          "segment": 3,
+          "card": "eighteenth:configuration/here/6",
+          "hit": {
+            "signed": 0.03867421340919812,
+            "parameter": 0.6253058472707135,
+            "point": [
+              8.454739555438922,
+              3.8534232726318463,
+              -2.9208294215057764
+            ],
+            "inside": true,
+            "uv": [
+              0.5537897283765589,
+              0.9227073553764441
+            ]
+          }
+        }
+      ],
+      "signed_card_cage_stop_plane_gaps": [
+        {
+          "interface": "EIGHT/face/X/3/1/3",
+          "card": "eighteenth:configuration/here/1",
+          "signed_distance": -1.5898919390662045
+        },
+        {
+          "interface": "EIGHT/face/Z/4/3/1",
+          "card": "eighteenth:configuration/here/2",
+          "signed_distance": -1.325552437285114
+        },
+        {
+          "interface": "EIGHT/face/Y/2/3/4",
+          "card": "eighteenth:configuration/here/2",
+          "signed_distance": -1.1874508943552913
+        },
+        {
+          "interface": "EIGHT/face/X/4/2/4",
+          "card": "eighteenth:configuration/here/3",
+          "signed_distance": -0.7765396258936156
+        },
+        {
+          "interface": "EIGHT/face/Z/5/4/2",
+          "card": "eighteenth:configuration/here/5",
+          "signed_distance": -0.33145516562972943
+        },
+        {
+          "interface": "EIGHT/face/Y/3/4/5",
+          "card": "eighteenth:configuration/here/5",
+          "signed_distance": -0.2884317818028383
+        },
+        {
+          "interface": "EIGHT/face/X/5/3/5",
+          "card": "eighteenth:configuration/here/6",
+          "signed_distance": 0.03681268727897352
+        },
+        {
+          "interface": "EIGHT/face/Y/4/5/5",
+          "card": "eighteenth:configuration/here/8",
+          "signed_distance": 0.610587330749613
+        },
+        {
+          "interface": "EIGHT/face/Z/6/5/4",
+          "card": "eighteenth:configuration/here/8",
+          "signed_distance": 0.6626421060256569
+        },
+        {
+          "interface": "EIGHT/face/X/6/4/6",
+          "card": "eighteenth:configuration/here/9",
+          "signed_distance": 0.8501650004515628
+        }
+      ]
+    },
+    {
+      "direction": "inward",
+      "chart": "A",
+      "corners": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "appointment": {
+        "address": [
+          0.0,
+          0.0
+        ],
+        "pocketing": "rooming:pretend/01/pocketing/02"
+      },
+      "reservation": 1.5,
+      "finite_card_rail_contacts": [
+        {
+          "reverse": {
+            "signed": -0.03867421340919808,
+            "parameter": 0.3746941527292858,
+            "point": [
+              5.454739555438921,
+              3.3208294215057763,
+              -1.1665767273681533
+            ],
+            "inside": true,
+            "uv": [
+              0.553789728376559,
+              0.9227073553764441
+            ]
+          },
+          "segment": 3,
+          "card": "eighteenth:configuration/here/6",
+          "hit": {
+            "signed": 0.03867421340919808,
+            "parameter": 0.6253058472707143,
+            "point": [
+              5.454739555438921,
+              3.3208294215057763,
+              -1.1665767273681533
+            ],
+            "inside": true,
+            "uv": [
+              0.553789728376559,
+              0.9227073553764441
+            ]
+          }
+        }
+      ],
+      "signed_card_cage_stop_plane_gaps": [
+        {
+          "interface": "EIGHT/face/X/3/1/3",
+          "card": "eighteenth:configuration/here/1",
+          "signed_distance": -1.5898919390662045
+        },
+        {
+          "interface": "EIGHT/face/Z/4/3/1",
+          "card": "eighteenth:configuration/here/2",
+          "signed_distance": -1.325552437285114
+        },
+        {
+          "interface": "EIGHT/face/Y/2/3/4",
+          "card": "eighteenth:configuration/here/2",
+          "signed_distance": -1.1874508943552913
+        },
+        {
+          "interface": "EIGHT/face/X/4/2/4",
+          "card": "eighteenth:configuration/here/3",
+          "signed_distance": -0.7765396258936155
+        },
+        {
+          "interface": "EIGHT/face/Z/5/4/2",
+          "card": "eighteenth:configuration/here/5",
+          "signed_distance": -0.33145516562972854
+        },
+        {
+          "interface": "EIGHT/face/Y/3/4/5",
+          "card": "eighteenth:configuration/here/5",
+          "signed_distance": -0.2884317818028392
+        },
+        {
+          "interface": "EIGHT/face/X/5/3/5",
+          "card": "eighteenth:configuration/here/6",
+          "signed_distance": 0.03681268727897352
+        },
+        {
+          "interface": "EIGHT/face/Y/4/5/5",
+          "card": "eighteenth:configuration/here/8",
+          "signed_distance": 0.6105873307496131
+        },
+        {
+          "interface": "EIGHT/face/Z/6/5/4",
+          "card": "eighteenth:configuration/here/8",
+          "signed_distance": 0.6626421060256569
+        },
+        {
+          "interface": "EIGHT/face/X/6/4/6",
+          "card": "eighteenth:configuration/here/9",
+          "signed_distance": 0.8501650004515628
+        }
+      ]
+    },
+    {
+      "direction": "inward",
+      "chart": "B",
+      "corners": [
+        [
+          8.903845430046717,
+          6.022578160019765,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          -3.23
+        ],
+        [
+          8.903845430046717,
+          6.022578160019765,
+          -3.23
+        ]
+      ],
+      "appointment": {
+        "address": [
+          0.0,
+          0.0
+        ],
+        "pocketing": "rooming:pretend/01/pocketing/02"
+      },
+      "reservation": 1.5,
+      "finite_card_rail_contacts": [
+        {
+          "reverse": {
+            "signed": -0.03867421340919812,
+            "parameter": 0.3746941527292854,
+            "point": [
+              8.454739555438922,
+              3.8534232726318463,
+              -2.9208294215057764
+            ],
+            "inside": true,
+            "uv": [
+              0.5537897283765589,
+              0.9227073553764441
+            ]
+          },
+          "segment": 3,
+          "card": "eighteenth:configuration/here/6",
+          "hit": {
+            "signed": 0.03867421340919812,
+            "parameter": 0.6253058472707135,
+            "point": [
+              8.454739555438922,
+              3.8534232726318463,
+              -2.9208294215057764
+            ],
+            "inside": true,
+            "uv": [
+              0.5537897283765589,
+              0.9227073553764441
+            ]
+          }
+        }
+      ],
+      "signed_card_cage_stop_plane_gaps": [
+        {
+          "interface": "EIGHT/face/X/3/1/3",
+          "card": "eighteenth:configuration/here/1",
+          "signed_distance": -1.5898919390662045
+        },
+        {
+          "interface": "EIGHT/face/Z/4/3/1",
+          "card": "eighteenth:configuration/here/2",
+          "signed_distance": -1.325552437285114
+        },
+        {
+          "interface": "EIGHT/face/Y/2/3/4",
+          "card": "eighteenth:configuration/here/2",
+          "signed_distance": -1.1874508943552913
+        },
+        {
+          "interface": "EIGHT/face/X/4/2/4",
+          "card": "eighteenth:configuration/here/3",
+          "signed_distance": -0.7765396258936156
+        },
+        {
+          "interface": "EIGHT/face/Z/5/4/2",
+          "card": "eighteenth:configuration/here/5",
+          "signed_distance": -0.33145516562972943
+        },
+        {
+          "interface": "EIGHT/face/Y/3/4/5",
+          "card": "eighteenth:configuration/here/5",
+          "signed_distance": -0.2884317818028383
+        },
+        {
+          "interface": "EIGHT/face/X/5/3/5",
+          "card": "eighteenth:configuration/here/6",
+          "signed_distance": 0.03681268727897352
+        },
+        {
+          "interface": "EIGHT/face/Y/4/5/5",
+          "card": "eighteenth:configuration/here/8",
+          "signed_distance": 0.610587330749613
+        },
+        {
+          "interface": "EIGHT/face/Z/6/5/4",
+          "card": "eighteenth:configuration/here/8",
+          "signed_distance": 0.6626421060256569
+        },
+        {
+          "interface": "EIGHT/face/X/6/4/6",
+          "card": "eighteenth:configuration/here/9",
+          "signed_distance": 0.8501650004515628
+        }
+      ]
+    }
+  ],
+  "new_operating_card_station_bindings": 0
+}
