@@ -1,0 +1,399 @@
+{
+  "archived_hands": {
+    "L": {
+      "comparisons": {
+        "H¼": {
+          "target": [
+            4.63014670275,
+            1.77641809275,
+            -1.5198255145
+          ],
+          "wrist_to_target_a": [
+            1.4551467027500005,
+            0.41641809274999986,
+            1.0801744855000002
+          ],
+          "shoulder_distance": 2.0764296208140394,
+          "reach_margin": -1.4934296208140394
+        },
+        "H¾": {
+          "target": [
+            4.7212160462499995,
+            2.06925427825,
+            -1.1524780475
+          ],
+          "wrist_to_target_a": [
+            1.5462160462499996,
+            0.7092542782499998,
+            1.4475219525
+          ],
+          "shoulder_distance": 2.4630399312052007,
+          "reach_margin": -1.8800399312052007
+        },
+        "Wheel": {
+          "target": [
+            3,
+            1.5,
+            -2.48
+          ],
+          "wrist_to_target_a": [
+            -0.17499999999999982,
+            0.1399999999999999,
+            0.1200000000000001
+          ],
+          "shoulder_distance": 0.5156791638218476,
+          "reach_margin": 0.06732083617815232
+        }
+      },
+      "wrist_a": [
+        3.175,
+        1.36,
+        -2.6
+      ],
+      "wrist_b": [
+        6.175,
+        2.4199999999999995,
+        -0.9600000000000002
+      ],
+      "archived_reciprocal_wrist": [
+        2.825,
+        1.36,
+        -3.4
+      ],
+      "segment_lengths": [
+        0.24500000000000002,
+        0.255,
+        0.08260750571225339
+      ]
+    },
+    "R": {
+      "comparisons": {
+        "H¼": {
+          "target": [
+            4.63014670275,
+            1.77641809275,
+            -1.5198255145
+          ],
+          "wrist_to_target_a": [
+            1.80514670275,
+            0.41641809274999986,
+            1.0801744855000002
+          ],
+          "shoulder_distance": 2.335093715917829,
+          "reach_margin": -1.7520937159178291
+        },
+        "H¾": {
+          "target": [
+            4.7212160462499995,
+            2.06925427825,
+            -1.1524780475
+          ],
+          "wrist_to_target_a": [
+            1.8962160462499993,
+            0.7092542782499998,
+            1.4475219525
+          ],
+          "shoulder_distance": 2.6965564958083705,
+          "reach_margin": -2.1135564958083704
+        },
+        "Wheel": {
+          "target": [
+            3,
+            1.5,
+            -2.48
+          ],
+          "wrist_to_target_a": [
+            0.17499999999999982,
+            0.1399999999999999,
+            0.1200000000000001
+          ],
+          "shoulder_distance": 0.5156791638218476,
+          "reach_margin": 0.06732083617815232
+        }
+      },
+      "wrist_a": [
+        2.825,
+        1.36,
+        -2.6
+      ],
+      "wrist_b": [
+        5.825,
+        2.4199999999999995,
+        -0.9600000000000002
+      ],
+      "archived_reciprocal_wrist": [
+        3.175,
+        1.36,
+        -3.4
+      ],
+      "segment_lengths": [
+        0.24500000000000002,
+        0.255,
+        0.08260750571225339
+      ]
+    }
+  },
+  "grip_spacing": 0.47852985108039725,
+  "authenticated_owners": [
+    {
+      "marks": 56,
+      "authored_term": "23347002c0a6e37e8181c68bf93aa12ae5f0bf1450a6b7c0c67075f15a6ce4ed",
+      "exact_return": {
+        "holding": "personal",
+        "turn": 1,
+        "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "material": "card-pretend/9",
+        "authored_revision": "23347002c0a6e37e8181c68bf93aa12ae5f0bf1450a6b7c0c67075f15a6ce4ed",
+        "file_id": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "tamping": {
+        "light": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "crossing": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "proposed_plane": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.515084292750022,
+            "point": [
+              2.513602075535627,
+              3.2222820266059156,
+              0.3757410829752832
+            ],
+            "inside": true,
+            "uv": [
+              0.3784005188839068,
+              0.9674246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ]
+        },
+        "eye": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "crossing": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "proposed_plane": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307694,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.1915254948590474
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "held_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "joint": null,
+        "from_a": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward_a": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "axis_a": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "axis_b": [
+          0.0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ]
+      }
+    },
+    {
+      "marks": 33,
+      "authored_term": "763b836fee6945766d97b32faa7b85976900f307eddd48a6c121f8e84972834f",
+      "exact_return": {
+        "holding": "personal",
+        "turn": 1,
+        "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "material": "card-pretend/9",
+        "authored_revision": "763b836fee6945766d97b32faa7b85976900f307eddd48a6c121f8e84972834f",
+        "file_id": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "tamping": {
+        "light": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "crossing": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "proposed_plane": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.515084292750022,
+            "point": [
+              2.513602075535627,
+              3.2222820266059156,
+              0.3757410829752832
+            ],
+            "inside": true,
+            "uv": [
+              0.3784005188839068,
+              0.9674246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ]
+        },
+        "eye": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "crossing": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "proposed_plane": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307694,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.1915254948590474
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "held_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "joint": null,
+        "from_a": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward_a": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "axis_a": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "axis_b": [
+          0.0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ]
+      }
+    }
+  ],
+  "head_a_portable_identity": "26baf49bfb39a0463821e7232bc34fa5dc763135d777eb477c8cc799c46f539d",
+  "square_diagonals_a": [
+    [
+      "b",
+      5.65685424949238,
+      2.82842712474619
+    ],
+    [
+      "a",
+      5.65685424949238,
+      2.82842712474619
+    ]
+  ],
+  "acquired_rows_unchanged": 2
+}
