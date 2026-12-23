@@ -57,3 +57,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-175 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-175 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d46eceecfca4ad0560eb6c7839f6611479ffe311/docs/correspondencing/inspectioning-er-mobs-receiving-cr175-2026-12-22.md) · Received direct Human election to interrogate the exact served candidates and their adverse controls. All holds carry.
+
+[CR-175 · Independent Interim Return and builder proof requests](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a3f8fec9ac1a15368d67d60fc5508b8855d56c5f/docs/correspondencing/inspectioning-er-mobs-cr175-independent-interim-return-2026-12-22.md) · Exact Office entry readback, independently recomputed finite predecessor controls and joint-by-joint evidence requests for the new served candidates. AT REST YELLOW.
