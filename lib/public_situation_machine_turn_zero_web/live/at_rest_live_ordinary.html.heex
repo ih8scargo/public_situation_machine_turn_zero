@@ -2335,10 +2335,13 @@
             TWO → sacral PITTONING · {Float.round(direction.extent, 6)} EX-TENTS.
             {Enum.count(direction.sections, & &1.incidence)} signed hip sections meet at the common pivot.
             Pivot comparison {planes.pivoting.comparison}°.
-            <%= if @sacral_regarding.medium.two[:finite] do %>
-              MEDIUM meets the finite TWO.
-            <% else %>
-              MEDIUM has no qualified finite contact at this TWO.
+            <%= case @sacral_regarding.medium.two do %>
+              <% %{coplanar_interval: %{extent: extent}} -> %>
+                MEDIUM regards {Float.round(extent, 6)} EX-TENTS in the plane of TWO.
+              <% %{finite: true} -> %>
+                MEDIUM meets the finite TWO.
+              <% _ -> %>
+                MEDIUM has no qualified finite contact at this TWO.
             <% end %>
           <% :stale -> %>
             Recover the current owner, plane and signed Motor face before Regarding.

@@ -133,10 +133,24 @@ signed =
             direction.planes.regarding_toward.plane.frame.origin
 
         true = direction.planes.recepting_framing.corners == receiver.corners
+
+        %{disposition: :coplanar, coplanar_interval: %{ordered: [start, _], extent: extent}} =
+          direction.medium.two
+
+        assert_near.(start, direction.planes.recepting_framing.origin)
+        true = abs(extent - 2) < 1.0e-9
         %{direction: direction, pivot: pivot}
       end
 
     [a, b] = reads
+
+    for {point, reciprocal} <-
+          Enum.zip(
+            a.direction.medium.two.coplanar_interval.ordered,
+            b.direction.medium.two.coplanar_interval.ordered
+          ) do
+      assert_near.(point, CardRelationings.native_point(reciprocal, "B"))
+    end
 
     assert_near.(
       a.direction.direction.from,

@@ -30,6 +30,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     ResponsiveApproach,
     RoadRelationings,
     RibbonSection,
+    SameNeedleAssembly,
     SeatEqualization,
     SeventhStaging,
     SheetAugmentation,
@@ -43,7 +44,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, sub: 2, norm: 1]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, sub: 2, scale: 2, norm: 1]
 
   @path Path.expand("../../../priv/grounding/twentieth/card-sources.json", __DIR__)
   @filing_path Path.expand("../../../priv/grounding/eighteenth/configurationings.json", __DIR__)
@@ -338,13 +340,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   def regard_sacral(_, _, _, _), do: nil
 
-  defp medium_incidence([from, toward], %{corners: corners}) do
-    hit = ProjectioningManifold.incidence(corners, from, sub(toward, from))
-    %{incidence: hit, finite: !!(hit && hit.inside && hit.parameter >= 0 && hit.parameter <= 1)}
+  defp medium_incidence([from, toward] = line, %{corners: corners, axes: axes}) do
+    comparison = SameNeedleAssembly.opening_incidence(line, corners)
+
+    coplanar =
+      if comparison.disposition == :coplanar, do: clip_medium(from, toward, corners, axes)
+
+    Map.merge(comparison, %{
+      coplanar_interval: coplanar,
+      finite:
+        not is_nil(coplanar) or comparison.disposition in [:segment_endpoint, :segment_interior]
+    })
   end
 
   defp medium_incidence(_, _),
     do: %{refusal: "Recover the current MEDIUM line and own finite TWO."}
+
+  defp clip_medium(from, toward, [a, b, _, d], axes) do
+    basis = [axes.xt, axes.yt, axes.receipt_normal]
+    [u, v, _] = CardThreshold.chart(from, a, basis)
+    [uu, vv, _] = CardThreshold.chart(toward, a, basis)
+    coordinates = [{u, uu - u, norm(sub(b, a))}, {v, vv - v, norm(sub(d, a))}]
+
+    interval =
+      Enum.reduce_while(coordinates, {0.0, 1.0}, fn {origin, delta, length}, {lo, hi} ->
+        cond do
+          abs(delta) < 1.0e-9 and (origin < -1.0e-9 or origin > length + 1.0e-9) ->
+            {:halt, nil}
+
+          abs(delta) < 1.0e-9 ->
+            {:cont, {lo, hi}}
+
+          true ->
+            {first, last} = Enum.min_max([-origin / delta, (length - origin) / delta])
+            {:cont, {max(lo, first), min(hi, last)}}
+        end
+      end)
+
+    with {first, last} <- interval,
+         true <- last - first > 1.0e-9 do
+      vector = sub(toward, from)
+
+      %{
+        parameters: [first, last],
+        ordered: Enum.map([first, last], &add(from, scale(vector, &1))),
+        extent: norm(vector) * (last - first)
+      }
+    end
+  end
 
   defp card_pointer(card) do
     [origin | rest] = hd(card["paths"])
