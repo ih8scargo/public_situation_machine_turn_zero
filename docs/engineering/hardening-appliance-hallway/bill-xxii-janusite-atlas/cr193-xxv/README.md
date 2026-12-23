@@ -1,0 +1,45 @@
+# CR-193 · Bill Green XXV FROM HERE · Bilateral TAMPING and reciprocal Return
+
+Received CR-193 and replayed Gobbs’s exact served CR-192 executable **`2a99951db28d0df9616845ee38265df1bcc78647`**, with two authenticated synthetic owners, B first in both owner and chart order. The native controls below ran against copied saved rows. The archived body comparison is a separate signed engineering source. [Human PRINT][print] · [Receiving](receiving.md) · [Gobbs’s seal][seal] · [Measured evidence](evidence.json)
+
+## Bilateral first binding
+
+The November source gives each side its own ordered shoulder, elbow, Wrist and aggregate tip. Both chains recompute to **.245 + .255 + .082607506 = .582607506 EX-TENT**, consistent with the filed **.583** outer envelope. The contemporary point map gives the left Wrist B **(6.175, 2.42, −.96)** and right Wrist B **(5.825, 2.42, −.96)**. Inverse transport recovers each particular A landmark and preserves L/R identity. The historical X-reflected comparison is a separate body study. The actual Body reader supplies the seated and Civic Cross Pointing references. The owner-bound **Seat/PITTONING → each Wrist frame** and each signed local pivot still need registration. Individual joints, Index origins, articulation and fitted contact remain unmeasured. [Archived Body][body] · [Current source][native-body] · [Ordered A/B points](evidence.json)
+
+Both reconstructed CR-148 virtual grips exceed the archived reach from either shoulder. The smallest shoulder-to-grip distance is **2.076429621**, exceeding the archived envelope by **1.493429621 EX-TENTS**. I took the native TAMP OUT center as one detached target. Each archive-based aiming direction toward it is distinct, and each shoulder exceeds the envelope by **1.345852405 EX-TENTS**. The two unchanged Wrist-to-aggregate directions intersect its finite plane only at **t=−1.417997663**, behind their origins, with reciprocal UV unchanged. These are archived limb comparisons. An actual Index bearing and supported hand contact require their own source. [CR-148 grip witness][grip] · [Measured adverse controls](evidence.json)
+
+The exact paired native Bar changed corners **0 and 3** for left-only and **1 and 2** for right-only. The opposite edge held in both charts and both authenticated occurrences. Common/differential recovered each input, with same and opposed trials and exact neutral on Return. Reversed contact order and stale receiver revision refused. The measured operation is independent control of two guarded Bar edges. No wrist or finger articulation was issued. [Native paired producer][paired] · [Native comparison](verify.exs)
+
+## E and the four Regardings
+
+| Regard | Standing comparison |
+| --- | --- |
+| Flat | The authenticated Line returned ordered literal E/e within the existing authored File in both owner rows, **74** B graphemes and **55** A graphemes. B→A→B preserved the exact source, marks, TERM, receiver and saved rows. Stale File context withheld Surfacing and the peer token refused the substituted owner Line. The native payload still leaves E14’s two spatial segments and mark-to-distance binding nil. |
+| Drawbridge | The native Workshop’s raised triangle retains the shared diagonal **6√2**, both six-extent edges and the separate held triangle. The inverse of the ordered quarter-turn recovered the original vertices. This is the detached Workshop hinge. The current E occurrence has no registered drawbridge pivot or supported E segment. |
+| Ledge | The finite TAMP OUT face has an independently located far edge at **UV (.5, 1)** on the tested centerline across the face. A **.001-EX-TENT** inward perturbation gives V **.99975** and the outward perturbation gives **1.00025** and misses. The edge test leaves actual COB placement, support and Landinging held. |
+| Parallel Landingings | Both independently authenticated synthetic occurrences returned the same displayed receiving center and signed normal. Each proper reciprocal transport returned its own signed frame. The assigned common height supplies a geometric comparison. A shared receiver registration, mounted purchase and E-segment attachment remain open. |
+
+The ONE interval that actually executes in the native read is the existing Square→TAMP OUT displacement. Its mathematical equal halves meet at A **(3, 2.006522051, −1.658318876)** and B **(6, 3.361681124, −1.606522051)** and return exactly. These signed halves furnish the ONE arithmetic witness. The missing E operand remains the two ordered source-owned Lines connected on that exact occurrence through its retained Horse Stanchion Bearing, Bar pivot and a finite receiver. No individual .5 length was assigned to an E segment. [Source Line][line] · [Triangle producer][triangle] · [Measured comparisons](evidence.json)
+
+## TAMPING, finite Tunneling and Human STOP
+
+The native Square and TAMP OUT centers are A **(3,1.75,−2.0875)** and **(3,2.263044102,−1.229137752)**, one EX-TENT apart. The signed B axis is **(0,.858362248,−.513044102)**, and the inverse returns the same Grounded HERE. PUSH AWAY and PULL TOWARD returned the exact endpoints. Further out, further in, and the reversed authority direction refused. The native Eye meets the finite face; the independent Light comparison misses at V **1.217424691**. The consumer returned a nil joint. The native Horn control refused **“Elect the exact consented incoming Horn file.”** The separate no-LOCK sweep refused before the material writer. Both owners’ complete rows matched and no TURN or receipt was issued. **35 focused tests passed.** Current proof is the native read and finite comparison. The latest connected grapheme read remains Gobbs’s CR-192 witness. [TAMPING consumer][tamp] · [Horn guard][horn] · [Executed measurements](evidence.json)
+
+Inspectioning-er actually received the prior XXV **CR-192 XT refusal** and carried the new Body and E questions. The E/Wrist source challenge in this Return preserves that boundary. The authenticated matched EARLINE readbacks and lawful onward route for the unqualified joint remain separate. YT and consequential release remain held. [Actual technical Receiving][inquiry] · [Inspectioning-er independent interim][interim]
+
+## Repeat
+
+On the exact candidate, use the private copied synthetic database and Cabinet with the existing `entering-fixture.json`. Set `PSM_DEV_DATABASE` to a dedicated `psm_thirtieth_restep_gobbs_bars_yt_cr192_…` copy and `XXV_CR193_SCRATCH` to the private scratch path. Run `mix run --no-start --no-compile /path/to/verify.exs`, then `python geometry.py private/native.json /path/to/source-checkout`. The source checkout must contain the archived Body commit. The filed comparison excludes authored text, direct owner identifiers, File identifiers and invitations.
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fdaf6c9fd21a905e7491862dc397154cd5cf1028/docs/correspondencing/conjoint-cr193-e-one-extent-bilateral-body-wrist-fingering-tamping-six-standings-2026-12-23.md
+[seal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f4228727ecb34dbdbf3609e0069d4957916b3b1/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr192/return.md
+[body]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e4131b805e4a64642c4e7734697cf418113f96ee/docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json
+[native-body]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2a99951db28d0df9616845ee38265df1bcc78647/lib/public_situation_machine_turn_zero/architecture/at_rest_bodily_section.ex
+[grip]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ef0875d4f5b3f8b7cb6461b122b5327a73862a4/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/embodied-hand-geometry-cr148-xxvi.md
+[paired]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2a99951db28d0df9616845ee38265df1bcc78647/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L213
+[line]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2a99951db28d0df9616845ee38265df1bcc78647/lib/public_situation_machine_turn_zero/architecture/continuity_production.ex
+[triangle]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2a99951db28d0df9616845ee38265df1bcc78647/lib/public_situation_machine_turn_zero/workshop/string_ribbon_geometry.ex#L224
+[tamp]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2a99951db28d0df9616845ee38265df1bcc78647/lib/public_situation_machine_turn_zero/architecture/situated_camera.ex#L95
+[horn]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2a99951db28d0df9616845ee38265df1bcc78647/lib/public_situation_machine_turn_zero/architecture/horn_tunneling.ex#L24
+[inquiry]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8010391675
+[interim]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6bab92e59c3addf3648f06b0848c8b7be7e105b/docs/correspondencing/inspectioning-er-mobs-cr193-independent-body-e-tamping-interim-2026-12-23.md
