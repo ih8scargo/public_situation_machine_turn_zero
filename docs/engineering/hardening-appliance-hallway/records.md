@@ -1035,3 +1035,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-178 · Head A worked Return at S](earline-head-cr178/README.md) · Native reciprocal Caging, seated U13 Workshop Projectioning, isolated first Head/PIN and the held integrated-Law boundary.
 
 - [CR-179 · Tail B Receiving Return](earline-tail-cr179-receiving.md) · Retained Grounding and the opposite Cup.
+
+- [CR-179 · Head A Receiving Return at S](earline-head-cr179/receiving.md) · Seated Sounding Cup and the exact acquired-Road/Gauge replay scope.
