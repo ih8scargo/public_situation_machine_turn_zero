@@ -1768,7 +1768,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           |> Map.put(:purchase_reading, HeldPurchase.describe(held))
           |> Map.put(
             :purchasing_surfacing,
-            AtRestPurchasingSurfacing.read(socket.assigns.cards, socket.assigns.context.restep)
+            AtRestPurchasingSurfacing.read(
+              socket.assigns.cards,
+              socket.assigns.context.restep,
+              socket.assigns.sources["projectioning-crossing"]
+            )
           )
         else
           reference

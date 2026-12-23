@@ -137,6 +137,16 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await chooseRelation("Dandelion")
     await chooseRelation("ROOMING/")
     await chooseRelation("CUBICAL cabinet face")
+    await chooseRelation("FOUR · finite purchasing face")
+    const refused = await evaluate(`new Promise(resolve => {
+      const appliance = ${app}
+      const current = appliance.context
+      appliance.hook.pushEvent("at-rest-en-furnishing", {
+        source: current.selected.source, scope: current.scope,
+        geometry_revision: current.geometry_revision, receiver_revision: []
+      }, reply => resolve(Boolean(reply.refusal) && !reply.reading))
+    })`)
+    assert.equal(refused, true)
     await (touch ? press(back) : keyboard(back))
     await until(`${query(purchase)}.hidden && ${query(reading)}.textContent === ""`)
     assert.deepEqual(await context(),before)
@@ -149,7 +159,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await until(`${query("#at-rest-groundward-open")}.getAttribute("aria-expanded") === "true"`)
     assert.deepEqual(await context(),before)
     assert.equal(exceptions.length,0)
-    results.push({side,width,height,touch,keyboard:!touch,chartReturn:true,localReturn:true,folderOpened:true,acquiredUnchanged:true})
+    results.push({side,width,height,touch,keyboard:!touch,chartReturn:true,localReturn:true,folderOpened:true,staleRefused:true,acquiredUnchanged:true})
     ws.close()
   } finally {
     const exited = new Promise(resolve => chrome.once("exit",resolve))

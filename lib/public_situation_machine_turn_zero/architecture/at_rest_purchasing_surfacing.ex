@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
     FurnishingSurface,
     HelicalNext,
     HeldPurchase,
+    NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
     TraversalingPurchase
@@ -22,7 +23,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
   @extent 0.01
   @medium "TraversalingPurchase.medium/0"
 
-  def read(cards, restep) do
+  def read(cards, restep, crossing \\ nil) do
     medium = TraversalingPurchase.medium()
     five = FurnishingSurface.fifth_projection("A")
     direction = unit(five.offset)
@@ -41,7 +42,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
         )
       ] ++
         medium_relations(medium) ++
-        boundaries(cards, restep, coil)
+        boundaries(cards, restep, coil) ++ through_four(crossing)
 
     %{
       authority: "CR-197 TWO · 8ad5395afc301a53499a6cedce7aa8fc1482e6da",
@@ -260,6 +261,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
       )
     ] ++ joins ++ faces ++ surveys ++ stations ++ body ++ pointer ++ road
   end
+
+  defp through_four(%{source: source, registration: %{"corners" => corners}} = crossing) do
+    wharf = NinthPerch.wharf_regard(NinthPerch.read(), crossing, "A")
+    upper = wharf.down_from_ninth
+    four = wharf.through_four
+
+    [
+      relation("Down from NINTH", upper.source, [[upper.from, upper.toward]]),
+      face("FOUR · finite purchasing face", source, corners),
+      relation("NINTH Eye through FOUR", source, [[four.from, four.toward]])
+      |> Map.put(:finite, four.incidence && Map.put(four.incidence, :finite, four.finite_forward))
+    ]
+  end
+
+  defp through_four(_), do: []
 
   defp relation(name, source, paths, phase \\ "registered reference"),
     do: %{name: name, source: source, paths: paths, phase: phase}

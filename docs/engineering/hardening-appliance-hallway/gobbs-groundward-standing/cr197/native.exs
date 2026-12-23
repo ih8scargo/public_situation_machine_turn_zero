@@ -100,7 +100,7 @@ before =
     {side, %{row: row, cards: cards, native: native, count: length(a.relations)}}
   end
 
-false = before["a"].row.owner_id == before["b"].row.owner_id
+false = before["a"].row.id == before["b"].row.id
 
 write = fn name, payload ->
   path = Path.join(scratch, name)

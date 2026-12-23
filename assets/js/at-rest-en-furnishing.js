@@ -360,7 +360,7 @@ export class AtRestEnFurnishing {
       this.reading = reading
       this.element("intent").hidden = false
       this.status(this.question())
-      this.element("confirm").focus({preventScroll: true})
+      this.element(reading.purchasing_surfacing ? "purchasing-open" : "confirm").focus({preventScroll: true})
       this.element("folder").textContent = reading.folder
       const purchasing = reading.purchasing_surfacing
       this.element("purchasing").hidden = this.element("purchasing-open").hidden = !purchasing
@@ -1154,7 +1154,7 @@ export class AtRestEnFurnishing {
       `Own Seat ${point(frame.seat)} · source offset ${point(relation.seat_offset)}`,
       first === last ? `Source point ${point(first)}` : `Ordered endpoints ${point(first)} → ${point(last)} · developed ${relation.extent.toFixed(9)} u`,
       ...(relation.axis ? [`Signed axis or normal ${point(relation.axis)}`] : []),
-      ...(finite ? [`Monitor parameter ${finite.parameter.toFixed(9)} · ${finite.finite ? "finite encounter" : "MISS"}`] : []),
+      ...(finite ? [`Receiving parameter ${finite.parameter.toFixed(9)} · ${finite.finite ? "finite encounter" : "MISS"}`] : []),
       horizons.current,
       next ? `Prepared TURN ${next.preceding + 1} · ${next.pocket} · TERM ${next.draft_revision}` : "Next TURN preparation held",
       horizons.following,
