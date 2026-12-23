@@ -1,0 +1,1345 @@
+{
+  "monitor": {
+    "A": {
+      "first": {
+        "signed": 2.494006727063226,
+        "parameter": 0.7979128437810149,
+        "point": [
+          3.1371490138189184,
+          2.2443928897113814,
+          -1.01
+        ],
+        "inside": true,
+        "uv": [
+          0.5571454224245492,
+          0.41355160539521196
+        ]
+      },
+      "rear": {
+        "signed": 2.494006727063226,
+        "parameter": 0.805932068341628,
+        "point": [
+          3.1385273958673494,
+          2.2505676926230533,
+          -0.9900000000000002
+        ],
+        "inside": true,
+        "uv": [
+          0.5577197482780621,
+          0.41698205145725187
+        ]
+      },
+      "reciprocal_first": {
+        "signed": -2.494006727063226,
+        "parameter": 0.20208715621898513,
+        "point": [
+          3.137149013818918,
+          2.2443928897113814,
+          -1.01
+        ],
+        "inside": true,
+        "uv": [
+          0.557145422424549,
+          0.41355160539521196
+        ]
+      },
+      "target_parameter": 1
+    },
+    "B": {
+      "first": {
+        "signed": 2.4940067270632262,
+        "parameter": 0.7979128437810149,
+        "point": [
+          6.137149013818918,
+          4.01,
+          -1.8443928897113815
+        ],
+        "inside": true,
+        "uv": [
+          0.5571454224245493,
+          0.41355160539521196
+        ]
+      },
+      "rear": {
+        "signed": 2.4940067270632262,
+        "parameter": 0.8059320683416279,
+        "point": [
+          6.138527395867349,
+          4.029999999999999,
+          -1.8505676926230534
+        ],
+        "inside": true,
+        "uv": [
+          0.5577197482780623,
+          0.41698205145725187
+        ]
+      },
+      "reciprocal_first": {
+        "signed": -2.4940067270632262,
+        "parameter": 0.20208715621898513,
+        "point": [
+          6.137149013818918,
+          4.01,
+          -1.8443928897113815
+        ],
+        "inside": true,
+        "uv": [
+          0.5571454224245493,
+          0.41355160539521196
+        ]
+      },
+      "target_parameter": 1
+    }
+  },
+  "geometry_revision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+  "executable": "96006d563060d6f899ff23da2aa2b8f7f28a2540",
+  "card_crosswalk": {
+    "face_reads_verified": 20,
+    "registered_reciprocal_pointers": 20,
+    "populated_local_law": 0,
+    "installed_finite_receiver": 0,
+    "seat_return_paths": [
+      {
+        "chart": "A",
+        "readings": [
+          {
+            "from": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "toward": [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ],
+            "ordinal": 0,
+            "card": "eighteenth:configuration/here/0",
+            "counterpart": "eighteenth:configuration/across/0",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ],
+            "toward": [
+              3.7607864446017443,
+              1.788291723621255,
+              -2.552538363507663
+            ],
+            "ordinal": 1,
+            "card": "eighteenth:configuration/here/1",
+            "counterpart": "eighteenth:configuration/across/1",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              3.7607864446017443,
+              1.788291723621255,
+              -2.552538363507663
+            ],
+            "toward": [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ],
+            "ordinal": 2,
+            "card": "eighteenth:configuration/here/2",
+            "counterpart": "eighteenth:configuration/across/2",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ],
+            "toward": [
+              4.5215728892034885,
+              2.4765834472425103,
+              -1.9300767270153258
+            ],
+            "ordinal": 3,
+            "card": "eighteenth:configuration/here/3",
+            "counterpart": "eighteenth:configuration/across/3",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              4.5215728892034885,
+              2.4765834472425103,
+              -1.9300767270153258
+            ],
+            "toward": [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            "ordinal": 4,
+            "card": "eighteenth:configuration/here/4",
+            "counterpart": "eighteenth:configuration/across/4",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            "toward": [
+              5.282359333805234,
+              3.164875170863766,
+              -1.3076150905229886
+            ],
+            "ordinal": 5,
+            "card": "eighteenth:configuration/here/5",
+            "counterpart": "eighteenth:configuration/across/5",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              5.282359333805234,
+              3.164875170863766,
+              -1.3076150905229886
+            ],
+            "toward": [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            "ordinal": 6,
+            "card": "eighteenth:configuration/here/6",
+            "counterpart": "eighteenth:configuration/across/6",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            "toward": [
+              6.043145778406978,
+              3.853166894485021,
+              -0.6851534540306519
+            ],
+            "ordinal": 7,
+            "card": "eighteenth:configuration/here/7",
+            "counterpart": "eighteenth:configuration/across/7",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              6.043145778406978,
+              3.853166894485021,
+              -0.6851534540306519
+            ],
+            "toward": [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            "ordinal": 8,
+            "card": "eighteenth:configuration/here/8",
+            "counterpart": "eighteenth:configuration/across/8",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            "toward": [
+              6.803932223008722,
+              4.541458618106276,
+              -0.06269181753831443
+            ],
+            "ordinal": 9,
+            "card": "eighteenth:configuration/here/9",
+            "counterpart": "eighteenth:configuration/across/9",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              6.043145778406978,
+              3.853166894485021,
+              -0.6851534540306519
+            ],
+            "toward": [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            "ordinal": 8,
+            "card": "eighteenth:configuration/here/8",
+            "counterpart": "eighteenth:configuration/across/8",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            "toward": [
+              6.043145778406978,
+              3.853166894485021,
+              -0.6851534540306519
+            ],
+            "ordinal": 7,
+            "card": "eighteenth:configuration/here/7",
+            "counterpart": "eighteenth:configuration/across/7",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              5.282359333805234,
+              3.164875170863766,
+              -1.3076150905229886
+            ],
+            "toward": [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            "ordinal": 6,
+            "card": "eighteenth:configuration/here/6",
+            "counterpart": "eighteenth:configuration/across/6",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            "toward": [
+              5.282359333805234,
+              3.164875170863766,
+              -1.3076150905229886
+            ],
+            "ordinal": 5,
+            "card": "eighteenth:configuration/here/5",
+            "counterpart": "eighteenth:configuration/across/5",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              4.5215728892034885,
+              2.4765834472425103,
+              -1.9300767270153258
+            ],
+            "toward": [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            "ordinal": 4,
+            "card": "eighteenth:configuration/here/4",
+            "counterpart": "eighteenth:configuration/across/4",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ],
+            "toward": [
+              4.5215728892034885,
+              2.4765834472425103,
+              -1.9300767270153258
+            ],
+            "ordinal": 3,
+            "card": "eighteenth:configuration/here/3",
+            "counterpart": "eighteenth:configuration/across/3",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              3.7607864446017443,
+              1.788291723621255,
+              -2.552538363507663
+            ],
+            "toward": [
+              4.141179666902617,
+              2.132437585431883,
+              -2.241307545261494
+            ],
+            "ordinal": 2,
+            "card": "eighteenth:configuration/here/2",
+            "counterpart": "eighteenth:configuration/across/2",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ],
+            "toward": [
+              3.7607864446017443,
+              1.788291723621255,
+              -2.552538363507663
+            ],
+            "ordinal": 1,
+            "card": "eighteenth:configuration/here/1",
+            "counterpart": "eighteenth:configuration/across/1",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "toward": [
+              3.380393222300872,
+              1.4441458618106275,
+              -2.863769181753831
+            ],
+            "ordinal": 0,
+            "card": "eighteenth:configuration/here/0",
+            "counterpart": "eighteenth:configuration/across/0",
+            "joined_seat": null
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "readings": [
+          {
+            "from": [
+              6,
+              1.8449999999999998,
+              -0.7
+            ],
+            "toward": [
+              6.380393222300873,
+              2.1562308182461685,
+              -1.0441458618106276
+            ],
+            "ordinal": 0,
+            "card": "eighteenth:configuration/across/0",
+            "counterpart": "eighteenth:configuration/here/0",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              6.380393222300873,
+              2.1562308182461685,
+              -1.0441458618106276
+            ],
+            "toward": [
+              6.760786444601744,
+              2.4674616364923367,
+              -1.388291723621255
+            ],
+            "ordinal": 1,
+            "card": "eighteenth:configuration/across/1",
+            "counterpart": "eighteenth:configuration/here/1",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              6.760786444601744,
+              2.4674616364923367,
+              -1.388291723621255
+            ],
+            "toward": [
+              7.141179666902617,
+              2.7786924547385055,
+              -1.732437585431883
+            ],
+            "ordinal": 2,
+            "card": "eighteenth:configuration/across/2",
+            "counterpart": "eighteenth:configuration/here/2",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              7.141179666902617,
+              2.7786924547385055,
+              -1.732437585431883
+            ],
+            "toward": [
+              7.5215728892034885,
+              3.0899232729846737,
+              -2.0765834472425104
+            ],
+            "ordinal": 3,
+            "card": "eighteenth:configuration/across/3",
+            "counterpart": "eighteenth:configuration/here/3",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              7.5215728892034885,
+              3.0899232729846737,
+              -2.0765834472425104
+            ],
+            "toward": [
+              7.901966111504361,
+              3.4011540912308424,
+              -2.420729309053138
+            ],
+            "ordinal": 4,
+            "card": "eighteenth:configuration/across/4",
+            "counterpart": "eighteenth:configuration/here/4",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              7.901966111504361,
+              3.4011540912308424,
+              -2.420729309053138
+            ],
+            "toward": [
+              8.282359333805234,
+              3.712384909477011,
+              -2.764875170863766
+            ],
+            "ordinal": 5,
+            "card": "eighteenth:configuration/across/5",
+            "counterpart": "eighteenth:configuration/here/5",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              8.282359333805234,
+              3.712384909477011,
+              -2.764875170863766
+            ],
+            "toward": [
+              8.662752556106106,
+              4.023615727723179,
+              -3.1090210326743937
+            ],
+            "ordinal": 6,
+            "card": "eighteenth:configuration/across/6",
+            "counterpart": "eighteenth:configuration/here/6",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              8.662752556106106,
+              4.023615727723179,
+              -3.1090210326743937
+            ],
+            "toward": [
+              9.043145778406977,
+              4.334846545969348,
+              -3.453166894485021
+            ],
+            "ordinal": 7,
+            "card": "eighteenth:configuration/across/7",
+            "counterpart": "eighteenth:configuration/here/7",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              9.043145778406977,
+              4.334846545969348,
+              -3.453166894485021
+            ],
+            "toward": [
+              9.423539000707851,
+              4.646077364215516,
+              -3.7973127562956486
+            ],
+            "ordinal": 8,
+            "card": "eighteenth:configuration/across/8",
+            "counterpart": "eighteenth:configuration/here/8",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              9.423539000707851,
+              4.646077364215516,
+              -3.7973127562956486
+            ],
+            "toward": [
+              9.803932223008722,
+              4.957308182461685,
+              -4.141458618106276
+            ],
+            "ordinal": 9,
+            "card": "eighteenth:configuration/across/9",
+            "counterpart": "eighteenth:configuration/here/9",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              9.043145778406977,
+              4.334846545969348,
+              -3.453166894485021
+            ],
+            "toward": [
+              9.423539000707851,
+              4.646077364215516,
+              -3.7973127562956486
+            ],
+            "ordinal": 8,
+            "card": "eighteenth:configuration/across/8",
+            "counterpart": "eighteenth:configuration/here/8",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              8.662752556106106,
+              4.023615727723179,
+              -3.1090210326743937
+            ],
+            "toward": [
+              9.043145778406977,
+              4.334846545969348,
+              -3.453166894485021
+            ],
+            "ordinal": 7,
+            "card": "eighteenth:configuration/across/7",
+            "counterpart": "eighteenth:configuration/here/7",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              8.282359333805234,
+              3.712384909477011,
+              -2.764875170863766
+            ],
+            "toward": [
+              8.662752556106106,
+              4.023615727723179,
+              -3.1090210326743937
+            ],
+            "ordinal": 6,
+            "card": "eighteenth:configuration/across/6",
+            "counterpart": "eighteenth:configuration/here/6",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              7.901966111504361,
+              3.4011540912308424,
+              -2.420729309053138
+            ],
+            "toward": [
+              8.282359333805234,
+              3.712384909477011,
+              -2.764875170863766
+            ],
+            "ordinal": 5,
+            "card": "eighteenth:configuration/across/5",
+            "counterpart": "eighteenth:configuration/here/5",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              7.5215728892034885,
+              3.0899232729846737,
+              -2.0765834472425104
+            ],
+            "toward": [
+              7.901966111504361,
+              3.4011540912308424,
+              -2.420729309053138
+            ],
+            "ordinal": 4,
+            "card": "eighteenth:configuration/across/4",
+            "counterpart": "eighteenth:configuration/here/4",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              7.141179666902617,
+              2.7786924547385055,
+              -1.732437585431883
+            ],
+            "toward": [
+              7.5215728892034885,
+              3.0899232729846737,
+              -2.0765834472425104
+            ],
+            "ordinal": 3,
+            "card": "eighteenth:configuration/across/3",
+            "counterpart": "eighteenth:configuration/here/3",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              6.760786444601744,
+              2.4674616364923367,
+              -1.388291723621255
+            ],
+            "toward": [
+              7.141179666902617,
+              2.7786924547385055,
+              -1.732437585431883
+            ],
+            "ordinal": 2,
+            "card": "eighteenth:configuration/across/2",
+            "counterpart": "eighteenth:configuration/here/2",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              6.380393222300873,
+              2.1562308182461685,
+              -1.0441458618106276
+            ],
+            "toward": [
+              6.760786444601744,
+              2.4674616364923367,
+              -1.388291723621255
+            ],
+            "ordinal": 1,
+            "card": "eighteenth:configuration/across/1",
+            "counterpart": "eighteenth:configuration/here/1",
+            "joined_seat": null
+          },
+          {
+            "from": [
+              6,
+              1.8449999999999998,
+              -0.7
+            ],
+            "toward": [
+              6.380393222300873,
+              2.1562308182461685,
+              -1.0441458618106276
+            ],
+            "ordinal": 0,
+            "card": "eighteenth:configuration/across/0",
+            "counterpart": "eighteenth:configuration/here/0",
+            "joined_seat": null
+          }
+        ]
+      }
+    ]
+  },
+  "separate_prepared_theatre": {
+    "finite_interfaces": 64,
+    "plane_z": -2.5,
+    "example": {
+      "interface": "EIGHT/face/Z/4/0/0",
+      "outgoing": "EIGHT/0/0/3/face/Z/1",
+      "incoming": "EIGHT/0/0/4/face/Z/-1",
+      "center": [
+        1.0,
+        0.5,
+        -2.5
+      ]
+    }
+  },
+  "finite_receivers": {
+    "checks": [
+      {
+        "direction": "forward",
+        "chart": "A",
+        "face_parameters": [
+          0.18367346938775564,
+          0.30612244897959245
+        ],
+        "acquired_tick_contacts": 0,
+        "gauge_gap": 0.7569923073808847
+      },
+      {
+        "direction": "reverse",
+        "chart": "A",
+        "face_parameters": [
+          0.8163265306122444,
+          0.6938775510204076
+        ],
+        "acquired_tick_contacts": 0,
+        "gauge_gap": 0.7569923073808847
+      },
+      {
+        "direction": "forward",
+        "chart": "B",
+        "face_parameters": [
+          0.18367346938775564,
+          0.3061224489795924
+        ],
+        "acquired_tick_contacts": 0,
+        "gauge_gap": 0.7569923073808847
+      },
+      {
+        "direction": "reverse",
+        "chart": "B",
+        "face_parameters": [
+          0.8163265306122444,
+          0.6938775510204075
+        ],
+        "acquired_tick_contacts": 0,
+        "gauge_gap": 0.7569923073808847
+      }
+    ],
+    "effective_interval": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3.0000199647424486,
+        2.4000093169676116,
+        -2.999977837742139
+      ]
+    ]
+  },
+  "actual_peer_return": {
+    "relation_id": "4762c14af03efb04d550d33026160a4e5030d6eeb38a1c248c540a19e1a9b5c5",
+    "first_to_second": {
+      "linked": {
+        "id": "4762c14af03efb04d550d33026160a4e5030d6eeb38a1c248c540a19e1a9b5c5",
+        "outward": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+          "from": "4765b6c41121b78d647a5c23be0f991693b02ccf8abb51683ac0b1eb4c8362f2",
+          "turn": 1,
+          "receipt": "a9c9d18ccc45c4595bde4c7240a2d6713f0336eaac700c612c235c59dc9120f0",
+          "toward": "18e04120b45dbdf47fdfe18d8630972c882239a055d3def7c27860df2bd1aa3f",
+          "station": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "pocketing": "rooming:pretend/01/pocketing/02"
+          },
+          "chaining": {
+            "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "disposition": "retained computational reservation"
+          },
+          "receiving_geometry": {
+            "chart": "B",
+            "corners": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ],
+            "axes": {
+              "receipt_normal": [
+                0.9792321779544473,
+                -0.20274205695560443,
+                0.0
+              ],
+              "xt": [
+                -0.20274205695560443,
+                -0.9792321779544473,
+                0.0
+              ],
+              "yt": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            }
+          },
+          "stringing": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5
+          }
+        },
+        "inward": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+          "from": "18e04120b45dbdf47fdfe18d8630972c882239a055d3def7c27860df2bd1aa3f",
+          "turn": 1,
+          "receipt": "1ae7005f4991941c9d84ccca2bab084a8c6b52d03c1c407623a0797af1f252d6",
+          "toward": "4765b6c41121b78d647a5c23be0f991693b02ccf8abb51683ac0b1eb4c8362f2",
+          "station": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "pocketing": "rooming:pretend/01/pocketing/02"
+          },
+          "chaining": {
+            "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "disposition": "retained computational reservation"
+          },
+          "receiving_geometry": {
+            "chart": "B",
+            "corners": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ],
+            "axes": {
+              "receipt_normal": [
+                0.9792321779544473,
+                -0.20274205695560443,
+                0.0
+              ],
+              "xt": [
+                -0.20274205695560443,
+                -0.9792321779544473,
+                0.0
+              ],
+              "yt": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            }
+          },
+          "stringing": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5
+          }
+        }
+      },
+      "own_frame_corners": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "received_file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "received_term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+      "own_account": {
+        "issued": 1,
+        "opening": 2,
+        "remaining": 1
+      },
+      "maximum_peer_corner_error": 0.0,
+      "own_turn": 1,
+      "own_pinning": [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    },
+    "second_to_first": {
+      "linked": {
+        "id": "4762c14af03efb04d550d33026160a4e5030d6eeb38a1c248c540a19e1a9b5c5",
+        "outward": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+          "from": "18e04120b45dbdf47fdfe18d8630972c882239a055d3def7c27860df2bd1aa3f",
+          "turn": 1,
+          "receipt": "1ae7005f4991941c9d84ccca2bab084a8c6b52d03c1c407623a0797af1f252d6",
+          "toward": "4765b6c41121b78d647a5c23be0f991693b02ccf8abb51683ac0b1eb4c8362f2",
+          "station": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "pocketing": "rooming:pretend/01/pocketing/02"
+          },
+          "chaining": {
+            "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "disposition": "retained computational reservation"
+          },
+          "receiving_geometry": {
+            "chart": "B",
+            "corners": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ],
+            "axes": {
+              "receipt_normal": [
+                0.9792321779544473,
+                -0.20274205695560443,
+                0.0
+              ],
+              "xt": [
+                -0.20274205695560443,
+                -0.9792321779544473,
+                0.0
+              ],
+              "yt": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            }
+          },
+          "stringing": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5
+          }
+        },
+        "inward": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+          "from": "4765b6c41121b78d647a5c23be0f991693b02ccf8abb51683ac0b1eb4c8362f2",
+          "turn": 1,
+          "receipt": "a9c9d18ccc45c4595bde4c7240a2d6713f0336eaac700c612c235c59dc9120f0",
+          "toward": "18e04120b45dbdf47fdfe18d8630972c882239a055d3def7c27860df2bd1aa3f",
+          "station": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "pocketing": "rooming:pretend/01/pocketing/02"
+          },
+          "chaining": {
+            "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "disposition": "retained computational reservation"
+          },
+          "receiving_geometry": {
+            "chart": "B",
+            "corners": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ],
+            "axes": {
+              "receipt_normal": [
+                0.9792321779544473,
+                -0.20274205695560443,
+                0.0
+              ],
+              "xt": [
+                -0.20274205695560443,
+                -0.9792321779544473,
+                0.0
+              ],
+              "yt": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            }
+          },
+          "stringing": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5
+          }
+        }
+      },
+      "own_frame_corners": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "received_file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "received_term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+      "own_account": {
+        "issued": 1,
+        "opening": 2,
+        "remaining": 1
+      },
+      "maximum_peer_corner_error": 0.0,
+      "own_turn": 1,
+      "own_pinning": [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    },
+    "unchanged_authoritative_rows": true,
+    "own_chart_courses": [
+      "A–B–A",
+      "A–B–A"
+    ],
+    "adverse": [
+      "foreign outgoing receipt in the receiver's inbox",
+      "stale receiver revision"
+    ]
+  },
+  "native_law": {
+    "missing": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+      "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+    ],
+    "ordered_signed_measure": null,
+    "workshop_u13": {
+      "a": {
+        "reverse": {
+          "signed": -4.999999999999999,
+          "parameter": 0.4,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "forward": {
+          "signed": 4.999999999999999,
+          "parameter": 0.6,
+          "point": [
+            15.0,
+            3.0,
+            0.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "center": [
+          15,
+          3,
+          0
+        ]
+      },
+      "b": {
+        "reverse": {
+          "signed": -4.999999999999999,
+          "parameter": 0.4,
+          "point": [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "forward": {
+          "signed": 4.999999999999999,
+          "parameter": 0.6,
+          "point": [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.49999999999999994
+          ]
+        },
+        "center": [
+          18.0,
+          5.02,
+          -2.6
+        ]
+      }
+    }
+  },
+  "connected": {
+    "build": "96006d563060d6f899ff23da2aa2b8f7f28a2540",
+    "browser": {
+      "results": [
+        {
+          "direction": "first TO second",
+          "exactReload": true,
+          "reciprocalRead": true,
+          "relation": "4762c14af03efb04d550d33026160a4e5030d6eeb38a1c248c540a19e1a9b5c5",
+          "selected": "ninth-perch",
+          "sequence": 9,
+          "turn": 1
+        },
+        {
+          "direction": "second TO first",
+          "exactReload": true,
+          "reciprocalRead": true,
+          "relation": "4762c14af03efb04d550d33026160a4e5030d6eeb38a1c248c540a19e1a9b5c5",
+          "selected": "ninth-perch",
+          "sequence": 9,
+          "turn": 1
+        }
+      ]
+    },
+    "exact_rows_after_read": true,
+    "unchanged_cards_during_exchange": true,
+    "controls": [
+      "wrong_scope",
+      "foreign",
+      "stale",
+      "revoked",
+      "replay",
+      "missing_reciprocal"
+    ],
+    "turns": [
+      1,
+      1
+    ],
+    "accounts": [
+      {
+        "issued": 1,
+        "opening": 2,
+        "remaining": 1
+      },
+      {
+        "issued": 1,
+        "opening": 2,
+        "remaining": 1
+      }
+    ]
+  },
+  "bar_on_same_build": {
+    "executable": "96006d563060d6f899ff23da2aa2b8f7f28a2540",
+    "workshop_gap": [
+      18,
+      19
+    ],
+    "installed_signed_measure": null,
+    "ordered_A": [
+      [
+        3.769230769230769,
+        1.0999999999999999,
+        -1.0
+      ],
+      [
+        3.923076923076923,
+        1.0999999999999999,
+        -1.0
+      ]
+    ],
+    "ordered_B": [
+      [
+        6.769230769230769,
+        4.02,
+        -0.7
+      ],
+      [
+        6.923076923076923,
+        4.02,
+        -0.7
+      ]
+    ],
+    "u13_center": [
+      2.9230769230769234,
+      1.0999999999999999,
+      -1.0
+    ]
+  },
+  "focused_tests": {
+    "tests": 12,
+    "failures": 0,
+    "command": "mix test test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs test/cr094_test.exs"
+  }
+}
