@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, scale: 2, sub: 2]
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAxleRegarding,
     AtRestFootings,
     AtRestOagRegarding,
     AtRestRestep,
@@ -25,7 +26,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
     OrdinaryFraming,
     ResoundingReadiness,
     RetainedFifth,
-    SameMaterialSource
+    SameMaterialSource,
+    SeventhStaging,
+    TerminalBearinging
   }
 
   def valid?(nil, _, _), do: true
@@ -57,7 +60,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
     line = navigation(cards, n, chart)
     source_line = source_line(cards, context, chart)
 
-    line = Map.put(line, :source_line, source_line)
+    line =
+      Map.merge(line, %{
+        source_line: source_line,
+        seated: AtRestAxleRegarding.seated_reference(chart)
+      })
 
     if n == 9 do
       projection = ConjointRegard.projection(h, chart)
@@ -185,6 +192,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         marks: Enum.map(marks, &Map.take(&1, ~w(identity address))),
         course: course,
         regarding: AtRestOagRegarding.acquired_line(course, chart),
+        interim: interim(turn, chart),
+        succession: succession(cards, turn, chart),
         resounding: Map.drop(ResoundingReadiness.cupping(cards, index), [:prepared]),
         native: path,
         projected: %{a: a, b: b},
@@ -206,6 +215,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   end
 
   def source_line(_, _, _, _, _), do: nil
+
+  defp interim(%{"reciprocalSuccession" => receipt}, chart) do
+    head = get_in(receipt, ~w(headTail head projected point))
+    tail = get_in(receipt, ~w(headTail tail point))
+    terminal = get_in(receipt, ~w(stringingCustody chaining terminal))
+
+    if is_list(head) and is_list(tail) and terminal == tail do
+      [
+        %{glyph: "0", office: "HEAD OF STRING", reference: CardRelationings.point(head, chart)},
+        %{glyph: "I", office: "TAIL OF STRING", reference: CardRelationings.point(tail, chart)}
+      ]
+    end
+  end
+
+  defp succession(cards, turn, chart) do
+    pose = AtRestStorybooking.following(cards, chart)
+    staging = SeventhStaging.observation(cards, turn["ship"])
+    terminal = TerminalBearinging.read(cards)
+
+    %{
+      fifth: pose.fifth,
+      potential_cob_mark: pose.tip,
+      authored_mark_point: nil,
+      phase: AtRestStorybooking.phase(turn),
+      seventh: staging,
+      preceding_terminal:
+        if(terminal, do: Map.take(terminal, [:terminal_address, :head_address])),
+      receiver_27: nil
+    }
+  end
 
   defp segmentation_addresses(chart) do
     for index <- 0..9 do

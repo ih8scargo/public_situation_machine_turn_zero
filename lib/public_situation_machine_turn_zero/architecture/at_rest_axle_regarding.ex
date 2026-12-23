@@ -6,7 +6,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAxleRegarding do
     CardRelationings,
     ClaspedSections,
     Computatorium,
-    ProjectioningManifold
+    EmbodiedRegarding,
+    ProjectioningManifold,
+    TraversalingPurchase
   }
 
   alias PublicSituationMachineTurnZero.Workshop.{LayeringZero, SnailBody}
@@ -28,6 +30,124 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAxleRegarding do
               Map.take(model, [:center, :version])
               |> Map.put(:paths, Map.new(model.pieces, &{&1.id, &1.paths}))
             )
+
+  @doc "Read the common stock and bodily references from the signed seated chart."
+  def seated_reference(chart) when chart in ~w(A B) do
+    axle = stock(Computatorium.native_world(), "cb:square-axle", chart)
+    [[x, y, z], [xx, yy, zz]] = axle.a_bounds
+    foot = [(x + xx) / 2, y, (z + zz) / 2]
+    ground = TraversalingPurchase.medium()["zero"]
+    body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
+    monitor = ProjectioningManifold.reliable()["monitor"]
+    [_, _, normal] = monitor["basis"]
+    stock_monitor = stock(Computatorium.native_world(), "cb:monitor", chart)
+    signed_foot = CardRelationings.point(foot, chart)
+    seat = body["seat"]
+
+    landmarks = [
+      {"axle-foot", axle.source, foot},
+      {"axle-top", axle.source, List.replace_at(foot, 1, yy)},
+      {"groundward-zero", "TraversalingPurchase.medium/0#/zero", ground},
+      {"seat", "EmbodiedRegarding.read/4#/seat", seat},
+      {"sacral", "EmbodiedRegarding.read/4#/sacral", body["sacral"]},
+      {"XT hip", "EmbodiedRegarding.read/4#/hips/left", body["hips"]["left"]},
+      {"YT hip", "EmbodiedRegarding.read/4#/hips/right", body["hips"]["right"]},
+      {"eye", "EmbodiedRegarding.read/4#/eye/origin", body["eye"]["origin"]},
+      {"light", "EmbodiedRegarding.read/4#/light/origin", body["light"]["origin"]},
+      {"cup", "EmbodiedRegarding.read/4#/hipRegistration/cup", body["hipRegistration"]["cup"]},
+      {"monitor", "ProjectioningManifold.reliable/0#/monitor/center", monitor["center"]}
+    ]
+
+    offices =
+      for {id, source, p} <- landmarks do
+        sign = CardRelationings.point(p, chart)
+        offset = vector(sub(p, foot), chart)
+
+        %{
+          id: id,
+          source: source,
+          point: sign,
+          offset: offset,
+          monitor_distance: dot(sub(p, monitor["center"]), normal),
+          inverse_residual:
+            norm(sub(CardRelationings.native_point(add(signed_foot, offset), chart), p))
+        }
+      end
+
+    %{
+      units: "EX-TENT",
+      axle: %{source: axle.source, foot: signed_foot, base: axle.foot, extent: axle.dimensions},
+      offices: offices,
+      planes: %{
+        groundward: %{
+          office: "FOR STANDING FROM",
+          origin: CardRelationings.point(ground, chart),
+          normal: vector(@up, chart)
+        },
+        monitor: %{
+          office: "FOR REGARDING TOWARD",
+          corners: points(monitor["corners"], chart),
+          normal: vector(normal, chart),
+          stock_faces: [stock_monitor.lower, stock_monitor.upper]
+        },
+        pivot: %{
+          office: "FOR PIVOTING",
+          origin: CardRelationings.point(body["sacral"], chart),
+          axis: vector(body["axis"], chart)
+        }
+      },
+      agar: center_reference(seat, body["eye"]["origin"], chart),
+      native_hip_difference: Enum.at(sub(body["hips"]["right"], body["hips"]["left"]), 1),
+      hip_sections:
+        Enum.map(
+          body["hipSections"],
+          &Map.update!(&1, "vertices", fn path -> points(path, chart) end)
+        ),
+      actual_loaded_pose: nil
+    }
+  end
+
+  defp center_reference(seat, eye, chart) do
+    cabinet = Computatorium.intervening()
+    center = cabinet.center
+    sign = &CardRelationings.point(&1, chart)
+    sign_path = &points(&1, chart)
+    [approach] = @layering.paths["cob:approach"]
+    [bank] = @layering.paths["cob:bank"]
+    direction = sub(eye, center)
+
+    cuts =
+      for {face, index} <- Enum.with_index(cabinet.faces),
+          %{point: p, parameter: t, inside: inside} <-
+            [ProjectioningManifold.incidence(face, center, direction)] do
+        %{
+          face: index,
+          point: sign.(p),
+          parameter: t,
+          finite: inside and t >= 0 and t <= 1
+        }
+      end
+
+    %{
+      source: cabinet.source,
+      center: sign.(center),
+      finite_faces: Enum.map(cabinet.faces, sign_path),
+      sight: sign_path.([center, eye]),
+      return: sign_path.([eye, center]),
+      seat: sign_path.([center, seat]),
+      direction: vector(direction, chart),
+      inverse: vector(scale(direction, -1), chart),
+      sight_cuts: cuts,
+      ribbon: %{
+        source: @layering.version,
+        approach: sign_path.(approach),
+        bank: sign_path.(bank),
+        source_join_residual: norm(sub(List.last(approach), hd(bank))),
+        center_attachment: nil,
+        mounted_closure: nil
+      }
+    }
+  end
 
   def read(%{chart: chart, motor_course: motor, fifth_regarding: fifth, oag_regarding: oag}) do
     world = Computatorium.native_world()

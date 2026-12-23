@@ -34,7 +34,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     monitor = TraversalingPurchase.seam()
 
     %{
-      e14: %{lexical_address: 14, binding: nil},
+      e14: %{
+        lexical_address: 14,
+        source: @authority,
+        binding: nil,
+        segment_addresses: nil,
+        first_required:
+          "Two ordered E segments attached to this Road occurrence and the retained Bar pivot"
+      },
+      additional_u: %{lexical_address: 17, office: "ZERO WITH BEARINGING", bar_binding: nil},
       bar: SeamContacts.finite_course(Computatorium.reference().bar, path, chart),
       groundward: %{
         reference: Enum.map(groundward.points, &CardRelationings.point(&1, chart)),

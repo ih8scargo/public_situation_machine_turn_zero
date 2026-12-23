@@ -1,6 +1,26 @@
 const number = n => Number(n.toFixed(9))
 const point = p => "[" + p.map(number).join(", ") + "]"
 
+function writeList(node, rows) {
+  node.replaceChildren(...rows.map(text => {
+    const row = document.createElement("li")
+    row.textContent = text
+    return row
+  }))
+}
+
+function showSeated(item, seated) {
+  if (!seated) return
+  const agar = seated.agar
+  item("seated").hidden = false
+  item("seated-center").textContent =
+    `Square Axle foot ${point(seated.axle.foot)} · registered extent ${point(seated.axle.extent)} EX-TENT. ` +
+    `Cabinet CENTER toward seated Eye ${agar.sight.map(point).join(" → ")} · signed bearing ${point(agar.direction)}. ` +
+    `Groundward ZERO and axle foot retain separate offices. Ribbon attachment and mounted closure pending.`
+  writeList(item("seated-offsets"), seated.offices.map(row =>
+    `${row.id} ${point(row.point)} · from axle ${point(row.offset)} · reliable Monitor distance ${number(row.monitor_distance)} EX-TENT`))
+}
+
 export function showRoadPosition(item, course, index, direction) {
   const row = course.intervals[index - 1]
   const signed = row?.point ?? course.zero
@@ -27,10 +47,17 @@ export function showAcquiredRoad(item, line) {
     (address.predecessor ? ` after ${address.predecessor}` : "") +
     ` · ${source.segmentationings.count} Card addresses · ${source.marks.length} retained authored marks. ` +
     `Acquired extent ${number(source.course.interval[1])} of ${number(source.course.filed.developed)} EX-TENT filed. Mark distances unregistered.`
-  item("road-regarding").textContent = `Receiver reference normal ${point(source.course.receiver_reference.normal)}. E14 attachment unregistered. ` +
+  item("road-regarding").textContent = `FOR RECEPTING FRAMING · signed receiver normal ${point(source.course.receiver_reference.normal)}. E14 needs two ordered segments attached to this Road and Bar pivot. U17 Bar binding pending. ` +
     (nearest ? `Finite Bar comparison ${number(nearest.residual)} EX-TENT at ${nearest.address}. ` : "") +
     `Groundward SEAM mount pending. Local Monitor SEAM read separately. ${cup.retained.length} retained Cupping records. ` +
     (cup.qualified_resounding ? "Separate RE-SOUNDING qualified." : "RE-SOUNDING pending UN-BUTTONING.")
+  writeList(item("interim"), (source.interim || []).map(row =>
+    `${row.glyph} · temporary ${row.office} reference ${point(row.reference)}`))
+  const {fifth, phase, seventh, potential_cob_mark, receiver_27} = source.succession
+  item("succession").textContent =
+    `FIVE ${point(fifth)} · SIX in the retained receiver frame · SEVENTH prepared ${seventh?.prepared?.fraction ?? phase?.prepared ?? "unfiled"} · filed ${seventh?.filed?.fraction ?? "unfiled"} · carried ${phase?.carried ?? "unavailable"}. ` +
+    (potential_cob_mark ? `Prospective COB mark ${point(potential_cob_mark)}. ` : "Prospective COB mark unelected. ") +
+    (receiver_27 ? "" : "Same-course receiver at Station 27 pending.")
 }
 
 export function showWinding(item, line) {
@@ -82,6 +109,7 @@ export function showLine(item, line) {
   item("route").textContent = "Motor FROM " + line.from.id + " · looking TOWARD " + line.toward.id +
     " · reciprocal " + line.reciprocal.id + " · " + (line.next ? "next " + line.next.id : "last Card") +
     ". Navigation only." + (line.source_line?.course ? "" : " Acquired Road unavailable in this reading.")
+  showSeated(item, line.seated)
   if (!line.stations) return
   item("confirmation").textContent = standing(line.material)
   item("renewal").hidden = false

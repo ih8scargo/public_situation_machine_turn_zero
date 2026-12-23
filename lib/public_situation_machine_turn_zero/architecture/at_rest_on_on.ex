@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     CardRelationings,
     CardThreshold,
     ClaspedPassage,
+    ClaspedSections,
     Computatorium,
     FurnishingSurface,
     HeadTailRegistration,
@@ -266,7 +267,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         differential: (dr - dl) / 2,
         prior: prior.points,
         registration: trial.registration,
-        corners: trial.corners
+        corners: trial.corners,
+        seam_preview: seam_preview(seam, face, prior, trial, side)
       }
 
       course =
@@ -287,6 +289,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
   end
 
   def preview_pair(_, _, _, _, _), do: {:error, "Recover both contacts on the current Bar."}
+
+  defp seam_preview(seam, [p, q, s, t], prior, trial, chart) do
+    [p0, q0, s0, t0] = prior.points
+    [p1, q1, s1, t1] = trial.corners
+    [l, r] = trial.stations
+    [a, b] = seam
+    sign = &CardRelationings.point(&1, chart)
+
+    edges =
+      for {office, source, before, after_pose, station} <- [
+            {"left", [p, t], [p0, t0], [p1, t1], l},
+            {"right", [q, s], [q0, s0], [q1, s1], r}
+          ] do
+        %{
+          office: office,
+          source: Enum.map(source, sign),
+          before: Enum.map(before, sign),
+          regarded: Enum.map(after_pose, sign),
+          displacement:
+            Enum.zip_with(after_pose, before, &ClaspedSections.vector(sub(&1, &2), chart)),
+          station: station
+        }
+      end
+
+    %{
+      source: "ON-ON finite Bar · ordered prepared receiver edges",
+      axis: ClaspedSections.vector(scale(sub(b, a), 1 / norm(sub(b, a))), chart),
+      local_seam: Enum.map(seam, sign),
+      fixed_reference: Enum.map(trial.registration.fixed, sign),
+      edges: edges,
+      inverse_residual: trial.registration.residual,
+      mounted_deformation: nil,
+      lanterning: nil
+    }
+  end
 
   def operate(%{revision: revision, token: token} = state, revision, %{
         "token" => token,

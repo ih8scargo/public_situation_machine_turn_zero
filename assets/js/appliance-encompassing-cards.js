@@ -302,6 +302,8 @@ export class EncompassingCards {
     this.item("renewal").hidden = true
     this.item("unfollow").hidden = true
     this.item("acquired").hidden = true
+    this.item("seated").hidden = true
+    for (const name of ["seated-offsets", "seated-center", "interim", "succession"]) this.item(name).replaceChildren()
     for (const name of ["route","confirmation","recurrence","footings"]) this.item(name).replaceChildren()
     this.item("comparison").hidden = true
     this.item("wedge-extent").value = ""

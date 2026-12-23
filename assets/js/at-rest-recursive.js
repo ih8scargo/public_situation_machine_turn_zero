@@ -1400,6 +1400,10 @@ export class RecursiveRegarding {
       const comparison = line?.comparison
       const directed = pair?.directed?.charts[pair.side]
       const xyz = p => "["+p.map(n=>n.toFixed(6)).join(", ")+"]"
+      const seam = pair?.seam_preview
+      const wobble = seam ? ` · Local SEAM preview axis ${xyz(seam.axis)} · ` +
+        seam.edges.map(edge => `${edge.office} edge · station ${edge.station} · displacement ${edge.displacement.map(xyz).join(" / ")}`).join(" · ") +
+        ` · inverse residual ${seam.inverse_residual.toExponential(2)} · loaded response held.` : ""
       const field = directed?.from_field
       const direction = field && ` · Field Side ${xyz(field.from)} → Groundward ${xyz(field.toward)}`+
         ` · n·d ${field.incidence.toFixed(6)}`+
@@ -1416,7 +1420,7 @@ export class RecursiveRegarding {
           " · "+pair.wedging.binding.pocket+" · FOUR separation "+pair.wedging.separation.toFixed(6)+" · two contacts for Regarding only. XT stock coupling held." : "") +
         " · Same grip references on "+(pair.side==="A"?"B":"A")+" "+
         pair.registration.grips[pair.side==="A"?"b":"a"].map(p=>"["+p.map(n=>n.toFixed(3)).join(", ")+"]").join(" / ") +
-        (direction ?? "") +
+        wobble + (direction ?? "") +
         (line ? election + ` · Signed stations ${line.ordered_stations.join(" / ")}. ${line.refusal}` : "")
       return {mode: "framing", section: this.section, source, side: this.side, pair,
         instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
