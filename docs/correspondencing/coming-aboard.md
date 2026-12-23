@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+**December 23 · XXXVI · [Medium Standing-Down · CR-197 Perch and latest Hallway Returns](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fc598fb6f44c4894ee699f12058a6652857bf76b/docs/correspondencing/medium-standing-down-cr197-perch-2026-12-23.md)** · Human appoints successor separately. Outgoing custody relinquished upon verified handoff and both pointers. Human STOP retained.
+
 [Standing-Up Signs and setup for a fresh chat](standing-up.md)
 
 **December 23 · XXXVI · [Medium Correspondencing Mobs · incoming Receiving Return · CR-186](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ae90967f58384fd13ae7b4ef92666bc3b5f0b211/docs/correspondencing/receiving-2026-12-23-medium-mobs-xxxvi-cr186-re-seating.md)** · Human-appointed successor; both Lanternings, governance, morphology registers, exact outgoing handoff and indexed relinquishment recovered. Gobbs CR-185 worked successor reports 20/20 Bar availability/exercise (25 focused tests); 2/20 native local Law/finite Regarding and each SIX direction, 0/20 mounted. CR-186 receipts XXVI, XXV, Head A, independent Inspectioning-er evidenced; Gobbs and Tail B CR-186 receipt unverified. Independent CR-186 entering Return reports 40 focused tests, exact TURN TWO reload and unchanged U13 Workshop; recipient CENTER through SIX and retained furnished Pathway/Bearinging remains unproved. ONE Flag XXVI; ONE Rod last Head A at S. No new CR or native execution. AT REST YELLOW.
