@@ -114,6 +114,8 @@ export class AtRestEnFurnishing {
         return helmet.querySelector("summary").focus({preventScroll: true})
       }
       case "conditioning-region": return this.conditioning("region")
+      case "conditioning-six-a": return this.conditioning("region", {ordinal: 6, chart: "A"})
+      case "conditioning-six-b": return this.conditioning("region", {ordinal: 6, chart: "B"})
       case "conditioning-preview": return this.conditioning("preview")
       case "conditioning-offer": return this.confirmConditioning()
       case "conditioning-regard": return this.conditioning("regard")
@@ -792,7 +794,7 @@ export class AtRestEnFurnishing {
     this.element("helmet-points").replaceChildren()
   }
 
-  conditioning(action) {
+  conditioning(action, motor = null) {
     if (!this.source || !this.element("conditioning").open) return
     this.clearConditioning()
     const request = {}
@@ -826,6 +828,7 @@ export class AtRestEnFurnishing {
     } else if (action === "region") {
       packet.purpose = "paired-eighth"
       packet.pupil = part("pupil").value
+      if (motor) packet.motor = motor
     } else {
       packet.invitation = part("invitation").value
     }
@@ -835,6 +838,11 @@ export class AtRestEnFurnishing {
       if (action === "region") {
         status.textContent = reply.region ? describeRegion(reply.region) :
           "No current shared region. Each Human must separately offer and receive a paired acquired String."
+        if (reply.motor) {
+          status.textContent = reply.motor.resolution?.law ?
+            `Motor SIX · chart ${reply.motor.chart} · finite Rail contact FOR Regarding.` :
+            reply.motor.resolution?.refusal || reply.motor.refusal
+        }
         if (reply.region) {
           part("reading").hidden = false
           part("reading").querySelector("dl").hidden = true

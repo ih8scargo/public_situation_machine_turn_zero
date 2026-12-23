@@ -2,8 +2,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
   @moduledoc "Read-only own Cupping and bilateral comparison of already received acquired derivatives."
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestStorybooking,
+    CardMotor,
+    CardRelationings,
     FurnishingSurface,
     HornTunneling,
+    ProjectioningLaw,
     ReciprocalWedging,
     ResoundingReadiness,
     ResponsiveApproach,
@@ -178,4 +181,65 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
       _ -> :unavailable
     end
   end
+
+  @doc "Select a Motor face within the current already-authorized paired read."
+  def motor_view(
+        cards,
+        %{tuple_ships: %{id: relation, inward: inward}},
+        holding,
+        %{"ordinal" => ordinal, "chart" => chart} = request
+      )
+      when chart in ~w(A B) and is_integer(ordinal) and ordinal in 0..9 do
+    role = if chart == "A", do: :ft, else: :tf
+
+    with true <- Map.get(request, "receipt", inward.receipt) == inward.receipt,
+         {:ok, selection} <- CardMotor.command(cards, role, "card", %{"ordinal" => ordinal}),
+         %{card: %{"ordinal" => ^ordinal} = card, counterpart: reciprocal} <-
+           CardMotor.view(selection, chart),
+         true <- reciprocal["returnTo"] == card["id"] do
+      %{
+        card:
+          Map.take(card, ~w(id ordinal title office standing boundary source register returnTo)),
+        chart: chart,
+        relation: relation,
+        resolution: resolve_motor_face(card, chart, inward, holding)
+      }
+    else
+      _ -> %{refusal: "Recover the current addressed receipt and reciprocal Motor face."}
+    end
+  end
+
+  def motor_view(_, _, _, _),
+    do: %{refusal: "Elect the chart and ordinal for the current paired Motor read."}
+
+  defp resolve_motor_face(
+         %{"ordinal" => 6, "object" => "six", "boundary" => [6, 7]} = card,
+         chart,
+         inward,
+         holding
+       ) do
+    [path | _] = card["paths"]
+    sign = &CardRelationings.point(&1, chart)
+    rail = Enum.map(path, sign)
+    %{chart: "B", corners: corners} = inward.receiving_geometry
+    screen = Enum.map(corners, &sign.(CardRelationings.native_point(&1, "B")))
+
+    case ProjectioningLaw.six_local_projection(rail, screen, chart) do
+      {:ok, law} ->
+        %{
+          law: law,
+          finite_receiver: screen,
+          occurrence:
+            inward
+            |> Map.take([:receipt, :file, :from, :toward, :turn, :term, :station, :chaining])
+            |> Map.put(:holding, holding)
+        }
+
+      {:error, reason} ->
+        %{refusal: reason}
+    end
+  end
+
+  defp resolve_motor_face(_, _, _, _),
+    do: %{refusal: "This Card still needs its own appointed local receiver and Law."}
 end

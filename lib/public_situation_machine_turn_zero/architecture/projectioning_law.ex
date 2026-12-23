@@ -11,6 +11,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
     CardRelationings,
     HarborMouthing,
     ProjectioningLawU13,
+    ProjectioningManifold,
+    VolumetricStanding,
     HornTunneling,
     InscriptionResolution
   }
@@ -67,6 +69,69 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   def workshop_projection(law, chart) do
     with :ok <- require_registered_sources(law) do
       ProjectioningLawU13.project_workshop(law.u13, chart)
+    end
+  end
+
+  @doc "Resolve one exact signed Rail contact inside the retained SIX Landinging."
+  def six_local_projection(rail, screen, chart) when chart in ~w(A B) do
+    native = &CardRelationings.native_point(&1, chart)
+    %{"landinging" => landing, "sourceRevision" => revision} = VolumetricStanding.registration()
+
+    stops =
+      rail
+      |> Enum.chunk_every(2, 1, :discard)
+      |> Enum.with_index()
+      |> Enum.flat_map(fn {[p, q], index} ->
+        {from, toward} = if chart == "A", do: {p, q}, else: {q, p}
+
+        with %{inside: true, parameter: t} = hit <-
+               ProjectioningManifold.incidence(screen, from, sub(toward, from)),
+             true <- t > 0 and t < 1,
+             [x, y, z] = point <- native.(hit.point),
+             [cx, bottom, cz] <- landing["base"],
+             [_, top, _] <- landing["top"],
+             radial = norm([x - cx, z - cz]),
+             clearance = landing["diameter"] / 2 - radial,
+             true <- y > bottom and y < top and clearance > 0,
+             %{inside: true} = recovered <-
+               ProjectioningManifold.incidence(
+                 Enum.map(screen, native),
+                 native.(toward),
+                 sub(native.(from), native.(toward))
+               ),
+             inverse = norm(sub(point, recovered.point)),
+             true <-
+               inverse < 1.0e-9 and abs(t + recovered.parameter - 1) < 1.0e-9 and
+                 abs(hit.signed + recovered.signed) < 1.0e-9 do
+          [
+            %{
+              segment: [index, index + 1],
+              directed_rail: [from, toward],
+              hit: hit,
+              return_a: recovered,
+              inverse_residual: inverse,
+              radial_clearance: clearance,
+              height: y - bottom
+            }
+          ]
+        else
+          _ -> []
+        end
+      end)
+
+    case stops do
+      [stop] ->
+        {:ok,
+         Map.merge(stop, %{
+           law: "SIX · local computational Resolutioning",
+           scope: "Regarding",
+           chart: chart,
+           landinging_source: landing["source"],
+           landinging_revision: revision
+         })}
+
+      _ ->
+        {:error, "SIX needs one reciprocal interior Rail contact within the retained Landinging."}
     end
   end
 

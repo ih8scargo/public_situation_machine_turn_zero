@@ -1131,10 +1131,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   # Read both records in one snapshot. A missing direction, a changed
   # source and an unelected comparison give the same private refusal.
-  def situation_pathway(entrance, holding, expected, "region", %{
-        "pupil" => name,
-        "purpose" => "paired-eighth"
-      })
+  def situation_pathway(
+        entrance,
+        holding,
+        expected,
+        "region",
+        %{
+          "pupil" => name,
+          "purpose" => "paired-eighth"
+        } = request
+      )
       when is_binary(name) and byte_size(name) <= 40 do
     with true <- enabled?(),
          %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
@@ -1149,8 +1155,25 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {:ok, second, _, _} <-
            pathway_source(recipient, other_scope, other_lane, b, received, bcards, true),
          ab <- pathway_receipt(ConditionalCorrespondencing.pair(first, acards, a, b, true), a, b),
-         ba <- pathway_receipt(ConditionalCorrespondencing.pair(second, bcards, b, a, true), b, a) do
-      ConditionalCorrespondencing.mutual({a, acards, saved, ab}, {b, bcards, received, ba})
+         ba <-
+           pathway_receipt(ConditionalCorrespondencing.pair(second, bcards, b, a, true), b, a),
+         {:ok, reading} <-
+           ConditionalCorrespondencing.mutual({a, acards, saved, ab}, {b, bcards, received, ba}) do
+      case Map.fetch(request, "motor") do
+        :error ->
+          {:ok, reading}
+
+        {:ok, motor} when is_list(expected) ->
+          {:ok,
+           Map.put(
+             reading,
+             :motor,
+             ConditionalCorrespondencing.motor_view(acards, reading, holding, motor)
+           )}
+
+        _ ->
+          {:error, :unauthorized_pathway}
+      end
     else
       _ -> {:error, :unauthorized_pathway}
     end

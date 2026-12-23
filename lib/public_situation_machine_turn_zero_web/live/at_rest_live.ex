@@ -2192,7 +2192,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       {:ok,
        Map.take(
          params,
-         ~w(pupil invitation purpose acquired paired gallery condition occurrence steps result id four_a_controls)
+         ~w(pupil invitation purpose acquired paired gallery condition occurrence steps result id four_a_controls motor)
        )}
 
   defp undertaking_reply(action, %{"limit" => limit}, _, read)

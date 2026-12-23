@@ -512,4 +512,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     reflected = update_in(rows, [Access.at(96), "source", Access.at(0)], &(-&1))
     assert %{refusal: _} = RoundaboutRegarding.register_rail(reflected, reference.seat)
   end
+
+  test "SIX resolves only a finite unique reciprocal contact inside Landinging" do
+    screen = [[3, 1, -2], [5, 1, -2], [5, 3, -2], [3, 3, -2]]
+    rail = [[4, 2, -3], [4, 2, -1]]
+    assert {:ok, forward} = ProjectioningLaw.six_local_projection(rail, screen, "A")
+    signed = fn vertices -> Enum.map(vertices, &CardRelationings.point(&1, "B")) end
+
+    assert {:ok, reverse} =
+             ProjectioningLaw.six_local_projection(signed.(rail), signed.(screen), "B")
+
+    assert_in_delta forward.hit.parameter + reverse.hit.parameter, 1, 1.0e-12
+    assert_in_delta forward.hit.signed + reverse.hit.signed, 0, 1.0e-12
+    assert forward.radial_clearance > 0
+
+    for bad <- [
+          [[4, 2, -3], [4, 2, -3]],
+          [[4, 2, -3], [4.2, 2, -3]],
+          [[4, 2, -4], [4, 2, -3]],
+          [[6, 2, -3], [6, 2, -1]],
+          [[4, 2, -3], [4, 2, -1], [4, 2, -3]]
+        ] do
+      assert {:error, _} = ProjectioningLaw.six_local_projection(bad, screen, "A")
+    end
+  end
 end
