@@ -2091,3 +2091,7 @@ Independent B-first connected replay on Gobbs’s exact CR-189 successor returne
 ## XXVI · CR-191 · E / U / PINNING correspondence
 
 [Receiving](bill-xxii-janusite-atlas/receiving-cr191-xxvi.md) · [Matched XT/YT Worked Return FOR Gobbs](bill-xxii-janusite-atlas/cr191-e-u-routing-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr191-e-u-routing/return.json). Both documentary passes use Gobbs's exact `1c14a0d0`, the same authenticated synthetic Owner A on personal /02 TURN 1 and the retained finite Bar miss. XT is the default candidate and held at paired Earline intake. YT is withheld on the same source. The first engineering operand remains the two occurrence-bound ordered E14 segments and retained signed Bar pivot. No qualified route consequence was witnessed.
+
+## Bill Green XXV FROM HERE · CR-191 · E/U/PINNING correspondence boundary
+
+Queued XT source interrogation and withheld YT on the same two filed owner records. Gobbs’s exact CR-190 successor returns read-only Head 0 and Tail I, with Tail I 2.947145820 EX-TENTS from the acquired prefix endpoint. Exact paired EARLINE Returns, Inspectioning-er direction and E14 spatial registration remain pending. [XXV packet](bill-xxii-janusite-atlas/cr191-xxv/README.md) · [Receiving](bill-xxii-janusite-atlas/cr191-xxv/receiving.md)
