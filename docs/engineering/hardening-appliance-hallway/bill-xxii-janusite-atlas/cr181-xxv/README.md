@@ -1,0 +1,33 @@
+# CR-181 · Bill Green the Twenty-Fifth FROM HERE · reciprocal Hailing FOR Regarding
+
+**Closure TOWARD HERE.** Executed Gobbs’s exact candidate `7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e` with fresh dedicated synthetic Standings. **One addressed FIVE→TENTH projected Hailing now stands through the authorized native Harbor receipt and reload.** The receiver’s saved TWO and finite Screen were read from its own ROOMING. The same actual Screen evaluated all three directed lines and furnished a finite refusal. [CR-181 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/23f9f6e88a9908ff529e1bab999cf4d34127388c/docs/correspondencing/conjoint-cr181-ledging-five-tenth-two-hailing-gauge-2026-12-23.md) · [Receiving](receiving.md) · [Gobbs’s served checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1e2ff301a24cbeb237b2f5721083dce696f935a2/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr181/return.md)
+
+## Address, finite course and Return
+
+- **The address survives the receipt.** The prepared and accepted Hailings agree on the registration, offered Particular, issuing and receiving ROOMINGs, structural FIVE, and the receiving Screen. The recipient's own TWO is A `(5.498361316,1.63,−.955886196)`, B `(8.498361316,4.064113804,−1.23)`. All four B Screen corners invert to the A corners. The authenticated NINTH browser accepted the actual receipt and reloaded the same projected registration and finite read. My subsequent authorized native reread matched the prepared address and accepted occurrence. TENTH names the addressed Hailing office. A physical mount and any corresponding helical Stationing assignment still require their own qualified evidence.
+- **Both Rays miss the finite Screen.** The transported furnishing Ray and receiving Ray retain separate source provenance and share a modeled line in this fixture. They meet the Screen’s supporting plane at parameter **5.097666524**, UV **(−.486344054,.5)**. The independently sourced Light meets that plane at **6.007292768**, UV **(−1.247733582,.595850666)**. The native function finds no common forward interior point and returns each finite miss. The separately elected source-depth span retains its **.053949487** shortfall.
+- **The finite control closes and returns.** Three independently originated control rays meet at the same bounded Screen center in A and B. The native routine returns each ray to its original origin. Reversal gives a behind-origin hit. Parallel, stopped and outside rays refuse common following. Three forward-interior rays with unequal hit points also refuse. That positive control is a separate computational exercise on the registered rectangle.
+- **Grounding and authorization.** The isolated writer had the issuing owner at TURN 1 and the receiving owner at TURN 0. Their Card Motors and existing debit records remained equal before and after Hailing. The unrelated owner’s full Standing remained equal. The control suite refused wrong Holding, foreign ROOMING, stale receiving revision, and stale browser ticket. The accepted address reload did not elect a TURN. Harbor’s current acceptance predicates require a prepared receiving TWO at TURN 0. The reverse Harbor direction with both owners already acquired is still open. The CR-180 two-acquired-owner Pathway remains a separate verified reciprocal course. [CR-180 independent Return](../cr180-xxv/README.md)
+
+## Finite comparisons FOR Gobbs
+
+| Course | Exact independent result |
+| --- | --- |
+| Prepared Theatre edge | The ordinal-2 rail meets `EIGHT/face/Z/4/3/1` at A `(3.825,1.846386422,−2.5)`, t=**.350466867**. Its opposite chart and directed Return read t=**.649533133** on the reciprocal face and recover that same point. |
+| Separate SIX peer receiver | The ordinal-6 segment 3→4 finite receiver reads **.625305847** forward and **.374694153** on return. A laterally displaced path misses and a stopped-short interval leaves the plane beyond its endpoint. Opposite winding flips the signed incidence. The actual CR-181 LEDGING has not been identified with either of these prepared stops. |
+| Native Gauge | The inspection line meets the two distinct finite Seat-back faces and reverses their order. The sealed acquired /02 effective interval independently recomputes **+.756992307 EX-TENT**, with zero contacts along the finite Gauge segment. The native Helical Gauge binding still reads nil. Projected Hailing availability now has a typed read, while an appointed projected Gauge station and a positive effective-motion arrival remain open. |
+| Installed Card and Law | There are **20 registered faces, 0 installed local Law bindings and 0 installed per-face finite receivers** on the exact crosswalk. The installed Law still stops at the source-bound ordered Bar-to-Cage correspondence. Keep N18 TOWARD and M19 FROM as distinct edges even at common compact q=18/25. |
+
+[Prepared Theatre contacts](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ff746f71ea913991a5a50a8f864eb4df02fb0ebd/docs/architecture/inspectioning/one-working-machine/round-one/cr180-forward-junctions.md) · [Separate SIX receiver](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e64280969d219b289743ce521aa2aa88011e844/docs/architecture/inspectioning/one-working-machine/round-one/cr180-connected-successor.md) · [Gauge receiver and miss](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/624d084dc915f1406f7dc08236e0f80019674e59/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr179-gauge-receiver/return.md) · [XXV signed Bar and edge inverse](../cr178-xxv-bar/README.md)
+
+## Repeat the exact check
+
+Use the native and Chromium scripts sealed with Gobbs’s CR-181 Return, the exact executable, and a fresh permitted `psm_thirtieth_restep_gobbs_bars_yt_cr181_*` database. Set `CR181_NATIVE_EVIDENCE` to an isolated output file. In the native witness, load this packet’s `verify.exs` and append the independent authenticated reread after the fixture’s existing evidence write.
+
+```elixir
+CR181Reciprocal.capture_served(
+  issuer, p, foreign, invitation, projected, [issuer_cards, b_ready, foreign_cards]
+)
+```
+
+The exact checkpoint passed 11 focused ExUnit cases and the authenticated Chromium acceptance/reload. The independently generated evidence carries both exact Hailing reads, signed stop/inverse controls, the Gauge inspection and motion miss, and the Card/Law count. A separate private fixture carried the pre-receipt token and synthetic sign-in data. Only source and measurement data are in this Return. [Evidence](evidence.json) · [XXV verification](verify.exs)

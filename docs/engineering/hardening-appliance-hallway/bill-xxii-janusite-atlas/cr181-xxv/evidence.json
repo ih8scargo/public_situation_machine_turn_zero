@@ -1,0 +1,1069 @@
+{
+  "gauge": {
+    "inspection": [
+      {
+        "chart": "A",
+        "intersections": [
+          {
+            "reverse": {
+              "signed": 0.4900000000000002,
+              "parameter": 0.8163265306122444,
+              "point": [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              "inside": true,
+              "uv": [
+                0.24344023323615174,
+                0.9409733124018839
+              ]
+            },
+            "forward": {
+              "signed": -0.4900000000000002,
+              "parameter": 0.18367346938775564,
+              "point": [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              "inside": true,
+              "uv": [
+                0.24344023323615174,
+                0.9409733124018839
+              ]
+            },
+            "opposite_winding_signed": 0.4900000000000002
+          },
+          {
+            "reverse": {
+              "signed": -0.4900000000000002,
+              "parameter": 0.6938775510204076,
+              "point": [
+                3.15265306122449,
+                1.6993877551020407,
+                -3.34
+              ],
+              "inside": true,
+              "uv": [
+                0.7180758017492711,
+                0.9221350078492934
+              ]
+            },
+            "forward": {
+              "signed": 0.4900000000000002,
+              "parameter": 0.30612244897959245,
+              "point": [
+                3.15265306122449,
+                1.6993877551020407,
+                -3.34
+              ],
+              "inside": true,
+              "uv": [
+                0.7180758017492711,
+                0.9221350078492934
+              ]
+            },
+            "opposite_winding_signed": -0.4900000000000002
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "intersections": [
+          {
+            "reverse": {
+              "signed": 0.49000000000000016,
+              "parameter": 0.8163265306122444,
+              "point": [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              "inside": true,
+              "uv": [
+                0.2434402332361508,
+                0.9409733124018839
+              ]
+            },
+            "forward": {
+              "signed": -0.49000000000000016,
+              "parameter": 0.18367346938775564,
+              "point": [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              "inside": true,
+              "uv": [
+                0.2434402332361508,
+                0.9409733124018839
+              ]
+            },
+            "opposite_winding_signed": 0.49000000000000016
+          },
+          {
+            "reverse": {
+              "signed": -0.49000000000000016,
+              "parameter": 0.6938775510204075,
+              "point": [
+                6.15265306122449,
+                1.6799999999999997,
+                -1.2993877551020407
+              ],
+              "inside": true,
+              "uv": [
+                0.7180758017492721,
+                0.9221350078492934
+              ]
+            },
+            "forward": {
+              "signed": 0.49000000000000016,
+              "parameter": 0.3061224489795924,
+              "point": [
+                6.15265306122449,
+                1.6799999999999997,
+                -1.2993877551020407
+              ],
+              "inside": true,
+              "uv": [
+                0.7180758017492721,
+                0.9221350078492934
+              ]
+            },
+            "opposite_winding_signed": -0.49000000000000016
+          }
+        ]
+      }
+    ],
+    "effective_interval": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3.0000199647424486,
+        2.4000093169676116,
+        -2.999977837742139
+      ]
+    ],
+    "readback": [
+      {
+        "reverse": false,
+        "chart": "A",
+        "gap": 0.7569923073808847
+      },
+      {
+        "reverse": true,
+        "chart": "A",
+        "gap": 0.7569923073808847
+      },
+      {
+        "reverse": false,
+        "chart": "B",
+        "gap": 0.7569923073808847
+      },
+      {
+        "reverse": true,
+        "chart": "B",
+        "gap": 0.7569923073808847
+      }
+    ],
+    "helical_gauge_binding": null
+  },
+  "own_two": [
+    8.498361316135508,
+    4.06411380411087,
+    -1.23
+  ],
+  "executable": "7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e",
+  "turns": [
+    1,
+    0,
+    0
+  ],
+  "ledging_comparison": {
+    "prepared_six_comparison": [
+      {
+        "reverse": {
+          "signed": -0.03867421340919808,
+          "parameter": 0.3746941527292858,
+          "point": [
+            5.454739555438921,
+            3.3208294215057763,
+            -1.1665767273681533
+          ],
+          "inside": true,
+          "uv": [
+            0.553789728376559,
+            0.9227073553764441
+          ]
+        },
+        "direction": "outward",
+        "chart": "A",
+        "hit": {
+          "signed": 0.03867421340919808,
+          "parameter": 0.6253058472707143,
+          "point": [
+            5.454739555438921,
+            3.3208294215057763,
+            -1.1665767273681533
+          ],
+          "inside": true,
+          "uv": [
+            0.553789728376559,
+            0.9227073553764441
+          ]
+        },
+        "card": "eighteenth:configuration/here/6",
+        "endpoint_pair": [
+          [
+            5.425006792168061,
+            3.293929869042751,
+            -1.1909035336806755
+          ],
+          [
+            5.472555944955669,
+            3.336948101769079,
+            -1.1519996813999045
+          ]
+        ],
+        "wrong_winding_signed": -0.03867421340919808,
+        "stopped_parameter": 1.2506116945414285
+      },
+      {
+        "reverse": {
+          "signed": -0.03867421340919812,
+          "parameter": 0.3746941527292854,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "inside": true,
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ]
+        },
+        "direction": "outward",
+        "chart": "B",
+        "hit": {
+          "signed": 0.03867421340919812,
+          "parameter": 0.6253058472707135,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "inside": true,
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ]
+        },
+        "card": "eighteenth:configuration/here/6",
+        "endpoint_pair": [
+          [
+            8.42500679216806,
+            3.8290964663193243,
+            -2.893929869042751
+          ],
+          [
+            8.472555944955669,
+            3.868000318600095,
+            -2.936948101769079
+          ]
+        ],
+        "wrong_winding_signed": -0.03867421340919812,
+        "stopped_parameter": 1.250611694541427
+      },
+      {
+        "reverse": {
+          "signed": -0.03867421340919808,
+          "parameter": 0.3746941527292858,
+          "point": [
+            5.454739555438921,
+            3.3208294215057763,
+            -1.1665767273681533
+          ],
+          "inside": true,
+          "uv": [
+            0.553789728376559,
+            0.9227073553764441
+          ]
+        },
+        "direction": "inward",
+        "chart": "A",
+        "hit": {
+          "signed": 0.03867421340919808,
+          "parameter": 0.6253058472707143,
+          "point": [
+            5.454739555438921,
+            3.3208294215057763,
+            -1.1665767273681533
+          ],
+          "inside": true,
+          "uv": [
+            0.553789728376559,
+            0.9227073553764441
+          ]
+        },
+        "card": "eighteenth:configuration/here/6",
+        "endpoint_pair": [
+          [
+            5.425006792168061,
+            3.293929869042751,
+            -1.1909035336806755
+          ],
+          [
+            5.472555944955669,
+            3.336948101769079,
+            -1.1519996813999045
+          ]
+        ],
+        "wrong_winding_signed": -0.03867421340919808,
+        "stopped_parameter": 1.2506116945414285
+      },
+      {
+        "reverse": {
+          "signed": -0.03867421340919812,
+          "parameter": 0.3746941527292854,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "inside": true,
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ]
+        },
+        "direction": "inward",
+        "chart": "B",
+        "hit": {
+          "signed": 0.03867421340919812,
+          "parameter": 0.6253058472707135,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "inside": true,
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ]
+        },
+        "card": "eighteenth:configuration/here/6",
+        "endpoint_pair": [
+          [
+            8.42500679216806,
+            3.8290964663193243,
+            -2.893929869042751
+          ],
+          [
+            8.472555944955669,
+            3.868000318600095,
+            -2.936948101769079
+          ]
+        ],
+        "wrong_winding_signed": -0.03867421340919812,
+        "stopped_parameter": 1.250611694541427
+      }
+    ],
+    "elected_ledging": null,
+    "prepared_cage_edge": {
+      "id": "EIGHT/face/Z/4/3/1",
+      "reverse_b": {
+        "signed": -0.038903852280770757,
+        "parameter": 0.6495331329018323,
+        "point": [
+          6.824999999999999,
+          2.5199999999999996,
+          -1.4463864215992799
+        ],
+        "inside": true,
+        "uv": [
+          0.3249999999999993,
+          0.8463864215992798
+        ]
+      },
+      "issuing_face": "EIGHT/3/1/3/face/Z/1",
+      "receiving_face": "EIGHT/3/1/4/face/Z/-1",
+      "forward_a": {
+        "signed": -0.038903852280770757,
+        "parameter": 0.35046686709816766,
+        "point": [
+          3.8249999999999993,
+          1.8463864215992798,
+          -2.5
+        ],
+        "inside": true,
+        "uv": [
+          0.3249999999999993,
+          0.1536135784007202
+        ]
+      }
+    }
+  },
+  "card_law": {
+    "registered_faces": 20,
+    "installed_law": 0,
+    "installed_receivers": 0,
+    "first_missing": "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+    "ordered_signed_measure": null
+  },
+  "projected_hailing": {
+    "scope": "projected Hailing FOR Regarding",
+    "source": "FurnishingSurface.fifth_projection/0",
+    "from": {
+      "turn": 1,
+      "office": "FIVE · Purchasing Surfacing",
+      "rooming": "3843dad88cbf3034115fdbb64fa2e571890024a1b5867b8bf63bc4ce3fa0c52a"
+    },
+    "registration": "ba528a5a51e0da6694106f735e17a68df0f40657155393b332009c4937b79e80",
+    "toward": {
+      "address": [
+        0.0,
+        0.0
+      ],
+      "turn": 0,
+      "office": "TENTH · addressed Hailing",
+      "rooming": "ceeeae6a7c5b49ba8f9e7b6eaf364fe44a624a2527ae9968f8c0542afd507a2c",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "regarding_from": "own TWO"
+    },
+    "charts": {
+      "A": {
+        "own_two": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "from_five": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "receiving_screen": [
+          [
+            4.231885735620983,
+            -0.3700000000000001,
+            0.5920284025175127
+          ],
+          [
+            6.764836896650033,
+            -0.3700000000000001,
+            -2.5038007942957714
+          ],
+          [
+            6.764836896650033,
+            3.63,
+            -2.5038007942957714
+          ],
+          [
+            4.231885735620983,
+            3.63,
+            0.5920284025175127
+          ]
+        ]
+      },
+      "B": {
+        "own_two": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "from_five": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "receiving_screen": [
+          [
+            7.231885735620983,
+            5.612028402517512,
+            0.77
+          ],
+          [
+            9.764836896650033,
+            2.516199205704228,
+            0.77
+          ],
+          [
+            9.764836896650033,
+            2.516199205704228,
+            -3.23
+          ],
+          [
+            7.231885735620983,
+            5.612028402517512,
+            -3.23
+          ]
+        ]
+      }
+    },
+    "particular": "fe466ee9e70c7a94d5f5d10e147576a8c0f367a187e81bad346a9b90b5d33db9"
+  },
+  "actual_screen_following": {
+    "screen": [
+      [
+        7.231885735620983,
+        5.612028402517512,
+        0.77
+      ],
+      [
+        9.764836896650033,
+        2.516199205704228,
+        0.77
+      ],
+      [
+        9.764836896650033,
+        2.516199205704228,
+        -3.23
+      ],
+      [
+        7.231885735620983,
+        5.612028402517512,
+        -3.23
+      ]
+    ],
+    "common_forward_point": null,
+    "cuts": {
+      "furnished": {
+        "standing": "outside finite Screen",
+        "hit": {
+          "signed": 0.6332377902572627,
+          "parameter": 5.097666523832047,
+          "point": [
+            6.0,
+            7.117666523832047,
+            -1.23
+          ],
+          "inside": false,
+          "uv": [
+            -0.4863440537560584,
+            0.5
+          ]
+        },
+        "return_to_origin": null
+      },
+      "own_ray": {
+        "standing": "outside finite Screen",
+        "hit": {
+          "signed": 0.6332377902572627,
+          "parameter": 5.097666523832047,
+          "point": [
+            6.0,
+            7.117666523832047,
+            -1.23
+          ],
+          "inside": false,
+          "uv": [
+            -0.4863440537560584,
+            0.5
+          ]
+        },
+        "return_to_origin": null
+      },
+      "own_light": {
+        "standing": "outside finite Screen",
+        "hit": {
+          "signed": 0.32652969987226965,
+          "parameter": 6.007292767771556,
+          "point": [
+            4.071437511512753,
+            9.474798454205352,
+            -1.6134026630854459
+          ],
+          "inside": false,
+          "uv": [
+            -1.247733581576145,
+            0.5958506657713615
+          ]
+        },
+        "return_to_origin": null
+      }
+    }
+  },
+  "exact_rows_after_reread": true,
+  "controls": [
+    "foreign_rooming",
+    "wrong_scope",
+    "stale_receiver"
+  ],
+  "independent_screen_controls": {
+    "controls": {
+      "reverse": "behind or at origin",
+      "stopped": "stopped",
+      "parallel": "parallel",
+      "outside": "outside finite Screen",
+      "unequal": "forward interior"
+    },
+    "finite_point_a": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "finite_point_b": [
+      8.498361316135508,
+      4.06411380411087,
+      -1.23
+    ],
+    "own_returns": {
+      "furnished": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          4.724404016932187,
+          1.63,
+          -1.589123986146392
+        ]
+      ],
+      "own_ray": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891303
+        ],
+        [
+          6.483397878757916,
+          1.63,
+          -5.318190973216939
+        ]
+      ],
+      "own_light": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          7.820233213745472,
+          5.63,
+          0.9438271748826588
+        ]
+      ]
+    }
+  },
+  "connected": {
+    "build": "7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e",
+    "browser": {
+      "after_reload": true,
+      "exact_projected_receipt": true,
+      "sequence": 6,
+      "stale_ticket_refused": true,
+      "turn": 0
+    },
+    "correspondence": {
+      "offered_endpoints": [
+        {
+          "forward_residual": 9.42055475210265E-16,
+          "issuing": [
+            -0.4999999999999997,
+            -0.5,
+            1.9999999999999991
+          ],
+          "receiving": [
+            1.239251050904017,
+            -0.5,
+            1.6475001768841444
+          ],
+          "reverse_residual": 1.1102230246251565E-16
+        },
+        {
+          "forward_residual": 0,
+          "issuing": [
+            0.4999999999999999,
+            -0.5,
+            2
+          ],
+          "receiving": [
+            1.8687510105078484,
+            -0.5,
+            0.8704996615311787
+          ],
+          "reverse_residual": 0
+        },
+        {
+          "forward_residual": 0,
+          "issuing": [
+            0.4999999999999999,
+            0.5,
+            2
+          ],
+          "receiving": [
+            1.8687510105078484,
+            0.5,
+            0.8704996615311787
+          ],
+          "reverse_residual": 0
+        },
+        {
+          "forward_residual": 9.42055475210265E-16,
+          "issuing": [
+            -0.4999999999999997,
+            0.5,
+            1.9999999999999991
+          ],
+          "receiving": [
+            1.239251050904017,
+            0.5,
+            1.6475001768841444
+          ],
+          "reverse_residual": 1.1102230246251565E-16
+        },
+        {
+          "forward_residual": 3.972054645195637E-15,
+          "issuing": [
+            -0.5,
+            -0.5,
+            9.999999999999996
+          ],
+          "receiving": [
+            7.455255173727748,
+            -0.5,
+            6.683499853714791
+          ],
+          "reverse_residual": 3.580361673049448E-15
+        },
+        {
+          "forward_residual": 1.9860273225978185E-15,
+          "issuing": [
+            0.4999999999999998,
+            -0.5,
+            9.999999999999998
+          ],
+          "receiving": [
+            8.084755133331578,
+            -0.5,
+            5.906499338361825
+          ],
+          "reverse_residual": 1.831026719408895E-15
+        },
+        {
+          "forward_residual": 1.9860273225978185E-15,
+          "issuing": [
+            0.4999999999999998,
+            0.5,
+            9.999999999999998
+          ],
+          "receiving": [
+            8.084755133331578,
+            0.5,
+            5.906499338361825
+          ],
+          "reverse_residual": 1.831026719408895E-15
+        },
+        {
+          "forward_residual": 3.972054645195637E-15,
+          "issuing": [
+            -0.5,
+            0.5,
+            9.999999999999996
+          ],
+          "receiving": [
+            7.455255173727748,
+            0.5,
+            6.683499853714791
+          ],
+          "reverse_residual": 3.580361673049448E-15
+        }
+      ],
+      "shared_boundary": [
+        {
+          "forward_residual": 0,
+          "issuing": [
+            0,
+            2,
+            0
+          ],
+          "receiving": [
+            0,
+            2,
+            0
+          ],
+          "reverse_residual": 0
+        },
+        {
+          "forward_residual": 0,
+          "issuing": [
+            0,
+            -2,
+            0
+          ],
+          "receiving": [
+            0,
+            -2,
+            0
+          ],
+          "reverse_residual": 0
+        }
+      ]
+    },
+    "card_motors_and_debits_equal": true,
+    "foreign_standing_equal": true,
+    "native_stale_guard_refused": true
+  },
+  "baseline": {
+    "executable": "96006d563060d6f899ff23da2aa2b8f7f28a2540",
+    "hailing_metadata": {
+      "figure": "FIVE",
+      "charts": {
+        "A": {
+          "count": 17,
+          "installed_join": null,
+          "fifth_source": "priv/tuple/canonical_tuple_positions.md · Purchase Surface"
+        },
+        "B": {
+          "count": 17,
+          "installed_join": null,
+          "fifth_source": "priv/tuple/canonical_tuple_positions.md · Purchase Surface"
+        }
+      },
+      "after_native_receipt": "unchanged"
+    },
+    "following": {
+      "lines": {
+        "furnished": {
+          "a": {
+            "reverse": {
+              "signed": -0.6332377902572627,
+              "parameter": -4.097666523832047,
+              "point": [
+                3.0,
+                1.63,
+                2.0976665238320473
+              ],
+              "inside": false,
+              "uv": [
+                -0.4863440537560584,
+                0.5
+              ]
+            },
+            "forward": {
+              "signed": 0.6332377902572627,
+              "parameter": 5.097666523832047,
+              "point": [
+                3.0,
+                1.63,
+                2.0976665238320473
+              ],
+              "inside": false,
+              "uv": [
+                -0.4863440537560584,
+                0.5
+              ]
+            },
+            "opposite_winding_signed": -0.6332377902572627
+          },
+          "b": {
+            "reverse": {
+              "signed": -0.6332377902572627,
+              "parameter": -4.097666523832047,
+              "point": [
+                6.0,
+                7.117666523832047,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                -0.4863440537560584,
+                0.5
+              ]
+            },
+            "forward": {
+              "signed": 0.6332377902572627,
+              "parameter": 5.097666523832047,
+              "point": [
+                6.0,
+                7.117666523832047,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                -0.4863440537560584,
+                0.5
+              ]
+            },
+            "opposite_winding_signed": -0.6332377902572627
+          }
+        },
+        "own_ray": {
+          "a": {
+            "reverse": {
+              "signed": -0.6332377902572627,
+              "parameter": -4.097666523832047,
+              "point": [
+                3.0,
+                1.63,
+                2.0976665238320473
+              ],
+              "inside": false,
+              "uv": [
+                -0.4863440537560584,
+                0.5
+              ]
+            },
+            "forward": {
+              "signed": 0.6332377902572627,
+              "parameter": 5.097666523832047,
+              "point": [
+                3.0,
+                1.63,
+                2.0976665238320473
+              ],
+              "inside": false,
+              "uv": [
+                -0.4863440537560584,
+                0.5
+              ]
+            },
+            "opposite_winding_signed": -0.6332377902572627
+          },
+          "b": {
+            "reverse": {
+              "signed": -0.6332377902572627,
+              "parameter": -4.097666523832047,
+              "point": [
+                6.0,
+                7.117666523832047,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                -0.4863440537560584,
+                0.5
+              ]
+            },
+            "forward": {
+              "signed": 0.6332377902572627,
+              "parameter": 5.097666523832047,
+              "point": [
+                6.0,
+                7.117666523832047,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                -0.4863440537560584,
+                0.5
+              ]
+            },
+            "opposite_winding_signed": -0.6332377902572627
+          }
+        },
+        "own_light": {
+          "a": {
+            "reverse": {
+              "signed": -0.32652969987226965,
+              "parameter": -5.007292767771555,
+              "point": [
+                1.0714375115127528,
+                2.0134026630854462,
+                4.454798454205351
+              ],
+              "inside": false,
+              "uv": [
+                -1.2477335815761446,
+                0.5958506657713616
+              ]
+            },
+            "forward": {
+              "signed": 0.32652969987226965,
+              "parameter": 6.007292767771556,
+              "point": [
+                1.0714375115127526,
+                2.013402663085446,
+                4.454798454205352
+              ],
+              "inside": false,
+              "uv": [
+                -1.2477335815761448,
+                0.5958506657713615
+              ]
+            },
+            "opposite_winding_signed": -0.32652969987226965
+          },
+          "b": {
+            "reverse": {
+              "signed": -0.32652969987226965,
+              "parameter": -5.007292767771555,
+              "point": [
+                4.071437511512753,
+                9.47479845420535,
+                -1.613402663085446
+              ],
+              "inside": false,
+              "uv": [
+                -1.2477335815761446,
+                0.5958506657713616
+              ]
+            },
+            "forward": {
+              "signed": 0.32652969987226965,
+              "parameter": 6.007292767771556,
+              "point": [
+                4.071437511512753,
+                9.474798454205352,
+                -1.6134026630854459
+              ],
+              "inside": false,
+              "uv": [
+                -1.247733581576145,
+                0.5958506657713615
+              ]
+            },
+            "opposite_winding_signed": -0.32652969987226965
+          }
+        }
+      },
+      "required": "Common finite forward course for the independently retained Rays and approaching Light.",
+      "finite_following": null,
+      "own_screen_b": [
+        [
+          7.231885735620983,
+          5.612028402517512,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          -3.23
+        ],
+        [
+          7.231885735620983,
+          5.612028402517512,
+          -3.23
+        ]
+      ],
+      "accepted_finite_receiving": {
+        "common_forward_light": false,
+        "through_selected_span": false,
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "mounted_width": null
+      },
+      "issuing_frame_inverse": 4.440892098500626E-16,
+      "coincident_model_eye_origins": true
+    }
+  },
+  "focused_tests": {
+    "tests": 11,
+    "failures": 0
+  }
+}

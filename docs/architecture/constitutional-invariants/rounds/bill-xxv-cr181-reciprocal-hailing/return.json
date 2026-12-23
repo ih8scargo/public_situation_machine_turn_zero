@@ -1,0 +1,264 @@
+{
+  "entry": {
+    "commit": "400f128f5a5b71bf2a68684f8c0b347d0fe8c9ff",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr181-reciprocal-hailing/entry.json"
+  },
+  "candidate": "a18750422bb254bf00cc75e81d2e97d3c0332c84",
+  "register": {
+    "commit": "a18750422bb254bf00cc75e81d2e97d3c0332c84",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "executable": {
+    "commit": "9e64280969d219b289743ce521aa2aa88011e844",
+    "profile": "Read-only or dedicated existing synthetic Hailing fixture. Exact native Gobbs checkpoint(s) identified in evidence."
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr181-reciprocal-hailing/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr181-xxv/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr181-xxv/evidence.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr181-xxv/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr181-xxv/verify.exs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. NO MOTOR TURN WITHOUT RE-STEPPING.",
+    "Actual Voicing Boxing origin, measured finite Slit, loaded Cage/Slate/Screen and downstream support require source-bound registration. Machine-side S-E-A-M, FT/TF, registry, stock, acceptance and release remain held where unqualified.",
+    "ONE Flag with XXVI. ONE Rod last evidenced Head A at S.",
+    "Mounted Toe and Doll transform, independent COB pointing, attachment/load and seated optical flatness require their qualified same-occurrence evidence.",
+    "Authorized Hailing metadata, owner-local saved TWO and Facing, receiving grant and a separate optional Hailing receipt retain their offices. No Marble mount, automatic acquisition or material TURN.",
+    "Actual Computer is the Human's ordinary device. Stage placement, whole guide mounting, Pad/Bar/FOR–FOUR same-occurrence qualification and selected Near Aperture to authorized LOCK require evidence.",
+    "Round ONE SIX differentiated Standings. No automatic renewal, material Closure or advancement."
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Independent exact 7ab0ced58 native Hailing, authorized reload, signed receiving Screen controls, bounded LEDGING comparisons and held effective-motion and Card/Law qualifications."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Exact served projected Hailing, actual Screen misses, separate positive reciprocal finite control and eleven focused tests passed.",
+      "evidence": {
+        "commit": "a18750422bb254bf00cc75e81d2e97d3c0332c84",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr181-xxv/evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Existing Harbor writer and authenticated Chromium receipt and reload on exact native executable in a dedicated synthetic database. Card Motor and debit state retained, unrelated Standing equal.",
+      "evidence": {
+        "commit": "a18750422bb254bf00cc75e81d2e97d3c0332c84",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr181-xxv/evidence.json"
+      }
+    },
+    "independent": {
+      "evidence": {
+        "commit": "a18750422bb254bf00cc75e81d2e97d3c0332c84",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr181-xxv/evidence.json"
+      },
+      "result": "passed",
+      "account": "Independent fresh authorized fixture plus native reread verified both chart Screen inverses, the prepared and accepted registration, actual and control ray stops, and separate /02 motion miss."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Public readback follows publication."
+    },
+    "protected-archive": {
+      "result": "unexecuted",
+      "account": "No full historical suite rerun. Scoped preflight, receipt and range use the committed gate."
+    }
+  }
+}
