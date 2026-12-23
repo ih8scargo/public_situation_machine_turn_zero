@@ -1841,3 +1841,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · ONE Extent and invariant Cameras
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-invariant-camera-xxvi.md) · A-first.
+
+[XXVI ONE Extent worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr173-invariant-camera.md) · Signed /02 and Camera offices.
