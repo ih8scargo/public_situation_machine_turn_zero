@@ -1271,3 +1271,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-195 · Gobbs [Receiving](gobbs-groundward-standing/cr195/receiving.md) · authorized Recepting Square, independent MEDIUM, and continuing Machine Atlas.
 
 [CR-195 Worked Return](gobbs-groundward-standing/cr195/return.md) · [Machine Atlas](gobbs-groundward-standing/cr195/atlas.md) · [Signed evidence](gobbs-groundward-standing/cr195/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr195-recepting-square/return.json). Served executable `3b53c8db0ce529e773fc1ed65c15c46167eae20b`. Two independent owner-local 4 × 4 u prepared receivers and explicit ordinary Hailing receipts at TURN 1. Finite optical miss in both directions. Peer MEDIUM and mounted sweep remain held.
+
+- CR-197 · Gobbs [Receiving](gobbs-groundward-standing/cr197/receiving.md) · NINTH THROUGHBY FIVE, signed 0.01 COB projection and MEDIUM seat outreading.
