@@ -140,7 +140,21 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
       field.value = ${JSON.stringify(value)};
       field.dispatchEvent(new Event("change",{bubbles:true}));
     })()`)
-    const submit = operation => press(`${form} button[value="${operation}"]`)
+    let keyboard = false
+    const submit = async operation => {
+      const button = `${form} button[value="${operation}"]`
+      if (touch || keyboard || operation !== "regard") return press(button)
+
+      assert.ok(await evaluate(`(() => {
+        const button = ${query(button)};
+        button.scrollIntoView({block:"center",behavior:"instant"});
+        button.focus();
+        return document.activeElement === button;
+      })()`))
+      await send("Input.dispatchKeyEvent",{type:"rawKeyDown",key:" ",code:"Space",windowsVirtualKeyCode:32})
+      await send("Input.dispatchKeyEvent",{type:"keyUp",key:" ",code:"Space",windowsVirtualKeyCode:32})
+      keyboard = true
+    }
     const enter = async (chart, letter, room) => {
       const current = await evaluate(rootReading)
       if (current?.frame.chart === chart && current.letter === letter && current.regarding.rooming === room)
@@ -204,6 +218,10 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await press("#ninth-course-reciprocal")
     const again=await reading("A","R",roomings.at(-1))
     assert.equal(viewed.size,20)
+    for (const [index, room] of roomings.entries()) {
+      const reReference = await enter("A","R",room)
+      assert.deepEqual({regarding:reReference.regarding,projection:reReference.geometry.projection},aRead.roomings[index])
+    }
     const boundaries = {chart:"B",face:"unknown",plane:"TWO",origin:"foreign",
       generation:"stale",term:"bad-term",turn:"0",rooming:"unappointed",letter:"?"}
     if (!touch) {
@@ -237,8 +255,8 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     assert.equal(after.sequence,before.sequence)
     assert.deepEqual(after.receipt,before.receipt)
     assert.deepEqual(exceptions,[])
-    results.push({side,start_chart: "A",viewport:[width,height],touch,exact_reload:true,sequence:before.sequence,
-      unique_faces:viewed.size,charts:{a:aRead,b:bRead},unloaded:true})
+    results.push({side,start_chart: "A",viewport:[width,height],touch,keyboard,exact_reload:true,sequence:before.sequence,
+      unique_faces:viewed.size,charts:{a:aRead,b:bRead},rereferenced:roomings,unloaded:true})
     ws.close()
   } finally {
     chrome.kill()
