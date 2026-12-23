@@ -1,0 +1,127 @@
+{
+  "commit": "fc9b1c10cee303c5c1371107b84d191d73069fd9",
+  "route": "/machine/at-rest/pretend/cr176",
+  "particular": {
+    "id": "ROOMING/07",
+    "label": "ROOMING/07",
+    "coordinates": [
+      6.880842843567693,
+      1.025,
+      -5.469627264088532
+    ]
+  },
+  "occurrence": "CR-176/PRETEND/1",
+  "hailing": {
+    "source": "CR-176/PRETEND/HAILING/1",
+    "bug": "ROOMING/07/T",
+    "substitutedDoor": "unavailable for current Regard",
+    "stale": "stale"
+  },
+  "gauge": {
+    "components": {
+      "across": 0.1798173282121276,
+      "up": 1.995,
+      "out": -2.4089670923087114
+    },
+    "reverse": {
+      "across": -0.1798173282121276,
+      "up": -1.995,
+      "out": 2.4089670923087114
+    },
+    "pivotPreservedComponents": true,
+    "ordinaryRestoredExactly": true
+  },
+  "serverBeforeAfter": {
+    "byteEqual": true,
+    "turn": 2,
+    "sequence": 14,
+    "string": 0,
+    "retainedReceiptUnchanged": true,
+    "retainedMarks": 10,
+    "nativeSource": "ed7687086aa3a02ca5edbce42a83fad18980f74b"
+  },
+  "finiteGeometry": {
+    "bounds": [
+      [
+        1.8,
+        1.5,
+        -1.01
+      ],
+      [
+        4.2,
+        3.3,
+        -0.99
+      ]
+    ],
+    "farFace": [
+      [
+        1.8,
+        1.5,
+        -0.99
+      ],
+      [
+        4.2,
+        1.5,
+        -0.99
+      ],
+      [
+        4.2,
+        3.3,
+        -0.99
+      ],
+      [
+        1.8,
+        3.3,
+        -0.99
+      ]
+    ],
+    "eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "nearHit": {
+      "t": 0.7979128437810149,
+      "point": [
+        3.1371490138189184,
+        2.2443928897113814,
+        -1.01
+      ]
+    },
+    "farHit": {
+      "t": 0.805932068341628,
+      "point": [
+        3.1385273958673494,
+        2.2505676926230533,
+        -0.9900000000000002
+      ]
+    },
+    "farUV": [
+      0.5577197482780621,
+      0.41698205145725187
+    ],
+    "farB": [
+      6.138527395867349,
+      4.029999999999999,
+      -1.8505676926230534
+    ],
+    "reversedFarT": 0.1940679316583719,
+    "shiftedAlongAcrossUV": [
+      -0.44228025172193774,
+      0.41698205145725187
+    ],
+    "zeroFarT": 1.0229007633587786,
+    "target": [
+      3.1718847050625474,
+      2.4,
+      -0.5059932729367741
+    ],
+    "sectionHit": {
+      "t": 1,
+      "uv": [
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

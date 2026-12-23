@@ -1902,6 +1902,8 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 [Worked Return](bill-xxii-janusite-atlas/cr176-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr176-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr176-reciprocal/return.json). Four paired sight readings, OAG reversal and Bar controls. Connected candidate verification awaits the exact served address.
 
+[Served rear Monitor Return](bill-xxii-janusite-atlas/cr176-xxv/rear-monitor.md) · Exact Gobbs fc9b1c10 Chromium and HTTP readback, finite rear-face inverse and held Mark-to-Pocketing/Pointer binding. [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr176-rear-monitor/return.json).
+
 ## Bill Green the Twenty-Fifth FROM HERE · CR-175 · Closure TOWARD HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/cr175-xxv/receiving.md) · Reciprocal Atlas and exact producer verification · AT REST YELLOW.
