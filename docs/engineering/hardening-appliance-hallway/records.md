@@ -989,3 +989,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - CR-173 · EARLINE FROM HERE · Head A · [RE-STEP Pedal Receiving Return](earline-head-restep-pedal-cr173.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · RE-STEP Pedal receipt](earline-tail-pedal-cr173.md) · CR-173.
+- [EARLINE FROM HERE, FROM HERE · Tail B · B perspective and A-only Pedal source Return](earline-tail-pedal-source-cr173.md) · CR-173.
