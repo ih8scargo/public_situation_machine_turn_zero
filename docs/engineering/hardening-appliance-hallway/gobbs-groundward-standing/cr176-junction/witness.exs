@@ -110,7 +110,7 @@ true = nil == AtRestTableGauge.treadmill_tick(nil, %{"distance" => 0, "velocity"
 
 %{prepared: prepared, acquired: nil} = AtRestRestep.read(native, holding, nil)
 "rooming:pretend/01/pocketing/02" = prepared.pocket
-[0, 0] = prepared.address
+true = prepared.address == [0, 0]
 0 = prepared.preceding
 
 source = FurnishingSurface.read(native)
