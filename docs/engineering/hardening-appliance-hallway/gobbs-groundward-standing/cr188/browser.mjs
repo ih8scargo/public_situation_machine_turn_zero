@@ -135,9 +135,16 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
       return row?.frame?.chart === ${JSON.stringify(chart)} && row.letter === ${JSON.stringify(letter)}
         && row.regarding.rooming === ${JSON.stringify(room)} ? row : null;
     })()`)
-    const select = (selector,value) => evaluate(`${query(selector)}.value = ${JSON.stringify(value)}`)
+    const select = (selector,value) => evaluate(`(() => {
+      const field = ${query(selector)};
+      field.value = ${JSON.stringify(value)};
+      field.dispatchEvent(new Event("change",{bubbles:true}));
+    })()`)
     const submit = operation => press(`${form} button[value="${operation}"]`)
     const enter = async (chart, letter, room) => {
+      const current = await evaluate(rootReading)
+      if (current?.frame.chart === chart && current.letter === letter && current.regarding.rooming === room)
+        return current
       await select(letterField,letter)
       await select(rooming,room)
       await submit("regard")
