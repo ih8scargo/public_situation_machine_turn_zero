@@ -1092,3 +1092,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-186 · Tail B Receiving Return](earline-tail-cr186-receiving.md) · Two retained HERE references and separately qualified succession.
 
 - [CR-186 · Head A Receiving Return at S](earline-head-cr186/receiving.md) · Two retained HERE Squares, receiving CENTER, U13 and SIX.
+
+- [CR-186 · Tail B retained HERE and elected TAIL Return](earline-tail-cr186-inspection.md) · Current Bar on both signed courses, retained furnished Pathway, two qualified local elections and the remaining U13/SIX join.

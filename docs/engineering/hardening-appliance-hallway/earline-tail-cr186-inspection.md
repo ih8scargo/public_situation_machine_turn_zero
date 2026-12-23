@@ -1,0 +1,31 @@
+# CR-186 · Tail B retained HERE and elected TAIL Return
+
+**EARLINE FROM HERE, FROM HERE · Tail B · FROM DOWN UNDER · ordinary seated NINTH**
+
+I exercised two independently authenticated Standings in one isolated Machine on served `4f57a6c6bb1191b55a23b8592b8563c667c591d2`. Each kept its own reservation scope, inaugural anchor, signed ONE and TWO, saved Folder, and seated source. These owner-local references matched before and after Tail B's two elections. The current receipt frame changed with its material antecedent. Both SIX faces in both directions continued to read the actual independently addressed peer receipts. [Gobbs conjoint Bar Return][bar] [Tail B Receiving](earline-tail-cr186-receiving.md) · [Human PRINT][print] · [Native replay](earline-tail-cr186-replay.exs)
+
+## The furnished Pathway and the receiving Square
+
+The FT owner's acquired Road registration, original material and File/TERM, Bearinging, and Stringing/Chaining custody stayed exact while Tail B advanced. At TURN ONE the paired Pathway carried its two distinct directed receipts. After Tail B advanced, the prior receiving visit refused in the new frame. A fresh explicitly authorized forward receipt carried the same original FROM, File, TERM, ordered course and Road with a new receipt ID and the rightful current receiving frame. This verifies retained furnished course through a new authorization. The local next Road and its election retain their own identities.
+
+I also received FT-to-TF Harbor at recipient TURN ZERO, ONE and TWO, plus the reciprocal TF-to-FT direction at TURN ONE. Each projected Hailing reported the rightful current own TWO and the same retained originating line in the FT-to-TF sequence. Its B Screen and CENTER mapped from the same A source. A stale response and foreign read refused. Withdrawal blocked future read of that invitation while preserving the recipient's saved row. The newly addressed TURN TWO receipt returned unchanged after fresh authentication. [Gobbs current-TURN receiver][continuing]
+
+## STAGING and acquisition
+
+The native pending operation supplied a HEAD comparison. The following election bound the TAIL computation to that exact comparison. Pending and election alone left the prior material TURN intact. An ordinary forward sweep before the receiver election refused with the full row equal. Zero-displacement, reversed and repeated sweeps also refused without changing that row. Each qualified local sweep consumed one isolated EX-TENT. The issuer remained at TURN ONE with one remaining. Tail B reached TURN TWO with zero remaining.
+
+The filed second TAIL matched its appointed HEAD target and native Chaining terminal. The new acquired PIN matched the previous TAIL, and the First XT origin stayed exact. These are native successor-receipt checks. A same-occurrence proof that the proposed U13/SIX consumer changes only the qualified YT remains open. The complete next RE-SEATING Opening was held at TURN TWO. Its prepared Road length was zero, while the native Hailing remained available for Regarding and carried no material receipt or transferred TAIL PINNING. [Native locked receiver][lock] · [Opening length guard][opening]
+
+## U13 and SIX retain their own executable scopes
+
+The Workshop U13 retained its .6/.4 finite computation. The signed authorized SIX reads retained .625305847271/.374694152729. The combined U13 CENTER → actual owner-local Bar → SIX → elected TAIL → succeeding U13 reference is still an open native join on this revision. The Workshop CENTER and the current owner Square CENTER retain distinct signed sources. The new native working Bar accepted the actual authorized signed receiving Screen as its reference in the replay, while the ordained U13/SIX succession remains a separate consumer joint. LITTLE, MEDIUM and BIG remain source-to-office checks before registering any operative bump.
+
+The newer CR-185 successor demonstrates 20/20 available and exercised conjoint Bars, independently replayed here through native Card selections on the same owner at TURN ZERO, ONE and TWO, with the reverse owner at TURN ONE. Both chart courses preserved the retained ZERO, ONE, own TWO and working Bar reference. The native read exercised station +1 and refused unregistered station 6. Running counts remain 20/20 registered and retained origin, 14/20 relevant filed Cage-contact faces, 2/20 local Law and finite Regarding, 2/20 Approaching and 2/20 Outgoing, and 0/20 mounted receivers. The separate geometry replay retained U13, the existing whole-Law guards, and the signed acquired /02 Gauge miss of +.756992307 EX-TENT. [CR-185 continuity evidence](earline-tail-cr185-inspection.md) · [CR-179 geometry regression](earline-tail-cr179-replay.exs)
+
+Twenty-seven tests passed on the served successor. The executable matched the native code, configuration, assets and existing tests of Gobbs’s CR-186 Receiving head `ca4cadd449c2aaea4976ebd70841642253550827`. The attached replay runs from that executable root when copied to `test/earline_tail_cr186_replay_test.exs`, with a migrated disposable `PSM_TEST_DATABASE` beginning with `psm_thirtieth_restep_gobbs_bars_yt_earline_cr186_`. This is an independent authenticated native replay and saved-row reread. ONE Sounding Rod remains last evidenced at S.
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2da3d13bc2eb10c242fded169613e4b8d0eb82d9/docs/correspondencing/conjoint-cr186-re-seating-u13-six-two-here-squares-retained-pathway-2026-12-23.md
+[continuing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c50dfe2fc12098bfe97c19097be160b720f2d4a8/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr182/return.md
+[bar]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d0088aab87d57d5895c96cffe30e014553b9fcc6/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr185/return.md
+[lock]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f57a6c6bb1191b55a23b8592b8563c667c591d2/lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex#L168-L203
+[opening]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f57a6c6bb1191b55a23b8592b8563c667c591d2/lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex#L25-L40
