@@ -131,3 +131,21 @@ test("no other retained cell can precede or extend the centered contact interval
     }
   }
 })
+
+test("XXVI A28 detached comparison keeps Cushion and upright fixed",()=>{
+  // 05707ba8 · cr173-scoop.json · cushion.cushionTrial. No mounted input.
+  const cushion=[[2.66,1.1,-3.34],[3.34,1.28,-2.66]]
+  const angle=Math.atan2(.44,.34)
+  const right=a=>[3-.78*Math.cos(a),.84+.78*Math.sin(a),-3]
+  const front=s.seatPoint(.5+angle/Math.PI)
+  near(s.boxDistance(front,cushion)-s.radius,-.096057551)
+  near(s.boxDistance(right(angle),cushion)-s.radius,.033942449)
+  const upright=piece("footing:upright").faces.flat()
+  const bounds=[Math.min,Math.max].map(fn=>[0,1,2].map(i=>fn(...upright.map(p=>p[i]))))
+  const end=right(Math.PI/2)
+  same(end,[3,1.62,-3])
+  same(s.toB(end),[6,2.02,-1.22])
+  near(s.boxDistance(end,bounds)-s.radius,.01)
+  near(end[1]-s.radius-cushion[1][1],.15)
+  assert.ok(end[1]<s.gapContact[0])
+})
