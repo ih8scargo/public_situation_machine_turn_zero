@@ -37,3 +37,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Receiving Return · BAR ONE and isolated /02](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a6f6e0023d8d3fa6bd1f5b993f098ad8adab4769/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-bar-one-02-2026-12-22.md) · Received direct Human election. Ordinary release held.
 
 [Independent Return · BAR ONE and one isolated /02](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12e4a72144acde2c0ddaefa87efa1b97df0f269c/docs/correspondencing/inspectioning-er-mobs-cr173-bar-one-02-independent-return-2026-12-22.md) · Detached finite cuts independently checked. Same-occurrence committed candidate evidence remains open. Ordinary release held.
+
+[Receiving Return · CR-174 ONE YT and EN-VOLUMING Offices](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4846a209f260fbaa5bb94b6c66b49ea53847e471/docs/correspondencing/inspectioning-er-mobs-receiving-cr174-one-yt-offices-2026-12-22.md) · §THREE received by Human hand-delivery.
