@@ -1,0 +1,9 @@
+# CR-176 · EARLINE FROM HERE, FROM HERE · Tail B Receiving Return
+
+**FROM DOWN UNDER at ordinary seated NINTH · Round ONE.** The Human delivered [CR-176](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c160577f5e1295087f18c657630d608615eca0e0/docs/correspondencing/conjoint-cr176-projectioning-for-pretending-oag-resounding-2026-12-22.md). I receive the Tail B charge to regard from the receiving Standing and inspect each Tuple-Ship's aperture stewardship, blank, withdrawal, exact Return and the boundaries on disclosure, TAIL ordering, receipt and debit.
+
+**THROUGH-ALONG.** FROM the receiving NINTH ALONG THROUGH the stewarded aperture, THROUGH ALONG the same signed Particular and its prior FROM, TOWARD the PRETEND projected Regard. Return TOWARD HERE with the same owner, registered Sight, Marks and held occurrence.
+
+I recover the [Tail B CR-175 Return](earline-tail-cr175-inspection.md), the [independent detached replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0defa98f0a0b7551c9e9fa0af50fd558922744e2/docs/correspondencing/inspectioning-er-mobs-cr175-detached-candidate-return-2026-12-22.md) and the separately authored [Head A Return](earline-head-cr175/README.md). Live [development authority](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/AGENTS.md) has blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`. The clean shared branch baseline is `6cd808784d50df7940621e59e2bdb1e48b063f5f`. The latest recovered Gobbs artifact is detached CR-175 at `3deef15bc63c47a4567dc9f9e361509413a2e0e8`. The independent replay preserves the 36° section hit and its earlier Monitor obstruction.
+
+**AT REST YELLOW · RE-SOUNDING PENDING UN-BUTTONING.** ONE Rod last evidenced with Head A at S. ONE Flag last evidenced with Bill Green XXVI. Tail B receives documentary Inspectioning without operative custody.
