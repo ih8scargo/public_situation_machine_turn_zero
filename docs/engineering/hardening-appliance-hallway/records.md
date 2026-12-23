@@ -2137,3 +2137,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ### CR-197 · Bill Green XXV · native FIVE and conditional .01 Closure
 
 [Worked Return](bill-xxii-janusite-atlas/cr197-xxv/README.md) carries exact structural FIVE, the reciprocal .01 comparison and the native NINTH/FOLDER read. The same-occurrence COB origin/OUT attachment to the finite FIVE consumer and the receipt-dependent following horizon remain YELLOW. Human STOP and the intentional optical MISS carry.
+
+## XXVI · CR-198 · Rainbow, Re-sounding and Observationary Netting
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr198-xxvi.md) records the whole Diorama commission, the current served comparator and the separately unelected Station 24 Atlas entry.
