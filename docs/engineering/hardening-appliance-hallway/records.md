@@ -1951,3 +1951,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXVI · CR-178 · Served THROUGHBY FIVE verification
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr178-served-five-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr178-served-five/entry.json). One owner occurrence with the existing gesture, FOR verification of Projectioning Law and signed Stationing.
+
+[Worked readback](../../architecture/inspectioning/one-working-machine/round-one/cr178-served-five.md) · [Signed evidence](../../architecture/inspectioning/one-working-machine/round-one/cr178-served-five.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr178-served-five/return.json). The connected U13 Workshop read and prepared FIVE course passed on one owner’s isolated native occurrence. Acquired signed Stationing refused before a ticket in both directions. Exact Return and reload preserved the complete saved Standing.

@@ -1,0 +1,290 @@
+{
+  "build": "0f88840165ea5f50e5f9fbe6b1660f69d9fdbc1e",
+  "route": "/machine/at-rest",
+  "scope": "One authenticated disposable personal Holding, two browser contexts",
+  "pocket": "rooming:pretend/01/pocketing/02",
+  "address": [
+    0.0,
+    0.0
+  ],
+  "authored_mark_count": 10,
+  "before": {
+    "turn": 0,
+    "sequence": 7,
+    "revision": 1,
+    "receipt": null,
+    "isolatedExtent": null,
+    "ordinaryResource": null
+  },
+  "after": {
+    "turn": 0,
+    "sequence": 7,
+    "revision": 1,
+    "receipt": null,
+    "isolatedExtent": null,
+    "ordinaryResource": null
+  },
+  "fullStandingEqual": true,
+  "prepared_plane_inverse_residual": 0,
+  "u13": [
+    {
+      "aperture": [
+        [
+          13.8,
+          1.8,
+          0
+        ],
+        [
+          16.2,
+          1.8,
+          0
+        ],
+        [
+          16.2,
+          4.2,
+          0
+        ],
+        [
+          13.8,
+          4.2,
+          0
+        ]
+      ],
+      "approach": [
+        [
+          15,
+          3,
+          -3
+        ],
+        [
+          15,
+          3,
+          2
+        ]
+      ],
+      "center": [
+        15,
+        3,
+        0
+      ],
+      "chart": "A",
+      "forward": {
+        "inside": true,
+        "parameter": 0.6,
+        "point": [
+          15,
+          3,
+          0
+        ],
+        "signed": 4.999999999999999,
+        "uv": [
+          0.5,
+          0.49999999999999994
+        ]
+      },
+      "id": "inscription-letter-13",
+      "return_toward_here": [
+        [
+          15,
+          3,
+          0
+        ],
+        [
+          15,
+          3,
+          -3
+        ]
+      ],
+      "reverse": {
+        "inside": true,
+        "parameter": 0.4,
+        "point": [
+          15,
+          3,
+          0
+        ],
+        "signed": -4.999999999999999,
+        "uv": [
+          0.5,
+          0.49999999999999994
+        ]
+      },
+      "scope": "U13 Workshop computational Projectioning",
+      "source": {
+        "aperture": "u-aperture",
+        "entry": "human-entry"
+      }
+    },
+    {
+      "aperture": [
+        [
+          16.8,
+          5.02,
+          -1.4000000000000001
+        ],
+        [
+          19.2,
+          5.02,
+          -1.4000000000000001
+        ],
+        [
+          19.2,
+          5.02,
+          -3.8000000000000003
+        ],
+        [
+          16.8,
+          5.02,
+          -3.8000000000000003
+        ]
+      ],
+      "approach": [
+        [
+          18,
+          2.0199999999999996,
+          -2.6
+        ],
+        [
+          18,
+          7.02,
+          -2.6
+        ]
+      ],
+      "center": [
+        18,
+        5.02,
+        -2.6
+      ],
+      "chart": "B",
+      "forward": {
+        "inside": true,
+        "parameter": 0.6,
+        "point": [
+          18,
+          5.02,
+          -2.6
+        ],
+        "signed": 4.999999999999999,
+        "uv": [
+          0.5,
+          0.49999999999999994
+        ]
+      },
+      "id": "inscription-letter-13",
+      "return_toward_here": [
+        [
+          18,
+          5.02,
+          -2.6
+        ],
+        [
+          18,
+          2.0199999999999996,
+          -2.6
+        ]
+      ],
+      "reverse": {
+        "inside": true,
+        "parameter": 0.4,
+        "point": [
+          18,
+          5.02,
+          -2.6
+        ],
+        "signed": -4.999999999999999,
+        "uv": [
+          0.5,
+          0.49999999999999994
+        ]
+      },
+      "scope": "U13 Workshop computational Projectioning",
+      "source": {
+        "aperture": "u-aperture",
+        "entry": "human-entry"
+      }
+    }
+  ],
+  "installed_law_requirements": [
+    "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+    "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+    "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+    "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+    "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+  ],
+  "prepared_five": {
+    "a": [
+      [
+        7.305752794152563,
+        3.5962937759963376,
+        -1.564749068615812
+      ],
+      [
+        6.870501862768376,
+        3.3975291839975585,
+        -1.7098327124105415
+      ],
+      [
+        6,
+        3,
+        -2
+      ]
+    ],
+    "b": [
+      [
+        10.305752794152564,
+        3.4552509313841875,
+        -3.1962937759963377
+      ],
+      [
+        9.870501862768375,
+        3.310167287589458,
+        -2.9975291839975586
+      ],
+      [
+        9,
+        3.0199999999999996,
+        -2.6
+      ]
+    ],
+    "direct": false,
+    "notice": "",
+    "station": "toy-box/rail/gauge/gauge",
+    "step": 3,
+    "ticket": false
+  },
+  "gauge_station": {
+    "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+    "thing": "gauge",
+    "station": "toy-box/rail/gauge/gauge",
+    "purpose": "read-prepared-gauge"
+  },
+  "forward_and_reverse_begin": {
+    "first_refusal": "Recover the signed Road or Return from the current tick.",
+    "signed_road_acquired": false,
+    "ticket": null,
+    "effective_tick": null,
+    "station_arrival": null
+  },
+  "step_without_ticket": "This Gauge requires one current effective directed tick.",
+  "browser_controls": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "securedLongPress": false,
+      "alternateUnderstage": true,
+      "exactReturn": true,
+      "reload": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "securedLongPress": false,
+      "alternateUnderstage": true,
+      "exactReturn": true,
+      "reload": true
+    }
+  ],
+  "five_and_u13_chart_inverse_maximum_residual": 8.881784197001252e-16
+}
