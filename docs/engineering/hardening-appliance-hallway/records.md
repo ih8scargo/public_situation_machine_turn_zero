@@ -1031,3 +1031,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - [CR-178 · Tail B Receiving Return](earline-tail-cr178-receiving.md) · Reciprocal Caging and exact receiving Return.
 - [CR-178 · Tail B native reciprocal Return](earline-tail-cr178-inspection.md) · Three signed Cage interfaces, native B receiving and twenty Card Returns.
+
+- [CR-178 · Head A worked Return at S](earline-head-cr178/README.md) · Native reciprocal Caging, seated U13 Workshop Projectioning, isolated first Head/PIN and the held integrated-Law boundary.
