@@ -1947,3 +1947,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green the Twenty-Fifth FROM HERE · CR-178 · Closure TOWARD HERE
 
 [Workshop and reciprocal Return](bill-xxii-janusite-atlas/cr178-xxv/README.md) · [Native evidence](bill-xxii-janusite-atlas/cr178-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr178-reciprocal/return.json). Signed FOUR diagonals, 512 Cages, 1,344 reciprocal interfaces, twenty Card faces and prepared Stationing. Gobbs’s first CR-178 executable passed an independent U13 finite crossing through the conjoint Motor reader. The filed /02 Road retains its .756992307 EX-TENT finite miss. The Return names each native stopping point FOR Gobbs.
+
+## XXVI · CR-178 · Served THROUGHBY FIVE verification
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr178-served-five-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr178-served-five/entry.json). One owner occurrence with the existing gesture, FOR verification of Projectioning Law and signed Stationing.
