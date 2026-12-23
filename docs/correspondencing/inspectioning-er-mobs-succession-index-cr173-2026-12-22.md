@@ -137,3 +137,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-188 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/04673c827494dab2a2173763a4fe7b32bfe31a53/docs/correspondencing/inspectioning-er-mobs-receiving-cr188-2026-12-23.md) · Exact PRINT received. Groundward Purchasing, reciprocal SIX and Lettering source families taken up within isolated authority.
 
 [CR-188 · Independent Reciprocal SIX and Lettering Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb7cad3a0ba127aba3f9031b2678f5f9fa6771fe/docs/correspondencing/inspectioning-er-mobs-cr188-independent-reciprocal-six-lettering-return-2026-12-23.md) · Connected 20/20 TWO→Sacral, guarded reciprocal SIX, eight signed survey directions, and fixed-source Letter comparisons. Served Lettering Bar and personal Groundward Purchase binding remain open.
+
+## CR-189 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-189 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1678af698d3231814626f21b2718a88833ece1ab/docs/correspondencing/inspectioning-er-mobs-receiving-cr189-2026-12-23.md) · Exact PRINT received. Acquired continuity, native Detent, and guarded Cupping and RE-SOUNDING taken up within isolated authority.
