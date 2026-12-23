@@ -1,0 +1,339 @@
+{
+  "servedCommit": "1a36722990c2cd73f055424e32172df4fb5cd58d",
+  "route": "/machine/at-rest/pretend/cr177",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 920,
+      "access": "pointer and Bar",
+      "exactStationReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "access": "touch and Bar",
+      "exactStationReturn": true
+    }
+  ],
+  "cardFaces": 20,
+  "localities": 90,
+  "nativeSourceBuild": "b00bc012d73ae1083568bae2849e2ab84cf9556a",
+  "nativeRoadRefusal": "No acquired directed Road in the current TURN 0 Holding.",
+  "passed": {
+    "turn": 0,
+    "nativeStandingEqual": true
+  },
+  "optical": {
+    "id": "cb:monitor",
+    "t": 0.7979128437810149,
+    "point": [
+      3.1371490138189184,
+      2.2443928897113814,
+      -1.01
+    ]
+  },
+  "five": {
+    "point": [
+      8,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "plane": [
+      [
+        3.29323725421879,
+        2.25,
+        -0.5941610607806451
+      ],
+      [
+        4.506762745781211,
+        2.25,
+        -1.4758389392193547
+      ],
+      [
+        4.506762745781211,
+        3.75,
+        -1.4758389392193547
+      ],
+      [
+        3.29323725421879,
+        3.75,
+        -0.5941610607806451
+      ]
+    ],
+    "uv": [
+      2.535285713229743,
+      1.4428090415820634
+    ],
+    "separation": 2.7733409404626834,
+    "finite": false,
+    "cupPoints": null,
+    "interveningProjection": null,
+    "qualifiedReceiver": null,
+    "preparedTwo": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ]
+  },
+  "seven": {
+    "stations": [
+      {
+        "station": 24,
+        "chart": "A",
+        "point": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 25,
+        "chart": "A",
+        "point": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 26,
+        "chart": "A",
+        "point": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 27,
+        "chart": "A",
+        "point": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 28,
+        "chart": "A",
+        "point": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "source": "cb:EIGHT-region-7"
+      }
+    ],
+    "forward": [
+      {
+        "station": 24,
+        "chart": "A",
+        "point": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 25,
+        "chart": "A",
+        "point": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 26,
+        "chart": "A",
+        "point": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 27,
+        "chart": "A",
+        "point": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "source": "cb:EIGHT-region-7"
+      }
+    ],
+    "reverse": [
+      {
+        "station": 27,
+        "chart": "A",
+        "point": [
+          1.9190895040066909,
+          3.6,
+          -2.2777586970745176
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 26,
+        "chart": "A",
+        "point": [
+          1.7989566077353274,
+          3.6,
+          -2.502511537925383
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 25,
+        "chart": "A",
+        "point": [
+          1.7249791354758004,
+          3.6,
+          -2.746382581379033
+        ],
+        "source": "cb:EIGHT-region-7"
+      },
+      {
+        "station": 24,
+        "chart": "A",
+        "point": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "source": "cb:EIGHT-region-7"
+      }
+    ],
+    "edges": [
+      {
+        "from": 24,
+        "to": 25,
+        "signed": [
+          0.02497913547580044,
+          0,
+          0.2536174186209674
+        ]
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "signed": [
+          0.073977472259527,
+          0,
+          0.24387104345364996
+        ]
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "signed": [
+          0.12013289627136348,
+          0,
+          0.22475284085086544
+        ]
+      }
+    ],
+    "reverseEdges": [
+      {
+        "from": 27,
+        "to": 26,
+        "signed": [
+          -0.12013289627136348,
+          0,
+          -0.22475284085086544
+        ]
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "signed": [
+          -0.073977472259527,
+          0,
+          -0.24387104345364996
+        ]
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "signed": [
+          -0.02497913547580044,
+          0,
+          -0.2536174186209674
+        ]
+      }
+    ],
+    "straightLength": 0.7645336945705725,
+    "developed": 0.7657632093125121,
+    "pan": {
+      "station": 24,
+      "point": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "margin": -0.15,
+      "source": "fourteenth-geometry-authority.json#/controls"
+    },
+    "controls": {
+      "directed": [
+        0.00003125,
+        -0.00003125000000003819
+      ],
+      "samePositionScrub": {
+        "position": 0.00003125,
+        "effectiveTick": null
+      },
+      "stopped": {
+        "displacement": 0,
+        "velocity": 0
+      },
+      "substitutedReceiver": false,
+      "gaugeArrival": null,
+      "scope": "detached signed VII geometry and existing reducer; native /02 refused before issuing a ticket"
+    }
+  },
+  "coincidence": {
+    "near": {
+      "id": "NEAR MARK",
+      "point": [
+        3,
+        0.25,
+        -2.25
+      ],
+      "uv": [
+        3,
+        0.25
+      ],
+      "signedDepth": -3.5
+    },
+    "far": {
+      "id": "FAR MARK",
+      "point": [
+        3,
+        0.25,
+        0.25
+      ],
+      "uv": [
+        3,
+        0.25
+      ],
+      "signedDepth": -1
+    }
+  },
+  "depthInverse": {
+    "recovered": [
+      3,
+      0.25,
+      -2.25
+    ],
+    "screenOnly": null
+  }
+}
