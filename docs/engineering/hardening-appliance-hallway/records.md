@@ -1070,3 +1070,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-183 · Tail B Receiving Return](earline-tail-cr183-receiving.md) · Own authorized reciprocal SIX from seated NINTH.
 
 - [CR-183 · Tail B reciprocal SIX and the native Motor](earline-tail-cr183-inspection.md) · Authenticated SIX selection, signed finite Square, later-TURN Harbor and exact Motor scope.
+
+- [CR-183 · Head A worked Return at S](earline-head-cr183/README.md) · Authenticated SIX A–B–A, exact peer finite Square, deterministic Motor panel and unchanged saved Grounding.

@@ -1,0 +1,812 @@
+{
+  "build": "a138a127ddf41b3c8d0c96336df3831624564b38",
+  "browser": {
+    "results": [
+      {
+        "exact_reload": true,
+        "faces": [
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/across/6"
+        ],
+        "motor_chart_course": [
+          "A",
+          "B",
+          "A"
+        ],
+        "sequence": 9,
+        "side": "a",
+        "signed_panel_course": {
+          "forward": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "here": "Card 6 · predecessor 5 · successor 7.\nA face Reliable AT REST · SIX stands throughout the TURN · support ninth, bridge, rail · ordered boundary 6 → 7 · FROM 5.282359334, 3.164875171, -1.307615091 TOWARD 5.662752556, 3.509021033, -0.996384272 · Reliable framing remains present · docs/architecture/geometry/six-extent-framing.md · rail-line/6.\nB face Reliable AT REST · SIX and invariant Camera persist through this comparison. · support ninth, bridge, rail · ordered boundary 6 → 7 · FROM 5.282359334, 3.164875171, -1.307615091 TOWARD 5.662752556, 3.509021033, -0.996384272 · Reliable framing remains present · docs/architecture/geometry/six-extent-framing.md · rail-line/6.\nCard Motor · Adjacent Card Reservationing. Native next changes the Card ordinal for PRETEND Regarding. Motor purchase and RE-STEP require their separate native appointment. Mounted WEDGING NIL.\nNative seated predicate: prepared Seat plus active Clasped Passage · prepared Seat · absent passage. Purchase predicate: purchaseTaken · absent.\nCurrent IF–THEN rule NIL. A locally elected Wall and applicable condition precede any result.\nInformational Hailing and independent voluntary elections remain separate from the Card map, from archival offsets and from ordinary Regarding. NO MOTOR TURN WITHOUT RE-STEPPING.",
+          "reverse": [
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        },
+        "touch": false,
+        "viewport": [
+          1280,
+          920
+        ]
+      },
+      {
+        "exact_reload": true,
+        "faces": [
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/across/6"
+        ],
+        "motor_chart_course": [
+          "A",
+          "B",
+          "A"
+        ],
+        "sequence": 9,
+        "side": "b",
+        "signed_panel_course": {
+          "forward": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "here": "Card 6 · predecessor 5 · successor 7.\nA face Reliable AT REST · SIX stands throughout the TURN · support ninth, bridge, rail · ordered boundary 6 → 7 · FROM 5.282359334, 3.164875171, -1.307615091 TOWARD 5.662752556, 3.509021033, -0.996384272 · Reliable framing remains present · docs/architecture/geometry/six-extent-framing.md · rail-line/6.\nB face Reliable AT REST · SIX and invariant Camera persist through this comparison. · support ninth, bridge, rail · ordered boundary 6 → 7 · FROM 5.282359334, 3.164875171, -1.307615091 TOWARD 5.662752556, 3.509021033, -0.996384272 · Reliable framing remains present · docs/architecture/geometry/six-extent-framing.md · rail-line/6.\nCard Motor · Adjacent Card Reservationing. Native next changes the Card ordinal for PRETEND Regarding. Motor purchase and RE-STEP require their separate native appointment. Mounted WEDGING NIL.\nNative seated predicate: prepared Seat plus active Clasped Passage · prepared Seat · absent passage. Purchase predicate: purchaseTaken · absent.\nCurrent IF–THEN rule NIL. A locally elected Wall and applicable condition precede any result.\nInformational Hailing and independent voluntary elections remain separate from the Card map, from archival offsets and from ordinary Regarding. NO MOTOR TURN WITHOUT RE-STEPPING.",
+          "reverse": [
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        },
+        "touch": true,
+        "viewport": [
+          390,
+          844
+        ]
+      }
+    ]
+  },
+  "head": {
+    "provenance": [
+      {
+        "predecessor_turn": 0,
+        "current_turn": 1,
+        "source_file": "garden-notes",
+        "authored_term_verified": true,
+        "acquired_pin_verified": true
+      },
+      {
+        "predecessor_turn": 0,
+        "current_turn": 1,
+        "source_file": "garden-notes",
+        "authored_term_verified": true,
+        "acquired_pin_verified": true
+      }
+    ],
+    "own_receipts": [
+      {
+        "reverse": {
+          "signed": -0.03867421340919812,
+          "parameter": 0.3746941527292854,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ],
+          "inside": true
+        },
+        "source": "priv/grounding/eighteenth/configurationings.json",
+        "landinging": {
+          "radial": 1.6399833056211073,
+          "clearance": 1.3600166943788927,
+          "height": 3.3208294215057763
+        },
+        "direct": {
+          "signed": 0.03867421340919812,
+          "parameter": 0.6253058472707135,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ],
+          "inside": true
+        },
+        "native_point": [
+          5.4547395554389215,
+          3.3208294215057763,
+          -1.1665767273681533
+        ],
+        "face_point": [
+          5.4547395554389215,
+          3.3208294215057763,
+          -1.1665767273681533
+        ],
+        "turn": 1,
+        "chart": "A",
+        "receiver_chart": "B",
+        "card": "eighteenth:configuration/here/6",
+        "rail_indices": [
+          3,
+          4
+        ],
+        "station_interval": [
+          6,
+          7
+        ],
+        "ordered_signed_rail": [
+          [
+            8.42500679216806,
+            3.8290964663193243,
+            -2.893929869042751
+          ],
+          [
+            8.472555944955669,
+            3.868000318600095,
+            -2.936948101769079
+          ]
+        ],
+        "receiving_square": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ],
+        "station": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "pocketing": "rooming:pretend/01/pocketing/02"
+        },
+        "finite_controls": [
+          "behind",
+          "stopped",
+          "parallel",
+          "outside"
+        ]
+      },
+      {
+        "reverse": {
+          "signed": 0.03867421340919812,
+          "parameter": 0.6253058472707135,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ],
+          "inside": true
+        },
+        "source": "priv/grounding/eighteenth/configurationings.json",
+        "landinging": {
+          "radial": 1.6399833056211073,
+          "clearance": 1.3600166943788927,
+          "height": 3.3208294215057763
+        },
+        "direct": {
+          "signed": -0.03867421340919812,
+          "parameter": 0.3746941527292854,
+          "point": [
+            8.454739555438922,
+            3.8534232726318463,
+            -2.9208294215057764
+          ],
+          "uv": [
+            0.5537897283765589,
+            0.9227073553764441
+          ],
+          "inside": true
+        },
+        "native_point": [
+          5.4547395554389215,
+          3.3208294215057763,
+          -1.1665767273681533
+        ],
+        "face_point": [
+          8.454739555438922,
+          3.8534232726318463,
+          -2.9208294215057764
+        ],
+        "turn": 1,
+        "chart": "B",
+        "receiver_chart": "B",
+        "card": "eighteenth:configuration/across/6",
+        "rail_indices": [
+          4,
+          3
+        ],
+        "station_interval": [
+          6,
+          7
+        ],
+        "ordered_signed_rail": [
+          [
+            8.472555944955669,
+            3.868000318600095,
+            -2.936948101769079
+          ],
+          [
+            8.42500679216806,
+            3.8290964663193243,
+            -2.893929869042751
+          ]
+        ],
+        "receiving_square": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ],
+        "station": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "pocketing": "rooming:pretend/01/pocketing/02"
+        },
+        "finite_controls": [
+          "behind",
+          "stopped",
+          "parallel",
+          "outside"
+        ]
+      }
+    ],
+    "independently_addressed": true,
+    "whole_law_holds": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+      "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+    ],
+    "registered_faces": 20,
+    "installed_faces": 2,
+    "local_law_executions": 2
+  },
+  "exact_rows_after_read": true,
+  "unchanged_cards_during_exchange": true,
+  "controls": [
+    "wrong_scope",
+    "foreign",
+    "stale",
+    "revoked",
+    "replay",
+    "missing_reciprocal"
+  ],
+  "turns": [
+    1,
+    1
+  ],
+  "accounts": [
+    {
+      "issued": 1,
+      "opening": 2,
+      "remaining": 1
+    },
+    {
+      "issued": 1,
+      "opening": 2,
+      "remaining": 1
+    }
+  ],
+  "native": [
+    [
+      {
+        "card": {
+          "boundary": [
+            6,
+            7
+          ],
+          "id": "eighteenth:configuration/here/6",
+          "office": "SIX stands throughout the TURN",
+          "ordinal": 6,
+          "register": "rail-line/6",
+          "returnTo": "eighteenth:configuration/across/6",
+          "source": {
+            "entry": "rail-line/6",
+            "path": "docs/architecture/geometry/six-extent-framing.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "standing": "Reliable framing remains present",
+          "title": "Reliable AT REST"
+        },
+        "chart": "A",
+        "resolution": {
+          "law": {
+            "scope": "Regarding",
+            "segment": [
+              3,
+              4
+            ],
+            "law": "SIX · local computational Resolutioning",
+            "hit": {
+              "signed": 0.03867421340919808,
+              "parameter": 0.6253058472707143,
+              "point": [
+                5.454739555438921,
+                3.3208294215057763,
+                -1.1665767273681533
+              ],
+              "uv": [
+                0.553789728376559,
+                0.9227073553764441
+              ],
+              "inside": true
+            },
+            "chart": "A",
+            "height": 3.3208294215057763,
+            "radial_clearance": 1.3600166943788934,
+            "inverse_residual": 0.0,
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "directed_rail": [
+              [
+                5.425006792168061,
+                3.293929869042751,
+                -1.1909035336806755
+              ],
+              [
+                5.472555944955669,
+                3.336948101769079,
+                -1.1519996813999045
+              ]
+            ],
+            "return_a": {
+              "signed": -0.03867421340919808,
+              "parameter": 0.3746941527292858,
+              "point": [
+                5.454739555438921,
+                3.3208294215057763,
+                -1.1665767273681533
+              ],
+              "uv": [
+                0.553789728376559,
+                0.9227073553764441
+              ],
+              "inside": true
+            }
+          },
+          "finite_receiver": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ],
+          "occurrence": {
+            "holding": "personal",
+            "station": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "pocketing": "rooming:pretend/01/pocketing/02"
+            },
+            "turn": 1
+          }
+        }
+      },
+      {
+        "card": {
+          "boundary": [
+            6,
+            7
+          ],
+          "id": "eighteenth:configuration/across/6",
+          "office": "SIX and invariant Camera persist through this comparison.",
+          "ordinal": 6,
+          "register": "rail-line/6",
+          "returnTo": "eighteenth:configuration/here/6",
+          "source": {
+            "entry": "rail-line/6",
+            "path": "docs/architecture/geometry/six-extent-framing.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "standing": "Reliable framing remains present",
+          "title": "Reliable AT REST"
+        },
+        "chart": "B",
+        "resolution": {
+          "law": {
+            "scope": "Regarding",
+            "segment": [
+              3,
+              4
+            ],
+            "law": "SIX · local computational Resolutioning",
+            "hit": {
+              "signed": -0.03867421340919812,
+              "parameter": 0.3746941527292854,
+              "point": [
+                8.454739555438922,
+                3.8534232726318463,
+                -2.9208294215057764
+              ],
+              "uv": [
+                0.5537897283765589,
+                0.9227073553764441
+              ],
+              "inside": true
+            },
+            "chart": "B",
+            "height": 3.3208294215057763,
+            "radial_clearance": 1.3600166943788927,
+            "inverse_residual": 8.881784197001252E-16,
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "directed_rail": [
+              [
+                8.472555944955669,
+                3.868000318600095,
+                -2.936948101769079
+              ],
+              [
+                8.42500679216806,
+                3.8290964663193243,
+                -2.893929869042751
+              ]
+            ],
+            "return_a": {
+              "signed": 0.03867421340919812,
+              "parameter": 0.6253058472707135,
+              "point": [
+                5.454739555438921,
+                3.3208294215057763,
+                -1.1665767273681533
+              ],
+              "uv": [
+                0.553789728376559,
+                0.9227073553764441
+              ],
+              "inside": true
+            }
+          },
+          "finite_receiver": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "occurrence": {
+            "holding": "personal",
+            "station": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "pocketing": "rooming:pretend/01/pocketing/02"
+            },
+            "turn": 1
+          }
+        }
+      }
+    ],
+    [
+      {
+        "card": {
+          "boundary": [
+            6,
+            7
+          ],
+          "id": "eighteenth:configuration/here/6",
+          "office": "SIX stands throughout the TURN",
+          "ordinal": 6,
+          "register": "rail-line/6",
+          "returnTo": "eighteenth:configuration/across/6",
+          "source": {
+            "entry": "rail-line/6",
+            "path": "docs/architecture/geometry/six-extent-framing.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "standing": "Reliable framing remains present",
+          "title": "Reliable AT REST"
+        },
+        "chart": "A",
+        "resolution": {
+          "law": {
+            "scope": "Regarding",
+            "segment": [
+              3,
+              4
+            ],
+            "law": "SIX · local computational Resolutioning",
+            "hit": {
+              "signed": 0.03867421340919808,
+              "parameter": 0.6253058472707143,
+              "point": [
+                5.454739555438921,
+                3.3208294215057763,
+                -1.1665767273681533
+              ],
+              "uv": [
+                0.553789728376559,
+                0.9227073553764441
+              ],
+              "inside": true
+            },
+            "chart": "A",
+            "height": 3.3208294215057763,
+            "radial_clearance": 1.3600166943788934,
+            "inverse_residual": 0.0,
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "directed_rail": [
+              [
+                5.425006792168061,
+                3.293929869042751,
+                -1.1909035336806755
+              ],
+              [
+                5.472555944955669,
+                3.336948101769079,
+                -1.1519996813999045
+              ]
+            ],
+            "return_a": {
+              "signed": -0.03867421340919808,
+              "parameter": 0.3746941527292858,
+              "point": [
+                5.454739555438921,
+                3.3208294215057763,
+                -1.1665767273681533
+              ],
+              "uv": [
+                0.553789728376559,
+                0.9227073553764441
+              ],
+              "inside": true
+            }
+          },
+          "finite_receiver": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ],
+          "occurrence": {
+            "holding": "personal",
+            "station": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "pocketing": "rooming:pretend/01/pocketing/02"
+            },
+            "turn": 1
+          }
+        }
+      },
+      {
+        "card": {
+          "boundary": [
+            6,
+            7
+          ],
+          "id": "eighteenth:configuration/across/6",
+          "office": "SIX and invariant Camera persist through this comparison.",
+          "ordinal": 6,
+          "register": "rail-line/6",
+          "returnTo": "eighteenth:configuration/here/6",
+          "source": {
+            "entry": "rail-line/6",
+            "path": "docs/architecture/geometry/six-extent-framing.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "standing": "Reliable framing remains present",
+          "title": "Reliable AT REST"
+        },
+        "chart": "B",
+        "resolution": {
+          "law": {
+            "scope": "Regarding",
+            "segment": [
+              3,
+              4
+            ],
+            "law": "SIX · local computational Resolutioning",
+            "hit": {
+              "signed": -0.03867421340919812,
+              "parameter": 0.3746941527292854,
+              "point": [
+                8.454739555438922,
+                3.8534232726318463,
+                -2.9208294215057764
+              ],
+              "uv": [
+                0.5537897283765589,
+                0.9227073553764441
+              ],
+              "inside": true
+            },
+            "chart": "B",
+            "height": 3.3208294215057763,
+            "radial_clearance": 1.3600166943788927,
+            "inverse_residual": 8.881784197001252E-16,
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "landinging_source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+            "directed_rail": [
+              [
+                8.472555944955669,
+                3.868000318600095,
+                -2.936948101769079
+              ],
+              [
+                8.42500679216806,
+                3.8290964663193243,
+                -2.893929869042751
+              ]
+            ],
+            "return_a": {
+              "signed": 0.03867421340919812,
+              "parameter": 0.6253058472707135,
+              "point": [
+                5.454739555438921,
+                3.3208294215057763,
+                -1.1665767273681533
+              ],
+              "uv": [
+                0.553789728376559,
+                0.9227073553764441
+              ],
+              "inside": true
+            }
+          },
+          "finite_receiver": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "occurrence": {
+            "holding": "personal",
+            "station": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "pocketing": "rooming:pretend/01/pocketing/02"
+            },
+            "turn": 1
+          }
+        }
+      }
+    ]
+  ]
+}
