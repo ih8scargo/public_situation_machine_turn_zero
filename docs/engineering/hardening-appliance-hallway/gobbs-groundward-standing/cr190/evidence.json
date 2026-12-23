@@ -1,0 +1,6933 @@
+{
+  "browser": {
+    "results": [
+      {
+        "adverse": [
+          "foreign_owner",
+          "stale_revision",
+          "stale_draft",
+          "stale_turn",
+          "missing_election",
+          "unregistered_ordinal",
+          "wrong_line_source"
+        ],
+        "audioStarts": 0,
+        "faces": [
+          "eighteenth:configuration/here/0",
+          "eighteenth:configuration/here/1",
+          "eighteenth:configuration/here/2",
+          "eighteenth:configuration/here/3",
+          "eighteenth:configuration/here/4",
+          "eighteenth:configuration/here/5",
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/here/7",
+          "eighteenth:configuration/here/8",
+          "eighteenth:configuration/here/9",
+          "eighteenth:configuration/across/0",
+          "eighteenth:configuration/across/1",
+          "eighteenth:configuration/across/2",
+          "eighteenth:configuration/across/3",
+          "eighteenth:configuration/across/4",
+          "eighteenth:configuration/across/5",
+          "eighteenth:configuration/across/6",
+          "eighteenth:configuration/across/7",
+          "eighteenth:configuration/across/8",
+          "eighteenth:configuration/across/9"
+        ],
+        "firstChart": "A",
+        "firstRegardNoIssue": true,
+        "input": "keyboard range and pointer buttons",
+        "interim": [
+          "0",
+          "I"
+        ],
+        "observed": [
+          1,
+          0
+        ],
+        "offsets": 11,
+        "paired": {
+          "returned": true,
+          "rows": [
+            {
+              "chart": "A",
+              "common": 0,
+              "differential": 0,
+              "l": 0,
+              "motion": [
+                false,
+                false
+              ],
+              "r": 0,
+              "residual": 0
+            },
+            {
+              "chart": "A",
+              "common": 0.5,
+              "differential": 0.5,
+              "l": 0,
+              "motion": [
+                false,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "A",
+              "common": 0.5,
+              "differential": -0.5,
+              "l": 1,
+              "motion": [
+                true,
+                false
+              ],
+              "r": 0,
+              "residual": 1.2560739669470201e-15
+            },
+            {
+              "chart": "A",
+              "common": 0,
+              "differential": 1,
+              "l": -1,
+              "motion": [
+                true,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "A",
+              "common": 1,
+              "differential": 0,
+              "l": 1,
+              "motion": [
+                true,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "B",
+              "common": 0,
+              "differential": 0,
+              "l": 0,
+              "motion": [
+                false,
+                false
+              ],
+              "r": 0,
+              "residual": 0
+            },
+            {
+              "chart": "B",
+              "common": 0.5,
+              "differential": 0.5,
+              "l": 0,
+              "motion": [
+                false,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "B",
+              "common": 0.5,
+              "differential": -0.5,
+              "l": 1,
+              "motion": [
+                true,
+                false
+              ],
+              "r": 0,
+              "residual": 1.2560739669470201e-15
+            },
+            {
+              "chart": "B",
+              "common": 0,
+              "differential": 1,
+              "l": -1,
+              "motion": [
+                true,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "B",
+              "common": 1,
+              "differential": 0,
+              "l": 1,
+              "motion": [
+                true,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            }
+          ],
+          "wrong": true
+        },
+        "releasedAtZero": true,
+        "reloadedAtZero": true,
+        "retainedThroughCharts": 1,
+        "returnedToNormal": true,
+        "side": "a"
+      },
+      {
+        "adverse": [
+          "foreign_owner",
+          "stale_revision",
+          "stale_draft",
+          "stale_turn",
+          "missing_election",
+          "unregistered_ordinal",
+          "wrong_line_source"
+        ],
+        "audioStarts": 0,
+        "faces": [
+          "eighteenth:configuration/across/0",
+          "eighteenth:configuration/across/1",
+          "eighteenth:configuration/across/2",
+          "eighteenth:configuration/across/3",
+          "eighteenth:configuration/across/4",
+          "eighteenth:configuration/across/5",
+          "eighteenth:configuration/across/6",
+          "eighteenth:configuration/across/7",
+          "eighteenth:configuration/across/8",
+          "eighteenth:configuration/across/9",
+          "eighteenth:configuration/here/0",
+          "eighteenth:configuration/here/1",
+          "eighteenth:configuration/here/2",
+          "eighteenth:configuration/here/3",
+          "eighteenth:configuration/here/4",
+          "eighteenth:configuration/here/5",
+          "eighteenth:configuration/here/6",
+          "eighteenth:configuration/here/7",
+          "eighteenth:configuration/here/8",
+          "eighteenth:configuration/here/9"
+        ],
+        "firstChart": "B",
+        "firstRegardNoIssue": true,
+        "input": "touch range and buttons",
+        "interim": [
+          "0",
+          "I"
+        ],
+        "observed": [
+          1,
+          0
+        ],
+        "offsets": 11,
+        "paired": {
+          "returned": true,
+          "rows": [
+            {
+              "chart": "B",
+              "common": 0,
+              "differential": 0,
+              "l": 0,
+              "motion": [
+                false,
+                false
+              ],
+              "r": 0,
+              "residual": 0
+            },
+            {
+              "chart": "B",
+              "common": 0.5,
+              "differential": 0.5,
+              "l": 0,
+              "motion": [
+                false,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "B",
+              "common": 0.5,
+              "differential": -0.5,
+              "l": 1,
+              "motion": [
+                true,
+                false
+              ],
+              "r": 0,
+              "residual": 1.2560739669470201e-15
+            },
+            {
+              "chart": "B",
+              "common": 0,
+              "differential": 1,
+              "l": -1,
+              "motion": [
+                true,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "B",
+              "common": 1,
+              "differential": 0,
+              "l": 1,
+              "motion": [
+                true,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "A",
+              "common": 0,
+              "differential": 0,
+              "l": 0,
+              "motion": [
+                false,
+                false
+              ],
+              "r": 0,
+              "residual": 0
+            },
+            {
+              "chart": "A",
+              "common": 0.5,
+              "differential": 0.5,
+              "l": 0,
+              "motion": [
+                false,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "A",
+              "common": 0.5,
+              "differential": -0.5,
+              "l": 1,
+              "motion": [
+                true,
+                false
+              ],
+              "r": 0,
+              "residual": 1.2560739669470201e-15
+            },
+            {
+              "chart": "A",
+              "common": 0,
+              "differential": 1,
+              "l": -1,
+              "motion": [
+                true,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            },
+            {
+              "chart": "A",
+              "common": 1,
+              "differential": 0,
+              "l": 1,
+              "motion": [
+                true,
+                true
+              ],
+              "r": 1,
+              "residual": 1.538370149106851e-15
+            }
+          ],
+          "wrong": true
+        },
+        "releasedAtZero": true,
+        "reloadedAtZero": true,
+        "retainedThroughCharts": 1,
+        "returnedToNormal": true,
+        "side": "b"
+      }
+    ]
+  },
+  "build": "1c14a0d00bdc383b69f250a23ddd0e4634d78df7",
+  "exact_saved_rows": true,
+  "owners": {
+    "a": {
+      "a": {
+        "addresses": [
+          {
+            "address": "eighteenth:configuration/here/0",
+            "index": 0,
+            "predecessor": null,
+            "reciprocal": "eighteenth:configuration/across/0"
+          },
+          {
+            "address": "eighteenth:configuration/here/1",
+            "index": 1,
+            "predecessor": "eighteenth:configuration/here/0",
+            "reciprocal": "eighteenth:configuration/across/1"
+          },
+          {
+            "address": "eighteenth:configuration/here/2",
+            "index": 2,
+            "predecessor": "eighteenth:configuration/here/1",
+            "reciprocal": "eighteenth:configuration/across/2"
+          },
+          {
+            "address": "eighteenth:configuration/here/3",
+            "index": 3,
+            "predecessor": "eighteenth:configuration/here/2",
+            "reciprocal": "eighteenth:configuration/across/3"
+          },
+          {
+            "address": "eighteenth:configuration/here/4",
+            "index": 4,
+            "predecessor": "eighteenth:configuration/here/3",
+            "reciprocal": "eighteenth:configuration/across/4"
+          },
+          {
+            "address": "eighteenth:configuration/here/5",
+            "index": 5,
+            "predecessor": "eighteenth:configuration/here/4",
+            "reciprocal": "eighteenth:configuration/across/5"
+          },
+          {
+            "address": "eighteenth:configuration/here/6",
+            "index": 6,
+            "predecessor": "eighteenth:configuration/here/5",
+            "reciprocal": "eighteenth:configuration/across/6"
+          },
+          {
+            "address": "eighteenth:configuration/here/7",
+            "index": 7,
+            "predecessor": "eighteenth:configuration/here/6",
+            "reciprocal": "eighteenth:configuration/across/7"
+          },
+          {
+            "address": "eighteenth:configuration/here/8",
+            "index": 8,
+            "predecessor": "eighteenth:configuration/here/7",
+            "reciprocal": "eighteenth:configuration/across/8"
+          },
+          {
+            "address": "eighteenth:configuration/here/9",
+            "index": 9,
+            "predecessor": "eighteenth:configuration/here/8",
+            "reciprocal": "eighteenth:configuration/across/9"
+          }
+        ],
+        "course": {
+          "filed": {
+            "developed": 3.592112571238583,
+            "intervals": [
+              {
+                "distance": 0.7184750577292802,
+                "extent": 0.7184750577292802,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "index": 1,
+                "inverse_residual": 0.0,
+                "point": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "predecessor": 0,
+                "reverse_tangent": [
+                  -0.6388717583508503,
+                  -0.2981429635786108,
+                  -0.7091922515441466
+                ],
+                "tangent": [
+                  0.6388717583508503,
+                  0.2981429635786108,
+                  0.7091922515441466
+                ]
+              },
+              {
+                "distance": 1.4368376991454173,
+                "extent": 0.7183626414161371,
+                "from": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "index": 2,
+                "inverse_residual": 0.0,
+                "point": [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                "predecessor": 1,
+                "reverse_tangent": [
+                  -0.7236859766111098,
+                  -0.03484234446345914,
+                  -0.689249315044066
+                ],
+                "tangent": [
+                  0.7236859766111098,
+                  0.03484234446345914,
+                  0.689249315044066
+                ]
+              },
+              {
+                "distance": 2.1552784889998002,
+                "extent": 0.7184407898543829,
+                "from": [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                "index": 3,
+                "inverse_residual": 0.0,
+                "point": [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                "predecessor": 2,
+                "reverse_tangent": [
+                  -0.7528354353157821,
+                  0.2311375644607814,
+                  -0.6162907054532261
+                ],
+                "tangent": [
+                  0.7528354353157821,
+                  -0.2311375644607814,
+                  0.6162907054532261
+                ]
+              },
+              {
+                "distance": 2.8737437664930647,
+                "extent": 0.7184652774932644,
+                "from": [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                "index": 4,
+                "inverse_residual": 0.0,
+                "point": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "predecessor": 3,
+                "reverse_tangent": [
+                  -0.7236199688941343,
+                  0.4811910020115693,
+                  -0.4948023445788772
+                ],
+                "tangent": [
+                  0.7236199688941343,
+                  -0.4811910020115693,
+                  0.4948023445788772
+                ]
+              },
+              {
+                "distance": 3.592112571238583,
+                "extent": 0.7183688047455183,
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "index": 5,
+                "inverse_residual": 0.0,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "predecessor": 4,
+                "reverse_tangent": [
+                  -0.6385514145359777,
+                  0.6924855827823999,
+                  -0.3357317510046103
+                ],
+                "tangent": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ]
+              }
+            ]
+          },
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "intervals": [
+            {
+              "distance": 0.44901407140482275,
+              "extent": 0.44901407140482275,
+              "from": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "index": 1,
+              "inverse_residual": 0.0,
+              "point": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ],
+              "predecessor": 0,
+              "reverse_tangent": [
+                -0.6388717583508501,
+                -0.29814296357861114,
+                -0.7091922515441464
+              ],
+              "tangent": [
+                0.6388717583508501,
+                0.29814296357861114,
+                0.7091922515441464
+              ]
+            }
+          ],
+          "mark_distance_binding": null,
+          "receiver_reference": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "normal": [
+              0.9792321779544473,
+              0.0,
+              -0.20274205695560443
+            ]
+          },
+          "zero": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interim": [
+          {
+            "glyph": "0",
+            "office": "HEAD OF STRING",
+            "reference": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ]
+          },
+          {
+            "glyph": "I",
+            "office": "TAIL OF STRING",
+            "reference": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          }
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "regarding": {
+          "additional_u": {
+            "bar_binding": null,
+            "lexical_address": 17,
+            "office": "ZERO WITH BEARINGING"
+          },
+          "bar": {
+            "contacts": [],
+            "distinctContacts": 0,
+            "nearest": {
+              "address": "/stations/0→1",
+              "closest": [
+                3.2868624093226733,
+                1.0999999999999999,
+                -1.0
+              ],
+              "from": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "parameter": 1,
+              "point": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ],
+              "residual": 2.2098953361585494,
+              "toward": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ]
+            }
+          },
+          "e14": {
+            "binding": null,
+            "first_required": "Two ordered E segments attached to this Road occurrence and the retained Bar pivot",
+            "lexical_address": 14,
+            "segment_addresses": null,
+            "source": "1782ba199180b277d5523bf4a90ac797ee473cd5"
+          },
+          "groundward": {
+            "mounted_seam": null,
+            "reference": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                6,
+                0.0,
+                -2
+              ]
+            ],
+            "ribbon_closure": null,
+            "source": "responsive-registration.json#/screens/cabinet"
+          },
+          "monitor": {
+            "discrepancy": 0.7330523886126938,
+            "line": [
+              [
+                1.0,
+                2.4000000000000004,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4000000000000004,
+                -1.0
+              ]
+            ]
+          }
+        },
+        "resounding": {
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null,
+          "retained": [
+            {
+              "bearing": 101.69735304670405,
+              "opened_at": 1,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "turn": 1
+            }
+          ]
+        },
+        "succession": {
+          "authored_mark_point": null,
+          "fifth": [
+            8.0,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "phase": {
+            "carried": 0,
+            "office": "new-aperture",
+            "prepared": null
+          },
+          "potential_cob_mark": null,
+          "preceding_terminal": null,
+          "receiver_27": null,
+          "seventh": null
+        },
+        "turn": 1
+      },
+      "b": {
+        "addresses": [
+          {
+            "address": "eighteenth:configuration/across/0",
+            "index": 0,
+            "predecessor": null,
+            "reciprocal": "eighteenth:configuration/here/0"
+          },
+          {
+            "address": "eighteenth:configuration/across/1",
+            "index": 1,
+            "predecessor": "eighteenth:configuration/across/0",
+            "reciprocal": "eighteenth:configuration/here/1"
+          },
+          {
+            "address": "eighteenth:configuration/across/2",
+            "index": 2,
+            "predecessor": "eighteenth:configuration/across/1",
+            "reciprocal": "eighteenth:configuration/here/2"
+          },
+          {
+            "address": "eighteenth:configuration/across/3",
+            "index": 3,
+            "predecessor": "eighteenth:configuration/across/2",
+            "reciprocal": "eighteenth:configuration/here/3"
+          },
+          {
+            "address": "eighteenth:configuration/across/4",
+            "index": 4,
+            "predecessor": "eighteenth:configuration/across/3",
+            "reciprocal": "eighteenth:configuration/here/4"
+          },
+          {
+            "address": "eighteenth:configuration/across/5",
+            "index": 5,
+            "predecessor": "eighteenth:configuration/across/4",
+            "reciprocal": "eighteenth:configuration/here/5"
+          },
+          {
+            "address": "eighteenth:configuration/across/6",
+            "index": 6,
+            "predecessor": "eighteenth:configuration/across/5",
+            "reciprocal": "eighteenth:configuration/here/6"
+          },
+          {
+            "address": "eighteenth:configuration/across/7",
+            "index": 7,
+            "predecessor": "eighteenth:configuration/across/6",
+            "reciprocal": "eighteenth:configuration/here/7"
+          },
+          {
+            "address": "eighteenth:configuration/across/8",
+            "index": 8,
+            "predecessor": "eighteenth:configuration/across/7",
+            "reciprocal": "eighteenth:configuration/here/8"
+          },
+          {
+            "address": "eighteenth:configuration/across/9",
+            "index": 9,
+            "predecessor": "eighteenth:configuration/across/8",
+            "reciprocal": "eighteenth:configuration/here/9"
+          }
+        ],
+        "course": {
+          "filed": {
+            "developed": 3.592112571238583,
+            "intervals": [
+              {
+                "distance": 0.7184750577292802,
+                "extent": 0.7184750577292802,
+                "from": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "index": 1,
+                "inverse_residual": 0.0,
+                "point": [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                "predecessor": 0,
+                "reverse_tangent": [
+                  -0.6388717583508505,
+                  -0.7091922515441471,
+                  0.2981429635786106
+                ],
+                "tangent": [
+                  0.6388717583508505,
+                  0.7091922515441471,
+                  -0.2981429635786106
+                ]
+              },
+              {
+                "distance": 1.4368376991454173,
+                "extent": 0.7183626414161371,
+                "from": [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                "index": 2,
+                "inverse_residual": 2.220446049250313e-16,
+                "point": [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                "predecessor": 1,
+                "reverse_tangent": [
+                  -0.7236859766111099,
+                  -0.6892493150440657,
+                  0.03484234446345935
+                ],
+                "tangent": [
+                  0.7236859766111099,
+                  0.6892493150440657,
+                  -0.03484234446345935
+                ]
+              },
+              {
+                "distance": 2.1552784889998002,
+                "extent": 0.7184407898543829,
+                "from": [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                "index": 3,
+                "inverse_residual": 2.220446049250313e-16,
+                "point": [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                "predecessor": 2,
+                "reverse_tangent": [
+                  -0.7528354353157822,
+                  -0.6162907054532258,
+                  -0.2311375644607816
+                ],
+                "tangent": [
+                  0.7528354353157822,
+                  0.6162907054532258,
+                  0.2311375644607816
+                ]
+              },
+              {
+                "distance": 2.8737437664930647,
+                "extent": 0.7184652774932644,
+                "from": [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                "index": 4,
+                "inverse_residual": 0.0,
+                "point": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "predecessor": 3,
+                "reverse_tangent": [
+                  -0.723619968894134,
+                  -0.4948023445788774,
+                  -0.48119100201156906
+                ],
+                "tangent": [
+                  0.723619968894134,
+                  0.4948023445788774,
+                  0.48119100201156906
+                ]
+              },
+              {
+                "distance": 3.592112571238583,
+                "extent": 0.7183688047455183,
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "index": 5,
+                "inverse_residual": 0.0,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "predecessor": 4,
+                "reverse_tangent": [
+                  -0.6385514145359776,
+                  -0.3357317510046105,
+                  -0.6924855827824001
+                ],
+                "tangent": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ]
+              }
+            ]
+          },
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "intervals": [
+            {
+              "distance": 0.44901407140482275,
+              "extent": 0.44901407140482275,
+              "from": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "index": 1,
+              "inverse_residual": 4.440892098500626e-16,
+              "point": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ],
+              "predecessor": 0,
+              "reverse_tangent": [
+                -0.6388717583508501,
+                -0.7091922515441462,
+                0.29814296357861103
+              ],
+              "tangent": [
+                0.6388717583508501,
+                0.7091922515441462,
+                -0.29814296357861103
+              ]
+            }
+          ],
+          "mark_distance_binding": null,
+          "receiver_reference": {
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "normal": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ]
+          },
+          "zero": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        },
+        "interim": [
+          {
+            "glyph": "0",
+            "office": "HEAD OF STRING",
+            "reference": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          {
+            "glyph": "I",
+            "office": "TAIL OF STRING",
+            "reference": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          }
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "regarding": {
+          "additional_u": {
+            "bar_binding": null,
+            "lexical_address": 17,
+            "office": "ZERO WITH BEARINGING"
+          },
+          "bar": {
+            "contacts": [],
+            "distinctContacts": 0,
+            "nearest": {
+              "address": "/stations/0→1",
+              "closest": [
+                6.286862409322673,
+                4.02,
+                -0.7
+              ],
+              "from": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "parameter": 1,
+              "point": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ],
+              "residual": 2.2098953361585494,
+              "toward": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ]
+            }
+          },
+          "e14": {
+            "binding": null,
+            "first_required": "Two ordered E segments attached to this Road occurrence and the retained Bar pivot",
+            "lexical_address": 14,
+            "segment_addresses": null,
+            "source": "1782ba199180b277d5523bf4a90ac797ee473cd5"
+          },
+          "groundward": {
+            "mounted_seam": null,
+            "reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "ribbon_closure": null,
+            "source": "responsive-registration.json#/screens/cabinet"
+          },
+          "monitor": {
+            "discrepancy": 0.7330523886126938,
+            "line": [
+              [
+                4.0,
+                4.02,
+                -2.0000000000000004
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0000000000000004
+              ]
+            ]
+          }
+        },
+        "resounding": {
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null,
+          "retained": [
+            {
+              "bearing": 101.69735304670405,
+              "opened_at": 1,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "turn": 1
+            }
+          ]
+        },
+        "succession": {
+          "authored_mark_point": null,
+          "fifth": [
+            11.0,
+            4.4342135623730945,
+            -4.0142135623730955
+          ],
+          "phase": {
+            "carried": 0,
+            "office": "new-aperture",
+            "prepared": null
+          },
+          "potential_cob_mark": null,
+          "preceding_terminal": null,
+          "receiver_27": null,
+          "seventh": null
+        },
+        "turn": 1
+      },
+      "full_course_knots": 6,
+      "mark_fingerprint": "182757df6e7286d52a9c0da609e307a6a79b9cb935e5727f1fa9a77488687de7",
+      "marks": 55,
+      "paired": [
+        {
+          "chart": "A",
+          "common": 0.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": 0
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 0
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": 1.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.29496491721508433,
+                    -0.25459726050258746
+                  ],
+                  [
+                    0.39999999999999947,
+                    -0.3442115548345326,
+                    0.3711405996583359
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    6.310251297906978,
+                    -0.6649649172150844,
+                    0.7466436838105479
+                  ],
+                  [
+                    6.310251297906978,
+                    3.2857884451654673,
+                    1.3723815439714713
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": 1
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    0.31735935717143193,
+                    -0.20640629497822305
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.2681127195519837,
+                    0.4193315651827003
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.486471334364037,
+                    -0.052640642828568174,
+                    -3.119419631069617
+                  ],
+                  [
+                    5.486471334364037,
+                    3.8981127195519836,
+                    -2.493681770908694
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": -1.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.33116119586537907,
+                    0.20532006671569114
+                  ],
+                  [
+                    -0.39999999999999947,
+                    0.2819145582459308,
+                    -0.4204177934452322
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    5.510251297906979,
+                    -0.03883880413462104,
+                    1.2065610110288265
+                  ],
+                  [
+                    5.510251297906979,
+                    3.9119145582459307,
+                    0.5808231508679031
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": -1
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    -0.2811630785211372,
+                    0.25351103224005556
+                  ],
+                  [
+                    -0.39999999999999947,
+                    -0.33040971614058545,
+                    -0.3722268279208678
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    4.686471334364038,
+                    -0.6511630785211373,
+                    -2.6595023038513386
+                  ],
+                  [
+                    4.686471334364038,
+                    3.2995902838594144,
+                    -3.285240164012262
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": -1
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.3322676295501878e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": 0.5,
+          "differential": 0.5,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": 0
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    0.31735935717143193,
+                    -0.20640629497822305
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.2681127195519837,
+                    0.4193315651827003
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.486471334364037,
+                    -0.052640642828568174,
+                    -3.119419631069617
+                  ],
+                  [
+                    5.486471334364037,
+                    3.8981127195519836,
+                    -2.493681770908694
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": 0.5,
+          "differential": -0.5,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.29496491721508433,
+                    -0.25459726050258746
+                  ],
+                  [
+                    0.39999999999999947,
+                    -0.3442115548345326,
+                    0.3711405996583359
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    6.310251297906978,
+                    -0.6649649172150844,
+                    0.7466436838105479
+                  ],
+                  [
+                    6.310251297906978,
+                    3.2857884451654673,
+                    1.3723815439714713
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": 1
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 0
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.2560739669470201e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": 0.0,
+          "differential": 1.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.33116119586537907,
+                    0.20532006671569114
+                  ],
+                  [
+                    -0.39999999999999947,
+                    0.2819145582459308,
+                    -0.4204177934452322
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    5.510251297906979,
+                    -0.03883880413462104,
+                    1.2065610110288265
+                  ],
+                  [
+                    5.510251297906979,
+                    3.9119145582459307,
+                    0.5808231508679031
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": -1
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    0.31735935717143193,
+                    -0.20640629497822305
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.2681127195519837,
+                    0.4193315651827003
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.486471334364037,
+                    -0.052640642828568174,
+                    -3.119419631069617
+                  ],
+                  [
+                    5.486471334364037,
+                    3.8981127195519836,
+                    -2.493681770908694
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 0.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": 0
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 0
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 1.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.254597260502587,
+                    0.2949649172150841
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.3711405996583359,
+                    0.3442115548345326
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    9.310251297906978,
+                    5.766643683810548,
+                    1.0649649172150841
+                  ],
+                  [
+                    9.310251297906978,
+                    6.392381543971471,
+                    -2.8857884451654674
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.2064062949782226,
+                    -0.31735935717143215
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.4193315651827003,
+                    -0.2681127195519837
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.486471334364037,
+                    1.9005803689303824,
+                    0.45264064282856786
+                  ],
+                  [
+                    8.486471334364037,
+                    2.5263182290913058,
+                    -3.4981127195519837
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": -1.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.20532006671569114,
+                    -0.3311611958653793
+                  ],
+                  [
+                    -0.39999999999999947,
+                    -0.4204177934452318,
+                    -0.2819145582459308
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    8.51025129790698,
+                    6.226561011028826,
+                    0.43883880413462073
+                  ],
+                  [
+                    8.51025129790698,
+                    5.600823150867903,
+                    -3.511914558245931
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": -1
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.25351103224005556,
+                    0.281163078521137
+                  ],
+                  [
+                    -0.39999999999999947,
+                    -0.37222682792086736,
+                    0.33040971614058545
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    7.686471334364038,
+                    2.360497696148661,
+                    1.051163078521137
+                  ],
+                  [
+                    7.686471334364038,
+                    1.7347598359877376,
+                    -2.8995902838594145
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": -1
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.3322676295501878e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 0.5,
+          "differential": 0.5,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": 0
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.2064062949782226,
+                    -0.31735935717143215
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.4193315651827003,
+                    -0.2681127195519837
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.486471334364037,
+                    1.9005803689303824,
+                    0.45264064282856786
+                  ],
+                  [
+                    8.486471334364037,
+                    2.5263182290913058,
+                    -3.4981127195519837
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 0.5,
+          "differential": -0.5,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.254597260502587,
+                    0.2949649172150841
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.3711405996583359,
+                    0.3442115548345326
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    9.310251297906978,
+                    5.766643683810548,
+                    1.0649649172150841
+                  ],
+                  [
+                    9.310251297906978,
+                    6.392381543971471,
+                    -2.8857884451654674
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 0
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.2560739669470201e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 0.0,
+          "differential": 1.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.20532006671569114,
+                    -0.3311611958653793
+                  ],
+                  [
+                    -0.39999999999999947,
+                    -0.4204177934452318,
+                    -0.2819145582459308
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    8.51025129790698,
+                    6.226561011028826,
+                    0.43883880413462073
+                  ],
+                  [
+                    8.51025129790698,
+                    5.600823150867903,
+                    -3.511914558245931
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": -1
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.2064062949782226,
+                    -0.31735935717143215
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.4193315651827003,
+                    -0.2681127195519837
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.486471334364037,
+                    1.9005803689303824,
+                    0.45264064282856786
+                  ],
+                  [
+                    8.486471334364037,
+                    2.5263182290913058,
+                    -3.4981127195519837
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        }
+      ],
+      "source_fingerprint": "d2b9f68ff84c41b79106762408fcfa37e26ec6a5191d47af39d40f5ce595e74a"
+    },
+    "b": {
+      "a": {
+        "addresses": [
+          {
+            "address": "eighteenth:configuration/here/0",
+            "index": 0,
+            "predecessor": null,
+            "reciprocal": "eighteenth:configuration/across/0"
+          },
+          {
+            "address": "eighteenth:configuration/here/1",
+            "index": 1,
+            "predecessor": "eighteenth:configuration/here/0",
+            "reciprocal": "eighteenth:configuration/across/1"
+          },
+          {
+            "address": "eighteenth:configuration/here/2",
+            "index": 2,
+            "predecessor": "eighteenth:configuration/here/1",
+            "reciprocal": "eighteenth:configuration/across/2"
+          },
+          {
+            "address": "eighteenth:configuration/here/3",
+            "index": 3,
+            "predecessor": "eighteenth:configuration/here/2",
+            "reciprocal": "eighteenth:configuration/across/3"
+          },
+          {
+            "address": "eighteenth:configuration/here/4",
+            "index": 4,
+            "predecessor": "eighteenth:configuration/here/3",
+            "reciprocal": "eighteenth:configuration/across/4"
+          },
+          {
+            "address": "eighteenth:configuration/here/5",
+            "index": 5,
+            "predecessor": "eighteenth:configuration/here/4",
+            "reciprocal": "eighteenth:configuration/across/5"
+          },
+          {
+            "address": "eighteenth:configuration/here/6",
+            "index": 6,
+            "predecessor": "eighteenth:configuration/here/5",
+            "reciprocal": "eighteenth:configuration/across/6"
+          },
+          {
+            "address": "eighteenth:configuration/here/7",
+            "index": 7,
+            "predecessor": "eighteenth:configuration/here/6",
+            "reciprocal": "eighteenth:configuration/across/7"
+          },
+          {
+            "address": "eighteenth:configuration/here/8",
+            "index": 8,
+            "predecessor": "eighteenth:configuration/here/7",
+            "reciprocal": "eighteenth:configuration/across/8"
+          },
+          {
+            "address": "eighteenth:configuration/here/9",
+            "index": 9,
+            "predecessor": "eighteenth:configuration/here/8",
+            "reciprocal": "eighteenth:configuration/across/9"
+          }
+        ],
+        "course": {
+          "filed": {
+            "developed": 3.592112571238583,
+            "intervals": [
+              {
+                "distance": 0.7184750577292802,
+                "extent": 0.7184750577292802,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "index": 1,
+                "inverse_residual": 0.0,
+                "point": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "predecessor": 0,
+                "reverse_tangent": [
+                  -0.6388717583508503,
+                  -0.2981429635786108,
+                  -0.7091922515441466
+                ],
+                "tangent": [
+                  0.6388717583508503,
+                  0.2981429635786108,
+                  0.7091922515441466
+                ]
+              },
+              {
+                "distance": 1.4368376991454173,
+                "extent": 0.7183626414161371,
+                "from": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "index": 2,
+                "inverse_residual": 0.0,
+                "point": [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                "predecessor": 1,
+                "reverse_tangent": [
+                  -0.7236859766111098,
+                  -0.03484234446345914,
+                  -0.689249315044066
+                ],
+                "tangent": [
+                  0.7236859766111098,
+                  0.03484234446345914,
+                  0.689249315044066
+                ]
+              },
+              {
+                "distance": 2.1552784889998002,
+                "extent": 0.7184407898543829,
+                "from": [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                "index": 3,
+                "inverse_residual": 0.0,
+                "point": [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                "predecessor": 2,
+                "reverse_tangent": [
+                  -0.7528354353157821,
+                  0.2311375644607814,
+                  -0.6162907054532261
+                ],
+                "tangent": [
+                  0.7528354353157821,
+                  -0.2311375644607814,
+                  0.6162907054532261
+                ]
+              },
+              {
+                "distance": 2.8737437664930647,
+                "extent": 0.7184652774932644,
+                "from": [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                "index": 4,
+                "inverse_residual": 0.0,
+                "point": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "predecessor": 3,
+                "reverse_tangent": [
+                  -0.7236199688941343,
+                  0.4811910020115693,
+                  -0.4948023445788772
+                ],
+                "tangent": [
+                  0.7236199688941343,
+                  -0.4811910020115693,
+                  0.4948023445788772
+                ]
+              },
+              {
+                "distance": 3.592112571238583,
+                "extent": 0.7183688047455183,
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "index": 5,
+                "inverse_residual": 0.0,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "predecessor": 4,
+                "reverse_tangent": [
+                  -0.6385514145359777,
+                  0.6924855827823999,
+                  -0.3357317510046103
+                ],
+                "tangent": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ]
+              }
+            ]
+          },
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "intervals": [
+            {
+              "distance": 0.44901407140482275,
+              "extent": 0.44901407140482275,
+              "from": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "index": 1,
+              "inverse_residual": 0.0,
+              "point": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ],
+              "predecessor": 0,
+              "reverse_tangent": [
+                -0.6388717583508501,
+                -0.29814296357861114,
+                -0.7091922515441464
+              ],
+              "tangent": [
+                0.6388717583508501,
+                0.29814296357861114,
+                0.7091922515441464
+              ]
+            }
+          ],
+          "mark_distance_binding": null,
+          "receiver_reference": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "normal": [
+              0.9792321779544473,
+              0.0,
+              -0.20274205695560443
+            ]
+          },
+          "zero": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "interim": [
+          {
+            "glyph": "0",
+            "office": "HEAD OF STRING",
+            "reference": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ]
+          },
+          {
+            "glyph": "I",
+            "office": "TAIL OF STRING",
+            "reference": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          }
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "regarding": {
+          "additional_u": {
+            "bar_binding": null,
+            "lexical_address": 17,
+            "office": "ZERO WITH BEARINGING"
+          },
+          "bar": {
+            "contacts": [],
+            "distinctContacts": 0,
+            "nearest": {
+              "address": "/stations/0→1",
+              "closest": [
+                3.2868624093226733,
+                1.0999999999999999,
+                -1.0
+              ],
+              "from": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "parameter": 1,
+              "point": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ],
+              "residual": 2.2098953361585494,
+              "toward": [
+                3.2868624093226733,
+                2.533870385937132,
+                -2.6815626997254096
+              ]
+            }
+          },
+          "e14": {
+            "binding": null,
+            "first_required": "Two ordered E segments attached to this Road occurrence and the retained Bar pivot",
+            "lexical_address": 14,
+            "segment_addresses": null,
+            "source": "1782ba199180b277d5523bf4a90ac797ee473cd5"
+          },
+          "groundward": {
+            "mounted_seam": null,
+            "reference": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                6,
+                0.0,
+                -2
+              ]
+            ],
+            "ribbon_closure": null,
+            "source": "responsive-registration.json#/screens/cabinet"
+          },
+          "monitor": {
+            "discrepancy": 0.7330523886126938,
+            "line": [
+              [
+                1.0,
+                2.4000000000000004,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4000000000000004,
+                -1.0
+              ]
+            ]
+          }
+        },
+        "resounding": {
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null,
+          "retained": [
+            {
+              "bearing": 101.69735304670405,
+              "opened_at": 1,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "turn": 1
+            }
+          ]
+        },
+        "succession": {
+          "authored_mark_point": null,
+          "fifth": [
+            8.0,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "phase": {
+            "carried": 0,
+            "office": "new-aperture",
+            "prepared": null
+          },
+          "potential_cob_mark": null,
+          "preceding_terminal": null,
+          "receiver_27": null,
+          "seventh": null
+        },
+        "turn": 1
+      },
+      "b": {
+        "addresses": [
+          {
+            "address": "eighteenth:configuration/across/0",
+            "index": 0,
+            "predecessor": null,
+            "reciprocal": "eighteenth:configuration/here/0"
+          },
+          {
+            "address": "eighteenth:configuration/across/1",
+            "index": 1,
+            "predecessor": "eighteenth:configuration/across/0",
+            "reciprocal": "eighteenth:configuration/here/1"
+          },
+          {
+            "address": "eighteenth:configuration/across/2",
+            "index": 2,
+            "predecessor": "eighteenth:configuration/across/1",
+            "reciprocal": "eighteenth:configuration/here/2"
+          },
+          {
+            "address": "eighteenth:configuration/across/3",
+            "index": 3,
+            "predecessor": "eighteenth:configuration/across/2",
+            "reciprocal": "eighteenth:configuration/here/3"
+          },
+          {
+            "address": "eighteenth:configuration/across/4",
+            "index": 4,
+            "predecessor": "eighteenth:configuration/across/3",
+            "reciprocal": "eighteenth:configuration/here/4"
+          },
+          {
+            "address": "eighteenth:configuration/across/5",
+            "index": 5,
+            "predecessor": "eighteenth:configuration/across/4",
+            "reciprocal": "eighteenth:configuration/here/5"
+          },
+          {
+            "address": "eighteenth:configuration/across/6",
+            "index": 6,
+            "predecessor": "eighteenth:configuration/across/5",
+            "reciprocal": "eighteenth:configuration/here/6"
+          },
+          {
+            "address": "eighteenth:configuration/across/7",
+            "index": 7,
+            "predecessor": "eighteenth:configuration/across/6",
+            "reciprocal": "eighteenth:configuration/here/7"
+          },
+          {
+            "address": "eighteenth:configuration/across/8",
+            "index": 8,
+            "predecessor": "eighteenth:configuration/across/7",
+            "reciprocal": "eighteenth:configuration/here/8"
+          },
+          {
+            "address": "eighteenth:configuration/across/9",
+            "index": 9,
+            "predecessor": "eighteenth:configuration/across/8",
+            "reciprocal": "eighteenth:configuration/here/9"
+          }
+        ],
+        "course": {
+          "filed": {
+            "developed": 3.592112571238583,
+            "intervals": [
+              {
+                "distance": 0.7184750577292802,
+                "extent": 0.7184750577292802,
+                "from": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "index": 1,
+                "inverse_residual": 0.0,
+                "point": [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                "predecessor": 0,
+                "reverse_tangent": [
+                  -0.6388717583508505,
+                  -0.7091922515441471,
+                  0.2981429635786106
+                ],
+                "tangent": [
+                  0.6388717583508505,
+                  0.7091922515441471,
+                  -0.2981429635786106
+                ]
+              },
+              {
+                "distance": 1.4368376991454173,
+                "extent": 0.7183626414161371,
+                "from": [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                "index": 2,
+                "inverse_residual": 2.220446049250313e-16,
+                "point": [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                "predecessor": 1,
+                "reverse_tangent": [
+                  -0.7236859766111099,
+                  -0.6892493150440657,
+                  0.03484234446345935
+                ],
+                "tangent": [
+                  0.7236859766111099,
+                  0.6892493150440657,
+                  -0.03484234446345935
+                ]
+              },
+              {
+                "distance": 2.1552784889998002,
+                "extent": 0.7184407898543829,
+                "from": [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                "index": 3,
+                "inverse_residual": 2.220446049250313e-16,
+                "point": [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                "predecessor": 2,
+                "reverse_tangent": [
+                  -0.7528354353157822,
+                  -0.6162907054532258,
+                  -0.2311375644607816
+                ],
+                "tangent": [
+                  0.7528354353157822,
+                  0.6162907054532258,
+                  0.2311375644607816
+                ]
+              },
+              {
+                "distance": 2.8737437664930647,
+                "extent": 0.7184652774932644,
+                "from": [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                "index": 4,
+                "inverse_residual": 0.0,
+                "point": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "predecessor": 3,
+                "reverse_tangent": [
+                  -0.723619968894134,
+                  -0.4948023445788774,
+                  -0.48119100201156906
+                ],
+                "tangent": [
+                  0.723619968894134,
+                  0.4948023445788774,
+                  0.48119100201156906
+                ]
+              },
+              {
+                "distance": 3.592112571238583,
+                "extent": 0.7183688047455183,
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "index": 5,
+                "inverse_residual": 0.0,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "predecessor": 4,
+                "reverse_tangent": [
+                  -0.6385514145359776,
+                  -0.3357317510046105,
+                  -0.6924855827824001
+                ],
+                "tangent": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ]
+              }
+            ]
+          },
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "intervals": [
+            {
+              "distance": 0.44901407140482275,
+              "extent": 0.44901407140482275,
+              "from": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "index": 1,
+              "inverse_residual": 4.440892098500626e-16,
+              "point": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ],
+              "predecessor": 0,
+              "reverse_tangent": [
+                -0.6388717583508501,
+                -0.7091922515441462,
+                0.29814296357861103
+              ],
+              "tangent": [
+                0.6388717583508501,
+                0.7091922515441462,
+                -0.29814296357861103
+              ]
+            }
+          ],
+          "mark_distance_binding": null,
+          "receiver_reference": {
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "normal": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ]
+          },
+          "zero": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        },
+        "interim": [
+          {
+            "glyph": "0",
+            "office": "HEAD OF STRING",
+            "reference": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          {
+            "glyph": "I",
+            "office": "TAIL OF STRING",
+            "reference": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          }
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "regarding": {
+          "additional_u": {
+            "bar_binding": null,
+            "lexical_address": 17,
+            "office": "ZERO WITH BEARINGING"
+          },
+          "bar": {
+            "contacts": [],
+            "distinctContacts": 0,
+            "nearest": {
+              "address": "/stations/0→1",
+              "closest": [
+                6.286862409322673,
+                4.02,
+                -0.7
+              ],
+              "from": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "parameter": 1,
+              "point": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ],
+              "residual": 2.2098953361585494,
+              "toward": [
+                6.286862409322673,
+                2.33843730027459,
+                -2.133870385937132
+              ]
+            }
+          },
+          "e14": {
+            "binding": null,
+            "first_required": "Two ordered E segments attached to this Road occurrence and the retained Bar pivot",
+            "lexical_address": 14,
+            "segment_addresses": null,
+            "source": "1782ba199180b277d5523bf4a90ac797ee473cd5"
+          },
+          "groundward": {
+            "mounted_seam": null,
+            "reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "ribbon_closure": null,
+            "source": "responsive-registration.json#/screens/cabinet"
+          },
+          "monitor": {
+            "discrepancy": 0.7330523886126938,
+            "line": [
+              [
+                4.0,
+                4.02,
+                -2.0000000000000004
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0000000000000004
+              ]
+            ]
+          }
+        },
+        "resounding": {
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null,
+          "retained": [
+            {
+              "bearing": 101.69735304670405,
+              "opened_at": 1,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "turn": 1
+            }
+          ]
+        },
+        "succession": {
+          "authored_mark_point": null,
+          "fifth": [
+            11.0,
+            4.4342135623730945,
+            -4.0142135623730955
+          ],
+          "phase": {
+            "carried": 0,
+            "office": "new-aperture",
+            "prepared": null
+          },
+          "potential_cob_mark": null,
+          "preceding_terminal": null,
+          "receiver_27": null,
+          "seventh": null
+        },
+        "turn": 1
+      },
+      "full_course_knots": 6,
+      "mark_fingerprint": "6ed4edfe1e97200af2352c6e9a75f60e932c2cc0747fa12e1e8508b507436bf0",
+      "marks": 74,
+      "paired": [
+        {
+          "chart": "A",
+          "common": 0.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": 0
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 0
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": 1.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.29496491721508433,
+                    -0.25459726050258746
+                  ],
+                  [
+                    0.39999999999999947,
+                    -0.3442115548345326,
+                    0.3711405996583359
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    6.310251297906978,
+                    -0.6649649172150844,
+                    0.7466436838105479
+                  ],
+                  [
+                    6.310251297906978,
+                    3.2857884451654673,
+                    1.3723815439714713
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": 1
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    0.31735935717143193,
+                    -0.20640629497822305
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.2681127195519837,
+                    0.4193315651827003
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.486471334364037,
+                    -0.052640642828568174,
+                    -3.119419631069617
+                  ],
+                  [
+                    5.486471334364037,
+                    3.8981127195519836,
+                    -2.493681770908694
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": -1.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.33116119586537907,
+                    0.20532006671569114
+                  ],
+                  [
+                    -0.39999999999999947,
+                    0.2819145582459308,
+                    -0.4204177934452322
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    5.510251297906979,
+                    -0.03883880413462104,
+                    1.2065610110288265
+                  ],
+                  [
+                    5.510251297906979,
+                    3.9119145582459307,
+                    0.5808231508679031
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": -1
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    -0.2811630785211372,
+                    0.25351103224005556
+                  ],
+                  [
+                    -0.39999999999999947,
+                    -0.33040971614058545,
+                    -0.3722268279208678
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    4.686471334364038,
+                    -0.6511630785211373,
+                    -2.6595023038513386
+                  ],
+                  [
+                    4.686471334364038,
+                    3.2995902838594144,
+                    -3.285240164012262
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": -1
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.3322676295501878e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": 0.5,
+          "differential": 0.5,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": 0
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    0.31735935717143193,
+                    -0.20640629497822305
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.2681127195519837,
+                    0.4193315651827003
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.486471334364037,
+                    -0.052640642828568174,
+                    -3.119419631069617
+                  ],
+                  [
+                    5.486471334364037,
+                    3.8981127195519836,
+                    -2.493681770908694
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": 0.5,
+          "differential": -0.5,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.29496491721508433,
+                    -0.25459726050258746
+                  ],
+                  [
+                    0.39999999999999947,
+                    -0.3442115548345326,
+                    0.3711405996583359
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    6.310251297906978,
+                    -0.6649649172150844,
+                    0.7466436838105479
+                  ],
+                  [
+                    6.310251297906978,
+                    3.2857884451654673,
+                    1.3723815439714713
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": 1
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 0
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.2560739669470201e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "A",
+          "common": 0.0,
+          "differential": 1.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.33116119586537907,
+                    0.20532006671569114
+                  ],
+                  [
+                    -0.39999999999999947,
+                    0.2819145582459308,
+                    -0.4204177934452322
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    5.510251297906979,
+                    -0.03883880413462104,
+                    1.2065610110288265
+                  ],
+                  [
+                    5.510251297906979,
+                    3.9119145582459307,
+                    0.5808231508679031
+                  ]
+                ],
+                "source": [
+                  [
+                    5.910251297906979,
+                    -0.3700000000000001,
+                    1.0012409443131354
+                  ],
+                  [
+                    5.910251297906979,
+                    3.63,
+                    1.0012409443131354
+                  ]
+                ],
+                "station": -1
+              },
+              {
+                "before": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    0.31735935717143193,
+                    -0.20640629497822305
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.2681127195519837,
+                    0.4193315651827003
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    5.486471334364037,
+                    -0.052640642828568174,
+                    -3.119419631069617
+                  ],
+                  [
+                    5.486471334364037,
+                    3.8981127195519836,
+                    -2.493681770908694
+                  ]
+                ],
+                "source": [
+                  [
+                    5.086471334364037,
+                    -0.3700000000000001,
+                    -2.913013336091394
+                  ],
+                  [
+                    5.086471334364037,
+                    3.63,
+                    -2.913013336091394
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 0.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": 0
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 0
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 1.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.254597260502587,
+                    0.2949649172150841
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.3711405996583359,
+                    0.3442115548345326
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    9.310251297906978,
+                    5.766643683810548,
+                    1.0649649172150841
+                  ],
+                  [
+                    9.310251297906978,
+                    6.392381543971471,
+                    -2.8857884451654674
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.2064062949782226,
+                    -0.31735935717143215
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.4193315651827003,
+                    -0.2681127195519837
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.486471334364037,
+                    1.9005803689303824,
+                    0.45264064282856786
+                  ],
+                  [
+                    8.486471334364037,
+                    2.5263182290913058,
+                    -3.4981127195519837
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": -1.0,
+          "differential": 0.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.20532006671569114,
+                    -0.3311611958653793
+                  ],
+                  [
+                    -0.39999999999999947,
+                    -0.4204177934452318,
+                    -0.2819145582459308
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    8.51025129790698,
+                    6.226561011028826,
+                    0.43883880413462073
+                  ],
+                  [
+                    8.51025129790698,
+                    5.600823150867903,
+                    -3.511914558245931
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": -1
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.25351103224005556,
+                    0.281163078521137
+                  ],
+                  [
+                    -0.39999999999999947,
+                    -0.37222682792086736,
+                    0.33040971614058545
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    7.686471334364038,
+                    2.360497696148661,
+                    1.051163078521137
+                  ],
+                  [
+                    7.686471334364038,
+                    1.7347598359877376,
+                    -2.8995902838594145
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": -1
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.3322676295501878e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 0.5,
+          "differential": 0.5,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": 0
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.2064062949782226,
+                    -0.31735935717143215
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.4193315651827003,
+                    -0.2681127195519837
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.486471334364037,
+                    1.9005803689303824,
+                    0.45264064282856786
+                  ],
+                  [
+                    8.486471334364037,
+                    2.5263182290913058,
+                    -3.4981127195519837
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 0.5,
+          "differential": -0.5,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.254597260502587,
+                    0.2949649172150841
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.3711405996583359,
+                    0.3442115548345326
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    9.310251297906978,
+                    5.766643683810548,
+                    1.0649649172150841
+                  ],
+                  [
+                    9.310251297906978,
+                    6.392381543971471,
+                    -2.8857884451654674
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 0
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.2560739669470201e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        },
+        {
+          "chart": "B",
+          "common": 0.0,
+          "differential": 1.0,
+          "preview": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "edges": [
+              {
+                "before": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    -0.39999999999999947,
+                    0.20532006671569114,
+                    -0.3311611958653793
+                  ],
+                  [
+                    -0.39999999999999947,
+                    -0.4204177934452318,
+                    -0.2819145582459308
+                  ]
+                ],
+                "office": "left",
+                "regarded": [
+                  [
+                    8.51025129790698,
+                    6.226561011028826,
+                    0.43883880413462073
+                  ],
+                  [
+                    8.51025129790698,
+                    5.600823150867903,
+                    -3.511914558245931
+                  ]
+                ],
+                "source": [
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    0.77
+                  ],
+                  [
+                    8.910251297906978,
+                    6.021240944313135,
+                    -3.23
+                  ]
+                ],
+                "station": -1
+              },
+              {
+                "before": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "displacement": [
+                  [
+                    0.39999999999999947,
+                    -0.2064062949782226,
+                    -0.31735935717143215
+                  ],
+                  [
+                    0.39999999999999947,
+                    0.4193315651827003,
+                    -0.2681127195519837
+                  ]
+                ],
+                "office": "right",
+                "regarded": [
+                  [
+                    8.486471334364037,
+                    1.9005803689303824,
+                    0.45264064282856786
+                  ],
+                  [
+                    8.486471334364037,
+                    2.5263182290913058,
+                    -3.4981127195519837
+                  ]
+                ],
+                "source": [
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    0.77
+                  ],
+                  [
+                    8.086471334364038,
+                    2.1069866639086055,
+                    -3.23
+                  ]
+                ],
+                "station": 1
+              }
+            ],
+            "fixed_reference": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inverse_residual": 1.538370149106851e-15,
+            "lanterning": null,
+            "local_seam": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "mounted_deformation": null,
+            "source": "ON-ON finite Bar · ordered prepared receiver edges"
+          }
+        }
+      ],
+      "source_fingerprint": "faa15ac43709402e09dbedd0a62129ce4951c7b305d0297535b4b623c2ddb5ee"
+    }
+  },
+  "seated": {
+    "a": {
+      "actual_loaded_pose": null,
+      "agar": {
+        "center": [
+          6,
+          1.5,
+          -2
+        ],
+        "direction": [
+          -3.0,
+          0.1299999999999999,
+          -1.0
+        ],
+        "finite_faces": [
+          [
+            [
+              4.5,
+              0,
+              -3.5
+            ],
+            [
+              4.5,
+              3,
+              -3.5
+            ],
+            [
+              7.5,
+              3,
+              -3.5
+            ],
+            [
+              7.5,
+              0,
+              -3.5
+            ],
+            [
+              4.5,
+              0,
+              -3.5
+            ]
+          ],
+          [
+            [
+              4.5,
+              0,
+              -0.5
+            ],
+            [
+              7.5,
+              0,
+              -0.5
+            ],
+            [
+              7.5,
+              3,
+              -0.5
+            ],
+            [
+              4.5,
+              3,
+              -0.5
+            ],
+            [
+              4.5,
+              0,
+              -0.5
+            ]
+          ],
+          [
+            [
+              4.5,
+              0,
+              -3.5
+            ],
+            [
+              4.5,
+              0,
+              -0.5
+            ],
+            [
+              4.5,
+              3,
+              -0.5
+            ],
+            [
+              4.5,
+              3,
+              -3.5
+            ],
+            [
+              4.5,
+              0,
+              -3.5
+            ]
+          ],
+          [
+            [
+              7.5,
+              0,
+              -3.5
+            ],
+            [
+              7.5,
+              3,
+              -3.5
+            ],
+            [
+              7.5,
+              3,
+              -0.5
+            ],
+            [
+              7.5,
+              0,
+              -0.5
+            ],
+            [
+              7.5,
+              0,
+              -3.5
+            ]
+          ],
+          [
+            [
+              4.5,
+              0,
+              -3.5
+            ],
+            [
+              7.5,
+              0,
+              -3.5
+            ],
+            [
+              7.5,
+              0,
+              -0.5
+            ],
+            [
+              4.5,
+              0,
+              -0.5
+            ],
+            [
+              4.5,
+              0,
+              -3.5
+            ]
+          ],
+          [
+            [
+              4.5,
+              3,
+              -3.5
+            ],
+            [
+              4.5,
+              3,
+              -0.5
+            ],
+            [
+              7.5,
+              3,
+              -0.5
+            ],
+            [
+              7.5,
+              3,
+              -3.5
+            ],
+            [
+              4.5,
+              3,
+              -3.5
+            ]
+          ]
+        ],
+        "inverse": [
+          3.0,
+          -0.1299999999999999,
+          1.0
+        ],
+        "return": [
+          [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          [
+            6,
+            1.5,
+            -2
+          ]
+        ],
+        "ribbon": {
+          "approach": [
+            [
+              3,
+              1,
+              -3
+            ],
+            [
+              3,
+              4,
+              -3
+            ],
+            [
+              3,
+              6,
+              -3
+            ]
+          ],
+          "bank": [
+            [
+              3,
+              6,
+              -3
+            ],
+            [
+              4.5,
+              1.1,
+              -3
+            ],
+            [
+              4.5,
+              0.0,
+              -3.0
+            ]
+          ],
+          "center_attachment": null,
+          "mounted_closure": null,
+          "source": "layering-zero-round-one.v3",
+          "source_join_residual": 0.0
+        },
+        "seat": [
+          [
+            6,
+            1.5,
+            -2
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "sight": [
+          [
+            6,
+            1.5,
+            -2
+          ],
+          [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        ],
+        "sight_cuts": [
+          {
+            "face": 0,
+            "finite": false,
+            "parameter": 1.5,
+            "point": [
+              1.5,
+              1.6949999999999998,
+              -3.5
+            ]
+          },
+          {
+            "face": 1,
+            "finite": false,
+            "parameter": -1.5,
+            "point": [
+              10.5,
+              1.3050000000000002,
+              -0.5
+            ]
+          },
+          {
+            "face": 2,
+            "finite": true,
+            "parameter": 0.5,
+            "point": [
+              4.5,
+              1.565,
+              -2.5
+            ]
+          },
+          {
+            "face": 3,
+            "finite": false,
+            "parameter": -0.5,
+            "point": [
+              7.5,
+              1.435,
+              -1.5
+            ]
+          },
+          {
+            "face": 4,
+            "finite": false,
+            "parameter": -11.538461538461547,
+            "point": [
+              40.61538461538464,
+              0.0,
+              9.538461538461547
+            ]
+          },
+          {
+            "face": 5,
+            "finite": false,
+            "parameter": 11.538461538461547,
+            "point": [
+              -28.61538461538464,
+              3.0,
+              -13.538461538461547
+            ]
+          }
+        ],
+        "source": "responsive-registration.json#/screens/cabinet"
+      },
+      "axle": {
+        "base": [
+          [
+            2.94,
+            0,
+            -3.06
+          ],
+          [
+            2.94,
+            0,
+            -2.94
+          ],
+          [
+            3.06,
+            0,
+            -2.94
+          ],
+          [
+            3.06,
+            0,
+            -3.06
+          ],
+          [
+            2.94,
+            0,
+            -3.06
+          ]
+        ],
+        "extent": [
+          0.1200000000000001,
+          0.94,
+          0.1200000000000001
+        ],
+        "foot": [
+          3.0,
+          0,
+          -3.0
+        ],
+        "source": "source-world.json#/stock/cb:square-axle"
+      },
+      "hip_sections": [
+        {
+          "id": "hip-section-1",
+          "materialAddress": "/registration/hips · third/0",
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            [
+              3.0722072140274013,
+              1.18,
+              -3.101420818024533
+            ],
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          ]
+        },
+        {
+          "id": "hip-section-2",
+          "materialAddress": "/registration/hips · third/1",
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3.0722072140274013,
+              1.18,
+              -3.101420818024533
+            ],
+            [
+              2.957312976175977,
+              1.18,
+              -3.0811618639633913
+            ],
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          ]
+        },
+        {
+          "id": "hip-section-3",
+          "materialAddress": "/registration/hips · third/2",
+          "vertices": [
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              2.957312976175977,
+              1.18,
+              -3.0811618639633913
+            ],
+            [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            [
+              3.0,
+              1.0999999999999999,
+              -3.175
+            ]
+          ]
+        }
+      ],
+      "native_hip_difference": 0.0,
+      "offices": [
+        {
+          "id": "axle-foot",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0,
+          "offset": [
+            0.0,
+            0,
+            0.0
+          ],
+          "point": [
+            3.0,
+            0,
+            -3.0
+          ],
+          "source": "source-world.json#/stock/cb:square-axle"
+        },
+        {
+          "id": "axle-top",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0,
+          "offset": [
+            0.0,
+            0.94,
+            0.0
+          ],
+          "point": [
+            3.0,
+            0.94,
+            -3.0
+          ],
+          "source": "source-world.json#/stock/cb:square-axle"
+        },
+        {
+          "id": "groundward-zero",
+          "inverse_residual": 0.0,
+          "monitor_distance": 1.0,
+          "offset": [
+            0.0,
+            0,
+            1.0
+          ],
+          "point": [
+            3,
+            0,
+            -2
+          ],
+          "source": "TraversalingPurchase.medium/0#/zero"
+        },
+        {
+          "id": "seat",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0,
+          "offset": [
+            0.0,
+            1,
+            0.0
+          ],
+          "point": [
+            3,
+            1,
+            -3
+          ],
+          "source": "EmbodiedRegarding.read/4#/seat"
+        },
+        {
+          "id": "sacral",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.175,
+          "offset": [
+            0.0,
+            1.0999999999999999,
+            -0.17499999999999982
+          ],
+          "point": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "source": "EmbodiedRegarding.read/4#/sacral"
+        },
+        {
+          "id": "XT hip",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.121679772085675,
+          "offset": [
+            0.1871014518788252,
+            1.18,
+            -0.12167977208567482
+          ],
+          "point": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "source": "EmbodiedRegarding.read/4#/hips/left"
+        },
+        {
+          "id": "YT hip",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0609029099022496,
+          "offset": [
+            -0.15758126167544706,
+            1.18,
+            -0.06090290990224956
+          ],
+          "point": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ],
+          "source": "EmbodiedRegarding.read/4#/hips/right"
+        },
+        {
+          "id": "eye",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0,
+          "offset": [
+            0.0,
+            1.63,
+            0.0
+          ],
+          "point": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "source": "EmbodiedRegarding.read/4#/eye/origin"
+        },
+        {
+          "id": "light",
+          "inverse_residual": 0.0,
+          "monitor_distance": 0.0,
+          "offset": [
+            0.0,
+            3.63,
+            2.0
+          ],
+          "point": [
+            3,
+            3.63,
+            -1
+          ],
+          "source": "EmbodiedRegarding.read/4#/light/origin"
+        },
+        {
+          "id": "cup",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.69,
+          "offset": [
+            0.0,
+            1.81,
+            -0.69
+          ],
+          "point": [
+            3.0,
+            1.81,
+            -3.69
+          ],
+          "source": "EmbodiedRegarding.read/4#/hipRegistration/cup"
+        },
+        {
+          "id": "monitor",
+          "inverse_residual": 0.0,
+          "monitor_distance": 0.0,
+          "offset": [
+            0.0,
+            0.3999999999999999,
+            2.0
+          ],
+          "point": [
+            3.0,
+            0.3999999999999999,
+            -1.0
+          ],
+          "source": "ProjectioningManifold.reliable/0#/monitor/center"
+        }
+      ],
+      "planes": {
+        "groundward": {
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "office": "FOR STANDING FROM",
+          "origin": [
+            3,
+            0,
+            -2
+          ]
+        },
+        "monitor": {
+          "corners": [
+            [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              -1.6,
+              -1.0
+            ],
+            [
+              1.0,
+              -1.6,
+              -1.0
+            ]
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "office": "FOR REGARDING TOWARD",
+          "stock_faces": [
+            [
+              [
+                1.8,
+                1.5,
+                -1.01
+              ],
+              [
+                4.2,
+                1.5,
+                -1.01
+              ],
+              [
+                4.2,
+                3.3,
+                -1.01
+              ],
+              [
+                1.8,
+                3.3,
+                -1.01
+              ]
+            ],
+            [
+              [
+                1.8,
+                1.5,
+                -0.99
+              ],
+              [
+                4.2,
+                1.5,
+                -0.99
+              ],
+              [
+                4.2,
+                3.3,
+                -0.99
+              ],
+              [
+                1.8,
+                3.3,
+                -0.99
+              ]
+            ]
+          ]
+        },
+        "pivot": {
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "office": "FOR PIVOTING",
+          "origin": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        }
+      },
+      "units": "EX-TENT"
+    },
+    "b": {
+      "actual_loaded_pose": null,
+      "agar": {
+        "center": [
+          9.0,
+          3.0199999999999996,
+          -1.1
+        ],
+        "direction": [
+          -3.0,
+          -1.0,
+          -0.1299999999999999
+        ],
+        "finite_faces": [
+          [
+            [
+              7.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              7.5,
+              1.5199999999999996,
+              -2.6
+            ],
+            [
+              10.5,
+              1.5199999999999996,
+              -2.6
+            ],
+            [
+              10.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              7.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          [
+            [
+              7.5,
+              4.52,
+              0.3999999999999999
+            ],
+            [
+              10.5,
+              4.52,
+              0.3999999999999999
+            ],
+            [
+              10.5,
+              4.52,
+              -2.6
+            ],
+            [
+              7.5,
+              4.52,
+              -2.6
+            ],
+            [
+              7.5,
+              4.52,
+              0.3999999999999999
+            ]
+          ],
+          [
+            [
+              7.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              7.5,
+              4.52,
+              0.3999999999999999
+            ],
+            [
+              7.5,
+              4.52,
+              -2.6
+            ],
+            [
+              7.5,
+              1.5199999999999996,
+              -2.6
+            ],
+            [
+              7.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          [
+            [
+              10.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              10.5,
+              1.5199999999999996,
+              -2.6
+            ],
+            [
+              10.5,
+              4.52,
+              -2.6
+            ],
+            [
+              10.5,
+              4.52,
+              0.3999999999999999
+            ],
+            [
+              10.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          [
+            [
+              7.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              10.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ],
+            [
+              10.5,
+              4.52,
+              0.3999999999999999
+            ],
+            [
+              7.5,
+              4.52,
+              0.3999999999999999
+            ],
+            [
+              7.5,
+              1.5199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          [
+            [
+              7.5,
+              1.5199999999999996,
+              -2.6
+            ],
+            [
+              7.5,
+              4.52,
+              -2.6
+            ],
+            [
+              10.5,
+              4.52,
+              -2.6
+            ],
+            [
+              10.5,
+              1.5199999999999996,
+              -2.6
+            ],
+            [
+              7.5,
+              1.5199999999999996,
+              -2.6
+            ]
+          ]
+        ],
+        "inverse": [
+          3.0,
+          1.0,
+          0.1299999999999999
+        ],
+        "return": [
+          [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          [
+            9.0,
+            3.0199999999999996,
+            -1.1
+          ]
+        ],
+        "ribbon": {
+          "approach": [
+            [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -3.6
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -5.6
+            ]
+          ],
+          "bank": [
+            [
+              6.0,
+              2.0199999999999996,
+              -5.6
+            ],
+            [
+              7.5,
+              2.0199999999999996,
+              -0.7000000000000002
+            ],
+            [
+              7.5,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "center_attachment": null,
+          "mounted_closure": null,
+          "source": "layering-zero-round-one.v3",
+          "source_join_residual": 0.0
+        },
+        "seat": [
+          [
+            9.0,
+            3.0199999999999996,
+            -1.1
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "sight": [
+          [
+            9.0,
+            3.0199999999999996,
+            -1.1
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        ],
+        "sight_cuts": [
+          {
+            "face": 0,
+            "finite": false,
+            "parameter": 1.5,
+            "point": [
+              4.5,
+              1.5199999999999996,
+              -1.295
+            ]
+          },
+          {
+            "face": 1,
+            "finite": false,
+            "parameter": -1.5,
+            "point": [
+              13.5,
+              4.52,
+              -0.9050000000000002
+            ]
+          },
+          {
+            "face": 2,
+            "finite": true,
+            "parameter": 0.5,
+            "point": [
+              7.5,
+              2.5199999999999996,
+              -1.165
+            ]
+          },
+          {
+            "face": 3,
+            "finite": false,
+            "parameter": -0.5,
+            "point": [
+              10.5,
+              3.5199999999999996,
+              -1.0350000000000001
+            ]
+          },
+          {
+            "face": 4,
+            "finite": false,
+            "parameter": -11.538461538461547,
+            "point": [
+              43.61538461538464,
+              14.558461538461547,
+              0.3999999999999999
+            ]
+          },
+          {
+            "face": 5,
+            "finite": false,
+            "parameter": 11.538461538461547,
+            "point": [
+              -25.61538461538464,
+              -8.518461538461548,
+              -2.6
+            ]
+          }
+        ],
+        "source": "responsive-registration.json#/screens/cabinet"
+      },
+      "axle": {
+        "base": [
+          [
+            5.9399999999999995,
+            1.9599999999999995,
+            0.3999999999999999
+          ],
+          [
+            5.9399999999999995,
+            2.0799999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0600000000000005,
+            2.0799999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0600000000000005,
+            1.9599999999999995,
+            0.3999999999999999
+          ],
+          [
+            5.9399999999999995,
+            1.9599999999999995,
+            0.3999999999999999
+          ]
+        ],
+        "extent": [
+          0.1200000000000001,
+          0.94,
+          0.1200000000000001
+        ],
+        "foot": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "source": "source-world.json#/stock/cb:square-axle"
+      },
+      "hip_sections": [
+        {
+          "id": "hip-section-1",
+          "materialAddress": "/registration/hips · third/0",
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            [
+              6.072207214027401,
+              1.9185791819754665,
+              -0.78
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ]
+        },
+        {
+          "id": "hip-section-2",
+          "materialAddress": "/registration/hips · third/1",
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.072207214027401,
+              1.9185791819754665,
+              -0.78
+            ],
+            [
+              5.957312976175977,
+              1.9388381360366083,
+              -0.78
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ]
+        },
+        {
+          "id": "hip-section-3",
+          "materialAddress": "/registration/hips · third/2",
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              5.957312976175977,
+              1.9388381360366083,
+              -0.78
+            ],
+            [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ]
+        }
+      ],
+      "native_hip_difference": 0.0,
+      "offices": [
+        {
+          "id": "axle-foot",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "source": "source-world.json#/stock/cb:square-axle"
+        },
+        {
+          "id": "axle-top",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0,
+          "offset": [
+            0.0,
+            0.0,
+            -0.94
+          ],
+          "point": [
+            6.0,
+            2.0199999999999996,
+            -0.54
+          ],
+          "source": "source-world.json#/stock/cb:square-axle"
+        },
+        {
+          "id": "groundward-zero",
+          "inverse_residual": 0.0,
+          "monitor_distance": 1.0,
+          "offset": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "point": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          "source": "TraversalingPurchase.medium/0#/zero"
+        },
+        {
+          "id": "seat",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0,
+          "offset": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "point": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "source": "EmbodiedRegarding.read/4#/seat"
+        },
+        {
+          "id": "sacral",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.175,
+          "offset": [
+            0.0,
+            -0.17499999999999982,
+            -1.0999999999999999
+          ],
+          "point": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "source": "EmbodiedRegarding.read/4#/sacral"
+        },
+        {
+          "id": "XT hip",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.121679772085675,
+          "offset": [
+            0.1871014518788252,
+            -0.12167977208567482,
+            -1.18
+          ],
+          "point": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "source": "EmbodiedRegarding.read/4#/hips/left"
+        },
+        {
+          "id": "YT hip",
+          "inverse_residual": 4.440892098500626e-16,
+          "monitor_distance": 2.0609029099022496,
+          "offset": [
+            -0.15758126167544706,
+            -0.06090290990225,
+            -1.18
+          ],
+          "point": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ],
+          "source": "EmbodiedRegarding.read/4#/hips/right"
+        },
+        {
+          "id": "eye",
+          "inverse_residual": 0.0,
+          "monitor_distance": 2.0,
+          "offset": [
+            0.0,
+            0.0,
+            -1.63
+          ],
+          "point": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "source": "EmbodiedRegarding.read/4#/eye/origin"
+        },
+        {
+          "id": "light",
+          "inverse_residual": 0.0,
+          "monitor_distance": 0.0,
+          "offset": [
+            0.0,
+            2.0,
+            -3.63
+          ],
+          "point": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "source": "EmbodiedRegarding.read/4#/light/origin"
+        },
+        {
+          "id": "cup",
+          "inverse_residual": 4.440892098500626e-16,
+          "monitor_distance": 2.69,
+          "offset": [
+            0.0,
+            -0.6899999999999995,
+            -1.81
+          ],
+          "point": [
+            6.0,
+            1.3299999999999996,
+            -1.4100000000000001
+          ],
+          "source": "EmbodiedRegarding.read/4#/hipRegistration/cup"
+        },
+        {
+          "id": "monitor",
+          "inverse_residual": 0.0,
+          "monitor_distance": 0.0,
+          "offset": [
+            0.0,
+            2.0,
+            -0.3999999999999999
+          ],
+          "point": [
+            6.0,
+            4.02,
+            0.0
+          ],
+          "source": "ProjectioningManifold.reliable/0#/monitor/center"
+        }
+      ],
+      "planes": {
+        "groundward": {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "office": "FOR STANDING FROM",
+          "origin": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "monitor": {
+          "corners": [
+            [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              4.02,
+              2.0
+            ],
+            [
+              4.0,
+              4.02,
+              2.0
+            ]
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "office": "FOR REGARDING TOWARD",
+          "stock_faces": [
+            [
+              [
+                4.8,
+                4.01,
+                -1.1
+              ],
+              [
+                7.2,
+                4.01,
+                -1.1
+              ],
+              [
+                7.2,
+                4.01,
+                -2.9
+              ],
+              [
+                4.8,
+                4.01,
+                -2.9
+              ]
+            ],
+            [
+              [
+                4.8,
+                4.029999999999999,
+                -1.1
+              ],
+              [
+                7.2,
+                4.029999999999999,
+                -1.1
+              ],
+              [
+                7.2,
+                4.029999999999999,
+                -2.9
+              ],
+              [
+                4.8,
+                4.029999999999999,
+                -2.9
+              ]
+            ]
+          ]
+        },
+        "pivot": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "office": "FOR PIVOTING",
+          "origin": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ]
+        }
+      },
+      "units": "EX-TENT"
+    }
+  },
+  "verification": {
+    "focused_elixir": {
+      "failures": 0,
+      "tests": 55
+    },
+    "javascript": {
+      "failures": 0,
+      "tests": 336
+    },
+    "local_gate": "passed",
+    "scoped_formatting": "passed",
+    "standard_verify": "stopped after its repository-wide formatting touched an inherited template outside this round. Generated formatting restored."
+  }
+}
