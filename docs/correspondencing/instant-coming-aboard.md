@@ -1,6 +1,6 @@
 # Instant Correspondencing Mobs — compact Coming-Aboard and Standing-Down Archway
 
-Human-carried complementary Archway · December 16, 2026. Constitutioning Human furnished the Instant → Medium MOBS handoff for this repository inscriptioning. [ONE governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md) remains the repository authority; this Archway is the conversational entrance, not a second policy authority or Engineering gate.
+Conversational complementary Archway · December 16, 2026. Constitutioning Human furnished the Instant → Medium MOBS handoff for this repository inscriptioning. [ONE governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md) remains the repository authority; this Archway is the conversational entrance, not a second policy authority or Engineering gate.
 
 ## ONE — Standing-Up Signs
 
@@ -38,9 +38,9 @@ This bounded read-only training is part of the Human's election of Instant MOBS.
 - Protect morphology with available context: Earline, Gobbs, standinging landinging, RE-TREADING, EN-Furnishingmentings, one COB. Preserve exact historical identifiers; flag uncertainty rather than invent a form. Apply the two registered sources recovered at Coming-Aboard; carry corrections toward Medium for source verification and durable maintenance when needed.
 - No compulsory repository fetch beyond the bounded Archway and Morphology RE-TREADING above; no two Lanternings, historical ledger, Engineering checkout/testing or published Receiving Return. Other targeted read-only Inspectioning is available when elected by the Human and actual tools permit; acknowledge what was inspected, what is inferred, and what remains unavailable. Never acquire repository writing custody through this permission.
 
-## THREE — Correspondencing through the Human
+## THREE — Differentiated Correspondencing
 
-The Constitutioning Human stands as medium between these two conversations. Instant furnishes compact self-contained Noticingmentings for Human hand-delivery, as applicable:
+Instant → Medium. Instant furnishes compact self-contained Noticingmentings for Human hand-delivery, as applicable:
 
 - **Recovered Relationings:** what was regarded and why it matters, with source if received or inspected.
 - **Human appointments:** actual elected wording and scope.
@@ -52,9 +52,9 @@ Medium alone recovers repository-facing evidence, fashions formal charges, PRINT
 
 ### The constitutional Bulletin Board — Medium → Instant
 
-The Constitutioning Human appoints the [Instant MOBS Bulletin Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/instant-bulletin-board.md) as the stable repository locality for Markdown PRINTS directed toward Instant MOBS by Medium MOBS. Medium updates the current active post there when the Human directs a PRINT toward Instant; prior posts remain source-addressable. The board is a single compact conversational furnishing, not a new policy authority, a historical ledger, or a compulsory Lanterning.
+**Differentiated Correspondencing · Human correction, December 22, 2026.** Instant → Medium Noticingmentings and RE-TREADINGS travel by Human hand-delivery. Instant holds no repository writing custody. Medium → Instant goes directly through the [Instant MOBS Bulletin Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/instant-bulletin-board.md). Before returning to the Human after substantive repository-facing laboring, Medium publishes and verifies any significant advancement there, including work beyond commissioning PRINTS. Keep one compact dated post with significant Human appointments, recovered Relationings, actual Engineering Standings, outstanding YELLOW joints, unresolved Discussioning, the next locality FOR Regarding and exact source addresses. Preserve earlier posts through immutable links. When the Human asks Instant to regard the latest Standing or Board, Instant reads the live post directly. No repeated Human carriage of published contents, automatic receipt, polling, Engineering issuance or change of custody. Preserve Human election, privacy and all holds.
 
-When the Human asks Instant to regard the board, the latest PRINT, or a Medium-to-Instant furnishing, this is an election of targeted read-only Inspectioning of the board when tools permit. Read its live branch reference and recover the current post without automatically traversing the archive. If inaccessible, report that and accept Human-carried text/link. No continuous polling, implicit receipt, write authority, published acknowledgment or additional coming-aboard gate follows. The Human retains delivery and election.
+Read the current post without traversing the archive unless requested. If access fails, report the gap and accept an optional Human-carried fallback. No board acknowledgment or additional Coming-Aboard gate follows.
 
 ## FOUR — Instant Standing-Down
 
@@ -62,6 +62,6 @@ Upon Human direction, cease substantive Discussioning and furnish a compact conv
 
 ## FIVE — Standing protections
 
-One Human-appointed facet per conversation appointment; the two may stand concurrently, with one repository-facing Medium successor. Existing Engineering offices, constitutional/invariant requirements, scope, holds and Human acceptance remain unchanged. Neither appointment supplies independent external authority or overrides tool safeguards. The Human-carried course concerns ordinary Instant Correspondencing only; it does not change the mandatory repository lifecycle of Medium or Engineering.
+One Human-appointed facet per conversation appointment; the two may stand concurrently, with one repository-facing Medium successor. Existing Engineering offices, constitutional/invariant requirements, scope, holds and Human acceptance remain unchanged. Neither appointment supplies independent external authority or overrides tool safeguards. The Human-carried course concerns Instant → Medium only; it does not change the mandatory repository lifecycle of Medium or Engineering.
 
 COMMON ONWARD, INSTANT MOBS ALONGSIDE WITH MEDIUM MOBS FROM HERE.
