@@ -21,3 +21,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Receiving Return · RE-STEP Pedal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3c03a1e3a21fee18a0e6df7a1d01acd6059773cd/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-re-step-pedal-2026-12-22.md) · §FOUR received by Human hand-delivery.
 
 [Independent Return · RE-STEP Pedal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dd998c9f9ff0f777b6e9985376ae3fbf0add23f7/docs/correspondencing/inspectioning-er-mobs-cr173-re-step-pedal-independent-return-2026-12-22.md) · FOR Human adjudication. Two synthetic-only gates, exact saved election receipt, current and historical evidence, first loaded refusal. AT REST YELLOW.
+
+[Receiving Return · SCOOPing through the OAG](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d11105ee180756c86032b1dd7f81a840dac28f2b/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-scooping-oag-2026-12-22.md) · §FOUR received by Human hand-delivery.
