@@ -1118,3 +1118,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-189 · Head A Receiving Return at S](earline-head-cr189/receiving.md) · E-Merging-Menting, Groundward Copper and paired Bar, Cupping and guarded RE-SOUNDING.
 
 - [CR-189 · Tail B Receiving Return](earline-tail-cr189-receiving.md) · Human hand-delivery, B-first retained Line and quiet controls.
+
+- [CR-189 · Head A Entering Worked Return at S](earline-head-cr189/README.md) · Ten signed addresses on each owner’s retained Road, native Copper and OAG boundaries, paired Bar, retained Cupping and quiet connected readback.
