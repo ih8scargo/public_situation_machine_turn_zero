@@ -1,0 +1,540 @@
+{
+  "sender": "EARLINE FROM HERE · Head A · Bearinging Archway S",
+  "recipient": "Inspectioning-er Mobs",
+  "technical_inquiry": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8012609811",
+  "human_receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8012639869",
+  "bulletin_board": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b286276215ed190006dde18b0d5987446349ad8c/docs/correspondencing/instant-bulletin-board.md",
+  "served_executable": "3b53c8db0ce529e773fc1ed65c15c46167eae20b",
+  "head_a_authorized_opening": {
+    "file": {
+      "id": "garden-notes",
+      "label": "Garden Notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+    "turn": 1,
+    "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+    "receipt": {
+      "aperture": "rooming:pretend/01/pocketing/02",
+      "bearing": 50.98675990920441,
+      "material": "card-pretend/9",
+      "revision": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+      "turn": 1
+    },
+    "occurrence": "rooming:pretend/01/pocketing/02",
+    "authored_head": {
+      "address": 1,
+      "identity": "4b5b7508eda02e145fb152496b0543ac5771db72901462a04519cd35176b8ae8",
+      "material": "card-pretend/9",
+      "revision": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82"
+    },
+    "prospective_fifth": {
+      "fifthPoint": null,
+      "four": [
+        [
+          5.910251297906979,
+          -0.3700000000000001,
+          1.0012409443131354
+        ],
+        [
+          5.086471334364037,
+          -0.3700000000000001,
+          -2.913013336091394
+        ],
+        [
+          5.086471334364037,
+          3.63,
+          -2.913013336091394
+        ],
+        [
+          5.910251297906979,
+          3.63,
+          1.0012409443131354
+        ]
+      ],
+      "fromHead": {
+        "address": 1,
+        "identity": "4b5b7508eda02e145fb152496b0543ac5771db72901462a04519cd35176b8ae8",
+        "material": "card-pretend/9",
+        "revision": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+        "turn": 1
+      },
+      "phase": "prospective",
+      "pointingable": {
+        "extent": 0.5,
+        "origin": [
+          3,
+          2.4,
+          -1
+        ],
+        "outComparison": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3.0,
+            2.7535533905932734,
+            -0.6464466094067259
+          ]
+        ],
+        "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+      },
+      "receiver": [
+        "rooming:pretend/01/pocketing/02",
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "regarding": {
+        "bearing": 51.174230366952585,
+        "invariantCamera": [
+          6,
+          6,
+          -2
+        ],
+        "pivot": 17,
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "target": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      }
+    },
+    "charts": {
+      "A": {
+        "structural": {
+          "offset": [
+            2.0000000000000004,
+            1.4142135623730951,
+            1.414213562373095
+          ],
+          "table": [
+            6,
+            3,
+            -2
+          ],
+          "zero": [
+            3,
+            0,
+            -2
+          ],
+          "source": "FurnishingSurface.fifth_projection/0",
+          "point": [
+            8.0,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 0.7853981633974483,
+          "outward": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0.0
+          ]
+        },
+        "acquired": {
+          "head": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "pin": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "phase": "confirmed",
+          "opening": {
+            "clothSource": "/piece/fittings/sail/0/0–3",
+            "establishedAt": 9,
+            "opening": 1,
+            "openingHead": {
+              "address": 1,
+              "identity": "4b5b7508eda02e145fb152496b0543ac5771db72901462a04519cd35176b8ae8",
+              "material": "card-pretend/9",
+              "revision": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82"
+            },
+            "openingMaterial": {
+              "material": "card-pretend/9",
+              "revision": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+              "turn": 1
+            },
+            "receiver": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          },
+          "support": null,
+          "fifth_point": null
+        },
+        "exported_out_comparison": {
+          "finite": {
+            "retained_four": {
+              "finite": false,
+              "hit": {
+                "signed": 0.00692421713387662,
+                "parameter": -342.94856222358055,
+                "point": [
+                  5.574987460535295,
+                  1.9892010229083903,
+                  -0.5857864376269051
+                ],
+                "inside": true,
+                "uv": [
+                  0.4055127663810694,
+                  0.5898002557270976
+                ]
+              }
+            },
+            "prepared_four": {
+              "finite": false,
+              "hit": {
+                "signed": 0.0069194893624062856,
+                "parameter": -342.7698441346556,
+                "point": [
+                  5.57625118826129,
+                  1.990464750634385,
+                  -0.5857864376269051
+                ],
+                "inside": true,
+                "uv": [
+                  0.40544820756407907,
+                  0.5901161876585963
+                ]
+              }
+            }
+          },
+          "from": [
+            8.0,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "direction": [
+            0.7071067811865476,
+            0.7071067811865476,
+            0.0
+          ],
+          "endpoint": [
+            8.007071067811866,
+            4.42128463018496,
+            -0.5857864376269051
+          ],
+          "extent": 0.010000000000000358,
+          "inverse_residual": 0.0,
+          "displacement": [
+            0.007071067811865476,
+            0.007071067811865476,
+            0.0
+          ],
+          "returned": [
+            8.0,
+            4.414213562373095,
+            -0.5857864376269051
+          ]
+        },
+        "rotated_structural_comparison": {
+          "finite": {
+            "retained_four": {
+              "finite": false,
+              "hit": {
+                "signed": 0.005910506849098597,
+                "parameter": -401.76762690817674,
+                "point": [
+                  5.159073865520014,
+                  2.4053754278322113,
+                  -2.5946245721677883
+                ],
+                "inside": true,
+                "uv": [
+                  0.9183732962344735,
+                  0.6938438569580528
+                ]
+              }
+            },
+            "prepared_four": {
+              "finite": false,
+              "hit": {
+                "signed": 0.005889764407977609,
+                "parameter": -402.6973111234888,
+                "point": [
+                  5.152500005389921,
+                  2.400727006755651,
+                  -2.599272993244349
+                ],
+                "inside": true,
+                "uv": [
+                  0.9198467139915548,
+                  0.6926817516889128
+                ]
+              }
+            }
+          },
+          "from": [
+            8.0,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "direction": [
+            0.7071067811865476,
+            0.5,
+            0.4999999999999999
+          ],
+          "endpoint": [
+            8.007071067811866,
+            4.419213562373095,
+            -0.5807864376269051
+          ],
+          "extent": 0.01000000000000044,
+          "inverse_residual": 0.0,
+          "displacement": [
+            0.007071067811865476,
+            0.005,
+            0.004999999999999999
+          ],
+          "returned": [
+            8.0,
+            4.414213562373095,
+            -0.5857864376269051
+          ]
+        },
+        "separation": 0.0054119610014619415
+      },
+      "B": {
+        "structural": {
+          "offset": [
+            2.0,
+            1.414213562373095,
+            -1.4142135623730951
+          ],
+          "table": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "zero": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          "source": "FurnishingSurface.fifth_projection/0",
+          "point": [
+            11.0,
+            4.4342135623730945,
+            -4.0142135623730955
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "angle": 0.7853981633974483,
+          "outward": [
+            0.7071067811865475,
+            0.0,
+            -0.7071067811865475
+          ]
+        },
+        "acquired": {
+          "head": [
+            7.27512825676143,
+            2.0729565250927093,
+            -0.09555216603213146
+          ],
+          "tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "pin": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "phase": "confirmed",
+          "opening": {
+            "clothSource": "/piece/fittings/sail/0/0–3",
+            "establishedAt": 9,
+            "opening": 1,
+            "openingHead": {
+              "address": 1,
+              "identity": "4b5b7508eda02e145fb152496b0543ac5771db72901462a04519cd35176b8ae8",
+              "material": "card-pretend/9",
+              "revision": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82"
+            },
+            "openingMaterial": {
+              "material": "card-pretend/9",
+              "revision": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+              "turn": 1
+            },
+            "receiver": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          },
+          "support": null,
+          "fifth_point": null
+        },
+        "exported_out_comparison": {
+          "finite": {
+            "retained_four": {
+              "finite": false,
+              "hit": {
+                "signed": 0.006924217133876618,
+                "parameter": -342.94856222358067,
+                "point": [
+                  8.574987460535295,
+                  4.4342135623730945,
+                  -1.5892010229083904
+                ],
+                "inside": true,
+                "uv": [
+                  0.4055127663810694,
+                  0.5898002557270976
+                ]
+              }
+            },
+            "prepared_four": {
+              "finite": false,
+              "hit": {
+                "signed": 0.006919489362406284,
+                "parameter": -342.76984413465567,
+                "point": [
+                  8.57625118826129,
+                  4.4342135623730945,
+                  -1.590464750634386
+                ],
+                "inside": true,
+                "uv": [
+                  0.405448207564079,
+                  0.5901161876585965
+                ]
+              }
+            }
+          },
+          "from": [
+            11.0,
+            4.4342135623730945,
+            -4.0142135623730955
+          ],
+          "direction": [
+            0.7071067811865475,
+            0.0,
+            -0.7071067811865475
+          ],
+          "endpoint": [
+            11.007071067811866,
+            4.4342135623730945,
+            -4.021284630184961
+          ],
+          "extent": 0.010000000000000358,
+          "inverse_residual": 0.0,
+          "displacement": [
+            0.0070710678118654745,
+            0.0,
+            -0.0070710678118654745
+          ],
+          "returned": [
+            11.0,
+            4.4342135623730945,
+            -4.0142135623730955
+          ]
+        },
+        "rotated_structural_comparison": {
+          "finite": {
+            "retained_four": {
+              "finite": false,
+              "hit": {
+                "signed": 0.0059105068490985955,
+                "parameter": -401.76762690817685,
+                "point": [
+                  8.159073865520014,
+                  2.4253754278322104,
+                  -2.0053754278322113
+                ],
+                "inside": true,
+                "uv": [
+                  0.9183732962344737,
+                  0.6938438569580528
+                ]
+              }
+            },
+            "prepared_four": {
+              "finite": false,
+              "hit": {
+                "signed": 0.005889764407977609,
+                "parameter": -402.6973111234888,
+                "point": [
+                  8.152500005389921,
+                  2.4207270067556506,
+                  -2.0007270067556515
+                ],
+                "inside": true,
+                "uv": [
+                  0.9198467139915548,
+                  0.6926817516889129
+                ]
+              }
+            }
+          },
+          "from": [
+            11.0,
+            4.4342135623730945,
+            -4.0142135623730955
+          ],
+          "direction": [
+            0.7071067811865475,
+            0.4999999999999999,
+            -0.5
+          ],
+          "endpoint": [
+            11.007071067811866,
+            4.439213562373094,
+            -4.019213562373095
+          ],
+          "extent": 0.010000000000000385,
+          "inverse_residual": 0.0,
+          "displacement": [
+            0.0070710678118654745,
+            0.004999999999999999,
+            -0.005
+          ],
+          "returned": [
+            11.0,
+            4.4342135623730945,
+            -4.0142135623730955
+          ]
+        },
+        "separation": 0.005411961001461838
+      }
+    },
+    "reciprocal_endpoint_residual": {
+      "exported_out_comparison": 8.881784197001252e-16,
+      "rotated_structural_comparison": 8.95090418262362e-16
+    },
+    "peer": "The other authenticated owner's use of the Head A Line refused. A common authenticated occurrence across EARLINE offices remains unevidenced."
+  },
+  "interpretation": "Structural FIVE supplies a conditional comparison P only. Exported native outward gives the primary candidate bearing. The rotated structural tangent gives a distinct endpoint.",
+  "missing_consumer": "Bind actual phase-specific COB origin and elected bearing to the .01 point on the existing FIVE Purchasing Surfacing and consume it in the ordinary signed NINTH Folder. Prospective and retained fifthPoint, plus physical support, are unset.",
+  "ordinary_folder": "Two authorized TURN ONE owners confirmed the inherited NINTH Folder and full Return using keyboard and touch. Both saved rows stayed exact. Stale source and unqualified material election refused.",
+  "optical_material_boundary": "Each short candidate misses both finite FOUR faces. The intentional RE-CEPTING optical MISS carries in its own Hailing scope. Human STOP carries. ONE Rod last evidenced with Head A at S. No qualified Sounding or newly acquired TURN.",
+  "arc": "145 signed points of the existing 1.5-turn Workshop reference, independently mapped to both chart views. Owner-local fitted transform remains unbound."
+}
