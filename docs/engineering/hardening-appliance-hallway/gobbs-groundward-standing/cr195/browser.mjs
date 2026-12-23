@@ -89,8 +89,8 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
       await send("Input.dispatchTouchEvent", {type:"touchEnd", touchPoints:[]})
     }
     const keyboard = async selector => {
-      await evaluate(query(selector)+".focus()")
-      await send("Input.dispatchKeyEvent", {type:"rawKeyDown", key:"Enter", code:"Enter", windowsVirtualKeyCode:13})
+      assert.equal(await evaluate(`(() => {const node = ${query(selector)}; node.focus(); return document.activeElement === node})()`), true, selector)
+      await send("Input.dispatchKeyEvent", {type:"keyDown", key:"Enter", code:"Enter", windowsVirtualKeyCode:13, text:"\r", unmodifiedText:"\r"})
       await send("Input.dispatchKeyEvent", {type:"keyUp", key:"Enter", code:"Enter", windowsVirtualKeyCode:13})
     }
     const harbor = "[data-en-harbor]"

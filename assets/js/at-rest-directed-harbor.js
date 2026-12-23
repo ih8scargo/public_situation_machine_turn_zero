@@ -501,7 +501,7 @@ export class DirectedHarbor {
     const chart = this.part("recepting-chart").value
     const face = opening.charts[chart]
     if (!face) return
-    const format = point => "[" + coordinate(point) + "]"
+    const format = point => "[" + point.map(value => Number(value.toFixed(6))).join(", ") + "]"
     const medium = opening.medium.bearing
     const condition = opening.lanterning
     const offered = receipt?.reseating?.issuing?.condition
