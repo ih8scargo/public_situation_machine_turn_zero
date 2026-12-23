@@ -89,3 +89,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Inspectioning-er Mobs · CR-179 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3498661ece82bc8acdc5c304db67c4a634355e11/docs/correspondencing/inspectioning-er-mobs-receiving-cr179-2026-12-23.md) · Independent native replay, retained Grounding and authoritative before/after checks received. Existing isolated limits carry.
 
 [CR-179 · Independent Road, Gauge and Bar Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31156dd4c15936d80b9ccf9d13d091b955886139/docs/correspondencing/inspectioning-er-mobs-cr179-independent-road-gauge-bar-return-2026-12-23.md) · Replayed first isolated /02 acquisition before the Gauge ticket, confirmed the finite miss in both charts and verified the prepared Bar with the installed signed measure still open.
+
+## CR-181 · Human hand-delivery
+
+[Inspectioning-er Mobs · CR-181 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f1542c091dd6ef8fb2ffffb630adbf2a215bca38/docs/correspondencing/inspectioning-er-mobs-receiving-cr181-2026-12-23.md) · Exact PRINT received. Two-owner replay, Hailing joins, LEDGING, Gauge semantics and executable Card counts taken up within isolated authority.
