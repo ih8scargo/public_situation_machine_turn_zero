@@ -2033,3 +2033,5 @@ Exact `a138a127d` native read verified the two reciprocal outward-to-peer-inward
 ## XXVI · CR-185 · continuing ZERO ONE TWO and the Bar
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr185-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr185-origin-bar/entry.json). Signed conjoint origin and distinct Bar, FIVE projection, addressed TENTH and own TWOs FOR Gobbs.
+
+[XXVI Worked Return and native origin operands FOR Gobbs](../../architecture/inspectioning/one-working-machine/round-one/cr185-origin-bar.md) · [Signed measurements](../../architecture/inspectioning/one-working-machine/round-one/cr185-origin-bar.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr185-origin-bar/return.json). The entering native Bar and pointed prospect exercised on all twenty signed face copies for each owner. Both TURN 1 authorized FIVE-to-TENTH Hailings read back exactly after the comparisons. The TWO rail reaches its opposed Cage and misses both current Hailing Screens.

@@ -1,0 +1,3587 @@
+{
+  "build": "d603aee8f64995e8b24ffb43bba7abf61aaf7ab7",
+  "origin_instrument": {
+    "A": {
+      "five": {
+        "offset": [
+          2.0000000000000004,
+          1.4142135623730951,
+          1.414213562373095
+        ],
+        "table": [
+          6,
+          3,
+          -2
+        ],
+        "zero": [
+          3,
+          0,
+          -2
+        ],
+        "point": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": 0.7853981633974483
+      },
+      "fixed": {
+        "camera": [
+          6,
+          6,
+          -2
+        ],
+        "flatMonitor": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "light": {
+          "direction": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin": [
+            3,
+            3.63,
+            -1
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ]
+      },
+      "working_seam": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "registry_bar": [
+        [
+          1.8,
+          2.4,
+          -1
+        ],
+        [
+          4.2,
+          2.4,
+          -1
+        ]
+      ],
+      "working_bar": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "ground_zero": [
+        3,
+        0,
+        -3
+      ],
+      "native_zero_source": {
+        "entry": "rail-line/0",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "source_groundward_zero": [
+        3,
+        0,
+        -2
+      ],
+      "at_zero_degrees": {
+        "cross": [
+          3.0,
+          1.63,
+          -2.288269230769231
+        ],
+        "eye": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "hipRegistration": {
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "cup": [
+            3.0,
+            1.81,
+            -3.69
+          ],
+          "groundward": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "reClasping": [
+            [
+              3.0,
+              1.81,
+              -3.69
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "source": "civic-registration.json#/registration/hips · thirds on the retained transverse segment"
+        },
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "prospectiveReturn": {
+          "xtToXt": [
+            [
+              3.0,
+              1.63,
+              -2.288269230769231
+            ],
+            [
+              9.0,
+              1.63,
+              -2.288269230769231
+            ]
+          ],
+          "xtTowardYt": [
+            [
+              3.0,
+              1.63,
+              -2.288269230769231
+            ],
+            [
+              3.0,
+              1.63,
+              -8.288269230769231
+            ]
+          ]
+        },
+        "sacralRay": {
+          "direction": [
+            0.0,
+            0.5130441023431512,
+            0.8583622481510413
+          ],
+          "origin": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        }
+      },
+      "at_nine_degrees": {
+        "cross": [
+          2.8612847464806723,
+          1.63,
+          -2.299186357983811
+        ],
+        "eye": {
+          "direction": [
+            -0.15643446504023087,
+            0.0,
+            0.9876883405951378
+          ],
+          "origin": [
+            2.9726239686179596,
+            1.63,
+            -3.0021545403958507
+          ]
+        },
+        "hipRegistration": {
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "cup": [
+            3.080563749495719,
+            1.81,
+            -3.683659495406496
+          ],
+          "groundward": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "reClasping": [
+            [
+              3.080563749495719,
+              1.81,
+              -3.683659495406496
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ],
+          "source": "civic-registration.json#/registration/hips · thirds on the retained transverse segment"
+        },
+        "hips": {
+          "left": [
+            3.1764568011995373,
+            1.18,
+            -3.093067117038231
+          ],
+          "right": [
+            2.826510107894801,
+            1.18,
+            -3.0869587747851823
+          ]
+        },
+        "prospectiveReturn": {
+          "xtToXt": [
+            [
+              2.8612847464806723,
+              1.63,
+              -2.299186357983811
+            ],
+            [
+              8.7874147900515,
+              1.63,
+              -1.360579567742426
+            ]
+          ],
+          "xtTowardYt": [
+            [
+              2.8612847464806723,
+              1.63,
+              -2.299186357983811
+            ],
+            [
+              3.7998915367220576,
+              1.63,
+              -8.225316401554638
+            ]
+          ]
+        },
+        "sacralRay": {
+          "direction": [
+            -0.13427743910023804,
+            0.5130441023431511,
+            0.8477943845058139
+          ],
+          "origin": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        }
+      },
+      "rotation_axis": [
+        0,
+        -1,
+        0
+      ],
+      "native_two_cross": [
+        3,
+        2.4,
+        -1
+      ],
+      "bar_plane_offset": [
+        0.0,
+        -1.3,
+        0.0
+      ],
+      "registry_extent": 2.4000000000000004,
+      "working_seam_extent": 4.0,
+      "mounted_tenth": null
+    },
+    "B": {
+      "five": {
+        "offset": [
+          2.0,
+          1.414213562373095,
+          -1.4142135623730951
+        ],
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "zero": [
+          6.0,
+          3.0199999999999996,
+          0.3999999999999999
+        ],
+        "point": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle": 0.7853981633974483
+      },
+      "fixed": {
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "flatMonitor": [
+          6.0,
+          3.9849999999999994,
+          -2.0
+        ],
+        "light": {
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ],
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      },
+      "working_seam": [
+        [
+          4.0,
+          4.02,
+          -0.7
+        ],
+        [
+          8.0,
+          4.02,
+          -0.7
+        ]
+      ],
+      "registry_bar": [
+        [
+          4.8,
+          4.02,
+          -2.0
+        ],
+        [
+          7.2,
+          4.02,
+          -2.0
+        ]
+      ],
+      "working_bar": [
+        [
+          4.8,
+          4.02,
+          -0.7
+        ],
+        [
+          7.2,
+          4.02,
+          -0.7
+        ]
+      ],
+      "ground_zero": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "native_zero_source": {
+        "entry": "rail-line/0",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "source_groundward_zero": [
+        6.0,
+        3.0199999999999996,
+        0.3999999999999999
+      ],
+      "at_zero_degrees": {
+        "cross": [
+          6.0,
+          2.7317307692307686,
+          -1.23
+        ],
+        "eye": {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "hipRegistration": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cup": [
+            6.0,
+            1.3299999999999996,
+            -1.4100000000000001
+          ],
+          "groundward": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "reClasping": [
+            [
+              6.0,
+              1.3299999999999996,
+              -1.4100000000000001
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "source": "civic-registration.json#/registration/hips · thirds on the retained transverse segment"
+        },
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "prospectiveReturn": {
+          "xtToXt": [
+            [
+              6.0,
+              2.7317307692307686,
+              -1.23
+            ],
+            [
+              12.0,
+              2.7317307692307686,
+              -1.23
+            ]
+          ],
+          "xtTowardYt": [
+            [
+              6.0,
+              2.7317307692307686,
+              -1.23
+            ],
+            [
+              6.0,
+              -3.2682692307692314,
+              -1.23
+            ]
+          ]
+        },
+        "sacralRay": {
+          "direction": [
+            0.0,
+            0.8583622481510416,
+            -0.5130441023431511
+          ],
+          "origin": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ]
+        }
+      },
+      "at_nine_degrees": {
+        "cross": [
+          5.861284746480672,
+          2.7208136420161884,
+          -1.23
+        ],
+        "eye": {
+          "direction": [
+            -0.15643446504023073,
+            0.9876883405951382,
+            0.0
+          ],
+          "origin": [
+            5.97262396861796,
+            2.017845459604149,
+            -1.23
+          ]
+        },
+        "hipRegistration": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "cup": [
+            6.0805637494957185,
+            1.3363405045935037,
+            -1.4100000000000001
+          ],
+          "groundward": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "reClasping": [
+            [
+              6.0805637494957185,
+              1.3363405045935037,
+              -1.4100000000000001
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "source": "civic-registration.json#/registration/hips · thirds on the retained transverse segment"
+        },
+        "hips": {
+          "left": [
+            6.176456801199537,
+            1.9269328829617685,
+            -0.78
+          ],
+          "right": [
+            5.826510107894801,
+            1.9330412252148172,
+            -0.78
+          ]
+        },
+        "prospectiveReturn": {
+          "xtToXt": [
+            [
+              5.861284746480672,
+              2.7208136420161884,
+              -1.23
+            ],
+            [
+              11.7874147900515,
+              3.6594204322575736,
+              -1.23
+            ]
+          ],
+          "xtTowardYt": [
+            [
+              5.861284746480672,
+              2.7208136420161884,
+              -1.23
+            ],
+            [
+              6.799891536722058,
+              -3.2053164015546383,
+              -1.23
+            ]
+          ]
+        },
+        "sacralRay": {
+          "direction": [
+            -0.13427743910023793,
+            0.8477943845058142,
+            -0.5130441023431511
+          ],
+          "origin": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ]
+        }
+      },
+      "rotation_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "native_two_cross": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "bar_plane_offset": [
+        0.0,
+        0.0,
+        1.3000000000000003
+      ],
+      "registry_extent": 2.4000000000000004,
+      "working_seam_extent": 4.0,
+      "mounted_tenth": null
+    }
+  },
+  "chart_face_counts": {
+    "mounted": 0,
+    "underlying_source_available": 20,
+    "read_only_native_bar_producer_executed": 20,
+    "separately_bound_conjoint_consumer": 0,
+    "card_pairs_per_owner": 10,
+    "unique_local_law_entering": 2,
+    "finite_regarding_entering": 2,
+    "approaching_entering": 2,
+    "outgoing_entering": 2,
+    "pointed_prospect_exercised": 20
+  },
+  "native_owner_card_sequences": [
+    {
+      "turn": 1,
+      "charts": {
+        "A": {
+          "return": [
+            "eighteenth:configuration/here/9",
+            "eighteenth:configuration/here/8",
+            "eighteenth:configuration/here/7",
+            "eighteenth:configuration/here/6",
+            "eighteenth:configuration/here/5",
+            "eighteenth:configuration/here/4",
+            "eighteenth:configuration/here/3",
+            "eighteenth:configuration/here/2",
+            "eighteenth:configuration/here/1",
+            "eighteenth:configuration/here/0"
+          ],
+          "positive": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": 1,
+            "road": {
+              "path": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3.4589798549162776,
+                  2.5318522409980244,
+                  -2.4632659985590233
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.2,
+              "source_length": 3.592112571238583,
+              "re_rolled": 2.873690056990866,
+              "unscrolled": 0.7184225142477166
+            },
+            "degrees": 9.0,
+            "returning": [
+              [
+                5.498361316135508,
+                1.3197101283143085,
+                -1.1015071669110974
+              ],
+              [
+                5.039645899706738,
+                1.8487743518770168,
+                -1.2618971719241063
+              ],
+              [
+                4.519750077955546,
+                2.245849190734936,
+                -1.558936330681136
+              ],
+              [
+                3.9788823931769075,
+                2.479127622367896,
+                -1.9702762016195745
+              ],
+              [
+                3.459013423462734,
+                2.5318618843146754,
+                -2.4632267432843764
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "approaching": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.459013423462734,
+                2.5318618843146754,
+                -2.4632267432843764
+              ],
+              [
+                3.9788823931769075,
+                2.479127622367896,
+                -1.9702762016195745
+              ],
+              [
+                4.519750077955546,
+                2.245849190734936,
+                -1.558936330681136
+              ],
+              [
+                5.039645899706738,
+                1.8487743518770168,
+                -1.2618971719241063
+              ],
+              [
+                5.498361316135508,
+                1.3197101283143085,
+                -1.1015071669110974
+              ]
+            ]
+          },
+          "zero": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": 0,
+            "road": {
+              "path": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.0,
+              "source_length": 3.592112571238583,
+              "re_rolled": 3.592112571238583,
+              "unscrolled": 0.0
+            },
+            "degrees": 0.0,
+            "approaching": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.459013423462734,
+                2.614208282968721,
+                -2.490463056130661
+              ],
+              [
+                3.9788823931769075,
+                2.6392377215706224,
+                -1.9953320975813427
+              ],
+              [
+                4.519750077955546,
+                2.4731790671944003,
+                -1.552563716375612
+              ],
+              [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ]
+          },
+          "forward": [
+            {
+              "id": "eighteenth:configuration/here/0",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 0,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/1",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 1,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/2",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 2,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": true
+            },
+            {
+              "id": "eighteenth:configuration/here/3",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 3,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/4",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 4,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/5",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 5,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/6",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 6,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/7",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 7,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/8",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 8,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/9",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 9,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            }
+          ],
+          "negative": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": -1,
+            "road": {
+              "path": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3.4589798549162776,
+                  2.6912588608934196,
+                  -2.5302802136271976
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.2,
+              "source_length": 3.5921125712385833,
+              "re_rolled": 2.8736900569908665,
+              "unscrolled": 0.7184225142477167
+            },
+            "degrees": -9.0,
+            "returning": [
+              [
+                5.498361316135508,
+                1.9592498271691792,
+                -0.860598090749142
+              ],
+              [
+                5.039645899706738,
+                2.412856567250226,
+                -1.1766278863620396
+              ],
+              [
+                4.519750077955546,
+                2.6987070321521385,
+                -1.5818317871385341
+              ],
+              [
+                3.9788823931769075,
+                2.793456994083803,
+                -2.0451262516022624
+              ],
+              [
+                3.459013423462734,
+                2.691280162779544,
+                -2.530245859591173
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "approaching": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.459013423462734,
+                2.691280162779544,
+                -2.530245859591173
+              ],
+              [
+                3.9788823931769075,
+                2.793456994083803,
+                -2.0451262516022624
+              ],
+              [
+                4.519750077955546,
+                2.6987070321521385,
+                -1.5818317871385341
+              ],
+              [
+                5.039645899706738,
+                2.412856567250226,
+                -1.1766278863620396
+              ],
+              [
+                5.498361316135508,
+                1.9592498271691792,
+                -0.860598090749142
+              ]
+            ]
+          },
+          "fixed_bar_from": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "B": {
+          "return": [
+            "eighteenth:configuration/across/9",
+            "eighteenth:configuration/across/8",
+            "eighteenth:configuration/across/7",
+            "eighteenth:configuration/across/6",
+            "eighteenth:configuration/across/5",
+            "eighteenth:configuration/across/4",
+            "eighteenth:configuration/across/3",
+            "eighteenth:configuration/across/2",
+            "eighteenth:configuration/across/1",
+            "eighteenth:configuration/across/0"
+          ],
+          "positive": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": 1,
+            "road": {
+              "path": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.458979854916278,
+                  2.5567340014409763,
+                  -2.1318522409980245
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.2,
+              "source_length": 3.592112571238583,
+              "re_rolled": 2.873690056990866,
+              "unscrolled": 0.7184225142477166
+            },
+            "degrees": 9.0,
+            "returning": [
+              [
+                8.498361316135508,
+                3.9184928330889024,
+                -0.9197101283143085
+              ],
+              [
+                8.039645899706738,
+                3.7581028280758932,
+                -1.4487743518770169
+              ],
+              [
+                7.519750077955546,
+                3.4610636693188637,
+                -1.8458491907349361
+              ],
+              [
+                6.9788823931769075,
+                3.049723798380425,
+                -2.079127622367896
+              ],
+              [
+                6.459013423462734,
+                2.556773256715623,
+                -2.1318618843146755
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "approaching": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.459013423462734,
+                2.556773256715623,
+                -2.1318618843146755
+              ],
+              [
+                6.9788823931769075,
+                3.049723798380425,
+                -2.079127622367896
+              ],
+              [
+                7.519750077955546,
+                3.4610636693188637,
+                -1.8458491907349361
+              ],
+              [
+                8.039645899706738,
+                3.7581028280758932,
+                -1.4487743518770169
+              ],
+              [
+                8.498361316135508,
+                3.9184928330889024,
+                -0.9197101283143085
+              ]
+            ]
+          },
+          "zero": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": 0,
+            "road": {
+              "path": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.0,
+              "source_length": 3.592112571238583,
+              "re_rolled": 3.592112571238583,
+              "unscrolled": 0.0
+            },
+            "degrees": 0.0,
+            "approaching": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.459013423462734,
+                2.5295369438693385,
+                -2.214208282968721
+              ],
+              [
+                6.9788823931769075,
+                3.024667902418657,
+                -2.2392377215706225
+              ],
+              [
+                7.519750077955546,
+                3.4674362836243873,
+                -2.0731790671944004
+              ],
+              [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ]
+          },
+          "forward": [
+            {
+              "id": "eighteenth:configuration/across/0",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 0,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/1",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 1,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/2",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 2,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": true
+            },
+            {
+              "id": "eighteenth:configuration/across/3",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 3,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/4",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 4,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/5",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 5,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/6",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 6,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/7",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 7,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/8",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 8,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/9",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 9,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            }
+          ],
+          "negative": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": -1,
+            "road": {
+              "path": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.458979854916278,
+                  2.489719786372802,
+                  -2.2912588608934197
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.2,
+              "source_length": 3.5921125712385833,
+              "re_rolled": 2.8736900569908665,
+              "unscrolled": 0.7184225142477167
+            },
+            "degrees": -9.0,
+            "returning": [
+              [
+                8.498361316135508,
+                4.159401909250858,
+                -1.5592498271691793
+              ],
+              [
+                8.039645899706738,
+                3.84337211363796,
+                -2.012856567250226
+              ],
+              [
+                7.519750077955546,
+                3.4381682128614655,
+                -2.2987070321521386
+              ],
+              [
+                6.9788823931769075,
+                2.974873748397737,
+                -2.3934569940838033
+              ],
+              [
+                6.459013423462734,
+                2.4897541404088264,
+                -2.291280162779544
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "approaching": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.459013423462734,
+                2.4897541404088264,
+                -2.291280162779544
+              ],
+              [
+                6.9788823931769075,
+                2.974873748397737,
+                -2.3934569940838033
+              ],
+              [
+                7.519750077955546,
+                3.4381682128614655,
+                -2.2987070321521386
+              ],
+              [
+                8.039645899706738,
+                3.84337211363796,
+                -2.012856567250226
+              ],
+              [
+                8.498361316135508,
+                4.159401909250858,
+                -1.5592498271691793
+              ]
+            ]
+          },
+          "fixed_bar_from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        }
+      },
+      "source_fields_preserved": true,
+      "input_card_sequence": 13
+    },
+    {
+      "turn": 1,
+      "charts": {
+        "A": {
+          "return": [
+            "eighteenth:configuration/here/9",
+            "eighteenth:configuration/here/8",
+            "eighteenth:configuration/here/7",
+            "eighteenth:configuration/here/6",
+            "eighteenth:configuration/here/5",
+            "eighteenth:configuration/here/4",
+            "eighteenth:configuration/here/3",
+            "eighteenth:configuration/here/2",
+            "eighteenth:configuration/here/1",
+            "eighteenth:configuration/here/0"
+          ],
+          "positive": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": 1,
+            "road": {
+              "path": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3.4589798549162776,
+                  2.5318522409980244,
+                  -2.4632659985590233
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.2,
+              "source_length": 3.592112571238583,
+              "re_rolled": 2.873690056990866,
+              "unscrolled": 0.7184225142477166
+            },
+            "degrees": 9.0,
+            "returning": [
+              [
+                5.498361316135508,
+                1.3197101283143085,
+                -1.1015071669110974
+              ],
+              [
+                5.039645899706738,
+                1.8487743518770168,
+                -1.2618971719241063
+              ],
+              [
+                4.519750077955546,
+                2.245849190734936,
+                -1.558936330681136
+              ],
+              [
+                3.9788823931769075,
+                2.479127622367896,
+                -1.9702762016195745
+              ],
+              [
+                3.459013423462734,
+                2.5318618843146754,
+                -2.4632267432843764
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "approaching": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.459013423462734,
+                2.5318618843146754,
+                -2.4632267432843764
+              ],
+              [
+                3.9788823931769075,
+                2.479127622367896,
+                -1.9702762016195745
+              ],
+              [
+                4.519750077955546,
+                2.245849190734936,
+                -1.558936330681136
+              ],
+              [
+                5.039645899706738,
+                1.8487743518770168,
+                -1.2618971719241063
+              ],
+              [
+                5.498361316135508,
+                1.3197101283143085,
+                -1.1015071669110974
+              ]
+            ]
+          },
+          "zero": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": 0,
+            "road": {
+              "path": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.0,
+              "source_length": 3.592112571238583,
+              "re_rolled": 3.592112571238583,
+              "unscrolled": 0.0
+            },
+            "degrees": 0.0,
+            "approaching": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.459013423462734,
+                2.614208282968721,
+                -2.490463056130661
+              ],
+              [
+                3.9788823931769075,
+                2.6392377215706224,
+                -1.9953320975813427
+              ],
+              [
+                4.519750077955546,
+                2.4731790671944003,
+                -1.552563716375612
+              ],
+              [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ]
+          },
+          "forward": [
+            {
+              "id": "eighteenth:configuration/here/0",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 0,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/1",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 1,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/2",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 2,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": true
+            },
+            {
+              "id": "eighteenth:configuration/here/3",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 3,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/4",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 4,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/5",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 5,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/6",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 6,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/7",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 7,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/8",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 8,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/here/9",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 9,
+              "own_two": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            }
+          ],
+          "negative": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": -1,
+            "road": {
+              "path": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3.4589798549162776,
+                  2.6912588608934196,
+                  -2.5302802136271976
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.2,
+              "source_length": 3.5921125712385833,
+              "re_rolled": 2.8736900569908665,
+              "unscrolled": 0.7184225142477167
+            },
+            "degrees": -9.0,
+            "returning": [
+              [
+                5.498361316135508,
+                1.9592498271691792,
+                -0.860598090749142
+              ],
+              [
+                5.039645899706738,
+                2.412856567250226,
+                -1.1766278863620396
+              ],
+              [
+                4.519750077955546,
+                2.6987070321521385,
+                -1.5818317871385341
+              ],
+              [
+                3.9788823931769075,
+                2.793456994083803,
+                -2.0451262516022624
+              ],
+              [
+                3.459013423462734,
+                2.691280162779544,
+                -2.530245859591173
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "approaching": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.459013423462734,
+                2.691280162779544,
+                -2.530245859591173
+              ],
+              [
+                3.9788823931769075,
+                2.793456994083803,
+                -2.0451262516022624
+              ],
+              [
+                4.519750077955546,
+                2.6987070321521385,
+                -1.5818317871385341
+              ],
+              [
+                5.039645899706738,
+                2.412856567250226,
+                -1.1766278863620396
+              ],
+              [
+                5.498361316135508,
+                1.9592498271691792,
+                -0.860598090749142
+              ]
+            ]
+          },
+          "fixed_bar_from": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "B": {
+          "return": [
+            "eighteenth:configuration/across/9",
+            "eighteenth:configuration/across/8",
+            "eighteenth:configuration/across/7",
+            "eighteenth:configuration/across/6",
+            "eighteenth:configuration/across/5",
+            "eighteenth:configuration/across/4",
+            "eighteenth:configuration/across/3",
+            "eighteenth:configuration/across/2",
+            "eighteenth:configuration/across/1",
+            "eighteenth:configuration/across/0"
+          ],
+          "positive": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": 1,
+            "road": {
+              "path": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.458979854916278,
+                  2.5567340014409763,
+                  -2.1318522409980245
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.2,
+              "source_length": 3.592112571238583,
+              "re_rolled": 2.873690056990866,
+              "unscrolled": 0.7184225142477166
+            },
+            "degrees": 9.0,
+            "returning": [
+              [
+                8.498361316135508,
+                3.9184928330889024,
+                -0.9197101283143085
+              ],
+              [
+                8.039645899706738,
+                3.7581028280758932,
+                -1.4487743518770169
+              ],
+              [
+                7.519750077955546,
+                3.4610636693188637,
+                -1.8458491907349361
+              ],
+              [
+                6.9788823931769075,
+                3.049723798380425,
+                -2.079127622367896
+              ],
+              [
+                6.459013423462734,
+                2.556773256715623,
+                -2.1318618843146755
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "approaching": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.459013423462734,
+                2.556773256715623,
+                -2.1318618843146755
+              ],
+              [
+                6.9788823931769075,
+                3.049723798380425,
+                -2.079127622367896
+              ],
+              [
+                7.519750077955546,
+                3.4610636693188637,
+                -1.8458491907349361
+              ],
+              [
+                8.039645899706738,
+                3.7581028280758932,
+                -1.4487743518770169
+              ],
+              [
+                8.498361316135508,
+                3.9184928330889024,
+                -0.9197101283143085
+              ]
+            ]
+          },
+          "zero": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": 0,
+            "road": {
+              "path": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.0,
+              "source_length": 3.592112571238583,
+              "re_rolled": 3.592112571238583,
+              "unscrolled": 0.0
+            },
+            "degrees": 0.0,
+            "approaching": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.459013423462734,
+                2.5295369438693385,
+                -2.214208282968721
+              ],
+              [
+                6.9788823931769075,
+                3.024667902418657,
+                -2.2392377215706225
+              ],
+              [
+                7.519750077955546,
+                3.4674362836243873,
+                -2.0731790671944004
+              ],
+              [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ]
+          },
+          "forward": [
+            {
+              "id": "eighteenth:configuration/across/0",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 0,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/1",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 1,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/2",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 2,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": true
+            },
+            {
+              "id": "eighteenth:configuration/across/3",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 3,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/4",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 4,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/5",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 5,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/6",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 6,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/7",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 7,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/8",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 8,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            },
+            {
+              "id": "eighteenth:configuration/across/9",
+              "origin": {
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "sacral_purchase": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              },
+              "bearing": 25,
+              "ordinal": 9,
+              "own_two": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "selection_sequence": 14,
+              "source_reconstruction": true,
+              "pointed_prospect": {
+                "status": "prepared",
+                "target": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "degrees": 9,
+                "bearing": 50.98675990920441,
+                "retained_turn": true
+              },
+              "draws_bar": false
+            }
+          ],
+          "negative": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "station": -1,
+            "road": {
+              "path": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.458979854916278,
+                  2.489719786372802,
+                  -2.2912588608934197
+                ]
+              ],
+              "source": "Bearingings.arc/2 · SEVENTH reference arc",
+              "fraction": 0.2,
+              "source_length": 3.5921125712385833,
+              "re_rolled": 2.8736900569908665,
+              "unscrolled": 0.7184225142477167
+            },
+            "degrees": -9.0,
+            "returning": [
+              [
+                8.498361316135508,
+                4.159401909250858,
+                -1.5592498271691793
+              ],
+              [
+                8.039645899706738,
+                3.84337211363796,
+                -2.012856567250226
+              ],
+              [
+                7.519750077955546,
+                3.4381682128614655,
+                -2.2987070321521386
+              ],
+              [
+                6.9788823931769075,
+                2.974873748397737,
+                -2.3934569940838033
+              ],
+              [
+                6.459013423462734,
+                2.4897541404088264,
+                -2.291280162779544
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "approaching": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.459013423462734,
+                2.4897541404088264,
+                -2.291280162779544
+              ],
+              [
+                6.9788823931769075,
+                2.974873748397737,
+                -2.3934569940838033
+              ],
+              [
+                7.519750077955546,
+                3.4381682128614655,
+                -2.2987070321521386
+              ],
+              [
+                8.039645899706738,
+                3.84337211363796,
+                -2.012856567250226
+              ],
+              [
+                8.498361316135508,
+                4.159401909250858,
+                -1.5592498271691793
+              ]
+            ]
+          },
+          "fixed_bar_from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        }
+      },
+      "source_fields_preserved": true,
+      "input_card_sequence": 13
+    }
+  ],
+  "signed_hailing": [
+    {
+      "from": "FIVE · Purchasing Surfacing",
+      "toward": "TENTH · addressed Hailing",
+      "turns": [
+        1,
+        1
+      ],
+      "chart_a": {
+        "from_five": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "own_two": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "receiving_screen": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ]
+      },
+      "chart_b": {
+        "from_five": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "own_two": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "receiving_screen": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ]
+      },
+      "receiving_from": "own TWO",
+      "distinct_frames": true,
+      "prospective_line_to_two_center": {
+        "signed": -2.37179229024341,
+        "parameter": 1.0,
+        "point": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "actual_three_retained": {
+        "furnished": {
+          "hit": {
+            "signed": -0.2059449908857348,
+            "parameter": -9.827043432612532,
+            "point": [
+              6.000000000000002,
+              -7.807043432612522,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              3.5328017513201857,
+              0.5
+            ]
+          },
+          "standing": "behind or at origin",
+          "return_to_origin": null
+        },
+        "own_light": {
+          "hit": {
+            "signed": -0.501159095821603,
+            "parameter": -4.860173889374284,
+            "point": [
+              7.560295030210329,
+              -0.39318078605357965,
+              -4.537900991384294
+            ],
+            "inside": false,
+            "uv": [
+              1.6387340399622168,
+              1.3269752478460735
+            ]
+          },
+          "standing": "behind or at origin",
+          "return_to_origin": null
+        },
+        "own_ray": {
+          "hit": {
+            "signed": -0.205944990885735,
+            "parameter": -9.827043432612529,
+            "point": [
+              6.0,
+              -7.807043432612529,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              3.532801751320188,
+              0.5
+            ]
+          },
+          "standing": "behind or at origin",
+          "return_to_origin": null
+        }
+      },
+      "actual_common_forward_point": null,
+      "mounted_tenth_seam": null
+    },
+    {
+      "from": "FIVE · Purchasing Surfacing",
+      "toward": "TENTH · addressed Hailing",
+      "turns": [
+        1,
+        1
+      ],
+      "chart_a": {
+        "from_five": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "own_two": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "receiving_screen": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ]
+      },
+      "chart_b": {
+        "from_five": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "own_two": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "receiving_screen": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ]
+      },
+      "receiving_from": "own TWO",
+      "distinct_frames": true,
+      "prospective_line_to_two_center": {
+        "signed": -2.37179229024341,
+        "parameter": 1.0,
+        "point": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "actual_three_retained": {
+        "furnished": {
+          "hit": {
+            "signed": -0.2059449908857348,
+            "parameter": -9.827043432612532,
+            "point": [
+              6.000000000000002,
+              -7.807043432612522,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              3.5328017513201857,
+              0.5
+            ]
+          },
+          "standing": "behind or at origin",
+          "return_to_origin": null
+        },
+        "own_light": {
+          "hit": {
+            "signed": -0.501159095821603,
+            "parameter": -4.860173889374284,
+            "point": [
+              7.560295030210329,
+              -0.39318078605357965,
+              -4.537900991384294
+            ],
+            "inside": false,
+            "uv": [
+              1.6387340399622168,
+              1.3269752478460735
+            ]
+          },
+          "standing": "behind or at origin",
+          "return_to_origin": null
+        },
+        "own_ray": {
+          "hit": {
+            "signed": -0.205944990885735,
+            "parameter": -9.827043432612529,
+            "point": [
+              6.0,
+              -7.807043432612529,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              3.532801751320188,
+              0.5
+            ]
+          },
+          "standing": "behind or at origin",
+          "return_to_origin": null
+        }
+      },
+      "actual_common_forward_point": null,
+      "mounted_tenth_seam": null
+    }
+  ],
+  "next_two_candidate": {
+    "id": "eighteenth:configuration/here/2",
+    "reverse_b": {
+      "signed": 0.038903852280770757,
+      "parameter": 0.6495331329018323,
+      "point": [
+        6.824999999999999,
+        2.5199999999999996,
+        -1.4463864215992799
+      ],
+      "inside": true,
+      "uv": [
+        0.3249999999999993,
+        0.1536135784007202
+      ]
+    },
+    "office": "FROM TWO toward the particular Pocketing",
+    "face": "EIGHT/3/1/3/face/Z/1",
+    "reciprocal_face": "EIGHT/3/1/4/face/Z/-1",
+    "oncoming": {
+      "signed": 0.038903852280770757,
+      "parameter": 0.35046686709816766,
+      "point": [
+        3.8249999999999993,
+        1.8463864215992798,
+        -2.5
+      ],
+      "inside": true,
+      "uv": [
+        0.3249999999999993,
+        0.8463864215992798
+      ]
+    },
+    "separate_actual_hailing_screens": [
+      [],
+      []
+    ],
+    "installed_local_receiver": null
+  },
+  "installed_joint": null,
+  "inherited_acquired_gauge_miss": 0.756992307,
+  "measurement_scope": {
+    "existing_native_producer_and_ordinary_command_on_copies": true,
+    "owner_face_exercise_total": 40,
+    "both_turn_one_hailing_rereads_exact": true,
+    "all_authoritative_rows_exact_during_reads": true,
+    "native_hailing_turns": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "connected_reload": {
+      "equal": true,
+      "sequence": 17,
+      "turn": 2
+    }
+  }
+}
