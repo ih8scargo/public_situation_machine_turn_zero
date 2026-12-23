@@ -126,6 +126,7 @@ signed =
 
         true = direction.planes.standing_from.plane.id == "grounded-HERE"
         true = direction.planes.regarding_toward.plane.id == "constitutional:HERE"
+        true = direction.planes.regarding_toward.start_in_registered_plane
 
         true =
           direction.planes.standing_from.plane.frame.origin !=

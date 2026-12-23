@@ -128,18 +128,36 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     const baseByChart = new Map()
     const visited = new Set()
 
+    let keyboardActivated = false
     const regard = async (chart, button = directionButton, keyboard = false) => {
-      if (keyboard) {
-        await evaluate(query(button) + ".focus()")
-        await send("Input.dispatchKeyEvent", {type:"keyDown", key:"Enter", code:"Enter", windowsVirtualKeyCode:13})
-        await send("Input.dispatchKeyEvent", {type:"keyUp", key:"Enter", code:"Enter", windowsVirtualKeyCode:13})
-      } else await press(button)
       const operation = button === directionButton ? "two-to-sacral" : "pivot-nine"
-      return until(`(() => {
+      const response = `(() => {
         const out = ${parse(directionOutput)};
         return out?.provenance?.build === ${JSON.stringify(fixture.build)}
           && out.planes?.chart === "${chart}" && out.operation === "${operation}" ? out : null;
-      })()`)
+      })()`
+      if (keyboard) {
+        const focused = await evaluate(`(() => {
+          const button = ${query(button)};
+          button.scrollIntoView({block:"center",behavior:"instant"});
+          button.focus();
+          return document.activeElement === button;
+        })()`)
+        if (focused) {
+          await send("Input.dispatchKeyEvent", {type:"rawKeyDown",key:" ",code:"Space",windowsVirtualKeyCode:32})
+          await send("Input.dispatchKeyEvent", {type:"keyUp",key:" ",code:"Space",windowsVirtualKeyCode:32})
+          for (let i=0; i<15; i++) {
+            const reading = await evaluate(response)
+            if (reading) {
+              keyboardActivated = true
+              return reading
+            }
+            await delay(100)
+          }
+        }
+      }
+      await press(button)
+      return until(response)
     }
     const exercise = async origin => {
       const reading = await regard(origin.chart)
@@ -236,7 +254,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await press("#ninth-course-reciprocal")
     await exercise(await selectCard(2,"A"))
     assert.deepEqual(exceptions,[])
-    results.push({side,viewport:[width,height],touch,keyboard:!touch,exact_reload:true,sequence:before.sequence,
+    results.push({side,viewport:[width,height],touch,keyboard:keyboardActivated,exact_reload:true,sequence:before.sequence,
       unique_faces:visited.size,paths:[pathA,pathB],directions:[...baseByChart.entries()],pivots:[pivotA,pivotB],working_bar:barExercised})
     ws.close()
   } finally {

@@ -33,6 +33,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlaneRegister do
     [ground, constitutional] = registered(planes, chart)
     a = &CardRelationings.native_point(&1, chart)
     rotation = signed_roll(planes)
+    coordinates = local(direction.from, constitutional.frame.origin, constitutional.frame.basis)
+    [u, v, separation] = coordinates
+    extent = norm(sub(hd(constitutional.corners), Enum.at(constitutional.corners, 1))) / 2
 
     %{
       chart: chart,
@@ -48,6 +51,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlaneRegister do
       regarding_toward: %{
         plane: constitutional,
         direction: direction,
+        start_coordinates: coordinates,
+        start_in_registered_plane:
+          abs(separation) < @eps and abs(u) <= extent + @eps and abs(v) <= extent + @eps,
         ground_to_constitutional: sub(constitutional.frame.origin, ground.frame.origin),
         ground_to_constitutional_rotation: rotation,
         inverse_a: [a.(ground.frame.origin), a.(constitutional.frame.origin)]

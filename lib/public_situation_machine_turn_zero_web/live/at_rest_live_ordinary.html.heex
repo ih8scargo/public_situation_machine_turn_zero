@@ -2345,6 +2345,37 @@
           <% nil -> %>
         <% end %>
       </output>
+      <details :if={is_map(@sacral_regarding)} id="at-rest-signed-plane-offices">
+        <summary>Signed planes and Groundward source</summary>
+        <% offices = @sacral_regarding.planes %>
+        <dl>
+          <dt>Standing FROM · Groundward HERE</dt>
+          <dd>{plane_point(offices.standing_from.plane.frame.origin)}</dd>
+          <dt>Regarding TOWARD · Constitutional HERE</dt>
+          <dd>
+            {plane_point(offices.regarding_toward.direction.from)}
+            → {plane_point(offices.regarding_toward.direction.toward)}
+          </dd>
+          <dt>Recepting Framing · own TWO</dt>
+          <dd>
+            <%= if offices.recepting_framing[:origin] do %>
+              {plane_point(offices.recepting_framing.origin)} · {offices.recepting_framing.phase}
+            <% else %>
+              {offices.recepting_framing.refusal}
+            <% end %>
+          </dd>
+          <dt>Pivoting · signed axis</dt>
+          <dd>{plane_point(offices.pivoting.axis)} · occupied sweep held</dd>
+          <dt>Groundward File</dt>
+          <dd>
+            <%= if file = @sacral_regarding.provenance.custody.file do %>
+              {file["reference"]} · TURN {file["turn"]}
+            <% else %>
+              The current Standing has no verified acquired File.
+            <% end %>
+          </dd>
+        </dl>
+      </details>
     </section>
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
       <PublicSituationMachineTurnZeroWeb.GroundwardReturnView.surface

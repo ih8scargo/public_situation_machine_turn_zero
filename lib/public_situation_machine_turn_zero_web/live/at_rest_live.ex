@@ -3492,6 +3492,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp perch_groundward(_owner, _standing, _turn),
     do: %{folder: nil, file: nil, file_status: :no_holding}
 
+  defp plane_point(point), do: Enum.map_join(point, ", ", &Float.round(&1 * 1.0, 6))
+
   defp current_cabinet_file(_owner, _holding, nil, _turn), do: {nil, :unacquired}
 
   defp current_cabinet_file(owner, holding, material, turn) do
