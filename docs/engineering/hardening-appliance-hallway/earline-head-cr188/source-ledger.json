@@ -1,0 +1,153 @@
+{
+  "build": "f6c8904dbecdf016627be250acbc55dc8211f449",
+  "scope": "Source geometry and rigid/optical comparison. The live Bar was exercised separately.",
+  "no_letter": {
+    "faces": 0
+  },
+  "display": {
+    "C": {
+      "source": "assets/js/workshop/inspection.js#letterBodies",
+      "scope": "inherited U13 display extrusion at a comparison station",
+      "source_extent": [
+        0.3571428571428571,
+        0.5,
+        0.08
+      ],
+      "turned_extent": [
+        0.08,
+        0.5,
+        0.3571428571428571
+      ],
+      "faces": 66,
+      "inverse_residual": 0,
+      "maximum_edge_change": 0,
+      "projection": "front X/Y compared with a rigid quarter-turn observed in the same X/Y plane"
+    },
+    "I": {
+      "source": "assets/js/workshop/inspection.js#letterBodies",
+      "scope": "inherited U13 display extrusion at a comparison station",
+      "source_extent": [
+        0.3571428571428571,
+        0.5,
+        0.08
+      ],
+      "turned_extent": [
+        0.08,
+        0.5,
+        0.3571428571428571
+      ],
+      "faces": 62,
+      "inverse_residual": 0,
+      "maximum_edge_change": 0,
+      "projection": "front X/Y compared with a rigid quarter-turn observed in the same X/Y plane"
+    },
+    "T": {
+      "source": "assets/js/workshop/inspection.js#letterBodies",
+      "scope": "inherited U13 display extrusion at a comparison station",
+      "source_extent": [
+        0.3571428571428571,
+        0.5,
+        0.08
+      ],
+      "turned_extent": [
+        0.08,
+        0.5,
+        0.3571428571428571
+      ],
+      "faces": 46,
+      "inverse_residual": 0,
+      "maximum_edge_change": 0,
+      "projection": "front X/Y compared with a rigid quarter-turn observed in the same X/Y plane"
+    },
+    "M": {
+      "source": "assets/js/workshop/inspection.js#letterBodies",
+      "scope": "inherited U13 display extrusion at a comparison station",
+      "source_extent": [
+        0.3571428571428571,
+        0.5,
+        0.08
+      ],
+      "turned_extent": [
+        0.08,
+        0.5,
+        0.3571428571428571
+      ],
+      "faces": 90,
+      "inverse_residual": 0,
+      "maximum_edge_change": 0,
+      "projection": "front X/Y compared with a rigid quarter-turn observed in the same X/Y plane"
+    }
+  },
+  "studies": [
+    {
+      "id": "cb:R",
+      "source_letter": "specimen:R:1",
+      "source": "lib/public_situation_machine_turn_zero/workshop/co_building.ex#glyph",
+      "source_extent": [
+        0.5110601378635078,
+        0.7285622177307567,
+        0.01200000000000001
+      ],
+      "turned_extent": [
+        0.01200000000000001,
+        0.7285622177307567,
+        0.5110601378635078
+      ],
+      "faces": 30,
+      "inverse_residual": 0,
+      "maximum_edge_change": 0,
+      "projection": "front X/Y compared with a rigid quarter-turn observed in the same X/Y plane",
+      "native_chart_inverse_residual": 4.965068306494546e-16,
+      "scope": "native CoBuilding material study. No mounted Bar operation was exercised."
+    },
+    {
+      "id": "cb:terminal-M",
+      "source_letter": "return-template:M:1",
+      "source": "lib/public_situation_machine_turn_zero/workshop/co_building.ex#glyph",
+      "source_extent": [
+        0.5350000000000001,
+        0.01200000000000001,
+        0.7092749814500561
+      ],
+      "turned_extent": [
+        0.7092749814500561,
+        0.01200000000000001,
+        0.5350000000000001
+      ],
+      "faces": 24,
+      "inverse_residual": 0,
+      "maximum_edge_change": 0,
+      "projection": "front X/Y compared with a rigid quarter-turn observed in the same X/Y plane",
+      "native_chart_inverse_residual": 4.577566798522237e-16,
+      "scope": "native CoBuilding material study. No mounted Bar operation was exercised."
+    }
+  ],
+  "unresolved": {
+    "W": "No dedicated ordered W in inspected display dictionary or native CoBuilding glyph family.",
+    "V": "No dedicated ordered V in those inspected sources."
+  },
+  "survey_reciprocal_separations": [
+    {
+      "from": "ROOMING/01",
+      "toward": "ROOMING/05",
+      "separation": 164.82708465447467
+    },
+    {
+      "from": "ROOMING/02",
+      "toward": "ROOMING/06",
+      "separation": 138.3664606634298
+    },
+    {
+      "from": "ROOMING/03",
+      "toward": "ROOMING/07",
+      "separation": 151.52579638992563
+    },
+    {
+      "from": "ROOMING/04",
+      "toward": "ROOMING/08",
+      "separation": 163.49563861824498
+    }
+  ],
+  "letter_load_exercised": [],
+  "changed_material_shapes": 0
+}
