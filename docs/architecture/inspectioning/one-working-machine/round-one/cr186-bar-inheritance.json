@@ -1,0 +1,135 @@
+{
+  "build": "4f57a6c6bb1191b55a23b8592b8563c667c591d2",
+  "scope": "Isolated signed synthetic two-owner native and connected replay",
+  "fixtureSeal": "d0088aab87d57d5895c96cffe30e014553b9fcc6",
+  "turns": [
+    1,
+    1
+  ],
+  "browser": [
+    {
+      "owner": 1,
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "exactReload": true,
+      "uniqueOperatedBarFaces": 20,
+      "barFacesByChart": {
+        "A": 10,
+        "B": 10
+      },
+      "restingStations": [
+        -1,
+        0,
+        1
+      ],
+      "directions": [
+        "inward",
+        "outward"
+      ]
+    },
+    {
+      "owner": 2,
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "exactReload": true,
+      "uniqueOperatedBarFaces": 20,
+      "barFacesByChart": {
+        "A": 10,
+        "B": 10
+      },
+      "restingStations": [
+        -1,
+        0,
+        1
+      ],
+      "directions": [
+        "inward",
+        "outward"
+      ]
+    }
+  ],
+  "reciprocalSix": [
+    {
+      "inward": [
+        {
+          "chart": "A",
+          "parameter": 0.6253058472707143,
+          "inverseResidual": 0.0
+        },
+        {
+          "chart": "B",
+          "parameter": 0.3746941527292854,
+          "inverseResidual": 8.881784197001252e-16
+        }
+      ],
+      "outward": [
+        {
+          "chart": "A",
+          "parameter": 0.6253058472707143,
+          "inverseResidual": 0.0
+        },
+        {
+          "chart": "B",
+          "parameter": 0.3746941527292854,
+          "inverseResidual": 8.881784197001252e-16
+        }
+      ]
+    },
+    {
+      "inward": [
+        {
+          "chart": "A",
+          "parameter": 0.6253058472707143,
+          "inverseResidual": 0.0
+        },
+        {
+          "chart": "B",
+          "parameter": 0.3746941527292854,
+          "inverseResidual": 8.881784197001252e-16
+        }
+      ],
+      "outward": [
+        {
+          "chart": "A",
+          "parameter": 0.6253058472707143,
+          "inverseResidual": 0.0
+        },
+        {
+          "chart": "B",
+          "parameter": 0.3746941527292854,
+          "inverseResidual": 8.881784197001252e-16
+        }
+      ]
+    }
+  ],
+  "exactSavedRows": true,
+  "unchangedCardsDuringExchange": true,
+  "harborGuards": [
+    "veiled",
+    "declined",
+    "wrong_direction",
+    "foreign",
+    "stale",
+    "replay",
+    "withdrawn"
+  ],
+  "motorGuards": [
+    "wrong_scope",
+    "foreign",
+    "stale",
+    "revoked",
+    "replay",
+    "missing_reciprocal",
+    "wrong_direction",
+    "wrong_receipt",
+    "wrong_term",
+    "inward_default",
+    "old_card"
+  ]
+}
