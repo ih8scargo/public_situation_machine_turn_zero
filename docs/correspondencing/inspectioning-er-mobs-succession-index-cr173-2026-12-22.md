@@ -99,3 +99,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-182 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-182 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3478f5d771f8f29c90dd66bf137c3f70b98cab40/docs/correspondencing/inspectioning-er-mobs-receiving-cr182-2026-12-23.md) · Exact PRINT received. Later TWO, PITTONING Bar, RE-SEATING and elected succession taken up within isolated authority.
+
+[CR-182 · Independent Hailing and Stopping Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/807db4d9124ec01897bf2bf993235f2504d4dcdd/docs/correspondencing/inspectioning-er-mobs-cr182-independent-hailing-stop-return-2026-12-23.md) · Exact addressed Hailing and before-span stop replayed. Later-TURN receiver, selected RE-SEATING, PITTONING Bar accounting and actual TAIL PINNING remain open.
