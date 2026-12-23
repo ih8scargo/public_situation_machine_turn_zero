@@ -1935,3 +1935,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr177-xxvi.md) · ONE Flag FOR Projectioning OVER ACROSS · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr177-six-by-four/entry.json).
 
 [Worked Return](../../architecture/inspectioning/one-working-machine/round-one/cr177-six-by-four.md) · [SIX-by-FOUR plate](../../architecture/inspectioning/one-working-machine/round-one/cr177-six-by-four.html) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr177-six-by-four/return.json). Reciprocal Cups, finite FIVE refusal, VII 24–27 in both directions and twenty signed Card faces. Native /02 first refusal precedes the Treadmill ticket; Gauge arrival remains held.
+
+## Bill Green the Twenty-Fifth FROM HERE · CR-178 · Closure TOWARD HERE
+
+[Workshop and reciprocal Return](bill-xxii-janusite-atlas/cr178-xxv/README.md) · [Native evidence](bill-xxii-janusite-atlas/cr178-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr178-reciprocal/return.json). Signed FOUR diagonals, 512 Cages, 1,344 reciprocal interfaces, twenty Card faces and prepared Stationing. Gobbs’s first CR-178 executable passed an independent U13 finite crossing through the conjoint Motor reader. The filed /02 Road retains its .756992307 EX-TENT finite miss. The Return names each native stopping point FOR Gobbs.
