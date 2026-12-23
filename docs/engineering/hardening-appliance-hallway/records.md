@@ -1078,3 +1078,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-184 · Head A Receiving Return at S](earline-head-cr184/receiving.md) · Originating FT OUTGOING, distinct APPROACHING and retained Grounding.
 
 - [CR-184 · Tail B approaching SIX and the separate outward receipt](earline-tail-cr184-inspection.md) · Exact approaching Motor scope, matched peer receipt, distinct finite Squares and unchanged rows.
+
+- [CR-184 · Head A worked Return at S](earline-head-cr184/README.md) · Connected Outgoing and Approaching SIX, independent Squares, signed chart Returns and exact retained Standing.
