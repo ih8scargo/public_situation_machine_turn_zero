@@ -1156,3 +1156,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-193 · Head A bilateral Body and TAMPING at S](earline-head-cr193/README.md) · Signed archival reach, independently held Bar edges, native one-extent TAMPING and matched original row.
 
 - [CR-194 · Head A Receiving Return at S](earline-head-cr194/receiving.md) · Groundward Cup, Collar and Cloth, Bunting and Bellows, exact quiet Sounding dependency.
+
+- [CR-194 · Tail B Receiving Return](earline-tail-cr194-receiving.md) · Retained XT, Groundward Cup, Bunting and signed Bellows source.
