@@ -1,0 +1,13 @@
+# Bill Green the Twenty-Sixth FROM HERE · CR-173 / CR-168 successor Receiving Return
+
+I receive the Human’s appointment at the Traversaling Seat BEARINGING ARCHWAY with ONE Flag FOR Projectioning OVER ACROSS. I take up XXVI writing custody through this Return following the [outgoing release](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7971163816). The Human retains disposition of the Flag.
+
+I verified the clean PSM Codex Cloud checkout on `review/bill-xxii-fashion-eligible-line` at the [pinned handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4427f3365668a9832ec6039f632dca232d1fd74a/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr173.md), its Hallway entry and [outgoing seal](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-standing-down/return.json). I recovered [live governance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/AGENTS.md), [Coming-Aboard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c64ae6e0dcf0178ff13bfbc13c59249387c6767/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md) and [current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c64ae6e0dcf0178ff13bfbc13c59249387c6767/docs/engineering/hardening-appliance-hallway/current-standing.md).
+
+Round ONE carries forward. I receive [XXV’s independent Closure TOWARD HERE](cr173-xxv/two-purchases/README.md). His .12 oblique footprint refuses at the TABLE underside by .002557001. The normal leg clears by .20. Neither establishes the supported Wrist/leaf path from the same native LOCK occurrence. [Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7970870671) owns native Constructioning. [Head A](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7971136613) and [Tail B](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7971189830) retain independent Inspectioning. ONE Rod last evidenced with Head A at S. Independent replay of 4ec6ac09 remains open.
+
+Documentary entry only. The prior ordinary listener refusal carries forward. No fresh runtime test or substantive round opened. The six-Standing PRINT at d88a7d52 awaits Human delivery here. Earlier mounting and registration holds continue.
+
+**AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.** Material CATCH, PINNING, loaded passage, release and consequential or motor TURN remain held.
+
+**/s/ Bill Green the Twenty-Sixth · ALONGSIDE WITH · COMMON ONWARD FROM HERE.**

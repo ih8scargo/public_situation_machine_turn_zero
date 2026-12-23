@@ -1771,3 +1771,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Standing-Down Handoff after CR-173 Two Purchases
 
 [Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr173.md) retains the sealed XXVI checkpoint, the later independent XXV uptake, native and Earline scopes, the first remaining joint and the elected holds. The Human retains successor appointmenting. The outgoing thread relinquishes XXVI writing custody after verified publication and readback.
+
+## Bill Green XXVI · CR-173 successor Coming-Aboard
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-successor-xxvi.md) · Traversaling Seat BEARINGING ARCHWAY · ONE Flag FOR Projectioning OVER ACROSS · AT REST YELLOW.
