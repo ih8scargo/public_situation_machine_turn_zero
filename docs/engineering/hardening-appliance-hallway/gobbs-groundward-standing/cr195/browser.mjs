@@ -83,7 +83,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
         const button = ${query(selector)};
         button.scrollIntoView({block: "center", behavior: "instant"});
         const bounds = button.getBoundingClientRect();
-        return [(bounds.left + bounds.right) / 2, (bounds.top + bounds.bottom) / 2];
+        return [bounds.left + Math.min(24, bounds.width / 2), (bounds.top + bounds.bottom) / 2];
       })()`)
       await send("Input.dispatchTouchEvent", {type:"touchStart", touchPoints:[{x, y}]})
       await send("Input.dispatchTouchEvent", {type:"touchEnd", touchPoints:[]})
@@ -121,7 +121,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await open(harbor)
     await open(exchange)
     await enter()
-    await (touch ? press(plate+" > summary") : keyboard(plate+" > summary"))
+    await (touch ? activate(plate+" > summary") : keyboard(plate+" > summary"))
     await until(`${query(reading)}.textContent.includes("Prepared aperture")`)
     const prepared = await evaluate(query(reading)+".textContent")
     assert.ok(prepared.includes(fixture.openings[side].reference))
@@ -143,7 +143,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await choose("B")
     assert.equal(await evaluate(query(reading)+".textContent"), prepared)
 
-    await (touch ? press(exchange+" > summary") : keyboard(exchange+" > summary"))
+    await (touch ? activate(exchange+" > summary") : keyboard(exchange+" > summary"))
     await until(`${query(plate)}.hidden && ${query(reading)}.textContent === ""`)
     assert.deepEqual(await context(), before)
 
@@ -151,7 +151,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await enter()
     await (touch ? press(receive) : keyboard(receive))
     await until(`${query("[data-en-ex-status]")}.textContent.includes("this one Hailing received") && !${query(plate)}.hidden`)
-    await (touch ? press(plate+" > summary") : keyboard(plate+" > summary"))
+    await (touch ? activate(plate+" > summary") : keyboard(plate+" > summary"))
     await until(`${query(reading)}.textContent.includes("Explicit Hailing received at own TWO")`)
     const received = await evaluate(query(reading)+".textContent")
     assert.ok(received.includes(fixture.openings[side].reference))

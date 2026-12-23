@@ -1,0 +1,105 @@
+{
+  "commission": "095a5d28601cc6e3730932ec804c376b01806cef",
+  "executable": "3b53c8db0ce529e773fc1ed65c15c46167eae20b",
+  "both_directions": {
+    "a": {
+      "inverse": 1.464821375527116e-14,
+      "cuts": {
+        "furnished": {
+          "parameter": -9.827043432612532,
+          "standing": "behind or at origin"
+        },
+        "own_light": {
+          "parameter": -4.860173889374284,
+          "standing": "behind or at origin"
+        },
+        "own_ray": {
+          "parameter": -9.827043432612529,
+          "standing": "behind or at origin"
+        }
+      },
+      "receiving_span": false,
+      "common_forward": false
+    },
+    "b": {
+      "inverse": 1.464821375527116e-14,
+      "cuts": {
+        "furnished": {
+          "parameter": -9.827043432612532,
+          "standing": "behind or at origin"
+        },
+        "own_light": {
+          "parameter": -4.860173889374284,
+          "standing": "behind or at origin"
+        },
+        "own_ray": {
+          "parameter": -9.827043432612529,
+          "standing": "behind or at origin"
+        }
+      },
+      "receiving_span": false,
+      "common_forward": false
+    }
+  },
+  "plates": {
+    "a": {
+      "turn": 1,
+      "inverse_residual": 8.881784197001252e-16,
+      "dimensions": [
+        3.9999999999999987,
+        4
+      ],
+      "own_lanterning": false
+    },
+    "b": {
+      "turn": 1,
+      "inverse_residual": 8.881784197001252e-16,
+      "dimensions": [
+        3.9999999999999987,
+        4
+      ],
+      "own_lanterning": false
+    }
+  },
+  "material_cards_unchanged": true,
+  "head_tail_turn_unchanged": true,
+  "missing_foreign_declined_withdrawn_refused": true,
+  "duplicate_receive_refused": true,
+  "preview_read_only": true,
+  "browser": [
+    {
+      "side": "a",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "keyboard": true,
+      "chartReturn": true,
+      "localReturn": true,
+      "explicitReceipt": true,
+      "acquiredUnchanged": true
+    },
+    {
+      "side": "b",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "keyboard": false,
+      "chartReturn": true,
+      "localReturn": true,
+      "explicitReceipt": true,
+      "acquiredUnchanged": true
+    }
+  ],
+  "local": {
+    "exUnit": 30,
+    "javascript": 336,
+    "scopedPreflight": 138,
+    "constitutionalLocal": "passed"
+  },
+  "limits": {
+    "peer_medium": "Source authority required",
+    "mounting": "held",
+    "sound": "held",
+    "issued_turns": 0
+  }
+}

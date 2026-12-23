@@ -194,7 +194,8 @@ true =
   end)
 
 accepted =
-  for {side, receiver} <- [{"a", a}, {"b", b}], into: %{} do
+  for side <- ~w(a b), into: %{} do
+    receiver = login.(entering[side])
     %{invitation: invitation, reference: reference} = openings[side]
     packet = %{"invitation" => invitation}
     {:ok, %{receipt: receipt, hailingReceived: true}} = exchange.(receiver, "metadata", packet)
@@ -203,11 +204,23 @@ accepted =
     {:error, :unauthorized_pathway} =
       exchange.(receiver, "respond", Map.merge(packet, %{"answer" => "receive-hailing"}))
 
+    following = receipt.optical_approach.finite_following
+
+    cuts =
+      Map.new(following.cuts, fn {name, cut} ->
+        {name, %{standing: cut.standing, parameter: cut.hit && cut.hit.parameter}}
+      end)
+
     {side,
-     %{inverse: receipt.inverse, receiving_span: receipt.finite_receiving.through_selected_span}}
+     %{
+       inverse: receipt.inverse,
+       receiving_span: receipt.finite_receiving.through_selected_span,
+       cuts: cuts,
+       common_forward: not is_nil(following.common_forward_point)
+     }}
   end
 
-^before = Enum.map([a, b, foreign], cards)
+^before = Enum.map([login.(entering["a"]), login.(entering["b"]), foreign], cards)
 
 write.("native-result.json", %{
   executable: build,
