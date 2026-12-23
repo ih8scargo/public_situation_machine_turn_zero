@@ -996,3 +996,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - CR-173 · EARLINE FROM HERE · Head A · [ONE EX-TENT and succeeding aperture receipt and worked Return](earline-head-successive-aperture-cr173.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · ONE EX-TENT Receiving and worked Return](earline-tail-one-extent-cr173.md) · CR-173.
+- [EARLINE FROM HERE, FROM HERE · Tail B · EIGHT BAR and SEVENTH Receiving and worked Return](earline-tail-atlas-bars-cr173.md) · CR-173.
