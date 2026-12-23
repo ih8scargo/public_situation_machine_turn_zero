@@ -1813,3 +1813,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## XXV · WIRE THE RE-STEP PEDAL
 
 [Receiving Return](bill-xxii-janusite-atlas/cr173-xxv/pedal/receipt.md) · Closure TOWARD HERE.
+
+## Bill Green XXVI · RE-STEP Pedal
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-pedal-xxvi.md) · A-first signed election.
