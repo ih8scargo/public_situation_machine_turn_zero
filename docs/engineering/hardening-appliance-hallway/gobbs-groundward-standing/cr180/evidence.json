@@ -1,0 +1,387 @@
+{
+  "build": "96006d563060d6f899ff23da2aa2b8f7f28a2540",
+  "tuple_ships": [
+    {
+      "id": "6f3272e6e6554485750c1e3ce6e8980f5d385d1bea37086bbe97c833fda9436e",
+      "outward": {
+        "file": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+        "from": "ee116e6e2c46066cfa648272717d37bb41273f94fc8410fac237b2948033fe44",
+        "turn": 1,
+        "receipt": "9a2bc69411cfd4262f923840ca0946b67b2a5101d06c8e8eb5b0bb74360360e1",
+        "toward": "8fd1eedb2ba2eb6789f92d47c73ea9719ae86f92da123e4193434bdae7e9d6d4",
+        "station": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "pocketing": "rooming:pretend/01/pocketing/02"
+        },
+        "chaining": {
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+          "disposition": "retained computational reservation"
+        },
+        "stringing": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5
+        },
+        "receiving_geometry": {
+          "chart": "B",
+          "corners": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "axes": {
+            "xt": [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0.0
+            ],
+            "receipt_normal": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ],
+            "yt": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      "inward": {
+        "file": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+        "from": "8fd1eedb2ba2eb6789f92d47c73ea9719ae86f92da123e4193434bdae7e9d6d4",
+        "turn": 1,
+        "receipt": "a5b664b87116758970bbd599578cea964ee87256caa92d43e8b2d01bb25c42d2",
+        "toward": "ee116e6e2c46066cfa648272717d37bb41273f94fc8410fac237b2948033fe44",
+        "station": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "pocketing": "rooming:pretend/01/pocketing/02"
+        },
+        "chaining": {
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+          "disposition": "retained computational reservation"
+        },
+        "stringing": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5
+        },
+        "receiving_geometry": {
+          "chart": "B",
+          "corners": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "axes": {
+            "xt": [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0.0
+            ],
+            "receipt_normal": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ],
+            "yt": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "6f3272e6e6554485750c1e3ce6e8980f5d385d1bea37086bbe97c833fda9436e",
+      "outward": {
+        "file": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+        "from": "8fd1eedb2ba2eb6789f92d47c73ea9719ae86f92da123e4193434bdae7e9d6d4",
+        "turn": 1,
+        "receipt": "a5b664b87116758970bbd599578cea964ee87256caa92d43e8b2d01bb25c42d2",
+        "toward": "ee116e6e2c46066cfa648272717d37bb41273f94fc8410fac237b2948033fe44",
+        "station": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "pocketing": "rooming:pretend/01/pocketing/02"
+        },
+        "chaining": {
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+          "disposition": "retained computational reservation"
+        },
+        "stringing": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5
+        },
+        "receiving_geometry": {
+          "chart": "B",
+          "corners": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "axes": {
+            "xt": [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0.0
+            ],
+            "receipt_normal": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ],
+            "yt": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      "inward": {
+        "file": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+        "from": "ee116e6e2c46066cfa648272717d37bb41273f94fc8410fac237b2948033fe44",
+        "turn": 1,
+        "receipt": "9a2bc69411cfd4262f923840ca0946b67b2a5101d06c8e8eb5b0bb74360360e1",
+        "toward": "8fd1eedb2ba2eb6789f92d47c73ea9719ae86f92da123e4193434bdae7e9d6d4",
+        "station": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "pocketing": "rooming:pretend/01/pocketing/02"
+        },
+        "chaining": {
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+          "disposition": "retained computational reservation"
+        },
+        "stringing": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5
+        },
+        "receiving_geometry": {
+          "chart": "B",
+          "corners": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "axes": {
+            "xt": [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0.0
+            ],
+            "receipt_normal": [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0.0
+            ],
+            "yt": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "browser": {
+    "results": [
+      {
+        "direction": "first TO second",
+        "exactReload": true,
+        "reciprocalRead": true,
+        "relation": "6f3272e6e6554485750c1e3ce6e8980f5d385d1bea37086bbe97c833fda9436e",
+        "selected": "ninth-perch",
+        "sequence": 9,
+        "turn": 1
+      },
+      {
+        "direction": "second TO first",
+        "exactReload": true,
+        "reciprocalRead": true,
+        "relation": "6f3272e6e6554485750c1e3ce6e8980f5d385d1bea37086bbe97c833fda9436e",
+        "selected": "ninth-perch",
+        "sequence": 9,
+        "turn": 1
+      }
+    ]
+  },
+  "exact_rows_after_read": true,
+  "unchanged_cards_during_exchange": true,
+  "controls": [
+    "wrong_scope",
+    "foreign",
+    "stale",
+    "revoked",
+    "replay",
+    "missing_reciprocal"
+  ],
+  "turns": [
+    1,
+    1
+  ],
+  "accounts": [
+    {
+      "issued": 1,
+      "opening": 2,
+      "remaining": 1
+    },
+    {
+      "issued": 1,
+      "opening": 2,
+      "remaining": 1
+    }
+  ],
+  "filed_corner_inverse": {
+    "outward": {
+      "maximum_residual": 1.1102230246251565e-16,
+      "source_a": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ]
+    },
+    "inward": {
+      "maximum_residual": 1.1102230246251565e-16,
+      "source_a": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ]
+    }
+  }
+}
