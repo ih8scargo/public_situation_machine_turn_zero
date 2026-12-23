@@ -153,3 +153,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-191 · Human hand-delivery
 
 [Inspectioning-er Mobs · CR-191 Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4894d3e0c24bee8d9560a996e427edbc30e67ae1/docs/correspondencing/inspectioning-er-mobs-receiving-cr191-2026-12-23.md) · Exact PRINT received. Independent Head A and Tail B dependencies and the bounded E14/Bar/U13/PINNING joint taken up.
+
+[CR-191 · Independent EARLINE and XT/YT interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/66ec34ae05e47d6dd747de53bb3f6ad8c66415c8/docs/correspondencing/inspectioning-er-mobs-cr191-independent-earline-xt-yt-interim-2026-12-23.md) · Independent finite geometry agrees with the later served consumer. Same-occurrence E14 to Bar and receiver remains open. XT queued, YT withheld, Head A and Tail B exact Returns pending.
