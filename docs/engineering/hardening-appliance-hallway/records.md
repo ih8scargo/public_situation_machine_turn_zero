@@ -2003,3 +2003,7 @@ Closure TOWARD HERE on exact Gobbs `7ab0ced5877c2e2c7c4a5d8a43e2589090a72f9e`. T
 ## Bill Green the Twenty-Fifth FROM HERE · CR-182 · exact continuing TWO successor
 
 Exact `ed91a07d515c38f8c0e4f6dfb5bdb8ad5d9d765e` independently replayed. Four native addressed Hailings, three prepared Opening reads, both directions between two already-acquired TURN 1 owners and exact authenticated TURN 2 reload. The TURN 2 full Opening holds at zero prepared Road extent. The original .053949487 source-depth shortfall separately reproduces on the successor. [XXV successor Return](bill-xxii-janusite-atlas/cr182-xxv/successor.md) · [Repeatable evidence](bill-xxii-janusite-atlas/cr182-xxv/successor-evidence.json)
+
+## XXVI · CR-183 · SIX and Standinging Landinging
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr183-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr183-six-landinging/entry.json). Exact authorized SIX receiver, signed Rail, Landinging containment and local Law operands FOR Gobbs.
