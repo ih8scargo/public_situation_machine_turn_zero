@@ -1146,3 +1146,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Gobbs · CR-173 · Worked history Return](gobbs-groundward-standing/cr173-history.md#worked-return--for-both-earline-standings) · [Matched evidence](gobbs-groundward-standing/cr173-history-evidence.json) · [Hallway Return](returns/gobbs-cr173-history.json)
 
 - [Gobbs · CR-173 · ONE Pointer Receiving Return](gobbs-groundward-standing/cr173-pointer.md) · [Entry](entries/gobbs-cr173-pointer.json)
+
+- [Gobbs · CR-173 · ONE Pointer Worked Return](gobbs-groundward-standing/cr173-pointer.md#worked-return--regular-and-surveyed-gallery) · [Matched evidence](gobbs-groundward-standing/cr173-pointer-evidence.json) · [Hallway Return](returns/gobbs-cr173-pointer.json)
