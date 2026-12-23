@@ -1783,3 +1783,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · SIX Standings · Closure TOWARD HERE
 
 [Human delivery and preflight](bill-xxii-janusite-atlas/cr173-xxv/six/receipt.md) · CR-173 / CR-168 · Round ONE.
+
+[XXV-72 worked Return](bill-xxii-janusite-atlas/cr173-xxv/six/README.md) · [Signed controls](bill-xxii-janusite-atlas/cr173-xxv/six/results.json) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-six/return.json) · AT REST YELLOW.
