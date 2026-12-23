@@ -1148,3 +1148,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-192 · Head A Letter, File and Human STOP at S](earline-head-cr192/README.md) · Matched original A-first snapshot, exact draft surfacing, finite 0/I comparison, and guarded Crossing and Sounding.
 
 - [CR-193 · Head A Receiving Return at S](earline-head-cr193/receiving.md) · Bilateral body, Wrist and Hand, finite TAMPING and retained Human STOP.
+
+- [CR-193 · Tail B Receiving Return](earline-tail-cr193-receiving.md) · Reciprocal wrist and hand source, TAMPING and explicit Human STOP.
