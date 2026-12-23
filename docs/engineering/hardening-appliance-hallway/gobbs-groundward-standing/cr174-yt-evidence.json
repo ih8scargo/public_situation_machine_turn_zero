@@ -1,0 +1,2219 @@
+{
+  "served": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+  "route": "/machine/at-rest",
+  "fixture": "test/browser/gobbs_cr174_yt_fixture.exs",
+  "browser": "test/browser/gobbs_cr174_yt.mjs",
+  "chain": {
+    "steps": [
+      {
+        "head": {
+          "authoredRevision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+          "comparisonReceipt": "c1b1ccf261e10b63f428e51ad761dcde1c6090c6285d585eca3063a13baea05f",
+          "roomingFrame": "b928027536d7d698def7330bf256c3f45a66825b2b7d2912fc205ed86ec2dfc4"
+        },
+        "tail": {
+          "antecedent": {
+            "material": null,
+            "revision": null,
+            "turn": 0
+          },
+          "comparisonReceipt": "141d89c0add32dcf9baeff9d5b7b7d7b0ec28b548b621280e0aa06563a9c361f",
+          "directionA": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "directionB": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fromA": [
+            2.94,
+            2.4,
+            -1.0
+          ],
+          "headComparison": "c1b1ccf261e10b63f428e51ad761dcde1c6090c6285d585eca3063a13baea05f",
+          "materialTailAngle": null,
+          "materialTailReceipt": null,
+          "phase": "Prepared Tail comparison · subsequent material PINNING and UN-BUTTONING held",
+          "roomingFrame": "b928027536d7d698def7330bf256c3f45a66825b2b7d2912fc205ed86ec2dfc4",
+          "source": "room-ribbon:1",
+          "towardA": [
+            3.06,
+            2.4,
+            -1.0
+          ]
+        },
+        "revision": 1,
+        "pin": "8bf6258a8f5f2ccaf17f571b2d719167fd6d06495ade5ee0c49617338d394b32",
+        "receipt": {
+          "authoredMarks": {
+            "count": 10,
+            "cubicalReservation": {
+              "digest": "bd9b7671a539f5d4b69c17bf75a1176231824ec150b15d163b7115e2b8f57764",
+              "extent": 10,
+              "unit": "CUBICAL"
+            },
+            "extentPerMark": 1,
+            "markDerivedExtent": 10,
+            "marks": [
+              {
+                "address": 1,
+                "cumulativeCount": 1,
+                "identity": "8c4dbe04cd7a2dee8f122ba8c127578a3f633a3a35d1f860f70d9976d73dd7cd",
+                "mark": "S"
+              },
+              {
+                "address": 2,
+                "cumulativeCount": 2,
+                "identity": "821d2d9bf98fc056ea11633c41e5e5a5b2d1fa93c117a597a03137cd3c92b6f3",
+                "mark": "t"
+              },
+              {
+                "address": 3,
+                "cumulativeCount": 3,
+                "identity": "676dc3ef6cf27846bac2137824333fdfcae2a5a5d338ce09ce87b525056ecbec",
+                "mark": "a"
+              },
+              {
+                "address": 4,
+                "cumulativeCount": 4,
+                "identity": "9445616768b37304ddbf0613c1c77261a1c22e6eb04ccf58c094a4ddc94c8aed",
+                "mark": "n"
+              },
+              {
+                "address": 5,
+                "cumulativeCount": 5,
+                "identity": "ed8ad0f6ba55a6282a22d511f6db34441da65429f058bb63bc6e6b95840e1e59",
+                "mark": "d"
+              },
+              {
+                "address": 6,
+                "cumulativeCount": 6,
+                "identity": "a23961e70b60029b993da29731fc6aba338e7d2d688dbe4ef6311bdf3d847bef",
+                "mark": "i"
+              },
+              {
+                "address": 7,
+                "cumulativeCount": 7,
+                "identity": "f2b1c7a31211e10892271f0fd1b2219ee90a22f987cd38bfb11ff1073661c7e3",
+                "mark": "n"
+              },
+              {
+                "address": 8,
+                "cumulativeCount": 8,
+                "identity": "8d2d7c680a6aa6d6b055cb5785f621c7fa82930f13ecfa7c38e99a36a62800d4",
+                "mark": "g"
+              },
+              {
+                "address": 9,
+                "cumulativeCount": 9,
+                "identity": "fb23612a1ce437a85753ef5a841d223bb22decf20e0af7e11f39eb9d7edccc91",
+                "mark": " "
+              },
+              {
+                "address": 10,
+                "cumulativeCount": 10,
+                "identity": "cdf06ddd784b57bd931309ea5af30b2dc9c2c2ded6c6dc0f98c6eb58385cd344",
+                "mark": "A"
+              }
+            ],
+            "priorMaterial": {
+              "material": null,
+              "tail": null,
+              "turn": 0
+            },
+            "region": {
+              "holding": "personal",
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "predecessor": null,
+              "turn": 0
+            },
+            "reservedMarkAddresses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+            "road": {
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "source": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "termOrder": {
+              "count": 1,
+              "digest": "365354b22cfbf0f8f08f8a5440150e567bb7682273b66f64b047932650a3334d"
+            }
+          },
+          "faceA": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ],
+          "faceB": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "firstXt": {
+            "occasion": 9,
+            "origin": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "computerSource": {
+                "filing": {
+                  "entry": "computer",
+                  "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+                  "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+                },
+                "registeredAddress": "eighteenth:configuration/here/9"
+              },
+              "confirmation": 4,
+              "cylinderToComputer": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ],
+              "pocket": "rooming:pretend/01/pocketing/01",
+              "pocketSource": {
+                "cross": [
+                  3.0,
+                  2.4,
+                  -1.0
+                ],
+                "crossing": [
+                  3.0,
+                  1.75,
+                  -2.0875
+                ],
+                "cupBearing": [
+                  0,
+                  1,
+                  0
+                ],
+                "hereToPocketAxes": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    -0.773957299203321
+                  ],
+                  [
+                    0.6643357273170708,
+                    0.5130441023431512,
+                    -0.5435474132594216
+                  ],
+                  [
+                    0.39707422782169755,
+                    -0.8583622481510413,
+                    -0.324878913672298
+                  ]
+                ],
+                "hereToPocketOrigin": [
+                  0.7062360355230303,
+                  0.1200000000000001,
+                  0.9221705163902478
+                ],
+                "inHereBasis": [
+                  1.1609359488049815,
+                  -0.0294997238298709,
+                  0.12216909689844666
+                ],
+                "localView": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "nativeOrdinates": [
+                  0.0,
+                  0.0,
+                  0
+                ],
+                "pocketBasis": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    0.773957299203321
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    -0.773957299203321,
+                    0,
+                    -0.6332377902572627
+                  ]
+                ],
+                "pocketCenter": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "point": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "reciprocal": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "reciprocalReturn": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "recoveredPoint": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "road": "rooming:pretend/01/road/1",
+                "signedApproach": [
+                  0.773957299203321,
+                  0,
+                  0.6332377902572627
+                ],
+                "source": "rooming:pretend/01/pocketing/01",
+                "sourceAddress": [
+                  0.0,
+                  0.0
+                ],
+                "sourceTurn": 0
+              },
+              "sacral": [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              "seat": [
+                3,
+                1,
+                -3
+              ],
+              "seatOccasion": 1,
+              "zeroToOne": [
+                [
+                  3,
+                  0,
+                  -2
+                ],
+                [
+                  3,
+                  0,
+                  -3
+                ]
+              ]
+            }
+          },
+          "headTail": {
+            "acquisition": "qualified computational",
+            "authority": "843f480925670427f964d678850570d2274b9bf2",
+            "carrier": {
+              "chartInverseResidual": 4.440892098500626e-16,
+              "identity": {
+                "cage": "inscription-letter-1",
+                "developedInterval": [
+                  0,
+                  0.14368450284954332
+                ],
+                "road": "ribbon-source-25",
+                "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+                "sourceInterval": [
+                  0,
+                  0.04
+                ],
+                "sourcePurchase": [
+                  0,
+                  1
+                ]
+              },
+              "nativeToes": [
+                [
+                  3.0,
+                  2.8609255408575494,
+                  -3.1937721491473314
+                ],
+                [
+                  3.0917959709832554,
+                  2.9037640643574316,
+                  -3.0918722130594625
+                ]
+              ],
+              "projectedToes": [
+                [
+                  3.0,
+                  2.8609255408575494,
+                  -3.1937721491473314
+                ],
+                [
+                  3.0917959709832554,
+                  2.9037640643574316,
+                  -3.0918722130594625
+                ]
+              ],
+              "thickness": null,
+              "widthRegistrations": [
+                0.12,
+                0.36
+              ]
+            },
+            "circle": {
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "center": [
+                3.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              "radius": 2.0,
+              "root": [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              "source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+            },
+            "head": {
+              "authoredPredecessor": null,
+              "draftRevision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+              "frame": {
+                "basis": [
+                  [
+                    0.47089314768550505,
+                    0.43671457971834265,
+                    0.7665115911219273
+                  ],
+                  [
+                    -0.4693081143855965,
+                    0.8597332918765335,
+                    -0.2015156584758992
+                  ],
+                  [
+                    -0.7470003595947414,
+                    -0.2648377667565016,
+                    0.6097962119140756
+                  ]
+                ],
+                "origin": [
+                  4.648628436558801,
+                  0.6279710494103822,
+                  -3.251941580864328
+                ]
+              },
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "projected": {
+                "direction": [
+                  0.47089314768550505,
+                  0.43671457971834265,
+                  0.7665115911219273
+                ],
+                "point": [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+            },
+            "inverse": "A/B/A retains the native section; planar Projectioning requires the original normal coordinate.",
+            "nextTurn": 1,
+            "predecessor": null,
+            "receiving": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "finite": {
+                "contact": {
+                  "inside": true,
+                  "parameter": 1.0,
+                  "point": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "signed": 0.40029172580530936,
+                  "uv": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "standing": "finite comparative contact"
+              },
+              "frame": {
+                "basis": [
+                  [
+                    -0.20274205695560443,
+                    0.0,
+                    -0.9792321779544473
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.9792321779544473,
+                    0.0,
+                    -0.20274205695560443
+                  ]
+                ],
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "precedingPlanePurchase": null,
+              "signedTailPurchase": {
+                "A": 129.43144043187002,
+                "B": 129.43144043186996
+              }
+            },
+            "result": {
+              "material": "card-pretend/9",
+              "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+              "turn": 1
+            },
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "fraction": 0.125,
+              "identity": "ribbon-source-25",
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "seam": {
+              "cage": {
+                "contact": {
+                  "inside": false,
+                  "parameter": -4.504820191508556,
+                  "point": [
+                    3.0,
+                    1.9335870650649132,
+                    -1.1296935767129967
+                  ],
+                  "signed": 0.06197714797496235,
+                  "uv": [
+                    -1.5048977400511394,
+                    9.086094539149308
+                  ]
+                },
+                "standing": "refused finite contact"
+              },
+              "commonPoint": null,
+              "crossing": {
+                "contact": {
+                  "inside": true,
+                  "parameter": 1.0,
+                  "point": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "signed": 0.02356000236175837,
+                  "uv": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "standing": "finite comparative contact"
+              },
+              "refusal": "The directed mounted SIXTH and SEVENTH legs and their shared Cage point are unregistered.",
+              "seventhLeg": null,
+              "sixthLeg": null
+            },
+            "tail": {
+              "charts": {
+                "A": {
+                  "axis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "direction": [
+                    0.6385514145359777,
+                    -0.6924855827823999,
+                    0.3357317510046103
+                  ],
+                  "from": [
+                    5.039645899706738,
+                    2.127460040406896,
+                    -1.1970654125734312
+                  ],
+                  "point": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                },
+                "B": {
+                  "axis": [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ],
+                  "direction": [
+                    0.6385514145359776,
+                    0.3357317510046105,
+                    0.6924855827824001
+                  ],
+                  "from": [
+                    8.039645899706738,
+                    3.8229345874265683,
+                    -1.7274600404068963
+                  ],
+                  "point": [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                }
+              },
+              "direction": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "precedingBendDegrees": 15.969717576977446
+            }
+          },
+          "inverseToA": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ],
+          "isolatedExtent": {
+            "carried": 0,
+            "issued": 1,
+            "office": "new-aperture",
+            "opening": 2,
+            "physicalPayout": null,
+            "prepared": null,
+            "receipt": "73b48397a797e14c75b89b2d1dbfddf0aa909c4cb63b0f4adabce76d8f0b999a",
+            "remaining": 1,
+            "turn": 1,
+            "unit": "EX-TENT"
+          },
+          "material": "card-pretend/9",
+          "ordinaryResource": {
+            "audience": "Only this signed private Human session",
+            "authority": "Personal originating Standing",
+            "folder": "garden",
+            "id": "garden-notes",
+            "kind": "text",
+            "label": "Garden Notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "scope": "personal",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "pinning": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "predecessor": {
+            "material": null,
+            "tail": null,
+            "turn": 0
+          },
+          "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+          "savedRooming": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "authoredRevision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+            "election": "4b56ca22490059adf66410552cce007e176b2cb6dff5a11c36ea45e5360cdf52",
+            "frame": "b928027536d7d698def7330bf256c3f45a66825b2b7d2912fc205ed86ec2dfc4",
+            "head": "c1b1ccf261e10b63f428e51ad761dcde1c6090c6285d585eca3063a13baea05f",
+            "holding": "personal",
+            "pending": "73b48397a797e14c75b89b2d1dbfddf0aa909c4cb63b0f4adabce76d8f0b999a",
+            "pin": "8bf6258a8f5f2ccaf17f571b2d719167fd6d06495ade5ee0c49617338d394b32",
+            "predecessor": {
+              "material": null,
+              "revision": null,
+              "turn": 0
+            },
+            "receiver": "rooming:pretend/01/pocketing/02"
+          },
+          "turn": 1
+        },
+        "account": {
+          "carried": 0,
+          "issued": 1,
+          "material": "card-pretend/9",
+          "office": "new-aperture",
+          "opening": 2,
+          "pending": "73b48397a797e14c75b89b2d1dbfddf0aa909c4cb63b0f4adabce76d8f0b999a",
+          "physicalPayout": null,
+          "prepared": null,
+          "receipt": "73b48397a797e14c75b89b2d1dbfddf0aa909c4cb63b0f4adabce76d8f0b999a",
+          "remaining": 1,
+          "term": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+          "turn": 1,
+          "unit": "EX-TENT"
+        },
+        "prior": 0,
+        "continuity": [
+          {
+            "face": "A",
+            "material": "card-pretend/9",
+            "occasion": 1,
+            "operation": "surface_open",
+            "turn": 1
+          },
+          {
+            "face": "A",
+            "material": "card-pretend/9",
+            "occasion": 2,
+            "operation": "preserve",
+            "turn": 1
+          }
+        ],
+        "sequenceBefore": 8,
+        "roomRevisions": [
+          2,
+          3,
+          4
+        ],
+        "attempt": 1,
+        "revisions": [
+          1,
+          1,
+          1
+        ],
+        "accountBefore": null,
+        "consumed": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/02",
+          "index": 1
+        },
+        "sequenceAfter": 9,
+        "comparison": {
+          "localDown": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "transverseCandidate": [
+            -0.20274205695560443,
+            0.0,
+            -0.9792321779544473
+          ],
+          "dot": 0.0,
+          "maxInverseError": 1.1102230246251565e-16
+        }
+      },
+      {
+        "head": {
+          "authoredRevision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+          "comparisonReceipt": "335ec7c810ba25609515c7c96942a9b228c58b17f7f5904d26d2f78eaa45a880",
+          "roomingFrame": "0268a17963a836f191bfdf5c0730e0dd7930054ceda7cc9eb27ec310937634db"
+        },
+        "tail": {
+          "antecedent": {
+            "material": "card-pretend/9",
+            "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+            "turn": 1
+          },
+          "comparisonReceipt": "7ebcf3a2c6f96e39fcffba721322888504ad017498c11177beeb86275d2048e3",
+          "directionA": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "directionB": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fromA": [
+            2.94,
+            2.4,
+            -1.0
+          ],
+          "headComparison": "335ec7c810ba25609515c7c96942a9b228c58b17f7f5904d26d2f78eaa45a880",
+          "materialTailAngle": null,
+          "materialTailReceipt": null,
+          "phase": "Prepared Tail comparison · subsequent material PINNING and UN-BUTTONING held",
+          "roomingFrame": "0268a17963a836f191bfdf5c0730e0dd7930054ceda7cc9eb27ec310937634db",
+          "source": "room-ribbon:1",
+          "towardA": [
+            3.06,
+            2.4,
+            -1.0
+          ]
+        },
+        "revision": 1,
+        "pin": "c48c7aef5b8cb354f4204bf4230b21fcd0e344fe48c8f4014a3cd1006014c22e",
+        "receipt": {
+          "authoredMarks": {
+            "count": 10,
+            "cubicalReservation": {
+              "digest": "bfe3e3be44f6b5159fceef40b828d01801f0563fc919f71530ee87dfe0789ee5",
+              "extent": 10,
+              "unit": "CUBICAL"
+            },
+            "extentPerMark": 1,
+            "markDerivedExtent": 10,
+            "marks": [
+              {
+                "address": 1,
+                "cumulativeCount": 1,
+                "identity": "b69995fc971683d0ff01519b77004493b07318f435b5523d7756a4f6e4e02319",
+                "mark": "S"
+              },
+              {
+                "address": 2,
+                "cumulativeCount": 2,
+                "identity": "05f796e66227771f595c1cbed7fdfda15baaf5d3aa8de8772cc3d63f83127061",
+                "mark": "t"
+              },
+              {
+                "address": 3,
+                "cumulativeCount": 3,
+                "identity": "bf59689f8808a3d000b622bd0d7550318f1765eb10a5b64f62b2077515a1d9b9",
+                "mark": "a"
+              },
+              {
+                "address": 4,
+                "cumulativeCount": 4,
+                "identity": "0217ebcf62dedf80bfb8e076904a8c31e01a29b4ded1a1adf5f2fdb62d05249f",
+                "mark": "n"
+              },
+              {
+                "address": 5,
+                "cumulativeCount": 5,
+                "identity": "6c85a1ae83b2c2b7688675c5d7609dc34eec88f0204563a77afeaceef105079f",
+                "mark": "d"
+              },
+              {
+                "address": 6,
+                "cumulativeCount": 6,
+                "identity": "9a29fdd2e5f6cc098cca624b76a0982763edd823ccf1e022b6851c226cd9e0ba",
+                "mark": "i"
+              },
+              {
+                "address": 7,
+                "cumulativeCount": 7,
+                "identity": "ad9e4dd3fb42a94412354455fb33d4eb4db400fc8e992f25ea3ab32f82d9fb73",
+                "mark": "n"
+              },
+              {
+                "address": 8,
+                "cumulativeCount": 8,
+                "identity": "57cc4322bb8f4f123bc2458fb6d976fb773d246d58aa71854106381cae7f8b37",
+                "mark": "g"
+              },
+              {
+                "address": 9,
+                "cumulativeCount": 9,
+                "identity": "e8e5c834a59d677862f39ee65201c84c324d52f5826f5f55cdf08eea5cfd7cec",
+                "mark": " "
+              },
+              {
+                "address": 10,
+                "cumulativeCount": 10,
+                "identity": "adf0974f51b3d1cca42014f2282698ed7a3418e76222bcd22155e10c040f7ca1",
+                "mark": "B"
+              }
+            ],
+            "priorMaterial": {
+              "material": "card-pretend/9",
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "turn": 1
+            },
+            "region": {
+              "holding": "personal",
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "predecessor": "card-pretend/9",
+              "turn": 1
+            },
+            "reservedMarkAddresses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+            "road": {
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "source": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "termOrder": {
+              "count": 1,
+              "digest": "b924e69e4f138e021cafd889c61595447e53bc9e31d11ae279a4364e8adfd7be"
+            }
+          },
+          "faceA": [
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ]
+          ],
+          "faceB": [
+            [
+              8.910251297906978,
+              6.021240944313135,
+              0.77
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              0.77
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              -3.23
+            ],
+            [
+              8.910251297906978,
+              6.021240944313135,
+              -3.23
+            ]
+          ],
+          "firstXt": {
+            "occasion": 12,
+            "origin": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "computerSource": {
+                "filing": {
+                  "entry": "computer",
+                  "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+                  "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+                },
+                "registeredAddress": "eighteenth:configuration/here/9"
+              },
+              "confirmation": 4,
+              "cylinderToComputer": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ],
+              "pocket": "rooming:pretend/01/pocketing/01",
+              "pocketSource": {
+                "cross": [
+                  3.0,
+                  2.4,
+                  -1.0
+                ],
+                "crossing": [
+                  3.0,
+                  1.75,
+                  -2.0875
+                ],
+                "cupBearing": [
+                  0,
+                  1,
+                  0
+                ],
+                "hereToPocketAxes": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    -0.773957299203321
+                  ],
+                  [
+                    0.6643357273170708,
+                    0.5130441023431512,
+                    -0.5435474132594216
+                  ],
+                  [
+                    0.39707422782169755,
+                    -0.8583622481510413,
+                    -0.324878913672298
+                  ]
+                ],
+                "hereToPocketOrigin": [
+                  0.7062360355230303,
+                  0.1200000000000001,
+                  0.9221705163902478
+                ],
+                "inHereBasis": [
+                  1.1609359488049815,
+                  -0.0294997238298709,
+                  0.12216909689844666
+                ],
+                "localView": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "nativeOrdinates": [
+                  0.0,
+                  0.0,
+                  0
+                ],
+                "pocketBasis": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    0.773957299203321
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    -0.773957299203321,
+                    0,
+                    -0.6332377902572627
+                  ]
+                ],
+                "pocketCenter": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "point": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "reciprocal": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "reciprocalReturn": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "recoveredPoint": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "road": "rooming:pretend/01/road/1",
+                "signedApproach": [
+                  0.773957299203321,
+                  0,
+                  0.6332377902572627
+                ],
+                "source": "rooming:pretend/01/pocketing/01",
+                "sourceAddress": [
+                  0.0,
+                  0.0
+                ],
+                "sourceTurn": 0
+              },
+              "sacral": [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              "seat": [
+                3,
+                1,
+                -3
+              ],
+              "seatOccasion": 1,
+              "zeroToOne": [
+                [
+                  3,
+                  0,
+                  -2
+                ],
+                [
+                  3,
+                  0,
+                  -3
+                ]
+              ]
+            }
+          },
+          "headTail": {
+            "acquisition": "qualified computational",
+            "authority": "843f480925670427f964d678850570d2274b9bf2",
+            "carrier": {
+              "chartInverseResidual": 4.440892098500626e-16,
+              "identity": {
+                "cage": "inscription-letter-1",
+                "developedInterval": [
+                  0,
+                  0.14368450284954332
+                ],
+                "road": "ribbon-source-25",
+                "roadRegistration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+                "sourceInterval": [
+                  0,
+                  0.04
+                ],
+                "sourcePurchase": [
+                  0,
+                  1
+                ]
+              },
+              "nativeToes": [
+                [
+                  3.0,
+                  2.8609255408575494,
+                  -3.1937721491473314
+                ],
+                [
+                  3.0917959709832554,
+                  2.9037640643574316,
+                  -3.0918722130594625
+                ]
+              ],
+              "projectedToes": [
+                [
+                  3.0,
+                  2.8609255408575494,
+                  -3.1937721491473314
+                ],
+                [
+                  3.0917959709832554,
+                  2.9037640643574316,
+                  -3.0918722130594625
+                ]
+              ],
+              "thickness": null,
+              "widthRegistrations": [
+                0.12,
+                0.36
+              ]
+            },
+            "circle": {
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "center": [
+                3.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              "radius": 2.0,
+              "root": [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              "source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+            },
+            "head": {
+              "authoredPredecessor": {
+                "character": "S",
+                "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca"
+              },
+              "draftRevision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+              "frame": {
+                "basis": [
+                  [
+                    0.47089314768550505,
+                    0.43671457971834265,
+                    0.7665115911219273
+                  ],
+                  [
+                    -0.4693081143855965,
+                    0.8597332918765335,
+                    -0.2015156584758992
+                  ],
+                  [
+                    -0.7470003595947414,
+                    -0.2648377667565016,
+                    0.6097962119140756
+                  ]
+                ],
+                "origin": [
+                  4.648628436558801,
+                  0.6279710494103822,
+                  -3.251941580864328
+                ]
+              },
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "projected": {
+                "direction": [
+                  0.47089314768550505,
+                  0.43671457971834265,
+                  0.7665115911219273
+                ],
+                "point": [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+            },
+            "inverse": "A/B/A retains the native section; planar Projectioning requires the original normal coordinate.",
+            "nextTurn": 2,
+            "predecessor": {
+              "material": "card-pretend/9",
+              "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+              "turn": 1
+            },
+            "receiving": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "finite": {
+                "contact": {
+                  "inside": true,
+                  "parameter": 1.0,
+                  "point": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "signed": 0.39921254397908795,
+                  "uv": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "standing": "finite comparative contact"
+              },
+              "frame": {
+                "basis": [
+                  [
+                    -0.20594499088573556,
+                    0.0,
+                    -0.9785635701011324
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.9785635701011324,
+                    0.0,
+                    -0.20594499088573556
+                  ]
+                ],
+                "center": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "precedingPlanePurchase": {
+                "charts": {
+                  "A": {
+                    "axis": [
+                      0,
+                      1,
+                      0
+                    ],
+                    "from": [
+                      5.498361316135508,
+                      1.63,
+                      -0.9558861958891294
+                    ],
+                    "inherited": [
+                      -0.2027420569556045,
+                      0.0,
+                      -0.9792321779544475
+                    ],
+                    "signedDegrees": 0.18747045774817378,
+                    "toward": [
+                      -0.20594499088573562,
+                      0.0,
+                      -0.9785635701011326
+                    ]
+                  },
+                  "B": {
+                    "axis": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "from": [
+                      8.498361316135508,
+                      4.06411380411087,
+                      -1.23
+                    ],
+                    "inherited": [
+                      -0.20274205695560443,
+                      -0.9792321779544473,
+                      0.0
+                    ],
+                    "signedDegrees": 0.18747045774818172,
+                    "toward": [
+                      -0.2059449908857358,
+                      -0.9785635701011328,
+                      0.0
+                    ]
+                  }
+                },
+                "preceding": 1
+              },
+              "signedTailPurchase": {
+                "A": 129.61891088961818,
+                "B": 129.61891088961815
+              }
+            },
+            "result": {
+              "material": "card-pretend/12",
+              "revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+              "turn": 2
+            },
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "fraction": 0.125,
+              "identity": "ribbon-source-25",
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "seam": {
+              "cage": {
+                "contact": {
+                  "inside": false,
+                  "parameter": -4.504820191508556,
+                  "point": [
+                    3.0,
+                    1.9335870650649132,
+                    -1.1296935767129967
+                  ],
+                  "signed": 0.06197714797496235,
+                  "uv": [
+                    -1.5048977400511394,
+                    9.086094539149308
+                  ]
+                },
+                "standing": "refused finite contact"
+              },
+              "commonPoint": null,
+              "crossing": {
+                "contact": {
+                  "inside": true,
+                  "parameter": 1.0,
+                  "point": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "signed": 0.02356000236175837,
+                  "uv": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "standing": "finite comparative contact"
+              },
+              "refusal": "The directed mounted SIXTH and SEVENTH legs and their shared Cage point are unregistered.",
+              "seventhLeg": null,
+              "sixthLeg": null
+            },
+            "tail": {
+              "charts": {
+                "A": {
+                  "axis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "direction": [
+                    0.6385514145359777,
+                    -0.6924855827823999,
+                    0.3357317510046103
+                  ],
+                  "from": [
+                    5.039645899706738,
+                    2.127460040406896,
+                    -1.1970654125734312
+                  ],
+                  "point": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                },
+                "B": {
+                  "axis": [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ],
+                  "direction": [
+                    0.6385514145359776,
+                    0.3357317510046105,
+                    0.6924855827824001
+                  ],
+                  "from": [
+                    8.039645899706738,
+                    3.8229345874265683,
+                    -1.7274600404068963
+                  ],
+                  "point": [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                }
+              },
+              "direction": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "precedingBendDegrees": 15.969717576977446
+            }
+          },
+          "inverseToA": [
+            [
+              5.910251297906978,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364038,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364038,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906978,
+              3.63,
+              1.0012409443131354
+            ]
+          ],
+          "isolatedExtent": {
+            "carried": 0,
+            "issued": 1,
+            "office": "new-aperture",
+            "opening": 1,
+            "physicalPayout": null,
+            "prepared": null,
+            "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+            "remaining": 0,
+            "turn": 2,
+            "unit": "EX-TENT"
+          },
+          "material": "card-pretend/12",
+          "ordinaryResource": {
+            "audience": "Only this signed private Human session",
+            "authority": "Personal originating Standing",
+            "folder": "garden",
+            "id": "garden-notes",
+            "kind": "text",
+            "label": "Garden Notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "scope": "personal",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "pinning": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "predecessor": {
+            "material": "card-pretend/9",
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "turn": 1
+          },
+          "revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+          "savedRooming": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "authoredRevision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+            "election": "7c7a84a95f42627270f09be91c98969452afcc726caef8c918731b351491e8ae",
+            "frame": "0268a17963a836f191bfdf5c0730e0dd7930054ceda7cc9eb27ec310937634db",
+            "head": "335ec7c810ba25609515c7c96942a9b228c58b17f7f5904d26d2f78eaa45a880",
+            "holding": "personal",
+            "pending": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+            "pin": "c48c7aef5b8cb354f4204bf4230b21fcd0e344fe48c8f4014a3cd1006014c22e",
+            "predecessor": {
+              "material": "card-pretend/9",
+              "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+              "turn": 1
+            },
+            "receiver": "rooming:pretend/01/pocketing/02"
+          },
+          "turn": 2
+        },
+        "account": {
+          "carried": 0,
+          "issued": 1,
+          "material": "card-pretend/12",
+          "office": "new-aperture",
+          "opening": 1,
+          "pending": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+          "physicalPayout": null,
+          "prepared": null,
+          "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+          "remaining": 0,
+          "term": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+          "turn": 2,
+          "unit": "EX-TENT"
+        },
+        "prior": 1,
+        "continuity": [
+          {
+            "face": "A",
+            "material": "card-pretend/12",
+            "occasion": 3,
+            "operation": "surface_open",
+            "turn": 2
+          },
+          {
+            "face": "A",
+            "material": "card-pretend/12",
+            "occasion": 4,
+            "operation": "preserve",
+            "turn": 2
+          }
+        ],
+        "sequenceBefore": 11,
+        "roomRevisions": [
+          2,
+          3,
+          4
+        ],
+        "attempt": 2,
+        "revisions": [
+          1,
+          1,
+          1
+        ],
+        "accountBefore": {
+          "carried": 0,
+          "issued": 1,
+          "material": "card-pretend/9",
+          "office": "new-aperture",
+          "opening": 2,
+          "pending": "73b48397a797e14c75b89b2d1dbfddf0aa909c4cb63b0f4adabce76d8f0b999a",
+          "physicalPayout": null,
+          "prepared": null,
+          "receipt": "73b48397a797e14c75b89b2d1dbfddf0aa909c4cb63b0f4adabce76d8f0b999a",
+          "remaining": 1,
+          "term": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+          "turn": 1,
+          "unit": "EX-TENT"
+        },
+        "consumed": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/02",
+          "index": 2
+        },
+        "sequenceAfter": 12,
+        "comparison": {
+          "localDown": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "transverseCandidate": [
+            -0.20594499088573556,
+            0.0,
+            -0.9785635701011324
+          ],
+          "dot": 0.0,
+          "maxInverseError": 8.95090418262362e-16
+        }
+      },
+      {
+        "head": {
+          "authoredRevision": "e63f282c0ba442b7b4da06068033e96574bad81bb84cff19d0a47417ccc9b9d1",
+          "comparisonReceipt": "a2e53a483b0af76d960f2d95afeb7b7efa188cc2f7446b9df65d1cb6a0011b25",
+          "roomingFrame": "1ff59564abe2ff1e69410719d54da1cba33e1baea3e9ec28ff0e95042c70acd0"
+        },
+        "tail": {
+          "antecedent": {
+            "material": "card-pretend/12",
+            "revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+            "turn": 2
+          },
+          "comparisonReceipt": "7ad7a0145030ad118ba8399dcc27b0a5f0b01b1ba2cbfff30bfb293db221be14",
+          "directionA": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "directionB": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fromA": [
+            2.94,
+            2.4,
+            -1.0
+          ],
+          "headComparison": "a2e53a483b0af76d960f2d95afeb7b7efa188cc2f7446b9df65d1cb6a0011b25",
+          "materialTailAngle": null,
+          "materialTailReceipt": null,
+          "phase": "Prepared Tail comparison · subsequent material PINNING and UN-BUTTONING held",
+          "roomingFrame": "1ff59564abe2ff1e69410719d54da1cba33e1baea3e9ec28ff0e95042c70acd0",
+          "source": "room-ribbon:1",
+          "towardA": [
+            3.06,
+            2.4,
+            -1.0
+          ]
+        },
+        "revision": 1,
+        "pin": "7330c8769b0c3aaefe80b002eb917b00f9730fd43f1c69df666793d1301b0300",
+        "refused": "Insufficient isolated EX-TENT balance.",
+        "account": {
+          "carried": 0,
+          "issued": 1,
+          "material": "card-pretend/12",
+          "office": "new-aperture",
+          "opening": 1,
+          "pending": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+          "physicalPayout": null,
+          "prepared": null,
+          "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+          "remaining": 0,
+          "term": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+          "turn": 2,
+          "unit": "EX-TENT"
+        },
+        "prior": 2,
+        "sequenceBefore": 14,
+        "roomRevisions": [
+          2,
+          3,
+          4
+        ],
+        "attempt": 3,
+        "revisions": [
+          1,
+          1,
+          1
+        ],
+        "accountBefore": {
+          "carried": 0,
+          "issued": 1,
+          "material": "card-pretend/12",
+          "office": "new-aperture",
+          "opening": 1,
+          "pending": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+          "physicalPayout": null,
+          "prepared": null,
+          "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+          "remaining": 0,
+          "term": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+          "turn": 2,
+          "unit": "EX-TENT"
+        }
+      }
+    ],
+    "opening": 2,
+    "views": [
+      {
+        "faceA": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "faceB": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ],
+        "isolatedExtent": {
+          "carried": 0,
+          "issued": 1,
+          "office": "new-aperture",
+          "opening": 1,
+          "physicalPayout": null,
+          "prepared": null,
+          "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+          "remaining": 0,
+          "turn": 2,
+          "unit": "EX-TENT"
+        },
+        "material": "card-pretend/12",
+        "revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+        "turn": 2
+      },
+      {
+        "faceA": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "faceB": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ],
+        "isolatedExtent": {
+          "carried": 0,
+          "issued": 1,
+          "office": "new-aperture",
+          "opening": 2,
+          "physicalPayout": null,
+          "prepared": null,
+          "receipt": "73b48397a797e14c75b89b2d1dbfddf0aa909c4cb63b0f4adabce76d8f0b999a",
+          "remaining": 1,
+          "turn": 1,
+          "unit": "EX-TENT"
+        },
+        "material": "card-pretend/9",
+        "revision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+        "turn": 1
+      },
+      {
+        "faceA": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "faceB": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ],
+        "isolatedExtent": {
+          "carried": 0,
+          "issued": 1,
+          "office": "new-aperture",
+          "opening": 1,
+          "physicalPayout": null,
+          "prepared": null,
+          "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+          "remaining": 0,
+          "turn": 2,
+          "unit": "EX-TENT"
+        },
+        "material": "card-pretend/12",
+        "revision": "d3363660034a8624540accfe04a2ef90278c443675855a3089a5efb8a2ab831c",
+        "turn": 2
+      }
+    ],
+    "connected": {
+      "build": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+      "rows": [
+        {
+          "turn": 2,
+          "sequence": 14,
+          "receipt": {
+            "carried": 0,
+            "issued": 1,
+            "office": "new-aperture",
+            "opening": 1,
+            "physicalPayout": null,
+            "prepared": null,
+            "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+            "remaining": 0,
+            "turn": 2,
+            "unit": "EX-TENT"
+          }
+        },
+        {
+          "turn": 2,
+          "sequence": 14,
+          "receipt": {
+            "carried": 0,
+            "issued": 1,
+            "office": "new-aperture",
+            "opening": 1,
+            "physicalPayout": null,
+            "prepared": null,
+            "receipt": "6a089844305676a18e9aef20ee7da6c4542a9303ece32b28bc0fe77172dc54ac",
+            "remaining": 0,
+            "turn": 2,
+            "unit": "EX-TENT"
+          }
+        }
+      ]
+    }
+  },
+  "held": {
+    "steps": [
+      {
+        "head": {
+          "authoredRevision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+          "comparisonReceipt": "2ce6cd0123f98e34bb3d568567d1adfea2031e2747239abaecf750681919212d",
+          "roomingFrame": "7405efbe3b3ca15d06088105e38ba5e6ac388886435fe861ee00f87df888597b"
+        },
+        "tail": {
+          "antecedent": {
+            "material": null,
+            "revision": null,
+            "turn": 0
+          },
+          "comparisonReceipt": "7a23423571ffb6e9f4df79af6e1b60396af2fad88f9bc29793efef55089a12cd",
+          "directionA": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "directionB": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fromA": [
+            2.94,
+            2.4,
+            -1.0
+          ],
+          "headComparison": "2ce6cd0123f98e34bb3d568567d1adfea2031e2747239abaecf750681919212d",
+          "materialTailAngle": null,
+          "materialTailReceipt": null,
+          "phase": "Prepared Tail comparison · subsequent material PINNING and UN-BUTTONING held",
+          "roomingFrame": "7405efbe3b3ca15d06088105e38ba5e6ac388886435fe861ee00f87df888597b",
+          "source": "room-ribbon:1",
+          "towardA": [
+            3.06,
+            2.4,
+            -1.0
+          ]
+        },
+        "revision": 1,
+        "pin": "8bf6258a8f5f2ccaf17f571b2d719167fd6d06495ade5ee0c49617338d394b32",
+        "refused": "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective. Missing /02 signed pointerInterval for loaded Wrist PINNING. Lowest elected corner Y relative to Ground = -0.3700000000000001.",
+        "account": null,
+        "prior": 0,
+        "sequenceBefore": 8,
+        "roomRevisions": [
+          2,
+          3,
+          4
+        ],
+        "attempt": 1,
+        "revisions": [
+          1,
+          1,
+          1
+        ],
+        "accountBefore": null
+      }
+    ],
+    "opening": null,
+    "views": [],
+    "connected": {
+      "build": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+      "rows": [
+        {
+          "turn": 0,
+          "sequence": 8,
+          "receipt": null
+        },
+        {
+          "turn": 0,
+          "sequence": 8,
+          "receipt": null
+        }
+      ]
+    }
+  },
+  "empty": {
+    "steps": [
+      {
+        "head": {
+          "authoredRevision": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+          "comparisonReceipt": "9b2c9f1f95e6755946f3f9ca38a27f6d33d98aec6ff64415c770e3ac9a8afd39",
+          "roomingFrame": "b2a6cfb71395e10661a6553569ca3516723ba9f471c6810f4a816ccf8235731b"
+        },
+        "tail": {
+          "antecedent": {
+            "material": null,
+            "revision": null,
+            "turn": 0
+          },
+          "comparisonReceipt": "fbf85f204a72623bb833395495576749da4a027053e772acabe8df4769546431",
+          "directionA": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "directionB": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fromA": [
+            2.94,
+            2.4,
+            -1.0
+          ],
+          "headComparison": "9b2c9f1f95e6755946f3f9ca38a27f6d33d98aec6ff64415c770e3ac9a8afd39",
+          "materialTailAngle": null,
+          "materialTailReceipt": null,
+          "phase": "Prepared Tail comparison · subsequent material PINNING and UN-BUTTONING held",
+          "roomingFrame": "b2a6cfb71395e10661a6553569ca3516723ba9f471c6810f4a816ccf8235731b",
+          "source": "room-ribbon:1",
+          "towardA": [
+            3.06,
+            2.4,
+            -1.0
+          ]
+        },
+        "revision": 1,
+        "pin": "8bf6258a8f5f2ccaf17f571b2d719167fd6d06495ade5ee0c49617338d394b32",
+        "refused": "Insufficient isolated EX-TENT balance.",
+        "account": null,
+        "prior": 0,
+        "sequenceBefore": 8,
+        "roomRevisions": [
+          2,
+          3,
+          4
+        ],
+        "attempt": 1,
+        "revisions": [
+          1,
+          1,
+          1
+        ],
+        "accountBefore": null
+      }
+    ],
+    "opening": 0,
+    "views": [],
+    "connected": {
+      "build": "ed7687086aa3a02ca5edbce42a83fad18980f74b",
+      "rows": [
+        {
+          "turn": 0,
+          "sequence": 8,
+          "receipt": null
+        },
+        {
+          "turn": 0,
+          "sequence": 8,
+          "receipt": null
+        }
+      ]
+    }
+  }
+}
