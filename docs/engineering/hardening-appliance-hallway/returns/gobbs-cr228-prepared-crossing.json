@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "8e2674abb1346e9e012b3f9cd28f7eeb9099c167",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr228-prepared-crossing.json"
+  },
+  "candidate": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Own authorized Netting receipt now carries its exact ordered prepared FOUR into NINTH Purchasing. Acquired mark-course, physical receiver and actual RE-STEP stay held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "21 focused ExUnit and 336 JavaScript. Prepared geometry and inverse, wrong Folder/TURN/reference, permuted corners and old receipt compatibility control; scoped Invariants passed.",
+      "evidence": {
+        "commit": "c9bcdff3246155d79b1c4a288307f022ee08ba39",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr228/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr228-prepared-crossing",
+      "served": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+      "check": "test/browser/cr221_pointed_netting.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two separately authenticated owners file and restore their prepared Netting receipts. Each opens ordinary Purchasing and recovers own ordered FOUR, CENTER, phase and prepared Road in both charts. Separate inherited Harbor two-pair regression also passed.",
+      "evidence": {
+        "commit": "c9bcdff3246155d79b1c4a288307f022ee08ba39",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr228/qualification.json"
+      }
+    }
+  ]
+}
