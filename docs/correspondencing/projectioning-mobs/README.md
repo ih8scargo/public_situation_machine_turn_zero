@@ -1,5 +1,9 @@
 # Projectioning Mobs · Source Returns FOR Medium Correspondencing Mobs
 
+## December 24, 2026 Pacific · FOR Gobbs · CR-231 row 10
+
+[What changes on the receiving Consoling Surfacing?](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5ba42262525411fd3ce6c0d8864f9a93b99899a6/docs/correspondencing/projectioning-mobs/for-gobbs-cr231-consoling-surfacing-before-after-2026-12-24.md) · Projectioning-er Mobs. On held `6fc5197`, EARLINE Tail B recovered the same ordinary NINTH read before and after Harbor staging. The proposal follows the pending Screen through saved TWO, separates acceptance from the elected change upon the receiver’s FIVE, and specifies receipt, read-only reload, inverse and adverse checks for all eleven rows. The precise Screen correspondence across phases requires evidence. CR-232 and its prospective clarification retain their respective status. Documentary only · AT REST YELLOW.
+
 ## December 24, 2026 Pacific · ONE PRINT FOR Medium and IT / Work Mobs
 
 [EARLINE · Stale flags and the occasion of each continuation](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9a3f04150dc7aaa5b1e5e0a7d749bf9e7f3bd02c/docs/correspondencing/projectioning-mobs/for-medium-and-work-mobs-cr210-stale-flags-and-continuations-2026-12-24.md) · Human hand-delivery. The Human deputizes EARLINE Head A and Tail B to surface stale flags. CR-210 traces an original condition through recovery, correction and Tail B’s later readback. Work Mobs differentiates the authority, activation, composition and actual source behind each continuation in the existing OUT-Reading-Menting. No automatic activation or receipt inferred.
