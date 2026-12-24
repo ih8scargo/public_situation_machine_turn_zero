@@ -1,0 +1,235 @@
+{
+  "authority": {
+    "direct_human_restanding": "CR-202, CENTER and reciprocal embodied Receiving",
+    "pinned_antecedent": "a747c4f56e987c7dde2fe0b64db8dfc2894e6e69#earline-from-here",
+    "separate_cr202_print": "not located on checked live refs"
+  },
+  "entering_head_a_seal": "bdd0d1f7b60d8b9505c7ad188c6acd5749990df5",
+  "gobbs_worked_seal": "1e77618566cd0d347e0c88a20f3e7201095cb6e4",
+  "served": "83f6d13de4b16155d486600b68b6d30a748a1427",
+  "directly_authorized_recipients": 2,
+  "signed_center_charts_per_owner": 2,
+  "connected_stage_owners": 2,
+  "restored_chart_by_reread_of_same_grant": true,
+  "reciprocal_local_table_in_same_session": true,
+  "owners": {
+    "a": {
+      "center": {
+        "A": {
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "six": 0.6070287539287175,
+          "inverse": 0.0,
+          "source": {
+            "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+            "receipt": "ba344bd14865f38efaeb6ebdaa7877b303f6456748c340a504cb083abc4761e6",
+            "road": "d32c09127e4fe1ae6246c92300bc5920a559baac82d536c494666b0ca9ffe736"
+          }
+        },
+        "B": {
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "six": 0.3929712460712815,
+          "inverse": 0.0,
+          "source": {
+            "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+            "receipt": "ba344bd14865f38efaeb6ebdaa7877b303f6456748c340a504cb083abc4761e6",
+            "road": "d32c09127e4fe1ae6246c92300bc5920a559baac82d536c494666b0ca9ffe736"
+          }
+        }
+      },
+      "directed_return": true,
+      "stable_staging_rows": true,
+      "exact_material_after_return": true,
+      "response_changed_harbor_row": true,
+      "visual_comparison": {
+        "acquisition": "refused",
+        "frame": {
+          "basis": [
+            [
+              -0.09801714032956069,
+              0,
+              0.9951847266721968
+            ],
+            [
+              -0.9951847266721968,
+              0,
+              -0.09801714032956069
+            ],
+            [
+              0,
+              -1.0,
+              0
+            ]
+          ],
+          "origin": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ]
+        },
+        "locality": "ROOMING/01",
+        "original": [
+          -2.0,
+          -1.9999999999999998,
+          2.220446049250313E-16
+        ],
+        "point": 0,
+        "refusal": "The mounted Table Fashioning target remains unregistered.",
+        "source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "sourceRevision": "SeventhReference.table_comparison/2",
+        "status": "prospective comparison",
+        "table": "table/579f5c7cd5f653c0d95f8ba8b8d23ea994bb28f3e3c6960875c9b518ef250434",
+        "towardLocal": [
+          0.02,
+          -0.03,
+          0.0
+        ],
+        "towardNative": [
+          3.7786612493185125,
+          1.025,
+          0.005139355696027726
+        ]
+      },
+      "stale_and_wrong_context": {
+        "depth": "Use the registered point and zero-depth Table chart within four native extents.",
+        "holding": "Recover the current Holding and signed Pocketing before taking Table Purchase.",
+        "stale": "Recover the exact current source revision and TURN."
+      }
+    },
+    "b": {
+      "center": {
+        "A": {
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "six": 0.6070287539287121,
+          "inverse": 0.0,
+          "source": {
+            "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+            "receipt": "60df0dc26856ca53899f4e2d217d1cc67d2b4af60dfa7fc198f0ac75e84e5f31",
+            "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          }
+        },
+        "B": {
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "six": 0.39297124607128475,
+          "inverse": 2.220446049250313E-16,
+          "source": {
+            "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+            "receipt": "60df0dc26856ca53899f4e2d217d1cc67d2b4af60dfa7fc198f0ac75e84e5f31",
+            "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          }
+        }
+      },
+      "directed_return": true,
+      "stable_staging_rows": true,
+      "exact_material_after_return": true,
+      "response_changed_harbor_row": true,
+      "visual_comparison": {
+        "acquisition": "refused",
+        "frame": {
+          "basis": [
+            [
+              -0.09801714032956069,
+              0,
+              0.9951847266721968
+            ],
+            [
+              -0.9951847266721968,
+              0,
+              -0.09801714032956069
+            ],
+            [
+              0,
+              -1.0,
+              0
+            ]
+          ],
+          "origin": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ]
+        },
+        "locality": "ROOMING/01",
+        "original": [
+          -2.0,
+          -1.9999999999999998,
+          2.220446049250313E-16
+        ],
+        "point": 0,
+        "refusal": "The mounted Table Fashioning target remains unregistered.",
+        "source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "sourceRevision": "SeventhReference.table_comparison/2",
+        "status": "prospective comparison",
+        "table": "table/579f5c7cd5f653c0d95f8ba8b8d23ea994bb28f3e3c6960875c9b518ef250434",
+        "towardLocal": [
+          0.02,
+          -0.03,
+          0.0
+        ],
+        "towardNative": [
+          3.7786612493185125,
+          1.025,
+          0.005139355696027726
+        ]
+      },
+      "stale_and_wrong_context": {
+        "depth": "Use the registered point and zero-depth Table chart within four native extents.",
+        "holding": "Recover the current Holding and signed Pocketing before taking Table Purchase.",
+        "stale": "Recover the exact current source revision and TURN."
+      }
+    }
+  },
+  "head_a_connected_visual_endpoint": {
+    "A": [
+      3.7507660503249376,
+      1.025,
+      -0.017704853047303033
+    ],
+    "B": [
+      6.750766050324938,
+      5.002295146952696,
+      -0.625
+    ]
+  },
+  "receipt_bound_visual": "unbound",
+  "cross_office_same_occurrence": "no grant demonstrated",
+  "held": [
+    "finite Sleeve and Wrist support",
+    "same-occurrence under-Seat second PIN and finite Groundward receiver",
+    "Human STOP and Furnishing suspension",
+    "onward YT and qualified Sounding"
+  ],
+  "routing": {
+    "direct": "Inspectioning-er Mobs",
+    "XT": "continue source inquiry",
+    "YT": "held",
+    "rod": "last evidenced Head A at Bearinging Archway S"
+  },
+  "new_material_turns": 0,
+  "new_executable_joins": 0,
+  "witnesses": "evidence.json",
+  "ledger": "carry-forward.md"
+}

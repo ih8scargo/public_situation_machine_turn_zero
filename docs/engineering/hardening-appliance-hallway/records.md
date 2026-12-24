@@ -1214,3 +1214,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-202 · Head A ZEROETH Receiving at S](earline-head-cr202/receiving.md) · Direct Human re-Standing, inherited CR-201 appointment and later worked Gobbs executable.
 
 - **CR-201 · EARLINE FROM HERE, FROM HERE · Tail B · CENTER inspection.** [Return](earline-tail-cr201-center-inspection.md).
+
+- [CR-202 · Head A CENTER and reciprocal embodied Receiving](earline-head-cr202/README.md) · Connected CENTER and signed local visual return in both charts, with receipt-bound visual source held.
