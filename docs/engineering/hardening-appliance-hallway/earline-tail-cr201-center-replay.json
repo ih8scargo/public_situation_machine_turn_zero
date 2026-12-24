@@ -1,0 +1,236 @@
+{
+  "charts": {
+    "A": {
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "center_native": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "six_computational_cut": {
+        "inside": true,
+        "parameter": 0.3464707859439641,
+        "point": [
+          5.584128642868181,
+          3.4378891281243473,
+          -1.060712928562396
+        ],
+        "signed": 0.06143640332167469,
+        "uv": [
+          0.533860631840145,
+          0.9519722820310869
+        ]
+      },
+      "actual_visual": {
+        "via": [
+          3,
+          1.63,
+          -2.5
+        ],
+        "source": "CardThreshold.source/0 · historical HERE frame",
+        "target": "projectioning-crossing",
+        "finite": {
+          "parameter": -1.191780821917808,
+          "finite": false,
+          "point": [
+            3.0,
+            1.8930136986301371,
+            -1.0
+          ]
+        },
+        "from": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          3,
+          1.63,
+          -3
+        ],
+        "modality": "visual_regarding",
+        "body_vector": [
+          0,
+          0.0,
+          -0.5
+        ]
+      },
+      "candidate_only": {
+        "scope": "Use the staged CENTER as the source of the existing visual path through B's pointer and Eye",
+        "points": [
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          [
+            3,
+            1.63,
+            -2.5
+          ],
+          [
+            3,
+            1.63,
+            -3
+          ]
+        ],
+        "from_center_to_pointer": {
+          "point": [
+            5.426985604445889,
+            1.63,
+            -1.0
+          ],
+          "plane_parameter": 0.02856901090672664,
+          "finite_segment": false,
+          "in_face": false
+        },
+        "from_pointer_to_eye": {
+          "point": [
+            3.0,
+            1.63,
+            -1.0
+          ],
+          "plane_parameter": -3.0,
+          "finite_segment": false,
+          "in_face": true
+        },
+        "unchanged_body_vector": [
+          0,
+          0.0,
+          -0.5
+        ]
+      }
+    },
+    "B": {
+      "center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "center_native": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "six_computational_cut": {
+        "inside": true,
+        "parameter": 0.6535292140560303,
+        "point": [
+          8.58412864286818,
+          3.959287071437604,
+          -3.037889128124348
+        ],
+        "signed": -0.061436403321673994,
+        "uv": [
+          0.5338606318401449,
+          0.951972282031087
+        ]
+      },
+      "actual_visual": {
+        "via": [
+          6.0,
+          2.5199999999999996,
+          -1.23
+        ],
+        "source": "CardThreshold.source/0 · historical HERE frame",
+        "target": "projectioning-crossing",
+        "finite": {
+          "parameter": -1.191780821917808,
+          "finite": false,
+          "point": [
+            6.0,
+            4.02,
+            -1.4930136986301372
+          ]
+        },
+        "from": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "modality": "visual_regarding",
+        "body_vector": [
+          0.0,
+          -0.5,
+          0.0
+        ]
+      },
+      "candidate_only": {
+        "scope": "Use the staged CENTER as the source of the existing visual path through B's pointer and Eye",
+        "points": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          [
+            6.0,
+            2.5199999999999996,
+            -1.23
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        ],
+        "from_center_to_pointer": {
+          "point": [
+            8.426985604445889,
+            4.02,
+            -1.23
+          ],
+          "plane_parameter": 0.02856901090672664,
+          "finite_segment": false,
+          "in_face": false
+        },
+        "from_pointer_to_eye": {
+          "point": [
+            6.0,
+            4.02,
+            -1.23
+          ],
+          "plane_parameter": -3.0,
+          "finite_segment": false,
+          "in_face": true
+        },
+        "unchanged_body_vector": [
+          0.0,
+          -0.5,
+          0.0
+        ]
+      }
+    }
+  },
+  "source_build": "83f6d13de4b16155d486600b68b6d30a748a1427",
+  "immutable_prior": {
+    "return": "24583fef27b775a9ad92aa4801c33da3ea7bfee5",
+    "receipt_registration": "d51901bef115afb2b41f867952aafabdea509c4cab38a8cf4bc428182bf1ec4b",
+    "exact_receipt_returned": true,
+    "issuing_term": "521a21d45f7501691dc3830eb08d530f548bc21a591994135d78da767af155c1",
+    "receiving_term_hash": "392c76e3978734b164bf0169f0784794550a06699610beee8b2e5595f4967863",
+    "recipient_frame_hash": "f78357d061f73bc23d315ff24806cd53d428f57f12379cfecc12d0e41a715c25",
+    "recipient_file_hash": "63ca36ef239fc2baf78d02491f2cd699858925c689bd6186190bd09874139d0d",
+    "turns": [
+      1,
+      0
+    ],
+    "preserved_input": true
+  },
+  "actual_producer_accepts_center_or_hailing_target": false,
+  "actual_producer_consumes_registration": false,
+  "exact_fixture_scope": "Prior authenticated receipt carried from immutable public evidence. Geometry replay only.",
+  "candidate_path_inverse_residual": 0.0,
+  "mounted": null,
+  "material_turn": null,
+  "no_application_or_harbor_mutation": true
+}
