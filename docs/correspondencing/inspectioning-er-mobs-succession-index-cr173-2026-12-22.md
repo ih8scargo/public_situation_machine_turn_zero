@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Incoming Human Appointmenting · CR-231
+
+[Inspectioning-er Mobs · CR-231 Receiving Return](inspectioning-er-mobs-receiving-cr231.md) · SIX receives the exact conjoint PRINT and Human hand-delivered emergency addendum. All eleven joined acceptance rows apply to one exact candidate, including changed receiving Consoling Surfacing as Confirmationing and the shared SIX + SIX Aperture.
+
+
 ## Independent Worked Return · CR-230
 
 [Inspectioning-er Mobs · CR-230 Worked Return](inspectioning-er-mobs-cr230-independent-worked-return.md) · Exact entering Gallery Door, signed finite controls and historical 180° TWIST checked. The current owner-local Door-to-TOE join remains held. CR-229 successor evidence stands at its separately recorded scope. CR-210 remains held before its own preflight.
