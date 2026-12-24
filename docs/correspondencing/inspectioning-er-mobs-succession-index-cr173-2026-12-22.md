@@ -12,6 +12,10 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 
 [Inspectioning-er Mobs · Final Standing-Down Handoff through CR-209](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/53f7912d49ca4fdc92baeb704c6eb3774a053e62/docs/correspondencing/inspectioning-er-mobs-standing-down-cr209-2026-12-23.md) · Human-directed cessation. Last independent replay was on Gobbs CR-208 53aab6d4, with both Returns and acquired TURN 1 held. The later Gobbs CR-209 seal 45e0837b was recovered for succession. Its exact same-build independent replay remains due on Human appointment. All holds carry.
 
+## Incoming RE-STANDING · Human hand-delivery
+
+[Inspectioning-er Mobs · ZEROETH Receiving Return through CR-209](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/35f59b896a61e6599c7bf46e988d7c0ae1c3f0e0/docs/correspondencing/inspectioning-er-mobs-re-standing-receiving-cr209.md) · Independent Standing recovered. Exact same-build CR-209 independent replay remains pending subsequent Human appointmenting. AT REST YELLOW.
+
 ## Incoming Standing · Human hand-delivery
 
 [Inspectioning-er Mobs · Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/103aa69ddbf3864b1c71275f667bc772378e55bf/docs/correspondencing/inspectioning-er-mobs-receiving-cr173-xxxvi-2026-12-22.md) · SIX Standings PRINT §SIX received for independent documentary assessment. Round ONE continues. All holds carry.
