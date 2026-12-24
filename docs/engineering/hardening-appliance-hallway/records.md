@@ -1244,3 +1244,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-206 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr206-receiving.md).
 
 - [CR-206 · Head A ZEROETH Receiving at S](earline-head-cr206/receiving.md) · Authored E, exact lexical reserve and developed Cord.
+
+- **CR-206 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr206-inspection.md).
