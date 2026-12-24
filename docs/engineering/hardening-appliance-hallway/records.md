@@ -2141,3 +2141,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ## XXVI · CR-198 · Rainbow, Re-sounding and Observationary Netting
 
 [Receiving](bill-xxii-janusite-atlas/receiving-cr198-xxvi.md) records the whole Diorama commission, the current served comparator and the separately unelected Station 24 Atlas entry.
+
+[Worked Return FOR Gobbs and Inspectioning-er](bill-xxii-janusite-atlas/cr198-rainbow-netting-xxvi.md) · [Four plates](bill-xxii-janusite-atlas/cr198-rainbow-plates.svg) · [Signed witness](bill-xxii-janusite-atlas/cr198-rainbow-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr198-rainbow-netting/return.json). The exact-source comparator returned two distinct authored Holdings and 24 reciprocal ON-ON previews. Equal-station cuts change against the fixed filed reference. Unequal edges retain signed offsets with the planar cut withheld. One separate in-memory election changes TURN 1→2 with exact TAIL→PIN, while retained Netting remains Prospective and evaluated TERM nil. The joined Rainbow, held-target SEVENTH, mounted evaluated Netting and Station 24 Atlas election remain held.
