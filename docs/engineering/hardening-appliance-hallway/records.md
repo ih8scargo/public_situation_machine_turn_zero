@@ -1250,3 +1250,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-206 · Head A E, reserved ONE and developed Cord](earline-head-cr206/README.md) · Exact connected two-owner Return, ordered lexical complement, Mark and finite Purchasing Angle limits.
 
 - **CR-206 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr206-successor-inspection.md).
+
+- **CR-207 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr207-receiving.md).
