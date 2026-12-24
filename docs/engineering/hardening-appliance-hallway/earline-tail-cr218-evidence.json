@@ -1,0 +1,1793 @@
+{
+  "candidate": "ae712e495f9386699eaad16dc6e3aa34288e6155",
+  "exact_return": {
+    "holding": "personal",
+    "turn": 1,
+    "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+    "material": "card-pretend/9",
+    "authored_revision": "87c96065cdb24222dee02449c1d906f750067243d121f019a0c6b5d4309cbaa4",
+    "file_id": "garden-notes",
+    "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+  },
+  "netting": [
+    [
+      {
+        "reference": "42040f9cd2480c3eb30bdaadefe11e4707ef3c7ebb26818c618ed8867b473fb7",
+        "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+        "target": {
+          "id": "crossing",
+          "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+          "point": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ]
+        },
+        "chart": "B",
+        "ordered_corners": [
+          [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ]
+        ],
+        "center": {
+          "signed": 0.3651492736100005,
+          "parameter": 1.0000000000000007,
+          "finite": false,
+          "point": [
+            6.0,
+            2.9325,
+            -1.35
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "down": {
+          "signed": 0.426688855200734,
+          "parameter": 1.0000000000000004,
+          "finite": false,
+          "point": [
+            6.0,
+            2.9325,
+            -1.35
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "left": {
+          "signed": 0.36625464785335177,
+          "parameter": 1.0000000000000007,
+          "finite": false,
+          "point": [
+            6.0,
+            2.9325,
+            -1.35
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "right": {
+          "signed": 0.36625464785335177,
+          "parameter": 1.0000000000000007,
+          "finite": false,
+          "point": [
+            6.0,
+            2.9325,
+            -1.35
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "up": {
+          "signed": 0.2946185050420286,
+          "parameter": 1.0000000000000009,
+          "finite": false,
+          "point": [
+            6.0,
+            2.9325000000000006,
+            -1.3500000000000003
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        }
+      },
+      {
+        "reference": "42040f9cd2480c3eb30bdaadefe11e4707ef3c7ebb26818c618ed8867b473fb7",
+        "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+        "target": {
+          "id": "crossing",
+          "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+          "point": [
+            3,
+            1.75,
+            -2.0875
+          ]
+        },
+        "chart": "A",
+        "ordered_corners": [
+          [
+            1.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "center": {
+          "signed": 0.3651492736100005,
+          "parameter": 1.0000000000000007,
+          "finite": false,
+          "point": [
+            3.0,
+            1.75,
+            -2.0874999999999995
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "down": {
+          "signed": 0.426688855200734,
+          "parameter": 1.0000000000000004,
+          "finite": false,
+          "point": [
+            3.0,
+            1.75,
+            -2.0874999999999995
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "left": {
+          "signed": 0.36625464785335177,
+          "parameter": 1.0000000000000007,
+          "finite": false,
+          "point": [
+            3.0,
+            1.75,
+            -2.0874999999999995
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "right": {
+          "signed": 0.36625464785335177,
+          "parameter": 1.0000000000000007,
+          "finite": false,
+          "point": [
+            3.0,
+            1.75,
+            -2.0874999999999995
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "up": {
+          "signed": 0.2946185050420286,
+          "parameter": 1.0000000000000009,
+          "finite": false,
+          "point": [
+            3.0,
+            1.7500000000000002,
+            -2.087499999999999
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+        "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+        "target": {
+          "id": "field-side",
+          "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+          "point": [
+            9.0,
+            2.6699999999999995,
+            -3.5324999999999998
+          ]
+        },
+        "chart": "B",
+        "ordered_corners": [
+          [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ]
+        ],
+        "center": {
+          "signed": -1.6429004098447249,
+          "parameter": -0.22225892173495287,
+          "finite": false,
+          "point": [
+            5.333223234795142,
+            1.8755317008722803,
+            -0.718248832705271
+          ],
+          "inside": true,
+          "uv": [
+            0.33330580869878534,
+            0.19215552600184646
+          ]
+        },
+        "down": {
+          "signed": -1.5813608282539913,
+          "parameter": -0.26982384258996034,
+          "finite": false,
+          "point": [
+            5.190528472230119,
+            1.7365971823912787,
+            -0.6352075113143276
+          ],
+          "inside": true,
+          "uv": [
+            0.29763211805752976,
+            0.1516905245469613
+          ]
+        },
+        "left": {
+          "signed": -1.6417950356013735,
+          "parameter": -0.22308183415793828,
+          "finite": false,
+          "point": [
+            5.3642376242008964,
+            1.8723616285782154,
+            -0.716354076851347
+          ],
+          "inside": true,
+          "uv": [
+            0.3410594060502241,
+            0.1912322350775038
+          ]
+        },
+        "right": {
+          "signed": -1.6417950356013735,
+          "parameter": -0.22308183415793828,
+          "finite": false,
+          "point": [
+            5.297271370851474,
+            1.8723616285782154,
+            -0.716354076851347
+          ],
+          "inside": true,
+          "uv": [
+            0.32431784271286845,
+            0.1912322350775038
+          ]
+        },
+        "up": {
+          "signed": -1.7134311784126965,
+          "parameter": -0.17194650637498038,
+          "finite": false,
+          "point": [
+            5.484160480875059,
+            2.0028761619001862,
+            -0.7943627634345942
+          ],
+          "inside": true,
+          "uv": [
+            0.37104012021876476,
+            0.2292448962829291
+          ]
+        }
+      },
+      {
+        "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+        "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+        "target": {
+          "id": "field-side",
+          "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+          "point": [
+            6.0,
+            3.9324999999999997,
+            -2.35
+          ]
+        },
+        "chart": "A",
+        "ordered_corners": [
+          [
+            1.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "center": {
+          "signed": -1.6429004098447249,
+          "parameter": -0.22225892173495287,
+          "finite": false,
+          "point": [
+            2.3332232347951414,
+            1.1182488327052709,
+            -3.1444682991277193
+          ],
+          "inside": true,
+          "uv": [
+            0.33330580869878534,
+            0.19215552600184646
+          ]
+        },
+        "down": {
+          "signed": -1.5813608282539913,
+          "parameter": -0.26982384258996034,
+          "finite": false,
+          "point": [
+            2.190528472230119,
+            1.0352075113143275,
+            -3.283402817608721
+          ],
+          "inside": true,
+          "uv": [
+            0.29763211805752976,
+            0.1516905245469613
+          ]
+        },
+        "left": {
+          "signed": -1.6417950356013735,
+          "parameter": -0.22308183415793828,
+          "finite": false,
+          "point": [
+            2.3642376242008964,
+            1.116354076851347,
+            -3.147638371421784
+          ],
+          "inside": true,
+          "uv": [
+            0.3410594060502241,
+            0.1912322350775038
+          ]
+        },
+        "right": {
+          "signed": -1.6417950356013735,
+          "parameter": -0.22308183415793828,
+          "finite": false,
+          "point": [
+            2.297271370851474,
+            1.116354076851347,
+            -3.147638371421784
+          ],
+          "inside": true,
+          "uv": [
+            0.32431784271286845,
+            0.1912322350775038
+          ]
+        },
+        "up": {
+          "signed": -1.7134311784126965,
+          "parameter": -0.17194650637498038,
+          "finite": false,
+          "point": [
+            2.484160480875059,
+            1.1943627634345941,
+            -3.0171238380998133
+          ],
+          "inside": true,
+          "uv": [
+            0.37104012021876476,
+            0.2292448962829291
+          ]
+        }
+      }
+    ]
+  ],
+  "reported_charts": [
+    {
+      "prefix": [
+        0,
+        0.44901407140482286
+      ],
+      "tail": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "pin": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "chart": "B",
+      "filed_return": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "full_road": 3.592112571238583,
+      "ground": {
+        "center": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ]
+        ],
+        "inverse_corners": [
+          [
+            1.0,
+            0.0,
+            -1.0
+          ],
+          [
+            5.0,
+            0.0,
+            -1.0
+          ],
+          [
+            5.0,
+            0.0,
+            -5.0
+          ],
+          [
+            1.0,
+            0.0,
+            -5.0
+          ]
+        ]
+      },
+      "retained_occurrence": true,
+      "raised": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "inclined": [
+        6.0,
+        2.9324999999999997,
+        -1.35
+      ]
+    },
+    {
+      "prefix": [
+        0,
+        0.44901407140482286
+      ],
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "pin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "chart": "A",
+      "filed_return": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "full_road": 3.592112571238583,
+      "ground": {
+        "center": [
+          3,
+          0,
+          -3
+        ],
+        "corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ]
+        ],
+        "inverse_corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ]
+        ]
+      },
+      "retained_occurrence": true,
+      "raised": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "inclined": [
+        3,
+        1.75,
+        -2.0875
+      ]
+    }
+  ],
+  "authenticated_owner_distinct": true,
+  "both_rows_unchanged": true,
+  "filed_edge": {
+    "b": [
+      [
+        4.0,
+        4.02,
+        0.3999999999999999
+      ],
+      [
+        8.0,
+        4.02,
+        0.3999999999999999
+      ]
+    ],
+    "source": "lawful-relationings.json \u00b7 grounded-HERE ordered corners 0 and 1",
+    "extent": 4,
+    "inverse_a": [
+      [
+        1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        5.0,
+        0.0,
+        -1.0
+      ]
+    ],
+    "native_a": [
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        5,
+        0,
+        -1
+      ]
+    ],
+    "compared_plane": "z = -1 native A, y = 4.02 reciprocal B",
+    "down_under_from_a": [
+      0,
+      -1,
+      0
+    ],
+    "down_under_in_b": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "thresholds_b_first": [
+    {
+      "id": "ROOMING/01",
+      "source": "responsive-registration.json#/doors/0/threshold",
+      "installed": null,
+      "bearing_a": [
+        0.773957299203321,
+        0.0,
+        0.6332377902572627
+      ],
+      "measured_record": 0,
+      "threshold_b": [
+        8.321871897609963,
+        3.9197133707717877,
+        -1.23
+      ],
+      "inverse_a": [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ],
+      "filed_a": [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ],
+      "outward_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        [
+          8.321871897609963,
+          3.9197133707717877,
+          -1.23
+        ]
+      ],
+      "reciprocal_b": [
+        [
+          8.321871897609963,
+          3.9197133707717877,
+          -1.23
+        ],
+        [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "first_extent": 1.5000000000000002,
+      "threshold_extent": 3.0,
+      "stock_extent": 4.6,
+      "stock_ray_parameter": 1.5333333333333332,
+      "stock_point_b": [
+        9.560203576335276,
+        4.932893835183408,
+        -1.23
+      ]
+    },
+    {
+      "id": "ROOMING/02",
+      "source": "responsive-registration.json#/doors/1/threshold",
+      "installed": null,
+      "bearing_a": [
+        0.31622776601683794,
+        0.0,
+        0.9486832980505138
+      ],
+      "measured_record": 1,
+      "threshold_b": [
+        6.948683298050514,
+        4.866049894151541,
+        -1.23
+      ],
+      "inverse_a": [
+        3.948683298050514,
+        1.63,
+        -0.15395010584845892
+      ],
+      "filed_a": [
+        3.948683298050514,
+        1.63,
+        -0.15395010584845892
+      ],
+      "outward_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          6.474341649025257,
+          3.44302494707577,
+          -1.23
+        ],
+        [
+          6.948683298050514,
+          4.866049894151541,
+          -1.23
+        ]
+      ],
+      "reciprocal_b": [
+        [
+          6.948683298050514,
+          4.866049894151541,
+          -1.23
+        ],
+        [
+          6.474341649025257,
+          3.44302494707577,
+          -1.23
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "first_extent": 1.4999999999999998,
+      "threshold_extent": 2.9999999999999996,
+      "stock_extent": 4.6,
+      "stock_ray_parameter": 1.5333333333333334,
+      "stock_point_b": [
+        7.454647723677455,
+        6.383943171032363,
+        -1.23
+      ]
+    },
+    {
+      "id": "ROOMING/03",
+      "source": "responsive-registration.json#/doors/2/threshold",
+      "installed": null,
+      "bearing_a": [
+        -0.48564293117863205,
+        0.0,
+        0.8741572761215377
+      ],
+      "measured_record": 2,
+      "threshold_b": [
+        4.543071206464104,
+        4.642471828364613,
+        -1.23
+      ],
+      "inverse_a": [
+        1.543071206464104,
+        1.63,
+        -0.37752817163538666
+      ],
+      "filed_a": [
+        1.543071206464104,
+        1.63,
+        -0.37752817163538666
+      ],
+      "outward_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          5.271535603232052,
+          3.3312359141823062,
+          -1.23
+        ],
+        [
+          4.543071206464104,
+          4.642471828364613,
+          -1.23
+        ]
+      ],
+      "reciprocal_b": [
+        [
+          4.543071206464104,
+          4.642471828364613,
+          -1.23
+        ],
+        [
+          5.271535603232052,
+          3.3312359141823062,
+          -1.23
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "first_extent": 1.5,
+      "threshold_extent": 3.0,
+      "stock_extent": 4.6,
+      "stock_ray_parameter": 1.5333333333333332,
+      "stock_point_b": [
+        3.7660425165782927,
+        6.041123470159073,
+        -1.23
+      ]
+    },
+    {
+      "id": "ROOMING/04",
+      "source": "responsive-registration.json#/doors/3/threshold",
+      "installed": null,
+      "bearing_a": [
+        -0.9805806756909202,
+        0.0,
+        0.19611613513818404
+      ],
+      "measured_record": 3,
+      "threshold_b": [
+        3.0582579729272394,
+        2.6083484054145516,
+        -1.23
+      ],
+      "inverse_a": [
+        0.05825797292723944,
+        1.63,
+        -2.411651594585448
+      ],
+      "filed_a": [
+        0.05825797292723944,
+        1.63,
+        -2.411651594585448
+      ],
+      "outward_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          4.52912898646362,
+          2.314174202707276,
+          -1.23
+        ],
+        [
+          3.0582579729272394,
+          2.6083484054145516,
+          -1.23
+        ]
+      ],
+      "reciprocal_b": [
+        [
+          3.0582579729272394,
+          2.6083484054145516,
+          -1.23
+        ],
+        [
+          4.52912898646362,
+          2.314174202707276,
+          -1.23
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "first_extent": 1.5000000000000002,
+      "threshold_extent": 3.0000000000000004,
+      "stock_extent": 4.6,
+      "stock_ray_parameter": 1.5333333333333332,
+      "stock_point_b": [
+        1.489328891821767,
+        2.922134221635646,
+        -1.23
+      ]
+    },
+    {
+      "id": "ROOMING/05",
+      "source": "responsive-registration.json#/doors/4/threshold",
+      "installed": null,
+      "bearing_a": [
+        -0.5812381937190965,
+        0.0,
+        -0.813733471206735
+      ],
+      "measured_record": 4,
+      "threshold_b": [
+        4.256285418842711,
+        -0.42120041362020544,
+        -1.23
+      ],
+      "inverse_a": [
+        1.2562854188427108,
+        1.63,
+        -5.441200413620205
+      ],
+      "filed_a": [
+        1.2562854188427106,
+        1.63,
+        -5.441200413620205
+      ],
+      "outward_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          5.128142709421356,
+          0.7993997931898971,
+          -1.23
+        ],
+        [
+          4.256285418842711,
+          -0.42120041362020544,
+          -1.23
+        ]
+      ],
+      "reciprocal_b": [
+        [
+          4.256285418842711,
+          -0.42120041362020544,
+          -1.23
+        ],
+        [
+          5.128142709421356,
+          0.7993997931898971,
+          -1.23
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "first_extent": 1.5,
+      "threshold_extent": 3.0,
+      "stock_extent": 4.6,
+      "stock_ray_parameter": 1.5333333333333332,
+      "stock_point_b": [
+        3.3263043088921567,
+        -1.7231739675509807,
+        -1.23
+      ]
+    },
+    {
+      "id": "ROOMING/06",
+      "source": "responsive-registration.json#/doors/5/threshold",
+      "installed": null,
+      "bearing_a": [
+        0.39391929857916763,
+        0.0,
+        -0.9191450300180578
+      ],
+      "measured_record": 5,
+      "threshold_b": [
+        7.181757895737503,
+        -0.7374350900541735,
+        -1.23
+      ],
+      "inverse_a": [
+        4.181757895737503,
+        1.63,
+        -5.757435090054173
+      ],
+      "filed_a": [
+        4.181757895737503,
+        1.63,
+        -5.757435090054173
+      ],
+      "outward_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          6.5908789478687515,
+          0.641282454972913,
+          -1.23
+        ],
+        [
+          7.181757895737503,
+          -0.7374350900541735,
+          -1.23
+        ]
+      ],
+      "reciprocal_b": [
+        [
+          7.181757895737503,
+          -0.7374350900541735,
+          -1.23
+        ],
+        [
+          6.5908789478687515,
+          0.641282454972913,
+          -1.23
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "first_extent": 1.4999999999999998,
+      "threshold_extent": 2.9999999999999996,
+      "stock_extent": 4.599999999999998,
+      "stock_ray_parameter": 1.533333333333333,
+      "stock_point_b": [
+        7.812028773464171,
+        -2.2080671380830648,
+        -1.23
+      ]
+    },
+    {
+      "id": "ROOMING/07",
+      "source": "responsive-registration.json#/doors/6/threshold",
+      "installed": null,
+      "bearing_a": [
+        0.8436614877321074,
+        0.0,
+        -0.5368754921931592
+      ],
+      "measured_record": 6,
+      "threshold_b": [
+        8.530984463196322,
+        0.4093735234205216,
+        -1.23
+      ],
+      "inverse_a": [
+        5.530984463196322,
+        1.63,
+        -4.610626476579478
+      ],
+      "filed_a": [
+        5.530984463196322,
+        1.63,
+        -4.610626476579478
+      ],
+      "outward_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -1.23
+        ],
+        [
+          8.530984463196322,
+          0.4093735234205216,
+          -1.23
+        ]
+      ],
+      "reciprocal_b": [
+        [
+          8.530984463196322,
+          0.4093735234205216,
+          -1.23
+        ],
+        [
+          7.265492231598161,
+          1.2146867617102606,
+          -1.23
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "first_extent": 1.5,
+      "threshold_extent": 3.0,
+      "stock_extent": 4.6,
+      "stock_ray_parameter": 1.5333333333333332,
+      "stock_point_b": [
+        9.880842843567693,
+        -0.4496272640885337,
+        -1.23
+      ]
+    },
+    {
+      "id": "ROOMING/08",
+      "source": "responsive-registration.json#/doors/7/threshold",
+      "installed": null,
+      "bearing_a": [
+        0.9958932064677039,
+        0.0,
+        0.09053574604251853
+      ],
+      "measured_record": 7,
+      "threshold_b": [
+        8.987679619403112,
+        2.291607238127555,
+        -1.23
+      ],
+      "inverse_a": [
+        5.987679619403112,
+        1.63,
+        -2.7283927618724446
+      ],
+      "filed_a": [
+        5.987679619403112,
+        1.63,
+        -2.7283927618724446
+      ],
+      "outward_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          7.493839809701556,
+          2.1558036190637773,
+          -1.23
+        ],
+        [
+          8.987679619403112,
+          2.291607238127555,
+          -1.23
+        ]
+      ],
+      "reciprocal_b": [
+        [
+          8.987679619403112,
+          2.291607238127555,
+          -1.23
+        ],
+        [
+          7.493839809701556,
+          2.1558036190637773,
+          -1.23
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "first_extent": 1.5000000000000002,
+      "threshold_extent": 3.0000000000000004,
+      "stock_extent": 4.6000000000000005,
+      "stock_ray_parameter": 1.5333333333333332,
+      "stock_point_b": [
+        10.581108749751438,
+        2.4364644317955846,
+        -1.23
+      ]
+    }
+  ],
+  "endpoint_residual_b": 6.661338147750939e-16,
+  "field_side_parameter_b": -0.22225892173495287,
+  "owner_local_acquired_read": [
+    {
+      "disposition": {
+        "status": "held",
+        "next": "Recover the exact current authored File and its elected native Cross LOCK.",
+        "threshold": null,
+        "shared_e_receiver": null,
+        "locative_detent": null,
+        "appointed_netting": null
+      },
+      "elected_cross": null
+    },
+    {
+      "disposition": {
+        "status": "held",
+        "next": "Recover the exact current authored File and its elected native Cross LOCK.",
+        "threshold": null,
+        "shared_e_receiver": null,
+        "locative_detent": null,
+        "appointed_netting": null
+      },
+      "elected_cross": null
+    }
+  ],
+  "source_decimal_comparison": {
+    "source": "File decimals with stored signed native basis",
+    "b_edge": [
+      [
+        "4.0",
+        "4.02",
+        "0.4"
+      ],
+      [
+        "8.0",
+        "4.02",
+        "0.4"
+      ]
+    ],
+    "b_eye": [
+      "6.00",
+      "2.02",
+      "-1.23"
+    ],
+    "rows": [
+      {
+        "id": "ROOMING/01",
+        "b": [
+          "8.3218718976099630",
+          "3.9197133707717881",
+          "-1.2300000000000000"
+        ],
+        "exact_filed_a": [
+          "5.321871897609963",
+          "1.63",
+          "-1.1002866292282119"
+        ],
+        "radial_extent": "2.999999999999999958423521289"
+      },
+      {
+        "id": "ROOMING/02",
+        "b": [
+          "6.94868329805051400",
+          "4.86604989415154108",
+          "-1.23000000000000000"
+        ],
+        "exact_filed_a": [
+          "3.948683298050514",
+          "1.63",
+          "-0.15395010584845892"
+        ],
+        "radial_extent": "2.999999999999999760932858567"
+      },
+      {
+        "id": "ROOMING/03",
+        "b": [
+          "4.54307120646410400",
+          "4.64247182836461334",
+          "-1.23000000000000000"
+        ],
+        "exact_filed_a": [
+          "1.543071206464104",
+          "1.63",
+          "-0.37752817163538666"
+        ],
+        "radial_extent": "2.999999999999999913808859075"
+      },
+      {
+        "id": "ROOMING/04",
+        "b": [
+          "3.05825797292723944",
+          "2.60834840541455200",
+          "-1.23000000000000000"
+        ],
+        "exact_filed_a": [
+          "0.05825797292723944",
+          "1.63",
+          "-2.411651594585448"
+        ],
+        "radial_extent": "3.000000000000000060779396283"
+      },
+      {
+        "id": "ROOMING/05",
+        "b": [
+          "4.2562854188427106",
+          "-0.4212004136202050",
+          "-1.2300000000000000"
+        ],
+        "exact_filed_a": [
+          "1.2562854188427106",
+          "1.63",
+          "-5.441200413620205"
+        ],
+        "radial_extent": "3.000000000000000195855367833"
+      },
+      {
+        "id": "ROOMING/06",
+        "b": [
+          "7.181757895737503",
+          "-0.737435090054173",
+          "-1.230000000000000"
+        ],
+        "exact_filed_a": [
+          "4.181757895737503",
+          "1.63",
+          "-5.757435090054173"
+        ],
+        "radial_extent": "2.999999999999999362246725898"
+      },
+      {
+        "id": "ROOMING/07",
+        "b": [
+          "8.530984463196322",
+          "0.409373523420522",
+          "-1.230000000000000"
+        ],
+        "exact_filed_a": [
+          "5.530984463196322",
+          "1.63",
+          "-4.610626476579478"
+        ],
+        "radial_extent": "2.999999999999999671163927513"
+      },
+      {
+        "id": "ROOMING/08",
+        "b": [
+          "8.9876796194031120",
+          "2.2916072381275554",
+          "-1.2300000000000000"
+        ],
+        "exact_filed_a": [
+          "5.987679619403112",
+          "1.63",
+          "-2.7283927618724446"
+        ],
+        "radial_extent": "3.000000000000000459683232677"
+      }
+    ]
+  },
+  "civic_affine_comparison": {
+    "source": "priv/grounding/eighteenth/civic-registration.json#/cross/paths/0",
+    "scope": "Fixed source affine comparator and deduplicated sample classification. No installed event, LOCK or receiver.",
+    "samples": [
+      {
+        "label": "before",
+        "illustrative_affine_sample": "0",
+        "signed_vertices_b": [
+          "-1.4",
+          "-1.4",
+          "-3.4",
+          "-3.4"
+        ],
+        "strictly_across": false,
+        "first_positive_sample_of_comparison": false
+      },
+      {
+        "label": "first",
+        "illustrative_affine_sample": "1.4",
+        "signed_vertices_b": [
+          "0.0",
+          "0.0",
+          "-2.0",
+          "-2.0"
+        ],
+        "strictly_across": false,
+        "first_positive_sample_of_comparison": false
+      },
+      {
+        "label": "center",
+        "illustrative_affine_sample": "2.4",
+        "signed_vertices_b": [
+          "1.0",
+          "1.0",
+          "-1.0",
+          "-1.0"
+        ],
+        "strictly_across": false,
+        "first_positive_sample_of_comparison": false
+      },
+      {
+        "label": "last_equal",
+        "illustrative_affine_sample": "3.4",
+        "signed_vertices_b": [
+          "2.0",
+          "2.0",
+          "0.0",
+          "0.0"
+        ],
+        "strictly_across": false,
+        "first_positive_sample_of_comparison": false
+      },
+      {
+        "label": "strictly_after",
+        "illustrative_affine_sample": "3.41",
+        "signed_vertices_b": [
+          "2.01",
+          "2.01",
+          "0.01",
+          "0.01"
+        ],
+        "strictly_across": true,
+        "first_positive_sample_of_comparison": true
+      },
+      {
+        "label": "repeated",
+        "illustrative_affine_sample": "3.41",
+        "signed_vertices_b": [
+          "2.01",
+          "2.01",
+          "0.01",
+          "0.01"
+        ],
+        "strictly_across": true,
+        "first_positive_sample_of_comparison": false
+      },
+      {
+        "label": "reversed",
+        "illustrative_affine_sample": "3.39",
+        "signed_vertices_b": [
+          "1.99",
+          "1.99",
+          "-0.01",
+          "-0.01"
+        ],
+        "strictly_across": false,
+        "first_positive_sample_of_comparison": false
+      }
+    ]
+  },
+  "verification": {
+    "exunit": {
+      "passed": 6,
+      "failed": 0,
+      "files": [
+        "test/public_situation_machine_turn_zero/grounding/groundward_registration_test.exs",
+        "test/public_situation_machine_turn_zero/architecture/recursive_pocketing_test.exs"
+      ]
+    },
+    "javascript": {
+      "passed": 5,
+      "failed": 0,
+      "path": "test/js/gobbs_xxxvi_test.mjs"
+    },
+    "preflight_dependencies_each": 138,
+    "native_receipt_and_range": "passed",
+    "native_seal_commit": "c7b065d9bd1faf3189cd0acf69c9cb65bfb7c77c",
+    "native_seal": {
+      "entry": {
+        "commit": "7b6a8003358c68993b55a4189a8f5e14d557b594",
+        "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr218-candidate-inspection/entry.json"
+      },
+      "candidate": "7b6a8003358c68993b55a4189a8f5e14d557b594",
+      "changedPaths": [
+        "docs/architecture/constitutional-invariants/rounds/earline-tail-cr218-candidate-inspection/entry.json"
+      ],
+      "executable": {
+        "commit": "ae712e495f9386699eaad16dc6e3aa34288e6155",
+        "profile": "Sealed Gobbs CR-217 successor and independently bounded controls."
+      },
+      "register": {
+        "commit": "7b6a8003358c68993b55a4189a8f5e14d557b594",
+        "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+        "revision": "constitutional-invariants/2026-12-12.1"
+      },
+      "dependencyClosure": [
+        "CI-001",
+        "CI-002",
+        "CI-003",
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-007",
+        "CI-008",
+        "CI-009",
+        "CI-010",
+        "CI-011",
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-016",
+        "CI-017",
+        "CI-018",
+        "CI-019",
+        "CI-020",
+        "CI-021",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-025",
+        "CI-026",
+        "CI-027",
+        "CI-028",
+        "CI-029",
+        "CI-030",
+        "CI-031",
+        "CI-032",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-041",
+        "CI-042",
+        "CI-043",
+        "CI-044",
+        "CI-045",
+        "CI-046",
+        "CI-047",
+        "CI-048",
+        "CI-049",
+        "CI-050",
+        "CI-051",
+        "CI-052",
+        "CI-053",
+        "CI-054",
+        "CI-055",
+        "CI-056",
+        "CI-057",
+        "CI-058",
+        "CI-059",
+        "CI-060",
+        "CI-061",
+        "CI-062",
+        "CI-063",
+        "CI-064",
+        "CI-065",
+        "CI-066",
+        "CI-067",
+        "CI-068",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-073",
+        "CI-074",
+        "CI-075",
+        "CI-076",
+        "CI-077",
+        "CI-078",
+        "CI-079",
+        "CI-080",
+        "CI-081",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-091",
+        "CI-092",
+        "CI-093",
+        "CI-094",
+        "CI-095",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-100",
+        "CI-101",
+        "CI-102",
+        "CI-103",
+        "CI-104",
+        "CI-105",
+        "CI-106",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-110",
+        "CI-111",
+        "CI-112",
+        "CI-113",
+        "CI-117",
+        "CI-118",
+        "CI-119",
+        "CI-120",
+        "CI-123",
+        "CI-125",
+        "CI-126",
+        "CI-127",
+        "CI-129",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-133",
+        "CI-134",
+        "CI-135",
+        "CI-136",
+        "CI-137",
+        "CI-138",
+        "CI-139",
+        "CI-140",
+        "CI-141",
+        "CI-142",
+        "CI-143",
+        "CI-144",
+        "CI-145"
+      ],
+      "dispositions": {
+        "CI-007": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-011": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-020": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-028": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-029": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-030": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-068": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-078": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-085": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-088": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-091": {
+          "standing": "held",
+          "account": "Operative RE-SOUNDING stays held."
+        },
+        "CI-098": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-099": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-133": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-139": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-140": {
+          "standing": "held",
+          "account": "The filed threshold and ROOMING points are now appointed and verified. Current receiver and LOCK transform, durable owner-bound Netting, selected axle incidence and occupied support remain unbound."
+        },
+        "CI-141": {
+          "standing": "held",
+          "account": "Human Furnishing stays held."
+        },
+        "CI-142": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-145": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        }
+      },
+      "witnesses": {
+        "local": {
+          "result": "passed",
+          "account": "Standalone Invariants preflight passed with 138 dependencies and the B-first isolated native probe, six focused ExUnit tests and five acquired Detent JavaScript tests passed.",
+          "evidence": {
+            "commit": "7b6a8003358c68993b55a4189a8f5e14d557b594",
+            "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr218-candidate-inspection/entry.json"
+          }
+        },
+        "ordinary": {
+          "result": "unexecuted",
+          "account": "Ordinary prepared File and native LOCK read passed in focused ExUnit. Gobbs supplied the connected two-owner positive scope on this exact build. Connected CR-218 in-motion full clearance and stable per-TURN persistence remain open."
+        },
+        "independent": {
+          "result": "passed",
+          "account": "Distinct authenticated roots and child and sibling controls passed. The B-first appointed FOUR edge, eight room thresholds and acquired Return recover their exact sources. The existing strict endpoint and directed MISS remain distinct and unchanged.",
+          "evidence": {
+            "commit": "7b6a8003358c68993b55a4189a8f5e14d557b594",
+            "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr218-candidate-inspection/entry.json"
+          }
+        },
+        "hosted": {
+          "result": "unexecuted",
+          "account": "Public Return and role pointer are checked after publication."
+        },
+        "protected-archive": {
+          "result": "passed",
+          "account": "Pre-round readback preserved the adopted assurance. Scoped Git paths contain documentary evidence only.",
+          "evidence": {
+            "commit": "7b6a8003358c68993b55a4189a8f5e14d557b594",
+            "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr218-candidate-inspection/entry.json"
+          }
+        }
+      },
+      "holds": [
+        "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+        "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+        "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+        "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance.",
+        "Preserve CR-210 and CR-211. No material TURN, purchase, PIN, Sounding, integration, deployment, acceptance or custody transfer. ONE COB.",
+        "Carry governing hip order and exact frame. No invented angle, mounted support, or confirmed further receiver.",
+        "No nonelected material TURN or installed Detent, occupied support, second PIN, release, acceptance or custody transfer.",
+        "HOLD ON FURTHER DEVELOPMENT until Human releases after actual Registrationing Returns. No consequential or physical qualification or extra identity/authority.",
+        "Annex office through NINTH only. No new ordinal, mounted off-path geometry, Roller Feet operation, TURN or consequence.",
+        "CR-218 appoints the filed edge and eight thresholds. Selected same-LOCK transform, last-edge Detent, persistent Netting and axle incidence require their own exact authorized witness. Material and development holds carry."
+      ]
+    },
+    "new_connected_full_clearance_and_persistence": "unqualified"
+  }
+}
