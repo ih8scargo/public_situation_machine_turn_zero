@@ -1,0 +1,316 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr223/entry.json",
+    "commit": "0b9be2790c9bf8bd4305c90bba0e5c55c8297983"
+  },
+  "candidate": "aca811b0f535d6a031b3346a64a82c9425e22c5b",
+  "executable": {
+    "commit": "4b874c7e1d9ac007d20cec090ef004bdbc1b4d11",
+    "profile": "Documentary qualification on exact source 6b36df5c. No gesture, occupied transfer, acquisition or formal Sounding."
+  },
+  "register": {
+    "commit": "aca811b0f535d6a031b3346a64a82c9425e22c5b",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-head-cr223/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr223-evidence.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr223-return.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-009": {
+      "standing": "held",
+      "account": "Existing authorized Hailing and stage source retained. New same-undertaking evaluation witness and occupied/consequential scope remain open."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Existing authorized Hailing and stage source retained. New same-undertaking evaluation witness and occupied/consequential scope remain open."
+    },
+    "CI-011": {
+      "standing": "held",
+      "account": "Existing authorized Hailing and stage source retained. New same-undertaking evaluation witness and occupied/consequential scope remain open."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Existing authorized Hailing and stage source retained. New same-undertaking evaluation witness and occupied/consequential scope remain open."
+    },
+    "CI-016": {
+      "standing": "held",
+      "account": "Transverse and receiver axes retain their own source. No mounted pivot or swept stock is qualified."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "The registered plane and finite stock arithmetic assigns no Collar angle, mount or purchase."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Carry acquired TURN 1 and the distinct authored prospect with its independent TERM and predecessor."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The Pointing-able Thing retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "Static section coordinates and developed intervals carry. Mounted thickness, occupied profile and physical balances are unbound."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Ordered material measure and lexical allocation remain separate. The conditional HALF shortfall supplies no actual fitted E14."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The ordered N-to-M return, intermediate axis, support and ASSENT retain their prior held disposition."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Only archived geometry was compared. Qualified election and consequential Standing stay held."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "The last evidenced ONE Rod locality is S. No operative RE-SOUNDING or transfer."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices retains its previously evidenced scope and was not advanced by the finite section check."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Both finite Table slices miss in archived source. Same-owner occupied Pan/Sleeve/Opening and second PIN remain held."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Both chart bounds agree using the once-mapped point and rotation-only normal with reciprocal inverse."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Fixed camera and optical comparator remain separate from the missing paired bodily section."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Existing authorized Hailing and stage source retained. New same-undertaking evaluation witness and occupied/consequential scope remain open."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Existing authorized Hailing and stage source retained. New same-undertaking evaluation witness and occupied/consequential scope remain open."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Artifact, index and issue readback follow publication."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Read exact accepted-study and signed receiver source and recomputed both archived .01 endpoint residuals.",
+      "evidence": {
+        "commit": "aca811b0f535d6a031b3346a64a82c9425e22c5b",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr223-return.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Committed documentary preflight passed with 138 dependencies and endpoint arithmetic checks passed.",
+      "evidence": {
+        "commit": "aca811b0f535d6a031b3346a64a82c9425e22c5b",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr223-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "inapplicable",
+      "account": "No native or connected runtime exercise."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Adopted Register and pinned CR-208 endpoint evidence retained.",
+      "evidence": {
+        "commit": "aca811b0f535d6a031b3346a64a82c9425e22c5b",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr223-return.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Preserve entire CR-210 and earlier inheritance, including CR-210's separate native replay hold.",
+    "ONE Sounding Rod last evidenced with Head A at S. No release, acknowledgment, transfer or operative Sounding.",
+    "Gobbs retains integrated writing custody. Preserve Human STOP on material TURN, grants, purchase/mount, release, RE-SOUNDING, deployment and acceptance.",
+    "Keep acquired centerline MISS, plane extension, occupied finite profile and physical balances distinct. Keep actual and authored PRETEND owner/File/TERM/phase and E14/E25 order separate.",
+    "Preserve CR-212 former FIVE/Finger bounds and CR-213 held Seat, elected versus inherited orientation, and no new TURN or mounted support.",
+    "Preserve separate locative and material gates, all finite occupied holds and the actual absence of a qualified contemporaneous Detent.",
+    "CR-216 Annex constitutional office and existing roller/Motor registrations are carried; no new deployed behavior, off-path engineering or release.",
+    "CR-219 supersedes blanket development HOLD for bounded computational work. All material, occupied support, receipt, authority, deployment and acceptance gates carry."
+  ]
+}
