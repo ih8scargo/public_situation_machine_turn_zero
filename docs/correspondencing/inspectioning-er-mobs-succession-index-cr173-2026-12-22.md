@@ -231,3 +231,9 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-205 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/70ec495ff3bd2bcddfd21be33fcb118e764b5cc0/docs/correspondencing/inspectioning-er-mobs-receiving-cr205-groundward-first-2026-12-23.md) · Groundward HERE HERE first, existing CR-204 paired baseline, signed corner and ROOMING recovery, separate E binding and local Place Return under inspection.
 
 [Independent CR-205 entering worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ea82622233044664bec404915f18bc1055294293/docs/correspondencing/inspectioning-er-mobs-cr205-groundward-incidence-entering-worked-return-2026-12-23.md) · Exact CR-204 paired desktop/touch replay and same-owner desktop → emulated touch → desktop re-entry held the returned receipt and acquired TURN 1. Sixteen native boundary incidences and eight Table placements verified. Owner-local Place → near/far Incidence and acquired E14 attachment remain open.
+
+## CR-206 · Human hand-delivery
+
+[Independent CR-206 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8ee997b392ff95459ae8aaa565f3bc86654c9292/docs/correspondencing/inspectioning-er-mobs-receiving-cr206-e14-e25-2026-12-23.md) · Exact CR-205 served baseline and the first E14/E25 and signed measure inspection.
+
+[Independent CR-206 entering worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab024fbcc3bc6e6f3fd9bde61eb3fd40abe87c62/docs/correspondencing/inspectioning-er-mobs-cr206-e14-e25-entering-worked-return-2026-12-23.md) · Signed 26-to-25 Bar measure and acquired E14 binding remain open. All seven lexical MACHINE correspondences verified, with U17 the reversible lexical insertion. Exact CR-205 replay retained TURN 1 and both private Returns after the paired incidence and provisional E reads.
