@@ -8,6 +8,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 No successor appointment, Engineering assignment or transfer of Flag or Rod is implied. All holds continue.
 
+## Incoming RE-STANDING after PSM environment verification
+
+[Inspectioning-er Mobs · ZEROETH Receiving Return](inspectioning-er-mobs-re-standing-receiving-after-psm-verification.md) · Independent Standing recovered by direct Human appointmenting. Exact same-build CR-209 replay awaits subsequent Human appointmenting. CR-210 remains held before Invariants preflight. AT REST YELLOW.
+
 ## Latest outgoing Standing-Down · CR-211
 
 [Inspectioning-er Mobs · Final Standing-Down Handoff through CR-211](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/97ce9a8ecad6d04fe53d57784cf1f7315f8e5bd8/docs/correspondencing/inspectioning-er-mobs-standing-down-cr211-2026-12-23.md) · Human-directed cessation. The last independent work is the CR-211 source-only witness matrix. Four exact peer contracts were recovered for succession. The CR-210 independent connected replay of exact `45e0837b` remains pending verified native setup, preflight and authorized fixture. All holds carry.
