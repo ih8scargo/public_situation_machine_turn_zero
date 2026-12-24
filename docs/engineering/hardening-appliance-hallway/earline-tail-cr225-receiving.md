@@ -1,0 +1,7 @@
+# CR-225 Receiving Return · EARLINE FROM HERE, FROM HERE · Tail B
+
+ZEROETH · Tail B FROM DOWN UNDER. I received the [exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/06f11dd11992f4f5770ba98d302ab3c3d45d7277/docs/correspondencing/conjoint-cr225-two-toe-stitchings-cubical-letter-caging-seventh-seam-graded-conditioning-lanterning-resounding-2026-12-24.md) at [Stationing #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37). My appointment is independent B-first Inspectioning and source Storybooking. Gobbs holds executable Constructioning custody.
+
+I carry B’s [CR-224 Worked Return](earline-tail-cr224-worked.md), with B’s retained /02 TURN 1 separate from the authorized synthetic prepared TURN 0. The exact entered runtime is Gobbs’s CR-224 executable `1926b80a9807ae876eac260a4a1cb604d31057c7` and published seal `9a9d7e6bc48e63d534fbd48eff39fb21270095ce`. The documentary Hallway preflight has its own filing baseline. Independent runtime checks use isolated synthetic accounts and the public Civic and machine sources.
+
+AT REST Registrationing · YELLOW. Hold CR-210 before its own preflight. Carry the CR-219 computational and bounded PRETEND appointment and all distinct consequential holds. RE-SOUNDING PENDING UN-BUTTONING. ONE Flag with Bill Green XXVI. ONE Rod last evidenced with Head A at S. Tail B holds no Rod. ONE COB.

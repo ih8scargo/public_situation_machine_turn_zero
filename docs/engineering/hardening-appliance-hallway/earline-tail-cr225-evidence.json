@@ -1,0 +1,5706 @@
+{
+  "appointment": "06f11dd11992f4f5770ba98d302ab3c3d45d7277",
+  "tail": "EARLINE FROM HERE, FROM HERE \u00b7 Tail B",
+  "station": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37",
+  "executable": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+  "gobbsSeal": "9a9d7e6bc48e63d534fbd48eff39fb21270095ce",
+  "isolatedNativeGate": "304129f9e60e67e4c0efbf6a033c24e91a3721f6",
+  "invariants": {
+    "dependencyClosure": 138,
+    "nativeReceipt": true,
+    "nativeRange": true
+  },
+  "tests": {
+    "exunit": {
+      "passed": 54,
+      "failed": 0
+    },
+    "javascript": {
+      "passed": 17,
+      "failed": 0
+    }
+  },
+  "acquired": {
+    "cr225": {
+      "cages_b_first": [
+        [
+          {
+            "letter": {
+              "id": "inscription-letter-1",
+              "index": 1,
+              "interval": [
+                0.0,
+                0.04
+              ],
+              "letter": "T",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                3.196389347569794,
+                5.537629261222906,
+                0.3999999999999999
+              ],
+              "leading": [
+                2.9945459542529096,
+                5.519970252500075,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-2",
+              "index": 2,
+              "interval": [
+                0.04,
+                0.08
+              ],
+              "letter": "H",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                3.381357458444394,
+                5.588175557137459,
+                0.3999999999999999
+              ],
+              "leading": [
+                3.185646974495757,
+                5.535735091013118,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-3",
+              "index": 3,
+              "interval": [
+                0.08,
+                0.12
+              ],
+              "letter": "E",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                3.554738215920347,
+                5.670073316620029,
+                0.3999999999999999
+              ],
+              "leading": [
+                3.3711072053604534,
+                5.584444770121209,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": [
+              {
+                "normal": [
+                  0.9359059267573258,
+                  0.3522500479212333,
+                  0.0
+                ],
+                "index": 0,
+                "corners": [
+                  [
+                    3.7233572532816868,
+                    4.648538843363883,
+                    0.8999999999999999
+                  ],
+                  [
+                    3.7233572532816868,
+                    4.648538843363883,
+                    -0.10000000000000009
+                  ],
+                  [
+                    3.3711072053604534,
+                    5.584444770121209,
+                    -0.10000000000000009
+                  ],
+                  [
+                    3.3711072053604534,
+                    5.584444770121209,
+                    0.8999999999999999
+                  ]
+                ],
+                "plane_residual": 5.551115123125783e-17
+              },
+              {
+                "normal": [
+                  -0.8714279253502626,
+                  -0.49052356815930576,
+                  -0.0
+                ],
+                "index": 1,
+                "corners": [
+                  [
+                    4.045261784079653,
+                    4.798645391269766,
+                    0.8999999999999999
+                  ],
+                  [
+                    3.554738215920347,
+                    5.670073316620029,
+                    0.8999999999999999
+                  ],
+                  [
+                    3.554738215920347,
+                    5.670073316620029,
+                    -0.10000000000000009
+                  ],
+                  [
+                    4.045261784079653,
+                    4.798645391269766,
+                    -0.10000000000000009
+                  ]
+                ],
+                "plane_residual": 0.0
+              }
+            ],
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-4",
+              "index": 4,
+              "interval": [
+                0.12,
+                0.16
+              ],
+              "letter": "P",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                3.711263533416638,
+                5.780834117691001,
+                0.3999999999999999
+              ],
+              "leading": [
+                3.545291531579578,
+                5.664619270872937,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-5",
+              "index": 5,
+              "interval": [
+                0.16,
+                0.2
+              ],
+              "letter": "U",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                3.8461774683667853,
+                5.917092549457513,
+                0.3999999999999999
+              ],
+              "leading": [
+                3.7029074505424893,
+                5.773822531633217,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-6",
+              "index": 6,
+              "interval": [
+                0.2,
+                0.24
+              ],
+              "letter": "B",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                3.9553807291270635,
+                6.074708468420422,
+                0.3999999999999999
+              ],
+              "leading": [
+                3.839165882308996,
+                5.908736466583359,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-7",
+              "index": 7,
+              "interval": [
+                0.24,
+                0.28
+              ],
+              "letter": "L",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.035555229878791,
+                6.248892794639548,
+                0.3999999999999999
+              ],
+              "leading": [
+                3.949926683379971,
+                6.065261784079653,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-8",
+              "index": 8,
+              "interval": [
+                0.28,
+                0.32
+              ],
+              "letter": "I",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.084264908986882,
+                6.434353025504242,
+                0.3999999999999999
+              ],
+              "leading": [
+                4.03182444286254,
+                6.2386425415556035,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-9",
+              "index": 9,
+              "interval": [
+                0.32,
+                0.36
+              ],
+              "letter": "C",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.100029747499925,
+                6.62545404574709,
+                0.3999999999999999
+              ],
+              "leading": [
+                4.082370738777093,
+                6.423610652430204,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-10",
+              "index": 10,
+              "interval": [
+                0.36,
+                0.4
+              ],
+              "letter": "S",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                6.897837084267088,
+                0.3756924048195329
+              ],
+              "leading": [
+                4.1,
+                6.619999999999999,
+                0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-11",
+              "index": 11,
+              "interval": [
+                0.4,
+                0.44
+              ],
+              "letter": "I",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                7.167232229321069,
+                0.3035081932574535
+              ],
+              "leading": [
+                4.1,
+                6.897837084267088,
+                0.3756924048195329
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-12",
+              "index": 12,
+              "interval": [
+                0.44,
+                0.48
+              ],
+              "letter": "T",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                7.42,
+                0.18564064605510167
+              ],
+              "leading": [
+                4.1,
+                7.167232229321069,
+                0.3035081932574535
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-13",
+              "index": 13,
+              "interval": [
+                0.48,
+                0.52
+              ],
+              "letter": "U",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                7.648460175498462,
+                0.025671108990364733
+              ],
+              "leading": [
+                4.1,
+                7.42,
+                0.18564064605510167
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-14",
+              "index": 14,
+              "interval": [
+                0.52,
+                0.56
+              ],
+              "letter": "A",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                7.845671108990365,
+                -0.17153982450153715
+              ],
+              "leading": [
+                4.1,
+                7.648460175498462,
+                0.025671108990364733
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-15",
+              "index": 15,
+              "interval": [
+                0.56,
+                0.6
+              ],
+              "letter": "T",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                8.005640646055102,
+                -0.3999999999999999
+              ],
+              "leading": [
+                4.1,
+                7.845671108990365,
+                -0.17153982450153715
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-16",
+              "index": 16,
+              "interval": [
+                0.6,
+                0.64
+              ],
+              "letter": "I",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                8.123508193257454,
+                -0.6527677706789299
+              ],
+              "leading": [
+                4.1,
+                8.005640646055102,
+                -0.3999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-17",
+              "index": 17,
+              "interval": [
+                0.64,
+                0.68
+              ],
+              "letter": "O",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                8.195692404819532,
+                -0.9221629157329114
+              ],
+              "leading": [
+                4.1,
+                8.123508193257454,
+                -0.6527677706789299
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-18",
+              "index": 18,
+              "interval": [
+                0.68,
+                0.72
+              ],
+              "letter": "N",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1,
+                8.219999999999999,
+                -1.2
+              ],
+              "leading": [
+                4.1,
+                8.195692404819532,
+                -0.9221629157329114
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-19",
+              "index": 19,
+              "interval": [
+                0.72,
+                0.76
+              ],
+              "letter": "M",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.1511389523954385,
+                8.219999999999999,
+                -1.6604465771661894
+              ],
+              "leading": [
+                4.100049174120213,
+                8.219999999999999,
+                -1.2070122537117796
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-20",
+              "index": 20,
+              "interval": [
+                0.76,
+                0.8
+              ],
+              "letter": "A",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.304967178896228,
+                8.219999999999999,
+                -2.1048166940075763
+              ],
+              "leading": [
+                4.154259698885606,
+                8.219999999999999,
+                -1.6741194609080159
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-21",
+              "index": 21,
+              "interval": [
+                0.8,
+                0.84
+              ],
+              "letter": "C",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.5538202640151,
+                8.219999999999999,
+                -2.503815523625949
+              ],
+              "leading": [
+                4.311052184616447,
+                8.219999999999999,
+                -2.117452338583875
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-22",
+              "index": 22,
+              "interval": [
+                0.84,
+                0.88
+              ],
+              "letter": "H",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                4.885219674944203,
+                8.219999999999999,
+                -2.8374355986302158
+              ],
+              "leading": [
+                4.562564401369784,
+                8.219999999999999,
+                -2.5147803250557965
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-23",
+              "index": 23,
+              "interval": [
+                0.88,
+                0.92
+              ],
+              "letter": "I",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                5.282547661416123,
+                8.219999999999999,
+                -3.088947815383553
+              ],
+              "leading": [
+                4.896184476374053,
+                8.219999999999999,
+                -2.8461797359849017
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-24",
+              "index": 24,
+              "interval": [
+                0.92,
+                0.96
+              ],
+              "letter": "N",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                5.725880539091984,
+                8.219999999999999,
+                -3.2457403011143944
+              ],
+              "leading": [
+                5.295183305992422,
+                8.219999999999999,
+                -3.0950328211037714
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-25",
+              "index": 25,
+              "interval": [
+                0.96,
+                1.0
+              ],
+              "letter": "E",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "B",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                6.192987746288221,
+                8.219999999999999,
+                -3.299950825879788
+              ],
+              "leading": [
+                5.73955342283381,
+                8.219999999999999,
+                -3.2488610476045614
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          }
+        ],
+        [
+          {
+            "letter": {
+              "id": "inscription-letter-1",
+              "index": 1,
+              "interval": [
+                0.0,
+                0.04
+              ],
+              "letter": "T",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                0.19638934756979426,
+                0.0,
+                0.5176292612229068
+              ],
+              "leading": [
+                -0.0054540457470902675,
+                0.0,
+                0.49997025250007493
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-2",
+              "index": 2,
+              "interval": [
+                0.04,
+                0.08
+              ],
+              "letter": "H",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                0.3813574584443941,
+                0.0,
+                0.5681755571374593
+              ],
+              "leading": [
+                0.18564697449575737,
+                0.0,
+                0.515735091013118
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-3",
+              "index": 3,
+              "interval": [
+                0.08,
+                0.12
+              ],
+              "letter": "E",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                0.5547382159203471,
+                0.0,
+                0.6500733166200294
+              ],
+              "leading": [
+                0.37110720536045316,
+                0.0,
+                0.5644447701212094
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": [
+              {
+                "normal": [
+                  0.9359059267573259,
+                  -0.0,
+                  0.3522500479212336
+                ],
+                "index": 0,
+                "corners": [
+                  [
+                    0.7233572532816868,
+                    -0.49999999999999994,
+                    -0.37146115663611634
+                  ],
+                  [
+                    0.7233572532816868,
+                    0.49999999999999994,
+                    -0.37146115663611634
+                  ],
+                  [
+                    0.37110720536045316,
+                    0.49999999999999994,
+                    0.5644447701212094
+                  ],
+                  [
+                    0.37110720536045316,
+                    -0.49999999999999994,
+                    0.5644447701212094
+                  ]
+                ],
+                "plane_residual": 5.551115123125783e-17
+              },
+              {
+                "normal": [
+                  -0.8714279253502627,
+                  0.0,
+                  -0.49052356815930565
+                ],
+                "index": 1,
+                "corners": [
+                  [
+                    1.0452617840796528,
+                    -0.5,
+                    -0.22135460873023327
+                  ],
+                  [
+                    0.5547382159203471,
+                    -0.5,
+                    0.6500733166200294
+                  ],
+                  [
+                    0.5547382159203471,
+                    0.5,
+                    0.6500733166200294
+                  ],
+                  [
+                    1.0452617840796528,
+                    0.5,
+                    -0.22135460873023327
+                  ]
+                ],
+                "plane_residual": 0.0
+              }
+            ],
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-4",
+              "index": 4,
+              "interval": [
+                0.12,
+                0.16
+              ],
+              "letter": "P",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                0.7112635334166382,
+                0.0,
+                0.7608341176910021
+              ],
+              "leading": [
+                0.5452915315795779,
+                0.0,
+                0.644619270872937
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-5",
+              "index": 5,
+              "interval": [
+                0.16,
+                0.2
+              ],
+              "letter": "U",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                0.8461774683667854,
+                0.0,
+                0.8970925494575133
+              ],
+              "leading": [
+                0.7029074505424893,
+                0.0,
+                0.753822531633217
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-6",
+              "index": 6,
+              "interval": [
+                0.2,
+                0.24
+              ],
+              "letter": "B",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                0.9553807291270633,
+                0.0,
+                1.0547084684204224
+              ],
+              "leading": [
+                0.8391658823089958,
+                0.0,
+                0.8887364665833593
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-7",
+              "index": 7,
+              "interval": [
+                0.24,
+                0.28
+              ],
+              "letter": "L",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.0355552298787911,
+                0.0,
+                1.2288927946395483
+              ],
+              "leading": [
+                0.9499266833799711,
+                0.0,
+                1.0452617840796539
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-8",
+              "index": 8,
+              "interval": [
+                0.28,
+                0.32
+              ],
+              "letter": "I",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.084264908986882,
+                0.0,
+                1.4143530255042422
+              ],
+              "leading": [
+                1.03182444286254,
+                0.0,
+                1.218642541555604
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-9",
+              "index": 9,
+              "interval": [
+                0.32,
+                0.36
+              ],
+              "letter": "C",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1000297474999252,
+                0.0,
+                1.6054540457470907
+              ],
+              "leading": [
+                1.082370738777093,
+                0.0,
+                1.403610652430205
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-10",
+              "index": 10,
+              "interval": [
+                0.36,
+                0.4
+              ],
+              "letter": "S",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                0.02430759518046717,
+                1.8778370842670886
+              ],
+              "leading": [
+                1.1,
+                0.0,
+                1.5999999999999999
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-11",
+              "index": 11,
+              "interval": [
+                0.4,
+                0.44
+              ],
+              "letter": "I",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                0.09649180674254652,
+                2.14723222932107
+              ],
+              "leading": [
+                1.1,
+                0.02430759518046717,
+                1.8778370842670886
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-12",
+              "index": 12,
+              "interval": [
+                0.44,
+                0.48
+              ],
+              "letter": "T",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                0.21435935394489808,
+                2.4000000000000004
+              ],
+              "leading": [
+                1.1,
+                0.09649180674254652,
+                2.14723222932107
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-13",
+              "index": 13,
+              "interval": [
+                0.48,
+                0.52
+              ],
+              "letter": "U",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                0.3743288910096352,
+                2.628460175498463
+              ],
+              "leading": [
+                1.1,
+                0.21435935394489808,
+                2.4000000000000004
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-14",
+              "index": 14,
+              "interval": [
+                0.52,
+                0.56
+              ],
+              "letter": "A",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                0.5715398245015371,
+                2.825671108990365
+              ],
+              "leading": [
+                1.1,
+                0.3743288910096352,
+                2.628460175498463
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-15",
+              "index": 15,
+              "interval": [
+                0.56,
+                0.6
+              ],
+              "letter": "T",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                0.7999999999999998,
+                2.985640646055102
+              ],
+              "leading": [
+                1.1,
+                0.5715398245015371,
+                2.825671108990365
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-16",
+              "index": 16,
+              "interval": [
+                0.6,
+                0.64
+              ],
+              "letter": "I",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                1.0527677706789298,
+                3.1035081932574538
+              ],
+              "leading": [
+                1.1,
+                0.7999999999999998,
+                2.985640646055102
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-17",
+              "index": 17,
+              "interval": [
+                0.64,
+                0.68
+              ],
+              "letter": "O",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                1.3221629157329113,
+                3.175692404819533
+              ],
+              "leading": [
+                1.1,
+                1.0527677706789298,
+                3.1035081932574538
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-18",
+              "index": 18,
+              "interval": [
+                0.68,
+                0.72
+              ],
+              "letter": "N",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.1,
+                1.5999999999999999,
+                3.2
+              ],
+              "leading": [
+                1.1,
+                1.3221629157329113,
+                3.175692404819533
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-19",
+              "index": 19,
+              "interval": [
+                0.72,
+                0.76
+              ],
+              "letter": "M",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.151138952395439,
+                2.0604465771661893,
+                3.2
+              ],
+              "leading": [
+                1.1000491741202125,
+                1.6070122537117795,
+                3.2
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-20",
+              "index": 20,
+              "interval": [
+                0.76,
+                0.8
+              ],
+              "letter": "A",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.304967178896228,
+                2.5048166940075762,
+                3.2
+              ],
+              "leading": [
+                1.1542596988856058,
+                2.074119460908016,
+                3.2
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-21",
+              "index": 21,
+              "interval": [
+                0.8,
+                0.84
+              ],
+              "letter": "C",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.5538202640151006,
+                2.903815523625949,
+                3.2
+              ],
+              "leading": [
+                1.3110521846164467,
+                2.5174523385838747,
+                3.2
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-22",
+              "index": 22,
+              "interval": [
+                0.84,
+                0.88
+              ],
+              "letter": "H",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                1.8852196749442025,
+                3.2374355986302157,
+                3.2
+              ],
+              "leading": [
+                1.5625644013697837,
+                2.9147803250557964,
+                3.2
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-23",
+              "index": 23,
+              "interval": [
+                0.88,
+                0.92
+              ],
+              "letter": "I",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                2.2825476614161233,
+                3.4889478153835527,
+                3.2
+              ],
+              "leading": [
+                1.8961844763740532,
+                3.2461797359849016,
+                3.2
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-24",
+              "index": 24,
+              "interval": [
+                0.92,
+                0.96
+              ],
+              "letter": "N",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                2.725880539091983,
+                3.6457403011143943,
+                3.2
+              ],
+              "leading": [
+                2.2951833059924223,
+                3.4950328211037713,
+                3.2
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          },
+          {
+            "letter": {
+              "id": "inscription-letter-25",
+              "index": 25,
+              "interval": [
+                0.96,
+                1.0
+              ],
+              "letter": "E",
+              "source": "civic-registration.json#/registration/inscription/letters"
+            },
+            "chart": "A",
+            "faces": 34,
+            "toe_guards": {
+              "trailing": [
+                3.1929877462882206,
+                3.699950825879788,
+                3.2
+              ],
+              "leading": [
+                2.73955342283381,
+                3.6488610476045613,
+                3.2
+              ],
+              "attachment": null
+            },
+            "nonplanar_quadrilaterals": 0,
+            "e_reference_faces": null,
+            "authored_face_binding": null
+          }
+        ]
+      ],
+      "e_p_seam_b": {
+        "receiver": null,
+        "point": [
+          3.8,
+          5.234359353944898,
+          0.3999999999999999
+        ],
+        "tangent": [
+          0.8660254037844388,
+          0.5,
+          0.0
+        ]
+      },
+      "doll_qualifications": [
+        "File/PINNING has a signed scope and revision. Its ordinary descriptor carries no World point.",
+        "The foot-to-Seat path and drawn PITTONING chord are registered comparisons. Occupied supporting reaction remains held.",
+        "The Doll source housing has its signed carrier. Actual two-Toe attachment remains for Qualificationing."
+      ],
+      "retained_continuity_b_first": [
+        {
+          "file": {
+            "id": "garden-notes",
+            "path": [
+              "garden"
+            ],
+            "source": "priv/grounding/garden-notes.txt",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "regarding": {
+            "monitor": {
+              "line": [
+                [
+                  4.0,
+                  4.02,
+                  -2.0000000000000004
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -2.0000000000000004
+                ]
+              ],
+              "discrepancy": 0.7330523886126938
+            },
+            "groundward": {
+              "reference": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  9.0,
+                  3.0199999999999996,
+                  0.3999999999999999
+                ]
+              ],
+              "source": "responsive-registration.json#/screens/cabinet",
+              "mounted_seam": null,
+              "ribbon_closure": null
+            },
+            "bar": {
+              "contacts": [],
+              "distinctContacts": 0,
+              "nearest": {
+                "address": "/stations/0\u21921",
+                "parameter": 1,
+                "from": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "point": [
+                  6.286862409322673,
+                  2.33843730027459,
+                  -2.133870385937132
+                ],
+                "toward": [
+                  6.286862409322673,
+                  2.33843730027459,
+                  -2.133870385937132
+                ],
+                "residual": 2.2098953361585494,
+                "closest": [
+                  6.286862409322673,
+                  4.02,
+                  -0.7
+                ]
+              }
+            },
+            "additional_u": {
+              "office": "ZERO WITH BEARINGING",
+              "lexical_address": 17,
+              "bar_binding": null
+            },
+            "e14": {
+              "binding": null,
+              "source": "1782ba199180b277d5523bf4a90ac797ee473cd5",
+              "lexical_address": 14,
+              "first_required": "Two ordered E segments attached to this Road occurrence and the retained Bar pivot",
+              "segment_addresses": null
+            }
+          },
+          "marks": [
+            {
+              "address": 1,
+              "identity": "bd69ab56ddf0e87c7a67a411c115efb823567e15c3e89d9ca7ec9fd2bdaec9d0"
+            },
+            {
+              "address": 2,
+              "identity": "5c6fe5ad3cb56a0036f41703d07f7fcff45ee3b52b6ec21f199ffc289374a02b"
+            },
+            {
+              "address": 3,
+              "identity": "99abdbeaba0918d5c48cd246cfb09f1f7d6396c342554647751b18fdb9c0adeb"
+            },
+            {
+              "address": 4,
+              "identity": "29a158f5d6722cd68ee7c36ad674dfa3dc1cbae0a319429300e5fbb1bb3a450a"
+            },
+            {
+              "address": 5,
+              "identity": "062dd39124dc467b32a75700165aac7300eb0648adad8450ea6a5272275dc146"
+            },
+            {
+              "address": 6,
+              "identity": "38bf6b0656e1d550a5bf947a1dc1272c952f5b4d693652aa4e614736ebc9a7e9"
+            },
+            {
+              "address": 7,
+              "identity": "6f508f4316dd468708455275d9e70b88fb35da97fa0fc440d00b3493d7fd9157"
+            },
+            {
+              "address": 8,
+              "identity": "03293a5f557b316f649f0e2551064707e9fab4357ed28e0d4ddcf83795baff2c"
+            },
+            {
+              "address": 9,
+              "identity": "a4f69f57dfa1996ea5dac185838ed9ade18c7dff7baf9c3e598e1866479235e6"
+            },
+            {
+              "address": 10,
+              "identity": "ede094b55d4cc1ffeac560a762c57cf5d52a9b3a4c524e121372b4b5062caf41"
+            },
+            {
+              "address": 11,
+              "identity": "398ea1b8760298137d48c94c8ba6efa76faf86386429f2ab91aff3fabd95f078"
+            },
+            {
+              "address": 12,
+              "identity": "1f9bf07cfc781d70efa4a094465fcd9ee9adefd24004f924ebebb59bdaa50182"
+            },
+            {
+              "address": 13,
+              "identity": "ef5d4611a7a1e152ceda5ceb0d8bea1e85a1c7f868db7043eb9f9e5ae1ca7c4d"
+            },
+            {
+              "address": 14,
+              "identity": "7a8de67625f3fecc950c1d14743a2f5e0b73b6aae22b5ad6bc0ad02f4d674511"
+            },
+            {
+              "address": 15,
+              "identity": "7867fc76f01ab39febfa76ad463726eacb71f6e7d7c7c9680b4dfbd07227ebd7"
+            },
+            {
+              "address": 16,
+              "identity": "5c7bd6d1c5256f2d78138c154a168315a3a5e28c1631c4efb5a09c9b8185154f"
+            },
+            {
+              "address": 17,
+              "identity": "9c5bf7c181bb78ecc2c4328df58bc9b0fe0e9a97d21c6eea31ee2fe909a7171e"
+            },
+            {
+              "address": 18,
+              "identity": "6fdf802616291e2e337e17097574bc7ed5117dc56d0f725fbfe40c5c6104bc83"
+            },
+            {
+              "address": 19,
+              "identity": "53d1e11485d1b92334137dcd6c37016c8a636d27a11031ac0a93a38cbf8411c5"
+            },
+            {
+              "address": 20,
+              "identity": "1d313e2cfcaebd5297c42747e22f4d2a692460343b94cfd42e1f242538be2456"
+            },
+            {
+              "address": 21,
+              "identity": "1cb3ddba33090ef5830a12586ec6bb3e005f9b7d94949479b6732e8e7a599a97"
+            },
+            {
+              "address": 22,
+              "identity": "bba54628558e90f90945bd176133205e173c96d565dcc69ad2e4d6f12f042dd3"
+            },
+            {
+              "address": 23,
+              "identity": "155dc12308ab22103d05262c9d7af0cbe85f7fa52965ccf25cc3f950bbc6f9dc"
+            },
+            {
+              "address": 24,
+              "identity": "54b991553f68f9e6478e78f0f51a8a51760fc976badfcf483c6b5f0459c6e144"
+            },
+            {
+              "address": 25,
+              "identity": "031d20b8286274d5dae82e1095addff4dbae78103aacba0f1c3d6467796567f7"
+            },
+            {
+              "address": 26,
+              "identity": "214beddcb6cf02af030a40afaa050ff5c40429e3cb0e4f1397d61ede5f3ec14b"
+            },
+            {
+              "address": 27,
+              "identity": "364cfcfd5c5835abeb5bb83b59220a1bd7a6dcd534a8078aae00ab21843fc034"
+            },
+            {
+              "address": 28,
+              "identity": "32e9efaccb29c70b69172e0465c360bcbdb35f906a4b81792ac39c04debd8a02"
+            },
+            {
+              "address": 29,
+              "identity": "57242322b6d001a79de2e4ada6cb5fdbd079f949a88911ffa90af14a4db616a0"
+            },
+            {
+              "address": 30,
+              "identity": "61df43e91d49c2db13694c0a9ca729291a04f3bb98adca36496fc94ce4a9d037"
+            },
+            {
+              "address": 31,
+              "identity": "9764db49a6304a57ff474fa7978393632260d59c2d427931a07ff54727007e12"
+            },
+            {
+              "address": 32,
+              "identity": "3ede67c80aa2823c5dc3895b1897c36e7eae102809b035317b244f7861fbb6d0"
+            },
+            {
+              "address": 33,
+              "identity": "d44219d55e197e23f8db015ead0e729a3abe912ab7c37fbe93c1b88f47cdfb88"
+            },
+            {
+              "address": 34,
+              "identity": "703fd91392dc2d807717ee19f3b544385e5b82a49210669b9b27298a5ea0f4f3"
+            },
+            {
+              "address": 35,
+              "identity": "ff517e5fc317d882160de71bb81ebefceeeb8ab5b14eca12a1ff1d3ded846593"
+            },
+            {
+              "address": 36,
+              "identity": "d644749b90e5931c464755454898443eee2edf42e2fcf7788ca47b4c229baea4"
+            },
+            {
+              "address": 37,
+              "identity": "2cca19320ac29735835bd01aaf9acb2c82a87eb42a60e9db72a99fcd2242a8d4"
+            },
+            {
+              "address": 38,
+              "identity": "fede1f6f76fa0d5fdc1e7bcd3b573eeb46119b4ec92b504c9738a954ddc074ba"
+            },
+            {
+              "address": 39,
+              "identity": "e0730dd34cf90a4ff64d3d526732cfd35ed7065bd7bdfc8b1ff97a13ccf4bbc6"
+            },
+            {
+              "address": 40,
+              "identity": "06d3aff9cb9001f30386017e602ee6311890c869c7c5fee46b3e4b94c2783acc"
+            },
+            {
+              "address": 41,
+              "identity": "6614d1af741893e6e3f65c40d8097cdcea2a353d119a4651e8b9fb094248924d"
+            },
+            {
+              "address": 42,
+              "identity": "c8c4de34cf9a83f0310118a134adb1c4f8dd2802e02f3a7169656f77bdddf626"
+            },
+            {
+              "address": 43,
+              "identity": "849bb85062ec17c4c049d8f8609aa907219bca599c9dd385ea2a00dd3c98f283"
+            },
+            {
+              "address": 44,
+              "identity": "796bc01a3129c31fbee658c69f7dbe60cfdca4568277ae5a41e8feb62afe47ee"
+            },
+            {
+              "address": 45,
+              "identity": "c8d3b7cb59c680655fa2b10e40499ed71172a937206cbfa6c06e801c26003f75"
+            },
+            {
+              "address": 46,
+              "identity": "0c91830e420c42bd400d4519c8aa2a86e9147f01cd38f8f09b4c76da75b39a1c"
+            },
+            {
+              "address": 47,
+              "identity": "f6fef576cc420865b9ab42b61590112cdee9b0946f87c91bc142546de7b71a6b"
+            },
+            {
+              "address": 48,
+              "identity": "bdb93403fa12f07ac6715df16bc66678706e7590aac3c974ebd617ca389184b2"
+            },
+            {
+              "address": 49,
+              "identity": "f67af0f7066aaae767e2c2db7977e4f35888fb33e9b3c11e4388969fe5179513"
+            },
+            {
+              "address": 50,
+              "identity": "cac80c8c29f0fc1458d4a43fa387970866b24ead8c3b8ae6b73a259d5194dcdf"
+            },
+            {
+              "address": 51,
+              "identity": "22def7cbc59526da09891e476c3cec86629e9ac7327ae4012e807dc85025f4b6"
+            },
+            {
+              "address": 52,
+              "identity": "eb6b90f27bf9540e6936936825ae00273940a7dd4978d6368edabc7c981df1b1"
+            }
+          ],
+          "exact_return": {
+            "holding": "personal",
+            "turn": 1,
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "material": "card-pretend/9",
+            "authored_revision": "87c96065cdb24222dee02449c1d906f750067243d121f019a0c6b5d4309cbaa4",
+            "file_id": "garden-notes",
+            "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "inverse_residual": 2.220446049250313e-16,
+          "e_appointment": {
+            "extent": 1,
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "ordered_lines": null
+          }
+        },
+        {
+          "file": {
+            "id": "garden-notes",
+            "path": [
+              "garden"
+            ],
+            "source": "priv/grounding/garden-notes.txt",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "regarding": {
+            "monitor": {
+              "line": [
+                [
+                  1.0,
+                  2.4000000000000004,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  2.4000000000000004,
+                  -1.0
+                ]
+              ],
+              "discrepancy": 0.7330523886126938
+            },
+            "groundward": {
+              "reference": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  6,
+                  0.0,
+                  -2
+                ]
+              ],
+              "source": "responsive-registration.json#/screens/cabinet",
+              "mounted_seam": null,
+              "ribbon_closure": null
+            },
+            "bar": {
+              "contacts": [],
+              "distinctContacts": 0,
+              "nearest": {
+                "address": "/stations/0\u21921",
+                "parameter": 1,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "point": [
+                  3.2868624093226733,
+                  2.533870385937132,
+                  -2.6815626997254096
+                ],
+                "toward": [
+                  3.2868624093226733,
+                  2.533870385937132,
+                  -2.6815626997254096
+                ],
+                "residual": 2.2098953361585494,
+                "closest": [
+                  3.2868624093226733,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              }
+            },
+            "additional_u": {
+              "office": "ZERO WITH BEARINGING",
+              "lexical_address": 17,
+              "bar_binding": null
+            },
+            "e14": {
+              "binding": null,
+              "source": "1782ba199180b277d5523bf4a90ac797ee473cd5",
+              "lexical_address": 14,
+              "first_required": "Two ordered E segments attached to this Road occurrence and the retained Bar pivot",
+              "segment_addresses": null
+            }
+          },
+          "marks": [
+            {
+              "address": 1,
+              "identity": "bd69ab56ddf0e87c7a67a411c115efb823567e15c3e89d9ca7ec9fd2bdaec9d0"
+            },
+            {
+              "address": 2,
+              "identity": "5c6fe5ad3cb56a0036f41703d07f7fcff45ee3b52b6ec21f199ffc289374a02b"
+            },
+            {
+              "address": 3,
+              "identity": "99abdbeaba0918d5c48cd246cfb09f1f7d6396c342554647751b18fdb9c0adeb"
+            },
+            {
+              "address": 4,
+              "identity": "29a158f5d6722cd68ee7c36ad674dfa3dc1cbae0a319429300e5fbb1bb3a450a"
+            },
+            {
+              "address": 5,
+              "identity": "062dd39124dc467b32a75700165aac7300eb0648adad8450ea6a5272275dc146"
+            },
+            {
+              "address": 6,
+              "identity": "38bf6b0656e1d550a5bf947a1dc1272c952f5b4d693652aa4e614736ebc9a7e9"
+            },
+            {
+              "address": 7,
+              "identity": "6f508f4316dd468708455275d9e70b88fb35da97fa0fc440d00b3493d7fd9157"
+            },
+            {
+              "address": 8,
+              "identity": "03293a5f557b316f649f0e2551064707e9fab4357ed28e0d4ddcf83795baff2c"
+            },
+            {
+              "address": 9,
+              "identity": "a4f69f57dfa1996ea5dac185838ed9ade18c7dff7baf9c3e598e1866479235e6"
+            },
+            {
+              "address": 10,
+              "identity": "ede094b55d4cc1ffeac560a762c57cf5d52a9b3a4c524e121372b4b5062caf41"
+            },
+            {
+              "address": 11,
+              "identity": "398ea1b8760298137d48c94c8ba6efa76faf86386429f2ab91aff3fabd95f078"
+            },
+            {
+              "address": 12,
+              "identity": "1f9bf07cfc781d70efa4a094465fcd9ee9adefd24004f924ebebb59bdaa50182"
+            },
+            {
+              "address": 13,
+              "identity": "ef5d4611a7a1e152ceda5ceb0d8bea1e85a1c7f868db7043eb9f9e5ae1ca7c4d"
+            },
+            {
+              "address": 14,
+              "identity": "7a8de67625f3fecc950c1d14743a2f5e0b73b6aae22b5ad6bc0ad02f4d674511"
+            },
+            {
+              "address": 15,
+              "identity": "7867fc76f01ab39febfa76ad463726eacb71f6e7d7c7c9680b4dfbd07227ebd7"
+            },
+            {
+              "address": 16,
+              "identity": "5c7bd6d1c5256f2d78138c154a168315a3a5e28c1631c4efb5a09c9b8185154f"
+            },
+            {
+              "address": 17,
+              "identity": "9c5bf7c181bb78ecc2c4328df58bc9b0fe0e9a97d21c6eea31ee2fe909a7171e"
+            },
+            {
+              "address": 18,
+              "identity": "6fdf802616291e2e337e17097574bc7ed5117dc56d0f725fbfe40c5c6104bc83"
+            },
+            {
+              "address": 19,
+              "identity": "53d1e11485d1b92334137dcd6c37016c8a636d27a11031ac0a93a38cbf8411c5"
+            },
+            {
+              "address": 20,
+              "identity": "1d313e2cfcaebd5297c42747e22f4d2a692460343b94cfd42e1f242538be2456"
+            },
+            {
+              "address": 21,
+              "identity": "1cb3ddba33090ef5830a12586ec6bb3e005f9b7d94949479b6732e8e7a599a97"
+            },
+            {
+              "address": 22,
+              "identity": "bba54628558e90f90945bd176133205e173c96d565dcc69ad2e4d6f12f042dd3"
+            },
+            {
+              "address": 23,
+              "identity": "155dc12308ab22103d05262c9d7af0cbe85f7fa52965ccf25cc3f950bbc6f9dc"
+            },
+            {
+              "address": 24,
+              "identity": "54b991553f68f9e6478e78f0f51a8a51760fc976badfcf483c6b5f0459c6e144"
+            },
+            {
+              "address": 25,
+              "identity": "031d20b8286274d5dae82e1095addff4dbae78103aacba0f1c3d6467796567f7"
+            },
+            {
+              "address": 26,
+              "identity": "214beddcb6cf02af030a40afaa050ff5c40429e3cb0e4f1397d61ede5f3ec14b"
+            },
+            {
+              "address": 27,
+              "identity": "364cfcfd5c5835abeb5bb83b59220a1bd7a6dcd534a8078aae00ab21843fc034"
+            },
+            {
+              "address": 28,
+              "identity": "32e9efaccb29c70b69172e0465c360bcbdb35f906a4b81792ac39c04debd8a02"
+            },
+            {
+              "address": 29,
+              "identity": "57242322b6d001a79de2e4ada6cb5fdbd079f949a88911ffa90af14a4db616a0"
+            },
+            {
+              "address": 30,
+              "identity": "61df43e91d49c2db13694c0a9ca729291a04f3bb98adca36496fc94ce4a9d037"
+            },
+            {
+              "address": 31,
+              "identity": "9764db49a6304a57ff474fa7978393632260d59c2d427931a07ff54727007e12"
+            },
+            {
+              "address": 32,
+              "identity": "3ede67c80aa2823c5dc3895b1897c36e7eae102809b035317b244f7861fbb6d0"
+            },
+            {
+              "address": 33,
+              "identity": "d44219d55e197e23f8db015ead0e729a3abe912ab7c37fbe93c1b88f47cdfb88"
+            },
+            {
+              "address": 34,
+              "identity": "703fd91392dc2d807717ee19f3b544385e5b82a49210669b9b27298a5ea0f4f3"
+            },
+            {
+              "address": 35,
+              "identity": "ff517e5fc317d882160de71bb81ebefceeeb8ab5b14eca12a1ff1d3ded846593"
+            },
+            {
+              "address": 36,
+              "identity": "d644749b90e5931c464755454898443eee2edf42e2fcf7788ca47b4c229baea4"
+            },
+            {
+              "address": 37,
+              "identity": "2cca19320ac29735835bd01aaf9acb2c82a87eb42a60e9db72a99fcd2242a8d4"
+            },
+            {
+              "address": 38,
+              "identity": "fede1f6f76fa0d5fdc1e7bcd3b573eeb46119b4ec92b504c9738a954ddc074ba"
+            },
+            {
+              "address": 39,
+              "identity": "e0730dd34cf90a4ff64d3d526732cfd35ed7065bd7bdfc8b1ff97a13ccf4bbc6"
+            },
+            {
+              "address": 40,
+              "identity": "06d3aff9cb9001f30386017e602ee6311890c869c7c5fee46b3e4b94c2783acc"
+            },
+            {
+              "address": 41,
+              "identity": "6614d1af741893e6e3f65c40d8097cdcea2a353d119a4651e8b9fb094248924d"
+            },
+            {
+              "address": 42,
+              "identity": "c8c4de34cf9a83f0310118a134adb1c4f8dd2802e02f3a7169656f77bdddf626"
+            },
+            {
+              "address": 43,
+              "identity": "849bb85062ec17c4c049d8f8609aa907219bca599c9dd385ea2a00dd3c98f283"
+            },
+            {
+              "address": 44,
+              "identity": "796bc01a3129c31fbee658c69f7dbe60cfdca4568277ae5a41e8feb62afe47ee"
+            },
+            {
+              "address": 45,
+              "identity": "c8d3b7cb59c680655fa2b10e40499ed71172a937206cbfa6c06e801c26003f75"
+            },
+            {
+              "address": 46,
+              "identity": "0c91830e420c42bd400d4519c8aa2a86e9147f01cd38f8f09b4c76da75b39a1c"
+            },
+            {
+              "address": 47,
+              "identity": "f6fef576cc420865b9ab42b61590112cdee9b0946f87c91bc142546de7b71a6b"
+            },
+            {
+              "address": 48,
+              "identity": "bdb93403fa12f07ac6715df16bc66678706e7590aac3c974ebd617ca389184b2"
+            },
+            {
+              "address": 49,
+              "identity": "f67af0f7066aaae767e2c2db7977e4f35888fb33e9b3c11e4388969fe5179513"
+            },
+            {
+              "address": 50,
+              "identity": "cac80c8c29f0fc1458d4a43fa387970866b24ead8c3b8ae6b73a259d5194dcdf"
+            },
+            {
+              "address": 51,
+              "identity": "22def7cbc59526da09891e476c3cec86629e9ac7327ae4012e807dc85025f4b6"
+            },
+            {
+              "address": 52,
+              "identity": "eb6b90f27bf9540e6936936825ae00273940a7dd4978d6368edabc7c981df1b1"
+            }
+          ],
+          "exact_return": {
+            "holding": "personal",
+            "turn": 1,
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "material": "card-pretend/9",
+            "authored_revision": "87c96065cdb24222dee02449c1d906f750067243d121f019a0c6b5d4309cbaa4",
+            "file_id": "garden-notes",
+            "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "inverse_residual": 2.220446049250313e-16,
+          "e_appointment": {
+            "extent": 1,
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "ordered_lines": null
+          }
+        }
+      ],
+      "retained_section_b_first": [
+        {
+          "normal": [
+            0.9792321779544473,
+            -0.20274205695560443,
+            0.0
+          ],
+          "term": "87c96065cdb24222dee02449c1d906f750067243d121f019a0c6b5d4309cbaa4",
+          "turn": 1,
+          "registration": {
+            "cage": "inscription-letter-1",
+            "developedInterval": [
+              0,
+              0.14368450284954332
+            ],
+            "road": "ribbon-source-25",
+            "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "sourceInterval": [
+              0,
+              0.04
+            ],
+            "sourcePurchase": [
+              0,
+              1
+            ]
+          },
+          "chart": "B",
+          "plane": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "inverse_error": 4.440892098500626e-16,
+          "mounted_thickness": null,
+          "faces_and_toes": [
+            [
+              [
+                5.61534337507925,
+                2.508244459903811,
+                -1.66287001278763
+              ],
+              [
+                6.38465662492075,
+                1.919299838390851,
+                -1.4152789054972716
+              ],
+              [
+                6.38465662492075,
+                1.5317555400961882,
+                -2.33712998721237
+              ],
+              [
+                5.61534337507925,
+                2.120700161609148,
+                -2.5847210945027284
+              ]
+            ],
+            [
+              [
+                5.707139346062504,
+                2.610144395991678,
+                -1.7057085362875113
+              ],
+              [
+                5.707139346062504,
+                2.2226000976970153,
+                -2.62755961800261
+              ],
+              [
+                6.476452595904007,
+                1.633655476184059,
+                -2.3799685107122532
+              ],
+              [
+                6.476452595904007,
+                2.021199774478722,
+                -1.4581174289971546
+              ]
+            ],
+            [
+              [
+                5.61534337507925,
+                2.508244459903811,
+                -1.66287001278763
+              ],
+              [
+                5.661241360570877,
+                2.5591944279477445,
+                -1.6842892745375706
+              ],
+              [
+                6.430554610412379,
+                1.9702498064347864,
+                -1.4366981672472132
+              ],
+              [
+                6.38465662492075,
+                1.919299838390851,
+                -1.4152789054972716
+              ]
+            ],
+            [
+              [
+                6.38465662492075,
+                1.919299838390851,
+                -1.4152789054972716
+              ],
+              [
+                6.430554610412379,
+                1.9702498064347864,
+                -1.4366981672472132
+              ],
+              [
+                6.430554610412379,
+                1.5827055081401236,
+                -2.3585492489623117
+              ],
+              [
+                6.38465662492075,
+                1.5317555400961882,
+                -2.33712998721237
+              ]
+            ],
+            [
+              [
+                6.38465662492075,
+                1.5317555400961882,
+                -2.33712998721237
+              ],
+              [
+                6.430554610412379,
+                1.5827055081401236,
+                -2.3585492489623117
+              ],
+              [
+                5.661241360570877,
+                2.1716501296530817,
+                -2.606140356252669
+              ],
+              [
+                5.61534337507925,
+                2.120700161609148,
+                -2.5847210945027284
+              ]
+            ],
+            [
+              [
+                5.61534337507925,
+                2.120700161609148,
+                -2.5847210945027284
+              ],
+              [
+                5.661241360570877,
+                2.1716501296530817,
+                -2.606140356252669
+              ],
+              [
+                5.661241360570877,
+                2.5591944279477445,
+                -1.6842892745375706
+              ],
+              [
+                5.61534337507925,
+                2.508244459903811,
+                -1.66287001278763
+              ]
+            ],
+            [
+              [
+                5.661241360570877,
+                2.5591944279477445,
+                -1.6842892745375706
+              ],
+              [
+                5.707139346062504,
+                2.610144395991678,
+                -1.7057085362875113
+              ],
+              [
+                6.476452595904007,
+                2.021199774478722,
+                -1.4581174289971546
+              ],
+              [
+                6.430554610412379,
+                1.9702498064347864,
+                -1.4366981672472132
+              ]
+            ],
+            [
+              [
+                6.430554610412379,
+                1.9702498064347864,
+                -1.4366981672472132
+              ],
+              [
+                6.476452595904007,
+                2.021199774478722,
+                -1.4581174289971546
+              ],
+              [
+                6.476452595904007,
+                1.633655476184059,
+                -2.3799685107122532
+              ],
+              [
+                6.430554610412379,
+                1.5827055081401236,
+                -2.3585492489623117
+              ]
+            ],
+            [
+              [
+                6.430554610412379,
+                1.5827055081401236,
+                -2.3585492489623117
+              ],
+              [
+                6.476452595904007,
+                1.633655476184059,
+                -2.3799685107122532
+              ],
+              [
+                5.707139346062504,
+                2.2226000976970153,
+                -2.62755961800261
+              ],
+              [
+                5.661241360570877,
+                2.1716501296530817,
+                -2.606140356252669
+              ]
+            ],
+            [
+              [
+                5.661241360570877,
+                2.1716501296530817,
+                -2.606140356252669
+              ],
+              [
+                5.707139346062504,
+                2.2226000976970153,
+                -2.62755961800261
+              ],
+              [
+                5.707139346062504,
+                2.610144395991678,
+                -1.7057085362875113
+              ],
+              [
+                5.661241360570877,
+                2.5591944279477445,
+                -1.6842892745375706
+              ]
+            ],
+            [
+              [
+                6.0,
+                1.8262278508526681,
+                -2.4609255408575494
+              ],
+              [
+                6.091795970983256,
+                1.928127786940537,
+                -2.5037640643574317
+              ]
+            ]
+          ],
+          "predecessor": 0
+        },
+        {
+          "normal": [
+            0.9792321779544473,
+            0.0,
+            -0.20274205695560443
+          ],
+          "term": "87c96065cdb24222dee02449c1d906f750067243d121f019a0c6b5d4309cbaa4",
+          "turn": 1,
+          "registration": {
+            "cage": "inscription-letter-1",
+            "developedInterval": [
+              0,
+              0.14368450284954332
+            ],
+            "road": "ribbon-source-25",
+            "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "sourceInterval": [
+              0,
+              0.04
+            ],
+            "sourcePurchase": [
+              0,
+              1
+            ]
+          },
+          "chart": "A",
+          "plane": [
+            [
+              5.903845430046717,
+              -0.3700000000000001,
+              1.0025781600197652
+            ],
+            [
+              5.092877202224299,
+              -0.3700000000000001,
+              -2.914350551798024
+            ],
+            [
+              5.092877202224299,
+              3.63,
+              -2.914350551798024
+            ],
+            [
+              5.903845430046717,
+              3.63,
+              1.0025781600197652
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inverse_error": 0.0,
+          "mounted_thickness": null,
+          "faces_and_toes": [
+            [
+              [
+                2.6153433750792496,
+                2.06287001278763,
+                -2.5117555400961886
+              ],
+              [
+                3.3846566249207504,
+                1.8152789054972716,
+                -3.1007001616091485
+              ],
+              [
+                3.3846566249207504,
+                2.73712998721237,
+                -3.4882444599038114
+              ],
+              [
+                2.6153433750792496,
+                2.9847210945027283,
+                -2.8992998383908515
+              ]
+            ],
+            [
+              [
+                2.7071393460625037,
+                2.105708536287511,
+                -2.4098556040083214
+              ],
+              [
+                2.7071393460625037,
+                3.02755961800261,
+                -2.7973999023029843
+              ],
+              [
+                3.476452595904007,
+                2.779968510712253,
+                -3.3863445238159406
+              ],
+              [
+                3.476452595904007,
+                1.8581174289971545,
+                -2.998800225521278
+              ]
+            ],
+            [
+              [
+                2.6153433750792496,
+                2.06287001278763,
+                -2.5117555400961886
+              ],
+              [
+                2.6612413605708767,
+                2.0842892745375705,
+                -2.460805572052255
+              ],
+              [
+                3.430554610412379,
+                1.8366981672472131,
+                -3.049750193565213
+              ],
+              [
+                3.3846566249207504,
+                1.8152789054972716,
+                -3.1007001616091485
+              ]
+            ],
+            [
+              [
+                3.3846566249207504,
+                1.8152789054972716,
+                -3.1007001616091485
+              ],
+              [
+                3.430554610412379,
+                1.8366981672472131,
+                -3.049750193565213
+              ],
+              [
+                3.430554610412379,
+                2.7585492489623116,
+                -3.437294491859876
+              ],
+              [
+                3.3846566249207504,
+                2.73712998721237,
+                -3.4882444599038114
+              ]
+            ],
+            [
+              [
+                3.3846566249207504,
+                2.73712998721237,
+                -3.4882444599038114
+              ],
+              [
+                3.430554610412379,
+                2.7585492489623116,
+                -3.437294491859876
+              ],
+              [
+                2.6612413605708767,
+                3.006140356252669,
+                -2.848349870346918
+              ],
+              [
+                2.6153433750792496,
+                2.9847210945027283,
+                -2.8992998383908515
+              ]
+            ],
+            [
+              [
+                2.6153433750792496,
+                2.9847210945027283,
+                -2.8992998383908515
+              ],
+              [
+                2.6612413605708767,
+                3.006140356252669,
+                -2.848349870346918
+              ],
+              [
+                2.6612413605708767,
+                2.0842892745375705,
+                -2.460805572052255
+              ],
+              [
+                2.6153433750792496,
+                2.06287001278763,
+                -2.5117555400961886
+              ]
+            ],
+            [
+              [
+                2.6612413605708767,
+                2.0842892745375705,
+                -2.460805572052255
+              ],
+              [
+                2.7071393460625037,
+                2.105708536287511,
+                -2.4098556040083214
+              ],
+              [
+                3.476452595904007,
+                1.8581174289971545,
+                -2.998800225521278
+              ],
+              [
+                3.430554610412379,
+                1.8366981672472131,
+                -3.049750193565213
+              ]
+            ],
+            [
+              [
+                3.430554610412379,
+                1.8366981672472131,
+                -3.049750193565213
+              ],
+              [
+                3.476452595904007,
+                1.8581174289971545,
+                -2.998800225521278
+              ],
+              [
+                3.476452595904007,
+                2.779968510712253,
+                -3.3863445238159406
+              ],
+              [
+                3.430554610412379,
+                2.7585492489623116,
+                -3.437294491859876
+              ]
+            ],
+            [
+              [
+                3.430554610412379,
+                2.7585492489623116,
+                -3.437294491859876
+              ],
+              [
+                3.476452595904007,
+                2.779968510712253,
+                -3.3863445238159406
+              ],
+              [
+                2.7071393460625037,
+                3.02755961800261,
+                -2.7973999023029843
+              ],
+              [
+                2.6612413605708767,
+                3.006140356252669,
+                -2.848349870346918
+              ]
+            ],
+            [
+              [
+                2.6612413605708767,
+                3.006140356252669,
+                -2.848349870346918
+              ],
+              [
+                2.7071393460625037,
+                3.02755961800261,
+                -2.7973999023029843
+              ],
+              [
+                2.7071393460625037,
+                2.105708536287511,
+                -2.4098556040083214
+              ],
+              [
+                2.6612413605708767,
+                2.0842892745375705,
+                -2.460805572052255
+              ]
+            ],
+            [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ]
+          ],
+          "predecessor": 0
+        }
+      ],
+      "synthetic_range_controls": {
+        "within": [
+          3,
+          10
+        ],
+        "wrong_source_refused": true,
+        "out_of_range_refused": true,
+        "unappointed_bearing_refused": true
+      },
+      "unqualified_outreading_refused": true,
+      "seated_seventh": null,
+      "cord_reference": {
+        "source": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "variance": {
+          "available": 0.047330535141354324,
+          "four": {
+            "developed": 0.7969971277010066,
+            "return": 0.7969971277010066
+          },
+          "humanFraction": 1,
+          "particular": 0.047330535141354324,
+          "reciprocalResidual": 0.0,
+          "remaining": 0.0,
+          "three": {
+            "projected": 0.7969971277010066,
+            "reliable": 0.7496665925596523
+          }
+        },
+        "ratio": {
+          "available": 0.047330535141354324,
+          "chord": 0.7496665925596523,
+          "developed": 0.7969971277010066,
+          "eligible": true,
+          "entered": 0.047330535141354324,
+          "ratio": 0.9406139200552924
+        }
+      },
+      "formal_resounding": {
+        "qualified_resounding": null,
+        "operative_tone": null,
+        "observationing_bell": null
+      },
+      "unappointed_lanterning_refused": true
+    },
+    "synthetic_occurrence": {
+      "file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "term": "87c96065cdb24222dee02449c1d906f750067243d121f019a0c6b5d4309cbaa4",
+      "address": [
+        0.0,
+        0.0
+      ],
+      "turn": 1,
+      "pocketing": "rooming:pretend/01/pocketing/02",
+      "door": "ROOMING/01",
+      "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+      "preceding_turn": 0
+    },
+    "b_first_charts": [
+      {
+        "tail": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "pin": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "chart": "B",
+        "bearing": 50.98675990920441,
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "supported_return": null,
+        "full_road": 3.592112571238583,
+        "seventh": [
+          [
+            10.584917297508357,
+            5.674525904413406,
+            -0.20391179531369774
+          ],
+          [
+            9.773949069685939,
+            1.7575971925956173,
+            -0.20391179531369774
+          ],
+          [
+            6.41180533476266,
+            2.453701703808334,
+            -2.2560882046863022
+          ],
+          [
+            7.222773562585077,
+            6.370630415626123,
+            -2.2560882046863022
+          ]
+        ],
+        "hip_order": [
+          [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "lower_pivot": 0,
+        "lower_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "optical_hip_inverse": 9.930136612989092e-16,
+        "seventh_election": {
+          "bearing_offset": 50.98675990920441,
+          "cross": 0,
+          "interpolation": null,
+          "waist": 0
+        },
+        "seventh_phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "filed_return": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ]
+      },
+      {
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "pin": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "chart": "A",
+        "bearing": 50.98675990920441,
+        "eye": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "supported_return": null,
+        "full_road": 3.592112571238583,
+        "seventh": [
+          [
+            7.5849172975083565,
+            0.6039117953136977,
+            0.6545259044134071
+          ],
+          [
+            6.773949069685939,
+            0.6039117953136977,
+            -3.2624028074043823
+          ],
+          [
+            3.4118053347626596,
+            2.656088204686302,
+            -2.5662982961916656
+          ],
+          [
+            4.222773562585077,
+            2.656088204686302,
+            1.3506304156261233
+          ]
+        ],
+        "hip_order": [
+          [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "camera": [
+          6,
+          6,
+          -2
+        ],
+        "lower_pivot": 0,
+        "lower_axis": [
+          0,
+          -1,
+          0
+        ],
+        "optical_hip_inverse": 6.280369834735101e-16,
+        "seventh_election": {
+          "bearing_offset": 50.98675990920441,
+          "cross": 0,
+          "interpolation": null,
+          "waist": 0
+        },
+        "seventh_phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "filed_return": [
+          3.0,
+          2.4,
+          -3.0
+        ]
+      }
+    ],
+    "ninth_ordinal_roundtrip": [
+      0,
+      9,
+      0
+    ],
+    "ninth_local_selection": {
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "mounted": false
+    },
+    "gallery_view_roundtrip": {
+      "yaw": [
+        50.98675990920441,
+        74.98675990920441,
+        50.98675990920441
+      ],
+      "fixed_pivot": 0,
+      "fixed_survey": true,
+      "fixed_signed_tail": true,
+      "separate_eligible_restep": null
+    },
+    "signed_b_up": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "prepared_refusal": "Recover the exact authored File and elected same-Pocketing prospect.",
+    "adverse": {
+      "foreign_owner": true,
+      "wrong_chart": true,
+      "swapped_seventh": true,
+      "invalid_phase": true
+    },
+    "unchanged_authorized_rows": true,
+    "exact_file_and_term_match": true,
+    "own_root_and_distinct_peer": true
+  },
+  "prepared": {
+    "scope": "Separate synthetic FT TURN 1 supplier and TF prepared TURN 0 recipient",
+    "candidate": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+    "before_assent_unchanged": true,
+    "before_assent_receipt": null,
+    "same_result_after_b_a_b": true,
+    "stage_persisted_without_card_motor_change": true,
+    "unchanged_card_motor_after_withdrawal": true,
+    "revoked_stage_refused": true,
+    "local_netting_from_stage": null,
+    "exact_storybooking_pathway_on_this_stage": null,
+    "declined_offer_no_observation_or_stage": true,
+    "accepted_origin_outcome_scope": {
+      "term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+      "current": true,
+      "outcome": "unreturned",
+      "observation": {
+        "flat": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "turn": 1,
+        "chart": "A"
+      }
+    },
+    "adverse": [
+      "foreign reader",
+      "unaccepted stage",
+      "bad response guard",
+      "wrong direction",
+      "wrong CENTER",
+      "withdrawn grant"
+    ],
+    "stages_b_first": [
+      {
+        "path": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+          "folder": [
+            "garden"
+          ],
+          "bearing": {
+            "native": 50.98675990920441,
+            "signed": -50.98675990920441
+          },
+          "receipt": null,
+          "material": "card-pretend/10",
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "turn": 0,
+        "office": "RE-SEATING FOR STAGING",
+        "chart": "B",
+        "groundward_registration": {
+          "reference": "2c3331f5a5551798278b00b7acc682c4eed7fcd5c35b42f46d689d0b3c3c0091",
+          "source": "Grounding.harbor_exchange/5 \u00b7 verified Hailing CENTER stage",
+          "phase": "registered prepared direction",
+          "chart": "B",
+          "acquisition": null,
+          "mounted": null,
+          "receiving": {
+            "scope": "personal",
+            "term": null,
+            "phase": "confirmed",
+            "holding": "personal",
+            "turn": 0,
+            "folder": "85a116a5bd6eef0364e66858e6ce3e2b14cc2b344ac19d9c90112731ccbf0f23",
+            "files": {
+              "prepared": {
+                "status": "registered",
+                "file": "7a5aa10b7c63a622e84e5da3260f1f300d719eb7f927ec3bbcc36369a9c72681",
+                "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+                "phase": "authored PRETEND",
+                "folder": "7e946e1701969e988aaaf45aca1795d9217e4c882ac0419dd238bb1021e07a79",
+                "ancestry": []
+              }
+            },
+            "owner_scope": "ebd9d19baa21c3ae3d8f11207e869ba66826ad27a758ad21a4d1d6327e331667",
+            "material": null,
+            "occurrence": "d79c0ef16e7f9cf92c00269f5b8d54f24f497e1d62ba7815a1a7134b27771d34",
+            "predecessor": null,
+            "locative": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "sequence": 4,
+              "pocket": "rooming:pretend/01/pocketing/01",
+              "door": "ROOMING/01"
+            },
+            "grounded_here": {
+              "id": "grounded-HERE",
+              "source": "priv/grounding/nineteenth-registration.json#/planes/grounded-HERE",
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              ],
+              "extent": 4.0,
+              "center": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "corners": [
+                [
+                  4.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                [
+                  8.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                [
+                  8.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                [
+                  4.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ]
+              ],
+              "inverse_center": [
+                3.0,
+                0.0,
+                -3.0
+              ],
+              "inverse_corners": [
+                [
+                  1.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  0.0,
+                  -5.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  -5.0
+                ]
+              ]
+            }
+          },
+          "there": {
+            "receiver": "793913e384452e9f6d856470ec5e43131345c8e59d4e10647bfe88b8473e398a",
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "from_groundward": [
+              2.498361316135508,
+              2.0441138041108706,
+              -1.63
+            ],
+            "inverse_to_native": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "ordered_receiver": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -3.23
+              ],
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -3.23
+              ]
+            ],
+            "return_displacement": [
+              -2.498361316135508,
+              -2.0441138041108706,
+              1.63
+            ]
+          },
+          "supplying": {
+            "scope": "personal",
+            "term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+            "phase": "acquired",
+            "holding": "personal",
+            "turn": 1,
+            "folder": "b4b61f56846231f1d6c9566876634303cd37333b70bb29c1371ad71686e929ca",
+            "files": {
+              "acquired": {
+                "status": "registered",
+                "file": "d565738fa717cbbf05d8002dcb6d71285ac0a8b6eaf35859545d6a845bcbf86d",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "phase": "acquired",
+                "folder": "991ec5acdffff177362fe6353be314e3b8a1b274c4f160a2a6de59d0397e630e",
+                "ancestry": []
+              }
+            },
+            "owner_scope": "abb5f5888c037538df7e3b3eb304b22b64f2be91fd0646c7f128c06c61d43a1c",
+            "material": "bea5f4d11c1e9c0ccc78120ee267129346f85dd1bfffaced080b8210cea0d1b9",
+            "occurrence": "d0caa664cb4cb3f248fac9451960aad0612d4fc7d13b5257632a4bf39287af13",
+            "predecessor": {
+              "turn": 0
+            },
+            "locative": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "sequence": 4,
+              "pocket": "rooming:pretend/01/pocketing/01",
+              "door": "ROOMING/01"
+            },
+            "grounded_here": {
+              "id": "grounded-HERE",
+              "source": "priv/grounding/nineteenth-registration.json#/planes/grounded-HERE",
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              ],
+              "extent": 4.0,
+              "center": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "corners": [
+                [
+                  4.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                [
+                  8.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                [
+                  8.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                [
+                  4.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ]
+              ],
+              "inverse_center": [
+                3.0,
+                0.0,
+                -3.0
+              ],
+              "inverse_corners": [
+                [
+                  1.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  0.0,
+                  -5.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  -5.0
+                ]
+              ]
+            }
+          }
+        },
+        "succession": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "phase": "prospective",
+          "chart": "B",
+          "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "retained_tail": null,
+          "next_turn": 1,
+          "prospective_terminal": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "six": {
+          "cut": {
+            "scope": "Regarding",
+            "segment": [
+              6,
+              7
+            ],
+            "chart": "B",
+            "law": "SIX \u00b7 local computational Resolutioning",
+            "inverse_residual": 4.965068306494546e-16,
+            "hit": {
+              "signed": -0.061436403321673994,
+              "parameter": 0.6535292140560303,
+              "point": [
+                8.58412864286818,
+                3.959287071437604,
+                -3.037889128124348
+              ],
+              "inside": true,
+              "uv": [
+                0.5338606318401449,
+                0.951972282031087
+              ]
+            },
+            "height": 3.4378891281243478,
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+            "directed_rail": [
+              [
+                8.615203403318496,
+                3.9847118754424082,
+                -3.066002799948065
+              ],
+              [
+                8.567654250530888,
+                3.945808023161637,
+                -3.022984567221736
+              ]
+            ],
+            "oncoming_receiver_normal": [
+              0.7739572992033212,
+              0.6332377902572627,
+              0.0
+            ],
+            "ordered_receiver_normal": [
+              0.7739572992033212,
+              0.6332377902572627,
+              0.0
+            ],
+            "radial_clearance": 1.198089295138453,
+            "return_a": {
+              "signed": 0.061436403321673994,
+              "parameter": 0.34647078594396796,
+              "point": [
+                5.58412864286818,
+                3.4378891281243473,
+                -1.0607129285623957
+              ],
+              "inside": true,
+              "uv": [
+                0.5338606318401449,
+                0.9519722820310869
+              ]
+            }
+          },
+          "landinging": {
+            "base": [
+              7.5,
+              2.5199999999999996,
+              0.3999999999999999
+            ],
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "top": [
+              7.5,
+              2.5199999999999996,
+              -5.6
+            ],
+            "diameter": 6.0
+          },
+          "card": "eighteenth:configuration/across/6"
+        },
+        "center": {
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "screen": "793913e384452e9f6d856470ec5e43131345c8e59d4e10647bfe88b8473e398a",
+          "corners": [
+            [
+              7.231885735620983,
+              5.612028402517512,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              -3.23
+            ],
+            [
+              7.231885735620983,
+              5.612028402517512,
+              -3.23
+            ]
+          ]
+        },
+        "acquisition": null,
+        "staged_advance": {
+          "current": {
+            "scope": {
+              "holding": "personal",
+              "folder": "85a116a5bd6eef0364e66858e6ce3e2b14cc2b344ac19d9c90112731ccbf0f23",
+              "owner_scope": "ebd9d19baa21c3ae3d8f11207e869ba66826ad27a758ad21a4d1d6327e331667",
+              "occurrence": "d79c0ef16e7f9cf92c00269f5b8d54f24f497e1d62ba7815a1a7134b27771d34"
+            },
+            "file": {
+              "status": "registered",
+              "file": "7a5aa10b7c63a622e84e5da3260f1f300d719eb7f927ec3bbcc36369a9c72681",
+              "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+              "phase": "authored PRETEND",
+              "folder": "7e946e1701969e988aaaf45aca1795d9217e4c882ac0419dd238bb1021e07a79",
+              "ancestry": []
+            },
+            "term": "18f057a2d5e21c8e35afd3780ee11c041e27e2c6f0f7cc2a7a9fa1f1377b3700",
+            "phase": "accepted CENTER \u00b7 prepared",
+            "turn": 0,
+            "registration": "653bbf9d0dfa4bb74e58dfdb84e34c93c4e5ed2613715720221e9df01e313c96",
+            "source_turn": 1,
+            "own_groundward": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "source_file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "source_term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f"
+          },
+          "source": "AtRestBodilySection.pinning/0 \u00b7 unmounted face and finished Table comparison",
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "reference_tail": {
+            "office": "filed Pinning comparison",
+            "endpoints": [
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -7.23
+              ]
+            ]
+          },
+          "retained_tail": {
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+            "source": "ReceivedHailing \u00b7 disclosed issuing Tail",
+            "turn": 1,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "stages": [
+            {
+              "index": 0,
+              "tail": [
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -7.23
+                ]
+              ],
+              "extent": 0.0,
+              "reference_height": 2.63,
+              "inverse_residual": 0.0,
+              "corners": [
+                [
+                  7.794173739062244,
+                  2.195899386182573,
+                  -0.22999999999999998
+                ],
+                [
+                  6.527698158547719,
+                  3.743813984589215,
+                  -0.22999999999999998
+                ],
+                [
+                  6.527698158547719,
+                  3.743813984589215,
+                  -2.23
+                ],
+                [
+                  7.794173739062244,
+                  2.195899386182573,
+                  -2.23
+                ]
+              ],
+              "inverse_displacement": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "index": 1,
+              "tail": [
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -7.23
+                ]
+              ],
+              "extent": 0.13,
+              "reference_height": 2.76,
+              "inverse_residual": 0.0,
+              "corners": [
+                [
+                  7.794173739062244,
+                  2.195899386182573,
+                  -0.3599999999999999
+                ],
+                [
+                  6.527698158547719,
+                  3.743813984589215,
+                  -0.3599999999999999
+                ],
+                [
+                  6.527698158547719,
+                  3.743813984589215,
+                  -2.36
+                ],
+                [
+                  7.794173739062244,
+                  2.195899386182573,
+                  -2.36
+                ]
+              ],
+              "inverse_displacement": [
+                0.0,
+                0.0,
+                0.1299999999999999
+              ]
+            },
+            {
+              "index": 2,
+              "tail": [
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -7.23
+                ]
+              ],
+              "extent": 0.26,
+              "reference_height": 2.89,
+              "inverse_residual": 4.440892098500626e-16,
+              "corners": [
+                [
+                  7.794173739062244,
+                  2.195899386182573,
+                  -0.49
+                ],
+                [
+                  6.527698158547719,
+                  3.743813984589215,
+                  -0.49
+                ],
+                [
+                  6.527698158547719,
+                  3.743813984589215,
+                  -2.4899999999999998
+                ],
+                [
+                  7.794173739062244,
+                  2.195899386182573,
+                  -2.4899999999999998
+                ]
+              ],
+              "inverse_displacement": [
+                0.0,
+                0.0,
+                0.26000000000000023
+              ]
+            },
+            {
+              "index": 3,
+              "tail": [
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -7.23
+                ]
+              ],
+              "extent": 0.39,
+              "reference_height": 3.02,
+              "inverse_residual": 0.0,
+              "corners": [
+                [
+                  7.794173739062244,
+                  2.195899386182573,
+                  -0.6200000000000001
+                ],
+                [
+                  6.527698158547719,
+                  3.743813984589215,
+                  -0.6200000000000001
+                ],
+                [
+                  6.527698158547719,
+                  3.743813984589215,
+                  -2.62
+                ],
+                [
+                  7.794173739062244,
+                  2.195899386182573,
+                  -2.62
+                ]
+              ],
+              "inverse_displacement": [
+                0.0,
+                0.0,
+                0.3900000000000001
+              ]
+            }
+          ],
+          "return_order": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "supported_receiver": null,
+          "eligible_restep": null,
+          "regarding": {
+            "furnishing": {
+              "normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "source": "8ab6eac7b29f0ff92b836dc9fda6ede42b0fe5cad6041c45ce6832a1f9b8e0d4",
+              "phase": "new-aperture",
+              "role": "FT \u00b7 Furnishing Traversaling",
+              "turn": 1,
+              "office": "W FROM HERE",
+              "corners": [
+                [
+                  8.903845430046717,
+                  6.022578160019765,
+                  0.77
+                ],
+                [
+                  8.0928772022243,
+                  2.1056494482019756,
+                  0.77
+                ],
+                [
+                  8.0928772022243,
+                  2.1056494482019756,
+                  -3.23
+                ],
+                [
+                  8.903845430046717,
+                  6.022578160019765,
+                  -3.23
+                ]
+              ]
+            },
+            "approaching": {
+              "normal": [
+                0.7739572992033212,
+                0.6332377902572627,
+                0.0
+              ],
+              "source": "4b2d11eb835c7baba5fd3f6920b4c880080545217866afc8bd6405adf299a88a",
+              "phase": "prepared",
+              "role": "TF \u00b7 Traversaling Furnishing",
+              "turn": 0,
+              "office": "M FROM approaching Standing",
+              "corners": [
+                [
+                  7.231885735620983,
+                  5.612028402517512,
+                  0.77
+                ],
+                [
+                  9.764836896650033,
+                  2.516199205704228,
+                  0.77
+                ],
+                [
+                  9.764836896650033,
+                  2.516199205704228,
+                  -3.23
+                ],
+                [
+                  7.231885735620983,
+                  5.612028402517512,
+                  -3.23
+                ]
+              ]
+            },
+            "finite_receiver": null
+          }
+        },
+        "prepared_purchasing": {
+          "structural_five": {
+            "unit": "EX-TENT",
+            "source": "FurnishingSurface.fifth_projection/0 \u00b7 structural rotated offset and ZERO\u2192Table OUT",
+            "from": [
+              11.0,
+              4.4342135623730945,
+              -4.0142135623730955
+            ],
+            "extent": 0.01,
+            "reciprocal": [
+              -0.0,
+              -0.004999999999999893,
+              -0.0020710678118653902
+            ],
+            "delta": [
+              0.0,
+              0.004999999999999893,
+              0.0020710678118653902
+            ],
+            "magnitude": 0.005411961001461838,
+            "rotated": [
+              11.007071067811866,
+              4.439213562373094,
+              -4.019213562373095
+            ],
+            "unrotated": [
+              11.007071067811866,
+              4.4342135623730945,
+              -4.021284630184961
+            ]
+          },
+          "up_one": {
+            "source": "Computatorium.measures/0 and Computatorium.axes/0",
+            "direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "extent": 1,
+            "elected_five": null
+          },
+          "facing": {
+            "ft": {
+              "normal": [
+                0.9792321779544475,
+                -0.2027420569556045,
+                0.0
+              ],
+              "phase": "new-aperture",
+              "role": "FT \u00b7 Furnishing Traversaling",
+              "turn": 1,
+              "opening": [
+                [
+                  8.903845430046717,
+                  6.022578160019765,
+                  0.77
+                ],
+                [
+                  8.0928772022243,
+                  2.1056494482019756,
+                  0.77
+                ],
+                [
+                  8.0928772022243,
+                  2.1056494482019756,
+                  -3.23
+                ],
+                [
+                  8.903845430046717,
+                  6.022578160019765,
+                  -3.23
+                ]
+              ],
+              "elected_up_one_origin": null
+            },
+            "selected_fold": null,
+            "occupied_incidence": null,
+            "signed_normal_dot": 0.6294999596038312,
+            "tf": {
+              "normal": [
+                0.7739572992033212,
+                0.6332377902572627,
+                0.0
+              ],
+              "phase": "prepared",
+              "role": "TF \u00b7 Traversaling Furnishing",
+              "turn": 0,
+              "opening": [
+                [
+                  7.231885735620983,
+                  5.612028402517512,
+                  0.77
+                ],
+                [
+                  9.764836896650033,
+                  2.516199205704228,
+                  0.77
+                ],
+                [
+                  9.764836896650033,
+                  2.516199205704228,
+                  -3.23
+                ],
+                [
+                  7.231885735620983,
+                  5.612028402517512,
+                  -3.23
+                ]
+              ],
+              "elected_up_one_origin": null
+            }
+          },
+          "machine_wrist": {
+            "office": "Machine Cylinder standing OUT FROM LAWFUL QUADRANGLING MENTING CUBICAL",
+            "finite_receiving_frame": null,
+            "lower_cylinder_door": {
+              "entry": "lower-door",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "reference_source": "source-world.json#/stock/cb:square-axle \u00b7 Computatorium.registration/0 \u00b7 Table finished",
+            "root_span": null,
+            "square_axle": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -0.54
+              ]
+            ],
+            "supported_cylinder_axis": null,
+            "table_normal": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          },
+          "gallery": {
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "phase": "re-seated",
+            "doors": [
+              {
+                "id": "ROOMING/01",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  2.321871897609963,
+                  1.8997133707717881
+                ],
+                "threshold": [
+                  5.321871897609963,
+                  1.63,
+                  -1.1002866292282119
+                ],
+                "surveyed_bearing": [
+                  0.773957299203321,
+                  0,
+                  0.6332377902572627
+                ],
+                "plot": [
+                  8.321871897609963,
+                  3.9197133707717877,
+                  0.3999999999999999
+                ]
+              },
+              {
+                "id": "ROOMING/02",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  0.948683298050514,
+                  2.846049894151541
+                ],
+                "threshold": [
+                  3.948683298050514,
+                  1.63,
+                  -0.15395010584845892
+                ],
+                "surveyed_bearing": [
+                  0.31622776601683794,
+                  0,
+                  0.9486832980505138
+                ],
+                "plot": [
+                  6.948683298050514,
+                  4.866049894151541,
+                  0.3999999999999999
+                ]
+              },
+              {
+                "id": "ROOMING/03",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  -1.456928793535896,
+                  2.6224718283646133
+                ],
+                "threshold": [
+                  1.543071206464104,
+                  1.63,
+                  -0.37752817163538666
+                ],
+                "surveyed_bearing": [
+                  -0.48564293117863205,
+                  0,
+                  0.8741572761215377
+                ],
+                "plot": [
+                  4.543071206464104,
+                  4.642471828364613,
+                  0.3999999999999999
+                ]
+              },
+              {
+                "id": "ROOMING/04",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  -2.9417420270727606,
+                  0.588348405414552
+                ],
+                "threshold": [
+                  0.05825797292723944,
+                  1.63,
+                  -2.411651594585448
+                ],
+                "surveyed_bearing": [
+                  -0.9805806756909202,
+                  0,
+                  0.19611613513818404
+                ],
+                "plot": [
+                  3.0582579729272394,
+                  2.6083484054145516,
+                  0.3999999999999999
+                ]
+              },
+              {
+                "id": "ROOMING/05",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  -1.7437145811572894,
+                  -2.441200413620205
+                ],
+                "threshold": [
+                  1.2562854188427106,
+                  1.63,
+                  -5.441200413620205
+                ],
+                "surveyed_bearing": [
+                  -0.5812381937190965,
+                  0,
+                  -0.813733471206735
+                ],
+                "plot": [
+                  4.256285418842711,
+                  -0.42120041362020544,
+                  0.3999999999999999
+                ]
+              },
+              {
+                "id": "ROOMING/06",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  1.181757895737503,
+                  -2.757435090054173
+                ],
+                "threshold": [
+                  4.181757895737503,
+                  1.63,
+                  -5.757435090054173
+                ],
+                "surveyed_bearing": [
+                  0.39391929857916763,
+                  0,
+                  -0.9191450300180578
+                ],
+                "plot": [
+                  7.181757895737503,
+                  -0.7374350900541735,
+                  0.3999999999999999
+                ]
+              },
+              {
+                "id": "ROOMING/07",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  2.5309844631963223,
+                  -1.610626476579478
+                ],
+                "threshold": [
+                  5.530984463196322,
+                  1.63,
+                  -4.610626476579478
+                ],
+                "surveyed_bearing": [
+                  0.8436614877321074,
+                  0,
+                  -0.5368754921931592
+                ],
+                "plot": [
+                  8.530984463196322,
+                  0.4093735234205216,
+                  0.3999999999999999
+                ]
+              },
+              {
+                "id": "ROOMING/08",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  2.987679619403112,
+                  0.2716072381275554
+                ],
+                "threshold": [
+                  5.987679619403112,
+                  1.63,
+                  -2.7283927618724446
+                ],
+                "surveyed_bearing": [
+                  0.9958932064677039,
+                  0,
+                  0.09053574604251853
+                ],
+                "plot": [
+                  8.987679619403112,
+                  2.291607238127555,
+                  0.3999999999999999
+                ]
+              }
+            ],
+            "yaw": 0,
+            "parked_yaw": 0,
+            "stanchion": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ]
+            ]
+          }
+        },
+        "paired_cob": {
+          "ft": {
+            "phase": "new-aperture",
+            "role": "FT \u00b7 Furnishing Traversaling",
+            "turn": 1,
+            "provenance": "8ab6eac7b29f0ff92b836dc9fda6ede42b0fe5cad6041c45ce6832a1f9b8e0d4",
+            "opening": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ]
+          },
+          "tf": {
+            "phase": "prepared",
+            "role": "TF \u00b7 Traversaling Furnishing",
+            "turn": 0,
+            "provenance": "4b2d11eb835c7baba5fd3f6920b4c880080545217866afc8bd6405adf299a88a",
+            "opening": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -3.23
+              ],
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -3.23
+              ]
+            ]
+          },
+          "reference_course": {
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "chord": 6.0
+          }
+        }
+      },
+      {
+        "path": {
+          "file": {
+            "id": "garden-notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+          "folder": [
+            "garden"
+          ],
+          "bearing": {
+            "native": 50.98675990920441,
+            "signed": 50.98675990920441
+          },
+          "receipt": null,
+          "material": "card-pretend/10",
+          "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "turn": 0,
+        "office": "RE-SEATING FOR STAGING",
+        "chart": "A",
+        "groundward_registration": {
+          "reference": "2c3331f5a5551798278b00b7acc682c4eed7fcd5c35b42f46d689d0b3c3c0091",
+          "source": "Grounding.harbor_exchange/5 \u00b7 verified Hailing CENTER stage",
+          "phase": "registered prepared direction",
+          "chart": "A",
+          "acquisition": null,
+          "mounted": null,
+          "receiving": {
+            "scope": "personal",
+            "term": null,
+            "phase": "confirmed",
+            "holding": "personal",
+            "turn": 0,
+            "folder": "85a116a5bd6eef0364e66858e6ce3e2b14cc2b344ac19d9c90112731ccbf0f23",
+            "files": {
+              "prepared": {
+                "status": "registered",
+                "file": "7a5aa10b7c63a622e84e5da3260f1f300d719eb7f927ec3bbcc36369a9c72681",
+                "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+                "phase": "authored PRETEND",
+                "folder": "7e946e1701969e988aaaf45aca1795d9217e4c882ac0419dd238bb1021e07a79",
+                "ancestry": []
+              }
+            },
+            "owner_scope": "ebd9d19baa21c3ae3d8f11207e869ba66826ad27a758ad21a4d1d6327e331667",
+            "material": null,
+            "occurrence": "d79c0ef16e7f9cf92c00269f5b8d54f24f497e1d62ba7815a1a7134b27771d34",
+            "predecessor": null,
+            "locative": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "sequence": 4,
+              "pocket": "rooming:pretend/01/pocketing/01",
+              "door": "ROOMING/01"
+            },
+            "grounded_here": {
+              "id": "grounded-HERE",
+              "source": "priv/grounding/nineteenth-registration.json#/planes/grounded-HERE",
+              "basis": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "extent": 4.0,
+              "center": [
+                3,
+                0,
+                -3
+              ],
+              "corners": [
+                [
+                  1,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -5
+                ],
+                [
+                  1,
+                  0,
+                  -5
+                ]
+              ],
+              "inverse_center": [
+                3,
+                0,
+                -3
+              ],
+              "inverse_corners": [
+                [
+                  1,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -5
+                ],
+                [
+                  1,
+                  0,
+                  -5
+                ]
+              ]
+            }
+          },
+          "there": {
+            "receiver": "793913e384452e9f6d856470ec5e43131345c8e59d4e10647bfe88b8473e398a",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "from_groundward": [
+              2.498361316135508,
+              1.63,
+              2.0441138041108706
+            ],
+            "inverse_to_native": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "ordered_receiver": [
+              [
+                4.231885735620983,
+                -0.3700000000000001,
+                0.5920284025175127
+              ],
+              [
+                6.764836896650033,
+                -0.3700000000000001,
+                -2.5038007942957714
+              ],
+              [
+                6.764836896650033,
+                3.63,
+                -2.5038007942957714
+              ],
+              [
+                4.231885735620983,
+                3.63,
+                0.5920284025175127
+              ]
+            ],
+            "return_displacement": [
+              -2.498361316135508,
+              -1.63,
+              -2.0441138041108706
+            ]
+          },
+          "supplying": {
+            "scope": "personal",
+            "term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+            "phase": "acquired",
+            "holding": "personal",
+            "turn": 1,
+            "folder": "b4b61f56846231f1d6c9566876634303cd37333b70bb29c1371ad71686e929ca",
+            "files": {
+              "acquired": {
+                "status": "registered",
+                "file": "d565738fa717cbbf05d8002dcb6d71285ac0a8b6eaf35859545d6a845bcbf86d",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "phase": "acquired",
+                "folder": "991ec5acdffff177362fe6353be314e3b8a1b274c4f160a2a6de59d0397e630e",
+                "ancestry": []
+              }
+            },
+            "owner_scope": "abb5f5888c037538df7e3b3eb304b22b64f2be91fd0646c7f128c06c61d43a1c",
+            "material": "bea5f4d11c1e9c0ccc78120ee267129346f85dd1bfffaced080b8210cea0d1b9",
+            "occurrence": "d0caa664cb4cb3f248fac9451960aad0612d4fc7d13b5257632a4bf39287af13",
+            "predecessor": {
+              "turn": 0
+            },
+            "locative": {
+              "address": [
+                0.0,
+                0.0
+              ],
+              "sequence": 4,
+              "pocket": "rooming:pretend/01/pocketing/01",
+              "door": "ROOMING/01"
+            },
+            "grounded_here": {
+              "id": "grounded-HERE",
+              "source": "priv/grounding/nineteenth-registration.json#/planes/grounded-HERE",
+              "basis": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "extent": 4.0,
+              "center": [
+                3,
+                0,
+                -3
+              ],
+              "corners": [
+                [
+                  1,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -5
+                ],
+                [
+                  1,
+                  0,
+                  -5
+                ]
+              ],
+              "inverse_center": [
+                3,
+                0,
+                -3
+              ],
+              "inverse_corners": [
+                [
+                  1,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -5
+                ],
+                [
+                  1,
+                  0,
+                  -5
+                ]
+              ]
+            }
+          }
+        },
+        "succession": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "phase": "prospective",
+          "chart": "A",
+          "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "retained_tail": null,
+          "next_turn": 1,
+          "prospective_terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "six": {
+          "cut": {
+            "scope": "Regarding",
+            "segment": [
+              6,
+              7
+            ],
+            "chart": "A",
+            "law": "SIX \u00b7 local computational Resolutioning",
+            "inverse_residual": 2.220446049250313e-16,
+            "hit": {
+              "signed": 0.06143640332167469,
+              "parameter": 0.3464707859439641,
+              "point": [
+                5.584128642868181,
+                3.4378891281243473,
+                -1.060712928562396
+              ],
+              "inside": true,
+              "uv": [
+                0.533860631840145,
+                0.9519722820310869
+              ]
+            },
+            "height": 3.4378891281243473,
+            "landinging_revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "landinging_source": "source-world.json#/six \u00b7 Supplemental \u00a7\u00a7THREE\u2013FOUR",
+            "directed_rail": [
+              [
+                5.567654250530888,
+                3.422984567221736,
+                -1.0741919768383625
+              ],
+              [
+                5.615203403318497,
+                3.4660027999480647,
+                -1.0352881245575913
+              ]
+            ],
+            "oncoming_receiver_normal": [
+              -0.7739572992033212,
+              0.0,
+              -0.6332377902572627
+            ],
+            "ordered_receiver_normal": [
+              0.7739572992033212,
+              -0.0,
+              0.6332377902572627
+            ],
+            "radial_clearance": 1.1980892951384527,
+            "return_a": {
+              "signed": -0.06143640332167469,
+              "parameter": 0.6535292140560337,
+              "point": [
+                5.584128642868181,
+                3.4378891281243473,
+                -1.0607129285623957
+              ],
+              "inside": true,
+              "uv": [
+                0.533860631840145,
+                0.9519722820310869
+              ]
+            }
+          },
+          "landinging": {
+            "base": [
+              4.5,
+              0,
+              -2.5
+            ],
+            "revision": "64f25aaabe55a8cc8c56ec7c4d206bc7115a7f6e",
+            "top": [
+              4.5,
+              6,
+              -2.5
+            ],
+            "diameter": 6.0
+          },
+          "card": "eighteenth:configuration/here/6"
+        },
+        "center": {
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "screen": "793913e384452e9f6d856470ec5e43131345c8e59d4e10647bfe88b8473e398a",
+          "corners": [
+            [
+              4.231885735620983,
+              -0.3700000000000001,
+              0.5920284025175127
+            ],
+            [
+              6.764836896650033,
+              -0.3700000000000001,
+              -2.5038007942957714
+            ],
+            [
+              6.764836896650033,
+              3.63,
+              -2.5038007942957714
+            ],
+            [
+              4.231885735620983,
+              3.63,
+              0.5920284025175127
+            ]
+          ]
+        },
+        "acquisition": null,
+        "staged_advance": {
+          "current": {
+            "scope": {
+              "holding": "personal",
+              "folder": "85a116a5bd6eef0364e66858e6ce3e2b14cc2b344ac19d9c90112731ccbf0f23",
+              "owner_scope": "ebd9d19baa21c3ae3d8f11207e869ba66826ad27a758ad21a4d1d6327e331667",
+              "occurrence": "d79c0ef16e7f9cf92c00269f5b8d54f24f497e1d62ba7815a1a7134b27771d34"
+            },
+            "file": {
+              "status": "registered",
+              "file": "7a5aa10b7c63a622e84e5da3260f1f300d719eb7f927ec3bbcc36369a9c72681",
+              "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+              "phase": "authored PRETEND",
+              "folder": "7e946e1701969e988aaaf45aca1795d9217e4c882ac0419dd238bb1021e07a79",
+              "ancestry": []
+            },
+            "term": "18f057a2d5e21c8e35afd3780ee11c041e27e2c6f0f7cc2a7a9fa1f1377b3700",
+            "phase": "accepted CENTER \u00b7 prepared",
+            "turn": 0,
+            "registration": "653bbf9d0dfa4bb74e58dfdb84e34c93c4e5ed2613715720221e9df01e313c96",
+            "source_turn": 1,
+            "own_groundward": [
+              3,
+              0,
+              -3
+            ],
+            "source_file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "source_term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f"
+          },
+          "source": "AtRestBodilySection.pinning/0 \u00b7 unmounted face and finished Table comparison",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "reference_tail": {
+            "office": "filed Pinning comparison",
+            "endpoints": [
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              [
+                4.1609359488049815,
+                7.63,
+                -2.0501433146141057
+              ]
+            ]
+          },
+          "retained_tail": {
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "term": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+            "source": "ReceivedHailing \u00b7 disclosed issuing Tail",
+            "turn": 1,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "stages": [
+            {
+              "index": 0,
+              "tail": [
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                [
+                  4.1609359488049815,
+                  7.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "extent": 0.0,
+              "reference_height": 2.63,
+              "inverse_residual": 0.0,
+              "corners": [
+                [
+                  4.794173739062244,
+                  0.6299999999999999,
+                  -2.8241006138174267
+                ],
+                [
+                  3.527698158547719,
+                  0.6299999999999999,
+                  -1.2761860154107847
+                ],
+                [
+                  3.527698158547719,
+                  2.63,
+                  -1.2761860154107847
+                ],
+                [
+                  4.794173739062244,
+                  2.63,
+                  -2.8241006138174267
+                ]
+              ],
+              "inverse_displacement": [
+                -0.0,
+                -0.0,
+                -0.0
+              ]
+            },
+            {
+              "index": 1,
+              "tail": [
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                [
+                  4.1609359488049815,
+                  7.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "extent": 0.13,
+              "reference_height": 2.76,
+              "inverse_residual": 0.0,
+              "corners": [
+                [
+                  4.794173739062244,
+                  0.7599999999999999,
+                  -2.8241006138174267
+                ],
+                [
+                  3.527698158547719,
+                  0.7599999999999999,
+                  -1.2761860154107847
+                ],
+                [
+                  3.527698158547719,
+                  2.76,
+                  -1.2761860154107847
+                ],
+                [
+                  4.794173739062244,
+                  2.76,
+                  -2.8241006138174267
+                ]
+              ],
+              "inverse_displacement": [
+                -0.0,
+                -0.13,
+                -0.0
+              ]
+            },
+            {
+              "index": 2,
+              "tail": [
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                [
+                  4.1609359488049815,
+                  7.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "extent": 0.26,
+              "reference_height": 2.89,
+              "inverse_residual": 0.0,
+              "corners": [
+                [
+                  4.794173739062244,
+                  0.8899999999999999,
+                  -2.8241006138174267
+                ],
+                [
+                  3.527698158547719,
+                  0.8899999999999999,
+                  -1.2761860154107847
+                ],
+                [
+                  3.527698158547719,
+                  2.8899999999999997,
+                  -1.2761860154107847
+                ],
+                [
+                  4.794173739062244,
+                  2.8899999999999997,
+                  -2.8241006138174267
+                ]
+              ],
+              "inverse_displacement": [
+                -0.0,
+                -0.26,
+                -0.0
+              ]
+            },
+            {
+              "index": 3,
+              "tail": [
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                [
+                  4.1609359488049815,
+                  7.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "extent": 0.39,
+              "reference_height": 3.02,
+              "inverse_residual": 1.1102230246251565e-16,
+              "corners": [
+                [
+                  4.794173739062244,
+                  1.02,
+                  -2.8241006138174267
+                ],
+                [
+                  3.527698158547719,
+                  1.02,
+                  -1.2761860154107847
+                ],
+                [
+                  3.527698158547719,
+                  3.02,
+                  -1.2761860154107847
+                ],
+                [
+                  4.794173739062244,
+                  3.02,
+                  -2.8241006138174267
+                ]
+              ],
+              "inverse_displacement": [
+                -0.0,
+                -0.39,
+                -0.0
+              ]
+            }
+          ],
+          "return_order": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "supported_receiver": null,
+          "eligible_restep": null,
+          "regarding": {
+            "furnishing": {
+              "normal": [
+                0.9792321779544475,
+                0.0,
+                -0.2027420569556045
+              ],
+              "source": "8ab6eac7b29f0ff92b836dc9fda6ede42b0fe5cad6041c45ce6832a1f9b8e0d4",
+              "phase": "new-aperture",
+              "role": "FT \u00b7 Furnishing Traversaling",
+              "turn": 1,
+              "office": "W FROM HERE",
+              "corners": [
+                [
+                  5.903845430046717,
+                  -0.3700000000000001,
+                  1.0025781600197652
+                ],
+                [
+                  5.092877202224299,
+                  -0.3700000000000001,
+                  -2.914350551798024
+                ],
+                [
+                  5.092877202224299,
+                  3.63,
+                  -2.914350551798024
+                ],
+                [
+                  5.903845430046717,
+                  3.63,
+                  1.0025781600197652
+                ]
+              ]
+            },
+            "approaching": {
+              "normal": [
+                0.7739572992033212,
+                -0.0,
+                0.6332377902572627
+              ],
+              "source": "4b2d11eb835c7baba5fd3f6920b4c880080545217866afc8bd6405adf299a88a",
+              "phase": "prepared",
+              "role": "TF \u00b7 Traversaling Furnishing",
+              "turn": 0,
+              "office": "M FROM approaching Standing",
+              "corners": [
+                [
+                  4.231885735620983,
+                  -0.3700000000000001,
+                  0.5920284025175127
+                ],
+                [
+                  6.764836896650033,
+                  -0.3700000000000001,
+                  -2.5038007942957714
+                ],
+                [
+                  6.764836896650033,
+                  3.63,
+                  -2.5038007942957714
+                ],
+                [
+                  4.231885735620983,
+                  3.63,
+                  0.5920284025175127
+                ]
+              ]
+            },
+            "finite_receiver": null
+          }
+        },
+        "prepared_purchasing": {
+          "structural_five": {
+            "unit": "EX-TENT",
+            "source": "FurnishingSurface.fifth_projection/0 \u00b7 structural rotated offset and ZERO\u2192Table OUT",
+            "from": [
+              8.0,
+              4.414213562373095,
+              -0.5857864376269051
+            ],
+            "extent": 0.01,
+            "reciprocal": [
+              -0.0,
+              0.0020710678118653902,
+              -0.0050000000000000044
+            ],
+            "delta": [
+              0.0,
+              -0.0020710678118653902,
+              0.0050000000000000044
+            ],
+            "magnitude": 0.0054119610014619415,
+            "rotated": [
+              8.007071067811866,
+              4.419213562373095,
+              -0.5807864376269051
+            ],
+            "unrotated": [
+              8.007071067811866,
+              4.42128463018496,
+              -0.5857864376269051
+            ]
+          },
+          "up_one": {
+            "source": "Computatorium.measures/0 and Computatorium.axes/0",
+            "direction": [
+              0,
+              1,
+              0
+            ],
+            "extent": 1,
+            "elected_five": null
+          },
+          "facing": {
+            "ft": {
+              "normal": [
+                0.9792321779544475,
+                0.0,
+                -0.2027420569556045
+              ],
+              "phase": "new-aperture",
+              "role": "FT \u00b7 Furnishing Traversaling",
+              "turn": 1,
+              "opening": [
+                [
+                  5.903845430046717,
+                  -0.3700000000000001,
+                  1.0025781600197652
+                ],
+                [
+                  5.092877202224299,
+                  -0.3700000000000001,
+                  -2.914350551798024
+                ],
+                [
+                  5.092877202224299,
+                  3.63,
+                  -2.914350551798024
+                ],
+                [
+                  5.903845430046717,
+                  3.63,
+                  1.0025781600197652
+                ]
+              ],
+              "elected_up_one_origin": null
+            },
+            "selected_fold": null,
+            "occupied_incidence": null,
+            "signed_normal_dot": 0.6294999596038312,
+            "tf": {
+              "normal": [
+                0.7739572992033212,
+                -0.0,
+                0.6332377902572627
+              ],
+              "phase": "prepared",
+              "role": "TF \u00b7 Traversaling Furnishing",
+              "turn": 0,
+              "opening": [
+                [
+                  4.231885735620983,
+                  -0.3700000000000001,
+                  0.5920284025175127
+                ],
+                [
+                  6.764836896650033,
+                  -0.3700000000000001,
+                  -2.5038007942957714
+                ],
+                [
+                  6.764836896650033,
+                  3.63,
+                  -2.5038007942957714
+                ],
+                [
+                  4.231885735620983,
+                  3.63,
+                  0.5920284025175127
+                ]
+              ],
+              "elected_up_one_origin": null
+            }
+          },
+          "machine_wrist": {
+            "office": "Machine Cylinder standing OUT FROM LAWFUL QUADRANGLING MENTING CUBICAL",
+            "finite_receiving_frame": null,
+            "lower_cylinder_door": {
+              "entry": "lower-door",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "reference_source": "source-world.json#/stock/cb:square-axle \u00b7 Computatorium.registration/0 \u00b7 Table finished",
+            "root_span": null,
+            "square_axle": [
+              [
+                3.0,
+                0,
+                -3.0
+              ],
+              [
+                3.0,
+                0.94,
+                -3.0
+              ]
+            ],
+            "supported_cylinder_axis": null,
+            "table_normal": [
+              0,
+              1,
+              0
+            ]
+          },
+          "gallery": {
+            "origin": [
+              3,
+              0,
+              -3
+            ],
+            "phase": "re-seated",
+            "doors": [
+              {
+                "id": "ROOMING/01",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  2.321871897609963,
+                  1.8997133707717881
+                ],
+                "threshold": [
+                  5.321871897609963,
+                  1.63,
+                  -1.1002866292282119
+                ],
+                "surveyed_bearing": [
+                  0.773957299203321,
+                  0,
+                  0.6332377902572627
+                ],
+                "plot": [
+                  5.321871897609963,
+                  0,
+                  -1.1002866292282119
+                ]
+              },
+              {
+                "id": "ROOMING/02",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  0.948683298050514,
+                  2.846049894151541
+                ],
+                "threshold": [
+                  3.948683298050514,
+                  1.63,
+                  -0.15395010584845892
+                ],
+                "surveyed_bearing": [
+                  0.31622776601683794,
+                  0,
+                  0.9486832980505138
+                ],
+                "plot": [
+                  3.948683298050514,
+                  0,
+                  -0.15395010584845892
+                ]
+              },
+              {
+                "id": "ROOMING/03",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  -1.456928793535896,
+                  2.6224718283646133
+                ],
+                "threshold": [
+                  1.543071206464104,
+                  1.63,
+                  -0.37752817163538666
+                ],
+                "surveyed_bearing": [
+                  -0.48564293117863205,
+                  0,
+                  0.8741572761215377
+                ],
+                "plot": [
+                  1.543071206464104,
+                  0,
+                  -0.37752817163538666
+                ]
+              },
+              {
+                "id": "ROOMING/04",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  -2.9417420270727606,
+                  0.588348405414552
+                ],
+                "threshold": [
+                  0.05825797292723944,
+                  1.63,
+                  -2.411651594585448
+                ],
+                "surveyed_bearing": [
+                  -0.9805806756909202,
+                  0,
+                  0.19611613513818404
+                ],
+                "plot": [
+                  0.05825797292723944,
+                  0,
+                  -2.411651594585448
+                ]
+              },
+              {
+                "id": "ROOMING/05",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  -1.7437145811572894,
+                  -2.441200413620205
+                ],
+                "threshold": [
+                  1.2562854188427106,
+                  1.63,
+                  -5.441200413620205
+                ],
+                "surveyed_bearing": [
+                  -0.5812381937190965,
+                  0,
+                  -0.813733471206735
+                ],
+                "plot": [
+                  1.2562854188427106,
+                  0,
+                  -5.441200413620205
+                ]
+              },
+              {
+                "id": "ROOMING/06",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  1.181757895737503,
+                  -2.757435090054173
+                ],
+                "threshold": [
+                  4.181757895737503,
+                  1.63,
+                  -5.757435090054173
+                ],
+                "surveyed_bearing": [
+                  0.39391929857916763,
+                  0,
+                  -0.9191450300180578
+                ],
+                "plot": [
+                  4.181757895737503,
+                  0,
+                  -5.757435090054173
+                ]
+              },
+              {
+                "id": "ROOMING/07",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  2.5309844631963223,
+                  -1.610626476579478
+                ],
+                "threshold": [
+                  5.530984463196322,
+                  1.63,
+                  -4.610626476579478
+                ],
+                "surveyed_bearing": [
+                  0.8436614877321074,
+                  0,
+                  -0.5368754921931592
+                ],
+                "plot": [
+                  5.530984463196322,
+                  0,
+                  -4.610626476579478
+                ]
+              },
+              {
+                "id": "ROOMING/08",
+                "source": "measurements.json#/reinspection/roomings",
+                "inverse_residual": 0.0,
+                "presented": [
+                  2.987679619403112,
+                  0.2716072381275554
+                ],
+                "threshold": [
+                  5.987679619403112,
+                  1.63,
+                  -2.7283927618724446
+                ],
+                "surveyed_bearing": [
+                  0.9958932064677039,
+                  0,
+                  0.09053574604251853
+                ],
+                "plot": [
+                  5.987679619403112,
+                  0,
+                  -2.7283927618724446
+                ]
+              }
+            ],
+            "yaw": 0,
+            "parked_yaw": 0,
+            "stanchion": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ]
+          }
+        },
+        "paired_cob": {
+          "ft": {
+            "phase": "new-aperture",
+            "role": "FT \u00b7 Furnishing Traversaling",
+            "turn": 1,
+            "provenance": "8ab6eac7b29f0ff92b836dc9fda6ede42b0fe5cad6041c45ce6832a1f9b8e0d4",
+            "opening": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "tf": {
+            "phase": "prepared",
+            "role": "TF \u00b7 Traversaling Furnishing",
+            "turn": 0,
+            "provenance": "4b2d11eb835c7baba5fd3f6920b4c880080545217866afc8bd6405adf299a88a",
+            "opening": [
+              [
+                4.231885735620983,
+                -0.3700000000000001,
+                0.5920284025175127
+              ],
+              [
+                6.764836896650033,
+                -0.3700000000000001,
+                -2.5038007942957714
+              ],
+              [
+                6.764836896650033,
+                3.63,
+                -2.5038007942957714
+              ],
+              [
+                4.231885735620983,
+                3.63,
+                0.5920284025175127
+              ]
+            ]
+          },
+          "reference_course": {
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "points": [
+              [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "chord": 6.0
+          }
+        }
+      }
+    ]
+  },
+  "connected": {
+    "build": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail"
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail"
+      }
+    ]
+  },
+  "scope": {
+    "connected_hailing_invite_time_expiry": "unexecuted",
+    "delegated_session_expiry": "native ExUnit passed",
+    "two_RE_STEPs_eligible": false,
+    "authored_toe_face_attachment": null,
+    "formal_bell": null
+  }
+}
