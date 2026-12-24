@@ -2237,3 +2237,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr211.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr211-standing-down/return.json). Outgoing XXVI relinquishes writing custody upon verified publication. ONE Flag OVER ACROSS is reserved for the Human’s next appointment. CR-211 source contract is sealed and the scoped CR-210 native lane remains pending.
 
 [XXVI Buildinging Receiving Return](bill-xxii-janusite-atlas/receiving-buildinging-xxvi.md) · Human resumption, exact baseline and runtime verification, documentary preflight and native qualifications pending.
+
+[XXVI Buildinging Worked Return FOR Gobbs](bill-xxii-janusite-atlas/buildinging-bar-witness-xxvi.md) · First finite boundary operand and independent inverse, order, residual and provenance controls.

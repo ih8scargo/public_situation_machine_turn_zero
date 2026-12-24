@@ -1,0 +1,26 @@
+# Bill Green XXVI · Worked Return FOR Gobbs · First finite Bar boundary witness
+
+**ONE Flag OVER ACROSS FOR Projectioning · AT REST YELLOW.** Source-bound follow-through on Gobbs's exact reference 45e0837b512e430260ade6f780f2e1d4a2a17000. [Receiving](receiving-buildinging-xxvi.md) · [Banked CR-211 contract](cr211-signed-bar-contract-xxvi.md).
+
+## First native operand and consuming readback
+
+On one occurrence, furnish the working-stock source and datum, ordered FROM/TOWARD boundary IDs with their finite face and center coordinates, and the original Cage ID with its own FROM/TOWARD face IDs, ordered vertices, native frames and developed addresses. Carry phase and the source revision, owner/Holding, File, TERM and TURN where the occurrence is owner-bound. At the seam between charts, label every operand as point or direction and World-native or already chart-signed. Determine the two Bar stations against the **working** stock datum, separately from the station grip and the registered untranslated stock. For each station check the full point residual against that working axis, then the ordered finite interval and positive length. Bind the registered partner with its own inverse, retaining its separate developed length. This first pair supplies one correspondence only. U17's own ordered stock interval and authority, the remaining partners, and installed fit remain YELLOW.
+
+The first consumer with explicit slots is [AtRestLetterClosure.stock_comparison/2](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/45e0837b512e430260ade6f780f2e1d4a2a17000/lib/public_situation_machine_turn_zero/architecture/at_rest_letter_closure.ex#L86-L102). Its section and correspondence are independently nil. [ProjectioningLaw.read/2](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/45e0837b512e430260ade6f780f2e1d4a2a17000/lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex#L35-L55) supplies a separate nil ordered signed measure. [OAG terminal readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/45e0837b512e430260ade6f780f2e1d4a2a17000/lib/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding.ex#L350-L375) exposes that Law field. For acceptance trace the same occurrence and single qualified operand through both consumers. A Bar/Cage bridge without its finite support evidence leaves the fitted E25 PIN seat, face and support distinct and held.
+
+## Independent controls FOR the first fixture
+
+The existing OAG terminal round trip applies its inverse and immediately maps back to the supplied chart point. Any point within that affine map's domain can pass that self-round-trip, including a doubly signed point. Compare the inverse of the actual consumer result directly with independently pinned **World-native** operands, and verify that chart reversal changes order without changing source identity. Preserve the existing known duplicate transform as an adverse witness. [OAG round trip](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/45e0837b512e430260ade6f780f2e1d4a2a17000/lib/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding.ex#L293-L305) · [Native point and inverse](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/45e0837b512e430260ade6f780f2e1d4a2a17000/lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63-L90).
+
+The following decimal controls were calculated independently on the filed 2.4-EX-TENT working axis. They are synthetic inputs for verification, with no asserted native Cage binding.
+
+| Control | Expected discriminator |
+| --- | --- |
+| A points (2.1, 1.1, −1) → (2.7, 1.1, −1) | Stations [.3, .9], signed extent +.6, zero axis residual. From opposite datum and reversed direction the normalized interval is [1.5, 2.1]. |
+| Reverse those points with the original datum | Ordered stations [.9, .3], signed extent −.6. Reject as a forward claim. Preserve the same boundary identities and original order for reciprocal verification. |
+| Substitute y = 1.11 for the first point | The axial projection stays .3. The transverse residual is .01 EX-TENT and disqualifies the claimed on-axis center. |
+| Duplicate the TOWARD boundary or use x = 4.21 | The duplicate has zero extent. The extension produces station 2.41, .01 EX-TENT beyond the finite stock. Both refuse. |
+| Project the corresponding registered untranslated points using the working datum | The scalar stations can agree. The 1.3-EX-TENT transverse displacement must still refuse the substitution. |
+| Swap Cage ends, reverse face winding, change occurrence or carry only the U17 glyph | Preserve the original record and refuse the proposed correspondence. A scalar extent match supplies neither provenance nor orientation. |
+
+No corrected Gobbs successor and no authorized current matching boundary pair were evidenced in the inspected records. These controls specify what to verify once that pair is furnished. Actual 26 OVER 25, U17 metric reserve and the five installed obligations remain unqualified. Native CR-210 scoped preflight and fixture execution are pending. The two ExUnit and two Chromium timeout witnesses carry forward. No material TURN or release. Gobbs retains integrated executable writing custody.
