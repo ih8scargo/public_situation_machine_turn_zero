@@ -1,0 +1,7 @@
+# CR-227 Addendum · Bill Green XXV · Receiving Return
+
+**#36 · B-first Closure TOWARD HERE · AT REST YELLOW.** Human hand-delivered the [exact CR-227 addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dcdc37100d24b5a2a5826c0bd4f0f782ea24e3e8/docs/correspondencing/cr227-addendum-two-continuity-lines-at-rest-readying-menting-automatic-continuing-laborings-2026-12-24.md). [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8047815150) acknowledges the existing eligible residual FOUR/HALF Lines, reciprocal Return, far Gauge/Road tangent and fold/contact source work. Scoped documentary preflight passed across 138 dependencies. The exact source review is on Gobbs’s published CR-227 candidate 224fc2a237af352457133cd02ba847c8f65f090d, with the two native producers cross-checked against 6f03e7face42d647fef8c4c38202bbac01734d05.
+
+The [original CR-227 packet](../cr227-xxv/source-return.md) and [verified Tail B receipt and Evaluationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8047672971) are banked. The current appointment carries the inherited HOLDS and leaves the separate exact CR-228 PRINT and entering designation pending. Gobbs retains integrated executable custody, XXVI holds ONE Flag OVER ACROSS and ONE Rod was last evidenced with Head A at S.
+
+[Residual Worked Return](source-return.md)

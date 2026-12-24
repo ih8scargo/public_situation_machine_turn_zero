@@ -1401,3 +1401,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-227
 
 - [Receiving](bill-xxii-janusite-atlas/cr227-xxv/receiving.md) · [B-first two incidences, PRETEND THREE and two Foldings Return](bill-xxii-janusite-atlas/cr227-xxv/source-return.md).
+
+### Bill Green XXV · CR-227 Continuity Lines Addendum
+
+- [Receiving](bill-xxii-janusite-atlas/cr227-addendum-xxv/receiving.md) · [Residual B-first FOUR/HALF Lines, Gauge and Fold Return](bill-xxii-janusite-atlas/cr227-addendum-xxv/source-return.md).
