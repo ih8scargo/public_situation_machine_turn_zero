@@ -1,0 +1,818 @@
+{
+  "holding": "personal",
+  "candidate": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+  "prepared_refusal": "Recover the exact authored File and elected same-Pocketing prospect.",
+  "authenticated_profiles": 2,
+  "exact_file_and_term_match": true,
+  "synthetic_occurrence": {
+    "file": {
+      "id": "garden-notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "term": "87c96065cdb24222dee02449c1d906f750067243d121f019a0c6b5d4309cbaa4",
+    "address": [
+      0.0,
+      0.0
+    ],
+    "turn": 1,
+    "pocketing": "rooming:pretend/01/pocketing/02",
+    "door": "ROOMING/01",
+    "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+    "preceding_turn": 0
+  },
+  "b_first_charts": [
+    {
+      "tail": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "pin": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "interval": [
+        0,
+        0.44901407140482286
+      ],
+      "chart": "B",
+      "bearing": 50.98675990920441,
+      "eye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "supported_return": null,
+      "full_road": 3.592112571238583,
+      "seventh": [
+        [
+          10.584917297508357,
+          5.674525904413406,
+          -0.20391179531369774
+        ],
+        [
+          9.773949069685939,
+          1.7575971925956173,
+          -0.20391179531369774
+        ],
+        [
+          6.41180533476266,
+          2.453701703808334,
+          -2.2560882046863022
+        ],
+        [
+          7.222773562585077,
+          6.370630415626123,
+          -2.2560882046863022
+        ]
+      ],
+      "hip_order": [
+        [
+          6.187101451878825,
+          1.8983202279143248,
+          -0.78
+        ],
+        [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        [
+          5.842418738324553,
+          1.95909709009775,
+          -0.78
+        ]
+      ],
+      "seat": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ],
+      "camera": [
+        9.0,
+        3.0199999999999996,
+        -5.6
+      ],
+      "lower_pivot": 0,
+      "lower_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "optical_hip_inverse": 9.930136612989092e-16,
+      "seventh_election": {
+        "bearing_offset": 50.98675990920441,
+        "cross": 0,
+        "interpolation": null,
+        "waist": 0
+      },
+      "seventh_phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "filed_return": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ]
+    },
+    {
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "pin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "interval": [
+        0,
+        0.44901407140482286
+      ],
+      "chart": "A",
+      "bearing": 50.98675990920441,
+      "eye": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "supported_return": null,
+      "full_road": 3.592112571238583,
+      "seventh": [
+        [
+          7.5849172975083565,
+          0.6039117953136977,
+          0.6545259044134071
+        ],
+        [
+          6.773949069685939,
+          0.6039117953136977,
+          -3.2624028074043823
+        ],
+        [
+          3.4118053347626596,
+          2.656088204686302,
+          -2.5662982961916656
+        ],
+        [
+          4.222773562585077,
+          2.656088204686302,
+          1.3506304156261233
+        ]
+      ],
+      "hip_order": [
+        [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "lower_pivot": 0,
+      "lower_axis": [
+        0,
+        -1,
+        0
+      ],
+      "optical_hip_inverse": 6.280369834735101e-16,
+      "seventh_election": {
+        "bearing_offset": 50.98675990920441,
+        "cross": 0,
+        "interpolation": null,
+        "waist": 0
+      },
+      "seventh_phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "filed_return": [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    }
+  ],
+  "signed_b_up": [
+    0.0,
+    0.0,
+    -1.0
+  ],
+  "acquired_right_minus_left": 0.0,
+  "regard_controls": [
+    {
+      "yaw": 26.98675990920441,
+      "separate_lower_pivot": 0,
+      "retained_bearing": 50.98675990920441
+    },
+    {
+      "yaw": 74.98675990920441,
+      "separate_lower_pivot": 0,
+      "retained_bearing": 50.98675990920441
+    }
+  ],
+  "approximate_upper_trials_only": [
+    {
+      "trial_degrees": -45,
+      "a_hips": [
+        [
+          3.187101451878825,
+          1.1942716372275552,
+          -3.1938654477622923
+        ],
+        [
+          2.842418738324553,
+          1.2372473686166954,
+          -3.150889716373152
+        ]
+      ],
+      "b_hips": [
+        [
+          6.187101451878825,
+          1.8261345522377073,
+          -0.7942716372275553
+        ],
+        [
+          5.842418738324553,
+          1.8691102836268474,
+          -0.8372473686166955
+        ]
+      ],
+      "signed_right_minus_left": 0.042975731389140126
+    },
+    {
+      "trial_degrees": 45,
+      "a_hips": [
+        [
+          3.187101451878825,
+          1.1188654477622924,
+          -3.0807283627724447
+        ],
+        [
+          2.842418738324553,
+          1.075889716373152,
+          -3.037752631383304
+        ]
+      ],
+      "b_hips": [
+        [
+          6.187101451878825,
+          1.939271637227555,
+          -0.7188654477622924
+        ],
+        [
+          5.842418738324553,
+          1.9822473686166955,
+          -0.6758897163731521
+        ]
+      ],
+      "signed_right_minus_left": -0.04297573138914035
+    }
+  ],
+  "unchanged_authorized_rows": true,
+  "successor_opening": {
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "b": [
+      6.0,
+      3.0199999999999996,
+      -5.6
+    ],
+    "a": [
+      3,
+      6,
+      -2
+    ],
+    "eligible_native": false,
+    "mounted_entry": null,
+    "next_approaching_ceiling": [
+      3,
+      12,
+      -2
+    ]
+  },
+  "terminal_transport": null,
+  "seventh_inverse": 5.438959822042073e-16,
+  "adverse": {
+    "foreign_owner": true,
+    "wrong_chart": true,
+    "swapped_seventh": true,
+    "invalid_phase": true
+  },
+  "native_entry_commit": "85e40ca770f96076d063db62e07d17a8b629784a",
+  "native_return_commit": "5acc7e2141e18a613d40a1d58ef1b1a6421fa33b",
+  "native_entry": {
+    "id": "earline-tail-cr213-candidate-inspection",
+    "agent": "EARLINE FROM HERE, FROM HERE \u00b7 Tail B",
+    "baseline": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+    "scope": "CR-213 B-first independent Inspectioning of held Seat, acquired hip/SEVENTH/Tail, signed UP, prospective lineage, finite receiver and exact holds.",
+    "authority": {
+      "commit": "ad0eab161a5e710d15cc73badc99cecc270f5217",
+      "path": "docs/correspondencing/conjoint-cr213-held-seat-hip-sacral-seventh-wrist-five-recursive-restepping-2026-12-24.md",
+      "section": "THREE \u00b7 SIX differentiated laborings",
+      "sha256": "a0c71fc80263e3026caaef1f827c9069f2b79e0e1cc5cfa91af694c3a13f6a9f"
+    },
+    "executable": {
+      "commit": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+      "profile": "Exact Gobbs candidate efd8c43c. Isolated same-owner synthetic read of the already written acquired fixture and read-only PRETEND comparison."
+    },
+    "register": {
+      "commit": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+      "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+      "revision": "constitutional-invariants/2026-12-12.1"
+    },
+    "affectedInvariants": [
+      "CI-007",
+      "CI-011",
+      "CI-020",
+      "CI-028",
+      "CI-029",
+      "CI-030",
+      "CI-068",
+      "CI-078",
+      "CI-085",
+      "CI-088",
+      "CI-091",
+      "CI-098",
+      "CI-099",
+      "CI-133",
+      "CI-139",
+      "CI-140",
+      "CI-141",
+      "CI-142",
+      "CI-145"
+    ],
+    "dependencyClosure": [
+      "CI-001",
+      "CI-002",
+      "CI-003",
+      "CI-004",
+      "CI-005",
+      "CI-006",
+      "CI-007",
+      "CI-008",
+      "CI-009",
+      "CI-010",
+      "CI-011",
+      "CI-012",
+      "CI-013",
+      "CI-014",
+      "CI-015",
+      "CI-016",
+      "CI-017",
+      "CI-018",
+      "CI-019",
+      "CI-020",
+      "CI-021",
+      "CI-022",
+      "CI-023",
+      "CI-024",
+      "CI-025",
+      "CI-026",
+      "CI-027",
+      "CI-028",
+      "CI-029",
+      "CI-030",
+      "CI-031",
+      "CI-032",
+      "CI-033",
+      "CI-034",
+      "CI-035",
+      "CI-036",
+      "CI-037",
+      "CI-038",
+      "CI-039",
+      "CI-040",
+      "CI-041",
+      "CI-042",
+      "CI-043",
+      "CI-044",
+      "CI-045",
+      "CI-046",
+      "CI-047",
+      "CI-048",
+      "CI-049",
+      "CI-050",
+      "CI-051",
+      "CI-052",
+      "CI-053",
+      "CI-054",
+      "CI-055",
+      "CI-056",
+      "CI-057",
+      "CI-058",
+      "CI-059",
+      "CI-060",
+      "CI-061",
+      "CI-062",
+      "CI-063",
+      "CI-064",
+      "CI-065",
+      "CI-066",
+      "CI-067",
+      "CI-068",
+      "CI-069",
+      "CI-070",
+      "CI-071",
+      "CI-072",
+      "CI-073",
+      "CI-074",
+      "CI-075",
+      "CI-076",
+      "CI-077",
+      "CI-078",
+      "CI-079",
+      "CI-080",
+      "CI-081",
+      "CI-082",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-086",
+      "CI-087",
+      "CI-088",
+      "CI-089",
+      "CI-090",
+      "CI-091",
+      "CI-092",
+      "CI-093",
+      "CI-094",
+      "CI-095",
+      "CI-096",
+      "CI-097",
+      "CI-098",
+      "CI-099",
+      "CI-100",
+      "CI-101",
+      "CI-102",
+      "CI-103",
+      "CI-104",
+      "CI-105",
+      "CI-106",
+      "CI-107",
+      "CI-108",
+      "CI-109",
+      "CI-110",
+      "CI-111",
+      "CI-112",
+      "CI-113",
+      "CI-117",
+      "CI-118",
+      "CI-119",
+      "CI-120",
+      "CI-123",
+      "CI-125",
+      "CI-126",
+      "CI-127",
+      "CI-129",
+      "CI-130",
+      "CI-131",
+      "CI-132",
+      "CI-133",
+      "CI-134",
+      "CI-135",
+      "CI-136",
+      "CI-137",
+      "CI-138",
+      "CI-139",
+      "CI-140",
+      "CI-141",
+      "CI-142",
+      "CI-143",
+      "CI-144",
+      "CI-145"
+    ],
+    "permittedPaths": [
+      "docs/architecture/constitutional-invariants/rounds/earline-tail-cr213-candidate-inspection/entry.json",
+      "docs/architecture/constitutional-invariants/rounds/earline-tail-cr213-candidate-inspection/return.json"
+    ],
+    "witnesses": {
+      "local": "Standalone pre-round Invariants, bounded candidate reads and receipt/range.",
+      "ordinary": "An existing disposable authenticated B-owned occurrence where available. Candidate connected, occupied and supported lanes remain separate.",
+      "independent": "B-first signed UP and inverse, held Seat and changed Regard, acquired SEVENTH and Tail, prepared phase and exact missing receiver.",
+      "hosted": "Read back Receiving, Worked Return, Hallway index and exact role pointer.",
+      "protected-archive": "Preserve CR-210 to CR-212 and inherited native and connected controls."
+    },
+    "holds": [
+      "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+      "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+      "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+      "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance.",
+      "Preserve CR-210 and CR-211. No material TURN, purchase, PIN, Sounding, integration, deployment, acceptance or custody transfer. ONE COB.",
+      "Carry governing hip order and exact frame. No invented angle, mounted support, or confirmed further receiver."
+    ]
+  },
+  "native_return": {
+    "entry": {
+      "commit": "85e40ca770f96076d063db62e07d17a8b629784a",
+      "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr213-candidate-inspection/entry.json"
+    },
+    "candidate": "85e40ca770f96076d063db62e07d17a8b629784a",
+    "changedPaths": [
+      "docs/architecture/constitutional-invariants/rounds/earline-tail-cr213-candidate-inspection/entry.json"
+    ],
+    "executable": {
+      "commit": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+      "profile": "Exact Gobbs candidate efd8c43c. Isolated same-owner synthetic read of the already written acquired fixture and read-only PRETEND comparison."
+    },
+    "register": {
+      "commit": "85e40ca770f96076d063db62e07d17a8b629784a",
+      "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+      "revision": "constitutional-invariants/2026-12-12.1"
+    },
+    "dependencyClosure": [
+      "CI-001",
+      "CI-002",
+      "CI-003",
+      "CI-004",
+      "CI-005",
+      "CI-006",
+      "CI-007",
+      "CI-008",
+      "CI-009",
+      "CI-010",
+      "CI-011",
+      "CI-012",
+      "CI-013",
+      "CI-014",
+      "CI-015",
+      "CI-016",
+      "CI-017",
+      "CI-018",
+      "CI-019",
+      "CI-020",
+      "CI-021",
+      "CI-022",
+      "CI-023",
+      "CI-024",
+      "CI-025",
+      "CI-026",
+      "CI-027",
+      "CI-028",
+      "CI-029",
+      "CI-030",
+      "CI-031",
+      "CI-032",
+      "CI-033",
+      "CI-034",
+      "CI-035",
+      "CI-036",
+      "CI-037",
+      "CI-038",
+      "CI-039",
+      "CI-040",
+      "CI-041",
+      "CI-042",
+      "CI-043",
+      "CI-044",
+      "CI-045",
+      "CI-046",
+      "CI-047",
+      "CI-048",
+      "CI-049",
+      "CI-050",
+      "CI-051",
+      "CI-052",
+      "CI-053",
+      "CI-054",
+      "CI-055",
+      "CI-056",
+      "CI-057",
+      "CI-058",
+      "CI-059",
+      "CI-060",
+      "CI-061",
+      "CI-062",
+      "CI-063",
+      "CI-064",
+      "CI-065",
+      "CI-066",
+      "CI-067",
+      "CI-068",
+      "CI-069",
+      "CI-070",
+      "CI-071",
+      "CI-072",
+      "CI-073",
+      "CI-074",
+      "CI-075",
+      "CI-076",
+      "CI-077",
+      "CI-078",
+      "CI-079",
+      "CI-080",
+      "CI-081",
+      "CI-082",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-086",
+      "CI-087",
+      "CI-088",
+      "CI-089",
+      "CI-090",
+      "CI-091",
+      "CI-092",
+      "CI-093",
+      "CI-094",
+      "CI-095",
+      "CI-096",
+      "CI-097",
+      "CI-098",
+      "CI-099",
+      "CI-100",
+      "CI-101",
+      "CI-102",
+      "CI-103",
+      "CI-104",
+      "CI-105",
+      "CI-106",
+      "CI-107",
+      "CI-108",
+      "CI-109",
+      "CI-110",
+      "CI-111",
+      "CI-112",
+      "CI-113",
+      "CI-117",
+      "CI-118",
+      "CI-119",
+      "CI-120",
+      "CI-123",
+      "CI-125",
+      "CI-126",
+      "CI-127",
+      "CI-129",
+      "CI-130",
+      "CI-131",
+      "CI-132",
+      "CI-133",
+      "CI-134",
+      "CI-135",
+      "CI-136",
+      "CI-137",
+      "CI-138",
+      "CI-139",
+      "CI-140",
+      "CI-141",
+      "CI-142",
+      "CI-143",
+      "CI-144",
+      "CI-145"
+    ],
+    "dispositions": {
+      "CI-007": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-011": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-020": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-028": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-029": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-030": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-068": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-078": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-085": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-088": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-091": {
+        "standing": "held",
+        "account": "Operative RE-SOUNDING stays held."
+      },
+      "CI-098": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-099": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-133": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-139": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-140": {
+        "standing": "held",
+        "account": "A further qualified receiver and occupied same-owner support remain unbound."
+      },
+      "CI-141": {
+        "standing": "held",
+        "account": "Human Furnishing stays held."
+      },
+      "CI-142": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      },
+      "CI-145": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe reads an existing authenticated synthetic occurrence and isolated PRETEND comparators."
+      }
+    },
+    "witnesses": {
+      "local": {
+        "result": "passed",
+        "account": "Standalone Invariants preflight passed with 138 dependencies and the authenticated isolated candidate read returned successfully.",
+        "evidence": {
+          "commit": "85e40ca770f96076d063db62e07d17a8b629784a",
+          "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr213-candidate-inspection/entry.json"
+        }
+      },
+      "ordinary": {
+        "result": "unexecuted",
+        "account": "The B-owned isolated fixture establishes a native read. Connected and occupied qualification remain open. Inherited browser timeouts carry."
+      },
+      "independent": {
+        "result": "passed",
+        "account": "B-first authenticated TURN 1, signed UP and inverse, retained SEVENTH and Tail, invariant Seat under changed Regard and exact missing support returned in the scoped probe.",
+        "evidence": {
+          "commit": "85e40ca770f96076d063db62e07d17a8b629784a",
+          "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr213-candidate-inspection/entry.json"
+        }
+      },
+      "hosted": {
+        "result": "unexecuted",
+        "account": "Public Return and role pointer are checked after publication."
+      },
+      "protected-archive": {
+        "result": "passed",
+        "account": "Pre-round readback preserved the adopted assurance. Scoped Git paths contain documentary evidence only.",
+        "evidence": {
+          "commit": "85e40ca770f96076d063db62e07d17a8b629784a",
+          "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr213-candidate-inspection/entry.json"
+        }
+      }
+    },
+    "holds": [
+      "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+      "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+      "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+      "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance.",
+      "Preserve CR-210 and CR-211. No material TURN, purchase, PIN, Sounding, integration, deployment, acceptance or custody transfer. ONE COB.",
+      "Carry governing hip order and exact frame. No invented angle, mounted support, or confirmed further receiver."
+    ]
+  },
+  "source_fixture": "CR-210 Tail B authenticated isolated synthetic profiles in the existing disposable fixture. Authentication and all other probe activity rolled back.",
+  "held_material_slots": [
+    "actual authored same-Pocketing prospect",
+    "same-owner pitched hip-to-Line connection",
+    "occupied Wrist and finite Sleeve/Opening",
+    "supported receiving seat and E25",
+    "further qualified same-owner PRETEND receiver"
+  ]
+}

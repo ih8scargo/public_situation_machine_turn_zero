@@ -1299,4 +1299,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-212 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr212-receiving.md) · [Interim Worked Return](earline-tail-cr212-worked.md).
 
-- **CR-213 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr213-receiving.md).
+- **CR-213 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr213-receiving.md) · [Bounded Worked Return](earline-tail-cr213-worked.md).
