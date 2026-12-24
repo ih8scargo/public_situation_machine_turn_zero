@@ -2329,3 +2329,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-232 Worked Return](bill-xxii-janusite-atlas/cr232-worked-xxvi.md) · ZERO U13/ONE NINTH, signed 45-degree operands, Diagonals and native FOUR/SIXTEEN/CUBICAL.
 
 [XXVI CR-233 Receiving Return](bill-xxii-janusite-atlas/cr233-receiving-xxvi.md) · Road terminal AT the receiving Screen, seated NINTH to FIVE, and the signed source Atlas.
+
+[XXVI CR-233 Worked Return](bill-xxii-janusite-atlas/cr233-worked-xxvi.md) · Road terminal AT the receiving Screen, seated NINTH to FIVE, and the signed source Atlas.
