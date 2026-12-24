@@ -44,4 +44,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGaugeTest do
     assert read.distance > 0
     refute read.station_arrival
   end
+
+  test "only the exact elected neutral S/H comparison furnishes the three ordered thresholds" do
+    point = [5.498361316135508, 1.63, -0.9558861958891294]
+
+    for chart <- ~w(A B) do
+      gauge = AtRestTableGauge.station_reference(CardRelationings.point(point, chart), chart)
+      three = AtRestTableGauge.pretend_three(gauge, chart)
+      assert three.native_wall_four.extent == 4
+      assert three.extent == 3
+      assert_in_delta three.measured_extent, 3.2280350850198274, 1.0e-12
+      assert_in_delta three.scale, 0.9293579285807463, 1.0e-12
+      assert Enum.map(three.stations, & &1.index) == [0, 1, 2, 3]
+
+      for {actual, expected} <- Enum.zip(three.stations, [0, 102 / 49, 120 / 49, 3]) do
+        assert_in_delta actual.extent, expected, 1.0e-12
+      end
+
+      assert three.return_order == [3, 2, 1, 0]
+      assert_in_delta three.false_lock.separation, 2.783022613365598, 1.0e-12
+      refute three.false_lock.mounted
+      refute three.arrival
+      refute AtRestTableGauge.pretend_three(%{native: [5.5, 1.63, -0.9558861958891294]}, chart)
+    end
+  end
 end

@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
+    AtRestIncidencePlate,
     AtRestTableGauge,
     AtRestStorybooking,
     CardMotor,
@@ -84,6 +85,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
             %{card: card["id"], refusal: reason, comparisons: compare(rail, corners, chart)}
         end
 
+      gauge = AtRestTableGauge.station_reference(center, chart)
+
       center_relation = %{
         from: u13.workshop.center,
         toward: center,
@@ -137,8 +140,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
            receiving: %{turn: local_turn, own_here: retained_here(receiver, sign).center},
            pathway_receipt: pathway,
            bearing: %{from: bar.from, toward: center, vector: sub(center, bar.from)},
-           gauge: AtRestTableGauge.station_reference(center, chart)
+           gauge: gauge,
+           pretend_three: AtRestTableGauge.pretend_three(gauge, chart)
          },
+         incidence_plate: AtRestIncidencePlate.read(cards, chart),
          succession: prospective_succession(cards, chart, sign),
          turn: local_turn,
          acquisition: nil

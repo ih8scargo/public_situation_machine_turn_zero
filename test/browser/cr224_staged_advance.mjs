@@ -132,6 +132,24 @@ try {
     assert.equal(station.gauge.station_binding, null)
     assert.equal(station.gauge.station_arrival, null)
     await pupil.part("ex-status").filter({hasText: /YT TOWARD YT FROM HERE.*arrival held/}).waitFor()
+    const incidence = staged.incidence_plate
+    assert.equal(incidence.chart, chart)
+    assert.equal(incidence.pretend.square_pair.signed_degrees, -90)
+    assert.equal(incidence.pretend.square_pair.normals_dot, 0)
+    assert.ok(incidence.pretend.square_pair.inverse_residual < 1e-9)
+    assert.notDeepEqual(incidence.real.near.corners, incidence.pretend.monitor.corners)
+    assert.notEqual(incidence.real.near.native_depth, incidence.real.far.native_depth)
+    assert.deepEqual(incidence.folds.offices.map(fold => fold.extent), [.04, .04])
+    assert.equal(incidence.material_incidence, null)
+    const three = station.pretend_three
+    assert.equal(three.extent, 3)
+    assert.equal(three.native_wall_four.extent, 4)
+    assert.deepEqual(three.return_order, [3, 2, 1, 0])
+    three.stations.forEach((at, i) =>
+      assert.ok(Math.abs(at.extent - [0, 102 / 49, 120 / 49, 3][i]) < 1e-9))
+    assert.ok(Math.abs(three.false_lock.separation - 2.783022613365598) < 1e-9)
+    assert.equal(three.arrival, null)
+    await pupil.part("ex-status").filter({hasText: /Two Incidences.*PRETEND THREE/}).waitFor()
     const advance = staged.staged_advance
     assert.equal(advance.current.registration, staged.registration)
     assert.equal(advance.current.source_term, staged.path.term)
@@ -211,6 +229,7 @@ try {
     const restoredStage = await pupil.result()
     assert.deepEqual(restoredStage.staged_advance, advance)
     assert.deepEqual(restoredStage.oag_station, station)
+    assert.deepEqual(restoredStage.incidence_plate, incidence)
 
     await teacher.act("revoke", /withdrawn/)
     const expired = await pupil.send({action: "metadata", ...invitation})
@@ -229,7 +248,13 @@ try {
       cushionMargin: prepared.cushion.margin,
       foldHeld: prepared.facing.selected_fold === null, stageHeights: advance.stages.map(row => row.reference_height),
       fittedStepHeld: advance.eligible_restep === null, pitch: advance.helix.pitch,
-      retainedTailSource: advance.retained_tail.source, oag: {direction: station.appointment, native: station.gauge.native, distance: station.gauge.distance, inverseResidual: station.gauge.inverse_residual, held: station.gauge.station_arrival === null}})
+      retainedTailSource: advance.retained_tail.source, oag: {direction: station.appointment, native: station.gauge.native, distance: station.gauge.distance, inverseResidual: station.gauge.inverse_residual, held: station.gauge.station_arrival === null},
+      incidences: {nearDepth: incidence.real.near.native_depth, farDepth: incidence.real.far.native_depth,
+        rotation: incidence.pretend.square_pair.signed_degrees,
+        eyeNear: incidence.real.near.rays.eye.forward.status, lightNear: incidence.real.near.rays.light.forward.status,
+        materialHeld: incidence.material_incidence === null},
+      pretendThree: {stations: three.stations.map(row => row.extent), falseLockSeparation: three.false_lock.separation,
+        arrivalHeld: three.arrival === null}})
     await pupil.ctx.close()
     await teacher.ctx.close()
   }

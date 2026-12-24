@@ -622,6 +622,12 @@ export class DirectedHarbor {
           const station = stage.oag_station
           status.textContent += ` · ${station.appointment} · Gauge gap ${station.gauge.distance.toFixed(6)} EX-TENT · arrival held.`
         }
+        if (stage.incidence_plate) {
+          status.textContent += " · Two Incidences · finite Monitor stock and reliable PRETEND Monitor."
+        }
+        if (stage.oag_station?.pretend_three) {
+          status.textContent += " · PRETEND THREE · ONE TWO THREE RE-STEPPING."
+        }
         const advances = stage.staged_advance
         if (advances) {
           const course = advances.stages.map(row => row.reference_height.toFixed(2)).join(" → ")

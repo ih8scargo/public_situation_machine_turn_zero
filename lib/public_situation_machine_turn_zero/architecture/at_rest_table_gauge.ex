@@ -468,6 +468,66 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     }
   end
 
+  @wall_comparison "CR-227 §B · exact neutral Wall CENTER and Bill XXV false-LOCK witness"
+  @wall_center [5.498361316135508, 1.63, -0.9558861958891294]
+  @false_lock_road [5.039478625416741, 1.63, -1.3313356701135755]
+
+  @doc "Read the appointed normalized THREE on the matching neutral S/H reference."
+  def pretend_three(%{native: point}, chart) when chart in ~w(A B) do
+    fixed = gauge()
+    [there, seated] = fixed.section
+
+    with true <- norm(sub(point, @wall_center)) < @tick_tolerance,
+         %{crosses_both: true, hits: hits} <- seat_back_hits(fixed.stock, [seated, there]) do
+      [near, far] = Enum.sort_by(hits, & &1.parameter)
+      distances = [0.0, 3 * near.parameter, 3 * far.parameter, 3.0]
+      forward = sub(point, seated)
+      length = norm(forward)
+      sign = &CardRelationings.point(&1, chart)
+      far_gap = norm(sub(@false_lock_road, far.point))
+
+      %{
+        source: @wall_comparison,
+        gauge_source: fixed.source,
+        office: "PRETEND THREE · ONE TWO THREE RE-STEPPING",
+        extent: 3,
+        measured_extent: length,
+        scale: 3 / length,
+        native_wall_four: %{office: "native Wall face width", extent: 4, mounted: nil},
+        direction: sub(sign.(point), sign.(seated)),
+        stations:
+          distances
+          |> Enum.with_index()
+          |> Enum.map(fn {distance, index} ->
+            %{
+              index: index,
+              extent: distance,
+              point: sign.(add(seated, scale(forward, distance / 3)))
+            }
+          end),
+        return_order: [3, 2, 1, 0],
+        gauge_thresholds:
+          Enum.map([near, far], fn hit ->
+            %{
+              parameter: hit.parameter,
+              point: sign.(hit.point),
+              native_ordinate: Enum.at(hit.point, 1)
+            }
+          end),
+        false_lock: %{
+          parameter: far.parameter,
+          road: sign.(@false_lock_road),
+          gauge: sign.(far.point),
+          separation: far_gap,
+          mounted: nil
+        },
+        first_required:
+          "An independently registered finite Road-to-Gauge receiver and matching signed tangent, phase and elected LOCK on the same occurrence.",
+        arrival: nil
+      }
+    end
+  end
+
   @doc "Fixed references from the filed Table and its separate support paths."
   def table_marks do
     center = Computatorium.registration().optics.finished_table
