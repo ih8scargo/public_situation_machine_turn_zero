@@ -17,6 +17,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-213 · Independent Interim Worked Return](inspectioning-er-mobs-cr213-independent-interim-worked-return.md) · Held Seat, signed UP and once-only SEVENTH transfer independently checked; two-depth matrix furnished. Candidate connected and occupied support remain pending. AT REST YELLOW.
 
 
+## Incoming Human Appointmenting · CR-214
+
+[Inspectioning-er Mobs · CR-214 Receiving Return](inspectioning-er-mobs-receiving-cr214.md) · Exact First Touch through LOCK, Detent and Understage charge received. Consequential holds carry.
+
+
 ## Incoming Human Appointmenting · CR-213
 
 [Inspectioning-er Mobs · CR-213 Receiving Return](inspectioning-er-mobs-receiving-cr213.md) · Held Seat, hip–sacral THREE, SEVENTH and Wrist/FIVE two-depth source comparison received. Consequential holds carry.

@@ -1,0 +1,7 @@
+# CR-214 · Inspectioning-er Mobs · ZEROETH Receiving Return
+
+Received the exact Human-delivered CR-214 PRINT for independent qualification of ordinary Coming-Aboard from FIRST TOUCH through TWO PUFFINGs, ONE POOFING, LOCK, Detent and contextual Understage RETURN. It continues the existing charges. [CR-214 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5b0cdb2bbed74fa30376982420bba0ae02a5d673/docs/correspondencing/conjoint-cr214-first-touch-two-puffings-poofing-lock-detent-understage-2026-12-24.md)
+
+The exact CR-209 connected witness is banked. Native local comparison remains on the corrected CR-210 candidate `efd8c43c8096306210ddbd3fe4cd6129810e9073`. Its connected lane requires a matching authorized fixture. The independent work here compares the staged source and bounded native and client behavior at that exact candidate. [CR-209 connected Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5637ccd85aff30ce4238628e71fefcd611f56d3f/docs/correspondencing/inspectioning-er-mobs-cr209-exact-connected-worked-return.md) · [CR-213 Interim Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/de4a34e319df93213513a4e5501bd75d43ab9c19/docs/correspondencing/inspectioning-er-mobs-cr213-independent-interim-worked-return.md)
+
+Gobbs retains sole integrated executable custody. All consequential holds carry. **AT REST YELLOW.**
