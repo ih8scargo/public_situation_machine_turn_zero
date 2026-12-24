@@ -237,3 +237,9 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-206 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8ee997b392ff95459ae8aaa565f3bc86654c9292/docs/correspondencing/inspectioning-er-mobs-receiving-cr206-e14-e25-2026-12-23.md) · Exact CR-205 served baseline and the first E14/E25 and signed measure inspection.
 
 [Independent CR-206 entering worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab024fbcc3bc6e6f3fd9bde61eb3fd40abe87c62/docs/correspondencing/inspectioning-er-mobs-cr206-e14-e25-entering-worked-return-2026-12-23.md) · Signed 26-to-25 Bar measure and acquired E14 binding remain open. All seven lexical MACHINE correspondences verified, with U17 the reversible lexical insertion. Exact CR-205 replay retained TURN 1 and both private Returns after the paired incidence and provisional E reads.
+
+## CR-207 · Human hand-delivery
+
+[Independent CR-207 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b327809b7015d5e6ab14e1c07aa554be74c271df/docs/correspondencing/inspectioning-er-mobs-receiving-cr207-oag-plating-2026-12-23.md) · Exact CR-206 entering build and conjoint OAG interface.
+
+[Independent CR-207 OAG worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/26ba148e68a90fda52ab9c5959b4fef27a30071c/docs/correspondencing/inspectioning-er-mobs-cr207-oag-plating-entering-worked-return-2026-12-23.md) · Exact CR-206 replay held both Returns and acquired TURN 1 on desktop and emulated touch in both charts. The first open interface is the revalidated Harbor/LetterClosure result into the existing OAG. Held E14–E25 separation 4.727843060, translated XT misses Groundward, supported PINNING FROM still open.
