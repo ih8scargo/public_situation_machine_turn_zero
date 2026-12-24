@@ -1,0 +1,330 @@
+{
+  "commission": "d49857ffb73ec15f77f57de27eb53b6bcc0cad3e",
+  "studies": {
+    "a": {
+      "prepared_segments": 4,
+      "study": {
+        "down": {
+          "cut": {
+            "parameter": 0.2986248839504303,
+            "finite": false
+          },
+          "displacement": [
+            0,
+            0.020850851897463496,
+            -0.0850648068671731
+          ],
+          "candidate_inverse": 2.220446049250313e-16,
+          "candidate_edge": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "left": {
+          "cut": {
+            "parameter": 0.3012889244390402,
+            "finite": false
+          },
+          "displacement": [
+            0.027376031382040367,
+            0,
+            -0.0021545403958507237
+          ],
+          "candidate_inverse": 9.222205069512407e-16,
+          "candidate_edge": [
+            [
+              -0.39999999999999947,
+              0.2638631936077822,
+              0.057319493183618286
+            ],
+            [
+              -0.39999999999999947,
+              -0.34846108077873417,
+              0.10551045870798292
+            ]
+          ]
+        },
+        "right": {
+          "cut": {
+            "parameter": 0.3068927245887988,
+            "finite": false
+          },
+          "displacement": [
+            -0.027376031382040367,
+            0,
+            -0.0021545403958507237
+          ],
+          "candidate_inverse": 1.2755491433176288e-15,
+          "candidate_edge": [
+            [
+              0.39999999999999947,
+              -0.2516478555860475,
+              -0.09789109264212237
+            ],
+            [
+              0.39999999999999947,
+              0.36067641880046886,
+              -0.04970012711775729
+            ]
+          ]
+        },
+        "up": {
+          "cut": {
+            "parameter": 0.31173551671212135,
+            "finite": false
+          },
+          "displacement": [
+            0,
+            -0.03390121086661724,
+            0.08075572607547166
+          ],
+          "candidate_inverse": 2.220446049250313e-16,
+          "candidate_edge": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "fixed_target": true,
+      "table_extent": 3
+    },
+    "b": {
+      "prepared_segments": 4,
+      "study": {
+        "down": {
+          "cut": {
+            "parameter": 0.2986248839504303,
+            "finite": false
+          },
+          "displacement": [
+            0,
+            0.020850851897463496,
+            -0.0850648068671731
+          ],
+          "candidate_inverse": 2.220446049250313e-16,
+          "candidate_edge": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "left": {
+          "cut": {
+            "parameter": 0.3012889244390402,
+            "finite": false
+          },
+          "displacement": [
+            0.027376031382040367,
+            0,
+            -0.0021545403958507237
+          ],
+          "candidate_inverse": 9.222205069512407e-16,
+          "candidate_edge": [
+            [
+              -0.39999999999999947,
+              0.2638631936077822,
+              0.057319493183618286
+            ],
+            [
+              -0.39999999999999947,
+              -0.34846108077873417,
+              0.10551045870798292
+            ]
+          ]
+        },
+        "right": {
+          "cut": {
+            "parameter": 0.3068927245887988,
+            "finite": false
+          },
+          "displacement": [
+            -0.027376031382040367,
+            0,
+            -0.0021545403958507237
+          ],
+          "candidate_inverse": 1.2755491433176288e-15,
+          "candidate_edge": [
+            [
+              0.39999999999999947,
+              -0.2516478555860475,
+              -0.09789109264212237
+            ],
+            [
+              0.39999999999999947,
+              0.36067641880046886,
+              -0.04970012711775729
+            ]
+          ]
+        },
+        "up": {
+          "cut": {
+            "parameter": 0.31173551671212135,
+            "finite": false
+          },
+          "displacement": [
+            0,
+            -0.03390121086661724,
+            0.08075572607547166
+          ],
+          "candidate_inverse": 2.220446049250313e-16,
+          "candidate_edge": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "fixed_target": true,
+      "table_extent": 3
+    }
+  },
+  "plates": {
+    "a": {
+      "turn": 1,
+      "inverse_residual": 8.881784197001252e-16,
+      "dimensions": [
+        3.9999999999999987,
+        4
+      ],
+      "own_lanterning": false
+    },
+    "b": {
+      "turn": 1,
+      "inverse_residual": 8.881784197001252e-16,
+      "dimensions": [
+        3.9999999999999987,
+        4
+      ],
+      "own_lanterning": false
+    }
+  },
+  "executable": "b722ae6df513b4c28a366cf95dd575c9b05003ca",
+  "both_directions": {
+    "a": {
+      "inverse": 1.464821375527116e-14,
+      "cuts": {
+        "furnished": {
+          "parameter": -9.827043432612532,
+          "standing": "behind or at origin"
+        },
+        "own_light": {
+          "parameter": -4.860173889374284,
+          "standing": "behind or at origin"
+        },
+        "own_ray": {
+          "parameter": -9.827043432612529,
+          "standing": "behind or at origin"
+        }
+      },
+      "receiving_span": false,
+      "rainbow_inverse": 0,
+      "common_forward": false
+    },
+    "b": {
+      "inverse": 1.464821375527116e-14,
+      "cuts": {
+        "furnished": {
+          "parameter": -9.827043432612532,
+          "standing": "behind or at origin"
+        },
+        "own_light": {
+          "parameter": -4.860173889374284,
+          "standing": "behind or at origin"
+        },
+        "own_ray": {
+          "parameter": -9.827043432612529,
+          "standing": "behind or at origin"
+        }
+      },
+      "receiving_span": false,
+      "rainbow_inverse": 0,
+      "common_forward": false
+    }
+  },
+  "material_cards_unchanged": true,
+  "head_tail_turn_unchanged": true,
+  "missing_foreign_declined_withdrawn_refused": true,
+  "duplicate_receive_refused": true,
+  "preview_read_only": true,
+  "browser": [
+    {
+      "side": "a",
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "keyboard": true,
+      "chartReturn": true,
+      "localReturn": true,
+      "explicitReceipt": true,
+      "fixedTarget": true,
+      "fourDirections": true,
+      "heldLongPress": false,
+      "releaseReselect": true,
+      "acquiredUnchanged": true
+    },
+    {
+      "side": "b",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "keyboard": false,
+      "chartReturn": true,
+      "localReturn": true,
+      "explicitReceipt": true,
+      "fixedTarget": true,
+      "fourDirections": true,
+      "heldLongPress": true,
+      "releaseReselect": true,
+      "acquiredUnchanged": true
+    }
+  ],
+  "touchCancelBeforeHold": true,
+  "election": {
+    "fixture": "existing CR-173 authorized synthetic path",
+    "outcome": "single qualified native TURN; repeat and invalid guards refused",
+    "previewTurns": 0,
+    "qualifiedTurns": 1
+  },
+  "tests": {
+    "focusedExUnit": 34,
+    "javascript": 336,
+    "scopedPreflightDependencies": 138,
+    "constitutionalLocal": "passed"
+  },
+  "limits": {
+    "fullRainbow": "independent paired Seat/sacral/hips and matched occurrence due",
+    "cameraTracking": "not established",
+    "nettingAtElectedCrossing": "receipt-bound integration held",
+    "independentReplay": "pending"
+  }
+}
