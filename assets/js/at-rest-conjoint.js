@@ -1135,7 +1135,7 @@ export class AtRestConjoint {
       this.harborOag.textContent = "Standing OAG reference. A current accepted Harbor stage is required for the conjoint terminal."
       return []
     }
-    const {groundward, five, selection, eye, bar, terminal, incidence, center_through:centerThrough, table_reference:table} = oag
+    const {groundward, five, selection, eye, bar, terminal, incidence, center_through:centerThrough, material_regard:material, law_status:law, table_reference:table} = oag
     const point = p => p.map(n => Number(n.toFixed(9))).join(", ")
     const line = points => points.map(point).join(" → ")
     const angle = value => value == null ? "undefined" : value.toFixed(6) + "°"
@@ -1148,6 +1148,13 @@ export class AtRestConjoint {
       `Working Bar [${line(bar.course.endpoints)}] · Eye-relative angle ${angle(bar.signed_eye_angle)} · ${bar.lexical_choice}${bar.grip ? " · grip ["+point(bar.grip)+"]" : ""}`,
       `Corner ${incidence.address + 1} · near ${incidence.near.status} · further ${incidence.far.status}`,
       ...this.harborCenterThrough(centerThrough, point, line),
+      ...this.harborMaterialRegard(material, point),
+      ...(law ? [
+        `Law · catalogue ${law.requirements.catalogue} · installed ${law.installed}`,
+        `Native Bar stock ${law.bar_stock.extent.toFixed(9)} EX-TENTS · ${line(law.bar_stock.endpoints)} · ordered section bounds held`,
+        ...law.requirements.obligations.map(row =>
+          `${row.id} · ${row.installed} · ${row.required}${row.bounded ? " · " + row.bounded.standing : ""}`)
+      ] : []),
       terminal.standing
     ]
     if (terminal.from) {
@@ -1164,6 +1171,28 @@ export class AtRestConjoint {
     }
     this.harborOag.textContent = lines.join("\n")
     return lines
+  }
+
+  harborMaterialRegard(material, point) {
+    if (!material) return []
+    const {recorded, prepared, cob, e_material:e, finite_transition:boundary, accounting} = material
+    if (!recorded) return [material.standing,material.first_missing]
+    const length = value => value == null ? "unbound" : value.toFixed(9)
+    const interval = values => values.map(length).join(" → ")
+    const {stringing} = accounting.quantities ?? {}
+    return [
+      material.standing,
+      `${recorded.phase} · TURN ${recorded.turn} · TERM ${recorded.term} · File revision ${recorded.file.revision}`,
+      `Road ${recorded.road} · signed interval ${interval(recorded.interval)} EX-TENTS · inverse ${length(recorded.inverse)}`,
+      `Native ${recorded.head.head ? "Head [" + point(recorded.head.head) + "] · " : ""}Tail [${point(recorded.tail)}] · PIN [${point(recorded.pin)}]`,
+      `${prepared.phase} · TURN ${prepared.preceding_turn} → ${prepared.next_turn} · ${prepared.first_missing ?? "TERM " + prepared.term}`,
+      cob.first_missing,
+      `E · ${e.state} · shortfall ${length(e.shortfall)} EX-TENTS`,
+      `${boundary.state} · signed upper ${length(boundary.upper_signed)} · lower ${length(boundary.lower_signed)} EX-TENTS`,
+      boundary.first_missing,
+      `Road account · prefix ${length(accounting.geometric_prefix)} · geometric suffix ${length(accounting.geometric_suffix)} EX-TENTS`,
+      `Material account · issued ${length(stringing?.issued)} · gathered ${length(stringing?.gathered)} · returned ${length(stringing?.returned)} · remaining ${length(stringing?.remaining_supply)}`
+    ]
   }
 
   harborCenterThrough(center, point, line) {

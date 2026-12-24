@@ -36,7 +36,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
       sign = &CardRelationings.point(&1, chart)
       reserve = lexical_register()
       law = ProjectioningLaw.read(%{opened_yt_toward_yt: nil}, letters)
-      {:error, native_refusals} = ProjectioningLaw.require_integrated(law)
+
+      {installed, native_refusals} =
+        case ProjectioningLaw.require_integrated(law) do
+          :ok -> {:qualified, []}
+          {:error, reasons} -> {:held, reasons}
+        end
+
       line = ContinuityProduction.source_line(cards, context, chart)
 
       {e, trial} = terminal_trial(letters, origin, frame, mode, sign)
@@ -50,7 +56,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
         turn: origin.turn,
         lexical:
           Map.put(reserve, :bunting, Enum.map(letters, &Map.take(&1, ~w(id index letter word)))),
-        law: Map.put(law.extent_correspondence, :refusals, native_refusals),
+        law:
+          Map.merge(law.extent_correspondence, %{
+            installed: installed,
+            refusals: native_refusals,
+            requirements: ProjectioningLaw.requirement_status(law, chart),
+            bar_stock: stock_comparison(origin, frame)
+          }),
         u13: %{
           source: law.u13.authority,
           identity: law.u13.id,
@@ -69,6 +81,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
         }
       }
     end
+  end
+
+  defp stock_comparison(origin, frame) do
+    [from, toward] = origin.bar.working.endpoints
+    signed = &CardRelationings.point(&1, frame.chart)
+    endpoints = [signed.(from), signed.(toward)]
+
+    %{
+      source: frame.source,
+      chart: frame.chart,
+      station: frame.origin,
+      endpoints: endpoints,
+      reciprocal: Enum.reverse(endpoints),
+      extent: norm(sub(toward, from)),
+      unit: "EX-TENT",
+      ordered_section_bounds: nil,
+      ordered_cage_correspondence: nil
+    }
   end
 
   defp lexical_register do

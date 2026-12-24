@@ -60,6 +60,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
     }
   end
 
+  @doc "Furnish independent installed requirements and validated, bounded native witnesses."
+  def requirement_status(law, chart) do
+    with :ok <- require_registered_sources(law) do
+      workshop =
+        case ProjectioningLawU13.project_workshop(law.u13, chart) do
+          {:ok, evidence} ->
+            %{
+              standing: :qualified_in_scope,
+              evidence: Map.take(evidence, [:scope, :source, :forward, :reverse])
+            }
+
+          {:error, refusal} ->
+            %{standing: :refused, refusal: refusal}
+        end
+
+      %{
+        catalogue: :registered,
+        obligations:
+          Enum.map(installed_obligations(), fn {id, required} ->
+            %{
+              id: id,
+              installed: :unbound,
+              required: required,
+              bounded: if(id == :u13_return, do: workshop)
+            }
+          end)
+      }
+    else
+      {:error, reasons} ->
+        %{
+          catalogue: :refused,
+          refusal: reasons,
+          obligations:
+            Enum.map(installed_obligations(), fn {id, required} ->
+              %{id: id, installed: :refused, required: required, bounded: nil}
+            end)
+        }
+    end
+  end
+
   @doc "Require native source identity before evaluating the incomplete installed qualification."
   def require_integrated(law) do
     with :ok <- require_registered_sources(law), do: integrated_requirements()
@@ -170,14 +210,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
     do: {:error, ["The authored Cage geometry registration is required."]}
 
   defp integrated_requirements do
-    {:error,
-     [
-       "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
-       "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
-       "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
-       "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
-       "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
-     ]}
+    {:error, Enum.map(installed_obligations(), &elem(&1, 1))}
+  end
+
+  defp installed_obligations do
+    [
+      {:ordered_extent,
+       "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence."},
+      {:finite_opening,
+       "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports."},
+      {:half_turn,
+       "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT."},
+      {:gallery_mount,
+       "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."},
+      {:u13_return,
+       "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."}
+    ]
   end
 
   @doc "Read the appointed block with the positive Harbor Regard in each existing chart."

@@ -1654,11 +1654,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
               if read && AtRestCenterThrough.valid_target?(target) do
                 clip = Map.put(clip, :groundward_incidence, read)
+                source_context = Map.take(socket.assigns, [:owner, :holding, :context])
 
                 oag =
                   AtRestOagRegarding.authorized_harbor(
                     clip,
-                    holding,
+                    source_context,
                     socket.assigns.cards,
                     stage,
                     target

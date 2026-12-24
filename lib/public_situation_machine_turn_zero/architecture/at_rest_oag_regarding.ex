@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     Bearingings,
     CardMotor,
     AtRestCenterThrough,
+    AtRestMaterialRegard,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -238,7 +239,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
   end
 
   @doc "Read the existing OAG basis from the same current authorized ordinary Harbor packet."
-  def authorized_harbor(clip, holding, cards, stage, target) do
+  def authorized_harbor(clip, %{holding: holding} = context, cards, stage, target) do
     %{chart: chart, grounded: grounded, surface: five, clip: selection, visual: visual} = clip
     basis = basis(chart)
     incidence = clip.groundward_incidence
@@ -256,7 +257,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       office: "Conjoint OAG · current accepted Harbor",
       source:
         "AtRestEmbodiedCob.harbor_clip/3 · same signed CENTER and AtRestLetterClosure.read/6",
-      authority: "CR-207 and CR-208 · Human-appointed conjoint Plating",
+      authority: "CR-207–209 · Human-appointed conjoint Plating",
       registration: clip.registration,
       receiver: clip.receiver,
       pathway: clip.pathway,
@@ -282,6 +283,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       incidence: Map.take(incidence.selected, [:address, :source, :near, :far]),
       cob_pair: clip.cob_pair,
       table_reference: clip.wrist_trial.division,
+      law_status: get_in(incidence, [:closure, :law]),
+      material_regard: AtRestMaterialRegard.read(cards, context, clip, stage),
       center_through: AtRestCenterThrough.read(clip, cards, holding, stage, target),
       terminal: terminal_offices(incidence[:closure], grounded, chart, basis)
     }
