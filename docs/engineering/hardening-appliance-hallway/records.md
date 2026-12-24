@@ -1413,3 +1413,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-229
 
 - [Receiving](bill-xxii-janusite-atlas/cr229-xxv/receiving.md) · [B-first ordinary Bar, native Selection, Cross LOCK and held versus synthetic RE-STEP Return](bill-xxii-janusite-atlas/cr229-xxv/source-return.md).
+
+### Bill Green XXV · CR-230
+
+- [Receiving](bill-xxii-janusite-atlas/cr230-xxv/receiving.md).
