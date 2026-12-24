@@ -1,0 +1,64 @@
+{
+  "candidate": "baf6a016d5e2b3a99cd12770b82abbeee80b9410",
+  "enteringSeal": "33c18a0c02fdab58024094bf0dd85bec83dd9b3f",
+  "enteringCandidate": "e41f6f0c3a110b5bd45ecbc4d0f70e2165acddbc",
+  "native": {
+    "test": "test/public_situation_machine_turn_zero/grounding/groundward_registration_test.exs",
+    "tests": 16,
+    "failures": 0,
+    "check": [
+      "own profile and authored File",
+      "exact ordered frame and signed inverse",
+      "same descriptor foreign owner rejected",
+      "stale TERM rejected",
+      "finite resolved cut",
+      "distinct commissioned HALF",
+      "unchanged owner rows"
+    ]
+  },
+  "ordinary": {
+    "check": "test/browser/cr219_involuming_purchase.mjs",
+    "route": "/machine/at-rest",
+    "viewport": [
+      1280,
+      920
+    ],
+    "owners": 2,
+    "witness": "CR-219 · two authenticated owners, paired source rays and exact reciprocal Return",
+    "resolved": 47.37832997335548,
+    "pretend": 45,
+    "resolvedFinite": true,
+    "pretendFinite": false,
+    "exactABAReturn": true,
+    "changedRegardRetainedFrame": true,
+    "materialTurn": 0
+  },
+  "reconciledPriorReplay": {
+    "exact": "e41f6f0c3a110b5bd45ecbc4d0f70e2165acddbc",
+    "inspector": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19206bc36d9a9341400a21d1202115e0dcc8c4d9/docs/correspondencing/inspectioning-er-mobs-cr218-independent-worked-return.md",
+    "reciprocal": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8030492498",
+    "scope": "Independent exact owner-local fixed-frame PRETEND pointer/keyboard, zero moved-face hits, same local TURN and reload."
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "16 scoped ExUnit tests and 336 JavaScript tests passed. Signed finite, owner, current TERM and unchanged source/row controls passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact candidate in loopback Phoenix and ordinary desktop Chromium. Both authenticated owners read the selected prepared frame, both elevation references and exact A/B/A Return. A changed selected Regarding kept the frame and phase. Resolved finite hit and PRETEND MISS remained differentiated."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Later independent CR-218 reports are now separately banked in this qualification. Independent CR-219 replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read exact seal and issue pointer after publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Invariants preflight, local inherited conformity and Hallway entry readback passed; actual FIFTH, installed Wrist, new material TURN and common E remain held."
+    }
+  }
+}
