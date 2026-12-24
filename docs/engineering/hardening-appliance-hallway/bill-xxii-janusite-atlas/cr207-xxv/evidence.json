@@ -1,0 +1,1569 @@
+{
+  "executable": "54ff1314a19d0ac3d6aa37d383bda2d5bed6c777",
+  "unchanged_saved_rows": true,
+  "published_geometry_only": true,
+  "connected_oag": "unexecuted",
+  "duplicate_reserve_refused": true,
+  "both_owners_b_first": {
+    "aA": {
+      "here": [
+        3,
+        0,
+        -3
+      ],
+      "turn": 1,
+      "e14": [
+        2.65,
+        1.0999999999999999,
+        -1.0
+      ],
+      "cord": {
+        "paid_out_balance": null,
+        "developed": 3.592112571238583,
+        "chord": 3.318600685547896,
+        "retained_prefix": 0.44901407140482286,
+        "filed_after_prefix": 3.14309849983376
+      },
+      "separation": 4.727843060001041,
+      "e25": [
+        3.2,
+        3.2,
+        3.2
+      ],
+      "controls": [
+        {
+          "table": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 0,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/01"
+        },
+        {
+          "table": [
+            1.480484634122634,
+            1.025,
+            -0.33603456263259623
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 1,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/02"
+        },
+        {
+          "table": [
+            -0.06248861483570689,
+            1.025,
+            -2.675449899160662
+          ],
+          "near": "beyond selected corner",
+          "corner": 2,
+          "far": "outside finite face or on its boundary",
+          "rooming": "ROOMING/03"
+        },
+        {
+          "table": [
+            1.1129181310567142,
+            1.025,
+            -5.4207221153639455
+          ],
+          "near": "beyond selected corner",
+          "corner": 3,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/04"
+        },
+        {
+          "table": [
+            3.8502485791445116,
+            1.025,
+            -5.9720416838879675
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 4,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/05"
+        },
+        {
+          "table": [
+            5.613721405799577,
+            1.025,
+            -4.604786564968698
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 5,
+          "far": "outside finite face or on its boundary",
+          "rooming": "ROOMING/06"
+        },
+        {
+          "table": [
+            6.05885208006253,
+            1.025,
+            -2.774932427980235
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 6,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/07"
+        },
+        {
+          "table": [
+            5.390253923717347,
+            1.025,
+            -1.0785856211109275
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 7,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/08"
+        },
+        {
+          "table": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 8,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/01"
+        },
+        {
+          "table": [
+            1.480484634122634,
+            1.025,
+            -0.33603456263259623
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 9,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/02"
+        },
+        {
+          "table": [
+            -0.06248861483570689,
+            1.025,
+            -2.675449899160662
+          ],
+          "near": "finite prospective cut",
+          "corner": 10,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/03"
+        },
+        {
+          "table": [
+            1.1129181310567142,
+            1.025,
+            -5.4207221153639455
+          ],
+          "near": "finite prospective cut",
+          "corner": 11,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/04"
+        },
+        {
+          "table": [
+            3.8502485791445116,
+            1.025,
+            -5.9720416838879675
+          ],
+          "near": "finite prospective cut",
+          "corner": 12,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/05"
+        },
+        {
+          "table": [
+            5.613721405799577,
+            1.025,
+            -4.604786564968698
+          ],
+          "near": "finite prospective cut",
+          "corner": 13,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/06"
+        },
+        {
+          "table": [
+            6.05885208006253,
+            1.025,
+            -2.774932427980235
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 14,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/07"
+        },
+        {
+          "table": [
+            5.390253923717347,
+            1.025,
+            -1.0785856211109275
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 15,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/08"
+        }
+      ],
+      "wedge": [
+        {
+          "parameter": -1,
+          "point": [
+            5.91025129790698,
+            1.63,
+            1.0012409443131345
+          ],
+          "inside": false
+        },
+        {
+          "parameter": -0.42,
+          "point": [
+            5.671355108479526,
+            1.63,
+            -0.13389279700417855
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 0,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 0.39,
+          "point": [
+            5.337724223244634,
+            1.63,
+            -1.7191657805680123
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 1,
+          "point": [
+            5.086471334364036,
+            1.63,
+            -2.9130133360913932
+          ],
+          "inside": false
+        }
+      ],
+      "finite_miss": {
+        "signed": 2.0238303701631084,
+        "parameter": 1.0,
+        "point": [
+          5.082352434546323,
+          1.63,
+          -2.9325846074934176
+        ],
+        "inside": false,
+        "uv": [
+          1.0050000000000003,
+          0.5
+        ]
+      },
+      "marks": 55,
+      "copied_grant": "unauthorized_pathway",
+      "inverse_max": 0.0,
+      "e25_to_e14": [
+        -0.5500000000000003,
+        -2.1000000000000005,
+        -4.2
+      ],
+      "e25_to_here": [
+        -0.20000000000000018,
+        -3.2,
+        -6.2
+      ],
+      "finite_post_miss": 4.583121207212395,
+      "fixed_bar_radii": [
+        0.0,
+        4.695742752749559
+      ],
+      "e25_terminal_sample_tangent": [
+        1,
+        6.123233995736766e-17,
+        0
+      ],
+      "e25_last_finite_course": [
+        0.999901651759575,
+        0.014024507423559133,
+        0.0
+      ],
+      "cage_count": 25,
+      "selected_directions": [
+        {
+          "id": "xt-to-xt",
+          "reverse": [
+            0,
+            0,
+            1
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ],
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "e25_to_from": 6.1090097397205065,
+          "e25_to_toward": 6.979971346646059,
+          "e25_to_finite_segment": 6.1090097397205065
+        },
+        {
+          "id": "xt-toward-yt",
+          "reverse": [
+            -0.0,
+            -6.0,
+            -0.0
+          ],
+          "forward": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "toward": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "e25_to_from": 6.2545983084447565,
+          "e25_to_toward": 8.094442537939225,
+          "e25_to_finite_segment": 6.203224967708329
+        },
+        {
+          "id": "yt-toward-yt",
+          "reverse": [
+            -0.0,
+            -6.0,
+            -0.0
+          ],
+          "forward": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "from": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "toward": [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ],
+          "e25_to_from": 5.563479371912232,
+          "e25_to_toward": 6.936303246088143,
+          "e25_to_finite_segment": 5.337359152398583
+        }
+      ],
+      "edge_on": null,
+      "u13_line": [
+        [
+          15,
+          3,
+          0
+        ],
+        [
+          15,
+          3,
+          2
+        ]
+      ],
+      "u17_metric_interval": null,
+      "signed_bar_bounds": null,
+      "five_offset_extent": 0.01
+    },
+    "aB": {
+      "here": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "turn": 1,
+      "e14": [
+        5.65,
+        4.02,
+        -0.7
+      ],
+      "cord": {
+        "paid_out_balance": null,
+        "developed": 3.592112571238583,
+        "chord": 3.318600685547896,
+        "retained_prefix": 0.44901407140482286,
+        "filed_after_prefix": 3.14309849983376
+      },
+      "separation": 4.72784306000104,
+      "e25": [
+        6.2,
+        8.219999999999999,
+        -2.8000000000000003
+      ],
+      "controls": [
+        {
+          "table": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 0,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/01"
+        },
+        {
+          "table": [
+            4.480484634122634,
+            4.683965437367403,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 1,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/02"
+        },
+        {
+          "table": [
+            2.937511385164293,
+            2.3445501008393377,
+            -0.625
+          ],
+          "near": "beyond selected corner",
+          "corner": 2,
+          "far": "outside finite face or on its boundary",
+          "rooming": "ROOMING/03"
+        },
+        {
+          "table": [
+            4.112918131056714,
+            -0.400722115363946,
+            -0.625
+          ],
+          "near": "beyond selected corner",
+          "corner": 3,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/04"
+        },
+        {
+          "table": [
+            6.850248579144512,
+            -0.952041683887968,
+            -0.625
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 4,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/05"
+        },
+        {
+          "table": [
+            8.613721405799577,
+            0.41521343503130126,
+            -0.625
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 5,
+          "far": "outside finite face or on its boundary",
+          "rooming": "ROOMING/06"
+        },
+        {
+          "table": [
+            9.058852080062529,
+            2.2450675720197646,
+            -0.625
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 6,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/07"
+        },
+        {
+          "table": [
+            8.390253923717346,
+            3.941414378889072,
+            -0.625
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 7,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/08"
+        },
+        {
+          "table": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 8,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/01"
+        },
+        {
+          "table": [
+            4.480484634122634,
+            4.683965437367403,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 9,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/02"
+        },
+        {
+          "table": [
+            2.937511385164293,
+            2.3445501008393377,
+            -0.625
+          ],
+          "near": "finite prospective cut",
+          "corner": 10,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/03"
+        },
+        {
+          "table": [
+            4.112918131056714,
+            -0.400722115363946,
+            -0.625
+          ],
+          "near": "finite prospective cut",
+          "corner": 11,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/04"
+        },
+        {
+          "table": [
+            6.850248579144512,
+            -0.952041683887968,
+            -0.625
+          ],
+          "near": "finite prospective cut",
+          "corner": 12,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/05"
+        },
+        {
+          "table": [
+            8.613721405799577,
+            0.41521343503130126,
+            -0.625
+          ],
+          "near": "finite prospective cut",
+          "corner": 13,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/06"
+        },
+        {
+          "table": [
+            9.058852080062529,
+            2.2450675720197646,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 14,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/07"
+        },
+        {
+          "table": [
+            8.390253923717346,
+            3.941414378889072,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 15,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/08"
+        }
+      ],
+      "wedge": [
+        {
+          "parameter": -1,
+          "point": [
+            8.910251297906978,
+            6.021240944313135,
+            -1.23
+          ],
+          "inside": false
+        },
+        {
+          "parameter": -0.42,
+          "point": [
+            8.671355108479526,
+            4.886107202995821,
+            -1.23
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 0,
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 0.39,
+          "point": [
+            8.337724223244635,
+            3.300834219431987,
+            -1.23
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 1,
+          "point": [
+            8.086471334364038,
+            2.1069866639086055,
+            -1.23
+          ],
+          "inside": false
+        }
+      ],
+      "finite_miss": {
+        "signed": 2.023830370163109,
+        "parameter": 1.0000000000000002,
+        "point": [
+          8.082352434546323,
+          2.087415392506582,
+          -1.2300000000000004
+        ],
+        "inside": false,
+        "uv": [
+          1.0050000000000001,
+          0.5000000000000001
+        ]
+      },
+      "marks": 55,
+      "copied_grant": "unauthorized_pathway",
+      "inverse_max": 0.0,
+      "e25_to_e14": [
+        -0.5499999999999998,
+        -4.199999999999999,
+        2.1000000000000005
+      ],
+      "e25_to_here": [
+        -0.20000000000000018,
+        -6.199999999999999,
+        3.2
+      ],
+      "finite_post_miss": 4.583121207212394,
+      "fixed_bar_radii": [
+        0.0,
+        4.695742752749558
+      ],
+      "e25_terminal_sample_tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "e25_last_finite_course": [
+        0.999901651759575,
+        0.0,
+        -0.014024507423559133
+      ],
+      "cage_count": 25,
+      "selected_directions": [
+        {
+          "id": "xt-to-xt",
+          "reverse": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "forward": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "from": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "e25_to_from": 6.109009739720505,
+          "e25_to_toward": 6.9799713466460584,
+          "e25_to_finite_segment": 6.109009739720505
+        },
+        {
+          "id": "xt-toward-yt",
+          "reverse": [
+            -0.0,
+            -0.0,
+            6.0
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "e25_to_from": 6.254598308444755,
+          "e25_to_toward": 8.094442537939225,
+          "e25_to_finite_segment": 6.203224967708328
+        },
+        {
+          "id": "yt-toward-yt",
+          "reverse": [
+            -0.0,
+            -0.0,
+            6.0
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "from": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "toward": [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ],
+          "e25_to_from": 5.563479371912231,
+          "e25_to_toward": 6.936303246088142,
+          "e25_to_finite_segment": 5.337359152398582
+        }
+      ],
+      "edge_on": null,
+      "u13_line": [
+        [
+          18.0,
+          5.02,
+          -2.6
+        ],
+        [
+          18.0,
+          7.02,
+          -2.6
+        ]
+      ],
+      "u17_metric_interval": null,
+      "signed_bar_bounds": null,
+      "five_offset_extent": 0.009999999999999998
+    },
+    "bA": {
+      "here": [
+        3,
+        0,
+        -3
+      ],
+      "turn": 1,
+      "e14": [
+        2.65,
+        1.0999999999999999,
+        -1.0
+      ],
+      "cord": {
+        "paid_out_balance": null,
+        "developed": 3.592112571238583,
+        "chord": 3.318600685547896,
+        "retained_prefix": 0.44901407140482286,
+        "filed_after_prefix": 3.14309849983376
+      },
+      "separation": 4.727843060001041,
+      "e25": [
+        3.2,
+        3.2,
+        3.2
+      ],
+      "controls": [
+        {
+          "table": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 0,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/01"
+        },
+        {
+          "table": [
+            1.480484634122634,
+            1.025,
+            -0.33603456263259623
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 1,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/02"
+        },
+        {
+          "table": [
+            -0.06248861483570689,
+            1.025,
+            -2.675449899160662
+          ],
+          "near": "beyond selected corner",
+          "corner": 2,
+          "far": "outside finite face or on its boundary",
+          "rooming": "ROOMING/03"
+        },
+        {
+          "table": [
+            1.1129181310567142,
+            1.025,
+            -5.4207221153639455
+          ],
+          "near": "beyond selected corner",
+          "corner": 3,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/04"
+        },
+        {
+          "table": [
+            3.8502485791445116,
+            1.025,
+            -5.9720416838879675
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 4,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/05"
+        },
+        {
+          "table": [
+            5.613721405799577,
+            1.025,
+            -4.604786564968698
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 5,
+          "far": "outside finite face or on its boundary",
+          "rooming": "ROOMING/06"
+        },
+        {
+          "table": [
+            6.05885208006253,
+            1.025,
+            -2.774932427980235
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 6,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/07"
+        },
+        {
+          "table": [
+            5.390253923717347,
+            1.025,
+            -1.0785856211109275
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 7,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/08"
+        },
+        {
+          "table": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 8,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/01"
+        },
+        {
+          "table": [
+            1.480484634122634,
+            1.025,
+            -0.33603456263259623
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 9,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/02"
+        },
+        {
+          "table": [
+            -0.06248861483570689,
+            1.025,
+            -2.675449899160662
+          ],
+          "near": "finite prospective cut",
+          "corner": 10,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/03"
+        },
+        {
+          "table": [
+            1.1129181310567142,
+            1.025,
+            -5.4207221153639455
+          ],
+          "near": "finite prospective cut",
+          "corner": 11,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/04"
+        },
+        {
+          "table": [
+            3.8502485791445116,
+            1.025,
+            -5.9720416838879675
+          ],
+          "near": "finite prospective cut",
+          "corner": 12,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/05"
+        },
+        {
+          "table": [
+            5.613721405799577,
+            1.025,
+            -4.604786564968698
+          ],
+          "near": "finite prospective cut",
+          "corner": 13,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/06"
+        },
+        {
+          "table": [
+            6.05885208006253,
+            1.025,
+            -2.774932427980235
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 14,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/07"
+        },
+        {
+          "table": [
+            5.390253923717347,
+            1.025,
+            -1.0785856211109275
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 15,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/08"
+        }
+      ],
+      "wedge": [
+        {
+          "parameter": -1,
+          "point": [
+            5.91025129790698,
+            1.63,
+            1.0012409443131345
+          ],
+          "inside": false
+        },
+        {
+          "parameter": -0.42,
+          "point": [
+            5.671355108479526,
+            1.63,
+            -0.13389279700417855
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 0,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 0.39,
+          "point": [
+            5.337724223244634,
+            1.63,
+            -1.7191657805680123
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 1,
+          "point": [
+            5.086471334364036,
+            1.63,
+            -2.9130133360913932
+          ],
+          "inside": false
+        }
+      ],
+      "finite_miss": {
+        "signed": 2.0238303701631084,
+        "parameter": 1.0,
+        "point": [
+          5.082352434546323,
+          1.63,
+          -2.9325846074934176
+        ],
+        "inside": false,
+        "uv": [
+          1.0050000000000003,
+          0.5
+        ]
+      },
+      "marks": 74,
+      "copied_grant": "unauthorized_pathway",
+      "inverse_max": 0.0,
+      "e25_to_e14": [
+        -0.5500000000000003,
+        -2.1000000000000005,
+        -4.2
+      ],
+      "e25_to_here": [
+        -0.20000000000000018,
+        -3.2,
+        -6.2
+      ],
+      "finite_post_miss": 4.583121207212395,
+      "fixed_bar_radii": [
+        0.0,
+        4.695742752749559
+      ],
+      "e25_terminal_sample_tangent": [
+        1,
+        6.123233995736766e-17,
+        0
+      ],
+      "e25_last_finite_course": [
+        0.999901651759575,
+        0.014024507423559133,
+        0.0
+      ],
+      "cage_count": 25,
+      "selected_directions": [
+        {
+          "id": "xt-to-xt",
+          "reverse": [
+            0,
+            0,
+            1
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ],
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "toward": [
+            3,
+            0,
+            -3
+          ],
+          "e25_to_from": 6.1090097397205065,
+          "e25_to_toward": 6.979971346646059,
+          "e25_to_finite_segment": 6.1090097397205065
+        },
+        {
+          "id": "xt-toward-yt",
+          "reverse": [
+            -0.0,
+            -6.0,
+            -0.0
+          ],
+          "forward": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "toward": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "e25_to_from": 6.2545983084447565,
+          "e25_to_toward": 8.094442537939225,
+          "e25_to_finite_segment": 6.203224967708329
+        },
+        {
+          "id": "yt-toward-yt",
+          "reverse": [
+            -0.0,
+            -6.0,
+            -0.0
+          ],
+          "forward": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "from": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "toward": [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ],
+          "e25_to_from": 5.563479371912232,
+          "e25_to_toward": 6.936303246088143,
+          "e25_to_finite_segment": 5.337359152398583
+        }
+      ],
+      "edge_on": null,
+      "u13_line": [
+        [
+          15,
+          3,
+          0
+        ],
+        [
+          15,
+          3,
+          2
+        ]
+      ],
+      "u17_metric_interval": null,
+      "signed_bar_bounds": null,
+      "five_offset_extent": 0.01
+    },
+    "bB": {
+      "here": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "turn": 1,
+      "e14": [
+        5.65,
+        4.02,
+        -0.7
+      ],
+      "cord": {
+        "paid_out_balance": null,
+        "developed": 3.592112571238583,
+        "chord": 3.318600685547896,
+        "retained_prefix": 0.44901407140482286,
+        "filed_after_prefix": 3.14309849983376
+      },
+      "separation": 4.72784306000104,
+      "e25": [
+        6.2,
+        8.219999999999999,
+        -2.8000000000000003
+      ],
+      "controls": [
+        {
+          "table": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 0,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/01"
+        },
+        {
+          "table": [
+            4.480484634122634,
+            4.683965437367403,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 1,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/02"
+        },
+        {
+          "table": [
+            2.937511385164293,
+            2.3445501008393377,
+            -0.625
+          ],
+          "near": "beyond selected corner",
+          "corner": 2,
+          "far": "outside finite face or on its boundary",
+          "rooming": "ROOMING/03"
+        },
+        {
+          "table": [
+            4.112918131056714,
+            -0.400722115363946,
+            -0.625
+          ],
+          "near": "beyond selected corner",
+          "corner": 3,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/04"
+        },
+        {
+          "table": [
+            6.850248579144512,
+            -0.952041683887968,
+            -0.625
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 4,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/05"
+        },
+        {
+          "table": [
+            8.613721405799577,
+            0.41521343503130126,
+            -0.625
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 5,
+          "far": "outside finite face or on its boundary",
+          "rooming": "ROOMING/06"
+        },
+        {
+          "table": [
+            9.058852080062529,
+            2.2450675720197646,
+            -0.625
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 6,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/07"
+        },
+        {
+          "table": [
+            8.390253923717346,
+            3.941414378889072,
+            -0.625
+          ],
+          "near": "outside finite face or on its boundary",
+          "corner": 7,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/08"
+        },
+        {
+          "table": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 8,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/01"
+        },
+        {
+          "table": [
+            4.480484634122634,
+            4.683965437367403,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 9,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/02"
+        },
+        {
+          "table": [
+            2.937511385164293,
+            2.3445501008393377,
+            -0.625
+          ],
+          "near": "finite prospective cut",
+          "corner": 10,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/03"
+        },
+        {
+          "table": [
+            4.112918131056714,
+            -0.400722115363946,
+            -0.625
+          ],
+          "near": "finite prospective cut",
+          "corner": 11,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/04"
+        },
+        {
+          "table": [
+            6.850248579144512,
+            -0.952041683887968,
+            -0.625
+          ],
+          "near": "finite prospective cut",
+          "corner": 12,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/05"
+        },
+        {
+          "table": [
+            8.613721405799577,
+            0.41521343503130126,
+            -0.625
+          ],
+          "near": "finite prospective cut",
+          "corner": 13,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/06"
+        },
+        {
+          "table": [
+            9.058852080062529,
+            2.2450675720197646,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 14,
+          "far": "beyond selected corner",
+          "rooming": "ROOMING/07"
+        },
+        {
+          "table": [
+            8.390253923717346,
+            3.941414378889072,
+            -0.625
+          ],
+          "near": "behind or at Groundward origin",
+          "corner": 15,
+          "far": "behind or at Groundward origin",
+          "rooming": "ROOMING/08"
+        }
+      ],
+      "wedge": [
+        {
+          "parameter": -1,
+          "point": [
+            8.910251297906978,
+            6.021240944313135,
+            -1.23
+          ],
+          "inside": false
+        },
+        {
+          "parameter": -0.42,
+          "point": [
+            8.671355108479526,
+            4.886107202995821,
+            -1.23
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 0,
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 0.39,
+          "point": [
+            8.337724223244635,
+            3.300834219431987,
+            -1.23
+          ],
+          "inside": true
+        },
+        {
+          "parameter": 1,
+          "point": [
+            8.086471334364038,
+            2.1069866639086055,
+            -1.23
+          ],
+          "inside": false
+        }
+      ],
+      "finite_miss": {
+        "signed": 2.023830370163109,
+        "parameter": 1.0000000000000002,
+        "point": [
+          8.082352434546323,
+          2.087415392506582,
+          -1.2300000000000004
+        ],
+        "inside": false,
+        "uv": [
+          1.0050000000000001,
+          0.5000000000000001
+        ]
+      },
+      "marks": 74,
+      "copied_grant": "unauthorized_pathway",
+      "inverse_max": 0.0,
+      "e25_to_e14": [
+        -0.5499999999999998,
+        -4.199999999999999,
+        2.1000000000000005
+      ],
+      "e25_to_here": [
+        -0.20000000000000018,
+        -6.199999999999999,
+        3.2
+      ],
+      "finite_post_miss": 4.583121207212394,
+      "fixed_bar_radii": [
+        0.0,
+        4.695742752749558
+      ],
+      "e25_terminal_sample_tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "e25_last_finite_course": [
+        0.999901651759575,
+        0.0,
+        -0.014024507423559133
+      ],
+      "cage_count": 25,
+      "selected_directions": [
+        {
+          "id": "xt-to-xt",
+          "reverse": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "forward": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "from": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "e25_to_from": 6.109009739720505,
+          "e25_to_toward": 6.9799713466460584,
+          "e25_to_finite_segment": 6.109009739720505
+        },
+        {
+          "id": "xt-toward-yt",
+          "reverse": [
+            -0.0,
+            -0.0,
+            6.0
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "e25_to_from": 6.254598308444755,
+          "e25_to_toward": 8.094442537939225,
+          "e25_to_finite_segment": 6.203224967708328
+        },
+        {
+          "id": "yt-toward-yt",
+          "reverse": [
+            -0.0,
+            -0.0,
+            6.0
+          ],
+          "forward": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "from": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "toward": [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ],
+          "e25_to_from": 5.563479371912231,
+          "e25_to_toward": 6.936303246088142,
+          "e25_to_finite_segment": 5.337359152398582
+        }
+      ],
+      "edge_on": null,
+      "u13_line": [
+        [
+          18.0,
+          5.02,
+          -2.6
+        ],
+        [
+          18.0,
+          7.02,
+          -2.6
+        ]
+      ],
+      "u17_metric_interval": null,
+      "signed_bar_bounds": null,
+      "five_offset_extent": 0.009999999999999998
+    }
+  }
+}
