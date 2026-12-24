@@ -2315,3 +2315,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-230 Receiving Return](bill-xxii-janusite-atlas/cr230-receiving-xxvi.md) · Signed inherited TWIST, Gallery Door-aligned Purchasing and fixed Stanchion.
 
 [XXVI CR-230 Worked Return](bill-xxii-janusite-atlas/cr230-worked-xxvi.md) · Signed inherited TWIST, Gallery Door-aligned Purchasing and fixed Stanchion.
+
+[XXVI CR-231 Receiving Return](bill-xxii-janusite-atlas/cr231-receiving-xxvi.md) · U13 paired Arcs, signed Hairpin and two Tail PINNING phases.
