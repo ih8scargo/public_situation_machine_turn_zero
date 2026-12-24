@@ -1,0 +1,276 @@
+{
+  "entry": {
+    "commit": "002265d89def8bc70c3257872e9aed9c3a954d33",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr210/entry.json"
+  },
+  "candidate": "ee104a20b7b2f98a0193ca9e882b6e6344ce333a",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr210/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr210-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr210-source-return.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "ac418ae9d77327af33cc5b49445bb2f0461edf9d",
+    "profile": "Read-only branch for entry and exact source inspection of the separately pinned Gobbs served 45e0837b512e430260ade6f780f2e1d4a2a17000. Native replay pending production of the established runtime and applicable native preflight."
+  },
+  "register": {
+    "commit": "ee104a20b7b2f98a0193ca9e882b6e6344ce333a",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "No Caging interval or Table stock changed."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The independent Groundward origin and fixed optical references retain their source roles."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "Native ordinary connected B replay and viewport witness remain unexecuted."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Acquired source custody checks and prepared phase and TERM distinction were read in the pinned code."
+    },
+    "CI-029": {
+      "standing": "held",
+      "account": "A finite B-owned occupied section with verified contact and clearance is absent."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Historical layout and viewport evidence retain their prior scopes."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Mounted U13 Return remains open while the bounded Workshop result retains its scope."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "No supported bodily transfer or occupied passage was verified."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Diagnostic optical targets and fixed references retain their source distinctions."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The exact source refusals and consequential election guard were left intact."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "The ONE Rod is last evidenced with Head A at S. Tail B has received no release."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Acquired TURN 1, separate authored prospective TERM and prior returned Hailing remain distinct by scope."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Current and authored File, TERM and owner remain subject to their existing checks."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "The ordered signed Bar/Cage correspondence and finite receiving seat remain unbound."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The B-owned mounted Opening and supported continuation remain unverified."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Earlier signed reciprocal chart and panel evidence remains in its original scope."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "The independently authorized B prepared fixture and signed occupied succession remain to be witnessed."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Head A and Tail B remain separate Offices and source scopes."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "No new persisted state or replay was inferred from source inspection."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+    "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+    "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Documentary Invariants preflight on the exact committed entry. Native Mix precommit and postflight unexecuted because the established runtime was not available.",
+      "evidence": {
+        "commit": "ee104a20b7b2f98a0193ca9e882b6e6344ce333a",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr210-receiving.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Elixir, Mix and psql absent from PATH. Connected B occurrence and eligibility remain unverified."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "The exact executable source was inspected and the first unbound operands were independently traced. No native fixture was executed.",
+      "evidence": {
+        "commit": "ee104a20b7b2f98a0193ca9e882b6e6344ce333a",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr210-source-return.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted artifact, index and role pointer readback follows the seal."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Documentary-only changes. Protected source and register remain pinned."
+    }
+  }
+}
