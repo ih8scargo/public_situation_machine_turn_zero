@@ -393,6 +393,18 @@ async function checkPrepared(profile, layout) {
   const [first, second] = marks
   assert.notEqual(first.identity, second.identity)
   const face = packet.cages.find(cage => cage.id === "inscription-letter-18")
+  const register = face.face_registration
+  assert.equal(register.office, "public prepared Regarding")
+  assert.equal(register.occurrence, face.id)
+  assert.equal(register.chart, "A")
+  assert.equal(register.faces.length, 18)
+  assert.deepEqual(register.faces.slice(0, 2).map(face => face.id),
+    [register.toes.leading.face, register.toes.trailing.face])
+  assert.notDeepEqual(register.toes.leading.point, register.toes.trailing.point)
+  assert.ok(register.faces.some(face => face.refusal))
+  assert.ok(register.faces.filter(face => !face.refusal)
+    .every(face => face.ordered_four.length === 4 && face.inverse_residual < 1e-9))
+  assert.ok(!JSON.stringify(register).includes(second.identity))
   const occurrence = {identity: second.identity, ordinal: second.address,
     cage_face: face.id, cage_index: face.index, source}
 
@@ -428,6 +440,8 @@ async function checkPrepared(profile, layout) {
   await open(localities)
   await open(cages)
   await button(cages.locator(`[data-cage-id="${face.id}"]`))
+  await button(cages.locator("[data-cage-read-view]"))
+  await cages.locator("[data-cage-out-reading]").getByText(/finite FOUR references of 18/).waitFor()
   await cages.locator("[data-loading-occurrence]").selectOption(second.identity)
   await button(cages.locator("[data-loading-elect]"))
   await cages.locator("[data-loading-status]").getByText(/Prepared occurrence 2/).waitFor()
@@ -492,7 +506,15 @@ async function checkPrepared(profile, layout) {
     const el = document.querySelector("#at-rest-hook")
     return window.liveSocket.owner(el).getHook(el).appliance.conjointRegard?.chart === "B"
   })
-  const b = (await send("inscriptioning", {occurrence})).native_loading
+  const reciprocalPacket = await send("inscriptioning", {occurrence})
+  const reciprocalRegister = reciprocalPacket.cages.find(cage => cage.id === face.id).face_registration
+  assert.equal(reciprocalRegister.chart, "B")
+  assert.notDeepEqual(reciprocalRegister.toes.leading.point, register.toes.leading.point)
+  assert.deepEqual(reciprocalRegister.faces.map(({id, refusal}) => [id, refusal]),
+    register.faces.map(({id, refusal}) => [id, refusal]))
+  assert.ok(reciprocalRegister.faces.filter(face => !face.refusal)
+    .every(face => face.inverse_residual < 1e-9))
+  const b = reciprocalPacket.native_loading
   assert.deepEqual(b.source, a.source)
   assert.deepEqual(b.mark, a.mark)
   assert.equal(a.seated.reference,b.seated.reference)

@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
     CardThreshold,
     CardRelationings,
     Computatorium,
+    CubicalFaceRegistration,
     InscriptionResolution,
     NinthPerch,
     ProjectioningManifold,
@@ -283,6 +284,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
     Map.merge(Map.take(cage, ~w(id index letter word interval)), %{
       source: cage["source"],
       carrier: @coil_source,
+      face_registration: CubicalFaceRegistration.read(cage, chart),
       invariants: ~w(CI-101 CI-102 CI-136 CI-142),
       native: %{anchor: anchor, edges: edges, basis: [tangent, across, normal]},
       signed: %{

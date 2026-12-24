@@ -137,11 +137,16 @@ export class AtRestConjoint {
     })
     appliance.listen(this.cageViewControl, "click", () => {
       if (this.localityReading?.chart !== this.chart) return
+      const cage = this.cageReading?.find(({id}) => id === this.activeCage)
+      if (!cage) return
+      const {faces, toes} = cage.face_registration ?? {faces: [], toes: null}
+      const qualified = faces.filter(face => !face.refusal).length
       const {center, yaw, elevation, range, zoom} = appliance.model.view
       const coordinates = center.toArray().map(value => value.toFixed(6)).join(", ")
       this.cageViewReading.textContent =
         `View ${this.localityReading.chart} · ${this.activeCage} · native Regard center (${coordinates}) · ` +
-        `yaw ${yaw.toFixed(6)} rad · elevation ${elevation.toFixed(6)} rad · range ${range.toFixed(6)} · zoom ${zoom.toFixed(6)}.`
+        `yaw ${yaw.toFixed(6)} rad · elevation ${elevation.toFixed(6)} rad · range ${range.toFixed(6)} · zoom ${zoom.toFixed(6)}. ` +
+        (toes ? `${qualified} finite FOUR references of ${faces.length} · Toe references ${toes.leading.face} and ${toes.trailing.face}.` : "")
     })
     appliance.listen(this.cages.querySelector("[data-cage-return]"), "click", () => {
       this.restoreCageView()

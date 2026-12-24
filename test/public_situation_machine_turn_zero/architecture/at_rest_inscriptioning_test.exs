@@ -5,7 +5,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioningTest d
     AtRestInscriptioning,
     CardMotor,
     CardRelationings,
+    CubicalFaceRegistration,
     HelicalNext,
+    InscriptionResolution,
     OperativeAtRest
   }
 
@@ -55,5 +57,56 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioningTest d
         assert_in_delta 1, Enum.sum(Enum.map(reciprocal, &(&1 * &1))), 1.0e-8
       end
     end
+  end
+
+  test "public signed FOUR and Toe references keep their inverses and distinct civic E occurrences" do
+    %{roundabout: course} = HelicalNext.reference()
+    by_chart = for chart <- ~w(A B), do: AtRestInscriptioning.cages(course, chart)
+
+    for {a, b} <- Enum.zip(hd(by_chart), List.last(by_chart)) do
+      a = a.face_registration
+      b = b.face_registration
+      assert a.occurrence == b.occurrence
+      refute a.toes.leading.point == a.toes.trailing.point
+      assert b.toes.leading.point == CardRelationings.point(a.toes.leading.point, "B")
+      assert b.toes.trailing.point == CardRelationings.point(a.toes.trailing.point, "B")
+      assert length(a.faces) == 18
+      assert Enum.any?(a.faces, &Map.has_key?(&1, :refusal))
+
+      for {face_a, face_b} <- Enum.zip(a.faces, b.faces) do
+        assert face_a.id == face_b.id
+        assert length(face_a.ordered_four) == 4
+
+        assert face_b.ordered_four ==
+                 Enum.map(face_a.ordered_four, &CardRelationings.point(&1, "B"))
+
+        assert face_a[:refusal] == face_b[:refusal]
+
+        if face_a[:normal] do
+          assert face_a.inverse_residual < 1.0e-9
+          assert face_b.inverse_residual < 1.0e-9
+          for local <- face_b.local_four, do: assert_in_delta(Enum.at(local, 2), 0, 1.0e-9)
+        end
+      end
+
+      [leading, trailing | _] = b.faces
+      assert leading.id == b.toes.leading.face
+      assert trailing.id == b.toes.trailing.face
+      assert leading.normal && trailing.normal
+    end
+
+    [e3, e25] =
+      for ordinal <- [3, 25] do
+        id = "inscription-letter-#{ordinal}"
+        cage = InscriptionResolution.curved_cage(id)
+        assert cage["letter"] == "E"
+        CubicalFaceRegistration.read(cage, "B")
+      end
+
+    assert e3.preceding == "inscription-letter-2"
+    assert e3.following == "inscription-letter-4"
+    assert e25.preceding == "inscription-letter-24"
+    assert e25.following == nil
+    refute e3.toes.leading.face == e25.toes.leading.face
   end
 end
