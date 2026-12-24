@@ -2148,6 +2148,10 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 
 [Signed native Return](bill-xxii-janusite-atlas/cr198-xxv/README.md) carries both independent Seats, local Table pivot and exact return, reciprocal .01 and CUP side, and the fixed Field-side ray through changing common Bar cuts and unequal ordered edge poses. The recognized source/SEVENTH link from a camera-indicated held target and consequent Netting remain held. Human STOP and the separate Station 24 election carry.
 
+## XXVI · CR-199 · Water Table, Cornering and Detented Re-sounding
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr199-xxvi.md) takes up signed Cornering, the two Table offices, exact CR-198 held-source evidence and the separate Stationing and receiving holds.
+
 ### CR-199 · Bill Green XXV · Water Table and signed Cornering FOR XXVI
 
 [Worked Return](bill-xxii-janusite-atlas/cr199-xxv/README.md) records the stock Table planes, PRETEND three-extent stand, five-section developed Road and finite misses, CUBICAL Mark reservation without geometric setback, Station and Letter sources, and qualified single-ticket native election beside separate read-only owner previews. CUP/HORN mounting and consequent Netting remain held.
