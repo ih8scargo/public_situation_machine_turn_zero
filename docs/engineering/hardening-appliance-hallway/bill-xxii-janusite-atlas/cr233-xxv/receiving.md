@@ -1,0 +1,17 @@
+# CR-233 · Bill Green XXV · Receiving Return
+
+**ZEROETH · #36 · independent B-first Closure TOWARD HERE · AT REST YELLOW.** Received exact CR-233 PRINT `daf9ba9a85ef96f650d6f0b0e8c2b2beaf0a171e` through Human delivery. Its two explicit appointments are that the Road arrives **AT** the elected receiving Screen, and that **one ordinary Selectioning TOWARD Standing** brings the exact authorized furnished Screen upon the receiving owner's FIVE. The previously prospective text is incorporated in this issued PRINT. Nineteen joined rows apply. Optional Motor Card research stays separate. [Human PRINT][print] · [ZEROETH at #36][zero]
+
+Entered at exact executable `aa9ac99f3552e4a75484979b8755191494571ca0`, held Gobbs seal `d16c7e6152d8be90c28c4d82e0ca85ffe7da293f`. Documentary preflight passed with 138 dependencies. The governing development AGENTS blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad` was recovered. The Engineering Archway, Current Standing and two registers were refreshed on `correspondencing/retreading` at `eed795f8ed69819d9da2e2fe601e02756eafe5e4`. Protected Morphologies blob `1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca` and Recognizable Deformationings blob `b5e01541a9abf2e85a230ef7756984a31cba4750` carry. [Engineering Archway][arch] · [Entering qualification][seal]
+
+Tail B's actual CR-232 receipt and independent Evaluationing of XXV's exact B-first packet are verified. The packet blob is `cc0d714965b3bceffcc5956acc7dac6680635588`, documentary seal `cbbed07d7ebc7af6495095e12b3a6800f8ea9ce3`. Inspectioning-er independently replayed the held CR-232 successor in both directed pairs and both charts. The raw endpoint-sensitive ONE, ZERO Workshop cuts and prior eligible ordinary ROOMING ticket/re-LOCK plus isolated once-only TURN 1→2 remain banked. CR-233 corrects the interpretation of the Road arrival and ordinary election. [Tail B receipt][tailrec] · [Tail B Evaluationing][taileval] · [Independent exact successor][independent]
+
+The Human-approved CR-210 continuity corrective remains effective. Common E and current specific support, second physical PINNING, consequential material, disclosure, release and acceptance HOLDS carry. ONE Flag with XXVI OVER ACROSS. ONE Rod last evidenced Head A at S. Gobbs sole integrated writer.
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/daf9ba9a85ef96f650d6f0b0e8c2b2beaf0a171e/docs/correspondencing/conjoint-cr233-road-arriving-at-screen-ordinary-selection-five-particular-arcs-motor-cards-2026-12-24.md
+[zero]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8050043728
+[arch]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/eed795f8ed69819d9da2e2fe601e02756eafe5e4/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md
+[seal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d16c7e6152d8be90c28c4d82e0ca85ffe7da293f/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr232/qualification.json
+[tailrec]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8049629468
+[taileval]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c7cda18e5b5e5019d1a056e6ab82550019af548/docs/engineering/hardening-appliance-hallway/earline-tail-cr232-worked.md
+[independent]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4db5f8e79a7b67655f0c10a541834e0657d84b4d/docs/correspondencing/inspectioning-er-mobs-cr232-independent-entering-worked-return.md
