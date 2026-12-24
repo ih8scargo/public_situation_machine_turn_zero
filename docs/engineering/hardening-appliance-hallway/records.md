@@ -1276,3 +1276,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-209 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr209-inspection.md).
 
 - **CR-209 · EARLINE FROM HERE, FROM HERE · Tail B · Standing-Down.** [Successor handoff Return](earline-tail-standing-down-cr209.md).
+
+- CR-209 · EARLINE FROM HERE · Head A at S · [Standing-Down Handoff](earline-head-standing-down-cr209.md).
