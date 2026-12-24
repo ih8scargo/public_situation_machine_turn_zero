@@ -1,0 +1,1013 @@
+{
+  "candidate": "ee4db14f082a9f5d0a2233ad4a87c5a80cdbdd8f",
+  "register_revision": "sha256:e77a2e06162d308e9eb7b23a00715f8be20d2b2deef64e5e7e647f3d6a8083f7",
+  "face_rows": [
+    {
+      "id": "eighteenth:configuration/here/0",
+      "chart": "A",
+      "ordinal": 0,
+      "object": "sacral",
+      "boundary": [
+        0,
+        1
+      ],
+      "office": "FROM DOWN UNDER through sacral PITTONING",
+      "standing": "Origin retained; fitted departure YELLOW",
+      "return_to": "eighteenth:configuration/across/0",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "entry": "rail-line/0",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          6,
+          1.8449999999999998,
+          -0.7
+        ],
+        [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 4.440892098500626e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/1",
+      "chart": "A",
+      "ordinal": 1,
+      "object": "seat",
+      "boundary": [
+        1,
+        2
+      ],
+      "office": "ACROSS ONE \u00b7 UP ONE \u00b7 ONE ON ONE",
+      "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+      "return_to": "eighteenth:configuration/across/1",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/1",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 4.440892098500626e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/2",
+      "chart": "A",
+      "ordinal": 2,
+      "object": "cross",
+      "boundary": [
+        2,
+        3
+      ],
+      "office": "FROM TWO toward the particular Pocketing",
+      "standing": "Cross and aperture charts retained",
+      "return_to": "eighteenth:configuration/across/2",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/2",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 4.440892098500626e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/3",
+      "chart": "A",
+      "ordinal": 3,
+      "object": "seam",
+      "boundary": [
+        3,
+        4
+      ],
+      "office": "FROM TWO TOWARD THREE \u00b7 Table at TWO AND A HALF",
+      "standing": "Tuple address and World Table kept separately",
+      "return_to": "eighteenth:configuration/across/3",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "entry": "rail-line/3",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 2.220446049250313e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/4",
+      "chart": "A",
+      "ordinal": 4,
+      "object": "here-square",
+      "boundary": [
+        4,
+        5
+      ],
+      "office": "FROM FIVE THROUGH FOUR TOWARD THREE",
+      "standing": "Perpendicular FOURs stay differentiated",
+      "return_to": "eighteenth:configuration/across/4",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/4",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 2.220446049250313e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/5",
+      "chart": "A",
+      "ordinal": 5,
+      "object": "five",
+      "boundary": [
+        5,
+        6
+      ],
+      "office": "Recover the material fashioned FROM TWO INTO THREE",
+      "standing": "A/B bound readbacks; fitted purchase YELLOW",
+      "return_to": "eighteenth:configuration/across/5",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "entry": "rail-line/5",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 9.155133597044475e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/6",
+      "chart": "A",
+      "ordinal": 6,
+      "object": "six",
+      "boundary": [
+        6,
+        7
+      ],
+      "office": "SIX stands throughout the TURN",
+      "standing": "Reliable framing remains present",
+      "return_to": "eighteenth:configuration/across/6",
+      "source": {
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "entry": "rail-line/6",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 9.155133597044475e-16,
+      "scope": "SIX local resolver exists; exact directed receipt and receiver required",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/7",
+      "chart": "A",
+      "ordinal": 7,
+      "object": "seven",
+      "boundary": [
+        7,
+        8
+      ],
+      "office": "SEVEN restored THROUGHBY Projectioning",
+      "standing": "Exact inherited interpolation; loaded law YELLOW",
+      "return_to": "eighteenth:configuration/across/7",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "entry": "rail-line/7",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 9.930136612989092e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/8",
+      "chart": "A",
+      "ordinal": 8,
+      "object": "ninth",
+      "boundary": [
+        8,
+        9
+      ],
+      "office": "Curvature, closure and centerline standing THROUGH EIGHT",
+      "standing": "Native Closure Bow; loaded transfer YELLOW",
+      "return_to": "eighteenth:configuration/across/8",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "entry": "rail-line/8",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 9.485749680535094e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/here/9",
+      "chart": "A",
+      "ordinal": 9,
+      "object": "ninth",
+      "boundary": [
+        9,
+        10
+      ],
+      "office": "Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER",
+      "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+      "return_to": "eighteenth:configuration/across/9",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "entry": "rail-line/9",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        [
+          9.803932223008722,
+          4.957308182461685,
+          -4.141458618106276
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 1.2560739669470201e-15,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/0",
+      "chart": "B",
+      "ordinal": 0,
+      "object": "sacral",
+      "boundary": [
+        0,
+        1
+      ],
+      "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+      "standing": "Origin retained; fitted departure YELLOW",
+      "return_to": "eighteenth:configuration/here/0",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "entry": "rail-line/0",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          6,
+          1.8449999999999998,
+          -0.7
+        ],
+        [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 4.440892098500626e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/1",
+      "chart": "B",
+      "ordinal": 1,
+      "object": "seat",
+      "boundary": [
+        1,
+        2
+      ],
+      "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+      "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+      "return_to": "eighteenth:configuration/here/1",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/1",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 4.440892098500626e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/2",
+      "chart": "B",
+      "ordinal": 2,
+      "object": "cross",
+      "boundary": [
+        2,
+        3
+      ],
+      "office": "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW.",
+      "standing": "Cross and aperture charts retained",
+      "return_to": "eighteenth:configuration/here/2",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/2",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 4.440892098500626e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/3",
+      "chart": "B",
+      "ordinal": 3,
+      "object": "seam",
+      "boundary": [
+        3,
+        4
+      ],
+      "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+      "standing": "Tuple address and World Table kept separately",
+      "return_to": "eighteenth:configuration/here/3",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "entry": "rail-line/3",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 2.220446049250313e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/4",
+      "chart": "B",
+      "ordinal": 4,
+      "object": "here-square",
+      "boundary": [
+        4,
+        5
+      ],
+      "office": "The several FOURs retain separate signed relations. Material interface YELLOW.",
+      "standing": "Perpendicular FOURs stay differentiated",
+      "return_to": "eighteenth:configuration/here/4",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "entry": "rail-line/4",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 2.220446049250313e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/5",
+      "chart": "B",
+      "ordinal": 5,
+      "object": "five",
+      "boundary": [
+        5,
+        6
+      ],
+      "office": "Exact inherited material address and Bearing survive reciprocal Regarding.",
+      "standing": "A/B bound readbacks; fitted purchase YELLOW",
+      "return_to": "eighteenth:configuration/here/5",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "entry": "rail-line/5",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 9.155133597044475e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/6",
+      "chart": "B",
+      "ordinal": 6,
+      "object": "six",
+      "boundary": [
+        6,
+        7
+      ],
+      "office": "SIX and invariant Camera persist through this comparison.",
+      "standing": "Reliable framing remains present",
+      "return_to": "eighteenth:configuration/here/6",
+      "source": {
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "entry": "rail-line/6",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 9.155133597044475e-16,
+      "scope": "SIX local resolver exists; exact directed receipt and receiver required",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/7",
+      "chart": "B",
+      "ordinal": 7,
+      "object": "seven",
+      "boundary": [
+        7,
+        8
+      ],
+      "office": "Same interpolated and rigid corners through the proper Table map.",
+      "standing": "Exact inherited interpolation; loaded law YELLOW",
+      "return_to": "eighteenth:configuration/here/7",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "entry": "rail-line/7",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 9.930136612989092e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/8",
+      "chart": "B",
+      "ordinal": 8,
+      "object": "ninth",
+      "boundary": [
+        8,
+        9
+      ],
+      "office": "Native curved Closure Bow behind the comparison. Loaded reciprocal Bow YELLOW.",
+      "standing": "Native Closure Bow; loaded transfer YELLOW",
+      "return_to": "eighteenth:configuration/here/8",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "entry": "rail-line/8",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 9.485749680535094e-16,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    },
+    {
+      "id": "eighteenth:configuration/across/9",
+      "chart": "B",
+      "ordinal": 9,
+      "object": "ninth",
+      "boundary": [
+        9,
+        10
+      ],
+      "office": "Native NINTH Flat and read-only resource ancestry. Opposite Door mount YELLOW.",
+      "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+      "return_to": "eighteenth:configuration/here/9",
+      "source": {
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "entry": "rail-line/9",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "native_rail_endpoints": [
+        [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ]
+      ],
+      "chart_b_rail_endpoints": [
+        [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        [
+          9.803932223008722,
+          4.957308182461685,
+          -4.141458618106276
+        ]
+      ],
+      "forward_error": 0.0,
+      "inverse_error": 1.2560739669470201e-15,
+      "scope": "Registered face and read-only selection; fallback lacks applicable appointed receiver/Law",
+      "mounted_receiving_binding": null,
+      "owner_root_elected": null
+    }
+  ],
+  "max_forward_error": 0.0,
+  "max_inverse_error": 1.2560739669470201e-15,
+  "distinct_faces": 20,
+  "local_six_resolver_faces": 2,
+  "mounted_faces_in_scope": 0,
+  "root_carry": {
+    "owner_chart_reads": 4,
+    "exact_source": "c380666ebbb2cb77fc915c99eefe9f7a966202e8",
+    "directed_receipt": null
+  },
+  "ninth_annex": {
+    "office": "NINTH Observationing Annex through NINTH in existing Computatorium",
+    "off_path_address": null,
+    "authorized_departure_packet": null,
+    "qualified_return": null
+  },
+  "roller_contacts": [
+    {
+      "axle": "rear",
+      "side": "left",
+      "along_offset": -0.22,
+      "local_right_offset": -0.22,
+      "local_up_offset": -0.3,
+      "radius": 0.1
+    },
+    {
+      "axle": "rear",
+      "side": "right",
+      "along_offset": -0.22,
+      "local_right_offset": 0.22,
+      "local_up_offset": -0.3,
+      "radius": 0.1
+    },
+    {
+      "axle": "front",
+      "side": "left",
+      "along_offset": 0.22,
+      "local_right_offset": -0.22,
+      "local_up_offset": -0.3,
+      "radius": 0.1
+    },
+    {
+      "axle": "front",
+      "side": "right",
+      "along_offset": 0.22,
+      "local_right_offset": 0.22,
+      "local_up_offset": -0.3,
+      "radius": 0.1
+    }
+  ],
+  "tick_domain_control": {
+    "scope": "Offline calculation using candidate default start and previously filed Head A interval. No effective native tick credited here.",
+    "step_seconds": 0.008333333333333333,
+    "acceleration": 0.9,
+    "velocity_magnitude": 0.007500000000000001,
+    "displacement_magnitude": 3.125e-05,
+    "known_acquired_prefix": [
+      0,
+      0.44901407140482286
+    ],
+    "filed_road_length": 3.592112571238583,
+    "forward_from_zero": 3.125e-05,
+    "reverse_from_filed_end": 3.5920813212385827,
+    "reverse_excess_over_acquired_prefix": 3.1430672498337597,
+    "gauge_station_binding": null,
+    "station_arrival": null
+  }
+}
