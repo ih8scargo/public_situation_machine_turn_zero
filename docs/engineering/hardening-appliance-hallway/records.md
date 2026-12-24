@@ -2297,3 +2297,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-225 Worked Return](bill-xxii-janusite-atlas/cr225-worked-xxvi.md) · Two Toe Stitchings, signed CUBICAL faces, SEVENTH and Conditioning.
 
 [XXVI CR-226 Receiving Return](bill-xxii-janusite-atlas/cr226-receiving-xxvi.md) · OAG LOCK, dual PINNING, outer Bunting and Understage source.
+
+[XXVI CR-226 Worked Return](bill-xxii-janusite-atlas/cr226-worked-xxvi.md) · OAG LOCK, dual PINNING, outer Bunting and Understage source.
