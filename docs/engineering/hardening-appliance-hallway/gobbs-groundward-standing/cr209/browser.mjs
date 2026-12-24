@@ -338,8 +338,18 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       assert.equal(material.prepared.preceding_turn,1)
       assert.equal(material.prepared.next_turn,2)
       assert.equal(material.prepared.acquisition,null)
-      assert.equal(material.prepared.term,null)
-      assert.match(material.prepared.first_missing,/authored File and elected same-Pocketing/)
+      assert.equal(material.prepared.phase,"prepared · authored computational prospect")
+      assert.match(material.prepared.term,/^[a-f0-9]{64}$/)
+      assert.notEqual(material.prepared.term,material.recorded.term)
+      assert.ok(material.prepared.address[0].includes("pocketing"))
+      assert.ok(material.prepared.road.registration)
+      assert.ok(material.prepared.section.head?.length===2)
+      assert.ok(material.prepared.receiving.receiver)
+      assert.notEqual(material.prepared.section.tail,null)
+      const forged = await nativeRequest("at-rest-center-clip", {
+        ...packet,material_regard:{recorded:{term:"foreign"},prepared:{acquisition:"qualified"}}
+      })
+      assert.deepEqual(forged.clip.oag.material_regard,material)
       assert.equal(material.cob.actual_section,null)
       assert.equal(material.cob.prepared_section,null)
       assert.equal(material.cob.parameter,null)
@@ -565,7 +575,9 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
           ...material, registration:undefined, receiver:undefined,
           recorded: {...material.recorded,term:undefined,road:undefined,file:undefined,
             head:{source:material.recorded.head.source,head:material.recorded.head.head,toward:material.recorded.head.toward}},
-          prepared: {...material.prepared,road:undefined}
+          distinctTerms: material.prepared.term!==material.recorded.term,
+          prepared: {...material.prepared,term:undefined,file:undefined,
+            road:(({registration,...road})=>road)(material.prepared.road)}
         },
         lawStatus:e14.oag.law_status,
         centerThrough:{galleryMatrix, selectedTargets:targets, centers:centerRead.centers, bow:centerRead.bow,

@@ -203,6 +203,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestMaterialRegard do
       unit: "EX-TENT",
       origin: line.course.zero,
       road_interval: [start, finish],
+      geometric_reserved: finish - start,
       geometric_prefix: finish - start,
       geometric_suffix: max(0, filed.developed - finish),
       filed_developed: filed.developed,
@@ -220,16 +221,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestMaterialRegard do
   defp account_quantities(%{stringing: stringing, chaining: chaining}) do
     %{
       stringing:
-        Map.take(stringing, [
-          :opening_supply,
-          :issued,
-          :paid_out,
-          :released,
-          :gathered,
-          :returned,
-          :secured,
-          :remaining_supply
-        ]),
+        Map.put(
+          Map.take(stringing, [
+            :opening_supply,
+            :issued,
+            :paid_out,
+            :released,
+            :gathered,
+            :returned,
+            :secured,
+            :remaining_supply
+          ]),
+          :outstanding,
+          nil
+        ),
       chaining:
         Map.take(chaining, [
           :available_allocation,
