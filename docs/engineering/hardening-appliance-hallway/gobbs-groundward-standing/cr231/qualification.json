@@ -1,0 +1,219 @@
+{
+  "authority": "40c1f9f567f933c4040c46de35bf0c429de70018",
+  "addendum": "67cab2d9a281bc35916fdeaea289fba9913b2f58",
+  "candidate": "6fc5197ba499f32f7ed1cd6316623bd145c18786",
+  "standing": "AT REST YELLOW",
+  "native": {
+    "exUnit": 13,
+    "javaScript": 336,
+    "scopedInvariants": "passed"
+  },
+  "connected": {
+    "build": "6fc5197ba499f32f7ed1cd6316623bd145c18786",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "hairpin": {
+          "reference": "motor-witness.json · glass-reference",
+          "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+          "course": {
+            "workshop": 0,
+            "receiving": 1
+          },
+          "workshopResidual": 0,
+          "chartInverseResidual": 2.220446049250313e-16,
+          "firstMissing": "Source-appointed mounted U13 Stitch and pivot in this elected receiving frame"
+        },
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing · disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "hairpin": {
+          "reference": "motor-witness.json · glass-reference",
+          "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+          "course": {
+            "workshop": 0,
+            "receiving": 1
+          },
+          "workshopResidual": 0,
+          "chartInverseResidual": 0,
+          "firstMissing": "Source-appointed mounted U13 Stitch and pivot in this elected receiving frame"
+        },
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing · disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      }
+    ]
+  },
+  "acceptance": {
+    "1": "YELLOW — see source-addressed interim.md",
+    "2": "YELLOW — see source-addressed interim.md",
+    "3": "YELLOW — see source-addressed interim.md",
+    "4": "YELLOW — see source-addressed interim.md",
+    "5": "YELLOW — see source-addressed interim.md",
+    "6": "YELLOW — see source-addressed interim.md",
+    "7": "YELLOW — see source-addressed interim.md",
+    "8": "YELLOW — see source-addressed interim.md",
+    "9": "YELLOW — see source-addressed interim.md",
+    "10": "YELLOW — see source-addressed interim.md",
+    "11": "YELLOW — see source-addressed interim.md"
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "13 focused ExUnit, 336 JavaScript tests and scoped Invariants on exact CR-231 executable."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Scoped directed Harbor CENTER PRETEND, two authenticated pairs and both charts each. Workshop U13 MISS versus elected finite receiver hit, inverse, reload and authority adverse. Full joined acceptance held."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Exact CR-231 independent replay remains due. CR-230 Gallery and earlier CR-229 entering evidence carry at their filed scope."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted workflow follows publication of the held seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact preflight, unchanged protected register and scoped local verification."
+    }
+  }
+}
