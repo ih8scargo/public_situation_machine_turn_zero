@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Incoming Human Appointmenting · CR-233
+
+[Inspectioning-er Mobs · CR-233 Receiving Return](inspectioning-er-mobs-receiving-cr233.md) · SIX receives nineteen joined rows with terminal-at-Screen and one ordinary Selectioning upon own FIVE. Exact CR-232 evidence carries. Motor Card inquiry remains separate.
+
+
 ## Independent Worked Return · CR-232
 
 [Inspectioning-er Mobs · CR-232 exact Worked Return](inspectioning-er-mobs-cr232-independent-entering-worked-return.md) · Independent changed candidate replay passed scoped native and Chromium PRETEND checks. Workshop ZERO and one endpoint-limited receiving Screen hit reproduced. Fifteen-row joined acceptance remains YELLOW. Proposed Screen / FIVE / COB refinements were received for Regarding and remain unissued.
