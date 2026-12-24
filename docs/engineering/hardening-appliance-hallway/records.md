@@ -1361,3 +1361,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-217
 
 - [Receiving](bill-xxii-janusite-atlas/cr217-xxv/receiving.md) · [Reciprocal DOWN UNDER clearance and Netting Return](bill-xxii-janusite-atlas/cr217-xxv/source-return.md).
+
+### Bill Green XXV · CR-218
+
+- [Receiving](bill-xxii-janusite-atlas/cr218-xxv/receiving.md) · [Appointed edge and eight-point Return](bill-xxii-janusite-atlas/cr218-xxv/source-return.md).
