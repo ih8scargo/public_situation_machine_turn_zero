@@ -1,0 +1,211 @@
+{
+  "executable": "66787957a5f35f53b36a12e4a1e55c931e649f7a",
+  "archive": "e4131b805e4a64642c4e7734697cf418113f96ee",
+  "gallery": [
+    {
+      "id": "ROOMING/01",
+      "regular": 0,
+      "survey": 0,
+      "departure": 0,
+      "radius": 3.0000000000000004,
+      "approach": 1.5
+    },
+    {
+      "id": "ROOMING/02",
+      "regular": 45,
+      "survey": 32.27564431457762,
+      "departure": -12.724355685422381,
+      "radius": 3,
+      "approach": 1.5
+    },
+    {
+      "id": "ROOMING/03",
+      "regular": 90,
+      "survey": 79.7651972365768,
+      "departure": -10.234802763423204,
+      "radius": 3,
+      "approach": 1.5
+    },
+    {
+      "id": "ROOMING/04",
+      "regular": 135,
+      "survey": 129.4006606634794,
+      "departure": -5.599339336520586,
+      "radius": 3.0000000000000004,
+      "approach": 1.5000000000000002
+    },
+    {
+      "id": "ROOMING/05",
+      "regular": 180,
+      "survey": 195.17291534552533,
+      "departure": 15.172915345525325,
+      "radius": 3,
+      "approach": 1.5000000000000002
+    },
+    {
+      "id": "ROOMING/06",
+      "regular": 225,
+      "survey": 253.90918365114783,
+      "departure": 28.909183651147828,
+      "radius": 2.999999999999999,
+      "approach": 1.4999999999999996
+    },
+    {
+      "id": "ROOMING/07",
+      "regular": 270,
+      "survey": 288.23940084665117,
+      "departure": 18.239400846651165,
+      "radius": 3,
+      "approach": 1.5
+    },
+    {
+      "id": "ROOMING/08",
+      "regular": 315,
+      "survey": 325.90502204523443,
+      "departure": 10.905022045234432,
+      "radius": 3.0000000000000004,
+      "approach": 1.5000000000000002
+    }
+  ],
+  "regularArc": 2.356194490192345,
+  "regularChord": 2.2961005941905386,
+  "pointer": {
+    "id": "embodied:near",
+    "point": [
+      3,
+      1.63,
+      -2.5
+    ],
+    "from": [
+      3,
+      1.63,
+      -3
+    ],
+    "extent": 0.5,
+    "source": "AR-08"
+  },
+  "direction": [
+    0,
+    0,
+    0.5
+  ],
+  "pointerLength": 0.5,
+  "bends": [
+    {
+      "degrees": 0,
+      "chord": 1.5,
+      "inverseResidual": 0
+    },
+    {
+      "degrees": 45,
+      "chord": 1.3989663259659064,
+      "inverseResidual": 0
+    },
+    {
+      "degrees": 90,
+      "chord": 1.118033988749895,
+      "inverseResidual": 0
+    },
+    {
+      "degrees": 135,
+      "chord": 0.7368128791039503,
+      "inverseResidual": 0
+    },
+    {
+      "degrees": 180,
+      "chord": 0.5,
+      "inverseResidual": 0
+    }
+  ],
+  "arms": [
+    {
+      "side": "L",
+      "wrist": [
+        3.175,
+        1.36,
+        -2.6
+      ],
+      "reciprocalWrist": [
+        2.825,
+        1.36,
+        -3.4
+      ],
+      "forearm": [
+        0,
+        0.5115266192864586,
+        0.8592674308743272
+      ],
+      "filed": [
+        0,
+        -0.12105437531104009,
+        0.992645877550526
+      ],
+      "wristBend": 37.71852815629737,
+      "segments": [
+        0.245,
+        0.255,
+        0.08260750571225338
+      ],
+      "developed": 0.5826075057122534,
+      "direct": 0.4491814778015671,
+      "shortOfComputationalOne": 0.4173924942877466
+    },
+    {
+      "side": "R",
+      "wrist": [
+        2.825,
+        1.36,
+        -2.6
+      ],
+      "reciprocalWrist": [
+        3.175,
+        1.36,
+        -3.4
+      ],
+      "forearm": [
+        0,
+        0.5115266192864586,
+        0.8592674308743272
+      ],
+      "filed": [
+        0,
+        -0.12105437531104009,
+        0.992645877550526
+      ],
+      "wristBend": 37.71852815629737,
+      "segments": [
+        0.245,
+        0.255,
+        0.08260750571225338
+      ],
+      "developed": 0.5826075057122534,
+      "direct": 0.4491814778015671,
+      "shortOfComputationalOne": 0.4173924942877466
+    }
+  ],
+  "distinctCylinder": {
+    "id": "lower-door",
+    "installed": null,
+    "first": [
+      3,
+      0.5215,
+      -2.6087876341103406
+    ],
+    "threshold": [
+      3,
+      0.5215,
+      -2.6087876341103406
+    ]
+  },
+  "dispatches": {
+    "liftOnly": 0,
+    "reverse": 0,
+    "cancel": 0,
+    "replacedContext": 0,
+    "incidentalSecond": 0,
+    "freshTapThenSweep": 1,
+    "continuousSweep": 1,
+    "onOn": 0
+  },
+  "scope": "Native Gallery functions and isolated exact client handler with intercepted dispatch. Synthetic archival body arithmetic. No network request or native TURN."
+}
