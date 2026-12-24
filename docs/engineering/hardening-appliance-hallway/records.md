@@ -2163,3 +2163,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [Receiving](bill-xxii-janusite-atlas/receiving-cr200-xxvi.md) takes up signed Finger and existing HALF, bilateral archived body, Sleeve withdrawal and distinct outbound and incoming COB source scopes.
 
 [Worked Return and carry-forward ledger](bill-xxii-janusite-atlas/cr200-embodied-sleeving-xxvi.md) · [Four source Platings](bill-xxii-janusite-atlas/cr200-embodied-plates.svg) · [Signed source evidence](bill-xxii-janusite-atlas/cr200-embodied-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr200-embodied-sleeving/return.json). Eight NORMAL and eight survey positions preserve their separate offices. Two synthetic signed Holdings support the native HALF, bilateral adverse wrist cuts, reciprocal .01 and current source refusals. Sleeve frame and installation, the ordinary lift/fresh contact/qualified sweep and authorized embodied Receiving remain held.
+
+## XXVI · CR-201 · Conjoint Closure and Station 24
+
+[ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr201-xxvi.md) takes up the existing read-only section, the later Gobbs CR-200 worked seal and the separately signed EARLINE and XXV scopes.
