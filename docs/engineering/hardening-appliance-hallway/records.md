@@ -1329,3 +1329,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 [Receiving Return](bill-xxii-janusite-atlas/cr211-xxv/receiving.md). Source-only companion charge for the Bar projection counterexample and adjacent E14/E25 readback. ONE Flag with XXVI OVER ACROSS.
 
 [Worked source contract](bill-xxii-janusite-atlas/cr211-xxv/source-contract.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr211-reciprocal-stock-contract/return.json). Once-mapped and twice-mapped stock operands, an adjacent signed-terminal naming finding, and the first pending native regression FOR Gobbs and Inspectioning-er.
+
+### Bill Green XXV · Standing-Down after CR-211
+
+[Standing-Down Handoff](bill-xxii-janusite-atlas/cr211-xxv/standing-down.md) · [Last worked source contract](bill-xxii-janusite-atlas/cr211-xxv/source-contract.md) · [Documentary Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr211-standing-down/return.json). Closure TOWARD HERE, with CR-210 native replay pending authorized entry and verified prerequisites. ONE Flag with XXVI OVER ACROSS.
