@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "93b9e5b9e6b79688f37edec72eae51c45a5c2708",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr214-prepared-arrival-lock.json"
+  },
+  "candidate": "ee4db14f082a9f5d0a2233ad4a87c5a80cdbdd8f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "The prepared locative Cross keeps the same LOCK on exact retry and refuses a stale Standing. A signed in-motion material Detent and mounted Netting remain held."
+    },
+    {
+      "id": "AC-42",
+      "disposition": "continuing",
+      "account": "The existing reversible Table is presented on the finite prepared Door arrival before the Cross preview. No mounted reception or occupied passage is inferred."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "15 focused native ExUnit and 336 JS passed; source and registered scope probe passed.",
+      "evidence": {
+        "commit": "3a3d40e196c2d375307677a47f0f4bbd5a432b91",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr214/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr214-prepared-arrival-lock",
+      "served": "ee4db14f082a9f5d0a2233ad4a87c5a80cdbdd8f",
+      "check": "test/browser/cr214_prepared_arrival.mjs",
+      "covers": [
+        "AC-14",
+        "AC-42"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact candidate in separate disposable loopback Phoenix. Desktop pointer and emulated portrait touch, finite upward Door, prepared Table, short release/cancel, valid LOCK and Understage Return passed within the recorded scope.",
+      "evidence": {
+        "commit": "3a3d40e196c2d375307677a47f0f4bbd5a432b91",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr214/qualification.json"
+      }
+    }
+  ]
+}
