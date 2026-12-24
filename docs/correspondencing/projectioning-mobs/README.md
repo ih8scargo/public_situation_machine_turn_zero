@@ -1,5 +1,11 @@
 # Projectioning Mobs · Source Returns FOR Medium Correspondencing Mobs
 
+## December 24, 2026 Pacific · Source report
+
+[CIRCLING ABOUT REGARDING through the Doll and the two Machine pivots](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8cb2948c8154af25bda1df0e6b6d58828f80c81c/docs/correspondencing/projectioning-mobs/circling-about-regarding-and-machine-wrist-2026-12-24.md) · [signed CR-223 drawing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/41187dc33eff52f3bff4dea6d47b4ddefd852ac8/docs/correspondencing/projectioning-mobs/CR-223-Wrist.svg)
+
+The paired Toy Kit Inscriptionings and Video One lead to Workshop ONE and THREE. The report distinguishes the Human’s one-at-a-time direction, the existing view and bearing controls, the signed Return calculation, the 11.25° conditional profile interference and the open Machine Wrist attachment. For Discussioning only.
+
 ## December 24, 2026 Pacific · Receiving Return
 
 The Constitutioning Human requests the CR-223 Wrist comparison, the Giraffe and Workshop antecedents for CIRCLING ABOUT REGARDING, and a source report on TWO fully pivoting Cylinders, one pivot at a time. This continuing Discussioning has bounded documentary custody here. No prior dedicated Projectioning Mobs index was located in this Correspondencing directory.
