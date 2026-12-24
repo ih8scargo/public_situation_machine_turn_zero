@@ -1,0 +1,157 @@
+{
+  "candidate": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+  "heldSeal": "e32c96be632d159d311bfaf251d8aeb4250f02dd",
+  "preparedDoor": "ROOMING/01",
+  "doorComparisons": [
+    {
+      "id": "ROOMING/01",
+      "t": 0.5,
+      "uv": [
+        0.5,
+        0.5
+      ],
+      "point": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "finite": true,
+      "sameDoor": true
+    },
+    {
+      "id": "ROOMING/02",
+      "t": 2.592946737028179,
+      "uv": [
+        -1.13992350810214,
+        0.5
+      ],
+      "point": [
+        5.459885262153211,
+        1.63,
+        4.379655786459632
+      ],
+      "finite": false,
+      "sameDoor": false
+    },
+    {
+      "id": "ROOMING/03",
+      "t": -0.48776132596907584,
+      "uv": [
+        1.0685068161420759,
+        0.5
+      ],
+      "point": [
+        3.710633520177595,
+        1.63,
+        -4.279140336319671
+      ],
+      "finite": false,
+      "sameDoor": false
+    },
+    {
+      "id": "ROOMING/04",
+      "t": -0.3166194920154193,
+      "uv": [
+        0.7897728917229028,
+        0.5
+      ],
+      "point": [
+        3.931412866252187,
+        1.63,
+        -3.1862825732504376
+      ],
+      "finite": false,
+      "sameDoor": false
+    },
+    {
+      "id": "ROOMING/05",
+      "t": -0.7749000869870495,
+      "uv": [
+        0.2597858523343344,
+        0.5
+      ],
+      "point": [
+        4.35120458061937,
+        1.63,
+        -1.108313587132882
+      ],
+      "finite": false,
+      "sameDoor": false
+    },
+    {
+      "id": "ROOMING/06",
+      "t": 0.5573022066343857,
+      "uv": [
+        1.1342038280761142,
+        0.5
+      ],
+      "point": [
+        3.658596283002119,
+        1.63,
+        -4.536724660338277
+      ],
+      "finite": false,
+      "sameDoor": false
+    },
+    {
+      "id": "ROOMING/07",
+      "t": 0.3392585336504036,
+      "uv": [
+        0.881625812300417,
+        0.5
+      ],
+      "point": [
+        3.8586580776759383,
+        1.63,
+        -3.5464187767028696
+      ],
+      "finite": true,
+      "sameDoor": false
+    },
+    {
+      "id": "ROOMING/08",
+      "t": 0.33041550061499264,
+      "uv": [
+        0.719372368249398,
+        0.5
+      ],
+      "point": [
+        3.98717565712229,
+        1.63,
+        -2.9102567584434285
+      ],
+      "finite": true,
+      "sameDoor": false
+    }
+  ],
+  "sourceLines": {
+    "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex": [
+      108,
+      109,
+      139,
+      318,
+      506
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/re_seating_through_six.ex": [
+      90,
+      149
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex": [
+      586,
+      597
+    ]
+  },
+  "connectedAcceptance": "unexecuted by Head A; builder scope separately banked",
+  "actualHairpinPinning": null,
+  "nativeWitness": {
+    "tests": 17,
+    "failures": 0,
+    "seed": 805254,
+    "paths": [
+      "test/public_situation_machine_turn_zero/architecture/at_rest_bar_tongue_test.exs",
+      "test/public_situation_machine_turn_zero/architecture/at_rest_restep_test.exs",
+      "test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs",
+      "test/public_situation_machine_turn_zero/architecture/at_rest_stage_plate_test.exs"
+    ]
+  }
+}
