@@ -1192,7 +1192,8 @@ export class AtRestConjoint {
       ...rows.map(row => `${row.id} · FIVE ${row.five.far.forward.status} · Screen ${row.screen.far.forward.status}`),
       `Bow String · YT TOWARD XT · ${bow.stock.identity} · ${bow.stock.source}`,
       `Reference Return ${line(bow.appointed_return.endpoints)} · ${encounter(bow.reference_cut)}`,
-      `Original stock reverse · ${encounter(bow.stock_reverse_cut)}`,
+      `Original stock reverse chord · ${encounter(bow.stock_reverse_chord)} · ${bow.stock_reverse_encounters.length} finite stock segment encounters`,
+      `Same reference through near FOUR · ${encounter(bow.near_four_cut)}`,
       `Same reference through accepted FIVE · ${encounter(bow.accepted_five_cut)}`,
       bow.recorded_screen
         ? `Same reference through retained own Screen · ${encounter(bow.recorded_screen.reference_cut)}`
@@ -1203,6 +1204,9 @@ export class AtRestConjoint {
       particular.retained
         ? `Particular retained · ${particular.retained.phase} · TURN ${particular.retained.turn} · TERM ${particular.retained.term} · ${arc(particular.retained)}`
         : "Particular retained Arc held.",
+      particular.acquired_pinning
+        ? `Recorded PIN → Tail · ${line(particular.acquired_pinning.endpoints)} · reciprocal ${line(particular.acquired_pinning.reciprocal)}`
+        : "Recorded own PIN → Tail held.",
       particular.prospective
         ? `Particular PRETEND · TURN ${particular.prospective.turn} · ${arc(particular.prospective)}`
         : "Particular prospective Arc held.",
@@ -1210,10 +1214,12 @@ export class AtRestConjoint {
       cob.office
     )
     if (cob.comparison) {
-      const {actual, pretend, up, out, normal_to_five:normal, reciprocal_up:reverseUp, reciprocal_out:reverseOut} = cob.comparison
+      const {actual, pretend, up, out, normal_to_five:normal, reciprocal_up:reverseUp, reciprocal_out:reverseOut, elevation_origin:origin, actual_elevation:actualElevation, pretend_elevation:pretendElevation} = cob.comparison
+      const degrees = value => value == null ? "undefined" : measure(value) + "°"
       result.push(
         `${actual.phase} [${point(actual.center)}] · ${actual.source} · TURN ${actual.turn}`,
         `${pretend.phase} [${point(pretend.center)}] · ${pretend.source}`,
+        `From Groundward [${point(origin)}] · recorded elevation ${degrees(actualElevation)} · prepared elevation ${degrees(pretendElevation)}`,
         `Screen-center comparison · UP BY ${measure(up)} · OUT BY ${measure(out)} · FIVE normal ${measure(normal)} · reciprocal UP ${measure(reverseUp)} · OUT ${measure(reverseOut)} EX-TENTS`
       )
     }

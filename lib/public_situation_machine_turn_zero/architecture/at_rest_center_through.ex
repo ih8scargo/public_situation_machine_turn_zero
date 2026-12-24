@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
   @moduledoc "Signed Gallery, Screen and COB readbacks of the current accepted Harbor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     AtRestBodilySection,
     AtRestConjoint,
     Bearingings,
@@ -62,16 +63,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
       },
       rows: rows,
       selected: Enum.find(rows, &(&1.id == target)),
-      bow: bow_read(bow, retained, five, chart),
+      bow: bow_read(bow, retained, near, five, chart),
       reference_six: course(fixed["path"], fixed["office"], chart),
       yt_to_xt: course(wall.points, wall.source, chart),
       particular: %{
         retained: retained && retained.course,
+        acquired_pinning: retained && retained.pinning,
         prospective: prospective(cards, stage, chart),
         selected_comparison:
           line(five.center, clip.clip.tip, "Accepted FIVE · " <> clip.clip.choice, chart)
       },
-      cob: cob_read(retained, five, chart)
+      cob: cob_read(retained, five, groundward, chart)
     }
   end
 
@@ -133,9 +135,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     end
   end
 
-  defp bow_read(bow, retained, prepared, chart) do
+  defp bow_read(bow, retained, near, prepared, chart) do
     [from, center] = bow.bow_string.center_return
-    [_, original_end] = bow.bow_string.original_return
+    original = bow.bow_string.original_return
+    original_end = List.last(original)
 
     %{
       stock: bow.bow_string,
@@ -143,7 +146,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
       full_screen: bow.screen,
       appointed_return: line(from, center, bow.screen.source, chart),
       reference_cut: encounters(bow.screen, from, center),
-      stock_reverse_cut: encounters(bow.screen, from, original_end),
+      stock_reverse_chord: encounters(bow.screen, from, original_end),
+      stock_reverse_encounters:
+        original
+        |> Enum.chunk_every(2, 1, :discard)
+        |> Enum.with_index()
+        |> Enum.flat_map(fn {[a, b], index} ->
+          case cut(bow.screen.corners, a, b) do
+            %{finite: true} = encounter -> [Map.put(encounter, :segment, index + 1)]
+            _ -> []
+          end
+        end),
+      near_four_cut: encounters(near, from, center),
       recorded_screen:
         if(retained,
           do: %{
@@ -168,6 +182,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
 
       %{
         screen: reading.own_screen,
+        pinning:
+          case AcquiredTail.course(cards, turn, chart) do
+            %{pin: pin, current: current, roundabout: roundabout} ->
+              Map.merge(
+                line(pin, current.tail, "AcquiredTail.course/3 · filed PIN → Tail", chart),
+                %{
+                  phase: current.phase,
+                  turn: current.turn,
+                  support: roundabout && roundabout.supported_return
+                }
+              )
+
+            _ ->
+              nil
+          end,
         course:
           Map.merge(course(path, source, chart), %{
             phase: "recorded · qualified computational /02 Road",
@@ -196,7 +225,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     end
   end
 
-  defp cob_read(retained, prepared, chart) do
+  defp cob_read(retained, prepared, groundward, chart) do
     %{
       office: "Human COB · BOBBINING STRINGING · OAG Regarding",
       comparison:
@@ -221,7 +250,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
             out: dot(delta, out),
             reciprocal_up: dot(scale(delta, -1), up),
             reciprocal_out: dot(scale(delta, -1), out),
-            normal_to_five: dot(delta, List.last(prepared.basis))
+            normal_to_five: dot(delta, List.last(prepared.basis)),
+            elevation_origin: groundward.center,
+            actual_elevation: elevation(sub(actual.center, groundward.center), up),
+            pretend_elevation: elevation(sub(prepared.center, groundward.center), up)
           }
         end,
       endpoint_inquiry: fifth_endpoint_comparison(chart),
@@ -230,6 +262,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
       refusal:
         "The COB's own paired actual/PRETEND elevation endpoints, finite support and lawful interpolation parameter remain unbound."
     }
+  end
+
+  defp elevation(direction, up) do
+    height = dot(direction, up)
+    horizontal = norm(sub(direction, scale(up, height)))
+    if norm(direction) > @epsilon, do: :math.atan2(height, horizontal) * 180 / :math.pi()
   end
 
   defp fifth_endpoint_comparison(chart) do

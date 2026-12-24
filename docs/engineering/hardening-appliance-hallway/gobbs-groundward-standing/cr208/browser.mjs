@@ -419,6 +419,8 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       close(centerRead.cob.comparison.up,-centerRead.cob.comparison.reciprocal_up)
       close(centerRead.cob.comparison.out,-centerRead.cob.comparison.reciprocal_out)
       assert.equal(centerRead.particular.retained.turn,1)
+      assert.equal(centerRead.particular.acquired_pinning.turn,1)
+      assert.equal(centerRead.particular.acquired_pinning.support,null)
       assert.ok(centerRead.particular.retained.developed >= centerRead.particular.retained.chord)
       assert.equal(centerRead.particular.prospective.turn,2)
       const comparisonVectors = []
@@ -428,7 +430,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
         assert.deepEqual(reading.particular.retained,centerRead.particular.retained)
         comparisonVectors.push(reading.particular.selected_comparison.displacement)
       }
-      assert.equal(new Set(comparisonVectors.map(JSON.stringify)).size,3)
+      assert.equal(new Set(comparisonVectors.map(vector=>JSON.stringify(vector))).size,3)
       const chooseTarget = "[data-en-ex-groundward-target]"
       const galleryMatrix = []
       await choose(wedge,"0")
@@ -515,7 +517,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
           cord:(({registration,term,...signed})=>signed)(closure.cord),
           bothEViews:true, e25Separate:true, rightAngleBars:true},
         centerThrough:{galleryMatrix, selectedTargets:targets, centers:centerRead.centers, bow:centerRead.bow,
-          referenceSix:centerRead.reference_six, ytToXt:centerRead.yt_to_xt, comparisonVectors,
+          referenceSix:centerRead.reference_six, ytToXt:centerRead.yt_to_xt, comparisonVectors, acquiredPinning:centerRead.particular.acquired_pinning,
           retained:(({term,...scope})=>scope)(centerRead.particular.retained), prospective:centerRead.particular.prospective, cob:centerRead.cob},
         toward:readings["toward-here"].clip, out:readings.out.clip, six:stagedData.six.cut.hit.parameter
       }
