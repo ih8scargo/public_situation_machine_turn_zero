@@ -1,0 +1,1874 @@
+{
+  "executable": "45e0837b512e430260ade6f780f2e1d4a2a17000",
+  "connected": [
+    {
+      "side": "a",
+      "touch": false,
+      "keyboard": true,
+      "turn": 1,
+      "signedAcquiredUnchanged": true,
+      "oneSideChangedOtherHeld": true,
+      "localReturn": true,
+      "privateHailingReturn": true,
+      "exactReceiptReadback": true,
+      "wrongChartRefused": true,
+      "staleReferenceRefused": true,
+      "foreignReferenceRefused": false,
+      "unsupportedExtentRefused": true,
+      "charts": {
+        "A": {
+          "recorded": {
+            "address": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "prefix": [
+              {
+                "index": 1,
+                "from": [
+                  3,
+                  2.4,
+                  -3
+                ],
+                "point": [
+                  3.2868624093226733,
+                  2.533870385937132,
+                  -2.6815626997254096
+                ],
+                "extent": 0.44901407140482275,
+                "inverse_residual": 0,
+                "predecessor": 0,
+                "distance": 0.44901407140482275,
+                "tangent": [
+                  0.6388717583508501,
+                  0.29814296357861114,
+                  0.7091922515441464
+                ],
+                "reverse_tangent": [
+                  -0.6388717583508501,
+                  -0.29814296357861114,
+                  -0.7091922515441464
+                ]
+              }
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "head": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inverse": 2.220446049250313e-16,
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "phase": "recorded \u00b7 qualified computational",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "frame": {
+              "normal": [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ],
+              "sacral": [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              "basis": [
+                [
+                  -0.20274205695560443,
+                  0,
+                  -0.9792321779544473
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.9792321779544473,
+                  0,
+                  -0.20274205695560443
+                ]
+              ],
+              "seat": [
+                3,
+                1,
+                -3
+              ],
+              "center": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "inverse_error": 0
+            },
+            "turn": 1
+          },
+          "prepared": {
+            "address": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "phase": "prepared \u00b7 authored computational prospect",
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "source": "InscriptionResolution \u00b7 twenty-five inherited JANUSITE addresses"
+            },
+            "budget": {
+              "stringing": {
+                "released": null,
+                "returned": null,
+                "opening_supply": null,
+                "issued": null,
+                "paid_out": null,
+                "gathered": null,
+                "secured": null,
+                "remaining_supply": null,
+                "outstanding": null
+              },
+              "chaining": {
+                "used": null,
+                "returned": null,
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              }
+            },
+            "next_turn": 2,
+            "preceding_turn": 1,
+            "section": {
+              "head": [
+                [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "tail": [
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "incidence": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "road": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ]
+            },
+            "receiving": {
+              "address": [
+                0,
+                0
+              ],
+              "source": "HeadTailRegistration.read/3 \u00b7 signed terminal Road segment against the elected finite face",
+              "receiver": "rooming:pretend/01/pocketing/02",
+              "contact": true
+            },
+            "indexed_road_fraction": null,
+            "native_terminal": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "acquisition": null
+          },
+          "distinctTerms": true,
+          "finiteTransition": {
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "unit": "EX-TENT",
+            "state": "finite centerline MISS below both Water Table planes",
+            "domain": "whole acquired prefix polyline including intermediate segments",
+            "inverse": 0,
+            "first_missing": "A registered same-owner 1.5 HERE-to-Table Wrist leg and a source-bound upstanding Wrist bearing are required.",
+            "road_interval": [
+              0,
+              0.44901407140482286
+            ],
+            "support_source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "highest_knot": [
+              3.2868624093226733,
+              2.533870385937132,
+              -2.6815626997254096
+            ],
+            "upper_signed": -0.48612961406286814,
+            "lower_signed": -0.4461296140628681,
+            "reciprocal_upper": 0.48612961406286814,
+            "reciprocal_lower": 0.4461296140628681,
+            "occupied_profile": null
+          },
+          "e": {
+            "unit": "EX-TENT",
+            "state": "interval cannot contain the appointed E extent",
+            "required": 1,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "shortfall": 0.5509859285951771,
+            "actual_segments": null
+          },
+          "account": {
+            "unit": "EX-TENT",
+            "origin": [
+              3,
+              2.4,
+              -3
+            ],
+            "road_interval": [
+              0,
+              0.44901407140482286
+            ],
+            "geometric_reserved": 0.44901407140482286,
+            "geometric_prefix": 0.44901407140482286,
+            "geometric_suffix": 3.14309849983376,
+            "filed_developed": 3.592112571238583,
+            "mark_reservation": {
+              "count": 55,
+              "shortfall": 0.5509859285951771,
+              "next_address": 56,
+              "required_extent": 1
+            },
+            "quantities": {
+              "stringing": {
+                "released": null,
+                "returned": null,
+                "opening_supply": null,
+                "issued": null,
+                "paid_out": null,
+                "gathered": null,
+                "secured": null,
+                "remaining_supply": null,
+                "outstanding": null
+              },
+              "chaining": {
+                "used": null,
+                "returned": null,
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              }
+            }
+          },
+          "cob": {
+            "out": [
+              0,
+              0.7071067811865469,
+              0.707106781186548
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "parameter": null,
+            "actual_section": null,
+            "prepared_section": null,
+            "cushioning": null,
+            "first_missing": "A signed bodily BOBBINING Line section and developed address binding the acquired frame to the prepared elevation."
+          },
+          "law": {
+            "installed": "held",
+            "requirements": {
+              "catalogue": "registered",
+              "obligations": [
+                {
+                  "id": "ordered_extent",
+                  "required": "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "finite_opening",
+                  "required": "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "half_turn",
+                  "required": "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "gallery_mount",
+                  "required": "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "u13_return",
+                  "required": "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE.",
+                  "installed": "unbound",
+                  "bounded": {
+                    "standing": "qualified_in_scope",
+                    "evidence": {
+                      "scope": "U13 Workshop computational Projectioning",
+                      "reverse": {
+                        "signed": -4.999999999999999,
+                        "parameter": 0.4,
+                        "point": [
+                          15,
+                          3,
+                          0
+                        ],
+                        "inside": true,
+                        "uv": [
+                          0.5,
+                          0.49999999999999994
+                        ]
+                      },
+                      "source": {
+                        "entry": "human-entry",
+                        "aperture": "u-aperture"
+                      },
+                      "forward": {
+                        "signed": 4.999999999999999,
+                        "parameter": 0.6,
+                        "point": [
+                          15,
+                          3,
+                          0
+                        ],
+                        "inside": true,
+                        "uv": [
+                          0.5,
+                          0.49999999999999994
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "refusals": [
+              "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+              "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+              "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+              "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+              "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+            ],
+            "bar_stock": {
+              "unit": "EX-TENT",
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "chart": "A",
+              "station": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "extent": 2.4000000000000004,
+              "reciprocal": [
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ]
+              ],
+              "endpoints": [
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              ],
+              "ordered_section_bounds": null,
+              "ordered_cage_correspondence": null
+            },
+            "bar_extents": 26,
+            "letter_extents": 25,
+            "ordered_signed_measure": null
+          },
+          "galleryRooms": 8,
+          "galleryTargetRows": 40,
+          "fixedCornerReads": 16,
+          "bothEViews": true
+        },
+        "B": {
+          "recorded": {
+            "address": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "prefix": [
+              {
+                "index": 1,
+                "from": [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                "point": [
+                  6.286862409322673,
+                  2.33843730027459,
+                  -2.133870385937132
+                ],
+                "extent": 0.44901407140482275,
+                "inverse_residual": 4.440892098500626e-16,
+                "predecessor": 0,
+                "distance": 0.44901407140482275,
+                "tangent": [
+                  0.6388717583508501,
+                  0.7091922515441462,
+                  -0.29814296357861103
+                ],
+                "reverse_tangent": [
+                  -0.6388717583508501,
+                  -0.7091922515441462,
+                  0.29814296357861103
+                ]
+              }
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "head": [
+                7.27512825676143,
+                2.0729565250927093,
+                -0.09555216603213146
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "tail": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inverse": 2.220446049250313e-16,
+            "pin": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "phase": "recorded \u00b7 qualified computational",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "frame": {
+              "normal": [
+                0.9792321779544473,
+                -0.20274205695560443,
+                0
+              ],
+              "sacral": [
+                6,
+                1.8449999999999998,
+                -0.7
+              ],
+              "basis": [
+                [
+                  -0.20274205695560443,
+                  -0.9792321779544473,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  0.9792321779544473,
+                  -0.20274205695560443,
+                  0
+                ]
+              ],
+              "seat": [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "center": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "inverse_error": 4.440892098500626e-16
+            },
+            "turn": 1
+          },
+          "prepared": {
+            "address": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "phase": "prepared \u00b7 authored computational prospect",
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "source": "InscriptionResolution \u00b7 twenty-five inherited JANUSITE addresses"
+            },
+            "budget": {
+              "stringing": {
+                "released": null,
+                "returned": null,
+                "opening_supply": null,
+                "issued": null,
+                "paid_out": null,
+                "gathered": null,
+                "secured": null,
+                "remaining_supply": null,
+                "outstanding": null
+              },
+              "chaining": {
+                "used": null,
+                "returned": null,
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              }
+            },
+            "next_turn": 2,
+            "preceding_turn": 1,
+            "section": {
+              "head": [
+                [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "tail": [
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "incidence": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "road": [
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ]
+            },
+            "receiving": {
+              "address": [
+                0,
+                0
+              ],
+              "source": "HeadTailRegistration.read/3 \u00b7 signed terminal Road segment against the elected finite face",
+              "receiver": "rooming:pretend/01/pocketing/02",
+              "contact": true
+            },
+            "indexed_road_fraction": null,
+            "native_terminal": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "acquisition": null
+          },
+          "distinctTerms": true,
+          "finiteTransition": {
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "unit": "EX-TENT",
+            "state": "finite centerline MISS below both Water Table planes",
+            "domain": "whole acquired prefix polyline including intermediate segments",
+            "inverse": 4.440892098500626e-16,
+            "first_missing": "A registered same-owner 1.5 HERE-to-Table Wrist leg and a source-bound upstanding Wrist bearing are required.",
+            "road_interval": [
+              0,
+              0.44901407140482286
+            ],
+            "support_source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "highest_knot": [
+              6.286862409322673,
+              2.33843730027459,
+              -2.133870385937132
+            ],
+            "upper_signed": -0.48612961406286814,
+            "lower_signed": -0.4461296140628681,
+            "reciprocal_upper": 0.48612961406286814,
+            "reciprocal_lower": 0.4461296140628681,
+            "occupied_profile": null
+          },
+          "e": {
+            "unit": "EX-TENT",
+            "state": "interval cannot contain the appointed E extent",
+            "required": 1,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "shortfall": 0.5509859285951771,
+            "actual_segments": null
+          },
+          "account": {
+            "unit": "EX-TENT",
+            "origin": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "road_interval": [
+              0,
+              0.44901407140482286
+            ],
+            "geometric_reserved": 0.44901407140482286,
+            "geometric_prefix": 0.44901407140482286,
+            "geometric_suffix": 3.14309849983376,
+            "filed_developed": 3.592112571238583,
+            "mark_reservation": {
+              "count": 55,
+              "shortfall": 0.5509859285951771,
+              "next_address": 56,
+              "required_extent": 1
+            },
+            "quantities": {
+              "stringing": {
+                "released": null,
+                "returned": null,
+                "opening_supply": null,
+                "issued": null,
+                "paid_out": null,
+                "gathered": null,
+                "secured": null,
+                "remaining_supply": null,
+                "outstanding": null
+              },
+              "chaining": {
+                "used": null,
+                "returned": null,
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              }
+            }
+          },
+          "cob": {
+            "out": [
+              0,
+              0.7071067811865479,
+              -0.707106781186547
+            ],
+            "up": [
+              0,
+              0,
+              -1
+            ],
+            "parameter": null,
+            "actual_section": null,
+            "prepared_section": null,
+            "cushioning": null,
+            "first_missing": "A signed bodily BOBBINING Line section and developed address binding the acquired frame to the prepared elevation."
+          },
+          "law": {
+            "installed": "held",
+            "requirements": {
+              "catalogue": "registered",
+              "obligations": [
+                {
+                  "id": "ordered_extent",
+                  "required": "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "finite_opening",
+                  "required": "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "half_turn",
+                  "required": "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "gallery_mount",
+                  "required": "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "u13_return",
+                  "required": "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE.",
+                  "installed": "unbound",
+                  "bounded": {
+                    "standing": "qualified_in_scope",
+                    "evidence": {
+                      "scope": "U13 Workshop computational Projectioning",
+                      "reverse": {
+                        "signed": -4.999999999999999,
+                        "parameter": 0.4,
+                        "point": [
+                          18,
+                          5.02,
+                          -2.6
+                        ],
+                        "inside": true,
+                        "uv": [
+                          0.5,
+                          0.49999999999999994
+                        ]
+                      },
+                      "source": {
+                        "entry": "human-entry",
+                        "aperture": "u-aperture"
+                      },
+                      "forward": {
+                        "signed": 4.999999999999999,
+                        "parameter": 0.6,
+                        "point": [
+                          18,
+                          5.02,
+                          -2.6
+                        ],
+                        "inside": true,
+                        "uv": [
+                          0.5,
+                          0.49999999999999994
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "refusals": [
+              "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+              "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+              "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+              "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+              "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+            ],
+            "bar_stock": {
+              "unit": "EX-TENT",
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "chart": "B",
+              "station": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "extent": 2.4000000000000004,
+              "reciprocal": [
+                [
+                  10.2,
+                  4.319999999999999,
+                  -3.6199999999999997
+                ],
+                [
+                  7.8,
+                  4.319999999999999,
+                  -3.6199999999999997
+                ]
+              ],
+              "endpoints": [
+                [
+                  7.8,
+                  4.319999999999999,
+                  -3.6199999999999997
+                ],
+                [
+                  10.2,
+                  4.319999999999999,
+                  -3.6199999999999997
+                ]
+              ],
+              "ordered_section_bounds": null,
+              "ordered_cage_correspondence": null
+            },
+            "bar_extents": 26,
+            "letter_extents": 25,
+            "ordered_signed_measure": null
+          },
+          "galleryRooms": 8,
+          "galleryTargetRows": 40,
+          "fixedCornerReads": 16,
+          "bothEViews": true
+        }
+      }
+    },
+    {
+      "side": "b",
+      "touch": true,
+      "keyboard": false,
+      "turn": 1,
+      "signedAcquiredUnchanged": true,
+      "oneSideChangedOtherHeld": true,
+      "localReturn": true,
+      "privateHailingReturn": true,
+      "exactReceiptReadback": true,
+      "wrongChartRefused": true,
+      "staleReferenceRefused": true,
+      "foreignReferenceRefused": true,
+      "unsupportedExtentRefused": true,
+      "charts": {
+        "A": {
+          "recorded": {
+            "address": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "prefix": [
+              {
+                "index": 1,
+                "from": [
+                  3,
+                  2.4,
+                  -3
+                ],
+                "point": [
+                  3.2868624093226733,
+                  2.533870385937132,
+                  -2.6815626997254096
+                ],
+                "extent": 0.44901407140482275,
+                "inverse_residual": 0,
+                "predecessor": 0,
+                "distance": 0.44901407140482275,
+                "tangent": [
+                  0.6388717583508501,
+                  0.29814296357861114,
+                  0.7091922515441464
+                ],
+                "reverse_tangent": [
+                  -0.6388717583508501,
+                  -0.29814296357861114,
+                  -0.7091922515441464
+                ]
+              }
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "head": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inverse": 2.220446049250313e-16,
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "phase": "recorded \u00b7 qualified computational",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "frame": {
+              "normal": [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ],
+              "sacral": [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              "basis": [
+                [
+                  -0.20274205695560443,
+                  0,
+                  -0.9792321779544473
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.9792321779544473,
+                  0,
+                  -0.20274205695560443
+                ]
+              ],
+              "seat": [
+                3,
+                1,
+                -3
+              ],
+              "center": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "inverse_error": 0
+            },
+            "turn": 1
+          },
+          "prepared": {
+            "address": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "phase": "prepared \u00b7 authored computational prospect",
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "source": "InscriptionResolution \u00b7 twenty-five inherited JANUSITE addresses"
+            },
+            "budget": {
+              "stringing": {
+                "released": null,
+                "returned": null,
+                "opening_supply": null,
+                "issued": null,
+                "paid_out": null,
+                "gathered": null,
+                "secured": null,
+                "remaining_supply": null,
+                "outstanding": null
+              },
+              "chaining": {
+                "used": null,
+                "returned": null,
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              }
+            },
+            "next_turn": 2,
+            "preceding_turn": 1,
+            "section": {
+              "head": [
+                [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "tail": [
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "incidence": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "road": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ]
+            },
+            "receiving": {
+              "address": [
+                0,
+                0
+              ],
+              "source": "HeadTailRegistration.read/3 \u00b7 signed terminal Road segment against the elected finite face",
+              "receiver": "rooming:pretend/01/pocketing/02",
+              "contact": true
+            },
+            "indexed_road_fraction": null,
+            "native_terminal": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "acquisition": null
+          },
+          "distinctTerms": true,
+          "finiteTransition": {
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "unit": "EX-TENT",
+            "state": "finite centerline MISS below both Water Table planes",
+            "domain": "whole acquired prefix polyline including intermediate segments",
+            "inverse": 0,
+            "first_missing": "A registered same-owner 1.5 HERE-to-Table Wrist leg and a source-bound upstanding Wrist bearing are required.",
+            "road_interval": [
+              0,
+              0.44901407140482286
+            ],
+            "support_source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "highest_knot": [
+              3.2868624093226733,
+              2.533870385937132,
+              -2.6815626997254096
+            ],
+            "upper_signed": -0.48612961406286814,
+            "lower_signed": -0.4461296140628681,
+            "reciprocal_upper": 0.48612961406286814,
+            "reciprocal_lower": 0.4461296140628681,
+            "occupied_profile": null
+          },
+          "e": {
+            "unit": "EX-TENT",
+            "state": "interval cannot contain the appointed E extent",
+            "required": 1,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "shortfall": 0.5509859285951771,
+            "actual_segments": null
+          },
+          "account": {
+            "unit": "EX-TENT",
+            "origin": [
+              3,
+              2.4,
+              -3
+            ],
+            "road_interval": [
+              0,
+              0.44901407140482286
+            ],
+            "geometric_reserved": 0.44901407140482286,
+            "geometric_prefix": 0.44901407140482286,
+            "geometric_suffix": 3.14309849983376,
+            "filed_developed": 3.592112571238583,
+            "mark_reservation": {
+              "count": 74,
+              "shortfall": 0.5509859285951771,
+              "next_address": 75,
+              "required_extent": 1
+            },
+            "quantities": {
+              "stringing": {
+                "released": null,
+                "returned": null,
+                "opening_supply": null,
+                "issued": null,
+                "paid_out": null,
+                "gathered": null,
+                "secured": null,
+                "remaining_supply": null,
+                "outstanding": null
+              },
+              "chaining": {
+                "used": null,
+                "returned": null,
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              }
+            }
+          },
+          "cob": {
+            "out": [
+              0,
+              0.7071067811865469,
+              0.707106781186548
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "parameter": null,
+            "actual_section": null,
+            "prepared_section": null,
+            "cushioning": null,
+            "first_missing": "A signed bodily BOBBINING Line section and developed address binding the acquired frame to the prepared elevation."
+          },
+          "law": {
+            "installed": "held",
+            "requirements": {
+              "catalogue": "registered",
+              "obligations": [
+                {
+                  "id": "ordered_extent",
+                  "required": "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "finite_opening",
+                  "required": "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "half_turn",
+                  "required": "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "gallery_mount",
+                  "required": "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "u13_return",
+                  "required": "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE.",
+                  "installed": "unbound",
+                  "bounded": {
+                    "standing": "qualified_in_scope",
+                    "evidence": {
+                      "scope": "U13 Workshop computational Projectioning",
+                      "reverse": {
+                        "signed": -4.999999999999999,
+                        "parameter": 0.4,
+                        "point": [
+                          15,
+                          3,
+                          0
+                        ],
+                        "inside": true,
+                        "uv": [
+                          0.5,
+                          0.49999999999999994
+                        ]
+                      },
+                      "source": {
+                        "entry": "human-entry",
+                        "aperture": "u-aperture"
+                      },
+                      "forward": {
+                        "signed": 4.999999999999999,
+                        "parameter": 0.6,
+                        "point": [
+                          15,
+                          3,
+                          0
+                        ],
+                        "inside": true,
+                        "uv": [
+                          0.5,
+                          0.49999999999999994
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "refusals": [
+              "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+              "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+              "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+              "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+              "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+            ],
+            "bar_stock": {
+              "unit": "EX-TENT",
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "chart": "A",
+              "station": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "extent": 2.4000000000000004,
+              "reciprocal": [
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ]
+              ],
+              "endpoints": [
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              ],
+              "ordered_section_bounds": null,
+              "ordered_cage_correspondence": null
+            },
+            "bar_extents": 26,
+            "letter_extents": 25,
+            "ordered_signed_measure": null
+          },
+          "galleryRooms": 8,
+          "galleryTargetRows": 40,
+          "fixedCornerReads": 16,
+          "bothEViews": true
+        },
+        "B": {
+          "recorded": {
+            "address": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "prefix": [
+              {
+                "index": 1,
+                "from": [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                "point": [
+                  6.286862409322673,
+                  2.33843730027459,
+                  -2.133870385937132
+                ],
+                "extent": 0.44901407140482275,
+                "inverse_residual": 4.440892098500626e-16,
+                "predecessor": 0,
+                "distance": 0.44901407140482275,
+                "tangent": [
+                  0.6388717583508501,
+                  0.7091922515441462,
+                  -0.29814296357861103
+                ],
+                "reverse_tangent": [
+                  -0.6388717583508501,
+                  -0.7091922515441462,
+                  0.29814296357861103
+                ]
+              }
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "head": [
+                7.27512825676143,
+                2.0729565250927093,
+                -0.09555216603213146
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "tail": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inverse": 2.220446049250313e-16,
+            "pin": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "phase": "recorded \u00b7 qualified computational",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "frame": {
+              "normal": [
+                0.9792321779544473,
+                -0.20274205695560443,
+                0
+              ],
+              "sacral": [
+                6,
+                1.8449999999999998,
+                -0.7
+              ],
+              "basis": [
+                [
+                  -0.20274205695560443,
+                  -0.9792321779544473,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  0.9792321779544473,
+                  -0.20274205695560443,
+                  0
+                ]
+              ],
+              "seat": [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "center": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "inverse_error": 4.440892098500626e-16
+            },
+            "turn": 1
+          },
+          "prepared": {
+            "address": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "phase": "prepared \u00b7 authored computational prospect",
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "source": "InscriptionResolution \u00b7 twenty-five inherited JANUSITE addresses"
+            },
+            "budget": {
+              "stringing": {
+                "released": null,
+                "returned": null,
+                "opening_supply": null,
+                "issued": null,
+                "paid_out": null,
+                "gathered": null,
+                "secured": null,
+                "remaining_supply": null,
+                "outstanding": null
+              },
+              "chaining": {
+                "used": null,
+                "returned": null,
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              }
+            },
+            "next_turn": 2,
+            "preceding_turn": 1,
+            "section": {
+              "head": [
+                [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "tail": [
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "incidence": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "road": [
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ]
+            },
+            "receiving": {
+              "address": [
+                0,
+                0
+              ],
+              "source": "HeadTailRegistration.read/3 \u00b7 signed terminal Road segment against the elected finite face",
+              "receiver": "rooming:pretend/01/pocketing/02",
+              "contact": true
+            },
+            "indexed_road_fraction": null,
+            "native_terminal": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "acquisition": null
+          },
+          "distinctTerms": true,
+          "finiteTransition": {
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "unit": "EX-TENT",
+            "state": "finite centerline MISS below both Water Table planes",
+            "domain": "whole acquired prefix polyline including intermediate segments",
+            "inverse": 4.440892098500626e-16,
+            "first_missing": "A registered same-owner 1.5 HERE-to-Table Wrist leg and a source-bound upstanding Wrist bearing are required.",
+            "road_interval": [
+              0,
+              0.44901407140482286
+            ],
+            "support_source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "highest_knot": [
+              6.286862409322673,
+              2.33843730027459,
+              -2.133870385937132
+            ],
+            "upper_signed": -0.48612961406286814,
+            "lower_signed": -0.4461296140628681,
+            "reciprocal_upper": 0.48612961406286814,
+            "reciprocal_lower": 0.4461296140628681,
+            "occupied_profile": null
+          },
+          "e": {
+            "unit": "EX-TENT",
+            "state": "interval cannot contain the appointed E extent",
+            "required": 1,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "shortfall": 0.5509859285951771,
+            "actual_segments": null
+          },
+          "account": {
+            "unit": "EX-TENT",
+            "origin": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "road_interval": [
+              0,
+              0.44901407140482286
+            ],
+            "geometric_reserved": 0.44901407140482286,
+            "geometric_prefix": 0.44901407140482286,
+            "geometric_suffix": 3.14309849983376,
+            "filed_developed": 3.592112571238583,
+            "mark_reservation": {
+              "count": 74,
+              "shortfall": 0.5509859285951771,
+              "next_address": 75,
+              "required_extent": 1
+            },
+            "quantities": {
+              "stringing": {
+                "released": null,
+                "returned": null,
+                "opening_supply": null,
+                "issued": null,
+                "paid_out": null,
+                "gathered": null,
+                "secured": null,
+                "remaining_supply": null,
+                "outstanding": null
+              },
+              "chaining": {
+                "used": null,
+                "returned": null,
+                "secured": null,
+                "available_allocation": null,
+                "remaining_allowance": null
+              }
+            }
+          },
+          "cob": {
+            "out": [
+              0,
+              0.7071067811865479,
+              -0.707106781186547
+            ],
+            "up": [
+              0,
+              0,
+              -1
+            ],
+            "parameter": null,
+            "actual_section": null,
+            "prepared_section": null,
+            "cushioning": null,
+            "first_missing": "A signed bodily BOBBINING Line section and developed address binding the acquired frame to the prepared elevation."
+          },
+          "law": {
+            "installed": "held",
+            "requirements": {
+              "catalogue": "registered",
+              "obligations": [
+                {
+                  "id": "ordered_extent",
+                  "required": "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "finite_opening",
+                  "required": "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "half_turn",
+                  "required": "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "gallery_mount",
+                  "required": "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+                  "installed": "unbound",
+                  "bounded": null
+                },
+                {
+                  "id": "u13_return",
+                  "required": "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE.",
+                  "installed": "unbound",
+                  "bounded": {
+                    "standing": "qualified_in_scope",
+                    "evidence": {
+                      "scope": "U13 Workshop computational Projectioning",
+                      "reverse": {
+                        "signed": -4.999999999999999,
+                        "parameter": 0.4,
+                        "point": [
+                          18,
+                          5.02,
+                          -2.6
+                        ],
+                        "inside": true,
+                        "uv": [
+                          0.5,
+                          0.49999999999999994
+                        ]
+                      },
+                      "source": {
+                        "entry": "human-entry",
+                        "aperture": "u-aperture"
+                      },
+                      "forward": {
+                        "signed": 4.999999999999999,
+                        "parameter": 0.6,
+                        "point": [
+                          18,
+                          5.02,
+                          -2.6
+                        ],
+                        "inside": true,
+                        "uv": [
+                          0.5,
+                          0.49999999999999994
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "refusals": [
+              "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+              "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+              "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+              "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+              "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+            ],
+            "bar_stock": {
+              "unit": "EX-TENT",
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "chart": "B",
+              "station": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "extent": 2.4000000000000004,
+              "reciprocal": [
+                [
+                  10.2,
+                  4.319999999999999,
+                  -3.6199999999999997
+                ],
+                [
+                  7.8,
+                  4.319999999999999,
+                  -3.6199999999999997
+                ]
+              ],
+              "endpoints": [
+                [
+                  7.8,
+                  4.319999999999999,
+                  -3.6199999999999997
+                ],
+                [
+                  10.2,
+                  4.319999999999999,
+                  -3.6199999999999997
+                ]
+              ],
+              "ordered_section_bounds": null,
+              "ordered_cage_correspondence": null
+            },
+            "bar_extents": 26,
+            "letter_extents": 25,
+            "ordered_signed_measure": null
+          },
+          "galleryRooms": 8,
+          "galleryTargetRows": 40,
+          "fixedCornerReads": 16,
+          "bothEViews": true
+        }
+      }
+    }
+  ],
+  "elector": {
+    "side": "elector",
+    "lockRefusal": "The signed authored prospect has no eligible material approach.",
+    "previousTurn": 0,
+    "acquiredTurn": null
+  },
+  "native": {
+    "material_cards_unchanged": true,
+    "head_tail_turn_unchanged": true,
+    "missing_foreign_declined_withdrawn_refused": true,
+    "duplicate_receive_refused": true,
+    "ordinary_embodied_election": {
+      "previous_turn": 0,
+      "accepted_turn": null,
+      "signed_pending_receipt": false
+    }
+  },
+  "isolatedNativeSuccessor": "existing isolated native guard admitted one TURN; replay and invalid controls refused",
+  "ordinaryRequests": {
+    "roomings": 32,
+    "signedGalleryRows": 160,
+    "fixedCornerReads": 64,
+    "materialTurnsIssued": 0,
+    "foreignOrStaleClientAuthorityRefused": true
+  },
+  "historicalQuilling": {
+    "source": "docs/workshop-snail-body-quilling.md#quilling-and-yt-accounting",
+    "unit": "thousandths of the historical marked leg",
+    "disposition": "archived journal",
+    "drawn": 1500,
+    "atHalt": {
+      "outstanding": 1000,
+      "gathered": 500
+    },
+    "atReturn": {
+      "outstanding": 0,
+      "gathered": 1500
+    }
+  }
+}
