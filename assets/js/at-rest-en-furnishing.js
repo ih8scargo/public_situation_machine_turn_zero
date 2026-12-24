@@ -1,5 +1,6 @@
 import {storyLines, storyPath, storyLabel, receiptLabel} from "./at-rest-storybooking"
 import {reference as screenReference, describeRegion} from "./at-rest-reciprocal-wedging"
+import {AtRestEmbodiedCob} from "./at-rest-embodied-cob"
 import {DirectedHarbor} from "./at-rest-directed-harbor"
 import {SameMaterial} from "./at-rest-same-material"
 import {Vector3} from "three"
@@ -20,6 +21,7 @@ export class AtRestEnFurnishing {
     this.openFile = openFile
     this.material = new SameMaterial(this,stroke,discard)
     this.exchange = new DirectedHarbor(this,stroke,discard)
+    this.embodied = new AtRestEmbodiedCob(this, this.element("embodied"))
     this.drawn = new Map()
     this.active = new Set()
     for (const field of ["purchasing-chart", "purchasing-relation"]) {
@@ -409,7 +411,7 @@ export class AtRestEnFurnishing {
       this.element(reading.purchasing_surfacing ? "purchasing-open" : "confirm").focus({preventScroll: true})
       this.element("folder").textContent = reading.folder
       const purchasing = reading.purchasing_surfacing
-      this.element("netting").hidden = this.element("purchasing").hidden = this.element("purchasing-open").hidden = !purchasing
+      this.element("embodied").hidden = this.element("netting").hidden = this.element("purchasing").hidden = this.element("purchasing-open").hidden = !purchasing
       this.element("purchasing-relation").replaceChildren(...(purchasing?.charts.A.relations ?? [])
         .map((relation, index) => new Option(relation.name, String(index))))
       this.element("celestial").textContent = reading.celestial.title
@@ -1146,6 +1148,7 @@ export class AtRestEnFurnishing {
     }
     this.renderPurchasing(desired)
     this.renderNetting(desired)
+    this.embodied.draw(desired)
     for (const [key, mesh] of this.drawn) {
       if (desired.has(key)) continue
       this.appliance.scene.remove(mesh)
@@ -1377,6 +1380,9 @@ export class AtRestEnFurnishing {
   }
 
   clear() {
+    this.embodied.clear()
+    this.element("embodied").open = false
+    this.element("embodied").hidden = true
     if (this.netting || this.nettingRequest) this.readNetting("release")
     this.nettingRequest = null
     this.clearNetting()

@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SameMaterialCourse,
     SameMaterialGeometry,
     SameMaterialSource,
+    AtRestEmbodiedCob,
     AtRestObservationaryNetting,
     AtRestPurchasingSurfacing,
     HeldPurchase,
@@ -952,12 +953,26 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   def handle_event("at-rest-native-iii", %{"action" => action} = params, socket)
       when action in ["material-lock", "restep-sweep", "material-unlock", "material-regard"] do
     socket = refresh_context(socket)
-    %{owner: owner, cards: cards, holding: holding, restep_lock: held} = socket.assigns
+
+    %{owner: owner, cards: cards, holding: holding, restep_lock: held, context: context} =
+      socket.assigns
+
+    handoff = params["embodied_contact"]
+    contact = socket.assigns[:embodied_contact]
+    from_embodied = action == "restep-sweep" and Map.has_key?(params, "embodied_contact")
+    ready = AtRestEmbodiedCob.sweep_ready?(contact, embodied_binding(context), handoff)
+
+    socket =
+      if from_embodied and ready, do: assign(socket, :embodied_contact, nil), else: socket
 
     result =
       cond do
         not current_packet?(socket, params) ->
           {:error, "The signed native context has changed. Recover the current occasion."}
+
+        from_embodied and not ready ->
+          {:error,
+           "Lift the PRETEND contact and give a fresh tap before a separate forward sweep."}
 
         action in ["material-lock", "restep-sweep"] and Map.has_key?(params, "paired_preview") ->
           {:error, AtRestRestep.paired_line_refusal()}
@@ -1747,6 +1762,47 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
 
     {:reply, reply, assign(socket, :ninth_preparation, preparation)}
+  end
+
+  def handle_event("at-rest-embodied-cob", params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, identity: identity, sources: sources} = socket.assigns
+
+    with true <- socket.assigns.succession and identity == :recognized,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"] do
+      binding = embodied_binding(context)
+      prior = socket.assigns[:embodied_contact]
+      current = if match?(%{binding: ^binding}, prior), do: prior
+
+      if params["action"] == "cancel" do
+        {:reply, %{returned: true}, assign(socket, :embodied_contact, nil)}
+      else
+        with %{} = reading <- AtRestEmbodiedCob.read(sources, context.restep, params),
+             target <- reading.target.id,
+             true <- is_nil(current) or current.target == target,
+             {:ok, next} <- embodied_contact(params, current, binding, target) do
+          reply = %{
+            reading: reading,
+            phase: if(next, do: next.phase, else: :available),
+            handoff: next && next.handoff,
+            cross_locked: is_binary(context.restep[:token])
+          }
+
+          {:reply, reply, assign(socket, :embodied_contact, next)}
+        else
+          _ ->
+            {:reply,
+             %{refusal: "Keep the held target and the ordered contact, lift and fresh tap."},
+             socket}
+        end
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the current signed owner-local NINTH."},
+         assign(socket, :embodied_contact, nil)}
+    end
   end
 
   def handle_event("at-rest-observationary-regard", params, socket) do
@@ -3168,6 +3224,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       _ -> {:reply, %{refusal: "Recover the signed owner before measuring."}, socket}
     end
+  end
+
+  defp embodied_contact(%{"action" => "read"}, state, _, _), do: {:ok, state}
+
+  defp embodied_contact(params, state, binding, target) do
+    case AtRestEmbodiedCob.transition(state, params["action"], params["handoff"], binding, target) do
+      nil -> :unavailable
+      next -> {:ok, next}
+    end
+  end
+
+  defp embodied_binding(context) do
+    {context.scope, context.geometry_revision, context.receiver_revision,
+     context.selected[:source], context.restep[:token]}
   end
 
   defp current_packet?(socket, params) do
