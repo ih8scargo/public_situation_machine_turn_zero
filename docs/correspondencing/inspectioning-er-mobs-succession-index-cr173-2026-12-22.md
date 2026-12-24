@@ -267,3 +267,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-210 · Human hand-delivery
 
 [Independent CR-210 ZEROETH Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dd40ad88e2c33875a86dcfef8e8d0ae7ee70408c/docs/correspondencing/inspectioning-er-mobs-receiving-cr210-one-cob-2026-12-23.md) · Exact PRINT received. Exact `45e0837b` independent replay is the first charge. Native preflight remains held. AT REST YELLOW.
+
+[Independent CR-210 source Return on exact CR-209 seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/92c5bb7d3d817325bf3e0661478edda3e4c6f86b/docs/correspondencing/inspectioning-er-mobs-cr210-exact-cr209-source-return-2026-12-23.md) · Verified separate retained and authored PRETEND source branches, recalculated signed Water Table prefix misses in both charts and identified the open bodily BOBBINING section and ordered Law operands. Exact connected replay remains held at native preflight and authorized fixture access. AT REST YELLOW.
