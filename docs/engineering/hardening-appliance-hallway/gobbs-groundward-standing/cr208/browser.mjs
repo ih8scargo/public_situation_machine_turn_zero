@@ -384,7 +384,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       const dist = (a,b) => Math.hypot(...a.map((v,i)=>v-b[i]))
       assert.ok(Math.abs(dist(...closure.cord.straight)-closure.cord.developed)<1e-9)
       assert.equal(closure.angle.incidence.inside,true)
-      const reject = reply => assert.match(reply.refusal,/filed corner/)
+      const reject = reply => assert.match(reply.refusal,/filed CENTER or corner/)
       await nativeRequest("at-rest-center-clip", {...packet,e_source:"bar-e14",wedge:1.01}).then(reject)
       await nativeRequest("at-rest-center-clip", {...packet,e_source:"bar-e14",line_term:"stale"}).then(reject)
       const sweep = []
