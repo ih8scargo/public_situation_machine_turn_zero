@@ -2265,3 +2265,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-217 Worked Return](bill-xxii-janusite-atlas/cr217-worked-xxvi.md) · DOWN UNDER last-edge Detent, axle and Netting Registrationing.
 
 [XXVI CR-218 Receiving Return](bill-xxii-janusite-atlas/cr218-receiving-xxvi.md) · Appointed Groundward edge, EIGHT thresholds and Netting Registrationing.
+
+[XXVI CR-218 Worked Return](bill-xxii-janusite-atlas/cr218-worked-xxvi.md) · Appointed Groundward edge, EIGHT thresholds and Netting Registrationing.
