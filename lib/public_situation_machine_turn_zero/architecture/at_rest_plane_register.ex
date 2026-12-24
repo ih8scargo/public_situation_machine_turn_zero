@@ -131,6 +131,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlaneRegister do
     }
   end
 
+  @doc "Carry an authenticated local occurrence through another ordinary native reader."
+  def local_groundward(registration, chart) when chart in ["A", "B"] do
+    ordinary_groundward(registration, ReciprocalRegistration.source()["planes"], chart)
+  end
+
   defp ordinary_groundward(nil, _planes, _chart), do: nil
 
   defp ordinary_groundward(registration, planes, chart) do

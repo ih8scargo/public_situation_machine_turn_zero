@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCornering,
     AtRestOnOn,
+    AtRestPlaneRegister,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -11,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     FurnishingSurface,
     ProjectioningManifold,
     ResponsiveApproach,
+    ThereHereRegard,
     TransverseRegarding,
     TraversalingPurchase
   }
@@ -128,6 +130,84 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
   end
 
   def preview(_, _, _, _, _, _, _), do: nil
+
+  @doc "Relate an owner-local Crossing preview to the current retained native election."
+  def registration(%{chart: chart, target: %{id: "crossing"}} = reading, groundward, restep)
+      when is_map(groundward) do
+    ground = AtRestPlaneRegister.local_groundward(groundward, chart)
+    opening = ThereHereRegard.opening()
+    elected = elected_cross(restep, ground, chart)
+
+    %{
+      grounding: ground,
+      crossing: %{
+        source: reading.crossing.source,
+        reference: reading.reference,
+        corners: reading.crossing.corners,
+        inverse_corners:
+          Enum.map(reading.crossing.corners, &CardRelationings.native_point(&1, chart)),
+        incidence: reading.crossing.cut
+      },
+      elected_cross: elected,
+      engagingmenting:
+        opening
+        |> Map.take([:source, :developed, :boundary_gap, :tangent_difference])
+        |> Map.put(:native_e, opening.e),
+      disposition: %{
+        status: "held",
+        next:
+          if(elected,
+            do: "Recover the finite signed OVER ACROSS threshold and its common E receiver.",
+            else: "Recover the exact current authored File and its elected native Cross LOCK."
+          ),
+        threshold: nil,
+        shared_e_receiver: nil,
+        locative_detent: nil,
+        appointed_netting: nil
+      }
+    }
+  end
+
+  def registration(_, _, _), do: nil
+
+  defp elected_cross(
+         %{token: token, prepared: %{documented_source: source}, elected_line: line},
+         %{files: %{prepared: %{status: "registered", file: file} = prepared}, turn: turn} =
+           ground,
+         chart
+       )
+       when is_binary(token) and is_map(source) do
+    with %{
+           preceding: ^turn,
+           source: ^source,
+           charts: charts,
+           draft_revision: term,
+           road: road,
+           pocket: pocket,
+           address: address
+         } <- line,
+         %{"path" => path, "descriptor" => descriptor} <- source,
+         ^file <- DirectedHarbor.seal({:file_file, ground.folder, path, descriptor}),
+         [_, _, _, _] = corners <- charts[chart] do
+      %{
+        reference:
+          DirectedHarbor.seal({:netting_cross, ground.occurrence, file, token, term, turn}),
+        phase: "authored PRETEND LOCK",
+        term: term,
+        turn: turn,
+        road: road,
+        pocket: pocket,
+        address: address,
+        file: prepared,
+        corners: corners,
+        inverse_corners: Enum.map(corners, &CardRelationings.native_point(&1, chart))
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp elected_cross(_, _, _), do: nil
 
   defp prepared_seventh(
          %{prepared: %{draft_revision: term, preceding: turn, pocket: pocket, address: address}},

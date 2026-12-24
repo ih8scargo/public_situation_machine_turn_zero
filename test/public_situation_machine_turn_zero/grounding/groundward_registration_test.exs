@@ -5,6 +5,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestConjoint,
+    AtRestObservationaryNetting,
+    AtRestRestep,
     AtRestScene,
     BoundedStageOne,
     CardMotor,
@@ -157,6 +159,64 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
 
     assert nil == TheatreStanding.current_turn(cards(a.token))
     assert snapshots([a, b]) == snapshots
+  end
+
+  test "current Netting reads the owner's authored File and signed native LOCK without appointing a Detent" do
+    a = owner()
+    b = owner()
+    path = ["garden"]
+    descriptor = file(a.token, path, "garden-notes")
+    draft(a.token, path, descriptor, "Owner A elected File")
+
+    draft(
+      b.token,
+      ["garden", "plans"],
+      file(b.token, ["garden", "plans"], "garden-log"),
+      "Owner B alternate File"
+    )
+
+    assert {:ok, lock} = AtRestRestep.lock(a.token, cards(a.token), "personal")
+    current = cards(a.token)
+    before = snapshots([a, b])
+    root = registered(a.token)
+    restep = AtRestRestep.read(current, "personal", lock)
+    crossing = Enum.find(AtRestScene.read().things, &(&1.id == "projectioning-crossing"))
+    held = AtRestObservationaryNetting.reference(crossing, "crossing")
+
+    reads =
+      for chart <- ~w(A B) do
+        reading = AtRestObservationaryNetting.preview(current, restep, held, chart, "center", 0)
+        report = AtRestObservationaryNetting.registration(reading, root, restep)
+        assert report.grounding.occurrence == root.occurrence
+        assert report.elected_cross.file == root.files.prepared
+        assert report.elected_cross.term == restep.elected_line.draft_revision
+        assert report.elected_cross.turn == 0
+        assert report.elected_cross.corners == restep.elected_line.charts[chart]
+        assert report.crossing.corners == reading.crossing.corners
+        assert report.disposition.threshold == nil
+        assert report.disposition.locative_detent == nil
+        assert report.disposition.appointed_netting == nil
+        assert report == AtRestObservationaryNetting.registration(reading, root, restep)
+
+        assert AtRestObservationaryNetting.registration(reading, registered(b.token), restep).elected_cross ==
+                 nil
+
+        assert AtRestObservationaryNetting.registration(reading, root, %{restep | token: nil}).elected_cross ==
+                 nil
+
+        assert AtRestObservationaryNetting.registration(reading, nil, restep) == nil
+        report
+      end
+
+    [native, reciprocal] = reads
+    assert native.elected_cross.reference == reciprocal.elected_cross.reference
+    assert native.elected_cross.corners == reciprocal.elected_cross.inverse_corners
+    assert native.crossing.corners == reciprocal.crossing.inverse_corners
+    assert snapshots([a, b]) == before
+    assert TheatreStanding.current_turn(cards(a.token)) == nil
+
+    draft(a.token, path, descriptor, "Updated authored source")
+    assert AtRestRestep.read(cards(a.token), "personal", lock).token == nil
   end
 
   defp ordinary_plane(token, registration, chart) do

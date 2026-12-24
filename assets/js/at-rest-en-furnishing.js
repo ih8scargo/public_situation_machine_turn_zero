@@ -1241,12 +1241,18 @@ export class AtRestEnFurnishing {
     const point = p => "[" + vector(p) + "]"
     const result = cut => cut ? `${cut.finite ? "finite" : "MISS"} · parameter ${cut.parameter.toFixed(8)}` : "parallel"
     const table = read.table
+    const registration = read.grounding_registration
     const study = [
       `Held ${read.target.id} · ${read.reference} · ${read.chart}`,
       `${read.target.source} · fixed target ${point(read.target.point)}`,
       `Eye ${point(read.origin)} · displacement ${point(read.origin_displacement)}`,
       `Tunneling chord reference ${point(read.tunneling.direction)} · extent ${read.tunneling.span.toFixed(8)}`,
       `FOUR ${result(read.crossing.cut)}`,
+      ...(registration ? [
+        `Own Groundward Folder · TURN ${registration.grounding.turn}`,
+        ...(registration.elected_cross ? ["Authored File and current Cross LOCK recovered."] : []),
+        registration.disposition.next
+      ] : []),
       `Groundward ${point(read.groundward)} · Seat ${point(read.seat)} · sacral ${point(read.pittoning.sacral)}`,
       `Left hip ${point(read.pittoning.hips.left)} · right hip ${point(read.pittoning.hips.right)}`,
       `HALF FOR HERE · ${point(read.half.from)} → ${point(read.half.toward)} · ${read.half.extent.toFixed(2)} EX-TENT`,

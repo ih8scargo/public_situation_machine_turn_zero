@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestLetterClosure,
     AtRestOagRegarding,
     AtRestObservationaryNetting,
+    AtRestPlaneRegister,
     AtRestPurchasingSurfacing,
     HeldPurchase,
     ReciprocalBearings,
@@ -862,7 +863,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         custody: custody
       }
 
-      {:noreply, assign(socket, :sacral_regarding, Map.put(reading, :provenance, provenance))}
+      groundward = current_groundward_registration(socket)
+
+      reading =
+        reading
+        |> Map.put(:provenance, provenance)
+        |> put_in(
+          [:planes, :grounding_registration],
+          AtRestPlaneRegister.local_groundward(groundward, chart)
+        )
+
+      {:noreply, assign(socket, :sacral_regarding, reading)}
     else
       _ -> {:noreply, assign(socket, :sacral_regarding, :stale)}
     end
@@ -1939,6 +1950,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                    "center",
                    0
                  ) do
+            reading = register_observationary_read(socket, reading)
             {:reply, %{reading: reading}, assign(socket, :observationary_hold, {binding, held})}
           else
             _ ->
@@ -1959,7 +1971,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                    params["table"],
                    params["order"] || "forward"
                  ) do
-            {:reply, %{reading: reading}, socket}
+            {:reply, %{reading: register_observationary_read(socket, reading)}, socket}
           else
             _ -> {:reply, %{refusal: "Recover the currently held signed Crossing."}, socket}
           end
@@ -2935,6 +2947,26 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     {reading, Map.delete(groundward, :comparison)}
   end
 
+  defp register_observationary_read(socket, reading) do
+    groundward = current_groundward_registration(socket)
+
+    read =
+      AtRestObservationaryNetting.registration(reading, groundward, socket.assigns.context.restep)
+
+    Map.put(reading, :grounding_registration, read)
+  end
+
+  defp current_groundward_registration(socket, regarded \\ nil) do
+    %{owner: owner, holding: holding, context: context} = socket.assigns
+
+    Grounding.groundward_registration(
+      owner,
+      holding,
+      Enum.take(context.receiver_revision, 3),
+      regarded
+    )
+  end
+
   defp conjoint_groundward(socket) do
     %{owner: owner, cards: cards, holding: holding, context: context, groundward_reading: current} =
       socket.assigns
@@ -2958,10 +2990,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         acquired_file: acquired_file,
         comparison: conjoint_file(comparison, owner, holding, turn, expected),
         registration:
-          Grounding.groundward_registration(
-            owner,
-            holding,
-            expected,
+          current_groundward_registration(
+            socket,
             if(current && current.file,
               do: %{"descriptor" => Map.delete(current.file, "preview"), "path" => current.path}
             )
