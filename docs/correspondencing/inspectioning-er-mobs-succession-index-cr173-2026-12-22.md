@@ -249,3 +249,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-208 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/096b793d81103ff3d9b954b0e480a1d2829c0e1b/docs/correspondencing/inspectioning-er-mobs-receiving-cr208-center-through-center-2026-12-23.md) · Exact CR-207 entering seal and CUSHIONING source inquiry.
 
 [Independent CR-208 worked Return · COB CUSHIONING and full Screen CENTER](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f62230df633a7938a25f9fff3415edee10114602/docs/correspondencing/inspectioning-er-mobs-cr208-cob-cushioning-entering-worked-return-2026-12-23.md) · Exact CR-207 Harbor→OAG replay held both Returns and acquired TURN 1 in both charts. Native .005411961001 is the difference between two .01 FIVE tips with different OUT bearings. The owner-local actual/PRETEND COB pair and full Screen-center invariant through local Arc variation remain open.
+
+## CR-209 · Human hand-delivery
+
+[Independent CR-209 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9846799d4d5f0d5a0e2579ac38c1ebf1ca2706a4/docs/correspondencing/inspectioning-er-mobs-receiving-cr209-follow-the-material-2026-12-23.md) · Exact CR-208 re-anchor, one authorized retained/prepared Line, native Law refusal and measured receiver boundary.
