@@ -1,0 +1,1967 @@
+{
+  "law_holds": [
+    "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+    "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+    "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+    "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+    "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+  ],
+  "bar": {
+    "length": 2.4000000000000004,
+    "a": [
+      [
+        1.8,
+        1.0999999999999999,
+        -1
+      ],
+      [
+        4.2,
+        1.0999999999999999,
+        -1
+      ]
+    ]
+  },
+  "observed": {
+    "a": {
+      "A": {
+        "turn": 1,
+        "reads": [
+          {
+            "table": [
+              3.7507660503249376,
+              1.025,
+              -0.017704853047303033
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 0,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/01",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              1.480484634122634,
+              1.025,
+              -0.33603456263259623
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 1,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/02",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              -0.06248861483570689,
+              1.025,
+              -2.675449899160662
+            ],
+            "near": "beyond selected corner",
+            "corner": 2,
+            "far": "outside finite face or on its boundary",
+            "rooming": "ROOMING/03",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              1.1129181310567142,
+              1.025,
+              -5.4207221153639455
+            ],
+            "near": "beyond selected corner",
+            "corner": 3,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/04",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              3.8502485791445116,
+              1.025,
+              -5.9720416838879675
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 4,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/05",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              5.613721405799577,
+              1.025,
+              -4.604786564968698
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 5,
+            "far": "outside finite face or on its boundary",
+            "rooming": "ROOMING/06",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.05885208006253,
+              1.025,
+              -2.774932427980235
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 6,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/07",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              5.390253923717347,
+              1.025,
+              -1.0785856211109275
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 7,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/08",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              3.7507660503249376,
+              1.025,
+              -0.017704853047303033
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 8,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/01",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              1.480484634122634,
+              1.025,
+              -0.33603456263259623
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 9,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/02",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              -0.06248861483570689,
+              1.025,
+              -2.675449899160662
+            ],
+            "near": "finite prospective cut",
+            "corner": 10,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/03",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              1.1129181310567142,
+              1.025,
+              -5.4207221153639455
+            ],
+            "near": "finite prospective cut",
+            "corner": 11,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/04",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              3.8502485791445116,
+              1.025,
+              -5.9720416838879675
+            ],
+            "near": "finite prospective cut",
+            "corner": 12,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/05",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              5.613721405799577,
+              1.025,
+              -4.604786564968698
+            ],
+            "near": "finite prospective cut",
+            "corner": 13,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/06",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.05885208006253,
+              1.025,
+              -2.774932427980235
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 14,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/07",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              5.390253923717347,
+              1.025,
+              -1.0785856211109275
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 15,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/08",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          }
+        ],
+        "receipt_reread": "refused",
+        "marks": 55,
+        "material_line_inverse": 2.220446049250313e-16,
+        "ordered_e14_segments": null,
+        "near_four": 4,
+        "far_five": 0,
+        "prepared_curve": {
+          "inverse": 0.0,
+          "developed": 3.592112571238583,
+          "chord": 3.318600685547896,
+          "straight_comparison": 3.5921125712385824,
+          "finite_stock_contact": false
+        },
+        "acquired_prefix": [
+          0,
+          0.44901407140482286
+        ],
+        "outstanding_balance": null,
+        "mark_distance": null,
+        "five_origin": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "five_tip": [
+          8.007071067811866,
+          4.419213562373095,
+          -0.5807864376269051
+        ],
+        "bounded_angle_comparison": [
+          {
+            "parameter": -1.01,
+            "angle": 160.22948624060643,
+            "normal_component": 0.38721712029425304,
+            "up_component": 0.3118660117887076,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": -1,
+            "angle": 160.1487349792439,
+            "normal_component": 0.38850629397120295,
+            "up_component": 0.3129043167397589,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": -0.5,
+            "angle": 155.12045940181588,
+            "normal_component": 0.4629996743503043,
+            "up_component": 0.3729015436852904,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0,
+            "angle": 147.05040177662514,
+            "normal_component": 0.5596521955367575,
+            "up_component": 0.45074581949839715,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0.5,
+            "angle": 132.90246766590278,
+            "normal_component": 0.6728380369639845,
+            "up_component": 0.5419060887810007,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 1,
+            "angle": 107.52823593528984,
+            "normal_component": 0.7639636734613692,
+            "up_component": 0.6152989924949447,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": 1.01,
+            "angle": 106.88675481156244,
+            "normal_component": 0.7650651497890582,
+            "up_component": 0.6161861253498531,
+            "opening_interior": false,
+            "residual": 0.0
+          }
+        ]
+      },
+      "B": {
+        "turn": 1,
+        "reads": [
+          {
+            "table": [
+              6.750766050324938,
+              5.002295146952696,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 0,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/01",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              4.480484634122634,
+              4.683965437367403,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 1,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/02",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              2.937511385164293,
+              2.3445501008393377,
+              -0.625
+            ],
+            "near": "beyond selected corner",
+            "corner": 2,
+            "far": "outside finite face or on its boundary",
+            "rooming": "ROOMING/03",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              4.112918131056714,
+              -0.400722115363946,
+              -0.625
+            ],
+            "near": "beyond selected corner",
+            "corner": 3,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/04",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.850248579144512,
+              -0.952041683887968,
+              -0.625
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 4,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/05",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              8.613721405799577,
+              0.41521343503130126,
+              -0.625
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 5,
+            "far": "outside finite face or on its boundary",
+            "rooming": "ROOMING/06",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              9.058852080062529,
+              2.2450675720197646,
+              -0.625
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 6,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/07",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              8.390253923717346,
+              3.941414378889072,
+              -0.625
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 7,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/08",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.750766050324938,
+              5.002295146952696,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 8,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/01",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              4.480484634122634,
+              4.683965437367403,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 9,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/02",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              2.937511385164293,
+              2.3445501008393377,
+              -0.625
+            ],
+            "near": "finite prospective cut",
+            "corner": 10,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/03",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              4.112918131056714,
+              -0.400722115363946,
+              -0.625
+            ],
+            "near": "finite prospective cut",
+            "corner": 11,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/04",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.850248579144512,
+              -0.952041683887968,
+              -0.625
+            ],
+            "near": "finite prospective cut",
+            "corner": 12,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/05",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              8.613721405799577,
+              0.41521343503130126,
+              -0.625
+            ],
+            "near": "finite prospective cut",
+            "corner": 13,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/06",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              9.058852080062529,
+              2.2450675720197646,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 14,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/07",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              8.390253923717346,
+              3.941414378889072,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 15,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/08",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          }
+        ],
+        "receipt_reread": "refused",
+        "marks": 55,
+        "material_line_inverse": 2.220446049250313e-16,
+        "ordered_e14_segments": null,
+        "near_four": 4,
+        "far_five": 0,
+        "prepared_curve": {
+          "inverse": 0.0,
+          "developed": 3.592112571238583,
+          "chord": 3.318600685547896,
+          "straight_comparison": 3.592112571238583,
+          "finite_stock_contact": false
+        },
+        "acquired_prefix": [
+          0,
+          0.44901407140482286
+        ],
+        "outstanding_balance": null,
+        "mark_distance": null,
+        "five_origin": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "five_tip": [
+          11.007071067811866,
+          4.439213562373094,
+          -4.019213562373095
+        ],
+        "bounded_angle_comparison": [
+          {
+            "parameter": -1.01,
+            "angle": 160.22948624060643,
+            "normal_component": 0.38721712029425337,
+            "up_component": 0.3118660117887076,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": -1,
+            "angle": 160.1487349792439,
+            "normal_component": 0.3885062939712032,
+            "up_component": 0.3129043167397589,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": -0.5,
+            "angle": 155.12045940181588,
+            "normal_component": 0.46299967435030454,
+            "up_component": 0.3729015436852905,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0,
+            "angle": 147.0504017766251,
+            "normal_component": 0.5596521955367577,
+            "up_component": 0.45074581949839715,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0.5,
+            "angle": 132.90246766590275,
+            "normal_component": 0.6728380369639847,
+            "up_component": 0.5419060887810006,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 1,
+            "angle": 107.5282359352898,
+            "normal_component": 0.7639636734613694,
+            "up_component": 0.6152989924949445,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": 1.01,
+            "angle": 106.88675481156243,
+            "normal_component": 0.7650651497890582,
+            "up_component": 0.6161861253498531,
+            "opening_interior": false,
+            "residual": 0.0
+          }
+        ]
+      }
+    },
+    "b": {
+      "A": {
+        "turn": 1,
+        "reads": [
+          {
+            "table": [
+              3.7507660503249376,
+              1.025,
+              -0.017704853047303033
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 0,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/01",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              1.480484634122634,
+              1.025,
+              -0.33603456263259623
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 1,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/02",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              -0.06248861483570689,
+              1.025,
+              -2.675449899160662
+            ],
+            "near": "beyond selected corner",
+            "corner": 2,
+            "far": "outside finite face or on its boundary",
+            "rooming": "ROOMING/03",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              1.1129181310567142,
+              1.025,
+              -5.4207221153639455
+            ],
+            "near": "beyond selected corner",
+            "corner": 3,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/04",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              3.8502485791445116,
+              1.025,
+              -5.9720416838879675
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 4,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/05",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              5.613721405799577,
+              1.025,
+              -4.604786564968698
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 5,
+            "far": "outside finite face or on its boundary",
+            "rooming": "ROOMING/06",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.05885208006253,
+              1.025,
+              -2.774932427980235
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 6,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/07",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              5.390253923717347,
+              1.025,
+              -1.0785856211109275
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 7,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/08",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              3.7507660503249376,
+              1.025,
+              -0.017704853047303033
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 8,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/01",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              1.480484634122634,
+              1.025,
+              -0.33603456263259623
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 9,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/02",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              -0.06248861483570689,
+              1.025,
+              -2.675449899160662
+            ],
+            "near": "finite prospective cut",
+            "corner": 10,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/03",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              1.1129181310567142,
+              1.025,
+              -5.4207221153639455
+            ],
+            "near": "finite prospective cut",
+            "corner": 11,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/04",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              3.8502485791445116,
+              1.025,
+              -5.9720416838879675
+            ],
+            "near": "finite prospective cut",
+            "corner": 12,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/05",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              5.613721405799577,
+              1.025,
+              -4.604786564968698
+            ],
+            "near": "finite prospective cut",
+            "corner": 13,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/06",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.05885208006253,
+              1.025,
+              -2.774932427980235
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 14,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/07",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              5.390253923717347,
+              1.025,
+              -1.0785856211109275
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 15,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/08",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          }
+        ],
+        "receipt_reread": "refused",
+        "marks": 74,
+        "material_line_inverse": 2.220446049250313e-16,
+        "ordered_e14_segments": null,
+        "near_four": 4,
+        "far_five": 0,
+        "prepared_curve": {
+          "inverse": 0.0,
+          "developed": 3.592112571238583,
+          "chord": 3.318600685547896,
+          "straight_comparison": 3.5921125712385824,
+          "finite_stock_contact": false
+        },
+        "acquired_prefix": [
+          0,
+          0.44901407140482286
+        ],
+        "outstanding_balance": null,
+        "mark_distance": null,
+        "five_origin": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "five_tip": [
+          8.007071067811866,
+          4.419213562373095,
+          -0.5807864376269051
+        ],
+        "bounded_angle_comparison": [
+          {
+            "parameter": -1.01,
+            "angle": 160.22948624060643,
+            "normal_component": 0.38721712029425304,
+            "up_component": 0.3118660117887076,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": -1,
+            "angle": 160.1487349792439,
+            "normal_component": 0.38850629397120295,
+            "up_component": 0.3129043167397589,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": -0.5,
+            "angle": 155.12045940181588,
+            "normal_component": 0.4629996743503043,
+            "up_component": 0.3729015436852904,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0,
+            "angle": 147.05040177662514,
+            "normal_component": 0.5596521955367575,
+            "up_component": 0.45074581949839715,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0.5,
+            "angle": 132.90246766590278,
+            "normal_component": 0.6728380369639845,
+            "up_component": 0.5419060887810007,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 1,
+            "angle": 107.52823593528984,
+            "normal_component": 0.7639636734613692,
+            "up_component": 0.6152989924949447,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": 1.01,
+            "angle": 106.88675481156244,
+            "normal_component": 0.7650651497890582,
+            "up_component": 0.6161861253498531,
+            "opening_interior": false,
+            "residual": 0.0
+          }
+        ]
+      },
+      "B": {
+        "turn": 1,
+        "reads": [
+          {
+            "table": [
+              6.750766050324938,
+              5.002295146952696,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 0,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/01",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              4.480484634122634,
+              4.683965437367403,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 1,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/02",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              2.937511385164293,
+              2.3445501008393377,
+              -0.625
+            ],
+            "near": "beyond selected corner",
+            "corner": 2,
+            "far": "outside finite face or on its boundary",
+            "rooming": "ROOMING/03",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              4.112918131056714,
+              -0.400722115363946,
+              -0.625
+            ],
+            "near": "beyond selected corner",
+            "corner": 3,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/04",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.850248579144512,
+              -0.952041683887968,
+              -0.625
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 4,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/05",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              8.613721405799577,
+              0.41521343503130126,
+              -0.625
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 5,
+            "far": "outside finite face or on its boundary",
+            "rooming": "ROOMING/06",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              9.058852080062529,
+              2.2450675720197646,
+              -0.625
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 6,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/07",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              8.390253923717346,
+              3.941414378889072,
+              -0.625
+            ],
+            "near": "outside finite face or on its boundary",
+            "corner": 7,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/08",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.750766050324938,
+              5.002295146952696,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 8,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/01",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              4.480484634122634,
+              4.683965437367403,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 9,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/02",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              2.937511385164293,
+              2.3445501008393377,
+              -0.625
+            ],
+            "near": "finite prospective cut",
+            "corner": 10,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/03",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              4.112918131056714,
+              -0.400722115363946,
+              -0.625
+            ],
+            "near": "finite prospective cut",
+            "corner": 11,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/04",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              6.850248579144512,
+              -0.952041683887968,
+              -0.625
+            ],
+            "near": "finite prospective cut",
+            "corner": 12,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/05",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              8.613721405799577,
+              0.41521343503130126,
+              -0.625
+            ],
+            "near": "finite prospective cut",
+            "corner": 13,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/06",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              9.058852080062529,
+              2.2450675720197646,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 14,
+            "far": "beyond selected corner",
+            "rooming": "ROOMING/07",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          },
+          {
+            "table": [
+              8.390253923717346,
+              3.941414378889072,
+              -0.625
+            ],
+            "near": "behind or at Groundward origin",
+            "corner": 15,
+            "far": "behind or at Groundward origin",
+            "rooming": "ROOMING/08",
+            "provisional_e": "inscription-letter-25",
+            "shared_view_paths": true
+          }
+        ],
+        "receipt_reread": "refused",
+        "marks": 74,
+        "material_line_inverse": 2.220446049250313e-16,
+        "ordered_e14_segments": null,
+        "near_four": 4,
+        "far_five": 0,
+        "prepared_curve": {
+          "inverse": 0.0,
+          "developed": 3.592112571238583,
+          "chord": 3.318600685547896,
+          "straight_comparison": 3.592112571238583,
+          "finite_stock_contact": false
+        },
+        "acquired_prefix": [
+          0,
+          0.44901407140482286
+        ],
+        "outstanding_balance": null,
+        "mark_distance": null,
+        "five_origin": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "five_tip": [
+          11.007071067811866,
+          4.439213562373094,
+          -4.019213562373095
+        ],
+        "bounded_angle_comparison": [
+          {
+            "parameter": -1.01,
+            "angle": 160.22948624060643,
+            "normal_component": 0.38721712029425337,
+            "up_component": 0.3118660117887076,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": -1,
+            "angle": 160.1487349792439,
+            "normal_component": 0.3885062939712032,
+            "up_component": 0.3129043167397589,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": -0.5,
+            "angle": 155.12045940181588,
+            "normal_component": 0.46299967435030454,
+            "up_component": 0.3729015436852905,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0,
+            "angle": 147.0504017766251,
+            "normal_component": 0.5596521955367577,
+            "up_component": 0.45074581949839715,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 0.5,
+            "angle": 132.90246766590275,
+            "normal_component": 0.6728380369639847,
+            "up_component": 0.5419060887810006,
+            "opening_interior": true,
+            "residual": 0.0
+          },
+          {
+            "parameter": 1,
+            "angle": 107.5282359352898,
+            "normal_component": 0.7639636734613694,
+            "up_component": 0.6152989924949445,
+            "opening_interior": false,
+            "residual": 0.0
+          },
+          {
+            "parameter": 1.01,
+            "angle": 106.88675481156243,
+            "normal_component": 0.7650651497890582,
+            "up_component": 0.6161861253498531,
+            "opening_interior": false,
+            "residual": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "executable": "dc5044ae0547c62776f5b7f85ac3801c99f418c5",
+  "native_saved_rows_exact": true,
+  "lexical_fore_and_four": [
+    {
+      "centering": [
+        "THISONEMACHI",
+        "N",
+        "EFOREVERYONE"
+      ],
+      "geometry": null,
+      "letters": 25,
+      "source": "twenty-sixth-seven-re-referencing.md",
+      "spaces": 5,
+      "text": "THIS ONE MACHINE FOR EVERY ONE",
+      "wordAddresses": [
+        {
+          "letters": [
+            1,
+            4
+          ],
+          "ordinal": 1,
+          "word": "THIS"
+        },
+        {
+          "letters": [
+            5,
+            7
+          ],
+          "ordinal": 2,
+          "word": "ONE"
+        },
+        {
+          "letters": [
+            8,
+            14
+          ],
+          "ordinal": 3,
+          "word": "MACHINE"
+        },
+        {
+          "letters": [
+            15,
+            17
+          ],
+          "ordinal": 4,
+          "word": "FOR"
+        },
+        {
+          "letters": [
+            18,
+            22
+          ],
+          "ordinal": 5,
+          "word": "EVERY"
+        },
+        {
+          "letters": [
+            23,
+            25
+          ],
+          "ordinal": 6,
+          "word": "ONE"
+        }
+      ],
+      "wordCounts": [
+        4,
+        3,
+        7,
+        3,
+        5,
+        3
+      ]
+    },
+    {
+      "centering": [
+        "THISONEMACHIN",
+        "",
+        "EFOUREVERYONE"
+      ],
+      "geometry": null,
+      "letters": 26,
+      "source": "twenty-sixth-seven-re-referencing.md",
+      "spaces": 5,
+      "text": "THIS ONE MACHINE FOUR EVERY ONE",
+      "wordAddresses": [
+        {
+          "letters": [
+            1,
+            4
+          ],
+          "ordinal": 1,
+          "word": "THIS"
+        },
+        {
+          "letters": [
+            5,
+            7
+          ],
+          "ordinal": 2,
+          "word": "ONE"
+        },
+        {
+          "letters": [
+            8,
+            14
+          ],
+          "ordinal": 3,
+          "word": "MACHINE"
+        },
+        {
+          "letters": [
+            15,
+            18
+          ],
+          "ordinal": 4,
+          "word": "FOUR"
+        },
+        {
+          "letters": [
+            19,
+            23
+          ],
+          "ordinal": 5,
+          "word": "EVERY"
+        },
+        {
+          "letters": [
+            24,
+            26
+          ],
+          "ordinal": 6,
+          "word": "ONE"
+        }
+      ],
+      "wordCounts": [
+        4,
+        3,
+        7,
+        4,
+        5,
+        3
+      ]
+    }
+  ],
+  "lexical_bunting": {
+    "centering": [
+      "THEPUBLICSIT",
+      "U",
+      "ATIONMACHINE"
+    ],
+    "geometry": null,
+    "letters": 25,
+    "source": "twenty-sixth-seven-re-referencing.md",
+    "spaces": 3,
+    "text": "THE PUBLIC SITUATION MACHINE",
+    "wordAddresses": [
+      {
+        "letters": [
+          1,
+          3
+        ],
+        "ordinal": 1,
+        "word": "THE"
+      },
+      {
+        "letters": [
+          4,
+          9
+        ],
+        "ordinal": 2,
+        "word": "PUBLIC"
+      },
+      {
+        "letters": [
+          10,
+          18
+        ],
+        "ordinal": 3,
+        "word": "SITUATION"
+      },
+      {
+        "letters": [
+          19,
+          25
+        ],
+        "ordinal": 4,
+        "word": "MACHINE"
+      }
+    ],
+    "wordCounts": [
+      3,
+      6,
+      9,
+      7
+    ]
+  },
+  "lexical_ordered_25": [
+    {
+      "glyph": "T",
+      "for_address": 1,
+      "four_address": 1
+    },
+    {
+      "glyph": "H",
+      "for_address": 2,
+      "four_address": 2
+    },
+    {
+      "glyph": "I",
+      "for_address": 3,
+      "four_address": 3
+    },
+    {
+      "glyph": "S",
+      "for_address": 4,
+      "four_address": 4
+    },
+    {
+      "glyph": "O",
+      "for_address": 5,
+      "four_address": 5
+    },
+    {
+      "glyph": "N",
+      "for_address": 6,
+      "four_address": 6
+    },
+    {
+      "glyph": "E",
+      "for_address": 7,
+      "four_address": 7
+    },
+    {
+      "glyph": "M",
+      "for_address": 8,
+      "four_address": 8
+    },
+    {
+      "glyph": "A",
+      "for_address": 9,
+      "four_address": 9
+    },
+    {
+      "glyph": "C",
+      "for_address": 10,
+      "four_address": 10
+    },
+    {
+      "glyph": "H",
+      "for_address": 11,
+      "four_address": 11
+    },
+    {
+      "glyph": "I",
+      "for_address": 12,
+      "four_address": 12
+    },
+    {
+      "glyph": "N",
+      "for_address": 13,
+      "four_address": 13
+    },
+    {
+      "glyph": "E",
+      "for_address": 14,
+      "four_address": 14
+    },
+    {
+      "glyph": "F",
+      "for_address": 15,
+      "four_address": 15
+    },
+    {
+      "glyph": "O",
+      "for_address": 16,
+      "four_address": 16
+    },
+    {
+      "glyph": "R",
+      "for_address": 17,
+      "four_address": 18
+    },
+    {
+      "glyph": "E",
+      "for_address": 18,
+      "four_address": 19
+    },
+    {
+      "glyph": "V",
+      "for_address": 19,
+      "four_address": 20
+    },
+    {
+      "glyph": "E",
+      "for_address": 20,
+      "four_address": 21
+    },
+    {
+      "glyph": "R",
+      "for_address": 21,
+      "four_address": 22
+    },
+    {
+      "glyph": "Y",
+      "for_address": 22,
+      "four_address": 23
+    },
+    {
+      "glyph": "O",
+      "for_address": 23,
+      "four_address": 24
+    },
+    {
+      "glyph": "N",
+      "for_address": 24,
+      "four_address": 25
+    },
+    {
+      "glyph": "E",
+      "for_address": 25,
+      "four_address": 26
+    }
+  ],
+  "lexical_complement": {
+    "glyph": "U",
+    "four_address": 17,
+    "metric_reserved_interval": null
+  },
+  "native_25_cages": [
+    {
+      "id": "inscription-letter-1",
+      "index": 1,
+      "interval": [
+        0.0,
+        0.04
+      ],
+      "glyph": "T"
+    },
+    {
+      "id": "inscription-letter-2",
+      "index": 2,
+      "interval": [
+        0.04,
+        0.08
+      ],
+      "glyph": "H"
+    },
+    {
+      "id": "inscription-letter-3",
+      "index": 3,
+      "interval": [
+        0.08,
+        0.12
+      ],
+      "glyph": "E"
+    },
+    {
+      "id": "inscription-letter-4",
+      "index": 4,
+      "interval": [
+        0.12,
+        0.16
+      ],
+      "glyph": "P"
+    },
+    {
+      "id": "inscription-letter-5",
+      "index": 5,
+      "interval": [
+        0.16,
+        0.2
+      ],
+      "glyph": "U"
+    },
+    {
+      "id": "inscription-letter-6",
+      "index": 6,
+      "interval": [
+        0.2,
+        0.24
+      ],
+      "glyph": "B"
+    },
+    {
+      "id": "inscription-letter-7",
+      "index": 7,
+      "interval": [
+        0.24,
+        0.28
+      ],
+      "glyph": "L"
+    },
+    {
+      "id": "inscription-letter-8",
+      "index": 8,
+      "interval": [
+        0.28,
+        0.32
+      ],
+      "glyph": "I"
+    },
+    {
+      "id": "inscription-letter-9",
+      "index": 9,
+      "interval": [
+        0.32,
+        0.36
+      ],
+      "glyph": "C"
+    },
+    {
+      "id": "inscription-letter-10",
+      "index": 10,
+      "interval": [
+        0.36,
+        0.4
+      ],
+      "glyph": "S"
+    },
+    {
+      "id": "inscription-letter-11",
+      "index": 11,
+      "interval": [
+        0.4,
+        0.44
+      ],
+      "glyph": "I"
+    },
+    {
+      "id": "inscription-letter-12",
+      "index": 12,
+      "interval": [
+        0.44,
+        0.48
+      ],
+      "glyph": "T"
+    },
+    {
+      "id": "inscription-letter-13",
+      "index": 13,
+      "interval": [
+        0.48,
+        0.52
+      ],
+      "glyph": "U"
+    },
+    {
+      "id": "inscription-letter-14",
+      "index": 14,
+      "interval": [
+        0.52,
+        0.56
+      ],
+      "glyph": "A"
+    },
+    {
+      "id": "inscription-letter-15",
+      "index": 15,
+      "interval": [
+        0.56,
+        0.6
+      ],
+      "glyph": "T"
+    },
+    {
+      "id": "inscription-letter-16",
+      "index": 16,
+      "interval": [
+        0.6,
+        0.64
+      ],
+      "glyph": "I"
+    },
+    {
+      "id": "inscription-letter-17",
+      "index": 17,
+      "interval": [
+        0.64,
+        0.68
+      ],
+      "glyph": "O"
+    },
+    {
+      "id": "inscription-letter-18",
+      "index": 18,
+      "interval": [
+        0.68,
+        0.72
+      ],
+      "glyph": "N"
+    },
+    {
+      "id": "inscription-letter-19",
+      "index": 19,
+      "interval": [
+        0.72,
+        0.76
+      ],
+      "glyph": "M"
+    },
+    {
+      "id": "inscription-letter-20",
+      "index": 20,
+      "interval": [
+        0.76,
+        0.8
+      ],
+      "glyph": "A"
+    },
+    {
+      "id": "inscription-letter-21",
+      "index": 21,
+      "interval": [
+        0.8,
+        0.84
+      ],
+      "glyph": "C"
+    },
+    {
+      "id": "inscription-letter-22",
+      "index": 22,
+      "interval": [
+        0.84,
+        0.88
+      ],
+      "glyph": "H"
+    },
+    {
+      "id": "inscription-letter-23",
+      "index": 23,
+      "interval": [
+        0.88,
+        0.92
+      ],
+      "glyph": "I"
+    },
+    {
+      "id": "inscription-letter-24",
+      "index": 24,
+      "interval": [
+        0.92,
+        0.96
+      ],
+      "glyph": "N"
+    },
+    {
+      "id": "inscription-letter-25",
+      "index": 25,
+      "interval": [
+        0.96,
+        1.0
+      ],
+      "glyph": "E"
+    }
+  ],
+  "native_law": {
+    "ordered_signed_measure": null,
+    "bar_extents": 26,
+    "letter_extents": 25
+  },
+  "filed_bar_proxy_only": [
+    {
+      "glyph": "M",
+      "for_address": 8,
+      "bunting_address": 19,
+      "cage_glyph_a": [
+        1.1132043592241907,
+        1.8351253998169479,
+        3.2
+      ],
+      "closest_filed_bar_a": [
+        1.8,
+        1.0999999999999999,
+        -1.0
+      ],
+      "clamped_stock_distance": 4.318807428636369,
+      "axial_parameter": -0.28616485032325384,
+      "signed_offset_b": [
+        -0.6867956407758093,
+        4.199999999999999,
+        -0.735125399816948
+      ]
+    },
+    {
+      "glyph": "A",
+      "for_address": 9,
+      "bunting_address": 20,
+      "cage_glyph_a": [
+        1.2178450063524286,
+        2.293586030105853,
+        3.2
+      ],
+      "closest_filed_bar_a": [
+        1.8,
+        1.0999999999999999,
+        -1.0
+      ],
+      "clamped_stock_distance": 4.404946316119261,
+      "axial_parameter": -0.24256458068648803,
+      "signed_offset_b": [
+        -0.5821549936475714,
+        4.199999999999999,
+        -1.193586030105853
+      ]
+    },
+    {
+      "glyph": "C",
+      "for_address": 10,
+      "bunting_address": 21,
+      "cage_glyph_a": [
+        1.4218791816206031,
+        2.717267360682207,
+        3.2
+      ],
+      "closest_filed_bar_a": [
+        1.8,
+        1.0999999999999999,
+        -1.0
+      ],
+      "clamped_stock_distance": 4.516473078544795,
+      "axial_parameter": -0.15755034099141535,
+      "signed_offset_b": [
+        -0.37812081837939626,
+        4.199999999999999,
+        -1.617267360682207
+      ]
+    },
+    {
+      "glyph": "H",
+      "for_address": 11,
+      "bunting_address": 22,
+      "cage_glyph_a": [
+        1.7150757595082504,
+        3.08492424049175,
+        3.2
+      ],
+      "closest_filed_bar_a": [
+        1.8,
+        1.0999999999999999,
+        -1.0
+      ],
+      "clamped_stock_distance": 4.64619590279132,
+      "axial_parameter": -0.03538510020489567,
+      "signed_offset_b": [
+        -0.08492424049174918,
+        4.199999999999999,
+        -1.9849242404917502
+      ]
+    },
+    {
+      "glyph": "I",
+      "for_address": 12,
+      "bunting_address": 23,
+      "cage_glyph_a": [
+        2.0827326393177925,
+        3.3781208183793967,
+        3.2
+      ],
+      "closest_filed_bar_a": [
+        2.0827326393177925,
+        1.0999999999999999,
+        -1.0
+      ],
+      "clamped_stock_distance": 4.778057603580519,
+      "axial_parameter": 0.11780526638241352,
+      "signed_offset_b": [
+        0.0,
+        4.199999999999999,
+        -2.2781208183793966
+      ]
+    },
+    {
+      "glyph": "N",
+      "for_address": 13,
+      "bunting_address": 24,
+      "cage_glyph_a": [
+        2.5064139698941483,
+        3.582154993647572,
+        3.2
+      ],
+      "closest_filed_bar_a": [
+        2.5064139698941483,
+        1.0999999999999999,
+        -1.0
+      ],
+      "clamped_stock_distance": 4.878636429627604,
+      "axial_parameter": 0.2943391541225618,
+      "signed_offset_b": [
+        0.0,
+        4.199999999999999,
+        -2.4821549936475718
+      ]
+    },
+    {
+      "glyph": "E",
+      "for_address": 14,
+      "bunting_address": 25,
+      "cage_glyph_a": [
+        2.964874600183049,
+        3.6867956407758093,
+        3.2
+      ],
+      "closest_filed_bar_a": [
+        2.964874600183049,
+        1.0999999999999999,
+        -1.0
+      ],
+      "clamped_stock_distance": 4.9326982156966315,
+      "axial_parameter": 0.485364416742937,
+      "signed_offset_b": [
+        0.0,
+        4.199999999999999,
+        -2.5867956407758097
+      ]
+    }
+  ],
+  "u13": {
+    "a": [
+      15,
+      3,
+      0
+    ],
+    "b": [
+      18.0,
+      5.02,
+      -2.6
+    ],
+    "u17_metric_bar_root": null
+  },
+  "mark_controls": {
+    "equal_count_term_changed": true,
+    "stale_term_refused": true,
+    "duplicate_refused": true,
+    "one_more_reserved": true,
+    "retry_exact": true,
+    "spatial_mark": null
+  }
+}
