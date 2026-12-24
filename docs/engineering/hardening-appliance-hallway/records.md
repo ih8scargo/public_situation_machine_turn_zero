@@ -1224,3 +1224,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Conjoint CR-202 · Head A Harbor FIVE and Wrist trial](earline-head-cr202-harbor/README.md) · Signed 4×4, finite clip and two-leg adverse geometry, exact missing visual receipt bind.
 
 - **CR-202 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr202-inspection.md).
+
+- [CR-204 · Head A ZEROETH Receiving at S](earline-head-cr204/receiving.md) · Paired COB Standings and independent half-Wrist trial.
