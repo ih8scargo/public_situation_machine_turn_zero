@@ -76,7 +76,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await open("#at-rest-things")
     await activate("#at-rest-choice-ninth-perch")
     await until(app+"?.context?.selected?.id === 'ninth-perch'")
-    const press = async (selector, holdMs = 0) => {
+    const press = async (selector, holdMs = 0, cancel = false) => {
       if (!touch) return activate(selector)
 
       const [x, y] = await evaluate(`(() => {
@@ -87,7 +87,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
       })()`)
       await send("Input.dispatchTouchEvent", {type:"touchStart", touchPoints:[{x, y}]})
       if (holdMs) await delay(holdMs)
-      await send("Input.dispatchTouchEvent", {type:"touchEnd", touchPoints:[]})
+      await send("Input.dispatchTouchEvent", {type:cancel ? "touchCancel" : "touchEnd", touchPoints:[]})
     }
     const keyboard = async selector => {
       assert.equal(await evaluate(`(() => {const node = ${query(selector)}; node.focus(); return document.activeElement === node})()`), true, selector)
@@ -132,8 +132,13 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await until(`!${query(purchasing)}.hidden`)
     await regard(purchasing)
     await open(netting)
-    if (touch) await press(hold,650)
-    else await keyboard(hold)
+    if (touch) {
+      await press(hold,30,true)
+      await delay(550)
+      assert.equal(await text(),"")
+      assert.equal(await evaluate(query(hold)+".disabled"),false)
+      await press(hold,650)
+    } else await keyboard(hold)
     await until(`${query(netReading)}.textContent.includes("Held field-side")`)
     const initial = await text()
     const fixed = initial.split("\n").slice(0,2)
@@ -161,7 +166,8 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     await regard(release)
     await until(`!${query(hold)}.disabled && ${query(netReading)}.textContent === ""`)
     await evaluate(query("[data-en-netting-target]")+'.value = "crossing"')
-    await regard(hold)
+    if (touch) await press(hold,650)
+    else await keyboard(hold)
     await until(`${query(netReading)}.textContent.includes("Held crossing")`)
     assert.notEqual((await text()).split("\n")[0],fixed[0])
     await regard(release)

@@ -1178,7 +1178,10 @@ export class AtRestEnFurnishing {
         (this.nettingRequest && action !== "release")) return
     const request = this.nettingRequest = {}
     const status = this.element("netting-status")
-    if (action === "release") this.clearNetting()
+    if (action === "release") {
+      this.clearNetting()
+      this.element("netting-target").disabled = this.element("netting-hold").disabled = true
+    }
     this.appliance.sendPreference("at-rest-observationary-regard", {
       action, source: this.source,
       target: this.element("netting-target").value,
