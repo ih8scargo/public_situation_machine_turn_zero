@@ -2319,3 +2319,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-231 Receiving Return](bill-xxii-janusite-atlas/cr231-receiving-xxvi.md) · U13 paired Arcs, signed Hairpin and two Tail PINNING phases.
 
 [XXVI CR-231 Worked Return](bill-xxii-janusite-atlas/cr231-worked-xxvi.md) · U13 paired Arcs, signed Hairpin and two Tail PINNING phases.
+
+[XXVI CR-231 Receiving Return](bill-xxii-janusite-atlas/cr231-aperture-receiving-xxvi.md) · Shared SIX + SIX Correspondencing Aperture and Consoling Surfacing Confirmationing.
