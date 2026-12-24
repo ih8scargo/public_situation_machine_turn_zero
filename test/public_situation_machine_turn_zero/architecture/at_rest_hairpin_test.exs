@@ -1,0 +1,34 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpinTest do
+  use ExUnit.Case, async: true
+
+  alias PublicSituationMachineTurnZero.Architecture.{AtRestHairpin, CardRelationings}
+
+  @face [[-1, -1, 0], [1, -1, 0], [1, 1, 0], [-1, 1, 0]]
+
+  test "ordered finite cuts are reciprocal in both signed charts" do
+    for chart <- ~w(A B) do
+      sign = &CardRelationings.point(&1, chart)
+      face = Enum.map(@face, sign)
+      road = Enum.map([[0, 0, -3], [0, 0, 1]], sign)
+
+      assert [cut] = AtRestHairpin.finite_reciprocal(road, face)
+      assert_in_delta cut.forward.parameter, 0.75, 1.0e-9
+      assert_in_delta cut.reverse.parameter, 0.25, 1.0e-9
+      assert cut.forward.signed * cut.reverse.signed < 0
+      assert cut.parameter_residual < 1.0e-9
+      assert cut.point_residual < 1.0e-9
+    end
+  end
+
+  test "extension, edge, outside, endpoint and parallel comparisons produce no finite cut" do
+    for segment <- [
+          [[0, 0, 2], [0, 0, 1]],
+          [[1, 0, -1], [1, 0, 1]],
+          [[2, 0, -1], [2, 0, 1]],
+          [[0, 0, 0], [0, 0, 1]],
+          [[0, 0, 1], [1, 0, 1]]
+        ] do
+      assert AtRestHairpin.finite_reciprocal(segment, @face) == []
+    end
+  end
+end

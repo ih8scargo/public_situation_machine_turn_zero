@@ -174,6 +174,28 @@ try {
     const expectedPitch = chart === "A" ? [0, 1, 0] : [0, 0, -1]
     assert.ok(advance.helix.pitch.every((value, axis) => Math.abs(value - expectedPitch[axis]) < 1e-9))
     assert.equal(advance.helix.terminal_binding, null)
+    const hairpin = staged.hairpin
+    assert.equal(hairpin.chart, chart)
+    assert.equal(hairpin.registration, staged.registration)
+    assert.equal(hairpin.receiving.screen, staged.center.screen)
+    assert.equal(hairpin.pathway, staged.path.receipt)
+    assert.match(hairpin.reference.source, /glass-reference/)
+    assert.match(hairpin.historical_excursion.source, /glass-particular/)
+    assert.ok(hairpin.reference.inverse_residual < 1e-9)
+    assert.equal(hairpin.u13.mounted_correspondence, null)
+    assert.ok(hairpin.u13.reciprocal_residual < 1e-9)
+    assert.equal(hairpin.traversaling.road, staged.succession.road)
+    assert.equal(hairpin.traversaling.file.file, staged.groundward_registration.receiving.files.prepared.file)
+    assert.deepEqual(hairpin.traversaling.reverse.path, [...hairpin.traversaling.forward.path].reverse())
+    assert.ok(hairpin.traversaling.chart_inverse_residual < 1e-9)
+    assert.equal(hairpin.first_tail_pinning.locality.standing, "reserved")
+    assert.deepEqual(hairpin.first_tail_pinning.prospective_tail, hairpin.traversaling.terminal)
+    assert.equal(hairpin.first_tail_pinning.opening, null)
+    assert.equal(hairpin.second_tail_pinning.prepared_election, null)
+    assert.equal(hairpin.second_tail_pinning.actual_end_of_instringing_menting, null)
+    assert.equal(hairpin.second_tail_pinning.confirmation, null)
+    assert.match(await pupil.part("ex-status").textContent(), /U13 Reference Arc.*Two Tail PINNINGS held/)
+
     const prepared = staged.prepared_purchasing
     assert.equal(prepared.structural_five.extent, 0.01)
     assert.ok(Math.abs(prepared.structural_five.magnitude - 0.005411961001) < 1e-12)
@@ -202,6 +224,11 @@ try {
     await pupil.act("stage-center", /Shared lesson.*repeated/)
     const reciprocal = await pupil.result()
     assert.deepEqual(reciprocal.shared_study, shared)
+    assert.deepEqual(reciprocal.hairpin.reference.native, hairpin.reference.native)
+    assert.notDeepEqual(reciprocal.hairpin.reference.points, hairpin.reference.points)
+    assert.equal(reciprocal.hairpin.traversaling.road, hairpin.traversaling.road)
+    assert.equal(reciprocal.hairpin.first_tail_pinning.locality.identity, hairpin.first_tail_pinning.locality.identity)
+    assert.notDeepEqual(reciprocal.hairpin.traversaling.forward.path, hairpin.traversaling.forward.path)
     const otherStation = reciprocal.oag_station
     assert.notDeepEqual(otherStation.gauge.point, station.gauge.point)
     otherStation.gauge.native.forEach((value, index) =>
@@ -230,6 +257,7 @@ try {
     assert.deepEqual(restoredStage.staged_advance, advance)
     assert.deepEqual(restoredStage.oag_station, station)
     assert.deepEqual(restoredStage.incidence_plate, incidence)
+    assert.deepEqual(restoredStage.hairpin, hairpin)
 
     await teacher.act("revoke", /withdrawn/)
     const expired = await pupil.send({action: "metadata", ...invitation})
@@ -242,6 +270,11 @@ try {
     evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
       wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
+      hairpin: {reference: hairpin.reference.source, road: hairpin.traversaling.road,
+        course: Object.fromEntries(Object.entries(hairpin.traversaling.course).map(([key, cuts]) => [key, cuts.length])),
+        workshopResidual: hairpin.u13.reciprocal_residual,
+        chartInverseResidual: hairpin.traversaling.chart_inverse_residual,
+        firstMissing: hairpin.first_missing},
       structuralSeparation: prepared.structural_five.magnitude,
       normalsDot: prepared.facing.signed_normal_dot,
       fixedRail: prepared.upper_rail.axis_points,

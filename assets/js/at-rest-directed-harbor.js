@@ -637,6 +637,11 @@ export class DirectedHarbor {
             status.textContent += " W FROM HERE / M FROM approaching Standing · finite receiver held."
           }
         }
+        const hairpin = stage.hairpin
+        if (hairpin) {
+          const course = hairpin.traversaling ? "Authored Traversaling Arc" : "Authored TWO held"
+          status.textContent += ` · U13 Reference Arc / ${course} · Two Tail PINNINGS held.`
+        }
         const prepared = stage.prepared_purchasing
         if (prepared) {
           status.textContent += " · .01 alongside .01 · structural comparison · elected fold held."

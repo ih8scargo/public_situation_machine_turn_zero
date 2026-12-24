@@ -23,6 +23,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestOpening,
     AtRestPlaneRegister,
     AtRestPurchasingReferences,
+    AtRestHairpin,
     AtRestStagedAdvance,
     AtRestReceptingSquare,
     ConditionalCorrespondencing,
@@ -1168,6 +1169,10 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                          stage:
                            stage
                            |> Map.put(:groundward_registration, relation)
+                           |> Map.put(
+                             :hairpin,
+                             AtRestHairpin.read(stage, relation, toward, toward_saved, visitor)
+                           )
                            |> Map.put(
                              :staged_advance,
                              AtRestStagedAdvance.harbor(
