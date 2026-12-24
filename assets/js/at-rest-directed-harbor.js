@@ -618,6 +618,10 @@ export class DirectedHarbor {
           ? "Staged toward my TWO CENTER · SIX finite Regarding."
           : "Staged toward my TWO CENTER · " + stage.six.refusal
         part("result").textContent = JSON.stringify(stage, null, 2)
+        if (stage.oag_station) {
+          const station = stage.oag_station
+          status.textContent += ` · ${station.appointment} · Gauge gap ${station.gauge.distance.toFixed(6)} EX-TENT · arrival held.`
+        }
         const advances = stage.staged_advance
         if (advances) {
           const course = advances.stages.map(row => row.reference_height.toFixed(2)).join(" → ")

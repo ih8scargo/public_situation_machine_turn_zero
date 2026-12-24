@@ -194,6 +194,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     }
   end
 
+  def direction, do: "YT TOWARD YT FROM HERE"
+
   def read(source, frame, cards, saved, face) do
     selection = current(source, saved)
     turn = source.turn
@@ -218,6 +220,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
       order: ~w(eye light),
       offices: if(selection && turn, do: passages(turn, cards, face)),
       direction: "YT TOWARD YT, TOWARD HERE, FROM OVER ACROSS THERE",
+      appointed_bearing: direction(),
       support: if(turn, do: support(cards, source, selection, face))
     }
   end

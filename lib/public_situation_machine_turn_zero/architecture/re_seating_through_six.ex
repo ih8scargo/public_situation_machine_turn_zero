@@ -3,9 +3,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
+    AtRestTableGauge,
     AtRestStorybooking,
     CardMotor,
     CardRelationings,
+    DirectedHarbor,
     Computatorium,
     FurnishingSurface,
     HeadTailRegistration,
@@ -126,6 +128,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
              top: sign.(landing["top"]),
              diameter: landing["diameter"]
            }),
+         oag_station: %{
+           appointment: DirectedHarbor.direction(),
+           registration: registration,
+           phase: "RE-SEATING FOR STAGING",
+           chart: chart,
+           issuing: %{turn: turn["index"], term: term, road: road, file: file},
+           receiving: %{turn: local_turn, own_here: retained_here(receiver, sign).center},
+           pathway_receipt: pathway,
+           bearing: %{from: bar.from, toward: center, vector: sub(center, bar.from)},
+           gauge: AtRestTableGauge.station_reference(center, chart)
+         },
          succession: prospective_succession(cards, chart, sign),
          turn: local_turn,
          acquisition: nil

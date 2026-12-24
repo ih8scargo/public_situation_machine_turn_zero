@@ -433,6 +433,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     }
   end
 
+  @doc "Compare an already-elected signed station against the finite filed Gauge section."
+  def station_reference(point, chart) when chart in ~w(A B) do
+    fixed = gauge()
+    [from, toward] = endpoints = Enum.map(fixed.section, &CardRelationings.point(&1, chart))
+    axis = sub(toward, from)
+    parameter = dot(sub(point, from), axis) / dot(axis, axis)
+    finite_parameter = min(1.0, max(0.0, parameter))
+    closest = add(from, scale(axis, finite_parameter))
+    native = CardRelationings.native_point(point, chart)
+    separation = sub(point, closest)
+
+    %{
+      source: fixed.source,
+      point: point,
+      native: native,
+      inverse_residual: norm(sub(point, CardRelationings.point(native, chart))),
+      control: %{
+        endpoints: endpoints,
+        axis: axis,
+        reverse_axis: scale(axis, -1),
+        parameter: parameter,
+        reciprocal_parameter: 1 - parameter,
+        finite_parameter: finite_parameter,
+        point: closest,
+        native: CardRelationings.native_point(closest, chart)
+      },
+      separation: separation,
+      distance: norm(separation),
+      station_binding: nil,
+      station_arrival: nil,
+      first_required:
+        "The same owner-local finite Gauge receiver, Road tangent and elected LOCK at this exact station."
+    }
+  end
+
   @doc "Fixed references from the filed Table and its separate support paths."
   def table_marks do
     center = Computatorium.registration().optics.finished_table

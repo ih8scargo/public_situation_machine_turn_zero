@@ -114,6 +114,24 @@ try {
     const shared = staged.shared_study
     assert.equal(staged.chart, chart)
     assert.equal(staged.acquisition, null)
+    const station = staged.oag_station
+    assert.equal(station.appointment, "YT TOWARD YT FROM HERE")
+    assert.equal(station.registration, staged.registration)
+    assert.equal(station.phase, staged.office)
+    assert.equal(station.issuing.term, staged.path.term)
+    assert.equal(station.issuing.road, staged.path.road)
+    assert.deepEqual(station.issuing.file, staged.path.file)
+    assert.equal(station.issuing.turn, 1)
+    assert.equal(station.receiving.turn, 0)
+    assert.deepEqual(station.receiving.own_here, staged.receiving_here.center)
+    assert.deepEqual(station.bearing.toward, staged.center.point)
+    assert.deepEqual(station.bearing.from, staged.bar.from)
+    assert.deepEqual(station.gauge.point, staged.center.point)
+    assert.ok(station.gauge.distance > 0)
+    assert.ok(station.gauge.inverse_residual < 1e-9)
+    assert.equal(station.gauge.station_binding, null)
+    assert.equal(station.gauge.station_arrival, null)
+    await pupil.part("ex-status").filter({hasText: /YT TOWARD YT FROM HERE.*arrival held/}).waitFor()
     const advance = staged.staged_advance
     assert.equal(advance.current.registration, staged.registration)
     assert.equal(advance.current.source_term, staged.path.term)
@@ -166,6 +184,12 @@ try {
     await pupil.act("stage-center", /Shared lesson.*repeated/)
     const reciprocal = await pupil.result()
     assert.deepEqual(reciprocal.shared_study, shared)
+    const otherStation = reciprocal.oag_station
+    assert.notDeepEqual(otherStation.gauge.point, station.gauge.point)
+    otherStation.gauge.native.forEach((value, index) =>
+      assert.ok(Math.abs(value - station.gauge.native[index]) < 1e-9))
+    assert.ok(Math.abs(otherStation.gauge.distance - station.gauge.distance) < 1e-9)
+    assert.equal(otherStation.gauge.station_arrival, null)
     assert.deepEqual(reciprocal.staged_advance.stages.map(row => row.reference_height),
       advance.stages.map(row => row.reference_height))
     assert.notDeepEqual(reciprocal.staged_advance.axis, advance.axis)
@@ -184,7 +208,9 @@ try {
     await pupil.act("metadata", /Shared lesson.*repeated/)
     assert.deepEqual((await pupil.result()).shared_study, shared)
     await pupil.act("stage-center", /Three .13 PRETEND advances.*Tail held/)
-    assert.deepEqual((await pupil.result()).staged_advance, advance)
+    const restoredStage = await pupil.result()
+    assert.deepEqual(restoredStage.staged_advance, advance)
+    assert.deepEqual(restoredStage.oag_station, station)
 
     await teacher.act("revoke", /withdrawn/)
     const expired = await pupil.send({action: "metadata", ...invitation})
@@ -203,7 +229,7 @@ try {
       cushionMargin: prepared.cushion.margin,
       foldHeld: prepared.facing.selected_fold === null, stageHeights: advance.stages.map(row => row.reference_height),
       fittedStepHeld: advance.eligible_restep === null, pitch: advance.helix.pitch,
-      retainedTailSource: advance.retained_tail.source})
+      retainedTailSource: advance.retained_tail.source, oag: {direction: station.appointment, native: station.gauge.native, distance: station.gauge.distance, inverseResidual: station.gauge.inverse_residual, held: station.gauge.station_arrival === null}})
     await pupil.ctx.close()
     await teacher.ctx.close()
   }
