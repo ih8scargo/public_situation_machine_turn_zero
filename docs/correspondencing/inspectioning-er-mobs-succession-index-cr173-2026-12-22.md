@@ -209,3 +209,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-200 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a5a94d754496dac0104e2fb509fc74e267c2ceb6/docs/correspondencing/inspectioning-er-mobs-receiving-cr200-2026-12-23.md) · Exact PRINT received. Standing Sleeve, Wrist PITTONING, embodied Receiving and distinct inputs taken up.
 
 [CR-200 · Independent First PUFFING, Sleeve and Wrist Receiving interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4381028334dcdc77f2da3a1fe53621ccdf5f718d/docs/correspondencing/inspectioning-er-mobs-cr200-independent-sleeve-wrist-receiving-interim-2026-12-23.md) · Carried CR-199 seal, independent Door/Wrist arithmetic, exact held listener tested with controlled inputs and inherited-source ledger. [EARLINE request](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8014949279) · [XXV XT inquiry](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8014949580).
+
+## CR-201 · Human hand-delivery
+
+[Independent CR-201 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/551aecc89bfb20335fabb08a914bb990c408f7ab/docs/correspondencing/inspectioning-er-mobs-receiving-cr201-2026-12-23.md) · Exact PRINT received. First compound ordinary read, fresh-contact lineage and shared closure ledger taken up.
