@@ -1279,3 +1279,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-198 · Gobbs [Receiving](gobbs-groundward-standing/cr198/receiving.md) · two Seat sources and held Field-side Crossing Regard.
 
 [CR-198 Worked Return](gobbs-groundward-standing/cr198/return.md) · [Machine Atlas](gobbs-groundward-standing/cr198/atlas.md) · [Signed evidence](gobbs-groundward-standing/cr198/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr198-observationary-netting/return.json). Exact served `b722ae6df513b4c28a366cf95dd575c9b05003ca`. Stable Field-side PRETEND hold through four signed views, native Bar candidate and SEVENTH, same stand and authorized reciprocal Hailing Screens. Existing separate synthetic RE-STEP admitted exactly once. Full Rainbow and Netting receipt binding await independent joint source.
+
+- CR-199 · Gobbs [Receiving](gobbs-groundward-standing/cr199/receiving.md) · curved Tunneling, Water Table and separate Detent.

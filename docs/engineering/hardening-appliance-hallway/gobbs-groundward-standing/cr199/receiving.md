@@ -1,0 +1,5 @@
+# CR-199 · Gobbs Receiving Return
+
+Received directly from the Constitutioning Human. Gobbs continues Groundward at ordinary seated NINTH. Recovered sealed CR-198 `e08c839130908ac596c49244c42dd9e7850db050` and the live Bulletin Board and CR-002 locality at `55227c2531eb385be58e40a0c0829c6559ef229c`. Receive the prior ZEROETH Bearinging / UPON Bar supplemental attachment directions in this scope. [CR-199 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7273ea68952dac431361810222dae106411a6ce1/docs/correspondencing/conjoint-cr199-cornering-water-table-curved-tunneling-detented-resounding-2026-12-23.md) · [CR-198 Returned Standing](../cr198/return.md)
+
+Retake native bend and signed Return, upper/lower Table and fixed support, the guarded Mark and Detent, and the separately elected ordinary forward RE-STEP. Maintain distinct 25 Letters and Stationings, own source and physical holds, Human STOP, ONE Flag XXVI and ONE Rod last evidenced Head A at S. Whole Rainbow and contemporaneous joint CUP/HORN evidence await their rightful independent sources.
