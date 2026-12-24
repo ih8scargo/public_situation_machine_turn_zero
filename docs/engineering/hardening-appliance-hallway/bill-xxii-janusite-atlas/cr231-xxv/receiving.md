@@ -15,3 +15,7 @@ The Human-approved continuity corrective retires the superseded blanket CR-210 p
 [receipt]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048894575
 [eval]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048963652
 [corrective]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4234707a676778e36138a00af965093e71d11141/docs/correspondencing/cr230-medium-inspectioning-cr210-continuity-corrective-on-on-bar-2026-12-24.md
+
+## Human-delivered emergency addendum · same CR-231
+
+Received the exact addendum at `67cab2d9a281bc35916fdeaea289fba9913b2f58` during this round. Rows 9–11 supplement the existing eight acceptance rows. XXV carries B's own YT TOWARD YT TOWARD HERE through the authorized reciprocal source, the shared SIX + SIX Aperture and the receiving owner's own changed Consoling Surfacing as Confirmationing of RE-STAGING. This addition leaves the separate consequential eligibility and all specific holds intact. The existing CR-231 documentary paths and validation scope continue. [Exact addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67cab2d9a281bc35916fdeaea289fba9913b2f58/docs/correspondencing/cr231-emergency-addendum-consoling-surfacing-confirmationing-shared-correspondencing-aperture-2026-12-24.md) · [Separate ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8049188485)
