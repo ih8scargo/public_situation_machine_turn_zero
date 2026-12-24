@@ -1,0 +1,289 @@
+{
+  "entry": {
+    "commit": "c28c617f7c8427525c266ec72f81c609991b9f9a",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr221/entry.json"
+  },
+  "candidate": "fde2e22f7293912b109eb7fc2a684ef27937f94e",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr221/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr221-evidence.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr221-probe.exs",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr221-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr221-worked.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "5dc1514e7967ab24fc09de5a8bb7bbab76ea862c",
+    "profile": "Documentary Hallway verification"
+  },
+  "register": {
+    "commit": "fde2e22f7293912b109eb7fc2a684ef27937f94e",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Operative RE-SOUNDING stays held."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Same-election valid finite pointing receipt, curved actual cubical transport and consequential successor remain unbound. Preserve fixed-frame and signed ordinary witness scope."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Human Furnishing stays held."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Standalone Invariants preflight passed with 138 dependencies and the B-first isolated native probe, thirteen selected ExUnit tests and nine JavaScript tests passed.",
+      "evidence": {
+        "commit": "fde2e22f7293912b109eb7fc2a684ef27937f94e",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr221-evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Ordinary prepared File and native LOCK read passed in focused ExUnit. Gobbs supplied the connected two-owner positive scope on this exact build. Connected CR-218 in-motion full clearance and stable per-TURN persistence remain open."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Distinct authenticated roots and child/sibling controls passed. B-owned acquired Return, native Needle/Storybooking, signed view reverse and cube and Caterpillar controls reproduced. Pointer in held initial view is nil and all elected view trials miss finite ROOMING.",
+      "evidence": {
+        "commit": "fde2e22f7293912b109eb7fc2a684ef27937f94e",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr221-evidence.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Public Return and role pointer are checked after publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Pre-round readback preserved the adopted assurance. Scoped Git paths contain documentary evidence only.",
+      "evidence": {
+        "commit": "fde2e22f7293912b109eb7fc2a684ef27937f94e",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr221-evidence.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+    "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+    "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance.",
+    "Preserve CR-210 and CR-211. No material TURN, purchase, PIN, Sounding, integration, deployment, acceptance or custody transfer. ONE COB.",
+    "Carry governing hip order and exact frame. No invented angle, mounted support, or confirmed further receiver.",
+    "No nonelected material TURN or installed Detent, occupied support, second PIN, release, acceptance or custody transfer.",
+    "Annex office through NINTH only. No new ordinal, mounted off-path geometry, Roller Feet operation, TURN or consequence.",
+    "CR-219 permits computational Wrist/FIVE and bounded PRETEND alongside AT REST Registrationing. Existing occupied support, mounted E, consequential release, material TURN/debit and acceptance remain held.",
+    "CR-220 reuses prior source appointments. Operative Sounding custody, actual support, signed material Bar reserve and physical U13/OAG receiving remain held.",
+    "Curved same-election cubical trajectory, coincident retained-point receipt and occupied RE-STEP require their specific native witness. Preserve fixed-frame locative receipt and exact prior source."
+  ]
+}
