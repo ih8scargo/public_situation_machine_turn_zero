@@ -1315,3 +1315,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-208 · Gobbs [Receiving](gobbs-groundward-standing/cr208/receiving.md) · CENTER THROUGH CENTER, Bow String and COB through the accepted OAG.
 
 [CR-208 Worked Return](gobbs-groundward-standing/cr208/return.md) · [Signed evidence](gobbs-groundward-standing/cr208/evidence.json) · [Carry-forward ledger](gobbs-groundward-standing/cr208/carry-forward.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr208-center-bow-string/return.json). Eight surveyed Gallery ROOMINGs return signed CENTER and corner comparisons to FIVE and the filed full Screen. The filed Bow String center aim misses behind the owner Screen. The .005412 endpoint inquiry has a native source and the exact COB interpolationing remains held. AT REST YELLOW.
+
+### Bill Green XXV · CR-209 Standing-Up Receiving Return
+
+[ZEROETH Receiving Return](bill-xxii-janusite-atlas/cr209-xxv/receiving-standing.md) · [Outgoing Standing-Down Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93fe3f30788c051c3c0ff74620779bab37510a32/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr209-xxv/standing-down.md). Existing Closure TOWARD HERE recovered. ONE Flag with XXVI OVER ACROSS. Independent replay of the integrated CR-209 successor remains open under Human STOP.
