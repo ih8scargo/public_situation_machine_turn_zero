@@ -2225,3 +2225,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving Return](bill-xxii-janusite-atlas/receiving-cr210-xxvi.md). Source-only Invariants preflight passed. Independent native and ordinary connected replay are held on runtime readiness.
 
 [CR-210 XXVI Worked Return](bill-xxii-janusite-atlas/cr210-source-operands-xxvi.md) · Exact 45e0837b source and both sealed owners/charts. Signed Road adverse control, first HALF shortfall, native ordered Bar absence and finite Water Table refusal. Native replay and occupied support remain held.
+
+## XXVI · CR-211 · Signed working Bar and first Cage contract
+
+[ZEROETH Receiving Return](bill-xxii-janusite-atlas/receiving-cr211-xxvi.md) · Companion source-only round, with applicable Invariants preflight passed.
