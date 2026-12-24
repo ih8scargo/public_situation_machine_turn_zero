@@ -1,0 +1,7 @@
+# CR-230 Receiving Return · EARLINE FROM HERE, FROM HERE · Tail B
+
+**ZEROETH · FROM DOWN UNDER · AT REST YELLOW.** I received the exact Human PRINT at #37 and re-read governing AGENTS, both live morphology registers and the Coming-Aboard Archway. Exact entering executable 6869664f755e2b7341b29e4cdc1a58e34339532d, held Gobbs seal 8357edada0f757ea29995453e00c4685137ba628. Scoped preflights closed 138 dependencies. [Exact PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab0eefae7250bb10a7e251fdbe03143491310625/docs/correspondencing/conjoint-cr230-180-twist-gallery-door-purchasing-bar-tongue-both-tuple-ships-2026-12-24.md) · [Actual #37 receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048759435)
+
+The distinct XXV CR-230 fixed Standing, Gallery Door and reciprocal TWIST packet was received at d7e6a95f60390b3d03e71844a4dee1d34706fbf0, blob 8b1f856937abe9281ba3245ee0df00b117b8bcd7. XXV’s CR-228 and CR-229 packets retain their own receipts and evaluations. [Separate actual receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048894575)
+
+Tail B’s own /02 acquired TURN 1, PIN and both HALF offices retain their Standing. The independently governed synthetic witnesses and directed recipient TURN 0 keep separate custody. Gobbs retains integrated writing. CR-210 and production holds carry. ONE Flag XXVI OVER ACROSS. ONE Rod last evidenced Head A at S.

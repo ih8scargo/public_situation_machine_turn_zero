@@ -1,0 +1,3611 @@
+{
+  "humanPrint": "ab0eefae7250bb10a7e251fdbe03143491310625",
+  "standing": "EARLINE FROM HERE, FROM HERE · Tail B",
+  "receipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048759435",
+  "entering": {
+    "build": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+    "seal": "8357edada0f757ea29995453e00c4685137ba628",
+    "exunit": {
+      "passed": 10,
+      "failed": 0,
+      "seed": 564111
+    },
+    "ordinary": {
+      "build": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+      "checks": [
+        {
+          "charts": [
+            {
+              "chart": "B",
+              "here": {
+                "eye": [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ],
+                "seat": [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "ninth": [
+                  4.97,
+                  4.02,
+                  -3.5100000000000002
+                ]
+              },
+              "offset": {
+                "return": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ],
+                  [
+                    6,
+                    3.0199999999999996,
+                    0.3999999999999999
+                  ]
+                ],
+                "length": 1.4142135623730951,
+                "from": [
+                  6,
+                  3.0199999999999996,
+                  0.3999999999999999
+                ],
+                "toward": [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "oag": {
+                  "across": 0,
+                  "out_by": -1.4142135623730951,
+                  "up_by": 0
+                },
+                "displacement": [
+                  0,
+                  -1,
+                  -1
+                ]
+              },
+              "seat": [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "own_screen": [
+                0,
+                1.4,
+                2
+              ],
+              "opposed_screen": [
+                0,
+                1.4,
+                -2
+              ],
+              "body_opposition": {
+                "degrees": 180,
+                "axis_local": [
+                  0,
+                  1,
+                  0
+                ],
+                "pivot_local": [
+                  0,
+                  0,
+                  0
+                ],
+                "transported_origin": null
+              },
+              "doorSurvey": [
+                {
+                  "id": "ROOMING/01",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.773957299203321,
+                    0.6332377902572626,
+                    0
+                  ],
+                  "degrees": 50.71059313749964,
+                  "threshold": [
+                    8.321871897609963,
+                    3.9197133707717877,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      9.560203576335276,
+                      4.932893835183408,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/02",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.316227766016838,
+                    0.948683298050514,
+                    0
+                  ],
+                  "degrees": 18.43494882292201,
+                  "threshold": [
+                    6.948683298050514,
+                    4.866049894151541,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 2.9999999999999996,
+                    "parameter": 1.5333333333333334,
+                    "point": [
+                      7.454647723677455,
+                      6.383943171032363,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.500000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/03",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.4856429311786319,
+                    0.8741572761215375,
+                    0
+                  ],
+                  "degrees": -29.054604099077146,
+                  "threshold": [
+                    4.543071206464104,
+                    4.642471828364613,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      3.7660425165782927,
+                      6.041123470159073,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000006,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/04",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.9805806756909203,
+                    0.19611613513818416,
+                    0
+                  ],
+                  "degrees": -78.69006752597979,
+                  "threshold": [
+                    3.0582579729272394,
+                    2.6083484054145516,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      1.489328891821767,
+                      2.922134221635646,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/05",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.5812381937190967,
+                    -0.813733471206735,
+                    0
+                  ],
+                  "degrees": -144.46232220802563,
+                  "threshold": [
+                    4.256285418842711,
+                    -0.42120041362020544,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      3.3263043088921567,
+                      -1.7231739675509807,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 2.220446049250313e-16
+                },
+                {
+                  "id": "ROOMING/06",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.3939192985791675,
+                    -0.9191450300180577,
+                    0
+                  ],
+                  "degrees": 156.80140948635182,
+                  "threshold": [
+                    7.181757895737503,
+                    -0.7374350900541735,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 2.999999999999999,
+                    "parameter": 1.533333333333333,
+                    "point": [
+                      7.812028773464171,
+                      -2.2080671380830648,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.4999999999999996,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/07",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.8436614877321071,
+                    -0.5368754921931593,
+                    0
+                  ],
+                  "degrees": 122.47119229084849,
+                  "threshold": [
+                    8.530984463196322,
+                    0.4093735234205216,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      9.880842843567693,
+                      -0.4496272640885337,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.500000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/08",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.995893206467704,
+                    0.09053574604251846,
+                    0
+                  ],
+                  "degrees": 84.8055710922652,
+                  "threshold": [
+                    8.987679619403112,
+                    2.291607238127555,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      10.581108749751438,
+                      2.4364644317955846,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000007,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                }
+              ],
+              "roundabout": [
+                {
+                  "id": "ROOMING/01",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "extent_order": [
+                    0,
+                    1.5000000000000002,
+                    3,
+                    4.6
+                  ],
+                  "signed_bearing": [
+                    0.773957299203321,
+                    0.6332377902572626,
+                    0
+                  ],
+                  "reception": {
+                    "reason": "Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.",
+                    "native_prospects": [
+                      "rooming:pretend/01/pocketing/01",
+                      "rooming:pretend/01/pocketing/02"
+                    ],
+                    "cross_owner_acceptance": null
+                  }
+                },
+                {
+                  "id": "ROOMING/05",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "extent_order": [
+                    0,
+                    1.5,
+                    3,
+                    4.6
+                  ],
+                  "signed_bearing": [
+                    -0.5812381937190967,
+                    -0.813733471206735,
+                    0
+                  ],
+                  "reception": {
+                    "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                    "native_prospects": [],
+                    "cross_owner_acceptance": null
+                  }
+                }
+              ],
+              "preparedHead": {
+                "origin": null,
+                "target": null,
+                "bearing": 50.71059313749963,
+                "physical_viewpoint": null
+              },
+              "crossOwnerReceiver": null,
+              "orientation": {
+                "source": "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/README.md#terminal-elevation-over-across-and-through-seventh",
+                "roll": {
+                  "start": [
+                    [
+                      -0.7071067811865475,
+                      0,
+                      -0.7071067811865475
+                    ],
+                    [
+                      -0.40824829046386313,
+                      0.8164965809277263,
+                      0.40824829046386313
+                    ],
+                    [
+                      0.5773502691896257,
+                      0.5773502691896262,
+                      -0.5773502691896257
+                    ]
+                  ],
+                  "degrees": 180,
+                  "toward": [
+                    [
+                      0.7071067811865475,
+                      0,
+                      0.7071067811865475
+                    ],
+                    [
+                      0.40824829046386313,
+                      -0.8164965809277263,
+                      -0.40824829046386313
+                    ],
+                    [
+                      0.5773502691896257,
+                      0.5773502691896262,
+                      -0.5773502691896257
+                    ]
+                  ]
+                },
+                "angular_interchange": "refused",
+                "over_across": {
+                  "bearing": [
+                    -0.7071067811865475,
+                    0,
+                    -0.7071067811865475
+                  ],
+                  "degrees": 135
+                }
+              },
+              "turn": 0
+            },
+            {
+              "chart": "A",
+              "here": {
+                "eye": [
+                  3,
+                  1.63,
+                  -3
+                ],
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "ninth": [
+                  1.97,
+                  3.91,
+                  -1
+                ]
+              },
+              "offset": {
+                "return": [
+                  [
+                    3,
+                    1,
+                    -3
+                  ],
+                  [
+                    3,
+                    0,
+                    -2
+                  ]
+                ],
+                "length": 1.4142135623730951,
+                "from": [
+                  3,
+                  0,
+                  -2
+                ],
+                "toward": [
+                  3,
+                  1,
+                  -3
+                ],
+                "oag": {
+                  "across": 0,
+                  "out_by": -1.4142135623730951,
+                  "up_by": 2
+                },
+                "displacement": [
+                  0,
+                  1,
+                  -1
+                ]
+              },
+              "seat": [
+                3,
+                1,
+                -3
+              ],
+              "own_screen": [
+                0,
+                1.4,
+                2
+              ],
+              "opposed_screen": [
+                0,
+                1.4,
+                -2
+              ],
+              "body_opposition": {
+                "degrees": 180,
+                "axis_local": [
+                  0,
+                  1,
+                  0
+                ],
+                "pivot_local": [
+                  0,
+                  0,
+                  0
+                ],
+                "transported_origin": null
+              },
+              "doorSurvey": [
+                {
+                  "id": "ROOMING/01",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.773957299203321,
+                    0,
+                    0.6332377902572627
+                  ],
+                  "degrees": 50.71059313749964,
+                  "threshold": [
+                    5.321871897609963,
+                    1.63,
+                    -1.1002866292282119
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      6.560203576335276,
+                      1.63,
+                      -0.08710616481659184
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/02",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.31622776601683794,
+                    0,
+                    0.9486832980505138
+                  ],
+                  "degrees": 18.43494882292201,
+                  "threshold": [
+                    3.948683298050514,
+                    1.63,
+                    -0.15395010584845892
+                  ],
+                  "finite": {
+                    "signed": 2.9999999999999996,
+                    "parameter": 1.5333333333333334,
+                    "point": [
+                      4.454647723677455,
+                      1.63,
+                      1.3639431710323633
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.500000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/03",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.48564293117863205,
+                    0,
+                    0.8741572761215377
+                  ],
+                  "degrees": -29.054604099077146,
+                  "threshold": [
+                    1.543071206464104,
+                    1.63,
+                    -0.37752817163538666
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      0.7660425165782927,
+                      1.63,
+                      1.0211234701590737
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000006,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/04",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.9805806756909202,
+                    0,
+                    0.19611613513818404
+                  ],
+                  "degrees": -78.69006752597979,
+                  "threshold": [
+                    0.05825797292723944,
+                    1.63,
+                    -2.411651594585448
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      -1.510671108178233,
+                      1.63,
+                      -2.0978657783643535
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/05",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.5812381937190965,
+                    0,
+                    -0.813733471206735
+                  ],
+                  "degrees": -144.46232220802563,
+                  "threshold": [
+                    1.2562854188427106,
+                    1.63,
+                    -5.441200413620205
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      0.32630430889215667,
+                      1.63,
+                      -6.74317396755098
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/06",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.39391929857916763,
+                    0,
+                    -0.9191450300180578
+                  ],
+                  "degrees": 156.80140948635182,
+                  "threshold": [
+                    4.181757895737503,
+                    1.63,
+                    -5.757435090054173
+                  ],
+                  "finite": {
+                    "signed": 2.999999999999999,
+                    "parameter": 1.533333333333333,
+                    "point": [
+                      4.812028773464171,
+                      1.63,
+                      -7.228067138083064
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.4999999999999996,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/07",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.8436614877321074,
+                    0,
+                    -0.5368754921931592
+                  ],
+                  "degrees": 122.47119229084849,
+                  "threshold": [
+                    5.530984463196322,
+                    1.63,
+                    -4.610626476579478
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      6.880842843567693,
+                      1.63,
+                      -5.469627264088533
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.500000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/08",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.9958932064677039,
+                    0,
+                    0.09053574604251853
+                  ],
+                  "degrees": 84.8055710922652,
+                  "threshold": [
+                    5.987679619403112,
+                    1.63,
+                    -2.7283927618724446
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      7.581108749751438,
+                      1.63,
+                      -2.583535568204415
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000007,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                }
+              ],
+              "roundabout": [
+                {
+                  "id": "ROOMING/01",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "extent_order": [
+                    0,
+                    1.5000000000000002,
+                    3,
+                    4.6
+                  ],
+                  "signed_bearing": [
+                    0.773957299203321,
+                    0,
+                    0.6332377902572627
+                  ],
+                  "reception": {
+                    "reason": "Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.",
+                    "native_prospects": [
+                      "rooming:pretend/01/pocketing/01",
+                      "rooming:pretend/01/pocketing/02"
+                    ],
+                    "cross_owner_acceptance": null
+                  }
+                },
+                {
+                  "id": "ROOMING/05",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "extent_order": [
+                    0,
+                    1.5,
+                    3,
+                    4.6
+                  ],
+                  "signed_bearing": [
+                    -0.5812381937190965,
+                    0,
+                    -0.813733471206735
+                  ],
+                  "reception": {
+                    "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                    "native_prospects": [],
+                    "cross_owner_acceptance": null
+                  }
+                }
+              ],
+              "preparedHead": {
+                "origin": null,
+                "target": null,
+                "bearing": 50.71059313749963,
+                "physical_viewpoint": null
+              },
+              "crossOwnerReceiver": null,
+              "orientation": {
+                "source": "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/README.md#terminal-elevation-over-across-and-through-seventh",
+                "roll": {
+                  "start": [
+                    [
+                      -0.7071067811865475,
+                      0.7071067811865475,
+                      0
+                    ],
+                    [
+                      -0.408248290463863,
+                      -0.408248290463863,
+                      0.816496580927726
+                    ],
+                    [
+                      0.5773502691896258,
+                      0.5773502691896258,
+                      0.5773502691896258
+                    ]
+                  ],
+                  "degrees": 180,
+                  "toward": [
+                    [
+                      0.7071067811865475,
+                      -0.7071067811865475,
+                      0
+                    ],
+                    [
+                      0.408248290463863,
+                      0.408248290463863,
+                      -0.816496580927726
+                    ],
+                    [
+                      0.5773502691896258,
+                      0.5773502691896258,
+                      0.5773502691896258
+                    ]
+                  ]
+                },
+                "angular_interchange": "refused",
+                "over_across": {
+                  "bearing": [
+                    -0.7071067811865475,
+                    0.7071067811865475,
+                    0
+                  ],
+                  "degrees": 135
+                }
+              },
+              "turn": 0
+            }
+          ],
+          "barRead": [
+            {
+              "chart": "B",
+              "five": [
+                11,
+                4.4342135623730945,
+                -4.0142135623730955
+              ],
+              "barExtent": 6.012951389481839,
+              "purchasingResolution": {
+                "source": "FurnishingSurface.fifth_projection/0",
+                "extent": 0.01,
+                "inverse_residual": 8.881784197001252e-16,
+                "mounted_receiver": null,
+                "bearing_address": "structural FIVE rotated offset",
+                "origin_address": "structural FIVE point"
+              },
+              "crossing": null
+            },
+            {
+              "chart": "A",
+              "five": [
+                8,
+                4.414213562373095,
+                -0.5857864376269051
+              ],
+              "barExtent": 6.012951389481839,
+              "purchasingResolution": {
+                "source": "FurnishingSurface.fifth_projection/0",
+                "extent": 0.01,
+                "inverse_residual": 8.881784197001252e-16,
+                "mounted_receiver": null,
+                "bearing_address": "structural FIVE rotated offset",
+                "origin_address": "structural FIVE point"
+              },
+              "crossing": null
+            }
+          ],
+          "turn": 0
+        },
+        {
+          "charts": [
+            {
+              "chart": "A",
+              "here": {
+                "eye": [
+                  3,
+                  1.63,
+                  -3
+                ],
+                "seat": [
+                  3,
+                  1,
+                  -3
+                ],
+                "ninth": [
+                  1.97,
+                  3.91,
+                  -1
+                ]
+              },
+              "offset": {
+                "return": [
+                  [
+                    3,
+                    1,
+                    -3
+                  ],
+                  [
+                    3,
+                    0,
+                    -2
+                  ]
+                ],
+                "length": 1.4142135623730951,
+                "from": [
+                  3,
+                  0,
+                  -2
+                ],
+                "toward": [
+                  3,
+                  1,
+                  -3
+                ],
+                "oag": {
+                  "across": 0,
+                  "out_by": -1.4142135623730951,
+                  "up_by": 2
+                },
+                "displacement": [
+                  0,
+                  1,
+                  -1
+                ]
+              },
+              "seat": [
+                3,
+                1,
+                -3
+              ],
+              "own_screen": [
+                0,
+                1.4,
+                2
+              ],
+              "opposed_screen": [
+                0,
+                1.4,
+                -2
+              ],
+              "body_opposition": {
+                "degrees": 180,
+                "axis_local": [
+                  0,
+                  1,
+                  0
+                ],
+                "pivot_local": [
+                  0,
+                  0,
+                  0
+                ],
+                "transported_origin": null
+              },
+              "doorSurvey": [
+                {
+                  "id": "ROOMING/01",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.773957299203321,
+                    0,
+                    0.6332377902572627
+                  ],
+                  "degrees": 50.71059313749964,
+                  "threshold": [
+                    5.321871897609963,
+                    1.63,
+                    -1.1002866292282119
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      6.560203576335276,
+                      1.63,
+                      -0.08710616481659184
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/02",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.31622776601683794,
+                    0,
+                    0.9486832980505138
+                  ],
+                  "degrees": 18.43494882292201,
+                  "threshold": [
+                    3.948683298050514,
+                    1.63,
+                    -0.15395010584845892
+                  ],
+                  "finite": {
+                    "signed": 2.9999999999999996,
+                    "parameter": 1.5333333333333334,
+                    "point": [
+                      4.454647723677455,
+                      1.63,
+                      1.3639431710323633
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.500000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/03",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.48564293117863205,
+                    0,
+                    0.8741572761215377
+                  ],
+                  "degrees": -29.054604099077146,
+                  "threshold": [
+                    1.543071206464104,
+                    1.63,
+                    -0.37752817163538666
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      0.7660425165782927,
+                      1.63,
+                      1.0211234701590737
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000006,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/04",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.9805806756909202,
+                    0,
+                    0.19611613513818404
+                  ],
+                  "degrees": -78.69006752597979,
+                  "threshold": [
+                    0.05825797292723944,
+                    1.63,
+                    -2.411651594585448
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      -1.510671108178233,
+                      1.63,
+                      -2.0978657783643535
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/05",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.5812381937190965,
+                    0,
+                    -0.813733471206735
+                  ],
+                  "degrees": -144.46232220802563,
+                  "threshold": [
+                    1.2562854188427106,
+                    1.63,
+                    -5.441200413620205
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      0.32630430889215667,
+                      1.63,
+                      -6.74317396755098
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/06",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.39391929857916763,
+                    0,
+                    -0.9191450300180578
+                  ],
+                  "degrees": 156.80140948635182,
+                  "threshold": [
+                    4.181757895737503,
+                    1.63,
+                    -5.757435090054173
+                  ],
+                  "finite": {
+                    "signed": 2.999999999999999,
+                    "parameter": 1.533333333333333,
+                    "point": [
+                      4.812028773464171,
+                      1.63,
+                      -7.228067138083064
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.4999999999999996,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/07",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.8436614877321074,
+                    0,
+                    -0.5368754921931592
+                  ],
+                  "degrees": 122.47119229084849,
+                  "threshold": [
+                    5.530984463196322,
+                    1.63,
+                    -4.610626476579478
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      6.880842843567693,
+                      1.63,
+                      -5.469627264088533
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.500000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/08",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.9958932064677039,
+                    0,
+                    0.09053574604251853
+                  ],
+                  "degrees": 84.8055710922652,
+                  "threshold": [
+                    5.987679619403112,
+                    1.63,
+                    -2.7283927618724446
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      7.581108749751438,
+                      1.63,
+                      -2.583535568204415
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000007,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                }
+              ],
+              "roundabout": [
+                {
+                  "id": "ROOMING/01",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "extent_order": [
+                    0,
+                    1.5000000000000002,
+                    3,
+                    4.6
+                  ],
+                  "signed_bearing": [
+                    0.773957299203321,
+                    0,
+                    0.6332377902572627
+                  ],
+                  "reception": {
+                    "reason": "Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.",
+                    "native_prospects": [
+                      "rooming:pretend/01/pocketing/01",
+                      "rooming:pretend/01/pocketing/02"
+                    ],
+                    "cross_owner_acceptance": null
+                  }
+                },
+                {
+                  "id": "ROOMING/05",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "extent_order": [
+                    0,
+                    1.5,
+                    3,
+                    4.6
+                  ],
+                  "signed_bearing": [
+                    -0.5812381937190965,
+                    0,
+                    -0.813733471206735
+                  ],
+                  "reception": {
+                    "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                    "native_prospects": [],
+                    "cross_owner_acceptance": null
+                  }
+                }
+              ],
+              "preparedHead": {
+                "origin": null,
+                "target": null,
+                "bearing": 50.71059313749963,
+                "physical_viewpoint": null
+              },
+              "crossOwnerReceiver": null,
+              "orientation": {
+                "source": "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/README.md#terminal-elevation-over-across-and-through-seventh",
+                "roll": {
+                  "start": [
+                    [
+                      -0.7071067811865475,
+                      0.7071067811865475,
+                      0
+                    ],
+                    [
+                      -0.408248290463863,
+                      -0.408248290463863,
+                      0.816496580927726
+                    ],
+                    [
+                      0.5773502691896258,
+                      0.5773502691896258,
+                      0.5773502691896258
+                    ]
+                  ],
+                  "degrees": 180,
+                  "toward": [
+                    [
+                      0.7071067811865475,
+                      -0.7071067811865475,
+                      0
+                    ],
+                    [
+                      0.408248290463863,
+                      0.408248290463863,
+                      -0.816496580927726
+                    ],
+                    [
+                      0.5773502691896258,
+                      0.5773502691896258,
+                      0.5773502691896258
+                    ]
+                  ]
+                },
+                "angular_interchange": "refused",
+                "over_across": {
+                  "bearing": [
+                    -0.7071067811865475,
+                    0.7071067811865475,
+                    0
+                  ],
+                  "degrees": 135
+                }
+              },
+              "turn": 0
+            },
+            {
+              "chart": "B",
+              "here": {
+                "eye": [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ],
+                "seat": [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "ninth": [
+                  4.97,
+                  4.02,
+                  -3.5100000000000002
+                ]
+              },
+              "offset": {
+                "return": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ],
+                  [
+                    6,
+                    3.0199999999999996,
+                    0.3999999999999999
+                  ]
+                ],
+                "length": 1.4142135623730951,
+                "from": [
+                  6,
+                  3.0199999999999996,
+                  0.3999999999999999
+                ],
+                "toward": [
+                  6,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "oag": {
+                  "across": 0,
+                  "out_by": -1.4142135623730951,
+                  "up_by": 0
+                },
+                "displacement": [
+                  0,
+                  -1,
+                  -1
+                ]
+              },
+              "seat": [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "own_screen": [
+                0,
+                1.4,
+                2
+              ],
+              "opposed_screen": [
+                0,
+                1.4,
+                -2
+              ],
+              "body_opposition": {
+                "degrees": 180,
+                "axis_local": [
+                  0,
+                  1,
+                  0
+                ],
+                "pivot_local": [
+                  0,
+                  0,
+                  0
+                ],
+                "transported_origin": null
+              },
+              "doorSurvey": [
+                {
+                  "id": "ROOMING/01",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.773957299203321,
+                    0.6332377902572626,
+                    0
+                  ],
+                  "degrees": 50.71059313749964,
+                  "threshold": [
+                    8.321871897609963,
+                    3.9197133707717877,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      9.560203576335276,
+                      4.932893835183408,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/02",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.316227766016838,
+                    0.948683298050514,
+                    0
+                  ],
+                  "degrees": 18.43494882292201,
+                  "threshold": [
+                    6.948683298050514,
+                    4.866049894151541,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 2.9999999999999996,
+                    "parameter": 1.5333333333333334,
+                    "point": [
+                      7.454647723677455,
+                      6.383943171032363,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.500000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/03",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.4856429311786319,
+                    0.8741572761215375,
+                    0
+                  ],
+                  "degrees": -29.054604099077146,
+                  "threshold": [
+                    4.543071206464104,
+                    4.642471828364613,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      3.7660425165782927,
+                      6.041123470159073,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000006,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/04",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.9805806756909203,
+                    0.19611613513818416,
+                    0
+                  ],
+                  "degrees": -78.69006752597979,
+                  "threshold": [
+                    3.0582579729272394,
+                    2.6083484054145516,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      1.489328891821767,
+                      2.922134221635646,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/05",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    -0.5812381937190967,
+                    -0.813733471206735,
+                    0
+                  ],
+                  "degrees": -144.46232220802563,
+                  "threshold": [
+                    4.256285418842711,
+                    -0.42120041362020544,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      3.3263043088921567,
+                      -1.7231739675509807,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 2.220446049250313e-16
+                },
+                {
+                  "id": "ROOMING/06",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.3939192985791675,
+                    -0.9191450300180577,
+                    0
+                  ],
+                  "degrees": 156.80140948635182,
+                  "threshold": [
+                    7.181757895737503,
+                    -0.7374350900541735,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 2.999999999999999,
+                    "parameter": 1.533333333333333,
+                    "point": [
+                      7.812028773464171,
+                      -2.2080671380830648,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.4999999999999996,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/07",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.8436614877321071,
+                    -0.5368754921931593,
+                    0
+                  ],
+                  "degrees": 122.47119229084849,
+                  "threshold": [
+                    8.530984463196322,
+                    0.4093735234205216,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      9.880842843567693,
+                      -0.4496272640885337,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.500000000000001,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                },
+                {
+                  "id": "ROOMING/08",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "bearing": [
+                    0.995893206467704,
+                    0.09053574604251846,
+                    0
+                  ],
+                  "degrees": 84.8055710922652,
+                  "threshold": [
+                    8.987679619403112,
+                    2.291607238127555,
+                    -1.23
+                  ],
+                  "finite": {
+                    "signed": 3,
+                    "parameter": 1.5333333333333332,
+                    "point": [
+                      10.581108749751438,
+                      2.4364644317955846,
+                      -1.23
+                    ],
+                    "inside": true,
+                    "uv": [
+                      0.5000000000000007,
+                      0.7951219512195121
+                    ]
+                  },
+                  "inverse": 0
+                }
+              ],
+              "roundabout": [
+                {
+                  "id": "ROOMING/01",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "extent_order": [
+                    0,
+                    1.5000000000000002,
+                    3,
+                    4.6
+                  ],
+                  "signed_bearing": [
+                    0.773957299203321,
+                    0.6332377902572626,
+                    0
+                  ],
+                  "reception": {
+                    "reason": "Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.",
+                    "native_prospects": [
+                      "rooming:pretend/01/pocketing/01",
+                      "rooming:pretend/01/pocketing/02"
+                    ],
+                    "cross_owner_acceptance": null
+                  }
+                },
+                {
+                  "id": "ROOMING/05",
+                  "source": "measurements.json#/reinspection/roomings",
+                  "extent_order": [
+                    0,
+                    1.5,
+                    3,
+                    4.6
+                  ],
+                  "signed_bearing": [
+                    -0.5812381937190967,
+                    -0.813733471206735,
+                    0
+                  ],
+                  "reception": {
+                    "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                    "native_prospects": [],
+                    "cross_owner_acceptance": null
+                  }
+                }
+              ],
+              "preparedHead": {
+                "origin": null,
+                "target": null,
+                "bearing": 50.71059313749963,
+                "physical_viewpoint": null
+              },
+              "crossOwnerReceiver": null,
+              "orientation": {
+                "source": "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/README.md#terminal-elevation-over-across-and-through-seventh",
+                "roll": {
+                  "start": [
+                    [
+                      -0.7071067811865475,
+                      0,
+                      -0.7071067811865475
+                    ],
+                    [
+                      -0.40824829046386313,
+                      0.8164965809277263,
+                      0.40824829046386313
+                    ],
+                    [
+                      0.5773502691896257,
+                      0.5773502691896262,
+                      -0.5773502691896257
+                    ]
+                  ],
+                  "degrees": 180,
+                  "toward": [
+                    [
+                      0.7071067811865475,
+                      0,
+                      0.7071067811865475
+                    ],
+                    [
+                      0.40824829046386313,
+                      -0.8164965809277263,
+                      -0.40824829046386313
+                    ],
+                    [
+                      0.5773502691896257,
+                      0.5773502691896262,
+                      -0.5773502691896257
+                    ]
+                  ]
+                },
+                "angular_interchange": "refused",
+                "over_across": {
+                  "bearing": [
+                    -0.7071067811865475,
+                    0,
+                    -0.7071067811865475
+                  ],
+                  "degrees": 135
+                }
+              },
+              "turn": 0
+            }
+          ],
+          "barRead": [
+            {
+              "chart": "A",
+              "five": [
+                8,
+                4.414213562373095,
+                -0.5857864376269051
+              ],
+              "barExtent": 6.012951389481839,
+              "purchasingResolution": {
+                "source": "FurnishingSurface.fifth_projection/0",
+                "extent": 0.01,
+                "inverse_residual": 8.881784197001252e-16,
+                "mounted_receiver": null,
+                "bearing_address": "structural FIVE rotated offset",
+                "origin_address": "structural FIVE point"
+              },
+              "crossing": null
+            },
+            {
+              "chart": "B",
+              "five": [
+                11,
+                4.4342135623730945,
+                -4.0142135623730955
+              ],
+              "barExtent": 6.012951389481839,
+              "purchasingResolution": {
+                "source": "FurnishingSurface.fifth_projection/0",
+                "extent": 0.01,
+                "inverse_residual": 8.881784197001252e-16,
+                "mounted_receiver": null,
+                "bearing_address": "structural FIVE rotated offset",
+                "origin_address": "structural FIVE point"
+              },
+              "crossing": null
+            }
+          ],
+          "turn": 0
+        }
+      ]
+    },
+    "native": {
+      "candidate": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+      "ribbon": {
+        "exit": {
+          "v": [
+            -0.8675638287160625,
+            0.0948412381476565,
+            -0.48819887612544277
+          ],
+          "point": [
+            2.55,
+            0.35,
+            -3.8
+          ],
+          "roll_degrees": 180.0,
+          "tangent": [
+            -0.23570226039551706,
+            -0.9428090415820631,
+            0.23570226039551498
+          ],
+          "u": [
+            -0.43792402029115723,
+            0.3195563340910813,
+            0.8403013160731685
+          ],
+          "baseline_gauge_degrees": 50.13668878447669
+        },
+        "id": "room-ribbon:1",
+        "source": "gallery-door:1; inherited text ROOM; prospective continuous stock",
+        "passes": [
+          {
+            "id": "room-ribbon:1/outward",
+            "office": "BY WAY OF Gallery THROUGH INTO Stage TOWARD STANDING FOR STAGING",
+            "door": "gallery-door:1",
+            "indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "room-ribbon:1/return",
+            "office": "FROM STAGING FOR STANDING AROUND ABOUT / UNDER and THROUGH SAME Gallery TOWARD STANDING FOR STAGING",
+            "door": "gallery-door:1",
+            "indices": [
+              61,
+              62
+            ]
+          }
+        ],
+        "entry": {
+          "v": [
+            -0.06122453971027721,
+            -0.7960428450776815,
+            0.6021356529370234
+          ],
+          "point": [
+            3.75,
+            0.35,
+            -3.8
+          ],
+          "roll_degrees": 0.0,
+          "tangent": [
+            0.05672506752453651,
+            -0.605067386928388,
+            -0.7941509453435092
+          ],
+          "u": [
+            0.9965108240514008,
+            -0.01446534051735432,
+            0.0822005563978464
+          ],
+          "baseline_gauge_degrees": 50.13668878447669
+        },
+        "interval": [
+          63,
+          87
+        ],
+        "total_roll": 180,
+        "material_sections": [
+          [
+            [
+              3.6908215959540187,
+              0.358828348881818,
+              -3.810953389913241
+            ],
+            [
+              3.8104028948401867,
+              0.3570925080197355,
+              -3.8010893231454994
+            ],
+            [
+              3.8091784040459813,
+              0.34117165111818193,
+              -3.789046610086759
+            ],
+            [
+              3.6895971051598133,
+              0.34290749198026443,
+              -3.7989106768545002
+            ]
+          ],
+          [
+            [
+              2.5849510795046298,
+              0.3298782075730585,
+              -3.8455360902031357
+            ],
+            [
+              2.532400197069691,
+              0.36822496766398827,
+              -3.7446999322743553
+            ],
+            [
+              2.51504892049537,
+              0.37012179242694143,
+              -3.754463909796864
+            ],
+            [
+              2.5675998029303084,
+              0.3317750323360117,
+              -3.8553000677256444
+            ]
+          ]
+        ],
+        "reverse_residual": 5.551115123125783e-17
+      },
+      "views": [
+        {
+          "chart": "B",
+          "toe": {
+            "pivot": null,
+            "axis": null,
+            "mounted_receipt": null,
+            "degrees_appointed": 180
+          },
+          "doors": [
+            {
+              "id": "ROOMING/01",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.773957299203321,
+                0.6332377902572626,
+                0.0
+              ],
+              "roundabout": {
+                "pivot": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed_degrees": 0.0,
+                "return_degrees": -0.0,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.",
+                "cross_owner_acceptance": null,
+                "native_prospects": [
+                  "rooming:pretend/01/pocketing/01",
+                  "rooming:pretend/01/pocketing/02"
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/02",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.316227766016838,
+                0.948683298050514,
+                0.0
+              ],
+              "roundabout": {
+                "pivot": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed_degrees": -32.27564431457763,
+                "return_degrees": 32.27564431457763,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.500000000000001,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/03",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                -0.4856429311786319,
+                0.8741572761215375,
+                0.0
+              ],
+              "roundabout": {
+                "pivot": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed_degrees": -79.7651972365768,
+                "return_degrees": 79.7651972365768,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5000000000000006,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/04",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                -0.9805806756909203,
+                0.19611613513818416,
+                0.0
+              ],
+              "roundabout": {
+                "pivot": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed_degrees": -129.40066066347944,
+                "return_degrees": 129.40066066347944,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5000000000000001,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/05",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                -0.5812381937190967,
+                -0.813733471206735,
+                0.0
+              ],
+              "roundabout": {
+                "pivot": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed_degrees": 164.82708465447476,
+                "return_degrees": -164.82708465447476,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/06",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.3939192985791675,
+                -0.9191450300180577,
+                0.0
+              ],
+              "roundabout": {
+                "pivot": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed_degrees": 106.09081634885217,
+                "return_degrees": -106.09081634885217,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.4999999999999996,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/07",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.8436614877321071,
+                -0.5368754921931593,
+                0.0
+              ],
+              "roundabout": {
+                "pivot": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed_degrees": 71.76059915334885,
+                "return_degrees": -71.76059915334885,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.500000000000001,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/08",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.995893206467704,
+                0.09053574604251846,
+                0.0
+              ],
+              "roundabout": {
+                "pivot": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "axis": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed_degrees": 34.09497795476556,
+                "return_degrees": -34.09497795476556,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5000000000000007,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            }
+          ],
+          "body_opposition": {
+            "degrees": 180,
+            "transported_origin": null,
+            "axis_local": [
+              0,
+              1,
+              0
+            ],
+            "pivot_local": [
+              0,
+              0,
+              0
+            ]
+          },
+          "seated_opposition": {
+            "degrees": 180,
+            "restored_screen_offset": [
+              0.0,
+              -2.0,
+              0.77
+            ],
+            "installed_pose": null,
+            "forward_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "local_axis": [
+              0,
+              0,
+              1
+            ],
+            "opposed_screen_offset": [
+              -0.0,
+              2.0,
+              0.77
+            ]
+          },
+          "needle_heading": {
+            "source": "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/README.md#terminal-elevation-over-across-and-through-seventh",
+            "roll": {
+              "start": [
+                [
+                  -0.7071067811865475,
+                  0.0,
+                  -0.7071067811865475
+                ],
+                [
+                  -0.40824829046386313,
+                  0.8164965809277263,
+                  0.40824829046386313
+                ],
+                [
+                  0.5773502691896257,
+                  0.5773502691896262,
+                  -0.5773502691896257
+                ]
+              ],
+              "degrees": 180,
+              "toward": [
+                [
+                  0.7071067811865475,
+                  0.0,
+                  0.7071067811865475
+                ],
+                [
+                  0.40824829046386313,
+                  -0.8164965809277263,
+                  -0.40824829046386313
+                ],
+                [
+                  0.5773502691896257,
+                  0.5773502691896262,
+                  -0.5773502691896257
+                ]
+              ]
+            },
+            "angular_interchange": "refused",
+            "over_across": {
+              "bearing": [
+                -0.7071067811865475,
+                0.0,
+                -0.7071067811865475
+              ],
+              "degrees": 135
+            }
+          }
+        },
+        {
+          "chart": "A",
+          "toe": {
+            "pivot": null,
+            "axis": null,
+            "mounted_receipt": null,
+            "degrees_appointed": 180
+          },
+          "doors": [
+            {
+              "id": "ROOMING/01",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "roundabout": {
+                "pivot": [
+                  3,
+                  1,
+                  -3
+                ],
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "signed_degrees": 0.0,
+                "return_degrees": -0.0,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.",
+                "cross_owner_acceptance": null,
+                "native_prospects": [
+                  "rooming:pretend/01/pocketing/01",
+                  "rooming:pretend/01/pocketing/02"
+                ]
+              }
+            },
+            {
+              "id": "ROOMING/02",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.31622776601683794,
+                0,
+                0.9486832980505138
+              ],
+              "roundabout": {
+                "pivot": [
+                  3,
+                  1,
+                  -3
+                ],
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "signed_degrees": -32.27564431457763,
+                "return_degrees": 32.27564431457763,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.500000000000001,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/03",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                -0.48564293117863205,
+                0,
+                0.8741572761215377
+              ],
+              "roundabout": {
+                "pivot": [
+                  3,
+                  1,
+                  -3
+                ],
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "signed_degrees": -79.7651972365768,
+                "return_degrees": 79.7651972365768,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5000000000000006,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/04",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                -0.9805806756909202,
+                0,
+                0.19611613513818404
+              ],
+              "roundabout": {
+                "pivot": [
+                  3,
+                  1,
+                  -3
+                ],
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "signed_degrees": -129.40066066347944,
+                "return_degrees": 129.40066066347944,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5000000000000001,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/05",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                -0.5812381937190965,
+                0,
+                -0.813733471206735
+              ],
+              "roundabout": {
+                "pivot": [
+                  3,
+                  1,
+                  -3
+                ],
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "signed_degrees": 164.82708465447476,
+                "return_degrees": -164.82708465447476,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/06",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.39391929857916763,
+                0,
+                -0.9191450300180578
+              ],
+              "roundabout": {
+                "pivot": [
+                  3,
+                  1,
+                  -3
+                ],
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "signed_degrees": 106.09081634885217,
+                "return_degrees": -106.09081634885217,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.4999999999999996,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/07",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.8436614877321074,
+                0,
+                -0.5368754921931592
+              ],
+              "roundabout": {
+                "pivot": [
+                  3,
+                  1,
+                  -3
+                ],
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "signed_degrees": 71.76059915334885,
+                "return_degrees": -71.76059915334885,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.500000000000001,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            },
+            {
+              "id": "ROOMING/08",
+              "source": "measurements.json#/reinspection/roomings",
+              "signed_bearing": [
+                0.9958932064677039,
+                0,
+                0.09053574604251853
+              ],
+              "roundabout": {
+                "pivot": [
+                  3,
+                  1,
+                  -3
+                ],
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "signed_degrees": 34.09497795476556,
+                "return_degrees": -34.09497795476556,
+                "intersection": {
+                  "inside": true,
+                  "uv": [
+                    0.5000000000000007,
+                    0.7951219512195121
+                  ]
+                },
+                "mounted": null
+              },
+              "reception": {
+                "reason": "The selected surveyed Door has no native Pocketing. Recover the signed receiver and elected predecessor.",
+                "cross_owner_acceptance": null,
+                "native_prospects": []
+              }
+            }
+          ],
+          "body_opposition": {
+            "degrees": 180,
+            "transported_origin": null,
+            "axis_local": [
+              0,
+              1,
+              0
+            ],
+            "pivot_local": [
+              0,
+              0,
+              0
+            ]
+          },
+          "seated_opposition": {
+            "degrees": 180,
+            "restored_screen_offset": [
+              0.0,
+              -2.0,
+              0.77
+            ],
+            "installed_pose": null,
+            "forward_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "local_axis": [
+              0,
+              0,
+              1
+            ],
+            "opposed_screen_offset": [
+              -0.0,
+              2.0,
+              0.77
+            ]
+          },
+          "needle_heading": {
+            "source": "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/README.md#terminal-elevation-over-across-and-through-seventh",
+            "roll": {
+              "start": [
+                [
+                  -0.7071067811865475,
+                  0.7071067811865475,
+                  0.0
+                ],
+                [
+                  -0.408248290463863,
+                  -0.408248290463863,
+                  0.816496580927726
+                ],
+                [
+                  0.5773502691896258,
+                  0.5773502691896258,
+                  0.5773502691896258
+                ]
+              ],
+              "degrees": 180,
+              "toward": [
+                [
+                  0.7071067811865475,
+                  -0.7071067811865475,
+                  -0.0
+                ],
+                [
+                  0.408248290463863,
+                  0.408248290463863,
+                  -0.816496580927726
+                ],
+                [
+                  0.5773502691896258,
+                  0.5773502691896258,
+                  0.5773502691896258
+                ]
+              ]
+            },
+            "angular_interchange": "refused",
+            "over_across": {
+              "bearing": [
+                -0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              "degrees": 135
+            }
+          }
+        }
+      ],
+      "fixed": {
+        "groundward": [
+          3,
+          0,
+          -3
+        ],
+        "doors": [
+          {
+            "bearing": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "door": "ROOMING/01",
+            "threshold": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "restored_yaw": 0.31,
+            "max_plan_inverse": 0.0
+          },
+          {
+            "bearing": [
+              0.31622776601683794,
+              0,
+              0.9486832980505138
+            ],
+            "door": "ROOMING/02",
+            "threshold": [
+              3.948683298050514,
+              1.63,
+              -0.15395010584845892
+            ],
+            "restored_yaw": 0.31,
+            "max_plan_inverse": 0.0
+          },
+          {
+            "bearing": [
+              -0.48564293117863205,
+              0,
+              0.8741572761215377
+            ],
+            "door": "ROOMING/03",
+            "threshold": [
+              1.543071206464104,
+              1.63,
+              -0.37752817163538666
+            ],
+            "restored_yaw": 0.31,
+            "max_plan_inverse": 0.0
+          },
+          {
+            "bearing": [
+              -0.9805806756909202,
+              0,
+              0.19611613513818404
+            ],
+            "door": "ROOMING/04",
+            "threshold": [
+              0.05825797292723944,
+              1.63,
+              -2.411651594585448
+            ],
+            "restored_yaw": 0.31,
+            "max_plan_inverse": 0.0
+          },
+          {
+            "bearing": [
+              -0.5812381937190965,
+              0,
+              -0.813733471206735
+            ],
+            "door": "ROOMING/05",
+            "threshold": [
+              1.2562854188427106,
+              1.63,
+              -5.441200413620205
+            ],
+            "restored_yaw": 0.31,
+            "max_plan_inverse": 0.0
+          },
+          {
+            "bearing": [
+              0.39391929857916763,
+              0,
+              -0.9191450300180578
+            ],
+            "door": "ROOMING/06",
+            "threshold": [
+              4.181757895737503,
+              1.63,
+              -5.757435090054173
+            ],
+            "restored_yaw": 0.31,
+            "max_plan_inverse": 0.0
+          },
+          {
+            "bearing": [
+              0.8436614877321074,
+              0,
+              -0.5368754921931592
+            ],
+            "door": "ROOMING/07",
+            "threshold": [
+              5.530984463196322,
+              1.63,
+              -4.610626476579478
+            ],
+            "restored_yaw": 0.31,
+            "max_plan_inverse": 0.0
+          },
+          {
+            "bearing": [
+              0.9958932064677039,
+              0,
+              0.09053574604251853
+            ],
+            "door": "ROOMING/08",
+            "threshold": [
+              5.987679619403112,
+              1.63,
+              -2.7283927618724446
+            ],
+            "restored_yaw": 0.31,
+            "max_plan_inverse": 0.0
+          }
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ]
+      }
+    },
+    "finite": [
+      {
+        "owner": 1,
+        "chart": "B",
+        "checks": [
+          {
+            "forward": {
+              "signed": 3.0,
+              "parameter": 1.5333333333333332,
+              "point": [
+                9.560203576335276,
+                4.932893835183408,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.7951219512195121
+              ]
+            },
+            "door": "ROOMING/01",
+            "backwards_parameter": -1.5333333333333332,
+            "finite_miss": {
+              "parameter": 1.0000000000000002,
+              "uv": [
+                3.0000000000000013,
+                0.5
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "winding_reflection_refused_as_equivalent": true
+          },
+          {
+            "forward": {
+              "signed": 3.0,
+              "parameter": 1.5333333333333332,
+              "point": [
+                3.3263043088921567,
+                -1.7231739675509812,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.49999999999999967,
+                0.7951219512195121
+              ]
+            },
+            "door": "ROOMING/05",
+            "backwards_parameter": -1.5333333333333332,
+            "finite_miss": {
+              "parameter": 1.0,
+              "uv": [
+                3.0,
+                0.5
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "winding_reflection_refused_as_equivalent": true
+          }
+        ]
+      },
+      {
+        "owner": 1,
+        "chart": "A",
+        "checks": [
+          {
+            "forward": {
+              "signed": 3.0,
+              "parameter": 1.5333333333333332,
+              "point": [
+                6.560203576335276,
+                1.63,
+                -0.08710616481659184
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.7951219512195121
+              ]
+            },
+            "door": "ROOMING/01",
+            "backwards_parameter": -1.5333333333333332,
+            "finite_miss": {
+              "parameter": 1.0000000000000002,
+              "uv": [
+                3.0,
+                0.5
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "winding_reflection_refused_as_equivalent": true
+          },
+          {
+            "forward": {
+              "signed": 3.0,
+              "parameter": 1.5333333333333332,
+              "point": [
+                0.32630430889215667,
+                1.63,
+                -6.74317396755098
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.7951219512195121
+              ]
+            },
+            "door": "ROOMING/05",
+            "backwards_parameter": -1.5333333333333332,
+            "finite_miss": {
+              "parameter": 1.0,
+              "uv": [
+                3.0,
+                0.5
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "winding_reflection_refused_as_equivalent": true
+          }
+        ]
+      },
+      {
+        "owner": 2,
+        "chart": "A",
+        "checks": [
+          {
+            "forward": {
+              "signed": 3.0,
+              "parameter": 1.5333333333333332,
+              "point": [
+                6.560203576335276,
+                1.63,
+                -0.08710616481659184
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.7951219512195121
+              ]
+            },
+            "door": "ROOMING/01",
+            "backwards_parameter": -1.5333333333333332,
+            "finite_miss": {
+              "parameter": 1.0000000000000002,
+              "uv": [
+                3.0,
+                0.5
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "winding_reflection_refused_as_equivalent": true
+          },
+          {
+            "forward": {
+              "signed": 3.0,
+              "parameter": 1.5333333333333332,
+              "point": [
+                0.32630430889215667,
+                1.63,
+                -6.74317396755098
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.7951219512195121
+              ]
+            },
+            "door": "ROOMING/05",
+            "backwards_parameter": -1.5333333333333332,
+            "finite_miss": {
+              "parameter": 1.0,
+              "uv": [
+                3.0,
+                0.5
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "winding_reflection_refused_as_equivalent": true
+          }
+        ]
+      },
+      {
+        "owner": 2,
+        "chart": "B",
+        "checks": [
+          {
+            "forward": {
+              "signed": 3.0,
+              "parameter": 1.5333333333333332,
+              "point": [
+                9.560203576335276,
+                4.932893835183408,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.7951219512195121
+              ]
+            },
+            "door": "ROOMING/01",
+            "backwards_parameter": -1.5333333333333332,
+            "finite_miss": {
+              "parameter": 1.0000000000000002,
+              "uv": [
+                3.0000000000000013,
+                0.5
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "winding_reflection_refused_as_equivalent": true
+          },
+          {
+            "forward": {
+              "signed": 3.0,
+              "parameter": 1.5333333333333332,
+              "point": [
+                3.3263043088921567,
+                -1.7231739675509812,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.49999999999999967,
+                0.7951219512195121
+              ]
+            },
+            "door": "ROOMING/05",
+            "backwards_parameter": -1.5333333333333332,
+            "finite_miss": {
+              "parameter": 1.0,
+              "uv": [
+                3.0,
+                0.5
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "winding_reflection_refused_as_equivalent": true
+          }
+        ]
+      }
+    ],
+    "authorizedStaged": {
+      "candidate": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+      "checks": [
+        [
+          {
+            "origin": [
+              3,
+              0,
+              -3
+            ],
+            "phase": "RE-SEATING FOR STAGING",
+            "chart": "A",
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "twist": {
+              "degrees": 180,
+              "signed_intermediate_handoff": null,
+              "applied": false,
+              "receiving_axis": null
+            },
+            "stanchion": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "door_count": 8,
+            "own_here": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "held_source": {
+              "term": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "bearing": {
+                "native": 50.98675990920441,
+                "signed": 50.98675990920441
+              },
+              "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "prepared_facing": {
+              "selected_fold": null,
+              "occupied_incidence": null,
+              "signed_normal_dot": 0.6294999596038312
+            },
+            "issuer_turn": 1,
+            "recipient_turn": 0,
+            "wrong_center_refused": true,
+            "foreign_reception_refused": true
+          },
+          {
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "phase": "RE-SEATING FOR STAGING",
+            "chart": "B",
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "twist": {
+              "degrees": 180,
+              "signed_intermediate_handoff": null,
+              "applied": false,
+              "receiving_axis": null
+            },
+            "stanchion": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "door_count": 8,
+            "own_here": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "held_source": {
+              "term": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "bearing": {
+                "native": 50.98675990920441,
+                "signed": -50.98675990920441
+              },
+              "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "prepared_facing": {
+              "selected_fold": null,
+              "occupied_incidence": null,
+              "signed_normal_dot": 0.6294999596038312
+            },
+            "issuer_turn": 1,
+            "recipient_turn": 0,
+            "wrong_center_refused": true,
+            "foreign_reception_refused": true
+          }
+        ],
+        [
+          {
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "phase": "RE-SEATING FOR STAGING",
+            "chart": "B",
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "twist": {
+              "degrees": 180,
+              "signed_intermediate_handoff": null,
+              "applied": false,
+              "receiving_axis": null
+            },
+            "stanchion": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "door_count": 8,
+            "own_here": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "held_source": {
+              "term": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "bearing": {
+                "native": 50.98675990920441,
+                "signed": -50.98675990920441
+              },
+              "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "prepared_facing": {
+              "selected_fold": null,
+              "occupied_incidence": null,
+              "signed_normal_dot": 0.6294999596038312
+            },
+            "issuer_turn": 1,
+            "recipient_turn": 0,
+            "wrong_center_refused": true,
+            "foreign_reception_refused": true
+          },
+          {
+            "origin": [
+              3,
+              0,
+              -3
+            ],
+            "phase": "RE-SEATING FOR STAGING",
+            "chart": "A",
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "twist": {
+              "degrees": 180,
+              "signed_intermediate_handoff": null,
+              "applied": false,
+              "receiving_axis": null
+            },
+            "stanchion": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "door_count": 8,
+            "own_here": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "held_source": {
+              "term": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "bearing": {
+                "native": 50.98675990920441,
+                "signed": 50.98675990920441
+              },
+              "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "prepared_facing": {
+              "selected_fold": null,
+              "occupied_incidence": null,
+              "signed_normal_dot": 0.6294999596038312
+            },
+            "issuer_turn": 1,
+            "recipient_turn": 0,
+            "wrong_center_refused": true,
+            "foreign_reception_refused": true
+          }
+        ]
+      ]
+    }
+  },
+  "successor": {
+    "build": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+    "seal": "e32c96be632d159d311bfaf251d8aeb4250f02dd",
+    "exunit": {
+      "passed": 5,
+      "failed": 0,
+      "seed": 446103
+    },
+    "ordinary": {
+      "build": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+      "evidence": [
+        {
+          "charts": [
+            {
+              "chart": "B",
+              "station": 1,
+              "turn": 1,
+              "oneElection": true,
+              "wrongOwnerAndStaleRefused": true
+            },
+            {
+              "chart": "A",
+              "station": -1,
+              "turn": 1,
+              "oneElection": true,
+              "wrongOwnerAndStaleRefused": true
+            }
+          ],
+          "exactReload": true,
+          "crossRefusal": "Recover the exact authored File and elected same-Pocketing prospect.",
+          "prepared": {
+            "chart": "B",
+            "sameTongue": true,
+            "orderedCorners": 4,
+            "turn": 1,
+            "refusedSweep": "Recover the saved ROOMING receiver election and PINNING reference.",
+            "lockRetained": true,
+            "cancelled": true
+          }
+        },
+        {
+          "charts": [
+            {
+              "chart": "A",
+              "station": -1,
+              "turn": 1,
+              "oneElection": true,
+              "wrongOwnerAndStaleRefused": true
+            },
+            {
+              "chart": "B",
+              "station": 1,
+              "turn": 1,
+              "oneElection": true,
+              "wrongOwnerAndStaleRefused": true
+            }
+          ],
+          "exactReload": true,
+          "crossRefusal": "Recover the exact authored File and elected same-Pocketing prospect.",
+          "prepared": {
+            "chart": "A",
+            "sameTongue": true,
+            "orderedCorners": 4,
+            "turn": 1,
+            "refusedSweep": "Recover the saved ROOMING receiver election and PINNING reference.",
+            "lockRetained": true,
+            "cancelled": true
+          }
+        }
+      ]
+    }
+  },
+  "xxvIndependent": {
+    "commit": "d7e6a95f60390b3d03e71844a4dee1d34706fbf0",
+    "blob": "8b1f856937abe9281ba3245ee0df00b117b8bcd7",
+    "receipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048894575",
+    "rooming02": [
+      {
+        "first": [
+          6.474341649025257,
+          3.44302494707577,
+          -1.23
+        ],
+        "chart": "B",
+        "bearing": [
+          0.316227766016838,
+          0.948683298050514,
+          0.0
+        ],
+        "returned": {
+          "signed": -1.0000000000000002,
+          "parameter": 0.9999999999999993,
+          "point": [
+            7.454647723677455,
+            6.383943171032363,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.500000000000001,
+            0.7951219512195121
+          ]
+        },
+        "negative": {
+          "signed": -1.0000000000000002,
+          "parameter": -3.0999999999999988,
+          "point": [
+            7.454647723677455,
+            6.383943171032362,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5000000000000013,
+            0.7951219512195121
+          ]
+        },
+        "miss": {
+          "signed": 1.0000000000000002,
+          "parameter": 3.0999999999999988,
+          "point": [
+            9.048435664402318,
+            5.852680524124073,
+            -1.23
+          ],
+          "inside": false,
+          "uv": [
+            2.5000000000000013,
+            0.7951219512195121
+          ]
+        },
+        "hit": {
+          "signed": 1.0000000000000002,
+          "parameter": 3.0999999999999988,
+          "point": [
+            7.454647723677455,
+            6.383943171032362,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5000000000000013,
+            0.7951219512195121
+          ]
+        }
+      },
+      {
+        "first": [
+          3.474341649025257,
+          1.63,
+          -1.5769750529242295
+        ],
+        "chart": "A",
+        "bearing": [
+          0.31622776601683794,
+          0,
+          0.9486832980505138
+        ],
+        "returned": {
+          "signed": -0.9999999999999999,
+          "parameter": 1.0000000000000002,
+          "point": [
+            4.454647723677454,
+            1.63,
+            1.3639431710323633
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.7951219512195121
+          ]
+        },
+        "negative": {
+          "signed": -0.9999999999999999,
+          "parameter": -3.1000000000000005,
+          "point": [
+            4.454647723677454,
+            1.63,
+            1.3639431710323637
+          ],
+          "inside": true,
+          "uv": [
+            0.49999999999999983,
+            0.7951219512195121
+          ]
+        },
+        "miss": {
+          "signed": 0.9999999999999999,
+          "parameter": 3.1,
+          "point": [
+            6.048435664402318,
+            1.63,
+            0.8326805241240756
+          ],
+          "inside": false,
+          "uv": [
+            2.5000000000000013,
+            0.7951219512195121
+          ]
+        },
+        "hit": {
+          "signed": 0.9999999999999999,
+          "parameter": 3.1000000000000005,
+          "point": [
+            4.454647723677454,
+            1.63,
+            1.3639431710323637
+          ],
+          "inside": true,
+          "uv": [
+            0.49999999999999983,
+            0.7951219512195121
+          ]
+        }
+      }
+    ]
+  },
+  "holds": {
+    "exactDoorToInheritedTwistToOuterFacing": "unbound",
+    "acquiredOrderedRoadMarks": "unbound",
+    "savedReceiverPinningForJoinedSuccessorSweep": "absent in exact connected fixture",
+    "productionArrival": "held",
+    "integratedPathsChanged": 0
+  }
+}
