@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "d8421c573c8c150b2a66709ddf1f2ff14ec6eb1e",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr219-involuming-purchase.json"
+  },
+  "candidate": "baf6a016d5e2b3a99cd12770b82abbeee80b9410",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The ordinary Purchasing panel carries authenticated own Groundward, exact authored File, current LOCK, signed input, transported SEVENTH and ordered FOUR."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "The prepared signed elevation bearings and distinct HALF offices are readable with finite dispositions. Actual supported Wrist, operative FIFTH and acquisition remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "16 scoped ExUnit tests and 336 JavaScript tests passed. Signed finite, owner, current TERM and unchanged source/row controls passed.",
+      "evidence": {
+        "commit": "c2f5ab56d44ff00c6a687fb7a0993b03d1675e5a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr219/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr219-involuming-purchase",
+      "served": "baf6a016d5e2b3a99cd12770b82abbeee80b9410",
+      "check": "test/browser/cr219_involuming_purchase.mjs",
+      "covers": [
+        "AC-20",
+        "AC-47"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact candidate in loopback Phoenix and ordinary desktop Chromium. Both authenticated owners read the selected prepared frame, both elevation references and exact A/B/A Return. A changed selected Regarding kept the frame and phase. Resolved finite hit and PRETEND MISS remained differentiated.",
+      "evidence": {
+        "commit": "c2f5ab56d44ff00c6a687fb7a0993b03d1675e5a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr219/qualification.json"
+      }
+    }
+  ]
+}
