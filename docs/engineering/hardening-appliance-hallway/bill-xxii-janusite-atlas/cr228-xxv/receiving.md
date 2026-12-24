@@ -1,0 +1,7 @@
+# CR-228 · Bill Green XXV · Receiving Return
+
+**#36 · B-first Closure TOWARD HERE · AT REST YELLOW.** Received the [exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/895741f2694e0b41eaeade341a3fd3ec60d8154a/docs/correspondencing/conjoint-cr228-six-six-operative-closure-at-rest-registrationing-2026-12-24.md) and recorded [ZEROETH of the actual PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8048045082) separately from the [earlier recovery acknowledgment](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8047739021). Scoped preflight passed across 138 dependencies. Exact entering executable 224fc2a237af352457133cd02ba847c8f65f090d and held seal e7d6b1f067e3ecee39aa9b79fdf9d13f951edf9b were verified.
+
+The [original CR-227 receipt and Evaluationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8047672971) carry at their scope. Tail B [acknowledged actual receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048052108) of the distinct [XXV residual Return](../cr227-addendum-xxv/source-return.md) at e7a5dada4696eda7f284a0effb0444b96c5aa24d, blob 5e54fbc7bee06a629dd24ddefaf19e8144ede65c. The receipt records the separate Evaluationing as forthcoming.
+
+All inherited HOLDS carry. Gobbs retains integrated executable custody. ONE Flag stays with XXVI OVER ACROSS and ONE Rod was last evidenced with Head A at S. [Worked Return](source-return.md)

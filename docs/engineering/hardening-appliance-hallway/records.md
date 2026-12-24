@@ -1405,3 +1405,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-227 Continuity Lines Addendum
 
 - [Receiving](bill-xxii-janusite-atlas/cr227-addendum-xxv/receiving.md) · [Residual B-first FOUR/HALF Lines, Gauge and Fold Return](bill-xxii-janusite-atlas/cr227-addendum-xxv/source-return.md).
+
+### Bill Green XXV · CR-228
+
+- [Receiving](bill-xxii-janusite-atlas/cr228-xxv/receiving.md) · [B-first NINTH, Bar, native Selection TOWARD and prepared Crossing qualification](bill-xxii-janusite-atlas/cr228-xxv/source-return.md).
