@@ -1,0 +1,142 @@
+{
+  "scope": "Offline Python public-source arithmetic, not a native or occupied test.",
+  "archived_input": {
+    "commit": "f84259d529b94b08eeb5a8b5b2bc628f16331d05",
+    "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr209/evidence.json",
+    "coordinates": "/source/owned_occurrence/a~1A/first_measured_boundary and /source/owned_occurrence/a~1B/first_measured_boundary"
+  },
+  "chart_input": {
+    "commit": "45e0837b512e430260ade6f780f2e1d4a2a17000",
+    "path": "priv/grounding/twentieth/lawful-relationings.json",
+    "coordinates": "/chart"
+  },
+  "units": "EX-TENT",
+  "preflight": {
+    "result": "passed",
+    "dependencies": 138
+  },
+  "numeric_comparison_threshold": 1e-10,
+  "forward_point_residual": 0.0,
+  "inverse_point_residual": 4.440892098500626e-16,
+  "algorithm": "Signed distances dot(p-plane,n); for each registered face edge with opposite signed distances, compute its affine crossing. Compare max section or slice x to min outer rim x. Compare A and B after applying the public point and normal mappings.",
+  "chart_A": {
+    "lower": {
+      "plane": [
+        7.5,
+        2.98,
+        -2
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "prefix_max_signed": -0.4461296140628681,
+      "section_peak_point": [
+        2.7071393460625037,
+        3.02755961800261,
+        -2.7973999023029843
+      ],
+      "section_peak_signed": 0.047559618002610105,
+      "outer_radius": 1.5000000000000002,
+      "bore_radius": 0.3200000000000003,
+      "rim_min_x": 4.5,
+      "static_max_x": 3.476452595904007,
+      "slice_max_x": 2.85491623791953,
+      "static_separation": 1.0235474040959929,
+      "slice_separation": 1.64508376208047,
+      "edge_crossings_with_multiplicity": 12
+    },
+    "upper": {
+      "plane": [
+        7.5,
+        3.02,
+        -2
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "prefix_max_signed": -0.48612961406286814,
+      "section_peak_point": [
+        2.7071393460625037,
+        3.02755961800261,
+        -2.7973999023029843
+      ],
+      "section_peak_signed": 0.007559618002610069,
+      "outer_radius": 1.5000000000000002,
+      "bore_radius": 0.3200000000000003,
+      "rim_min_x": 4.5,
+      "static_max_x": 3.476452595904007,
+      "slice_max_x": 2.730628534978841,
+      "static_separation": 1.0235474040959929,
+      "slice_separation": 1.769371465021159,
+      "edge_crossings_with_multiplicity": 6
+    }
+  },
+  "chart_B": {
+    "lower": {
+      "plane": [
+        10.5,
+        3.0199999999999996,
+        -2.58
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "prefix_max_signed": -0.4461296140628681,
+      "section_peak_point": [
+        5.707139346062504,
+        2.2226000976970153,
+        -2.62755961800261
+      ],
+      "section_peak_signed": 0.047559618002610105,
+      "outer_radius": 1.5000000000000002,
+      "bore_radius": 0.3200000000000009,
+      "rim_min_x": 7.5,
+      "static_max_x": 6.476452595904007,
+      "slice_max_x": 5.85491623791953,
+      "static_separation": 1.0235474040959929,
+      "slice_separation": 1.6450837620804704,
+      "edge_crossings_with_multiplicity": 12
+    },
+    "upper": {
+      "plane": [
+        10.5,
+        3.0199999999999996,
+        -2.62
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "prefix_max_signed": -0.48612961406286814,
+      "section_peak_point": [
+        5.707139346062504,
+        2.2226000976970153,
+        -2.62755961800261
+      ],
+      "section_peak_signed": 0.007559618002610069,
+      "outer_radius": 1.5000000000000002,
+      "bore_radius": 0.3200000000000009,
+      "rim_min_x": 7.5,
+      "static_max_x": 6.476452595904007,
+      "slice_max_x": 5.730628534978841,
+      "static_separation": 1.0235474040959929,
+      "slice_separation": 1.769371465021159,
+      "edge_crossings_with_multiplicity": 6
+    }
+  },
+  "E14_conditional_half_shortfall": 0.050985928595177143,
+  "unknowns": {
+    "mounted_thickness": null,
+    "signed_same_owner_wrist_root_and_bearing": null,
+    "supported_pivot": null,
+    "occupied_sleeve_profile_and_sweep": null,
+    "fitted_second_PIN": null
+  }
+}
