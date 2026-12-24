@@ -1240,3 +1240,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-205 · Head A Groundward, incidence and Gallery Return](earline-head-cr205/README.md) · Sixteen signed corner references, same-owner sequential device Return, exact acquired E refusal.
 
 - **CR-205 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr205-inspection.md).
+
+- **CR-206 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr206-receiving.md).
