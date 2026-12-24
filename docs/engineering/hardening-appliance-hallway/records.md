@@ -1311,3 +1311,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-207 · Gobbs [Receiving](gobbs-groundward-standing/cr207/receiving.md) · shared accepted Harbor/OAG, E25 turning and PINNING FROM.
 
 [CR-207 Worked Return](gobbs-groundward-standing/cr207/return.md) · [Signed evidence](gobbs-groundward-standing/cr207/evidence.json) · [Carry-forward ledger](gobbs-groundward-standing/cr207/carry-forward.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr207-conjoint-oag-terminal/return.json). Same current authorized clip and E14 source into the native OAG, recovered E25 terminal and computational signed turning TOWARD HERE. The physical PIN seat, support and E14/E25 material join remain held. AT REST YELLOW.
+
+- CR-208 · Gobbs [Receiving](gobbs-groundward-standing/cr208/receiving.md) · CENTER THROUGH CENTER, Bow String and COB through the accepted OAG.
+
+[CR-208 Worked Return](gobbs-groundward-standing/cr208/return.md) · [Signed evidence](gobbs-groundward-standing/cr208/evidence.json) · [Carry-forward ledger](gobbs-groundward-standing/cr208/carry-forward.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr208-center-bow-string/return.json). Eight surveyed Gallery ROOMINGs return signed CENTER and corner comparisons to FIVE and the filed full Screen. The filed Bow String center aim misses behind the owner Screen. The .005412 endpoint inquiry has a native source and the exact COB interpolationing remains held. AT REST YELLOW.
