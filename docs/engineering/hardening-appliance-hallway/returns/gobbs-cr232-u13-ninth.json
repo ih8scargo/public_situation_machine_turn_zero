@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "f5341240ae71a12df32eb579da4fe0a4a700fd1b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr232-u13-ninth.json"
+  },
+  "candidate": "aa9ac99f3552e4a75484979b8755191494571ca0",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Accepted NINTH stages retain the appointed ZERO at U13 and raw ONE at the receiving screen. The segment is endpoint-limited and the actual signed UPPOINTING and physical joint remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Two focused exact ExUnit controls, same-source signed diagonal probe and scoped exact local Invariants.",
+      "evidence": {
+        "commit": "afb43e2460f191843ec452709150d5d8d22ccc79",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr232/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr232-u13-ninth",
+      "served": "aa9ac99f3552e4a75484979b8755191494571ca0",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact authenticated Harbor scoped run with two directed pairs and both charts. ZERO Workshop and raw ONE screen, endpoint-limited segment, distinct angular reference, inverse, exact reload and adverse. Joined 15-row acceptance remains held.",
+      "evidence": {
+        "commit": "afb43e2460f191843ec452709150d5d8d22ccc79",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr232/qualification.json"
+      }
+    }
+  ]
+}
