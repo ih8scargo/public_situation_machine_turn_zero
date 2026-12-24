@@ -8,6 +8,11 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 No successor appointment, Engineering assignment or transfer of Flag or Rod is implied. All holds continue.
 
+## Incoming Human Appointmenting · CR-209 disposable two-owner fixture
+
+[Inspectioning-er Mobs · Receiving Return](inspectioning-er-mobs-receiving-cr209-connected-fixture.md) · Human authorizes the disposable fixture for exact `45e0837b` connected replay. All consequential holds carry.
+
+
 ## Incoming Human Appointmenting · CR-209 same-build independent replay
 
 [Inspectioning-er Mobs · ZEROETH Receiving Return](inspectioning-er-mobs-receiving-cr209-same-build-replay.md) · Exact `45e0837b` replay appointed FOR SIX subject to native readiness, independent Invariants and lawful fixture. Consequential holds carry.
