@@ -273,3 +273,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-211 · Human hand-delivery
 
 [Independent CR-211 ZEROETH Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4a93fe9d8c8f788d7f3b2ebf875f714f687adecc/docs/correspondencing/inspectioning-er-mobs-receiving-cr211-source-contracts-2026-12-23.md) · Bounded source-contract review and first-native-witness matrix. CR-210 connected replay remains a separate pending lane. AT REST YELLOW.
+
+[Independent CR-211 first-native-witness matrix](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9475998fdb1ce8e586f27fdf753e2fb155d1bf62/docs/correspondencing/inspectioning-er-mobs-cr211-first-native-witness-matrix-2026-12-23.md) · Both archived owner rows independently reproduce the duplicate Chart B working-Bar map; finite, bodily, metric and reciprocal prerequisites recorded. Local documentary Invariants preflight and receipt passed. CR-210 same-build connected replay remains pending. AT REST YELLOW.
