@@ -1,0 +1,48 @@
+{
+  "entry": {
+    "commit": "635638bae99fe6493c6b675d19795dc1de76a796",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr215-groundward-registration.json"
+  },
+  "candidate": "adfc2c09916b520b063cf6e73173a5662fa71918",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The native ordinary Groundward read bound two recognized owner roots independent of chart. Exact authored File and inherited Folder/File lineage remain scoped to the registered Holding."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "Both separately authorized directions bound their prepared CENTER receipt in the native fixture. Selected common Crossing, independently mounted receiving and consequential passage remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "801 ExUnit tests, zero failures, 1 skipped. All 336 JS checks passed. Both authorized directions in A and B passed in the guarded native fixture with owner rows and TURN intact during each stage read.",
+      "evidence": {
+        "commit": "43adb7e870f82b15ddf1dd631bfe012152e32d13",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr215/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr215-groundward-registration",
+      "served": "adfc2c09916b520b063cf6e73173a5662fa71918",
+      "check": "test/browser/cr215_groundward_registration.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact candidate served from isolated loopback Phoenix. Two authenticated owners and both charts exercised the existing ordinary authored Groundward Plane Register with equal template geometry and distinct occurrences. Exact A Return passed. The paired stage was exercised in the separate native run.",
+      "evidence": {
+        "commit": "43adb7e870f82b15ddf1dd631bfe012152e32d13",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr215/qualification.json"
+      }
+    }
+  ]
+}
