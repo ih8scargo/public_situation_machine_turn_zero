@@ -2231,3 +2231,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving Return](bill-xxii-janusite-atlas/receiving-cr211-xxvi.md) · Companion source-only round, with applicable Invariants preflight passed.
 
 [CR-211 XXVI Worked Return](bill-xxii-janusite-atlas/cr211-signed-bar-contract-xxvi.md) · Independent once/twice Chart B stock counterexample, first Civic Cage finite section and conditional metric contract · FOR Gobbs and independent Regarding.
+
+## XXVI · Standing-Down after CR-211
+
+[Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr211.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr211-standing-down/return.json). Outgoing XXVI relinquishes writing custody upon verified publication. ONE Flag OVER ACROSS is reserved for the Human’s next appointment. CR-211 source contract is sealed and the scoped CR-210 native lane remains pending.
