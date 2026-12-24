@@ -146,6 +146,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
     }
   end
 
+  @doc "The bounded straight Post and perpendicular Bars used for E comparisons."
+  def e_outline(half) do
+    span = half * 0.7
+    middle = span * 0.65
+
+    [
+      [[-span, -span], [-span, span]],
+      [[-span, span], [span, span]],
+      [[-span, 0], [middle, 0]],
+      [[-span, -span], [span, -span]]
+    ]
+  end
+
   defp e_comparison(chart, selected, mode) do
     filed = Enum.filter(InscriptionResolution.letters(), &(&1["letter"] == "E"))
     selected = selected || hd(filed)["id"]
@@ -155,15 +168,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
            InscriptionResolution.curved_cage(selected) do
       # The appointed shape is compared inside the filed glyph frame. Its display
       # bounds never enter the material cage or its curved carrier.
-      span = half * 0.7
-      middle = span * 0.65
-
-      local = [
-        [[-span, -span], [-span, span]],
-        [[-span, span], [span, span]],
-        [[-span, 0], [middle, 0]],
-        [[-span, -span], [span, -span]]
-      ]
+      local = e_outline(half)
 
       [up, across | _] = glyph["basis"]
       signed = &CardRelationings.point(&1, chart)

@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SameMaterialSource,
     AtRestEmbodiedCob,
     AtRestGroundwardIncidence,
+    AtRestLetterClosure,
     AtRestObservationaryNetting,
     AtRestPurchasingSurfacing,
     HeldPurchase,
@@ -1645,16 +1646,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             %{} = clip ->
               crossing = socket.assigns.sources["projectioning-crossing"]
 
-              case AtRestGroundwardIncidence.read(clip, crossing, params) do
-                %{e: %{} = _comparison} = ground ->
-                  {:reply, %{clip: Map.put(clip, :groundward_incidence, ground)}, socket}
+              read = harbor_groundward_incidence(socket, clip, crossing, params)
 
-                _ ->
-                  {:reply,
-                   %{
-                     refusal:
-                       "Choose a filed corner, Gallery ROOMING, Place preview and E source."
-                   }, socket}
+              if read do
+                {:reply, %{clip: Map.put(clip, :groundward_incidence, read)}, socket}
+              else
+                {:reply,
+                 %{
+                   refusal:
+                     "Choose a filed corner, Gallery ROOMING, current TERM and supported E or Purchasing wedge."
+                 }, socket}
               end
 
             _ ->
@@ -3383,6 +3384,36 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       |> update(:context, &Map.put(&1, :embodied_ready, true))
     else
       _ -> socket
+    end
+  end
+
+  defp harbor_groundward_incidence(socket, clip, crossing, params) do
+    selected = AtRestLetterClosure.entry()
+    bar? = params["e_source"] == selected["id"]
+    comparative_params = if bar?, do: Map.delete(params, "e_source"), else: params
+
+    with %{e: %{} = comparison} = read <-
+           AtRestGroundwardIncidence.read(clip, crossing, comparative_params) do
+      choices = comparison.choices ++ [selected]
+
+      if bar? do
+        context = Map.take(socket.assigns, [:owner, :holding, :context])
+
+        with %{e: e} = closure <-
+               AtRestLetterClosure.read(
+                 socket.assigns.cards,
+                 context,
+                 clip,
+                 read.gallery.id,
+                 comparison.mode,
+                 params
+               ) do
+          %{read | e: Map.put(e, :choices, choices)}
+          |> Map.put(:closure, Map.delete(closure, :e))
+        end
+      else
+        %{read | e: %{comparison | choices: choices}}
+      end
     end
   end
 

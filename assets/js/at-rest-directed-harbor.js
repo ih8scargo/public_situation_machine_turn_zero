@@ -239,6 +239,7 @@ export class DirectedHarbor {
     this.part("center-wrist").value = "straight"
     this.part("center-status").textContent = this.part("center-reading").textContent = ""
     this.part("groundward-face").hidden = true
+    this.part("groundward-wedge").value = "0"
     this.part("groundward-controls").open = false
     for (const key of ["corner", "room", "place", "e", "e-view"]) this.part("groundward-" + key).selectedIndex = 0
     this.clearCenterDrawing()
@@ -287,6 +288,7 @@ export class DirectedHarbor {
       choice:part("center-extent").value, wrist_pose:part("center-wrist").value,
       corner:Number(part("groundward-corner").value), place:part("groundward-place").value,
       e_view:part("groundward-e-view").value,
+      wedge:Number(part("groundward-wedge").value),
       ...(rooming ? {rooming} : {}), ...(eSource ? {e_source:eSource} : {})
     }, reply => {
       if (this.clipRequest !== request || this.stagedCenter !== stagedCenter) return
@@ -302,6 +304,7 @@ export class DirectedHarbor {
       if (reply.returned && reply.registration === stagedCenter.registration) {
         status.textContent = "Returned to the same accepted CENTER."
         part("center-wrist").value = "straight"
+        part("groundward-wedge").value = "0"
         for (const key of ["corner", "room", "place", "e", "e-view"]) part("groundward-" + key).selectedIndex = 0
         part("center-regard").focus()
         return
@@ -361,6 +364,16 @@ export class DirectedHarbor {
           drawing.add(this.stroke([grounded.center, incidence.selected.point], 0x9eaedc))
           drawing.add(this.stroke(incidence.gallery.table_path, 0xe0a56c))
           if (incidence.e.mode === "spatial") for (const path of incidence.e.paths) drawing.add(this.stroke(path, 0xfff1c9))
+          const closure = incidence.closure
+          if (closure?.cord) {
+            drawing.add(this.stroke(closure.cord.path, 0xc393e7))
+            if (closure.cord.straight) drawing.add(this.stroke(closure.cord.straight, 0xd8d47e))
+          }
+          if (closure?.angle) drawing.add(this.stroke([closure.angle.from, closure.angle.toward], 0x6ed1bd))
+          if (closure) {
+            drawing.add(this.stroke([closure.trial.post_center, closure.trial.e25], 0xe99090))
+            for (const cage of closure.trial.cage_path) drawing.add(this.stroke(cage.points, 0x9cadca))
+          }
         }
         if (pair) {
           const drawTrial = trial => [trial.incoming.from, trial.table, trial.reserved.toward]
@@ -426,7 +439,33 @@ export class DirectedHarbor {
       `${gallery.floor_source} · PRETEND Table ${point(gallery.table)} · inverse ${gallery.inverse.toExponential(3)}`,
       `Prepared Pocketing · ${gallery.pocketing.map(row => row.address).join(" · ")}`,
       `E comparison · ${e.word} · ${e.id} · ${e.mode} · ${e.source} · frame ${point(e.frame_origin)}`,
-      "Material E, SEAM and Head-of-String binding held."
+      "Material E, SEAM and Head-of-String binding held.",
+      ...this.letterClosure(read.closure, point)
+    ]
+  }
+
+  letterClosure(closure, point) {
+    if (!closure) return []
+    const {lexical, trial, law, u13, cord, angle, cob_out:five} = closure
+    const first = law.refusals[0]
+    return [
+      `Own Bar · TERM ${closure.term} · TURN ${closure.turn}`,
+      `AT REST E14 Post ${point(trial.post_center)} → E25 native terminal ${point(trial.e25)} · separation ${trial.separation.toFixed(9)} · inverse ${trial.inverse.toExponential(3)}`,
+      `E25 signed incoming ${point(trial.e25_incoming)}`,
+      `Held MACHINE comparisons ${trial.seven.map(row => `${row.letter}${row.bar_address} ↔ ${row.cage} (${row.registered_bar.distance.toFixed(6)})`).join(" · ")}`,
+      `Lexical complement ${lexical.ordered.length} + ONE FOR Projectioning · U17 candidate · ${lexical.exact_complement ? "exact FOR readback" : "refused"}`,
+      `Native Law holds ${first}`,
+      `U13 ${u13.identity} · signed Bearing ${point(u13.bearing)} · U17 spatial relation held`,
+      ...(cord ? [
+        `Own acquired Cord · ${cord.pocket} · TERM ${cord.term} · TURN ${cord.turn}`,
+        `Developed ${cord.developed.toFixed(9)} · chord ${cord.chord.toFixed(9)} · retained prefix ${cord.retained_prefix.toFixed(9)}`,
+        `Filed interval beyond prefix ${cord.filed_after_prefix?.toFixed(9) ?? "unbound"} · paid-out balance held`
+      ] : ["Own acquired Cord unavailable for this Holding."]),
+      ...(angle ? [
+        `Purchasing wedge ${angle.fraction.toFixed(2)} · extent ${angle.extent.toFixed(9)} · bearing ${point(angle.direction)}`,
+        `Azimuth ${angle.azimuth?.toFixed(6) ?? "undefined"}° · elevation ${angle.elevation.toFixed(6)}° · ${angle.incidence?.inside ? "interior cut" : "finite MISS or boundary"}`
+      ] : ["Purchasing Bearing unavailable at coincident endpoints."]),
+      `Structural FIVE .01 OUT ${point(five.from)} → ${point(five.toward)}`
     ]
   }
 
