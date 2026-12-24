@@ -1,0 +1,17 @@
+{
+  "candidate": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+  "baselineExecutable": "45e0837b512e430260ade6f780f2e1d4a2a17000",
+  "nativeA": [[1.8, 1.1, -1.0], [4.2, 1.1, -1.0]],
+  "onceSignedB": [[4.8, 4.02, -0.70], [7.2, 4.02, -0.70]],
+  "twiceSignedBAdverse": [[7.8, 4.32, -3.62], [10.2, 4.32, -3.62]],
+  "extent": 2.4,
+  "inverseAdverseResidual": 4.197189536,
+  "coordinateTolerance": 7.105427357601002e-15,
+  "verification": {
+    "local": {"result": "passed", "account": "Two native tests reproduced the inherited Chart B discrepancy before the correction. The corrected candidate passed 42 focused ExUnit tests and all 336 JavaScript tests. The fixture for the new positive and adverse endpoint checks exercises the native Closure reporter with public registered stock."},
+    "ordinary": {"result": "unexecuted", "account": "Connected replay of this exact integrated candidate has not qualified at this interim. Inherited Chromium timeouts are retained separately."},
+    "independent": {"result": "unexecuted", "account": "The independent B-first source reproduction is banked. Independent exact connected replay of CR-209 and this successor candidate remains separate."},
+    "hosted": {"result": "unexecuted", "account": "Public artifact, index and issue readback follow the candidate receipt."},
+    "protected-archive": {"result": "passed", "account": "The native Invariants preflight, Hallway entry and inherited local Invariants checks passed."}
+  }
+}

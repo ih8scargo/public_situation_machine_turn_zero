@@ -1327,3 +1327,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-210 · Gobbs FROM HERE [ZEROETH Receiving Return](gobbs-groundward-standing/cr210/receiving.md) · same-owner bodily elevation first · native preflight held pending runtime.
 
 - [Gobbs FROM HERE · CR-210 · Conjoint Re-Commissioning Receiving Return](gobbs-groundward-standing/cr210/recommissioning-receiving.md) · prepared runtime recovered · exact CR-209 source ancestry verified · preflight to follow.
+
+- [Gobbs FROM HERE · CR-210 · Interim Worked Return FOR conjoint Regarding](gobbs-groundward-standing/cr210/worked-native-fitment.md) · exact candidate `efd8c43c8096306210ddbd3fe4cd6129810e9073` · Chart B signed working Bar transforms once · 42 focused ExUnit and 336 JavaScript tests pass · connected and physical qualification remain open.
