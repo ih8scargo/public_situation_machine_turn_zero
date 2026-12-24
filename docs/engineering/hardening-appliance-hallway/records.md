@@ -2229,3 +2229,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ## XXVI · CR-211 · Signed working Bar and first Cage contract
 
 [ZEROETH Receiving Return](bill-xxii-janusite-atlas/receiving-cr211-xxvi.md) · Companion source-only round, with applicable Invariants preflight passed.
+
+[CR-211 XXVI Worked Return](bill-xxii-janusite-atlas/cr211-signed-bar-contract-xxvi.md) · Independent once/twice Chart B stock counterexample, first Civic Cage finite section and conditional metric contract · FOR Gobbs and independent Regarding.
