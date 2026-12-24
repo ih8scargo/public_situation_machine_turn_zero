@@ -88,13 +88,16 @@ export function showAcquiredRoad(item, line) {
   if (!source?.course) return
   const address = source.addresses.find(row => row.address === line.toward.id)
   const cup = source.resounding
+  const reservation = source.mark_reservation
   const nearest = source.regarding.bar.nearest
   item("acquired").hidden = false
   item("road-position").max = String(source.course.intervals.length)
   item("acquired-source").textContent = `${source.pocket} · TURN ${source.turn} · Card ${address.address}` +
     (address.predecessor ? ` after ${address.predecessor}` : "") +
     ` · ${source.segmentationings.count} Card addresses · ${source.marks.length} retained authored marks. ` +
-    `Acquired extent ${number(source.course.interval[1])} of ${number(source.course.filed.developed)} EX-TENT filed. Mark distances unregistered.`
+    `Acquired extent ${number(source.course.interval[1])} of ${number(source.course.filed.developed)} EX-TENT filed. ` +
+    (reservation ? `Reserved Mark addresses ${reservation.count} · next ${reservation.next_address} · ${reservation.condition}.` :
+      "Current signed Mark reservation unavailable.")
   const e = source.e_appointment
   item("road-regarding").textContent = `FOR RECEPTING FRAMING · signed receiver normal ${point(source.course.receiver_reference.normal)}. ` +
     (e ? `E14 appointment ${e.extent} EX-TENT · ${e.allocation.here} HERE · ${e.allocation.over_across} OVER ACROSS. ` : "") +

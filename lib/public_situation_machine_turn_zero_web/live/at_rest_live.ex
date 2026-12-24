@@ -1793,7 +1793,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                    held,
                    params["chart"],
                    params["move"],
-                   params["table"]
+                   params["table"],
+                   params["order"] || "forward"
                  ) do
             {:reply, %{reading: reading}, socket}
           else

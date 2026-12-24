@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
   @moduledoc "Transient PRETEND Regard from signed NINTH over the native Crossing."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestCornering,
     AtRestOnOn,
     CardRelationings,
     ClaspedSections,
@@ -64,8 +65,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
 
   def reference(_, _), do: nil
 
-  def preview(cards, restep, held, chart, move, table_turn)
-      when chart in ~w(A B) and is_map_key(@moves, move) and table_turn in [-9, 0, 9] do
+  def preview(cards, restep, held, chart, move, table_turn, order \\ "forward")
+
+  def preview(cards, restep, held, chart, move, table_turn, order)
+      when chart in ~w(A B) and is_map_key(@moves, move) and table_turn in [-9, 0, 9] and
+             order in ~w(forward reverse) do
     {horizontal, vertical} = Map.fetch!(@moves, move)
     reference = Computatorium.reference()
     pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
@@ -84,6 +88,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     direction = sub(target, origin)
     proposal = FurnishingSurface.ordinary_proposal(cards)
     section = prepared_seventh(restep, proposal)
+    curve = curvature(reference, pose, proposal, section, horizontal, held.id, chart)
+    turn = get_in(restep, [:acquired, :turn]) || 0
 
     %{
       chart: chart,
@@ -100,7 +106,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
       seventh: seventh_read(section, origin, direction, sign, vector),
       bar_candidate:
         bar_candidate(section, reference, pose, horizontal, origin, direction, sign, vector),
-      curvature: curvature(reference, pose, proposal, section, horizontal, held.id, chart),
+      curvature: curve,
+      cornering: AtRestCornering.read(cards, curve, chart, order, turn),
       seat: sign.(medium["seat"]),
       half: %{
         source: "Computatorium · HALF FOR HERE · native HERE basis",
@@ -120,7 +127,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     }
   end
 
-  def preview(_, _, _, _, _, _), do: nil
+  def preview(_, _, _, _, _, _, _), do: nil
 
   defp prepared_seventh(
          %{prepared: %{draft_revision: term, preceding: turn, pocket: pocket, address: address}},

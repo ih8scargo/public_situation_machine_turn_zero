@@ -818,8 +818,14 @@
                       <option value="B">B · reciprocal</option>
                     </select>
                   </label>
-                  <button type="button" data-en-net-move="left">Regard left</button>
-                  <button type="button" data-en-net-move="right">Regard right</button>
+                  <label>Curved course
+                    <select data-en-netting-order>
+                      <option value="forward">Forward PRETEND</option>
+                      <option value="reverse">Reverse PRETEND</option>
+                    </select>
+                  </label>
+                  <button type="button" data-en-net-move="left">Pull · regard left</button>
+                  <button type="button" data-en-net-move="right">Push · regard right</button>
                   <button type="button" data-en-net-move="up">Regard up</button>
                   <button type="button" data-en-net-move="down">Regard down</button>
                   <button type="button" data-en-net-move="center">Return toward normal</button>
@@ -834,6 +840,10 @@
                 </div>
                 <p data-en-netting-status role="status"></p>
                 <pre data-en-netting-reading tabindex="0" aria-label="Signed Field-side Crossing and native segments" style="white-space:pre-wrap"></pre>
+                <details data-en-cornering hidden>
+                  <summary>Water Table · Cornering · CUP UP OVER HORN</summary>
+                  <pre data-en-cornering-reading tabindex="0" aria-label="Water Table and ordered curved course" style="white-space:pre-wrap"></pre>
+                </details>
               </details>
               <fieldset>
                 <legend>GUIDE MERIDIAN · private RE-Referencing through U</legend>

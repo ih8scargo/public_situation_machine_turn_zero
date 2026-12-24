@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, scale: 2, sub: 2]
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestCornering,
     AtRestAxleRegarding,
     AtRestBodilySection,
     AtRestFootings,
@@ -204,6 +205,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         segmentationings: %{first: 0, last: 9, count: 10},
         addresses: segmentation_addresses(chart),
         marks: Enum.map(marks, &Map.take(&1, ~w(identity address))),
+        mark_reservation: AtRestCornering.marks(cards),
         surfacing: surfacing(standing, expected, marks, course, chart),
         course: course,
         regarding: AtRestOagRegarding.acquired_line(course, chart),

@@ -67,10 +67,11 @@ export class AtRestEnFurnishing {
       const move = event.target.closest("[data-en-net-move]")?.dataset.enNetMove
       if (move) this.readNetting("regard", move)
     })
-    for (const field of ["netting-chart", "netting-table"]) {
+    for (const field of ["netting-chart", "netting-table", "netting-order"]) {
       appliance.listen(this.element(field), "change", () => this.readNetting("regard"))
     }
     appliance.listen(this.element("netting-release"), "click", () => this.readNetting("release"))
+    appliance.listen(this.element("cornering"), "toggle", () => this.renderOverlays())
     const dependencies = this.element("dependencies")
     appliance.listen(dependencies, "toggle", () => {
       if (!dependencies.open) this.leaveDependencies(true)
@@ -1187,6 +1188,7 @@ export class AtRestEnFurnishing {
       target: this.element("netting-target").value,
       chart: this.element("netting-chart").value,
       table: Number(this.element("netting-table").value),
+      order: this.element("netting-order").value,
       reference: this.netting?.reference,
       move
     }, reply => {
@@ -1197,6 +1199,7 @@ export class AtRestEnFurnishing {
         status.textContent = reply.refusal
       } else if (reply.reading) {
         this.netting = reply.reading
+        this.element("cornering").hidden = false
         this.nettingMove = action === "hold" ? "center" : move
         status.textContent = "PRETEND reference held. Existing material lock carries separately."
       } else {
@@ -1214,6 +1217,10 @@ export class AtRestEnFurnishing {
     this.nettingMove = "center"
     this.element("netting-target").disabled = this.element("netting-hold").disabled = false
     this.element("netting-motion").hidden = true
+    this.element("netting-order").value = "forward"
+    this.element("cornering").open = false
+    this.element("cornering").hidden = true
+    this.element("cornering-reading").textContent = ""
     this.element("netting-reading").textContent = ""
     this.element("netting-status").textContent = ""
   }
@@ -1228,7 +1235,7 @@ export class AtRestEnFurnishing {
       `Held ${read.target.id} · ${read.reference} · ${read.chart}`,
       `${read.target.source} · fixed target ${point(read.target.point)}`,
       `Eye ${point(read.origin)} · displacement ${point(read.origin_displacement)}`,
-      `Changed Tunneling ${point(read.tunneling.direction)} · extent ${read.tunneling.span.toFixed(8)}`,
+      `Tunneling chord reference ${point(read.tunneling.direction)} · extent ${read.tunneling.span.toFixed(8)}`,
       `FOUR ${result(read.crossing.cut)}`,
       `Groundward ${point(read.groundward)} · Seat ${point(read.seat)} · sacral ${point(read.pittoning.sacral)}`,
       `Left hip ${point(read.pittoning.hips.left)} · right hip ${point(read.pittoning.hips.right)}`,
@@ -1250,6 +1257,7 @@ export class AtRestEnFurnishing {
     this.element("netting-reading").textContent = study.join("\n")
 
     const key = `netting/${read.reference}/${read.chart}/${this.nettingMove}/${table.degrees}`
+    this.renderCornering(read.cornering, desired, key)
     desired.set(key + "/tunneling", {path: [read.origin, read.target.point], color: 0xffcf89})
     desired.set(key + "/crossing", {path: [...read.crossing.corners, read.crossing.corners[0]], color: 0x8ed0c4})
     desired.set(key + "/pittoning", {
@@ -1262,11 +1270,59 @@ export class AtRestEnFurnishing {
       path: [table.center, table.center.map((value, index) => value + table.bearing[index] * table.radius)],
       color: 0x90b7ff
     })
-    if (read.curvature) desired.set(key + "/curve", {path: read.curvature.approaching, color: 0xeebc83})
+    if (read.curvature && !this.element("cornering").open)
+      desired.set(key + "/curve", {path: read.curvature.approaching, color: 0xeebc83})
     read.seventh?.segments.forEach(({from, toward}, index) =>
       desired.set(key + "/seventh/" + index, {path: [from, toward], color: 0xf3ca83}))
     read.bar_candidate?.segments.forEach(({from, toward}, index) =>
       desired.set(key + "/candidate/" + index, {path: [from, toward], color: 0xeebc83}))
+  }
+
+  renderCornering(study, desired, key) {
+    const panel = this.element("cornering")
+    if (!study || !panel.open) return
+    const output = this.element("cornering-reading")
+    const {table, bend, detent, motors, letters, marks, u13, stationing, resounding} = study
+    const point = p => "[" + vector(p) + "]"
+    const length = number => number.toFixed(9)
+    output.textContent = [
+      `Water Table · ${table.source.path}#${table.source.entry}`,
+      `Structural ${point(table.structural)} · finished ${point(table.finished)} · signed normal ${point(table.normal)}`,
+      `Upper ${point(table.upper.plane)} · lower ${point(table.lower.plane)} · thickness ${length(table.thickness)} · flatness ${length(table.flatness)}`,
+      `Finite rim and bore · fixed support ${table.support.source}`,
+      ...(bend ? [
+        `${bend.order === "forward" ? "Forward" : "Reverse"} PRETEND · ${bend.source} · fixed endpoint ${point(bend.held)}`,
+        `Developed Road ${length(bend.developed)} · chord ${length(bend.chord)} · inverse ${bend.inverse.toExponential(3)}`,
+        `Entrance ${point(bend.path[0])} → departure ${point(bend.path.at(-1))}`,
+        ...bend.corners.map(corner => `Corner ${corner.index} ${point(corner.point)} · in ${point(corner.entrance)} · out ${point(corner.departure)}`),
+        ...(bend.cuts.length ? bend.cuts.map(cut =>
+          `Road segment ${cut.segment} · ${cut.face} ${cut.direction} · ${cut.finite ? "finite annulus" : "MISS"} · parameter ${length(cut.parameter)}`)
+          : ["No signed upper or lower plane crossing on this finite Road."])
+      ] : ["Prepared bend needs the exact current source."]),
+      ...motors.map(motor => `${motor.office} · ${point(motor.points[0])} → ${point(motor.points.at(-1))}`),
+      `Filed Bump calibration ${detent.stations.join(" → ")} · boundaries ${detent.boundaries.join(" / ")}`,
+      `Furnishing ${detent.furnishing.join(" → ")} · Traversaling ${detent.traversaling.join(" → ")} · receipt detent separately guarded`,
+      `${letters.length} native Letters · ${letters.map(letter => letter.id).join(" · ")}`,
+      `U13 · ${u13.id} · ${point(u13.line[0])} → ${point(u13.line[1])} · Station 24–26 junction held`,
+      `Station 24 native Pan margin ${stationing.native_24.margin} EX-TENT · 25/26 same-occurrence binding held`,
+      marks ? `${marks.count} retained Mark reservations · next address ${marks.next_address} · ${marks.condition}` : "Exact /02 Mark reservation unavailable",
+      resounding.presentation,
+      resounding.regarding,
+      `CUP locality ${point(resounding.original_cup)} · Regarding ${resounding.regarding_degrees}° · Projectioning ${resounding.projectioning_degrees}°`,
+      "Common pivot, mounted CUP/HORN receiver and operative Sounding held."
+    ].join("\n")
+
+    const plate = key + "/water"
+    desired.set(plate + "/top", {path: table.upper.rim, color: 0x8ed0c4})
+    desired.set(plate + "/bore", {path: table.upper.bore, color: 0x8ed0c4})
+    desired.set(plate + "/lower", {path: table.lower.rim, color: 0x90b7ff})
+    desired.set(plate + "/lower-bore", {path: table.lower.bore, color: 0x90b7ff})
+    desired.set(plate + "/support", {path: table.support.points, color: 0x90b7ff})
+    if (bend) {
+      desired.set(plate + "/" + bend.order, {path: bend.path, color: 0xffcf89})
+      bend.corners.forEach(corner => desired.set(plate + "/" + bend.order + "/" + corner.index,
+        {path: [corner.point], color: 0xffcf89}))
+    }
   }
 
   renderPurchasing(desired) {
