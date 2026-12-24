@@ -1,0 +1,1519 @@
+{
+  "build": "66787957a5f35f53b36a12e4a1e55c931e649f7a",
+  "pointer": {
+    "extent": 0.5,
+    "from": [
+      3,
+      1.63,
+      -3
+    ],
+    "id": "embodied:near",
+    "point": [
+      3,
+      1.63,
+      -2.5
+    ],
+    "source": "AR-08"
+  },
+  "comparison": [
+    {
+      "pointer": 0.5,
+      "degrees": 0,
+      "developed": 1.5,
+      "finger": 1,
+      "chord": 1.5
+    },
+    {
+      "pointer": 0.5,
+      "degrees": 45,
+      "developed": 1.5,
+      "finger": 1,
+      "chord": 1.3989663259659066
+    },
+    {
+      "pointer": 0.5,
+      "degrees": 90,
+      "developed": 1.5,
+      "finger": 1,
+      "chord": 1.118033988749895
+    },
+    {
+      "pointer": 0.5,
+      "degrees": 135,
+      "developed": 1.5,
+      "finger": 1,
+      "chord": 0.7368128791039503
+    },
+    {
+      "pointer": 0.5,
+      "degrees": 180,
+      "developed": 1.5,
+      "finger": 1,
+      "chord": 0.5
+    }
+  ],
+  "gallery": [
+    {
+      "address": "ROOMING/01",
+      "radius": 3.0,
+      "normal_degrees": 0,
+      "survey_degrees": 0.0,
+      "first_to_threshold": 1.4999999999999998
+    },
+    {
+      "address": "ROOMING/02",
+      "radius": 2.9999999999999996,
+      "normal_degrees": 45,
+      "survey_degrees": 32.27564431457763,
+      "first_to_threshold": 1.4999999999999998
+    },
+    {
+      "address": "ROOMING/03",
+      "radius": 3.0,
+      "normal_degrees": 90,
+      "survey_degrees": 79.7651972365768,
+      "first_to_threshold": 1.5
+    },
+    {
+      "address": "ROOMING/04",
+      "radius": 3.0000000000000004,
+      "normal_degrees": 135,
+      "survey_degrees": 129.4006606634794,
+      "first_to_threshold": 1.5
+    },
+    {
+      "address": "ROOMING/05",
+      "radius": 3.0,
+      "normal_degrees": 180,
+      "survey_degrees": 195.17291534552527,
+      "first_to_threshold": 1.5000000000000002
+    },
+    {
+      "address": "ROOMING/06",
+      "radius": 2.9999999999999996,
+      "normal_degrees": 225,
+      "survey_degrees": 253.90918365114783,
+      "first_to_threshold": 1.4999999999999998
+    },
+    {
+      "address": "ROOMING/07",
+      "radius": 3.0,
+      "normal_degrees": 270,
+      "survey_degrees": 288.23940084665117,
+      "first_to_threshold": 1.5
+    },
+    {
+      "address": "ROOMING/08",
+      "radius": 3.0000000000000004,
+      "normal_degrees": 315,
+      "survey_degrees": 325.90502204523443,
+      "first_to_threshold": 1.5000000000000002
+    }
+  ],
+  "owners": [
+    {
+      "body": {
+        "eye": {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "light": {
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ],
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      },
+      "chart": "B",
+      "exact_source": {
+        "holding": "personal",
+        "turn": 1,
+        "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "material": "card-pretend/9",
+        "authored_revision": "23347002c0a6e37e8181c68bf93aa12ae5f0bf1450a6b7c0c67075f15a6ce4ed",
+        "file_id": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "body_source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "archived_left": {
+        "digit_articulation": null,
+        "index_origin": null,
+        "poses": {
+          "filed": {
+            "cut": {
+              "parameter": -0.11713725001659579,
+              "finite": false,
+              "point": [
+                6.175,
+                2.3037241916634206,
+                -0.9741799766264123
+              ],
+              "inside": true
+            },
+            "origin": [
+              6.175,
+              2.4199999999999995,
+              -0.9600000000000002
+            ],
+            "direction": [
+              0.0,
+              0.992645877550526,
+              0.12105437531104002
+            ],
+            "extent": 0.08260750571225339,
+            "endpoint": [
+              6.175,
+              2.5019999999999993,
+              -0.9500000000000002
+            ]
+          },
+          "forearm": {
+            "cut": {
+              "parameter": -40.64983279613697,
+              "finite": false,
+              "point": [
+                6.175,
+                -32.50907739220759,
+                19.83347154476775
+              ],
+              "inside": false
+            },
+            "origin": [
+              6.175,
+              2.4199999999999995,
+              -0.9600000000000002
+            ],
+            "direction": [
+              0.0,
+              0.8592674308743273,
+              -0.5115266192864585
+            ],
+            "extent": 0.08260750571225339,
+            "endpoint": [
+              6.175,
+              2.4909819392043038,
+              -1.002255938124676
+            ]
+          }
+        },
+        "inverse_residual": 0.0,
+        "archive_reach": 0.583,
+        "direction_basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.12105437531104002,
+            -0.992645877550526
+          ],
+          [
+            0.0,
+            0.992645877550526,
+            0.12105437531104002
+          ]
+        ],
+        "forearm_comparison_degrees": 37.71852815629738,
+        "landmarks": {
+          "elbow": [
+            6.175,
+            2.200886805127046,
+            -0.8295607120819533
+          ],
+          "fingers": [
+            6.175,
+            2.5019999999999993,
+            -0.9500000000000002
+          ],
+          "shoulder": [
+            6.175,
+            2.0599999999999996,
+            -1.03
+          ],
+          "wrist": [
+            6.175,
+            2.4199999999999995,
+            -0.9600000000000002
+          ]
+        },
+        "reach_margin": -0.3626644489458193,
+        "segment_extents": [
+          0.24500000000000002,
+          0.255,
+          0.08260750571225339
+        ],
+        "shoulder_to_target": 0.9456644489458192
+      },
+      "archived_right": {
+        "digit_articulation": null,
+        "index_origin": null,
+        "poses": {
+          "filed": {
+            "cut": {
+              "parameter": -0.11713725001659579,
+              "finite": false,
+              "point": [
+                5.825,
+                2.3037241916634206,
+                -0.9741799766264123
+              ],
+              "inside": true
+            },
+            "origin": [
+              5.825,
+              2.4199999999999995,
+              -0.9600000000000002
+            ],
+            "direction": [
+              0.0,
+              0.992645877550526,
+              0.12105437531104002
+            ],
+            "extent": 0.08260750571225339,
+            "endpoint": [
+              5.825,
+              2.5019999999999993,
+              -0.9500000000000002
+            ]
+          },
+          "forearm": {
+            "cut": {
+              "parameter": -40.64983279613697,
+              "finite": false,
+              "point": [
+                5.825,
+                -32.50907739220759,
+                19.83347154476775
+              ],
+              "inside": false
+            },
+            "origin": [
+              5.825,
+              2.4199999999999995,
+              -0.9600000000000002
+            ],
+            "direction": [
+              0.0,
+              0.8592674308743273,
+              -0.5115266192864585
+            ],
+            "extent": 0.08260750571225339,
+            "endpoint": [
+              5.825,
+              2.4909819392043038,
+              -1.002255938124676
+            ]
+          }
+        },
+        "inverse_residual": 0.0,
+        "archive_reach": 0.583,
+        "direction_basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.12105437531104002,
+            -0.992645877550526
+          ],
+          [
+            0.0,
+            0.992645877550526,
+            0.12105437531104002
+          ]
+        ],
+        "forearm_comparison_degrees": 37.71852815629738,
+        "landmarks": {
+          "elbow": [
+            5.825,
+            2.200886805127046,
+            -0.8295607120819533
+          ],
+          "fingers": [
+            5.825,
+            2.5019999999999993,
+            -0.9500000000000002
+          ],
+          "shoulder": [
+            5.825,
+            2.0599999999999996,
+            -1.03
+          ],
+          "wrist": [
+            5.825,
+            2.4199999999999995,
+            -0.9600000000000002
+          ]
+        },
+        "reach_margin": -0.3626644489458193,
+        "segment_extents": [
+          0.24500000000000002,
+          0.255,
+          0.08260750571225339
+        ],
+        "shoulder_to_target": 0.9456644489458192
+      },
+      "retained_road": {
+        "prefix": [
+          0,
+          0.44901407140482286
+        ],
+        "marks": {
+          "count": 56,
+          "last": {
+            "address": 56,
+            "identity": "a7f5dad66af0675894a7e3cee5932b1c6f26c30d0c16cb9e248a5babd6cb1b9d"
+          },
+          "condition": "Acquired interval shorter than ONE EX-TENT",
+          "shortfall": 0.5509859285951771,
+          "spatial_mark": null,
+          "acquired_interval": [
+            0,
+            0.44901407140482286
+          ],
+          "filed_developed": 3.592112571238583,
+          "next_address": 57,
+          "required_extent": 1,
+          "reservation_source": "SameMaterialSource.read/1 \u00b7 authenticated /02 receipt"
+        },
+        "filed": 3.592112571238583,
+        "spatial_mark": null,
+        "finite_table_contact": null,
+        "solid_table": {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          }
+        }
+      },
+      "held_u13": {
+        "id": "inscription-letter-13",
+        "line": [
+          [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          [
+            18.0,
+            7.02,
+            -2.6
+          ]
+        ],
+        "source": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+        "bearing": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "station_join": null
+      },
+      "held_stationing": {
+        "native_24": {
+          "margin": -0.1499999999999999,
+          "occupiedPassageAvailable": false,
+          "point": [
+            6.18,
+            1.9999999999999996,
+            -0.6400000000000001
+          ],
+          "source": "operating-witness.json#/route/native/refusals/0"
+        },
+        "same_occurrence_25": null,
+        "same_occurrence_26": null
+      },
+      "parked_tracks": [
+        {
+          "address": "xtToXt",
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "direction": [
+            -1.2164523417336266,
+            -5.875393067726684,
+            0.0
+          ],
+          "toward": [
+            4.783547658266373,
+            -3.855393067726684,
+            -2.0
+          ],
+          "extent": 5.999999999999999,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "xtTowardYt",
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "ytTowardYt",
+          "from": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -7.23
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "ytToXt",
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        }
+      ],
+      "sensory": {
+        "table": {
+          "basis": [
+            [
+              -0.09801714032956069,
+              0,
+              0.9951847266721968
+            ],
+            [
+              -0.9951847266721968,
+              0,
+              -0.09801714032956069
+            ],
+            [
+              0,
+              -1.0,
+              0
+            ]
+          ],
+          "contourLength": 16.0,
+          "depthRequiredForInverse": true,
+          "door": "ROOMING/01",
+          "extent": 4,
+          "id": "table/579f5c7cd5f653c0d95f8ba8b8d23ea994bb28f3e3c6960875c9b518ef250434",
+          "inverseResidual": 9.80915185026648e-16,
+          "middleTrace": [
+            [
+              -2.0,
+              3.3306690738754696e-16,
+              0
+            ],
+            [
+              0.0,
+              3.3306690738754696e-16,
+              0
+            ],
+            [
+              2.0,
+              3.3306690738754696e-16,
+              0
+            ]
+          ],
+          "mountedTarget": null,
+          "origin": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "panel": 3,
+          "points": [
+            [
+              -2.0,
+              -1.9999999999999998,
+              2.220446049250313e-16
+            ],
+            [
+              2.0,
+              -1.9999999999999998,
+              2.220446049250313e-16
+            ],
+            [
+              2.0,
+              2.0000000000000004,
+              -2.220446049250313e-16
+            ],
+            [
+              -2.0,
+              2.0000000000000004,
+              -2.220446049250313e-16
+            ]
+          ],
+          "source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          }
+        },
+        "context": {},
+        "source": "SeventhReference.table_comparison/2",
+        "phase": {
+          "cage": "EIGHT/0/0/0"
+        },
+        "erroneous_holding_refused": true,
+        "stale_lift_refused": true,
+        "sleeve_route": null
+      },
+      "no_election_refused": "Recover the current signed Cross LOCK on the originating Face.",
+      "local_comp_return": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "supported_wrist": null,
+      "supported_sacral": null
+    },
+    {
+      "body": {
+        "eye": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "light": {
+          "direction": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin": [
+            3,
+            3.63,
+            -1
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ]
+      },
+      "chart": "A",
+      "exact_source": {
+        "holding": "personal",
+        "turn": 1,
+        "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "material": "card-pretend/9",
+        "authored_revision": "763b836fee6945766d97b32faa7b85976900f307eddd48a6c121f8e84972834f",
+        "file_id": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "body_source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "archived_left": {
+        "digit_articulation": null,
+        "index_origin": null,
+        "poses": {
+          "filed": {
+            "cut": {
+              "parameter": -0.11713725001659579,
+              "finite": false,
+              "point": [
+                3.175,
+                1.3741799766264122,
+                -2.716275808336579
+              ],
+              "inside": true
+            },
+            "origin": [
+              3.175,
+              1.36,
+              -2.6
+            ],
+            "direction": [
+              0.0,
+              -0.12105437531104007,
+              0.9926458775505259
+            ],
+            "extent": 0.08260750571225339,
+            "endpoint": [
+              3.175,
+              1.35,
+              -2.5180000000000002
+            ]
+          },
+          "forearm": {
+            "cut": {
+              "parameter": -40.64983279613697,
+              "finite": false,
+              "point": [
+                3.175,
+                -19.43347154476775,
+                -37.52907739220758
+              ],
+              "inside": false
+            },
+            "origin": [
+              3.175,
+              1.36,
+              -2.6
+            ],
+            "direction": [
+              0.0,
+              0.5115266192864585,
+              0.8592674308743272
+            ],
+            "extent": 0.08260750571225339,
+            "endpoint": [
+              3.175,
+              1.402255938124676,
+              -2.529018060795696
+            ]
+          }
+        },
+        "inverse_residual": 0.0,
+        "archive_reach": 0.583,
+        "direction_basis": [
+          [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.9926458775505261,
+            0.1210543753110401
+          ],
+          [
+            0.0,
+            -0.12105437531104007,
+            0.9926458775505259
+          ]
+        ],
+        "forearm_comparison_degrees": 37.71852815629738,
+        "landmarks": {
+          "elbow": [
+            3.175,
+            1.2295607120819532,
+            -2.8191131948729535
+          ],
+          "fingers": [
+            3.175,
+            1.35,
+            -2.5180000000000002
+          ],
+          "shoulder": [
+            3.175,
+            1.43,
+            -2.96
+          ],
+          "wrist": [
+            3.175,
+            1.36,
+            -2.6
+          ]
+        },
+        "reach_margin": -0.3626644489458193,
+        "segment_extents": [
+          0.24500000000000002,
+          0.255,
+          0.08260750571225339
+        ],
+        "shoulder_to_target": 0.9456644489458192
+      },
+      "archived_right": {
+        "digit_articulation": null,
+        "index_origin": null,
+        "poses": {
+          "filed": {
+            "cut": {
+              "parameter": -0.11713725001659579,
+              "finite": false,
+              "point": [
+                2.825,
+                1.3741799766264122,
+                -2.716275808336579
+              ],
+              "inside": true
+            },
+            "origin": [
+              2.825,
+              1.36,
+              -2.6
+            ],
+            "direction": [
+              0.0,
+              -0.12105437531104007,
+              0.9926458775505259
+            ],
+            "extent": 0.08260750571225339,
+            "endpoint": [
+              2.825,
+              1.35,
+              -2.5180000000000002
+            ]
+          },
+          "forearm": {
+            "cut": {
+              "parameter": -40.64983279613697,
+              "finite": false,
+              "point": [
+                2.825,
+                -19.43347154476775,
+                -37.52907739220758
+              ],
+              "inside": false
+            },
+            "origin": [
+              2.825,
+              1.36,
+              -2.6
+            ],
+            "direction": [
+              0.0,
+              0.5115266192864585,
+              0.8592674308743272
+            ],
+            "extent": 0.08260750571225339,
+            "endpoint": [
+              2.825,
+              1.402255938124676,
+              -2.529018060795696
+            ]
+          }
+        },
+        "inverse_residual": 0.0,
+        "archive_reach": 0.583,
+        "direction_basis": [
+          [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.9926458775505261,
+            0.1210543753110401
+          ],
+          [
+            0.0,
+            -0.12105437531104007,
+            0.9926458775505259
+          ]
+        ],
+        "forearm_comparison_degrees": 37.71852815629738,
+        "landmarks": {
+          "elbow": [
+            2.825,
+            1.2295607120819532,
+            -2.8191131948729535
+          ],
+          "fingers": [
+            2.825,
+            1.35,
+            -2.5180000000000002
+          ],
+          "shoulder": [
+            2.825,
+            1.43,
+            -2.96
+          ],
+          "wrist": [
+            2.825,
+            1.36,
+            -2.6
+          ]
+        },
+        "reach_margin": -0.3626644489458193,
+        "segment_extents": [
+          0.24500000000000002,
+          0.255,
+          0.08260750571225339
+        ],
+        "shoulder_to_target": 0.9456644489458192
+      },
+      "retained_road": {
+        "prefix": [
+          0,
+          0.44901407140482286
+        ],
+        "marks": {
+          "count": 33,
+          "last": {
+            "address": 33,
+            "identity": "0911932356a55c6c19f9b9c033a9f214f5df2b6c7ee39bffaaeaec8938b486f3"
+          },
+          "condition": "Acquired interval shorter than ONE EX-TENT",
+          "shortfall": 0.5509859285951771,
+          "spatial_mark": null,
+          "acquired_interval": [
+            0,
+            0.44901407140482286
+          ],
+          "filed_developed": 3.592112571238583,
+          "next_address": 34,
+          "required_extent": 1,
+          "reservation_source": "SameMaterialSource.read/1 \u00b7 authenticated /02 receipt"
+        },
+        "filed": 3.592112571238583,
+        "spatial_mark": null,
+        "finite_table_contact": null,
+        "solid_table": {
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          }
+        }
+      },
+      "held_u13": {
+        "id": "inscription-letter-13",
+        "line": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "source": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+        "bearing": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "station_join": null
+      },
+      "held_stationing": {
+        "native_24": {
+          "margin": -0.1499999999999999,
+          "occupiedPassageAvailable": false,
+          "point": [
+            3.18,
+            1.04,
+            -3.02
+          ],
+          "source": "operating-witness.json#/route/native/refusals/0"
+        },
+        "same_occurrence_25": null,
+        "same_occurrence_26": null
+      },
+      "parked_tracks": [
+        {
+          "address": "xtToXt",
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "direction": [
+            -1.2164523417336266,
+            0.0,
+            -5.875393067726684
+          ],
+          "toward": [
+            1.7835476582663734,
+            2.4,
+            -8.875393067726684
+          ],
+          "extent": 5.999999999999999,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "xtTowardYt",
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "direction": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "toward": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "ytTowardYt",
+          "from": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "direction": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "toward": [
+            5.498361316135508,
+            7.63,
+            -0.9558861958891294
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "ytToXt",
+          "from": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "direction": [
+            0.0,
+            -6.0,
+            0.0
+          ],
+          "toward": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        }
+      ],
+      "sensory": {
+        "table": {
+          "basis": [
+            [
+              -0.09801714032956069,
+              0,
+              0.9951847266721968
+            ],
+            [
+              -0.9951847266721968,
+              0,
+              -0.09801714032956069
+            ],
+            [
+              0,
+              -1.0,
+              0
+            ]
+          ],
+          "contourLength": 16.0,
+          "depthRequiredForInverse": true,
+          "door": "ROOMING/01",
+          "extent": 4,
+          "id": "table/579f5c7cd5f653c0d95f8ba8b8d23ea994bb28f3e3c6960875c9b518ef250434",
+          "inverseResidual": 9.80915185026648e-16,
+          "middleTrace": [
+            [
+              -2.0,
+              3.3306690738754696e-16,
+              0
+            ],
+            [
+              0.0,
+              3.3306690738754696e-16,
+              0
+            ],
+            [
+              2.0,
+              3.3306690738754696e-16,
+              0
+            ]
+          ],
+          "mountedTarget": null,
+          "origin": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "panel": 3,
+          "points": [
+            [
+              -2.0,
+              -1.9999999999999998,
+              2.220446049250313e-16
+            ],
+            [
+              2.0,
+              -1.9999999999999998,
+              2.220446049250313e-16
+            ],
+            [
+              2.0,
+              2.0000000000000004,
+              -2.220446049250313e-16
+            ],
+            [
+              -2.0,
+              2.0000000000000004,
+              -2.220446049250313e-16
+            ]
+          ],
+          "source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          }
+        },
+        "context": {},
+        "source": "SeventhReference.table_comparison/2",
+        "phase": {
+          "cage": "EIGHT/0/0/0"
+        },
+        "erroneous_holding_refused": true,
+        "stale_lift_refused": true,
+        "sleeve_route": null
+      },
+      "no_election_refused": "Recover the current signed Cross LOCK on the originating Face.",
+      "local_comp_return": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "supported_wrist": null,
+      "supported_sacral": null
+    }
+  ],
+  "adjacent": {
+    "pin": [
+      8.498361316135508,
+      4.06411380411087,
+      -1.23
+    ],
+    "handoff": {
+      "head": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "terminal": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "return_residual": 1.3322676295501878e-15,
+      "forward_columns": [
+        [
+          0.9999946470888885,
+          -0.003271970899724558,
+          0.0
+        ],
+        [
+          0.003271970899724058,
+          0.9999946470888882,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "head_basis": [
+        [
+          -0.20594499088573537,
+          -0.9785635701011319,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.9785635701011324,
+          -0.2059449908857358,
+          0.0
+        ]
+      ],
+      "inverse_columns": [
+        [
+          0.9999946470888885,
+          0.003271970899724058,
+          0.0
+        ],
+        [
+          -0.003271970899724558,
+          0.9999946470888882,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "signed_degrees": 0.18747045774816762,
+      "terminal_basis": [
+        [
+          -0.20274205695560443,
+          -0.9792321779544473,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.9792321779544473,
+          -0.20274205695560443,
+          0.0
+        ]
+      ]
+    }
+  },
+  "exact_rows": 4,
+  "distinct_owners": true,
+  "sleeve_candidate": {
+    "radius": null,
+    "native_match": null,
+    "wrist_fit": null,
+    "separate_lower_door": {
+      "height": 0.2919999999999999,
+      "id": "lower-door",
+      "installed": null,
+      "source": {
+        "entry": "lower-door",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+        "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+      },
+      "width": 0.16676791987687967
+    }
+  },
+  "coupled_digit_to_cob": null,
+  "calibrated_motion": null,
+  "no_turn_or_actual_sound": true,
+  "authorized_hailing": {
+    "scope": "Separate isolated issuer A \u2192 recipient B with an authorized Hailing",
+    "build": "66787957a5f35f53b36a12e4a1e55c931e649f7a",
+    "finite": {
+      "common_forward_light": false,
+      "through_selected_span": false,
+      "mounted_width": null
+    },
+    "receiver": {
+      "origin": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "basis": [
+        [
+          0.6332377902572626,
+          -0.773957299203321,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.773957299203321,
+          0.6332377902572626,
+          0.0
+        ]
+      ],
+      "corners": [
+        [
+          7.231885735620983,
+          5.612028402517512,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          -3.23
+        ],
+        [
+          7.231885735620983,
+          5.612028402517512,
+          -3.23
+        ]
+      ],
+      "inverse_residual": 0.0
+    },
+    "exact_hailing": "6f9b0efed167b0af9535fc2c902f34ab07afbbda2b2ceef6cf0ef4a8010b99ac",
+    "offered_particular": "e1678c82365bc7979699b270f2a87c098e656c067de5dc15ee8ee6d863c68b82",
+    "issuing_term": "a9487a1e2f387569ded4989645131cf03e72144cde9d8cd26d0b333e897f007f",
+    "receiving_term_hash": "392c76e3978734b164bf0169f0784794550a06699610beee8b2e5595f4967863",
+    "owner_local_frame_hash": "fe9a0b4ed855b3537218f0b0c302d1d3668e7c33256352384e9e6fb654ab9f87",
+    "owner_local_file_hash": "63ca36ef239fc2baf78d02491f2cd699858925c689bd6186190bd09874139d0d",
+    "inverse_residual": 5.4025784115714076e-15,
+    "ordered_marks": 8,
+    "signed_furnishing_parameters": [
+      -0.16103291647867055,
+      -0.00674368589596308,
+      -0.3389670835213292,
+      -0.4932563141040366
+    ],
+    "before_and_after_turns": [
+      1,
+      0
+    ],
+    "exact_material_rows_at_readback": 2,
+    "declined_duplicate": true,
+    "sender_as_receiver_refused": true,
+    "wrist_receiver": null,
+    "sensor_source": null,
+    "operative_tone": null
+  },
+  "ordinary_connected": {
+    "build": "66787957a5f35f53b36a12e4a1e55c931e649f7a",
+    "outputs": [
+      {
+        "inputOrder": [
+          "pointerdown",
+          "pointercancel",
+          "pointerdown",
+          "pointerup",
+          "pointerdown",
+          "pointerup",
+          "pointerdown",
+          "pointerup"
+        ],
+        "freshSameReference": true,
+        "input": "touch",
+        "turn": 1,
+        "fixedTarget": true,
+        "tablePivot": true,
+        "releaseReselect": true,
+        "returnExact": true,
+        "cancelTested": true
+      },
+      {
+        "inputOrder": [],
+        "freshSameReference": true,
+        "input": "keyboard",
+        "turn": 1,
+        "fixedTarget": true,
+        "tablePivot": true,
+        "releaseReselect": true,
+        "returnExact": true,
+        "cancelTested": false
+      }
+    ]
+  },
+  "carry_forward": {
+    "source_return": "13af0a6b2a492ba996fc8f3e52df57afda4af74c",
+    "replayed_on": "66787957a5f35f53b36a12e4a1e55c931e649f7a",
+    "filed_developed": 3.592112571238583,
+    "chord": 3.318600685547896,
+    "prefix": [
+      0,
+      0.44901407140482286
+    ],
+    "stock_clearance": 0.34076227842937756,
+    "one_extent_shortfall": 0.5509859285951771,
+    "finite_stock_hits": [],
+    "fixed_xt": [
+      {
+        "address": "xtToXt",
+        "from": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "direction": [
+          -1.2164523417336266,
+          -5.875393067726684,
+          0.0
+        ],
+        "toward": [
+          4.783547658266373,
+          -3.855393067726684,
+          -2.0
+        ],
+        "extent": 5.999999999999999,
+        "inverse_residual": 0.0
+      },
+      {
+        "address": "xtTowardYt",
+        "from": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -6.0
+        ],
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -8.0
+        ],
+        "extent": 6.0,
+        "inverse_residual": 0.0
+      },
+      {
+        "address": "ytTowardYt",
+        "from": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          -6.0
+        ],
+        "toward": [
+          8.498361316135508,
+          4.06411380411087,
+          -7.23
+        ],
+        "extent": 6.0,
+        "inverse_residual": 0.0
+      },
+      {
+        "address": "ytToXt",
+        "from": [
+          6.0,
+          2.0199999999999996,
+          -8.0
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "extent": 6.0,
+        "inverse_residual": 0.0
+      }
+    ],
+    "prior_terminal_receipts": [
+      "a36f558a0ec231d0d017eb1d10b970c00b56f11e8c23bfba91110bc0da5fe3e9",
+      "688290887c8229a3f2870ef77a3bac5fb3f065ba7398570a2cb2872ac32c65cf"
+    ]
+  },
+  "checks": {
+    "focused_native": 82,
+    "additional_inaugural_native": 7,
+    "javascript": 8,
+    "failures": 0
+  }
+}

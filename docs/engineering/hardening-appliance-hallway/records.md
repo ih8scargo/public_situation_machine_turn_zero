@@ -1198,3 +1198,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-200 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr200-receiving.md).
 
 - [CR-200 · Head A ZEROETH Receiving at S](earline-head-cr200/receiving.md) · First PUFFING, separate contact occurrences, Wrist PITTONING and owner-local COB receiving.
+
+- **CR-200 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr200-inspection.md).
