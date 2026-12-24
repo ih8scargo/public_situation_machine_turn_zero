@@ -1,0 +1,1691 @@
+{
+  "appointedStanding": "EARLINE FROM HERE, FROM HERE · Tail B",
+  "humanPrint": "895741f2694e0b41eaeade341a3fd3ec60d8154a",
+  "actualStationingReceipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048052108",
+  "exactExecutable": "224fc2a237af352457133cd02ba847c8f65f090d",
+  "heldBuilderSeal": "e7d6b1f067e3ecee39aa9b79fdf9d13f951edf9b",
+  "residualReceipt": {
+    "packet": "e7a5dada4696eda7f284a0effb0444b96c5aa24d",
+    "blob": "5e54fbc7bee06a629dd24ddefaf19e8144ede65c",
+    "source": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr227-addendum-xxv/source-return.md",
+    "direction": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8047894249",
+    "numericalReadback": {
+      "installed_crossing": null,
+      "cushion": {
+        "source": "TraversalingPurchase.medium/0 · Groundward and sacral line at SeatEqualization upper Cushion",
+        "parameter": 1.1636363636363638,
+        "point": [
+          3.0,
+          1.28,
+          -3.2036363636363636
+        ],
+        "support_edge_margins": [
+          0.11320131292716785,
+          -0.02319473953894334,
+          -0.027539882582141254
+        ],
+        "inside_cushion_face": true,
+        "inside_projected_support": false,
+        "actual_contact": null,
+        "pressure_law": null,
+        "point_b": [
+          6.0,
+          1.816363636363636,
+          -0.8800000000000001
+        ],
+        "grounding_line": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        ],
+        "projected_support": [
+          [
+            3.187101451878825,
+            1.28,
+            -3.121679772085675
+          ],
+          [
+            2.842418738324553,
+            1.28,
+            -3.0609029099022496
+          ],
+          [
+            3,
+            1.28,
+            -3.175
+          ]
+        ],
+        "support_minimum": -0.027539882582141254,
+        "three_native_pittons": [
+          [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ],
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "chart": "B",
+          "left_rise": 0.08000000000000007,
+          "right_rise": 0.08000000000000007,
+          "offices": [
+            {
+              "office": "first FOLDING",
+              "extent": 0.04
+            },
+            {
+              "office": "second FOLDING",
+              "extent": 0.04
+            }
+          ],
+          "supported_axes": null,
+          "contact": null
+        },
+        {
+          "chart": "A",
+          "left_rise": 0.08000000000000007,
+          "right_rise": 0.08000000000000007,
+          "offices": [
+            {
+              "office": "first FOLDING",
+              "extent": 0.04
+            },
+            {
+              "office": "second FOLDING",
+              "extent": 0.04
+            }
+          ],
+          "supported_axes": null,
+          "contact": null
+        }
+      ],
+      "far_pair_gap": 2.783022613365598,
+      "center_b": [
+        6.0,
+        2.9324999999999997,
+        -1.35
+      ],
+      "groundward_center_gap": 1.9736150207170595,
+      "selected_order": [
+        [
+          4.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ],
+        [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        [
+          8.0,
+          4.649224496302082,
+          -2.3760882046863023
+        ]
+      ],
+      "exact_reverse": [
+        [
+          8.0,
+          4.649224496302082,
+          -2.3760882046863023
+        ],
+        [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        [
+          4.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ]
+      ],
+      "half_extent": 2.82842712474619,
+      "equal_length_splice_rejected": [
+        [
+          4.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ],
+        [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        [
+          8.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ]
+      ],
+      "splice_direction_defect": 3.9999999999999996,
+      "finite_cut_spacing": {
+        "mismatch": 0.32836941426537763,
+        "sight": 0.39526960224732577,
+        "gauge": 0.06690018798194812,
+        "cuts": [
+          "34/49",
+          "40/49"
+        ]
+      }
+    }
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "independentOwners": 2,
+    "ownerChartContexts": 4,
+    "barStationActions": 12,
+    "twoToSacralActions": 4,
+    "preparedCrossingSelectionsAndReturns": 4,
+    "checks": [
+      {
+        "chartOrder": [
+          "B",
+          "A"
+        ],
+        "line": {
+          "file": {
+            "id": "garden-notes",
+            "path": [
+              "garden"
+            ],
+            "source": "priv/grounding/garden-notes.txt",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "return": {
+            "holding": "personal",
+            "turn": 1,
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "material": "card-pretend/9",
+            "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+            "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "file_id": "garden-notes"
+          },
+          "half": {
+            "extent": 1,
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "ordered_lines": null
+          },
+          "extent": [
+            0,
+            0.44901407140482286
+          ],
+          "marks": 24,
+          "inverse": 2.220446049250313e-16
+        },
+        "bars": [
+          {
+            "face": "eighteenth:configuration/across/9",
+            "chart": "B",
+            "five": {
+              "offset": [
+                2,
+                1.414213562373095,
+                -1.4142135623730951
+              ],
+              "table": [
+                9,
+                3.0199999999999996,
+                -2.6
+              ],
+              "zero": [
+                6,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              "source": "FurnishingSurface.fifth_projection/0",
+              "point": [
+                11,
+                4.4342135623730945,
+                -4.0142135623730955
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "angle": 0.7853981633974483,
+              "outward": [
+                0.7071067811865475,
+                0,
+                -0.7071067811865475
+              ]
+            },
+            "two": {
+              "eye": {
+                "direction": [
+                  0,
+                  1,
+                  0
+                ],
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ]
+              },
+              "pivot_degrees": 0,
+              "acquired_pin": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "own_plane": {
+                "identity": {
+                  "address": [
+                    0,
+                    0
+                  ],
+                  "turn": 1,
+                  "material": "card-pretend/9",
+                  "draft_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+                  "pocket": "rooming:pretend/01/pocketing/02"
+                },
+                "phase": "acquired",
+                "corners": [
+                  [
+                    8.903845430046717,
+                    6.022578160019765,
+                    0.77
+                  ],
+                  [
+                    8.0928772022243,
+                    2.1056494482019756,
+                    0.77
+                  ],
+                  [
+                    8.0928772022243,
+                    2.1056494482019756,
+                    -3.23
+                  ],
+                  [
+                    8.903845430046717,
+                    6.022578160019765,
+                    -3.23
+                  ]
+                ]
+              },
+              "registered_cross": [
+                6,
+                4.02,
+                -2
+              ],
+              "resolving_cross": [
+                6,
+                2.7317307692307686,
+                -1.23
+              ],
+              "sacral_ray": {
+                "direction": [
+                  0,
+                  0.8583622481510416,
+                  -0.5130441023431511
+                ],
+                "origin": [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              }
+            },
+            "readings": [
+              {
+                "from": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  11,
+                  4.4342135623730945,
+                  -4.0142135623730955
+                ],
+                "extent": 6.012951389481839,
+                "bearing": [
+                  0.8315384037107393,
+                  0.06888689689021242,
+                  -0.5511791710424413
+                ],
+                "curve": {
+                  "station": 0,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": 0,
+                  "held": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "revision": null
+                }
+              },
+              {
+                "from": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  11,
+                  4.4342135623730945,
+                  -4.0142135623730955
+                ],
+                "extent": 6.349455442183335,
+                "bearing": [
+                  0.8504666343706393,
+                  0.06523607672261461,
+                  -0.5219681581438839
+                ],
+                "curve": {
+                  "station": -1,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": -9,
+                  "held": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "revision": null
+                }
+              },
+              {
+                "from": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  11,
+                  4.4342135623730945,
+                  -4.0142135623730955
+                ],
+                "extent": 5.6846797985701505,
+                "bearing": [
+                  0.8091924546316616,
+                  0.0728648889735673,
+                  -0.5830079581978758
+                ],
+                "curve": {
+                  "station": 1,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": 9,
+                  "held": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "revision": null
+                }
+              }
+            ],
+            "sacral": {
+              "operation": "two-to-sacral",
+              "direction": {
+                "source": "EmbodiedRegarding.read/4 · ordered native hip thirds",
+                "from": [
+                  6,
+                  4.02,
+                  -2
+                ],
+                "toward": [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                "extent": 2.533895222774612,
+                "inverse_a": {
+                  "from": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "toward": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                }
+              },
+              "two": {
+                "finite": false,
+                "disposition": "parallel",
+                "coplanar_interval": null,
+                "signed_depths": [
+                  -2.03204795561973,
+                  -2.03204795561973
+                ]
+              }
+            }
+          },
+          {
+            "face": "eighteenth:configuration/here/9",
+            "chart": "A",
+            "five": {
+              "offset": [
+                2.0000000000000004,
+                1.4142135623730951,
+                1.414213562373095
+              ],
+              "table": [
+                6,
+                3,
+                -2
+              ],
+              "zero": [
+                3,
+                0,
+                -2
+              ],
+              "source": "FurnishingSurface.fifth_projection/0",
+              "point": [
+                8,
+                4.414213562373095,
+                -0.5857864376269051
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "angle": 0.7853981633974483,
+              "outward": [
+                0.7071067811865476,
+                0.7071067811865476,
+                0
+              ]
+            },
+            "two": {
+              "eye": {
+                "direction": [
+                  0,
+                  0,
+                  1
+                ],
+                "origin": [
+                  3,
+                  1.63,
+                  -3
+                ]
+              },
+              "pivot_degrees": 0,
+              "acquired_pin": [
+                3,
+                2.4,
+                -3
+              ],
+              "own_plane": {
+                "identity": {
+                  "address": [
+                    0,
+                    0
+                  ],
+                  "turn": 1,
+                  "material": "card-pretend/9",
+                  "draft_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+                  "pocket": "rooming:pretend/01/pocketing/02"
+                },
+                "phase": "acquired",
+                "corners": [
+                  [
+                    5.903845430046717,
+                    -0.3700000000000001,
+                    1.0025781600197652
+                  ],
+                  [
+                    5.092877202224299,
+                    -0.3700000000000001,
+                    -2.914350551798024
+                  ],
+                  [
+                    5.092877202224299,
+                    3.63,
+                    -2.914350551798024
+                  ],
+                  [
+                    5.903845430046717,
+                    3.63,
+                    1.0025781600197652
+                  ]
+                ]
+              },
+              "registered_cross": [
+                3,
+                2.4,
+                -1
+              ],
+              "resolving_cross": [
+                3,
+                1.63,
+                -2.288269230769231
+              ],
+              "sacral_ray": {
+                "direction": [
+                  0,
+                  0.5130441023431512,
+                  0.8583622481510413
+                ],
+                "origin": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              }
+            },
+            "readings": [
+              {
+                "from": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  8,
+                  4.414213562373095,
+                  -0.5857864376269051
+                ],
+                "extent": 6.012951389481839,
+                "bearing": [
+                  0.8315384037107393,
+                  0.5511791710424413,
+                  0.06888689689021242
+                ],
+                "curve": {
+                  "station": 0,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": 0,
+                  "held": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "revision": null
+                }
+              },
+              {
+                "from": [
+                  2.6,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  8,
+                  4.414213562373095,
+                  -0.5857864376269051
+                ],
+                "extent": 6.349455442183335,
+                "bearing": [
+                  0.8504666343706393,
+                  0.5219681581438839,
+                  0.06523607672261461
+                ],
+                "curve": {
+                  "station": -1,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": -9,
+                  "held": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "revision": null
+                }
+              },
+              {
+                "from": [
+                  3.4,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  8,
+                  4.414213562373095,
+                  -0.5857864376269051
+                ],
+                "extent": 5.6846797985701505,
+                "bearing": [
+                  0.8091924546316616,
+                  0.5830079581978758,
+                  0.0728648889735673
+                ],
+                "curve": {
+                  "station": 1,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": 9,
+                  "held": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "revision": null
+                }
+              }
+            ],
+            "sacral": {
+              "operation": "two-to-sacral",
+              "direction": {
+                "source": "EmbodiedRegarding.read/4 · ordered native hip thirds",
+                "from": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "toward": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "extent": 2.533895222774612,
+                "inverse_a": {
+                  "from": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "toward": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                }
+              },
+              "two": {
+                "finite": false,
+                "disposition": "parallel",
+                "coplanar_interval": null,
+                "signed_depths": [
+                  -2.03204795561973,
+                  -2.03204795561973
+                ]
+              }
+            }
+          }
+        ],
+        "crossings": [
+          {
+            "chart": "B",
+            "selected": {
+              "local": [
+                0,
+                0,
+                0
+              ],
+              "from": [
+                4,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              "direction": [
+                2,
+                1.7167244963020827,
+                -1.0260882046863025
+              ],
+              "inverse_residual": 0,
+              "corner": "lower-left"
+            },
+            "zeroeth": {
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "degrees": 0,
+              "face": "B",
+              "from": [
+                6,
+                4.02,
+                -2
+              ],
+              "source": "ProjectioningManifold.reliable/0#/guide",
+              "toward": [
+                7,
+                4.02,
+                -2
+              ],
+              "width": 0
+            },
+            "source": "CardThreshold.source/0 · historical HERE frame",
+            "mounted_registration": null
+          },
+          {
+            "chart": "A",
+            "selected": {
+              "local": [
+                0,
+                0,
+                0
+              ],
+              "from": [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "direction": [
+                2,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "inverse_residual": 0,
+              "corner": "lower-left"
+            },
+            "zeroeth": {
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "degrees": 0,
+              "face": "A",
+              "from": [
+                3,
+                2.4,
+                -1
+              ],
+              "source": "ProjectioningManifold.reliable/0#/guide",
+              "toward": [
+                4,
+                2.4,
+                -1
+              ],
+              "width": 0
+            },
+            "source": "CardThreshold.source/0 · historical HERE frame",
+            "mounted_registration": null
+          }
+        ],
+        "independentOwner": 1
+      },
+      {
+        "chartOrder": [
+          "B",
+          "A"
+        ],
+        "line": {
+          "file": {
+            "id": "garden-notes",
+            "path": [
+              "garden"
+            ],
+            "source": "priv/grounding/garden-notes.txt",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          },
+          "return": {
+            "holding": "personal",
+            "turn": 1,
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "material": "card-pretend/9",
+            "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+            "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "file_id": "garden-notes"
+          },
+          "half": {
+            "extent": 1,
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "ordered_lines": null
+          },
+          "extent": [
+            0,
+            0.44901407140482286
+          ],
+          "marks": 24,
+          "inverse": 2.220446049250313e-16
+        },
+        "bars": [
+          {
+            "face": "eighteenth:configuration/across/9",
+            "chart": "B",
+            "five": {
+              "offset": [
+                2,
+                1.414213562373095,
+                -1.4142135623730951
+              ],
+              "table": [
+                9,
+                3.0199999999999996,
+                -2.6
+              ],
+              "zero": [
+                6,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              "source": "FurnishingSurface.fifth_projection/0",
+              "point": [
+                11,
+                4.4342135623730945,
+                -4.0142135623730955
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "angle": 0.7853981633974483,
+              "outward": [
+                0.7071067811865475,
+                0,
+                -0.7071067811865475
+              ]
+            },
+            "two": {
+              "eye": {
+                "direction": [
+                  0,
+                  1,
+                  0
+                ],
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  -1.23
+                ]
+              },
+              "pivot_degrees": 0,
+              "acquired_pin": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "own_plane": {
+                "identity": {
+                  "address": [
+                    0,
+                    0
+                  ],
+                  "turn": 1,
+                  "material": "card-pretend/9",
+                  "draft_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+                  "pocket": "rooming:pretend/01/pocketing/02"
+                },
+                "phase": "acquired",
+                "corners": [
+                  [
+                    8.903845430046717,
+                    6.022578160019765,
+                    0.77
+                  ],
+                  [
+                    8.0928772022243,
+                    2.1056494482019756,
+                    0.77
+                  ],
+                  [
+                    8.0928772022243,
+                    2.1056494482019756,
+                    -3.23
+                  ],
+                  [
+                    8.903845430046717,
+                    6.022578160019765,
+                    -3.23
+                  ]
+                ]
+              },
+              "registered_cross": [
+                6,
+                4.02,
+                -2
+              ],
+              "resolving_cross": [
+                6,
+                2.7317307692307686,
+                -1.23
+              ],
+              "sacral_ray": {
+                "direction": [
+                  0,
+                  0.8583622481510416,
+                  -0.5130441023431511
+                ],
+                "origin": [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              }
+            },
+            "readings": [
+              {
+                "from": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  11,
+                  4.4342135623730945,
+                  -4.0142135623730955
+                ],
+                "extent": 6.012951389481839,
+                "bearing": [
+                  0.8315384037107393,
+                  0.06888689689021242,
+                  -0.5511791710424413
+                ],
+                "curve": {
+                  "station": 0,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": 0,
+                  "held": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "revision": null
+                }
+              },
+              {
+                "from": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  11,
+                  4.4342135623730945,
+                  -4.0142135623730955
+                ],
+                "extent": 6.349455442183335,
+                "bearing": [
+                  0.8504666343706393,
+                  0.06523607672261461,
+                  -0.5219681581438839
+                ],
+                "curve": {
+                  "station": -1,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": -9,
+                  "held": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "revision": null
+                }
+              },
+              {
+                "from": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  11,
+                  4.4342135623730945,
+                  -4.0142135623730955
+                ],
+                "extent": 5.6846797985701505,
+                "bearing": [
+                  0.8091924546316616,
+                  0.0728648889735673,
+                  -0.5830079581978758
+                ],
+                "curve": {
+                  "station": 1,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": 9,
+                  "held": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "revision": null
+                }
+              }
+            ],
+            "sacral": {
+              "operation": "two-to-sacral",
+              "direction": {
+                "source": "EmbodiedRegarding.read/4 · ordered native hip thirds",
+                "from": [
+                  6,
+                  4.02,
+                  -2
+                ],
+                "toward": [
+                  6,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                "extent": 2.533895222774612,
+                "inverse_a": {
+                  "from": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "toward": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                }
+              },
+              "two": {
+                "finite": false,
+                "disposition": "parallel",
+                "coplanar_interval": null,
+                "signed_depths": [
+                  -2.03204795561973,
+                  -2.03204795561973
+                ]
+              }
+            }
+          },
+          {
+            "face": "eighteenth:configuration/here/9",
+            "chart": "A",
+            "five": {
+              "offset": [
+                2.0000000000000004,
+                1.4142135623730951,
+                1.414213562373095
+              ],
+              "table": [
+                6,
+                3,
+                -2
+              ],
+              "zero": [
+                3,
+                0,
+                -2
+              ],
+              "source": "FurnishingSurface.fifth_projection/0",
+              "point": [
+                8,
+                4.414213562373095,
+                -0.5857864376269051
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "angle": 0.7853981633974483,
+              "outward": [
+                0.7071067811865476,
+                0.7071067811865476,
+                0
+              ]
+            },
+            "two": {
+              "eye": {
+                "direction": [
+                  0,
+                  0,
+                  1
+                ],
+                "origin": [
+                  3,
+                  1.63,
+                  -3
+                ]
+              },
+              "pivot_degrees": 0,
+              "acquired_pin": [
+                3,
+                2.4,
+                -3
+              ],
+              "own_plane": {
+                "identity": {
+                  "address": [
+                    0,
+                    0
+                  ],
+                  "turn": 1,
+                  "material": "card-pretend/9",
+                  "draft_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+                  "pocket": "rooming:pretend/01/pocketing/02"
+                },
+                "phase": "acquired",
+                "corners": [
+                  [
+                    5.903845430046717,
+                    -0.3700000000000001,
+                    1.0025781600197652
+                  ],
+                  [
+                    5.092877202224299,
+                    -0.3700000000000001,
+                    -2.914350551798024
+                  ],
+                  [
+                    5.092877202224299,
+                    3.63,
+                    -2.914350551798024
+                  ],
+                  [
+                    5.903845430046717,
+                    3.63,
+                    1.0025781600197652
+                  ]
+                ]
+              },
+              "registered_cross": [
+                3,
+                2.4,
+                -1
+              ],
+              "resolving_cross": [
+                3,
+                1.63,
+                -2.288269230769231
+              ],
+              "sacral_ray": {
+                "direction": [
+                  0,
+                  0.5130441023431512,
+                  0.8583622481510413
+                ],
+                "origin": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              }
+            },
+            "readings": [
+              {
+                "from": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  8,
+                  4.414213562373095,
+                  -0.5857864376269051
+                ],
+                "extent": 6.012951389481839,
+                "bearing": [
+                  0.8315384037107393,
+                  0.5511791710424413,
+                  0.06888689689021242
+                ],
+                "curve": {
+                  "station": 0,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": 0,
+                  "held": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "revision": null
+                }
+              },
+              {
+                "from": [
+                  2.6,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  8,
+                  4.414213562373095,
+                  -0.5857864376269051
+                ],
+                "extent": 6.349455442183335,
+                "bearing": [
+                  0.8504666343706393,
+                  0.5219681581438839,
+                  0.06523607672261461
+                ],
+                "curve": {
+                  "station": -1,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": -9,
+                  "held": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "revision": null
+                }
+              },
+              {
+                "from": [
+                  3.4,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  8,
+                  4.414213562373095,
+                  -0.5857864376269051
+                ],
+                "extent": 5.6846797985701505,
+                "bearing": [
+                  0.8091924546316616,
+                  0.5830079581978758,
+                  0.0728648889735673
+                ],
+                "curve": {
+                  "station": 1,
+                  "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+                  "lock": "from",
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "degrees": 9,
+                  "held": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "revision": null
+                }
+              }
+            ],
+            "sacral": {
+              "operation": "two-to-sacral",
+              "direction": {
+                "source": "EmbodiedRegarding.read/4 · ordered native hip thirds",
+                "from": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "toward": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "extent": 2.533895222774612,
+                "inverse_a": {
+                  "from": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "toward": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                }
+              },
+              "two": {
+                "finite": false,
+                "disposition": "parallel",
+                "coplanar_interval": null,
+                "signed_depths": [
+                  -2.03204795561973,
+                  -2.03204795561973
+                ]
+              }
+            }
+          }
+        ],
+        "crossings": [
+          {
+            "chart": "B",
+            "selected": {
+              "local": [
+                0,
+                0,
+                0
+              ],
+              "from": [
+                4,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              "direction": [
+                2,
+                1.7167244963020827,
+                -1.0260882046863025
+              ],
+              "inverse_residual": 0,
+              "corner": "lower-left"
+            },
+            "zeroeth": {
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "degrees": 0,
+              "face": "B",
+              "from": [
+                6,
+                4.02,
+                -2
+              ],
+              "source": "ProjectioningManifold.reliable/0#/guide",
+              "toward": [
+                7,
+                4.02,
+                -2
+              ],
+              "width": 0
+            },
+            "source": "CardThreshold.source/0 · historical HERE frame",
+            "mounted_registration": null
+          },
+          {
+            "chart": "A",
+            "selected": {
+              "local": [
+                0,
+                0,
+                0
+              ],
+              "from": [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "direction": [
+                2,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "inverse_residual": 0,
+              "corner": "lower-left"
+            },
+            "zeroeth": {
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "degrees": 0,
+              "face": "A",
+              "from": [
+                3,
+                2.4,
+                -1
+              ],
+              "source": "ProjectioningManifold.reliable/0#/guide",
+              "toward": [
+                4,
+                2.4,
+                -1
+              ],
+              "width": 0
+            },
+            "source": "CardThreshold.source/0 · historical HERE frame",
+            "mounted_registration": null
+          }
+        ],
+        "independentOwner": 2
+      }
+    ]
+  },
+  "nativeOrdinaryDispatcher": {
+    "producer": "Grounding.card_event/5",
+    "consumer": "CardMotor.command/4 · local FT · canonical side A · select",
+    "sameOwnerReadback": "Grounding.read/1 → ContinuityProduction.source_line/5",
+    "savedNonconsequentialSelections": 2,
+    "refusals": 6,
+    "unchangedMaterialTurn": 1,
+    "checks": [
+      {
+        "wrong_holding": "Stand FROM WITHIN this Groundward Holding first.",
+        "wrong_role": "This Card affords Regarding. The requested operation has no registered passage or authority here.",
+        "event": {
+          "consequential": false,
+          "occasion": 11,
+          "operation": "select",
+          "reference": "eighteenth:configuration/here/0",
+          "side": "A",
+          "source": {
+            "entry": "rail-line/0",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "thing": "Tongue at the Threshold"
+        },
+        "stale_guard": "Stand FROM WITHIN this Groundward Holding first.",
+        "charts": [
+          {
+            "file": {
+              "id": "garden-notes",
+              "path": [
+                "garden"
+              ],
+              "source": "priv/grounding/garden-notes.txt",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "chart": "B",
+            "extent": [
+              0,
+              0.44901407140482286
+            ],
+            "marks": 24,
+            "exact_return": {
+              "holding": "personal",
+              "turn": 1,
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "material": "card-pretend/9",
+              "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "file_id": "garden-notes",
+              "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "mark_distance_binding": null,
+            "ordered_lines": null,
+            "inverse_residual": 2.220446049250313e-16
+          },
+          {
+            "file": {
+              "id": "garden-notes",
+              "path": [
+                "garden"
+              ],
+              "source": "priv/grounding/garden-notes.txt",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "chart": "A",
+            "extent": [
+              0,
+              0.44901407140482286
+            ],
+            "marks": 24,
+            "exact_return": {
+              "holding": "personal",
+              "turn": 1,
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "material": "card-pretend/9",
+              "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "file_id": "garden-notes",
+              "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "mark_distance_binding": null,
+            "ordered_lines": null,
+            "inverse_residual": 2.220446049250313e-16
+          }
+        ],
+        "independent_owner": 1,
+        "threshold": "Selected TOWARD · consequential RE-STEP HELD",
+        "lane_revision_unchanged": true,
+        "sequence_delta": 1,
+        "material_turn": 1
+      },
+      {
+        "wrong_holding": "Stand FROM WITHIN this Groundward Holding first.",
+        "wrong_role": "This Card affords Regarding. The requested operation has no registered passage or authority here.",
+        "event": {
+          "consequential": false,
+          "occasion": 11,
+          "operation": "select",
+          "reference": "eighteenth:configuration/here/0",
+          "side": "A",
+          "source": {
+            "entry": "rail-line/0",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "thing": "Tongue at the Threshold"
+        },
+        "stale_guard": "Stand FROM WITHIN this Groundward Holding first.",
+        "charts": [
+          {
+            "file": {
+              "id": "garden-notes",
+              "path": [
+                "garden"
+              ],
+              "source": "priv/grounding/garden-notes.txt",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "chart": "B",
+            "extent": [
+              0,
+              0.44901407140482286
+            ],
+            "marks": 24,
+            "exact_return": {
+              "holding": "personal",
+              "turn": 1,
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "material": "card-pretend/9",
+              "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "file_id": "garden-notes",
+              "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "mark_distance_binding": null,
+            "ordered_lines": null,
+            "inverse_residual": 2.220446049250313e-16
+          },
+          {
+            "file": {
+              "id": "garden-notes",
+              "path": [
+                "garden"
+              ],
+              "source": "priv/grounding/garden-notes.txt",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "chart": "A",
+            "extent": [
+              0,
+              0.44901407140482286
+            ],
+            "marks": 24,
+            "exact_return": {
+              "holding": "personal",
+              "turn": 1,
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "material": "card-pretend/9",
+              "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "file_id": "garden-notes",
+              "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "mark_distance_binding": null,
+            "ordered_lines": null,
+            "inverse_residual": 2.220446049250313e-16
+          }
+        ],
+        "independent_owner": 2,
+        "threshold": "Selected TOWARD · consequential RE-STEP HELD",
+        "lane_revision_unchanged": true,
+        "sequence_delta": 1,
+        "material_turn": 1
+      }
+    ]
+  },
+  "delta": {
+    "newIntegratedSourcePaths": 0,
+    "newPersistedSourceToSourceJoins": 0,
+    "newSavedSyntheticCardOccasions": 2,
+    "barToSelectionOrdinaryConnectedClick": "unverified",
+    "selectedCornerToAcquiredRoadAndMarks": "unbound",
+    "firstMissingOperand": "An ordered same-owner and same-File elected Crossing/FOUR/CENTER association to this acquired Road and its mark identities at the current TERM, TURN and phase, for use with the elected locative LOCK and eligible finite signed receiver.",
+    "actualSupportedArrival": "held"
+  }
+}
