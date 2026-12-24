@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "ba6c6863c845fc0f290f5d2bd4ddaeaa6bf41754",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr217-netting-registration.json"
+  },
+  "candidate": "ae712e495f9386699eaad16dc6e3aa34288e6155",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The ordinary Netting and local Motor Plane readers carry the authenticated own Groundward occurrence. The elected Netting read verifies exact authored File and current native Cross LOCK."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "The ordinary Netting preview presents selected Crossing, authored File and signed LOCK in both charts. The elected threshold, shared E receiver, ordered EIGHT and appointed Netting remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Full ExUnit ran 802 with one RoomFromHere timeout and 1 skipped. Isolated retry of that file plus Groundward Registrationing and recursive Pocketing passed all 13 tests. The timeout remains recorded in the initial full run. All 336 JavaScript tests and the native arithmetic comparator passed.",
+      "evidence": {
+        "commit": "d71dafbd7a0d64c98ad27c64b5daf9c868a86bb9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr217/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr217-netting-registration",
+      "served": "ae712e495f9386699eaad16dc6e3aa34288e6155",
+      "check": "test/browser/cr217_netting_registration.mjs",
+      "covers": [
+        "AC-20",
+        "AC-47"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact route in isolated Phoenix and desktop Chromium. Two authenticated owners retained distinct current File and LOCK in A/B/A. The ordinary panel reported the held threshold. TURN 0 and exact same valid LOCK were preserved.",
+      "evidence": {
+        "commit": "d71dafbd7a0d64c98ad27c64b5daf9c868a86bb9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr217/qualification.json"
+      }
+    }
+  ]
+}
