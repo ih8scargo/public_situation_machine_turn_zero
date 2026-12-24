@@ -31,7 +31,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
 
     with true <- is_number(fraction) and fraction >= -1 and fraction <= 1,
          true <- Map.get(params, "line_term", origin.term) == origin.term,
-         {:ok, %{frame: frame}} <- BarLettering.read(cards, origin, "", room) do
+         {:ok, %{frame: %{chart: ^chart} = frame}} <- BarLettering.read(cards, origin, "", room) do
       letters = InscriptionResolution.letters()
       sign = &CardRelationings.point(&1, chart)
       reserve = lexical_register()
@@ -84,9 +84,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
   end
 
   defp stock_comparison(origin, frame) do
-    [from, toward] = origin.bar.working.endpoints
-    signed = &CardRelationings.point(&1, frame.chart)
-    endpoints = [signed.(from), signed.(toward)]
+    # CardMotor owns the native-to-chart point transform for the working Bar.
+    [from, toward] = endpoints = origin.bar.working.endpoints
 
     %{
       source: frame.source,
