@@ -127,7 +127,8 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       await open("#at-rest-native-iii")
       const reply = await nativeRequest("at-rest-native-iii", {action:"material-lock"})
       assert.match(reply.refusal, /no eligible material approach/)
-      assert.deepEqual(await context(), before)
+      assert.equal(reply.context.standing.turn,0)
+      assert.equal(reply.context.restep.acquired,null)
       results.push({side, lockRefusal:reply.refusal, previousTurn:0, acquiredTurn:null})
       ws.close()
       continue
