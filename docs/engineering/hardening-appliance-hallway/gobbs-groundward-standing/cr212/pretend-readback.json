@@ -1,0 +1,309 @@
+{
+  "rows": [
+    {
+      "source": "rooming:pretend/01/pocketing/01",
+      "phase": "filed PRETEND /01 comparison",
+      "ordinal": 1,
+      "road": "rooming:pretend/01/road/1",
+      "center": {
+        "a": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "b": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ]
+      },
+      "duplicate_inverse_error": 3.3864215617491404,
+      "source_turn": 0,
+      "footprint": {
+        "a": [
+          [
+            4.255921617343571,
+            1.5299999999999998,
+            -2.1662369094946037
+          ],
+          [
+            4.065950280266392,
+            1.5299999999999998,
+            -1.9340497197336075
+          ],
+          [
+            4.065950280266392,
+            1.73,
+            -1.9340497197336075
+          ],
+          [
+            4.255921617343571,
+            1.73,
+            -2.1662369094946037
+          ]
+        ],
+        "b": [
+          [
+            7.255921617343571,
+            2.853763090505396,
+            -1.13
+          ],
+          [
+            7.065950280266392,
+            3.085950280266392,
+            -1.13
+          ],
+          [
+            7.065950280266392,
+            3.085950280266392,
+            -1.33
+          ],
+          [
+            7.255921617343571,
+            2.853763090505396,
+            -1.33
+          ]
+        ]
+      },
+      "axes": {
+        "a": [
+          [
+            -0.6332377902572627,
+            0,
+            0.773957299203321
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -0.773957299203321,
+            0,
+            -0.6332377902572627
+          ]
+        ],
+        "b": [
+          [
+            -0.6332377902572626,
+            0.773957299203321,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            -0.773957299203321,
+            -0.6332377902572626,
+            0.0
+          ]
+        ]
+      },
+      "signed_approach": [
+        0.773957299203321,
+        0,
+        0.6332377902572627
+      ],
+      "regard_controls": [
+        {
+          "yaw": -10,
+          "retained_source_and_placement": true
+        },
+        {
+          "yaw": 10,
+          "retained_source_and_placement": true
+        }
+      ],
+      "inverse_residual": 2.220446049250313e-16,
+      "vector_inverse_residual": 1.1102230246251565e-16,
+      "wrong_door_refusals": 7,
+      "outside_refusals": 1,
+      "exact_retry": true
+    },
+    {
+      "source": "rooming:pretend/01/pocketing/02",
+      "phase": "filed PRETEND /01 comparison",
+      "ordinal": 2,
+      "road": "rooming:pretend/01/road/1",
+      "center": {
+        "a": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "b": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      },
+      "duplicate_inverse_error": 3.8729895931911855,
+      "source_turn": 0,
+      "footprint": {
+        "a": [
+          [
+            5.593346984674097,
+            1.5299999999999998,
+            -1.0719797907696276
+          ],
+          [
+            5.403375647596919,
+            1.5299999999999998,
+            -0.8397926010086312
+          ],
+          [
+            5.403375647596919,
+            1.73,
+            -0.8397926010086312
+          ],
+          [
+            5.593346984674097,
+            1.73,
+            -1.0719797907696276
+          ]
+        ],
+        "b": [
+          [
+            8.593346984674097,
+            3.9480202092303722,
+            -1.13
+          ],
+          [
+            8.403375647596919,
+            4.180207398991368,
+            -1.13
+          ],
+          [
+            8.403375647596919,
+            4.180207398991368,
+            -1.33
+          ],
+          [
+            8.593346984674097,
+            3.9480202092303722,
+            -1.33
+          ]
+        ]
+      },
+      "axes": {
+        "a": [
+          [
+            -0.6332377902572627,
+            0,
+            0.773957299203321
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -0.773957299203321,
+            0,
+            -0.6332377902572627
+          ]
+        ],
+        "b": [
+          [
+            -0.6332377902572626,
+            0.773957299203321,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            -0.773957299203321,
+            -0.6332377902572626,
+            0.0
+          ]
+        ]
+      },
+      "signed_approach": [
+        0.773957299203321,
+        0,
+        0.6332377902572627
+      ],
+      "regard_controls": [
+        {
+          "yaw": -10,
+          "retained_source_and_placement": true
+        },
+        {
+          "yaw": 10,
+          "retained_source_and_placement": true
+        }
+      ],
+      "inverse_residual": 2.220446049250313e-16,
+      "vector_inverse_residual": 1.1102230246251565e-16,
+      "wrong_door_refusals": 7,
+      "outside_refusals": 1,
+      "exact_retry": true
+    }
+  ],
+  "span": {
+    "reverse": -1.728035085019827,
+    "a": [
+      1.3374253673305265,
+      0.0,
+      1.0942571187249763
+    ],
+    "b": [
+      1.3374253673305265,
+      1.0942571187249763,
+      0.0
+    ],
+    "forward": 1.728035085019827,
+    "transverse": 0.0
+  },
+  "door": "ROOMING/01",
+  "current_successor_reader": {
+    "acquired": false,
+    "opening": {
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "a": [
+        3,
+        6,
+        -2
+      ],
+      "b": [
+        6.0,
+        3.0199999999999996,
+        -5.6
+      ],
+      "eligible_native": false,
+      "mounted_entry": null,
+      "next_approaching_ceiling": [
+        3,
+        12,
+        -2
+      ]
+    },
+    "prior_turn": null
+  },
+  "input_cards_unchanged": true,
+  "acquired_turn": null,
+  "mounted_bodily_witness": null,
+  "operative_fifth_purchase": null,
+  "candidate": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+  "predecessor": "45e0837b512e430260ade6f780f2e1d4a2a17000",
+  "probe_source_elixir": "alias PublicSituationMachineTurnZero.Architecture.{\n  AtRestSuccessor, CardMotor, CardRelationings, ClaspedSections,\n  InauguralComingAboard, ResponsiveApproach, TheatreStanding\n}\nimport PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, sub: 2, dot: 2, norm: 1, scale: 2]\n\ncards = CardMotor.initial()\nsnapshot = :erlang.term_to_binary(cards)\ndoor = InauguralComingAboard.prepared()\napproach = ResponsiveApproach.initial()\n[p1, p2] = InauguralComingAboard.pockets(door)\nframing = AtRestSuccessor.read(cards, \"personal\")\n%{acquired: false, prior_turn: nil, opening: %{eligible_native: false, mounted_entry: nil}} = framing\n\npoints = for p <- [p1, p2] do\n  [a, b, c, d] = p[\"footprint\"]\n  center = p[\"center\"]\n  [_, _, normal] = p[\"basis\"]\n  true = Enum.all?([a,b,c,d], &(abs(dot(sub(&1, center), normal)) < 1.0e-12))\n  signed = Enum.map([center,a,b,c,d], &CardRelationings.point(&1,\"B\"))\n  inverse = Enum.zip_with([center,a,b,c,d], signed, fn native,b_point ->\n    norm(sub(native, CardRelationings.native_point(b_point,\"B\")))\n  end) |> Enum.max()\n  true = inverse < 1.0e-12\n  signed_axes = Enum.map(p[\"basis\"], &ClaspedSections.vector(&1,\"B\"))\n  [signed_center | signed_corners] = signed\n  vector_inverse = Enum.zip_with(p[\"basis\"], signed_axes, fn native,vector ->\n    tip = CardRelationings.native_point(add(signed_center,vector),\"B\")\n    norm(sub(native,sub(tip,CardRelationings.native_point(signed_center,\"B\"))))\n  end) |> Enum.max()\n  true = vector_inverse < 1.0e-12\n  duplicate_inverse_error =\n    norm(sub(center, signed_center |> CardRelationings.point(\"B\") |> CardRelationings.native_point(\"B\")))\n  true = duplicate_inverse_error > 1\n  {:ok, original} = InauguralComingAboard.prospect(door,p[\"key\"],[0,0],approach)\n  controls = for yaw <- [-10,10] do\n    changed = ResponsiveApproach.restore(%{yaw: yaw})\n    {:ok, checked} = InauguralComingAboard.prospect(door,p[\"key\"],[0,0],changed)\n    true = checked[\"regarding\"] == yaw\n    true = Map.delete(checked,\"regarding\") == Map.delete(original,\"regarding\")\n    %{yaw: yaw, retained_source_and_placement: true}\n  end\n  {:ok, ^original} = InauguralComingAboard.prospect(door,p[\"key\"],[0,0],approach)\n  {:error, _} = InauguralComingAboard.prospect(door,p[\"key\"],[100,0],approach)\n  wrong_doors = ResponsiveApproach.doors(%{locality: nil}) |> Enum.map(& &1[\"id\"]) |> Enum.reject(&(&1==door))\n  true = length(wrong_doors)==7\n  for wrong <- wrong_doors do\n    {:error, _} = InauguralComingAboard.prospect(wrong,p[\"key\"],[0,0],approach)\n  end\n  %{\n    source: p[\"key\"], ordinal: p[\"ordinal\"], source_turn: original[\"reference\"][\"sourceTurn\"],\n    road: original[\"reference\"][\"road\"], phase: \"filed PRETEND /01 comparison\",\n    center: %{a: center,b: signed_center}, footprint: %{a: p[\"footprint\"], b: signed_corners},\n    axes: %{a: p[\"basis\"], b: signed_axes}, signed_approach: original[\"reference\"][\"signedApproach\"],\n    regard_controls: controls, inverse_residual: inverse, vector_inverse_residual: vector_inverse,\n    duplicate_inverse_error: duplicate_inverse_error, wrong_door_refusals: length(wrong_doors),\n    outside_refusals: 1, exact_retry: true\n  }\nend\n[first, second] = points\ndelta = sub(second.center.a,first.center.a)\naxis = first.signed_approach\nextent = dot(delta,axis)\ntransverse = norm(sub(delta,scale(axis,extent)))\ntrue = transverse < 1.0e-9\ntrue = abs(extent - 1.728035085) < 1.0e-9\nreverse = dot(sub(first.center.a,second.center.a),axis)\ntrue = abs(reverse+extent) < 1.0e-12\ndelta_b = sub(second.center.b,first.center.b)\ntrue = norm(sub(delta_b,ClaspedSections.vector(delta,\"B\"))) < 1.0e-12\nnil = TheatreStanding.current_turn(cards)\n^snapshot = :erlang.term_to_binary(cards)\nIO.puts(Jason.encode!(%{\n  door: door, rows: points, span: %{a: delta,b: delta_b,forward: extent,reverse: reverse,transverse: transverse},\n  current_successor_reader: Map.take(framing,[:opening,:prior_turn,:acquired]),\n  input_cards_unchanged: true, acquired_turn: nil,\n  mounted_bodily_witness: nil, operative_fifth_purchase: nil\n},pretty: true))\n",
+  "reproduce": [
+    "Write probe_source_elixir from this evidence to a scratch .exs file.",
+    "Run from the verified CR-210 candidate checkout with the prepared runtime active and MIX_ENV=test: mix run --no-start PATH_TO_PROBE.exs.",
+    "For focused ExUnit in the established disposable test database, run mix test test/public_situation_machine_turn_zero/architecture/recursive_pocketing_test.exs test/public_situation_machine_turn_zero/cr210_native_fitment_test.exs."
+  ],
+  "focused_exunit": {
+    "tests": 5,
+    "failures": 0,
+    "seed": 749089
+  }
+}
