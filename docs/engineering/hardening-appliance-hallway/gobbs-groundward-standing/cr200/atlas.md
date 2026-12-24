@@ -1,0 +1,11 @@
+# Machine Atlas · Finger, AT REST Sleeve and embodied COB
+
+Enter ordinary signed NINTH → Understage → Ask the COB → Regard FIVE toward the Folder. Choose **First PUFFING · Finger, AT REST Sleeve and COB receiving**. This existing Folder hosts one active pointing target and the same native scene. The NORMAL Gallery list shows the eight registered regular/survey bearings. The inherited inaugural material and locative routes remain in native III. [Carry-forward ledger](carry-forward.md)
+
+| Relation | Native read and qualification |
+| --- | --- |
+| Finger ONE and native HALF | Both retain separate roots and lengths. The computational ON/UPON endpoint comparison places Finger ONE at the native pointer root. Its signed bend, 1.5 developed length and finite chord are calculated from the actual selected hand direction. The underlying registered pointer-to-Screen cut is tested on its finite half-extent segment. Physical SEAM and mounted contact require their own evidence. |
+| AT REST Sleeve | After lift, the same registered pointer-bound entry/exit axis and reference are visible. The absent radius leaves Wrist clearance and fitted Cylinder identity open. The existing Horn/bore and Gallery Cylinder retain separate offices. |
+| Wrist PITTONING | Choose left or right and filed or forearm direction, and articulate the selected archived aggregate Hand about its own Wrist by the bounded ±9° comparison. Read Groundward, ZERO, own Seat/sacral and both original hands. The positive rotation inverse has its own witness. Shoulder and elbow act as source landmarks. Individual fingers and a fitted Body-to-Nozzle attachment require actual sources. |
+| Own COB visual receiving | Select own receiving to view source→target/COB→own Eye, displayed direction and the actual finite Screen parameter or refusal. The native FIVE and prospective Pocketing stay outbound. The invited Harbor continues to manage peer geometry under its own grants, and none is inferred by this own read. |
+| Distinct contact | Hold PRETEND, lift, then tap anew. Only a third explicit down-under sweep with the existing Cross LOCK and current originating view can ask the native writer to operate. Cancel or release the panel to stop the practice. Other authorized existing material and locative entry routes retain their own guards. |
