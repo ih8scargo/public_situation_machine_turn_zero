@@ -1287,3 +1287,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-200 · Gobbs [Receiving](gobbs-groundward-standing/cr200/receiving.md) · Finger, AT REST Sleeving, Wrist PITTONING and distinct native contact acts.
 
 [CR-200 Worked Return](gobbs-groundward-standing/cr200/return.md) · [Machine Atlas](gobbs-groundward-standing/cr200/atlas.md) · [Carry-forward ledger](gobbs-groundward-standing/cr200/carry-forward.md) · [Signed evidence](gobbs-groundward-standing/cr200/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr200-embodied-cob-receiving/return.json). Exact served bed480440067100e75a2c88f15a7bc3b2b7acc23. Ordinary Finger, stable Sleeve axis, Wrist read and own visual receiving with distinct lift and fresh tap. Two TURN 1 owners preserved, independent ordinary TURN 0 Cross refused and native separate positive admission retained.
+
+- CR-201 · Gobbs [Receiving](gobbs-groundward-standing/cr201/receiving.md) · conjoint fresh contact, owner-local signed Table receiving and Station 24.
