@@ -1,0 +1,794 @@
+{
+  "build": "83f6d13de4b16155d486600b68b6d30a748a1427",
+  "charts": {
+    "A": {
+      "basis": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.7739572992033212
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.7739572992033212,
+          -0.0,
+          0.6332377902572627
+        ]
+      ],
+      "six": {
+        "inside": true,
+        "parameter": 0.3464707859439641,
+        "point": [
+          5.584128642868181,
+          3.4378891281243473,
+          -1.060712928562396
+        ],
+        "signed": 0.06143640332167469,
+        "uv": [
+          0.533860631840145,
+          0.9519722820310869
+        ]
+      },
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "corners": [
+        [
+          4.231885735620983,
+          -0.3700000000000001,
+          0.5920284025175127
+        ],
+        [
+          6.764836896650033,
+          -0.3700000000000001,
+          -2.5038007942957714
+        ],
+        [
+          6.764836896650033,
+          3.63,
+          -2.5038007942957714
+        ],
+        [
+          4.231885735620983,
+          3.63,
+          0.5920284025175127
+        ]
+      ],
+      "wrists": [
+        {
+          "wrist": {
+            "length": 0.08260750571225339,
+            "pivot": 0,
+            "inverse": 0.0,
+            "from": [
+              3.175,
+              1.36,
+              -2.6
+            ],
+            "office": "XT TOWARD YT IS THE NOZZLE FOR THIS TURN",
+            "side": "left",
+            "pose": "filed",
+            "toward": [
+              3.175,
+              1.35,
+              -2.5180000000000002
+            ],
+            "axis": [
+              1.0,
+              0.0,
+              -0.0
+            ],
+            "sleeve_clearance": null,
+            "reach_margin": -0.3626644489458193
+          },
+          "sleeve": {
+            "exit": [
+              3,
+              1.63,
+              -3
+            ],
+            "reference": "bb742fa7973212e2c772a8733cdbf8a64820241af5c384679fc25739fbfe4ca4",
+            "entry": [
+              3.0,
+              1.63,
+              -4.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "radius": null
+          },
+          "past_exit": 0.3999999999999999,
+          "radial_offset": 0.32175301086392316
+        },
+        {
+          "wrist": {
+            "length": 0.08260750571225339,
+            "pivot": 9,
+            "inverse": 1.1102230246251565e-16,
+            "from": [
+              2.825,
+              1.36,
+              -2.6
+            ],
+            "office": "XT TOWARD YT IS THE NOZZLE FOR THIS TURN",
+            "side": "right",
+            "pose": "forearm",
+            "toward": [
+              2.825,
+              1.3906316757197084,
+              -2.523281681179769
+            ],
+            "axis": [
+              1.0,
+              0.0,
+              -0.0
+            ],
+            "sleeve_clearance": null,
+            "reach_margin": -0.3626644489458193
+          },
+          "sleeve": {
+            "exit": [
+              3,
+              1.63,
+              -3
+            ],
+            "reference": "bb742fa7973212e2c772a8733cdbf8a64820241af5c384679fc25739fbfe4ca4",
+            "entry": [
+              3.0,
+              1.63,
+              -4.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "radius": null
+          },
+          "past_exit": 0.3999999999999999,
+          "radial_offset": 0.32175301086392316
+        }
+      ],
+      "screen": "c8f80555d9c573722bba6111f3de01be9e4a54a4cedff612499dd2db67b2b3b6",
+      "edge_extents": [
+        3.9999999999999996,
+        4.0,
+        3.9999999999999996,
+        4.0
+      ],
+      "area": 15.999999999999998,
+      "ordered_normal": [
+        0.7739572992033212,
+        -0.0,
+        0.6332377902572627
+      ],
+      "signed_bar": {
+        "origin": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "extent": 2.5543404811566295,
+        "displacement": [
+          2.498361316135508,
+          0.53,
+          0.044113804110870625
+        ],
+        "components_in_receiver_basis": [
+          1.5479145984066418,
+          0.53,
+          1.9615595045053023
+        ],
+        "reverse_displacement": [
+          -2.498361316135508,
+          -0.53,
+          -0.044113804110870625
+        ],
+        "returned_origin": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      },
+      "center_only_comparison": {
+        "-1": {
+          "displacement": [
+            -2.498361316135508,
+            -0.53,
+            -0.044113804110870625
+          ],
+          "comparison_tip": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        },
+        "0": {
+          "displacement": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "comparison_tip": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "1": {
+          "displacement": [
+            2.498361316135508,
+            0.53,
+            0.044113804110870625
+          ],
+          "comparison_tip": [
+            7.996722632271016,
+            2.16,
+            -0.9117723917782588
+          ]
+        }
+      },
+      "structural_five": {
+        "offset": [
+          2.0000000000000004,
+          1.4142135623730951,
+          1.414213562373095
+        ],
+        "table": [
+          6,
+          3,
+          -2
+        ],
+        "zero": [
+          3,
+          0,
+          -2
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "point": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "outward": [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.0
+        ],
+        "angle": 0.7853981633974483
+      },
+      "actual_visual": {
+        "via": [
+          3,
+          1.63,
+          -2.5
+        ],
+        "source": "CardThreshold.source/0 · historical HERE frame",
+        "target": "projectioning-crossing",
+        "finite": {
+          "parameter": -1.191780821917808,
+          "finite": false,
+          "point": [
+            3.0,
+            1.8930136986301371,
+            -1.0
+          ]
+        },
+        "from": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          3,
+          1.63,
+          -3
+        ],
+        "modality": "visual_regarding",
+        "body_vector": [
+          0,
+          0.0,
+          -0.5
+        ]
+      },
+      "candidate_monitor_cut": {
+        "signed": 1.5441138041108706,
+        "parameter": 0.02856901090672664,
+        "point": [
+          5.426985604445889,
+          1.63,
+          -1.0
+        ],
+        "inside": false,
+        "uv": [
+          1.1067464011114723,
+          0.1925
+        ]
+      }
+    },
+    "B": {
+      "basis": [
+        [
+          0.6332377902572627,
+          -0.7739572992033212,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.7739572992033212,
+          0.6332377902572627,
+          0.0
+        ]
+      ],
+      "six": {
+        "inside": true,
+        "parameter": 0.6535292140560303,
+        "point": [
+          8.58412864286818,
+          3.959287071437604,
+          -3.037889128124348
+        ],
+        "signed": -0.061436403321673994,
+        "uv": [
+          0.5338606318401449,
+          0.951972282031087
+        ]
+      },
+      "center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "corners": [
+        [
+          7.231885735620983,
+          5.612028402517512,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          -3.23
+        ],
+        [
+          7.231885735620983,
+          5.612028402517512,
+          -3.23
+        ]
+      ],
+      "wrists": [
+        {
+          "wrist": {
+            "length": 0.08260750571225339,
+            "pivot": 0,
+            "inverse": 0.0,
+            "from": [
+              6.175,
+              2.4199999999999995,
+              -0.9600000000000002
+            ],
+            "office": "XT TOWARD YT IS THE NOZZLE FOR THIS TURN",
+            "side": "left",
+            "pose": "filed",
+            "toward": [
+              6.175,
+              2.5019999999999993,
+              -0.9500000000000002
+            ],
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "sleeve_clearance": null,
+            "reach_margin": -0.3626644489458193
+          },
+          "sleeve": {
+            "exit": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "reference": "bb742fa7973212e2c772a8733cdbf8a64820241af5c384679fc25739fbfe4ca4",
+            "entry": [
+              6.0,
+              1.0199999999999996,
+              -1.23
+            ],
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "radius": null
+          },
+          "past_exit": 0.3999999999999999,
+          "radial_offset": 0.32175301086392316
+        },
+        {
+          "wrist": {
+            "length": 0.08260750571225339,
+            "pivot": 9,
+            "inverse": 1.1102230246251565e-16,
+            "from": [
+              5.825,
+              2.4199999999999995,
+              -0.9600000000000002
+            ],
+            "office": "XT TOWARD YT IS THE NOZZLE FOR THIS TURN",
+            "side": "right",
+            "pose": "forearm",
+            "toward": [
+              5.825,
+              2.4967183188202307,
+              -0.9906316757197084
+            ],
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "sleeve_clearance": null,
+            "reach_margin": -0.3626644489458193
+          },
+          "sleeve": {
+            "exit": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "reference": "bb742fa7973212e2c772a8733cdbf8a64820241af5c384679fc25739fbfe4ca4",
+            "entry": [
+              6.0,
+              1.0199999999999996,
+              -1.23
+            ],
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "radius": null
+          },
+          "past_exit": 0.3999999999999999,
+          "radial_offset": 0.32175301086392316
+        }
+      ],
+      "screen": "c8f80555d9c573722bba6111f3de01be9e4a54a4cedff612499dd2db67b2b3b6",
+      "edge_extents": [
+        3.9999999999999996,
+        4.0,
+        3.9999999999999996,
+        4.0
+      ],
+      "area": 15.999999999999998,
+      "ordered_normal": [
+        0.7739572992033212,
+        0.6332377902572627,
+        0.0
+      ],
+      "signed_bar": {
+        "origin": [
+          6.0,
+          4.02,
+          -0.7
+        ],
+        "extent": 2.5543404811566295,
+        "displacement": [
+          2.498361316135508,
+          0.044113804110870625,
+          -0.53
+        ],
+        "components_in_receiver_basis": [
+          1.5479145984066418,
+          0.53,
+          1.9615595045053023
+        ],
+        "reverse_displacement": [
+          -2.498361316135508,
+          -0.044113804110870625,
+          0.53
+        ],
+        "returned_origin": [
+          6.0,
+          4.02,
+          -0.7
+        ]
+      },
+      "center_only_comparison": {
+        "-1": {
+          "displacement": [
+            -2.498361316135508,
+            -0.044113804110870625,
+            0.53
+          ],
+          "comparison_tip": [
+            6.0,
+            4.02,
+            -0.7
+          ]
+        },
+        "0": {
+          "displacement": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "comparison_tip": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "1": {
+          "displacement": [
+            2.498361316135508,
+            0.044113804110870625,
+            -0.53
+          ],
+          "comparison_tip": [
+            10.996722632271016,
+            4.108227608221741,
+            -1.76
+          ]
+        }
+      },
+      "structural_five": {
+        "offset": [
+          2.0,
+          1.414213562373095,
+          -1.4142135623730951
+        ],
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "zero": [
+          6.0,
+          3.0199999999999996,
+          0.3999999999999999
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "point": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "outward": [
+          0.7071067811865475,
+          0.0,
+          -0.7071067811865475
+        ],
+        "angle": 0.7853981633974483
+      },
+      "actual_visual": {
+        "via": [
+          6.0,
+          2.5199999999999996,
+          -1.23
+        ],
+        "source": "CardThreshold.source/0 · historical HERE frame",
+        "target": "projectioning-crossing",
+        "finite": {
+          "parameter": -1.191780821917808,
+          "finite": false,
+          "point": [
+            6.0,
+            4.02,
+            -1.4930136986301372
+          ]
+        },
+        "from": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "modality": "visual_regarding",
+        "body_vector": [
+          0.0,
+          -0.5,
+          0.0
+        ]
+      },
+      "candidate_monitor_cut": {
+        "signed": 1.5441138041108706,
+        "parameter": 0.02856901090672664,
+        "point": [
+          8.426985604445889,
+          4.02,
+          -1.23
+        ],
+        "inside": false,
+        "uv": [
+          1.1067464011114723,
+          0.1925
+        ]
+      }
+    }
+  },
+  "immutable_receipt": {
+    "exact_receipt_returned": true,
+    "issuing_term": "521a21d45f7501691dc3830eb08d530f548bc21a591994135d78da767af155c1",
+    "preserved_input": true,
+    "receipt_registration": "d51901bef115afb2b41f867952aafabdea509c4cab38a8cf4bc428182bf1ec4b",
+    "receiving_term_hash": "392c76e3978734b164bf0169f0784794550a06699610beee8b2e5595f4967863",
+    "recipient_file_hash": "63ca36ef239fc2baf78d02491f2cd699858925c689bd6186190bd09874139d0d",
+    "recipient_frame_hash": "f78357d061f73bc23d315ff24806cd53d428f57f12379cfecc12d0e41a715c25",
+    "return": "24583fef27b775a9ad92aa4801c33da3ea7bfee5",
+    "turns": [
+      1,
+      0
+    ]
+  },
+  "exact_input_sha256": "57498165cc496bebbef7fd83b6abe1f07ce21905632b432279ecd99ebcd5f823",
+  "receipt_outcome": {
+    "exact_receipt_registration": "d51901bef115afb2b41f867952aafabdea509c4cab38a8cf4bc428182bf1ec4b",
+    "response": "returned",
+    "same_material_cards": true,
+    "sender_observed": true
+  },
+  "chart_transport_matches_local_bar_origins": true,
+  "center_comparison_scope": "Use the observed incoming bar vector at the held CENTER for zero and opposite-sign arithmetic checks. Neither displaced comparison tip is an authorized clip.",
+  "optical_comparison": {
+    "scope": "Collinear native NINTH optical comparison only. The first origin is constructed and carries no Wrist authorization.",
+    "a": [
+      [
+        4.694247205847437,
+        2.4037062240036624,
+        -2.435250931384188
+      ],
+      [
+        6,
+        3,
+        -2
+      ],
+      [
+        7.305752794152563,
+        3.5962937759963376,
+        -1.564749068615812
+      ]
+    ],
+    "table_faces": {
+      "top": {
+        "parameter": 0.516770257216405,
+        "radial": 0.04616463737472102,
+        "point_a": [
+          6.043795620437956,
+          3.02,
+          -1.9854014598540146
+        ],
+        "point_b": [
+          9.043795620437956,
+          3.0345985401459847,
+          -2.62
+        ],
+        "reversed_parameter": 0.483229742783595,
+        "inside_bore": true,
+        "on_annulus": false
+      },
+      "underside": {
+        "parameter": 0.48322974278359493,
+        "radial": 0.04616463737472109,
+        "point_a": [
+          5.956204379562044,
+          2.98,
+          -2.0145985401459856
+        ],
+        "point_b": [
+          8.956204379562044,
+          3.005401459854014,
+          -2.58
+        ],
+        "reversed_parameter": 0.516770257216405,
+        "inside_bore": true,
+        "on_annulus": false
+      }
+    },
+    "b_reciprocal_reversed": [
+      [
+        10.305752794152564,
+        3.4552509313841875,
+        -3.1962937759963377
+      ],
+      [
+        9.0,
+        3.0199999999999996,
+        -2.6
+      ],
+      [
+        7.694247205847437,
+        2.5847490686158117,
+        -2.0037062240036625
+      ]
+    ],
+    "directed_legs_a": [
+      [
+        1.3057527941525633,
+        0.5962937759963376,
+        0.4352509313841879
+      ],
+      [
+        1.3057527941525633,
+        0.5962937759963376,
+        0.4352509313841879
+      ]
+    ],
+    "directed_legs_b": [
+      [
+        -1.3057527941525642,
+        -0.4352509313841879,
+        0.5962937759963376
+      ],
+      [
+        -1.3057527941525633,
+        -0.4352509313841879,
+        0.5962937759963376
+      ]
+    ],
+    "a_lateral": [
+      1.3057527941525633,
+      0.4352509313841879
+    ],
+    "a_vertical": 0.5962937759963376,
+    "directed_deflection_degrees": 0.0,
+    "developed_legs": [
+      1.4999999999999998,
+      1.4999999999999998
+    ],
+    "chord": 2.9999999999999996,
+    "stock_table": {
+      "center": [
+        6,
+        3,
+        -2
+      ],
+      "radius": 1.5,
+      "top": 3.02,
+      "underside": 2.98,
+      "bore": 0.32
+    },
+    "independent_footing": {
+      "footing": 3,
+      "footing_here": 1.5,
+      "footing_there": 1.5
+    }
+  },
+  "joined_visual_authorization": null,
+  "fitted_wrist": null,
+  "mounted": null,
+  "material_turn": null
+}
