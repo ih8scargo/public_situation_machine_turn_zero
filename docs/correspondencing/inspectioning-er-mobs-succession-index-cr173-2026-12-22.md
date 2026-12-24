@@ -201,3 +201,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-199 · Human hand-delivery
 
 [Independent CR-199 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8f3b267c9aea397448f595157e3cdb6f3a44ce36/docs/correspondencing/inspectioning-er-mobs-receiving-cr199-2026-12-23.md) · Exact PRINT received. Cornered developed Road, Water Table, Mark interval and guarded detent/RE-SOUNDING taken up.
+
+[CR-199 · Independent Cornering, Water Table and detent interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8362b697bccee92f13d44fbaeba6b0ccba0b4337/docs/correspondencing/inspectioning-er-mobs-cr199-independent-cornering-water-table-detent-interim-2026-12-23.md) · Recovered CR-198 successor, recomputed developed Road versus chord and finite Water Table miss. Exact classifier checked on constructed cases; geometric Mark and Cup receiver remain held. [EARLINE request](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8014547492) · [XXV XT inquiry](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8014547799).
