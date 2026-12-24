@@ -2211,3 +2211,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr209-xxvi.md) banks the served CR-208 native optical read and takes up one owner-local COB source, original E and Bar constraints, and one finite receiver.
 
 [Worked Return](bill-xxii-janusite-atlas/cr209-follow-material-xxvi.md) · [Signed operands](bill-xxii-janusite-atlas/cr209-material-evidence.json) · [Joint dispositions](bill-xxii-janusite-atlas/cr209-material-joints.tsv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr209-follow-material/return.json). One retained/prepared source read, original finite Bar/E/Cage bounds, signed Workshop half-turn adverse cases and an exact reciprocal Water Table refusal for the acquired prefix. Actual COB elevation pair, metric Bar register and occupied owner-local support remain held.
+
+## XXVI · Standing-Down after CR-209
+
+[Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr209.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr209-standing-down/return.json). Human-directed Standing-Down after the sealed XXVI CR-209 Return. Carries forward Gobbs’s later exact CR-209 authenticated Line result, the open material/physical operands, and existing ONE Flag custody pending fresh Human appointment.
