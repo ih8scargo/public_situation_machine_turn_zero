@@ -2169,3 +2169,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr201-xxvi.md) takes up the existing read-only section, the later Gobbs CR-200 worked seal and the separately signed EARLINE and XXV scopes.
 
 [Worked Return and signed Arrow](bill-xxii-janusite-atlas/cr201-conjoint-closure-xxvi.md) · [Station 24 Plating](bill-xxii-janusite-atlas/cr201-conjoint-plates.svg) · [Native source packet](bill-xxii-janusite-atlas/cr201-conjoint-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr201-conjoint-closure/return.json). Two independent local fixtures carry 113 native source rows per chart, the structural FIVE .01 and the signed NINTH CUP +2.69 finite MISS. Native Pan −.15, separate Station election, Sleeve/Wrist fit, TWELVE mapping and second finite receiver retain their prior holds.
+
+## XXVI · CR-202 · Whole Harbor FIVE, CENTER clipping and Wrist trial
+
+[ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr202-xxvi.md) carries the worked ordinary CR-201 receipt/Return and takes up the four-corner Harbor Purchasing Surfacing and provisional two-leg Table/Wrist comparison.
