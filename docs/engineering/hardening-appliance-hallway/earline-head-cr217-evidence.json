@@ -1,0 +1,203 @@
+{
+  "candidate": "adfc2c09916b520b063cf6e73173a5662fa71918",
+  "scope": "Offline fixed-orientation contrast. The filed Cross lower edge is a comparison datum only. This is not an elected threshold, sweep implementation, tolerance appointment, or Detent.",
+  "cross_ordered_a": [
+    [
+      2,
+      1.4,
+      -1
+    ],
+    [
+      4,
+      1.4,
+      -1
+    ],
+    [
+      4,
+      3.4,
+      -1
+    ],
+    [
+      2,
+      3.4,
+      -1
+    ]
+  ],
+  "reference_edge_a": [
+    [
+      2,
+      1.4,
+      -1
+    ],
+    [
+      4,
+      1.4,
+      -1
+    ]
+  ],
+  "reference_edge_b": [
+    [
+      5.0,
+      4.02,
+      -1.0
+    ],
+    [
+      7.0,
+      4.02,
+      -1.0
+    ]
+  ],
+  "signed_down_a": [
+    0.0,
+    -1.0,
+    0.0
+  ],
+  "signed_down_b": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "rows": {
+    "before": {
+      "travel": -1.0,
+      "signed_a": [
+        -1.0,
+        -1.0,
+        -3.0000000000000004,
+        -3.0000000000000004
+      ],
+      "signed_b": [
+        -1.0,
+        -1.0,
+        -3.0,
+        -3.0
+      ],
+      "center": -2.0,
+      "state": "before",
+      "point_inverse_residual": 0.0,
+      "score_difference": 4.440892098500626e-16
+    },
+    "leading_contact": {
+      "travel": 0,
+      "signed_a": [
+        0.0,
+        0.0,
+        -2.0,
+        -2.0
+      ],
+      "signed_b": [
+        0.0,
+        0.0,
+        -2.0,
+        -2.0
+      ],
+      "center": -1.0,
+      "state": "leading-contact",
+      "point_inverse_residual": 0.0,
+      "score_difference": 0.0
+    },
+    "center_crossed": {
+      "travel": 1.5,
+      "signed_a": [
+        1.5,
+        1.5,
+        -0.5,
+        -0.5
+      ],
+      "signed_b": [
+        1.5,
+        1.5,
+        -0.5,
+        -0.5
+      ],
+      "center": 0.5,
+      "state": "partial",
+      "point_inverse_residual": 0.0,
+      "score_difference": 0.0
+    },
+    "last_edge_equality": {
+      "travel": 2.0,
+      "signed_a": [
+        2.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      "signed_b": [
+        2.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      "center": 1.0,
+      "state": "last-edge-equality",
+      "point_inverse_residual": 0.0,
+      "score_difference": 0.0
+    },
+    "clear": {
+      "travel": 3.0,
+      "signed_a": [
+        3.0,
+        3.0,
+        1.0,
+        1.0
+      ],
+      "signed_b": [
+        3.0,
+        3.0,
+        1.0,
+        1.0
+      ],
+      "center": 2.0,
+      "state": "full-clearance",
+      "point_inverse_residual": 0.0,
+      "score_difference": 0.0
+    }
+  },
+  "last_edge_equality_fraction_between_partial_and_clear": 0.3333333333333333,
+  "strict_clearance_after_equality": true,
+  "stock_axle": {
+    "bounds": [
+      [
+        2.94,
+        0,
+        -3.06
+      ],
+      [
+        3.06,
+        0.94,
+        -2.94
+      ]
+    ],
+    "axis_a": [
+      [
+        3.0,
+        0,
+        -3.0
+      ],
+      [
+        3.0,
+        0.94,
+        -3.0
+      ]
+    ],
+    "axis_b": [
+      [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      [
+        6.0,
+        2.0199999999999996,
+        -0.54
+      ]
+    ],
+    "selected_turn_join": null,
+    "eight_points_selected": null
+  },
+  "elected_threshold": null,
+  "netting_lock_binding": null,
+  "locative_detent": null,
+  "material_turns_allocated": 0
+}
