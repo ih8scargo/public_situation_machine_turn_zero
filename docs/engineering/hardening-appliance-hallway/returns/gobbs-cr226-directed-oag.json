@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "11932a3deff982a823f6a03beb82cd40705f792f",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr226-directed-oag.json"
+  },
+  "candidate": "6f03e7face42d647fef8c4c38202bbac01734d05",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Authorized RE-SEATING reads the exact prepared TWO CENTER and signed finite Gauge separation. The same-owner mounted Gauge receiver, Road tangent, operative LOCK and consequential authority remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "20 focused ExUnit and 336 JavaScript on identical operative/test blobs, with signed finite Gauge, Bill’s adverse comparison, exact inverse and held arrival. Current scoped Invariants local gate passed.",
+      "evidence": {
+        "commit": "ab9e351275c4474c5147abb4cde881069db2a4ac",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr226/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr226-directed-oag",
+      "served": "6f03e7face42d647fef8c4c38202bbac01734d05",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact current candidate, two authenticated directed pairs and both chart starts. OAG own HERE, signed CENTER, held arrival, inverse and exact reload, wrong recipient/direction/CENTER, and withdrawal. Recipient TURN 0.",
+      "evidence": {
+        "commit": "ab9e351275c4474c5147abb4cde881069db2a4ac",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr226/qualification.json"
+      }
+    }
+  ]
+}
