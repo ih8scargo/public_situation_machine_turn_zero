@@ -1210,3 +1210,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-201 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr201-inspection.md).
 
 - [CR-201 · Head A Conjoint Closure at S](earline-head-cr201/README.md) · Connected Hailing Opening, native signed CENTER and Return, bounded Sleeve and receipt-to-visual refusal.
+
+- [CR-202 · Head A ZEROETH Receiving at S](earline-head-cr202/receiving.md) · Direct Human re-Standing, inherited CR-201 appointment and later worked Gobbs executable.
