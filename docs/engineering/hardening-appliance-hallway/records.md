@@ -1208,3 +1208,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-201 · Head A ZEROETH Bearing-change Receiving at S](earline-head-cr201/receiving.md) · Exact later Gobbs CR-200 served seal, conjoint Closure, last ONE Rod custody.
 
 - **CR-201 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr201-inspection.md).
+
+- [CR-201 · Head A Conjoint Closure at S](earline-head-cr201/README.md) · Connected Hailing Opening, native signed CENTER and Return, bounded Sleeve and receipt-to-visual refusal.

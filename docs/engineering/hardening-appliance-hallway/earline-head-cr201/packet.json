@@ -1,0 +1,191 @@
+{
+  "authority": "a747c4f56e987c7dde2fe0b64db8dfc2894e6e69",
+  "entering_gobbs_seal": "63c361f090cc58fc7f9c5f462c83080088b0cdef",
+  "served": "bed480440067100e75a2c88f15a7bc3b2b7acc23",
+  "exact_hallway_counterpart": "24583fef27b775a9ad92aa4801c33da3ea7bfee5",
+  "observed": {
+    "connected_owner_count": 2,
+    "explicit_directed_hailing_receipts": 2,
+    "native_owners_staged": 2,
+    "native_signed_charts_per_owner": 2,
+    "connected_centers_activated": 0,
+    "distinct_six_faces": [
+      "eighteenth:configuration/across/6",
+      "eighteenth:configuration/here/6"
+    ],
+    "new_ordinary_executable_joins": 0,
+    "new_qualified_material_faces": 0,
+    "connected_turns": [
+      1,
+      1
+    ],
+    "exact_staged_rows": true,
+    "post_return_material_cards_exact": true,
+    "explicit_return_updates_harbor_record": true
+  },
+  "head_a": {
+    "body": {
+      "zero": [
+        3,
+        0,
+        -2
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "groundward": [
+        3,
+        0,
+        -3
+      ],
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "hips": {
+        "left": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "right": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      },
+      "eye": [
+        3,
+        1.63,
+        -3
+      ]
+    },
+    "sleeve": {
+      "exit": [
+        3,
+        1.63,
+        -3
+      ],
+      "reference": "bb742fa7973212e2c772a8733cdbf8a64820241af5c384679fc25739fbfe4ca4",
+      "entry": [
+        3.0,
+        1.63,
+        -4.0
+      ],
+      "radius": null,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "independent_chart_stages": {
+      "A": {
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+        "receipt": "ba344bd14865f38efaeb6ebdaa7877b303f6456748c340a504cb083abc4761e6",
+        "finite_six_parameter": 0.6070287539287175,
+        "inverse": 0.0
+      },
+      "B": {
+        "center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "term": "942ee869fa8f1b6292ed7c5b18d2629e23c115a05e98f1fc471ce48f98dc9e35",
+        "receipt": "ba344bd14865f38efaeb6ebdaa7877b303f6456748c340a504cb083abc4761e6",
+        "finite_six_parameter": 0.3929712460712815,
+        "inverse": 0.0
+      }
+    },
+    "signed_visual": {
+      "via": [
+        3,
+        1.63,
+        -2.5
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+      "target": "cob",
+      "finite": {
+        "parameter": 0.5555555555555556,
+        "finite": false,
+        "point": [
+          3.0,
+          3.63,
+          -1.0
+        ]
+      },
+      "from": [
+        3,
+        6.13,
+        1.5
+      ],
+      "toward": [
+        3,
+        1.63,
+        -3
+      ],
+      "modality": "visual_regarding",
+      "body_vector": [
+        0,
+        0.0,
+        -0.5
+      ]
+    },
+    "linked_visual_receiver": null,
+    "finite_wrist_clearance": null,
+    "station": {
+      "native_24": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "same_occurrence_25": null,
+      "same_occurrence_26": null
+    },
+    "first_one_shortfall": 0.5509859285951771
+  },
+  "common_access": {
+    "actual": "two directed synthetic grants in the Head A replay",
+    "cross_office_same_occurrence": null,
+    "foreign_and_wrong_scope_refused": true
+  },
+  "separate_saved_adjacent_pin": {
+    "prior_turn": 1,
+    "next_turn": 2,
+    "pin": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "mounted_terminal": null,
+    "landing_receipt": null
+  },
+  "routing": {
+    "first": "Inspectioning-er Mobs",
+    "direction": "XT source inquiry",
+    "onward_yt": "held",
+    "rod": "last evidenced Head A at Bearinging Archway S"
+  },
+  "first_missing_joins": [
+    "ordinary CENTER activation after accepted Opening",
+    "CENTER receipt to recipient visual source",
+    "supported Sleeve radius and signed Wrist clearance",
+    "matched terminal-to-sacral second PIN and finite Groundward receiver"
+  ],
+  "carry_forward": "carry-forward.md",
+  "evidence": "evidence.json"
+}
