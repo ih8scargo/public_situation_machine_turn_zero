@@ -335,6 +335,27 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
 
     assert native.scope == signed.scope
     assert native.turn == 0 and native.term == restep.prepared.draft_revision
+    controls = native.purchasing_references
+    reciprocal = signed.purchasing_references
+    assert controls.structural_five.extent == 0.01
+    assert_in_delta controls.structural_five.magnitude, 0.005411961001, 1.0e-12
+
+    assert_in_delta controls.structural_five.magnitude,
+                    reciprocal.structural_five.magnitude,
+                    1.0e-12
+
+    assert controls.up_one.extent == 1
+    assert controls.up_one.elected_five == nil
+    assert controls.machine_wrist.supported_cylinder_axis == nil
+    assert controls.machine_wrist.finite_receiving_frame == nil
+    assert_in_delta controls.cushion.margin, -0.027539883, 1.0e-9
+    refute controls.cushion.inside_projected_support
+    assert controls.cushion.pivot.inverse < 1.0e-9
+    assert reciprocal.cushion.pivot.inverse < 1.0e-9
+    assert controls.upper_rail.inverse_residual < 1.0e-9
+    assert Enum.at(controls.upper_rail.nodal_displacements, 2) < 1.0e-9
+    assert Enum.at(controls.upper_rail.nodal_displacements, 3) < 1.0e-9
+    assert_in_delta hd(controls.upper_rail.nodal_displacements), 0.037337105, 1.0e-9
     assert native.body.seat == [3, 1, -3]
     assert length(native.body.hip_three) == 3
     assert length(native.prepared.ordered_four) == 4

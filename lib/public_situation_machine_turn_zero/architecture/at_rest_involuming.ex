@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInvoluming do
     AtRestBodilySection,
     AtRestNettingSweep,
     AtRestPlaneRegister,
+    AtRestPurchasingReferences,
     CardRelationings,
     Computatorium,
     ConjointZero,
@@ -155,12 +156,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInvoluming do
       },
       elevations: elevations(root, output),
       wrist: AtRestBodilySection.bilateral(native_center, carried, chart),
+      purchasing_references: AtRestPurchasingReferences.local(cards, chart),
       next: %{
         opening: nil,
         sleeve: nil,
         supported_floor_ceiling: nil,
         first_missing:
-          "Elect the same-owner FIVE and Finger opening, signed 1.5 Wrist root and upstanding bearing."
+          "Elect the same-owner FIVE and former Finger opening, then qualify the Machine Cylinder’s signed root, axis and finite receiving frame."
       }
     }
     |> then(

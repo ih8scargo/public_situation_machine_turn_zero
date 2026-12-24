@@ -615,6 +615,19 @@ export class DirectedHarbor {
           ? "Staged toward my TWO CENTER · SIX finite Regarding."
           : "Staged toward my TWO CENTER · " + stage.six.refusal
         part("result").textContent = JSON.stringify(stage, null, 2)
+        const prepared = stage.prepared_purchasing
+        if (prepared) {
+          status.textContent += " · .01 alongside .01 · structural comparison · elected fold held."
+          const {gallery} = prepared
+          if (host.appliance.aperture.dataset.renderer === "three") {
+            const group = this.drawing = this.stroke(gallery.stanchion, 0xffdc82)
+            for (const door of gallery.doors) {
+              group.add(this.stroke([gallery.origin, door.plot], 0x76d7cd))
+            }
+            host.appliance.scene.add(group)
+            host.appliance.invalidate()
+          }
+        }
         this.centerReceipt = centerReceipt
         this.stagedCenter = {reference:reply.center_clip, chart:stage.chart, registration:stage.registration}
         part("center-clip").hidden = !reply.center_clip

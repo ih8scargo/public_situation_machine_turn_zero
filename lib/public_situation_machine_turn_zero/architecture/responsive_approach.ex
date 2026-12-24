@@ -418,6 +418,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
 
   def door_readbacks(state), do: Enum.map(doors(state), &articulation(&1, state.pointer))
 
+  @doc "Read the surveyed Gallery through a view pivot about a fixed owner-local origin."
+  def fixed_gallery_plan(state, [x, _, z]) do
+    %{
+      phase: state.phase,
+      yaw: state.yaw,
+      parked_yaw: get_in(state, [:return_to, :yaw]),
+      doors:
+        for %{"threshold" => [u, _, v] = threshold} = door <- @source["doors"] do
+          [dx, dz] = rotate(u - x, v - z, state.yaw)
+          [rx, rz] = rotate(dx, dz, -state.yaw)
+
+          %{
+            id: door["id"],
+            source: door["source"],
+            threshold: threshold,
+            surveyed_bearing: door["bearing"],
+            presented: [dx, dz],
+            inverse_residual: distance([x + rx, 0, z + rz], [u, 0, v])
+          }
+        end
+    }
+  end
+
   def project(path, state) do
     [a, 0, c] = ground(origin(state))
     scale = pixels(state) / state.distance

@@ -270,7 +270,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     if norm(direction) > @epsilon, do: :math.atan2(height, horizontal) * 180 / :math.pi()
   end
 
-  defp fifth_endpoint_comparison(chart) do
+  @doc "Read the appointed ordered .01 structural references from the same FIVE."
+  def fifth_endpoint_comparison(chart) do
     five = FurnishingSurface.fifth_projection(chart)
     extent = 0.01
     rotated = add(five.point, scale(unit(five.offset), extent))

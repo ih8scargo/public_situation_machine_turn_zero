@@ -1450,6 +1450,7 @@ export class AtRestEnFurnishing {
     const first = relation.paths[0][0]
     const last = relation.paths.at(-1).at(-1)
     const shaped = frame.involuming
+    const prepared = shaped?.purchasing_references
     const angles = shaped?.elevations
     const bilateral = shaped?.bilateral_purchasing
     const reading = ray => [
@@ -1497,6 +1498,13 @@ export class AtRestEnFurnishing {
             `Carried SEVENTH CENTER → own Groundward · ${bilateral.groundward.finite_endpoint ? "finite prepared endpoint" : "MISS"}`,
             `${point(bilateral.groundward.from)} → ${point(bilateral.groundward.toward)}`
           ] : [])
+        ] : []),
+        ...(prepared ? [
+          `EN-VOLUMING · two .01 structural endpoints · signed separation ${prepared.structural_five.magnitude.toFixed(12)} EX-TENT`,
+          `UP BY ONE · signed reference ${point(prepared.up_one.direction)} · elected FIVE held`,
+          `Machine Wrist · square axle ${prepared.machine_wrist.square_axle.map(point).join(" → ")} · supported Cylinder held`,
+          `Cushion Hip THREE trial margin ${prepared.cushion.margin.toFixed(9)} EX-TENT`,
+          `Upper Sail Cloth rail ${prepared.upper_rail.axis_points.map(point).join(" → ")} · held in trial`
         ] : []),
         "Operative FIFTH and actual Purchasing election HELD.",
         shaped.next.first_missing

@@ -21,6 +21,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestRestep,
     AtRestOpening,
     AtRestPlaneRegister,
+    AtRestPurchasingReferences,
     AtRestReceptingSquare,
     ConditionalCorrespondencing,
     DirectedHarbor,
@@ -1150,7 +1151,13 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
                       {:ok,
                        %{
-                         stage: Map.put(stage, :groundward_registration, relation),
+                         stage:
+                           stage
+                           |> Map.put(:groundward_registration, relation)
+                           |> Map.put(
+                             :prepared_purchasing,
+                             AtRestPurchasingReferences.staged(visitor, stage)
+                           ),
                          shared_study: current_study
                        }}
 

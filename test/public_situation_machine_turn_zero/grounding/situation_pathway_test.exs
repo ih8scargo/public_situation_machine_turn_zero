@@ -30,6 +30,40 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     end)
   end
 
+  test "FOUR-A conditions retain their draft scope, independent of acquired Harbor staging" do
+    condition = %{"resource" => "garden-meter", "threshold" => 6}
+
+    source = %{
+      "digest" => "authored-term",
+      "authored" => %{"descriptor" => %{"id" => "garden-log", "revision" => "file-revision"}}
+    }
+
+    assert {:ok, %{"revision" => _}} = Grounding.FourAReturn.condition(condition, source)
+
+    assert :error =
+             Grounding.FourAReturn.condition(condition, Map.put(source, "course", %{"turn" => 1}))
+  end
+
+  test "a native Gallery roundabout and Return change the presentation around the same survey" do
+    origin = [3, 0, -3]
+    opening = ResponsiveApproach.initial()
+    before = ResponsiveApproach.fixed_gallery_plan(opening, origin)
+    turned = ResponsiveApproach.command(opening, "roundabout", %{"delta" => 24})
+    after_turn = ResponsiveApproach.fixed_gallery_plan(turned, origin)
+    returned = ResponsiveApproach.command(turned, "return", %{})
+    assert before == ResponsiveApproach.fixed_gallery_plan(returned, origin)
+    assert length(after_turn.doors) == 8
+
+    assert Enum.any?(Enum.zip(before.doors, after_turn.doors), fn {a, b} ->
+             a.presented != b.presented
+           end)
+
+    assert Enum.map(before.doors, &Map.take(&1, [:id, :threshold, :surveyed_bearing])) ==
+             Enum.map(after_turn.doors, &Map.take(&1, [:id, :threshold, :surveyed_bearing]))
+
+    assert Enum.all?(after_turn.doors, &(&1.inverse_residual < 1.0e-9))
+  end
+
   test "only the elected ROOMING receives the exact authored Pathway, with withdrawal and replay refusal" do
     teacher = profile("teacher")
     pupil = profile("pupil")
