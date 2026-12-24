@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Incoming Human Appointmenting · CR-228
+
+[Inspectioning-er Mobs · CR-228 Receiving Return](inspectioning-er-mobs-receiving-cr228.md) · SIX received at independent Hallway Stationing. CR-227 exact replay banked. Four owner/chart contexts and exact successor Registrationing witnesses are in scope.
+
+
 ## Independent Exact Replay · CR-227
 
 [Inspectioning-er Mobs · CR-227 Exact Candidate Worked Return](inspectioning-er-mobs-cr227-exact-candidate-worked-return.md) · Exact Gobbs candidate independently replayed in both signed chart starts through accepted CENTER, Two Incidences and PRETEND THREE. Actual Gauge LOCK, arrival and all consequential holds carry.
