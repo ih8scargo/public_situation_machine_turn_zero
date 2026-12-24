@@ -5,8 +5,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
     AtRestBodilySection,
     CardRelationings,
     ClaspedSections,
+    Computatorium,
     DirectedHarbor,
     FurnishingSurface,
+    NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
     TraversalingPurchase
@@ -15,7 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @targets ~w(projectioning-crossing cob)
   @poses ~w(filed forearm)
@@ -131,6 +133,138 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
   end
 
   def read(_, _, _), do: nil
+
+  @doc "Read an already validated Harbor CENTER and the registered surface around it."
+  def harbor_clip(
+        %{chart: chart, center: %{point: center, corners: [a, b, c, d] = corners}} = stage,
+        choice
+      )
+      when chart in ~w(A B) and choice in ~w(center toward-here out) do
+    sign = &CardRelationings.point(&1, chart)
+    native = &CardRelationings.native_point(&1, chart)
+    pointer = sign.(ResponsiveApproach.source()["pointer"]["point"])
+    eye = sign.(TraversalingPurchase.medium()["eye"])
+    monitor = ProjectioningManifold.reliable()["monitor"]
+    u = unit(sub(b, a))
+    v = unit(sub(d, a))
+    normal = unit(cross(u, v))
+    dimensions = [norm(sub(b, a)), norm(sub(d, a))]
+    edges = Enum.map([{a, b}, {b, c}, {c, d}, {d, a}], fn {p, q} -> norm(sub(q, p)) end)
+    center_residual = norm(sub(center, scale(Enum.reduce(corners, &add/2), 0.25)))
+    toward = sub(pointer, center)
+    tangent = sub(toward, scale(normal, dot(toward, normal)))
+
+    with true <- center_residual < 1.0e-9,
+         true <- Enum.all?(edges, &(abs(&1 - 4) < 1.0e-9)),
+         true <- abs(dot(u, v)) < 1.0e-9,
+         true <- norm(tangent) > 1.0e-9 do
+      axis = unit(tangent)
+
+      finite_limit =
+        Enum.zip([u, v], dimensions)
+        |> Enum.map(fn {edge, span} -> {abs(dot(edge, axis)), span / 2} end)
+        |> Enum.filter(fn {alignment, _} -> alignment > 1.0e-9 end)
+        |> Enum.map(fn {alignment, radius} -> radius / alignment end)
+        |> Enum.min()
+
+      distance = min(norm(tangent), finite_limit)
+      extent = %{"center" => 0.0, "toward-here" => distance, "out" => -distance}[choice]
+      tip = add(center, scale(axis, extent))
+      inverse = fn p -> norm(sub(p, sign.(native.(p)))) end
+
+      monitor_cut = fn point ->
+        finite(monitor["corners"], native.(point), sub(native.(pointer), native.(point)), sign)
+      end
+
+      %{
+        chart: chart,
+        registration: stage.registration,
+        receiver: stage.center.screen,
+        term: stage.path.term,
+        turn: stage.turn,
+        pathway: DirectedHarbor.seal(stage.path),
+        surface: %{
+          office: "FIVE · Observationing Harbor Purchasing Surfacing",
+          source: "ReceivedHailing.projected_hailing · ReSeatingThroughSix.stage/5",
+          corners: corners,
+          center: center,
+          basis: [u, v, normal],
+          edges: edges,
+          area: Enum.product(dimensions),
+          center_residual: center_residual,
+          inverse: Enum.max(Enum.map([tip, center | corners], inverse))
+        },
+        clip: %{
+          choice: choice,
+          tip: tip,
+          axis: axis,
+          signed_extent: extent,
+          finite_limit: finite_limit,
+          returned: sub(tip, scale(axis, extent)),
+          folding: "Installed Folding and Slate passage remain unbound."
+        },
+        visual: %{
+          from: tip,
+          via: pointer,
+          toward: eye,
+          source: "ProjectioningManifold.reliable/0#/monitor · finite Monitor",
+          finite: monitor_cut.(tip),
+          center_finite: monitor_cut.(center)
+        },
+        wrist_trial: wrist_trial(stage.receiving_here.center, chart)
+      }
+    end
+  end
+
+  def harbor_clip(_, _), do: nil
+
+  defp wrist_trial(here, chart) do
+    signed = &CardRelationings.point(&1, chart)
+    native = &CardRelationings.native_point(&1, chart)
+    perch = NinthPerch.read()
+    table = signed.(Computatorium.registration().optics.structural_table)
+    outer = signed.(perch.optics.five_control.from)
+    normal = ClaspedSections.vector([0, 1, 0], chart)
+
+    leg = fn from, toward ->
+      vector = sub(toward, from)
+      vertical = dot(vector, normal)
+
+      %{
+        from: from,
+        toward: toward,
+        bearing: unit(vector),
+        developed: norm(vector),
+        signed_normal: vertical,
+        lateral: norm(sub(vector, scale(normal, vertical)))
+      }
+    end
+
+    first = leg.(here, table)
+    second = leg.(table, outer)
+    cosine = max(-1.0, min(1.0, dot(first.bearing, second.bearing)))
+
+    %{
+      office: "Wrist proportion trial · source comparison",
+      division: table,
+      native_here:
+        Map.put(
+          first,
+          :source,
+          "ProjectioningManifold.reliable/0#/here/center → Computatorium structural Table"
+        ),
+      optical_beyond_table:
+        Map.put(second, :source, "NinthPerch.read/0 · Eye-to-Table optical continuation"),
+      developed: first.developed + second.developed,
+      chord: norm(sub(outer, here)),
+      bend: :math.acos(cosine) * 180 / :math.pi(),
+      inverse: Enum.max(Enum.map([here, table, outer], &norm(sub(&1, signed.(native.(&1)))))),
+      appointed: false,
+      sleeve_clearance: nil,
+      first_missing:
+        "A registered same-owner 1.5 HERE-to-Table Wrist leg and a source-bound upstanding Wrist bearing are required."
+    }
+  end
 
   def transition(nil, "hold", nil, binding, target),
     do: %{phase: :held, binding: binding, target: target, handoff: new_reference()}

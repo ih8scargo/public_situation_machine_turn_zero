@@ -1541,14 +1541,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-harbor-exchange", %{"action" => "return"}, socket) do
-    {:reply, %{returned: true}, assign(socket, :harbor_preview, nil)}
+    {:reply, %{returned: true}, assign(socket, harbor_preview: nil, harbor_center: nil)}
   end
 
   def handle_event("at-rest-harbor-exchange", %{"action" => action} = params, socket) do
     socket = refresh_context(socket)
     %{context: context, owner: owner, holding: holding} = socket.assigns
     previous = socket.assigns[:harbor_preview]
-    socket = assign(socket, :harbor_preview, nil)
+    socket = assign(socket, harbor_preview: nil, harbor_center: nil)
 
     with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
          true <- current_packet?(socket, params),
@@ -1577,6 +1577,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         AtRestHailingMarble.present(action, reply, socket.assigns.cards, socket.assigns.sources)
 
       case Map.pop(reply, :guard) do
+        {nil, %{stage: %{six: %{cut: %{}}} = stage} = read} when action == "stage-center" ->
+          reference = Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
+
+          {:reply, Map.put(read, :center_clip, reference),
+           assign(socket, :harbor_center, {scope, packet, stage, reference})}
+
         {nil, read} ->
           {:reply, read, socket}
 
@@ -1598,6 +1604,53 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          %{
            refusal:
              "This Harbor reference is unavailable. Recover the current signed source or private invitation."
+         }, socket}
+    end
+  end
+
+  def handle_event("at-rest-center-clip", params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, owner: owner, holding: holding} = socket.assigns
+
+    with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"],
+         scope <-
+           {owner, holding, source, context.scope, context.geometry_revision,
+            context.receiver_revision},
+         {^scope, staged_packet, stage, reference} <- socket.assigns[:harbor_center],
+         true <- reference == params["reference"] and stage.chart == params["chart"],
+         action when action in ["regard", "return"] <- params["action"],
+         {:ok, %{stage: ^stage}} <-
+           Grounding.harbor_exchange(
+             owner,
+             holding,
+             Enum.take(context.receiver_revision, 3),
+             "stage-center",
+             staged_packet
+           ) do
+      case action do
+        "return" ->
+          {:reply, %{returned: true, registration: stage.registration, chart: stage.chart},
+           socket}
+
+        "regard" ->
+          case AtRestEmbodiedCob.harbor_clip(stage, params["choice"]) do
+            %{} = clip ->
+              {:reply, %{clip: clip}, socket}
+
+            _ ->
+              {:reply, %{refusal: "Select a supported Purchasing extent on this signed CENTER."},
+               socket}
+          end
+      end
+    else
+      _ ->
+        {:reply,
+         %{
+           refusal:
+             "Recover this owner's current signed Harbor CENTER, accepted Hailing and chart."
          }, socket}
     end
   end
@@ -3710,6 +3763,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         cards: cards,
         on_on: on_on,
         conjoint_regard: if(previous == context, do: socket.assigns.conjoint_regard),
+        harbor_center: if(previous == context, do: socket.assigns[:harbor_center]),
         groundward_reading: groundward_reading,
         draft_source: draft_source,
         holding: get_in(standing, ["folder", "id"])

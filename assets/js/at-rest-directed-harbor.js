@@ -199,6 +199,8 @@ export class DirectedHarbor {
     const listen = (...args) => host.appliance.listen(...args)
     listen(this.panel,"toggle",() => { if (!this.panel.open) this.clear(true) })
     listen(this.part("issued"),"change",()=>this.clear())
+    listen(this.part("center-regard"), "click", () => this.regardCenter("regard"))
+    listen(this.part("center-return"), "click", () => this.regardCenter("return"))
     listen(this.part("marble-chart"), "change", () => this.presentMarble())
     listen(this.part("recepting"), "toggle", () => this.presentRecepting())
     listen(this.part("recepting-chart"), "change", () => this.presentRecepting())
@@ -231,7 +233,11 @@ export class DirectedHarbor {
     this.part("choice").textContent = this.part("comparison").textContent = ""
     this.control("fashion").hidden = this.control("hail").hidden = this.part("answer").hidden = true
     this.control("stage-center").hidden = true
-    this.centerReceipt = null
+    this.centerReceipt = this.stagedCenter = this.clipRequest = null
+    this.part("center-clip").hidden = this.part("center-return").hidden = true
+    this.part("center-extent").value = "center"
+    this.part("center-status").textContent = this.part("center-reading").textContent = ""
+    this.clearCenterDrawing()
     this.part("status").textContent = this.part("result").textContent = ""
     if (forget) {
       this.part("section").checked = false
@@ -253,6 +259,73 @@ export class DirectedHarbor {
       this.drawing = null
       this.host.appliance.invalidate()
     }
+  }
+
+  clearCenterDrawing() {
+    if (!this.centerDrawing) return
+    this.centerDrawing.removeFromParent()
+    this.discard(this.centerDrawing)
+    this.centerDrawing = null
+    this.host.appliance.invalidate()
+  }
+
+  regardCenter(action) {
+    const {host, part, stagedCenter} = this
+    if (!stagedCenter || !this.panel.open || !host.element("harbor").open || this.clipRequest) return
+    const request = this.clipRequest = Symbol()
+    const status = part("center-status")
+    const reading = part("center-reading")
+    status.textContent = "Checking the accepted CENTER and signed Surfacing."
+    host.appliance.sendPreference("at-rest-center-clip", {
+      action, source:host.source, reference:stagedCenter.reference, chart:stagedCenter.chart,
+      choice:part("center-extent").value
+    }, reply => {
+      if (this.clipRequest !== request || this.stagedCenter !== stagedCenter) return
+      this.clipRequest = null
+      this.clearCenterDrawing()
+      reading.textContent = ""
+      part("center-return").hidden = true
+      if (reply.refusal) {
+        status.textContent = reply.refusal
+        return
+      }
+      if (reply.returned && reply.registration === stagedCenter.registration) {
+        status.textContent = "Returned to the same accepted CENTER."
+        part("center-regard").focus()
+        return
+      }
+      const {surface, clip, visual, wrist_trial:wrist, chart, registration, receiver, term, turn, pathway} = reply.clip
+      const point = p => "[" + p.map(n => Number(n.toFixed(9))).join(", ") + "]"
+      const finite = cut => cut ? `${cut.finite ? "finite encounter" : "finite MISS"} ${point(cut.point)} · t=${cut.parameter.toFixed(9)}` : "parallel or no finite cut"
+      const leg = measure => `${point(measure.from)} → ${point(measure.toward)} · ${measure.developed.toFixed(9)} EX-TENTS · bearing ${point(measure.bearing)} · normal ${measure.signed_normal.toFixed(9)} · lateral ${measure.lateral.toFixed(9)}`
+      status.textContent = "Clipped signed FIVE through own visual COB."
+      part("center-return").hidden = false
+      reading.textContent = [
+        `${surface.office} · chart ${chart} · TURN ${turn}`,
+        surface.source, `Registration ${registration} · Receiver ${receiver}`, `TERM ${term} · Pathway ${pathway}`,
+        `FOUR edges ${surface.edges.map(n => n.toFixed(6)).join(" / ")} · area ${surface.area.toFixed(6)} square EX-TENTS`,
+        `Ordered corners ${surface.corners.map(point).join(" → ")}`,
+        `Held CENTER ${point(surface.center)} · basis ${surface.basis.map(point).join(" · ")}`,
+        `Signed extent ${clip.signed_extent.toFixed(9)} · tip ${point(clip.tip)} · toward-HERE axis ${point(clip.axis)}`,
+        `Returned CENTER ${point(clip.returned)} · chart inverse ${surface.inverse.toExponential(3)}`,
+        `Own COB ${point(visual.from)} → ${point(visual.via)} → Eye ${point(visual.toward)}`,
+        `${visual.source} · ${finite(visual.finite)}`,
+        `Held CENTER to Pointer · ${finite(visual.center_finite)}`,
+        clip.folding,
+        wrist.office,
+        `${wrist.native_here.source} · ${leg(wrist.native_here)}`,
+        `${wrist.optical_beyond_table.source} · ${leg(wrist.optical_beyond_table)}`,
+        `Developed ${wrist.developed.toFixed(9)} · chord ${wrist.chord.toFixed(9)} · bend ${wrist.bend.toFixed(9)}° · inverse ${wrist.inverse.toExponential(3)}`,
+        wrist.first_missing
+      ].join("\n")
+      if (host.appliance.aperture.dataset.renderer === "three") {
+        const drawing = this.centerDrawing = this.stroke(surface.corners, 0x76d7cd, {closed:true})
+        if (clip.signed_extent !== 0) drawing.add(this.stroke([surface.center, clip.tip], 0xffdc82))
+        drawing.add(this.stroke([visual.from, visual.via, visual.toward], 0x90b7ff))
+        host.appliance.scene.add(drawing)
+        host.appliance.invalidate()
+      }
+    })
   }
 
   operate(key) {
@@ -386,6 +459,8 @@ export class DirectedHarbor {
           : "Staged toward my TWO CENTER · " + stage.six.refusal
         part("result").textContent = JSON.stringify(stage, null, 2)
         this.centerReceipt = centerReceipt
+        this.stagedCenter = {reference:reply.center_clip, chart:stage.chart, registration:stage.registration}
+        part("center-clip").hidden = !reply.center_clip
         control("stage-center").hidden = false
       } else if (reply.receipt) {
         const r = reply.receipt
