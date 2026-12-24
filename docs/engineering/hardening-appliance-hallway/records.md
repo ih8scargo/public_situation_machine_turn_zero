@@ -1420,4 +1420,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-231
 
-- [Receiving](bill-xxii-janusite-atlas/cr231-xxv/receiving.md).
+- [Receiving and emergency addendum](bill-xxii-janusite-atlas/cr231-xxv/receiving.md) · [B-first U13, phased Tail PINNING and shared Aperture Return](bill-xxii-janusite-atlas/cr231-xxv/source-return.md).
