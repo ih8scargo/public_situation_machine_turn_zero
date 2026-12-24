@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarble do
   @moduledoc "Read-only FIVE and Crystal Ball Elevator references for an already-authorized Hailing."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestNinthResolution,
     AtRestRestep,
     AtRestStorybooking,
     HelicalNext,
@@ -59,6 +60,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarble do
         wharf: AtRestRestep.wharf_receiving()
       })
     end
+  end
+
+  def present(
+        "stage-center",
+        %{stage: %{hairpin: %{}, chart: chart} = stage} = reply,
+        _cards,
+        %{"projectioning-crossing" => crossing}
+      )
+      when chart in ["A", "B"] do
+    put_in(reply, [:stage, :ninth_resolution], AtRestNinthResolution.read(stage, crossing))
   end
 
   def present(_, reply, _, _), do: reply

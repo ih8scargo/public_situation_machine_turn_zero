@@ -236,7 +236,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCubicalRegarding do
     end)
   end
 
-  defp quadrangling(crossing) do
+  @doc "Return the existing signed SIXTEEN interval circuit."
+  def quadrangling(crossing) do
     positions =
       crossing.circuit
       |> Enum.chunk_every(2, 1, :discard)

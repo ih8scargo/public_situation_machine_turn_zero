@@ -642,6 +642,10 @@ export class DirectedHarbor {
           const course = hairpin.traversaling ? "Authored Traversaling Arc" : "Authored TWO held"
           status.textContent += ` · U13 Reference Arc / ${course} · Two Tail PINNINGS held.`
         }
+        const ninth = stage.ninth_resolution
+        if (ninth && ninth.receiving.cut_count !== null) {
+          status.textContent += ` · U13 cuts ${ninth.originating.prepared_cut_count} · NINTH screen cuts ${ninth.receiving.cut_count} · appointed 45° held.`
+        }
         const prepared = stage.prepared_purchasing
         if (prepared) {
           status.textContent += " · .01 alongside .01 · structural comparison · elected fold held."

@@ -196,6 +196,38 @@ try {
     assert.equal(hairpin.second_tail_pinning.confirmation, null)
     assert.match(await pupil.part("ex-status").textContent(), /U13 Reference Arc.*Two Tail PINNINGS held/)
 
+    const ninth = staged.ninth_resolution
+    assert.equal(ninth.registration, staged.registration)
+    assert.equal(ninth.pathway, staged.path.receipt)
+    assert.deepEqual(ninth.direction, staged.direction)
+    assert.equal(ninth.chart, chart)
+    assert.equal(ninth.originating.prepared_cut_count, 0)
+    assert.equal(ninth.originating.local_turn, 0)
+    assert.ok(ninth.originating.historical_cut.inside)
+    assert.equal(ninth.originating.mounted_uppointing, null)
+    assert.equal(ninth.receiving.cut_count, 1)
+    assert.deepEqual(ninth.receiving.ordered_face, staged.center.corners)
+    assert.deepEqual(ninth.receiving.cut.forward, hairpin.traversaling.course.receiving[0].forward)
+    assert.ok(ninth.receiving.cut.forward.signed * ninth.receiving.cut.reverse.signed < 0)
+    assert.ok(ninth.receiving.cut.parameter_residual < 1e-9)
+    assert.ok(ninth.receiving.cut.point_residual < 1e-9)
+    assert.equal(ninth.receiving.cut.segment_interior_at_tolerance, false)
+    assert.ok(ninth.receiving.cut.endpoint_margin < 1e-9)
+    assert.equal(ninth.receiving.appointed_angle, null)
+    assert.ok(Math.abs(ninth.receiving.cut.workshop_reference.signed_degrees -
+      ninth.receiving.cut.reciprocal_workshop_reference.signed_degrees) < 1e-9)
+    assert.equal(ninth.crossing.four.length, 4)
+    assert.deepEqual(ninth.crossing.diagonals.a.center, ninth.crossing.diagonals.b.center)
+    assert.equal(ninth.crossing.diagonals.b.current_turn, true)
+    assert.equal(ninth.crossing.sixteen.intervals, 16)
+    assert.equal(ninth.crossing.cubical.faces.length, 6)
+    assert.equal(ninth.crossing.cubical.common_mount, null)
+    assert.equal(ninth.succession.prepared_next_turn, 1)
+    assert.equal(ninth.succession.acquired_next_turn, null)
+    assert.equal(ninth.references.pretend_monitor_degrees, -90)
+    assert.equal(ninth.references.material_incidence, null)
+    assert.match(await pupil.part("ex-status").textContent(), /U13 cuts 0.*NINTH screen cuts 1.*appointed 45° held/)
+
     const prepared = staged.prepared_purchasing
     assert.equal(prepared.structural_five.extent, 0.01)
     assert.ok(Math.abs(prepared.structural_five.magnitude - 0.005411961001) < 1e-12)
@@ -229,6 +261,15 @@ try {
     assert.equal(reciprocal.hairpin.traversaling.road, hairpin.traversaling.road)
     assert.equal(reciprocal.hairpin.first_tail_pinning.locality.identity, hairpin.first_tail_pinning.locality.identity)
     assert.notDeepEqual(reciprocal.hairpin.traversaling.forward.path, hairpin.traversaling.forward.path)
+    const otherNinth = reciprocal.ninth_resolution
+    assert.notDeepEqual(otherNinth.crossing.center, ninth.crossing.center)
+    assert.equal(otherNinth.succession.prospective_road, ninth.succession.prospective_road)
+    assert.equal(otherNinth.originating.prepared_cut_count, 0)
+    assert.equal(otherNinth.receiving.cut_count, 1)
+    assert.ok(Math.abs(otherNinth.receiving.cut.workshop_reference.signed_degrees -
+      ninth.receiving.cut.workshop_reference.signed_degrees) < 1e-9)
+    assert.ok(Math.abs(otherNinth.receiving.cut.workshop_reference.full_degrees -
+      ninth.receiving.cut.workshop_reference.full_degrees) < 1e-9)
     const otherStation = reciprocal.oag_station
     assert.notDeepEqual(otherStation.gauge.point, station.gauge.point)
     otherStation.gauge.native.forEach((value, index) =>
@@ -258,6 +299,7 @@ try {
     assert.deepEqual(restoredStage.oag_station, station)
     assert.deepEqual(restoredStage.incidence_plate, incidence)
     assert.deepEqual(restoredStage.hairpin, hairpin)
+    assert.deepEqual(restoredStage.ninth_resolution, ninth)
 
     await teacher.act("revoke", /withdrawn/)
     const expired = await pupil.send({action: "metadata", ...invitation})
@@ -270,6 +312,19 @@ try {
     evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
       wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
+      ninth: {workshopCuts: ninth.originating.prepared_cut_count, receivingCuts: ninth.receiving.cut_count,
+        historicalCut: ninth.originating.historical_cut.inside,
+        signedDegrees: ninth.receiving.cut.workshop_reference.signed_degrees,
+        fullDegrees: ninth.receiving.cut.workshop_reference.full_degrees,
+        axialComponent: ninth.receiving.cut.workshop_reference.axial_component,
+        parameter: ninth.receiving.cut.forward.parameter,
+        reverseParameter: ninth.receiving.cut.reverse.parameter,
+        pointResidual: ninth.receiving.cut.point_residual,
+        endpointMargin: ninth.receiving.cut.endpoint_margin,
+        segmentInteriorAtTolerance: ninth.receiving.cut.segment_interior_at_tolerance,
+        parameterResidual: ninth.receiving.cut.parameter_residual,
+        diagonalBChord: ninth.crossing.diagonals.b.chord,
+        corners: ninth.crossing.four.length, signedIntervals: ninth.crossing.sixteen.intervals},
       hairpin: {reference: hairpin.reference.source, road: hairpin.traversaling.road,
         course: Object.fromEntries(Object.entries(hairpin.traversaling.course).map(([key, cuts]) => [key, cuts.length])),
         workshopResidual: hairpin.u13.reciprocal_residual,
