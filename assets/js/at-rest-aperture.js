@@ -4431,7 +4431,7 @@ class Aperture {
     this.galleryPlan?.sync()
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))
-    this.renderNativeCross(native.prospect || native.receipt ? native.table : null)
+    this.renderNativeCross(native.table, Boolean(native.prospect || native.receipt))
   }
 
   renderInauguralPreparation() {
@@ -4463,9 +4463,9 @@ class Aperture {
     if (this.scene) this.invalidate()
   }
 
-  renderNativeCross(table) {
+  renderNativeCross(table, showCross) {
     if (!this.scene) return
-    const key = table ? JSON.stringify(table.table) : null
+    const key = table ? JSON.stringify([table, showCross]) : null
     if (key === this.nativeCrossKey) return
     this.nativeCrossKey = key
     if (this.nativeCross) {
@@ -4480,9 +4480,11 @@ class Aperture {
       const [x, y, z] = table.table
       const mark = 0.09
       this.nativeCross = new THREE.Group()
-      this.nativeCross.add(line(table.tablePath, 0x93c9ba, 1.2),
-        line([[x - mark, y, z], [x + mark, y, z]], accent, 3),
-        line([[x, y, z - mark], [x, y, z + mark]], accent, 3))
+      this.nativeCross.add(line(table.tablePath, 0x93c9ba, 1.2))
+      if (showCross) {
+        this.nativeCross.add(line([[x - mark, y, z], [x + mark, y, z]], accent, 3),
+          line([[x, y, z - mark], [x, y, z + mark]], accent, 3))
+      }
       this.scene.add(this.nativeCross)
     }
     this.invalidate()

@@ -113,6 +113,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     end
   end
 
+  def operate(
+        owner,
+        cards,
+        %{lock: %{}, prospect: %{"door" => door, "pocket" => _}} = local,
+        %{"action" => "door"},
+        selected
+      ) do
+    if selected == door do
+      operate(owner, cards, local, %{"action" => "lock"}, selected)
+    else
+      {:error, "Unlock the current signed Cross before electing a different Door."}
+    end
+  end
+
   def operate(owner, cards, _local, %{"action" => "door"}, selected) do
     with {id, [_ | _]} <- {selected, InauguralComingAboard.pockets(selected)},
          %{"floorSource" => _, "thresholdSource" => _} <- ResponsiveApproach.rooming(id),
@@ -126,6 +140,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   def operate(owner, cards, _local, %{"action" => "close"}, _selected),
     do: advance(owner, cards, "inaugural_rooming_close", %{})
+
+  def operate(_owner, _cards, %{lock: %{}}, %{"action" => "pocket"}, _selected),
+    do:
+      {:error, "Unlock the current signed Cross before selecting a different Pocketing address."}
 
   def operate(_owner, cards, local, %{"action" => "pocket", "address" => address}, _selected) do
     with "within" <- InauguralComingAboard.phase(cards),
@@ -222,20 +240,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   end
 
   def operate(
-        _owner,
+        owner,
         cards,
-        %{prospect: %{} = prospect} = local,
+        %{lock: %{}, prospect: %{"door" => door, "pocket" => _}} = local,
+        %{"action" => "default-lock"},
+        door
+      ),
+      do: operate(owner, cards, local, %{"action" => "lock"}, door)
+
+  def operate(
+        _owner,
+        %{"sequence" => sequence} = cards,
+        %{prospect: %{"door" => door, "pocket" => pocket, "address" => address} = prospect} =
+          local,
         %{"action" => "lock"},
         _selected
       ) do
-    door = prospect["door"]
-
-    case InauguralComingAboard.elected_rooming(cards) do
-      %{"id" => ^door} ->
-        {:ok, %{local | lock: %{token: Ecto.UUID.generate(), sequence: cards["sequence"]}}}
-
-      _ ->
-        {:error, "The prospective Cross must address the current signed ROOMING."}
+    with %{"id" => ^door} <- InauguralComingAboard.elected_rooming(cards),
+         {:ok, ^prospect} <-
+           InauguralComingAboard.prospect(door, pocket, address, ResponsiveApproach.initial()) do
+      case local.lock do
+        nil -> {:ok, %{local | lock: %{token: Ecto.UUID.generate(), sequence: sequence}}}
+        %{sequence: ^sequence} -> {:ok, local}
+        _ -> {:error, "The signed LOCK belongs to an earlier native Standing."}
+      end
+    else
+      _ -> {:error, "The prospective Cross must address the current signed ROOMING."}
     end
   end
 
