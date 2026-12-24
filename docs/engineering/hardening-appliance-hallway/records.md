@@ -1262,3 +1262,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-208 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr208-receiving.md).
 
 - [CR-208 · Head A ZEROETH Receiving at S](earline-head-cr208/receiving.md) · CENTER-through-CENTER, Bow String and COB CUSHIONING.
+
+- **CR-208 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr208-inspection.md).
