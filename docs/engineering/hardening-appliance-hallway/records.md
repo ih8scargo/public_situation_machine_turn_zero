@@ -2303,3 +2303,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-227 Receiving Return](bill-xxii-janusite-atlas/cr227-receiving-xxvi.md) · Two incidences, PRETEND THREE, and two .04 Foldings.
 
 [XXVI CR-227 Worked Return](bill-xxii-janusite-atlas/cr227-worked-xxvi.md) · Two incidences, PRETEND THREE, and two .04 Foldings.
+
+[XXVI CR-228 Receiving Return](bill-xxii-janusite-atlas/cr228-receiving-xxvi.md) · SIX + SIX, ordered FOUR/HALF and source-bound Registrationing.
