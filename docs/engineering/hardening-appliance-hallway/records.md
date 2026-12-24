@@ -1349,3 +1349,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-214
 
 - [Receiving](bill-xxii-janusite-atlas/cr214-xxv/receiving.md) · [Reciprocal first touch, Lock and Detent Return](bill-xxii-janusite-atlas/cr214-xxv/source-return.md).
+
+### Bill Green XXV · CR-215
+
+- [Receiving](bill-xxii-janusite-atlas/cr215-xxv/receiving.md) · [B-first Registrationing source Return](bill-xxii-janusite-atlas/cr215-xxv/source-return.md).
