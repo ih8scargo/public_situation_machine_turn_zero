@@ -1,0 +1,3189 @@
+{
+  "exact_build": "41d0ab63e94fcb0298da8241613aea6857cec0e9",
+  "reciprocal_owner_direction": true,
+  "native_rows_exact": true,
+  "read_only_refusals": [
+    "wrong owner",
+    "stale TERM",
+    "unregistered chart",
+    "wrong center"
+  ],
+  "entering": {
+    "a": {
+      "A": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          6,
+          3,
+          -2
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 3.0,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 0,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            7.3980819735027,
+            3.27961639470054,
+            -1.5339726754991
+          ]
+        },
+        "groundward_here_here": [
+          3,
+          0,
+          -3
+        ],
+        "groundward_corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "retained_elevated_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "opening_corners": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          1.63,
+          2.0441138041108706
+        ],
+        "groundward_in_opening_basis": [
+          2.5148203003245424,
+          -1.63,
+          -2.023830370163108
+        ],
+        "distances_to_tip_center_out": [
+          2.6491185909318578,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "local_sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.6070287539287175,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            5.426985604445889,
+            1.63,
+            -1.0
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.4999999999999998,
+        "prepared_table_edge_candidates": [
+          [
+            4.5,
+            1.75,
+            -2.0875
+          ],
+          [
+            7.5,
+            1.75,
+            -2.0875
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946426,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              5.562141586541919,
+              1.75,
+              -0.6528293026746617
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752453,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              5.021024528279653,
+              1.75,
+              -3.2239889026162665
+            ],
+            "local_uv_from_center": [
+              2.3177878024753507,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "held": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            6.0,
+            4.5,
+            -2.0
+          ]
+        },
+        "native_wrist_pose": [
+          3.175,
+          1.36,
+          -2.6
+        ],
+        "finite_sleeve_radius": null
+      },
+      "B": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 3.0,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 0,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            10.3980819735027,
+            3.4860273245008995,
+            -2.87961639470054
+          ]
+        },
+        "groundward_here_here": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "groundward_corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ]
+        ],
+        "retained_elevated_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "opening_corners": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          2.0441138041108706,
+          -1.63
+        ],
+        "groundward_in_opening_basis": [
+          2.514820300324541,
+          -1.63,
+          -2.0238303701631093
+        ],
+        "distances_to_tip_center_out": [
+          2.649118590931859,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          6.0,
+          6.52,
+          -5.73
+        ],
+        "local_sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.3929712460712815,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            8.426985604445889,
+            4.02,
+            -1.23
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.5000000000000007,
+        "prepared_table_edge_candidates": [
+          [
+            7.5,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            10.5,
+            2.9324999999999997,
+            -1.35
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946433,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              8.56214158654192,
+              4.367170697325338,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752452,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              8.021024528279654,
+              1.7960110973837329,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              2.31778780247535,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "held": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            0.0,
+            -1.4999999999999996
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            9.0,
+            3.0199999999999996,
+            -4.1
+          ]
+        },
+        "native_wrist_pose": [
+          6.175,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "finite_sleeve_radius": null
+      }
+    },
+    "b": {
+      "A": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          6,
+          3,
+          -2
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 3.0,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 0,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            7.3980819735027,
+            3.27961639470054,
+            -1.5339726754991
+          ]
+        },
+        "groundward_here_here": [
+          3,
+          0,
+          -3
+        ],
+        "groundward_corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "retained_elevated_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "opening_corners": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          1.63,
+          2.0441138041108706
+        ],
+        "groundward_in_opening_basis": [
+          2.5148203003245424,
+          -1.63,
+          -2.023830370163108
+        ],
+        "distances_to_tip_center_out": [
+          2.6491185909318578,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "local_sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.6070287539287175,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            5.426985604445889,
+            1.63,
+            -1.0
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.4999999999999998,
+        "prepared_table_edge_candidates": [
+          [
+            4.5,
+            1.75,
+            -2.0875
+          ],
+          [
+            7.5,
+            1.75,
+            -2.0875
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946426,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              5.562141586541919,
+              1.75,
+              -0.6528293026746617
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752453,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              5.021024528279653,
+              1.75,
+              -3.2239889026162665
+            ],
+            "local_uv_from_center": [
+              2.3177878024753507,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "held": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            6.0,
+            4.5,
+            -2.0
+          ]
+        },
+        "native_wrist_pose": [
+          2.825,
+          1.36,
+          -2.6
+        ],
+        "finite_sleeve_radius": null
+      },
+      "B": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 3.0,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 0,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            10.3980819735027,
+            3.4860273245008995,
+            -2.87961639470054
+          ]
+        },
+        "groundward_here_here": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "groundward_corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ]
+        ],
+        "retained_elevated_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "opening_corners": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          2.0441138041108706,
+          -1.63
+        ],
+        "groundward_in_opening_basis": [
+          2.514820300324541,
+          -1.63,
+          -2.0238303701631093
+        ],
+        "distances_to_tip_center_out": [
+          2.649118590931859,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          6.0,
+          6.52,
+          -5.73
+        ],
+        "local_sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.3929712460712815,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            8.426985604445889,
+            4.02,
+            -1.23
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.5000000000000007,
+        "prepared_table_edge_candidates": [
+          [
+            7.5,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            10.5,
+            2.9324999999999997,
+            -1.35
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946433,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              8.56214158654192,
+              4.367170697325338,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752452,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              8.021024528279654,
+              1.7960110973837329,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              2.31778780247535,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "held": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            0.0,
+            -1.4999999999999996
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            9.0,
+            3.0199999999999996,
+            -4.1
+          ]
+        },
+        "native_wrist_pose": [
+          5.825,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "finite_sleeve_radius": null
+      }
+    }
+  },
+  "a_changes_b_fixed": {
+    "a": {
+      "A": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          6,
+          3,
+          -2
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3393723000636113,
+            0.5067125437807816,
+            0.44645743335453725
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 2.990752001199384,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 9,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            7.339372300063611,
+            3.5067125437807816,
+            -1.5535425666454628
+          ]
+        },
+        "groundward_here_here": [
+          3,
+          0,
+          -3
+        ],
+        "groundward_corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "retained_elevated_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "opening_corners": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          1.63,
+          2.0441138041108706
+        ],
+        "groundward_in_opening_basis": [
+          2.5148203003245424,
+          -1.63,
+          -2.023830370163108
+        ],
+        "distances_to_tip_center_out": [
+          2.6491185909318578,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "local_sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.6070287539287175,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            5.426985604445889,
+            1.63,
+            -1.0
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.4999999999999998,
+        "prepared_table_edge_candidates": [
+          [
+            4.5,
+            1.75,
+            -2.0875
+          ],
+          [
+            7.5,
+            1.75,
+            -2.0875
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946426,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              5.562141586541919,
+              1.75,
+              -0.6528293026746617
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752453,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              5.021024528279653,
+              1.75,
+              -3.2239889026162665
+            ],
+            "local_uv_from_center": [
+              2.3177878024753507,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "held": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            6.0,
+            4.5,
+            -2.0
+          ]
+        },
+        "native_wrist_pose": [
+          3.175,
+          1.36,
+          -2.6
+        ],
+        "finite_sleeve_radius": null
+      },
+      "B": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3393723000636122,
+            0.44645743335453725,
+            -0.5067125437807816
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 2.990752001199384,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 9,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            10.339372300063612,
+            3.466457433354537,
+            -3.1067125437807817
+          ]
+        },
+        "groundward_here_here": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "groundward_corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ]
+        ],
+        "retained_elevated_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "opening_corners": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          2.0441138041108706,
+          -1.63
+        ],
+        "groundward_in_opening_basis": [
+          2.514820300324541,
+          -1.63,
+          -2.0238303701631093
+        ],
+        "distances_to_tip_center_out": [
+          2.649118590931859,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          6.0,
+          6.52,
+          -5.73
+        ],
+        "local_sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.3929712460712815,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            8.426985604445889,
+            4.02,
+            -1.23
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.5000000000000007,
+        "prepared_table_edge_candidates": [
+          [
+            7.5,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            10.5,
+            2.9324999999999997,
+            -1.35
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946433,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              8.56214158654192,
+              4.367170697325338,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752452,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              8.021024528279654,
+              1.7960110973837329,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              2.31778780247535,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "held": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            0.0,
+            -1.4999999999999996
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            9.0,
+            3.0199999999999996,
+            -4.1
+          ]
+        },
+        "native_wrist_pose": [
+          6.175,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "finite_sleeve_radius": null
+      }
+    },
+    "b": {
+      "A": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          6,
+          3,
+          -2
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 3.0,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 0,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            7.3980819735027,
+            3.27961639470054,
+            -1.5339726754991
+          ]
+        },
+        "groundward_here_here": [
+          3,
+          0,
+          -3
+        ],
+        "groundward_corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "retained_elevated_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "opening_corners": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          1.63,
+          2.0441138041108706
+        ],
+        "groundward_in_opening_basis": [
+          2.5148203003245424,
+          -1.63,
+          -2.023830370163108
+        ],
+        "distances_to_tip_center_out": [
+          2.6491185909318578,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "local_sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.6070287539287175,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            5.426985604445889,
+            1.63,
+            -1.0
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.4999999999999998,
+        "prepared_table_edge_candidates": [
+          [
+            4.5,
+            1.75,
+            -2.0875
+          ],
+          [
+            7.5,
+            1.75,
+            -2.0875
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946426,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              5.562141586541919,
+              1.75,
+              -0.6528293026746617
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752453,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              5.021024528279653,
+              1.75,
+              -3.2239889026162665
+            ],
+            "local_uv_from_center": [
+              2.3177878024753507,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "held": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            6.0,
+            4.5,
+            -2.0
+          ]
+        },
+        "native_wrist_pose": [
+          2.825,
+          1.36,
+          -2.6
+        ],
+        "finite_sleeve_radius": null
+      },
+      "B": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 3.0,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 0,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            10.3980819735027,
+            3.4860273245008995,
+            -2.87961639470054
+          ]
+        },
+        "groundward_here_here": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "groundward_corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ]
+        ],
+        "retained_elevated_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "opening_corners": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          2.0441138041108706,
+          -1.63
+        ],
+        "groundward_in_opening_basis": [
+          2.514820300324541,
+          -1.63,
+          -2.0238303701631093
+        ],
+        "distances_to_tip_center_out": [
+          2.649118590931859,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          6.0,
+          6.52,
+          -5.73
+        ],
+        "local_sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.3929712460712815,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            8.426985604445889,
+            4.02,
+            -1.23
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.5000000000000007,
+        "prepared_table_edge_candidates": [
+          [
+            7.5,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            10.5,
+            2.9324999999999997,
+            -1.35
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946433,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              8.56214158654192,
+              4.367170697325338,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752452,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              8.021024528279654,
+              1.7960110973837329,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              2.31778780247535,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "held": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            0.0,
+            -1.4999999999999996
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            9.0,
+            3.0199999999999996,
+            -4.1
+          ]
+        },
+        "native_wrist_pose": [
+          5.825,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "finite_sleeve_radius": null
+      }
+    }
+  },
+  "b_changes_a_fixed": {
+    "a": {
+      "A": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          6,
+          3,
+          -2
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 3.0,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 0,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            7.3980819735027,
+            3.27961639470054,
+            -1.5339726754991
+          ]
+        },
+        "groundward_here_here": [
+          3,
+          0,
+          -3
+        ],
+        "groundward_corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "retained_elevated_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "opening_corners": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          1.63,
+          2.0441138041108706
+        ],
+        "groundward_in_opening_basis": [
+          2.5148203003245424,
+          -1.63,
+          -2.023830370163108
+        ],
+        "distances_to_tip_center_out": [
+          2.6491185909318578,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "local_sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.6070287539287175,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            5.426985604445889,
+            1.63,
+            -1.0
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.4999999999999998,
+        "prepared_table_edge_candidates": [
+          [
+            4.5,
+            1.75,
+            -2.0875
+          ],
+          [
+            7.5,
+            1.75,
+            -2.0875
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946426,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              5.562141586541919,
+              1.75,
+              -0.6528293026746617
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752453,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              5.021024528279653,
+              1.75,
+              -3.2239889026162665
+            ],
+            "local_uv_from_center": [
+              2.3177878024753507,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "held": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            6.0,
+            4.5,
+            -2.0
+          ]
+        },
+        "native_wrist_pose": [
+          3.175,
+          1.36,
+          -2.6
+        ],
+        "finite_sleeve_radius": null
+      },
+      "B": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 3.0,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 0,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            10.3980819735027,
+            3.4860273245008995,
+            -2.87961639470054
+          ]
+        },
+        "groundward_here_here": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "groundward_corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ]
+        ],
+        "retained_elevated_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "opening_corners": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          2.0441138041108706,
+          -1.63
+        ],
+        "groundward_in_opening_basis": [
+          2.514820300324541,
+          -1.63,
+          -2.0238303701631093
+        ],
+        "distances_to_tip_center_out": [
+          2.649118590931859,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          6.0,
+          6.52,
+          -5.73
+        ],
+        "local_sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.3929712460712815,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            8.426985604445889,
+            4.02,
+            -1.23
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.5000000000000007,
+        "prepared_table_edge_candidates": [
+          [
+            7.5,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            10.5,
+            2.9324999999999997,
+            -1.35
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946433,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              8.56214158654192,
+              4.367170697325338,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752452,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              8.021024528279654,
+              1.7960110973837329,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              2.31778780247535,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "held": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            0.0,
+            -1.4999999999999996
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            9.0,
+            3.0199999999999996,
+            -4.1
+          ]
+        },
+        "native_wrist_pose": [
+          6.175,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "finite_sleeve_radius": null
+      }
+    },
+    "b": {
+      "A": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          6,
+          3,
+          -2
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.4223662287861032,
+            0.04563516198916151,
+            0.4741220762620344
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 2.9907520011993842,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": -9,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            7.422366228786103,
+            3.0456351619891615,
+            -1.5258779237379656
+          ]
+        },
+        "groundward_here_here": [
+          3,
+          0,
+          -3
+        ],
+        "groundward_corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "retained_elevated_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "opening_corners": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          1.63,
+          2.0441138041108706
+        ],
+        "groundward_in_opening_basis": [
+          2.5148203003245424,
+          -1.63,
+          -2.023830370163108
+        ],
+        "distances_to_tip_center_out": [
+          2.6491185909318578,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "local_sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.6070287539287175,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            5.426985604445889,
+            1.63,
+            -1.0
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.4999999999999998,
+        "prepared_table_edge_candidates": [
+          [
+            4.5,
+            1.75,
+            -2.0875
+          ],
+          [
+            7.5,
+            1.75,
+            -2.0875
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946426,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              5.562141586541919,
+              1.75,
+              -0.6528293026746617
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752453,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              5.021024528279653,
+              1.75,
+              -3.2239889026162665
+            ],
+            "local_uv_from_center": [
+              2.3177878024753507,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "held": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            1.5,
+            0.0
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.2796163947005401,
+            0.4660273245008999
+          ],
+          "from": [
+            4.6019180264973,
+            2.72038360529946,
+            -2.4660273245009
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            6.0,
+            4.5,
+            -2.0
+          ]
+        },
+        "native_wrist_pose": [
+          2.825,
+          1.36,
+          -2.6
+        ],
+        "finite_sleeve_radius": null
+      },
+      "B": {
+        "span": 3.6162287690519475,
+        "local_table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "turn": 1,
+        "wrist_trial": {
+          "outgoing": [
+            1.4223662287861032,
+            0.4741220762620344,
+            -0.04563516198916151
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 2.9907520011993842,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": -9,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            10.422366228786103,
+            3.494122076262034,
+            -2.6456351619891616
+          ]
+        },
+        "groundward_here_here": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "groundward_corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ]
+        ],
+        "retained_elevated_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "owner_origins_distinct": true,
+        "toward_opening": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "opening_corners": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ],
+        "over_across": [
+          2.498361316135508,
+          2.0441138041108706,
+          -1.63
+        ],
+        "groundward_in_opening_basis": [
+          2.514820300324541,
+          -1.63,
+          -2.0238303701631093
+        ],
+        "distances_to_tip_center_out": [
+          2.649118590931859,
+          3.6162287690519475,
+          5.2092601884929035
+        ],
+        "local_cob": [
+          6.0,
+          6.52,
+          -5.73
+        ],
+        "local_sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "accepted_return_readable": true,
+        "stage_finite_six_parameter": 0.3929712460712815,
+        "directed_issuer_term": "retained",
+        "glimpse_extent": [
+          -1.999999999999999,
+          0.0,
+          1.999999999999999
+        ],
+        "monitor_miss": {
+          "parameter": 0.02856901090672664,
+          "finite": false,
+          "point": [
+            8.426985604445889,
+            4.02,
+            -1.23
+          ]
+        },
+        "actual_native_here_to_table": 3.2186953878862163,
+        "native_optical_beyond_table": 1.5000000000000007,
+        "prepared_table_edge_candidates": [
+          [
+            7.5,
+            2.9324999999999997,
+            -1.35
+          ],
+          [
+            10.5,
+            2.9324999999999997,
+            -1.35
+          ]
+        ],
+        "signed_edge_gaps_to_opening": [
+          -0.7439098191946433,
+          2.1917808911087553
+        ],
+        "finite_prepared_rim_intersections": [
+          {
+            "point": [
+              8.56214158654192,
+              4.367170697325338,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              -0.3096956625752452,
+              0.1200000000000001
+            ],
+            "in_opening": true
+          },
+          {
+            "point": [
+              8.021024528279654,
+              1.7960110973837329,
+              -1.35
+            ],
+            "local_uv_from_center": [
+              2.31778780247535,
+              0.1200000000000001
+            ],
+            "in_opening": false
+          }
+        ],
+        "table_source": "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+        "reference_arc": {
+          "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+          "as": "retained prepared locked-curve read",
+          "inverse": 0.0,
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "held": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "stock_contact": false
+        },
+        "acquired_course": {
+          "turn": 1,
+          "mark_prefix": [
+            0,
+            0.44901407140482286
+          ],
+          "registered_road": true,
+          "same_source_mapping_to_prepared_curve": null
+        },
+        "upstanding_trial": {
+          "outgoing": [
+            0.0,
+            0.0,
+            -1.4999999999999996
+          ],
+          "incoming": [
+            1.3980819735027001,
+            0.4660273245008999,
+            -0.2796163947005401
+          ],
+          "from": [
+            7.6019180264973,
+            2.5539726754990997,
+            -2.32038360529946
+          ],
+          "chord": 2.3105949848689664,
+          "here_half": 1.5,
+          "reserved_projectioning_half": 1.5,
+          "bend": 79.25659619822405,
+          "developed": 3.0,
+          "table_division": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            9.0,
+            3.0199999999999996,
+            -4.1
+          ]
+        },
+        "native_wrist_pose": [
+          5.825,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "finite_sleeve_radius": null
+      }
+    }
+  },
+  "exact_return": true,
+  "dollop_registration": null,
+  "dual_mount": null,
+  "ordinary_paired_wrist_consumer": null
+}
