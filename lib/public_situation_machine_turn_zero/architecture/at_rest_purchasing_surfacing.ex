@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBodilySection,
     AtRestGroundwardGallery,
+    AtRestInvoluming,
     Bearingings,
     CardRelationings,
     ClaspedSections,
@@ -24,7 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
   @extent 0.01
   @medium "TraversalingPurchase.medium/0"
 
-  def read(cards, restep, crossing \\ nil) do
+  def read(cards, restep, crossing \\ nil, groundward \\ nil) do
     medium = TraversalingPurchase.medium()
     five = FurnishingSurface.fifth_projection("A")
     direction = unit(five.offset)
@@ -75,6 +76,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
           {chart,
            %{
              seat: point.(medium["seat"]),
+             involuming: involuming(cards, restep, crossing, groundward, chart),
              from: from,
              toward: toward,
              direction: direction,
@@ -84,6 +86,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
            }}
         end)
     }
+  end
+
+  defp involuming(cards, restep, crossing, groundward, chart) do
+    case AtRestInvoluming.read(cards, restep, groundward, chart) do
+      nil ->
+        nil
+
+      prepared ->
+        halves = crossing && ProjectioningManifold.crossing_regard(crossing, chart).diagonals
+        Map.put(prepared, :crossing_diagonals, halves)
+    end
   end
 
   defp medium_relations(medium) do

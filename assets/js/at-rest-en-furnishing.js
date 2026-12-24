@@ -1432,6 +1432,12 @@ export class AtRestEnFurnishing {
     const finite = relation.finite
     const first = relation.paths[0][0]
     const last = relation.paths.at(-1).at(-1)
+    const shaped = frame.involuming
+    const angles = shaped?.elevations
+    const reading = ray => [
+      `${ray.source} · ${ray.elevation.toFixed(6)}° · ${ray.cut?.finite ? "finite reference cut" : "MISS"}`,
+      `${point(ray.from)} → ${point(ray.toward)} · bearing ${point(ray.bearing)}`
+    ]
     output.textContent = [
       purchase.route.join(" → ") + " · " + chart,
       purchase.standing.join(" · "),
@@ -1449,12 +1455,39 @@ export class AtRestEnFurnishing {
       horizons.current,
       next ? `Prepared TURN ${next.preceding + 1} · ${next.pocket} · TERM ${next.draft_revision}` : "Next TURN preparation held",
       horizons.following,
+      ...(shaped ? [
+        `Own Groundward · ${shaped.phase} · TURN ${shaped.turn} · ${shaped.pocket} · TERM ${shaped.term}`,
+        `Held Seat ${point(shaped.body.seat)} · hip THREE ${shaped.body.hip_three.map(point).join(" → ")}`,
+        `Carried SEVENTH Center ${point(shaped.prepared.seventh.center)} · ordered FOUR ${shaped.prepared.ordered_four.map(point).join(" → ")}`,
+        `SEVENTH basis ${shaped.prepared.seventh.basis.map(point).join(" / ")}`,
+        ...shaped.halves.map(half => `${half.office} · ${half.points.map(point).join(" → ")}`),
+        ...Object.entries(shaped.crossing_diagonals ?? {}).flatMap(([id, diagonal]) =>
+          diagonal.halves.map(half =>
+            `Crossing diagonal ${id.toUpperCase()} · ${half.office} · ${point(half.from)} → ${point(half.toward)} · ${half.extent.toFixed(6)} EX-TENTS`)),
+        ...(angles ? [
+          `Elevation axis ${point(angles.reference_up)}`,
+          ...reading(angles.pretend),
+          ...reading(angles.resolved)
+        ] : []),
+        "Operative FIFTH and actual Purchasing election HELD.",
+        shaped.next.first_missing
+      ] : []),
       "Regarding only. Material election requires the native seated guard."
     ].join("\n")
 
     desired.set(`purchase/${chart}/out`, {path: [frame.from, frame.toward], color: 0xffcf89})
     relation.paths.forEach((path, n) =>
       desired.set(`purchase/${chart}/${index}/${n}`, {path, color: 0x8ed0c4}))
+    if (shaped) {
+      const corners = shaped.prepared.ordered_four
+      desired.set(`purchase/${chart}/seventh`, {path: [...corners, corners[0]], color: 0x8ed0c4})
+      if (angles) {
+        for (const [key, color] of [["pretend", 0xffcf89], ["resolved", 0xaf9ddb]]) {
+          const {from, toward} = angles[key]
+          desired.set(`purchase/${chart}/elevation/${key}`, {path: [from, toward], color})
+        }
+      }
+    }
   }
 
   reset(message) {

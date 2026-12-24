@@ -2015,7 +2015,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             AtRestPurchasingSurfacing.read(
               socket.assigns.cards,
               socket.assigns.context.restep,
-              socket.assigns.sources["projectioning-crossing"]
+              socket.assigns.sources["projectioning-crossing"],
+              current_groundward_registration(socket)
             )
           )
         else

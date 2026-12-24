@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestConjoint,
+    AtRestInvoluming,
     AtRestNettingSweep,
     AtRestObservationaryNetting,
     AtRestRestep,
@@ -271,6 +272,55 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
 
     assert nil ==
              Grounding.netting_receipt(a.token, "personal", expected(a.token), held.reference)
+  end
+
+  test "the signed prepared Involuming pair follows the owner FILE, never the Regard" do
+    a = owner()
+    b = owner()
+    path = ["garden"]
+    af = file(a.token, path, "garden-notes")
+    bf = file(b.token, path, "garden-notes")
+    assert af == bf
+    draft(a.token, path, af, "Same authenticated preparation")
+    draft(b.token, path, bf, "Same authenticated preparation")
+    assert {:ok, lock} = AtRestRestep.lock(a.token, cards(a.token), "personal")
+    current = cards(a.token)
+    restep = AtRestRestep.read(current, "personal", lock, expected(a.token))
+    root = registered(a.token)
+    before = snapshots([a, b])
+    native = AtRestInvoluming.read(current, restep, root, "A")
+    signed = AtRestInvoluming.read(current, restep, root, "B")
+
+    assert native.scope == signed.scope
+    assert native.turn == 0 and native.term == restep.prepared.draft_revision
+    assert native.body.seat == [3, 1, -3]
+    assert length(native.body.hip_three) == 3
+    assert length(native.prepared.ordered_four) == 4
+    assert native.prepared.active_fifth == nil
+    assert native.wrist.installed_seat_to_wrist == nil
+    assert native.next.opening == nil
+    assert native.elevations.actual_purchase == nil
+    assert_in_delta native.elevations.pretend.elevation, 45, 1.0e-9
+
+    assert_in_delta native.elevations.resolved.elevation,
+                    signed.elevations.resolved.elevation,
+                    1.0e-9
+
+    refute abs(native.elevations.resolved.elevation - 45) < 1.0e-9
+    assert native.elevations.resolved.cut.finite
+    assert native.road.registration == restep.prepared.reservation["registration"]
+    assert Enum.map(native.halves, & &1.id) == ["half-here", "half-across"]
+
+    for {a, b} <- Enum.zip(native.prepared.ordered_four, signed.prepared.ordered_four) do
+      restored = CardRelationings.native_point(b, "B")
+      assert Enum.zip_with(a, restored, fn x, y -> abs(x - y) end) |> Enum.max() < 1.0e-9
+    end
+
+    assert nil == AtRestInvoluming.read(current, restep, registered(b.token), "A")
+    stale = put_in(restep, [:elected_line, :draft_revision], "stale TERM")
+    assert nil == AtRestInvoluming.read(current, stale, root, "A")
+    assert native == AtRestInvoluming.read(current, restep, root, "A")
+    assert snapshots([a, b]) == before
   end
 
   defp ordinary_plane(token, registration, chart) do

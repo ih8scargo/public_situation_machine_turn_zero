@@ -263,6 +263,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         if(token,
           do: %{
             charts: signed_cross(local.command["expected_elected_line"]["plane"]),
+            owner_scope: elected_owner_scope(local, revision),
             preceding: prepared.preceding,
             pocket: prepared.pocket,
             address: prepared.address,
@@ -967,6 +968,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   end
 
   defp interpolation_acquired(_), do: nil
+
+  defp elected_owner_scope(%{netting_owner: owner}, [scope | _])
+       when is_binary(owner) and is_binary(scope),
+       do: FurnishingSurface.digest(owner <> ":" <> scope)
+
+  defp elected_owner_scope(_, _), do: nil
 
   defp filed_seventh(%{"index" => index, "reciprocalSuccession" => receipt} = turn) do
     with %{} = phase <-
