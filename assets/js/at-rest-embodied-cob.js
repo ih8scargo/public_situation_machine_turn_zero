@@ -26,16 +26,21 @@ export class AtRestEmbodiedCob {
       else this.clear()
     })
     for (const key of ["target", "chart", "side", "pose", "pivot"]) {
-      app.listen(this.part(key), "change", () => this.offer("read"))
+      app.listen(this.part(key), "change", () => {
+        this.returnTable()
+        this.offer("read")
+      })
     }
     app.listen(panel, "click", event => {
       const action = event.target.closest("[data-cob-act]")?.dataset.cobAct
       if (action === "receive") {
-        this.receiving = !this.receiving
+        if (this.receiving) this.returnTable()
+        else {
+          this.receiving = true
+          this.offer("table")
+        }
         this.present()
         host.renderOverlays()
-      } else if (action === "sweep") {
-        this.offer("sweep", [[300, 0], [300, 54]])
       } else if (action === "cancel") {
         this.clear()
         this.offer("read")
@@ -60,9 +65,16 @@ export class AtRestEmbodiedCob {
     this.queue = this.queue.then(() => {
       if (epoch !== this.epoch || !this.panel.open || !this.host.source) return
       if (action === "sweep") return this.sweep(sweep)
-      this.started = true
+      const tableAction = action === "table" || action === "lift-table"
+      if (tableAction && !this.receiving) return
+      const lift = action === "lift-table" && this.tableReading
+        ? {token:this.tableReading.token, point:this.part("vertex").value,
+          x:this.part("u").value, y:this.part("v").value, depth:0}
+        : {}
+      const epochOfTable = this.tableEpoch
+      this.started = this.required = true
       return new Promise(resolve => this.appliance.sendPreference("at-rest-embodied-cob", {
-        ...this.parameters(), action, handoff:this.handoff
+        ...this.parameters(), ...lift, action, handoff:this.handoff
       }, reply => {
         if (epoch === this.epoch) {
           if (reply.reading) {
@@ -71,7 +83,18 @@ export class AtRestEmbodiedCob {
             this.handoff = reply.handoff
             this.crossLocked = reply.cross_locked
           }
-          this.present(reply.refusal)
+          if (tableAction && this.receiving && epochOfTable === this.tableEpoch) {
+            if (reply.table_reading) {
+              this.tableReading = reply.table_reading
+              const vertices = this.tableReading.table.points
+              this.part("vertex").replaceChildren(...vertices.map((_, index) =>
+                new Option(String(index + 1), String(index))))
+            }
+            this.tableLift = reply.table_lift ?? null
+            this.tableVisualFrom = reply.visual_from ?? null
+            this.tableRefusal = reply.refusal
+          }
+          this.present(tableAction ? undefined : reply.refusal)
           this.host.renderOverlays()
         }
         resolve()
@@ -79,8 +102,15 @@ export class AtRestEmbodiedCob {
     })
   }
 
+  returnTable() {
+    this.tableEpoch = (this.tableEpoch ?? 0) + 1
+    this.receiving = false
+    this.tableReading = this.tableLift = this.tableVisualFrom = this.tableRefusal = null
+  }
+
   clear() {
     this.epoch++
+    this.returnTable()
     this.queue = Promise.resolve()
     if (this.started && this.host.source) {
       this.appliance.sendPreference("at-rest-embodied-cob", {...this.parameters(), action:"cancel"}, () => {})
@@ -125,19 +155,31 @@ export class AtRestEmbodiedCob {
     if (contact.phase === "ready" && contact.from[1] <= 108 && dy >= 32 &&
        dy > Math.abs(dx) && event.timeStamp - contact.started < 650)
       return this.offer("sweep",[contact.from,toward])
+    this.clear()
+    this.offer("read")
     this.part("status").textContent = "That contact did not qualify. Lift before a fresh deliberate act."
   }
 
-  sweep([from,toward]) {
-    if (this.phase !== "ready" || !this.handoff || !this.crossLocked || this.reading.chart !== "A") {
-      this.part("status").textContent = "The existing Cross LOCK and originating chart are required for a forward sweep."
-      return
-    }
+  canSweep() {
+    return this.phase === "ready" && Boolean(this.handoff) &&
+      Boolean(this.appliance.context?.restep?.token) && this.reading?.chart === "A"
+  }
+
+  consumeSweep() {
+    if (!this.canSweep()) return null
     const handoff = this.handoff
     this.handoff = null
     this.phase = "available"
     this.present()
-    this.appliance.nativeAction("restep-sweep",{from,toward,embodied_contact:handoff})
+    return handoff
+  }
+
+  sweep([from,toward]) {
+    if (!this.canSweep()) {
+      this.part("status").textContent = "The existing Cross LOCK and originating chart are required for a forward sweep."
+      return
+    }
+    this.appliance.nativeAction("restep-sweep",{from,toward})
   }
 
   present(refusal) {
@@ -147,9 +189,10 @@ export class AtRestEmbodiedCob {
     button("hold").disabled = !reading || state !== "available"
     button("lift").disabled = state !== "held"
     button("tap").disabled = state !== "lifted"
-    button("sweep").disabled = state !== "ready" || !this.crossLocked || reading?.chart !== "A"
     button("receive").disabled = !reading
     button("receive").setAttribute("aria-pressed", Boolean(this.receiving))
+    button("receive").textContent = this.receiving ? "Return from own COB receiving" : "Regard own COB receiving"
+    this.part("table").hidden = !this.receiving || !this.tableReading
     this.part("target").disabled = state !== "available"
     this.part("status").textContent = refusal ?? (reading ? ({
       available: "Sleeve datum at rest. Choose one PRETEND pointing target.",
@@ -166,6 +209,8 @@ export class AtRestEmbodiedCob {
     output.textContent = ""
     if (!r || !this.panel.open || this.panel.hidden) return
     const {finger, pointer, sleeve, body, wrist, comparison, receiving, outbound} = r
+    const table = this.tableReading?.table
+    const lift = this.tableLift
     const key = `embodied/${r.chart}/${r.target.id}/${wrist.side}/${wrist.pose}/${wrist.pivot}/${this.phase}`
     const path = (name, points, color) => desired.set(key + "/" + name, {path:points, color})
     path("sleeve", [sleeve.entry, sleeve.exit], 0x8ed0c4)
@@ -176,6 +221,8 @@ export class AtRestEmbodiedCob {
       path(side,[hand.shoulder,hand.elbow,hand.wrist,side === wrist.side ? wrist.toward : hand.fingers],0xeebc83)
     }
     if (this.receiving) path("incoming", [receiving.from, receiving.via, receiving.toward], 0x90b7ff)
+    if (this.receiving && this.tableVisualFrom)
+      path("table-to-own-cob-regard", [this.tableVisualFrom, receiving.via, receiving.toward], 0xe7c783)
     path("outbound", [outbound.from, outbound.toward], 0xffdc82)
     output.textContent = [
       `Chart ${r.chart} · active target ${r.target.id} · ${r.target.source}`,
@@ -188,6 +235,17 @@ export class AtRestEmbodiedCob {
       `Archived reach margin ${size(wrist.reach_margin)} · physical Sleeve fit held`,
       `Outbound from COB → FIVE ${xyz(outbound.toward)} · ${outbound.source}`,
       outbound.prepared ? `Prepared ${outbound.prepared.pocket} · TERM ${outbound.prepared.draft_revision} · after TURN ${outbound.prepared.preceding}` : "Prepared Pocketing held.",
+      ...(this.receiving && table ? [
+        `Signed Table · ${table.source} · ${this.tableReading.referenceRevision}`,
+        `Current receiver · ${JSON.stringify(this.tableReading.context)}`,
+        `Contour ${table.contourLength.toFixed(9)} EX-TENTS · inverse ${table.inverseResidual.toExponential(3)}`,
+        `Signed vertices ${table.points.map(xyz).join(" → ")}`
+      ] : []),
+      ...(this.receiving && lift ? [
+        `Zero-depth lift ${xyz(lift.original)} → ${xyz(lift.towardLocal)} · signed comparison ${xyz(this.tableVisualFrom)}`,
+        lift.refusal
+      ] : []),
+      ...(this.receiving && this.tableRefusal ? [this.tableRefusal] : []),
       ...(this.receiving ? [
         `Own visual COB receiving · ${receiving.source} · ${receiving.target} ${xyz(receiving.from)} → COB ${xyz(receiving.via)} → Eye ${xyz(receiving.toward)}`,
         `Body-local vector ${xyz(receiving.body_vector)} · finite crossing ${receiving.finite?.finite ? "available" : "held"}`

@@ -119,6 +119,13 @@ export class AtRestEnFurnishing {
     const source = context?.selected?.id === "ninth-perch" ? context.selected.source : null
     const occasion = source ? JSON.stringify([source, context.scope, context.receiver_revision]) : null
     if (this.occasion === occasion) return
+    if (source && this.source === source && this.embodied.phase === "ready" &&
+        !this.embodied.crossLocked && context.restep?.token && context.embodied_ready) {
+      this.occasion = occasion
+      this.embodied.crossLocked = true
+      this.embodied.present()
+      return
+    }
     this.clear()
     this.occasion = occasion
     this.source = source
@@ -1355,7 +1362,9 @@ export class AtRestEnFurnishing {
       `Own Seat ${point(frame.seat)} · source offset ${point(relation.seat_offset)}`,
       first === last ? `Source point ${point(first)}` : `Ordered endpoints ${point(first)} → ${point(last)} · developed ${relation.extent.toFixed(9)} u`,
       ...(relation.axis ? [`Signed axis or normal ${point(relation.axis)}`] : []),
+      ...(relation.signed_side !== undefined ? [`Signed side ${relation.signed_side >= 0 ? "+" : ""}${relation.signed_side.toFixed(2)}`] : []),
       ...(finite ? [`Receiving parameter ${finite.parameter.toFixed(9)} · ${finite.finite ? "finite encounter" : "MISS"}`] : []),
+      ...(relation.pan ? [`Native Pan margin ${relation.pan.margin.toFixed(2)} · ${relation.pan.occupiedPassageAvailable ? "passage available" : "occupied passage refused"}`] : []),
       horizons.current,
       next ? `Prepared TURN ${next.preceding + 1} · ${next.pocket} · TERM ${next.draft_revision}` : "Next TURN preparation held",
       horizons.following,

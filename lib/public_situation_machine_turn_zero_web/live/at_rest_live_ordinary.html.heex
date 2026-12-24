@@ -828,9 +828,17 @@
                 <button type="button" data-cob-act="hold">Hold PRETEND Finger</button>
                 <button type="button" data-cob-act="lift" disabled>Lift Finger</button>
                 <button type="button" data-cob-act="tap" disabled>Fresh tap</button>
-                <button type="button" data-cob-act="sweep" disabled>Elect native downward sweep</button>
                 <button type="button" data-cob-act="cancel">Cancel PRETEND</button>
                 <button type="button" data-cob-act="receive" aria-pressed="false" disabled>Regard own COB receiving</button>
+                <fieldset data-cob-table hidden>
+                  <legend>Own signed Table Regard</legend>
+                  <label>
+                    Vertex <select data-cob-vertex></select>
+                  </label>
+                  <label>Table u <input data-cob-u type="number" step="any" value="0" /></label>
+                  <label>Table v <input data-cob-v type="number" step="any" value="0" /></label>
+                  <button type="button" data-cob-act="lift-table">Regard zero-depth lift</button>
+                </fieldset>
                 <p data-cob-status role="status"></p>
                 <details>
                   <summary>NORMAL Gallery · regular and surveyed Doors</summary>

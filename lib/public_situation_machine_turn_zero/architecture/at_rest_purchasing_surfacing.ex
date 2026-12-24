@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
     AtRestGroundwardGallery,
     Bearingings,
     CardRelationings,
+    ClaspedSections,
     Computatorium,
     EmbodiedRegarding,
     FurnishingSurface,
@@ -18,7 +19,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, cross: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @extent 0.01
   @medium "TraversalingPurchase.medium/0"
@@ -42,7 +43,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
         )
       ] ++
         medium_relations(medium) ++
-        boundaries(cards, restep, coil) ++ through_four(crossing)
+        boundaries(cards, restep, coil) ++
+        through_four(crossing) ++ station_section() ++ cup_outreading(medium)
 
     %{
       authority: "CR-197 TWO · 8ad5395afc301a53499a6cedce7aa8fc1482e6da",
@@ -260,6 +262,59 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
         coil.groundward["boundary"]
       )
     ] ++ joins ++ faces ++ surveys ++ stations ++ body ++ pointer ++ road
+  end
+
+  defp station_section do
+    valve = ClaspedSections.valve()
+    reading = ClaspedSections.seat_pan(valve.references["Station 24"], "A")
+    native = reading["nativeStation24"]
+    reference = Computatorium.reference()
+    rail = Computatorium.vertical_rail()
+
+    [
+      relation(
+        "Station 24 · native Pan section",
+        "ClaspedSections.seat_pan/2 · " <> native["source"],
+        [[native["point"]]],
+        "fixed native section"
+      )
+      |> Map.put(:pan, Map.take(native, ~w(margin occupiedPassageAvailable))),
+      relation(
+        "Station 24 section · Tongue and Pan axle",
+        reading["source"],
+        [[reading["lowerReference"], reading["upperReference"]]]
+      ),
+      relation(
+        "Station 24 section · Groundward Post to EIGHT",
+        "Computatorium.vertical_rail/0",
+        [Enum.map(rail.stations, & &1.point)]
+      ),
+      relation(
+        "Station 24 section · structural Bar",
+        "Computatorium.reference/0#/bar",
+        [reference.bar]
+      )
+    ]
+  end
+
+  defp cup_outreading(medium) do
+    perch = NinthPerch.read()
+    %{normal: normal, corners: [plane | _] = corners} = perch.readable
+    cup = medium["soundCup"]
+    incidence = ProjectioningManifold.incidence(corners, cup, scale(normal, -1))
+
+    [
+      relation(
+        "NINTH CUP · finite OUT-Reading",
+        "#{@medium}#/soundCup → #{perch.source}#/readable",
+        [[cup, incidence.point]]
+      )
+      |> Map.merge(%{
+        axis: normal,
+        finite: Map.put(incidence, :finite, incidence.inside),
+        signed_side: dot(sub(cup, plane), normal)
+      })
+    ]
   end
 
   defp through_four(%{source: source, registration: %{"corners" => corners}} = crossing) do

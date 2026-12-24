@@ -4049,7 +4049,10 @@ class Aperture {
     const contact = this.restepContact
     const {type, pointerId: id} = event
     if (contact && contact.id !== id) {
-      if (type === "pointerdown") this.cancelRestepGesture()
+      if (type === "pointerdown") {
+        this.cancelRestepGesture()
+        if (this.embodiedSweepRequired()) this.docenting?.furnishing?.embodied?.clear()
+      }
       return true
     }
 
@@ -4057,6 +4060,11 @@ class Aperture {
         event.target !== this.canvas || !this.context?.restep?.token || this.architecture || this.roomingRegard))
       return false
 
+    const embodied = this.docenting?.furnishing?.embodied
+    if (!contact && this.embodiedSweepRequired() && !embodied?.canSweep()) {
+      this.element("restep-status").textContent = "Lift and tap the held reference before the native sweep."
+      return true
+    }
     const rect = this.canvas.getBoundingClientRect()
     const point = [600 * (event.clientX - rect.left) / rect.width, 600 * (event.clientY - rect.top) / rect.height]
     if (type === "pointerdown") {
@@ -4082,9 +4090,16 @@ class Aperture {
           point[1] - contact.point[1] >= 32 &&
           point[1] - contact.point[1] > Math.abs(point[0] - contact.point[0])) {
         this.nativeAction("restep-sweep", {from: contact.point, toward: point})
+      } else if (this.embodiedSweepRequired() && !contact.held) {
+        embodied?.clear()
       }
     }
     return true
+  }
+
+  embodiedSweepRequired() {
+    return this.context?.selected?.id === "ninth-perch" &&
+      (this.context.embodied_required || this.docenting?.furnishing?.embodied?.required)
   }
 
   nativeAction(action, data = {}, purchase = null) {
@@ -4103,9 +4118,17 @@ class Aperture {
     if (action === "restep-accessible")
       return this.nativeAction("restep-sweep", {from: [300, 0], toward: [300, 54]})
     if (["material-lock", "restep-sweep"].includes(action) && this.onOnDrag?.pair) return
-    if (action === "restep-sweep") Object.assign(data, {
-      token: this.context?.restep?.token, face: this.reciprocalNinth ? "B" : "A"
-    })
+    if (action === "restep-sweep") {
+      if (this.embodiedSweepRequired()) {
+        const handoff = this.docenting?.furnishing?.embodied?.consumeSweep()
+        if (!handoff) {
+          this.element("restep-status").textContent = "Lift and tap the held reference before the native sweep."
+          return
+        }
+        data.embodied_contact = handoff
+      }
+      Object.assign(data, {token: this.context?.restep?.token, face: this.reciprocalNinth ? "B" : "A"})
+    }
     if (action === "regard-rooming") {
       this.readRooming()
       return

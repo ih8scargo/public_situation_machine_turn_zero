@@ -959,11 +959,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     handoff = params["embodied_contact"]
     contact = socket.assigns[:embodied_contact]
-    from_embodied = action == "restep-sweep" and Map.has_key?(params, "embodied_contact")
+
+    from_embodied =
+      action == "restep-sweep" and
+        (embodied_required?(socket, context.selected) or Map.has_key?(params, "embodied_contact"))
+
     ready = AtRestEmbodiedCob.sweep_ready?(contact, embodied_binding(context), handoff)
 
     socket =
-      if from_embodied and ready, do: assign(socket, :embodied_contact, nil), else: socket
+      if from_embodied and ready and current_packet?(socket, params),
+        do: assign(socket, :embodied_contact, nil),
+        else: socket
 
     result =
       cond do
@@ -1007,6 +1013,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
       {:ok, next} ->
         socket = socket |> assign(:restep_lock, next) |> refresh_context()
+
+        socket =
+          if action == "material-lock", do: retain_contact_on_lock(socket, context), else: socket
+
         {:reply, %{context: socket.assigns.context}, socket}
 
       {:error, reason} ->
@@ -1776,27 +1786,37 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       prior = socket.assigns[:embodied_contact]
       current = if match?(%{binding: ^binding}, prior), do: prior
 
-      if params["action"] == "cancel" do
-        {:reply, %{returned: true}, assign(socket, :embodied_contact, nil)}
-      else
-        with %{} = reading <- AtRestEmbodiedCob.read(sources, context.restep, params),
-             target <- reading.target.id,
-             true <- is_nil(current) or current.target == target,
-             {:ok, next} <- embodied_contact(params, current, binding, target) do
-          reply = %{
-            reading: reading,
-            phase: if(next, do: next.phase, else: :available),
-            handoff: next && next.handoff,
-            cross_locked: is_binary(context.restep[:token])
-          }
+      case params["action"] do
+        "cancel" ->
+          {:reply, %{returned: true}, assign(socket, :embodied_contact, nil)}
 
-          {:reply, reply, assign(socket, :embodied_contact, next)}
-        else
-          _ ->
-            {:reply,
-             %{refusal: "Keep the held target and the ordered contact, lift and fresh tap."},
-             socket}
-        end
+        action when action in ["table", "lift-table"] ->
+          with ^source <- socket.assigns[:embodied_source],
+               %{} = body <- AtRestEmbodiedCob.read(sources, context.restep, params) do
+            embodied_table(socket, params, body)
+          else
+            _ -> {:reply, %{refusal: "Recover the appointed owner-local COB Regard."}, socket}
+          end
+
+        _ ->
+          with %{} = reading <- AtRestEmbodiedCob.read(sources, context.restep, params),
+               target <- {reading.target.id, reading.chart},
+               true <- is_nil(current) or current.target == target,
+               {:ok, next} <- embodied_contact(params, current, binding, target) do
+            reply = %{
+              reading: reading,
+              phase: if(next, do: next.phase, else: :available),
+              handoff: next && next.handoff,
+              cross_locked: is_binary(context.restep[:token])
+            }
+
+            {:reply, reply, assign(socket, embodied_contact: next, embodied_source: source)}
+          else
+            _ ->
+              {:reply,
+               %{refusal: "Keep the held target and the ordered contact, lift and fresh tap."},
+               socket}
+          end
       end
     else
       _ ->
@@ -3235,9 +3255,65 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  defp embodied_table(socket, params, body) do
+    %{operative_stock: stock, cards: cards, holding: holding, context: context, build: build} =
+      socket.assigns
+
+    boundary =
+      {build, embodied_binding(context),
+       {body.chart, body.target.id, body.wrist.side, body.wrist.pose, body.wrist.pivot}}
+
+    with %{invariant_basis: %{cell: cell}, census: census} <- stock,
+         {:ok, table} <- AtRestSensory.table(cards, holding, boundary, census, cell) do
+      if params["action"] == "lift-table" do
+        case AtRestSensory.lift(table, params) do
+          {:ok, lift} ->
+            signed = CardRelationings.point(lift["towardNative"], body.chart)
+            {:reply, %{table_lift: lift, visual_from: signed}, socket}
+
+          {:error, refusal} ->
+            {:reply, %{refusal: refusal}, socket}
+        end
+      else
+        {:reply, %{table_reading: table}, socket}
+      end
+    else
+      {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      _ -> {:reply, %{refusal: "The current signed Table frame is unavailable."}, socket}
+    end
+  end
+
   defp embodied_binding(context) do
     {context.scope, context.geometry_revision, context.receiver_revision,
      context.selected[:source], context.restep[:token]}
+  end
+
+  defp embodied_required?(_socket, nil), do: false
+
+  defp embodied_required?(socket, %{id: "ninth-perch", source: source}),
+    do: socket.assigns[:embodied_source] == source
+
+  defp embodied_required?(_, _), do: false
+
+  defp retain_contact_on_lock(socket, entering) do
+    current = socket.assigns.context
+    old_binding = embodied_binding(entering)
+
+    with %{phase: :ready, binding: ^old_binding} = contact <- socket.assigns[:embodied_contact],
+         %{token: token, prepared: %{} = next} when is_binary(token) <- current.restep,
+         %{token: nil, prepared: %{} = prior} <- entering.restep,
+         true <- entering.scope == current.scope,
+         %{id: id, source: source} <- entering.selected,
+         %{id: ^id, source: ^source} <- current.selected,
+         true <- entering.geometry_revision == current.geometry_revision,
+         fields <- [:draft_revision, :pocket, :address, :preceding, :signed_corners],
+         true <- Map.take(prior, fields) == Map.take(next, fields) do
+      socket
+      |> assign(:embodied_contact, %{contact | binding: embodied_binding(current)})
+      |> update(:context, &Map.put(&1, :embodied_ready, true))
+    else
+      _ -> socket
+    end
   end
 
   defp current_packet?(socket, params) do
@@ -3557,6 +3633,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     packet = %{
       scope: socket.assigns.scope,
+      embodied_required: embodied_required?(socket, elected),
       geometry_revision: socket.assigns.scene.geometry_revision,
       receiver_revision: receiver_revision,
       frame: socket.assigns.scene.frame,
