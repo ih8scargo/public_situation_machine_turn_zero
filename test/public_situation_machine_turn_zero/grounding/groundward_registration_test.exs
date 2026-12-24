@@ -356,6 +356,37 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
     assert Enum.at(controls.upper_rail.nodal_displacements, 2) < 1.0e-9
     assert Enum.at(controls.upper_rail.nodal_displacements, 3) < 1.0e-9
     assert_in_delta hd(controls.upper_rail.nodal_displacements), 0.037337105, 1.0e-9
+    advance = native.staged_advance
+    inverse = signed.staged_advance
+    assert advance.current.file == native.file
+    assert advance.current.term == native.term
+    assert advance.current.turn == 0
+    assert advance.axis == [0, 1, 0]
+    assert inverse.axis == [0, 0, -1]
+    assert advance.total == 0.39
+    assert Enum.map(advance.stages, & &1.extent) == [0.0, 0.13, 0.26, 0.39]
+    assert Enum.map(advance.stages, & &1.reference_height) == [2.63, 2.76, 2.89, 3.02]
+    assert Enum.all?(advance.stages, &(&1.tail == advance.reference_tail.endpoints))
+    assert Enum.all?(inverse.stages, &(&1.inverse_residual < 1.0e-9))
+    assert advance.return_order == [3, 2, 1, 0]
+
+    assert Enum.zip_with(advance.working_chord.from, [3, 1.1, -1], &abs(&1 - &2)) |> Enum.max() <
+             1.0e-9
+
+    assert_in_delta advance.working_chord.extent, 1.652716932344, 1.0e-9
+    assert advance.retained_tail == nil
+    assert advance.eligible_restep == nil
+    assert advance.verse.here.boundaries == Enum.to_list(0..13)
+    assert advance.verse.across.boundaries == Enum.to_list(13..26)
+    assert advance.verse.u13.id == "inscription-letter-13"
+    assert advance.verse.u13.mounted_return.finite_line == nil
+    assert advance.verse.pretend_opening.registered_boundary == 0.72
+    assert Enum.zip_with(advance.helix.pitch, [0, 1, 0], &abs(&1 - &2)) |> Enum.max() < 1.0e-9
+    assert Enum.zip_with(inverse.helix.pitch, [0, 0, -1], &abs(&1 - &2)) |> Enum.max() < 1.0e-9
+    assert Enum.map(advance.helix.stations, & &1.index) == Enum.to_list(0..16)
+    assert advance.helix.terminal_binding == nil
+    assert inverse.helix.inverse_residual < 1.0e-9
+
     assert native.body.seat == [3, 1, -3]
     assert length(native.body.hip_three) == 3
     assert length(native.prepared.ordered_four) == 4

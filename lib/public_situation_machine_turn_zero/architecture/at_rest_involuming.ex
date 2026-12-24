@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInvoluming do
     AtRestNettingSweep,
     AtRestPlaneRegister,
     AtRestPurchasingReferences,
+    AtRestStagedAdvance,
     CardRelationings,
     Computatorium,
     ConjointZero,
@@ -168,6 +169,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInvoluming do
     |> then(
       &Map.put(&1, :bilateral_purchasing, AtRestBilateralPurchasing.read(&1, origin, chart))
     )
+    |> then(&Map.put(&1, :staged_advance, AtRestStagedAdvance.local(cards, &1, chart)))
   end
 
   defp retained(

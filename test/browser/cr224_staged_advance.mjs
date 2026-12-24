@@ -1,0 +1,214 @@
+import assert from "node:assert/strict"
+import {readFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+const fixture = JSON.parse(await readFile(process.env.PSM_CR224_FIXTURE_FILE, "utf8"))
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:4374\/machine\/at-rest$/)
+assert.match(build, /^[a-f0-9]{40}$/)
+
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+const errors = []
+
+async function enter(profile, method) {
+  const ctx = await browser.newContext({
+    viewport: method === "touch" ? {width: 390, height: 840} : {width: 1280, height: 920},
+    hasTouch: method === "touch", reducedMotion: "reduce"
+  })
+  const page = await ctx.newPage()
+  page.setDefaultTimeout(30000)
+  page.on("pageerror", error => errors.push(error.message))
+  const press = el => method === "keyboard" ? el.press("Enter") : method === "touch" ? el.tap() : el.click()
+  const details = async el => {
+    if (await el.getAttribute("open") === null) await press(el.locator(":scope > summary"))
+  }
+  assert.equal((await page.goto(entrance)).status(), 200)
+  await details(page.locator(".phx-connected #steward-profile"))
+  const form = page.locator("#steward-credentials")
+  await form.locator("#profile_name").fill(profile)
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
+  await form.locator('[name="profile[action]"][value="return"]').click()
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+  assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
+  const open = async () => {
+    await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+    await details(page.locator("#at-rest-things"))
+    await press(page.locator("#at-rest-choice-ninth-perch"))
+    await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+    await details(page.locator("#at-rest-understage"))
+    await details(part("harbor"))
+    await details(part("exchange"))
+  }
+  const panel = page.locator("[data-docent-furnishing]")
+  const part = key => panel.locator(`[data-en-${key}]`)
+  const control = key => panel.locator(`[data-docent="furnishing-${key}"]`)
+  const act = async (key, pattern) => {
+    await press(control(`ex-${key}`))
+    const status = part("ex-status")
+    await status.getByText(pattern).waitFor().catch(async error => {
+      throw new Error(`${key}: ${await status.textContent()}`, {cause: error})
+    })
+  }
+  const snapshot = () => page.locator("#at-rest-hook").evaluate(node => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    return {standing: app.context.standing, restep: app.context.restep,
+      selected: app.context.selected, view: app.aperture.dataset.view}
+  })
+  const fill = token => part("ex-invitation").fill(token)
+  await open()
+  const send = fields => page.locator("#at-rest-hook").evaluate((node, fields) => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    return new Promise(resolve => app.sendPreference("at-rest-harbor-exchange", {
+      source: app.context.selected.source, purpose: "harbor-regard", ...fields
+    }, resolve))
+  }, fields)
+  const result = async () => JSON.parse(await part("ex-result").textContent())
+  return {ctx, page, part, control, act, snapshot, fill, press, open, send, result}
+}
+
+try {
+  const evidence = []
+  for (const pair of fixture) {
+    const teacher = await enter(pair.teacher, "pointer")
+    const pupil = await enter(pair.pupil, "keyboard")
+    const foreign = await enter(pair.foreign, "pointer")
+    const outgoing = {outgoing: pair.outgoing}
+    const invitation = {invitation: pair.invitation}
+    const prior = await pupil.snapshot()
+    const teacherPrior = await teacher.snapshot()
+
+    const outside = await foreign.send({action: "metadata", ...invitation})
+    assert.match(outside.refusal, /reference is unavailable/)
+    const wrongDirection = await teacher.send({action: "metadata", ...invitation})
+    assert.match(wrongDirection.refusal, /reference is unavailable/)
+    await foreign.ctx.close()
+
+    await teacher.part("ex-kind").selectOption("acquired")
+    await teacher.act("own", /native square units|Looking continues/)
+    await teacher.part("ex-issued").selectOption(pair.outgoing)
+    await teacher.act("recover", /Current private Hailing/)
+    assert.equal((await teacher.result()).shared_study, null)
+
+    await pupil.fill(pair.invitation)
+    await pupil.act("metadata", /Private Regard/)
+    assert.doesNotMatch(await pupil.part("ex-status").textContent(), /Shared lesson/)
+    await pupil.act("receive-hailing", /Receipt of Hailing/)
+    const accepted = await pupil.result()
+    assert.equal((await teacher.send({action: "outcome", ...outgoing})).shared_study, null)
+
+    const chart = pair.chart
+    const wrong = await pupil.send({
+      action: "stage-center", ...invitation, chart, registration: accepted.registration, center: [0, 0, 0]
+    })
+    assert.match(wrong.refusal, /reference is unavailable/)
+    assert.equal((await teacher.send({action: "outcome", ...outgoing})).shared_study, null)
+
+    await pupil.part("harbor-chart").selectOption(chart)
+    await pupil.act("metadata", /Receipt of Hailing/)
+    await pupil.act("stage-center", /Shared lesson.*repeated/)
+    const staged = await pupil.result()
+    const shared = staged.shared_study
+    assert.equal(staged.chart, chart)
+    assert.equal(staged.acquisition, null)
+    const advance = staged.staged_advance
+    assert.equal(advance.current.registration, staged.registration)
+    assert.equal(advance.current.source_term, staged.path.term)
+    assert.notEqual(advance.current.term, advance.current.source_term)
+    assert.equal(advance.current.turn, 0)
+    assert.deepEqual(advance.stages.map(stage => stage.reference_height), [2.63, 2.76, 2.89, 3.02])
+    assert.deepEqual(advance.stages.map(stage => stage.extent), [0, .13, .26, .39])
+    assert.deepEqual(advance.return_order, [3, 2, 1, 0])
+    for (const row of advance.stages) {
+      assert.deepEqual(row.tail, advance.reference_tail.endpoints)
+      assert.ok(row.inverse_residual < 1e-9)
+    }
+    assert.equal(advance.regarding.furnishing.office, "W FROM HERE")
+    assert.equal(advance.regarding.approaching.office, "M FROM approaching Standing")
+    assert.equal(advance.regarding.finite_receiver, null)
+    assert.equal(advance.retained_tail.turn, 1)
+    assert.equal(advance.eligible_restep, null)
+    assert.equal(advance.verse.u13.id, "inscription-letter-13")
+    assert.equal(advance.verse.u13.mounted_return.finite_line, null)
+    assert.equal(advance.verse.extent_correspondence.ordered_signed_measure, null)
+    assert.equal(advance.helix.stations.length, 17)
+    const expectedPitch = chart === "A" ? [0, 1, 0] : [0, 0, -1]
+    assert.ok(advance.helix.pitch.every((value, axis) => Math.abs(value - expectedPitch[axis]) < 1e-9))
+    assert.equal(advance.helix.terminal_binding, null)
+    const prepared = staged.prepared_purchasing
+    assert.equal(prepared.structural_five.extent, 0.01)
+    assert.ok(Math.abs(prepared.structural_five.magnitude - 0.005411961001) < 1e-12)
+    assert.equal(prepared.up_one.extent, 1)
+    assert.equal(prepared.facing.selected_fold, null)
+    assert.equal(prepared.recupping.degrees, 180)
+    assert.equal(prepared.recupping.applied, false)
+    assert.equal(prepared.machine_wrist.supported_cylinder_axis, null)
+    assert.ok(prepared.cushion.margin < 0)
+    assert.ok(prepared.upper_rail.inverse_residual < 1e-9)
+    assert.ok(prepared.upper_rail.nodal_displacements.slice(2).every(n => n < 1e-9))
+    assert.equal(prepared.gallery.doors.length, 8)
+    assert.ok(prepared.gallery.doors.every(door => door.inverse_residual < 1e-9))
+    assert.equal(shared.phase, "staged · RE-SEATING")
+    assert.equal(shared.source.particular, "repeated")
+    assert.deepEqual(shared.source.extent, [3, 10])
+    assert.equal(shared.source.turn, 1)
+    assert.notDeepEqual(shared.charts.A.center, shared.charts.B.center)
+    assert.deepEqual(Object.keys(shared.source).sort(), ["extent", "file", "particular", "reference", "turn"])
+
+    await teacher.act("recover", /Shared lesson.*repeated/)
+    assert.deepEqual((await teacher.result()).shared_study, shared)
+
+    await pupil.part("harbor-chart").selectOption(chart === "A" ? "B" : "A")
+    await pupil.act("metadata", /Shared lesson.*repeated/)
+    await pupil.act("stage-center", /Shared lesson.*repeated/)
+    const reciprocal = await pupil.result()
+    assert.deepEqual(reciprocal.shared_study, shared)
+    assert.deepEqual(reciprocal.staged_advance.stages.map(row => row.reference_height),
+      advance.stages.map(row => row.reference_height))
+    assert.notDeepEqual(reciprocal.staged_advance.axis, advance.axis)
+    assert.deepEqual(reciprocal.staged_advance.current.file, advance.current.file)
+    assert.equal(reciprocal.prepared_purchasing.gallery.yaw, prepared.gallery.yaw)
+    assert.deepEqual(reciprocal.prepared_purchasing.gallery.doors.map(door => door.threshold),
+      prepared.gallery.doors.map(door => door.threshold))
+    assert.notDeepEqual(reciprocal.prepared_purchasing.gallery.stanchion, prepared.gallery.stanchion)
+    assert.deepEqual(await pupil.snapshot(), prior)
+    assert.deepEqual(await teacher.snapshot(), teacherPrior)
+
+    await pupil.page.reload()
+    await pupil.open()
+    await pupil.part("harbor-chart").selectOption(chart)
+    await pupil.fill(pair.invitation)
+    await pupil.act("metadata", /Shared lesson.*repeated/)
+    assert.deepEqual((await pupil.result()).shared_study, shared)
+    await pupil.act("stage-center", /Three .13 PRETEND advances.*Tail held/)
+    assert.deepEqual((await pupil.result()).staged_advance, advance)
+
+    await teacher.act("revoke", /withdrawn/)
+    const expired = await pupil.send({action: "metadata", ...invitation})
+    assert.match(expired.refusal, /reference is unavailable/)
+    const retired = await teacher.send({action: "outcome", ...outgoing})
+    assert.match(retired.refusal, /reference is unavailable/)
+    const returned = await pupil.snapshot()
+    assert.equal(returned.standing.turn, prior.standing.turn)
+    assert.equal(returned.restep?.token, prior.restep?.token)
+    evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
+      wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true,
+      sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
+      structuralSeparation: prepared.structural_five.magnitude,
+      normalsDot: prepared.facing.signed_normal_dot,
+      fixedRail: prepared.upper_rail.axis_points,
+      cushionMargin: prepared.cushion.margin,
+      foldHeld: prepared.facing.selected_fold === null, stageHeights: advance.stages.map(row => row.reference_height),
+      fittedStepHeld: advance.eligible_restep === null, pitch: advance.helix.pitch,
+      retainedTailSource: advance.retained_tail.source})
+    await pupil.ctx.close()
+    await teacher.ctx.close()
+  }
+  assert.deepEqual(errors, [])
+  console.log(JSON.stringify({build, evidence}))
+} finally {
+  await browser.close()
+}

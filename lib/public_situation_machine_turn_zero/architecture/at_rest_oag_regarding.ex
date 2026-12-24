@@ -253,6 +253,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
         basis
       )
 
+    center_through = AtRestCenterThrough.read(clip, cards, holding, stage, target)
+    advance = stage[:staged_advance]
+
     %{
       office: "Conjoint OAG · current accepted Harbor",
       source:
@@ -286,7 +289,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       table_reference: clip.wrist_trial.division,
       law_status: get_in(incidence, [:closure, :law]),
       material_regard: AtRestMaterialRegard.read(cards, context, clip, stage),
-      center_through: AtRestCenterThrough.read(clip, cards, holding, stage, target),
+      center_through: center_through,
+      staged_advance: advance,
+      bobbining_read:
+        if(advance,
+          do: %{
+            comparison: center_through.cob.comparison,
+            pitch: advance.helix.pitch,
+            held: center_through.cob.refusal,
+            interpolation_parameter: center_through.cob.parameter
+          }
+        ),
       terminal: terminal_offices(incidence[:closure], grounded, chart, basis)
     }
   end

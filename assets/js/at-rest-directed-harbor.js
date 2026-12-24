@@ -342,6 +342,9 @@ export class DirectedHarbor {
         `OVER ACROSS ${point(grounded.delta)} · Return ${point(grounded.return_delta)} · ${grounded.span.toFixed(9)} EX-TENTS · inverse ${grounded.inverse.toExponential(3)}`,
         `Fixed Camera ${point(grounded.camera)}`,
         ...oagRead,
+        ...(oag?.bobbining_read?.comparison ? [
+          `BOBBINING elevation · recorded ${oag.bobbining_read.comparison.actual_elevation?.toFixed(6) ?? "held"}° · PRETEND ${oag.bobbining_read.comparison.pretend_elevation?.toFixed(6) ?? "held"}° · interpolation held`
+        ] : []),
         ...groundwardRead,
         ...(pair ? [
           ...endpoint(pair.ft),
@@ -615,6 +618,15 @@ export class DirectedHarbor {
           ? "Staged toward my TWO CENTER · SIX finite Regarding."
           : "Staged toward my TWO CENTER · " + stage.six.refusal
         part("result").textContent = JSON.stringify(stage, null, 2)
+        const advances = stage.staged_advance
+        if (advances) {
+          const course = advances.stages.map(row => row.reference_height.toFixed(2)).join(" → ")
+          status.textContent += ` · Three .13 PRETEND advances · ${course} · Tail held.`
+          const frame = advances.current.scope
+          if (frame && advances.regarding.furnishing && advances.regarding.approaching) {
+            status.textContent += " W FROM HERE / M FROM approaching Standing · finite receiver held."
+          }
+        }
         const prepared = stage.prepared_purchasing
         if (prepared) {
           status.textContent += " · .01 alongside .01 · structural comparison · elected fold held."
