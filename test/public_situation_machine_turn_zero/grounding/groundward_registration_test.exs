@@ -181,7 +181,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
     current = cards(a.token)
     before = snapshots([a, b])
     root = registered(a.token)
-    restep = AtRestRestep.read(current, "personal", lock)
+    restep = AtRestRestep.read(current, "personal", lock, expected(a.token))
     crossing = Enum.find(AtRestScene.read().things, &(&1.id == "projectioning-crossing"))
     held = AtRestObservationaryNetting.reference(crossing, "crossing")
 
@@ -195,6 +195,12 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
         assert report.elected_cross.turn == 0
         assert report.elected_cross.corners == restep.elected_line.charts[chart]
         assert report.crossing.corners == reading.crossing.corners
+        assert report.pointing.finite
+        assert report.pointing.elected_rooming == nil
+        assert report.centered.ordered_face_references == 8
+        assert report.centered.opposite_face_correspondence == nil
+        assert Enum.all?(report.centered.crossing.corners, &(&1.residual < 1.0e-9))
+        assert Enum.all?(report.centered.locked.corners, &(&1.residual < 1.0e-9))
 
         assert report.disposition.threshold.endpoints ==
                  Enum.map([[1, 0, -1], [5, 0, -1]], &CardRelationings.point(&1, chart))
@@ -220,6 +226,16 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
     assert native.elected_cross.reference == reciprocal.elected_cross.reference
     assert native.elected_cross.corners == reciprocal.elected_cross.inverse_corners
     assert native.crossing.corners == reciprocal.crossing.inverse_corners
+    assert_in_delta native.pointing.pointed_extent, reciprocal.pointing.pointed_extent, 1.0e-9
+
+    assert reciprocal.pointing.from |> CardRelationings.native_point("B") == native.pointing.from
+
+    assert reciprocal.pointing.toward |> CardRelationings.native_point("B") ==
+             native.pointing.toward
+
+    assert native.centered.seated_to_regarding.reverse_endpoints ==
+             [native.centered.crossing.center, native.centered.seated_to_regarding.from]
+
     assert snapshots([a, b]) == before
     assert TheatreStanding.current_turn(cards(a.token)) == nil
 
@@ -256,9 +272,35 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
     assert receipt["phase"] == "locative PRETEND"
     assert receipt["identity"]["turn"] == 0
     assert receipt["identity"]["file"] == root.files.prepared.file
+    assert receipt["standing_landinging"]["door"] == root.locative.door
+    assert receipt["selection"]["pointing"]["finite"]
+    assert receipt["selection"]["pointing"]["pointed_extent"] > 0
+    assert receipt["selection"]["pointing"]["elected_rooming"] == nil
+
+    assert receipt["selection"]["centered"]["crossing"]["center"] ==
+             native.centered.crossing.center
+
+    assert receipt["selection"]["centered"]["opposite_face_correspondence"] == nil
+    refute receipt["moved_pointing"]["finite"]
+    assert receipt["moved_pointing"]["pointed_extent"] == nil
+    assert Enum.all?(receipt["native"]["roomings"], &(!get_in(&1, ["incidence", "finite"])))
     assert length(receipt["native"]["quadrangling"]) == 16
     assert length(receipt["native"]["roomings"]) == 8
-    assert {:ok, {^receipt, false}} = meet.(a, 0, 1)
+    assert {:ok, {repeated, false}} = meet.(a, 0, 1)
+    assert repeated == receipt
+
+    foreign_selection = put_in(held, [:crossing, :source], "foreign source")
+
+    assert {:error, :unqualified_netting} =
+             Grounding.meet_netting(
+               a.token,
+               "personal",
+               expected(a.token),
+               lock,
+               foreign_selection,
+               0,
+               1
+             )
 
     assert receipt ==
              Grounding.netting_receipt(a.token, "personal", expected(a.token), held.reference)

@@ -16,6 +16,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestExtent,
     AtRestNativeIII,
     AtRestNettingSweep,
+    AtRestScene,
     AtRestObservationaryNetting,
     AtRestRestep,
     AtRestOpening,
@@ -172,15 +173,18 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              {:ok, scope, lane, root, identity} <-
                netting_context(row, owner, holding, expected, held.reference),
              cards <- lane["cardMotor"],
-             restep <- AtRestRestep.read(cards, holding, lock),
+             restep <- AtRestRestep.read(cards, holding, lock, expected),
              %{token: token} when is_binary(token) <- restep,
+             crossing <-
+               Enum.find(AtRestScene.read().things, &(&1.id == "projectioning-crossing")),
+             ^held <- AtRestObservationaryNetting.reference(crossing, "crossing"),
              preview <-
                AtRestObservationaryNetting.preview(cards, restep, held, "A", "center", 0),
-             %{elected_cross: elected, sweep: %{travel: travel} = sweep} <-
+             %{sweep: %{travel: travel} = sweep} = registration <-
                AtRestObservationaryNetting.registration(preview, root, restep),
              %{meeting: true} <-
                AtRestNettingSweep.sample(sweep, prior * travel, current * travel) do
-          store_netting(row, scope, lane, root, identity, elected, sweep, current * travel)
+          store_netting(row, scope, lane, root, identity, registration, current * travel)
         else
           _ -> Repo.rollback(:unqualified_netting)
         end
@@ -211,12 +215,27 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  defp store_netting(row, scope, lane, root, identity, elected, sweep, displacement) do
+  defp store_netting(row, scope, lane, root, identity, registration, displacement) do
+    %{elected_cross: elected, sweep: sweep, crossing: crossing} = registration
+    pointing = registration.pointing
+    native = AtRestNettingSweep.receipt_geometry(sweep, displacement, "A")
+
+    selection =
+      json_map(%{
+        source: crossing.source,
+        reference: crossing.reference,
+        pocket: elected.pocket,
+        address: elected.address,
+        road: elected.road,
+        pointing: pointing,
+        centered: registration.centered
+      })
+
     receipts = lane["observationaryNetting"] || %{}
     key = to_string(identity["turn"])
 
     case receipts[key] do
-      %{"identity" => ^identity} = receipt ->
+      %{"identity" => ^identity, "selection" => saved} = receipt when saved == selection ->
         {receipt, false}
 
       nil ->
@@ -227,13 +246,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
             phase: "locative PRETEND",
             lock: elected.reference,
             originating_occurrence: root.occurrence,
+            standing_landinging: root.locative,
+            selection: selection,
             file: elected.file,
             pocket: elected.pocket,
             address: elected.address,
-            native: AtRestNettingSweep.receipt_geometry(sweep, displacement, "A")
+            native: native,
+            moved_pointing:
+              AtRestNettingSweep.pointing(native.framing, pointing.from, pointing.toward)
           }
-          |> Jason.encode!()
-          |> Jason.decode!()
+          |> json_map()
 
         standing =
           put_in(
@@ -249,6 +271,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         Repo.rollback(:different_netting_already_registered)
     end
   end
+
+  defp json_map(map), do: map |> Jason.encode!() |> Jason.decode!()
 
   defp registration_root(owner, scope, lane, cards, revision) do
     holding = lane["folder"]["id"]

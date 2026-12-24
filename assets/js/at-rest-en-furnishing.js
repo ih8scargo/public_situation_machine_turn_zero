@@ -1310,6 +1310,11 @@ export class AtRestEnFurnishing {
     const table = read.table
     const registration = read.grounding_registration
     const receipt = registration?.disposition.appointed_netting
+    const placed = registration?.centered
+    const filed = receipt?.selection?.pointing
+    const extent = pointing => pointing.finite
+      ? `${pointing.pointed_extent.toFixed(8)} EX-TENT`
+      : "MISS"
     this.element("netting-sweep").hidden = !registration?.sweep?.finite
     const study = [
       `Held ${read.target.id} · ${read.reference} · ${read.chart}`,
@@ -1323,7 +1328,15 @@ export class AtRestEnFurnishing {
         registration.disposition.next,
         `Appointed OVER ACROSS ${registration.disposition.threshold.endpoints.map(point).join(" → ")}`,
         `${registration.axle.points.length} filed ROOMING thresholds · EYE on the signed axle`,
-        ...(receipt ? [`Appointed PRETEND Netting · TURN ${receipt.identity.turn} · ${receipt.reference}`] : [])
+        ...(placed ? [
+          `Seated ↔ Regarding · ${point(placed.seated_to_regarding.from)} ↔ ${point(placed.seated_to_regarding.toward)}`,
+          `Crossing FOUR and LOCK FOUR · ${placed.ordered_face_references} ordered references · normal dot ${placed.signed_normal_dot.toFixed(6)} · cubical opposite face held`
+        ] : []),
+        ...(receipt ? [`Appointed PRETEND Netting · TURN ${receipt.identity.turn} · ${receipt.reference}`] : []),
+        ...(filed ? [
+          `Filed Pointed EX-TENT · native A · ${extent(filed)} · ${point(filed.from)} → ${point(filed.toward)}`,
+          `Same signed Pointing on moved framing · ${extent(receipt.moved_pointing)}`
+        ] : [])
       ] : []),
       `Groundward ${point(read.groundward)} · Seat ${point(read.seat)} · sacral ${point(read.pittoning.sacral)}`,
       `Left hip ${point(read.pittoning.hips.left)} · right hip ${point(read.pittoning.hips.right)}`,
@@ -1347,8 +1360,12 @@ export class AtRestEnFurnishing {
     const key = `netting/${read.reference}/${read.chart}/${this.nettingMove}/${table.degrees}`
     this.renderCornering(read.cornering, desired, key)
     desired.set(key + "/tunneling", {path: [read.origin, read.target.point], color: 0xffcf89})
-    const displayedCross = this.nettingFraming ?? read.crossing.corners
-    desired.set(key + "/crossing", {path: [...displayedCross, displayedCross[0]], color: 0x8ed0c4})
+    const crossing = read.crossing.corners
+    desired.set(key + "/crossing", {path: [...crossing, crossing[0]], color: 0x8ed0c4})
+    if (this.nettingFraming) {
+      const moved = this.nettingFraming
+      desired.set(key + "/moved-framing", {path: [...moved, moved[0]], color: 0xf3ca83})
+    }
     if (registration)
       desired.set(key + "/threshold", {path: registration.disposition.threshold.endpoints, color: 0xffcf89})
     desired.set(key + "/pittoning", {

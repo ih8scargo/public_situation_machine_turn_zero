@@ -141,6 +141,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     references = AtRestNettingSweep.references(ground, chart)
     sweep = AtRestNettingSweep.comparison(references, reading.crossing.corners, elected, chart)
 
+    pointing =
+      if elected do
+        Map.merge(
+          AtRestNettingSweep.pointing(
+            reading.crossing.corners,
+            reading.origin,
+            reading.target.point
+          ),
+          %{
+            source:
+              "AtRestObservationaryNetting.preview/7 · held virtual Eye toward elected Crossing",
+            receiver: reading.crossing.source,
+            elected_rooming: nil
+          }
+        )
+      end
+
     %{
       grounding: ground,
       crossing: %{
@@ -153,6 +170,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
       },
       elected_cross: elected,
       sweep: sweep,
+      pointing: pointing,
+      centered: AtRestNettingSweep.centered(sweep, reading, elected),
       axle: references.axle,
       engagingmenting:
         opening
@@ -191,7 +210,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
          chart
        )
        when is_binary(token) and is_map(source) do
+    owner_scope = ground.owner_scope
+
     with %{
+           owner_scope: ^owner_scope,
            preceding: ^turn,
            source: ^source,
            charts: charts,

@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNettingSweep do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
+    CardThreshold,
     ClaspedSections,
     ProjectioningManifold,
     ResponsiveApproach
@@ -99,6 +100,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNettingSweep do
 
   def comparison(_, _, _, _), do: nil
 
+  @doc "Register both ordered source frames before any affine displacement."
+  def centered(%{entering: centered, original: locked}, reading, elected) do
+    corners = reading.crossing.corners
+    seat = reading.seat
+    toward = sub(centered.center, seat)
+
+    %{
+      crossing: source_frame(centered, corners),
+      locked: source_frame(locked, elected.corners),
+      ordered_face_references: length(corners) + length(elected.corners),
+      signed_normal_dot: dot(List.last(centered.basis), List.last(locked.basis)),
+      seated_to_regarding: %{
+        from: seat,
+        toward: centered.center,
+        direction: toward,
+        reverse_endpoints: [centered.center, seat],
+        reverse_direction: sub(seat, centered.center),
+        seat_in_centered_basis: CardThreshold.chart(seat, centered.center, centered.basis)
+      },
+      opposite_face_correspondence: nil
+    }
+  end
+
+  def centered(_, _, _), do: nil
+
+  defp source_frame(%{center: center, basis: basis} = frame, [a, b, c, d] = corners) do
+    offsets =
+      for point <- corners do
+        local = CardThreshold.chart(point, center, basis)
+        inverse = CardThreshold.resolve(local, center, basis)
+
+        %{
+          point: point,
+          outward: sub(point, center),
+          extent: norm(sub(point, center)),
+          local: local,
+          returned: inverse,
+          residual: norm(sub(point, inverse))
+        }
+      end
+
+    Map.merge(frame, %{
+      corners: offsets,
+      ordered_edges: Enum.zip_with(corners, [b, c, d, a], &norm(sub(&2, &1))),
+      diagonals: [norm(sub(c, a)), norm(sub(d, b))]
+    })
+  end
+
   @doc "Test one affine interval of a live, fixed-frame PRETEND sweep."
   def sample(%{finite: true, travel: travel, scores: scores, last_contact: last}, previous, next)
       when is_number(previous) and is_number(next) and previous >= 0 and previous <= travel and
@@ -140,6 +189,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNettingSweep do
               )
           }
         end
+    }
+  end
+
+  @doc "Read the actual directed source leg independently of the eight ROOMING probes."
+  def pointing(corners, from, toward) do
+    direction = sub(toward, from)
+    span = norm(direction)
+    cut = ProjectioningManifold.incidence(corners, from, direction)
+    finite = cut && finite?(cut)
+
+    %{
+      from: from,
+      toward: toward,
+      direction: direction,
+      aim_span: span,
+      incidence: cut,
+      finite: finite == true,
+      pointed_extent: if(finite, do: norm(sub(cut.point, from)))
     }
   end
 
