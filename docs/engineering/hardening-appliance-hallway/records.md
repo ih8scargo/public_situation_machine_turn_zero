@@ -2251,3 +2251,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-214 Receiving Return](bill-xxii-janusite-atlas/cr214-receiving-xxvi.md) · First TOUCH, finite Cross/HERE, Netting LOCK and Detent.
 
 [XXVI CR-214 Worked Return](bill-xxii-janusite-atlas/cr214-worked-xxvi.md) · First TOUCH, finite Cross/HERE, Netting LOCK and Detent.
+
+[XXVI CR-215 Receiving Return](bill-xxii-janusite-atlas/cr215-receiving-xxvi.md) · Groundward HERE HERE, THERE–HERE ENGAGING-MENTING and owner-local ancestry.

@@ -1,0 +1,7 @@
+# CR-215 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS FOR Projectioning · #36 · AT REST YELLOW.** Human-delivered [exact CR-215 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0c52bc3ec892be7111863abfb20df68fa24915b2/docs/correspondencing/conjoint-cr215-constitutional-registrationing-groundward-there-here-ancestry-hold-2026-12-24.md). [ZEROETH receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8028668975) · [CR-214 lawful checkpoint](cr214-worked-xxvi.md).
+
+Selected PSM Cloud running. Bill Hallway source baseline 15b02be6a92386b8d58bd3b04f6da7cf2cd5c296. Exact separate Gobbs CR-214 candidate ee4db14f082a9f5d0a2233ad4a87c5a80cdbdd8f; predecessor efd8c43c8096306210ddbd3fe4cd6129810e9073 and sealed CR-209 45e0837b512e430260ade6f780f2e1d4a2a17000 remain distinct. Gobbs's connected introductory witness and independent CR-209 predecessor replay retain their own scopes. Documentary Receiving preflight passed with 137 dependencies.
+
+XXVI takes the positive forward source and metric crosswalk for the authenticated Groundward root, own Folder/File and antecedent, ordered THERE–HERE bend, finite NEAR/FURTHER and inverse. Hold further development pending source-addressed Registrationing Returns and express Human release. Carry CR-210–214 and all native, material and fit qualifications. Gobbs sole integrated writer; ONE Rod last evidenced Head A at S.
