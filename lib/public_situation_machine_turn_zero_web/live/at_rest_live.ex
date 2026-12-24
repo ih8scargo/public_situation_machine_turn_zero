@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SameMaterialGeometry,
     SameMaterialSource,
     AtRestEmbodiedCob,
+    AtRestGroundwardIncidence,
     AtRestObservationaryNetting,
     AtRestPurchasingSurfacing,
     HeldPurchase,
@@ -1642,7 +1643,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                  Map.get(params, "wrist_pose", "straight")
                ) do
             %{} = clip ->
-              {:reply, %{clip: clip}, socket}
+              crossing = socket.assigns.sources["projectioning-crossing"]
+
+              case AtRestGroundwardIncidence.read(clip, crossing, params) do
+                %{e: %{} = _comparison} = ground ->
+                  {:reply, %{clip: Map.put(clip, :groundward_incidence, ground)}, socket}
+
+                _ ->
+                  {:reply,
+                   %{
+                     refusal:
+                       "Choose a filed corner, Gallery ROOMING, Place preview and E source."
+                   }, socket}
+              end
 
             _ ->
               {:reply, %{refusal: "Select a supported Purchasing extent on this signed CENTER."},

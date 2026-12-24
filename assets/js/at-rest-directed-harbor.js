@@ -238,6 +238,9 @@ export class DirectedHarbor {
     this.part("center-extent").value = "center"
     this.part("center-wrist").value = "straight"
     this.part("center-status").textContent = this.part("center-reading").textContent = ""
+    this.part("groundward-face").hidden = true
+    this.part("groundward-controls").open = false
+    for (const key of ["corner", "room", "place", "e", "e-view"]) this.part("groundward-" + key).selectedIndex = 0
     this.clearCenterDrawing()
     this.part("status").textContent = this.part("result").textContent = ""
     if (forget) {
@@ -277,13 +280,19 @@ export class DirectedHarbor {
     const status = part("center-status")
     const reading = part("center-reading")
     status.textContent = "Checking the accepted CENTER and signed Surfacing."
+    const rooming = part("groundward-room").value
+    const eSource = part("groundward-e").value
     host.appliance.sendPreference("at-rest-center-clip", {
       action, source:host.source, reference:stagedCenter.reference, chart:stagedCenter.chart,
-      choice:part("center-extent").value, wrist_pose:part("center-wrist").value
+      choice:part("center-extent").value, wrist_pose:part("center-wrist").value,
+      corner:Number(part("groundward-corner").value), place:part("groundward-place").value,
+      e_view:part("groundward-e-view").value,
+      ...(rooming ? {rooming} : {}), ...(eSource ? {e_source:eSource} : {})
     }, reply => {
       if (this.clipRequest !== request || this.stagedCenter !== stagedCenter) return
       this.clipRequest = null
       this.clearCenterDrawing()
+      part("groundward-face").hidden = true
       reading.textContent = ""
       part("center-return").hidden = true
       if (reply.refusal) {
@@ -293,10 +302,11 @@ export class DirectedHarbor {
       if (reply.returned && reply.registration === stagedCenter.registration) {
         status.textContent = "Returned to the same accepted CENTER."
         part("center-wrist").value = "straight"
+        for (const key of ["corner", "room", "place", "e", "e-view"]) part("groundward-" + key).selectedIndex = 0
         part("center-regard").focus()
         return
       }
-      const {surface, clip, visual, grounded, cob_pair:pair, wrist_trial:wrist, chart, registration, receiver, term, turn, pathway} = reply.clip
+      const {surface, clip, visual, grounded, cob_pair:pair, wrist_trial:wrist, groundward_incidence:incidence, chart, registration, receiver, term, turn, pathway} = reply.clip
       const point = p => "[" + p.map(n => Number(n.toFixed(9))).join(", ") + "]"
       const finite = cut => cut ? `${cut.finite ? "finite encounter" : "finite MISS"} ${point(cut.point)} · t=${cut.parameter.toFixed(9)}` : "parallel or no finite cut"
       const leg = measure => `${point(measure.from)} → ${point(measure.toward)} · ${measure.developed.toFixed(9)} EX-TENTS · bearing ${point(measure.bearing)} · normal ${measure.signed_normal.toFixed(9)} · lateral ${measure.lateral.toFixed(9)}`
@@ -309,6 +319,7 @@ export class DirectedHarbor {
         `Developed ${trial.developed.toFixed(9)} · chord ${trial.chord.toFixed(9)} · bend ${trial.bend.toFixed(9)}° · inverse ${trial.inverse.toExponential(3)}`,
         `Water Table ${trial.cuts.map(cut => `${cut.face} ${cut.bore ? "bore" : cut.finite ? "stock" : "outside"}`).join(" · ")} · fitted clearance held`
       ]
+      const groundwardRead = this.groundwardRead(incidence, point)
       status.textContent = "Clipped signed FIVE through own visual COB."
       part("center-return").hidden = false
       reading.textContent = [
@@ -323,6 +334,7 @@ export class DirectedHarbor {
         `Groundward corners ${grounded.corners.map(point).join(" → ")}`,
         `OVER ACROSS ${point(grounded.delta)} · Return ${point(grounded.return_delta)} · ${grounded.span.toFixed(9)} EX-TENTS · inverse ${grounded.inverse.toExponential(3)}`,
         `Fixed Camera ${point(grounded.camera)}`,
+        ...groundwardRead,
         ...(pair ? [
           ...endpoint(pair.ft),
           ...endpoint(pair.tf),
@@ -344,6 +356,12 @@ export class DirectedHarbor {
         const drawing = this.centerDrawing = this.stroke(surface.corners, 0x76d7cd, {closed:true})
         drawing.add(this.stroke(grounded.corners, 0xa5ba73, {closed:true}))
         drawing.add(this.stroke([grounded.center, surface.center], 0xa5ba73))
+        if (incidence) {
+          drawing.add(this.stroke(incidence.near.corners, 0x9eaedc, {closed:true}))
+          drawing.add(this.stroke([grounded.center, incidence.selected.point], 0x9eaedc))
+          drawing.add(this.stroke(incidence.gallery.table_path, 0xe0a56c))
+          if (incidence.e.mode === "spatial") for (const path of incidence.e.paths) drawing.add(this.stroke(path, 0xfff1c9))
+        }
         if (pair) {
           const drawTrial = trial => [trial.incoming.from, trial.table, trial.reserved.toward]
           drawing.add(this.stroke(drawTrial(pair.ft.trial), 0xffdc82))
@@ -355,6 +373,58 @@ export class DirectedHarbor {
         host.appliance.invalidate()
       }
     })
+  }
+
+  groundwardRead(read, point) {
+    if (!read) return []
+    const {part} = this
+    const {selected, near, far, gallery, e, resolution} = read
+    const select = (key, rows, active) => {
+      const input = part("groundward-" + key)
+      if (input.options.length !== rows.length) {
+        input.replaceChildren(...rows.map(([value,title]) => new Option(title,String(value))))
+      }
+      input.value = String(active)
+    }
+    select("corner", read.choices.map(row => [row.address, `${row.source} · corner ${row.corner}`]), selected.address)
+    select("room", read.survey.map(row => [row.id,row.id]), gallery.id)
+    select("e", e.choices.map(row => [row.id,`${row.word} · ${row.id}`]), e.id)
+
+    const canvas = part("groundward-face")
+    if (e.mode === "face-on") {
+      canvas.hidden = false
+      const ctx = canvas.getContext("2d")
+      ctx.clearRect(0,0,canvas.width,canvas.height)
+      ctx.strokeStyle = "#a54129"
+      ctx.lineWidth = 3
+      const extent = 48 / Math.max(...e.face_on.flat(2).map(Math.abs))
+      for (const [from,toward] of e.face_on) {
+        ctx.beginPath()
+        ctx.moveTo(canvas.width / 2 + from[0]*extent, canvas.height / 2 - from[1]*extent)
+        ctx.lineTo(canvas.width / 2 + toward[0]*extent, canvas.height / 2 - toward[1]*extent)
+        ctx.stroke()
+      }
+    }
+    const cut = value => value.point
+      ? `${value.status} · ${point(value.point)} · UV (${value.uv.map(n=>n.toFixed(6)).join(", ")})`
+      : value.status
+    return [
+      `Place preview · ${read.place} · measured device frame unavailable`,
+      read.resource,
+      `Near FOUR Crossing · ${near.source} · ${point(near.center)} · basis ${near.basis.map(point).join(" · ")}`,
+      `Further accepted FIVE · ${far.source} · ${point(far.center)} · basis ${far.basis.map(point).join(" · ")}`,
+      `Selected ${selected.source} corner ${selected.corner} · ${point(selected.point)} · inverse ${selected.inverse.toExponential(3)}`,
+      `Near incidence · ${cut(selected.near)}`,
+      `Further incidence · ${cut(selected.far)}`,
+      `SIX base ${point(read.six_base)} · unit diagonal ${read.unit_diagonal.toFixed(9)} · Groundward diagonal ${read.ground_diagonal.toFixed(9)}`,
+      `SEVENTH comparison ${resolution.prepared}° → ${resolution.appointed_seventh.toFixed(9)}° · inverse ${resolution.reciprocal.toFixed(9)}°`,
+      "Near/further incidence comparison · common Square binding held",
+      `${gallery.id} · ${gallery.threshold_source} · bearing ${point(gallery.bearing)}`,
+      `${gallery.floor_source} · PRETEND Table ${point(gallery.table)} · inverse ${gallery.inverse.toExponential(3)}`,
+      `Prepared Pocketing · ${gallery.pocketing.map(row => row.address).join(" · ")}`,
+      `E comparison · ${e.word} · ${e.id} · ${e.mode} · ${e.source} · frame ${point(e.frame_origin)}`,
+      "Material E, SEAM and Head-of-String binding held."
+    ]
   }
 
   operate(key) {
