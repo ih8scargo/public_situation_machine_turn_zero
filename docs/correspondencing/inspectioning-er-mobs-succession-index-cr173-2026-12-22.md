@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Independent Worked Return · CR-216
+
+[Inspectioning-er Mobs · CR-216 Worked Return under HOLD](inspectioning-er-mobs-cr216-independent-worked-return.md) · Exact entering and successor scopes, all nine priorities, twenty Motor faces, NINTH Annex and FOUR Roller FEET. CR-215 priority HOLD and all consequential holds carry.
+
+
 ## Incoming Human Appointmenting · CR-216
 
 [Inspectioning-er Mobs · CR-216 Receiving Return](inspectioning-er-mobs-receiving-cr216.md) · SIX received at independent Hallway Stationing. CR-215 Registrationing priority HOLD and all consequential holds carry.
