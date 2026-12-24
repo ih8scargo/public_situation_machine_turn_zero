@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "ff1c335f89dbbd59875539ef76f29af51ddf6fb5",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr225-cubical-register.json"
+  },
+  "candidate": "7de539b9301dfe166cb13ace32af8541cc7d9a1f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The authenticated NINTH reads signed public end rims and Toe references. Ordered same-occurrence Doll contact, ordinary COB FOUR, native authored Loading extent and material receiving stay held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "11 focused ExUnit, 336 JavaScript, signed end-rim and Toe controls with finite side refusals and scoped Invariants local checks.",
+      "evidence": {
+        "commit": "01fc429e45a14432a020e13cee07d1aef36ba03a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr225/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr225-cubical-register",
+      "served": "7de539b9301dfe166cb13ace32af8541cc7d9a1f",
+      "check": "test/browser/cr143.mjs",
+      "covers": [
+        "AC-05"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two authenticated synthetic authors, prepared NINTH and both signed charts through OUT-Read, stale Regard refused and exact authored standing/registration on reload. Inherited directed Harbor also passed on both authenticated pairs.",
+      "evidence": {
+        "commit": "01fc429e45a14432a020e13cee07d1aef36ba03a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr225/qualification.json"
+      }
+    }
+  ]
+}
