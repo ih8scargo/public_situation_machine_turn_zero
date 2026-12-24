@@ -1274,3 +1274,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-209 · Head A owned Line and source succession](earline-head-cr209/README.md) · Acquired HEAD and prepared draft, Gate B E14 refusal and finite Water Table boundary.
 
 - **CR-209 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr209-inspection.md).
+
+- **CR-209 · EARLINE FROM HERE, FROM HERE · Tail B · Standing-Down.** [Successor handoff Return](earline-tail-standing-down-cr209.md).
