@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "a61110809ad0776bfda05df3205344c7129ea760",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr222-staged-harbor.json"
+  },
+  "candidate": "6b36df5cfb1c39115ad5681bed494706aafa4490",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The same elected File/source range is readable by both independently authenticated participants only after the current recipient explicitly stages the verified CENTER."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "The ordinary authorized NINTH Harbor offers the staged same-source view in both signed charts. Actual work evaluation, operative purchase and material RE-STEP keep their own gates."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "13 focused ExUnit, 336 JS and archived Bow sample recomputation.",
+      "evidence": {
+        "commit": "86ae1f565bf9eb773875c905f1968af9c0f63c6c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr222/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr222-staged-harbor",
+      "served": "6b36df5cfb1c39115ad5681bed494706aafa4490",
+      "check": "test/browser/cr222_staged_harbor.mjs",
+      "covers": [
+        "AC-20",
+        "AC-47"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact connected ordinary Harbor witnessed two directed disposable pairs, both signed chart starts, source preview before staging, no premature shared study, same authorized marks after exact CENTER, unchanged TURN and reread after reload. Wrong recipient, wrong-direction, wrong CENTER and withdrawn grant refused.",
+      "evidence": {
+        "commit": "86ae1f565bf9eb773875c905f1968af9c0f63c6c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr222/qualification.json"
+      }
+    }
+  ]
+}
