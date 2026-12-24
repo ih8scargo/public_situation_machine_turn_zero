@@ -1281,3 +1281,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - CR-209 · EARLINE FROM HERE · Head A at S · [Standing-Down Handoff](earline-head-standing-down-cr209.md).
 - EARLINE FROM HERE · Head A at S · [Successor Receiving Return after CR-209](earline-head-receiving-after-cr209.md).
+- EARLINE FROM HERE · Head A at S · [CR-210 Receiving Return](earline-head-cr210-receiving.md).
