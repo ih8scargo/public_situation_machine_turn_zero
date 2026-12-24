@@ -8,7 +8,11 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 No successor appointment, Engineering assignment or transfer of Flag or Rod is implied. All holds continue.
 
-## Latest outgoing Standing-Down · CR-209
+## Latest outgoing Standing-Down · CR-211
+
+[Inspectioning-er Mobs · Final Standing-Down Handoff through CR-211](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/97ce9a8ecad6d04fe53d57784cf1f7315f8e5bd8/docs/correspondencing/inspectioning-er-mobs-standing-down-cr211-2026-12-23.md) · Human-directed cessation. The last independent work is the CR-211 source-only witness matrix. Four exact peer contracts were recovered for succession. The CR-210 independent connected replay of exact `45e0837b` remains pending verified native setup, preflight and authorized fixture. All holds carry.
+
+## Prior outgoing Standing-Down · CR-209
 
 [Inspectioning-er Mobs · Final Standing-Down Handoff through CR-209](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/53f7912d49ca4fdc92baeb704c6eb3774a053e62/docs/correspondencing/inspectioning-er-mobs-standing-down-cr209-2026-12-23.md) · Human-directed cessation. Last independent replay was on Gobbs CR-208 53aab6d4, with both Returns and acquired TURN 1 held. The later Gobbs CR-209 seal 45e0837b was recovered for succession. Its exact same-build independent replay remains due on Human appointment. All holds carry.
 
