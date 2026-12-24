@@ -1234,3 +1234,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-204 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr204-inspection.md).
 
 - **CR-205 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr205-receiving.md).
+
+- [CR-205 · Head A ZEROETH Receiving at S](earline-head-cr205/receiving.md) · Groundward FIRST, signed incidence and held E/Gallery Return.
