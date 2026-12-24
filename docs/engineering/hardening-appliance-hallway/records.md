@@ -2277,3 +2277,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-220 Worked Return](bill-xxii-janusite-atlas/cr220-worked-xxvi.md) · Bilateral Voicing and sacral PITTONING, Bar 26 OVER 25, U13 and OAG.
 
 [XXVI CR-221 Receiving Return](bill-xxii-janusite-atlas/cr221-receiving-xxvi.md) · Pointed EX-TENT, centered cubical Regarding and own Groundward Return.
+
+[XXVI CR-221 Worked Return](bill-xxii-janusite-atlas/cr221-worked-xxvi.md) · Pointed EX-TENT, centered cubical Regarding and own Groundward Return.
