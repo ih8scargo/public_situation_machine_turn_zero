@@ -1,0 +1,275 @@
+{
+  "entry": {
+    "commit": "fc96e3c37503af0bce0b643c1a1df1c3e3d54f87",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-standing-down-cr209/entry.json"
+  },
+  "candidate": "c876d49fa5d5543ea3877503393dccf75f654805",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-standing-down-cr209/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-standing-down-cr209.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "c66a8687b59728c9e57cb728ba8938cf72344264",
+    "profile": "Documentary successor handoff only."
+  },
+  "register": {
+    "commit": "c876d49fa5d5543ea3877503393dccf75f654805",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The .04 lawful Caging interval and .04 TABLE stock retain separate sources."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The two ZEROES, fixed Seat/Eye and Groundward origin retain their previous source and scope."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Prior exact ordinary baseline and successor replays, distinct camera and election fields, retained B receipt and ordinary portrait limitations are carried."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Owner File, TERM, TURN and receipt remain source-bound; neither reciprocal geometry nor public documentation transfers them."
+    },
+    "CI-029": {
+      "standing": "held",
+      "account": "Finite Table and Tip misses, both stock stops and current missing physically supported same-occurrence section remain held."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Prior deterministic atlas plates and independent native viewport witnesses are pinned. Current Return adds no native layout."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The preceding loop stands THROUGH invariant U13. The successive receiving Cloth retains its appointment and outstanding mounted entry and exit."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "No supported loaded hand, leaf, Doll, Table/Cage/Cloth or actual 27 TO 24 transfer is inferred."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Both EYES, Toe roles, standing TIP and finite Netting adverse controls keep their separate qualification."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Keep the guarded writer, native refusal and explicit RE-STEP boundary."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Head A's separate handoff verifies ONE Rod last evidenced at S. Tail B has received no Rod."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Stored B past and current material TERMS remain distinct with the same geometrical Tail and Road where reported."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored identity, revision, and independently retained custody keep their evidence."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Ordered Stringing, spatial Caging and separate material receiver retain their source and supported-load hold."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Signed exact Door and Pocketing comparison stands alongside separate regards, pending actual finite registered fit."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Reciprocal B hid the Door panel. Independent A return recovered eleven rows."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Retained synthetic timing and each whole's filing remain distinct. A successor election and directed YT evidence are outstanding."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Separate A and B Office Returns and same-owner signed views retain their distinct provenance. The two filed turns use different receiving pins."
+    },
+    "CI-145": {
+      "standing": "held",
+      "account": "History remained through BACK and closed review but disappeared on reload. No renewed Hold without election."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+    "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+    "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Documentary preflight and source readback.",
+      "evidence": {
+        "commit": "c876d49fa5d5543ea3877503393dccf75f654805",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-standing-down-cr209.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Documentary handoff only."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Exact Tail B Return and differentiated counterpart sources compared for succession.",
+      "evidence": {
+        "commit": "c876d49fa5d5543ea3877503393dccf75f654805",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-standing-down-cr209.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact hosted verification follows the seal."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Documentary successor handoff and index only."
+    }
+  }
+}
