@@ -1,0 +1,5 @@
+# CR-225 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · #36 · AT REST YELLOW · GROUNDWARD HERE HERE FIRST.** [Exact CR-225 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/06f11dd11992f4f5770ba98d302ab3c3d45d7277/docs/correspondencing/conjoint-cr225-two-toe-stitchings-cubical-letter-caging-seventh-seam-graded-conditioning-lanterning-resounding-2026-12-24.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8045934934) · [XXVI CR-224](cr224-worked-xxvi.md)
+
+XXVI receives the forward native Toe/face, affine Detent, SEVENTH, and Conditioning/RE-SOUNDING source and arithmetic charge. Entering Gobbs's CR-224 served candidate 1926b80a9807ae876eac260a4a1cb604d31057c7, seal 9a9d7e6bc48e63d534fbd48eff39fb21270095ce. Bank the two-pair staged .13 comparison, fixed filed Tail, supplier TURN 1 and recipient TURN 0, and unchanged discrete phase and receiver holds. Independent CR-223 successor scope carries according to the PRINT. Gobbs sole integrated writer. ONE Rod last evidenced Head A at S. All inherited consequential, material, occupied and Human holds carry.
