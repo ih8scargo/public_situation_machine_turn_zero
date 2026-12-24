@@ -93,6 +93,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpin do
       reverse = Bearingings.arc(Enum.reverse(native), chart)
       head_tail = HeadTailRegistration.read(proposal, road, TheatreStanding.current_turn(cards))
       terminal = get_in(head_tail, ["roadTerminal", "tail"]) || head_tail["tail"]
+      signed_terminal = CardRelationings.point(terminal["point"], chart)
+      terminal_arrival = terminal_meeting(forward["path"], stage.center.corners, signed_terminal)
 
       traversaling = %{
         source: road["source"],
@@ -104,8 +106,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpin do
         address: proposal["address"],
         predecessor: frame["anchor"],
         head: stage.succession.head,
-        terminal:
-          Map.put(terminal, "signedPoint", CardRelationings.point(terminal["point"], chart)),
+        terminal: Map.put(terminal, "signedPoint", signed_terminal),
+        terminal_arrival: terminal_arrival,
         forward: forward,
         reverse: reverse,
         course: course(forward["path"], stage.u13.workshop, stage.center),
@@ -143,6 +145,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpin do
       workshop: finite_reciprocal(points, workshop.aperture),
       receiving: finite_reciprocal(points, receiving.corners)
     }
+  end
+
+  @doc "Read the registered Road terminal at the ordered receiving face and its reciprocal origin."
+  def terminal_meeting(points, corners, terminal) do
+    with [from, toward] <- Enum.take(points, -2),
+         terminal_residual = norm(sub(toward, terminal)),
+         true <- terminal_residual < @epsilon,
+         %{inside: true, parameter: t} = forward <-
+           ProjectioningManifold.incidence(corners, from, sub(toward, from)),
+         %{inside: true, parameter: reverse_t} = reverse <-
+           ProjectioningManifold.incidence(corners, toward, sub(from, toward)),
+         true <- forward.signed * reverse.signed < 0,
+         true <- abs(t - 1) < @epsilon and abs(reverse_t) < @epsilon,
+         parameter_residual = abs(t + reverse_t - 1),
+         point_residual = norm(sub(forward.point, reverse.point)),
+         face_residual = norm(sub(forward.point, terminal)),
+         true <-
+           parameter_residual < @epsilon and point_residual < @epsilon and
+             face_residual < @epsilon do
+      %{
+        segment: length(points) - 2,
+        terminal: terminal,
+        forward: forward,
+        reverse: reverse,
+        terminal_residual: terminal_residual,
+        face_residual: face_residual,
+        parameter_residual: parameter_residual,
+        point_residual: point_residual
+      }
+    else
+      _ -> nil
+    end
   end
 
   @doc "Read paired finite interior cuts on the same ordered segment and face."

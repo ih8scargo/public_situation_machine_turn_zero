@@ -213,6 +213,17 @@ try {
     assert.ok(ninth.receiving.cut.point_residual < 1e-9)
     assert.equal(ninth.receiving.cut.segment_interior_at_tolerance, false)
     assert.ok(ninth.receiving.cut.endpoint_margin < 1e-9)
+    const arrival = ninth.receiving.terminal_arrival
+    assert.equal(arrival.screen, staged.center.screen)
+    assert.equal(arrival.road, hairpin.traversaling.road)
+    assert.deepEqual(arrival.terminal, hairpin.traversaling.terminal.signedPoint)
+    assert.deepEqual(arrival.terminal, hairpin.traversaling.forward.path.at(-1))
+    assert.equal(arrival.segment, hairpin.traversaling.forward.path.length - 2)
+    assert.ok(Math.abs(arrival.forward.parameter - 1) < 1e-9)
+    assert.ok(Math.abs(arrival.reverse.parameter) < 1e-9)
+    assert.ok(arrival.forward.signed * arrival.reverse.signed < 0)
+    assert.ok(arrival.terminal_residual < 1e-9)
+    assert.ok(arrival.face_residual < 1e-9)
     assert.equal(ninth.receiving.appointed_angle, null)
     assert.ok(Math.abs(ninth.receiving.cut.workshop_reference.signed_degrees -
       ninth.receiving.cut.reciprocal_workshop_reference.signed_degrees) < 1e-9)
@@ -266,6 +277,9 @@ try {
     assert.equal(otherNinth.succession.prospective_road, ninth.succession.prospective_road)
     assert.equal(otherNinth.originating.prepared_cut_count, 0)
     assert.equal(otherNinth.receiving.cut_count, 1)
+    assert.equal(otherNinth.receiving.terminal_arrival.road, arrival.road)
+    assert.equal(otherNinth.receiving.terminal_arrival.screen, arrival.screen)
+    assert.ok(otherNinth.receiving.terminal_arrival.face_residual < 1e-9)
     assert.ok(Math.abs(otherNinth.receiving.cut.workshop_reference.signed_degrees -
       ninth.receiving.cut.workshop_reference.signed_degrees) < 1e-9)
     assert.ok(Math.abs(otherNinth.receiving.cut.workshop_reference.full_degrees -
@@ -314,6 +328,10 @@ try {
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
       ninth: {workshopCuts: ninth.originating.prepared_cut_count, receivingCuts: ninth.receiving.cut_count,
         historicalCut: ninth.originating.historical_cut.inside,
+        terminalArrival: {segment: arrival.segment, terminalResidual: arrival.terminal_residual,
+          faceResidual: arrival.face_residual, parameterResidual: arrival.parameter_residual,
+          pointResidual: arrival.point_residual, forwardSign: arrival.forward.signed,
+          reverseSign: arrival.reverse.signed},
         signedDegrees: ninth.receiving.cut.workshop_reference.signed_degrees,
         fullDegrees: ninth.receiving.cut.workshop_reference.full_degrees,
         axialComponent: ninth.receiving.cut.workshop_reference.axial_component,

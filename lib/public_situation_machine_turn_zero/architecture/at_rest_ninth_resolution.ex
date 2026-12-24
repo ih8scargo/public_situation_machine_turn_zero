@@ -64,6 +64,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNinthResolution do
         ordered_face: stage.center.corners,
         cut_count: if(cuts, do: length(cuts)),
         cut: elected_cut(cuts, prepared, stage.center.corners, up, workshop_axis),
+        terminal_arrival:
+          if prepared && prepared.terminal_arrival do
+            Map.merge(prepared.terminal_arrival, %{
+              road: prepared.road,
+              screen: stage.center.screen,
+              office: "prepared Road arriving AT receiving Screen"
+            })
+          end,
         appointed_degrees: 45,
         appointed_angle: nil
       },

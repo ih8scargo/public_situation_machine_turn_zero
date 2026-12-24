@@ -20,6 +20,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpinTest do
     end
   end
 
+  test "the exact ROAD terminal qualifies separately in both signed charts" do
+    for chart <- ~w(A B) do
+      sign = &CardRelationings.point(&1, chart)
+      face = Enum.map(@face, sign)
+      road = Enum.map([[0, 0, -3], [0, 0, -2], [0, 0, 0]], sign)
+      terminal = List.last(road)
+
+      assert AtRestHairpin.finite_reciprocal(road, face) == []
+
+      assert %{segment: 1, terminal: ^terminal, forward: forward, reverse: reverse} =
+               AtRestHairpin.terminal_meeting(road, face, terminal)
+
+      assert_in_delta forward.parameter, 1, 1.0e-9
+      assert_in_delta reverse.parameter, 0, 1.0e-9
+      assert forward.signed * reverse.signed < 0
+
+      assert AtRestHairpin.terminal_meeting(road, face, hd(road)) == nil
+      assert AtRestHairpin.terminal_meeting(Enum.reverse(road), face, terminal) == nil
+    end
+  end
+
+  test "a prior hit, edge, exterior, extension and parallel are not terminal meetings" do
+    for road <- [
+          [[0, 0, -1], [0, 0, 0], [0, 0, 1]],
+          [[1, 0, -1], [1, 0, 0]],
+          [[2, 0, -1], [2, 0, 0]],
+          [[0, 0, 2], [0, 0, 1]],
+          [[0, 0, 1], [1, 0, 1]]
+        ] do
+      assert AtRestHairpin.terminal_meeting(road, @face, List.last(road)) == nil
+    end
+  end
+
   test "extension, edge, outside, endpoint and parallel comparisons produce no finite cut" do
     for segment <- [
           [[0, 0, 2], [0, 0, 1]],

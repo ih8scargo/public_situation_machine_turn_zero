@@ -645,6 +645,9 @@ export class DirectedHarbor {
         const ninth = stage.ninth_resolution
         if (ninth && ninth.receiving.cut_count !== null) {
           status.textContent += ` · U13 cuts ${ninth.originating.prepared_cut_count} · NINTH screen cuts ${ninth.receiving.cut_count} · appointed 45° held.`
+          if (ninth.receiving.terminal_arrival) {
+            status.textContent += " · Prepared Road arrives at the elected Screen."
+          }
         }
         const prepared = stage.prepared_purchasing
         if (prepared) {
