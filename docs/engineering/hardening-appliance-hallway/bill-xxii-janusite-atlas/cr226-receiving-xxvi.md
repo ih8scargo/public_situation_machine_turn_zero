@@ -1,0 +1,5 @@
+# CR-226 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · #36 · AT REST YELLOW · GROUNDWARD HERE HERE FIRST.** [Exact CR-226 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39e585c22dc8616fd97bfa9eb1deebed348185c6/docs/correspondencing/conjoint-cr226-oag-lock-hairpin-pinning-understage-instrumentationing-conjoint-laborings-2026-12-24.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8046792305) · [XXVI CR-225](cr225-worked-xxvi.md)
+
+XXVI receives the OAG LOCK, U/C Hairpin and dual PINNING, outer Bunting and finite underside source charge, contextual Understage Instrumentationing and exact conjoint-labor exemplar. Gobbs CR-225 served 7de539b9301dfe166cb13ace32af8541cc7d9a1f, seal 56fda6dafd1905ec039baedf098e54b72a98e06d. Bank the ordered end rims and refusal of curved side patches, fixed .13 replay, and separate older Needle setup refusal. Preserve the attested STEWARDLY titles independently of older dictated wording. Gobbs sole integrated writer. ONE Rod last evidenced Head A at S. All inherited consequential and occupied holds carry.
