@@ -1220,3 +1220,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Conjoint CR-202 · Head A ZEROETH Receiving](earline-head-cr202-harbor/receiving.md) · Whole Harbor FIVE, signed CENTER clipping and bounded Wrist trial.
 
 - **CR-202 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr202-receiving.md).
+
+- [Conjoint CR-202 · Head A Harbor FIVE and Wrist trial](earline-head-cr202-harbor/README.md) · Signed 4×4, finite clip and two-leg adverse geometry, exact missing visual receipt bind.
