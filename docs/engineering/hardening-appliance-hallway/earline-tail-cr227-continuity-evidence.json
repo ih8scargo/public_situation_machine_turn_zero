@@ -1,0 +1,3007 @@
+{
+  "appointment": "dcdc37100d24b5a2a5826c0bd4f0f782ea24e3e8",
+  "tail": "EARLINE FROM HERE, FROM HERE \u00b7 Tail B",
+  "station": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37",
+  "receivingCommit": "645302bca23bb036b07be91ae36b61214c4fb1e3",
+  "gobbsSeal": "e7d6b1f067e3ecee39aa9b79fdf9d13f951edf9b",
+  "executable": "224fc2a237af352457133cd02ba847c8f65f090d",
+  "governingRevision": "7007d974dd977f58eb608a32cd56a3e159939136",
+  "governingAgentsBlob": "943a81b2ffa3789b6a121aa9718c77d1a88bb584",
+  "protectedMorphologiesBlob": "1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca",
+  "recognizableDeformationingsBlob": "b5e01541a9abf2e85a230ef7756984a31cba4750",
+  "nativeInvariantsSeal": "f3cb2397f171cb05f95d6f01d1b5d555282dffa7",
+  "tests": {
+    "exunit": {
+      "passed": 49,
+      "failed": 0
+    },
+    "javascript": {
+      "passed": 17,
+      "failed": 0
+    }
+  },
+  "native": {
+    "candidate": "224fc2a237af352457133cd02ba847c8f65f090d",
+    "module_blobs": {
+      "continuity_production.ex": "09ba9b262e2e3adbe0d3b76ef6d55868cb249538",
+      "projectioning_manifold.ex": "c9ac80d592c7929e087691dceaf6995ef0531151"
+    },
+    "geometry_b_first": [
+      {
+        "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+        "chart": "B",
+        "circuit": [
+          [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            8.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            8.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ]
+        ],
+        "corners": [
+          {
+            "from": [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "direction": [
+              2.0,
+              1.7167244963020827,
+              -1.0260882046863025
+            ],
+            "corner": "lower-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "direction": [
+              2.0,
+              -1.7167244963020827,
+              1.0260882046863022
+            ],
+            "corner": "upper-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "direction": [
+              -2.0,
+              -1.7167244963020827,
+              1.0260882046863022
+            ],
+            "corner": "upper-right",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "direction": [
+              -2.0,
+              1.7167244963020827,
+              -1.0260882046863025
+            ],
+            "corner": "lower-right",
+            "inverse_residual": 0.0
+          }
+        ],
+        "locality": "filed-crossing",
+        "installed_crossing": null,
+        "common_square_binding": null,
+        "edge_extent": 4,
+        "local_squares": [
+          {
+            "level": "ON",
+            "reference": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "ON",
+            "reference": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          }
+        ],
+        "center": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        "courses": [
+          {
+            "id": "a",
+            "ordered": [
+              [
+                4.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              [
+                6.0,
+                2.9324999999999997,
+                -1.35
+              ],
+              [
+                8.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  4.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "direction": [
+                  2.0,
+                  1.7167244963020827,
+                  -1.0260882046863025
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "extent": 2.82842712474619
+              },
+              {
+                "from": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "direction": [
+                  2.0,
+                  1.7167244963020827,
+                  -1.0260882046863022
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  8.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "extent": 2.82842712474619
+              }
+            ],
+            "chord": 5.65685424949238,
+            "complementary_return": [
+              [
+                8.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              [
+                6.0,
+                2.9324999999999997,
+                -1.35
+              ],
+              [
+                4.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ]
+            ]
+          },
+          {
+            "id": "b",
+            "ordered": [
+              [
+                4.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              [
+                6.0,
+                2.9324999999999997,
+                -1.35
+              ],
+              [
+                8.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  4.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "direction": [
+                  2.0,
+                  -1.7167244963020827,
+                  1.0260882046863022
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "extent": 2.82842712474619
+              },
+              {
+                "from": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "direction": [
+                  2.0,
+                  -1.7167244963020827,
+                  1.0260882046863025
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  8.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "extent": 2.82842712474619
+              }
+            ],
+            "chord": 5.65685424949238,
+            "complementary_return": [
+              [
+                8.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              [
+                6.0,
+                2.9324999999999997,
+                -1.35
+              ],
+              [
+                4.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ]
+            ]
+          }
+        ],
+        "legs": [
+          "XT TOWARD XT",
+          "XT TOWARD YT",
+          "YT TOWARD YT",
+          "YT TOWARD XT"
+        ],
+        "mirror_not_proper": true
+      },
+      {
+        "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+        "chart": "A",
+        "circuit": [
+          [
+            1.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            1.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            5.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            5.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            1.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ]
+        ],
+        "corners": [
+          {
+            "from": [
+              1.0,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "direction": [
+              2.0,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "corner": "lower-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              1.0,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "direction": [
+              2.0,
+              -1.0260882046863022,
+              -1.7167244963020827
+            ],
+            "corner": "upper-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              5.0,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "direction": [
+              -2.0,
+              -1.0260882046863022,
+              -1.7167244963020827
+            ],
+            "corner": "upper-right",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              5.0,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "direction": [
+              -2.0,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "corner": "lower-right",
+            "inverse_residual": 0.0
+          }
+        ],
+        "locality": "filed-crossing",
+        "installed_crossing": null,
+        "common_square_binding": null,
+        "edge_extent": 4,
+        "local_squares": [
+          {
+            "level": "ON",
+            "reference": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "ON",
+            "reference": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          }
+        ],
+        "center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "courses": [
+          {
+            "id": "a",
+            "ordered": [
+              [
+                1.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                5.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "direction": [
+                  2.0,
+                  1.0260882046863025,
+                  1.7167244963020827
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "extent": 2.82842712474619
+              },
+              {
+                "from": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "direction": [
+                  2.0,
+                  1.0260882046863022,
+                  1.7167244963020827
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "extent": 2.82842712474619
+              }
+            ],
+            "chord": 5.65685424949238,
+            "complementary_return": [
+              [
+                5.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                1.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ]
+          },
+          {
+            "id": "b",
+            "ordered": [
+              [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                5.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "direction": [
+                  2.0,
+                  -1.0260882046863022,
+                  -1.7167244963020827
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "extent": 2.82842712474619
+              },
+              {
+                "from": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "direction": [
+                  2.0,
+                  -1.0260882046863025,
+                  -1.7167244963020827
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "extent": 2.82842712474619
+              }
+            ],
+            "chord": 5.65685424949238,
+            "complementary_return": [
+              [
+                5.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ]
+            ]
+          }
+        ],
+        "legs": [
+          "XT TOWARD XT",
+          "XT TOWARD YT",
+          "YT TOWARD YT",
+          "YT TOWARD XT"
+        ],
+        "mirror_not_proper": true
+      },
+      {
+        "source": "ProjectioningManifold.reliable/0#/here",
+        "chart": "B",
+        "circuit": [
+          [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            -2.0
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            -2.0
+          ],
+          [
+            8.0,
+            4.02,
+            -2.0
+          ],
+          [
+            4.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "corners": [
+          {
+            "from": [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            "direction": [
+              2.0,
+              -2.0,
+              0.0
+            ],
+            "corner": "lower-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              4.0,
+              0.019999999999999574,
+              -2.0
+            ],
+            "direction": [
+              2.0,
+              2.0,
+              0.0
+            ],
+            "corner": "upper-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              8.0,
+              0.019999999999999574,
+              -2.0
+            ],
+            "direction": [
+              -2.0,
+              2.0,
+              0.0
+            ],
+            "corner": "upper-right",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            "direction": [
+              -2.0,
+              -2.0,
+              0.0
+            ],
+            "corner": "lower-right",
+            "inverse_residual": 0.0
+          }
+        ],
+        "locality": "reliable/here",
+        "installed_crossing": null,
+        "common_square_binding": null,
+        "edge_extent": 4,
+        "local_squares": [
+          {
+            "level": "ON",
+            "reference": "ProjectioningManifold.reliable/0#/here",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "ProjectioningManifold.reliable/0#/here",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "ON",
+            "reference": "ProjectioningManifold.reliable/0#/here",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "ProjectioningManifold.reliable/0#/here",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          }
+        ],
+        "center": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "courses": [
+          {
+            "id": "a",
+            "ordered": [
+              [
+                4.0,
+                4.02,
+                -2.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                8.0,
+                0.019999999999999574,
+                -2.0
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  4.0,
+                  4.02,
+                  -2.0
+                ],
+                "direction": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "extent": 2.8284271247461903
+              },
+              {
+                "from": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "direction": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  8.0,
+                  0.019999999999999574,
+                  -2.0
+                ],
+                "extent": 2.8284271247461903
+              }
+            ],
+            "chord": 5.656854249492381,
+            "complementary_return": [
+              [
+                8.0,
+                0.019999999999999574,
+                -2.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                4.0,
+                4.02,
+                -2.0
+              ]
+            ]
+          },
+          {
+            "id": "b",
+            "ordered": [
+              [
+                4.0,
+                0.019999999999999574,
+                -2.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  4.0,
+                  0.019999999999999574,
+                  -2.0
+                ],
+                "direction": [
+                  2.0,
+                  2.0,
+                  0.0
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "extent": 2.8284271247461903
+              },
+              {
+                "from": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "direction": [
+                  2.0,
+                  2.0,
+                  0.0
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  8.0,
+                  4.02,
+                  -2.0
+                ],
+                "extent": 2.8284271247461903
+              }
+            ],
+            "chord": 5.656854249492381,
+            "complementary_return": [
+              [
+                8.0,
+                4.02,
+                -2.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                4.0,
+                0.019999999999999574,
+                -2.0
+              ]
+            ]
+          }
+        ],
+        "legs": [
+          "XT TOWARD XT",
+          "XT TOWARD YT",
+          "YT TOWARD YT",
+          "YT TOWARD XT"
+        ],
+        "mirror_not_proper": true
+      },
+      {
+        "source": "ProjectioningManifold.reliable/0#/here",
+        "chart": "A",
+        "circuit": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            1.0,
+            2.4,
+            -5.0
+          ],
+          [
+            5.0,
+            2.4,
+            -5.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            1.0,
+            2.4,
+            -1.0
+          ]
+        ],
+        "corners": [
+          {
+            "from": [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            "direction": [
+              2.0,
+              0.0,
+              -2.0
+            ],
+            "corner": "lower-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              1.0,
+              2.4,
+              -5.0
+            ],
+            "direction": [
+              2.0,
+              0.0,
+              2.0
+            ],
+            "corner": "upper-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              5.0,
+              2.4,
+              -5.0
+            ],
+            "direction": [
+              -2.0,
+              0.0,
+              2.0
+            ],
+            "corner": "upper-right",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            "direction": [
+              -2.0,
+              0.0,
+              -2.0
+            ],
+            "corner": "lower-right",
+            "inverse_residual": 0.0
+          }
+        ],
+        "locality": "reliable/here",
+        "installed_crossing": null,
+        "common_square_binding": null,
+        "edge_extent": 4,
+        "local_squares": [
+          {
+            "level": "ON",
+            "reference": "ProjectioningManifold.reliable/0#/here",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "ProjectioningManifold.reliable/0#/here",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "ON",
+            "reference": "ProjectioningManifold.reliable/0#/here",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "ProjectioningManifold.reliable/0#/here",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          }
+        ],
+        "center": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "courses": [
+          {
+            "id": "a",
+            "ordered": [
+              [
+                1.0,
+                2.4,
+                -1.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                5.0,
+                2.4,
+                -5.0
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  1.0,
+                  2.4,
+                  -1.0
+                ],
+                "direction": [
+                  2.0,
+                  0.0,
+                  -2.0
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "extent": 2.8284271247461903
+              },
+              {
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "direction": [
+                  2.0,
+                  0.0,
+                  -2.0
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  5.0,
+                  2.4,
+                  -5.0
+                ],
+                "extent": 2.8284271247461903
+              }
+            ],
+            "chord": 5.656854249492381,
+            "complementary_return": [
+              [
+                5.0,
+                2.4,
+                -5.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                1.0,
+                2.4,
+                -1.0
+              ]
+            ]
+          },
+          {
+            "id": "b",
+            "ordered": [
+              [
+                1.0,
+                2.4,
+                -5.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                5.0,
+                2.4,
+                -1.0
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  1.0,
+                  2.4,
+                  -5.0
+                ],
+                "direction": [
+                  2.0,
+                  0.0,
+                  2.0
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "extent": 2.8284271247461903
+              },
+              {
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "direction": [
+                  2.0,
+                  0.0,
+                  2.0
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  5.0,
+                  2.4,
+                  -1.0
+                ],
+                "extent": 2.8284271247461903
+              }
+            ],
+            "chord": 5.656854249492381,
+            "complementary_return": [
+              [
+                5.0,
+                2.4,
+                -1.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                1.0,
+                2.4,
+                -5.0
+              ]
+            ]
+          }
+        ],
+        "legs": [
+          "XT TOWARD XT",
+          "XT TOWARD YT",
+          "YT TOWARD YT",
+          "YT TOWARD XT"
+        ],
+        "mirror_not_proper": true
+      },
+      {
+        "source": "ProjectioningManifold.reliable/0#/monitor",
+        "chart": "B",
+        "circuit": [
+          [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          [
+            4.0,
+            4.02,
+            2.0
+          ],
+          [
+            8.0,
+            4.02,
+            2.0
+          ],
+          [
+            8.0,
+            4.02,
+            -2.0
+          ],
+          [
+            4.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "corners": [
+          {
+            "from": [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            "direction": [
+              2.0,
+              0.0,
+              2.0
+            ],
+            "corner": "lower-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              4.0,
+              4.02,
+              2.0
+            ],
+            "direction": [
+              2.0,
+              0.0,
+              -2.0
+            ],
+            "corner": "upper-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              8.0,
+              4.02,
+              2.0
+            ],
+            "direction": [
+              -2.0,
+              0.0,
+              -2.0
+            ],
+            "corner": "upper-right",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            "direction": [
+              -2.0,
+              0.0,
+              2.0
+            ],
+            "corner": "lower-right",
+            "inverse_residual": 0.0
+          }
+        ],
+        "locality": "reliable/monitor",
+        "installed_crossing": null,
+        "common_square_binding": null,
+        "edge_extent": 4,
+        "local_squares": [
+          {
+            "level": "ON",
+            "reference": "ProjectioningManifold.reliable/0#/monitor",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "ProjectioningManifold.reliable/0#/monitor",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "ON",
+            "reference": "ProjectioningManifold.reliable/0#/monitor",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "ProjectioningManifold.reliable/0#/monitor",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          }
+        ],
+        "center": [
+          6.0,
+          4.02,
+          0.0
+        ],
+        "courses": [
+          {
+            "id": "a",
+            "ordered": [
+              [
+                4.0,
+                4.02,
+                -2.0
+              ],
+              [
+                6.0,
+                4.02,
+                0.0
+              ],
+              [
+                8.0,
+                4.02,
+                2.0
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  4.0,
+                  4.02,
+                  -2.0
+                ],
+                "direction": [
+                  2.0,
+                  0.0,
+                  2.0
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  6.0,
+                  4.02,
+                  0.0
+                ],
+                "extent": 2.8284271247461903
+              },
+              {
+                "from": [
+                  6.0,
+                  4.02,
+                  0.0
+                ],
+                "direction": [
+                  2.0,
+                  0.0,
+                  2.0
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  8.0,
+                  4.02,
+                  2.0
+                ],
+                "extent": 2.8284271247461903
+              }
+            ],
+            "chord": 5.656854249492381,
+            "complementary_return": [
+              [
+                8.0,
+                4.02,
+                2.0
+              ],
+              [
+                6.0,
+                4.02,
+                0.0
+              ],
+              [
+                4.0,
+                4.02,
+                -2.0
+              ]
+            ]
+          },
+          {
+            "id": "b",
+            "ordered": [
+              [
+                4.0,
+                4.02,
+                2.0
+              ],
+              [
+                6.0,
+                4.02,
+                0.0
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  4.0,
+                  4.02,
+                  2.0
+                ],
+                "direction": [
+                  2.0,
+                  0.0,
+                  -2.0
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  6.0,
+                  4.02,
+                  0.0
+                ],
+                "extent": 2.8284271247461903
+              },
+              {
+                "from": [
+                  6.0,
+                  4.02,
+                  0.0
+                ],
+                "direction": [
+                  2.0,
+                  0.0,
+                  -2.0
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  8.0,
+                  4.02,
+                  -2.0
+                ],
+                "extent": 2.8284271247461903
+              }
+            ],
+            "chord": 5.656854249492381,
+            "complementary_return": [
+              [
+                8.0,
+                4.02,
+                -2.0
+              ],
+              [
+                6.0,
+                4.02,
+                0.0
+              ],
+              [
+                4.0,
+                4.02,
+                2.0
+              ]
+            ]
+          }
+        ],
+        "legs": [
+          "XT TOWARD XT",
+          "XT TOWARD YT",
+          "YT TOWARD YT",
+          "YT TOWARD XT"
+        ],
+        "mirror_not_proper": true
+      },
+      {
+        "source": "ProjectioningManifold.reliable/0#/monitor",
+        "chart": "A",
+        "circuit": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.6,
+            -1.0
+          ],
+          [
+            5.0,
+            -1.6,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            1.0,
+            2.4,
+            -1.0
+          ]
+        ],
+        "corners": [
+          {
+            "from": [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            "direction": [
+              2.0,
+              -2.0,
+              0.0
+            ],
+            "corner": "lower-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              1.0,
+              -1.6,
+              -1.0
+            ],
+            "direction": [
+              2.0,
+              2.0,
+              0.0
+            ],
+            "corner": "upper-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              5.0,
+              -1.6,
+              -1.0
+            ],
+            "direction": [
+              -2.0,
+              2.0,
+              0.0
+            ],
+            "corner": "upper-right",
+            "inverse_residual": 0.0
+          },
+          {
+            "from": [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            "direction": [
+              -2.0,
+              -2.0,
+              0.0
+            ],
+            "corner": "lower-right",
+            "inverse_residual": 0.0
+          }
+        ],
+        "locality": "reliable/monitor",
+        "installed_crossing": null,
+        "common_square_binding": null,
+        "edge_extent": 4,
+        "local_squares": [
+          {
+            "level": "ON",
+            "reference": "ProjectioningManifold.reliable/0#/monitor",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "ProjectioningManifold.reliable/0#/monitor",
+            "office": "FROM HERE",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "ON",
+            "reference": "ProjectioningManifold.reliable/0#/monitor",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "ProjectioningManifold.reliable/0#/monitor",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "corners": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                4.0,
+                0.0
+              ],
+              [
+                4.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "center": [
+              2.0,
+              2.0,
+              0
+            ]
+          }
+        ],
+        "center": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        "courses": [
+          {
+            "id": "a",
+            "ordered": [
+              [
+                1.0,
+                2.4,
+                -1.0
+              ],
+              [
+                3.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                -1.6,
+                -1.0
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  1.0,
+                  2.4,
+                  -1.0
+                ],
+                "direction": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  3.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "extent": 2.8284271247461903
+              },
+              {
+                "from": [
+                  3.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "direction": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  5.0,
+                  -1.6,
+                  -1.0
+                ],
+                "extent": 2.8284271247461903
+              }
+            ],
+            "chord": 5.656854249492381,
+            "complementary_return": [
+              [
+                5.0,
+                -1.6,
+                -1.0
+              ],
+              [
+                3.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              [
+                1.0,
+                2.4,
+                -1.0
+              ]
+            ]
+          },
+          {
+            "id": "b",
+            "ordered": [
+              [
+                1.0,
+                -1.6,
+                -1.0
+              ],
+              [
+                3.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -1.0
+              ]
+            ],
+            "halves": [
+              {
+                "from": [
+                  1.0,
+                  -1.6,
+                  -1.0
+                ],
+                "direction": [
+                  2.0,
+                  2.0,
+                  0.0
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  3.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "extent": 2.8284271247461903
+              },
+              {
+                "from": [
+                  3.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "direction": [
+                  2.0,
+                  2.0,
+                  0.0
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  5.0,
+                  2.4,
+                  -1.0
+                ],
+                "extent": 2.8284271247461903
+              }
+            ],
+            "chord": 5.656854249492381,
+            "complementary_return": [
+              [
+                5.0,
+                2.4,
+                -1.0
+              ],
+              [
+                3.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              [
+                1.0,
+                -1.6,
+                -1.0
+              ]
+            ]
+          }
+        ],
+        "legs": [
+          "XT TOWARD XT",
+          "XT TOWARD YT",
+          "YT TOWARD YT",
+          "YT TOWARD XT"
+        ],
+        "mirror_not_proper": true
+      }
+    ],
+    "owner_local_b_first": [
+      {
+        "synthetic_owner": 1,
+        "acquired_turn": 1,
+        "separate_receiving_turn": 0,
+        "wrong_owner_refused": true,
+        "wrong_holding_refused": true,
+        "wrong_motor_source_refused": true,
+        "owner_standing_unchanged": true,
+        "charts_b_first": [
+          {
+            "return": {
+              "holding": "personal",
+              "turn": 1,
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "material": "card-pretend/9",
+              "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "file_id": "garden-notes",
+              "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "file": {
+              "id": "garden-notes",
+              "path": [
+                "garden"
+              ],
+              "source": "priv/grounding/garden-notes.txt",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "chart": "B",
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "inverse_residual": 2.220446049250313e-16,
+            "mark_distance_binding": null,
+            "held_end": {
+              "signed_road_step": [
+                0.45871541642877034,
+                0.24117921668430142,
+                0.4974600404068963
+              ],
+              "signed_wall_ray": [
+                2.498361316135508,
+                2.0441138041108706,
+                0.0
+              ],
+              "source_endpoint_matches_historical_h": true,
+              "actual_station_arrival": null
+            },
+            "far_reference": {
+              "p": [
+                8.039478625416741,
+                3.688664329886424,
+                -1.23
+              ],
+              "q": [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              "separation": 2.7830226133655978,
+              "arrival": null
+            },
+            "developed": 3.592112571238583,
+            "native_road_endpoints": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "prefix_start": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "prefix_end": [
+              6.286862409322673,
+              2.33843730027459,
+              -2.133870385937132
+            ],
+            "source_mark_count": 24,
+            "half_allocation": {
+              "extent": 1,
+              "allocation": {
+                "here": 0.5,
+                "over_across": 0.5
+              },
+              "ordered_lines": null
+            },
+            "stale_surfacing_refused": true,
+            "same_coordinate_join_verified": false
+          },
+          {
+            "return": {
+              "holding": "personal",
+              "turn": 1,
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "material": "card-pretend/9",
+              "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "file_id": "garden-notes",
+              "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "file": {
+              "id": "garden-notes",
+              "path": [
+                "garden"
+              ],
+              "source": "priv/grounding/garden-notes.txt",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "chart": "A",
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "inverse_residual": 2.220446049250313e-16,
+            "mark_distance_binding": null,
+            "held_end": {
+              "signed_road_step": [
+                0.45871541642877034,
+                -0.4974600404068963,
+                0.24117921668430187
+              ],
+              "signed_wall_ray": [
+                2.498361316135508,
+                0.0,
+                2.0441138041108706
+              ],
+              "source_endpoint_matches_historical_h": true,
+              "actual_station_arrival": null
+            },
+            "far_reference": {
+              "p": [
+                5.039478625416741,
+                1.63,
+                -1.3313356701135755
+              ],
+              "q": [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              "separation": 2.783022613365598,
+              "arrival": null
+            },
+            "developed": 3.592112571238583,
+            "native_road_endpoints": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "prefix_start": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "prefix_end": [
+              3.2868624093226733,
+              2.533870385937132,
+              -2.6815626997254096
+            ],
+            "source_mark_count": 24,
+            "half_allocation": {
+              "extent": 1,
+              "allocation": {
+                "here": 0.5,
+                "over_across": 0.5
+              },
+              "ordered_lines": null
+            },
+            "stale_surfacing_refused": true,
+            "same_coordinate_join_verified": false
+          }
+        ]
+      },
+      {
+        "synthetic_owner": 2,
+        "acquired_turn": 1,
+        "separate_receiving_turn": 0,
+        "wrong_owner_refused": true,
+        "wrong_holding_refused": true,
+        "wrong_motor_source_refused": true,
+        "owner_standing_unchanged": true,
+        "charts_b_first": [
+          {
+            "return": {
+              "holding": "personal",
+              "turn": 1,
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "material": "card-pretend/9",
+              "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "file_id": "garden-notes",
+              "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "file": {
+              "id": "garden-notes",
+              "path": [
+                "garden"
+              ],
+              "source": "priv/grounding/garden-notes.txt",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "chart": "B",
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "inverse_residual": 2.220446049250313e-16,
+            "mark_distance_binding": null,
+            "held_end": {
+              "signed_road_step": [
+                0.45871541642877034,
+                0.24117921668430142,
+                0.4974600404068963
+              ],
+              "signed_wall_ray": [
+                2.498361316135508,
+                2.0441138041108706,
+                0.0
+              ],
+              "source_endpoint_matches_historical_h": true,
+              "actual_station_arrival": null
+            },
+            "far_reference": {
+              "p": [
+                8.039478625416741,
+                3.688664329886424,
+                -1.23
+              ],
+              "q": [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              "separation": 2.7830226133655978,
+              "arrival": null
+            },
+            "developed": 3.592112571238583,
+            "native_road_endpoints": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "prefix_start": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "prefix_end": [
+              6.286862409322673,
+              2.33843730027459,
+              -2.133870385937132
+            ],
+            "source_mark_count": 24,
+            "half_allocation": {
+              "extent": 1,
+              "allocation": {
+                "here": 0.5,
+                "over_across": 0.5
+              },
+              "ordered_lines": null
+            },
+            "stale_surfacing_refused": true,
+            "same_coordinate_join_verified": false
+          },
+          {
+            "return": {
+              "holding": "personal",
+              "turn": 1,
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "material": "card-pretend/9",
+              "authored_revision": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+              "file_id": "garden-notes",
+              "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "file": {
+              "id": "garden-notes",
+              "path": [
+                "garden"
+              ],
+              "source": "priv/grounding/garden-notes.txt",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "chart": "A",
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "inverse_residual": 2.220446049250313e-16,
+            "mark_distance_binding": null,
+            "held_end": {
+              "signed_road_step": [
+                0.45871541642877034,
+                -0.4974600404068963,
+                0.24117921668430187
+              ],
+              "signed_wall_ray": [
+                2.498361316135508,
+                0.0,
+                2.0441138041108706
+              ],
+              "source_endpoint_matches_historical_h": true,
+              "actual_station_arrival": null
+            },
+            "far_reference": {
+              "p": [
+                5.039478625416741,
+                1.63,
+                -1.3313356701135755
+              ],
+              "q": [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              "separation": 2.783022613365598,
+              "arrival": null
+            },
+            "developed": 3.592112571238583,
+            "native_road_endpoints": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "prefix_start": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "prefix_end": [
+              3.2868624093226733,
+              2.533870385937132,
+              -2.6815626997254096
+            ],
+            "source_mark_count": 24,
+            "half_allocation": {
+              "extent": 1,
+              "allocation": {
+                "here": 0.5,
+                "over_across": 0.5
+              },
+              "ordered_lines": null
+            },
+            "stale_surfacing_refused": true,
+            "same_coordinate_join_verified": false
+          }
+        ]
+      }
+    ],
+    "shared_material_result": null,
+    "first_unbound": "Same elected acquired Road occurrence through the ordered FOUR/HALF addresses and signed finite receiver."
+  },
+  "connected": {
+    "directedHarbor": {
+      "build": "224fc2a237af352457133cd02ba847c8f65f090d",
+      "evidence": [
+        {
+          "chart": "B",
+          "sharedSource": [
+            3,
+            10
+          ],
+          "turn": 1,
+          "wrongDirection": true,
+          "wrongRecipient": true,
+          "beforeStageHeld": true,
+          "wrongCenterHeld": true,
+          "sameAfterReload": true,
+          "revokeRefused": true,
+          "recipientMaterialTurn": 0,
+          "structuralSeparation": 0.005411961001461838,
+          "normalsDot": 0.6294999596038312,
+          "fixedRail": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ]
+          ],
+          "cushionMargin": -0.027539882582141254,
+          "foldHeld": true,
+          "stageHeights": [
+            2.63,
+            2.76,
+            2.89,
+            3.02
+          ],
+          "fittedStepHeld": true,
+          "pitch": [
+            0,
+            0,
+            -1
+          ],
+          "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+          "oag": {
+            "direction": "YT TOWARD YT FROM HERE",
+            "native": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "distance": 3.2280350850198274,
+            "inverseResidual": 0,
+            "held": true
+          },
+          "incidences": {
+            "nearDepth": -1.01,
+            "farDepth": -0.99,
+            "rotation": -90,
+            "eyeNear": "forward finite interior",
+            "lightNear": "behind",
+            "materialHeld": true
+          },
+          "pretendThree": {
+            "stations": [
+              0,
+              2.081632653061223,
+              2.448979591836733,
+              3
+            ],
+            "falseLockSeparation": 2.783022613365598,
+            "arrivalHeld": true
+          }
+        },
+        {
+          "chart": "A",
+          "sharedSource": [
+            3,
+            10
+          ],
+          "turn": 1,
+          "wrongDirection": true,
+          "wrongRecipient": true,
+          "beforeStageHeld": true,
+          "wrongCenterHeld": true,
+          "sameAfterReload": true,
+          "revokeRefused": true,
+          "recipientMaterialTurn": 0,
+          "structuralSeparation": 0.0054119610014619415,
+          "normalsDot": 0.6294999596038312,
+          "fixedRail": [
+            [
+              2.52,
+              2.03,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ]
+          ],
+          "cushionMargin": -0.027539882582141254,
+          "foldHeld": true,
+          "stageHeights": [
+            2.63,
+            2.76,
+            2.89,
+            3.02
+          ],
+          "fittedStepHeld": true,
+          "pitch": [
+            0,
+            1,
+            4.440892098500626e-16
+          ],
+          "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+          "oag": {
+            "direction": "YT TOWARD YT FROM HERE",
+            "native": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "distance": 3.2280350850198274,
+            "inverseResidual": 0,
+            "held": true
+          },
+          "incidences": {
+            "nearDepth": -1.01,
+            "farDepth": -0.99,
+            "rotation": -90,
+            "eyeNear": "forward finite interior",
+            "lightNear": "behind",
+            "materialHeld": true
+          },
+          "pretendThree": {
+            "stations": [
+              0,
+              2.081632653061223,
+              2.448979591836733,
+              3
+            ],
+            "falseLockSeparation": 2.783022613365598,
+            "arrivalHeld": true
+          }
+        }
+      ]
+    },
+    "ownNinthFollow": {
+      "build": "224fc2a237af352457133cd02ba847c8f65f090d",
+      "checks": [
+        {
+          "chartOrder": [
+            "A",
+            "B",
+            "A"
+          ],
+          "turn": 1,
+          "extent": [
+            0,
+            0.44901407140482286
+          ],
+          "half": {
+            "extent": 1,
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "ordered_lines": null
+          },
+          "conservedMarks": 24,
+          "inverse": 2.220446049250313e-16,
+          "unchangedOnReload": true,
+          "sourceFileAndReturnExact": true
+        },
+        {
+          "chartOrder": [
+            "A",
+            "B",
+            "A"
+          ],
+          "turn": 1,
+          "extent": [
+            0,
+            0.44901407140482286
+          ],
+          "half": {
+            "extent": 1,
+            "allocation": {
+              "here": 0.5,
+              "over_across": 0.5
+            },
+            "ordered_lines": null
+          },
+          "conservedMarks": 24,
+          "inverse": 2.220446049250313e-16,
+          "unchangedOnReload": true,
+          "sourceFileAndReturnExact": true
+        }
+      ]
+    }
+  },
+  "held": [
+    "Ordered authored Line binding and finite receiver, mounted course or same-LOCK contact",
+    "Installed Crossing and same-occurrence material .04 support",
+    "Consequential RE-STEP, Sounding, acceptance and custody"
+  ]
+}
