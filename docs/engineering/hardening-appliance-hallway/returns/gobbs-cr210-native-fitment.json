@@ -1,0 +1,36 @@
+{
+  "entry": {
+    "commit": "49fbcd62abb75962dc8fac992048548223012489",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr210-native-fitment.json"
+  },
+  "candidate": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-08",
+      "disposition": "continuing",
+      "account": "Separate directed source phases. Physical finite support remains YELLOW."
+    },
+    {
+      "id": "AC-36",
+      "disposition": "continuing",
+      "account": "Signed working stock uses one point transform. Mounted metric remains held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Two native tests reproduced the inherited Chart B discrepancy before the correction. The corrected candidate passed 42 focused ExUnit tests and all 336 JavaScript tests. The fixture for the new positive and adverse endpoint checks exercises the native Closure reporter with public registered stock.",
+      "evidence": {
+        "commit": "0d84e6a5bb9e68271081ca3b11f85c6adfece3b5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr210/native-fitment-evidence.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "Connected replay of this exact integrated candidate has not qualified at this interim. Inherited Chromium timeouts are retained separately."
+    }
+  ]
+}
