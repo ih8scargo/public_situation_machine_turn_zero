@@ -1226,3 +1226,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-202 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr202-inspection.md).
 
 - [CR-204 · Head A ZEROETH Receiving at S](earline-head-cr204/receiving.md) · Paired COB Standings and independent half-Wrist trial.
+
+- **CR-204 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr204-receiving.md).
