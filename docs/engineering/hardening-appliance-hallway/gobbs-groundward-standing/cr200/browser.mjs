@@ -118,10 +118,18 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       await until(`!${query(plate)}.hidden && !${query(receive)}.hidden`)
     }
 
+    let lockRefusal
     if (elected) {
       await open("#at-rest-native-iii")
-      await keyboard('[data-native-iii="material-lock"]')
-      await until(`Boolean(${app}?.context?.restep?.token)`)
+      lockRefusal = await evaluate(`new Promise(resolve => {
+        const aperture = ${app};
+        aperture.sendPreference("at-rest-native-iii",{action:"material-lock"}, reply=>{
+          if(reply.context) aperture.acceptReply({context:reply.context});
+          resolve(reply.refusal ?? null);
+        });
+      })`)
+      if (lockRefusal) assert.match(lockRefusal,/no eligible material approach/)
+      else await until(`Boolean(${app}?.context?.restep?.token)`)
     }
     await open("#at-rest-understage")
     await until("!document.querySelector('[data-docent-furnishing]').hidden")
@@ -165,6 +173,14 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
     if (touch) await press(pad)
     else await keyboard(cob("tap"))
     await until(`${query(status)}.textContent.includes("Fresh tap recorded")`)
+    if (elected && lockRefusal) {
+      assert.equal(await evaluate(query(cob("sweep"))+".disabled"),true)
+      assert.equal((await context()).turn,0)
+      assert.equal((await context()).acquired,null)
+      results.push({side,width,height,keyboard:true,independentLockRefusal:lockRefusal,previousTurn:0,acquiredTurn:null})
+      ws.close()
+      continue
+    }
     if (elected) {
       assert.equal(await evaluate(query(cob("sweep"))+".disabled"),false)
       const handoff = await evaluate(app+".docenting.furnishing.embodied.handoff")

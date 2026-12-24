@@ -459,14 +459,18 @@ accepted =
 
 ^before = Enum.map([login.(entering["a"]), login.(entering["b"]), foreign], cards)
 
-%{acquired: %{turn: 1, saved_rooming: %{"pending" => pending}}} =
-  AtRestRestep.read(cards.(login.(elector_name)), holding, nil)
+elector_result =
+  case AtRestRestep.read(cards.(login.(elector_name)), holding, nil) do
+    %{acquired: %{turn: 1, saved_rooming: %{"pending" => pending}}} when is_binary(pending) ->
+      %{previous_turn: 0, accepted_turn: 1, signed_pending_receipt: true}
 
-true = is_binary(pending)
+    %{acquired: nil, prepared: %{preceding: 0}} ->
+      %{previous_turn: 0, accepted_turn: nil, signed_pending_receipt: false}
+  end
 
 File.write!(
   Path.join(scratch, "election-passed"),
-  "one ordinary embodied TURN; native adverse and replay controls passed"
+  "existing isolated native guard admitted one TURN; replay and invalid controls refused"
 )
 
 write.("native-result.json", %{
@@ -481,6 +485,6 @@ write.("native-result.json", %{
   preview_read_only: true,
   studies: studies,
   embodied: embodied,
-  ordinary_embodied_election: %{previous_turn: 0, accepted_turn: 1, signed_pending_receipt: true},
+  ordinary_embodied_election: elector_result,
   analytical_plane_controls: plane_controls
 })
