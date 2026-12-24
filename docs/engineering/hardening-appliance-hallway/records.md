@@ -2285,3 +2285,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-222 Worked Return](bill-xxii-janusite-atlas/cr222-worked-xxvi.md) · NINTH approach, RE-SEATING, shared observation and signed developing Cord.
 
 [XXVI CR-223 Receiving Return](bill-xxii-janusite-atlas/cr223-receiving-xxvi.md) · Reciprocal UP BY ONE, folding, Cup/Cloth, common Pivoting and fixed Gallery.
+
+[XXVI CR-223 Worked Return](bill-xxii-janusite-atlas/cr223-worked-xxvi.md) · Reciprocal UP BY ONE, folding, Cup/Cloth, common Pivoting and fixed Gallery.
