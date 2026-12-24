@@ -1,0 +1,596 @@
+{
+  "appointedStanding": "EARLINE FROM HERE, FROM HERE · Tail B",
+  "humanPrint": "ca97df3158497385015a357d6b17a7156558326f",
+  "actualReceipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8048546498",
+  "enteringBuild": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+  "heldSeal": "8357edada0f757ea29995453e00c4685137ba628",
+  "governance": {
+    "agents": "0da81fce5a9ea30c3f80327ba69382cf193ab1ad",
+    "morphologies": "1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca",
+    "deformationings": "b5e01541a9abf2e85a230ef7756984a31cba4750"
+  },
+  "xxv": {
+    "cr228Commit": "8135009ab9f0efd17bd3fa231929adeb332d1524",
+    "cr228Blob": "35c9edf5a571a052c31c37579ffe348feaf99185",
+    "newCr229Packet": "unreceived at filing",
+    "cr227Residual": "independently evaluated and banked"
+  },
+  "ordinary": {
+    "build": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+    "route": "/machine/at-rest",
+    "checks": [
+      [
+        {
+          "chart": "B",
+          "face": "eighteenth:configuration/across/9",
+          "five": [
+            11,
+            4.4342135623730945,
+            -4.0142135623730955
+          ],
+          "extent": 6.012951389481839,
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+          "prepared": {
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "address": [
+              0,
+              0
+            ],
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "term": "c779bcda29374eb5348952e14539497aeb088b05a5bacbabf42b24294601a545",
+            "file": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "marks": 36
+          },
+          "elected": {
+            "address": [
+              0,
+              0
+            ],
+            "source": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "draft_revision": "c779bcda29374eb5348952e14539497aeb088b05a5bacbabf42b24294601a545",
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "preceding": 0,
+            "charts": {
+              "A": [
+                [
+                  4.556975552765377,
+                  -0.3700000000000001,
+                  -0.08974727501014534
+                ],
+                [
+                  3.764896344844586,
+                  -0.3700000000000001,
+                  -4.010539354218066
+                ],
+                [
+                  3.764896344844586,
+                  3.63,
+                  -4.010539354218066
+                ],
+                [
+                  4.556975552765377,
+                  3.63,
+                  -0.08974727501014534
+                ]
+              ],
+              "B": [
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  -3.23
+                ],
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  -3.23
+                ]
+              ]
+            }
+          },
+          "turn": 0,
+          "heldAcrossBarRegarding": true,
+          "cancelExact": true,
+          "cancelObservedMs": 217.174,
+          "lawfulRetryFreshToken": true,
+          "refusals": {
+            "barStation6": "Regard again from the current Standing.",
+            "paired": "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return.",
+            "stale": "The signed native context has changed. Recover the current occasion.",
+            "oldToken": "Recover the current signed Cross LOCK on the originating Face.",
+            "upward": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+            "forward": "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective. Missing loaded Seat-to-Wrist support at this receiver. Lowest elected corner Y relative to Ground = -0.3700000000000001.",
+            "replayed": "Recover the current signed Cross LOCK on the originating Face."
+          }
+        },
+        {
+          "chart": "A",
+          "face": "eighteenth:configuration/here/9",
+          "five": [
+            8,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "extent": 6.012951389481839,
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+          "prepared": {
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "address": [
+              0,
+              0
+            ],
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "term": "c779bcda29374eb5348952e14539497aeb088b05a5bacbabf42b24294601a545",
+            "file": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "marks": 36
+          },
+          "elected": {
+            "address": [
+              0,
+              0
+            ],
+            "source": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "draft_revision": "c779bcda29374eb5348952e14539497aeb088b05a5bacbabf42b24294601a545",
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "preceding": 0,
+            "charts": {
+              "A": [
+                [
+                  4.556975552765377,
+                  -0.3700000000000001,
+                  -0.08974727501014534
+                ],
+                [
+                  3.764896344844586,
+                  -0.3700000000000001,
+                  -4.010539354218066
+                ],
+                [
+                  3.764896344844586,
+                  3.63,
+                  -4.010539354218066
+                ],
+                [
+                  4.556975552765377,
+                  3.63,
+                  -0.08974727501014534
+                ]
+              ],
+              "B": [
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  -3.23
+                ],
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  -3.23
+                ]
+              ]
+            }
+          },
+          "turn": 0,
+          "heldAcrossBarRegarding": true,
+          "cancelExact": true,
+          "cancelObservedMs": 197.926,
+          "lawfulRetryFreshToken": true,
+          "refusals": {
+            "barStation6": "Regard again from the current Standing.",
+            "paired": "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return.",
+            "stale": "The signed native context has changed. Recover the current occasion.",
+            "oldToken": "Recover the current signed Cross LOCK on the originating Face.",
+            "upward": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+            "forward": "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective. Missing loaded Seat-to-Wrist support at this receiver. Lowest elected corner Y relative to Ground = -0.3700000000000001.",
+            "replayed": "Recover the current signed Cross LOCK on the originating Face."
+          }
+        }
+      ],
+      [
+        {
+          "chart": "A",
+          "face": "eighteenth:configuration/here/9",
+          "five": [
+            8,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "extent": 6.012951389481839,
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+          "prepared": {
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "address": [
+              0,
+              0
+            ],
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "term": "c779bcda29374eb5348952e14539497aeb088b05a5bacbabf42b24294601a545",
+            "file": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "marks": 36
+          },
+          "elected": {
+            "address": [
+              0,
+              0
+            ],
+            "source": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "draft_revision": "c779bcda29374eb5348952e14539497aeb088b05a5bacbabf42b24294601a545",
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "preceding": 0,
+            "charts": {
+              "A": [
+                [
+                  4.556975552765377,
+                  -0.3700000000000001,
+                  -0.08974727501014534
+                ],
+                [
+                  3.764896344844586,
+                  -0.3700000000000001,
+                  -4.010539354218066
+                ],
+                [
+                  3.764896344844586,
+                  3.63,
+                  -4.010539354218066
+                ],
+                [
+                  4.556975552765377,
+                  3.63,
+                  -0.08974727501014534
+                ]
+              ],
+              "B": [
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  -3.23
+                ],
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  -3.23
+                ]
+              ]
+            }
+          },
+          "turn": 0,
+          "heldAcrossBarRegarding": true,
+          "cancelExact": true,
+          "cancelObservedMs": 154.779,
+          "lawfulRetryFreshToken": true,
+          "refusals": {
+            "barStation6": "Regard again from the current Standing.",
+            "paired": "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return.",
+            "stale": "The signed native context has changed. Recover the current occasion.",
+            "oldToken": "Recover the current signed Cross LOCK on the originating Face.",
+            "upward": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+            "forward": "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective. Missing loaded Seat-to-Wrist support at this receiver. Lowest elected corner Y relative to Ground = -0.3700000000000001.",
+            "replayed": "Recover the current signed Cross LOCK on the originating Face."
+          }
+        },
+        {
+          "chart": "B",
+          "face": "eighteenth:configuration/across/9",
+          "five": [
+            11,
+            4.4342135623730945,
+            -4.0142135623730955
+          ],
+          "extent": 6.012951389481839,
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+          "prepared": {
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "address": [
+              0,
+              0
+            ],
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "term": "c779bcda29374eb5348952e14539497aeb088b05a5bacbabf42b24294601a545",
+            "file": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "marks": 36
+          },
+          "elected": {
+            "address": [
+              0,
+              0
+            ],
+            "source": {
+              "descriptor": {
+                "audience": "Only this signed private Human session",
+                "authority": "Personal originating Standing",
+                "folder": "garden",
+                "id": "garden-notes",
+                "kind": "text",
+                "label": "Garden Notes",
+                "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+                "scope": "personal",
+                "source": "priv/grounding/garden-notes.txt"
+              },
+              "path": [
+                "garden"
+              ]
+            },
+            "draft_revision": "c779bcda29374eb5348952e14539497aeb088b05a5bacbabf42b24294601a545",
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "road": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "preceding": 0,
+            "charts": {
+              "A": [
+                [
+                  4.556975552765377,
+                  -0.3700000000000001,
+                  -0.08974727501014534
+                ],
+                [
+                  3.764896344844586,
+                  -0.3700000000000001,
+                  -4.010539354218066
+                ],
+                [
+                  3.764896344844586,
+                  3.63,
+                  -4.010539354218066
+                ],
+                [
+                  4.556975552765377,
+                  3.63,
+                  -0.08974727501014534
+                ]
+              ],
+              "B": [
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  -3.23
+                ],
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  -3.23
+                ]
+              ]
+            }
+          },
+          "turn": 0,
+          "heldAcrossBarRegarding": true,
+          "cancelExact": true,
+          "cancelObservedMs": 155.462,
+          "lawfulRetryFreshToken": true,
+          "refusals": {
+            "barStation6": "Regard again from the current Standing.",
+            "paired": "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return.",
+            "stale": "The signed native context has changed. Recover the current occasion.",
+            "oldToken": "Recover the current signed Cross LOCK on the originating Face.",
+            "upward": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+            "forward": "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective. Missing loaded Seat-to-Wrist support at this receiver. Lowest elected corner Y relative to Ground = -0.3700000000000001.",
+            "replayed": "Recover the current signed Cross LOCK on the originating Face."
+          }
+        }
+      ]
+    ],
+    "independentOwners": 2,
+    "signedOwnerChartContexts": 4,
+    "materialTurnDelta": 0,
+    "connectedTongue": "absent on checked route",
+    "ordinaryFixture": "Profile setup from test/browser/cr221_pointed_netting.mjs; synthetic RE-STEP disabled"
+  },
+  "signedReadback": [
+    {
+      "corner_inverse_residual": 0.0,
+      "five_inverse_residual": 8.881784197001252e-16,
+      "invalid_order_refused_by_prepared_reader": true,
+      "reflected_winding_is_not_the_proper_chart_return": true
+    },
+    {
+      "corner_inverse_residual": 0.0,
+      "five_inverse_residual": 8.881784197001252e-16,
+      "invalid_order_refused_by_prepared_reader": true,
+      "reflected_winding_is_not_the_proper_chart_return": true
+    }
+  ],
+  "qualifiedNative": {
+    "candidate": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+    "nonproduction": true,
+    "native_sweep": [
+      {
+        "pending": "76373f7ba393c24354e0a856bf89a6b517c15332d052e12562095f568d516ebd",
+        "turn": [
+          0,
+          1
+        ],
+        "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "independent_owner": 1,
+        "signed_prepared_to_acquired": true,
+        "receipt_material": "card-pretend/9",
+        "exact_same_term": true,
+        "reciprocal_face_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+        "replay_refusal": "Recover the exact authored File and elected same-Pocketing prospect.",
+        "repeat_kept_exact_receipt": true
+      },
+      {
+        "pending": "3fbcbb4af692a6099fd72ba2e8072f1f764325016e0986234ccff18df18be45d",
+        "turn": [
+          0,
+          1
+        ],
+        "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "independent_owner": 2,
+        "signed_prepared_to_acquired": true,
+        "receipt_material": "card-pretend/9",
+        "exact_same_term": true,
+        "reciprocal_face_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+        "replay_refusal": "Recover the exact authored File and elected same-Pocketing prospect.",
+        "repeat_kept_exact_receipt": true
+      }
+    ],
+    "sourceFixture": "test/browser/cr222_staged_harbor_fixture.exs · same authorized prerequisite through first sweep"
+  },
+  "focusedExUnit": {
+    "tests": 16,
+    "failures": 0,
+    "seed": 821213,
+    "files": [
+      "at_rest_restep_test.exs",
+      "responsive_approach_test.exs",
+      "transverse_circuit_test.exs",
+      "at_rest_table_gauge_test.exs"
+    ]
+  },
+  "boundary": {
+    "integratedPathsChanged": 0,
+    "firstMissingOrdinaryJoin": "Current owner-local Bar → ordinary Tongue election consuming eligible piece and exact active occasion → durable native selected-source receipt.",
+    "preparedCrossLockRetainCancelRetry": "passed",
+    "threeExactOperatingLocks": "unverified",
+    "acquiredRoadMarkMap": "unbound",
+    "loadedSupport": "held",
+    "reversalCutoff": "Human has specified no numeric cutoff"
+  }
+}
