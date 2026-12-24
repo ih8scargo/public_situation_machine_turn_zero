@@ -1333,3 +1333,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · Standing-Down after CR-211
 
 [Standing-Down Handoff](bill-xxii-janusite-atlas/cr211-xxv/standing-down.md) · [Last worked source contract](bill-xxii-janusite-atlas/cr211-xxv/source-contract.md) · [Documentary Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr211-standing-down/return.json). Closure TOWARD HERE, with CR-210 native replay pending authorized entry and verified prerequisites. ONE Flag with XXVI OVER ACROSS.
+
+### Bill Green XXV · Buildinging resumed
+
+- [Receiving Return · FROM ENVIRONMENT VERIFICATIONING TOWARD BUILDINGING](bill-xxii-janusite-atlas/cr210-xxv/receiving-resumed-buildinging.md) · Chart B-first successor inspection awaits the exact corrected executable and applicable preflight.
