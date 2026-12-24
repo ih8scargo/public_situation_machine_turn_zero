@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "9c508daaba9647656309b589fd35f38e7d7c3d54",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr220-bilateral-purchasing.json"
+  },
+  "candidate": "772fac800a6f8641ffab4d183e9d80b0f2223fb3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The owner-local File, LOCK and carried SEVENTH now carry a computational directed cut at the finite Groundward face through the existing Purchasing reader."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "The existing Voice/Cage trial runs in both directions alongside Bar order, U13 Workshop and PRETEND OAG. Fitted receiving, exact accepted Harbor join and the operative purchase remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "42 focused ExUnit and 336 JavaScript tests passed. Wrong owner and stale TERM refused. Signed Voice/Cage comparison, prepared ground endpoint and inherited law and lineage controls passed.",
+      "evidence": {
+        "commit": "1b8df6d4f7b4237660d4fa20ba9a67974b7d8a87",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr220/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr220-bilateral-purchasing",
+      "served": "772fac800a6f8641ffab4d183e9d80b0f2223fb3",
+      "check": "test/browser/cr220_bilateral_purchasing.mjs",
+      "covers": [
+        "AC-20",
+        "AC-47"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Connected desktop Chromium served exact candidate for two authenticated owners. Both chart round trips and changed Regard held the owner, File and signed read. Reload required LOCK re-election and refreshed the occurrence while recovering the same File, geometry and TERM at TURN 0.",
+      "evidence": {
+        "commit": "1b8df6d4f7b4237660d4fa20ba9a67974b7d8a87",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr220/qualification.json"
+      }
+    }
+  ]
+}
