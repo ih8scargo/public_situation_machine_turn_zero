@@ -2137,3 +2137,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ### CR-197 · Bill Green XXV · native FIVE and conditional .01 Closure
 
 [Worked Return](bill-xxii-janusite-atlas/cr197-xxv/README.md) carries exact structural FIVE, the reciprocal .01 comparison and the native NINTH/FOLDER read. The same-occurrence COB origin/OUT attachment to the finite FIVE consumer and the receipt-dependent following horizon remain YELLOW. Human STOP and the intentional optical MISS carry.
+
+### CR-198 · Bill Green XXV · fixed Field-side Crossing FOR XXVI
+
+[Signed native Return](bill-xxii-janusite-atlas/cr198-xxv/README.md) carries both independent Seats, local Table pivot and exact return, reciprocal .01 and CUP side, and the fixed Field-side ray through changing common Bar cuts and unequal ordered edge poses. The recognized source/SEVENTH link from a camera-indicated held target and consequent Netting remain held. Human STOP and the separate Station 24 election carry.
