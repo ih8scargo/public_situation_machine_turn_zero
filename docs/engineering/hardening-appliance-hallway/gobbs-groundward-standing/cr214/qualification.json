@@ -1,0 +1,493 @@
+{
+  "table": {
+    "bearing": [
+      0.773957299203321,
+      0,
+      0.6332377902572627
+    ],
+    "floorSource": "responsive-registration.json#/floor/0",
+    "table": [
+      3.7507660503249376,
+      1.025,
+      -0.017704853047303033
+    ],
+    "tablePath": [
+      [
+        5.250766050324938,
+        1.025,
+        -0.017704853047303033
+      ],
+      [
+        5.221943970929783,
+        1.025,
+        0.2749306299768894
+      ],
+      [
+        5.136585349091868,
+        1.025,
+        0.5563202955003316
+      ],
+      [
+        4.997970468778755,
+        1.025,
+        0.8156504964821002
+      ],
+      [
+        4.811426222104759,
+        1.025,
+        1.0429553187325182
+      ],
+      [
+        4.584121399854341,
+        1.025,
+        1.2294995654065148
+      ],
+      [
+        4.324791198872572,
+        1.025,
+        1.368114445719627
+      ],
+      [
+        4.04340153334913,
+        1.025,
+        1.4534730675575427
+      ],
+      [
+        3.7507660503249376,
+        1.025,
+        1.482295146952697
+      ],
+      [
+        3.4581305673007456,
+        1.025,
+        1.4534730675575427
+      ],
+      [
+        3.176740901777303,
+        1.025,
+        1.368114445719627
+      ],
+      [
+        2.9174107007955348,
+        1.025,
+        1.229499565406515
+      ],
+      [
+        2.6901058785451166,
+        1.025,
+        1.0429553187325185
+      ],
+      [
+        2.5035616318711194,
+        1.025,
+        0.8156504964821002
+      ],
+      [
+        2.3649467515580076,
+        1.025,
+        0.5563202955003318
+      ],
+      [
+        2.279588129720092,
+        1.025,
+        0.27493062997688983
+      ],
+      [
+        2.2507660503249376,
+        1.025,
+        -0.01770485304730281
+      ],
+      [
+        2.279588129720092,
+        1.025,
+        -0.3103403360714954
+      ],
+      [
+        2.3649467515580076,
+        1.025,
+        -0.5917300015949375
+      ],
+      [
+        2.5035616318711194,
+        1.025,
+        -0.8510602025767059
+      ],
+      [
+        2.6901058785451166,
+        1.025,
+        -1.078365024827124
+      ],
+      [
+        2.917410700795534,
+        1.025,
+        -1.2649092715011208
+      ],
+      [
+        3.1767409017773023,
+        1.025,
+        -1.403524151814233
+      ],
+      [
+        3.4581305673007448,
+        1.025,
+        -1.4888827736521486
+      ],
+      [
+        3.7507660503249376,
+        1.025,
+        -1.517704853047303
+      ],
+      [
+        4.04340153334913,
+        1.025,
+        -1.4888827736521486
+      ],
+      [
+        4.324791198872573,
+        1.025,
+        -1.403524151814233
+      ],
+      [
+        4.58412139985434,
+        1.025,
+        -1.2649092715011212
+      ],
+      [
+        4.811426222104759,
+        1.025,
+        -1.0783650248271244
+      ],
+      [
+        4.997970468778755,
+        1.025,
+        -0.8510602025767063
+      ],
+      [
+        5.136585349091868,
+        1.025,
+        -0.5917300015949384
+      ],
+      [
+        5.221943970929783,
+        1.025,
+        -0.31034033607149586
+      ],
+      [
+        5.250766050324938,
+        1.025,
+        -0.017704853047303033
+      ]
+    ],
+    "tableSource": {
+      "entry": "table",
+      "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+      "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+    },
+    "threshold": [
+      5.321871897609963,
+      1.63,
+      -1.1002866292282119
+    ],
+    "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+  },
+  "pocket": {
+    "center": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "footprint": [
+      [
+        4.255921617343571,
+        1.5299999999999998,
+        -2.1662369094946037
+      ],
+      [
+        4.065950280266392,
+        1.5299999999999998,
+        -1.9340497197336075
+      ],
+      [
+        4.065950280266392,
+        1.73,
+        -1.9340497197336075
+      ],
+      [
+        4.255921617343571,
+        1.73,
+        -2.1662369094946037
+      ]
+    ],
+    "key": "rooming:pretend/01/pocketing/01",
+    "signedRay": [
+      0.773957299203321,
+      0,
+      0.6332377902572627
+    ]
+  },
+  "prepared_door": "ROOMING/01",
+  "surveyed_doors": 8,
+  "civic_two_by_two": {
+    "b": [
+      [
+        5.0,
+        4.02,
+        -1.0
+      ],
+      [
+        7.0,
+        4.02,
+        -1.0
+      ],
+      [
+        7.0,
+        4.02,
+        -3.0
+      ],
+      [
+        5.0,
+        4.02,
+        -3.0
+      ]
+    ],
+    "a": [
+      [
+        2,
+        1.4,
+        -1
+      ],
+      [
+        4,
+        1.4,
+        -1
+      ],
+      [
+        4,
+        3.4,
+        -1
+      ],
+      [
+        2,
+        3.4,
+        -1
+      ]
+    ],
+    "inverse": 0.0,
+    "edges": [
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ]
+  },
+  "transverse_strokes": [
+    [
+      [
+        1,
+        2.4,
+        -1
+      ],
+      [
+        5,
+        2.4,
+        -1
+      ]
+    ],
+    [
+      [
+        3,
+        0.4,
+        -1
+      ],
+      [
+        3,
+        4.4,
+        -1
+      ]
+    ]
+  ],
+  "constitutional_here": {
+    "b": [
+      [
+        4.0,
+        1.215775503697917,
+        -0.3239117953136976
+      ],
+      [
+        8.0,
+        1.215775503697917,
+        -0.3239117953136976
+      ],
+      [
+        8.0,
+        4.649224496302082,
+        -2.3760882046863023
+      ],
+      [
+        4.0,
+        4.649224496302082,
+        -2.3760882046863023
+      ]
+    ],
+    "a": [
+      [
+        1,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        5,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        5,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        1,
+        2.7760882046863022,
+        -0.37077550369791723
+      ]
+    ],
+    "inverse": 0.0,
+    "edges": [
+      4.0,
+      3.999999999999999,
+      4.0,
+      3.999999999999999
+    ]
+  },
+  "monitor_projected_here": {
+    "b": [
+      [
+        4.0,
+        4.02,
+        0.0
+      ],
+      [
+        8.0,
+        4.02,
+        0.0
+      ],
+      [
+        8.0,
+        4.02,
+        -4.0
+      ],
+      [
+        4.0,
+        4.02,
+        -4.0
+      ]
+    ],
+    "a": [
+      [
+        1,
+        0.3999999999999999,
+        -1
+      ],
+      [
+        5,
+        0.3999999999999999,
+        -1
+      ],
+      [
+        5,
+        4.4,
+        -1
+      ],
+      [
+        1,
+        4.4,
+        -1
+      ]
+    ],
+    "inverse": 0.0,
+    "edges": [
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ]
+  },
+  "native_crossing": {
+    "A": {
+      "chart": "A",
+      "common_square_binding": null,
+      "edge_extent": 4,
+      "installed_crossing": null
+    },
+    "B": {
+      "chart": "B",
+      "common_square_binding": null,
+      "edge_extent": 4,
+      "installed_crossing": null
+    }
+  },
+  "comparison_calibration": {
+    "source": "d940eebb3b6dd4cda2a17a130f176929230a1f64 \u00b7 Bill\u2019s calibrated station succession",
+    "stations": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "boundaries": [
+      0.5,
+      2,
+      2.5
+    ],
+    "offices": [
+      "LARGE CURVE \u00b7 XT TOWARD XT",
+      "BUMP \u00b7 XT TOWARD YT / reciprocal YT TOWARD XT",
+      "LITTLE BUMP \u00b7 YT TOWARD YT TOWARD HERE"
+    ]
+  },
+  "in_motion_signed_detent": null,
+  "occupied_netting_attachment": null,
+  "candidate": "ee4db14f082a9f5d0a2233ad4a87c5a80cdbdd8f",
+  "entered_executable": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+  "source_probe_elixir": "alias PublicSituationMachineTurnZero.Architecture.{\n  AtRestScene, CardRelationings, GroundwardUpstanding, InauguralComingAboard,\n  ProjectioningManifold, ResponsiveApproach\n}\nimport PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]\ncivic_path = \"priv/grounding/eighteenth/civic-registration.json\"\ncivic = civic_path |> File.read!() |> Jason.decode!() |> Map.fetch!(\"cross\")\n[boundary, horizontal, vertical] = civic[\"paths\"]\ncross = Enum.take(boundary, 4)\nregistered = fn id ->\n  CardRelationings.source()[\"squares\"]\n  |> Enum.find(&(&1[\"id\"] == id))\n  |> then(&(&1[\"sourceBoundary\"] || &1[\"boundary\"]))\n  |> Enum.take(4)\nend\nmeasure = fn points ->\n  signed = Enum.map(points, &CardRelationings.point(&1, \"B\"))\n  inverse = Enum.zip_with(points, signed, fn a,b ->\n    norm(sub(a, CardRelationings.native_point(b, \"B\")))\n  end) |> Enum.max()\n  true = inverse < 1.0e-12\n  edges = Enum.zip(points, tl(points) ++ [hd(points)]) |> Enum.map(fn {a,b} -> norm(sub(b,a)) end)\n  %{a: points, b: signed, inverse: inverse, edges: edges}\nend\ncross_read = measure.(cross)\ntrue = Enum.all?(cross_read.edges, &(abs(&1 - 2) < 1.0e-12))\nhere = measure.(registered.(\"constitutional:HERE\"))\nprojected = measure.(registered.(\"monitor-FOUR-projected-HERE\"))\ntrue = Enum.all?(here.edges ++ projected.edges, &(abs(&1 - 4) < 1.0e-12))\ncrossing = Enum.find(AtRestScene.read().things, &(&1.id == \"projectioning-crossing\"))\ncontrols = for chart <- [\"A\",\"B\"], into: %{} do\n  reading = ProjectioningManifold.crossing_regard(crossing, chart)\n  nil = reading.common_square_binding\n  {chart, Map.take(reading, [:chart, :edge_extent, :common_square_binding, :installed_crossing])}\nend\nroom = InauguralComingAboard.prepared()\n[pocket | _] = InauguralComingAboard.pockets(room)\ndoor = ResponsiveApproach.rooming(room)\nIO.puts(Jason.encode!(%{\n  prepared_door: room, surveyed_doors: length(ResponsiveApproach.source()[\"doors\"]),\n  pocket: Map.take(pocket, ~w(key center footprint signedRay)),\n  table: Map.take(door,~w(table tablePath tableSource threshold thresholdSource floorSource bearing)),\n  civic_two_by_two: cross_read, transverse_strokes: [horizontal,vertical],\n  constitutional_here: here, monitor_projected_here: projected,\n  native_crossing: controls, comparison_calibration: GroundwardUpstanding.calibration(),\n  in_motion_signed_detent: nil, occupied_netting_attachment: nil\n},pretty: true))\n",
+  "focused_exunit": {
+    "tests": 15,
+    "failures": 0,
+    "seed": 295068
+  },
+  "javascript": {
+    "tests": 336,
+    "failures": 0
+  },
+  "browser": {
+    "route": "/machine/at-rest",
+    "check": "test/browser/cr214_prepared_arrival.mjs",
+    "results": [
+      "1280px pointer \u00b7 finite upward Door, prepared Table, short release/cancel, same locative LOCK and Understage Return passed",
+      "390px touch \u00b7 finite upward Door, prepared Table, short release/cancel, same locative LOCK and Understage Return passed"
+    ],
+    "scope": "Disposable candidate introductory owners, accessible TOUCH, real mouse/emulated touch gestures for SWIRL and Door, locative LOCK retry short release and cancel. Existing Understage opener, ordinary RETURN. No qualified Detent, authored material or physical input calibration."
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "15 focused native ExUnit and 336 JS passed; source and registered scope probe passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact candidate in separate disposable loopback Phoenix. Desktop pointer and emulated portrait touch, finite upward Door, prepared Table, short release/cancel, valid LOCK and Understage Return passed within the recorded scope."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent predecessor replay is banked. Corrected CR-210 and this CR-214 exact candidate retain their separate independent connected scopes."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The committed evidence and Hallway pointer readback follow publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Native and Hallway entry readback and the inherited local Invariants course passed. No protected check changed."
+    }
+  }
+}
