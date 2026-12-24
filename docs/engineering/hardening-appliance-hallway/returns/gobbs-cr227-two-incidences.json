@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "efcde64196f3038664527c05c357088046d8be8b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr227-two-incidences.json"
+  },
+  "candidate": "224fc2a237af352457133cd02ba847c8f65f090d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Authorized RE-SEATING reads the signed square pair, finite Monitor stock and PRETEND THREE candidate thresholds. Mounted Gauge receiver, actual LOCK, occupied folds and consequences remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "23 focused ExUnit, 336 JS, scoped Invariants; signed proper rotation, exact return, finite optical controls and the adverse equal-parameter station comparison.",
+      "evidence": {
+        "commit": "f84180a1d73fcb5ee2ed6e06097d82685849cf9e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr227/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr227-two-incidences",
+      "served": "224fc2a237af352457133cd02ba847c8f65f090d",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact Chromium on two authenticated paired paths, both signed chart starts, finite near Eye and adverse Light, PRETEND THREE distinct thresholds, unchanged reload and recipient TURN 0. Wrong recipient/direction/CENTER and withdrawal refused.",
+      "evidence": {
+        "commit": "f84180a1d73fcb5ee2ed6e06097d82685849cf9e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr227/qualification.json"
+      }
+    }
+  ]
+}
