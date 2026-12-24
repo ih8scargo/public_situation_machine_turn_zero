@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Pocketing do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
     CardMotor,
+    DirectedHarbor,
     FurnishingSurface,
     TheatreStanding
   }
@@ -28,6 +29,53 @@ defmodule PublicSituationMachineTurnZero.Grounding.Pocketing do
     Enum.find(pairs(lane), fn issued ->
       issued["folder"]["id"] == folder and issued["file"]["id"] == id
     end)
+  end
+
+  @doc "Read the issued links along an already authorized downward path."
+  def registered_ancestry(lane, %{owner_scope: owner_scope, holding: holding, folder: root}, path) do
+    issued = Map.new(pairs(lane), &{&1["folder"]["id"], &1})
+
+    path
+    |> Enum.reduce_while({:ok, [], []}, fn id, {:ok, prefix, ancestry} ->
+      parent = List.last(prefix) || holding
+
+      case issued[id] do
+        nil ->
+          {:cont, {:ok, prefix ++ [id], ancestry}}
+
+        %{
+          "receipt" => receipt,
+          "file" => %{"revision" => revision} = file,
+          "lineage" =>
+            %{
+              "ownerScope" => ^owner_scope,
+              "holding" => ^holding,
+              "parentPath" => ^prefix,
+              "parent" => ^parent
+            } = lineage
+        } ->
+          record = %{
+            receipt: receipt,
+            folder: DirectedHarbor.seal({:folder_file, root, prefix ++ [id]}),
+            parent: DirectedHarbor.seal({:folder_file, root, prefix}),
+            file: DirectedHarbor.seal({:file_file, root, prefix ++ [id], file}),
+            antecedent: DirectedHarbor.seal({:file_file, root, prefix, lineage["antecedent"]}),
+            file_revision: revision,
+            turn: lineage["turn"],
+            term: lineage["authoredRevision"],
+            locative: Map.take(lineage["locativeReceipt"], ~w(door pocket address sequence))
+          }
+
+          {:cont, {:ok, prefix ++ [id], [record | ancestry]}}
+
+        _ ->
+          {:halt, :error}
+      end
+    end)
+    |> case do
+      {:ok, _, ancestry} -> {:ok, Enum.reverse(ancestry)}
+      :error -> :error
+    end
   end
 
   def prepare(owner_scope, scope, lane, path, parent, source)

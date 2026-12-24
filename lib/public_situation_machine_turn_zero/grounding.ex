@@ -14,7 +14,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     Undertaking,
     AtRestStorybooking,
     AtRestExtent,
+    AtRestNativeIII,
     AtRestOpening,
+    AtRestPlaneRegister,
     AtRestReceptingSquare,
     ConditionalCorrespondencing,
     DirectedHarbor,
@@ -22,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     ReSeatingThroughSix,
     CardMotor,
     FurnishingSurface,
+    InauguralComingAboard,
     NinthConjoint,
     RoomingFashion,
     TheatreStanding,
@@ -114,6 +117,129 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       _ -> {:error, :resource}
     end
   end
+
+  @doc "Register the current authenticated Groundward Folder and its exact File occurrences."
+  def groundward_registration(entrance, holding, expected, regarded \\ nil)
+
+  def groundward_registration(entrance, holding, [_, _, _] = expected, regarded) do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+         {:ok, scope, lane} <- filing_lane(row, holding) do
+      cards = lane["cardMotor"] || CardMotor.initial()
+      root = registration_root(owner, scope, lane, cards, row.revision)
+      draft = FurnishingSurface.read(cards)
+      authored = AuthoredOrigin.read(cards)["record"]
+
+      Map.put(root, :files, %{
+        comparison: registered_file(root, lane, regarded, "regarded", owner),
+        prepared: registered_file(root, lane, draft["draftSource"], "authored PRETEND", owner),
+        acquired: registered_acquired_file(root, lane, authored, owner)
+      })
+    else
+      _ -> nil
+    end
+  end
+
+  def groundward_registration(_, _, _, _), do: nil
+
+  defp registration_root(owner, scope, lane, cards, revision) do
+    holding = lane["folder"]["id"]
+    owner_scope = FurnishingSurface.digest(owner <> ":" <> scope)
+    turn = TheatreStanding.current_turn(cards)
+    receipt = turn && turn["reciprocalSuccession"]
+
+    %{
+      owner_scope: owner_scope,
+      scope: scope,
+      holding: holding,
+      folder: DirectedHarbor.seal({:grounding_folder, owner_scope, holding}),
+      occurrence:
+        DirectedHarbor.seal(
+          {:groundward, owner_scope, holding, revision, cards["sequence"], turn}
+        ),
+      phase: if(turn, do: "acquired", else: InauguralComingAboard.phase(cards)),
+      locative: AtRestNativeIII.locative_receipts(cards).first |> registration_receipt(),
+      turn: (turn && turn["index"]) || 0,
+      term: receipt && receipt["revision"],
+      predecessor: receipt && Map.take(receipt["predecessor"] || %{}, ~w(turn revision)),
+      material: receipt && DirectedHarbor.seal({owner_scope, receipt["material"]})
+    }
+  end
+
+  defp registration_receipt(nil), do: nil
+  defp registration_receipt(receipt), do: Map.take(receipt, [:door, :pocket, :address, :sequence])
+
+  defp registered_acquired_file(
+         %{owner_scope: owner_scope, holding: holding, term: term, turn: turn} = root,
+         lane,
+         %{
+           "kind" => "groundward-file",
+           "ownerScope" => owner_scope,
+           "holding" => holding,
+           "descriptor" => descriptor,
+           "folderPath" => path,
+           "authoredRevision" => term,
+           "acquisition" => %{"turn" => turn}
+         },
+         owner
+       )
+       when turn > 0 do
+    registered_file(root, lane, %{"descriptor" => descriptor, "path" => path}, "acquired", owner)
+  end
+
+  defp registered_acquired_file(_, _, %{"kind" => "groundward-file"}, _) do
+    %{
+      status: "held",
+      phase: "acquired",
+      reason: "Recover the acquired File from the same Groundward Holding and TERM/TURN."
+    }
+  end
+
+  defp registered_acquired_file(_, _, _, _), do: nil
+
+  defp registered_file(
+         root,
+         lane,
+         %{"descriptor" => %{"id" => id} = descriptor, "path" => path},
+         phase,
+         owner
+       ) do
+    with {:ok, parent} <- resource_path(root.scope, lane, root.holding, path, :descend),
+         {:ok, ^descriptor} <-
+           resource_selection(
+             owner,
+             root.scope,
+             lane,
+             parent,
+             id,
+             file_turn(root.turn, phase),
+             []
+           ),
+         {:ok, ancestry} <- Pocketing.registered_ancestry(lane, root, path) do
+      %{
+        status: "registered",
+        phase: phase,
+        folder: DirectedHarbor.seal({:folder_file, root.folder, path}),
+        file: DirectedHarbor.seal({:file_file, root.folder, path, descriptor}),
+        revision: descriptor["revision"],
+        ancestry: ancestry
+      }
+    else
+      _ ->
+        %{
+          status: "held",
+          phase: phase,
+          reason: "Recover the exact authorized File revision and parent ancestry."
+        }
+    end
+  end
+
+  defp registered_file(_, _, _, _, _), do: nil
+
+  defp file_turn(turn, "acquired"), do: turn - 1
+  defp file_turn(turn, _), do: turn
 
   @doc "Read the ordinary issuing occurrence under the current authenticated Profile."
   def zeroeth_issuing(owner, holding, cards, expected) do
@@ -758,7 +884,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            true <-
              not Map.has_key?(request, "outgoing") or
                DirectedHarbor.live?(stored, System.system_time(:millisecond), @pathway_age),
-           {:ok, _, _, toward, toward_saved, visitor} = receiving <-
+           {:ok, toward_scope, toward_lane, toward, toward_saved, visitor} = receiving <-
              current_pathway_room(receiver, recipient),
            true <- toward["identity"] == grant["toward"],
            true <- holding == if(sender, do: frame["holding"], else: toward["holding"]),
@@ -825,8 +951,50 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                          {toward, toward_saved, visitor},
                          request
                        ) do
-                    {:ok, stage} -> {:ok, %{stage: stage}}
-                    {:error, :unauthorized_pathway} = error -> error
+                    {:ok, stage} ->
+                      supplying = registration_root(owner, scope, lane, cards, origin.revision)
+
+                      receiving =
+                        registration_root(
+                          recipient,
+                          toward_scope,
+                          toward_lane,
+                          visitor,
+                          receiver.revision
+                        )
+
+                      files = %{
+                        acquired:
+                          registered_acquired_file(
+                            supplying,
+                            lane,
+                            AuthoredOrigin.read(cards)["record"],
+                            owner
+                          )
+                      }
+
+                      prepared = %{
+                        prepared:
+                          registered_file(
+                            receiving,
+                            toward_lane,
+                            get_in(toward_saved, ["two", "authored"]),
+                            "authored PRETEND",
+                            recipient
+                          )
+                      }
+
+                      relation =
+                        AtRestPlaneRegister.directed_groundward(
+                          stage,
+                          Map.put(supplying, :files, files),
+                          Map.put(receiving, :files, prepared)
+                        )
+
+                      {:ok, %{stage: Map.put(stage, :groundward_registration, relation)}}
+
+                    {:error, :unauthorized_pathway} = error ->
+                      error
                   end
 
                 incoming == "metadata" and is_binary(accepted) and is_nil(receipt) ->

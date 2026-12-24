@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlaneRegister do
     CardThreshold,
     ClaspedSections,
     Computatorium,
+    DirectedHarbor,
     ProjectioningManifold,
     ReciprocalRegistration,
     ResponsiveApproach,
@@ -82,6 +83,85 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlaneRegister do
     }
   end
 
+  @doc "Bind two distinct Groundward roots only after the ordinary Hailing stage is verified."
+  def directed_groundward(%{chart: chart} = stage, supplying, receiving)
+      when chart in ["A", "B"] do
+    if supplying.owner_scope != receiving.owner_scope do
+      frame = grounded_frame(ReciprocalRegistration.source()["planes"], chart)
+      toward = stage.center.point
+      relation = sub(toward, frame.center)
+
+      %{
+        source: "Grounding.harbor_exchange/5 · verified Hailing CENTER stage",
+        reference:
+          DirectedHarbor.seal(
+            {stage.registration, stage.direction, stage.center.screen, supplying.occurrence,
+             receiving.occurrence, Map.delete(stage.path, :bearing)}
+          ),
+        chart: chart,
+        phase: "registered prepared direction",
+        supplying: Map.put(supplying, :grounded_here, frame),
+        receiving: Map.put(receiving, :grounded_here, frame),
+        there: %{
+          receiver: stage.center.screen,
+          point: toward,
+          ordered_receiver: stage.center.corners,
+          from_groundward: relation,
+          return_displacement: sub(frame.center, toward),
+          inverse_to_native: CardRelationings.native_point(toward, chart)
+        },
+        mounted: nil,
+        acquisition: nil
+      }
+    end
+  end
+
+  defp grounded_frame(planes, chart) do
+    [grounded | _] = registered(planes, chart)
+
+    %{
+      source: grounded.source,
+      id: grounded.id,
+      center: grounded.frame.origin,
+      basis: grounded.frame.basis,
+      corners: grounded.corners,
+      extent: norm(sub(hd(grounded.corners), Enum.at(grounded.corners, 1))),
+      inverse_center: CardRelationings.native_point(grounded.frame.origin, chart),
+      inverse_corners: Enum.map(grounded.corners, &CardRelationings.native_point(&1, chart))
+    }
+  end
+
+  defp ordinary_groundward(nil, _planes, _chart), do: nil
+
+  defp ordinary_groundward(registration, planes, chart) do
+    [_, inclined] = registered(planes, chart)
+    sign = &CardRelationings.point(&1, chart)
+    raised = ProjectioningManifold.reliable()["here"]
+
+    Map.merge(registration, %{
+      chart: chart,
+      grounded_here: grounded_frame(planes, chart),
+      raised_reference: %{
+        source: "ProjectioningManifold.reliable/0 · HERE",
+        center: sign.(raised["center"]),
+        corners: Enum.map(raised["corners"], sign),
+        basis: Enum.map(raised["basis"], &ClaspedSections.vector(&1, chart)),
+        phase: "inherited reference"
+      },
+      inclined_reference: %{
+        source: inclined.source,
+        center: inclined.frame.origin,
+        corners: inclined.corners,
+        basis: inclined.frame.basis,
+        phase: "inherited reference"
+      },
+      there: nil,
+      there_refusal:
+        "Recover the corresponding owner through an authorized Hailing CENTER stage.",
+      physical_folder_point: nil
+    })
+  end
+
   def read(reading, tuple) do
     chart = tuple.chart
     machine = tuple.center.frames.machine
@@ -136,6 +216,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlaneRegister do
       interpolation: interpolation(planes, world, tuple, reading, chart),
       groundward: tuple.cubical.groundward,
       owner_context: Map.take(tuple.state, [:geometry_revision, :turn, :card, :material]),
+      grounding_registration:
+        ordinary_groundward(get_in(reading, [:groundward, :registration]), planes, chart),
       occupied_sweep: nil,
       motor_advanced: false
     }

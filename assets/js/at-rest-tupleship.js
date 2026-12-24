@@ -1045,7 +1045,17 @@ export class AtRestTupleship {
     const offset = row.relative_to_body?.translation.map(value => value.toFixed(3)).join(", ") ?? "unresolved"
     this.output.textContent = `${row.id} · ${row.standing} · seated comparison offset [${offset}] EX-TENTS. ` +
       `${row.corners.length} filed corners or bounds. ${row.exception.missing}`
-    this.planeDetail.textContent = JSON.stringify(row, null, 2)
+    const grounding = register.grounding_registration
+    const reference = {
+      "grounded-HERE": "grounded_here",
+      "constitutional:HERE": "inclined_reference"
+    }[row.id]
+    if (grounding && reference) {
+      this.output.textContent += " Registered through the authenticated Groundward Folder."
+      this.planeDetail.textContent = JSON.stringify({plane: row, grounding, reference}, null, 2)
+    } else {
+      this.planeDetail.textContent = JSON.stringify(row, null, 2)
+    }
   }
 
   presentRail() {

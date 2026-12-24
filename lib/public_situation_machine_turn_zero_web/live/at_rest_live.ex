@@ -2957,6 +2957,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         file: file,
         acquired_file: acquired_file,
         comparison: conjoint_file(comparison, owner, holding, turn, expected),
+        registration:
+          Grounding.groundward_registration(
+            owner,
+            holding,
+            expected,
+            if(current && current.file,
+              do: %{"descriptor" => Map.delete(current.file, "preview"), "path" => current.path}
+            )
+          ),
         provenance: provenance,
         cabinet: Map.take(context.selected.groundward, [:file, :file_status]),
         standing:

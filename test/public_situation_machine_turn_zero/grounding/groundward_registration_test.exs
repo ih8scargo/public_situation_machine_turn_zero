@@ -1,0 +1,253 @@
+defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
+  use PublicSituationMachineTurnZeroWeb.ConnCase, async: false
+
+  alias PublicSituationMachineTurnZero.{Grounding, Repo}
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestConjoint,
+    AtRestScene,
+    BoundedStageOne,
+    CardMotor,
+    CardRelationings,
+    FurnishingSurface,
+    HelicalNext,
+    InauguralComingAboard,
+    ResponsiveApproach,
+    TheatreStanding
+  }
+
+  alias PublicSituationMachineTurnZero.Grounding.{CoStewardingProfile, Standing}
+
+  @moduletag :tmp_dir
+  @password "synthetic-private-passphrase"
+
+  setup %{tmp_dir: cabinet} do
+    File.chmod!(cabinet, 0o700)
+    app = :public_situation_machine_turn_zero
+    routes = Application.fetch_env(app, :dev_routes)
+
+    variables = %{
+      "PSM_GROUNDWARD_CABINET_ROOT" => cabinet,
+      "PSM_COMPOSITION_FIXTURE_DB" => Repo.config()[:database]
+    }
+
+    old = Map.new(variables, fn {key, _} -> {key, System.get_env(key)} end)
+    System.put_env(variables)
+    Application.put_env(app, :dev_routes, true)
+
+    on_exit(fn ->
+      for {key, value} <- old do
+        if value, do: System.put_env(key, value), else: System.delete_env(key)
+      end
+
+      case routes do
+        {:ok, value} -> Application.put_env(app, :dev_routes, value)
+        :error -> Application.delete_env(app, :dev_routes)
+      end
+    end)
+
+    :ok
+  end
+
+  test "two authenticated own roots retain their File and frame in all four ordinary chart reads" do
+    a = owner()
+    b = owner()
+    path = ["garden", "plans"]
+    a_file = file(a.token, path, "garden-log")
+    b_file = file(b.token, path, "garden-log")
+    assert a_file == b_file
+
+    for {owner, descriptor} <- [{a, a_file}, {b, b_file}] do
+      draft(owner.token, path, descriptor, "Same synthetic text")
+    end
+
+    snapshots = snapshots([a, b])
+
+    roots =
+      for owner <- [a, b] do
+        expected = expected(owner.token)
+        comparison_path = ["garden"]
+        comparison = file(owner.token, comparison_path, "garden-notes")
+        reading = registered(owner.token, selection(comparison_path, comparison))
+        assert reading.turn == 0 and reading.term == nil
+        assert %{status: "registered", phase: "authored PRETEND"} = reading.files.prepared
+        assert %{status: "registered", phase: "regarded"} = reading.files.comparison
+        refute reading.files.prepared.file == reading.files.comparison.file
+        assert reading.files.acquired == nil
+        assert reading.locative.door == "ROOMING/01"
+        assert nil == Grounding.groundward_registration(owner.token, "work", expected)
+
+        assert nil ==
+                 Grounding.groundward_registration(owner.token, "personal", ["personal", -1, -1])
+
+        assert nil == Grounding.groundward_registration(owner.id, "personal", expected)
+
+        root_a = ordinary_plane(owner.token, reading, "A")
+        root_b = ordinary_plane(owner.token, reading, "B")
+        assert root_a.owner_scope == root_b.owner_scope
+        assert root_a.folder == root_b.folder and root_a.occurrence == root_b.occurrence
+        assert root_a.grounded_here.center == [3, 0, -3]
+        assert root_b.grounded_here.center == CardRelationings.point([3, 0, -3], "B")
+        assert root_b.grounded_here.inverse_corners == root_a.grounded_here.corners
+        assert root_a.grounded_here.extent == 4
+        assert root_a.inclined_reference.center != root_a.raised_reference.center
+        assert root_a.physical_folder_point == nil
+        assert root_a.there == nil and root_b.there == nil
+        assert nil == TheatreStanding.current_turn(cards(owner.token))
+        root_a
+      end
+
+    [left, right] = roots
+    refute left.owner_scope == right.owner_scope
+    refute left.folder == right.folder
+    refute left.files.prepared.file == right.files.prepared.file
+    assert snapshots([a, b]) == snapshots
+
+    assert {:ok, renewed} =
+             CoStewardingProfile.authenticate(a.name, @password, preserve_standing: true)
+
+    assert nil == Grounding.groundward_registration(a.token, "personal", expected(renewed))
+    assert registered(renewed).owner_scope == left.owner_scope
+  end
+
+  test "issued child and sibling File Files retain exact distinct ancestry without registering a foreign path" do
+    a = owner()
+    b = owner()
+    path = ["garden", "plans"]
+    source = file(a.token, path, "garden-log")
+    draft(a.token, path, source, "First synthetic child")
+    old = expected(a.token)
+    first = furnish(a.token, path, source)
+    first_path = path ++ [first["folder"]["id"]]
+    first_file = file(a.token, first_path, first["file"]["id"])
+
+    draft(a.token, first_path, first_file, "Second synthetic child")
+    assert nil == Grounding.groundward_registration(a.token, "personal", old)
+    second = furnish(a.token, first_path, first_file)
+    second_path = first_path ++ [second["folder"]["id"]]
+    second_file = file(a.token, second_path, second["file"]["id"])
+
+    draft(a.token, path, source, "Synthetic sibling")
+    sibling = furnish(a.token, path, source)
+    sibling_path = path ++ [sibling["folder"]["id"]]
+    sibling_file = file(a.token, sibling_path, sibling["file"]["id"])
+    snapshots = snapshots([a, b])
+
+    assert %{comparison: %{status: "registered", ancestry: [parent, child]}} =
+             registered(a.token, selection(second_path, second_file)).files
+
+    assert parent.receipt == first["receipt"] and child.receipt == second["receipt"]
+    assert child.parent == parent.folder and child.antecedent == parent.file
+    refute child.folder == parent.folder
+    assert child.turn == 0 and child.locative["door"] == "ROOMING/01"
+
+    assert %{comparison: %{status: "registered", ancestry: [other]}} =
+             registered(a.token, selection(sibling_path, sibling_file)).files
+
+    assert other.parent == parent.parent
+    refute other.receipt == parent.receipt
+
+    for {token, input} <- [
+          {b.token, selection(second_path, second_file)},
+          {a.token, selection(sibling_path, second_file)},
+          {a.token, selection(second_path, Map.put(second_file, "revision", "stale"))}
+        ] do
+      assert %{comparison: %{status: "held"}} = registered(token, input).files
+    end
+
+    assert nil == TheatreStanding.current_turn(cards(a.token))
+    assert snapshots([a, b]) == snapshots
+  end
+
+  defp ordinary_plane(token, registration, chart) do
+    scene = AtRestScene.read()
+    sources = Map.new(scene.things, &{&1.id, &1})
+    cards = cards(token)
+
+    packet =
+      BoundedStageOne.context(
+        String.duplicate("0", 40),
+        scene.geometry_revision,
+        "test",
+        %{turn: 0},
+        cards
+      )
+
+    grounding = %{folder: nil, file: nil, acquired_file: nil, registration: registration}
+
+    AtRestConjoint.read(cards, sources, chart, grounding, HelicalNext.reference(), packet)
+    |> get_in([:tupleship, :planes, :grounding_registration])
+  end
+
+  defp owner do
+    id = Ecto.UUID.generate()
+    name = "cr215-" <> String.slice(id, 0, 8)
+    assert {:ok, %{"id" => "personal"}} = Grounding.open_personal(id, :ft)
+    door = InauguralComingAboard.prepared()
+    [first | _] = InauguralComingAboard.pockets(door)
+
+    assert {:ok, prospect} =
+             InauguralComingAboard.prospect(
+               door,
+               first["key"],
+               [0, 0],
+               ResponsiveApproach.initial()
+             )
+
+    event(id, "inaugural_seat", %{})
+    event(id, "inaugural_within", %{"direction" => 1})
+    event(id, "inaugural_rooming", %{"door" => door})
+    event(id, "inaugural_confirm", %{"lock" => prospect})
+    assert {:ok, token} = CoStewardingProfile.claim(id, name, @password, preserve_standing: true)
+    %{id: id, name: name, token: token}
+  end
+
+  defp selection(path, descriptor), do: %{"path" => path, "descriptor" => descriptor}
+
+  defp draft(token, path, file, text) do
+    event(token, "ordinary_text", %{
+      "text" => text,
+      "turn" => "0",
+      "draft_source" => selection(path, file)
+    })
+
+    event(token, "ordinary_station", %{
+      "count" => 2,
+      "predicate" => "seated",
+      "effect" => "unbutton",
+      "revision" => FurnishingSurface.digest(text)
+    })
+  end
+
+  defp furnish(token, path, file) do
+    assert {:ok, offer} =
+             Grounding.pocketing_offer(token, "personal", path, file, expected(token))
+
+    assert {:ok, pair} = Grounding.furnish_pocketing(token, :ft, offer)
+    pair
+  end
+
+  defp registered(token, selection \\ nil),
+    do: Grounding.groundward_registration(token, "personal", expected(token), selection)
+
+  defp file(token, path, id) do
+    assert {:ok, _, descriptor} = Grounding.ordinary_resources(token, "personal", path, id, 0)
+    descriptor
+  end
+
+  defp event(owner, operation, data) do
+    assert {:ok, _} = Grounding.card_event(owner, :ft, operation, data, CardMotor.initial())
+  end
+
+  defp cards(token) do
+    assert {:ok, %{"cardMotor" => cards}} = Grounding.read(token)
+    cards
+  end
+
+  defp expected(token) do
+    assert {:ok, standing} = Grounding.read(token)
+    [standing["scope"], standing["revision"], standing["cardMotor"]["sequence"]]
+  end
+
+  defp snapshots(owners), do: Enum.map(owners, &Repo.get!(Standing, &1.id))
+end

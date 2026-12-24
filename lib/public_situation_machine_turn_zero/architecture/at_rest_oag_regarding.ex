@@ -282,6 +282,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       monitor: visual.center_finite,
       incidence: Map.take(incidence.selected, [:address, :source, :near, :far]),
       cob_pair: clip.cob_pair,
+      groundward_registration: clip[:groundward_registration],
       table_reference: clip.wrist_trial.division,
       law_status: get_in(incidence, [:closure, :law]),
       material_regard: AtRestMaterialRegard.read(cards, context, clip, stage),

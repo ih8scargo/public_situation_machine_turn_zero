@@ -218,6 +218,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
         },
         grounded: groundward_relation(center, sign, inverse),
         cob_pair: pair_read(stage, chart, pose),
+        groundward_registration: stage[:groundward_registration],
         wrist_trial: wrist_trial(stage.receiving_here.center, chart)
       }
     end
