@@ -1256,3 +1256,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-207 · Head A ZEROETH Receiving at S](earline-head-cr207/receiving.md) · Common OAG, E25 terminal, turning and PINNING FROM.
 
 - **CR-207 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr207-inspection.md).
+
+- [CR-207 · Head A OAG, E25 turning and PINNING FROM](earline-head-cr207/README.md) · Connected PRETEND E14 and acquired Line, signed E25 terminal and the first unbound OAG and material interfaces.
