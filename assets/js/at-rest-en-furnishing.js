@@ -1294,10 +1294,10 @@ export class AtRestEnFurnishing {
         `${bend.order === "forward" ? "Forward" : "Reverse"} PRETEND · ${bend.source} · fixed endpoint ${point(bend.held)}`,
         `Developed Road ${length(bend.developed)} · chord ${length(bend.chord)} · inverse ${bend.inverse.toExponential(3)}`,
         `Entrance ${point(bend.path[0])} → departure ${point(bend.path.at(-1))}`,
-        ...bend.corners.map(corner => `Corner ${corner.index} ${point(corner.point)} · in ${point(corner.entrance)} · out ${point(corner.departure)}`),
+        ...bend.corners.map(corner => `Corner ${corner.index} ${point(corner.point)} · in ${point(corner.entrance)} · out ${point(corner.departure)} · developed address ${length(corner.distance)} · turn ${length(corner.turn_degrees)}°${corner.bend_axis ? " · axis " + point(corner.bend_axis) : ""}`),
         ...(bend.cuts.length ? bend.cuts.map(cut =>
           `Road segment ${cut.segment} · ${cut.face} ${cut.direction} · ${cut.finite ? "finite annulus" : "MISS"} · parameter ${length(cut.parameter)}`)
-          : ["No signed upper or lower plane crossing on this finite Road."])
+          : [`No upper or lower intersection. Highest signed offsets ${length(bend.topmost_relative_to_planes.upper)} / ${length(bend.topmost_relative_to_planes.lower)} EX-TENT.`])
       ] : ["Prepared bend needs the exact current source."]),
       ...motors.map(motor => `${motor.office} · ${point(motor.points[0])} → ${point(motor.points.at(-1))}`),
       `Filed Bump calibration ${detent.stations.join(" → ")} · boundaries ${detent.boundaries.join(" / ")}`,

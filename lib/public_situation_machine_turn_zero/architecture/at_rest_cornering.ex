@@ -142,22 +142,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCornering do
     path = arc["path"]
     segments = Enum.chunk_every(Enum.dedup(path), 2, 1, :discard)
 
-    corners =
+    {corners, _} =
       path
       |> Enum.dedup()
       |> Enum.chunk_every(3, 1, :discard)
       |> Enum.with_index(1)
-      |> Enum.map(fn {[from, point, toward], index} ->
+      |> Enum.map_reduce(0.0, fn {[from, point, toward], index}, developed ->
+        distance = developed + norm(sub(point, from))
         entrance = unit(sub(point, from))
         departure = unit(sub(toward, point))
+        axis = cross(entrance, departure)
 
-        %{
+        row = %{
           index: index,
           point: point,
+          distance: distance,
           entrance: entrance,
           departure: departure,
+          turn_degrees: :math.atan2(norm(axis), dot(entrance, departure)) * 180 / :math.pi(),
+          bend_axis: if(norm(axis) > @tolerance, do: unit(axis)),
           signed_table_angle: Bearingings.signed_angle(entrance, departure, table.normal)
         }
+
+        {row, distance}
       end)
 
     %{
@@ -171,6 +178,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCornering do
       developed: arc["developed"],
       corners: corners,
       return: Enum.reverse(path),
+      topmost_relative_to_planes: %{
+        upper: Enum.max(Enum.map(path, &dot(sub(&1, table.upper.plane), table.normal))),
+        lower: Enum.max(Enum.map(path, &dot(sub(&1, table.lower.plane), table.normal)))
+      },
       cuts:
         for {[from, toward], index} <- Enum.with_index(segments, 1),
             {face, boundary} <- [upper: table.upper, lower: table.lower],

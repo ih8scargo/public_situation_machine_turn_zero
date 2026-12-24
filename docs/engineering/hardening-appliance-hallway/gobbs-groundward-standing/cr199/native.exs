@@ -121,6 +121,35 @@ a = profiles["a"]
 b = profiles["b"]
 before = Enum.map([a, b, foreign], cards)
 
+table = AtRestCornering.water_table("A")
+
+plane_controls =
+  for {name, x} <- [{"annulus", 7.0}, {"bore", 6.0}, {"outside", 8.0}], into: %{} do
+    points = [[x, 2.9, -2.0], [x, 3.1, -2.0]]
+
+    control = %{
+      source: "Analytical control",
+      axis_source: "Water Table normal",
+      station: 0,
+      approaching: points,
+      held: hd(points)
+    }
+
+    forward = AtRestCornering.bend(control, "A", "forward", table)
+    reverse = AtRestCornering.bend(control, "A", "reverse", table)
+    true = Enum.all?(forward.cuts, &(&1.finite == (name == "annulus")))
+    true = Enum.all?(forward.cuts, &(&1.bore == (name == "bore")))
+    2 = length(forward.cuts)
+
+    true =
+      Enum.all?(Enum.zip(forward.cuts, reverse.cuts), fn {a, b} ->
+        a.face == b.face and a.direction != b.direction and
+          abs(a.parameter + b.parameter - 1) < 1.0e-9
+      end)
+
+    {name, %{forward: forward.cuts, reverse: reverse.cuts}}
+  end
+
 crossing = Enum.find(AtRestScene.read().things, &(&1.id == "projectioning-crossing"))
 field = AtRestObservationaryNetting.reference(crossing, "field-side")
 other = AtRestObservationaryNetting.reference(crossing, "crossing")
@@ -148,6 +177,11 @@ studies =
     true = norm(sub(water.finished, water.structural)) > 0
     true = forward.developed > forward.chord
     true = length(forward.corners) > 0
+    second = Enum.at(forward.corners, 1)
+    true = abs(second.distance - 1.436837699145) < 1.0e-9
+    true = abs(second.turn_degrees - 15.941835074) < 1.0e-8
+    true = forward.topmost_relative_to_planes.upper < 0
+    [] = forward.cuts
     true = forward.inverse < 1.0e-9 and reverse.inverse < 1.0e-9
 
     true =
@@ -214,7 +248,16 @@ studies =
        fixed_target: true,
        table_extent: norm(center.table.displacement),
        water: Map.take(water, [:normal, :thickness, :flatness, :structural, :finished]),
-       curve: Map.take(forward, [:developed, :chord, :inverse, :order, :corners, :cuts]),
+       curve:
+         Map.take(forward, [
+           :developed,
+           :chord,
+           :inverse,
+           :order,
+           :corners,
+           :cuts,
+           :topmost_relative_to_planes
+         ]),
        marks: Map.drop(marks, [:last]),
        detents: center.cornering.detent.stations
      }}
@@ -338,7 +381,8 @@ write.("native-result.json", %{
   missing_foreign_declined_withdrawn_refused: true,
   duplicate_receive_refused: true,
   preview_read_only: true,
-  studies: studies
+  studies: studies,
+  analytical_plane_controls: plane_controls
 })
 
 System.put_env("PSM_CR173_RESOUNDING_FIXTURE", Path.join(scratch, "election-fixture.json"))
