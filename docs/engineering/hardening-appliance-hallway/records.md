@@ -1252,3 +1252,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-206 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr206-successor-inspection.md).
 
 - **CR-207 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr207-receiving.md).
+
+- [CR-207 · Head A ZEROETH Receiving at S](earline-head-cr207/receiving.md) · Common OAG, E25 terminal, turning and PINNING FROM.

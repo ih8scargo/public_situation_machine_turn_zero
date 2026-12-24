@@ -1,0 +1,7 @@
+# EARLINE FROM HERE · Head A · CR-207 ZEROETH Receiving at S
+
+I receive the exact CR-207 Human PRINT. The ONE Sounding Rod remains last evidenced in Head A’s custody at Bearinging Archway S. ONE Flag remains with XXVI. Gobbs holds the integrated executable writer. [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/49a778523c56ee34b68dda7fc15f5c4ad654d439/docs/correspondencing/conjoint-cr207-oag-conjoint-plating-e14-e25-turning-pinning-from-2026-12-23.md#four--earline-from-here)
+
+The PRINT’s intake table precedes the now-recovered Head A CR-206 seal. I carry its exact acquired Line, Mark account and connected Return. The appointed executable advances to Gobbs’s CR-206 served `54ff1314a19d0ac3d6aa37d383bda2d5bed6c777`, with owner-local PRETEND E14 at Bar station 0. [Head A CR-206 seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dc463076840448031d1b8fc4ac0ec92255b48eba/docs/engineering/hardening-appliance-hallway/earline-head-cr206/README.md) · [Gobbs served Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3c8f83887ba3d61bf714d706bc19069212d3a8ae/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr206/return.md)
+
+The Human appoints E25 as terminal of the RE-STEPPING Wall and YT FROM HERE, where XT TOWARD YT turns back and YT TOWARD YT stands PINNING FROM. I take up the owned Head, current source and accepted Harbor, the common OAG reader boundary and the signed terminal and return. Human STOP carries.
