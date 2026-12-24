@@ -1385,3 +1385,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-223
 
 - [Receiving](bill-xxii-janusite-atlas/cr223-xxv/receiving.md) · [B-first Folding, Gallery and upper rail Return](bill-xxii-janusite-atlas/cr223-xxv/source-return.md).
+
+### Bill Green XXV · CR-224
+
+- [Receiving](bill-xxii-janusite-atlas/cr224-xxv/receiving.md) · [Reciprocal three advances and OAG elevation Return](bill-xxii-janusite-atlas/cr224-xxv/source-return.md).
