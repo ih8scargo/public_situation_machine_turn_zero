@@ -1357,3 +1357,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-216
 
 - [Receiving](bill-xxii-janusite-atlas/cr216-xxv/receiving.md) · [B-first Motor, NINTH and FOUR Roller FEET Return](bill-xxii-janusite-atlas/cr216-xxv/source-return.md).
+
+### Bill Green XXV · CR-217
+
+- [Receiving](bill-xxii-janusite-atlas/cr217-xxv/receiving.md) · [Reciprocal DOWN UNDER clearance and Netting Return](bill-xxii-janusite-atlas/cr217-xxv/source-return.md).
