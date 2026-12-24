@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
   @moduledoc "Transient PRETEND Regard from signed NINTH over the native Crossing."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestOnOn,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -97,6 +98,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
         cut: finite_cut(held.crossing.corners, origin, direction, sign)
       },
       seventh: seventh_read(section, origin, direction, sign, vector),
+      bar_candidate:
+        bar_candidate(section, reference, pose, horizontal, origin, direction, sign, vector),
       curvature: curvature(reference, pose, proposal, section, horizontal, held.id, chart),
       seat: sign.(medium["seat"]),
       half: %{
@@ -162,6 +165,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
 
   defp seventh_read(nil, _, _, _, _), do: nil
 
+  defp bar_candidate(
+         [_, _, _, _] = corners,
+         reference,
+         pose,
+         horizontal,
+         origin,
+         direction,
+         sign,
+         vector
+       ) do
+    neutral = station(pose, 0)
+    regarded = station(pose, horizontal)
+    before = AtRestOnOn.wall_registration(reference, neutral, neutral, corners, origin)
+    trial = AtRestOnOn.wall_registration(reference, regarded, regarded, corners, origin)
+
+    segments =
+      Enum.zip_with(ordered_edges(before.corners), ordered_edges(trial.corners), fn [p, q],
+                                                                                    [a, b] ->
+        %{
+          from: sign.(a),
+          toward: sign.(b),
+          bearing: vector.(unit(sub(b, a))),
+          displacement: Enum.map([sub(a, p), sub(b, q)], vector)
+        }
+      end)
+
+    %{
+      source: "AtRestOnOn.wall_registration/5 · finite Bar and ordered SEVENTH trial",
+      station: regarded,
+      segments: segments,
+      cut: if(trial.registration.cuts, do: finite_cut(trial.corners, origin, direction, sign)),
+      inverse: trial.registration.residual
+    }
+  end
+
+  defp bar_candidate(_, _, _, _, _, _, _, _), do: nil
+
+  defp ordered_edges([first | _] = corners),
+    do: Enum.chunk_every(corners ++ [first], 2, 1, :discard)
+
   defp finite_cut(corners, origin, direction, sign) do
     with %{parameter: parameter, inside: inside} = cut <-
            ProjectioningManifold.incidence(corners, origin, direction) do
@@ -173,10 +216,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
 
   defp curvature(reference, pose, proposal, [_, _, _, _], horizontal, id, chart) do
     endpoint = if id == "crossing", do: "from", else: "toward"
-    limit = TransverseRegarding.limit()
-    station = min(limit, max(-limit, pose.bar_scan + horizontal))
-
-    state = %{pose | bar_scan: station, curvature_lock: endpoint}
+    state = %{pose | bar_scan: station(pose, horizontal), curvature_lock: endpoint}
     curve = TransverseRegarding.locked_curve(reference, state, proposal, chart)
 
     Map.take(curve, [
@@ -210,6 +250,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
       radius: native.radius,
       bore: native.bore
     }
+  end
+
+  defp station(pose, offset) do
+    limit = TransverseRegarding.limit()
+    min(limit, max(-limit, pose.bar_scan + offset))
   end
 
   defp radians(degrees), do: degrees * :math.pi() / 180

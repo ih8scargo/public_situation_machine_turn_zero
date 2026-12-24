@@ -147,12 +147,22 @@ studies =
 
         true = abs(norm(read.table.displacement) - 3) < 1.0e-9
         true = read.seventh.segments != center.seventh.segments
+        true = read.bar_candidate.inverse < 1.0e-9
+
+        displaced =
+          Enum.any?(read.bar_candidate.segments, fn edge ->
+            Enum.any?(edge.displacement, &(norm(&1) > 1.0e-9))
+          end)
+
+        true = displaced == move in ~w(left right)
         true = read.tunneling.direction != center.tunneling.direction
         true = read.election == :pretend
 
         {move,
          %{
            displacement: read.origin_displacement,
+           candidate_inverse: read.bar_candidate.inverse,
+           candidate_edge: hd(read.bar_candidate.segments).displacement,
            cut: read.seventh.cut && Map.take(read.seventh.cut, [:parameter, :finite])
          }}
       end

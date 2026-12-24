@@ -1237,6 +1237,11 @@ export class AtRestEnFurnishing {
       read.seventh ? `SEVENTH ${result(read.seventh.cut)} · ${read.seventh.source}` : "Exact prepared SEVENTH held",
       ...(read.seventh?.segments ?? []).map((segment, index) =>
         `Segment ${index + 1} · ${point(segment.from)} → ${point(segment.toward)} · bearing ${point(segment.bearing)} · origin offset ${point(segment.origin_offset)} · along ${segment.tunneling_along.toFixed(8)}`),
+      ...(read.bar_candidate ? [
+        `Bar candidate · ${result(read.bar_candidate.cut)} · station ${read.bar_candidate.station} · inverse ${read.bar_candidate.inverse.toExponential(3)}`,
+        ...read.bar_candidate.segments.map((edge, index) =>
+          `Candidate edge ${index + 1} · bearing ${point(edge.bearing)} · endpoint displacements ${edge.displacement.map(point).join(" / ")}`)
+      ] : []),
       read.curvature ? `Native Bar station ${read.curvature.station} · rotation ${read.curvature.degrees.toFixed(8)}° · ${read.curvature.source}`
         : "Curvature awaits a prepared native course",
       read.input,
@@ -1260,6 +1265,8 @@ export class AtRestEnFurnishing {
     if (read.curvature) desired.set(key + "/curve", {path: read.curvature.approaching, color: 0xeebc83})
     read.seventh?.segments.forEach(({from, toward}, index) =>
       desired.set(key + "/seventh/" + index, {path: [from, toward], color: 0xf3ca83}))
+    read.bar_candidate?.segments.forEach(({from, toward}, index) =>
+      desired.set(key + "/candidate/" + index, {path: [from, toward], color: 0xeebc83}))
   }
 
   renderPurchasing(desired) {

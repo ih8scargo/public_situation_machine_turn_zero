@@ -144,6 +144,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     const fixed = initial.split("\n").slice(0,2)
     const steady = initial.split("\n").find(line=>line.startsWith("Groundward"))
     assert.match(initial,/SEVENTH/)
+    assert.match(initial,/Candidate edge 4/)
     for (const move of ["left","right","up","down"]) {
       const previous = await text()
       await regard(`[data-en-net-move="${move}"]`)
