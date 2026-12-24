@@ -713,6 +713,13 @@ export class DirectedHarbor {
         if (reply.hailingReceived) status.textContent += " Receipt of this Hailing recorded separately."
         if (reply.withdrawn || reply.response) part("invitation").value = ""
       }
+      if (reply.shared_study) {
+        const study = reply.shared_study
+        status.textContent += " Shared lesson · marks " + study.source.extent.join("–") +
+          " · TURN " + study.source.turn + " · “" + study.source.particular + "”."
+        const displayed = reply.stage ?? reply.receipt ?? reply
+        part("result").textContent = JSON.stringify({...displayed, shared_study: study}, null, 2)
+      }
     })
   }
 

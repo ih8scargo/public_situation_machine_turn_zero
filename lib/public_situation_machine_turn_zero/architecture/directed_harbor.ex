@@ -94,6 +94,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     }
   end
 
+  @doc "Outread only the staged, authorized lesson range and its agreed CENTER."
+  def shared_study(source, meta, receipt) do
+    %{
+      phase: "staged · RE-SEATING",
+      source: Map.take(meta, [:reference, :file, :extent, :particular, :turn]),
+      term: source.term,
+      charts:
+        Map.new(receipt.projected_hailing.charts, fn {chart, view} ->
+          {chart, %{center: view.own_two}}
+        end)
+    }
+  end
+
   @doc "Compare the offered range with the recipient's current, explicitly elected range."
   def literal_comparison(offer, own_source, recipient_room) do
     with %{} = selection <- current(own_source, recipient_room) do

@@ -1044,6 +1044,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                      flat: PublicSituationMachineTurnZero.Architecture.NinthPerch.origin()
                    }
                  ),
+               shared_study:
+                 outgoing_study(stored, selection, meta, source, {frame, cards}, receiving),
                hailingReceived: is_binary(stored["acceptance"])
              }}
 
@@ -1121,7 +1123,36 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                           Map.put(receiving, :files, prepared)
                         )
 
-                      {:ok, %{stage: Map.put(stage, :groundward_registration, relation)}}
+                      current_study =
+                        if is_nil(stored["response"]) do
+                          binding =
+                            study_binding(
+                              receipt,
+                              stored,
+                              source,
+                              toward,
+                              visitor,
+                              stage.path.receipt
+                            )
+
+                          if toward_saved["harborStudy"] != binding do
+                            store_pathway_room(
+                              receiver,
+                              toward_scope,
+                              toward_lane,
+                              toward,
+                              Map.put(toward_saved, "harborStudy", binding)
+                            )
+                          end
+
+                          DirectedHarbor.shared_study(source, meta, receipt)
+                        end
+
+                      {:ok,
+                       %{
+                         stage: Map.put(stage, :groundward_registration, relation),
+                         shared_study: current_study
+                       }}
 
                     {:error, :unauthorized_pathway} = error ->
                       error
@@ -1145,6 +1176,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                      review:
                        if(registration && !accepted, do: ReceivedHailing.preview(registration)),
                      hailingReceived: is_binary(accepted),
+                     shared_study: staged_study(receipt, stored, meta, source, frame, receiving),
                      receipt: receipt
                    }}
 
@@ -1175,6 +1207,71 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         end
       end
     end)
+  end
+
+  # The two reads release the same elected source range after the recipient's
+  # explicit stage. A read never recreates or advances that staged relation.
+  defp outgoing_study(
+         %{"acceptance" => accepted, "nonce" => nonce} = stored,
+         selection,
+         meta,
+         source,
+         {frame, cards},
+         {:ok, _, _, _, saved, _} = receiving
+       )
+       when is_binary(accepted) do
+    with true <- is_nil(stored["response"]),
+         %{"nonce" => ^nonce} <- saved["harborStudy"],
+         grant <- Map.drop(stored, ~w(response acceptance)),
+         {:ok, section} <- ReceivedHailing.offer(true, source, selection, frame, cards),
+         true <- ReceivedHailing.binding(section) == grant["section"],
+         {registration, _} <- prepare_receiving(section, receiving, grant, source, meta, false),
+         %{} = receipt <- verified_hailing(registration, receiving, grant, accepted) do
+      staged_study(receipt, stored, meta, source, frame, receiving)
+    else
+      _ -> nil
+    end
+  end
+
+  defp outgoing_study(_, _, _, _, _, _), do: nil
+
+  defp staged_study(
+         %{} = receipt,
+         stored,
+         meta,
+         source,
+         frame,
+         {:ok, _, _, toward, saved, visitor}
+       ) do
+    with true <- is_nil(stored["response"]),
+         %{"pathway" => pathway} = binding <- saved["harborStudy"],
+         true <- binding == study_binding(receipt, stored, source, toward, visitor, pathway),
+         %{own_two: center} <- receipt.projected_hailing.charts["A"],
+         {:ok, _} <-
+           ReSeatingThroughSix.stage(receipt, source, frame, {toward, saved, visitor}, %{
+             "chart" => "A",
+             "registration" => receipt.registration,
+             "center" => center,
+             "pathway_receipt" => pathway
+           }) do
+      DirectedHarbor.shared_study(source, meta, receipt)
+    else
+      _ -> nil
+    end
+  end
+
+  defp staged_study(_, _, _, _, _, _), do: nil
+
+  defp study_binding(receipt, stored, source, toward, visitor, pathway) do
+    %{
+      "nonce" => stored["nonce"],
+      "accepted" => receipt.registration,
+      "source" => source.id,
+      "term" => source.term,
+      "toward" => toward["identity"],
+      "sequence" => visitor["sequence"],
+      "pathway" => pathway
+    }
   end
 
   defp prepare_receiving(
