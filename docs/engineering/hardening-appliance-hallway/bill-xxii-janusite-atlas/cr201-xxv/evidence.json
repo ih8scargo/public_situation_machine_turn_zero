@@ -1,0 +1,386 @@
+{
+  "scope": "Exact new producer and state transitions on copied synthetic values, with no application server or writer",
+  "comparison": {
+    "inverse": 0.0,
+    "chord": 1.4975466194915357,
+    "bend": 6.952957468173974,
+    "developed": 1.5
+  },
+  "bar": {
+    "reference": {
+      "id": "transverse-bar",
+      "source": "Computatorium.reference/0 · bar",
+      "endpoints": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "center": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "what_for": {
+        "source": "civic-registration.json#/registration/inscription/letters",
+        "pivot": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "middle": {
+          "id": "inscription-letter-13",
+          "index": 13,
+          "interval": [
+            0.48,
+            0.52
+          ],
+          "glyph": "U"
+        },
+        "opening": {
+          "address": [
+            18,
+            19
+          ],
+          "registered_boundary": 0.72,
+          "signed_open_faces": null
+        },
+        "mounting": null,
+        "extents": {
+          "bar_extents": 26,
+          "letter_extents": 25,
+          "ordered_signed_measure": null
+        }
+      }
+    },
+    "piton": {
+      "source": "R62 · tuple:gimbalizing-piton · SIX Return",
+      "mount": null,
+      "refusal": "The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered."
+    }
+  },
+  "executable": "bed480440067100e75a2c88f15a7bc3b2b7acc23",
+  "sleeve_a": {
+    "exit": [
+      3,
+      1.63,
+      -3
+    ],
+    "entry": [
+      3.0,
+      1.63,
+      -4.0
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "radius": null
+  },
+  "sleeve_b": {
+    "exit": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+    ],
+    "entry": [
+      6.0,
+      1.0199999999999996,
+      -1.23
+    ],
+    "axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "radius": null
+  },
+  "sleeve_reference_shared_across_targets": true,
+  "same_reference_reciprocal": true,
+  "max_point_inverse_residual": 8.881784197001252e-16,
+  "screen": {
+    "parameter": 4.0,
+    "finite": false,
+    "point": [
+      3.0,
+      1.63,
+      -1.0
+    ]
+  },
+  "wrist_a": {
+    "length": 0.08260750571225339,
+    "pivot": 0,
+    "inverse": 0.0,
+    "axis": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "sleeve_clearance": null,
+    "from": [
+      3.175,
+      1.36,
+      -2.6
+    ],
+    "toward": [
+      3.175,
+      1.35,
+      -2.5180000000000002
+    ],
+    "office": "XT TOWARD YT IS THE NOZZLE FOR THIS TURN",
+    "side": "left",
+    "pose": "filed",
+    "reach_margin": -5.898683809011359
+  },
+  "right_a": {
+    "length": 0.08260750571225339,
+    "pivot": 9,
+    "inverse": 2.7755575615628914e-17,
+    "axis": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "sleeve_clearance": null,
+    "from": [
+      2.825,
+      1.36,
+      -2.6
+    ],
+    "toward": [
+      2.825,
+      1.33729549046075,
+      -2.520573900721601
+    ],
+    "office": "XT TOWARD YT IS THE NOZZLE FOR THIS TURN",
+    "side": "right",
+    "pose": "filed",
+    "reach_margin": -5.898683809011359
+  },
+  "no_lock_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+  "geometric_wrist_control": {
+    "past_sleeve_exit": 0.3999999999999999,
+    "radial_distance_to_axis": 0.32175301086392316
+  },
+  "five": {
+    "b": {
+      "offset": [
+        2.0,
+        1.414213562373095,
+        -1.4142135623730951
+      ],
+      "table": [
+        9.0,
+        3.0199999999999996,
+        -2.6
+      ],
+      "zero": [
+        6.0,
+        3.0199999999999996,
+        0.3999999999999999
+      ],
+      "source": "FurnishingSurface.fifth_projection/0",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "point": [
+        11.0,
+        4.4342135623730945,
+        -4.0142135623730955
+      ],
+      "outward": [
+        0.7071067811865475,
+        0.0,
+        -0.7071067811865475
+      ],
+      "angle": 0.7853981633974483
+    },
+    "a": {
+      "offset": [
+        2.0000000000000004,
+        1.4142135623730951,
+        1.414213562373095
+      ],
+      "table": [
+        6,
+        3,
+        -2
+      ],
+      "zero": [
+        3,
+        0,
+        -2
+      ],
+      "source": "FurnishingSurface.fifth_projection/0",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "point": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "outward": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "angle": 0.7853981633974483
+    },
+    "purchasing_a": {
+      "from": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "toward": [
+        8.007071067811866,
+        4.419213562373095,
+        -0.5807864376269051
+      ],
+      "returned": [
+        8.0,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "direction": [
+        0.7071067811865476,
+        0.5,
+        0.4999999999999999
+      ]
+    }
+  },
+  "station24": {
+    "margin": -0.1499999999999999,
+    "occupiedPassageAvailable": false,
+    "point": [
+      3.18,
+      1.04,
+      -3.02
+    ],
+    "source": "operating-witness.json#/route/native/refusals/0"
+  },
+  "gauge_reference": {
+    "title": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+    "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+    "office": "R35 / A04 · FOUR return-inspection",
+    "section": [
+      [
+        3.22,
+        1.73,
+        -3.49
+      ],
+      [
+        3,
+        1.63,
+        -3
+      ]
+    ],
+    "fixed": "THREE · invariant Table; SIX · Reliable Reference Arc",
+    "stock": {
+      "bounds": [
+        [
+          2.65,
+          1.1,
+          -3.4
+        ],
+        [
+          3.35,
+          1.75,
+          -3.34
+        ]
+      ],
+      "id": "cb:seat-back",
+      "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+    }
+  },
+  "receiving_a": {
+    "via": [
+      3,
+      1.63,
+      -2.5
+    ],
+    "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+    "target": "cob",
+    "finite": {
+      "parameter": 0.5555555555555556,
+      "finite": false,
+      "point": [
+        3.0,
+        3.63,
+        -1.0
+      ]
+    },
+    "from": [
+      3,
+      6.13,
+      1.5
+    ],
+    "modality": "visual_regarding",
+    "toward": [
+      3,
+      1.63,
+      -3
+    ],
+    "body_vector": [
+      0,
+      0.0,
+      -0.5
+    ]
+  },
+  "receiving_b": {
+    "via": [
+      6.0,
+      2.5199999999999996,
+      -1.23
+    ],
+    "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+    "target": "cob",
+    "finite": {
+      "parameter": 0.5555555555555556,
+      "finite": false,
+      "point": [
+        6.0,
+        4.02,
+        -3.23
+      ]
+    },
+    "from": [
+      6.0,
+      6.52,
+      -5.73
+    ],
+    "modality": "visual_regarding",
+    "toward": [
+      6.0,
+      2.0199999999999996,
+      -1.23
+    ],
+    "body_vector": [
+      0.0,
+      -0.5,
+      0.0
+    ]
+  },
+  "guards": [
+    "tap-before-lift",
+    "held sweep",
+    "stale handoff",
+    "foreign scope",
+    "changed receiver revision",
+    "substituted target",
+    "consumed-state replay",
+    "unregistered target"
+  ]
+}
