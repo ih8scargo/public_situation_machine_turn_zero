@@ -1,0 +1,134 @@
+{
+  "candidate": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+  "packet": "4c092fb4091c1394833220722bf401365c90cee5",
+  "packetReceipt": 8048543461,
+  "sourceLines": {
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex": [
+      821,
+      999
+    ],
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex": [
+      2479
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/card_motor.ex": [
+      1595
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex": [
+      1059,
+      1069
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_prepared_crossing.ex": [
+      60
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/continuity_production.ex": [
+      215
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_material_regard.ex": [
+      163
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex": [
+      113
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex": [
+      141,
+      193
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding.ex": [
+      192
+    ]
+  },
+  "orderedFourA": [
+    [
+      1,
+      0.7239117953136975,
+      -3.8042244963020826
+    ],
+    [
+      5,
+      0.7239117953136975,
+      -3.8042244963020826
+    ],
+    [
+      5,
+      2.7760882046863022,
+      -0.37077550369791723
+    ],
+    [
+      1,
+      2.7760882046863022,
+      -0.37077550369791723
+    ]
+  ],
+  "orderedFourB": [
+    [
+      4,
+      1.215775503697917,
+      -0.3239117953136975
+    ],
+    [
+      8,
+      1.215775503697917,
+      -0.3239117953136975
+    ],
+    [
+      8,
+      4.649224496302082,
+      -2.3760882046863023
+    ],
+    [
+      4,
+      4.649224496302082,
+      -2.3760882046863023
+    ]
+  ],
+  "diagonalsA": [
+    [
+      [
+        1,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        3.0,
+        1.7499999999999998,
+        -2.0875
+      ],
+      [
+        5,
+        2.7760882046863022,
+        -0.37077550369791723
+      ]
+    ],
+    [
+      [
+        1,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        3.0,
+        1.7499999999999998,
+        -2.0875
+      ],
+      [
+        5,
+        0.7239117953136975,
+        -3.8042244963020826
+      ]
+    ]
+  ],
+  "wrongSpliceDirectionMismatch": 4,
+  "farSeparation": 2.7830226133655986,
+  "twoCutSpacingMismatch": 0.3283694142653776,
+  "joinedBrowserOwnerChartContexts": 0,
+  "firstMissing": "Authenticated ordinary Bar-source Tongue action and persisted selection on this occurrence",
+  "nativeWitness": {
+    "paths": [
+      "test/public_situation_machine_turn_zero/architecture/at_rest_prepared_crossing_test.exs",
+      "test/public_situation_machine_turn_zero/architecture/at_rest_restep_test.exs"
+    ],
+    "seed": 304044,
+    "tests": 6,
+    "failures": 0
+  }
+}
