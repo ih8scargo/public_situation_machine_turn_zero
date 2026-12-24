@@ -21,8 +21,14 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
     const portFile=join(profile,"DevToolsActivePort")
     for(let i=0;!existsSync(portFile)&&i<100;i++) await delay(60)
     const port=readFileSync(portFile,"utf8").split("\n")[0]
-    const pages=await fetch("http://127.0.0.1:"+port+"/json/list").then(r=>r.json())
-    const ws=new WebSocket(pages.find(page=>page.type==="page").webSocketDebuggerUrl)
+    let page
+    for (let attempt=0; !page && attempt<100; attempt++) {
+      const pages = await fetch("http://127.0.0.1:"+port+"/json/list").then(r=>r.json())
+      page = pages.find(target=>target.type==="page")
+      if (!page) await delay(60)
+    }
+    assert.ok(page,"Chromium did not expose its initial page")
+    const ws=new WebSocket(page.webSocketDebuggerUrl)
     await new Promise((ok,reject)=>{ws.addEventListener("open",ok);ws.addEventListener("error",reject)})
     const pending=new Map()
     const exceptions=[]
