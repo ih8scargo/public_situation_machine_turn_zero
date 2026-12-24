@@ -1,0 +1,450 @@
+{
+  "sender": "EARLINE FROM HERE · Head A · Bearinging Archway S",
+  "recipient": "Inspectioning-er Mobs",
+  "served_executable": "b722ae6df513b4c28a366cf95dd575c9b05003ca",
+  "inquiry": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8014547492",
+  "receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8014547108",
+  "worked_board": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d41be79f70474d1e13422fe9fd4222d1969879ed/docs/correspondencing/instant-bulletin-board.md",
+  "selected": {
+    "file": {
+      "id": "garden-notes",
+      "label": "Garden Notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "term": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+    "turn": 1,
+    "occurrence": "rooming:pretend/01/pocketing/02",
+    "exact_line": {
+      "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+      "turn": 1,
+      "material": "card-pretend/9",
+      "holding": "personal",
+      "authored_revision": "e791a3c5e3725c615c466e0f1a8bf434862fe73673473e93bb324b7746de3a82",
+      "file_id": "garden-notes",
+      "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "table": {
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+      "top": 3.02,
+      "underside": 2.98,
+      "radius": 1.5,
+      "bore": 0.32,
+      "structural_A": [
+        6,
+        3,
+        -2
+      ],
+      "finished_A": [
+        6,
+        3.02,
+        -2
+      ],
+      "structural_B": [
+        9,
+        3.0199999999999996,
+        -2.6
+      ],
+      "finished_B": [
+        9,
+        3.0199999999999996,
+        -2.62
+      ],
+      "normal_A": [
+        0,
+        1,
+        0
+      ],
+      "normal_B": [
+        0,
+        0,
+        -1
+      ],
+      "support_A": [
+        [
+          6,
+          0.0,
+          -2
+        ],
+        [
+          6,
+          1.5,
+          -2
+        ],
+        [
+          6,
+          3.0,
+          -2
+        ],
+        [
+          6,
+          3.02,
+          -2
+        ]
+      ],
+      "support_B": [
+        [
+          9,
+          3.0199999999999996,
+          0.4
+        ],
+        [
+          9,
+          3.0199999999999996,
+          -1.1
+        ],
+        [
+          9,
+          3.0199999999999996,
+          -2.6
+        ],
+        [
+          9,
+          3.0199999999999996,
+          -2.62
+        ]
+      ]
+    },
+    "curved_corners": {
+      "A": {
+        "corner": [
+          3.9788823931769075,
+          2.6392377215706224,
+          -1.9953320975813427
+        ],
+        "developed_at_corner": 1.4368376991454173,
+        "incoming": [
+          0.7236859766111098,
+          0.03484234446345914,
+          0.689249315044066
+        ],
+        "outgoing": [
+          0.7528354353157821,
+          -0.2311375644607814,
+          0.6162907054532261
+        ],
+        "turn_degrees": 15.941835073714515,
+        "ordered_axis": [
+          0.6582083995125364,
+          0.26538266727339227,
+          -0.7045095760328636
+        ],
+        "sample_at_one": [
+          3.662749076250306,
+          2.624017271982373,
+          -2.2964221825027473
+        ],
+        "first_mark_beyond_retained": 0.5509859285951771,
+        "finite_stock_clearance": {
+          "top": 0.3807622784293776,
+          "bottom": 0.34076227842937756
+        }
+      },
+      "B": {
+        "corner": [
+          6.9788823931769075,
+          3.024667902418657,
+          -2.2392377215706225
+        ],
+        "developed_at_corner": 1.4368376991454173,
+        "incoming": [
+          0.7236859766111099,
+          0.6892493150440657,
+          -0.03484234446345935
+        ],
+        "outgoing": [
+          0.7528354353157822,
+          0.6162907054532258,
+          0.2311375644607816
+        ],
+        "turn_degrees": 15.941835073714538,
+        "ordered_axis": [
+          0.6582083995125362,
+          -0.7045095760328638,
+          -0.26538266727339227
+        ],
+        "sample_at_one": [
+          6.662749076250306,
+          2.7235778174972523,
+          -2.224017271982373
+        ],
+        "first_mark_beyond_retained": 0.5509859285951771,
+        "finite_stock_clearance": {
+          "top": 0.3807622784293776,
+          "bottom": 0.34076227842937756
+        }
+      }
+    },
+    "finite_receiver_A": {
+      "normal": [
+        0.9792321779544473,
+        0.0,
+        -0.20274205695560443
+      ],
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    },
+    "finite_receiver_B": {
+      "normal": [
+        0.9792321779544473,
+        -0.20274205695560443,
+        0.0
+      ],
+      "center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ]
+    },
+    "mark_reservation": {
+      "count": 55,
+      "ordered": [
+        {
+          "address": 1,
+          "identity": "4b5b7508eda02e145fb152496b0543ac5771db72901462a04519cd35176b8ae8"
+        },
+        {
+          "address": 2,
+          "identity": "d4efa864246f5c3aac15bf53ea6d9d8d51c54abf42e4d6d4d6b4571fba9460a6"
+        },
+        {
+          "address": 3,
+          "identity": "13804644e89e1324e4987ad2feb1a78b83157d2277a01cf9fa799de4b3edf4dc"
+        },
+        {
+          "address": 4,
+          "identity": "1e7d0828e7c1b43ec4126d52eb2dd29a9d6f7e0524e7e12ebb0ffabe8bf17c23"
+        },
+        {
+          "address": 5,
+          "identity": "603937f5a5f8fa06409578ffde330833cf5d6d340a3cfb84fc29dfa9b3898dda"
+        },
+        {
+          "address": 6,
+          "identity": "043676efe319e338b48250eacf1d8e24fde9d00d9f8feb2e43db4285f3c09ec4"
+        },
+        {
+          "address": 7,
+          "identity": "1754728e3bb36953e03c4c4856f4f3afb43b78766e31569185e245010e5b025a"
+        },
+        {
+          "address": 8,
+          "identity": "4ec6102bb0dca657f842b9140cbc0aff2e0ba8c4c0c40be219489923aaef3516"
+        },
+        {
+          "address": 9,
+          "identity": "66019469576580c3b8647f12be751f820da8f9e759c5b5c00c66b08de56f6d06"
+        },
+        {
+          "address": 10,
+          "identity": "879d8b3e7e1699c3f44f9e0c9e81398c9eccac80b6990090ce6304fb76de4cba"
+        },
+        {
+          "address": 11,
+          "identity": "dd87f70c66cf50b6267fc7037e1a9ba22285c98a21f93c8656142431953361fd"
+        },
+        {
+          "address": 12,
+          "identity": "2f22da73513e9b3816e3a0284970152dabd920ebfe3b79dc42ceabfcea78fda9"
+        },
+        {
+          "address": 13,
+          "identity": "8d41cad7394a16b62853cfd151eedc40510d2e28768ee470576040062391e666"
+        },
+        {
+          "address": 14,
+          "identity": "783685a4ae0ca79be7fc9fd22aa3bd9eeeb97561b565c829b9d6457f88c144b8"
+        },
+        {
+          "address": 15,
+          "identity": "b159c3462d6e6d0acb06a904ab34a4a321759d64b8491269382dd17ee80569ef"
+        },
+        {
+          "address": 16,
+          "identity": "a8baa375278971f37353e39731ceca5ca421d8ad0ea5c60d115a26694fb37b35"
+        },
+        {
+          "address": 17,
+          "identity": "dbac6fc07291ba0bd3dc6029c58d9c55a2066d6b01178833fb6b5fa148df50e7"
+        },
+        {
+          "address": 18,
+          "identity": "4ccaa07ef7747532b532f9b70381eb2c0c87e9f5e6f3bab95e05c5c6c9603dd1"
+        },
+        {
+          "address": 19,
+          "identity": "45c596e03ced1cda9bb4ad1a4c8acabbb6f3dd12f07563095e8c3737f11f7f48"
+        },
+        {
+          "address": 20,
+          "identity": "5cd0c25baf121e3b7af613ac98e5bb28892a1f25e48cadc3503847dd3b333772"
+        },
+        {
+          "address": 21,
+          "identity": "1dccba00d71fdc150db9281a84d0da3bd57faf817ccb9e37fb7e8c5355b87ef5"
+        },
+        {
+          "address": 22,
+          "identity": "01a53e21501746d322c118df423a1a7bb2ecd4473d91a9206a279735b8b7ed24"
+        },
+        {
+          "address": 23,
+          "identity": "38fe8b815d47a140ae909ecc19d988134bbe6c020169c08cb13628f6e8d9f19b"
+        },
+        {
+          "address": 24,
+          "identity": "11034a894c664a5c8e11a4c01a4f65cf8ad22ddc07224e45a037d8171ce28c4b"
+        },
+        {
+          "address": 25,
+          "identity": "5e71ced9934cf0e167be84f5e447c1438b7c91d909f0237f0227582ba93361e9"
+        },
+        {
+          "address": 26,
+          "identity": "194ef2b7ad33b4aa185b10050d4ea363bd45a7e7845cdd047095d0196c89d96e"
+        },
+        {
+          "address": 27,
+          "identity": "a0bd8db2a5c01ef16d2e5a9adb8d8403497b61f6a124451ad5ab561d224f21cb"
+        },
+        {
+          "address": 28,
+          "identity": "73c8d62a575ae758d0ab651ac4340873c4cb6e4637bf1f8bdb47e27ecf186206"
+        },
+        {
+          "address": 29,
+          "identity": "ae777762ce433f8bcc06cd24a0295e5ca3ca216a8b80f18274b8baa1b678a40d"
+        },
+        {
+          "address": 30,
+          "identity": "af2f7c6b2d1d18f1ab6b1f9aced31b6f83146cc146d79dbadd8778130e379661"
+        },
+        {
+          "address": 31,
+          "identity": "d9197cdf731316a2a1001413a4075e7080136dfcf017b4fb844a28c574e0fedb"
+        },
+        {
+          "address": 32,
+          "identity": "b4fdd988d43f5fe6c980b9629c12015f3e56a0d9fc3f1eb5268ff30149b9e32e"
+        },
+        {
+          "address": 33,
+          "identity": "c196266cbeda12295a21ef2523d988fbd6095ad6da1e8546e5482f824f5a18ff"
+        },
+        {
+          "address": 34,
+          "identity": "79cfb14ee60ec4cb3563fd16e41b25e412ece4f7ac34ca6f65d930d0ffbb6c59"
+        },
+        {
+          "address": 35,
+          "identity": "32ff279b9e0b6aa446e9c41c854f98a7d321c512e0ba506e451221134a1e8e89"
+        },
+        {
+          "address": 36,
+          "identity": "465acf729f37d0bce7936865b5b8a665b23da2e812a035fc225ecf4d9e351f91"
+        },
+        {
+          "address": 37,
+          "identity": "199f2b1a580cb6d50cb51a80302ebcf0492c0b477c9326f4ef4e3ec8525e5b02"
+        },
+        {
+          "address": 38,
+          "identity": "22e48fbbcef0888528625f740097d8087615f31283c2b6efdceeea3b3e559a05"
+        },
+        {
+          "address": 39,
+          "identity": "a88c9995706253189ca9103a34836c514a859da98eaa62ee363722865b169ddd"
+        },
+        {
+          "address": 40,
+          "identity": "5d5dd2e4d0e2868780be20bd88d657fa74c385ac2afbe7fa1002de3b3c9a9754"
+        },
+        {
+          "address": 41,
+          "identity": "9e978dffcabd550aa1bcef0cf02b347b962b6b296ed80d2b534aff9b0392be16"
+        },
+        {
+          "address": 42,
+          "identity": "3d5695d9fa9f20e1100f7282eef86dc01d31bddfacaaaa867409de7674cdb014"
+        },
+        {
+          "address": 43,
+          "identity": "45453b9f9fb7adc800f74166332e3b5f24bf48877343b9a5e6b63a07a7d8f48d"
+        },
+        {
+          "address": 44,
+          "identity": "7184ba39697aa4d6b1f23268372cd6513dea8d03db945cfe89350aa231e810e7"
+        },
+        {
+          "address": 45,
+          "identity": "0f96de0c8ff094103a4af473c0d727d48b453fb033a47fdffe6dc12d6cfa73e5"
+        },
+        {
+          "address": 46,
+          "identity": "036e857d7bf1e3181daa03c05170521cf30d32acdc8c4e021026b5ca5cdfeddf"
+        },
+        {
+          "address": 47,
+          "identity": "22f981f538a006c4318e3c4ddbcf976bc4b55b9f3ca5892659934166f6960589"
+        },
+        {
+          "address": 48,
+          "identity": "1ba20a1951fe32d57a8a2d093a5dc3e94f4f4bca17eeba5e943a6c54e48547b4"
+        },
+        {
+          "address": 49,
+          "identity": "43a3423f57889686709014821d7107f3179b870bbc3ac7bd128cec5255e9c195"
+        },
+        {
+          "address": 50,
+          "identity": "0bece947495f2c6f0450d008ef0067d0bd70abb840611002aa4e5273203d2073"
+        },
+        {
+          "address": 51,
+          "identity": "bd2e2d46c0d33c60c942763a24a32570fc29ccc2f51d79d5f72f66364b982b01"
+        },
+        {
+          "address": 52,
+          "identity": "7c077f7ab9c96a6d6a85864ec969bf01f83da22d531322c3a9b083812094cc69"
+        },
+        {
+          "address": 53,
+          "identity": "14d832a82945bdd55885a674743b23688dd8dca593daf8e58993b17f9558f8a8"
+        },
+        {
+          "address": 54,
+          "identity": "1db34742f9a0ff533dc4b067e24de6b1769709781baf6ff2a7119895cc63829d"
+        },
+        {
+          "address": 55,
+          "identity": "7c71e1479675f88b64183f06fa926b9f8777e3f6ff5bc0ad07e8b5dcb35d6566"
+        }
+      ],
+      "reservation": {
+        "cubicalReservation": {
+          "digest": "6f84706f382b6e366456d918e2d4f21daafddd7a9a5652bf4c0628d5dc5f0af2",
+          "extent": 56,
+          "unit": "CUBICAL"
+        },
+        "extentPerMark": 1,
+        "markDerivedExtent": 56
+      },
+      "unchanged_identity": true,
+      "new_occurrence": {
+        "address": 56,
+        "identity": "135e09af9838bd887ff2015bcc3d10c15fe6b67478fa521d40d94eb9437c1816"
+      },
+      "developed_binding": null
+    },
+    "access": "Two distinct synthetic owners authenticated their own records. Each foreign read refused. A matched access grant for Tail B or Inspectioning-er remains unevidenced."
+  },
+  "qualified_successor": "evidence.json#/separate_saved_adjacent_occurrence",
+  "isolated_election": "evidence.json#/isolated_forward_election",
+  "reversible_cornering": "evidence.json#/connected",
+  "cup_horn": {
+    "actual_first_missing": "Finite Valve-to-Collar attachment and signed, independently assenting Horn receiving course remain unset. The 180 degree comparison is unapplied, and the separate 135 degree reference has no operative axis or common mounted handoff.",
+    "affirmed_custody": "ONE Sounding Rod last evidenced with Head A at S. Human STOP, no station election, YT and qualified Sounding remain held."
+  }
+}

@@ -1190,3 +1190,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-199 · Head A ZEROETH Receiving at S](earline-head-cr199/receiving.md) · Water Table, curved Road and quiet receiving.
 
 - **CR-199 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr199-receiving.md).
+
+- [CR-199 · Head A Water Table and curved Road at S](earline-head-cr199/README.md) · Signed Cornering, retained Mark interval, exact forward-only control and held Cup/Horn.
