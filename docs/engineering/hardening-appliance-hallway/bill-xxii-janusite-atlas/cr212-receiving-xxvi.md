@@ -1,0 +1,7 @@
+# CR-212 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS FOR Projectioning · #36 · AT REST YELLOW.** Human-delivered [exact CR-212 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/78dae2a57309a1b06a4b24875c4f6fe982b429be/docs/correspondencing/conjoint-cr212-recursive-wrist-five-pointmenting-2026-12-24.md) · [ZEROETH receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8026685711) · [Banked XXVI finite Bar witness](buildinging-bar-witness-xxvi.md).
+
+The running selected PSM Cloud carries clean Bill Hallway baseline 7f199e65722d392075581f5aba0dfe1efb4b7f99. Git ancestry verifies Gobbs candidate efd8c43c8096306210ddbd3fe4cd6129810e9073 descends from exact served 45e0837b512e430260ade6f780f2e1d4a2a17000. Gobbs reports the corrected Bar coordinate witness. Independent connected native replay remains a separate qualification. The CR-212 documentary preflight passed with 137 dependencies.
+
+XXVI takes up the source-bound Stanchion, elected Door, FIVE frame, four reliable Squares and their selected points, present Center and CAVERNINGMENTING fifth purchase. Test distinguishable PRETEND antecedents and fixed Placementing under varied Regard where sources permit. Exact finite Bar/Cage metric bounds and U17 reserve stay unbound. CR-210/211, native gates and unresolved witnesses carry forward. ONE COB, ONE Flag, ONE Rod last evidenced Head A at S, and Gobbs sole integrated executable writing custody. No consequential advancement.

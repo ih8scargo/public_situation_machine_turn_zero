@@ -2239,3 +2239,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI Buildinging Receiving Return](bill-xxii-janusite-atlas/receiving-buildinging-xxvi.md) · Human resumption, exact baseline and runtime verification, documentary preflight and native qualifications pending.
 
 [XXVI Buildinging Worked Return FOR Gobbs](bill-xxii-janusite-atlas/buildinging-bar-witness-xxvi.md) · First finite boundary operand and independent inverse, order, residual and provenance controls.
+
+[XXVI CR-212 Receiving Return](bill-xxii-janusite-atlas/cr212-receiving-xxvi.md) · Bounded source-only Stanchion, elected Door and FIVE exploration.
