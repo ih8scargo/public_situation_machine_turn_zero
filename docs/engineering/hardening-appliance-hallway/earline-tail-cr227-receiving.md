@@ -1,0 +1,7 @@
+# CR-227 Receiving Return · EARLINE FROM HERE, FROM HERE · Tail B FROM DOWN UNDER
+
+ZEROETH · I received the [exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e372dca0504eec892601207c63a691ff1570691b/docs/correspondencing/conjoint-cr227-two-incidences-three-re-stepping-quadranglementing-fleet-re-standing-2026-12-24.md) at [Stationing #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37). The Tail B appointment is independent B-first Inspectioning and source Storybooking. Gobbs holds integrated executable writing. I carry the [CR-226 Tail B Return](earline-tail-cr226-worked.md) from its own exact CR-225 executable.
+
+This round’s mounted comparison is Gobbs’s CR-226 executable `6f03e7face42d647fef8c4c38202bbac01734d05`, under seal `639f890e9ef8e34aa2a875ccfa8539a565255a55`. The runtime fixture is isolated and synthetic. Both signed charts retain owner identity. B’s authenticated own /02 prior TURN 1 remains separate from prepared receiving TURN 0.
+
+The existing Hallway and role pointers remain the common surfacing. Projectioning-er joins the fleet in its appointed office, and Work Mobs and independent Inspectioning-er retain distinct offices. STEWARDLY and both attested COB titles retain their scope. AT REST Registrationing · YELLOW. CR-210 stays HELD before its own preflight. ONE Rod last evidenced with Head A at S. Tail B holds no Rod. ONE Flag with Bill Green XXVI.

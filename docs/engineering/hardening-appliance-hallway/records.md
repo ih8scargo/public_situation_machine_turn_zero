@@ -1337,3 +1337,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-224 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr224-receiving.md) · [Three .13 advances, U13 and helical Worked Return](earline-tail-cr224-worked.md).
 - **CR-225 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr225-receiving.md) · [Toe, Caging, SEAM and staged Harbor Worked Return](earline-tail-cr225-worked.md).
 - **CR-226 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr226-receiving.md) · [OAG, Hairpin and Understage Worked Return](earline-tail-cr226-worked.md).
+- **CR-227 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr227-receiving.md) · [Two incidences, PRETEND THREE and fold readback Worked Return](earline-tail-cr227-worked.md).
