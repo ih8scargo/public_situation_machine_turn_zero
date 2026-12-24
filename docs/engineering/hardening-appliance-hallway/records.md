@@ -2215,3 +2215,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ## XXVI · Standing-Down after CR-209
 
 [Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr209.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr209-standing-down/return.json). Human-directed Standing-Down after the sealed XXVI CR-209 Return. Carries forward Gobbs’s later exact CR-209 authenticated Line result, the open material/physical operands, and existing ONE Flag custody pending fresh Human appointment.
+
+## XXVI · ZEROETH Standing Up after CR-209
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-standing-up-after-cr209-xxvi.md) · Successor recovery at Issue 36 with ONE Flag FOR Projectioning OVER ACROSS. AT REST YELLOW · Human STOP.
