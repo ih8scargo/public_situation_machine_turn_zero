@@ -1,0 +1,5 @@
+# CR-212 · Bill Green XXV · Receiving Return
+
+**#36 · Reciprocal Closure TOWARD HERE · AT REST YELLOW.** Human hand-delivery received. CR-212 is a companion to continuing CR-210 and banked CR-211. The documentary Entry passed Invariants preflight on the XXV review baseline. The exact Gobbs candidate is present for source inspection. Connected replay requires a separately qualified native Entry and the authorized matching owner/phase fixture. ONE Flag remains with XXVI. All consequential Human STOP holds carry.
+
+[Exact PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/78dae2a57309a1b06a4b24875c4f6fe982b429be/docs/correspondencing/conjoint-cr212-recursive-wrist-five-pointmenting-2026-12-24.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8026690359) · [Banked contract](../cr211-xxv/source-contract.md) · [Documentary Entry](../../../../architecture/constitutional-invariants/rounds/bill-xxv-cr212-reciprocal-pocketing/entry.json)

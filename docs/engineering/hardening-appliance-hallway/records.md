@@ -1337,3 +1337,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · Buildinging resumed
 
 - [Receiving Return · FROM ENVIRONMENT VERIFICATIONING TOWARD BUILDINGING](bill-xxii-janusite-atlas/cr210-xxv/receiving-resumed-buildinging.md) · Chart B-first successor inspection awaits the exact corrected executable and applicable preflight.
+
+### Bill Green XXV · CR-212
+
+- [Receiving](bill-xxii-janusite-atlas/cr212-xxv/receiving.md) · [Chart B-first reciprocal source Return](bill-xxii-janusite-atlas/cr212-xxv/source-return.md) · Connected two-depth and occupied support remain held.
