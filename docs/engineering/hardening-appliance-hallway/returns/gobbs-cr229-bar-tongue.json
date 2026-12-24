@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "7181f13d91bacbb9b69d09a41013993265589b77",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr229-bar-tongue.json"
+  },
+  "candidate": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The ordinary signed Bar elects the existing durable Tongue operation. The exact independently prepared prospect carries it into Cross LOCK. ROOMING/PINNING receipt and production support remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "18 focused ExUnit and 336 JavaScript on identical operative/native test sources and scoped local Invariants.",
+      "evidence": {
+        "commit": "02b10f2c583a2404a423b0d6b88897b6cf717cfe",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr229/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr229-bar-tongue",
+      "served": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+      "check": "test/browser/cr229_bar_tongue.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Joined ordinary Tongue and prepared Cross witness on exact candidate. Two owners both charts; exact persisted selection, signed same-source Cross, expected missing ROOMING/PINNING refusal, retained lock, cancellation, unchanged TURN. Separate Harbor regression on same candidate.",
+      "evidence": {
+        "commit": "02b10f2c583a2404a423b0d6b88897b6cf717cfe",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr229/qualification.json"
+      }
+    }
+  ]
+}
