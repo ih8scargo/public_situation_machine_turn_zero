@@ -1,0 +1,572 @@
+{
+  "candidate": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+  "enteringSeal": "e7d6b1f067e3ecee39aa9b79fdf9d13f951edf9b",
+  "enteringCandidate": "224fc2a237af352457133cd02ba847c8f65f090d",
+  "delta": {
+    "registrationTypes": 1,
+    "persistedPreparedReceiptsInFixture": 2,
+    "ownerChartReadbacks": 4,
+    "acquiredLineBindings": 0,
+    "mountedCrossings": 0
+  },
+  "native": {
+    "tests": 21,
+    "failures": 0
+  },
+  "javascript": {
+    "tests": 336,
+    "failures": 0
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "build": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+    "check": "test/browser/cr221_pointed_netting.mjs",
+    "witness": "CR-221 \u00b7 two authenticated owners, pointed extent, durable Netting, LOCK and TURN retained",
+    "pointedExtent": 0.9203565885025222,
+    "originalParameter": 1.0000000000000007,
+    "movedFinite": false,
+    "movedParameter": 2.191780821917808,
+    "roomingHits": [
+      0,
+      0
+    ],
+    "centered": {
+      "crossing": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5130441023431512,
+            0.8583622481510416
+          ],
+          [
+            0,
+            -0.8583622481510416,
+            0.5130441023431512
+          ]
+        ],
+        "center": [
+          3,
+          1.7499999999999998,
+          -2.0875
+        ],
+        "corners": [
+          {
+            "extent": 2.82842712474619,
+            "local": [
+              -2,
+              -1.9999999999999998,
+              1.1102230246251565e-16
+            ],
+            "outward": [
+              -2,
+              -1.0260882046863022,
+              -1.7167244963020827
+            ],
+            "point": [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "residual": 1.1102230246251565e-16,
+            "returned": [
+              1,
+              0.7239117953136974,
+              -3.8042244963020826
+            ]
+          },
+          {
+            "extent": 2.82842712474619,
+            "local": [
+              2,
+              -1.9999999999999998,
+              1.1102230246251565e-16
+            ],
+            "outward": [
+              2,
+              -1.0260882046863022,
+              -1.7167244963020827
+            ],
+            "point": [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "residual": 1.1102230246251565e-16,
+            "returned": [
+              5,
+              0.7239117953136974,
+              -3.8042244963020826
+            ]
+          },
+          {
+            "extent": 2.82842712474619,
+            "local": [
+              2,
+              2,
+              -2.220446049250313e-16
+            ],
+            "outward": [
+              2,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "point": [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "residual": 3.3306690738754696e-16,
+            "returned": [
+              5,
+              2.7760882046863022,
+              -0.3707755036979169
+            ]
+          },
+          {
+            "extent": 2.82842712474619,
+            "local": [
+              -2,
+              2,
+              -2.220446049250313e-16
+            ],
+            "outward": [
+              -2,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "point": [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "residual": 3.3306690738754696e-16,
+            "returned": [
+              1,
+              2.7760882046863022,
+              -0.3707755036979169
+            ]
+          }
+        ],
+        "diagonals": [
+          5.65685424949238,
+          5.65685424949238
+        ],
+        "ordered_edges": [
+          4,
+          3.999999999999999,
+          4,
+          3.999999999999999
+        ]
+      },
+      "locked": {
+        "basis": [
+          [
+            -0.1980198019801978,
+            0,
+            -0.9801980198019804
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.9801980198019804,
+            0,
+            -0.1980198019801978
+          ]
+        ],
+        "center": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "corners": [
+          {
+            "extent": 2.8284271247461903,
+            "local": [
+              -2,
+              -2,
+              0
+            ],
+            "outward": [
+              0.3960396039603955,
+              -2,
+              1.9603960396039604
+            ],
+            "point": [
+              4.556975552765377,
+              -0.3700000000000001,
+              -0.08974727501014534
+            ],
+            "residual": 4.440892098500626e-16,
+            "returned": [
+              4.556975552765377,
+              -0.3700000000000001,
+              -0.0897472750101449
+            ]
+          },
+          {
+            "extent": 2.8284271247461903,
+            "local": [
+              2,
+              -2,
+              0
+            ],
+            "outward": [
+              -0.3960396039603955,
+              -2,
+              -1.9603960396039604
+            ],
+            "point": [
+              3.764896344844586,
+              -0.3700000000000001,
+              -4.010539354218066
+            ],
+            "residual": 0,
+            "returned": [
+              3.764896344844586,
+              -0.3700000000000001,
+              -4.010539354218066
+            ]
+          },
+          {
+            "extent": 2.8284271247461903,
+            "local": [
+              2,
+              2,
+              0
+            ],
+            "outward": [
+              -0.3960396039603955,
+              2,
+              -1.9603960396039604
+            ],
+            "point": [
+              3.764896344844586,
+              3.63,
+              -4.010539354218066
+            ],
+            "residual": 0,
+            "returned": [
+              3.764896344844586,
+              3.63,
+              -4.010539354218066
+            ]
+          },
+          {
+            "extent": 2.8284271247461903,
+            "local": [
+              -2,
+              2,
+              0
+            ],
+            "outward": [
+              0.3960396039603955,
+              2,
+              1.9603960396039604
+            ],
+            "point": [
+              4.556975552765377,
+              3.63,
+              -0.08974727501014534
+            ],
+            "residual": 4.440892098500626e-16,
+            "returned": [
+              4.556975552765377,
+              3.63,
+              -0.0897472750101449
+            ]
+          }
+        ],
+        "diagonals": [
+          5.656854249492381,
+          5.656854249492381
+        ],
+        "ordered_edges": [
+          3.9999999999999996,
+          4,
+          3.9999999999999996,
+          4
+        ]
+      },
+      "opposite_face_correspondence": null,
+      "ordered_face_references": 8,
+      "seated_to_regarding": {
+        "direction": [
+          0,
+          0.7499999999999998,
+          0.9125000000000001
+        ],
+        "from": [
+          3,
+          1,
+          -3
+        ],
+        "reverse_direction": [
+          0,
+          -0.7499999999999998,
+          -0.9125000000000001
+        ],
+        "reverse_endpoints": [
+          [
+            3,
+            1.7499999999999998,
+            -2.0875
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "seat_in_centered_basis": [
+          0,
+          -1.1680386281951889,
+          0.17561894272515538
+        ],
+        "toward": [
+          3,
+          1.7499999999999998,
+          -2.0875
+        ]
+      },
+      "signed_normal_dot": -0.10159289155309914
+    },
+    "standingLandinging": "ROOMING/01",
+    "ownerChartContexts": [
+      [
+        {
+          "chart": "A",
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "inverse": 0,
+          "retained": "locative PRETEND \u00b7 retained",
+          "turn": 0
+        },
+        {
+          "chart": "B",
+          "center": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "inverse": 0,
+          "retained": "locative PRETEND \u00b7 retained",
+          "turn": 0
+        }
+      ],
+      [
+        {
+          "chart": "A",
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "inverse": 0,
+          "retained": "locative PRETEND \u00b7 retained",
+          "turn": 0
+        },
+        {
+          "chart": "B",
+          "center": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "inverse": 0,
+          "retained": "locative PRETEND \u00b7 retained",
+          "turn": 0
+        }
+      ]
+    ]
+  },
+  "carriedHarbor": {
+    "check": "test/browser/cr224_staged_advance.mjs",
+    "build": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      }
+    ]
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "21 focused ExUnit and 336 JavaScript. Prepared geometry and inverse, wrong Folder/TURN/reference, permuted corners and old receipt compatibility control; scoped Invariants passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Two separately authenticated owners file and restore their prepared Netting receipts. Each opens ordinary Purchasing and recovers own ordered FOUR, CENTER, phase and prepared Road in both charts. Separate inherited Harbor two-pair regression also passed."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Exact independent CR-227 and prior source witnesses are banked separately. Exact CR-228 replay remains independently due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate and exact readback follow held seal publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Scoped preflight and local gate, retained authority and all material holds."
+    }
+  },
+  "unexecuted": [
+    "Separate ordinary Card Motor Tongue Selection TOWARD and full Bar/card progression on all four owner/chart contexts",
+    "In-place augmentation of a pre-CR-228 stored receipt in connected Chromium",
+    "Acquired ordered Lines, actual LOCK/arrival, independent exact successor replay"
+  ]
+}
