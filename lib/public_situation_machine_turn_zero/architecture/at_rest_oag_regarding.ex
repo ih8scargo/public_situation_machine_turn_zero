@@ -236,6 +236,132 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     }
   end
 
+  @doc "Read the existing OAG basis from the same current authorized ordinary Harbor packet."
+  def authorized_harbor(clip, holding) do
+    %{chart: chart, grounded: grounded, surface: five, clip: selection, visual: visual} = clip
+    basis = basis(chart)
+    incidence = clip.groundward_incidence
+
+    %{
+      office: "Conjoint OAG · current accepted Harbor",
+      source:
+        "AtRestEmbodiedCob.harbor_clip/3 · same signed CENTER and AtRestLetterClosure.read/6",
+      authority: "CR-207 · Human-appointed conjoint Plating",
+      registration: clip.registration,
+      receiver: clip.receiver,
+      pathway: clip.pathway,
+      holding: holding,
+      chart: chart,
+      term: clip.term,
+      turn: clip.turn,
+      groundward: grounded,
+      five: five,
+      selection: selection,
+      eye: %{
+        origin: visual.toward,
+        basis: basis,
+        toward_selected: bearing(sub(selection.tip, visual.toward), basis)
+      },
+      monitor: visual.center_finite,
+      incidence: Map.take(incidence.selected, [:address, :source, :near, :far]),
+      cob_pair: clip.cob_pair,
+      table_reference: clip.wrist_trial.division,
+      terminal: terminal_offices(incidence[:closure], grounded, chart, basis)
+    }
+  end
+
+  defp terminal_offices(%{trial: trial} = closure, ground, chart, basis) do
+    from = trial.e25
+    toward = ground.center
+    return = sub(toward, from)
+
+    inverse = fn point ->
+      norm(
+        sub(
+          CardRelationings.native_point(point, chart) |> CardRelationings.point(chart),
+          point
+        )
+      )
+    end
+
+    sources =
+      Computatorium.registration().inscriptions
+      |> Enum.filter(&(&1.id in ~w(xt-toward-yt yt-toward-yt yt-to-xt)))
+      |> Map.new(fn row -> {row.id, course(row.points, row.source, chart, basis)} end)
+
+    pin_course = sources["yt-toward-yt"]
+
+    %{
+      standing: "Source-appointed E25 terminal · PRETEND return · fitted PINNING held",
+      from: %{
+        office: "YT FROM HERE · end of RE-STEPPING Wall",
+        cage: List.last(trial.seven).cage,
+        source: trial.e25_source,
+        endpoints: [trial.e25_preceding, from],
+        tangent: trial.e25_incoming,
+        sampled_tangent: trial.e25_sampled_incoming,
+        normal: trial.e25_normal
+      },
+      turning: %{
+        office: "XT TOWARD YT · turning back TOWARD HERE",
+        source: ground.source,
+        endpoints: [from, toward],
+        bearing: bearing(return, basis),
+        reverse: bearing(scale(return, -1), basis),
+        reverse_endpoints: [toward, from],
+        signed_angle:
+          relation(bearing(trial.e25_incoming, basis), bearing(return, basis), basis.up),
+        inverse: max(inverse.(from), inverse.(toward))
+      },
+      pinning: %{
+        office: "YT TOWARD YT · PINNING FROM E25",
+        from: from,
+        independent_source: pin_course.source,
+        independent_endpoints: pin_course.endpoints,
+        independent_bearing: pin_course.forward,
+        source_start_offset: sub(hd(pin_course.endpoints), from),
+        seat: nil,
+        face: nil,
+        interval: nil,
+        support: nil,
+        refusal:
+          "The source-preserving Bar-to-Cage registration and signed E25 PIN seat, face and support are required."
+      },
+      e14: %{
+        source: trial.source,
+        term: closure.term,
+        turn: closure.turn,
+        grip: trial.frame.origin,
+        frame: trial.frame,
+        post_center: trial.post_center,
+        to_e25: trial.delta,
+        separation: trial.separation,
+        inverse: trial.inverse,
+        material_head: nil
+      },
+      native_bar_and_courses: sources,
+      cord:
+        closure.cord &&
+          Map.take(closure.cord, [
+            :source,
+            :term,
+            :turn,
+            :developed,
+            :chord,
+            :retained_prefix,
+            :filed_after_prefix
+          ]),
+      law: closure.law.ordered_signed_measure
+    }
+  end
+
+  defp terminal_offices(_, _, _, _) do
+    %{
+      standing:
+        "Select the owner-local Bar E14 to read the current E25 terminal and PINNING FROM."
+    }
+  end
+
   defp plate(reading, id), do: Enum.find(reading.plates, &(&1.id == id)).evidence
 
   defp road(cards, bar, posed_bar, chart, basis) do

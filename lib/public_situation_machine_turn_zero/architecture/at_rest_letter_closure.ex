@@ -17,7 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @bar_id "bar-e14"
   @tolerance 1.0e-9
@@ -129,6 +129,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
       end
 
     terminal = List.last(terminals)
+    [previous, sample] = List.last(letters)["samples"] |> Enum.take(-2)
+    [edge_from, edge_toward] = sample["edges"]
+    native_normal = unit(cross(sample["tangent"], sub(edge_toward, edge_from)))
     delta = sub(terminal.point, post_center)
 
     cage_path =
@@ -157,8 +160,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
        frame: frame,
        post_center: post_center,
        e25: terminal.point,
-       e25_incoming:
-         ClaspedSections.vector(List.last(List.last(letters)["samples"])["tangent"], frame.chart),
+       e25_source:
+         "civic-registration.json#/registration/inscription/letters/24/samples · final E25",
+       e25_preceding: sign.(previous["point"]),
+       e25_incoming: ClaspedSections.vector(sample["tangent"], frame.chart),
+       e25_sampled_incoming: unit(sub(terminal.point, sign.(previous["point"]))),
+       e25_normal: ClaspedSections.vector(native_normal, frame.chart),
        delta: delta,
        reciprocal_delta: scale(delta, -1),
        separation: norm(delta),

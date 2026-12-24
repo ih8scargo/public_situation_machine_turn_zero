@@ -92,6 +92,7 @@ export class AtRestConjoint {
     this.motorInterfaces = panel.querySelector("[data-conjoint-motor-interfaces]")
     this.seamPlates = panel.querySelector("[data-conjoint-seam-plates]")
     this.oagStudies = panel.querySelector("[data-conjoint-oag-studies]")
+    this.harborOag = panel.querySelector("[data-conjoint-harbor-oag]")
     this.fifthStudies = panel.querySelector("[data-conjoint-fifth-studies]")
     this.axleStudies = panel.querySelector("[data-conjoint-axle-studies]")
     this.inscription = panel.querySelector("[data-conjoint-inscription]")
@@ -1127,6 +1128,40 @@ export class AtRestConjoint {
     }
     this.presentCageLayer()
     return true
+  }
+
+  showHarborOag(oag) {
+    if (!oag) {
+      this.harborOag.textContent = "Standing OAG reference. A current accepted Harbor stage is required for the conjoint terminal."
+      return []
+    }
+    const {groundward, five, selection, eye, terminal, incidence, table_reference:table} = oag
+    const point = p => p.map(n => Number(n.toFixed(9))).join(", ")
+    const line = points => points.map(point).join(" → ")
+    const angle = value => value == null ? "undefined" : value.toFixed(6) + "°"
+    const lines = [
+      `${oag.office} · chart ${oag.chart} · Holding ${oag.holding} · TURN ${oag.turn}`,
+      `Accepted ${oag.registration} · pathway ${oag.pathway} · issuing TERM ${oag.term}`,
+      `HERE HERE FROM [${point(groundward.center)}] · FIVE TOWARD [${point(five.center)}]`,
+      `Eye polar origin [${point(eye.origin)}] · fixed Camera [${point(groundward.camera)}] · Table [${point(table)}]`,
+      `Selected ${selection.choice} [${point(selection.tip)}] · azimuth ${angle(eye.toward_selected.native_azimuth)} · elevation ${angle(eye.toward_selected.elevation)}`,
+      `Corner ${incidence.address + 1} · near ${incidence.near.status} · further ${incidence.far.status}`,
+      terminal.standing
+    ]
+    if (terminal.from) {
+      const {from, turning, pinning, e14} = terminal
+      lines.push(
+        `${from.office} · ${from.source} · ${line(from.endpoints)}`,
+        `Filed tangent [${point(from.tangent)}] · last sampled tangent [${point(from.sampled_tangent)}] · normal [${point(from.normal)}]`,
+        `${turning.office} · ${line(turning.endpoints)} · azimuth ${angle(turning.bearing.native_azimuth)} · elevation ${angle(turning.bearing.elevation)}`,
+        `Signed turn ${angle(turning.signed_angle)} · reciprocal ${line(turning.reverse_endpoints)}`,
+        `${pinning.office} · independent directed source ${pinning.independent_source} · ${line(pinning.independent_endpoints)}`,
+        pinning.refusal,
+        `Own E14 PRETEND · TERM ${e14.term} · Bar grip [${point(e14.grip)}] · E25 separation ${e14.separation.toFixed(9)} EX-TENTS`
+      )
+    }
+    this.harborOag.textContent = lines.join("\n")
+    return lines
   }
 
   renderStudies(container, reading, group) {

@@ -234,6 +234,7 @@ export class DirectedHarbor {
     this.control("fashion").hidden = this.control("hail").hidden = this.part("answer").hidden = true
     this.control("stage-center").hidden = true
     this.centerReceipt = this.stagedCenter = this.clipRequest = null
+    this.host.appliance.conjointRegard?.showHarborOag(null)
     this.part("center-clip").hidden = this.part("center-return").hidden = true
     this.part("center-extent").value = "center"
     this.part("center-wrist").value = "straight"
@@ -294,6 +295,7 @@ export class DirectedHarbor {
       if (this.clipRequest !== request || this.stagedCenter !== stagedCenter) return
       this.clipRequest = null
       this.clearCenterDrawing()
+      host.appliance.conjointRegard?.showHarborOag(null)
       part("groundward-face").hidden = true
       reading.textContent = ""
       part("center-return").hidden = true
@@ -309,7 +311,7 @@ export class DirectedHarbor {
         part("center-regard").focus()
         return
       }
-      const {surface, clip, visual, grounded, cob_pair:pair, wrist_trial:wrist, groundward_incidence:incidence, chart, registration, receiver, term, turn, pathway} = reply.clip
+      const {surface, clip, visual, grounded, oag, cob_pair:pair, wrist_trial:wrist, groundward_incidence:incidence, chart, registration, receiver, term, turn, pathway} = reply.clip
       const point = p => "[" + p.map(n => Number(n.toFixed(9))).join(", ") + "]"
       const finite = cut => cut ? `${cut.finite ? "finite encounter" : "finite MISS"} ${point(cut.point)} · t=${cut.parameter.toFixed(9)}` : "parallel or no finite cut"
       const leg = measure => `${point(measure.from)} → ${point(measure.toward)} · ${measure.developed.toFixed(9)} EX-TENTS · bearing ${point(measure.bearing)} · normal ${measure.signed_normal.toFixed(9)} · lateral ${measure.lateral.toFixed(9)}`
@@ -323,6 +325,7 @@ export class DirectedHarbor {
         `Water Table ${trial.cuts.map(cut => `${cut.face} ${cut.bore ? "bore" : cut.finite ? "stock" : "outside"}`).join(" · ")} · fitted clearance held`
       ]
       const groundwardRead = this.groundwardRead(incidence, point)
+      const oagRead = host.appliance.conjointRegard?.showHarborOag(oag) ?? []
       status.textContent = "Clipped signed FIVE through own visual COB."
       part("center-return").hidden = false
       reading.textContent = [
@@ -337,6 +340,7 @@ export class DirectedHarbor {
         `Groundward corners ${grounded.corners.map(point).join(" → ")}`,
         `OVER ACROSS ${point(grounded.delta)} · Return ${point(grounded.return_delta)} · ${grounded.span.toFixed(9)} EX-TENTS · inverse ${grounded.inverse.toExponential(3)}`,
         `Fixed Camera ${point(grounded.camera)}`,
+        ...oagRead,
         ...groundwardRead,
         ...(pair ? [
           ...endpoint(pair.ft),
@@ -382,6 +386,10 @@ export class DirectedHarbor {
         }
         if (clip.signed_extent !== 0) drawing.add(this.stroke([surface.center, clip.tip], 0xffdc82))
         drawing.add(this.stroke([visual.from, visual.via, visual.toward], 0x90b7ff))
+        if (oag?.terminal?.from) {
+          drawing.add(this.stroke(oag.terminal.from.endpoints, 0xe7b659))
+          drawing.add(this.stroke(oag.terminal.turning.endpoints, 0x88d0ab))
+        }
         host.appliance.scene.add(drawing)
         host.appliance.invalidate()
       }

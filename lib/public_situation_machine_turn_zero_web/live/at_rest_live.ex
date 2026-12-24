@@ -16,6 +16,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestEmbodiedCob,
     AtRestGroundwardIncidence,
     AtRestLetterClosure,
+    AtRestOagRegarding,
     AtRestObservationaryNetting,
     AtRestPurchasingSurfacing,
     HeldPurchase,
@@ -1649,7 +1650,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
               read = harbor_groundward_incidence(socket, clip, crossing, params)
 
               if read do
-                {:reply, %{clip: Map.put(clip, :groundward_incidence, read)}, socket}
+                clip = Map.put(clip, :groundward_incidence, read)
+
+                {:reply,
+                 %{
+                   clip: Map.put(clip, :oag, AtRestOagRegarding.authorized_harbor(clip, holding))
+                 }, socket}
               else
                 {:reply,
                  %{
