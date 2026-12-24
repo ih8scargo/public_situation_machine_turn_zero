@@ -1,0 +1,7 @@
+# CR-219 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS FOR Projectioning · #36 · AT REST YELLOW.** Human-delivered [exact CR-219 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5da51a28b20d47167950d0b2ad31bbdd301058d0/docs/correspondencing/conjoint-cr219-forward-buildinging-at-rest-registrationing-involuming-wrist-five-purchases-2026-12-24.md). [ZEROETH receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8042280072) · [CR-218 checkpoint](cr218-worked-xxvi.md).
+
+Selected PSM Cloud running. Bill Hallway baseline ef931e2cfbe144cc5ae6e4ca221a2da861bd6dbc. Exact entering Gobbs executable e41f6f0c3a110b5bd45ecbc4d0f70e2165acddbc and seal 33c18a0c02fdab58024094bf0dd85bec83dd9b3f. The sealed CR-218 locative Netting/Detent witness and subsequent exact independent replays retain their fixed-frame scope. Documentary Receiving preflight passed with 137 dependencies.
+
+CR-219 resumes bounded computational Buildinging and PRETEND qualification alongside AT REST Registrationing. XXVI takes the source packet for owner-local Groundward through Seat/hip THREE, selected SEVENTH, FIVE and Wrist, the distinct HALF offices and source-defined PRETEND/actual angles through successive frames. Groundward ancestry remains FIRST. All consequential, material and occupied fit holds carry. Gobbs sole integrated writer. ONE Rod last evidenced Head A at S.

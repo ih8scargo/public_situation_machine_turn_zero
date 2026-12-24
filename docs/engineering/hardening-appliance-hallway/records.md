@@ -2267,3 +2267,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-218 Receiving Return](bill-xxii-janusite-atlas/cr218-receiving-xxvi.md) · Appointed Groundward edge, EIGHT thresholds and Netting Registrationing.
 
 [XXVI CR-218 Worked Return](bill-xxii-janusite-atlas/cr218-worked-xxvi.md) · Appointed Groundward edge, EIGHT thresholds and Netting Registrationing.
+
+[XXVI CR-219 Receiving Return](bill-xxii-janusite-atlas/cr219-receiving-xxvi.md) · Wrist/FIVE and signed HALF and elevation sources under owner-local Registrationing.
