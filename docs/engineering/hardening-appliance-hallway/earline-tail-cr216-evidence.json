@@ -1,0 +1,3660 @@
+{
+  "term": "87c96065cdb24222dee02449c1d906f750067243d121f019a0c6b5d4309cbaa4",
+  "holding": "personal",
+  "helical": {
+    "stations": 17,
+    "mounted_wheel": null,
+    "onward_refusal": "COB ONWARD requires a receipt-bound terminal bearing in the same Holding."
+  },
+  "charts": [
+    {
+      "prefix": [
+        0,
+        0.44901407140482286
+      ],
+      "tail": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "pin": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "chart": "B",
+      "filed_return": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "full_road": 3.592112571238583,
+      "ground": {
+        "center": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ]
+        ],
+        "inverse_corners": [
+          [
+            1.0,
+            0.0,
+            -1.0
+          ],
+          [
+            5.0,
+            0.0,
+            -1.0
+          ],
+          [
+            5.0,
+            0.0,
+            -5.0
+          ],
+          [
+            1.0,
+            0.0,
+            -5.0
+          ]
+        ]
+      },
+      "retained_occurrence": true,
+      "raised": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "inclined": [
+        6.0,
+        2.9324999999999997,
+        -1.35
+      ]
+    },
+    {
+      "prefix": [
+        0,
+        0.44901407140482286
+      ],
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "pin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "chart": "A",
+      "filed_return": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "full_road": 3.592112571238583,
+      "ground": {
+        "center": [
+          3,
+          0,
+          -3
+        ],
+        "corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ]
+        ],
+        "inverse_corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ]
+        ]
+      },
+      "retained_occurrence": true,
+      "raised": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "inclined": [
+        3,
+        1.75,
+        -2.0875
+      ]
+    }
+  ],
+  "exact_candidate": "adfc2c09916b520b063cf6e73173a5662fa71918",
+  "actual_authored_file": {
+    "id": "garden-notes",
+    "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+  },
+  "source_road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+  "other_owner_distinct": true,
+  "other_owner_unchanged": true,
+  "both_rows_unchanged": true,
+  "face_reads": [
+    {
+      "source": {
+        "entry": "rail-line/0",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/0",
+      "ordinal": 0,
+      "counterpart": "eighteenth:configuration/here/0",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        0,
+        1
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ],
+          "from": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.333992683895854,
+            2.1891624792280453,
+            -1.0656515759512732
+          ],
+          "from": [
+            5.953599461594981,
+            1.8779316609818766,
+            -0.7215057141406456
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.426793760705891,
+            2.1381328584945094,
+            -1.0092251818551663
+          ],
+          "from": [
+            6.046400538405019,
+            1.8269020402483407,
+            -0.6650793200445386
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.426793760705891,
+            2.1232991572642916,
+            -1.022640147669982
+          ],
+          "from": [
+            6.046400538405019,
+            1.812068339018123,
+            -0.6784942858593543
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.333992683895854,
+            2.1743287779978275,
+            -1.079066541766089
+          ],
+          "from": [
+            5.953599461594981,
+            1.8630979597516588,
+            -0.7349206799554613
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.953599461594981,
+            1.8779316609818766,
+            -0.7215057141406456
+          ],
+          "from": [
+            5.953599461594981,
+            1.8779316609818766,
+            -0.7215057141406456
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            6.333992683895854,
+            2.1891624792280453,
+            -1.0656515759512732
+          ],
+          "from": [
+            6.333992683895854,
+            2.1891624792280453,
+            -1.0656515759512732
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/1",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/1",
+      "ordinal": 1,
+      "counterpart": "eighteenth:configuration/here/1",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        1,
+        2
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ],
+          "from": [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.714385906196726,
+            2.5003932974742136,
+            -1.4097974377619007
+          ],
+          "from": [
+            6.333992683895854,
+            2.1891624792280453,
+            -1.0656515759512732
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.807186983006763,
+            2.4493636767406777,
+            -1.3533710436657937
+          ],
+          "from": [
+            6.426793760705891,
+            2.1381328584945094,
+            -1.0092251818551663
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.807186983006763,
+            2.43452997551046,
+            -1.3667860094806095
+          ],
+          "from": [
+            6.426793760705891,
+            2.1232991572642916,
+            -1.022640147669982
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.714385906196726,
+            2.485559596243996,
+            -1.4232124035767164
+          ],
+          "from": [
+            6.333992683895854,
+            2.1743287779978275,
+            -1.079066541766089
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.333992683895854,
+            2.1891624792280453,
+            -1.0656515759512732
+          ],
+          "from": [
+            6.333992683895854,
+            2.1891624792280453,
+            -1.0656515759512732
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            6.714385906196726,
+            2.5003932974742136,
+            -1.4097974377619007
+          ],
+          "from": [
+            6.714385906196726,
+            2.5003932974742136,
+            -1.4097974377619007
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/2",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/2",
+      "ordinal": 2,
+      "counterpart": "eighteenth:configuration/here/2",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        2,
+        3
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ],
+          "from": [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.094779128497598,
+            2.8116241157203823,
+            -1.7539432995725286
+          ],
+          "from": [
+            6.714385906196726,
+            2.5003932974742136,
+            -1.4097974377619007
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.187580205307635,
+            2.7605944949868464,
+            -1.6975169054764216
+          ],
+          "from": [
+            6.807186983006763,
+            2.4493636767406777,
+            -1.3533710436657937
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.187580205307635,
+            2.7457607937566286,
+            -1.7109318712912374
+          ],
+          "from": [
+            6.807186983006763,
+            2.43452997551046,
+            -1.3667860094806095
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.094779128497598,
+            2.7967904144901645,
+            -1.7673582653873443
+          ],
+          "from": [
+            6.714385906196726,
+            2.485559596243996,
+            -1.4232124035767164
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.714385906196726,
+            2.5003932974742136,
+            -1.4097974377619007
+          ],
+          "from": [
+            6.714385906196726,
+            2.5003932974742136,
+            -1.4097974377619007
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            7.094779128497598,
+            2.8116241157203823,
+            -1.7539432995725286
+          ],
+          "from": [
+            7.094779128497598,
+            2.8116241157203823,
+            -1.7539432995725286
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/3",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/3",
+      "ordinal": 3,
+      "counterpart": "eighteenth:configuration/here/3",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        3,
+        4
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ],
+          "from": [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.47517235079847,
+            3.1228549339665506,
+            -2.098089161383156
+          ],
+          "from": [
+            7.094779128497598,
+            2.8116241157203823,
+            -1.7539432995725286
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.567973427608507,
+            3.071825313233015,
+            -2.041662767287049
+          ],
+          "from": [
+            7.187580205307635,
+            2.7605944949868464,
+            -1.6975169054764216
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.567973427608507,
+            3.056991612002797,
+            -2.055077733101865
+          ],
+          "from": [
+            7.187580205307635,
+            2.7457607937566286,
+            -1.7109318712912374
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.47517235079847,
+            3.1080212327363324,
+            -2.1115041271979718
+          ],
+          "from": [
+            7.094779128497598,
+            2.7967904144901645,
+            -1.7673582653873443
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.094779128497598,
+            2.8116241157203823,
+            -1.7539432995725286
+          ],
+          "from": [
+            7.094779128497598,
+            2.8116241157203823,
+            -1.7539432995725286
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            7.47517235079847,
+            3.1228549339665506,
+            -2.098089161383156
+          ],
+          "from": [
+            7.47517235079847,
+            3.1228549339665506,
+            -2.098089161383156
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/4",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "The several FOURs retain separate signed relations. Material interface YELLOW.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/4",
+      "ordinal": 4,
+      "counterpart": "eighteenth:configuration/here/4",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        4,
+        5
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ],
+          "from": [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.855565573099343,
+            3.4340857522127193,
+            -2.4422350231937835
+          ],
+          "from": [
+            7.47517235079847,
+            3.1228549339665506,
+            -2.098089161383156
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.94836664990938,
+            3.383056131479184,
+            -2.3858086290976765
+          ],
+          "from": [
+            7.567973427608507,
+            3.071825313233015,
+            -2.041662767287049
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.94836664990938,
+            3.3682224302489656,
+            -2.3992235949124923
+          ],
+          "from": [
+            7.567973427608507,
+            3.056991612002797,
+            -2.055077733101865
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.855565573099343,
+            3.419252050982501,
+            -2.455649989008599
+          ],
+          "from": [
+            7.47517235079847,
+            3.1080212327363324,
+            -2.1115041271979718
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.47517235079847,
+            3.1228549339665506,
+            -2.098089161383156
+          ],
+          "from": [
+            7.47517235079847,
+            3.1228549339665506,
+            -2.098089161383156
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            7.855565573099343,
+            3.4340857522127193,
+            -2.4422350231937835
+          ],
+          "from": [
+            7.855565573099343,
+            3.4340857522127193,
+            -2.4422350231937835
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/5",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Exact inherited material address and Bearing survive reciprocal Regarding.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/5",
+      "ordinal": 5,
+      "counterpart": "eighteenth:configuration/here/5",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        5,
+        6
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ],
+          "from": [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.235958795400215,
+            3.7453165704588876,
+            -2.786380885004412
+          ],
+          "from": [
+            7.855565573099343,
+            3.4340857522127193,
+            -2.4422350231937835
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.328759872210252,
+            3.694286949725352,
+            -2.729954490908305
+          ],
+          "from": [
+            7.94836664990938,
+            3.383056131479184,
+            -2.3858086290976765
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.328759872210252,
+            3.6794532484951343,
+            -2.7433694567231206
+          ],
+          "from": [
+            7.94836664990938,
+            3.3682224302489656,
+            -2.3992235949124923
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.235958795400215,
+            3.73048286922867,
+            -2.7997958508192275
+          ],
+          "from": [
+            7.855565573099343,
+            3.419252050982501,
+            -2.455649989008599
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            7.855565573099343,
+            3.4340857522127193,
+            -2.4422350231937835
+          ],
+          "from": [
+            7.855565573099343,
+            3.4340857522127193,
+            -2.4422350231937835
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            8.235958795400215,
+            3.7453165704588876,
+            -2.786380885004412
+          ],
+          "from": [
+            8.235958795400215,
+            3.7453165704588876,
+            -2.786380885004412
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/6",
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "SIX and invariant Camera persist through this comparison.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/6",
+      "ordinal": 6,
+      "counterpart": "eighteenth:configuration/here/6",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        6,
+        7
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ],
+          "from": [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.616352017701088,
+            4.056547388705056,
+            -3.1305267468150393
+          ],
+          "from": [
+            8.235958795400215,
+            3.7453165704588876,
+            -2.786380885004412
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.709153094511125,
+            4.00551776797152,
+            -3.0741003527189323
+          ],
+          "from": [
+            8.328759872210252,
+            3.694286949725352,
+            -2.729954490908305
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.709153094511125,
+            3.990684066741303,
+            -3.087515318533748
+          ],
+          "from": [
+            8.328759872210252,
+            3.6794532484951343,
+            -2.7433694567231206
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.616352017701088,
+            4.0417136874748385,
+            -3.143941712629855
+          ],
+          "from": [
+            8.235958795400215,
+            3.73048286922867,
+            -2.7997958508192275
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.235958795400215,
+            3.7453165704588876,
+            -2.786380885004412
+          ],
+          "from": [
+            8.235958795400215,
+            3.7453165704588876,
+            -2.786380885004412
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            8.616352017701088,
+            4.056547388705056,
+            -3.1305267468150393
+          ],
+          "from": [
+            8.616352017701088,
+            4.056547388705056,
+            -3.1305267468150393
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "inherited SIX local read-only Law",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/7",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Same interpolated and rigid corners through the proper Table map.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/7",
+      "ordinal": 7,
+      "counterpart": "eighteenth:configuration/here/7",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        7,
+        8
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ],
+          "from": [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.99674524000196,
+            4.3677782069512245,
+            -3.4746726086256667
+          ],
+          "from": [
+            8.616352017701088,
+            4.056547388705056,
+            -3.1305267468150393
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.089546316811997,
+            4.316748586217689,
+            -3.41824621452956
+          ],
+          "from": [
+            8.709153094511125,
+            4.00551776797152,
+            -3.0741003527189323
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.089546316811997,
+            4.301914884987471,
+            -3.4316611803443755
+          ],
+          "from": [
+            8.709153094511125,
+            3.990684066741303,
+            -3.087515318533748
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.99674524000196,
+            4.352944505721006,
+            -3.4880875744404825
+          ],
+          "from": [
+            8.616352017701088,
+            4.0417136874748385,
+            -3.143941712629855
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.616352017701088,
+            4.056547388705056,
+            -3.1305267468150393
+          ],
+          "from": [
+            8.616352017701088,
+            4.056547388705056,
+            -3.1305267468150393
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            8.99674524000196,
+            4.3677782069512245,
+            -3.4746726086256667
+          ],
+          "from": [
+            8.99674524000196,
+            4.3677782069512245,
+            -3.4746726086256667
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/8",
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Native curved Closure Bow behind the comparison. Loaded reciprocal Bow YELLOW.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/8",
+      "ordinal": 8,
+      "counterpart": "eighteenth:configuration/here/8",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        8,
+        9
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ],
+          "from": [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.377138462302831,
+            4.679009025197393,
+            -3.818818470436294
+          ],
+          "from": [
+            8.99674524000196,
+            4.3677782069512245,
+            -3.4746726086256667
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.469939539112868,
+            4.627979404463858,
+            -3.7623920763401872
+          ],
+          "from": [
+            9.089546316811997,
+            4.316748586217689,
+            -3.41824621452956
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.469939539112868,
+            4.61314570323364,
+            -3.775807042155003
+          ],
+          "from": [
+            9.089546316811997,
+            4.301914884987471,
+            -3.4316611803443755
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.377138462302831,
+            4.664175323967175,
+            -3.83223343625111
+          ],
+          "from": [
+            8.99674524000196,
+            4.352944505721006,
+            -3.4880875744404825
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            8.99674524000196,
+            4.3677782069512245,
+            -3.4746726086256667
+          ],
+          "from": [
+            8.99674524000196,
+            4.3677782069512245,
+            -3.4746726086256667
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            9.377138462302831,
+            4.679009025197393,
+            -3.818818470436294
+          ],
+          "from": [
+            9.377138462302831,
+            4.679009025197393,
+            -3.818818470436294
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/9",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Native NINTH Flat and read-only resource ancestry. Opposite Door mount YELLOW.",
+      "chart": "B",
+      "face": "eighteenth:configuration/across/9",
+      "ordinal": 9,
+      "counterpart": "eighteenth:configuration/here/9",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        9,
+        10
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            9.803932223008722,
+            4.957308182461685,
+            -4.141458618106276
+          ],
+          "from": [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.757531684603704,
+            4.990239843443562,
+            -4.162964332246922
+          ],
+          "from": [
+            9.377138462302831,
+            4.679009025197393,
+            -3.818818470436294
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.85033276141374,
+            4.9392102227100265,
+            -4.106537938150815
+          ],
+          "from": [
+            9.469939539112868,
+            4.627979404463858,
+            -3.7623920763401872
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.85033276141374,
+            4.924376521479808,
+            -4.119952903965631
+          ],
+          "from": [
+            9.469939539112868,
+            4.61314570323364,
+            -3.775807042155003
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.757531684603704,
+            4.975406142213344,
+            -4.176379298061738
+          ],
+          "from": [
+            9.377138462302831,
+            4.664175323967175,
+            -3.83223343625111
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            9.377138462302831,
+            4.679009025197393,
+            -3.818818470436294
+          ],
+          "from": [
+            9.377138462302831,
+            4.679009025197393,
+            -3.818818470436294
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            9.757531684603704,
+            4.990239843443562,
+            -4.162964332246922
+          ],
+          "from": [
+            9.757531684603704,
+            4.990239843443562,
+            -4.162964332246922
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/0",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "FROM DOWN UNDER through sacral PITTONING",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/0",
+      "ordinal": 0,
+      "counterpart": "eighteenth:configuration/across/0",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        0,
+        1
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ],
+          "from": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.3339926838958536,
+            1.4656515759512732,
+            -2.8308375207719543
+          ],
+          "from": [
+            2.9535994615949814,
+            1.1215057141406455,
+            -3.142068339018123
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.4267937607058907,
+            1.4092251818551662,
+            -2.88186714150549
+          ],
+          "from": [
+            3.0464005384050186,
+            1.0650793200445385,
+            -3.193097959751659
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.4267937607058907,
+            1.422640147669982,
+            -2.896700842735708
+          ],
+          "from": [
+            3.0464005384050186,
+            1.0784942858593543,
+            -3.2079316609818767
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.3339926838958536,
+            1.4790665417660889,
+            -2.845671222002172
+          ],
+          "from": [
+            2.9535994615949814,
+            1.1349206799554612,
+            -3.1569020402483408
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            2.9535994615949814,
+            1.1215057141406455,
+            -3.142068339018123
+          ],
+          "from": [
+            2.9535994615949814,
+            1.1215057141406455,
+            -3.142068339018123
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            3.3339926838958536,
+            1.4656515759512732,
+            -2.8308375207719543
+          ],
+          "from": [
+            3.3339926838958536,
+            1.4656515759512732,
+            -2.8308375207719543
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/1",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "ACROSS ONE \u00b7 UP ONE \u00b7 ONE ON ONE",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/1",
+      "ordinal": 1,
+      "counterpart": "eighteenth:configuration/across/1",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        1,
+        2
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ],
+          "from": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.7143859061967257,
+            1.8097974377619006,
+            -2.519606702525786
+          ],
+          "from": [
+            3.3339926838958536,
+            1.4656515759512732,
+            -2.8308375207719543
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.807186983006763,
+            1.7533710436657937,
+            -2.570636323259322
+          ],
+          "from": [
+            3.4267937607058907,
+            1.4092251818551662,
+            -2.88186714150549
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.807186983006763,
+            1.7667860094806094,
+            -2.5854700244895397
+          ],
+          "from": [
+            3.4267937607058907,
+            1.422640147669982,
+            -2.896700842735708
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.7143859061967257,
+            1.8232124035767163,
+            -2.5344404037560038
+          ],
+          "from": [
+            3.3339926838958536,
+            1.4790665417660889,
+            -2.845671222002172
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.3339926838958536,
+            1.4656515759512732,
+            -2.8308375207719543
+          ],
+          "from": [
+            3.3339926838958536,
+            1.4656515759512732,
+            -2.8308375207719543
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            3.7143859061967257,
+            1.8097974377619006,
+            -2.519606702525786
+          ],
+          "from": [
+            3.7143859061967257,
+            1.8097974377619006,
+            -2.519606702525786
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/2",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "FROM TWO toward the particular Pocketing",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/2",
+      "ordinal": 2,
+      "counterpart": "eighteenth:configuration/across/2",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        2,
+        3
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ],
+          "from": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.094779128497598,
+            2.1539432995725285,
+            -2.2083758842796173
+          ],
+          "from": [
+            3.7143859061967257,
+            1.8097974377619006,
+            -2.519606702525786
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.187580205307635,
+            2.0975169054764216,
+            -2.259405505013153
+          ],
+          "from": [
+            3.807186983006763,
+            1.7533710436657937,
+            -2.570636323259322
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.187580205307635,
+            2.1109318712912373,
+            -2.274239206243371
+          ],
+          "from": [
+            3.807186983006763,
+            1.7667860094806094,
+            -2.5854700244895397
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.094779128497598,
+            2.167358265387344,
+            -2.223209585509835
+          ],
+          "from": [
+            3.7143859061967257,
+            1.8232124035767163,
+            -2.5344404037560038
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            3.7143859061967257,
+            1.8097974377619006,
+            -2.519606702525786
+          ],
+          "from": [
+            3.7143859061967257,
+            1.8097974377619006,
+            -2.519606702525786
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            4.094779128497598,
+            2.1539432995725285,
+            -2.2083758842796173
+          ],
+          "from": [
+            4.094779128497598,
+            2.1539432995725285,
+            -2.2083758842796173
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/3",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "FROM TWO TOWARD THREE \u00b7 Table at TWO AND A HALF",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/3",
+      "ordinal": 3,
+      "counterpart": "eighteenth:configuration/across/3",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        3,
+        4
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ],
+          "from": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.47517235079847,
+            2.498089161383156,
+            -1.8971450660334492
+          ],
+          "from": [
+            4.094779128497598,
+            2.1539432995725285,
+            -2.2083758842796173
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.567973427608507,
+            2.441662767287049,
+            -1.9481746867669847
+          ],
+          "from": [
+            4.187580205307635,
+            2.0975169054764216,
+            -2.259405505013153
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.567973427608507,
+            2.4550777331018647,
+            -1.9630083879972025
+          ],
+          "from": [
+            4.187580205307635,
+            2.1109318712912373,
+            -2.274239206243371
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.47517235079847,
+            2.5115041271979717,
+            -1.911978767263667
+          ],
+          "from": [
+            4.094779128497598,
+            2.167358265387344,
+            -2.223209585509835
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.094779128497598,
+            2.1539432995725285,
+            -2.2083758842796173
+          ],
+          "from": [
+            4.094779128497598,
+            2.1539432995725285,
+            -2.2083758842796173
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            4.47517235079847,
+            2.498089161383156,
+            -1.8971450660334492
+          ],
+          "from": [
+            4.47517235079847,
+            2.498089161383156,
+            -1.8971450660334492
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/4",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "FROM FIVE THROUGH FOUR TOWARD THREE",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/4",
+      "ordinal": 4,
+      "counterpart": "eighteenth:configuration/across/4",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        4,
+        5
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ],
+          "from": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.855565573099343,
+            2.8422350231937834,
+            -1.5859142477872805
+          ],
+          "from": [
+            4.47517235079847,
+            2.498089161383156,
+            -1.8971450660334492
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.94836664990938,
+            2.7858086290976765,
+            -1.636943868520816
+          ],
+          "from": [
+            4.567973427608507,
+            2.441662767287049,
+            -1.9481746867669847
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.94836664990938,
+            2.799223594912492,
+            -1.6517775697510337
+          ],
+          "from": [
+            4.567973427608507,
+            2.4550777331018647,
+            -1.9630083879972025
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.855565573099343,
+            2.855649989008599,
+            -1.6007479490174983
+          ],
+          "from": [
+            4.47517235079847,
+            2.5115041271979717,
+            -1.911978767263667
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.47517235079847,
+            2.498089161383156,
+            -1.8971450660334492
+          ],
+          "from": [
+            4.47517235079847,
+            2.498089161383156,
+            -1.8971450660334492
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            4.855565573099343,
+            2.8422350231937834,
+            -1.5859142477872805
+          ],
+          "from": [
+            4.855565573099343,
+            2.8422350231937834,
+            -1.5859142477872805
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/5",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Recover the material fashioned FROM TWO INTO THREE",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/5",
+      "ordinal": 5,
+      "counterpart": "eighteenth:configuration/across/5",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        5,
+        6
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ],
+          "from": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.235958795400215,
+            3.1863808850044117,
+            -1.274683429541112
+          ],
+          "from": [
+            4.855565573099343,
+            2.8422350231937834,
+            -1.5859142477872805
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.328759872210252,
+            3.129954490908305,
+            -1.3257130502746475
+          ],
+          "from": [
+            4.94836664990938,
+            2.7858086290976765,
+            -1.636943868520816
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.328759872210252,
+            3.1433694567231205,
+            -1.3405467515048652
+          ],
+          "from": [
+            4.94836664990938,
+            2.799223594912492,
+            -1.6517775697510337
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.235958795400215,
+            3.1997958508192275,
+            -1.2895171307713298
+          ],
+          "from": [
+            4.855565573099343,
+            2.855649989008599,
+            -1.6007479490174983
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            4.855565573099343,
+            2.8422350231937834,
+            -1.5859142477872805
+          ],
+          "from": [
+            4.855565573099343,
+            2.8422350231937834,
+            -1.5859142477872805
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            5.235958795400215,
+            3.1863808850044117,
+            -1.274683429541112
+          ],
+          "from": [
+            5.235958795400215,
+            3.1863808850044117,
+            -1.274683429541112
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/6",
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "SIX stands throughout the TURN",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/6",
+      "ordinal": 6,
+      "counterpart": "eighteenth:configuration/across/6",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        6,
+        7
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ],
+          "from": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.616352017701088,
+            3.530526746815039,
+            -0.9634526112949434
+          ],
+          "from": [
+            5.235958795400215,
+            3.1863808850044117,
+            -1.274683429541112
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.709153094511125,
+            3.4741003527189322,
+            -1.014482232028479
+          ],
+          "from": [
+            5.328759872210252,
+            3.129954490908305,
+            -1.3257130502746475
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.709153094511125,
+            3.487515318533748,
+            -1.0293159332586967
+          ],
+          "from": [
+            5.328759872210252,
+            3.1433694567231205,
+            -1.3405467515048652
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.616352017701088,
+            3.543941712629855,
+            -0.9782863125251612
+          ],
+          "from": [
+            5.235958795400215,
+            3.1997958508192275,
+            -1.2895171307713298
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.235958795400215,
+            3.1863808850044117,
+            -1.274683429541112
+          ],
+          "from": [
+            5.235958795400215,
+            3.1863808850044117,
+            -1.274683429541112
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            5.616352017701088,
+            3.530526746815039,
+            -0.9634526112949434
+          ],
+          "from": [
+            5.616352017701088,
+            3.530526746815039,
+            -0.9634526112949434
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "inherited SIX local read-only Law",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/7",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "SEVEN restored THROUGHBY Projectioning",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/7",
+      "ordinal": 7,
+      "counterpart": "eighteenth:configuration/across/7",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        7,
+        8
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ],
+          "from": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.996745240001959,
+            3.8746726086256666,
+            -0.6522217930487751
+          ],
+          "from": [
+            5.616352017701088,
+            3.530526746815039,
+            -0.9634526112949434
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.0895463168119965,
+            3.8182462145295597,
+            -0.7032514137823108
+          ],
+          "from": [
+            5.709153094511125,
+            3.4741003527189322,
+            -1.014482232028479
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.0895463168119965,
+            3.8316611803443754,
+            -0.7180851150125286
+          ],
+          "from": [
+            5.709153094511125,
+            3.487515318533748,
+            -1.0293159332586967
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.996745240001959,
+            3.8880875744404824,
+            -0.6670554942789929
+          ],
+          "from": [
+            5.616352017701088,
+            3.543941712629855,
+            -0.9782863125251612
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.616352017701088,
+            3.530526746815039,
+            -0.9634526112949434
+          ],
+          "from": [
+            5.616352017701088,
+            3.530526746815039,
+            -0.9634526112949434
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            5.996745240001959,
+            3.8746726086256666,
+            -0.6522217930487751
+          ],
+          "from": [
+            5.996745240001959,
+            3.8746726086256666,
+            -0.6522217930487751
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/8",
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Curvature, closure and centerline standing THROUGH EIGHT",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/8",
+      "ordinal": 8,
+      "counterpart": "eighteenth:configuration/across/8",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        8,
+        9
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ],
+          "from": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.377138462302832,
+            4.218818470436294,
+            -0.3409909748026065
+          ],
+          "from": [
+            5.996745240001959,
+            3.8746726086256666,
+            -0.6522217930487751
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.469939539112869,
+            4.162392076340187,
+            -0.3920205955361421
+          ],
+          "from": [
+            6.0895463168119965,
+            3.8182462145295597,
+            -0.7032514137823108
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.469939539112869,
+            4.175807042155003,
+            -0.4068542967663598
+          ],
+          "from": [
+            6.0895463168119965,
+            3.8316611803443754,
+            -0.7180851150125286
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.377138462302832,
+            4.23223343625111,
+            -0.3558246760328242
+          ],
+          "from": [
+            5.996745240001959,
+            3.8880875744404824,
+            -0.6670554942789929
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            5.996745240001959,
+            3.8746726086256666,
+            -0.6522217930487751
+          ],
+          "from": [
+            5.996745240001959,
+            3.8746726086256666,
+            -0.6522217930487751
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            6.377138462302832,
+            4.218818470436294,
+            -0.3409909748026065
+          ],
+          "from": [
+            6.377138462302832,
+            4.218818470436294,
+            -0.3409909748026065
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    },
+    {
+      "source": {
+        "entry": "rail-line/9",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      },
+      "office": "Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER",
+      "chart": "A",
+      "face": "eighteenth:configuration/here/9",
+      "ordinal": 9,
+      "counterpart": "eighteenth:configuration/across/9",
+      "exact_direction": "own-local card comparison",
+      "source_boundary": [
+        9,
+        10
+      ],
+      "signed_ordered_path_extents": [
+        {
+          "to": [
+            6.803932223008722,
+            4.541458618106276,
+            -0.06269181753831443
+          ],
+          "from": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.757531684603704,
+            4.5629643322469216,
+            -0.02976015655643776
+          ],
+          "from": [
+            6.377138462302832,
+            4.218818470436294,
+            -0.3409909748026065
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.850332761413741,
+            4.506537938150815,
+            -0.08078977728997336
+          ],
+          "from": [
+            6.469939539112869,
+            4.162392076340187,
+            -0.3920205955361421
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.850332761413741,
+            4.51995290396563,
+            -0.0956234785201911
+          ],
+          "from": [
+            6.469939539112869,
+            4.175807042155003,
+            -0.4068542967663598
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.757531684603704,
+            4.576379298061737,
+            -0.044593857786655505
+          ],
+          "from": [
+            6.377138462302832,
+            4.23223343625111,
+            -0.3558246760328242
+          ],
+          "points": 9
+        },
+        {
+          "to": [
+            6.377138462302832,
+            4.218818470436294,
+            -0.3409909748026065
+          ],
+          "from": [
+            6.377138462302832,
+            4.218818470436294,
+            -0.3409909748026065
+          ],
+          "points": 5
+        },
+        {
+          "to": [
+            6.757531684603704,
+            4.5629643322469216,
+            -0.02976015655643776
+          ],
+          "from": [
+            6.757531684603704,
+            4.5629643322469216,
+            -0.02976015655643776
+          ],
+          "points": 5
+        }
+      ],
+      "local_law": "own applicable receiver and Law required for Projectioning",
+      "mounted_acquisition": null
+    }
+  ],
+  "no_paired_motor_direction_without_current_receipt": "Elect the chart and ordinal for the current paired Motor read.",
+  "annex": {
+    "mounted": false,
+    "own_seat_back_selection": "rooming:pretend/01/pocketing/02",
+    "actual_reference_return": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "archived_rail_address": [
+      "flick-to-approach-v2/040",
+      "flick-to-approach-v2/168"
+    ],
+    "archived_rail_source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+    "independent_off_path_receiver_refusal": "Recover a directed Pocketing in the signed ROOMING for Seat-back Regarding.",
+    "local_card_return_retains_original_ordinal": 0,
+    "nonzero_b_local_card_return": [
+      7,
+      9,
+      7
+    ]
+  },
+  "treadmill": {
+    "forward": {
+      "current": 3.125e-05,
+      "displacement": 3.125e-05,
+      "previous": 0,
+      "velocity": 0.0075,
+      "first_stop": 3.592112571238583,
+      "stop_reached": false
+    },
+    "prefix_end": 0.44901407140482286,
+    "station_arrival": null,
+    "reverse_comparison": {
+      "current": 3.5920813212385827,
+      "displacement": -3.1250000000149214e-05,
+      "previous": 3.592112571238583,
+      "velocity": -0.0075,
+      "first_stop": 0,
+      "stop_reached": false
+    },
+    "reverse_starts_outside_acquired_prefix": true,
+    "forward_signed_road_point": {
+      "a": [
+        3.0000199647424486,
+        2.4000093169676116,
+        -2.999977837742139
+      ],
+      "b": [
+        6.000019964742449,
+        2.0200221622578605,
+        -2.0000093169676116
+      ],
+      "inverse_residual": 0.0,
+      "on_segment": true,
+      "segment_parameter": 4.3494898902798856e-05,
+      "segment_residual": 4.440892098500626e-16
+    },
+    "native_station_binding": null,
+    "stop_wrong_direction_and_foreign_control_refused": true
+  },
+  "budget_physical_fields": {
+    "stringing": {
+      "released": null,
+      "returned": null,
+      "issued": null,
+      "gathered": null,
+      "opening_supply": null,
+      "paid_out": null,
+      "remaining_supply": null,
+      "secured": null
+    },
+    "chaining": {
+      "used": null,
+      "returned": null,
+      "secured": null,
+      "available_allocation": null,
+      "remaining_allowance": null
+    }
+  },
+  "invariants": {
+    "native_seal_commit": "636e6b85e384a5d173dacab8f9cd81703a4ec504",
+    "native_seal_readback": {
+      "entry": {
+        "commit": "fd29410413bb9304e5b50cb14f5cb6de2cd6ad5d",
+        "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr216-candidate-inspection/entry.json"
+      },
+      "candidate": "fd29410413bb9304e5b50cb14f5cb6de2cd6ad5d",
+      "changedPaths": [
+        "docs/architecture/constitutional-invariants/rounds/earline-tail-cr216-candidate-inspection/entry.json"
+      ],
+      "executable": {
+        "commit": "adfc2c09916b520b063cf6e73173a5662fa71918",
+        "profile": "Exact sealed CR-215 native candidate adfc2c09. Scoped disposable and read-only Registrationing controls."
+      },
+      "register": {
+        "commit": "fd29410413bb9304e5b50cb14f5cb6de2cd6ad5d",
+        "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+        "revision": "constitutional-invariants/2026-12-12.1"
+      },
+      "dependencyClosure": [
+        "CI-001",
+        "CI-002",
+        "CI-003",
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-007",
+        "CI-008",
+        "CI-009",
+        "CI-010",
+        "CI-011",
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-016",
+        "CI-017",
+        "CI-018",
+        "CI-019",
+        "CI-020",
+        "CI-021",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-025",
+        "CI-026",
+        "CI-027",
+        "CI-028",
+        "CI-029",
+        "CI-030",
+        "CI-031",
+        "CI-032",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-041",
+        "CI-042",
+        "CI-043",
+        "CI-044",
+        "CI-045",
+        "CI-046",
+        "CI-047",
+        "CI-048",
+        "CI-049",
+        "CI-050",
+        "CI-051",
+        "CI-052",
+        "CI-053",
+        "CI-054",
+        "CI-055",
+        "CI-056",
+        "CI-057",
+        "CI-058",
+        "CI-059",
+        "CI-060",
+        "CI-061",
+        "CI-062",
+        "CI-063",
+        "CI-064",
+        "CI-065",
+        "CI-066",
+        "CI-067",
+        "CI-068",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-073",
+        "CI-074",
+        "CI-075",
+        "CI-076",
+        "CI-077",
+        "CI-078",
+        "CI-079",
+        "CI-080",
+        "CI-081",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-091",
+        "CI-092",
+        "CI-093",
+        "CI-094",
+        "CI-095",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-100",
+        "CI-101",
+        "CI-102",
+        "CI-103",
+        "CI-104",
+        "CI-105",
+        "CI-106",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-110",
+        "CI-111",
+        "CI-112",
+        "CI-113",
+        "CI-117",
+        "CI-118",
+        "CI-119",
+        "CI-120",
+        "CI-123",
+        "CI-125",
+        "CI-126",
+        "CI-127",
+        "CI-129",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-133",
+        "CI-134",
+        "CI-135",
+        "CI-136",
+        "CI-137",
+        "CI-138",
+        "CI-139",
+        "CI-140",
+        "CI-141",
+        "CI-142",
+        "CI-143",
+        "CI-144",
+        "CI-145"
+      ],
+      "dispositions": {
+        "CI-007": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-011": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-020": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-028": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-029": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-030": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-068": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-078": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-085": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-088": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-091": {
+          "standing": "held",
+          "account": "Operative RE-SOUNDING stays held."
+        },
+        "CI-098": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-099": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-133": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-139": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-140": {
+          "standing": "held",
+          "account": "A further qualified receiver and occupied same-owner support remain unbound."
+        },
+        "CI-141": {
+          "standing": "held",
+          "account": "Human Furnishing stays held."
+        },
+        "CI-142": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        },
+        "CI-145": {
+          "standing": "preserved",
+          "account": "Preserve the established Invariant within its original scope. This probe reads authenticated own occurrences and computational comparators."
+        }
+      },
+      "witnesses": {
+        "local": {
+          "result": "passed",
+          "account": "Standalone Invariants preflight passed with 138 dependencies and the isolated native probe, 12 focused ExUnit tests, and 10 focused JavaScript tests passed.",
+          "evidence": {
+            "commit": "fd29410413bb9304e5b50cb14f5cb6de2cd6ad5d",
+            "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr216-candidate-inspection/entry.json"
+          }
+        },
+        "ordinary": {
+          "result": "unexecuted",
+          "account": "Ordinary owner-local registration passed in focused ExUnit. The independently executed runtime paths were isolated. Connected NINTH and occupied qualification remain open. Inherited browser timeouts carry."
+        },
+        "independent": {
+          "result": "passed",
+          "account": "Separate authenticated prepared roots and child and sibling regressions passed. The native B-first acquired read retained exact ancestry and reciprocal Return. All twenty own-local faces were read. The Gauge reverse origin and full-travel stop remain outside the retained prefix.",
+          "evidence": {
+            "commit": "fd29410413bb9304e5b50cb14f5cb6de2cd6ad5d",
+            "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr216-candidate-inspection/entry.json"
+          }
+        },
+        "hosted": {
+          "result": "unexecuted",
+          "account": "Public Return and role pointer are checked after publication."
+        },
+        "protected-archive": {
+          "result": "passed",
+          "account": "Pre-round readback preserved the adopted assurance. Scoped Git paths contain documentary evidence only.",
+          "evidence": {
+            "commit": "fd29410413bb9304e5b50cb14f5cb6de2cd6ad5d",
+            "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr216-candidate-inspection/entry.json"
+          }
+        }
+      },
+      "holds": [
+        "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+        "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+        "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+        "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance.",
+        "Preserve CR-210 and CR-211. No material TURN, purchase, PIN, Sounding, integration, deployment, acceptance or custody transfer. ONE COB.",
+        "Carry governing hip order and exact frame. No invented angle, mounted support, or confirmed further receiver.",
+        "No nonelected material TURN or installed Detent, occupied support, second PIN, release, acceptance or custody transfer.",
+        "HOLD ON FURTHER DEVELOPMENT until Human releases after actual Registrationing Returns. No consequential or physical qualification or extra identity/authority.",
+        "Annex office through NINTH only. No new ordinal, mounted off-path geometry, Roller Feet operation, TURN or consequence."
+      ]
+    },
+    "preflights": {
+      "exact_candidate_dependencies": 138,
+      "hallway_dependencies": 138
+    },
+    "exact_receipt_and_range": "passed"
+  },
+  "qualification": {
+    "exunit": {
+      "passed": 12,
+      "failed": 0,
+      "modules": [
+        "GroundwardRegistrationTest",
+        "RecursivePocketingTest",
+        "CR143Test",
+        "NinthPerchTest"
+      ]
+    },
+    "node": {
+      "passed": 10,
+      "failed": 0,
+      "test_files": [
+        "test/js/cob_alongside_test.mjs",
+        "test/js/at_rest_embodying_test.mjs"
+      ]
+    },
+    "connected_ninth_and_new_occupied_fit": "unexecuted",
+    "governing_hold": "CR-215 Registrationing first, HOLD on further development"
+  },
+  "archived_roller_workshop": {
+    "source": {
+      "revision": "ee4ba1b28767612f9e452b4a54641fff07f937a3",
+      "path": "docs/engineering/hardening-appliance-hallway/bill-xx-roller-workshop/traction.py"
+    },
+    "inputs": {
+      "assets/js/elementary_opening.js": "1d69a2f98569f94e4ea18525aaf924ca3b6c04a94616d085ba781934ac742046",
+      "docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171"
+    },
+    "scope": "native rehearsal exports plus separate parameterized toy",
+    "native_rehearsal": {
+      "release": {
+        "distance": 0.8649999999999993,
+        "velocity": 0.7599999999999999,
+        "reverse": false,
+        "attached": false
+      },
+      "brake": {
+        "distance": 0.6749999999999983,
+        "velocity": 0,
+        "reverse": false,
+        "attached": false
+      },
+      "reverse": {
+        "distance": 0.5999999999999985,
+        "velocity": -0.6000000000000011,
+        "reverse": true,
+        "attached": false
+      },
+      "station_stop": {
+        "distance": 14.534458157304666,
+        "velocity": 0,
+        "reverse": false,
+        "attached": false
+      },
+      "replay_equal": true
+    },
+    "detached_model": {
+      "dt": 0.008333333333333333,
+      "randomness": "none",
+      "profile_phase": 0,
+      "offsets_fore_side": [
+        [
+          -0.22,
+          -0.22
+        ],
+        [
+          -0.22,
+          0.22
+        ],
+        [
+          0.22,
+          -0.22
+        ],
+        [
+          0.22,
+          0.22
+        ]
+      ],
+      "radius_native_reference": 0.1,
+      "parameters": [
+        {
+          "id": "uniform",
+          "traction": 0.85,
+          "tack": 0.08,
+          "rolling": 0.03,
+          "compliance": 0.02,
+          "roughness": 0,
+          "period": 0.8,
+          "initial_gap": -0.02
+        },
+        {
+          "id": "slick",
+          "traction": 0.3,
+          "tack": 0.02,
+          "rolling": 0.01,
+          "compliance": 0.02,
+          "roughness": 0,
+          "period": 0.8,
+          "initial_gap": -0.02
+        },
+        {
+          "id": "tacky",
+          "traction": 0.8,
+          "tack": 0.3,
+          "rolling": 0.1,
+          "compliance": 0.02,
+          "roughness": 0,
+          "period": 0.8,
+          "initial_gap": -0.02
+        },
+        {
+          "id": "rough-compliant",
+          "traction": 0.75,
+          "tack": 0.07,
+          "rolling": 0.04,
+          "compliance": 0.035,
+          "roughness": 0.009,
+          "period": 0.8,
+          "initial_gap": -0.02
+        },
+        {
+          "id": "separated",
+          "traction": 0.85,
+          "tack": 0.08,
+          "rolling": 0.03,
+          "compliance": 0.02,
+          "roughness": 0,
+          "period": 0.8,
+          "initial_gap": 0.02
+        }
+      ],
+      "scenarios": {
+        "uniform": {
+          "last": {
+            "tick": 360,
+            "x": 2.5650000000000017,
+            "speed": 1.2000000000000002,
+            "command_acceleration": 0,
+            "reference_speed": 1.8000000000000038,
+            "lateral_drive_proxy": 0.0,
+            "status": "detached support comparison",
+            "contacts": [
+              {
+                "surface": "uniform",
+                "s": 2.334996180555557,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.6000000000000036
+              },
+              {
+                "surface": "uniform",
+                "s": 2.334996180555557,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.6000000000000036
+              },
+              {
+                "surface": "uniform",
+                "s": 2.7749961805555574,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.6000000000000036
+              },
+              {
+                "surface": "uniform",
+                "s": 2.7749961805555574,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.6000000000000036
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 0.6000000000000036,
+          "peak_abs_lateral_drive_proxy": 0.0,
+          "surface_combinations": [
+            [
+              "uniform",
+              "uniform",
+              "uniform",
+              "uniform"
+            ]
+          ],
+          "refused_ticks": 0,
+          "maximum_abs_speed": 1.3100000000000014,
+          "trace_sha256": "166f1460fd3dd4df56ac3416b8e34e4ff3b1a049e7d437fb0fb4eb0c58eb4d62"
+        },
+        "slippery": {
+          "last": {
+            "tick": 360,
+            "x": 0.9450000000000025,
+            "speed": 0.45000000000000373,
+            "command_acceleration": 0,
+            "reference_speed": 1.8000000000000038,
+            "lateral_drive_proxy": 0.0,
+            "status": "detached support comparison",
+            "contacts": [
+              {
+                "surface": "slick",
+                "s": 0.7212489583333358,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.35
+              },
+              {
+                "surface": "slick",
+                "s": 0.7212489583333358,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.35
+              },
+              {
+                "surface": "slick",
+                "s": 1.1612489583333359,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.35
+              },
+              {
+                "surface": "slick",
+                "s": 1.1612489583333359,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.35
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 1.35,
+          "peak_abs_lateral_drive_proxy": 0.0,
+          "surface_combinations": [
+            [
+              "slick",
+              "slick",
+              "slick",
+              "slick"
+            ]
+          ],
+          "refused_ticks": 0,
+          "maximum_abs_speed": 0.4800000000000004,
+          "trace_sha256": "78f9bc9eef7e812278d45f79a67d2e783d00cef2552eeaa7abaf37b70b4db7ab"
+        },
+        "tacky": {
+          "last": {
+            "tick": 360,
+            "x": 1.0800000000000025,
+            "speed": 0.24000000000000107,
+            "command_acceleration": 0,
+            "reference_speed": 1.8000000000000038,
+            "lateral_drive_proxy": 0.0,
+            "status": "detached support comparison",
+            "contacts": [
+              {
+                "surface": "tacky",
+                "s": 0.8579861111111136,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.8,
+                "resistance": 0.4,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.5600000000000027
+              },
+              {
+                "surface": "tacky",
+                "s": 0.8579861111111136,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.8,
+                "resistance": 0.4,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.5600000000000027
+              },
+              {
+                "surface": "tacky",
+                "s": 1.2979861111111135,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.8,
+                "resistance": 0.4,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.5600000000000027
+              },
+              {
+                "surface": "tacky",
+                "s": 1.2979861111111135,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.8,
+                "resistance": 0.4,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.5600000000000027
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 1.5600000000000027,
+          "peak_abs_lateral_drive_proxy": 0.0,
+          "surface_combinations": [
+            [
+              "tacky",
+              "tacky",
+              "tacky",
+              "tacky"
+            ]
+          ],
+          "refused_ticks": 0,
+          "maximum_abs_speed": 0.6400000000000012,
+          "trace_sha256": "fcc946034648757e26fcad4163a694ca01a0a38ce9495166426dae03fdd02887"
+        },
+        "differential": {
+          "last": {
+            "tick": 360,
+            "x": 1.754999999999999,
+            "speed": 0.8249999999999954,
+            "command_acceleration": 0,
+            "reference_speed": 1.8000000000000038,
+            "lateral_drive_proxy": 0.0,
+            "status": "detached support comparison",
+            "contacts": [
+              {
+                "surface": "slick",
+                "s": 1.5281225694444436,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.9750000000000084
+              },
+              {
+                "surface": "uniform",
+                "s": 1.5281225694444436,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.9750000000000084
+              },
+              {
+                "surface": "slick",
+                "s": 1.9681225694444435,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.9750000000000084
+              },
+              {
+                "surface": "uniform",
+                "s": 1.9681225694444435,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.9750000000000084
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 0.9750000000000084,
+          "peak_abs_lateral_drive_proxy": 0.05445,
+          "surface_combinations": [
+            [
+              "slick",
+              "uniform",
+              "slick",
+              "uniform"
+            ]
+          ],
+          "refused_ticks": 0,
+          "maximum_abs_speed": 0.895000000000001,
+          "trace_sha256": "6366bb0b2470be218cf77316ac3a84a29fda3395d7f7eb62b5a17e26167c3c43"
+        },
+        "adjoining_transition": {
+          "last": {
+            "tick": 360,
+            "x": 2.270658420138884,
+            "speed": 1.0327291666666576,
+            "command_acceleration": 0,
+            "reference_speed": 1.8000000000000038,
+            "lateral_drive_proxy": 0.0,
+            "status": "detached support comparison",
+            "contacts": [
+              {
+                "surface": "slick",
+                "s": 2.0420513020833284,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.7672708333333462
+              },
+              {
+                "surface": "slick",
+                "s": 2.0420513020833284,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.7672708333333462
+              },
+              {
+                "surface": "slick",
+                "s": 2.482051302083329,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.7672708333333462
+              },
+              {
+                "surface": "slick",
+                "s": 2.482051302083329,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.3,
+                "resistance": 0.03,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.7672708333333462
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 0.7672708333333462,
+          "peak_abs_lateral_drive_proxy": 0.0,
+          "surface_combinations": [
+            [
+              "slick",
+              "slick",
+              "slick",
+              "slick"
+            ],
+            [
+              "uniform",
+              "uniform",
+              "slick",
+              "slick"
+            ],
+            [
+              "uniform",
+              "uniform",
+              "uniform",
+              "uniform"
+            ]
+          ],
+          "refused_ticks": 0,
+          "maximum_abs_speed": 1.0627291666666676,
+          "trace_sha256": "f3aee09dcfb520edd44b3324fa6b9b97395a3824b65f3759f1b0e0714f00b1ed"
+        },
+        "rough_compliant": {
+          "last": {
+            "tick": 360,
+            "x": 2.2049999999999925,
+            "speed": 1.019999999999995,
+            "command_acceleration": 0,
+            "reference_speed": 1.8000000000000038,
+            "lateral_drive_proxy": 0.0,
+            "status": "detached support comparison",
+            "contacts": [
+              {
+                "surface": "rough-compliant",
+                "s": 1.976496180555548,
+                "engaged": true,
+                "profile_height": 0.0016519674143447797,
+                "compliance_proxy": 0.0007578188595020674,
+                "drive_gain": 0.75,
+                "resistance": 0.11000000000000001,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.7800000000000089
+              },
+              {
+                "surface": "rough-compliant",
+                "s": 1.976496180555548,
+                "engaged": true,
+                "profile_height": 0.0016519674143447797,
+                "compliance_proxy": 0.0007578188595020674,
+                "drive_gain": 0.75,
+                "resistance": 0.11000000000000001,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.7800000000000089
+              },
+              {
+                "surface": "rough-compliant",
+                "s": 2.4164961805555483,
+                "engaged": true,
+                "profile_height": 0.001162786824958807,
+                "compliance_proxy": 0.0007406975388735584,
+                "drive_gain": 0.75,
+                "resistance": 0.11000000000000001,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.7800000000000089
+              },
+              {
+                "surface": "rough-compliant",
+                "s": 2.4164961805555483,
+                "engaged": true,
+                "profile_height": 0.001162786824958807,
+                "compliance_proxy": 0.0007406975388735584,
+                "drive_gain": 0.75,
+                "resistance": 0.11000000000000001,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 0.7800000000000089
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 0.7800000000000089,
+          "peak_abs_lateral_drive_proxy": 0.0,
+          "surface_combinations": [
+            [
+              "rough-compliant",
+              "rough-compliant",
+              "rough-compliant",
+              "rough-compliant"
+            ]
+          ],
+          "refused_ticks": 0,
+          "maximum_abs_speed": 1.1299999999999961,
+          "trace_sha256": "26e6f4b2fb0efb907c5ab0c45a72c7c60b525cdfa1bcbb59acaeb8e4d69fb733"
+        },
+        "reversal": {
+          "last": {
+            "tick": 360,
+            "x": -0.8738777777777786,
+            "speed": -1.777666666666673,
+            "command_acceleration": -1.5,
+            "reference_speed": -2.0999999999999974,
+            "lateral_drive_proxy": 0.0,
+            "status": "detached support comparison",
+            "contacts": [
+              {
+                "surface": "uniform",
+                "s": -1.0791043402777787,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": -20.99999999999997,
+                "slip_proxy": -0.3223333333333245
+              },
+              {
+                "surface": "uniform",
+                "s": -1.0791043402777787,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": -20.99999999999997,
+                "slip_proxy": -0.3223333333333245
+              },
+              {
+                "surface": "uniform",
+                "s": -0.6391043402777786,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": -20.99999999999997,
+                "slip_proxy": -0.3223333333333245
+              },
+              {
+                "surface": "uniform",
+                "s": -0.6391043402777786,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": -20.99999999999997,
+                "slip_proxy": -0.3223333333333245
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 0.3223333333333245,
+          "peak_abs_lateral_drive_proxy": 0.0,
+          "surface_combinations": [
+            [
+              "uniform",
+              "uniform",
+              "uniform",
+              "uniform"
+            ]
+          ],
+          "refused_ticks": 0,
+          "maximum_abs_speed": 1.777666666666673,
+          "trace_sha256": "c0446acaf9df15d93cc1811ddf50203d8aefaaa8df546196ed1b637a17c89a5d"
+        },
+        "zero": {
+          "last": {
+            "tick": 240,
+            "x": 0.0,
+            "speed": 0,
+            "command_acceleration": 0,
+            "reference_speed": 0.0,
+            "lateral_drive_proxy": 0.0,
+            "status": "detached support comparison",
+            "contacts": [
+              {
+                "surface": "uniform",
+                "s": -0.22,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 0.0,
+                "slip_proxy": 0.0
+              },
+              {
+                "surface": "uniform",
+                "s": -0.22,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 0.0,
+                "slip_proxy": 0.0
+              },
+              {
+                "surface": "uniform",
+                "s": 0.22,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 0.0,
+                "slip_proxy": 0.0
+              },
+              {
+                "surface": "uniform",
+                "s": 0.22,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": 0.0,
+                "slip_proxy": 0.0
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 0,
+          "peak_abs_lateral_drive_proxy": 0.0,
+          "surface_combinations": [
+            [
+              "uniform",
+              "uniform",
+              "uniform",
+              "uniform"
+            ]
+          ],
+          "refused_ticks": 0,
+          "maximum_abs_speed": 0,
+          "trace_sha256": "480130f5b92989f57a6dbc5ca3e5677144626b9b111a493ec81c44d4d6ef1e0d"
+        },
+        "lost_front_right": {
+          "last": {
+            "tick": 360,
+            "x": 1.7366276475694447,
+            "speed": 0.7869479166666666,
+            "command_acceleration": 0,
+            "reference_speed": 1.8000000000000038,
+            "lateral_drive_proxy": 0.0,
+            "status": "refused: missing contact",
+            "contacts": [
+              {
+                "surface": "uniform",
+                "s": 1.5100678385416668,
+                "engaged": true,
+                "profile_height": -0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": -0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.0130520833333372
+              },
+              {
+                "surface": "separated",
+                "s": 1.5100678385416668,
+                "engaged": false,
+                "profile_height": -0.0,
+                "compliance_proxy": 0,
+                "drive_gain": 0,
+                "resistance": 0,
+                "fore": -0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": null,
+                "slip_proxy": null
+              },
+              {
+                "surface": "uniform",
+                "s": 1.9500678385416668,
+                "engaged": true,
+                "profile_height": 0.0,
+                "compliance_proxy": 0.0004,
+                "drive_gain": 0.85,
+                "resistance": 0.11,
+                "fore": 0.22,
+                "side": -0.22,
+                "wheel_rate_proxy": 18.000000000000036,
+                "slip_proxy": 1.0130520833333372
+              },
+              {
+                "surface": "separated",
+                "s": 1.9500678385416668,
+                "engaged": false,
+                "profile_height": 0.0,
+                "compliance_proxy": 0,
+                "drive_gain": 0,
+                "resistance": 0,
+                "fore": 0.22,
+                "side": 0.22,
+                "wheel_rate_proxy": null,
+                "slip_proxy": null
+              }
+            ]
+          },
+          "peak_abs_slip_proxy": 1.0130520833333372,
+          "peak_abs_lateral_drive_proxy": 0.08415,
+          "surface_combinations": [
+            [
+              "uniform",
+              "separated",
+              "uniform",
+              "separated"
+            ],
+            [
+              "uniform",
+              "uniform",
+              "uniform",
+              "separated"
+            ]
+          ],
+          "refused_ticks": 360,
+          "maximum_abs_speed": 0.8419479166666672,
+          "trace_sha256": "1a0ff9da5cda710e94d18655033d90fc6495bed66837b57637607c2d439735b3"
+        }
+      }
+    }
+  }
+}
