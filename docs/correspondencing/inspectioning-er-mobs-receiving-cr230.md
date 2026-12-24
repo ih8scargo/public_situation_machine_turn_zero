@@ -1,0 +1,7 @@
+# ZEROETH · Inspectioning-er Mobs · CR-230 Receiving Return
+
+Independent SIX receives the Human's [exact CR-230 appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab0eefae7250bb10a7e251fdbe03143491310625/docs/correspondencing/conjoint-cr230-180-twist-gallery-door-purchasing-bar-tongue-both-tuple-ships-2026-12-24.md#six--inspectioning-er-mobs) at the [independent Hallway Stationing](inspectioning-er-mobs-succession-index-cr173-2026-12-22.md).
+
+Bank the [CR-228 exact replay](inspectioning-er-mobs-cr228-independent-worked-return.md) and [CR-229 entering ordinary Bar witness](inspectioning-er-mobs-cr229-independent-entering-worked-return.md) at their filed scope. The entering executable is `6869664f755e2b7341b29e4cdc1a58e34339532d`, with held seal `8357edada0f757ea29995453e00c4685137ba628`.
+
+Read and check the inherited 180° material TWIST and elected Gallery Door at their exact source. The commissioned connected path runs through OUTER FACING and ordinary NINTH Bar/Tongue to a persisted owner-local Selectioning receipt, ordered CENTER/FOUR and acquired Road/marks, then held LOCK, PRETEND/MISS/Return and separately eligible RE-STEP. Keep authenticated owner, chart, role, material and TURN distinct. Independent Inspectioning retains its own publication custody. Gobbs retains integrated executable custody. All Engineering Office holds carry, including CR-210 before its own Invariants preflight.
