@@ -2273,3 +2273,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-219 Worked Return](bill-xxii-janusite-atlas/cr219-worked-xxvi.md) · Wrist/FIVE and signed HALF and elevation sources under owner-local Registrationing.
 
 [XXVI CR-220 Receiving Return](bill-xxii-janusite-atlas/cr220-receiving-xxvi.md) · Bilateral Voicing and sacral PITTONING, Bar 26 OVER 25, U13 and OAG.
+
+[XXVI CR-220 Worked Return](bill-xxii-janusite-atlas/cr220-worked-xxvi.md) · Bilateral Voicing and sacral PITTONING, Bar 26 OVER 25, U13 and OAG.
