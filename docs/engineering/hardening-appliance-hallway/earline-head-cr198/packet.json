@@ -1,0 +1,252 @@
+{
+  "sender": "EARLINE FROM HERE · Head A · Bearinging Archway S",
+  "recipient": "Inspectioning-er Mobs",
+  "served_executable": "efd9d248673800bdbbf9342a3596ff2b69f10157",
+  "direct_inquiry": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8013755277",
+  "receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8013774315",
+  "bulletin_board": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f43e69ee9b7aed0511a1c4ffb9ee13b3d6228b93/docs/correspondencing/instant-bulletin-board.md",
+  "origins": "evidence.json#/native/roles",
+  "half_and_center_source": {
+    "half": [
+      {
+        "id": "half-here",
+        "a": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ]
+        ],
+        "b": [
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+        "a_direction": [
+          0.0,
+          0.0,
+          -0.5
+        ],
+        "b_direction": [
+          0.0,
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "id": "half-across",
+        "a": [
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3.5,
+            1.0,
+            -3.5
+          ]
+        ],
+        "b": [
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+        "a_direction": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "b_direction": [
+          0.5,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "diorama": {
+      "id": "central-diorama",
+      "source": "composition.json#/center",
+      "points": [
+        [
+          6,
+          3.0,
+          -2
+        ],
+        [
+          4.5,
+          3,
+          -2.5
+        ],
+        [
+          3,
+          2.4,
+          -1.01
+        ]
+      ],
+      "office": "Projectioning toward the monitor"
+    }
+  },
+  "native_held_field": {
+    "a": {
+      "method": "Plane incidence recomputed from the filed fixed Field-side ray and captured native ON–ON trial rectangles.",
+      "from": [
+        6.0,
+        3.9324999999999997,
+        -2.35
+      ],
+      "toward": [
+        3,
+        0,
+        -2
+      ],
+      "first": {
+        "t": 0.9269061465095498,
+        "point": [
+          3.2192815604713507,
+          0.28744157885119526,
+          -2.0255828487216574
+        ],
+        "uv": [
+          0.2650912166586466,
+          -2.0179254596919303
+        ],
+        "signed": -2.376862595623556,
+        "finite": false
+      },
+      "after": {
+        "t": 0.8328991786439346,
+        "point": [
+          3.5013024640681962,
+          0.6571239799827273,
+          -2.058485287474623
+        ],
+        "uv": [
+          0.11173483494097605,
+          -1.8262120222534806
+        ],
+        "signed": -1.901547183456376,
+        "finite": false
+      },
+      "first_section_vertex_delta": [
+        0.3999999999999999,
+        0.19539579891148673,
+        0.2022955053010187
+      ],
+      "seventh_available": 0.27351188569068663,
+      "seventh_particular_before": 0.05470237713813733,
+      "seventh_particular_after": 0.10940475427627466,
+      "ordinary_station_displacements": "All six native held Road station points stayed exact."
+    },
+    "b": {
+      "method": "Plane incidence recomputed from the filed fixed Field-side ray and captured native ON–ON trial rectangles.",
+      "from": [
+        9.0,
+        2.6699999999999995,
+        -3.5324999999999998
+      ],
+      "toward": [
+        6.0,
+        3.0199999999999996,
+        0.3999999999999999
+      ],
+      "first": {
+        "t": 0.92690614650955,
+        "point": [
+          6.21928156047135,
+          2.994417151278342,
+          0.11255842114880554
+        ],
+        "uv": [
+          0.2650912166586464,
+          -2.017925459691931
+        ],
+        "signed": -2.376862595623556,
+        "finite": false
+      },
+      "after": {
+        "t": 0.8328991786439346,
+        "point": [
+          6.501302464068196,
+          2.9615147125253767,
+          -0.2571239799827274
+        ],
+        "uv": [
+          0.11173483494097605,
+          -1.8262120222534806
+        ],
+        "signed": -1.901547183456376,
+        "finite": false
+      },
+      "first_section_vertex_delta": [
+        0.40000000000000036,
+        0.2022955053010187,
+        -0.19539579891148673
+      ],
+      "seventh_available": 0.2735118856906875,
+      "seventh_particular_before": 0.054702377138137415,
+      "seventh_particular_after": 0.10940475427627501,
+      "ordinary_station_displacements": "All six native held Road station points stayed exact."
+    }
+  },
+  "head_a_local_authoring": {
+    "file": {
+      "id": "garden-notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "source": "priv/grounding/garden-notes.txt"
+    },
+    "subject": {
+      "address": [
+        0.0,
+        0.0
+      ],
+      "source": {
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.14368450284954332
+        ],
+        "road": "ribbon-source-25",
+        "roadRegistration": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ]
+      },
+      "revision": "efbcddba58c83450a2d3e0cfdc3374713e3e002330eea55e609055e8c2bc923f",
+      "turn": 0,
+      "pocket": "rooming:pretend/01/pocketing/02"
+    },
+    "connected": "Keyboard and emulated touch retained the authored Bar contact, exact saved Rows and TURN ZERO. The initial camera framing was not restored by ON–ON Return."
+  },
+  "three_extent_and_table": "evidence.json#/native/roles/a/conditional_table_origin",
+  "directed_hailing_and_return": "evidence.json#/native/hailing_and_return",
+  "isolated_election": "evidence.json#/native/election",
+  "first_missing_join": "The filed Field-side ray and Bar can be compared, but a calibrated held Field-side reference has no joined camera/Wobble-to-SEVENTH consumer. The center-through-center binding cannot be inferred from charts or one Hailing. Prospective Netting and the native material receipt have separate guards; the selected synthetic sweep produces no consequent Netting field.",
+  "authority": "The matched Head A and Tail B occurrence and a real mobile-device witness are unavailable. Keep ONE Rod at S as last evidenced, Human STOP forward, independent recipient scope, YT held and no qualified Sounding."
+}

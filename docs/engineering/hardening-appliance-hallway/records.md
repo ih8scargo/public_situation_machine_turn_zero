@@ -1184,3 +1184,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-198 · Head A ZEROETH Receiving at S](earline-head-cr198/receiving.md) · Local PITTONING, held Regarding and discrete Netting boundary.
 
 - **CR-198 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr198-inspection.md).
+
+- [CR-198 · Head A held reference and Netting at S](earline-head-cr198/README.md) · Two local triads and Squares, fixed Field-side trial, bounded single TURN and no consequent Netting record.
