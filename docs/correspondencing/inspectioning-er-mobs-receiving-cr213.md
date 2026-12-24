@@ -1,0 +1,7 @@
+# CR-213 · Inspectioning-er Mobs · ZEROETH Receiving Return
+
+Received the exact Human-delivered CR-213 PRINT for independent qualification of the held Seat, hip–sacral THREE, signed SEVENTH and two-depth Wrist/FIVE source course. CR-210, CR-211 and CR-212 continue. [CR-213 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad0eab161a5e710d15cc73badc99cecc270f5217/docs/correspondencing/conjoint-cr213-held-seat-hip-sacral-seventh-wrist-five-recursive-restepping-2026-12-24.md)
+
+The independent exact CR-209 connected result is banked on `45e0837b`. The separate exact candidate `efd8c43c` has an independent native Bar correction result. Candidate connected replay remains conditional on its own qualifying authorized fixture. This Return continues the independent source and bounded native comparisons within their Invariants gates. [CR-209 connected Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5637ccd85aff30ce4238628e71fefcd611f56d3f/docs/correspondencing/inspectioning-er-mobs-cr209-exact-connected-worked-return.md) · [CR-212 Interim Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3638326f6722e31e9a03f2b06a34dae7604fde93/docs/correspondencing/inspectioning-er-mobs-cr212-independent-interim-worked-return.md)
+
+Gobbs retains sole integrated executable custody. ONE COB, ONE Flag and ONE Rod retain their witnessed dispositions. All consequential holds carry. **AT REST YELLOW.**
