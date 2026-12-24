@@ -72,6 +72,47 @@ export class AtRestEnFurnishing {
     for (const field of ["netting-chart", "netting-table", "netting-order"]) {
       appliance.listen(this.element(field), "change", () => this.readNetting("regard"))
     }
+    const sweep = this.element("netting-sweep-input")
+    const sweepKeys = ["ArrowUp", "ArrowRight", "ArrowLeft", "ArrowDown", "Home", "End", "PageUp", "PageDown"]
+    const beginSweep = input => {
+      if (this.nettingSweep || !this.netting?.grounding_registration?.sweep?.finite) return
+      sweep.value = "0"
+      this.nettingSweep = input
+      this.sendNettingMotion("begin-down")
+    }
+    const endSweep = () => {
+      if (!this.nettingSweep) return
+      this.sendNettingMotion("end-down")
+      this.nettingSweep = null
+      this.nettingFraming = null
+      sweep.value = "0"
+      this.renderOverlays()
+    }
+    const moveSweep = () => {
+      if (this.nettingSweep?.moved) this.sendNettingMotion("sample-down", Number(sweep.value))
+    }
+    appliance.listen(sweep, "pointerdown", event => {
+      if (event.isPrimary && event.button === 0)
+        beginSweep({pointer: event.pointerId, x: event.clientX, y: event.clientY})
+    })
+    appliance.listen(sweep, "pointermove", event => {
+      const active = this.nettingSweep
+      if (active?.pointer === event.pointerId &&
+          (active.x !== event.clientX || active.y !== event.clientY)) {
+        active.moved = true
+        moveSweep()
+      }
+    })
+    appliance.listen(sweep, "pointerup", endSweep)
+    appliance.listen(sweep, "pointercancel", endSweep)
+    appliance.listen(sweep, "blur", endSweep)
+    appliance.listen(sweep, "keydown", event => {
+      if (sweepKeys.includes(event.key)) beginSweep({moved: true})
+    })
+    appliance.listen(sweep, "keyup", event => {
+      if (sweepKeys.includes(event.key)) endSweep()
+    })
+    appliance.listen(sweep, "input", moveSweep)
     appliance.listen(this.element("netting-release"), "click", () => this.readNetting("release"))
     appliance.listen(this.element("cornering"), "toggle", () => this.renderOverlays())
     const dependencies = this.element("dependencies")
@@ -1221,8 +1262,34 @@ export class AtRestEnFurnishing {
     })
   }
 
+  sendNettingMotion(action, progress) {
+    if (!this.netting) return
+    const reading = this.netting
+    const gesture = this.nettingSweep
+    this.appliance.sendPreference("at-rest-observationary-regard", {
+      action, progress, source: this.source, reference: reading.reference, chart: reading.chart
+    }, reply => {
+      if (this.netting !== reading) return
+      const registration = reading.grounding_registration
+      if (reply.receipt) registration.disposition.appointed_netting = reply.receipt
+      if (reply.detent) this.element("netting-status").textContent =
+        "PRETEND Detent · last edge cleared. Netting registered in this TURN."
+      else if (reply.refusal && this.nettingSweep === gesture) {
+        this.nettingSweep = null
+        this.nettingFraming = null
+        this.element("netting-sweep-input").value = "0"
+        this.element("netting-status").textContent = reply.refusal
+      }
+      if (reply.framing && this.nettingSweep === gesture) this.nettingFraming = reply.framing
+      this.renderOverlays()
+    })
+  }
+
   clearNetting() {
     clearTimeout(this.nettingPress?.timer)
+    this.nettingSweep = this.nettingFraming = null
+    this.element("netting-sweep-input").value = "0"
+    this.element("netting-sweep").hidden = true
     this.nettingPress = this.netting = null
     this.nettingMove = "center"
     this.element("netting-target").disabled = this.element("netting-hold").disabled = false
@@ -1242,6 +1309,8 @@ export class AtRestEnFurnishing {
     const result = cut => cut ? `${cut.finite ? "finite" : "MISS"} · parameter ${cut.parameter.toFixed(8)}` : "parallel"
     const table = read.table
     const registration = read.grounding_registration
+    const receipt = registration?.disposition.appointed_netting
+    this.element("netting-sweep").hidden = !registration?.sweep?.finite
     const study = [
       `Held ${read.target.id} · ${read.reference} · ${read.chart}`,
       `${read.target.source} · fixed target ${point(read.target.point)}`,
@@ -1251,7 +1320,10 @@ export class AtRestEnFurnishing {
       ...(registration ? [
         `Own Groundward Folder · TURN ${registration.grounding.turn}`,
         ...(registration.elected_cross ? ["Authored File and current Cross LOCK recovered."] : []),
-        registration.disposition.next
+        registration.disposition.next,
+        `Appointed OVER ACROSS ${registration.disposition.threshold.endpoints.map(point).join(" → ")}`,
+        `${registration.axle.points.length} filed ROOMING thresholds · EYE on the signed axle`,
+        ...(receipt ? [`Appointed PRETEND Netting · TURN ${receipt.identity.turn} · ${receipt.reference}`] : [])
       ] : []),
       `Groundward ${point(read.groundward)} · Seat ${point(read.seat)} · sacral ${point(read.pittoning.sacral)}`,
       `Left hip ${point(read.pittoning.hips.left)} · right hip ${point(read.pittoning.hips.right)}`,
@@ -1275,7 +1347,10 @@ export class AtRestEnFurnishing {
     const key = `netting/${read.reference}/${read.chart}/${this.nettingMove}/${table.degrees}`
     this.renderCornering(read.cornering, desired, key)
     desired.set(key + "/tunneling", {path: [read.origin, read.target.point], color: 0xffcf89})
-    desired.set(key + "/crossing", {path: [...read.crossing.corners, read.crossing.corners[0]], color: 0x8ed0c4})
+    const displayedCross = this.nettingFraming ?? read.crossing.corners
+    desired.set(key + "/crossing", {path: [...displayedCross, displayedCross[0]], color: 0x8ed0c4})
+    if (registration)
+      desired.set(key + "/threshold", {path: registration.disposition.threshold.endpoints, color: 0xffcf89})
     desired.set(key + "/pittoning", {
       path: [read.pittoning.hips.left, read.pittoning.sacral, read.pittoning.hips.right, read.pittoning.hips.left],
       color: 0x8ed0c4

@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestLetterClosure,
     AtRestOagRegarding,
     AtRestObservationaryNetting,
+    AtRestNettingSweep,
     AtRestPlaneRegister,
     AtRestPurchasingSurfacing,
     HeldPurchase,
@@ -1936,7 +1937,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
       case {params["action"], socket.assigns[:observationary_hold]} do
         {"release", _} ->
-          {:reply, %{returned: true}, assign(socket, :observationary_hold, nil)}
+          {:reply, %{returned: true},
+           assign(socket, observationary_hold: nil, observationary_sweep: nil)}
 
         {"hold", previous} ->
           with false <- match?({^binding, _}, previous),
@@ -1958,6 +1960,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                %{refusal: "Return the current PRETEND hold before taking a different reference."},
                socket}
           end
+
+        {action, {^binding, %{id: "crossing"} = held}}
+        when action in ["begin-down", "sample-down", "end-down"] ->
+          netting_motion(socket, params, binding, held)
 
         {"regard", {^binding, held}} ->
           with true <- held.reference == params["reference"],
@@ -1982,7 +1988,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       _ ->
         {:reply, %{refusal: "Select the current signed NINTH in your own Groundward Holding."},
-         assign(socket, :observationary_hold, nil)}
+         assign(socket, observationary_hold: nil, observationary_sweep: nil)}
     end
   end
 
@@ -2947,11 +2953,113 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     {reading, Map.delete(groundward, :comparison)}
   end
 
+  defp netting_motion(
+         socket,
+         %{"reference" => reference} = params,
+         binding,
+         %{reference: reference} = held
+       ) do
+    %{context: context, cards: cards, owner: owner, holding: holding, restep_lock: lock} =
+      socket.assigns
+
+    reading =
+      AtRestObservationaryNetting.preview(
+        cards,
+        context.restep,
+        held,
+        params["chart"],
+        "center",
+        0
+      )
+      |> then(fn reading -> if reading, do: register_observationary_read(socket, reading) end)
+
+    with %{
+           grounding_registration: %{
+             elected_cross: %{reference: election},
+             sweep: %{finite: true, travel: travel} = sweep
+           }
+         } <- reading do
+      case {params["action"], socket.assigns[:observationary_sweep]} do
+        {"begin-down", nil} ->
+          {:reply, %{began: true}, assign(socket, :observationary_sweep, {binding, election, 0})}
+
+        {"end-down", _} ->
+          {:reply, %{returned: true}, assign(socket, :observationary_sweep, nil)}
+
+        {"sample-down", {^binding, ^election, prior}} ->
+          next = params["progress"]
+
+          if is_number(next) and next >= 0 and next <= 1 and next >= prior do
+            sample = AtRestNettingSweep.sample(sweep, prior * travel, next * travel)
+
+            reply = %{
+              sample: sample,
+              framing:
+                AtRestNettingSweep.translate(
+                  sweep.framing,
+                  sweep.references.edge.down,
+                  next * travel
+                )
+            }
+
+            reply =
+              if sample.meeting do
+                expected = Enum.take(context.receiver_revision, 3)
+
+                case Grounding.meet_netting(owner, holding, expected, lock, held, prior, next) do
+                  {:ok, {receipt, first}} ->
+                    Map.merge(reply, %{receipt: receipt, detent: first})
+
+                  _ ->
+                    Map.put(
+                      reply,
+                      :refusal,
+                      "Recover the exact current authored Netting election."
+                    )
+                end
+              else
+                reply
+              end
+
+            {:reply, reply, assign(socket, :observationary_sweep, {binding, election, next})}
+          else
+            {:reply, %{refusal: "DOWN UNDER sweep returned to the held reference."},
+             assign(socket, :observationary_sweep, nil)}
+          end
+
+        _ ->
+          {:reply, %{refusal: "Begin the current signed DOWN UNDER sweep first."}, socket}
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the current authored LOCK and finite signed edge."},
+         assign(socket, :observationary_sweep, nil)}
+    end
+  end
+
+  defp netting_motion(socket, _, _, _),
+    do: {:reply, %{refusal: "Recover the currently held signed Crossing."}, socket}
+
   defp register_observationary_read(socket, reading) do
     groundward = current_groundward_registration(socket)
 
     read =
       AtRestObservationaryNetting.registration(reading, groundward, socket.assigns.context.restep)
+
+    read =
+      if read do
+        %{owner: owner, holding: holding, context: context} = socket.assigns
+
+        receipt =
+          Grounding.netting_receipt(
+            owner,
+            holding,
+            Enum.take(context.receiver_revision, 3),
+            reading.reference
+          )
+
+        put_in(read, [:disposition, :appointed_netting], receipt)
+      end
 
     Map.put(reading, :grounding_registration, read)
   end

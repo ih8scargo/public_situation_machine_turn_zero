@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   @moduledoc "The ordinary material Cross LOCK and its one deliberate signed Monitor sweep."
 
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
+  alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFiniteRegistration,
@@ -133,9 +134,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            ),
          {:ok, prospect} <- eligibility(staged, holding),
          true <- FurnishingSurface.ordinary_ready?(staged, prospect) do
+      profile = CoStewardingProfile.active(owner)
+
       {:ok,
        %{
          token: Ecto.UUID.generate(),
+         netting_owner: profile && profile.owner_id,
          command: command(staged, holding, prospect),
          pending: pending_ticket(owner, holding, staged)
        }}

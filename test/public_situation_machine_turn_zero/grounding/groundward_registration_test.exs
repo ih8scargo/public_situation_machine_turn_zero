@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestConjoint,
+    AtRestNettingSweep,
     AtRestObservationaryNetting,
     AtRestRestep,
     AtRestScene,
@@ -161,7 +162,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
     assert snapshots([a, b]) == snapshots
   end
 
-  test "current Netting reads the owner's authored File and signed native LOCK without appointing a Detent" do
+  test "current Netting files one locative receipt through the authored File and signed LOCK" do
     a = owner()
     b = owner()
     path = ["garden"]
@@ -193,7 +194,13 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
         assert report.elected_cross.turn == 0
         assert report.elected_cross.corners == restep.elected_line.charts[chart]
         assert report.crossing.corners == reading.crossing.corners
-        assert report.disposition.threshold == nil
+
+        assert report.disposition.threshold.endpoints ==
+                 Enum.map([[1, 0, -1], [5, 0, -1]], &CardRelationings.point(&1, chart))
+
+        assert Enum.map(report.axle.points, & &1.id) == Enum.map(1..8, &"ROOMING/0#{&1}")
+        assert Enum.all?(report.axle.points, &(abs(&1.radius - 3) <= 1.0e-9))
+        assert report.sweep.finite
         assert report.disposition.locative_detent == nil
         assert report.disposition.appointed_netting == nil
         assert report == AtRestObservationaryNetting.registration(reading, root, restep)
@@ -215,8 +222,55 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
     assert snapshots([a, b]) == before
     assert TheatreStanding.current_turn(cards(a.token)) == nil
 
+    sweep = native.sweep
+    last = sweep.last_contact / sweep.travel
+
+    assert %{meeting: false, full: false} =
+             AtRestNettingSweep.sample(sweep, 0, sweep.last_contact)
+
+    assert %{meeting: false} = AtRestNettingSweep.sample(sweep, sweep.travel, 0)
+    assert %{meeting: true} = AtRestNettingSweep.sample(sweep, sweep.last_contact, sweep.travel)
+    assert nil == AtRestNettingSweep.sample(%{sweep | finite: false}, 0, sweep.travel)
+    assert AtRestNettingSweep.finite?(%{inside: true, parameter: 1.0000000000000007})
+    refute AtRestNettingSweep.finite?(%{inside: true, parameter: -0.222258921735})
+    refute AtRestNettingSweep.finite?(%{inside: false, parameter: 1.0})
+
+    meet = fn owner, prior, current ->
+      Grounding.meet_netting(
+        owner.token,
+        "personal",
+        expected(owner.token),
+        lock,
+        held,
+        prior,
+        current
+      )
+    end
+
+    assert {:error, :unqualified_netting} = meet.(a, 0, last)
+    assert {:error, :unqualified_netting} = meet.(b, 0, 1)
+    assert snapshots([a, b]) == before
+
+    assert {:ok, {receipt, true}} = meet.(a, last, 1)
+    assert receipt["phase"] == "locative PRETEND"
+    assert receipt["identity"]["turn"] == 0
+    assert receipt["identity"]["file"] == root.files.prepared.file
+    assert length(receipt["native"]["quadrangling"]) == 16
+    assert length(receipt["native"]["roomings"]) == 8
+    assert {:ok, {^receipt, false}} = meet.(a, 0, 1)
+
+    assert receipt ==
+             Grounding.netting_receipt(a.token, "personal", expected(a.token), held.reference)
+
+    assert cards(a.token) == current
+    assert List.last(snapshots([a, b])) == List.last(before)
+
     draft(a.token, path, descriptor, "Updated authored source")
     assert AtRestRestep.read(cards(a.token), "personal", lock).token == nil
+    assert {:error, :unqualified_netting} = meet.(a, 0, 1)
+
+    assert nil ==
+             Grounding.netting_receipt(a.token, "personal", expected(a.token), held.reference)
   end
 
   defp ordinary_plane(token, registration, chart) do

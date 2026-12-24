@@ -15,6 +15,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestStorybooking,
     AtRestExtent,
     AtRestNativeIII,
+    AtRestNettingSweep,
+    AtRestObservationaryNetting,
+    AtRestRestep,
     AtRestOpening,
     AtRestPlaneRegister,
     AtRestReceptingSquare,
@@ -143,6 +146,109 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   def groundward_registration(_, _, _, _), do: nil
+
+  @doc "Read the appointed PRETEND Netting for the current exact owner, File and TERM/TURN."
+  def netting_receipt(entrance, holding, expected, reference) do
+    with %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         {:ok, _, lane, _, identity} <- netting_context(row, owner, holding, expected, reference),
+         %{"identity" => ^identity} = receipt <-
+           get_in(lane, ["observationaryNetting", to_string(identity["turn"])]) do
+      receipt
+    else
+      _ -> nil
+    end
+  end
+
+  @doc "Revalidate a live same-election affine interval and file its once-only locative receipt."
+  def meet_netting(entrance, holding, expected, lock, %{id: "crossing"} = held, prior, current)
+      when is_number(prior) and is_number(current) and prior >= 0 and current <= 1 and
+             prior < current do
+    with %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %{netting_owner: ^owner} <- lock do
+      Repo.transaction(fn ->
+        with %Standing{} = row <- locked(owner),
+             %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
+             {:ok, scope, lane, root, identity} <-
+               netting_context(row, owner, holding, expected, held.reference),
+             cards <- lane["cardMotor"],
+             restep <- AtRestRestep.read(cards, holding, lock),
+             %{token: token} when is_binary(token) <- restep,
+             preview <-
+               AtRestObservationaryNetting.preview(cards, restep, held, "A", "center", 0),
+             %{elected_cross: elected, sweep: %{travel: travel} = sweep} <-
+               AtRestObservationaryNetting.registration(preview, root, restep),
+             %{meeting: true} <-
+               AtRestNettingSweep.sample(sweep, prior * travel, current * travel) do
+          store_netting(row, scope, lane, root, identity, elected, sweep, current * travel)
+        else
+          _ -> Repo.rollback(:unqualified_netting)
+        end
+      end)
+    else
+      _ -> {:error, :unqualified_netting}
+    end
+  end
+
+  def meet_netting(_, _, _, _, _, _, _), do: {:error, :unqualified_netting}
+
+  defp netting_context(row, owner, holding, [_, _, _] = expected, reference) do
+    with true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+         {:ok, scope, %{"cardMotor" => cards} = lane} <- filing_lane(row, holding),
+         %{"draftSource" => draft, "text" => text} <- FurnishingSurface.read(cards),
+         root <- registration_root(owner, scope, lane, cards, row.revision),
+         %{status: "registered", file: file} = prepared <-
+           registered_file(root, lane, draft, "authored PRETEND", owner) do
+      identity = %{
+        "crossing" => reference,
+        "folder" => root.folder,
+        "file" => file,
+        "term" => FurnishingSurface.digest(text),
+        "turn" => root.turn
+      }
+
+      {:ok, scope, lane, Map.put(root, :files, %{prepared: prepared}), identity}
+    end
+  end
+
+  defp store_netting(row, scope, lane, root, identity, elected, sweep, displacement) do
+    receipts = lane["observationaryNetting"] || %{}
+    key = to_string(identity["turn"])
+
+    case receipts[key] do
+      %{"identity" => ^identity} = receipt ->
+        {receipt, false}
+
+      nil ->
+        receipt =
+          %{
+            identity: identity,
+            reference: DirectedHarbor.seal({:appointed_netting, identity}),
+            phase: "locative PRETEND",
+            lock: elected.reference,
+            originating_occurrence: root.occurrence,
+            file: elected.file,
+            pocket: elected.pocket,
+            address: elected.address,
+            native: AtRestNettingSweep.receipt_geometry(sweep, displacement, "A")
+          }
+          |> Jason.encode!()
+          |> Jason.decode!()
+
+        standing =
+          put_in(
+            row.standing,
+            ["lanes", scope, "observationaryNetting"],
+            Map.put(receipts, key, receipt)
+          )
+
+        _ = save(row, row.id, standing, row.revision, DateTime.utc_now())
+        {receipt, true}
+
+      _ ->
+        Repo.rollback(:different_netting_already_registered)
+    end
+  end
 
   defp registration_root(owner, scope, lane, cards, revision) do
     holding = lane["folder"]["id"]

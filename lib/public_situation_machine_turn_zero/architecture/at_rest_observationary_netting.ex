@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCornering,
+    AtRestNettingSweep,
     AtRestOnOn,
     AtRestPlaneRegister,
     CardRelationings,
@@ -137,6 +138,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     ground = AtRestPlaneRegister.local_groundward(groundward, chart)
     opening = ThereHereRegard.opening()
     elected = elected_cross(restep, ground, chart)
+    references = AtRestNettingSweep.references(ground, chart)
+    sweep = AtRestNettingSweep.comparison(references, reading.crossing.corners, elected, chart)
 
     %{
       grounding: ground,
@@ -149,6 +152,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
         incidence: reading.crossing.cut
       },
       elected_cross: elected,
+      sweep: sweep,
+      axle: references.axle,
       engagingmenting:
         opening
         |> Map.take([:source, :developed, :boundary_gap, :tangent_difference])
@@ -156,11 +161,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
       disposition: %{
         status: "held",
         next:
-          if(elected,
-            do: "Recover the finite signed OVER ACROSS threshold and its common E receiver.",
-            else: "Recover the exact current authored File and its elected native Cross LOCK."
-          ),
-        threshold: nil,
+          cond do
+            is_nil(elected) ->
+              "Recover the exact current authored File and its elected native Cross LOCK."
+
+            is_nil(sweep) ->
+              "Recover the signed Perch comparison for the selected framing."
+
+            not sweep.finite ->
+              "The selected framing exceeds the appointed finite edge."
+
+            true ->
+              "The signed PRETEND edge is available. Common E receiving remains held."
+          end,
+        threshold: references.edge,
         shared_e_receiver: nil,
         locative_detent: nil,
         appointed_netting: nil
@@ -293,11 +307,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     do: Enum.chunk_every(corners ++ [first], 2, 1, :discard)
 
   defp finite_cut(corners, origin, direction, sign) do
-    with %{parameter: parameter, inside: inside} = cut <-
-           ProjectioningManifold.incidence(corners, origin, direction) do
+    with %{} = cut <- ProjectioningManifold.incidence(corners, origin, direction) do
       cut
       |> Map.update!(:point, sign)
-      |> Map.put(:finite, inside and parameter >= 0 and parameter <= 1)
+      |> Map.put(:finite, AtRestNettingSweep.finite?(cut))
     end
   end
 
