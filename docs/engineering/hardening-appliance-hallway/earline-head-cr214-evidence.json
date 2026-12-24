@@ -1,0 +1,170 @@
+{
+  "candidate": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+  "scope": "Offline A-first Civic Eye-to-target control with reciprocal B. First touch uses a different presentation ray.",
+  "eye_a": [
+    3,
+    1.63,
+    -3
+  ],
+  "monitor": {
+    "id": "monitor-native-here-face",
+    "origin": [
+      3,
+      2.4,
+      -1.01
+    ],
+    "stock": [
+      2.4000000000000004,
+      1.7999999999999998
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "seatOffset": 1.99,
+    "perpendicularResidual": 0
+  },
+  "cross_center_a": [
+    3,
+    2.4,
+    -1
+  ],
+  "cross_corners_a": [
+    [
+      2,
+      1.4,
+      -1
+    ],
+    [
+      4,
+      1.4,
+      -1
+    ],
+    [
+      4,
+      3.4,
+      -1
+    ],
+    [
+      2,
+      3.4,
+      -1
+    ]
+  ],
+  "cross_corners_b": [
+    [
+      5.0,
+      4.02,
+      -1.0
+    ],
+    [
+      7.0,
+      4.02,
+      -1.0
+    ],
+    [
+      7.0,
+      4.02,
+      -3.0
+    ],
+    [
+      5.0,
+      4.02,
+      -3.0
+    ]
+  ],
+  "cross_edges": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+  ],
+  "stroke_extents": [
+    4.0,
+    4.0
+  ],
+  "cases": {
+    "center": {
+      "cross_target_a": [
+        3,
+        2.4,
+        -1
+      ],
+      "cross_target_b": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "cross_edge_margin": 1,
+      "monitor_parameter": 0.995,
+      "monitor_a": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "monitor_b": [
+        6.0,
+        4.01,
+        -1.99615
+      ],
+      "monitor_edge_margin": 0.89615,
+      "inverse": 2.220446049250313e-16
+    },
+    "edge": {
+      "cross_target_a": [
+        4.0,
+        2.4,
+        -1.0
+      ],
+      "cross_target_b": [
+        7.0,
+        4.02,
+        -2.0
+      ],
+      "cross_edge_margin": 0.0,
+      "monitor_parameter": 0.995,
+      "monitor_a": [
+        3.995,
+        2.39615,
+        -1.01
+      ],
+      "monitor_b": [
+        6.995,
+        4.01,
+        -1.99615
+      ],
+      "monitor_edge_margin": 0.20500000000000007,
+      "inverse": 2.220446049250313e-16
+    },
+    "stroke_end": {
+      "cross_target_a": [
+        5,
+        2.4,
+        -1
+      ],
+      "cross_target_b": [
+        8.0,
+        4.02,
+        -2.0
+      ],
+      "cross_edge_margin": -1,
+      "monitor_parameter": 0.995,
+      "monitor_a": [
+        4.99,
+        2.39615,
+        -1.01
+      ],
+      "monitor_b": [
+        7.99,
+        4.01,
+        -1.99615
+      ],
+      "monitor_edge_margin": -0.79,
+      "inverse": 2.220446049250313e-16
+    }
+  },
+  "selected_netting_mount": null,
+  "authenticated_first_touch_line": null,
+  "contemporaneous_detent": null
+}
