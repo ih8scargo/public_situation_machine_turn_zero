@@ -1325,3 +1325,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Gobbs FROM HERE · ZEROETH · Successor Receiving Return after CR-209](gobbs-groundward-standing/receiving-from-here-cr209.md) · successor Standing and Stationing · AT REST YELLOW · Human STOP.
 
 - CR-210 · Gobbs FROM HERE [ZEROETH Receiving Return](gobbs-groundward-standing/cr210/receiving.md) · same-owner bodily elevation first · native preflight held pending runtime.
+
+- [Gobbs FROM HERE · CR-210 · Conjoint Re-Commissioning Receiving Return](gobbs-groundward-standing/cr210/recommissioning-receiving.md) · prepared runtime recovered · exact CR-209 source ancestry verified · preflight to follow.
