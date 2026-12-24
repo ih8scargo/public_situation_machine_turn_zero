@@ -2287,3 +2287,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-223 Receiving Return](bill-xxii-janusite-atlas/cr223-receiving-xxvi.md) · Reciprocal UP BY ONE, folding, Cup/Cloth, common Pivoting and fixed Gallery.
 
 [XXVI CR-223 Worked Return](bill-xxii-janusite-atlas/cr223-worked-xxvi.md) · Reciprocal UP BY ONE, folding, Cup/Cloth, common Pivoting and fixed Gallery.
+
+[XXVI CR-224 Receiving Return](bill-xxii-janusite-atlas/cr224-receiving-xxvi.md) · Three .13 advances, M/W, U13 and helical BOBBINING.
