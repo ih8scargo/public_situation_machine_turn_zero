@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "02c62aecace0a1b799d47a980c7e074242ad9d32",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr221-pointed-netting.json"
+  },
+  "candidate": "3741d99dd6620172c760b007066afe7a3e867e93",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "One exact owner-local receipt carries the existing File and current LOCK with the original signed Pointing, finite original result and moved-frame MISS."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "Both ordered frames and the seated reciprocal relation read through the existing Netting panel. The paired clipped solid, actual selected EIGHTH and curved clearance remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "13 focused ExUnit and 336 JavaScript. Strict affine clearance/refusals, signed centered inverse, original hit and displaced MISS, canonical selection validation, own File and idempotent replay passed.",
+      "evidence": {
+        "commit": "1151735b908f37c44e6c63d24018af547b9c6b0f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr221/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr221-pointed-netting",
+      "served": "3741d99dd6620172c760b007066afe7a3e867e93",
+      "check": "test/browser/cr221_pointed_netting.mjs",
+      "covers": [
+        "AC-20",
+        "AC-47"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Connected exact candidate, two authenticated owners, pointer and keyboard, signed chart change, changed Regard, saved canonical Pointing and moved MISS, one locative receipt per owner, exact reload and unchanged TURN 0. Separate inherited Understage Return passed desktop pointer and mobile touch.",
+      "evidence": {
+        "commit": "1151735b908f37c44e6c63d24018af547b9c6b0f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr221/qualification.json"
+      }
+    }
+  ]
+}
