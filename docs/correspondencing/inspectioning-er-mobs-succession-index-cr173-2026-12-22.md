@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Independent Entering Return · CR-231
+
+[Inspectioning-er Mobs · CR-231 Entering source Return](inspectioning-er-mobs-cr231-independent-entering-worked-return.md) · The held executable's ordinary Consoling read and authorized receiving stage are identified. The same-occurrence changed receiving surface and shared-aperture acceptance replay remain open across all eleven rows.
+
+
 ## Incoming Human Appointmenting · CR-231
 
 [Inspectioning-er Mobs · CR-231 Receiving Return](inspectioning-er-mobs-receiving-cr231.md) · SIX receives the exact conjoint PRINT and Human hand-delivered emergency addendum. All eleven joined acceptance rows apply to one exact candidate, including changed receiving Consoling Surfacing as Confirmationing and the shared SIX + SIX Aperture.
