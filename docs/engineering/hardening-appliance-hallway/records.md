@@ -1323,3 +1323,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-210 Closure TOWARD HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/cr210-xxv/receiving.md) · [B-first source Return](bill-xxii-janusite-atlas/cr210-xxv/source-return.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr210-closure-source-readback/return.json). The exact CR-209 served source and public evidence distinguish the signed material inverse from the twice-projected working Bar stock report. Native replay and installed qualification remain held. ONE Flag with XXVI OVER ACROSS.
+
+### Bill Green XXV · CR-211 · Reciprocal stock source contract
+
+[Receiving Return](bill-xxii-janusite-atlas/cr211-xxv/receiving.md). Source-only companion charge for the Bar projection counterexample and adjacent E14/E25 readback. ONE Flag with XXVI OVER ACROSS.
