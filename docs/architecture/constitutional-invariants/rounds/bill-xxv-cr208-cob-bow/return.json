@@ -1,0 +1,574 @@
+{
+  "entry": {
+    "commit": "a01862467172aea04e4f25ca558a51713986fb76",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr208-cob-bow/entry.json"
+  },
+  "candidate": "78888ae649a6bd65e9dc7e52808782acf04edb05",
+  "register": {
+    "commit": "78888ae649a6bd65e9dc7e52808782acf04edb05",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "executable": {
+    "commit": "ebf2577267e50a27bcea4506ccd173bc0eecadbb",
+    "profile": "Exact CR-207 served checkpoint entering CR-208"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr208-cob-bow/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr208-xxv/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr208-xxv/evidence.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr208-xxv/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr208-xxv/verify.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Scoped read-only verification. No material change. Interpolation, metric reserve, and fitted supports remain held."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release.",
+    "Carry CR-131 SIX and the complete inherited CR-130 SIX holds, including ordered support and stock clearance, paired .01, WIDTH/PINNING, A04, actual load, independent receiving, IA-03, verification and Human acceptance.",
+    "Carry CR-132 SEVEN. IA-03 needs independently Sounded qualification. Preserve IA-01 evidence, bounded IA-02 and external refusal. No actual receipt, load, integration or release.",
+    "Preserve CR-133 EIGHT. Keep computational projection above closure distinct from material passage, and existing Workshop studies separate from installed supports. No automatic TURN.",
+    "Keep the reliable 1.30 reference, Table and Pocketing WHERE and Pointing TOWARD WHERE source-bound. CR-134 mounting, unstated Pocketing identities, supported Pointing, conditional physical passage and LOAD remain held until exact operands qualify.",
+    "Preserve CR-135 inaugural ancestry, fixed Seat, source-keyed ordered Pocketings, PRETEND MISS as Regarding, consequential refusal and finite support. Actual third appointment, supported K–W and elected YT purchase, second XT, TWELVE, WIDTH, PINNING, occupied passage and LOAD require their respective exact evidence.",
+    "Preserve CR-136. The paired .01 Road and Glass purchases keep distinct terminals and frames. A common physical .04 join, actual Valve exit and Collar entry, occupied support and LOAD require exact native evidence and release.",
+    "Preserve CR-137 seated ZERO and World ZERO, both owners’ source custody, distinct Stringing and Chaining budgets, finite SEAM adverse evidence and one guarded executive TURN. Unregistered balances, payout, mounted support, physical crossing, securing and LOAD require their exact source and qualification.",
+    "Preserve CR-138. Reciprocal flat Table, transverse COB Regarding, SEVENTH material particularization and EIGHTH SEAM retain their own source identities. Common physical Ray/Light passage, supported Valve exit and Collar entry, K-to-W, actual finite SEAM receipt, /03 admission, WIDTH, PINNING and LOAD require exact signed support.",
+    "Preserve CR-139 purposeful NIL. A mounted attachment, actual next Pocketing, common finite SEAM, physical stock, supported occupation and LOAD require exact native evidence and release.",
+    "Preserve CR-140. The .01/.07 and proposed triangles furnish comparison only. Actual matched attachment, supported pull, more Pocketings, loaded passage and LOAD remain held.",
+    "Preserve CR-141. An additional ordinary Pocketing needs the same ROOMING, exact admitted predecessor and signed finite receiving authority. Actual supported FIVE-to-old-Tail, P1 origin and thickness, P5 occupied Collar/Horn and LOAD remain held unless their own exact proofs qualify.",
+    "Preserve the CR-141 address, signed stylesheet and owner-local holds. CR-142 exploration supplies no physical axle, permanent Digiting mapping, /03, capture, material receipt or load authority.",
+    "Preserve CR-142 geometry and signed Return, the native address guard, and all material holds. Paired-Bar read remains reversible and has no authority to promote itself to an ordinary receipt.",
+    "Preserve CR-143 exact comparison and ordinary Return. No appointment of a moved paired line, mark or payout, no fitted Fold/FIVE, /03 or automatic recurrence.",
+    "Preserve exact CR-144 Cross lock, filed result and native holds. No moved pair admitted without its own supported directed source. NINTH Table references do not write an Inscription or issue material, capture or TURN.",
+    "Preserve exact CR-144 Cross lock, filed result and native holds. No moved pair admitted without its own supported directed source. NINTH Table references do not write an Inscription or issue material, capture or TURN.",
+    "Preserve exact CR-144 Cross lock, filed result and native holds. No moved pair admitted without its own supported directed source. NINTH Table references do not write an Inscription or issue material, capture or TURN.",
+    "Preserve all CR-146 holds. .72 is reference-only and .75 is the bodily datum. U election, permanent inscription, moved Cross and mounted FIVE require their own exact qualified source. No TURN from Regarding.",
+    "Carry CR-147 and CR-146 holds, original body and .75 seating, .72 Regarding only, no new physical mounting or executive input, finite and authored source required for any durable formation. No TURN from PRETEND.",
+    "Apply CR-149 forward. Appointed U13 stays fixed and U5 serves as contrary witness. Integrated Projectioning qualification and exact mounted U13 Return stay held. CR-148, CR-147 and CR-146 holds carry. No TURN from Regarding.",
+    "Retain CR-174 writer custody and first Road acquisition before Treadmill ticket; retain CR-177 signed /02 miss. No ordinary release or new mounted correspondence.",
+    "Use the existing isolated TURN 1 Road and keep its saved row and debit exact. No additional TURN or appointment of a substitute Gauge receiver.",
+    "Preserve each owner, origin, grounded COB, material and saved TURN. Release, mounted geometry and unavailable per-face installed Law remain held.",
+    "CR-181 keeps projected Hailing, effective Gauge motion and consequential RE-STEP separately qualified. Preserve the signed /02 miss, original owners and unchanged acquired receipts.",
+    "Prepared TWO and projected Hailing carry current authorized context. Finite accepted interval and actual TAIL PINNING require their own qualified joined receipt.",
+    "SIX local computational Resolutioning only with a current authorized peer receiver. Preserve installed whole Law, ordinary TURN and the distinct /02 acquired miss.",
+    "Explicit peer direction changes the chosen authorized record only. No added TURN, debit or physical mounting from the Motor read.",
+    "Continuous originating Regarding supplies read-only local availability and explicit exercise. Addressed Hailing keeps independent sender and recipient controls, material and ordinary release guards, and the held mounted TENTH seam.",
+    "The first CENTER sweep affords staging at the receiving HERE. Finite misses, changing authority and absent mounting hold acquisition. An authorized elected RE-STEP and existing source/receipt integrity are required for acquired succession.",
+    "TWO toward same owner sacral qualifies a signed Regarding line. The finite hip sections, occupied pivot, installed body support and personal Terrestrial Computer remain at their actual qualification.",
+    "Letter load, Regarding and RE-Reference are prospective. No new material deformation, twist, stock, Pathway receipt, release, or occupied motion by visual comparison.",
+    "CR-189 preserves the acquired /02 Gauge +.756992307 MISS and paired Cross LOCK refusal. Ribbon closure, mounted Key and traction, E14 and Station 27, physical support, authorized RE-SOUNDING and personal passage need their exact attachment or receipt.",
+    "CR-190 keeps Agar and CENTER references in computational Regarding. E/U mounting, 0/I qualified material resolution, actual Station 27, occupied passage, loaded seam response, sound and material release remain subject to native qualification.",
+    "CR-192 preserves the explicit Human STOP and native election. Distinct Earline authored occurrences do not qualify an onward matched routing packet. Spatial E14, installed opposite receiver, physical PINNING, acquired mark-distance, private devices and material release await exact evidence.",
+    "CR-193 holds exact E14 Lines, measured digits, installed Seat/Wrist transform, finite physical Hand contact, material TAMPING/TUNNELING and Sounding until their own operative evidence.",
+    "CR-194 keeps Cup cavity closure, Bunting-to-owner mount, actual loaded Body contact, same-owner paired Earline qualification and new XT/RE-SOUNDING receipt subject to their own held evidence.",
+    "CR-195 preserves independent owner and Frame, grant scope, exact preview and accepted Receipt, Tail and Fin mounting, material election, sensor provenance and conditioned Sounding.",
+    "CR-197 carries purposeful optical misses, a single qualified material writer and Human STOP. 0.01 belongs to the projected FIVE reference. The retained FIFTH receiver, actual second PIN and mounted Fin continue under their own qualification.",
+    "CR-198 keeps Human STOP, native RE-STEP as the sole qualifying election, and the original lock, Seat, own HERE, material, Station 24 unelected, and permissioned device gap.",
+    "CR-199 leaves the native material writer and previously qualified successor guard intact. Curved PRETEND, structural Water Table and reservation comparisons do not imply physical contact, upper mount, prescribed 180/135 common motion, Airplane spatial step, release or Sounding.",
+    "CR-200 preserves archived bodily scope, explicitly held Sleeve radius and wrist mounting, quiet own visual feedback, source-bound XT/YT, native lock and sole forward election, independent EARLINE custody, and Human STOP.",
+    "CR-201 carries the intentional optical miss, owner-local authorized read and existing sole writer, finite Sleeve and second PIN holds, physical mounting, consequential Netting and Human STOP.",
+    "CR-202 preserves Human STOP. The two 1.5 Wrist relationings are trial measurements. Same-occurrence second PIN, finite Sleeve support, physical passage and material election remain held.",
+    "CR-204 preserves independent owners, exact accepted grants, source-grounded HEREs, read-only virtual directions, two provisional Wrist budgets, first Dollop/arc/fit boundaries and Human STOP.",
+    "CR-205 preserves ideal vs measured, actual Place authorization, finite stock, signed Gallery placement, qualified E and physical/device holds.",
+    "CR-206 preserves Human STOP, actual signed metric Law, appointed reserve without debit, E material HEAD/TAIL and attachment, Cartographic authority and optical/finite holds."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Native B-first signed and finite controls, both authorized saved TURN 1 rows, and published signed OAG boundary comparison.",
+      "evidence": {
+        "commit": "78888ae649a6bd65e9dc7e52808782acf04edb05",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr208-xxv/evidence.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Native B-first signed and finite controls, both authorized saved TURN 1 rows, and published signed OAG boundary comparison.",
+      "evidence": {
+        "commit": "78888ae649a6bd65e9dc7e52808782acf04edb05",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr208-xxv/evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No connected replay or successive TURN in this fixture. Exact redacted OAG reader exercised."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No deployment or hosted witness."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Immutable entry passed preflight.",
+      "evidence": {
+        "commit": "a01862467172aea04e4f25ca558a51713986fb76",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr208-cob-bow/entry.json"
+      }
+    }
+  }
+}
