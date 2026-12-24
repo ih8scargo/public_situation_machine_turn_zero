@@ -2181,3 +2181,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr204-xxvi.md) carries the served Harbor CENTER clip and the CR-203 independent Groundward FROM and whole FIVE TOWARD into the paired HALF HERE and reserved HALF Projectioning inquiry.
 
 [Worked Return and directed Arrow](bill-xxii-janusite-atlas/cr204-paired-wrist-xxvi.md) · [Paired Platings](bill-xxii-janusite-atlas/cr204-paired-plates.svg) · [Signed operand matrix](bill-xxii-janusite-atlas/cr204-paired-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr204-paired-wrist/return.json). Both recipient surfaces retain their signed Groundward and whole FIVE references. Each trial preserves developed THREE while one side changes and the other remains fixed. Opening/edge, Dollop, owner-specific Wrist attachment and same-occurrence co-presence retain their exact open boundaries.
+
+## XXVI · CR-205 · Groundward first, sixteen corner sources and Gallery Return
+
+[ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr205-xxvi.md) carries the exact paired CR-204 served source into Groundward/Weddinging, signed resolved incidence, eight existing Table previews and the two E-Merging-Menting Regards.

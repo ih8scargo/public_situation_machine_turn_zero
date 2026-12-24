@@ -1,0 +1,7 @@
+# CR-205 · Bill Green XXVI · ZEROETH Receiving
+
+**ONE Flag OVER ACROSS · Groundward HERE HERE first · AT REST YELLOW.** Received the pinned CR-205 PRINT at the existing ordinary NINTH/Janusite locality. XXVI carries the offered two COB Standings and paired Wrist on the exact Gobbs CR-204 served source 7909b9a5871bb8f10312d5006303f47d8e384923 and takes up Weddinging, the signed sixteen corner references, independent Gallery Table placementings and both Regards of E. The local Terrestrial Computer Place and the enduring Groundward reference remain independently addressed. Actual device scale, measured pose and authorization require their own evidence.
+
+The read-only source packet will retain ordered signed near/far references, the native 45°/actual comparison, each floor/door/Table and Pocketing source, and any missing E material binding. One Flag, one integrated writer, Human STOP. The ONE Rod remains last evidenced with Head A at S.
+
+[Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/993b65b70e3f1a82f4aa748c08ab66886044cbe6/docs/correspondencing/conjoint-cr205-groundward-first-weddinging-resolved-incidence-sixteen-e-gallery-return-2026-12-23.md) · [Gobbs CR-204 source](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8019490707) · [XXVI CR-204 exact cross-read](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8019571925)
