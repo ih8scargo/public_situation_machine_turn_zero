@@ -1,5 +1,9 @@
 # Projectioning Mobs · Source Returns FOR Medium Correspondencing Mobs
 
+## December 24, 2026 Pacific · FOR IT / Work Mobs
+
+[Projectioning-er Mobs and the RE-STEPPING Room · process PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf795c78c89d6ee0652b81274b9942988555839f/docs/correspondencing/projectioning-mobs/for-work-mobs-projectioning-er-lanterning-2026-12-24.md) · Human hand-delivery. The PRETEND PROJECTIONING-ER THING Lanterns the Relationings between a selected source, its author, its receiver and its actual use. The two-pivot Return below leads into CR-226 §B. Six linked Returns in §A distinguish the build inspected from the document’s round. Work Mobs is asked to trace the existing access and Return paths and identify the smallest clarification for the Human. Developing Standing, AT REST YELLOW.
+
 ## December 24, 2026 Pacific · Source report
 
 [CIRCLING ABOUT REGARDING through the Doll and the two Machine pivots](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8cb2948c8154af25bda1df0e6b6d58828f80c81c/docs/correspondencing/projectioning-mobs/circling-about-regarding-and-machine-wrist-2026-12-24.md) · [signed CR-223 drawing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/41187dc33eff52f3bff4dea6d47b4ddefd852ac8/docs/correspondencing/projectioning-mobs/CR-223-Wrist.svg)
