@@ -2307,3 +2307,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-228 Receiving Return](bill-xxii-janusite-atlas/cr228-receiving-xxvi.md) · SIX + SIX, ordered FOUR/HALF and source-bound Registrationing.
 
 [XXVI CR-228 Worked Return](bill-xxii-janusite-atlas/cr228-worked-xxvi.md) · SIX + SIX, ordered FOUR/HALF and source-bound Registrationing.
+
+[XXVI CR-229 Receiving Return](bill-xxii-janusite-atlas/cr229-receiving-xxvi.md) · Signed FOUR/Road, equatorial inverse, THREE LOCKINGS and finite receiver.
