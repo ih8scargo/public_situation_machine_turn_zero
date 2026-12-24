@@ -119,6 +119,10 @@ async function read(profile, pointer) {
       }
     })
 
+    const purchasing = furnishing.locator("[data-en-purchasing]")
+    const purchasingPacket = async () => (await native("at-rest-en-furnishing", {})).reading?.purchasing_surfacing
+    assert.equal((await purchasingPacket()).charts.A.crossing_registration, null)
+
     const a = await packet()
     assert.equal(a.registration.centered.ordered_face_references, 8)
     assert.equal(a.registration.centered.opposite_face_correspondence, null)
@@ -217,14 +221,49 @@ async function read(profile, pointer) {
     await netting.locator("[data-en-netting-hold]").click()
     await reading.getByText(/Appointed PRETEND Netting/).waitFor()
     assert.deepEqual((await packet()).registration.disposition.appointed_netting, receipt)
-    return after.registration
+
+    const purchase = await purchasingPacket()
+    for (const chart of (pointer ? ["A", "B"] : ["B", "A"])) {
+      const join = purchase.charts[chart].crossing_registration
+      assert.equal(join.receipt, receipt.reference)
+      assert.equal(join.originating_occurrence, receipt.originating_occurrence)
+      assert.equal(join.binding.folder, receipt.identity.folder)
+      assert.equal(join.binding.file, receipt.identity.file)
+      assert.equal(join.binding.term, receipt.identity.term)
+      assert.equal(join.binding.turn, 0)
+      assert.equal(join.binding.prepared_road, receipt.selection.road)
+      assert.equal(join.phase, "locative PRETEND · retained")
+      assert.equal(join.ordered_four.length, 4)
+      assert.equal(join.acquired_ordered_lines, null)
+      assert.equal(join.mounted_crossing, null)
+      assert.ok(join.inverse_residual < 1e-9)
+      for (const diagonal of Object.values(join.diagonals)) {
+        const [here, across] = diagonal.halves
+        assert.deepEqual(here.toward, join.center)
+        assert.deepEqual(across.from, join.center)
+        assert.deepEqual(diagonal.return, [across.toward, join.center, here.from])
+      }
+    }
+    assert.deepEqual(purchase.charts.A.crossing_registration.ordered_four, receipt.prepared_four.ordered_four)
+    assert.notDeepEqual(purchase.charts.A.crossing_registration.ordered_four,
+      purchase.charts.B.crossing_registration.ordered_four)
+    await control("ask").click()
+    await control("purchasing").click()
+    await purchasing.locator("[data-en-purchasing-chart]").selectOption(pointer ? "A" : "B")
+    const purchaseReadback = purchasing.locator("[data-en-purchasing-reading]")
+    await purchaseReadback.filter({hasText: /Registered prepared Crossing/}).waitFor()
+    assert.match(await purchaseReadback.textContent(), /HALF FOR HERE.*[\s\S]*HALF FOR OVER ACROSS FROM HERE/)
+    assert.equal(JSON.parse(await page.locator("#at-rest").getAttribute("data-standing")).turn, 0)
+    return {registration: after.registration, charts: purchase.charts}
   } finally {
     await page.close()
   }
 }
 
 try {
-  const [a, b] = [await read(profiles[0], true), await read(profiles[1], false)]
+  const [first, second] = [await read(profiles[0], true), await read(profiles[1], false)]
+  const [a, b] = [first.registration, second.registration]
+  assert.notEqual(first.charts.A.crossing_registration.receipt, second.charts.A.crossing_registration.receipt)
   assert.notEqual(a.grounding.owner_scope, b.grounding.owner_scope)
   assert.notEqual(a.elected_cross.file.file, b.elected_cross.file.file)
   const receipt = a.disposition.appointed_netting
@@ -236,7 +275,12 @@ try {
     movedParameter: receipt.moved_pointing.incidence?.parameter ?? null,
     roomingHits: [a,b].map(report => report.disposition.appointed_netting.native.roomings.filter(row => row.incidence?.finite).length),
     centered: receipt.selection.centered,
-    standingLandinging: receipt.standing_landinging.door
+    standingLandinging: receipt.standing_landinging.door,
+    ownerChartContexts: [first, second].map(owner =>
+      ["A", "B"].map(chart => ({chart, center: owner.charts[chart].crossing_registration.center,
+        inverse: owner.charts[chart].crossing_registration.inverse_residual,
+        retained: owner.charts[chart].crossing_registration.phase,
+        turn: owner.charts[chart].crossing_registration.binding.turn})))
   }))
 } finally {
   await browser.close()

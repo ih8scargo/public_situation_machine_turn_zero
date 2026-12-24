@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestNettingSweep,
     AtRestScene,
     AtRestObservationaryNetting,
+    AtRestPreparedCrossing,
     AtRestRestep,
     AtRestOpening,
     AtRestPlaneRegister,
@@ -221,6 +222,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     %{elected_cross: elected, sweep: sweep, crossing: crossing} = registration
     pointing = registration.pointing
     native = AtRestNettingSweep.receipt_geometry(sweep, displacement, "A")
+    prepared_four = AtRestPreparedCrossing.registration(elected.corners)
 
     selection =
       json_map(%{
@@ -237,8 +239,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     key = to_string(identity["turn"])
 
     case receipts[key] do
-      %{"identity" => ^identity, "selection" => saved} = receipt when saved == selection ->
-        {receipt, false}
+      %{"identity" => ^identity, "selection" => ^selection} = receipt ->
+        if is_map(prepared_four) and is_nil(receipt["prepared_four"]) do
+          augmented = Map.put(receipt, "prepared_four", json_map(prepared_four))
+          save_netting_receipt(row, scope, receipts, key, augmented)
+          {augmented, false}
+        else
+          {receipt, false}
+        end
 
       nil ->
         receipt =
@@ -250,6 +258,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
             originating_occurrence: root.occurrence,
             standing_landinging: root.locative,
             selection: selection,
+            prepared_four: prepared_four,
             file: elected.file,
             pocket: elected.pocket,
             address: elected.address,
@@ -259,14 +268,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
           }
           |> json_map()
 
-        standing =
-          put_in(
-            row.standing,
-            ["lanes", scope, "observationaryNetting"],
-            Map.put(receipts, key, receipt)
-          )
-
-        _ = save(row, row.id, standing, row.revision, DateTime.utc_now())
+        save_netting_receipt(row, scope, receipts, key, receipt)
         {receipt, true}
 
       _ ->
@@ -275,6 +277,17 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   defp json_map(map), do: map |> Jason.encode!() |> Jason.decode!()
+
+  defp save_netting_receipt(row, scope, receipts, key, receipt) do
+    standing =
+      put_in(
+        row.standing,
+        ["lanes", scope, "observationaryNetting"],
+        Map.put(receipts, key, receipt)
+      )
+
+    save(row, row.id, standing, row.revision, DateTime.utc_now())
+  end
 
   defp registration_root(owner, scope, lane, cards, revision) do
     holding = lane["folder"]["id"]

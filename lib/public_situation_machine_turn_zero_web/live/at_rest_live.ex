@@ -2006,17 +2006,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       # Only the static reference can be reused between readings.
       reading =
         if socket.assigns.identity == :recognized do
-          held = HeldPurchase.current(socket.assigns.cards, "A", socket.assigns.context.restep)
+          %{cards: cards, context: context, sources: sources} = socket.assigns
+          held = HeldPurchase.current(cards, "A", context.restep)
+          crossing = sources["projectioning-crossing"]
 
           reference
           |> Map.put(:purchase_reading, HeldPurchase.describe(held))
           |> Map.put(
             :purchasing_surfacing,
             AtRestPurchasingSurfacing.read(
-              socket.assigns.cards,
-              socket.assigns.context.restep,
-              socket.assigns.sources["projectioning-crossing"],
-              current_groundward_registration(socket)
+              cards,
+              context.restep,
+              crossing,
+              current_groundward_registration(socket),
+              purchasing_netting(socket, crossing)
             )
           )
         else
@@ -3040,6 +3043,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp netting_motion(socket, _, _, _),
     do: {:reply, %{refusal: "Recover the currently held signed Crossing."}, socket}
+
+  defp purchasing_netting(socket, crossing) do
+    %{owner: owner, holding: holding, context: context} = socket.assigns
+
+    with %{reference: reference} <- AtRestObservationaryNetting.reference(crossing, "crossing") do
+      Grounding.netting_receipt(
+        owner,
+        holding,
+        Enum.take(context.receiver_revision, 3),
+        reference
+      )
+    end
+  end
 
   defp register_observationary_read(socket, reading) do
     groundward = current_groundward_registration(socket)

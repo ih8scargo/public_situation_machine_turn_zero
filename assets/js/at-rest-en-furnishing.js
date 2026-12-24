@@ -1450,6 +1450,7 @@ export class AtRestEnFurnishing {
     const first = relation.paths[0][0]
     const last = relation.paths.at(-1).at(-1)
     const shaped = frame.involuming
+    const registeredCrossing = frame.crossing_registration
     const prepared = shaped?.purchasing_references
     const advances = shaped?.staged_advance
     const angles = shaped?.elevations
@@ -1472,6 +1473,13 @@ export class AtRestEnFurnishing {
       ...(relation.signed_side !== undefined ? [`Signed side ${relation.signed_side >= 0 ? "+" : ""}${relation.signed_side.toFixed(2)}`] : []),
       ...(finite ? [`Receiving parameter ${finite.parameter.toFixed(9)} · ${finite.finite ? "finite encounter" : "MISS"}`] : []),
       ...(relation.pan ? [`Native Pan margin ${relation.pan.margin.toFixed(2)} · ${relation.pan.occupiedPassageAvailable ? "passage available" : "occupied passage refused"}`] : []),
+      ...(registeredCrossing ? [
+        `Registered prepared Crossing · ${registeredCrossing.chart} · TURN ${registeredCrossing.binding.turn}`,
+        `Ordered FOUR ${registeredCrossing.ordered_four.map(point).join(" → ")} · CENTER ${point(registeredCrossing.center)}`,
+        ...Object.values(registeredCrossing.diagonals).flatMap(diagonal =>
+          diagonal.halves.map(half => `${half.office} · ${point(half.from)} → ${point(half.toward)}`)),
+        `Prepared Road ${registeredCrossing.binding.prepared_road} · reciprocal residual ${registeredCrossing.inverse_residual.toExponential(3)}`
+      ] : []),
       horizons.current,
       next ? `Prepared TURN ${next.preceding + 1} · ${next.pocket} · TERM ${next.draft_revision}` : "Next TURN preparation held",
       horizons.following,
