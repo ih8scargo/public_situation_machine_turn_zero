@@ -1,0 +1,2057 @@
+{
+  "executable": "dc5044ae0547c62776f5b7f85ac3801c99f418c5",
+  "connected": [
+    {
+      "side": "a",
+      "touch": false,
+      "keyboard": true,
+      "turn": 1,
+      "signedAcquiredUnchanged": true,
+      "oneSideChangedOtherHeld": true,
+      "localReturn": true,
+      "privateHailingReturn": true,
+      "exactReceiptReadback": true,
+      "wrongChartRefused": true,
+      "staleReferenceRefused": true,
+      "foreignReferenceRefused": false,
+      "unsupportedExtentRefused": true,
+      "charts": {
+        "A": {
+          "sameEInBothViews": true,
+          "placePreviewRoundTrip": true,
+          "sequentialEmulatedInputChange": true,
+          "materialE": false,
+          "incidence_counts": {
+            "near": {
+              "behind or at Groundward origin": 6,
+              "beyond selected corner": 2,
+              "outside finite face or on its boundary": 4,
+              "finite prospective cut": 4
+            },
+            "far": {
+              "behind or at Groundward origin": 8,
+              "beyond selected corner": 6,
+              "outside finite face or on its boundary": 2
+            }
+          }
+        },
+        "B": {
+          "sameEInBothViews": true,
+          "placePreviewRoundTrip": true,
+          "sequentialEmulatedInputChange": false,
+          "materialE": false,
+          "incidence_counts": {
+            "near": {
+              "behind or at Groundward origin": 6,
+              "beyond selected corner": 2,
+              "outside finite face or on its boundary": 4,
+              "finite prospective cut": 4
+            },
+            "far": {
+              "behind or at Groundward origin": 8,
+              "beyond selected corner": 6,
+              "outside finite face or on its boundary": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "side": "b",
+      "touch": true,
+      "keyboard": false,
+      "turn": 1,
+      "signedAcquiredUnchanged": true,
+      "oneSideChangedOtherHeld": true,
+      "localReturn": true,
+      "privateHailingReturn": true,
+      "exactReceiptReadback": true,
+      "wrongChartRefused": true,
+      "staleReferenceRefused": true,
+      "foreignReferenceRefused": true,
+      "unsupportedExtentRefused": true,
+      "charts": {
+        "A": {
+          "sameEInBothViews": true,
+          "placePreviewRoundTrip": true,
+          "sequentialEmulatedInputChange": false,
+          "materialE": false,
+          "incidence_counts": {
+            "near": {
+              "behind or at Groundward origin": 6,
+              "beyond selected corner": 2,
+              "outside finite face or on its boundary": 4,
+              "finite prospective cut": 4
+            },
+            "far": {
+              "behind or at Groundward origin": 8,
+              "beyond selected corner": 6,
+              "outside finite face or on its boundary": 2
+            }
+          }
+        },
+        "B": {
+          "sameEInBothViews": true,
+          "placePreviewRoundTrip": true,
+          "sequentialEmulatedInputChange": false,
+          "materialE": false,
+          "incidence_counts": {
+            "near": {
+              "behind or at Groundward origin": 6,
+              "beyond selected corner": 2,
+              "outside finite face or on its boundary": 4,
+              "finite prospective cut": 4
+            },
+            "far": {
+              "behind or at Groundward origin": 8,
+              "beyond selected corner": 6,
+              "outside finite face or on its boundary": 2
+            }
+          }
+        }
+      }
+    }
+  ],
+  "geometry": {
+    "A": {
+      "near": {
+        "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+        "inverse": 0,
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5130441023431512,
+            0.8583622481510416
+          ],
+          [
+            0,
+            -0.8583622481510416,
+            0.5130441023431512
+          ]
+        ],
+        "center": [
+          3,
+          1.7499999999999998,
+          -2.0875
+        ],
+        "corners": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ]
+      },
+      "far": {
+        "source": "ReceivedHailing.projected_hailing \u00b7 ReSeatingThroughSix.stage/5",
+        "inverse": 0,
+        "basis": [
+          [
+            -0.20594499088573545,
+            0,
+            -0.9785635701011328
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.9785635701011326,
+            0,
+            -0.2059449908857354
+          ]
+        ],
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "corners": [
+          [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ]
+        ]
+      },
+      "monitor": {
+        "source": "ProjectioningManifold.reliable/0#/monitor",
+        "inverse": 0,
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "center": [
+          3,
+          0.3999999999999999,
+          -1
+        ],
+        "corners": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            -1.6,
+            -1
+          ],
+          [
+            1,
+            -1.6,
+            -1
+          ]
+        ]
+      },
+      "axle": {
+        "source": "source-world.json#/stock/cb:square-axle \u00b7 Computatorium.registration/0 \u00b7 Table finished",
+        "inverse": 0,
+        "mount": null,
+        "bore": true,
+        "stock": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            0.94,
+            -3
+          ]
+        ],
+        "ray": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3,
+            2.4,
+            -1.9999999999999996
+          ]
+        ],
+        "exterior_bore": false,
+        "reverse_bore": false
+      },
+      "sixBase": [
+        4.5,
+        0,
+        -2.5
+      ],
+      "slots": [
+        {
+          "address": 0,
+          "source": "grounded-HERE",
+          "inverse": 0,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "point": [
+            1,
+            0,
+            -1
+          ],
+          "near": {
+            "signed": 1.0260882046863025,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.0076923076923074,
+            "point": [
+              5.015384615384615,
+              0,
+              -5.015384615384615
+            ],
+            "inside": false,
+            "uv": [
+              1.0038461538461538,
+              -0.3527531999722254
+            ]
+          },
+          "far": {
+            "signed": -2.3690171219737364,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.8542911536565692,
+            "point": [
+              4.708582307313138,
+              0,
+              -4.708582307313138
+            ],
+            "inside": false,
+            "uv": [
+              1.4587256837683464,
+              0.09250000000000003
+            ]
+          },
+          "corner": 1
+        },
+        {
+          "address": 1,
+          "source": "grounded-HERE",
+          "inverse": 0,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "point": [
+            5,
+            0,
+            -1
+          ],
+          "near": {
+            "signed": 1.0260882046863025,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.0076923076923074,
+            "point": [
+              0.9846153846153851,
+              0,
+              -5.015384615384615
+            ],
+            "inside": false,
+            "uv": [
+              -0.0038461538461537215,
+              -0.3527531999722254
+            ]
+          },
+          "far": {
+            "signed": 1.5452371584307947,
+            "status": "beyond selected corner",
+            "parameter": 1.3097215266414706,
+            "point": [
+              5.619443053282941,
+              0,
+              -0.38055694671705886
+            ],
+            "inside": true,
+            "uv": [
+              0.35301689467332936,
+              0.09250000000000003
+            ]
+          },
+          "corner": 2
+        },
+        {
+          "address": 2,
+          "source": "grounded-HERE",
+          "inverse": 0,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "point": [
+            5,
+            0,
+            -5
+          ],
+          "near": {
+            "signed": -1.0260882046863025,
+            "status": "beyond selected corner",
+            "parameter": 1.0076923076923074,
+            "point": [
+              5.015384615384615,
+              0,
+              -5.015384615384615
+            ],
+            "inside": false,
+            "uv": [
+              1.0038461538461538,
+              -0.3527531999722254
+            ]
+          },
+          "far": {
+            "signed": 2.3690171219737364,
+            "status": "outside finite face or on its boundary",
+            "parameter": 0.8542911536565692,
+            "point": [
+              4.708582307313138,
+              0,
+              -4.708582307313138
+            ],
+            "inside": false,
+            "uv": [
+              1.4587256837683464,
+              0.09250000000000003
+            ]
+          },
+          "corner": 3
+        },
+        {
+          "address": 3,
+          "source": "grounded-HERE",
+          "inverse": 0,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "point": [
+            1,
+            0,
+            -5
+          ],
+          "near": {
+            "signed": -1.0260882046863025,
+            "status": "beyond selected corner",
+            "parameter": 1.0076923076923074,
+            "point": [
+              0.9846153846153851,
+              0,
+              -5.015384615384615
+            ],
+            "inside": false,
+            "uv": [
+              -0.0038461538461537215,
+              -0.3527531999722254
+            ]
+          },
+          "far": {
+            "signed": -1.5452371584307947,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.3097215266414706,
+            "point": [
+              5.619443053282941,
+              0,
+              -0.38055694671705886
+            ],
+            "inside": true,
+            "uv": [
+              0.35301689467332936,
+              0.09250000000000003
+            ]
+          },
+          "corner": 4
+        },
+        {
+          "address": 4,
+          "source": "constitutional:HERE",
+          "inverse": 0,
+          "office": "UP OVER ACROSS FROM HERE",
+          "point": [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          "near": {
+            "signed": -1.0339811908761969,
+            "status": "outside finite face or on its boundary",
+            "parameter": 1,
+            "point": [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "inside": false,
+            "uv": [
+              0,
+              0
+            ]
+          },
+          "far": {
+            "signed": -1.791501133641248,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.1296841135956461,
+            "point": [
+              5.259368227191292,
+              -0.8177916548103872,
+              -2.0914803627630767
+            ],
+            "inside": false,
+            "uv": [
+              0.7901176279116404,
+              -0.11194791370259677
+            ]
+          },
+          "corner": 1
+        },
+        {
+          "address": 5,
+          "source": "constitutional:HERE",
+          "inverse": 0,
+          "office": "UP OVER ACROSS FROM HERE",
+          "point": [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          "near": {
+            "signed": -1.0339811908761969,
+            "status": "outside finite face or on its boundary",
+            "parameter": 1,
+            "point": [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "inside": false,
+            "uv": [
+              1,
+              0
+            ]
+          },
+          "far": {
+            "signed": 2.122753146763283,
+            "status": "outside finite face or on its boundary",
+            "parameter": 0.9533988317242589,
+            "point": [
+              4.9067976634485175,
+              0.6901766599234901,
+              -3.766746695218436
+            ],
+            "inside": false,
+            "uv": [
+              1.2181088140852234,
+              0.2650441649808726
+            ]
+          },
+          "corner": 2
+        },
+        {
+          "address": 6,
+          "source": "constitutional:HERE",
+          "inverse": 0,
+          "office": "UP OVER ACROSS FROM HERE",
+          "point": [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          "near": {
+            "signed": -1.033981190876197,
+            "status": "outside finite face or on its boundary",
+            "parameter": 0.9999999999999998,
+            "point": [
+              5,
+              2.776088204686302,
+              -0.3707755036979177
+            ],
+            "inside": false,
+            "uv": [
+              1,
+              1
+            ]
+          },
+          "far": {
+            "signed": 1.4156515252747808,
+            "status": "beyond selected corner",
+            "parameter": 1.4296105602473594,
+            "point": [
+              5.859221120494719,
+              3.9687250135976706,
+              0.7587671051745022
+            ],
+            "inside": false,
+            "uv": [
+              0.06194636877642351,
+              1.0846812533994177
+            ]
+          },
+          "corner": 3
+        },
+        {
+          "address": 7,
+          "source": "constitutional:HERE",
+          "inverse": 0,
+          "office": "UP OVER ACROSS FROM HERE",
+          "point": [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          "near": {
+            "signed": -1.033981190876197,
+            "status": "outside finite face or on its boundary",
+            "parameter": 0.9999999999999998,
+            "point": [
+              1.0000000000000004,
+              2.776088204686302,
+              -0.3707755036979177
+            ],
+            "inside": false,
+            "uv": [
+              1.1102230246251565e-16,
+              1
+            ]
+          },
+          "far": {
+            "signed": -2.4986027551297507,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.8099848469341867,
+            "point": [
+              4.619969693868374,
+              -2.2485893795486356,
+              -5.1296320011928564
+            ],
+            "inside": false,
+            "uv": [
+              1.5662939876436386,
+              -0.46964734488715887
+            ]
+          },
+          "corner": 4
+        },
+        {
+          "address": 8,
+          "source": "monitor-FOUR-projected-HERE",
+          "inverse": 0,
+          "office": "HERE HERE \u00b7 transverse purchase",
+          "point": [
+            1,
+            0.3999999999999999,
+            -1
+          ],
+          "near": {
+            "signed": 0.6827433054258859,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.5144508670520227,
+            "point": [
+              6.028901734104045,
+              -0.605780346820809,
+              -6.028901734104045
+            ],
+            "inside": false,
+            "uv": [
+              1.2572254335260113,
+              -0.6479424166760707
+            ]
+          },
+          "far": {
+            "signed": -2.3690171219737364,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.8542911536565692,
+            "point": [
+              4.708582307313138,
+              -0.3417164614626276,
+              -4.708582307313138
+            ],
+            "inside": false,
+            "uv": [
+              1.4587256837683464,
+              0.007070884634343133
+            ]
+          },
+          "corner": 1
+        },
+        {
+          "address": 9,
+          "source": "monitor-FOUR-projected-HERE",
+          "inverse": 0,
+          "office": "HERE HERE \u00b7 transverse purchase",
+          "point": [
+            5,
+            0.3999999999999999,
+            -1
+          ],
+          "near": {
+            "signed": 0.6827433054258859,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.5144508670520227,
+            "point": [
+              -0.028901734104045396,
+              -0.605780346820809,
+              -6.028901734104045
+            ],
+            "inside": false,
+            "uv": [
+              -0.25722543352601135,
+              -0.6479424166760707
+            ]
+          },
+          "far": {
+            "signed": 1.5452371584307947,
+            "status": "beyond selected corner",
+            "parameter": 1.3097215266414706,
+            "point": [
+              5.619443053282941,
+              0.5238886106565881,
+              -0.38055694671705886
+            ],
+            "inside": true,
+            "uv": [
+              0.35301689467332936,
+              0.22347215266414705
+            ]
+          },
+          "corner": 2
+        },
+        {
+          "address": 10,
+          "source": "monitor-FOUR-projected-HERE",
+          "inverse": 0,
+          "office": "HERE HERE \u00b7 transverse purchase",
+          "point": [
+            5,
+            4.4,
+            -1
+          ],
+          "near": {
+            "signed": -2.7507056871782805,
+            "status": "finite prospective cut",
+            "parameter": 0.3758967001434719,
+            "point": [
+              3.7517934002869437,
+              1.6539454806312763,
+              -2.2482065997130563
+            ],
+            "inside": true,
+            "uv": [
+              0.6879483500717359,
+              0.4531938292780155
+            ]
+          },
+          "far": {
+            "signed": 1.5452371584307947,
+            "status": "beyond selected corner",
+            "parameter": 1.3097215266414706,
+            "point": [
+              5.619443053282941,
+              5.762774717222471,
+              -0.38055694671705886
+            ],
+            "inside": false,
+            "uv": [
+              0.35301689467332936,
+              1.5331936793056178
+            ]
+          },
+          "corner": 3
+        },
+        {
+          "address": 11,
+          "source": "monitor-FOUR-projected-HERE",
+          "inverse": 0,
+          "office": "HERE HERE \u00b7 transverse purchase",
+          "point": [
+            1,
+            4.4,
+            -1
+          ],
+          "near": {
+            "signed": -2.7507056871782805,
+            "status": "finite prospective cut",
+            "parameter": 0.3758967001434719,
+            "point": [
+              2.2482065997130563,
+              1.6539454806312763,
+              -2.2482065997130563
+            ],
+            "inside": true,
+            "uv": [
+              0.31205164992826406,
+              0.4531938292780155
+            ]
+          },
+          "far": {
+            "signed": -2.3690171219737364,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.8542911536565692,
+            "point": [
+              4.708582307313138,
+              -3.7588810760889046,
+              -4.708582307313138
+            ],
+            "inside": false,
+            "uv": [
+              1.4587256837683464,
+              -0.8472202690222261
+            ]
+          },
+          "corner": 4
+        },
+        {
+          "address": 12,
+          "source": "field-side",
+          "inverse": 0,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "point": [
+            1,
+            4.466724496302083,
+            -2.1135882046863026
+          ],
+          "near": {
+            "signed": -3.3792993366840878,
+            "status": "finite prospective cut",
+            "parameter": 0.30597502258879,
+            "point": [
+              2.38804995482242,
+              1.3667061286539315,
+              -2.7287801309059216
+            ],
+            "inside": true,
+            "uv": [
+              0.34701248870560497,
+              0.313225671245656
+            ]
+          },
+          "far": {
+            "signed": -2.1396792093091532,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.9458569122688959,
+            "point": [
+              4.891713824537792,
+              -4.224882240028128,
+              -3.8384187237141423
+            ],
+            "inside": false,
+            "uv": [
+              1.2364193333722584,
+              -0.963720560007032
+            ]
+          },
+          "corner": 1
+        },
+        {
+          "address": 13,
+          "source": "field-side",
+          "inverse": 0,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "point": [
+            5,
+            4.466724496302083,
+            -2.1135882046863026
+          ],
+          "near": {
+            "signed": -3.3792993366840878,
+            "status": "finite prospective cut",
+            "parameter": 0.30597502258879,
+            "point": [
+              3.61195004517758,
+              1.3667061286539315,
+              -2.7287801309059216
+            ],
+            "inside": true,
+            "uv": [
+              0.652987511294395,
+              0.313225671245656
+            ]
+          },
+          "far": {
+            "signed": 1.7745750710953778,
+            "status": "beyond selected corner",
+            "parameter": 1.1404591460387612,
+            "point": [
+              5.280918292077523,
+              5.09411680464309,
+              -1.9890835608778554
+            ],
+            "inside": false,
+            "uv": [
+              0.7639576509275599,
+              1.3660292011607724
+            ]
+          },
+          "corner": 2
+        },
+        {
+          "address": 14,
+          "source": "field-side",
+          "inverse": 0,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "point": [
+            5,
+            1.0332755036979173,
+            -0.06141179531369745
+          ],
+          "near": {
+            "signed": 0.6207006633159123,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.6658290412522743,
+            "point": [
+              -0.33165808250454853,
+              -1.7212603416745624,
+              -7.895185571647826
+            ],
+            "inside": false,
+            "uv": [
+              -0.33291452062613713,
+              -1.1915019224569505
+            ]
+          },
+          "far": {
+            "signed": 1.3519396191712154,
+            "status": "beyond selected corner",
+            "parameter": 1.4969828100782967,
+            "point": [
+              5.993965620156594,
+              1.5467956671107757,
+              1.3990160283142385
+            ],
+            "inside": false,
+            "uv": [
+              -0.10162218790752502,
+              0.47919891677769394
+            ]
+          },
+          "corner": 3
+        },
+        {
+          "address": 15,
+          "source": "field-side",
+          "inverse": 0,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "point": [
+            1,
+            1.0332755036979173,
+            -0.06141179531369745
+          ],
+          "near": {
+            "signed": 0.6207006633159123,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.6658290412522743,
+            "point": [
+              6.331658082504548,
+              -1.7212603416745624,
+              -7.895185571647826
+            ],
+            "inside": false,
+            "uv": [
+              1.332914520626137,
+              -1.1915019224569505
+            ]
+          },
+          "far": {
+            "signed": -2.562314661233316,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.7898445888722272,
+            "point": [
+              4.579689177744454,
+              -0.816127065410025,
+              -5.321027992395229
+            ],
+            "inside": false,
+            "uv": [
+              1.6151911663886516,
+              -0.11153176635250622
+            ]
+          },
+          "corner": 4
+        }
+      ],
+      "rooms": [
+        {
+          "id": "ROOMING/01",
+          "table": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "threshold_source": "responsive-registration.json#/doors/0/threshold",
+          "floor_source": "responsive-registration.json#/floor/0",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/02",
+          "table": [
+            1.480484634122634,
+            1.025,
+            -0.33603456263259623
+          ],
+          "threshold_source": "responsive-registration.json#/doors/1/threshold",
+          "floor_source": "responsive-registration.json#/floor/1",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/03",
+          "table": [
+            -0.06248861483570689,
+            1.025,
+            -2.675449899160662
+          ],
+          "threshold_source": "responsive-registration.json#/doors/2/threshold",
+          "floor_source": "responsive-registration.json#/floor/2",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/04",
+          "table": [
+            1.1129181310567142,
+            1.025,
+            -5.4207221153639455
+          ],
+          "threshold_source": "responsive-registration.json#/doors/3/threshold",
+          "floor_source": "responsive-registration.json#/floor/3",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/05",
+          "table": [
+            3.8502485791445116,
+            1.025,
+            -5.9720416838879675
+          ],
+          "threshold_source": "responsive-registration.json#/doors/4/threshold",
+          "floor_source": "responsive-registration.json#/floor/4",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/06",
+          "table": [
+            5.613721405799577,
+            1.025,
+            -4.604786564968698
+          ],
+          "threshold_source": "responsive-registration.json#/doors/5/threshold",
+          "floor_source": "responsive-registration.json#/floor/5",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/07",
+          "table": [
+            6.05885208006253,
+            1.025,
+            -2.774932427980235
+          ],
+          "threshold_source": "responsive-registration.json#/doors/6/threshold",
+          "floor_source": "responsive-registration.json#/floor/6",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/08",
+          "table": [
+            5.390253923717347,
+            1.025,
+            -1.0785856211109275
+          ],
+          "threshold_source": "responsive-registration.json#/doors/7/threshold",
+          "floor_source": "responsive-registration.json#/floor/7",
+          "inverse": 0,
+          "pocketingCount": 2
+        }
+      ]
+    },
+    "B": {
+      "near": {
+        "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+        "inverse": 0,
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.8583622481510416,
+            -0.5130441023431512
+          ],
+          [
+            0,
+            0.5130441023431512,
+            0.8583622481510416
+          ]
+        ],
+        "center": [
+          6,
+          2.9324999999999997,
+          -1.35
+        ],
+        "corners": [
+          [
+            4,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            4,
+            4.649224496302082,
+            -2.3760882046863023
+          ]
+        ]
+      },
+      "far": {
+        "source": "ReceivedHailing.projected_hailing \u00b7 ReSeatingThroughSix.stage/5",
+        "inverse": 0,
+        "basis": [
+          [
+            -0.205944990885735,
+            -0.9785635701011328,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0.9785635701011328,
+            -0.205944990885735,
+            0
+          ]
+        ],
+        "center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "corners": [
+          [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ]
+        ]
+      },
+      "monitor": {
+        "source": "ProjectioningManifold.reliable/0#/monitor",
+        "inverse": 0,
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "center": [
+          6,
+          4.02,
+          0
+        ],
+        "corners": [
+          [
+            4,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            4.02,
+            2
+          ],
+          [
+            4,
+            4.02,
+            2
+          ]
+        ]
+      },
+      "axle": {
+        "source": "source-world.json#/stock/cb:square-axle \u00b7 Computatorium.registration/0 \u00b7 Table finished",
+        "inverse": 0,
+        "mount": null,
+        "bore": true,
+        "stock": [
+          [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6,
+            2.0199999999999996,
+            -0.54
+          ]
+        ],
+        "ray": [
+          [
+            6,
+            4.02,
+            -2
+          ],
+          [
+            6,
+            3.02,
+            -2
+          ]
+        ],
+        "exterior_bore": false,
+        "reverse_bore": false
+      },
+      "sixBase": [
+        7.5,
+        2.5199999999999996,
+        0.3999999999999999
+      ],
+      "slots": [
+        {
+          "address": 0,
+          "source": "grounded-HERE",
+          "inverse": 0,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "point": [
+            4,
+            4.02,
+            0.3999999999999999
+          ],
+          "near": {
+            "signed": 1.0260882046863025,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.0076923076923074,
+            "point": [
+              8.015384615384615,
+              0.004615384615384688,
+              0.3999999999999999
+            ],
+            "inside": false,
+            "uv": [
+              1.0038461538461538,
+              -0.35275319997222526
+            ]
+          },
+          "far": {
+            "signed": -2.3690171219737355,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.8542911536565698,
+            "point": [
+              7.70858230731314,
+              0.3114176926868599,
+              0.3999999999999999
+            ],
+            "inside": false,
+            "uv": [
+              1.4587256837683467,
+              0.09250000000000003
+            ]
+          },
+          "corner": 1
+        },
+        {
+          "address": 1,
+          "source": "grounded-HERE",
+          "inverse": 0,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "point": [
+            8,
+            4.02,
+            0.3999999999999999
+          ],
+          "near": {
+            "signed": 1.0260882046863025,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.0076923076923074,
+            "point": [
+              3.984615384615385,
+              0.004615384615384688,
+              0.3999999999999999
+            ],
+            "inside": false,
+            "uv": [
+              -0.0038461538461537215,
+              -0.35275319997222526
+            ]
+          },
+          "far": {
+            "signed": 1.5452371584307956,
+            "status": "beyond selected corner",
+            "parameter": 1.3097215266414703,
+            "point": [
+              8.619443053282941,
+              4.639443053282941,
+              0.3999999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.35301689467332925,
+              0.09250000000000003
+            ]
+          },
+          "corner": 2
+        },
+        {
+          "address": 2,
+          "source": "grounded-HERE",
+          "inverse": 0,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "point": [
+            8,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          "near": {
+            "signed": -1.0260882046863025,
+            "status": "beyond selected corner",
+            "parameter": 1.0076923076923074,
+            "point": [
+              8.015384615384615,
+              0.004615384615384688,
+              0.3999999999999999
+            ],
+            "inside": false,
+            "uv": [
+              1.0038461538461538,
+              -0.35275319997222526
+            ]
+          },
+          "far": {
+            "signed": 2.3690171219737355,
+            "status": "outside finite face or on its boundary",
+            "parameter": 0.8542911536565698,
+            "point": [
+              7.70858230731314,
+              0.3114176926868599,
+              0.3999999999999999
+            ],
+            "inside": false,
+            "uv": [
+              1.4587256837683467,
+              0.09250000000000003
+            ]
+          },
+          "corner": 3
+        },
+        {
+          "address": 3,
+          "source": "grounded-HERE",
+          "inverse": 0,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "point": [
+            4,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          "near": {
+            "signed": -1.0260882046863025,
+            "status": "beyond selected corner",
+            "parameter": 1.0076923076923074,
+            "point": [
+              3.984615384615385,
+              0.004615384615384688,
+              0.3999999999999999
+            ],
+            "inside": false,
+            "uv": [
+              -0.0038461538461537215,
+              -0.35275319997222526
+            ]
+          },
+          "far": {
+            "signed": -1.5452371584307956,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.3097215266414703,
+            "point": [
+              8.619443053282941,
+              4.639443053282941,
+              0.3999999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.35301689467332925,
+              0.09250000000000003
+            ]
+          },
+          "corner": 4
+        },
+        {
+          "address": 4,
+          "source": "constitutional:HERE",
+          "inverse": 0,
+          "office": "UP OVER ACROSS FROM HERE",
+          "point": [
+            4,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          "near": {
+            "signed": -1.0339811908761969,
+            "status": "outside finite face or on its boundary",
+            "parameter": 1,
+            "point": [
+              4,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "inside": false,
+            "uv": [
+              0,
+              0
+            ]
+          },
+          "far": {
+            "signed": -1.7915011336412485,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.1296841135956464,
+            "point": [
+              8.259368227191292,
+              2.928519637236923,
+              1.2177916548103873
+            ],
+            "inside": false,
+            "uv": [
+              0.7901176279116404,
+              -0.11194791370259682
+            ]
+          },
+          "corner": 1
+        },
+        {
+          "address": 5,
+          "source": "constitutional:HERE",
+          "inverse": 0,
+          "office": "UP OVER ACROSS FROM HERE",
+          "point": [
+            8,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          "near": {
+            "signed": -1.0339811908761969,
+            "status": "outside finite face or on its boundary",
+            "parameter": 1,
+            "point": [
+              8,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "inside": false,
+            "uv": [
+              1,
+              0
+            ]
+          },
+          "far": {
+            "signed": 2.1227531467632827,
+            "status": "outside finite face or on its boundary",
+            "parameter": 0.9533988317242594,
+            "point": [
+              7.906797663448518,
+              1.253253304781563,
+              -0.2901766599234905
+            ],
+            "inside": false,
+            "uv": [
+              1.2181088140852236,
+              0.26504416498087263
+            ]
+          },
+          "corner": 2
+        },
+        {
+          "address": 6,
+          "source": "constitutional:HERE",
+          "inverse": 0,
+          "office": "UP OVER ACROSS FROM HERE",
+          "point": [
+            8,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          "near": {
+            "signed": -1.033981190876197,
+            "status": "outside finite face or on its boundary",
+            "parameter": 0.9999999999999998,
+            "point": [
+              8,
+              4.649224496302082,
+              -2.376088204686302
+            ],
+            "inside": false,
+            "uv": [
+              1,
+              1
+            ]
+          },
+          "far": {
+            "signed": 1.4156515252747819,
+            "status": "beyond selected corner",
+            "parameter": 1.429610560247359,
+            "point": [
+              8.859221120494718,
+              5.7787671051745,
+              -3.56872501359767
+            ],
+            "inside": false,
+            "uv": [
+              0.06194636877642384,
+              1.0846812533994175
+            ]
+          },
+          "corner": 3
+        },
+        {
+          "address": 7,
+          "source": "constitutional:HERE",
+          "inverse": 0,
+          "office": "UP OVER ACROSS FROM HERE",
+          "point": [
+            4,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          "near": {
+            "signed": -1.033981190876197,
+            "status": "outside finite face or on its boundary",
+            "parameter": 0.9999999999999998,
+            "point": [
+              4,
+              4.649224496302082,
+              -2.376088204686302
+            ],
+            "inside": false,
+            "uv": [
+              0,
+              1
+            ]
+          },
+          "far": {
+            "signed": -2.4986027551297494,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.8099848469341875,
+            "point": [
+              7.619969693868375,
+              -0.1096320011928591,
+              2.6485893795486377
+            ],
+            "inside": false,
+            "uv": [
+              1.566293987643639,
+              -0.4696473448871594
+            ]
+          },
+          "corner": 4
+        },
+        {
+          "address": 8,
+          "source": "monitor-FOUR-projected-HERE",
+          "inverse": 0,
+          "office": "HERE HERE \u00b7 transverse purchase",
+          "point": [
+            4,
+            4.02,
+            0
+          ],
+          "near": {
+            "signed": 0.6827433054258859,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.5144508670520227,
+            "point": [
+              9.028901734104046,
+              -1.0089017341040458,
+              1.0057803468208089
+            ],
+            "inside": false,
+            "uv": [
+              1.2572254335260116,
+              -0.6479424166760707
+            ]
+          },
+          "far": {
+            "signed": -2.3690171219737355,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.8542911536565698,
+            "point": [
+              7.70858230731314,
+              0.3114176926868599,
+              0.7417164614626277
+            ],
+            "inside": false,
+            "uv": [
+              1.4587256837683467,
+              0.007070884634343078
+            ]
+          },
+          "corner": 1
+        },
+        {
+          "address": 9,
+          "source": "monitor-FOUR-projected-HERE",
+          "inverse": 0,
+          "office": "HERE HERE \u00b7 transverse purchase",
+          "point": [
+            8,
+            4.02,
+            0
+          ],
+          "near": {
+            "signed": 0.6827433054258859,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.5144508670520227,
+            "point": [
+              2.9710982658959546,
+              -1.0089017341040458,
+              1.0057803468208089
+            ],
+            "inside": false,
+            "uv": [
+              -0.25722543352601135,
+              -0.6479424166760707
+            ]
+          },
+          "far": {
+            "signed": 1.5452371584307956,
+            "status": "beyond selected corner",
+            "parameter": 1.3097215266414703,
+            "point": [
+              8.619443053282941,
+              4.639443053282941,
+              -0.12388861065658807
+            ],
+            "inside": true,
+            "uv": [
+              0.35301689467332925,
+              0.22347215266414702
+            ]
+          },
+          "corner": 2
+        },
+        {
+          "address": 10,
+          "source": "monitor-FOUR-projected-HERE",
+          "inverse": 0,
+          "office": "HERE HERE \u00b7 transverse purchase",
+          "point": [
+            8,
+            4.02,
+            -4
+          ],
+          "near": {
+            "signed": -2.7507056871782805,
+            "status": "finite prospective cut",
+            "parameter": 0.3758967001434719,
+            "point": [
+              6.751793400286944,
+              2.7717934002869433,
+              -1.2539454806312764
+            ],
+            "inside": true,
+            "uv": [
+              0.687948350071736,
+              0.4531938292780155
+            ]
+          },
+          "far": {
+            "signed": 1.5452371584307956,
+            "status": "beyond selected corner",
+            "parameter": 1.3097215266414703,
+            "point": [
+              8.619443053282941,
+              4.639443053282941,
+              -5.36277471722247
+            ],
+            "inside": false,
+            "uv": [
+              0.35301689467332925,
+              1.5331936793056173
+            ]
+          },
+          "corner": 3
+        },
+        {
+          "address": 11,
+          "source": "monitor-FOUR-projected-HERE",
+          "inverse": 0,
+          "office": "HERE HERE \u00b7 transverse purchase",
+          "point": [
+            4,
+            4.02,
+            -4
+          ],
+          "near": {
+            "signed": -2.7507056871782805,
+            "status": "finite prospective cut",
+            "parameter": 0.3758967001434719,
+            "point": [
+              5.248206599713056,
+              2.7717934002869433,
+              -1.2539454806312764
+            ],
+            "inside": true,
+            "uv": [
+              0.31205164992826395,
+              0.4531938292780155
+            ]
+          },
+          "far": {
+            "signed": -2.3690171219737355,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.8542911536565698,
+            "point": [
+              7.70858230731314,
+              0.3114176926868599,
+              4.158881076088907
+            ],
+            "inside": false,
+            "uv": [
+              1.4587256837683467,
+              -0.8472202690222267
+            ]
+          },
+          "corner": 4
+        },
+        {
+          "address": 12,
+          "source": "field-side",
+          "inverse": 0,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "point": [
+            4,
+            2.906411795313697,
+            -4.066724496302083
+          ],
+          "near": {
+            "signed": -3.3792993366840878,
+            "status": "finite prospective cut",
+            "parameter": 0.30597502258879,
+            "point": [
+              5.38804995482242,
+              2.291219869094078,
+              -0.9667061286539316
+            ],
+            "inside": true,
+            "uv": [
+              0.34701248870560497,
+              0.313225671245656
+            ]
+          },
+          "far": {
+            "signed": -2.1396792093091532,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.9458569122688963,
+            "point": [
+              7.891713824537793,
+              1.1815812762858569,
+              4.62488224002813
+            ],
+            "inside": false,
+            "uv": [
+              1.2364193333722586,
+              -0.9637205600070325
+            ]
+          },
+          "corner": 1
+        },
+        {
+          "address": 13,
+          "source": "field-side",
+          "inverse": 0,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "point": [
+            8,
+            2.906411795313697,
+            -4.066724496302083
+          ],
+          "near": {
+            "signed": -3.3792993366840878,
+            "status": "finite prospective cut",
+            "parameter": 0.30597502258879,
+            "point": [
+              6.61195004517758,
+              2.291219869094078,
+              -0.9667061286539316
+            ],
+            "inside": true,
+            "uv": [
+              0.652987511294395,
+              0.313225671245656
+            ]
+          },
+          "far": {
+            "signed": 1.7745750710953783,
+            "status": "beyond selected corner",
+            "parameter": 1.1404591460387614,
+            "point": [
+              8.280918292077523,
+              3.0309164391221444,
+              -4.694116804643091
+            ],
+            "inside": false,
+            "uv": [
+              0.7639576509275599,
+              1.3660292011607726
+            ]
+          },
+          "corner": 2
+        },
+        {
+          "address": 14,
+          "source": "field-side",
+          "inverse": 0,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "point": [
+            8,
+            4.958588204686302,
+            -0.6332755036979174
+          ],
+          "near": {
+            "signed": 0.6207006633159123,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.6658290412522743,
+            "point": [
+              2.6683419174954515,
+              -2.875185571647826,
+              2.1212603416745623
+            ],
+            "inside": false,
+            "uv": [
+              -0.33291452062613713,
+              -1.1915019224569505
+            ]
+          },
+          "far": {
+            "signed": 1.3519396191712167,
+            "status": "beyond selected corner",
+            "parameter": 1.496982810078296,
+            "point": [
+              8.993965620156592,
+              6.419016028314236,
+              -1.146795667110775
+            ],
+            "inside": false,
+            "uv": [
+              -0.10162218790752453,
+              0.4791989167776938
+            ]
+          },
+          "corner": 3
+        },
+        {
+          "address": 15,
+          "source": "field-side",
+          "inverse": 0,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "point": [
+            4,
+            4.958588204686302,
+            -0.6332755036979174
+          ],
+          "near": {
+            "signed": 0.6207006633159123,
+            "status": "behind or at Groundward origin",
+            "parameter": -1.6658290412522743,
+            "point": [
+              9.331658082504548,
+              -2.875185571647826,
+              2.1212603416745623
+            ],
+            "inside": false,
+            "uv": [
+              1.332914520626137,
+              -1.1915019224569505
+            ]
+          },
+          "far": {
+            "signed": -2.5623146612333145,
+            "status": "behind or at Groundward origin",
+            "parameter": -0.789844588872228,
+            "point": [
+              7.579689177744456,
+              -0.3010279923952317,
+              1.2161270654100256
+            ],
+            "inside": false,
+            "uv": [
+              1.6151911663886522,
+              -0.11153176635250639
+            ]
+          },
+          "corner": 4
+        }
+      ],
+      "rooms": [
+        {
+          "id": "ROOMING/01",
+          "table": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "threshold_source": "responsive-registration.json#/doors/0/threshold",
+          "floor_source": "responsive-registration.json#/floor/0",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/02",
+          "table": [
+            4.480484634122634,
+            4.683965437367403,
+            -0.625
+          ],
+          "threshold_source": "responsive-registration.json#/doors/1/threshold",
+          "floor_source": "responsive-registration.json#/floor/1",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/03",
+          "table": [
+            2.937511385164293,
+            2.3445501008393377,
+            -0.625
+          ],
+          "threshold_source": "responsive-registration.json#/doors/2/threshold",
+          "floor_source": "responsive-registration.json#/floor/2",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/04",
+          "table": [
+            4.112918131056714,
+            -0.400722115363946,
+            -0.625
+          ],
+          "threshold_source": "responsive-registration.json#/doors/3/threshold",
+          "floor_source": "responsive-registration.json#/floor/3",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/05",
+          "table": [
+            6.850248579144512,
+            -0.952041683887968,
+            -0.625
+          ],
+          "threshold_source": "responsive-registration.json#/doors/4/threshold",
+          "floor_source": "responsive-registration.json#/floor/4",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/06",
+          "table": [
+            8.613721405799577,
+            0.41521343503130126,
+            -0.625
+          ],
+          "threshold_source": "responsive-registration.json#/doors/5/threshold",
+          "floor_source": "responsive-registration.json#/floor/5",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/07",
+          "table": [
+            9.058852080062529,
+            2.2450675720197646,
+            -0.625
+          ],
+          "threshold_source": "responsive-registration.json#/doors/6/threshold",
+          "floor_source": "responsive-registration.json#/floor/6",
+          "inverse": 0,
+          "pocketingCount": 2
+        },
+        {
+          "id": "ROOMING/08",
+          "table": [
+            8.390253923717346,
+            3.941414378889072,
+            -0.625
+          ],
+          "threshold_source": "responsive-registration.json#/doors/7/threshold",
+          "floor_source": "responsive-registration.json#/floor/7",
+          "inverse": 0,
+          "pocketingCount": 2
+        }
+      ]
+    }
+  },
+  "elector": {
+    "side": "elector",
+    "lockRefusal": "The signed authored prospect has no eligible material approach.",
+    "previousTurn": 0,
+    "acquiredTurn": null
+  },
+  "counts": {
+    "distinct_directed_grants": 2,
+    "owner_chart_corner_reads": 64,
+    "owner_chart_rooming_placements": 32,
+    "ordinary_material_turns": 0,
+    "new_mounted_motor_faces": 0
+  },
+  "native": {
+    "material_cards_unchanged": true,
+    "head_tail_turn_unchanged": true,
+    "missing_foreign_declined_withdrawn_refused": true,
+    "duplicate_receive_refused": true,
+    "ordinary_embodied_election": {
+      "previous_turn": 0,
+      "accepted_turn": null,
+      "signed_pending_receipt": false
+    }
+  },
+  "isolated_native_successor": "existing isolated native guard admitted one TURN; replay and invalid controls refused",
+  "tests": {
+    "focused_exunit": 34,
+    "javascript": 336,
+    "invariants_local": "passed"
+  }
+}
