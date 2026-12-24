@@ -1,0 +1,7 @@
+# CR-232 · EARLINE FROM HERE, FROM HERE · Tail B Receiving Return
+
+**ZEROETH · B-first independent Inspectioning.** Recovered the live Engineering Coming-Aboard Archway, both morphology registers, differentiated Tail B predecessor and #37 Stationing. Actual GitHub write is evidenced by the directed ZEROETH receipt. The appointed source is the pinned conjoint PRINT, section FIVE. [Stationing receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8049475755) · [Exact CR-232 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1f6b25d83e60b6d9c659c9ef38a2e717d13a4781/docs/correspondencing/conjoint-cr232-zero-cut-u13-uppointing-45-through-ninth-diagonal-a-b-sixteen-both-tuple-ships-2026-12-24.md)
+
+Entry anchors the integrated runtime at `6fc5197ba499f32f7ed1cd6316623bd145c18786` and its held seal at `b96a58e6cbfd26ee83de998ad2351f62da62f453`. The Invariants preflight read back 138 dependencies. Prior eleven rows carry within their evidenced scopes and four refinements enter joined review. The ONE Rod is last evidenced with Head A at S and the ONE Flag with Bill Green XXVI. Human Furnishing stays suspended and RE-SOUNDING stays pending UN-BUTTONING.
+
+The XXV CR-232 Receiving Return is visible at `51815a8ef48015226f05a42583acbc3a5145cc03`. That was the entry state. The separate exact worked packet arrived during filing and is evaluated in the Worked Return. [CR-231 XXV Evaluationing](earline-tail-cr231-xxv-evaluation.md) · [CR-232 Worked Return](earline-tail-cr232-worked.md)

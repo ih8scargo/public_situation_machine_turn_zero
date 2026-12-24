@@ -1314,6 +1314,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE · Head A at S · [CR-231 U13 HAIRPIN and two Tail PINNINGS Return](earline-head-cr231-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-231 emergency Confirmationing and shared Aperture Return](earline-head-cr231-emergency-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-232 ZERO/ONE and Diagonals Worked Return](earline-head-cr232-return.md).
+- EARLINE FROM HERE, FROM HERE · Tail B · CR-232 · [Receiving Return](earline-tail-cr232-receiving.md) · [ZERO/ONE and UPPOINTING Worked Return](earline-tail-cr232-worked.md) · [Exact evidence](earline-tail-cr232-evidence.json).
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-231 and emergency addendum · [Receiving Return](earline-tail-cr231-receiving.md) · [Worked Interim Return](earline-tail-cr231-worked.md) · [Exact evidence](earline-tail-cr231-evidence.json) · [XXV packet Evaluationing](earline-tail-cr231-xxv-evaluation.md).
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-230 · [Receiving Return](earline-tail-cr230-receiving.md) · [Worked Return](earline-tail-cr230-worked.md) · [Exact evidence](earline-tail-cr230-evidence.json).
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-229 · [Receiving Return](earline-tail-cr229-receiving.md) · [Worked Return](earline-tail-cr229-worked.md) · [Exact evidence](earline-tail-cr229-evidence.json) · [XXV CR-229 packet Evaluationing](earline-tail-cr229-xxv-evaluation.md).
