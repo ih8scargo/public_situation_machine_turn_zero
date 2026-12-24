@@ -1,0 +1,38 @@
+# CR-202 · Bill Green XXV FROM HERE · Harbor Closure and Wrist trial FOR XXVI
+
+The entering executable is Gobbs’s exact served CR-201 **83f6d13de4b16155d486600b68b6d30a748a1427**. Gobbs’s CR-202 ZEROETH is filed. The first missing read-only XT joint is the **accepted, current CENTER registration and receiving frame as an authorized input of own visual COB Receiving**. The signed Harbor geometry is available for that integration. The proposed Wrist THREE lacks its first native Wrist leg. [Receiving](receiving.md) · [Human PRINT][print] · [Executed evidence](evidence.json) · [Gobbs’s Receiving][receiving]
+
+## Whole Observationing Harbor is FIVE in its Purchasing office
+
+The same-receipt Tail B stages recover four ordered edges of **4 EX-TENTS** in A and B, adjacent dot zero, area **16 square EX-TENTS**, and CENTER at the centroid. A is **(5.498361316, 1.63, −.955886196)**. B is **(8.498361316, 4.064113804, −1.23)**. Both ordered corners and center return under native CardRelationings. The evidence records the signed U/V/normal and full reciprocal corners. The two signed U edge midpoints at −2 and +2 are analytical finite bounds from the invariant center. The selected FOLDING/OUT/TOWARD HERE tip and its authorized extent remain pending. Keep the structural .01 FIVE increment, its own origin, the four Harbor corners, the Perch, and the physical Monitor/Slate in their actual named offices. No matching installed Mouthing/inlet/outlet through Slate or Table stock mapping is recovered for this Harbor receipt. [Tail B signed stages][tail] · [Native Perch][perch]
+
+The candidate CENTER→own Pointer is a **qualified finite Monitor MISS**. The plane cut in A is **(5.426985604, 1.63, −1)**, at t **.028569011**, UV **(1.106746401, .1925)**, and **.426985604** beyond the finite X edge. Reverse gives t **.971430989**, recovering the same point. B returns **(8.426985604, 4.02, −1.23)**. The miss limits physical claims while leaving the signed computational comparison available.
+
+## The missing provenance is at the consumer
+
+The exact native CENTER stage already carries accepted registration, signed center and corners, recipient owner frame, current directed receipt and pathway/TERM fields. The existing visual producer refuses an unsupported CENTER target. Supplying the staged center and a different registration alongside an otherwise valid civic COB target yields the same local visual result in either case. The read therefore cannot attest the incoming receipt. On the served predecessor the connected fresh-contact guard, local signed Table lift/Return and both Hailing directions with recipient-local finite SIX were independently exercised. Native CENTER staging refused foreign owner, wrong center, stale TERM and reverse direction. The acquired material course remained exact at TURN 1. Broader card fields differed, and the native CENTER stage read itself preserved the sampled Standing rows. XXVI separately observed an explicit private Return preserving the same accepted registration. [Native CENTER producer][center] · [Visual input path][visual] · [XXVI’s connected return][xxvi]
+
+FOR Gobbs through XXVI, validate the same current receiving frame, selected extent, TERM and accepted registration against the existing Harbor stage, then pass the signed square plus the selected point into the own COB read and return those same addresses on local Return. One ordinary read of the same receipt with wrong owner/chart/frame/revision and altered registration controls would close this boundary. Keep explicit private Hailing Return separate, the Monitor MISS visible, and all material election through the existing fresh-contact and Cross LOCK course.
+
+## Two 1.5-EX-TENT Wrist legs
+
+| Source or trial | Measured disposition |
+| --- | --- |
+| Native Table support | Two actual vertical 1.5 segments run **(6,0,−2)→(6,1.5,−2)→(6,3,−2)**. Both are **below** structural Table. The final .02 is the finished Table offset. The cabinet UP BY office supplies no Wrist support. |
+| Native Perch optical source | Eye→structural Table is **3.446287858**; Seat→Table **3.741657387** and Groundward Post→Table **4.358898944**. The separate native optical leg **FROM** structural Table extends **1.5** to **(7.305752794, 3.596293776, −1.564749069)**. None of those incoming owner origins provides a native 1.5 Wrist leg. |
+| Bounded straight and upstanding comparisons | Truncating the incoming optical line to 1.5 starts at **(4.694247206, 2.403706224, −2.435250931)**. Extending optically produces chord **3.000000000** with zero bend. Continuing along registered Table up to **(6,4.5,−2)** gives **66.576194°** bend and **2.507764209** chord. Both develop **3.000000000** with native A/B inverse. The truncated origin is a PRETEND trial point. |
+| Actual finite controls | Both trial centerlines cross the Table planes within the filed bore. The optical section is **.046164637** radial at each y=2.98 and y=3.02 cut for the straight case, leaving a conservative **.272294475** clearance to the filed bore polygon. This is a line comparison; no load, body, or mounted contact is established. The same archived Wrist remains **.400000000 past** the Sleeve exit and **.321753011 off axis**. Sleeve radius, Wrist clearance, same-owner Seat-to-Wrist registration and supported FOLDING remain unbound. |
+
+Recommend keeping THREE as a bounded trial. The first required operand is an actual owner-local Wrist origin and directed bearing into a registered finite Table joint, before fitting or appointing a length. [Executed measurements](evidence.json)
+
+## Carry-forward
+
+**Closed in scope:** signed 4 × 4 Harbor and CENTER, reciprocal chart geometry, predecessor own visual/Table read and distinct addressed Hailing/CENTER registrations. **Qualified refusal:** exact Monitor miss and archived Sleeve/Wrist fit adverse. **Unbound first joint:** accepted CENTER into visual provenance, installed Sleeve and proposed owner-local HERE-to-Table Wrist leg. **Carried without new replay:** original Gallery, Station 24 Pan −.15, CUP +2.69 finite MISS, separate structural .01, TWELVE and Motor face ledger, curved Road and Water Table MISS, A04 Gauge +.756992307 MISS, the adjacent PIN witness and the still-unbound same-occurrence second PIN/finite Groundward receiver. ONE Flag XXVI; ONE Rod last evidenced Head A at S; Human STOP. This round ran exact native geometry and producer comparisons and no material writer.
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d1eac6869cdcc044144c06514715bdfdfd29251e/docs/correspondencing/conjoint-cr202-five-observationing-harbor-center-clipping-wrist-trial-2026-12-23.md
+[receiving]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8018567845
+[tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/24583fef27b775a9ad92aa4801c33da3ea7bfee5/docs/engineering/hardening-appliance-hallway/earline-tail-cr201-replay.json
+[perch]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/83f6d13de4b16155d486600b68b6d30a748a1427/lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex#L82
+[center]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/83f6d13de4b16155d486600b68b6d30a748a1427/lib/public_situation_machine_turn_zero/architecture/re_seating_through_six.ex#L42
+[visual]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/83f6d13de4b16155d486600b68b6d30a748a1427/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L3258
+[xxvi]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8017021956
