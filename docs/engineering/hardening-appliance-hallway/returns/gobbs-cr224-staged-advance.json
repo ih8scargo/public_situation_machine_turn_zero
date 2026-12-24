@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "e06d49bdd47870445f65a9b6f28a12f17c4af8f1",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr224-staged-advance.json"
+  },
+  "candidate": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The accepted stage retains the separately authored supplier and recipient source offices alongside the native signed .39 sequence and its fixed comparison Tail."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "The existing Purchasing and Harbor carry M/W signed appearances, lexical THIRTEEN, U13 and the Helical pitch. Finite receiver, elevation interpolation and actual successor remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "15 focused ExUnit and 336 JavaScript. Exact signed three advances and inverse, separate W→CENTER chord, same source and local own File guard, native U13 and signed 17-position helix.",
+      "evidence": {
+        "commit": "03dbc5ec4a3a2134a5ec41aa91385d8ec7d14bf8",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr224/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr224-staged-advance",
+      "served": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20",
+        "AC-47"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact ordinary NINTH Harbor, two authenticated directed pairs, reciprocal chart starts, held supplier Tail and original comparison Tail, distinct source and recipient TERMS, ordered stage reread and exact reload, withdrawal/foreign/wrong direction/wrong CENTER refusal. Recipient material TURN 0.",
+      "evidence": {
+        "commit": "03dbc5ec4a3a2134a5ec41aa91385d8ec7d14bf8",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr224/qualification.json"
+      }
+    }
+  ]
+}
