@@ -1,0 +1,7 @@
+# CR-212 · Inspectioning-er Mobs · ZEROETH Receiving Return
+
+Received the exact Human-delivered CR-212 PRINT FOR independent comparison of the old and corrected working Bar, the authorized connected witness, and a first-source matrix for two-depth PRETEND recurrence. This is a companion to CR-210 and CR-211. [CR-212 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/78dae2a57309a1b06a4b24875c4f6fe982b429be/docs/correspondencing/conjoint-cr212-recursive-wrist-five-pointmenting-2026-12-24.md)
+
+The independent CR-209 connected replay has since completed on `45e0837b512e430260ade6f780f2e1d4a2a17000` with two disposable owners. Both Returns held at acquired TURN 1. Its fixture authorization applies to exact CR-209. The separately named CR-210 candidate is `efd8c43c8096306210ddbd3fe4cd6129810e9073`. The native local comparison is scoped separately from the candidate connected lane. [CR-209 fixture Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4eae7943a265609933f979766f84d4ec8e151b02/docs/correspondencing/inspectioning-er-mobs-receiving-cr209-connected-fixture.md) · [CR-210 candidate Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b8c201179e23c7c8ed83e0495511e1949785c659/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr210/worked-native-fitment.md)
+
+Gobbs retains sole integrated executable custody. ONE COB, ONE Flag and ONE Rod retain their witnessed dispositions. All consequential holds carry. **AT REST YELLOW.**
