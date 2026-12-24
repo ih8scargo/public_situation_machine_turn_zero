@@ -1,0 +1,260 @@
+{
+  "candidate": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+  "enteringSeal": "8357edada0f757ea29995453e00c4685137ba628",
+  "enteringCandidate": "6869664f755e2b7341b29e4cdc1a58e34339532d",
+  "native": {
+    "tests": 18,
+    "failures": 0
+  },
+  "javascript": {
+    "tests": 336,
+    "failures": 0
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "check": "test/browser/cr229_bar_tongue.mjs",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "build": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+    "evidence": [
+      {
+        "charts": [
+          {
+            "chart": "B",
+            "station": 1,
+            "turn": 1,
+            "oneElection": true,
+            "wrongOwnerAndStaleRefused": true
+          },
+          {
+            "chart": "A",
+            "station": -1,
+            "turn": 1,
+            "oneElection": true,
+            "wrongOwnerAndStaleRefused": true
+          }
+        ],
+        "exactReload": true,
+        "crossRefusal": "Recover the exact authored File and elected same-Pocketing prospect.",
+        "prepared": {
+          "chart": "B",
+          "sameTongue": true,
+          "orderedCorners": 4,
+          "turn": 1,
+          "refusedSweep": "Recover the saved ROOMING receiver election and PINNING reference.",
+          "lockRetained": true,
+          "cancelled": true
+        }
+      },
+      {
+        "charts": [
+          {
+            "chart": "A",
+            "station": -1,
+            "turn": 1,
+            "oneElection": true,
+            "wrongOwnerAndStaleRefused": true
+          },
+          {
+            "chart": "B",
+            "station": 1,
+            "turn": 1,
+            "oneElection": true,
+            "wrongOwnerAndStaleRefused": true
+          }
+        ],
+        "exactReload": true,
+        "crossRefusal": "Recover the exact authored File and elected same-Pocketing prospect.",
+        "prepared": {
+          "chart": "A",
+          "sameTongue": true,
+          "orderedCorners": 4,
+          "turn": 1,
+          "refusedSweep": "Recover the saved ROOMING receiver election and PINNING reference.",
+          "lockRetained": true,
+          "cancelled": true
+        }
+      }
+    ]
+  },
+  "carriedHarbor": {
+    "check": "test/browser/cr224_staged_advance.mjs",
+    "runnerDifference": "Loopback port 4375 was used in place of the existing witness port 4374.",
+    "build": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      }
+    ]
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "18 focused ExUnit and 336 JavaScript on identical operative/native test sources and scoped local Invariants."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Joined ordinary Tongue and prepared Cross witness on exact candidate. Two owners both charts; exact persisted selection, signed same-source Cross, expected missing ROOMING/PINNING refusal, retained lock, cancellation, unchanged TURN. Separate Harbor regression on same candidate."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Exact independent CR-228 and entering four-context Bar verification banked. Independent successor replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate and readback follow the held seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preflight, local scoped and existing Hallway safeguards. No fitted or consequential operation inferred."
+    }
+  },
+  "unexecuted": [
+    "Three elected one-held/two-variable Lockings",
+    "Same-election below-Detent PRETEND and completed RE-STEP from this current successor receipt",
+    "Acquired FOUR/CENTER-to-Road mark mapping",
+    "Independent exact successor replay"
+  ]
+}
