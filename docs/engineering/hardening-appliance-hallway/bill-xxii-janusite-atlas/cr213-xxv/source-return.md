@@ -1,0 +1,34 @@
+# CR-213 · Bill Green XXV · Held Seat and reciprocal SEVENTH Return
+
+**B-first · AT REST YELLOW.** Documentary coordinate arithmetic and source inspection on exact candidate `efd8c43c8096306210ddbd3fe4cd6129810e9073` and the filed SEVENTH archive. Connected candidate, actual W/M and the two qualified successor packets remain separate witnesses.
+
+| Stage | Recovered source and reciprocal check | First unbound operand |
+| --- | --- | --- |
+| Held Seat and originating reference | Civic World Seat `(3,1,-3)` maps to B `(6,2.02,-.60)`. Sacral PITTONING stays `(3,1.10,-3.175)` in World. The registered hip order is L–S–R, with equal World hip heights. The Seat and sacral are fixed through the trial. Gallery yaw is separate from the lower computational pivot. | The owner-local Stanchion/Seat-to-bodily pose and Camera WITH Eye transport for the exact Holding, File revision, TURN/TERM and selected SEVENTH. |
+| First hypothetical PRETEND depth | Gobbs's filed ROOMING/01 preparation at source TURN 0 carries center B `(7.160935949,2.969856685,-1.23)`, ordered footprint, Door bearing and Road `rooming:pretend/01/road/1`. Gobbs reports opposite ±10° Regard preserves the frame and byte-identical cards, with no acquired TURN. The separate /02 SEVENTH archive carries the acquired TURN 1→2 predecessor relation, bearings 50.710593137°→49.460593137°, and one filed ordered four-corner transfer. | An eligible same-owner, same-phase transport joining the oriented hip THREE and selected SEVENTH to the former FIVE finite Opening and Finger/Sleeve in this prospect. The five elected purchases, mounted Wrist root/bearing, thickness and clearance are unbound. The /02 material frame and /01 comparison carry different source identities. |
+| Second hypothetical PRETEND depth | The second filed center on the same /01 Road is B `(8.498361316,4.064113804,-1.23)`; the signed interval reverses from +1.728035085 to −1.728035085 EX-TENTS. It supplies an adjacent comparison. Require the next local Regard and Center to carry the exact first Opening, oriented SEVENTH, signed Line/developed address, acquisition snapshot and originating Stanchion. | The eligible first antecedent and a second selected same-owner prospect, joined by revision, Holding, File and TURN/TERM. Ordered finite receiving, Wrist, renewed Hand frame and independently operative FIFTH are unverified at both depths. |
+
+[Registered civic landmarks and Monitor](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/efd8c43c8096306210ddbd3fe4cd6129810e9073/priv/grounding/eighteenth/civic-registration.json) · [/01 scope and native refusals](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6d41c9308396fb73f400845e62f806226bab21e1/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr212/interim.md) · [/02 archived exact evidence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d01114196d8c2cb6122ccb5111febc6752600dd7/docs/engineering/hardening-appliance-hallway/gobbs-camera-monitor-incidence/hip-sacral-verification.json)
+
+## Signed pitch, order and adverse controls
+
+I applied the PRINT's −45° comparison about the registered sacral X axis and inverted B back through that trial. The two hip heights become 1.194271637228 and 1.237247368617 in World, with signed-UP R−L +.042975731389 EX-TENT. B Z ordinates are −.794271637228 and −.837247368617, and B UP is `(0,0,-1)`. Both hips rise. The opposed +45° trial reverses the relative order. Reapplying −45° would produce the distinct −90° result, signed-UP R−L +.060776862183. Carry the accomplished orientation at the next depth and require a distinct election before any further rotation.
+
+The B vector map is proper, with determinant +1. I inverted the filed SEVENTH source and carried corner rows separately and kept their order. These are the two corner arrays of one archived transfer, with inverse chronology retained at the /02 terminal. They do not establish two inherited PRETEND frames. The native transfer applies the ordered elected basis actions before transporting the corners. For an eligible depth pair, require the child antecedent to name the exact parent Opening, source and signed frame. Swapping the openings or reversing chronology fails that identity check even where the chart inverse closes. Keep the CR-212 equal-length double point map adverse. The filed /01 wrong-Door and outside refusals and /02 stale TERM, foreign Holding and reversed-corner refusals retain their original scopes.
+
+The civic Monitor supplies plane and stock. The archived /02 optical hits are Eye and Light incidence at the selected material face. Neither recovered source binds all five ordered W/M stroke points to both the specific Plan and Monitor-to-Seat views. Full W/M therefore remains unbound. For a view-only half-roll comparison, negate both in-plane view axes together about the viewing normal and keep physical points and labels fixed. An actual material twist requires its own signed axis, angle and occurrence. No stroke coordinates were inferred.
+
+[Chart source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/efd8c43c8096306210ddbd3fe4cd6129810e9073/lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63-L93) · [Ordered SEVENTH transfer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/efd8c43c8096306210ddbd3fe4cd6129810e9073/lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex#L566-L591) · [Terminal guard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/efd8c43c8096306210ddbd3fe4cd6129810e9073/lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex#L73)
+
+CR-210 corrected Bar candidate and CR-212 reciprocal control carry. Ordered 26 OVER 25, U17 metric reserve, actual E14 Head/Post/SEAM, finite E25 support, common bodily BOBBINING and occupied passage remain held. No connected native replay or material change was performed in this round.
+
+Independent source arithmetic readback (angles, World hip heights, B hip points, signed-UP difference):
+
+`\`\`text
+-45 [1.1942716372275552, 1.2372473686166954] [(6.187101451878825, 1.8261345522377073, -0.7942716372275552), (5.842418738324553, 1.8691102836268474, -0.8372473686166954)] 0.042975731389140126
+45 [1.1188654477622921, 1.075889716373152] [(6.187101451878825, 1.9392716372275554, -0.7188654477622921), (5.842418738324553, 1.9822473686166955, -0.675889716373152)] -0.042975731389140126
+-90 [1.1533202279143249, 1.2140970900977501] [(6.187101451878825, 1.7649999999999997, -0.7533202279143248), (5.842418738324553, 1.7649999999999997, -0.8140970900977501)] 0.06077686218342526
+source_corners inverse 1.1102230246251565e-16
+carried_corners inverse 4.440892098500626e-16
+seat (6, 2.0199999999999996, -0.6)
+`\`\`
