@@ -2219,3 +2219,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ## XXVI · ZEROETH Standing Up after CR-209
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-standing-up-after-cr209-xxvi.md) · Successor recovery at Issue 36 with ONE Flag FOR Projectioning OVER ACROSS. AT REST YELLOW · Human STOP.
+
+## XXVI · CR-210 · ONE COB and signed finite support
+
+[ZEROETH Receiving Return](bill-xxii-janusite-atlas/receiving-cr210-xxvi.md). Source-only Invariants preflight passed. Independent native and ordinary connected replay are held on runtime readiness.
