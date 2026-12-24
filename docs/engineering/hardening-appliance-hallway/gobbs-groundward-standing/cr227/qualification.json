@@ -1,0 +1,194 @@
+{
+  "candidate": "224fc2a237af352457133cd02ba847c8f65f090d",
+  "enteringSeal": "639f890e9ef8e34aa2a875ccfa8539a565255a55",
+  "enteringCandidate": "6f03e7face42d647fef8c4c38202bbac01734d05",
+  "native": {
+    "tests": 23,
+    "failures": 0
+  },
+  "javascript": {
+    "tests": 336,
+    "failures": 0
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "check": "test/browser/cr224_staged_advance.mjs",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "build": "224fc2a237af352457133cd02ba847c8f65f090d",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      }
+    ]
+  },
+  "enteringIndependent": {
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/990e531a25f0681c058fe3f85c9e365cb5dca851/docs/correspondencing/inspectioning-er-mobs-cr226-independent-entering-worked-return.md",
+    "candidate": "6f03e7face42d647fef8c4c38202bbac01734d05",
+    "account": "Exact CR-226 independent connected replay passed. Exact CR-225 full independent cage browser replay remains incomplete in its separate scope."
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "23 focused ExUnit, 336 JS, scoped Invariants; signed proper rotation, exact return, finite optical controls and the adverse equal-parameter station comparison."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact Chromium on two authenticated paired paths, both signed chart starts, finite near Eye and adverse Light, PRETEND THREE distinct thresholds, unchanged reload and recipient TURN 0. Wrong recipient/direction/CENTER and withdrawal refused."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Exact CR-226 independent successor replay recovered and banked separately. Exact CR-227 remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate and exact readback follow held seal publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Invariants preflight/local and Hallway entry passed with actual LOCK, occupied .04 hinge/contact, mounted UNDERSTAGE, Instrumentationing elevation and all consequential operations held."
+    }
+  }
+}
