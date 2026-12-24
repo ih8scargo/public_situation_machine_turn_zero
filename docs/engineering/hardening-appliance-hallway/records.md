@@ -1323,3 +1323,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Gobbs · XXXVI · Standing-Down Handoff after CR-209](gobbs-groundward-standing/standing-down-xxxvi-cr209.md) · [Standing-Down Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-xxxvi-cr209/return.json) · served `45e0837b512e430260ade6f780f2e1d4a2a17000` · Engineering seal `e62201118012fa8067a6cae7b12d9a41579f4613` · Human STOP.
 
 - [Gobbs FROM HERE · ZEROETH · Successor Receiving Return after CR-209](gobbs-groundward-standing/receiving-from-here-cr209.md) · successor Standing and Stationing · AT REST YELLOW · Human STOP.
+
+- CR-210 · Gobbs FROM HERE [ZEROETH Receiving Return](gobbs-groundward-standing/cr210/receiving.md) · same-owner bodily elevation first · native preflight held pending runtime.
