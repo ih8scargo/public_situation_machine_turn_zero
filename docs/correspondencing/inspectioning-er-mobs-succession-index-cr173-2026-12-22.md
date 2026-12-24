@@ -35,7 +35,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 
 ## Independent Worked Return · CR-230
 
-[Inspectioning-er Mobs · CR-230 Worked Return](inspectioning-er-mobs-cr230-independent-worked-return.md) · Exact entering Gallery Door, signed finite controls and historical 180° TWIST checked. The current owner-local Door-to-TOE join remains held. CR-229 successor evidence stands at its separately recorded scope. CR-210 remains held before its own preflight.
+[Inspectioning-er Mobs · CR-230 Worked Return](inspectioning-er-mobs-cr230-independent-worked-return.md) · Exact entering eight-Door Gallery and historical 180° TWIST checked. The current owner-local Door-to-Toe join remains held. The exact CR-229 successor passed both owner/chart starts on fresh retry, including ordinary Tongue, prepared LOCK and saved receiver/PINNING refusal. Separate directed Harbor passed.
 
 
 ## Incoming Human Appointmenting · CR-230
