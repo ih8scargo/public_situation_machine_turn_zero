@@ -2293,3 +2293,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-224 Worked Return](bill-xxii-janusite-atlas/cr224-worked-xxvi.md) · Three .13 advances, M/W, U13 and helical BOBBINING.
 
 [XXVI CR-225 Receiving Return](bill-xxii-janusite-atlas/cr225-receiving-xxvi.md) · Two Toe Stitchings, signed CUBICAL faces, SEVENTH and Conditioning.
+
+[XXVI CR-225 Worked Return](bill-xxii-janusite-atlas/cr225-worked-xxvi.md) · Two Toe Stitchings, signed CUBICAL faces, SEVENTH and Conditioning.
