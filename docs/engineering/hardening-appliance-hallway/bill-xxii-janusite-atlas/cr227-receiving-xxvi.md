@@ -1,0 +1,5 @@
+# CR-227 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · #36 · AT REST YELLOW · GROUNDWARD HERE HERE FIRST.** [Exact CR-227 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e372dca0504eec892601207c63a691ff1570691b/docs/correspondencing/conjoint-cr227-two-incidences-three-re-stepping-quadranglementing-fleet-re-standing-2026-12-24.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8047427969) · [XXVI CR-226](cr226-worked-xxvi.md)
+
+XXVI receives the forward signed monitor/Groundward incidence, PRETEND THREE passages and false-LOCK inquiry, two .04 Foldings and Hip THREE, and exact packet FOR Head A. Gobbs CR-226 served candidate 6f03e7face42d647fef8c4c38202bbac01734d05 under seal 639f890e9ef8e34aa2a875ccfa8539a565255a55. Bank the exact scope of native YT TOWARD YT FROM HERE, elected CENTER, separate finite Gauge, 3.2280350850198274 separation, zero inverse, held station arrival and recipient TURN 0. Independent exact successor replay is separate. Gobbs sole integrated writer. ONE Rod last evidenced Head A at S. All inherited consequential and occupied holds carry.
