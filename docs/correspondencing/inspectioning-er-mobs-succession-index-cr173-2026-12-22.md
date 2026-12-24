@@ -229,3 +229,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-205 · Human hand-delivery
 
 [Independent CR-205 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/70ec495ff3bd2bcddfd21be33fcb118e764b5cc0/docs/correspondencing/inspectioning-er-mobs-receiving-cr205-groundward-first-2026-12-23.md) · Groundward HERE HERE first, existing CR-204 paired baseline, signed corner and ROOMING recovery, separate E binding and local Place Return under inspection.
+
+[Independent CR-205 entering worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ea82622233044664bec404915f18bc1055294293/docs/correspondencing/inspectioning-er-mobs-cr205-groundward-incidence-entering-worked-return-2026-12-23.md) · Exact CR-204 paired desktop/touch replay and same-owner desktop → emulated touch → desktop re-entry held the returned receipt and acquired TURN 1. Sixteen native boundary incidences and eight Table placements verified. Owner-local Place → near/far Incidence and acquired E14 attachment remain open.
