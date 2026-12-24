@@ -1194,3 +1194,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-199 · Head A Water Table and curved Road at S](earline-head-cr199/README.md) · Signed Cornering, retained Mark interval, exact forward-only control and held Cup/Horn.
 
 - **CR-199 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr199-inspection.md).
+
+- **CR-200 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr200-receiving.md).
