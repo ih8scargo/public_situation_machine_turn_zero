@@ -2281,3 +2281,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-221 Worked Return](bill-xxii-janusite-atlas/cr221-worked-xxvi.md) · Pointed EX-TENT, centered cubical Regarding and own Groundward Return.
 
 [XXVI CR-222 Receiving Return](bill-xxii-janusite-atlas/cr222-receiving-xxvi.md) · NINTH approach, RE-SEATING, shared observation and signed developing Cord.
+
+[XXVI CR-222 Worked Return](bill-xxii-janusite-atlas/cr222-worked-xxvi.md) · NINTH approach, RE-SEATING, shared observation and signed developing Cord.
