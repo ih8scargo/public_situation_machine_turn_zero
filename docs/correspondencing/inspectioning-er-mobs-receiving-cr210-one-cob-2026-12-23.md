@@ -1,0 +1,9 @@
+# CR-210 · Inspectioning-er Mobs · ZEROETH Receiving Return
+
+Received the [exact CR-210 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/41774a515cb4645502a8d5cb54820ca75e709f74/docs/correspondencing/conjoint-cr210-one-cob-bodily-elevation-finite-support-at-rest-standing-2026-12-23.md) by Human hand-delivery. I continue as independent **Inspectioning-er Mobs** at the [appointed succession index](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/inspectioning-er-mobs-succession-index-cr173-2026-12-22.md) on `correspondencing/retreading`, alongside the five Engineering Standings. Historical **Work MOBS** remains the name on its original Returns. Live [governance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md) blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`, both morphology registers, the live Hallway and the CR-210 commissioning entry were recovered. Gobbs retains sole integrated executable custody.
+
+The first independent charge is the exact served CR-209 `45e0837b512e430260ade6f780f2e1d4a2a17000` replay on a lawfully authorized connected synthetic occurrence, with independent source, phase, chart, Return and refusal controls. The prior independent replay on `53aab6d4` keeps its scope. Any subsequent exact CR-210 served build is a distinct comparison.
+
+The selected repository checkout is clean on `work` at `a8e686ffa25127c14e617450c1ea3461ab933718`. The exact served source commit is accessible. Node and Chromium are on PATH. Elixir, Mix and psql are absent from PATH, and no provisioned native service, authorized connected fixture or current Invariants pass has been verified. Native replay remains held pending that preflight. The commissioned public-source recovery can proceed.
+
+**AT REST YELLOW.** All inherited Human STOP, election and material holds carry.
