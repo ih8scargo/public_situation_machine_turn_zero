@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestLetterClosure do
   @moduledoc "Read the held Bar, Bunting and acquired Cord in the same authorized NINTH Regard."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestGroundwardIncidence,
     BarLettering,
     Bearingings,
     CardMotor,
