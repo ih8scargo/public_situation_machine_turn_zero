@@ -225,3 +225,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-204 · Human hand-delivery
 
 [Independent CR-204 Return · Own Tupleship and the TWO COB Standings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31cfbfcdb641e4b3590463988d86bd6e37a30f9f/docs/correspondencing/inspectioning-er-mobs-cr204-own-tupleship-build-direction-2026-12-23.md) · Exact CR-202 independent desktop keyboard and emulated-touch replay passed in both signed charts on two separately authorized opposite directions. Same accepted registration held through both Returns and TURN stayed at ONE. The next build joint is owner-local Groundward HERE HERE and Table/Opening into the working receipt-bound clip, then one-side articulation with the other held. Paired Wrist trials proceed alongside.
+
+## CR-205 · Human hand-delivery
+
+[Independent CR-205 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/70ec495ff3bd2bcddfd21be33fcb118e764b5cc0/docs/correspondencing/inspectioning-er-mobs-receiving-cr205-groundward-first-2026-12-23.md) · Groundward HERE HERE first, existing CR-204 paired baseline, signed corner and ROOMING recovery, separate E binding and local Place Return under inspection.
