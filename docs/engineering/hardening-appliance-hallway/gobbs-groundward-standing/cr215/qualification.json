@@ -1,0 +1,84 @@
+{
+  "candidate": "adfc2c09916b520b063cf6e73173a5662fa71918",
+  "checked": {
+    "exunit": {
+      "tests": 801,
+      "failures": 0,
+      "skipped": 1
+    },
+    "javascript": {
+      "tests": 336,
+      "failures": 0
+    },
+    "ordinary": {
+      "route": "/machine/at-rest",
+      "profile": "cr215-groundward-registration",
+      "check": "test/browser/cr215_groundward_registration.mjs",
+      "channel": "loopback Phoenix with separate migrated database and disposable Cabinet",
+      "viewport": [
+        1280,
+        920
+      ],
+      "ownerChartCombinations": 4,
+      "exactReturn": true
+    },
+    "directed": {
+      "route": "Grounding.harbor_exchange/5 · stage-center",
+      "bothDirectedAuthorizations": true,
+      "ownerChartCombinations": 4,
+      "phases": [
+        "acquired supplying File",
+        "authored PRETEND receiving File"
+      ],
+      "sameDirectionChartInvariantReference": true,
+      "oppositeDirectionDistinctReference": true,
+      "finitePreparedReceiverCorners": true,
+      "returnDisplacement": true,
+      "stageRepeatedExactly": true,
+      "readPreservedBothOwnerRows": true,
+      "refused": [
+        "sender acting as recipient",
+        "wrong center",
+        "unknown chart",
+        "unelected direction"
+      ],
+      "fixturePattern": "test/browser/cr130_fixture.exs · guarded synthetic RE-STEP, ordinary authored Filing and native Harbor",
+      "reproduction": [
+        "Use a separate psm_thirtieth_restep_ database and private Cabinet. Prepare the existing synthetic constitutionally guarded RE-STEP profile before registration.",
+        "Run the existing profile, author, operate and acquire sequence for two disposable owners, then appoint each owner's Harbor. Save fresh authored ONE and TWO in each current receiving frame.",
+        "For each direction build the acquired selection with bearing provision, start 3, count 8, then inquire, fashion, prepare and hail with includeSection. Accept from the recipient using metadata and receive-hailing.",
+        "Pass the accepted receipt registration and projected own_two in charts A and B to stage-center. Compare groundward_registration across charts, exact retries, four receiver corners, separate applying Folder/File receipts and both saved rows across the reads."
+      ]
+    },
+    "ancestry": {
+      "nativeCheck": "test/public_situation_machine_turn_zero/grounding/groundward_registration_test.exs",
+      "secondChildParentAndAntecedentJoined": true,
+      "siblingDistinct": true,
+      "matchingProfilesDidNotCoalesce": true,
+      "scopeSessionAndRevisionRefusals": true,
+      "materialTurnDuringRead": null
+    }
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "801 ExUnit tests, zero failures, 1 skipped. All 336 JS checks passed. Both authorized directions in A and B passed in the guarded native fixture with owner rows and TURN intact during each stage read."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact candidate served from isolated loopback Phoenix. Two authenticated owners and both charts exercised the existing ordinary authored Groundward Plane Register with equal template geometry and distinct occurrences. Exact A Return passed. The paired stage was exercised in the separate native run."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "CR-209 independent exact connected replay remains banked at predecessor scope. New exact independent connected replay remains separate."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Remote readback follows publication of this exact evidence and pointer."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Native dependency preflight and Hallway entry readback passed. The Invariants local course passed. No protected source or checker changed."
+    }
+  }
+}
