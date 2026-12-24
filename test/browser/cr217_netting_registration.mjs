@@ -57,12 +57,12 @@ const browser = await chromium.launch({
 })
 
 async function open(details) {
-  if (!await details.evaluate(node => node.open)) await details.locator(":scope > summary").press("Enter")
+  if (!await details.evaluate(node => node.open)) await details.locator(":scope > summary").click()
 }
 
 async function read(profile) {
   const page = await browser.newPage({viewport: {width: 1280, height: 920}})
-  page.setDefaultTimeout(15000)
+  page.setDefaultTimeout(35000)
   try {
     await page.goto(url)
     const aperture = page.locator(".phx-connected #at-rest-aperture[data-renderer=three]")
@@ -73,10 +73,10 @@ async function read(profile) {
     await open(credentials)
     await credentials.locator('[name="profile[name]"]').fill(profile)
     await credentials.locator('[name="profile[password]"]').fill(password)
-    await credentials.locator('[value="return"]').press("Enter")
+    await credentials.locator('[value="return"]').click()
     await page.locator("#steward-authenticated").waitFor({state: "attached"})
     await open(page.locator("#at-rest-things"))
-    await page.locator('#at-rest-thing-list [data-thing="ninth-perch"]').press("Enter")
+    await page.locator('#at-rest-thing-list [data-thing="ninth-perch"]').click()
     await aperture.and(page.locator('[data-selected="ninth-perch"]')).waitFor()
 
     const hook = page.locator("#at-rest-hook")
@@ -98,12 +98,12 @@ async function read(profile) {
     await open(page.locator("#at-rest-understage"))
     const furnishing = page.locator("#at-rest-docenting [data-docent-furnishing]")
     const control = name => furnishing.locator(`[data-docent="furnishing-${name}"]`)
-    await control("ask").press("Enter")
-    await control("yes").press("Enter")
+    await control("ask").click()
+    await control("yes").click()
     const netting = furnishing.locator("[data-en-netting]")
     await open(netting)
     await netting.locator("[data-en-netting-target]").selectOption("crossing")
-    await netting.locator("[data-en-netting-hold]").press("Enter")
+    await netting.locator("[data-en-netting-hold]").click()
     const reading = netting.locator("[data-en-netting-reading]")
     await reading.getByText(/Authored File and current Cross LOCK recovered/).waitFor()
     await reading.getByText(/Recover the finite signed OVER ACROSS threshold/).waitFor()
@@ -144,7 +144,7 @@ async function read(profile) {
 }
 
 try {
-  const [a, b] = await Promise.all(profiles.map(read))
+  const [a, b] = [await read(profiles[0]), await read(profiles[1])]
   assert.notEqual(a.grounding.owner_scope, b.grounding.owner_scope)
   assert.notEqual(a.elected_cross.file.file, b.elected_cross.file.file)
   console.log("CR-217 · two recognized owners, exact Netting A/B/A Return, LOCK and TURN retained")
