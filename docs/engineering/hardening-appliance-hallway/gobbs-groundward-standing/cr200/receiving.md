@@ -1,0 +1,5 @@
+# CR-200 · Gobbs Receiving Return
+
+Received directly from the Constitutioning Human. Gobbs continues Groundward at ordinary seated NINTH. Recovered the sealed CR-199 worked Return `24604191fe1d40d60d1628dd0ed65633d372458a` and the live Bulletin Board and CR-002 locality at `322d0d90d3568af3d42759851fd95dcd93ed4ab2`. Continue the actual native held Crossing, Water Table, curved Road, existing Finger/Pittoning and source-owned sensory and executive offices. [CR-200 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b2c1c791f7c710cea0ec9765fe32f0742c64b23b/docs/correspondencing/conjoint-cr200-standing-sleeving-wrist-pittoning-embodied-cob-receiving-2026-12-23.md) · [CR-199 Return](../cr199/return.md)
+
+Keep ONE Flag XXVI, last evidenced ONE Rod Head A at S, existing material writer and Human STOP. Retain source-local archived limbs and separately held physical support. Verify ordinary lift, fresh contact and separate election without reassigning the owned HERE, source or inherited guards. File the carry-forward ledger and exact partial Return.
