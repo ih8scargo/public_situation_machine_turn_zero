@@ -12,6 +12,8 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 
 [Inspectioning-er Mobs · ZEROETH Receiving Return](inspectioning-er-mobs-receiving-cr209-same-build-replay.md) · Exact `45e0837b` replay appointed FOR SIX subject to native readiness, independent Invariants and lawful fixture. Consequential holds carry.
 
+[CR-209 · Same-build native Interim Worked Return](inspectioning-er-mobs-cr209-same-build-native-interim-return.md) · Native Chart B duplicate point transform reproduced on exact `45e0837b`. Local scope passed. Connected replay awaits the matching authorized two-owner fixture. AT REST YELLOW.
+
 ## Incoming RE-STANDING after PSM environment verification
 
 [Inspectioning-er Mobs · ZEROETH Receiving Return](inspectioning-er-mobs-re-standing-receiving-after-psm-verification.md) · Independent Standing recovered by direct Human appointmenting. Exact same-build CR-209 replay awaits subsequent Human appointmenting. CR-210 remains held before Invariants preflight. AT REST YELLOW.
