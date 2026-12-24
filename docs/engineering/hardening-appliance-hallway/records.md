@@ -2255,3 +2255,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-215 Receiving Return](bill-xxii-janusite-atlas/cr215-receiving-xxvi.md) · Groundward HERE HERE, THERE–HERE ENGAGING-MENTING and owner-local ancestry.
 
 [XXVI CR-215 Worked Return](bill-xxii-janusite-atlas/cr215-worked-xxvi.md) · Groundward HERE HERE, THERE–HERE ENGAGING-MENTING and owner-local ancestry.
+
+[XXVI CR-216 Receiving Return](bill-xxii-janusite-atlas/cr216-receiving-xxvi.md) · NINTH Annex, twenty Motor faces and FOUR Roller Feet under Registrationing HOLD.
