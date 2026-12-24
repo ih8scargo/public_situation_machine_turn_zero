@@ -1,0 +1,60 @@
+{
+  "entryIntegrated": "224fc2a237af352457133cd02ba847c8f65f090d",
+  "exitIntegrated": "224fc2a237af352457133cd02ba847c8f65f090d",
+  "changedExecutablePaths": [],
+  "officesInspected": 6,
+  "newPersistedNativeJoins": 0,
+  "sourceLines": {
+    "lib/public_situation_machine_turn_zero/architecture/card_motor.ex": [
+      173,
+      1595
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_purchasing_surfacing.ex": [
+      52,
+      98
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_involuming.ex": [
+      55,
+      164
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex": [
+      82
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/continuity_production.ex": [
+      142,
+      215
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_material_regard.ex": [
+      163
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex": [
+      252
+    ],
+    "lib/public_situation_machine_turn_zero/grounding.ex": [
+      2614
+    ]
+  },
+  "firstMissing": {
+    "orderedLines": null,
+    "commonSquareBinding": null,
+    "installedCrossing": null
+  },
+  "nativeWitness": {
+    "path": "test/public_situation_machine_turn_zero/grounding/groundward_registration_test.exs",
+    "seed": 255419,
+    "tests": 4,
+    "failures": 0,
+    "stage": "prepared and locative",
+    "initialAttempt": "Disposable test database absent; created and migrated before clean rerun",
+    "ordinaryGroundwardOwnerChartContexts": 4,
+    "involumingOwnerChartContexts": 2,
+    "connected": "unexecuted"
+  },
+  "governanceBlobs": [
+    "0da81fce5a9ea30c3f80327ba69382cf193ab1ad",
+    "223bca8321a6ebdfa6acb4293d91d81b9c854d1d",
+    "634750a5c09c9e85eebeba64ce509a6d562cf3af",
+    "1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca",
+    "b5e01541a9abf2e85a230ef7756984a31cba4750"
+  ]
+}
