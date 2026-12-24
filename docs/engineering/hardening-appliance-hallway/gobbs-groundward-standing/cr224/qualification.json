@@ -1,0 +1,153 @@
+{
+  "candidate": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+  "enteringSeal": "9abaab85358f72c6b532047106117b44b58ee964",
+  "enteringCandidate": "e8ed20513b5705abfa247ed3e1068d536d073c60",
+  "predecessorIndependent": [
+    {
+      "candidate": "e8ed20513b5705abfa247ed3e1068d536d073c60",
+      "witness": "Tail B",
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8045389859"
+    },
+    {
+      "candidate": "6b36df5cfb1c39115ad5681bed494706aafa4490",
+      "witness": "Inspectioning-er Mobs",
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8f10cd4aae27abae239fec65f0019292448250e/docs/correspondencing/inspectioning-er-mobs-cr223-independent-entering-worked-return.md"
+    }
+  ],
+  "native": {
+    "tests": 15,
+    "failures": 0,
+    "paths": [
+      "test/public_situation_machine_turn_zero/grounding/groundward_registration_test.exs",
+      "test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs",
+      "test/public_situation_machine_turn_zero/grounding/observationing_harbor_test.exs",
+      "test/public_situation_machine_turn_zero/grounding/continuing_undertaking_test.exs"
+    ]
+  },
+  "javascript": {
+    "tests": 336,
+    "failures": 0
+  },
+  "ordinary": {
+    "check": "test/browser/cr224_staged_advance.mjs",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "route": "/machine/at-rest",
+    "viewport": [
+      1280,
+      920
+    ],
+    "build": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing · disclosed issuing Tail"
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing · disclosed issuing Tail"
+      }
+    ]
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "15 focused ExUnit and 336 JavaScript. Exact signed three advances and inverse, separate W→CENTER chord, same source and local own File guard, native U13 and signed 17-position helix."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact ordinary NINTH Harbor, two authenticated directed pairs, reciprocal chart starts, held supplier Tail and original comparison Tail, distinct source and recipient TERMS, ordered stage reread and exact reload, withdrawal/foreign/wrong direction/wrong CENTER refusal. Recipient material TURN 0."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent CR-222 and CR-223 entering evidence banked at their own exact scopes. Current successor still awaits independent connected replay."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate and readback follow held seal publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Invariants preflight, scoped local conformity and Hallway entry passed. Existing Equatorial, Common E, actual M/W mounted receiver, BOBBINING and NEXT gates carry."
+    }
+  }
+}
