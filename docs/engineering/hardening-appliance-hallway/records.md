@@ -1327,3 +1327,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-211 · Reciprocal stock source contract
 
 [Receiving Return](bill-xxii-janusite-atlas/cr211-xxv/receiving.md). Source-only companion charge for the Bar projection counterexample and adjacent E14/E25 readback. ONE Flag with XXVI OVER ACROSS.
+
+[Worked source contract](bill-xxii-janusite-atlas/cr211-xxv/source-contract.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr211-reciprocal-stock-contract/return.json). Once-mapped and twice-mapped stock operands, an adjacent signed-terminal naming finding, and the first pending native regression FOR Gobbs and Inspectioning-er.
