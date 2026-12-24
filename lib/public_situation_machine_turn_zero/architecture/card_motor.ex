@@ -268,6 +268,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end
   end
 
+  @doc "Recover the latest authored Tongue event while its exact source remains current."
+  def tongue_election(cards, holding, owner_scope) do
+    with %{} = source <- AtRestRestep.tongue_source(cards, holding),
+         %{"occasion" => occasion, "reading" => reading} <-
+           Enum.find(cards["events"], &(&1["operation"] == "select")),
+         %{
+           "tongue" =>
+             %{
+               "source" => ^source,
+               "owner_scope" => bar_scope,
+               "groundward_scope" => groundward_scope
+             } = tongue
+         } <- reading,
+         true <- owner_scope in [bar_scope, groundward_scope] and is_binary(owner_scope) do
+      Map.put(tongue, "occasion", occasion)
+    else
+      _ -> nil
+    end
+  end
+
   @doc "Operate the owner-local TWO direction through the native hip sections."
   def regard_sacral(cards, %{chart: chart, two: two} = origin, receiver, operation)
       when operation in ["two-to-sacral", "pivot-nine"] do
@@ -1591,6 +1611,55 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       })
     end
   end
+
+  defp change(
+         %{"piece" => piece} = state,
+         :ft,
+         "A",
+         "select",
+         %{
+           "holding" => holding,
+           "bar_selection" =>
+             %{
+               "chart" => chart,
+               "station" => station,
+               "face" => face,
+               "owner_scope" => owner_scope,
+               "groundward_scope" => groundward_scope,
+               "source" => source
+             } = election
+         }
+       )
+       when is_map(piece) and chart in ~w(A B) and is_binary(station) and is_binary(owner_scope) and
+              is_binary(groundward_scope) do
+    with true <- face == face(state["ordinal"], chart)["id"],
+         %{} = current <- AtRestRestep.tongue_source(state, holding),
+         true <- current == source,
+         {:ok, reading} <- regard_bar(state, originating_bar(state, chart, nil), station),
+         prior <- tongue_election(state, holding, owner_scope),
+         true <- is_nil(prior) or prior["station"] != station or prior["chart"] != chart do
+      record =
+        election
+        |> Map.take(~w(chart station face owner_scope groundward_scope source))
+        |> Map.put(
+          "bearing",
+          Map.new(Map.take(reading, [:from, :toward, :bearing]), fn {key, value} ->
+            {Atom.to_string(key), value}
+          end)
+        )
+
+      changed(
+        %{state | "threshold" => "Selected TOWARD · consequential RE-STEP HELD"},
+        "Tongue at the Threshold",
+        %{"tongue" => record}
+      )
+    else
+      _ -> {:error, "Elect the current eligible Bar and exact authored source for the Tongue."}
+    end
+  end
+
+  defp change(_state, :ft, "A", "select", %{"bar_selection" => _}),
+    do: {:error, "Elect an eligible local Bar and exact authored source."}
 
   defp change(%{"piece" => piece} = state, :ft, "A", "select", _) when is_map(piece),
     do:

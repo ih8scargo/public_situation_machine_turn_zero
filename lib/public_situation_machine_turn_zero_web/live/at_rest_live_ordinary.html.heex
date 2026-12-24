@@ -2505,6 +2505,31 @@
           <% nil -> %>
         <% end %>
       </output>
+      <button
+        :if={is_map(@bar_regarding) && @bar_regarding.election}
+        id="at-rest-select-tongue"
+        type="button"
+        phx-click="at-rest-select-tongue"
+        phx-value-origin={@originating_bar.owner_scope}
+        phx-value-face={@originating_bar.face}
+        phx-value-sequence={@originating_bar.sequence}
+        phx-value-generation={@context.generation}
+        phx-value-station={@bar_regarding.election["station"]}
+      >
+        Elect TOWARD at the Tongue
+      </button>
+      <output
+        id="at-rest-tongue-receipt"
+        aria-live="polite"
+        data-reading={if @originating_bar.tongue, do: Jason.encode!(@originating_bar.tongue)}
+      >
+        <%= if receipt = @originating_bar.tongue do %>
+          Selected TOWARD · chart {receipt["chart"]} · Bar station {receipt["station"]} · occasion {receipt[
+            "occasion"
+          ]}.
+        <% end %>
+        {@tongue_status}
+      </output>
       <div :if={@identity == :recognized} class="at-rest-draft-actions">
         <button
           :for={{operation, label} <- [

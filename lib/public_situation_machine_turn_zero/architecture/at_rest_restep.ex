@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     AtRestGlass,
     AtRestHarbor,
     AtRestNativeIII,
+    CardMotor,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
@@ -112,6 +113,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     launch[:synthetic_restep] == true && is_binary(database) &&
       String.starts_with?(database, "psm_thirtieth_restep_") && launch[:database] == database
   end
+
+  @doc "The exact locally authored source for a deliberate, nonconsequential Tongue election."
+  def tongue_source(cards, holding) when is_binary(holding) do
+    case eligibility(cards, holding) do
+      {:ok, prospect} ->
+        road = FurnishingSurface.road_registration(prospect)
+
+        %{
+          "phase" => "prepared",
+          "turn" => prospect["from"],
+          "term" => prospect["draftDigest"],
+          "file" => FurnishingSurface.read(cards)["draftSource"],
+          "road" => road["registration"],
+          "cross" => cross_election(prospect)
+        }
+
+      _ ->
+        with %{"text" => ""} <- FurnishingSurface.read(cards),
+             %{"ship" => ^holding, "index" => turn, "reciprocalSuccession" => succession} =
+               acquired <-
+               TheatreStanding.current_turn(cards),
+             %{"descriptor" => file, "folderPath" => path, "holding" => ^holding} <-
+               succession["authoredOrigin"],
+             %{"registration" => road} <- FurnishingSurface.acquired_road(acquired) do
+          %{
+            "phase" => "acquired",
+            "turn" => turn,
+            "term" => succession["revision"],
+            "file" => %{"descriptor" => file, "path" => path},
+            "road" => road
+          }
+        else
+          _ -> nil
+        end
+    end
+  end
+
+  def tongue_source(_, _), do: nil
 
   def upper_sweep?(from, toward),
     do:
@@ -270,7 +309,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             draft_revision: prepared.draft_revision,
             receiver_revision: revision,
             source: prepared.documented_source,
-            road: prepared.reservation["registration"]
+            road: prepared.reservation["registration"],
+            tongue: prepared_tongue(cards, holding, elected_owner_scope(local, revision))
           }
         ),
       pending_buttoning: if(token && local, do: local.pending),
@@ -991,6 +1031,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         mounted: nil
       }
     else
+      _ -> nil
+    end
+  end
+
+  defp prepared_tongue(cards, holding, owner_scope) do
+    case CardMotor.tongue_election(cards, holding, owner_scope) do
+      %{"source" => %{"phase" => "prepared"}} = receipt -> receipt
       _ -> nil
     end
   end

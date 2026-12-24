@@ -147,6 +147,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         encompassing_cards: if(launch[:encompassing_cards], do: EncompassingCards.index()),
         bar_face: {9, "A"},
         originating_bar: nil,
+        tongue_status: nil,
         bar_regarding: nil,
         sacral_regarding: nil,
         bar_lettering: nil,
@@ -827,6 +828,23 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- params["generation"] == to_string(context.generation),
          station when is_binary(station) <- params["station"],
          {:ok, reading} <- CardMotor.regard_bar(cards, origin, station) do
+      election =
+        if socket.assigns.identity == :recognized and
+             "select" in CardRelationings.available(cards["ordinal"], "A", cards["piece"]) and
+             face == CardMotor.face(cards["ordinal"], origin.chart)["id"] do
+          with %{} = source <- AtRestRestep.tongue_source(cards, socket.assigns.holding) do
+            %{
+              "chart" => origin.chart,
+              "station" => station,
+              "face" => face,
+              "owner_scope" => owner_scope,
+              "source" => source
+            }
+          end
+        end
+
+      reading = Map.put(reading, :election, election)
+
       {:noreply,
        assign(
          socket,
@@ -835,6 +853,53 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        )}
     else
       _ -> {:noreply, assign(socket, :bar_regarding, :stale)}
+    end
+  end
+
+  def handle_event("at-rest-select-tongue", params, socket) do
+    socket = refresh_context(socket)
+
+    %{
+      originating_bar: origin,
+      bar_regarding: bar,
+      context: context,
+      cards: cards,
+      identity: identity,
+      owner: owner,
+      holding: holding
+    } = socket.assigns
+
+    with :recognized <- identity,
+         %{election: %{"station" => station, "face" => face, "owner_scope" => scope} = election} <-
+           bar,
+         %{face: ^face, owner_scope: ^scope} <- origin,
+         true <-
+           params["origin"] == scope and params["face"] == face and params["station"] == station,
+         true <- params["generation"] == to_string(context.generation),
+         true <- params["sequence"] == to_string(cards["sequence"]),
+         %{owner_scope: groundward_scope} <- current_groundward_registration(socket),
+         {:ok, _} <-
+           Grounding.card_event(
+             owner,
+             :ft,
+             "select",
+             %{
+               "bar_selection" => Map.put(election, "groundward_scope", groundward_scope),
+               "expected_holding" => holding,
+               "expected_sequence" => cards["sequence"],
+               "expected_standing" => Enum.take(context.receiver_revision, 3)
+             },
+             cards
+           ) do
+      socket = socket |> refresh_context() |> assign(:tongue_status, nil)
+      {:noreply, push_event(socket, "at-rest:context", socket.assigns.context)}
+    else
+      {:error, reason} ->
+        {:noreply, assign(socket, :tongue_status, reason)}
+
+      _ ->
+        {:noreply,
+         assign(socket, :tongue_status, "Recover the current signed Bar before electing TOWARD.")}
     end
   end
 
@@ -4034,7 +4099,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         _ -> nil
       end
 
-    origin = if origin, do: Map.put(origin, :generation, context.generation)
+    origin =
+      if origin do
+        origin
+        |> Map.put(:generation, context.generation)
+        |> Map.put(
+          :tongue,
+          CardMotor.tongue_election(
+            socket.assigns.cards,
+            socket.assigns.holding,
+            origin.owner_scope
+          )
+        )
+      end
 
     assign(socket,
       originating_bar: origin,
