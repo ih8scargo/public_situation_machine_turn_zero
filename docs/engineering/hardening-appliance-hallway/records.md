@@ -2205,3 +2205,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr208-xxvi.md) re-anchors the conjoint OAG against Gobbs’s served CR-207, retains the eight ROOMINGs and distinguishes the COB’s appointed office from the OAG read.
 
 [Worked Return](bill-xxii-janusite-atlas/cr208-center-bow-cob-xxvi.md) · [Conjoint Plating](bill-xxii-janusite-atlas/cr208-center-bow-plating.svg) · [Signed ledger](bill-xxii-janusite-atlas/cr208-center-bow-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr208-center-bow-cob/return.json). Eight-room CENTER aims and corner refusals, Card 8 finite miss and the distinct signed SIX polyline cut, five particular Road settings and the held COB elevation pair and CUSHIONING number.
+
+## XXVI · CR-209 · Follow the Material through the three Gates
+
+[ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr209-xxvi.md) banks the served CR-208 native optical read and takes up one owner-local COB source, original E and Bar constraints, and one finite receiver.
