@@ -283,6 +283,9 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       assert.equal(e14.groundward_incidence.e.receipt,null)
       assert.equal(e14.groundward_incidence.e.head_of_string,null)
       assert.equal(e14.groundward_incidence.e.paths.length,4)
+      const direction = ([from,toward]) => toward.map((n,i)=>n-from[i])
+      const [post,...bars] = e14.groundward_incidence.e.paths.map(direction)
+      assert.ok(bars.every(bar=>Math.abs(bar.reduce((dot,n,i)=>dot+n*post[i],0))<1e-9))
       assert.equal(closure.lexical.ordered.length,25)
       assert.equal(closure.lexical.four.length,26)
       assert.equal(closure.lexical.bunting.length,25)
@@ -333,7 +336,13 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
         assert.deepEqual(selected.e.paths,e14.groundward_incidence.e.paths)
       }
       await choose(eView,"face-on")
+      if (!touch && chart === "A") {
+        await send("Emulation.setDeviceMetricsOverride",{width:320,height:620,deviceScaleFactor:2,mobile:false})
+      }
       const face = await readClip()
+      if (!touch && chart === "A") {
+        await send("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:false})
+      }
       assert.deepEqual(face.groundward_incidence.e.paths,e14.groundward_incidence.e.paths)
       assert.deepEqual(face.groundward_incidence.e.face_on,e14.groundward_incidence.e.face_on)
       assert.equal(await evaluate(query("[data-en-ex-groundward-face]")+".hidden"),false)
@@ -357,7 +366,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
         letterClosure:{lexical:closure.lexical,termHeld:true,rooms:rooms.map(room=>room.id),u13:closure.u13,
           u17:closure.u17,law:closure.law,trial:closure.trial,angleSweep:sweep,cobOut:closure.cob_out,
           cord:(({registration,term,...signed})=>signed)(closure.cord),
-          bothEViews:true, e25Separate:true},
+          bothEViews:true, e25Separate:true, rightAngleBars:true},
         toward:readings["toward-here"].clip, out:readings.out.clip, six:stagedData.six.cut.hit.parameter
       }
     }
