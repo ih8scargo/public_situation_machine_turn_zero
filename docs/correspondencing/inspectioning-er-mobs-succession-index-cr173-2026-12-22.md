@@ -213,3 +213,5 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-201 · Human hand-delivery
 
 [Independent CR-201 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/551aecc89bfb20335fabb08a914bb990c408f7ab/docs/correspondencing/inspectioning-er-mobs-receiving-cr201-2026-12-23.md) · Exact PRINT received. First compound ordinary read, fresh-contact lineage and shared closure ledger taken up.
+
+[CR-201 · Independent conjoint closure interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7873df98987811cafde9c6a9fd19f66f3e22bc8/docs/correspondencing/inspectioning-er-mobs-cr201-independent-conjoint-closure-interim-2026-12-23.md) · Later ordinary CR-200 fresh-contact, Sleeve datum and own visual read carried. Compound same-recipient Hailing→Opening→CENTER→visual Return and separate existing material refusal documented. [EARLINE request](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8015278621) · [XXV XT inquiry](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8015278030).
