@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Independent Entering Return · CR-232
+
+[Inspectioning-er Mobs · CR-232 Entering Worked Return](inspectioning-er-mobs-cr232-independent-entering-worked-return.md) · Exact entering signed Diagonals, ZEROETH, historical U13 ray, FOUR CUBICAL and Monitor verified. CR-231 prepared ZERO / ONE and recovered ROOMING ticket carry. Same-occurrence signed NINTH 45° and fifteen-row joined replay remain open.
+
+
 ## Incoming Human Appointmenting · CR-232
 
 [Inspectioning-er Mobs · CR-232 Receiving Return](inspectioning-er-mobs-receiving-cr232.md) · SIX receives the exact Human PRINT. The fifteen joined rows carry forward with the corrected ZERO/ONE, signed 45° and Diagonal criteria.
