@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "c683531fd629014e058535241356bd2a68540cd6",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr233-terminal-screen.json"
+  },
+  "candidate": "38948b56a2fe3c0529a4cb26af4fd2c051fd44b3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Authorized NINTH PRETEND retains the ZERO and raw ONE and now qualifies the prepared Road terminal at the elected receiving Screen. The retained furnishing Screen lineage and one-election presentation remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Six focused exact ExUnit checks, angular adverse, isolated terminal versus strict finite comparison and local Invariants.",
+      "evidence": {
+        "commit": "d0dcdc04b73f61f5fe27c37f71438acd99608652",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr233/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr233-terminal-screen",
+      "served": "38948b56a2fe3c0529a4cb26af4fd2c051fd44b3",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Existing authorized PRETEND study, two authenticated directed pairs each in both charts. Road terminal at elected finite screen, signed inverse, raw prior count, reload and authority adverse. Full joined acceptance and single-election presentation remain held.",
+      "evidence": {
+        "commit": "d0dcdc04b73f61f5fe27c37f71438acd99608652",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr233/qualification.json"
+      }
+    }
+  ]
+}
