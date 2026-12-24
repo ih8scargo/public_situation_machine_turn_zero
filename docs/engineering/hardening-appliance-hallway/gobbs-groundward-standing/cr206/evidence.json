@@ -1,0 +1,4484 @@
+{
+  "executable": "54ff1314a19d0ac3d6aa37d383bda2d5bed6c777",
+  "connected": [
+    {
+      "side": "a",
+      "touch": false,
+      "keyboard": true,
+      "turn": 1,
+      "signedAcquiredUnchanged": true,
+      "oneSideChangedOtherHeld": true,
+      "localReturn": true,
+      "privateHailingReturn": true,
+      "exactReceiptReadback": true,
+      "wrongChartRefused": true,
+      "staleReferenceRefused": true,
+      "foreignReferenceRefused": false,
+      "unsupportedExtentRefused": true,
+      "charts": {
+        "A": {
+          "termHeld": true,
+          "rooms": [
+            "ROOMING/01",
+            "ROOMING/02",
+            "ROOMING/03",
+            "ROOMING/04",
+            "ROOMING/05",
+            "ROOMING/06",
+            "ROOMING/07",
+            "ROOMING/08"
+          ],
+          "bothEViews": true,
+          "e25Separate": true,
+          "rightAngleBars": true,
+          "cord": {
+            "path": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3.459013423462734,
+                2.614208282968721,
+                -2.490463056130661
+              ],
+              [
+                3.9788823931769075,
+                2.6392377215706224,
+                -1.9953320975813427
+              ],
+              [
+                4.519750077955546,
+                2.4731790671944003,
+                -1.552563716375612
+              ],
+              [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "address": [
+              0,
+              0
+            ],
+            "mark": {
+              "count": 55,
+              "spatial_mark": null,
+              "next_address": 56,
+              "required_extent": 1,
+              "shortfall": 0.5509859285951771
+            },
+            "source": "ContinuityProduction.source_line/5 \u00b7 current owner acquired Road",
+            "inverse": 2.220446049250313e-16,
+            "turn": 1,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "developed": 3.592112571238583,
+            "chord": 3.318600685547896,
+            "straight": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                5.704270848333436,
+                1.5665382665956211,
+                -0.7874147604544612
+              ]
+            ],
+            "filed_after_prefix": 3.14309849983376,
+            "paid_out_balance": null,
+            "retained_prefix": 0.44901407140482286
+          }
+        },
+        "B": {
+          "termHeld": true,
+          "rooms": [
+            "ROOMING/01",
+            "ROOMING/02",
+            "ROOMING/03",
+            "ROOMING/04",
+            "ROOMING/05",
+            "ROOMING/06",
+            "ROOMING/07",
+            "ROOMING/08"
+          ],
+          "bothEViews": true,
+          "e25Separate": true,
+          "rightAngleBars": true,
+          "cord": {
+            "path": [
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              [
+                6.459013423462734,
+                2.5295369438693385,
+                -2.214208282968721
+              ],
+              [
+                6.9788823931769075,
+                3.024667902418657,
+                -2.2392377215706225
+              ],
+              [
+                7.519750077955546,
+                3.4674362836243873,
+                -2.0731790671944004
+              ],
+              [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "address": [
+              0,
+              0
+            ],
+            "mark": {
+              "count": 55,
+              "spatial_mark": null,
+              "next_address": 56,
+              "required_extent": 1,
+              "shortfall": 0.5509859285951771
+            },
+            "source": "ContinuityProduction.source_line/5 \u00b7 current owner acquired Road",
+            "inverse": 2.220446049250313e-16,
+            "turn": 1,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "developed": 3.592112571238583,
+            "chord": 3.318600685547896,
+            "straight": [
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              [
+                8.704270848333437,
+                4.232585239545538,
+                -1.1665382665956212
+              ]
+            ],
+            "filed_after_prefix": 3.14309849983376,
+            "paid_out_balance": null,
+            "retained_prefix": 0.44901407140482286
+          }
+        }
+      }
+    },
+    {
+      "side": "b",
+      "touch": true,
+      "keyboard": false,
+      "turn": 1,
+      "signedAcquiredUnchanged": true,
+      "oneSideChangedOtherHeld": true,
+      "localReturn": true,
+      "privateHailingReturn": true,
+      "exactReceiptReadback": true,
+      "wrongChartRefused": true,
+      "staleReferenceRefused": true,
+      "foreignReferenceRefused": true,
+      "unsupportedExtentRefused": true,
+      "charts": {
+        "A": {
+          "termHeld": true,
+          "rooms": [
+            "ROOMING/01",
+            "ROOMING/02",
+            "ROOMING/03",
+            "ROOMING/04",
+            "ROOMING/05",
+            "ROOMING/06",
+            "ROOMING/07",
+            "ROOMING/08"
+          ],
+          "bothEViews": true,
+          "e25Separate": true,
+          "rightAngleBars": true,
+          "cord": {
+            "path": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3.459013423462734,
+                2.614208282968721,
+                -2.490463056130661
+              ],
+              [
+                3.9788823931769075,
+                2.6392377215706224,
+                -1.9953320975813427
+              ],
+              [
+                4.519750077955546,
+                2.4731790671944003,
+                -1.552563716375612
+              ],
+              [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "address": [
+              0,
+              0
+            ],
+            "mark": {
+              "count": 74,
+              "spatial_mark": null,
+              "next_address": 75,
+              "required_extent": 1,
+              "shortfall": 0.5509859285951771
+            },
+            "source": "ContinuityProduction.source_line/5 \u00b7 current owner acquired Road",
+            "inverse": 2.220446049250313e-16,
+            "turn": 1,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "developed": 3.592112571238583,
+            "chord": 3.318600685547896,
+            "straight": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                5.704270848333436,
+                1.5665382665956211,
+                -0.7874147604544612
+              ]
+            ],
+            "filed_after_prefix": 3.14309849983376,
+            "paid_out_balance": null,
+            "retained_prefix": 0.44901407140482286
+          }
+        },
+        "B": {
+          "termHeld": true,
+          "rooms": [
+            "ROOMING/01",
+            "ROOMING/02",
+            "ROOMING/03",
+            "ROOMING/04",
+            "ROOMING/05",
+            "ROOMING/06",
+            "ROOMING/07",
+            "ROOMING/08"
+          ],
+          "bothEViews": true,
+          "e25Separate": true,
+          "rightAngleBars": true,
+          "cord": {
+            "path": [
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              [
+                6.459013423462734,
+                2.5295369438693385,
+                -2.214208282968721
+              ],
+              [
+                6.9788823931769075,
+                3.024667902418657,
+                -2.2392377215706225
+              ],
+              [
+                7.519750077955546,
+                3.4674362836243873,
+                -2.0731790671944004
+              ],
+              [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "address": [
+              0,
+              0
+            ],
+            "mark": {
+              "count": 74,
+              "spatial_mark": null,
+              "next_address": 75,
+              "required_extent": 1,
+              "shortfall": 0.5509859285951771
+            },
+            "source": "ContinuityProduction.source_line/5 \u00b7 current owner acquired Road",
+            "inverse": 2.220446049250313e-16,
+            "turn": 1,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "developed": 3.592112571238583,
+            "chord": 3.318600685547896,
+            "straight": [
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              [
+                8.704270848333437,
+                4.232585239545538,
+                -1.1665382665956212
+              ]
+            ],
+            "filed_after_prefix": 3.14309849983376,
+            "paid_out_balance": null,
+            "retained_prefix": 0.44901407140482286
+          }
+        }
+      }
+    }
+  ],
+  "lexical": {
+    "sources": [
+      {
+        "centering": [
+          "THEPUBLICSIT",
+          "U",
+          "ATIONMACHINE"
+        ],
+        "geometry": null,
+        "letters": 25,
+        "source": "twenty-sixth-seven-re-referencing.md",
+        "spaces": 3,
+        "text": "THE PUBLIC SITUATION MACHINE",
+        "wordAddresses": [
+          {
+            "letters": [
+              1,
+              3
+            ],
+            "ordinal": 1,
+            "word": "THE"
+          },
+          {
+            "letters": [
+              4,
+              9
+            ],
+            "ordinal": 2,
+            "word": "PUBLIC"
+          },
+          {
+            "letters": [
+              10,
+              18
+            ],
+            "ordinal": 3,
+            "word": "SITUATION"
+          },
+          {
+            "letters": [
+              19,
+              25
+            ],
+            "ordinal": 4,
+            "word": "MACHINE"
+          }
+        ],
+        "wordCounts": [
+          3,
+          6,
+          9,
+          7
+        ]
+      },
+      {
+        "centering": [
+          "THISONEMACHI",
+          "N",
+          "EFOREVERYONE"
+        ],
+        "geometry": null,
+        "letters": 25,
+        "source": "twenty-sixth-seven-re-referencing.md",
+        "spaces": 5,
+        "text": "THIS ONE MACHINE FOR EVERY ONE",
+        "wordAddresses": [
+          {
+            "letters": [
+              1,
+              4
+            ],
+            "ordinal": 1,
+            "word": "THIS"
+          },
+          {
+            "letters": [
+              5,
+              7
+            ],
+            "ordinal": 2,
+            "word": "ONE"
+          },
+          {
+            "letters": [
+              8,
+              14
+            ],
+            "ordinal": 3,
+            "word": "MACHINE"
+          },
+          {
+            "letters": [
+              15,
+              17
+            ],
+            "ordinal": 4,
+            "word": "FOR"
+          },
+          {
+            "letters": [
+              18,
+              22
+            ],
+            "ordinal": 5,
+            "word": "EVERY"
+          },
+          {
+            "letters": [
+              23,
+              25
+            ],
+            "ordinal": 6,
+            "word": "ONE"
+          }
+        ],
+        "wordCounts": [
+          4,
+          3,
+          7,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "centering": [
+          "THISONEMACHIN",
+          "",
+          "EFOUREVERYONE"
+        ],
+        "geometry": null,
+        "letters": 26,
+        "source": "twenty-sixth-seven-re-referencing.md",
+        "spaces": 5,
+        "text": "THIS ONE MACHINE FOUR EVERY ONE",
+        "wordAddresses": [
+          {
+            "letters": [
+              1,
+              4
+            ],
+            "ordinal": 1,
+            "word": "THIS"
+          },
+          {
+            "letters": [
+              5,
+              7
+            ],
+            "ordinal": 2,
+            "word": "ONE"
+          },
+          {
+            "letters": [
+              8,
+              14
+            ],
+            "ordinal": 3,
+            "word": "MACHINE"
+          },
+          {
+            "letters": [
+              15,
+              18
+            ],
+            "ordinal": 4,
+            "word": "FOUR"
+          },
+          {
+            "letters": [
+              19,
+              23
+            ],
+            "ordinal": 5,
+            "word": "EVERY"
+          },
+          {
+            "letters": [
+              24,
+              26
+            ],
+            "ordinal": 6,
+            "word": "ONE"
+          }
+        ],
+        "wordCounts": [
+          4,
+          3,
+          7,
+          4,
+          5,
+          3
+        ]
+      }
+    ],
+    "ordered": [
+      {
+        "letter": "T",
+        "exact": true,
+        "for_address": 1,
+        "four_address": 1
+      },
+      {
+        "letter": "H",
+        "exact": true,
+        "for_address": 2,
+        "four_address": 2
+      },
+      {
+        "letter": "I",
+        "exact": true,
+        "for_address": 3,
+        "four_address": 3
+      },
+      {
+        "letter": "S",
+        "exact": true,
+        "for_address": 4,
+        "four_address": 4
+      },
+      {
+        "letter": "O",
+        "exact": true,
+        "for_address": 5,
+        "four_address": 5
+      },
+      {
+        "letter": "N",
+        "exact": true,
+        "for_address": 6,
+        "four_address": 6
+      },
+      {
+        "letter": "E",
+        "exact": true,
+        "for_address": 7,
+        "four_address": 7
+      },
+      {
+        "letter": "M",
+        "exact": true,
+        "for_address": 8,
+        "four_address": 8
+      },
+      {
+        "letter": "A",
+        "exact": true,
+        "for_address": 9,
+        "four_address": 9
+      },
+      {
+        "letter": "C",
+        "exact": true,
+        "for_address": 10,
+        "four_address": 10
+      },
+      {
+        "letter": "H",
+        "exact": true,
+        "for_address": 11,
+        "four_address": 11
+      },
+      {
+        "letter": "I",
+        "exact": true,
+        "for_address": 12,
+        "four_address": 12
+      },
+      {
+        "letter": "N",
+        "exact": true,
+        "for_address": 13,
+        "four_address": 13
+      },
+      {
+        "letter": "E",
+        "exact": true,
+        "for_address": 14,
+        "four_address": 14
+      },
+      {
+        "letter": "F",
+        "exact": true,
+        "for_address": 15,
+        "four_address": 15
+      },
+      {
+        "letter": "O",
+        "exact": true,
+        "for_address": 16,
+        "four_address": 16
+      },
+      {
+        "letter": "R",
+        "exact": true,
+        "for_address": 17,
+        "four_address": 18
+      },
+      {
+        "letter": "E",
+        "exact": true,
+        "for_address": 18,
+        "four_address": 19
+      },
+      {
+        "letter": "V",
+        "exact": true,
+        "for_address": 19,
+        "four_address": 20
+      },
+      {
+        "letter": "E",
+        "exact": true,
+        "for_address": 20,
+        "four_address": 21
+      },
+      {
+        "letter": "R",
+        "exact": true,
+        "for_address": 21,
+        "four_address": 22
+      },
+      {
+        "letter": "Y",
+        "exact": true,
+        "for_address": 22,
+        "four_address": 23
+      },
+      {
+        "letter": "O",
+        "exact": true,
+        "for_address": 23,
+        "four_address": 24
+      },
+      {
+        "letter": "N",
+        "exact": true,
+        "for_address": 24,
+        "four_address": 25
+      },
+      {
+        "letter": "E",
+        "exact": true,
+        "for_address": 25,
+        "four_address": 26
+      }
+    ],
+    "reserve": {
+      "letter": "U",
+      "office": "ONE reserved FOR Projectioning \u00b7 lexical candidate",
+      "lexical_address": 17,
+      "material_debit": null,
+      "signed_metric_interval": null
+    },
+    "four": [
+      {
+        "address": 1,
+        "letter": "T"
+      },
+      {
+        "address": 2,
+        "letter": "H"
+      },
+      {
+        "address": 3,
+        "letter": "I"
+      },
+      {
+        "address": 4,
+        "letter": "S"
+      },
+      {
+        "address": 5,
+        "letter": "O"
+      },
+      {
+        "address": 6,
+        "letter": "N"
+      },
+      {
+        "address": 7,
+        "letter": "E"
+      },
+      {
+        "address": 8,
+        "letter": "M"
+      },
+      {
+        "address": 9,
+        "letter": "A"
+      },
+      {
+        "address": 10,
+        "letter": "C"
+      },
+      {
+        "address": 11,
+        "letter": "H"
+      },
+      {
+        "address": 12,
+        "letter": "I"
+      },
+      {
+        "address": 13,
+        "letter": "N"
+      },
+      {
+        "address": 14,
+        "letter": "E"
+      },
+      {
+        "address": 15,
+        "letter": "F"
+      },
+      {
+        "address": 16,
+        "letter": "O"
+      },
+      {
+        "address": 17,
+        "letter": "U"
+      },
+      {
+        "address": 18,
+        "letter": "R"
+      },
+      {
+        "address": 19,
+        "letter": "E"
+      },
+      {
+        "address": 20,
+        "letter": "V"
+      },
+      {
+        "address": 21,
+        "letter": "E"
+      },
+      {
+        "address": 22,
+        "letter": "R"
+      },
+      {
+        "address": 23,
+        "letter": "Y"
+      },
+      {
+        "address": 24,
+        "letter": "O"
+      },
+      {
+        "address": 25,
+        "letter": "N"
+      },
+      {
+        "address": 26,
+        "letter": "E"
+      }
+    ],
+    "bunting": [
+      {
+        "id": "inscription-letter-1",
+        "index": 1,
+        "letter": "T",
+        "word": "THE"
+      },
+      {
+        "id": "inscription-letter-2",
+        "index": 2,
+        "letter": "H",
+        "word": "THE"
+      },
+      {
+        "id": "inscription-letter-3",
+        "index": 3,
+        "letter": "E",
+        "word": "THE"
+      },
+      {
+        "id": "inscription-letter-4",
+        "index": 4,
+        "letter": "P",
+        "word": "PUBLIC"
+      },
+      {
+        "id": "inscription-letter-5",
+        "index": 5,
+        "letter": "U",
+        "word": "PUBLIC"
+      },
+      {
+        "id": "inscription-letter-6",
+        "index": 6,
+        "letter": "B",
+        "word": "PUBLIC"
+      },
+      {
+        "id": "inscription-letter-7",
+        "index": 7,
+        "letter": "L",
+        "word": "PUBLIC"
+      },
+      {
+        "id": "inscription-letter-8",
+        "index": 8,
+        "letter": "I",
+        "word": "PUBLIC"
+      },
+      {
+        "id": "inscription-letter-9",
+        "index": 9,
+        "letter": "C",
+        "word": "PUBLIC"
+      },
+      {
+        "id": "inscription-letter-10",
+        "index": 10,
+        "letter": "S",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-11",
+        "index": 11,
+        "letter": "I",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-12",
+        "index": 12,
+        "letter": "T",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-13",
+        "index": 13,
+        "letter": "U",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-14",
+        "index": 14,
+        "letter": "A",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-15",
+        "index": 15,
+        "letter": "T",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-16",
+        "index": 16,
+        "letter": "I",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-17",
+        "index": 17,
+        "letter": "O",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-18",
+        "index": 18,
+        "letter": "N",
+        "word": "SITUATION"
+      },
+      {
+        "id": "inscription-letter-19",
+        "index": 19,
+        "letter": "M",
+        "word": "MACHINE"
+      },
+      {
+        "id": "inscription-letter-20",
+        "index": 20,
+        "letter": "A",
+        "word": "MACHINE"
+      },
+      {
+        "id": "inscription-letter-21",
+        "index": 21,
+        "letter": "C",
+        "word": "MACHINE"
+      },
+      {
+        "id": "inscription-letter-22",
+        "index": 22,
+        "letter": "H",
+        "word": "MACHINE"
+      },
+      {
+        "id": "inscription-letter-23",
+        "index": 23,
+        "letter": "I",
+        "word": "MACHINE"
+      },
+      {
+        "id": "inscription-letter-24",
+        "index": 24,
+        "letter": "N",
+        "word": "MACHINE"
+      },
+      {
+        "id": "inscription-letter-25",
+        "index": 25,
+        "letter": "E",
+        "word": "MACHINE"
+      }
+    ],
+    "exact_complement": true
+  },
+  "geometry": {
+    "A": {
+      "u13": {
+        "line": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "source": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+        "identity": "inscription-letter-13",
+        "bearing": [
+          0,
+          0,
+          1
+        ]
+      },
+      "u17": {
+        "identity": "FOUR lexical U17",
+        "bearing": null,
+        "mount": null
+      },
+      "law": {
+        "bar_extents": 26,
+        "letter_extents": 25,
+        "ordered_signed_measure": null,
+        "refusals": [
+          "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+          "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+          "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+          "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+          "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+        ]
+      },
+      "trial": {
+        "binding": null,
+        "source": "BarLettering.read/4 \u00b7 owner-local station 0, PRETEND E14",
+        "inverse": 0,
+        "frame": {
+          "origin": [
+            3,
+            1.0999999999999999,
+            -1
+          ],
+          "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+          "chart": "A",
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "delta": [
+          0.5500000000000003,
+          2.1000000000000005,
+          4.2
+        ],
+        "seven": [
+          {
+            "letter": "M",
+            "point": [
+              1.6401153405090825,
+              1.956033494330103,
+              3.2
+            ],
+            "cage": "inscription-letter-19",
+            "bar_address": 8,
+            "registered_bar": {
+              "parameter": -0.06661860812121564,
+              "distance": 4.226425127989051,
+              "closest": [
+                1.8,
+                2.4,
+                -1
+              ]
+            }
+          },
+          {
+            "letter": "A",
+            "point": [
+              1.7584498113561295,
+              2.294213982588093,
+              3.2
+            ],
+            "cage": "inscription-letter-20",
+            "bar_address": 9,
+            "registered_bar": {
+              "parameter": -0.017312578601612706,
+              "distance": 4.201537468553174,
+              "closest": [
+                1.8,
+                2.4,
+                -1
+              ]
+            }
+          },
+          {
+            "letter": "C",
+            "point": [
+              1.9490696280511521,
+              2.5975836829739736,
+              3.2
+            ],
+            "cage": "inscription-letter-21",
+            "bar_address": 10,
+            "registered_bar": {
+              "parameter": 0.06211234502131336,
+              "distance": 4.204644968576724,
+              "closest": [
+                1.9490696280511521,
+                2.4,
+                -1
+              ]
+            }
+          },
+          {
+            "letter": "H",
+            "point": [
+              2.2024163170260262,
+              2.850930371948848,
+              3.2
+            ],
+            "cage": "inscription-letter-22",
+            "bar_address": 11,
+            "registered_bar": {
+              "parameter": 0.16767346542751088,
+              "distance": 4.224137568823478,
+              "closest": [
+                2.2024163170260262,
+                2.4,
+                -1
+              ]
+            }
+          },
+          {
+            "letter": "I",
+            "point": [
+              2.505786017411907,
+              3.0415501886438707,
+              3.2
+            ],
+            "cage": "inscription-letter-23",
+            "bar_address": 12,
+            "registered_bar": {
+              "parameter": 0.29407750725496123,
+              "distance": 4.248715881834062,
+              "closest": [
+                2.505786017411907,
+                2.4,
+                -1
+              ]
+            }
+          },
+          {
+            "letter": "N",
+            "point": [
+              2.843966505669897,
+              3.159884659490918,
+              3.2
+            ],
+            "cage": "inscription-letter-24",
+            "bar_address": 13,
+            "registered_bar": {
+              "parameter": 0.43498604402912366,
+              "distance": 4.268187518810488,
+              "closest": [
+                2.843966505669897,
+                2.4,
+                -1
+              ]
+            }
+          },
+          {
+            "letter": "E",
+            "point": [
+              3.2,
+              3.2,
+              3.2
+            ],
+            "cage": "inscription-letter-25",
+            "bar_address": 14,
+            "registered_bar": {
+              "parameter": 0.5833333333333333,
+              "distance": 4.27551166528639,
+              "closest": [
+                3.2,
+                2.4,
+                -1
+              ]
+            }
+          }
+        ],
+        "separation": 4.727843060001041,
+        "cage_path": [
+          {
+            "id": "inscription-letter-1",
+            "points": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.03490381605529779,
+                0,
+                0.0003807566721453881
+              ],
+              [
+                0.0697910197845376,
+                0,
+                0.0015228454690275229
+              ],
+              [
+                0.10464500676822891,
+                0,
+                0.0034257228182344337
+              ],
+              [
+                0.13944918839625306,
+                0,
+                0.006088483053207128
+              ],
+              [
+                0.17418699976314334,
+                0,
+                0.009509858844288566
+              ],
+              [
+                0.20884190755208254,
+                0,
+                0.01368822180190339
+              ],
+              [
+                0.2433974179038667,
+                0,
+                0.018621583251582943
+              ],
+              [
+                0.27783708426708853,
+                0,
+                0.02430759518046717
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-2",
+            "points": [
+              [
+                0.27783708426708853,
+                0,
+                0.02430759518046717
+              ],
+              [
+                0.3121445152258052,
+                0,
+                0.03074355135483131
+              ],
+              [
+                0.34630338230096464,
+                0,
+                0.037926388608106626
+              ],
+              [
+                0.38029742772187697,
+                0,
+                0.04585268829878171
+              ],
+              [
+                0.4141104721640332,
+                0,
+                0.054518677937490705
+              ],
+              [
+                0.4477264224495874,
+                0,
+                0.06392023298251406
+              ],
+              [
+                0.481129279206837,
+                0,
+                0.07405287880283691
+              ],
+              [
+                0.5143031444850585,
+                0,
+                0.0849117928078309
+              ],
+              [
+                0.54723222932107,
+                0,
+                0.09649180674254652
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-3",
+            "points": [
+              [
+                0.54723222932107,
+                0,
+                0.09649180674254652
+              ],
+              [
+                0.5799008612539226,
+                0,
+                0.10878740914752233
+              ],
+              [
+                0.6122934917841437,
+                0,
+                0.12179274798194123
+              ],
+              [
+                0.6443947037739797,
+                0,
+                0.13550163340888463
+              ],
+              [
+                0.6761892187851192,
+                0,
+                0.14990754074136012
+              ],
+              [
+                0.7076619043504021,
+                0,
+                0.1650036135476988
+              ],
+              [
+                0.7387977811760543,
+                0,
+                0.18078266691484526
+              ],
+              [
+                0.7695820302710202,
+                0,
+                0.19723719086798772
+              ],
+              [
+                0.7999999999999999,
+                0,
+                0.21435935394489808
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-4",
+            "points": [
+              [
+                0.7999999999999999,
+                0,
+                0.21435935394489808
+              ],
+              [
+                0.8300372130568342,
+                0,
+                0.23214100692328543
+              ],
+              [
+                0.8596793733549183,
+                0,
+                0.25057368669938285
+              ],
+              [
+                0.8889123728313635,
+                0,
+                0.2696486203159276
+              ],
+              [
+                0.9177222981616737,
+                0,
+                0.2893567291376131
+              ],
+              [
+                0.9460954373817319,
+                0,
+                0.30968863317202794
+              ],
+              [
+                0.974018286413953,
+                0,
+                0.33063465553402377
+              ],
+              [
+                1.0014775554944946,
+                0,
+                0.3521848270513891
+              ],
+              [
+                1.0284601754984628,
+                0,
+                0.3743288910096352
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-5",
+            "points": [
+              [
+                1.0284601754984628,
+                0,
+                0.3743288910096352
+              ],
+              [
+                1.0549533041601102,
+                0,
+                0.39705630803363623
+              ],
+              [
+                1.0809443321850563,
+                0,
+                0.4203562611038015
+              ],
+              [
+                1.1064208892516312,
+                0,
+                0.44421766070439106
+              ],
+              [
+                1.131370849898476,
+                0,
+                0.4686291501015239
+              ],
+              [
+                1.1557823392956088,
+                0,
+                0.49357911074836897
+              ],
+              [
+                1.1796437388961987,
+                0,
+                0.5190556678149436
+              ],
+              [
+                1.2029436919663636,
+                0,
+                0.5450466958398897
+              ],
+              [
+                1.225671108990365,
+                0,
+                0.5715398245015371
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-6",
+            "points": [
+              [
+                1.225671108990365,
+                0,
+                0.5715398245015371
+              ],
+              [
+                1.2478151729486109,
+                0,
+                0.5985224445055055
+              ],
+              [
+                1.2693653444659763,
+                0,
+                0.625981713586047
+              ],
+              [
+                1.2903113668279722,
+                0,
+                0.6539045626182681
+              ],
+              [
+                1.310643270862387,
+                0,
+                0.6822777018383261
+              ],
+              [
+                1.3303513796840725,
+                0,
+                0.7110876271686364
+              ],
+              [
+                1.3494263133006172,
+                0,
+                0.7403206266450818
+              ],
+              [
+                1.3678589930767144,
+                0,
+                0.7699627869431656
+              ],
+              [
+                1.3856406460551018,
+                0,
+                0.7999999999999998
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-7",
+            "points": [
+              [
+                1.3856406460551018,
+                0,
+                0.7999999999999998
+              ],
+              [
+                1.4027628091320126,
+                0,
+                0.83041796972898
+              ],
+              [
+                1.4192173330851547,
+                0,
+                0.8612022188239454
+              ],
+              [
+                1.4349963864523014,
+                0,
+                0.892338095649598
+              ],
+              [
+                1.45009245925864,
+                0,
+                0.9238107812148808
+              ],
+              [
+                1.4644983665911155,
+                0,
+                0.9556052962260204
+              ],
+              [
+                1.478207252018059,
+                0,
+                0.9877065082158563
+              ],
+              [
+                1.4912125908524776,
+                0,
+                1.0200991387460774
+              ],
+              [
+                1.5035081932574534,
+                0,
+                1.0527677706789298
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-8",
+            "points": [
+              [
+                1.5035081932574534,
+                0,
+                1.0527677706789298
+              ],
+              [
+                1.515088207192169,
+                0,
+                1.0856968555149413
+              ],
+              [
+                1.5259471211971631,
+                0,
+                1.1188707207931632
+              ],
+              [
+                1.536079767017486,
+                0,
+                1.1522735775504125
+              ],
+              [
+                1.5454813220625094,
+                0,
+                1.185889527835967
+              ],
+              [
+                1.5541473117012183,
+                0,
+                1.2197025722781232
+              ],
+              [
+                1.5620736113918934,
+                0,
+                1.2536966176990356
+              ],
+              [
+                1.5692564486451688,
+                0,
+                1.2878554847741948
+              ],
+              [
+                1.5756924048195329,
+                0,
+                1.3221629157329113
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-9",
+            "points": [
+              [
+                1.5756924048195329,
+                0,
+                1.3221629157329113
+              ],
+              [
+                1.581378416748417,
+                0,
+                1.3566025820961332
+              ],
+              [
+                1.5863117781980967,
+                0,
+                1.3911580924479174
+              ],
+              [
+                1.5904901411557115,
+                0,
+                1.4258130002368568
+              ],
+              [
+                1.593911516946793,
+                0,
+                1.4605508116037467
+              ],
+              [
+                1.5965742771817657,
+                0,
+                1.4953549932317713
+              ],
+              [
+                1.5984771545309726,
+                0,
+                1.5302089802154626
+              ],
+              [
+                1.5996192433278547,
+                0,
+                1.5650961839447022
+              ],
+              [
+                1.6,
+                0,
+                1.5999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-10",
+            "points": [
+              [
+                1.6,
+                0,
+                1.5999999999999999
+              ],
+              [
+                1.6,
+                0.0003807566721453881,
+                1.634903816055298
+              ],
+              [
+                1.6,
+                0.0015228454690275229,
+                1.6697910197845378
+              ],
+              [
+                1.6,
+                0.0034257228182344337,
+                1.704645006768229
+              ],
+              [
+                1.6,
+                0.006088483053207128,
+                1.739449188396253
+              ],
+              [
+                1.6,
+                0.009509858844288566,
+                1.7741869997631434
+              ],
+              [
+                1.6,
+                0.01368822180190339,
+                1.8088419075520825
+              ],
+              [
+                1.6,
+                0.018621583251582943,
+                1.8433974179038668
+              ],
+              [
+                1.6,
+                0.02430759518046717,
+                1.8778370842670886
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-11",
+            "points": [
+              [
+                1.6,
+                0.02430759518046717,
+                1.8778370842670886
+              ],
+              [
+                1.6,
+                0.03074355135483131,
+                1.9121445152258052
+              ],
+              [
+                1.6,
+                0.037926388608106626,
+                1.9463033823009646
+              ],
+              [
+                1.6,
+                0.04585268829878171,
+                1.980297427721877
+              ],
+              [
+                1.6,
+                0.054518677937490705,
+                2.0141104721640333
+              ],
+              [
+                1.6,
+                0.06392023298251406,
+                2.0477264224495872
+              ],
+              [
+                1.6,
+                0.07405287880283691,
+                2.0811292792068374
+              ],
+              [
+                1.6,
+                0.0849117928078309,
+                2.1143031444850586
+              ],
+              [
+                1.6,
+                0.09649180674254652,
+                2.14723222932107
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-12",
+            "points": [
+              [
+                1.6,
+                0.09649180674254652,
+                2.14723222932107
+              ],
+              [
+                1.6,
+                0.10878740914752233,
+                2.179900861253923
+              ],
+              [
+                1.6,
+                0.12179274798194123,
+                2.212293491784144
+              ],
+              [
+                1.6,
+                0.13550163340888463,
+                2.2443947037739798
+              ],
+              [
+                1.6,
+                0.14990754074136012,
+                2.2761892187851194
+              ],
+              [
+                1.6,
+                0.1650036135476988,
+                2.307661904350402
+              ],
+              [
+                1.6,
+                0.18078266691484526,
+                2.3387977811760545
+              ],
+              [
+                1.6,
+                0.19723719086798772,
+                2.36958203027102
+              ],
+              [
+                1.6,
+                0.21435935394489808,
+                2.4000000000000004
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-13",
+            "points": [
+              [
+                1.6,
+                0.21435935394489808,
+                2.4000000000000004
+              ],
+              [
+                1.6,
+                0.23214100692328543,
+                2.4300372130568344
+              ],
+              [
+                1.6,
+                0.25057368669938285,
+                2.4596793733549185
+              ],
+              [
+                1.6,
+                0.2696486203159276,
+                2.4889123728313636
+              ],
+              [
+                1.6,
+                0.2893567291376131,
+                2.517722298161674
+              ],
+              [
+                1.6,
+                0.30968863317202794,
+                2.546095437381732
+              ],
+              [
+                1.6,
+                0.33063465553402377,
+                2.574018286413953
+              ],
+              [
+                1.6,
+                0.3521848270513891,
+                2.601477555494495
+              ],
+              [
+                1.6,
+                0.3743288910096352,
+                2.628460175498463
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-14",
+            "points": [
+              [
+                1.6,
+                0.3743288910096352,
+                2.628460175498463
+              ],
+              [
+                1.6,
+                0.39705630803363623,
+                2.6549533041601103
+              ],
+              [
+                1.6,
+                0.4203562611038015,
+                2.6809443321850566
+              ],
+              [
+                1.6,
+                0.44421766070439106,
+                2.7064208892516315
+              ],
+              [
+                1.6,
+                0.4686291501015239,
+                2.731370849898476
+              ],
+              [
+                1.6,
+                0.49357911074836897,
+                2.755782339295609
+              ],
+              [
+                1.6,
+                0.5190556678149436,
+                2.7796437388961985
+              ],
+              [
+                1.6,
+                0.5450466958398897,
+                2.802943691966364
+              ],
+              [
+                1.6,
+                0.5715398245015371,
+                2.825671108990365
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-15",
+            "points": [
+              [
+                1.6,
+                0.5715398245015371,
+                2.825671108990365
+              ],
+              [
+                1.6,
+                0.5985224445055055,
+                2.8478151729486108
+              ],
+              [
+                1.6,
+                0.625981713586047,
+                2.8693653444659764
+              ],
+              [
+                1.6,
+                0.6539045626182681,
+                2.8903113668279725
+              ],
+              [
+                1.6,
+                0.6822777018383261,
+                2.910643270862387
+              ],
+              [
+                1.6,
+                0.7110876271686364,
+                2.9303513796840726
+              ],
+              [
+                1.6,
+                0.7403206266450818,
+                2.9494263133006173
+              ],
+              [
+                1.6,
+                0.7699627869431656,
+                2.9678589930767147
+              ],
+              [
+                1.6,
+                0.7999999999999998,
+                2.985640646055102
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-16",
+            "points": [
+              [
+                1.6,
+                0.7999999999999998,
+                2.985640646055102
+              ],
+              [
+                1.6,
+                0.83041796972898,
+                3.0027628091320127
+              ],
+              [
+                1.6,
+                0.8612022188239454,
+                3.019217333085155
+              ],
+              [
+                1.6,
+                0.892338095649598,
+                3.0349963864523013
+              ],
+              [
+                1.6,
+                0.9238107812148808,
+                3.0500924592586403
+              ],
+              [
+                1.6,
+                0.9556052962260204,
+                3.0644983665911156
+              ],
+              [
+                1.6,
+                0.9877065082158563,
+                3.078207252018059
+              ],
+              [
+                1.6,
+                1.0200991387460774,
+                3.0912125908524777
+              ],
+              [
+                1.6,
+                1.0527677706789298,
+                3.1035081932574538
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-17",
+            "points": [
+              [
+                1.6,
+                1.0527677706789298,
+                3.1035081932574538
+              ],
+              [
+                1.6,
+                1.0856968555149413,
+                3.1150882071921693
+              ],
+              [
+                1.6,
+                1.1188707207931632,
+                3.125947121197163
+              ],
+              [
+                1.6,
+                1.1522735775504125,
+                3.136079767017486
+              ],
+              [
+                1.6,
+                1.185889527835967,
+                3.1454813220625093
+              ],
+              [
+                1.6,
+                1.2197025722781232,
+                3.154147311701218
+              ],
+              [
+                1.6,
+                1.2536966176990356,
+                3.1620736113918935
+              ],
+              [
+                1.6,
+                1.2878554847741948,
+                3.169256448645169
+              ],
+              [
+                1.6,
+                1.3221629157329113,
+                3.175692404819533
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-18",
+            "points": [
+              [
+                1.6,
+                1.3221629157329113,
+                3.175692404819533
+              ],
+              [
+                1.6,
+                1.3566025820961332,
+                3.1813784167484176
+              ],
+              [
+                1.6,
+                1.3911580924479174,
+                3.186311778198097
+              ],
+              [
+                1.6,
+                1.4258130002368568,
+                3.1904901411557116
+              ],
+              [
+                1.6,
+                1.4605508116037467,
+                3.193911516946793
+              ],
+              [
+                1.6,
+                1.4953549932317713,
+                3.1965742771817656
+              ],
+              [
+                1.6,
+                1.5302089802154626,
+                3.198477154530973
+              ],
+              [
+                1.6,
+                1.5650961839447022,
+                3.1996192433278545
+              ],
+              [
+                1.6,
+                1.5999999999999999,
+                3.2
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-19",
+            "points": [
+              [
+                1.6,
+                1.5999999999999999,
+                3.2
+              ],
+              [
+                1.6006293977871153,
+                1.6448740100413906,
+                3.2
+              ],
+              [
+                1.6025170959714936,
+                1.6897127155795069,
+                3.2
+              ],
+              [
+                1.6056616094118092,
+                1.7344808398867961,
+                3.2
+              ],
+              [
+                1.6100604641708118,
+                1.7791431617652926,
+                3.2
+              ],
+              [
+                1.6157101994616871,
+                1.823664543256799,
+                3.2
+              ],
+              [
+                1.622606370370823,
+                1.8680099572875783,
+                3.2
+              ],
+              [
+                1.6307435513548314,
+                1.9121445152258052,
+                3.2
+              ],
+              [
+                1.6401153405090825,
+                1.956033494330103,
+                3.2
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-20",
+            "points": [
+              [
+                1.6401153405090825,
+                1.956033494330103,
+                3.2
+              ],
+              [
+                1.6507143646043816,
+                1.9996423650675632,
+                3.2
+              ],
+              [
+                1.6625322848878406,
+                2.042936818279759,
+                3.2
+              ],
+              [
+                1.675559803643366,
+                2.0858827921753837,
+                3.2
+              ],
+              [
+                1.6897866715066119,
+                2.1284464991282674,
+                3.2
+              ],
+              [
+                1.7052016955286406,
+                2.1705944522597007,
+                3.2
+              ],
+              [
+                1.7217927479819413,
+                2.212293491784144,
+                3.2
+              ],
+              [
+                1.73954677590189,
+                2.253510811097594,
+                3.2
+              ],
+              [
+                1.7584498113561295,
+                2.294213982588093,
+                3.2
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-21",
+            "points": [
+              [
+                1.7584498113561295,
+                2.294213982588093,
+                3.2
+              ],
+              [
+                1.7784869824338043,
+                2.33437098314806,
+                3.2
+              ],
+              [
+                1.799642524945994,
+                2.3739502193683837,
+                3.2
+              ],
+              [
+                1.8218997948281457,
+                2.4129205523944472,
+                3.2
+              ],
+              [
+                1.8452412812347454,
+                2.4512513224245387,
+                3.2
+              ],
+              [
+                1.8696486203159275,
+                2.4889123728313636,
+                3.2
+              ],
+              [
+                1.8951026096651837,
+                2.5258740738876893,
+                3.2
+              ],
+              [
+                1.9215832234268015,
+                2.5621073460774495,
+                3.2
+              ],
+              [
+                1.9490696280511521,
+                2.5975836829739736,
+                3.2
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-22",
+            "points": [
+              [
+                1.9490696280511521,
+                2.5975836829739736,
+                3.2
+              ],
+              [
+                1.9775401986854282,
+                2.6322751736673404,
+                3.2
+              ],
+              [
+                2.0069725361869355,
+                2.6661545247232064,
+                3.2
+              ],
+              [
+                2.037343484745557,
+                2.6991950816558425,
+                3.2
+              ],
+              [
+                2.068629150101524,
+                2.731370849898476,
+                3.2
+              ],
+              [
+                2.1008049183441577,
+                2.7626565152544433,
+                3.2
+              ],
+              [
+                2.133845475276794,
+                2.7930274638130648,
+                3.2
+              ],
+              [
+                2.16772482633266,
+                2.8224598013145723,
+                3.2
+              ],
+              [
+                2.2024163170260262,
+                2.850930371948848,
+                3.2
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-23",
+            "points": [
+              [
+                2.2024163170260262,
+                2.850930371948848,
+                3.2
+              ],
+              [
+                2.2378926539225508,
+                2.8784167765731987,
+                3.2
+              ],
+              [
+                2.2741259261123106,
+                2.9048973903348165,
+                3.2
+              ],
+              [
+                2.3110876271686367,
+                2.9303513796840726,
+                3.2
+              ],
+              [
+                2.3487486775754616,
+                2.954758718765255,
+                3.2
+              ],
+              [
+                2.387079447605553,
+                2.9781002051718546,
+                3.2
+              ],
+              [
+                2.4260497806316166,
+                3.000357475054006,
+                3.2
+              ],
+              [
+                2.46562901685194,
+                3.0215130175661957,
+                3.2
+              ],
+              [
+                2.505786017411907,
+                3.0415501886438707,
+                3.2
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-24",
+            "points": [
+              [
+                2.505786017411907,
+                3.0415501886438707,
+                3.2
+              ],
+              [
+                2.546489188902406,
+                3.06045322409811,
+                3.2
+              ],
+              [
+                2.5877065082158563,
+                3.078207252018059,
+                3.2
+              ],
+              [
+                2.6294055477402996,
+                3.0947983044713596,
+                3.2
+              ],
+              [
+                2.671553500871733,
+                3.1102133284933884,
+                3.2
+              ],
+              [
+                2.7141172078246165,
+                3.124440196356634,
+                3.2
+              ],
+              [
+                2.757063181720241,
+                3.1374677151121593,
+                3.2
+              ],
+              [
+                2.8003576349324373,
+                3.1492856353956187,
+                3.2
+              ],
+              [
+                2.843966505669897,
+                3.159884659490918,
+                3.2
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-25",
+            "points": [
+              [
+                2.843966505669897,
+                3.159884659490918,
+                3.2
+              ],
+              [
+                2.8878554847741946,
+                3.169256448645169,
+                3.2
+              ],
+              [
+                2.931990042712422,
+                3.1773936296291776,
+                3.2
+              ],
+              [
+                2.9763354567432008,
+                3.1842898005383127,
+                3.2
+              ],
+              [
+                3.0208568382347076,
+                3.1899395358291884,
+                3.2
+              ],
+              [
+                3.065519160113204,
+                3.1943383905881912,
+                3.2
+              ],
+              [
+                3.1102872844204934,
+                3.1974829040285067,
+                3.2
+              ],
+              [
+                3.1551259899586097,
+                3.199370602212885,
+                3.2
+              ],
+              [
+                3.2,
+                3.2,
+                3.2
+              ]
+            ]
+          }
+        ],
+        "e25": [
+          3.2,
+          3.2,
+          3.2
+        ],
+        "e25_incoming": [
+          1,
+          6.123233995736766e-17,
+          0
+        ],
+        "post_center": [
+          2.65,
+          1.0999999999999999,
+          -1
+        ],
+        "reciprocal_delta": [
+          -0.5500000000000003,
+          -2.1000000000000005,
+          -4.2
+        ]
+      },
+      "angleSweep": [
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": -1,
+          "from": [
+            3,
+            0,
+            -3
+          ],
+          "direction": [
+            0.5586688306212149,
+            0.312904316739759,
+            0.7681015728781898
+          ],
+          "toward": [
+            5.91025129790698,
+            1.63,
+            1.0012409443131347
+          ],
+          "extent": 5.2092601884929035,
+          "incidence": {
+            "signed": 2.0238303701631097,
+            "parameter": 0.9999999999999993,
+            "point": [
+              5.910251297906978,
+              1.6299999999999988,
+              1.0012409443131318
+            ],
+            "inside": false,
+            "uv": [
+              9.148680194060492e-16,
+              0.4999999999999997
+            ]
+          },
+          "elevation": 22.861588531595356,
+          "return_direction": [
+            -0.5586688306212149,
+            -0.312904316739759,
+            -0.7681015728781898
+          ],
+          "azimuth": 160.1487349792439
+        },
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": -0.42,
+          "from": [
+            3,
+            0,
+            -3
+          ],
+          "direction": [
+            0.6295114039529329,
+            0.3841135104749571,
+            0.6754052141964942
+          ],
+          "toward": [
+            5.671355108479526,
+            1.63,
+            -0.13389279700417844
+          ],
+          "extent": 4.243537276219474,
+          "incidence": {
+            "signed": 2.023830370163109,
+            "parameter": 0.9999999999999998,
+            "point": [
+              5.671355108479526,
+              1.6299999999999994,
+              -0.133892797004179
+            ],
+            "inside": true,
+            "uv": [
+              0.2900000000000002,
+              0.4999999999999999
+            ]
+          },
+          "elevation": 28.48447433563205,
+          "return_direction": [
+            -0.6295114039529329,
+            -0.3841135104749571,
+            -0.6754052141964942
+          ],
+          "azimuth": 154.08636405699025
+        },
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": 0,
+          "from": [
+            3,
+            0,
+            -3
+          ],
+          "direction": [
+            0.690874796837174,
+            0.45074581949839715,
+            0.5652611974122335
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "extent": 3.6162287690519475,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "elevation": 34.03174815933158,
+          "return_direction": [
+            -0.690874796837174,
+            -0.45074581949839715,
+            -0.5652611974122335
+          ],
+          "azimuth": 147.05040177662514
+        },
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": 0.39,
+          "from": [
+            3,
+            0,
+            -3
+          ],
+          "direction": [
+            0.7481956546001133,
+            0.5216863926342447,
+            0.40993483650182344
+          ],
+          "toward": [
+            5.337724223244634,
+            1.63,
+            -1.7191657805680123
+          ],
+          "extent": 3.1244824918076715,
+          "incidence": {
+            "signed": 2.023830370163108,
+            "parameter": 1.0000000000000002,
+            "point": [
+              5.337724223244635,
+              1.6300000000000003,
+              -1.719165780568012
+            ],
+            "inside": true,
+            "uv": [
+              0.6949999999999998,
+              0.5000000000000001
+            ]
+          },
+          "elevation": 40.37089590547122,
+          "return_direction": [
+            -0.7481956546001133,
+            -0.5216863926342447,
+            -0.40993483650182344
+          ],
+          "azimuth": 136.78429118771652
+        },
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": 1,
+          "from": [
+            3,
+            0,
+            -3
+          ],
+          "direction": [
+            0.787609637977776,
+            0.6152989924949448,
+            0.032836077707645475
+          ],
+          "toward": [
+            5.086471334364036,
+            1.63,
+            -2.9130133360913932
+          ],
+          "extent": 2.6491185909318578,
+          "incidence": {
+            "signed": 2.023830370163107,
+            "parameter": 1.0000000000000007,
+            "point": [
+              5.086471334364038,
+              1.630000000000001,
+              -2.9130133360913932
+            ],
+            "inside": false,
+            "uv": [
+              0.9999999999999998,
+              0.5000000000000002
+            ]
+          },
+          "elevation": 49.81488372959203,
+          "return_direction": [
+            -0.787609637977776,
+            -0.6152989924949448,
+            -0.032836077707645475
+          ],
+          "azimuth": 107.5282359352899
+        }
+      ],
+      "cobOut": {
+        "offset": [
+          0.007071067811865476,
+          0.005,
+          0.004999999999999999
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "from": [
+          8,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "toward": [
+          8.007071067811866,
+          4.419213562373095,
+          -0.5807864376269051
+        ],
+        "extent": 0.01
+      }
+    },
+    "B": {
+      "u13": {
+        "line": [
+          [
+            18,
+            5.02,
+            -2.6
+          ],
+          [
+            18,
+            7.02,
+            -2.6
+          ]
+        ],
+        "source": "2e5b56aa67143f9d87478053747b5038d5642751 \u00b7 CR-149 ONE through FIVE",
+        "identity": "inscription-letter-13",
+        "bearing": [
+          0,
+          1,
+          0
+        ]
+      },
+      "u17": {
+        "identity": "FOUR lexical U17",
+        "bearing": null,
+        "mount": null
+      },
+      "law": {
+        "bar_extents": 26,
+        "letter_extents": 25,
+        "ordered_signed_measure": null,
+        "refusals": [
+          "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+          "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+          "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+          "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+          "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+        ]
+      },
+      "trial": {
+        "binding": null,
+        "source": "BarLettering.read/4 \u00b7 owner-local station 0, PRETEND E14",
+        "inverse": 0,
+        "frame": {
+          "origin": [
+            6,
+            4.02,
+            -0.7
+          ],
+          "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+          "chart": "B",
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "delta": [
+          0.5499999999999998,
+          4.199999999999999,
+          -2.1000000000000005
+        ],
+        "seven": [
+          {
+            "letter": "M",
+            "point": [
+              4.640115340509082,
+              8.219999999999999,
+              -1.556033494330103
+            ],
+            "cage": "inscription-letter-19",
+            "bar_address": 8,
+            "registered_bar": {
+              "parameter": -0.06661860812121574,
+              "distance": 4.22642512798905,
+              "closest": [
+                4.8,
+                4.02,
+                -2
+              ]
+            }
+          },
+          {
+            "letter": "A",
+            "point": [
+              4.7584498113561295,
+              8.219999999999999,
+              -1.8942139825880933
+            ],
+            "cage": "inscription-letter-20",
+            "bar_address": 9,
+            "registered_bar": {
+              "parameter": -0.017312578601612612,
+              "distance": 4.201537468553173,
+              "closest": [
+                4.8,
+                4.02,
+                -2
+              ]
+            }
+          },
+          {
+            "letter": "C",
+            "point": [
+              4.949069628051152,
+              8.219999999999999,
+              -2.1975836829739737
+            ],
+            "cage": "inscription-letter-21",
+            "bar_address": 10,
+            "registered_bar": {
+              "parameter": 0.06211234502131346,
+              "distance": 4.204644968576723,
+              "closest": [
+                4.949069628051152,
+                4.02,
+                -2
+              ]
+            }
+          },
+          {
+            "letter": "H",
+            "point": [
+              5.202416317026026,
+              8.219999999999999,
+              -2.450930371948848
+            ],
+            "cage": "inscription-letter-22",
+            "bar_address": 11,
+            "registered_bar": {
+              "parameter": 0.167673465427511,
+              "distance": 4.224137568823477,
+              "closest": [
+                5.202416317026026,
+                4.02,
+                -2
+              ]
+            }
+          },
+          {
+            "letter": "I",
+            "point": [
+              5.505786017411907,
+              8.219999999999999,
+              -2.641550188643871
+            ],
+            "cage": "inscription-letter-23",
+            "bar_address": 12,
+            "registered_bar": {
+              "parameter": 0.29407750725496135,
+              "distance": 4.248715881834061,
+              "closest": [
+                5.505786017411907,
+                4.02,
+                -2
+              ]
+            }
+          },
+          {
+            "letter": "N",
+            "point": [
+              5.843966505669897,
+              8.219999999999999,
+              -2.759884659490918
+            ],
+            "cage": "inscription-letter-24",
+            "bar_address": 13,
+            "registered_bar": {
+              "parameter": 0.4349860440291238,
+              "distance": 4.268187518810487,
+              "closest": [
+                5.843966505669897,
+                4.02,
+                -2
+              ]
+            }
+          },
+          {
+            "letter": "E",
+            "point": [
+              6.2,
+              8.219999999999999,
+              -2.8000000000000003
+            ],
+            "cage": "inscription-letter-25",
+            "bar_address": 14,
+            "registered_bar": {
+              "parameter": 0.5833333333333334,
+              "distance": 4.275511665286389,
+              "closest": [
+                6.2,
+                4.02,
+                -2
+              ]
+            }
+          }
+        ],
+        "separation": 4.72784306000104,
+        "cage_path": [
+          {
+            "id": "inscription-letter-1",
+            "points": [
+              [
+                3,
+                5.02,
+                0.3999999999999999
+              ],
+              [
+                3.034903816055298,
+                5.020380756672145,
+                0.3999999999999999
+              ],
+              [
+                3.0697910197845375,
+                5.021522845469027,
+                0.3999999999999999
+              ],
+              [
+                3.1046450067682287,
+                5.023425722818234,
+                0.3999999999999999
+              ],
+              [
+                3.139449188396253,
+                5.026088483053207,
+                0.3999999999999999
+              ],
+              [
+                3.174186999763143,
+                5.029509858844288,
+                0.3999999999999999
+              ],
+              [
+                3.2088419075520824,
+                5.033688221801903,
+                0.3999999999999999
+              ],
+              [
+                3.243397417903867,
+                5.038621583251583,
+                0.3999999999999999
+              ],
+              [
+                3.2778370842670883,
+                5.044307595180467,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-2",
+            "points": [
+              [
+                3.2778370842670883,
+                5.044307595180467,
+                0.3999999999999999
+              ],
+              [
+                3.312144515225805,
+                5.050743551354831,
+                0.3999999999999999
+              ],
+              [
+                3.3463033823009645,
+                5.057926388608106,
+                0.3999999999999999
+              ],
+              [
+                3.380297427721877,
+                5.065852688298781,
+                0.3999999999999999
+              ],
+              [
+                3.414110472164033,
+                5.0745186779374905,
+                0.3999999999999999
+              ],
+              [
+                3.4477264224495876,
+                5.083920232982514,
+                0.3999999999999999
+              ],
+              [
+                3.481129279206837,
+                5.094052878802836,
+                0.3999999999999999
+              ],
+              [
+                3.5143031444850585,
+                5.1049117928078305,
+                0.3999999999999999
+              ],
+              [
+                3.54723222932107,
+                5.1164918067425464,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-3",
+            "points": [
+              [
+                3.54723222932107,
+                5.1164918067425464,
+                0.3999999999999999
+              ],
+              [
+                3.5799008612539227,
+                5.128787409147522,
+                0.3999999999999999
+              ],
+              [
+                3.612293491784144,
+                5.141792747981941,
+                0.3999999999999999
+              ],
+              [
+                3.6443947037739797,
+                5.155501633408884,
+                0.3999999999999999
+              ],
+              [
+                3.6761892187851193,
+                5.1699075407413595,
+                0.3999999999999999
+              ],
+              [
+                3.707661904350402,
+                5.185003613547698,
+                0.3999999999999999
+              ],
+              [
+                3.7387977811760544,
+                5.200782666914845,
+                0.3999999999999999
+              ],
+              [
+                3.76958203027102,
+                5.217237190867987,
+                0.3999999999999999
+              ],
+              [
+                3.8,
+                5.234359353944898,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-4",
+            "points": [
+              [
+                3.8,
+                5.234359353944898,
+                0.3999999999999999
+              ],
+              [
+                3.8300372130568343,
+                5.252141006923285,
+                0.3999999999999999
+              ],
+              [
+                3.8596793733549184,
+                5.270573686699382,
+                0.3999999999999999
+              ],
+              [
+                3.8889123728313635,
+                5.289648620315927,
+                0.3999999999999999
+              ],
+              [
+                3.9177222981616735,
+                5.309356729137613,
+                0.3999999999999999
+              ],
+              [
+                3.946095437381732,
+                5.329688633172028,
+                0.3999999999999999
+              ],
+              [
+                3.974018286413953,
+                5.350634655534023,
+                0.3999999999999999
+              ],
+              [
+                4.001477555494494,
+                5.372184827051388,
+                0.3999999999999999
+              ],
+              [
+                4.028460175498463,
+                5.394328891009635,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-5",
+            "points": [
+              [
+                4.028460175498463,
+                5.394328891009635,
+                0.3999999999999999
+              ],
+              [
+                4.05495330416011,
+                5.417056308033636,
+                0.3999999999999999
+              ],
+              [
+                4.080944332185056,
+                5.440356261103801,
+                0.3999999999999999
+              ],
+              [
+                4.106420889251631,
+                5.46421766070439,
+                0.3999999999999999
+              ],
+              [
+                4.131370849898476,
+                5.488629150101524,
+                0.3999999999999999
+              ],
+              [
+                4.155782339295609,
+                5.513579110748369,
+                0.3999999999999999
+              ],
+              [
+                4.179643738896199,
+                5.539055667814943,
+                0.3999999999999999
+              ],
+              [
+                4.202943691966364,
+                5.565046695839889,
+                0.3999999999999999
+              ],
+              [
+                4.225671108990365,
+                5.591539824501536,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-6",
+            "points": [
+              [
+                4.225671108990365,
+                5.591539824501536,
+                0.3999999999999999
+              ],
+              [
+                4.247815172948611,
+                5.618522444505505,
+                0.3999999999999999
+              ],
+              [
+                4.269365344465976,
+                5.645981713586046,
+                0.3999999999999999
+              ],
+              [
+                4.290311366827972,
+                5.673904562618268,
+                0.3999999999999999
+              ],
+              [
+                4.310643270862387,
+                5.702277701838326,
+                0.3999999999999999
+              ],
+              [
+                4.330351379684073,
+                5.731087627168636,
+                0.3999999999999999
+              ],
+              [
+                4.349426313300617,
+                5.760320626645081,
+                0.3999999999999999
+              ],
+              [
+                4.367858993076714,
+                5.789962786943165,
+                0.3999999999999999
+              ],
+              [
+                4.385640646055101,
+                5.819999999999999,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-7",
+            "points": [
+              [
+                4.385640646055101,
+                5.819999999999999,
+                0.3999999999999999
+              ],
+              [
+                4.402762809132012,
+                5.85041796972898,
+                0.3999999999999999
+              ],
+              [
+                4.419217333085155,
+                5.881202218823945,
+                0.3999999999999999
+              ],
+              [
+                4.434996386452301,
+                5.912338095649598,
+                0.3999999999999999
+              ],
+              [
+                4.45009245925864,
+                5.94381078121488,
+                0.3999999999999999
+              ],
+              [
+                4.4644983665911155,
+                5.9756052962260195,
+                0.3999999999999999
+              ],
+              [
+                4.478207252018059,
+                6.007706508215856,
+                0.3999999999999999
+              ],
+              [
+                4.491212590852477,
+                6.040099138746077,
+                0.3999999999999999
+              ],
+              [
+                4.503508193257454,
+                6.072767770678929,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-8",
+            "points": [
+              [
+                4.503508193257454,
+                6.072767770678929,
+                0.3999999999999999
+              ],
+              [
+                4.515088207192169,
+                6.105696855514941,
+                0.3999999999999999
+              ],
+              [
+                4.525947121197163,
+                6.138870720793163,
+                0.3999999999999999
+              ],
+              [
+                4.536079767017486,
+                6.172273577550412,
+                0.3999999999999999
+              ],
+              [
+                4.54548132206251,
+                6.205889527835966,
+                0.3999999999999999
+              ],
+              [
+                4.554147311701218,
+                6.239702572278123,
+                0.3999999999999999
+              ],
+              [
+                4.562073611391893,
+                6.273696617699035,
+                0.3999999999999999
+              ],
+              [
+                4.569256448645168,
+                6.307855484774194,
+                0.3999999999999999
+              ],
+              [
+                4.575692404819533,
+                6.342162915732911,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-9",
+            "points": [
+              [
+                4.575692404819533,
+                6.342162915732911,
+                0.3999999999999999
+              ],
+              [
+                4.581378416748417,
+                6.376602582096133,
+                0.3999999999999999
+              ],
+              [
+                4.586311778198096,
+                6.411158092447917,
+                0.3999999999999999
+              ],
+              [
+                4.590490141155712,
+                6.445813000236856,
+                0.3999999999999999
+              ],
+              [
+                4.593911516946793,
+                6.480550811603746,
+                0.3999999999999999
+              ],
+              [
+                4.596574277181766,
+                6.515354993231771,
+                0.3999999999999999
+              ],
+              [
+                4.598477154530973,
+                6.550208980215462,
+                0.3999999999999999
+              ],
+              [
+                4.599619243327854,
+                6.585096183944701,
+                0.3999999999999999
+              ],
+              [
+                4.6,
+                6.619999999999999,
+                0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-10",
+            "points": [
+              [
+                4.6,
+                6.619999999999999,
+                0.3999999999999999
+              ],
+              [
+                4.6,
+                6.654903816055297,
+                0.3996192433278547
+              ],
+              [
+                4.6,
+                6.689791019784537,
+                0.3984771545309722
+              ],
+              [
+                4.6,
+                6.724645006768228,
+                0.3965742771817653
+              ],
+              [
+                4.6,
+                6.759449188396252,
+                0.3939115169467926
+              ],
+              [
+                4.6,
+                6.794186999763143,
+                0.39049014115571135
+              ],
+              [
+                4.6,
+                6.828841907552082,
+                0.3863117781980967
+              ],
+              [
+                4.6,
+                6.863397417903866,
+                0.3813784167484169
+              ],
+              [
+                4.6,
+                6.897837084267088,
+                0.3756924048195329
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-11",
+            "points": [
+              [
+                4.6,
+                6.897837084267088,
+                0.3756924048195329
+              ],
+              [
+                4.6,
+                6.932144515225804,
+                0.3692564486451686
+              ],
+              [
+                4.6,
+                6.966303382300964,
+                0.3620736113918932
+              ],
+              [
+                4.6,
+                7.000297427721876,
+                0.3541473117012184
+              ],
+              [
+                4.6,
+                7.034110472164032,
+                0.34548132206250903
+              ],
+              [
+                4.6,
+                7.067726422449587,
+                0.33607976701748576
+              ],
+              [
+                4.6,
+                7.1011292792068375,
+                0.3259471211971632
+              ],
+              [
+                4.6,
+                7.134303144485058,
+                0.315088207192169
+              ],
+              [
+                4.6,
+                7.167232229321069,
+                0.3035081932574535
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-12",
+            "points": [
+              [
+                4.6,
+                7.167232229321069,
+                0.3035081932574535
+              ],
+              [
+                4.6,
+                7.199900861253923,
+                0.2912125908524774
+              ],
+              [
+                4.6,
+                7.2322934917841435,
+                0.2782072520180585
+              ],
+              [
+                4.6,
+                7.264394703773979,
+                0.26449836659111536
+              ],
+              [
+                4.6,
+                7.296189218785119,
+                0.25009245925864
+              ],
+              [
+                4.6,
+                7.327661904350402,
+                0.23499638645230103
+              ],
+              [
+                4.6,
+                7.3587977811760545,
+                0.21921733308515456
+              ],
+              [
+                4.6,
+                7.38958203027102,
+                0.2027628091320124
+              ],
+              [
+                4.6,
+                7.42,
+                0.18564064605510167
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-13",
+            "points": [
+              [
+                4.6,
+                7.42,
+                0.18564064605510167
+              ],
+              [
+                4.6,
+                7.450037213056834,
+                0.16785899307671448
+              ],
+              [
+                4.6,
+                7.479679373354918,
+                0.14942631330061706
+              ],
+              [
+                4.6,
+                7.508912372831363,
+                0.1303513796840723
+              ],
+              [
+                4.6,
+                7.537722298161674,
+                0.11064327086238679
+              ],
+              [
+                4.6,
+                7.5660954373817315,
+                0.0903113668279718
+              ],
+              [
+                4.6,
+                7.594018286413952,
+                0.06936534446597609
+              ],
+              [
+                4.6,
+                7.6214775554944945,
+                0.04781517294861093
+              ],
+              [
+                4.6,
+                7.648460175498462,
+                0.025671108990364733
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-14",
+            "points": [
+              [
+                4.6,
+                7.648460175498462,
+                0.025671108990364733
+              ],
+              [
+                4.6,
+                7.67495330416011,
+                0.0029436919663634598
+              ],
+              [
+                4.6,
+                7.700944332185056,
+                -0.02035626110380151
+              ],
+              [
+                4.6,
+                7.7264208892516315,
+                -0.04421766070439115
+              ],
+              [
+                4.6,
+                7.751370849898476,
+                -0.06862915010152393
+              ],
+              [
+                4.6,
+                7.775782339295608,
+                -0.093579110748369
+              ],
+              [
+                4.6,
+                7.799643738896198,
+                -0.1190556678149437
+              ],
+              [
+                4.6,
+                7.822943691966364,
+                -0.14504669583988994
+              ],
+              [
+                4.6,
+                7.845671108990365,
+                -0.17153982450153715
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-15",
+            "points": [
+              [
+                4.6,
+                7.845671108990365,
+                -0.17153982450153715
+              ],
+              [
+                4.6,
+                7.86781517294861,
+                -0.1985224445055056
+              ],
+              [
+                4.6,
+                7.8893653444659755,
+                -0.22598171358604713
+              ],
+              [
+                4.6,
+                7.9103113668279725,
+                -0.2539045626182683
+              ],
+              [
+                4.6,
+                7.930643270862387,
+                -0.28227770183832623
+              ],
+              [
+                4.6,
+                7.950351379684072,
+                -0.31108762716863647
+              ],
+              [
+                4.6,
+                7.969426313300617,
+                -0.3403206266450818
+              ],
+              [
+                4.6,
+                7.987858993076714,
+                -0.36996278694316564
+              ],
+              [
+                4.6,
+                8.005640646055102,
+                -0.3999999999999999
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-16",
+            "points": [
+              [
+                4.6,
+                8.005640646055102,
+                -0.3999999999999999
+              ],
+              [
+                4.6,
+                8.022762809132011,
+                -0.43041796972898005
+              ],
+              [
+                4.6,
+                8.039217333085155,
+                -0.4612022188239455
+              ],
+              [
+                4.6,
+                8.0549963864523,
+                -0.4923380956495982
+              ],
+              [
+                4.6,
+                8.070092459258639,
+                -0.5238107812148809
+              ],
+              [
+                4.6,
+                8.084498366591115,
+                -0.5556052962260205
+              ],
+              [
+                4.6,
+                8.098207252018058,
+                -0.5877065082158563
+              ],
+              [
+                4.6,
+                8.111212590852478,
+                -0.6200991387460775
+              ],
+              [
+                4.6,
+                8.123508193257454,
+                -0.6527677706789299
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-17",
+            "points": [
+              [
+                4.6,
+                8.123508193257454,
+                -0.6527677706789299
+              ],
+              [
+                4.6,
+                8.135088207192169,
+                -0.6856968555149414
+              ],
+              [
+                4.6,
+                8.145947121197162,
+                -0.7188707207931633
+              ],
+              [
+                4.6,
+                8.156079767017486,
+                -0.7522735775504126
+              ],
+              [
+                4.6,
+                8.165481322062508,
+                -0.785889527835967
+              ],
+              [
+                4.6,
+                8.174147311701217,
+                -0.8197025722781233
+              ],
+              [
+                4.6,
+                8.182073611391893,
+                -0.8536966176990357
+              ],
+              [
+                4.6,
+                8.189256448645168,
+                -0.8878554847741948
+              ],
+              [
+                4.6,
+                8.195692404819532,
+                -0.9221629157329114
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-18",
+            "points": [
+              [
+                4.6,
+                8.195692404819532,
+                -0.9221629157329114
+              ],
+              [
+                4.6,
+                8.201378416748417,
+                -0.9566025820961332
+              ],
+              [
+                4.6,
+                8.206311778198096,
+                -0.9911580924479175
+              ],
+              [
+                4.6,
+                8.210490141155711,
+                -1.0258130002368568
+              ],
+              [
+                4.6,
+                8.213911516946792,
+                -1.0605508116037468
+              ],
+              [
+                4.6,
+                8.216574277181765,
+                -1.0953549932317714
+              ],
+              [
+                4.6,
+                8.218477154530973,
+                -1.1302089802154627
+              ],
+              [
+                4.6,
+                8.219619243327854,
+                -1.1650961839447023
+              ],
+              [
+                4.6,
+                8.219999999999999,
+                -1.2
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-19",
+            "points": [
+              [
+                4.6,
+                8.219999999999999,
+                -1.2
+              ],
+              [
+                4.600629397787115,
+                8.219999999999999,
+                -1.2448740100413906
+              ],
+              [
+                4.602517095971494,
+                8.219999999999999,
+                -1.289712715579507
+              ],
+              [
+                4.6056616094118095,
+                8.219999999999999,
+                -1.3344808398867962
+              ],
+              [
+                4.610060464170812,
+                8.219999999999999,
+                -1.3791431617652927
+              ],
+              [
+                4.615710199461687,
+                8.219999999999999,
+                -1.4236645432567991
+              ],
+              [
+                4.622606370370823,
+                8.219999999999999,
+                -1.4680099572875784
+              ],
+              [
+                4.630743551354831,
+                8.219999999999999,
+                -1.5121445152258053
+              ],
+              [
+                4.640115340509082,
+                8.219999999999999,
+                -1.556033494330103
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-20",
+            "points": [
+              [
+                4.640115340509082,
+                8.219999999999999,
+                -1.556033494330103
+              ],
+              [
+                4.650714364604381,
+                8.219999999999999,
+                -1.5996423650675633
+              ],
+              [
+                4.66253228488784,
+                8.219999999999999,
+                -1.6429368182797592
+              ],
+              [
+                4.675559803643366,
+                8.219999999999999,
+                -1.6858827921753838
+              ],
+              [
+                4.689786671506612,
+                8.219999999999999,
+                -1.7284464991282675
+              ],
+              [
+                4.705201695528641,
+                8.219999999999999,
+                -1.7705944522597008
+              ],
+              [
+                4.721792747981941,
+                8.219999999999999,
+                -1.812293491784144
+              ],
+              [
+                4.73954677590189,
+                8.219999999999999,
+                -1.853510811097594
+              ],
+              [
+                4.7584498113561295,
+                8.219999999999999,
+                -1.8942139825880933
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-21",
+            "points": [
+              [
+                4.7584498113561295,
+                8.219999999999999,
+                -1.8942139825880933
+              ],
+              [
+                4.7784869824338045,
+                8.219999999999999,
+                -1.9343709831480602
+              ],
+              [
+                4.799642524945994,
+                8.219999999999999,
+                -1.9739502193683838
+              ],
+              [
+                4.821899794828146,
+                8.219999999999999,
+                -2.0129205523944473
+              ],
+              [
+                4.845241281234745,
+                8.219999999999999,
+                -2.051251322424539
+              ],
+              [
+                4.869648620315927,
+                8.219999999999999,
+                -2.0889123728313637
+              ],
+              [
+                4.895102609665184,
+                8.219999999999999,
+                -2.1258740738876893
+              ],
+              [
+                4.9215832234268015,
+                8.219999999999999,
+                -2.1621073460774496
+              ],
+              [
+                4.949069628051152,
+                8.219999999999999,
+                -2.1975836829739737
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-22",
+            "points": [
+              [
+                4.949069628051152,
+                8.219999999999999,
+                -2.1975836829739737
+              ],
+              [
+                4.977540198685428,
+                8.219999999999999,
+                -2.2322751736673405
+              ],
+              [
+                5.006972536186936,
+                8.219999999999999,
+                -2.2661545247232064
+              ],
+              [
+                5.037343484745557,
+                8.219999999999999,
+                -2.2991950816558426
+              ],
+              [
+                5.068629150101524,
+                8.219999999999999,
+                -2.331370849898476
+              ],
+              [
+                5.100804918344158,
+                8.219999999999999,
+                -2.3626565152544434
+              ],
+              [
+                5.133845475276794,
+                8.219999999999999,
+                -2.393027463813065
+              ],
+              [
+                5.16772482633266,
+                8.219999999999999,
+                -2.4224598013145724
+              ],
+              [
+                5.202416317026026,
+                8.219999999999999,
+                -2.450930371948848
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-23",
+            "points": [
+              [
+                5.202416317026026,
+                8.219999999999999,
+                -2.450930371948848
+              ],
+              [
+                5.23789265392255,
+                8.219999999999999,
+                -2.478416776573199
+              ],
+              [
+                5.27412592611231,
+                8.219999999999999,
+                -2.5048973903348166
+              ],
+              [
+                5.311087627168637,
+                8.219999999999999,
+                -2.5303513796840726
+              ],
+              [
+                5.348748677575461,
+                8.219999999999999,
+                -2.554758718765255
+              ],
+              [
+                5.387079447605553,
+                8.219999999999999,
+                -2.5781002051718547
+              ],
+              [
+                5.426049780631617,
+                8.219999999999999,
+                -2.600357475054006
+              ],
+              [
+                5.46562901685194,
+                8.219999999999999,
+                -2.621513017566196
+              ],
+              [
+                5.505786017411907,
+                8.219999999999999,
+                -2.641550188643871
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-24",
+            "points": [
+              [
+                5.505786017411907,
+                8.219999999999999,
+                -2.641550188643871
+              ],
+              [
+                5.546489188902406,
+                8.219999999999999,
+                -2.6604532240981102
+              ],
+              [
+                5.587706508215856,
+                8.219999999999999,
+                -2.678207252018059
+              ],
+              [
+                5.6294055477402996,
+                8.219999999999999,
+                -2.6947983044713597
+              ],
+              [
+                5.671553500871733,
+                8.219999999999999,
+                -2.7102133284933885
+              ],
+              [
+                5.714117207824616,
+                8.219999999999999,
+                -2.724440196356634
+              ],
+              [
+                5.757063181720241,
+                8.219999999999999,
+                -2.7374677151121594
+              ],
+              [
+                5.800357634932437,
+                8.219999999999999,
+                -2.7492856353956188
+              ],
+              [
+                5.843966505669897,
+                8.219999999999999,
+                -2.759884659490918
+              ]
+            ]
+          },
+          {
+            "id": "inscription-letter-25",
+            "points": [
+              [
+                5.843966505669897,
+                8.219999999999999,
+                -2.759884659490918
+              ],
+              [
+                5.887855484774194,
+                8.219999999999999,
+                -2.769256448645169
+              ],
+              [
+                5.931990042712422,
+                8.219999999999999,
+                -2.7773936296291777
+              ],
+              [
+                5.9763354567432,
+                8.219999999999999,
+                -2.7842898005383128
+              ],
+              [
+                6.020856838234708,
+                8.219999999999999,
+                -2.7899395358291885
+              ],
+              [
+                6.065519160113205,
+                8.219999999999999,
+                -2.7943383905881913
+              ],
+              [
+                6.110287284420494,
+                8.219999999999999,
+                -2.7974829040285067
+              ],
+              [
+                6.155125989958609,
+                8.219999999999999,
+                -2.799370602212885
+              ],
+              [
+                6.2,
+                8.219999999999999,
+                -2.8000000000000003
+              ]
+            ]
+          }
+        ],
+        "e25": [
+          6.2,
+          8.219999999999999,
+          -2.8000000000000003
+        ],
+        "e25_incoming": [
+          1,
+          0,
+          0
+        ],
+        "post_center": [
+          5.65,
+          4.02,
+          -0.7
+        ],
+        "reciprocal_delta": [
+          -0.5499999999999998,
+          -4.199999999999999,
+          2.1000000000000005
+        ]
+      },
+      "angleSweep": [
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": -1,
+          "from": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "direction": [
+            0.5586688306212145,
+            0.76810157287819,
+            -0.312904316739759
+          ],
+          "toward": [
+            8.910251297906978,
+            6.021240944313135,
+            -1.23
+          ],
+          "extent": 5.2092601884929035,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1,
+            "point": [
+              8.910251297906978,
+              6.021240944313135,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              0,
+              0.5
+            ]
+          },
+          "elevation": 22.86158853159537,
+          "return_direction": [
+            -0.5586688306212145,
+            -0.76810157287819,
+            0.312904316739759
+          ],
+          "azimuth": 160.1487349792439
+        },
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": -0.42,
+          "from": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "direction": [
+            0.6295114039529329,
+            0.6754052141964942,
+            -0.3841135104749571
+          ],
+          "toward": [
+            8.671355108479526,
+            4.886107202995821,
+            -1.23
+          ],
+          "extent": 4.243537276219474,
+          "incidence": {
+            "signed": 2.02383037016311,
+            "parameter": 0.9999999999999996,
+            "point": [
+              8.671355108479524,
+              4.88610720299582,
+              -1.2299999999999993
+            ],
+            "inside": true,
+            "uv": [
+              0.2900000000000003,
+              0.49999999999999983
+            ]
+          },
+          "elevation": 28.484474335632072,
+          "return_direction": [
+            -0.6295114039529329,
+            -0.6754052141964942,
+            0.3841135104749571
+          ],
+          "azimuth": 154.08636405699025
+        },
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": 0,
+          "from": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "direction": [
+            0.690874796837174,
+            0.5652611974122335,
+            -0.45074581949839715
+          ],
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "extent": 3.6162287690519475,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "elevation": 34.0317481593316,
+          "return_direction": [
+            -0.690874796837174,
+            -0.5652611974122335,
+            0.45074581949839715
+          ],
+          "azimuth": 147.0504017766251
+        },
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": 0.39,
+          "from": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "direction": [
+            0.7481956546001135,
+            0.4099348365018232,
+            -0.5216863926342445
+          ],
+          "toward": [
+            8.337724223244635,
+            3.300834219431987,
+            -1.23
+          ],
+          "extent": 3.124482491807672,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1,
+            "point": [
+              8.337724223244635,
+              3.300834219431987,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.695,
+              0.5
+            ]
+          },
+          "elevation": 40.37089590547127,
+          "return_direction": [
+            -0.7481956546001135,
+            -0.4099348365018232,
+            0.5216863926342445
+          ],
+          "azimuth": 136.78429118771646
+        },
+        {
+          "domain": [
+            -1,
+            1
+          ],
+          "source": "grounded-HERE \u2192 accepted FIVE, along the current Pointer-derived clip axis",
+          "fraction": 1,
+          "from": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "direction": [
+            0.7876096379777763,
+            0.03283607770764512,
+            -0.6152989924949445
+          ],
+          "toward": [
+            8.086471334364038,
+            2.1069866639086055,
+            -1.23
+          ],
+          "extent": 2.649118590931859,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1,
+            "point": [
+              8.086471334364038,
+              2.1069866639086055,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              1,
+              0.5
+            ]
+          },
+          "elevation": 49.81488372959209,
+          "return_direction": [
+            -0.7876096379777763,
+            -0.03283607770764512,
+            0.6152989924949445
+          ],
+          "azimuth": 107.52823593528984
+        }
+      ],
+      "cobOut": {
+        "offset": [
+          0.0070710678118654745,
+          0.004999999999999999,
+          -0.005
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "from": [
+          11,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "toward": [
+          11.007071067811866,
+          4.439213562373094,
+          -4.019213562373095
+        ],
+        "extent": 0.009999999999999998
+      }
+    }
+  },
+  "filed_bunting": {
+    "sampled_developed_within_cages": 7.539640290821623,
+    "largest_between_cage_endpoint_gap": 0.0,
+    "scope": "Held native sample polylines, no added bridges or metric mapping to the Bar."
+  },
+  "elector": {
+    "side": "elector",
+    "lockRefusal": "The signed authored prospect has no eligible material approach.",
+    "previousTurn": 0,
+    "acquiredTurn": null
+  },
+  "mark_controls": {
+    "exact_retry": true,
+    "equal_count_different_term_and_seal": true,
+    "stale_term_refused": true,
+    "duplicate_occurrence_refused": true,
+    "one_new_mark_reserved": true,
+    "prior_marks_unchanged": true
+  },
+  "counts": {
+    "directed_grants": 2,
+    "signed_charts_per_recipient": 2,
+    "ordinary_material_turns": 0
+  },
+  "native": {
+    "material_cards_unchanged": true,
+    "head_tail_turn_unchanged": true,
+    "missing_foreign_declined_withdrawn_refused": true,
+    "duplicate_receive_refused": true,
+    "ordinary_embodied_election": {
+      "previous_turn": 0,
+      "accepted_turn": null,
+      "signed_pending_receipt": false
+    }
+  },
+  "isolated_native_successor": "existing isolated native guard admitted one TURN; replay and invalid controls refused",
+  "tests": {
+    "focused_exunit": 34,
+    "javascript": 336,
+    "invariants_local": "passed"
+  }
+}
