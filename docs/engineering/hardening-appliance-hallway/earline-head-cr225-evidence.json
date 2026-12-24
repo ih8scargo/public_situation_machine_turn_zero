@@ -1,0 +1,41 @@
+{
+  "candidate": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+  "scope": "Source only",
+  "sourceLines": {
+    "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex": [
+      209
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex": [
+      131,
+      132
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/authored_mark_addresses.ex": [
+      52
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex": [
+      69
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_staged_advance.ex": [
+      104,
+      105
+    ],
+    "lib/public_situation_machine_turn_zero/grounding/four_a_return.ex": [
+      16
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/conditional_correspondencing.ex": [
+      102,
+      103
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex": [
+      439,
+      440
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex": [
+      161,
+      162
+    ]
+  },
+  "actualToeAttachment": null,
+  "stageWorkConditionOccurrence": null,
+  "qualifiedClassBellEvent": null
+}
