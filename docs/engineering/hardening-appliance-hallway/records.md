@@ -2147,3 +2147,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ### CR-198 · Bill Green XXV · fixed Field-side Crossing FOR XXVI
 
 [Signed native Return](bill-xxii-janusite-atlas/cr198-xxv/README.md) carries both independent Seats, local Table pivot and exact return, reciprocal .01 and CUP side, and the fixed Field-side ray through changing common Bar cuts and unequal ordered edge poses. The recognized source/SEVENTH link from a camera-indicated held target and consequent Netting remain held. Human STOP and the separate Station 24 election carry.
+
+## XXVI · CR-199 · Water Table, Cornering and Detented Re-sounding
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr199-xxvi.md) takes up signed Cornering, the two Table offices, exact CR-198 held-source evidence and the separate Stationing and receiving holds.
