@@ -1,0 +1,173 @@
+{
+  "candidate": "aa9ac99f3552e4a75484979b8755191494571ca0",
+  "scope": "Exact source and isolated diagnostic terminal comparison",
+  "reportedForward": 0.9999999999999998,
+  "reportedReverse": 2.1865547177480903e-16,
+  "tolerance": 1e-09,
+  "diagnostic": {
+    "terminal": {
+      "t": 1.0,
+      "reverse": -0.0,
+      "point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reverseResidual": 0.0,
+      "signedDenominators": [
+        1,
+        -1
+      ],
+      "faceInterior": true,
+      "segmentInterior": false,
+      "terminal": true
+    },
+    "earlierInterior": {
+      "t": 0.5,
+      "reverse": 0.5,
+      "point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reverseResidual": 0.0,
+      "signedDenominators": [
+        2,
+        -2
+      ],
+      "faceInterior": true,
+      "segmentInterior": true,
+      "terminal": false
+    },
+    "edge": {
+      "t": 1.0,
+      "reverse": -0.0,
+      "point": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "reverseResidual": 0.0,
+      "signedDenominators": [
+        1,
+        -1
+      ],
+      "faceInterior": false,
+      "segmentInterior": false,
+      "terminal": false
+    },
+    "outside": {
+      "t": 1.0,
+      "reverse": -0.0,
+      "point": [
+        1.1,
+        0.0,
+        0.0
+      ],
+      "reverseResidual": 0.0,
+      "signedDenominators": [
+        1,
+        -1
+      ],
+      "faceInterior": false,
+      "segmentInterior": false,
+      "terminal": false
+    },
+    "parallel": {
+      "classification": "parallel"
+    },
+    "extension": {
+      "t": 2.0,
+      "reverse": -1.0,
+      "point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reverseResidual": 0.0,
+      "signedDenominators": [
+        1,
+        -1
+      ],
+      "faceInterior": true,
+      "segmentInterior": false,
+      "terminal": false
+    },
+    "nearlyPlaneWrongEndpoint": {
+      "t": 1.000100010001,
+      "reverse": -0.00010001000100010001,
+      "point": [
+        0.0,
+        0.0,
+        -1.1102230246251565e-16
+      ],
+      "reverseResidual": 1.1102230246251565e-16,
+      "signedDenominators": [
+        0.9999,
+        -0.9999
+      ],
+      "faceInterior": true,
+      "segmentInterior": false,
+      "terminal": false
+    }
+  },
+  "sourceLines": {
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_ninth_resolution.ex": [
+      125,
+      68
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/conditional_correspondencing.ex": [
+      102,
+      103
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex": [
+      267,
+      270
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/directed_harbor.ex": [
+      98,
+      101
+    ],
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex": [
+      859,
+      1706,
+      2060
+    ]
+  },
+  "actualSameOccurrenceTerminal": null,
+  "joinedBrowser": "unexecuted",
+  "exploratoryProjectionNonUnique": {
+    "A": {
+      "nativeDisplacement": [
+        -0.2,
+        -0.3,
+        1
+      ],
+      "projected": [
+        300.0,
+        320.0
+      ]
+    },
+    "B": {
+      "nativeDisplacement": [
+        -0.2,
+        0.3,
+        1
+      ],
+      "projected": [
+        300.0,
+        320.0
+      ]
+    }
+  },
+  "nativeWitness": {
+    "tests": 11,
+    "failures": 0,
+    "seed": 943988,
+    "paths": [
+      "test/public_situation_machine_turn_zero/architecture/at_rest_ninth_resolution_test.exs",
+      "test/public_situation_machine_turn_zero/architecture/at_rest_hairpin_test.exs",
+      "test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs"
+    ]
+  }
+}
