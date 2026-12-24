@@ -263,3 +263,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-209 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9846799d4d5f0d5a0e2579ac38c1ebf1ca2706a4/docs/correspondencing/inspectioning-er-mobs-receiving-cr209-follow-the-material-2026-12-23.md) · Exact CR-208 re-anchor, one authorized retained/prepared Line, native Law refusal and measured receiver boundary.
 
 [Independent CR-209 worked Return · Follow the Material](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d4b8175edc2a7d423933546de0eb0ace1c3d00bd/docs/correspondencing/inspectioning-er-mobs-cr209-follow-the-material-entering-worked-return-2026-12-23.md) · Exact CR-208 OAG replay, retained TURN 1 and separate prepared TURN 2 in the guarded ROOMING read, Law’s five installed refusals with native U13 Workshop positive, and both signed Water Table-plane misses on the acquired prefix. The COB Line-to-elevation link and integrated finite receiving remain open.
+
+## CR-210 · Human hand-delivery
+
+[Independent CR-210 ZEROETH Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dd40ad88e2c33875a86dcfef8e8d0ae7ee70408c/docs/correspondencing/inspectioning-er-mobs-receiving-cr210-one-cob-2026-12-23.md) · Exact PRINT received. Exact `45e0837b` independent replay is the first charge. Native preflight remains held. AT REST YELLOW.
