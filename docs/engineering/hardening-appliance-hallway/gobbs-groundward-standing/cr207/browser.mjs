@@ -321,6 +321,9 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       assert.notDeepEqual(terminal.pinning.independent_endpoints[0],terminal.pinning.from)
       assert.equal(terminal.e14.separation,closure.trial.separation)
       assert.equal(terminal.e14.material_head,null)
+      assert.deepEqual(e14.oag.bar.grip,closure.trial.frame.origin)
+      assert.equal(e14.oag.bar.lexical_choice,"bar-e14")
+      assert.ok(Number.isFinite(e14.oag.bar.signed_eye_angle))
       const oagText = await evaluate(query(oagPanel)+".textContent")
       assert.match(oagText,/PINNING FROM E25/)
       assert.match(oagText,/turning back TOWARD HERE/)
@@ -421,7 +424,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
           reference:pair.reference_course, arcMatched:Boolean(pair.traversaling_course.matched_arc)},
         changed:changed.cob_pair.tf.trial,
         conjointOag: {eye:e14.oag.eye, camera:e14.grounded.camera, table:e14.oag.table_reference,
-          heldFrom:e14.grounded.center, selected:e14.oag.selection, sameReading:true, corners,
+          heldFrom:e14.grounded.center, selected:e14.oag.selection, bar:e14.oag.bar, sameReading:true, corners,
           terminal:(({cord,e14:post,...rest})=>({...rest,e14:(({term,...signed})=>signed)(post)}))(terminal)},
         letterClosure:{lexical:closure.lexical,termHeld:true,rooms:rooms.map(room=>room.id),u13:closure.u13,
           u17:closure.u17,law:closure.law,trial:closure.trial,angleSweep:sweep,cobOut:closure.cob_out,

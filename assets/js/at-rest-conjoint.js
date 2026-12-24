@@ -1135,7 +1135,7 @@ export class AtRestConjoint {
       this.harborOag.textContent = "Standing OAG reference. A current accepted Harbor stage is required for the conjoint terminal."
       return []
     }
-    const {groundward, five, selection, eye, terminal, incidence, table_reference:table} = oag
+    const {groundward, five, selection, eye, bar, terminal, incidence, table_reference:table} = oag
     const point = p => p.map(n => Number(n.toFixed(9))).join(", ")
     const line = points => points.map(point).join(" → ")
     const angle = value => value == null ? "undefined" : value.toFixed(6) + "°"
@@ -1145,6 +1145,7 @@ export class AtRestConjoint {
       `HERE HERE FROM [${point(groundward.center)}] · FIVE TOWARD [${point(five.center)}]`,
       `Eye polar origin [${point(eye.origin)}] · fixed Camera [${point(groundward.camera)}] · Table [${point(table)}]`,
       `Selected ${selection.choice} [${point(selection.tip)}] · azimuth ${angle(eye.toward_selected.native_azimuth)} · elevation ${angle(eye.toward_selected.elevation)}`,
+      `Working Bar [${line(bar.course.endpoints)}] · Eye-relative angle ${angle(bar.signed_eye_angle)} · ${bar.lexical_choice}${bar.grip ? " · grip ["+point(bar.grip)+"]" : ""}`,
       `Corner ${incidence.address + 1} · near ${incidence.near.status} · further ${incidence.far.status}`,
       terminal.standing
     ]

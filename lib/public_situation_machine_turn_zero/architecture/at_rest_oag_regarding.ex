@@ -241,6 +241,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     %{chart: chart, grounded: grounded, surface: five, clip: selection, visual: visual} = clip
     basis = basis(chart)
     incidence = clip.groundward_incidence
+    eye_bearing = bearing(sub(selection.tip, visual.toward), basis)
+
+    bar =
+      course(
+        Computatorium.reference().bar,
+        "Computatorium.reference/0 · working Bar",
+        chart,
+        basis
+      )
 
     %{
       office: "Conjoint OAG · current accepted Harbor",
@@ -260,7 +269,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       eye: %{
         origin: visual.toward,
         basis: basis,
-        toward_selected: bearing(sub(selection.tip, visual.toward), basis)
+        toward_selected: eye_bearing
+      },
+      bar: %{
+        course: bar,
+        signed_eye_angle: relation(bar.forward, eye_bearing, basis.up),
+        grip: get_in(incidence, [:closure, :trial, :frame, :origin]),
+        lexical_choice: incidence.e.id
       },
       monitor: visual.center_finite,
       incidence: Map.take(incidence.selected, [:address, :source, :near, :far]),
