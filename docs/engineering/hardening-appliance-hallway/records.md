@@ -2311,3 +2311,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-229 Receiving Return](bill-xxii-janusite-atlas/cr229-receiving-xxvi.md) · Signed FOUR/Road, equatorial inverse, THREE LOCKINGS and finite receiver.
 
 [XXVI CR-229 Worked Return](bill-xxii-janusite-atlas/cr229-worked-xxvi.md) · Signed FOUR/Road, equatorial inverse, THREE LOCKINGS and finite receiver.
+
+[XXVI CR-230 Receiving Return](bill-xxii-janusite-atlas/cr230-receiving-xxvi.md) · Signed inherited TWIST, Gallery Door-aligned Purchasing and fixed Stanchion.
