@@ -2191,3 +2191,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ## XXVI · CR-206 · E14/E25, ordered reserve and developed Cord
 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr206-xxvi.md) carries the exact Gobbs CR-205 served source into the seven MACHINE controls, signed terminal and reserve operands, and developed Cord.
+
+[Worked Return and signed Arrow](bill-xxii-janusite-atlas/cr206-e-terminal-cord-xxvi.md) · [Janusite Platings](bill-xxii-janusite-atlas/cr206-e-cord-plates.svg) · [Machine-readable evidence](bill-xxii-janusite-atlas/cr206-e-cord-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr206-e-terminal-cord/return.json). Verified seven historical finite misses, 25 ordered lexical partners and the U17 complement, signed E25, developed versus straight Cord and strict two-chart Purchasing wedges. E14 needs two ordered same-occurrence segments and the Bar pivot. The metric reserve and current outstanding balance remain open.
