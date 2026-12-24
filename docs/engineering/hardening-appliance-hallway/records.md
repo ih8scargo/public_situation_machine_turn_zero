@@ -2323,3 +2323,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-231 Receiving Return](bill-xxii-janusite-atlas/cr231-aperture-receiving-xxvi.md) · Shared SIX + SIX Correspondencing Aperture and Consoling Surfacing Confirmationing.
 
 [XXVI CR-231 Worked Return](bill-xxii-janusite-atlas/cr231-aperture-worked-xxvi.md) · Shared SIX + SIX Correspondencing Aperture and Consoling Surfacing Confirmationing.
+
+[XXVI CR-232 Receiving Return](bill-xxii-janusite-atlas/cr232-receiving-xxvi.md) · ZERO U13/ONE NINTH, signed 45-degree operands, Diagonals and native FOUR/SIXTEEN/CUBICAL.
