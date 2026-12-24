@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1375" viewBox="0 0 1100 1375"><rect width="1100" height="1375" fill="#faf9f5"/>
+<text x="50" y="48" text-anchor="start" fill="#466073" font-family="Lato" font-size="22" font-weight="700">CR-223   /   PROJECTIONING</text>
+<text x="1050" y="48" text-anchor="end" fill="#9b6104" font-family="Lato" font-size="22" font-weight="700">AT REST   •   YELLOW</text>
+<text x="48" y="110" text-anchor="start" fill="#132f41" font-family="Lato" font-size="51" font-weight="800">Machine Wrist   /   signed references</text>
+<text x="50" y="155" text-anchor="start" fill="#466073" font-family="Lato" font-size="26" font-weight="400">One placement read in two charts. The red line measures a candidate span.</text>
+<path d="M50 182L1050 182" stroke="#132f41" stroke-width="2" stroke-dasharray=""/>
+<text x="50" y="225" text-anchor="start" fill="#132f41" font-family="Lato" font-size="31" font-weight="800">01    Elevation</text>
+<text x="1050" y="225" text-anchor="end" fill="#132f41" font-family="Lato" font-size="25" font-weight="700">UP   +Y in A   /   −Z in B</text>
+<rect x="93" y="287" width="400" height="400" fill="#efedf7" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<rect x="293" y="587" width="300" height="300" fill="#def0ed" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<path d="M79 887L610 887" stroke="#dce4e5" stroke-width="1.4" stroke-dasharray=""/>
+<text x="63" y="894" text-anchor="end" fill="#466073" font-family="Lato" font-size="20" font-weight="400">0</text>
+<text x="625" y="894" text-anchor="start" fill="#466073" font-family="Lato" font-size="20" font-weight="400">0.4</text>
+<path d="M79 787L610 787" stroke="#dce4e5" stroke-width="1.4" stroke-dasharray=""/>
+<text x="63" y="794" text-anchor="end" fill="#466073" font-family="Lato" font-size="20" font-weight="400">1</text>
+<text x="625" y="794" text-anchor="start" fill="#466073" font-family="Lato" font-size="20" font-weight="400">−0.6</text>
+<path d="M79 687L610 687" stroke="#dce4e5" stroke-width="1.4" stroke-dasharray=""/>
+<text x="63" y="694" text-anchor="end" fill="#466073" font-family="Lato" font-size="20" font-weight="400">2</text>
+<text x="625" y="694" text-anchor="start" fill="#466073" font-family="Lato" font-size="20" font-weight="400">−1.6</text>
+<path d="M79 587L610 587" stroke="#dce4e5" stroke-width="1.4" stroke-dasharray=""/>
+<text x="63" y="594" text-anchor="end" fill="#466073" font-family="Lato" font-size="20" font-weight="400">3</text>
+<text x="625" y="594" text-anchor="start" fill="#466073" font-family="Lato" font-size="20" font-weight="400">−2.6</text>
+<path d="M79 487L610 487" stroke="#dce4e5" stroke-width="1.4" stroke-dasharray=""/>
+<text x="63" y="494" text-anchor="end" fill="#466073" font-family="Lato" font-size="20" font-weight="400">4</text>
+<text x="625" y="494" text-anchor="start" fill="#466073" font-family="Lato" font-size="20" font-weight="400">−3.6</text>
+<path d="M79 387L610 387" stroke="#dce4e5" stroke-width="1.4" stroke-dasharray=""/>
+<text x="63" y="394" text-anchor="end" fill="#466073" font-family="Lato" font-size="20" font-weight="400">5</text>
+<text x="625" y="394" text-anchor="start" fill="#466073" font-family="Lato" font-size="20" font-weight="400">−4.6</text>
+<path d="M79 287L610 287" stroke="#dce4e5" stroke-width="1.4" stroke-dasharray=""/>
+<text x="63" y="294" text-anchor="end" fill="#466073" font-family="Lato" font-size="20" font-weight="400">6</text>
+<text x="625" y="294" text-anchor="start" fill="#466073" font-family="Lato" font-size="20" font-weight="400">−5.6</text>
+<path d="M143 287L143 887" stroke="#dce4e5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="143" y="921" text-anchor="middle" fill="#466073" font-family="Lato" font-size="21" font-weight="400">3 / 6</text>
+<path d="M243 287L243 887" stroke="#dce4e5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="243" y="921" text-anchor="middle" fill="#466073" font-family="Lato" font-size="21" font-weight="400">4 / 7</text>
+<path d="M343 287L343 887" stroke="#dce4e5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="343" y="921" text-anchor="middle" fill="#466073" font-family="Lato" font-size="21" font-weight="400">5 / 8</text>
+<path d="M443 287L443 887" stroke="#dce4e5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="443" y="921" text-anchor="middle" fill="#466073" font-family="Lato" font-size="21" font-weight="400">6 / 9</text>
+<path d="M543 287L543 887" stroke="#dce4e5" stroke-width="1.5" stroke-dasharray=""/>
+<text x="543" y="921" text-anchor="middle" fill="#466073" font-family="Lato" font-size="21" font-weight="400">7 / 10</text>
+<text x="63" y="264" text-anchor="end" fill="#466073" font-family="Lato" font-size="19" font-weight="700">A y</text>
+<text x="625" y="264" text-anchor="start" fill="#466073" font-family="Lato" font-size="19" font-weight="700">B z</text>
+<rect x="93" y="287" width="400" height="400" fill="none" stroke="#6553a2" stroke-width="2.5" stroke-dasharray="9 6"/>
+<rect x="293" y="587" width="300" height="300" fill="none" stroke="#006c67" stroke-width="2" stroke-dasharray=""/>
+<text x="117" y="329" text-anchor="start" fill="#6553a2" font-family="Lato" font-size="24" font-weight="700">FOUR   •   Quadrangling</text>
+<circle cx="293" cy="487" r="6" fill="#6553a2" stroke="#6553a2" stroke-width="2"/>
+<text x="306" y="494" text-anchor="start" fill="#6553a2" font-family="Lato" font-size="23" font-weight="700">Q</text>
+<text x="316" y="854" text-anchor="start" fill="#006c67" font-family="Lato" font-size="22" font-weight="700">THREE   •   PP Computer</text>
+<rect x="293" y="585" width="118" height="4" fill="#132f41" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<rect x="475" y="585" width="118" height="4" fill="#132f41" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<path d="M443 737L443 587" stroke="#a74326" stroke-width="4" stroke-dasharray="10 6"/>
+<path d="M443 587L443 530" stroke="#132f41" stroke-width="2" stroke-dasharray=""/>
+<path d="M443 527l-8 17h16z" fill="#132f41"/>
+<circle cx="443" cy="587" r="6" fill="#faf9f5" stroke="#132f41" stroke-width="3"/>
+<text x="460" y="574" text-anchor="start" fill="#132f41" font-family="Lato" font-size="24" font-weight="800">T</text>
+<circle cx="443" cy="687" r="5" fill="#faf9f5" stroke="#6553a2" stroke-width="2.5"/>
+<text x="458" y="680" text-anchor="start" fill="#6553a2" font-family="Lato" font-size="22" font-weight="800">K</text>
+<circle cx="443" cy="737" r="7" fill="#006c67" stroke="#006c67" stroke-width="2"/>
+<text x="459" y="749" text-anchor="start" fill="#006c67" font-family="Lato" font-size="24" font-weight="800">P</text>
+<text x="427" y="670" text-anchor="end" fill="#a74326" font-family="Lato" font-size="24" font-weight="800">1.50</text>
+<rect x="137" y="793" width="12" height="94" fill="#254e85" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<circle cx="143" cy="787" r="5" fill="white" stroke="#254e85" stroke-width="2"/>
+<circle cx="143" cy="887" r="5" fill="#254e85" stroke="#254e85" stroke-width="2"/>
+<text x="164" y="789" text-anchor="start" fill="#254e85" font-family="Lato" font-size="22" font-weight="700">Seat</text>
+<text x="164" y="831" text-anchor="start" fill="#254e85" font-family="Lato" font-size="22" font-weight="700">Axle</text>
+<text x="164" y="873" text-anchor="start" fill="#254e85" font-family="Lato" font-size="20" font-weight="400">Ground</text>
+<text x="343" y="956" text-anchor="middle" fill="#466073" font-family="Lato" font-size="21" font-weight="700">X coordinates     A / B</text>
+<text x="723" y="289" text-anchor="start" fill="#132f41" font-family="Lato" font-size="29" font-weight="800">Bore detail</text>
+<text x="723" y="325" text-anchor="start" fill="#466073" font-family="Lato" font-size="22" font-weight="400">Distance UP from P</text>
+<rect x="729" y="437.9999999999999" width="48" height="200" fill="#ccd8df" stroke="#466073" stroke-width="1.6" stroke-dasharray=""/>
+<rect x="867" y="437.9999999999999" width="48" height="200" fill="#ccd8df" stroke="#466073" stroke-width="1.6" stroke-dasharray=""/>
+<path d="M714 437.9999999999999L928 437.9999999999999" stroke="#466073" stroke-width="1.6" stroke-dasharray=""/>
+<text x="940" y="444.9999999999999" text-anchor="start" fill="#132f41" font-family="Lato" font-size="24" font-weight="800">1.52</text>
+<path d="M714 538L928 538" stroke="#466073" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="940" y="545" text-anchor="start" fill="#132f41" font-family="Lato" font-size="24" font-weight="800">1.50</text>
+<path d="M714 638.0000000000001L928 638.0000000000001" stroke="#466073" stroke-width="1.6" stroke-dasharray=""/>
+<text x="940" y="645.0000000000001" text-anchor="start" fill="#132f41" font-family="Lato" font-size="24" font-weight="800">1.48</text>
+<path d="M822 722L822 538" stroke="#a74326" stroke-width="4" stroke-dasharray="10 6"/>
+<circle cx="822" cy="538" r="6" fill="#a74326" stroke="#a74326" stroke-width="2"/>
+<text x="940" y="410" text-anchor="start" fill="#466073" font-family="Lato" font-size="21" font-weight="400">Exit</text>
+<text x="940" y="510" text-anchor="start" fill="#466073" font-family="Lato" font-size="21" font-weight="400">Datum</text>
+<text x="940" y="610" text-anchor="start" fill="#466073" font-family="Lato" font-size="21" font-weight="400">Entry</text>
+<path d="M822 516L822 442" stroke="#a74326" stroke-width="2" stroke-dasharray=""/>
+<path d="M814 443L830 443" stroke="#a74326" stroke-width="2" stroke-dasharray=""/>
+<path d="M814 516L830 516" stroke="#a74326" stroke-width="2" stroke-dasharray=""/>
+<text x="723" y="773" text-anchor="start" fill="#a74326" font-family="Lato" font-size="29" font-weight="800">Short by .02</text>
+<text x="723" y="811" text-anchor="start" fill="#132f41" font-family="Lato" font-size="23" font-weight="400">The span ends inside</text>
+<text x="723" y="842" text-anchor="start" fill="#132f41" font-family="Lato" font-size="23" font-weight="400">the bore at T.</text>
+<text x="723" y="897" text-anchor="start" fill="#466073" font-family="Lato" font-size="21" font-weight="400">Axial scale enlarged.</text>
+<text x="723" y="925" text-anchor="start" fill="#466073" font-family="Lato" font-size="21" font-weight="400">No Cylinder width assumed.</text>
+<path d="M50 982L1050 982" stroke="#132f41" stroke-width="2" stroke-dasharray=""/>
+<text x="50" y="1026" text-anchor="start" fill="#132f41" font-family="Lato" font-size="31" font-weight="800">02    Plan</text>
+<text x="1050" y="1026" text-anchor="end" fill="#132f41" font-family="Lato" font-size="24" font-weight="700">+Z in A   /   +Y in B points up the page</text>
+<path d="M143 1238L443 1238" stroke="#466073" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M443 1238L443 1138" stroke="#466073" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M143 1238L443 1138" stroke="#132f41" stroke-width="2.6" stroke-dasharray=""/>
+<rect x="137" y="1232" width="12" height="12" fill="#254e85" stroke="none" stroke-width="1" stroke-dasharray=""/>
+<rect x="133" y="1228" width="20" height="20" fill="none" stroke="#254e85" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="443" cy="1138" r="32" fill="none" stroke="#006c67" stroke-width="2.6"/>
+<circle cx="443" cy="1138" r="5" fill="#006c67" stroke="#006c67" stroke-width="2"/>
+<text x="111" y="1289" text-anchor="start" fill="#254e85" font-family="Lato" font-size="23" font-weight="700">Axle</text>
+<text x="485" y="1145" text-anchor="start" fill="#006c67" font-family="Lato" font-size="23" font-weight="700">P, T</text>
+<text x="302" y="1271" text-anchor="middle" fill="#466073" font-family="Lato" font-size="21" font-weight="700">+3 X</text>
+<text x="458" y="1218" text-anchor="start" fill="#466073" font-family="Lato" font-size="21" font-weight="700">+1</text>
+<text x="282" y="1157" text-anchor="middle" fill="#132f41" font-family="Lato" font-size="24" font-weight="800">√10</text>
+<path d="M143 1198.879L143 1149" stroke="#9b6104" stroke-width="2.5" stroke-dasharray=""/>
+<path d="M143 1142l-8 17h16z" fill="#9b6104"/>
+<circle cx="143" cy="1198.879" r="5" fill="#9b6104" stroke="#9b6104" stroke-width="2"/>
+<text x="59" y="1127" text-anchor="start" fill="#9b6104" font-family="Lato" font-size="21" font-weight="700">RP Door</text>
+<text x="600" y="1106" text-anchor="start" fill="#132f41" font-family="Lato" font-size="28" font-weight="800">Parallel references</text>
+<text x="600" y="1150" text-anchor="start" fill="#132f41" font-family="Lato" font-size="24" font-weight="400">Axle to bore in plan</text>
+<text x="600" y="1187" text-anchor="start" fill="#466073" font-family="Lato" font-size="24" font-weight="700">A    (+3, 0, +1)</text>
+<text x="600" y="1222" text-anchor="start" fill="#466073" font-family="Lato" font-size="24" font-weight="700">B    (+3, +1, 0)</text>
+<text x="600" y="1275" text-anchor="start" fill="#132f41" font-family="Lato" font-size="25" font-weight="700">Lateral separation    3.162278</text>
+<path d="M50 1310L1050 1310" stroke="#c9d4d8" stroke-width="2" stroke-dasharray=""/>
+<text x="50" y="1350" text-anchor="start" fill="#466073" font-family="Lato" font-size="21" font-weight="600">Bill XXVI   07eb1092     /     EN-VOLUMING   e8ed2051     /     Reference geometry only</text>
+</svg>
