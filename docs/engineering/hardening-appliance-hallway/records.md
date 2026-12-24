@@ -1182,3 +1182,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-198 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr198-receiving.md).
 
 - [CR-198 · Head A ZEROETH Receiving at S](earline-head-cr198/receiving.md) · Local PITTONING, held Regarding and discrete Netting boundary.
+
+- **CR-198 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr198-inspection.md).
