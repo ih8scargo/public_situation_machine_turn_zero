@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Incoming Human Appointmenting · CR-227
+
+[Inspectioning-er Mobs · CR-227 Receiving Return](inspectioning-er-mobs-receiving-cr227.md) · SIX received at independent Hallway Stationing. Exact CR-226 independent results recovered, residual CR-225 cage and CR-227 source checks in scope.
+
+
 ## Independent Entering Worked Return · CR-226
 
 [Inspectioning-er Mobs · CR-226 Entering Worked Return](inspectioning-er-mobs-cr226-independent-entering-worked-return.md) · Exact CR-225 staged Harbor and original Needle guard, exact CR-226 directed OAG and prepared Understage Return. Exact activated OAG, actual U-over-C mounting and underside Instrumentationing remain held.
