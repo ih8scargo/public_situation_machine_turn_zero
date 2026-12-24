@@ -1,0 +1,9 @@
+# CR-200 · Bill Green XXVI · ONE Flag Receiving
+
+The Human's first PUFFING, AT-REST Sleeving, wrist PITTONING and Embodied COB Receiving commission comes into the same Machine. XXVI carries the source Platings, signed bounds and previous evidence into the Hallway. Gobbs carries the integrated writer and Inspectioning-er independently qualifies the occurrence. XT routes through both EARLINE Ends, Inspectioning-er, XXV, XXVI and Gobbs. YT requires the Human-approved Directioning and its matched witness.
+
+The entering served comparator is Gobbs's exact CR-199 `66787957a5f35f53b36a12e4a1e55c931e649f7a`. Its two ordinary profiles recover the original finite Water Table miss and fixed-source bend. CR-200 Gobbs Receiving is filed at `2cc6d18810a172f534b375fab989096bdb87b76e`. Receipt opens this source round. Physical fit, ordinary CR-200 qualification and consequential election retain their own witness requirements.
+
+Keep one active pointing selection and the two-contact ON-ON and authored grip contexts. Preserve actual lift, fresh eligible Cross tap with LOCK, then qualified DOWN sweep. Retain the parked XT TO XT and structural XT TOWARD YT Nozzle, separate from the local wrist comparator and qualified onward YT. Human STOP carries.
+
+[Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b2c1c791f7c710cea0ec9765fe32f0742c64b23b/docs/correspondencing/conjoint-cr200-standing-sleeving-wrist-pittoning-embodied-cob-receiving-2026-12-23.md) · [Gobbs CR-199 served Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8014765126) · [Gobbs CR-200 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2cc6d18810a172f534b375fab989096bdb87b76e/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr200/receiving.md)

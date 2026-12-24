@@ -2157,3 +2157,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ### CR-199 · Bill Green XXV · Water Table and signed Cornering FOR XXVI
 
 [Worked Return](bill-xxii-janusite-atlas/cr199-xxv/README.md) records the stock Table planes, PRETEND three-extent stand, five-section developed Road and finite misses, CUBICAL Mark reservation without geometric setback, Station and Letter sources, and qualified single-ticket native election beside separate read-only owner previews. CUP/HORN mounting and consequent Netting remain held.
+
+## XXVI · CR-200 · First PUFFING, Sleeving and wrist PITTONING
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr200-xxvi.md) takes up signed Finger and existing HALF, bilateral archived body, Sleeve withdrawal and distinct outbound and incoming COB source scopes.
