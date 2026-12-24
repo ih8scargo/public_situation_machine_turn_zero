@@ -1397,3 +1397,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-226
 
 - [Receiving](bill-xxii-janusite-atlas/cr226-xxv/receiving.md) · [B-first OAG, dual PINNING, Bunting and Understage Return](bill-xxii-janusite-atlas/cr226-xxv/source-return.md).
+
+### Bill Green XXV · CR-227
+
+- [Receiving](bill-xxii-janusite-atlas/cr227-xxv/receiving.md) · [B-first two incidences, PRETEND THREE and two Foldings Return](bill-xxii-janusite-atlas/cr227-xxv/source-return.md).
