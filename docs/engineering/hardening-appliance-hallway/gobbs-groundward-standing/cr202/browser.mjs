@@ -168,10 +168,13 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
     })()`)
     const records = {}
     const refusal = reply => assert.match(reply.refusal, /current signed Harbor CENTER/)
+    let originalRegistration, originalReference
     for (const chart of ["A", "B"]) {
       if (chart === "B") {
         await choose("[data-en-harbor-chart]", "B")
         await until(`${query(clipPanel)}.hidden`)
+        refusal(await nativeRequest("at-rest-center-clip",
+          {action:"regard", source, reference:originalReference, chart:"A", choice:"center"}))
         await regard(metadata)
         await until(`${query(status)}.textContent.includes("this one Hailing received")`)
       }
@@ -182,9 +185,13 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       const reference = await evaluate(app+".docenting.furnishing.exchange.stagedCenter.reference")
       const packet = {action:"regard", source, reference, chart, choice:"center"}
       if (chart === "A") {
+        originalRegistration = stagedData.registration
+        originalReference = reference
         if (side === "a") firstOwnerReference = reference
         if (side === "b") refusal(await nativeRequest("at-rest-center-clip", {...packet,reference:firstOwnerReference}))
       }
+      assert.equal(stagedData.registration,originalRegistration)
+      assert.ok(Math.abs(stagedData.six.cut.hit.parameter - (chart === "A" ? .607028754 : .392971246)) < 1e-8)
       refusal(await nativeRequest("at-rest-center-clip", {...packet,chart:chart === "A" ? "B" : "A"}))
       refusal(await nativeRequest("at-rest-center-clip", {...packet,reference:"stale"}))
       const unsupported = await nativeRequest("at-rest-center-clip", {...packet,choice:"unregistered"})
@@ -222,7 +229,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       const {surface, visual, wrist_trial:wrist} = readings.center
       records[chart] = {
         surface, centerMonitor:visual.center_finite, wrist,
-        toward:readings["toward-here"].clip, out:readings.out.clip, six:stagedData.six.cut.parameter
+        toward:readings["toward-here"].clip, out:readings.out.clip, six:stagedData.six.cut.hit.parameter
       }
     }
 
@@ -231,10 +238,18 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
     await until(`!${query("[data-en-ex-answer]")}.hidden && !${query(privateReturn)}.hidden`)
     await regard(privateReturn)
     await until(`${query(status)}.textContent.includes("Private Hailing · returned")`)
+    await evaluate(`(() => {
+      const input = ${query(invitation)};
+      input.value = ${JSON.stringify(fixture.openings[side].invitation)};
+      input.dispatchEvent(new Event("input", {bubbles:true}));
+    })()`)
+    await regard(metadata)
+    await until(`${query(status)}.textContent.includes("Private answer returned")`)
+    assert.equal((await evaluate(`JSON.parse(${query("[data-en-ex-result]")}.textContent)`)).registration,originalRegistration)
     assert.deepEqual(await context(),before)
     assert.equal(exceptions.length,0)
     results.push({side, touch, keyboard:!touch, turn:before.turn, signedAcquiredUnchanged:true,
-      localReturn:true, privateHailingReturn:true, wrongChartRefused:true, staleReferenceRefused:true,
+      localReturn:true, privateHailingReturn:true, exactReceiptReadback:true, wrongChartRefused:true, staleReferenceRefused:true,
       foreignReferenceRefused:side === "b", unsupportedExtentRefused:true, records})
     ws.close()
   } finally {
