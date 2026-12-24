@@ -1,0 +1,195 @@
+{
+  "executable_source": "e41f6f0c3a110b5bd45ecbc4d0f70e2165acddbc",
+  "source_scope": "Offline source contrast; Civic and archived optical references are not a mounted purchase or owner-local bodily ray.",
+  "half_offices": {
+    "commissioned_seat_halfs": {
+      "points_a": [
+        [
+          3,
+          1,
+          -3
+        ],
+        [
+          3,
+          1,
+          -3.5
+        ],
+        [
+          3.5,
+          1,
+          -3.5
+        ]
+      ],
+      "points_b": [
+        [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        [
+          6.0,
+          1.5199999999999996,
+          -0.6000000000000001
+        ],
+        [
+          6.5,
+          1.5199999999999996,
+          -0.6000000000000001
+        ]
+      ],
+      "extents": [
+        0.5,
+        0.5
+      ]
+    },
+    "civic_diagonal_a": {
+      "points_a": [
+        [
+          2,
+          1.4,
+          -1
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          4,
+          3.4,
+          -1
+        ]
+      ],
+      "points_b": [
+        [
+          5.0,
+          4.02,
+          -1.0
+        ],
+        [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        [
+          7.0,
+          4.02,
+          -3.0
+        ]
+      ],
+      "extents": [
+        1.4142135623730951,
+        1.4142135623730951
+      ]
+    },
+    "civic_diagonal_b": {
+      "points_a": [
+        [
+          4,
+          1.4,
+          -1
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          2,
+          3.4,
+          -1
+        ]
+      ],
+      "points_b": [
+        [
+          7.0,
+          4.02,
+          -1.0
+        ],
+        [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        [
+          5.0,
+          4.02,
+          -3.0
+        ]
+      ],
+      "extents": [
+        1.4142135623730951,
+        1.4142135623730951
+      ]
+    }
+  },
+  "signed_up_a": [
+    0,
+    1,
+    0
+  ],
+  "signed_up_b": [
+    0,
+    0,
+    -1
+  ],
+  "near_pretend_deg": 45,
+  "seventh_resolved_deg": 35.264389682754654,
+  "difference_deg": -9.735610317245346,
+  "historical_optical_rays": {
+    "actual": {
+      "source": "CardMotor \u00b7 same authenticated TURN receiver",
+      "phase": "recorded",
+      "start_a": [
+        3,
+        0,
+        -3
+      ],
+      "end_a": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "start_b": [
+        6,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "end_b": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "elevation": 26.791545029155017
+    },
+    "pretend": {
+      "source": "ReceivedHailing.projected_hailing \u00b7 ReSeatingThroughSix.stage/5",
+      "phase": "prepared",
+      "start_a": [
+        3,
+        0,
+        -3
+      ],
+      "end_a": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "start_b": [
+        6,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "end_b": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "elevation": 26.791545029155017
+    }
+  },
+  "registered_own_wrist_root": null,
+  "independent_fifth": null,
+  "actual_bodily_elevation": null,
+  "qualified_successor_depths": 0
+}
