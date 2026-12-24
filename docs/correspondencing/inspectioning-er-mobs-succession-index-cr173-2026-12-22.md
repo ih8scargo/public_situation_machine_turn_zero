@@ -11,6 +11,9 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-209 · Exact Connected Worked Return](inspectioning-er-mobs-cr209-exact-connected-worked-return.md) · Both disposable owner directions and charts passed Return checks on exact `45e0837b`. Acquired TURN 1 retained. AT REST YELLOW.
 
 
+[CR-212 · Independent Interim Worked Return](inspectioning-er-mobs-cr212-independent-interim-worked-return.md) · Exact CR-210 candidate native B correction and scoped /01 controls verified. Two-depth source matrix furnished; candidate connected and occupied support remain pending. AT REST YELLOW.
+
+
 ## Incoming Human Appointmenting · CR-212
 
 [Inspectioning-er Mobs · CR-212 Receiving Return](inspectioning-er-mobs-receiving-cr212.md) · Exact CR-212 PRINT received. Candidate comparison and two-depth PRETEND source work appointed within their gates. AT REST YELLOW.
