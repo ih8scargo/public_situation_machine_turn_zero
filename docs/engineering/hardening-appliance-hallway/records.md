@@ -2301,3 +2301,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-226 Worked Return](bill-xxii-janusite-atlas/cr226-worked-xxvi.md) · OAG LOCK, dual PINNING, outer Bunting and Understage source.
 
 [XXVI CR-227 Receiving Return](bill-xxii-janusite-atlas/cr227-receiving-xxvi.md) · Two incidences, PRETEND THREE, and two .04 Foldings.
+
+[XXVI CR-227 Worked Return](bill-xxii-janusite-atlas/cr227-worked-xxvi.md) · Two incidences, PRETEND THREE, and two .04 Foldings.
