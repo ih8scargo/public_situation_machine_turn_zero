@@ -1,0 +1,193 @@
+{
+  "candidate": "7de539b9301dfe166cb13ace32af8541cc7d9a1f",
+  "enteringSeal": "9a9d7e6bc48e63d534fbd48eff39fb21270095ce",
+  "enteringCandidate": "1926b80a9807ae876eac260a4a1cb604d31057c7",
+  "protectedSources": {
+    "correspondencing": "92acd2c4b616f4a7a2b6cfd3fe1a6624d2c519d3",
+    "protectedMorphologies": "1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca",
+    "recognizableDeformationings": "b5e01541a9abf2e85a230ef7756984a31cba4750"
+  },
+  "native": {
+    "tests": 11,
+    "failures": 0,
+    "charts": [
+      "A",
+      "B"
+    ],
+    "preparedLetters": [
+      17,
+      18,
+      19
+    ],
+    "finiteRimsPerLetter": 2,
+    "refusedSidesPerLetter": 16,
+    "largestReturnResidual": 6.661338147750939e-16,
+    "nativeCivicEControls": [
+      3,
+      25
+    ]
+  },
+  "javascript": {
+    "tests": 336,
+    "failures": 0
+  },
+  "ordinary": {
+    "check": "test/browser/cr143.mjs",
+    "mode": "PSM_PUBLIC_CAGE_ONLY=1",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "route": "/machine/at-rest",
+    "viewport": [
+      1280,
+      920
+    ],
+    "build": "7de539b9301dfe166cb13ace32af8541cc7d9a1f",
+    "witnesses": [
+      {
+        "faces": 2,
+        "refusedSides": 16,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "staleTokenRefused": true,
+        "unchangedAfterReload": true
+      },
+      {
+        "faces": 2,
+        "refusedSides": 16,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "staleTokenRefused": true,
+        "unchangedAfterReload": true
+      }
+    ]
+  },
+  "inheritedStageReplay": {
+    "build": "7de539b9301dfe166cb13ace32af8541cc7d9a1f",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail"
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail"
+      }
+    ]
+  },
+  "unexecuted": {
+    "preparedNeedle": "The older CR-143 inherited fixture stops at its CR-130 second-sweep ROOMING receiver election and PINNING gate. The CR-225 focused mode uses the isolated staged fixture. The full exact prepared authored Needle route was not rerun.",
+    "other": [
+      "mobile cage presentation",
+      "grant clock expiry",
+      "occupied contact",
+      "acquired FOUR-A condition/result",
+      "full same-occurrence SEVENTH and receiving alignment",
+      "formal RE-SOUNDING"
+    ]
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "11 focused ExUnit, 336 JavaScript, signed end-rim and Toe controls with finite side refusals and scoped Invariants local checks."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Two authenticated synthetic authors, prepared NINTH and both signed charts through OUT-Read, stale Regard refused and exact authored standing/registration on reload. Inherited directed Harbor also passed on both authenticated pairs."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Exact CR-225 independent executable replay remains due. Own builder replay on the staged fixture is evidenced separately."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate and readback follow publication of the held seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Invariants preflight, local scoped gate and Hallway entry. Face packets carry the prepared public geometry office. Actual attachments, governed permission and formal Sounding remain held."
+    }
+  }
+}
