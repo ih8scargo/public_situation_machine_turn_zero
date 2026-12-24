@@ -303,7 +303,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
     const exited = new Promise(resolve => chrome.once("exit",resolve))
     chrome.kill()
     await exited
-    rmSync(profile,{recursive:true,force:true})
+    rmSync(profile,{recursive:true,force:true,maxRetries:5,retryDelay:100})
   }
 }
 
