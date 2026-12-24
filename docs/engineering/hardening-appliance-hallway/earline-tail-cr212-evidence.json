@@ -1,0 +1,655 @@
+{
+  "scope": "in-memory /01 PRETEND locative comparison; no acquired or occupied fixture",
+  "holding": "cr212-tail-b-comparison",
+  "door": "ROOMING/01",
+  "extent": 1.728035085019827,
+  "mounted_entry": null,
+  "exact_candidate": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+  "door_source": "measurements.json#/reinspection/roomings",
+  "door_bearing": [
+    0.773957299203321,
+    0,
+    0.6332377902572627
+  ],
+  "antecedent": {
+    "commitment": "ab0f6f74b210a86e592e989031e329a79de9376543509dedef4faef8dad8d545",
+    "occasion": 4,
+    "pocket": "rooming:pretend/01/pocketing/01",
+    "reference": "eighteenth:configuration/here/0"
+  },
+  "b_first_frames": [
+    {
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "b_corners": [
+        [
+          7.255921617343571,
+          2.853763090505396,
+          -1.13
+        ],
+        [
+          7.065950280266392,
+          3.085950280266392,
+          -1.13
+        ],
+        [
+          7.065950280266392,
+          3.085950280266392,
+          -1.33
+        ],
+        [
+          7.255921617343571,
+          2.853763090505396,
+          -1.33
+        ]
+      ],
+      "b_basis": [
+        [
+          -0.6332377902572626,
+          0.773957299203321,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          -0.773957299203321,
+          -0.6332377902572626,
+          0.0
+        ]
+      ],
+      "b_center": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "native_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "ordered_inverse_residual": 2.220446049250313e-16
+    },
+    {
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "b_corners": [
+        [
+          8.593346984674097,
+          3.9480202092303722,
+          -1.13
+        ],
+        [
+          8.403375647596919,
+          4.180207398991368,
+          -1.13
+        ],
+        [
+          8.403375647596919,
+          4.180207398991368,
+          -1.33
+        ],
+        [
+          8.593346984674097,
+          3.9480202092303722,
+          -1.33
+        ]
+      ],
+      "b_basis": [
+        [
+          -0.6332377902572626,
+          0.773957299203321,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          -0.773957299203321,
+          -0.6332377902572626,
+          0.0
+        ]
+      ],
+      "b_center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "native_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "ordered_inverse_residual": 2.220446049250313e-16
+    }
+  ],
+  "signed_offset_b": [
+    1.3374253673305265,
+    1.0942571187249763,
+    0.0
+  ],
+  "native_offset_a": [
+    1.3374253673305265,
+    0.0,
+    1.0942571187249763
+  ],
+  "reverse_extent": -1.728035085019827,
+  "regard_comparisons": [
+    {
+      "address": [
+        0.0,
+        0.0
+      ],
+      "bearing": 50.710593137499636,
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "regarding": -24.0
+    },
+    {
+      "address": [
+        0.0,
+        0.0
+      ],
+      "bearing": 50.710593137499636,
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "regarding": 24.0
+    }
+  ],
+  "unchanged_cards": true,
+  "unchanged_material_turn": null,
+  "duplicate_point_inverse_error": 3.8729895931911855,
+  "adverse": {
+    "wrong_door": "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+    "outside": "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+    "wrong_lineage": "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver."
+  },
+  "material_receipt": null,
+  "native_entry_commit": "4bc60f5e9c9a14cbecd03ef126fc11fe0bbef340",
+  "native_return_commit": "ee823db00dac9abe6a8631e7bc003f5dc9da2a1e",
+  "native_entry": {
+    "id": "earline-tail-cr212-candidate-inspection",
+    "agent": "EARLINE FROM HERE, FROM HERE \u00b7 Tail B",
+    "baseline": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+    "scope": "CR-212 B-first independent bounded PRETEND Inspectioning of two-depth Opening/FIVE, reciprocal frames, inherited bearing and exact holds.",
+    "authority": {
+      "commit": "78dae2a57309a1b06a4b24875c4f6fe982b429be",
+      "path": "docs/correspondencing/conjoint-cr212-recursive-wrist-five-pointmenting-2026-12-24.md",
+      "section": "Differentiated laborings",
+      "sha256": "110083d4f918385af2af654351b98dadde984808020e64dda838b58e03e24d0c"
+    },
+    "executable": {
+      "commit": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+      "profile": "Exact Gobbs candidate efd8c43c. Pure PRETEND comparison, independently scoped."
+    },
+    "register": {
+      "commit": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+      "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+      "revision": "constitutional-invariants/2026-12-12.1"
+    },
+    "affectedInvariants": [
+      "CI-007",
+      "CI-011",
+      "CI-020",
+      "CI-028",
+      "CI-029",
+      "CI-030",
+      "CI-068",
+      "CI-078",
+      "CI-085",
+      "CI-088",
+      "CI-091",
+      "CI-098",
+      "CI-099",
+      "CI-133",
+      "CI-139",
+      "CI-140",
+      "CI-141",
+      "CI-142",
+      "CI-145"
+    ],
+    "dependencyClosure": [
+      "CI-001",
+      "CI-002",
+      "CI-003",
+      "CI-004",
+      "CI-005",
+      "CI-006",
+      "CI-007",
+      "CI-008",
+      "CI-009",
+      "CI-010",
+      "CI-011",
+      "CI-012",
+      "CI-013",
+      "CI-014",
+      "CI-015",
+      "CI-016",
+      "CI-017",
+      "CI-018",
+      "CI-019",
+      "CI-020",
+      "CI-021",
+      "CI-022",
+      "CI-023",
+      "CI-024",
+      "CI-025",
+      "CI-026",
+      "CI-027",
+      "CI-028",
+      "CI-029",
+      "CI-030",
+      "CI-031",
+      "CI-032",
+      "CI-033",
+      "CI-034",
+      "CI-035",
+      "CI-036",
+      "CI-037",
+      "CI-038",
+      "CI-039",
+      "CI-040",
+      "CI-041",
+      "CI-042",
+      "CI-043",
+      "CI-044",
+      "CI-045",
+      "CI-046",
+      "CI-047",
+      "CI-048",
+      "CI-049",
+      "CI-050",
+      "CI-051",
+      "CI-052",
+      "CI-053",
+      "CI-054",
+      "CI-055",
+      "CI-056",
+      "CI-057",
+      "CI-058",
+      "CI-059",
+      "CI-060",
+      "CI-061",
+      "CI-062",
+      "CI-063",
+      "CI-064",
+      "CI-065",
+      "CI-066",
+      "CI-067",
+      "CI-068",
+      "CI-069",
+      "CI-070",
+      "CI-071",
+      "CI-072",
+      "CI-073",
+      "CI-074",
+      "CI-075",
+      "CI-076",
+      "CI-077",
+      "CI-078",
+      "CI-079",
+      "CI-080",
+      "CI-081",
+      "CI-082",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-086",
+      "CI-087",
+      "CI-088",
+      "CI-089",
+      "CI-090",
+      "CI-091",
+      "CI-092",
+      "CI-093",
+      "CI-094",
+      "CI-095",
+      "CI-096",
+      "CI-097",
+      "CI-098",
+      "CI-099",
+      "CI-100",
+      "CI-101",
+      "CI-102",
+      "CI-103",
+      "CI-104",
+      "CI-105",
+      "CI-106",
+      "CI-107",
+      "CI-108",
+      "CI-109",
+      "CI-110",
+      "CI-111",
+      "CI-112",
+      "CI-113",
+      "CI-117",
+      "CI-118",
+      "CI-119",
+      "CI-120",
+      "CI-123",
+      "CI-125",
+      "CI-126",
+      "CI-127",
+      "CI-129",
+      "CI-130",
+      "CI-131",
+      "CI-132",
+      "CI-133",
+      "CI-134",
+      "CI-135",
+      "CI-136",
+      "CI-137",
+      "CI-138",
+      "CI-139",
+      "CI-140",
+      "CI-141",
+      "CI-142",
+      "CI-143",
+      "CI-144",
+      "CI-145"
+    ],
+    "permittedPaths": [
+      "docs/architecture/constitutional-invariants/rounds/earline-tail-cr212-candidate-inspection/entry.json",
+      "docs/architecture/constitutional-invariants/rounds/earline-tail-cr212-candidate-inspection/return.json"
+    ],
+    "witnesses": {
+      "local": "Standalone pre-round Invariants, pure scoped candidate comparison and receipt/range.",
+      "ordinary": "Occupied and connected lanes remain held pending authorized same-owner fixture and finite support.",
+      "independent": "B-first first/second recursive PRETEND source or exact refusal, canonical inverse, two Regards and unchanged acquired interval.",
+      "hosted": "Read back Receiving, Worked Return, Hallway index and exact role pointer.",
+      "protected-archive": "Preserve CR-210 and CR-211, exact acquired and authored phases, and inherited adverse witnesses."
+    },
+    "holds": [
+      "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+      "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+      "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+      "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance.",
+      "Preserve CR-210 and CR-211. No material TURN, purchase, PIN, Sounding, integration, deployment, acceptance or custody transfer. ONE COB."
+    ]
+  },
+  "native_return": {
+    "entry": {
+      "commit": "4bc60f5e9c9a14cbecd03ef126fc11fe0bbef340",
+      "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr212-candidate-inspection/entry.json"
+    },
+    "candidate": "4bc60f5e9c9a14cbecd03ef126fc11fe0bbef340",
+    "changedPaths": [
+      "docs/architecture/constitutional-invariants/rounds/earline-tail-cr212-candidate-inspection/entry.json"
+    ],
+    "executable": {
+      "commit": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+      "profile": "Exact Gobbs candidate efd8c43c. Pure PRETEND comparison, independently scoped."
+    },
+    "register": {
+      "commit": "4bc60f5e9c9a14cbecd03ef126fc11fe0bbef340",
+      "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+      "revision": "constitutional-invariants/2026-12-12.1"
+    },
+    "dependencyClosure": [
+      "CI-001",
+      "CI-002",
+      "CI-003",
+      "CI-004",
+      "CI-005",
+      "CI-006",
+      "CI-007",
+      "CI-008",
+      "CI-009",
+      "CI-010",
+      "CI-011",
+      "CI-012",
+      "CI-013",
+      "CI-014",
+      "CI-015",
+      "CI-016",
+      "CI-017",
+      "CI-018",
+      "CI-019",
+      "CI-020",
+      "CI-021",
+      "CI-022",
+      "CI-023",
+      "CI-024",
+      "CI-025",
+      "CI-026",
+      "CI-027",
+      "CI-028",
+      "CI-029",
+      "CI-030",
+      "CI-031",
+      "CI-032",
+      "CI-033",
+      "CI-034",
+      "CI-035",
+      "CI-036",
+      "CI-037",
+      "CI-038",
+      "CI-039",
+      "CI-040",
+      "CI-041",
+      "CI-042",
+      "CI-043",
+      "CI-044",
+      "CI-045",
+      "CI-046",
+      "CI-047",
+      "CI-048",
+      "CI-049",
+      "CI-050",
+      "CI-051",
+      "CI-052",
+      "CI-053",
+      "CI-054",
+      "CI-055",
+      "CI-056",
+      "CI-057",
+      "CI-058",
+      "CI-059",
+      "CI-060",
+      "CI-061",
+      "CI-062",
+      "CI-063",
+      "CI-064",
+      "CI-065",
+      "CI-066",
+      "CI-067",
+      "CI-068",
+      "CI-069",
+      "CI-070",
+      "CI-071",
+      "CI-072",
+      "CI-073",
+      "CI-074",
+      "CI-075",
+      "CI-076",
+      "CI-077",
+      "CI-078",
+      "CI-079",
+      "CI-080",
+      "CI-081",
+      "CI-082",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-086",
+      "CI-087",
+      "CI-088",
+      "CI-089",
+      "CI-090",
+      "CI-091",
+      "CI-092",
+      "CI-093",
+      "CI-094",
+      "CI-095",
+      "CI-096",
+      "CI-097",
+      "CI-098",
+      "CI-099",
+      "CI-100",
+      "CI-101",
+      "CI-102",
+      "CI-103",
+      "CI-104",
+      "CI-105",
+      "CI-106",
+      "CI-107",
+      "CI-108",
+      "CI-109",
+      "CI-110",
+      "CI-111",
+      "CI-112",
+      "CI-113",
+      "CI-117",
+      "CI-118",
+      "CI-119",
+      "CI-120",
+      "CI-123",
+      "CI-125",
+      "CI-126",
+      "CI-127",
+      "CI-129",
+      "CI-130",
+      "CI-131",
+      "CI-132",
+      "CI-133",
+      "CI-134",
+      "CI-135",
+      "CI-136",
+      "CI-137",
+      "CI-138",
+      "CI-139",
+      "CI-140",
+      "CI-141",
+      "CI-142",
+      "CI-143",
+      "CI-144",
+      "CI-145"
+    ],
+    "dispositions": {
+      "CI-007": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-011": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-020": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-028": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-029": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-030": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-068": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-078": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-085": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-088": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-091": {
+        "standing": "held",
+        "account": "Operative RE-SOUNDING stays held."
+      },
+      "CI-098": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-099": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-133": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-139": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-140": {
+        "standing": "held",
+        "account": "A further qualified receiver and occupied same-owner support remain unbound."
+      },
+      "CI-141": {
+        "standing": "held",
+        "account": "Human Furnishing stays held."
+      },
+      "CI-142": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      },
+      "CI-145": {
+        "standing": "preserved",
+        "account": "Preserve the established Invariant within its original scope. This probe compares signed PRETEND geometry only."
+      }
+    },
+    "witnesses": {
+      "local": {
+        "result": "passed",
+        "account": "Standalone Invariants preflight passed with 138 dependencies and the reproducible no-start probe returned successfully.",
+        "evidence": {
+          "commit": "4bc60f5e9c9a14cbecd03ef126fc11fe0bbef340",
+          "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr212-candidate-inspection/entry.json"
+        }
+      },
+      "ordinary": {
+        "result": "unexecuted",
+        "account": "No connected or occupied fixture is established by the PRETEND probe. Inherited browser timeouts carry."
+      },
+      "independent": {
+        "result": "passed",
+        "account": "Both registered /01 frames, directed extent and inverse, independent Regard values, immutable comparison cards and adverse controls returned in the scoped probe.",
+        "evidence": {
+          "commit": "4bc60f5e9c9a14cbecd03ef126fc11fe0bbef340",
+          "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr212-candidate-inspection/entry.json"
+        }
+      },
+      "hosted": {
+        "result": "unexecuted",
+        "account": "Public Return and role pointer are checked after publication."
+      },
+      "protected-archive": {
+        "result": "passed",
+        "account": "Pre-round readback preserved the adopted assurance. Scoped Git paths contain documentary evidence only.",
+        "evidence": {
+          "commit": "4bc60f5e9c9a14cbecd03ef126fc11fe0bbef340",
+          "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr212-candidate-inspection/entry.json"
+        }
+      }
+    },
+    "holds": [
+      "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+      "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+      "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+      "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance.",
+      "Preserve CR-210 and CR-211. No material TURN, purchase, PIN, Sounding, integration, deployment, acceptance or custody transfer. ONE COB."
+    ]
+  },
+  "inherited_acquired_interval": [
+    0,
+    0.44901407140482286
+  ],
+  "inherited_full_filed_road_extent": 3.592112571238583,
+  "inherited_acquired_source": "b5da156ef336bcd25e19e3571f52c6b5ad87e1e8",
+  "inherited_acquired_replayed": false
+}
