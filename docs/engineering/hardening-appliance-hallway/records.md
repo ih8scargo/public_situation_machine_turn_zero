@@ -2187,3 +2187,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr205-xxvi.md) carries the exact paired CR-204 served source into Groundward/Weddinging, signed resolved incidence, eight existing Table previews and the two E-Merging-Menting Regards.
 
 [Worked Return and directed Arrow](bill-xxii-janusite-atlas/cr205-groundward-incidence-xxvi.md) · [Source Platings](bill-xxii-janusite-atlas/cr205-groundward-plates.svg) · [Machine-readable signed operands](bill-xxii-janusite-atlas/cr205-groundward-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr205-groundward-incidence/return.json). Four filed Square sources and sixteen ordered corner slots preserve separate signed depth and finite bounds. Eight native PRETEND floor-to-Table rows Return to the retained Gallery reference. Both projected E views preserve one display source. Owner-local incidence, resolved material E and physical Place calibration remain open.
+
+## XXVI · CR-206 · E14/E25, ordered reserve and developed Cord
+
+[ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr206-xxvi.md) carries the exact Gobbs CR-205 served source into the seven MACHINE controls, signed terminal and reserve operands, and developed Cord.

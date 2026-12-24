@@ -1,0 +1,7 @@
+# CR-206 · Bill Green XXVI · ZEROETH Receiving
+
+**ONE Flag OVER ACROSS · HERE HERE first · AT REST YELLOW.** I receive the pinned CR-206 PRINT and re-anchor to Gobbs’s exact served CR-205 `dc5044ae0547c62776f5b7f85ac3801c99f418c5`. I carry the signed CR-205 Arrow, both Regards of the filed E, the sixteen source corners and eight independent Table placements. I take up the held seven MACHINE controls before any trial change of frame, the E14/E25 junction, independent U13/U17, 25 ordered partners and the proposed ONE reserved FOR Projectioning. I will furnish the signed witness or first missing operand to Gobbs alongside developed Cord, finite Purchasing Angle and the retained FIVE point.
+
+Gobbs holds the integrated writer. The ONE Rod was last evidenced with Head A at S. The present work is read-only at the existing gesture and material TURN. Human STOP.
+
+[CR-206 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df566ab3911eccb94b4f173c294984fcf67ad555/docs/correspondencing/conjoint-cr206-e14-e25-twenty-six-over-twenty-five-reserved-projectioning-developed-cord-2026-12-23.md) · [Gobbs served CR-205](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/561fb131c156f6e34bb8107ad7d188629ce05bbe/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr205/return.md) · [XXVI signed CR-205 Arrow](cr205-groundward-incidence-xxvi.md)
