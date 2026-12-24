@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "60f033a4b24be213942b409a14a66372b18b9363",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr218-netting-registration.json"
+  },
+  "candidate": "e41f6f0c3a110b5bd45ecbc4d0f70e2165acddbc",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The ordinary Netting receipt retains the authenticated own Groundward occurrence, exact authored File, valid LOCK and originating TURN."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "The finite signed PRETEND sweep and eight ROOMING incidence readbacks are registered. Mounted/common E and consequential acquisition remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "15 scoped ExUnit tests, zero failures. All 336 JavaScript checks passed. Native signed edge, ordered roomings, strict equality and affine clearance, true finite/behind refusals and exact same-TURN custody passed.",
+      "evidence": {
+        "commit": "30599c23a94ec1f17eb844320fe32b73cf621303",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr218/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr218-netting-registration",
+      "served": "e41f6f0c3a110b5bd45ecbc4d0f70e2165acddbc",
+      "check": "test/browser/cr218_netting_registration.mjs",
+      "covers": [
+        "AC-20",
+        "AC-47"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact candidate served in isolated loopback Phoenix. Two authenticated owners exercised ordinary Netting using pointer in A and keyboard in B, with same LOCK and TURN 0 during qualification. Exact receipt returned after reload. Each stored receipt carries all eight computed ROOMING incidence results.",
+      "evidence": {
+        "commit": "30599c23a94ec1f17eb844320fe32b73cf621303",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr218/qualification.json"
+      }
+    }
+  ]
+}
