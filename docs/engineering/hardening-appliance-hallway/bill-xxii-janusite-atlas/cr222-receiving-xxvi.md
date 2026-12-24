@@ -1,0 +1,5 @@
+# CR-222 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · #36 · AT REST YELLOW · GROUNDWARD HERE HERE FIRST.** [Exact CR-222 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4302bd397fc6daa33a333238976d63968d076609/docs/correspondencing/conjoint-cr222-ninth-outing-among-with-purchasing-re-seating-observationing-netting-2026-12-24.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8044264439) · [XXVI CR-221](cr221-worked-xxvi.md)
+
+XXVI receives the forward NINTH/FIVE, Bump, Cupping/receiving face, authorized staged RE-SEATING, reciprocal shared work and signed Stanchion/Bar/Cord source charge. Entering integrated candidate 3741d99dd6620172c760b007066afe7a3e867e93 under seal adc6f062e195d45ecf89439d30067256898ae28e. Bank Gobbs's source-bound Crossing receipt, distinct moved LOCK MISS and entered ordinary witnesses. Keep the independent CR-220 replay at 772fac800a6f8641ffab4d183e9d80b0f2223fb3. Gobbs sole integrated writer. ONE Rod last evidenced Head A at S. Computational construction and all inherited consequential, material, physical and Human gates carry.
