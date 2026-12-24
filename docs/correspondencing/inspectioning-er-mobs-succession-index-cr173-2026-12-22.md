@@ -20,6 +20,9 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-214 · Independent Interim Worked Return](inspectioning-er-mobs-cr214-independent-interim-worked-return.md) · Prepared Table, locative LOCK and release-only sweep behavior independently checked. Source-defined during-sweep Detent and native Understage lock lineage remain pending. AT REST YELLOW.
 
 
+[CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
+
+
 ## Incoming Human Appointmenting · CR-215
 
 [Inspectioning-er Mobs · CR-215 Receiving Return](inspectioning-er-mobs-receiving-cr215.md) · Groundward HERE–THERE Registrationing and own Folder/File ancestry received. Priority HOLD and consequential holds carry.
