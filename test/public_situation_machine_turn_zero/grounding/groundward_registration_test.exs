@@ -298,6 +298,41 @@ defmodule PublicSituationMachineTurnZero.Grounding.GroundwardRegistrationTest do
     assert length(native.prepared.ordered_four) == 4
     assert native.prepared.active_fifth == nil
     assert native.wrist.installed_seat_to_wrist == nil
+    joined = native.bilateral_purchasing
+    other_chart = signed.bilateral_purchasing
+    assert joined.un_vanishing.hip_three == native.body.hip_three
+    assert joined.un_vanishing.bodily_origin == nil
+    assert joined.un_vanishing.mounted_transfer == nil
+    assert joined.un_vanishing.outward_residual < 1.0e-9
+    assert joined.un_vanishing.reciprocal_residual < 1.0e-9
+    assert other_chart.un_vanishing.reciprocal_residual < 1.0e-9
+    refute joined.rays.regarding.from == joined.rays.projectioning.from
+    assert Enum.map(joined.bar.inscriptions, & &1["letters"]) == [25, 25, 26]
+
+    assert joined.bar.projectioning_reserve == %{
+             letter: "U",
+             lexical_address: 17,
+             signed_measure: nil
+           }
+
+    assert joined.u13.id == "inscription-letter-13"
+    assert joined.u13.actual_return.finite_line == nil
+    assert joined.oag.pretend_boundary.from == [18, 25]
+    assert joined.oag.bodily_reference == [3, 4]
+    assert joined.oag.accepted_harbor == nil
+    assert [%{id: "inscription-letter-13"}] = joined.oag.pretend_returns
+    assert joined.groundward.finite_endpoint
+    assert joined.groundward.actual_purchasing_point == nil
+
+    assert joined.groundward.inverse_endpoints == [
+             native.root.center,
+             native.prepared.seventh.center
+           ]
+
+    assert joined.groundward.toward ==
+             CardRelationings.native_point(other_chart.groundward.toward, "B")
+
+    assert joined.groundward.signed_height < 0
     assert native.next.opening == nil
     assert native.elevations.actual_purchase == nil
     assert_in_delta native.elevations.pretend.elevation, 45, 1.0e-9

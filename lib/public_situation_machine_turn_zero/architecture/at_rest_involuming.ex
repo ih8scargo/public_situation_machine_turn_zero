@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInvoluming do
   @moduledoc "Owner-local registration of the prepared Purchasing frame and its read-only comparisons."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBilateralPurchasing,
     AtRestBodilySection,
     AtRestNettingSweep,
     AtRestPlaneRegister,
@@ -61,13 +62,37 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInvoluming do
          %{"registration" => ^road} = plan <- FurnishingSurface.road_registration(proposal),
          {fraction, _, _, _, _, [_, _, _, _] = carried} <-
            TraversalingPurchase.seventh_transfer(origin, basis, control) do
-      register(cards, restep, ground, chart, registered, election, input, carried, fraction, plan)
+      register(
+        cards,
+        restep,
+        ground,
+        chart,
+        registered,
+        election,
+        input,
+        carried,
+        fraction,
+        plan,
+        origin
+      )
     else
       _ -> nil
     end
   end
 
-  defp register(cards, restep, ground, chart, file, election, input, carried, fraction, plan) do
+  defp register(
+         cards,
+         restep,
+         ground,
+         chart,
+         file,
+         election,
+         input,
+         carried,
+         fraction,
+         plan,
+         origin
+       ) do
     point = &CardRelationings.point(&1, chart)
     registered = AtRestPlaneRegister.local_groundward(ground, chart)
     root = registered.grounded_here
@@ -138,6 +163,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInvoluming do
           "Elect the same-owner FIVE and Finger opening, signed 1.5 Wrist root and upstanding bearing."
       }
     }
+    |> then(
+      &Map.put(&1, :bilateral_purchasing, AtRestBilateralPurchasing.read(&1, origin, chart))
+    )
   end
 
   defp retained(

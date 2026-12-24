@@ -1434,6 +1434,7 @@ export class AtRestEnFurnishing {
     const last = relation.paths.at(-1).at(-1)
     const shaped = frame.involuming
     const angles = shaped?.elevations
+    const bilateral = shaped?.bilateral_purchasing
     const reading = ray => [
       `${ray.source} · ${ray.elevation.toFixed(6)}° · ${ray.cut?.finite ? "finite reference cut" : "MISS"}`,
       `${point(ray.from)} → ${point(ray.toward)} · bearing ${point(ray.bearing)}`
@@ -1468,6 +1469,17 @@ export class AtRestEnFurnishing {
           `Elevation axis ${point(angles.reference_up)}`,
           ...reading(angles.pretend),
           ...reading(angles.resolved)
+        ] : []),
+        ...(bilateral ? [
+          `Bilateral UN-VANISHING · Voice → Cage / Cage → Voice · trial residual ${bilateral.un_vanishing.reciprocal_residual.toExponential(3)} EX-TENT`,
+          `26 OVER 25 · N13│E14 crossing · U17 lexical reserve · signed measure HELD`,
+          `U13 Workshop CENTER ${point(bilateral.u13.center)} · seated finite Return HELD`,
+          ...bilateral.oag.pretend_returns.map(course =>
+            `N18│M19 at .72 → U13 · OAG PRETEND ${point(course.from)} → ${point(course.toward)}`),
+          ...(bilateral.groundward ? [
+            `Carried SEVENTH CENTER → own Groundward · ${bilateral.groundward.finite_endpoint ? "finite prepared endpoint" : "MISS"}`,
+            `${point(bilateral.groundward.from)} → ${point(bilateral.groundward.toward)}`
+          ] : [])
         ] : []),
         "Operative FIFTH and actual Purchasing election HELD.",
         shaped.next.first_missing
