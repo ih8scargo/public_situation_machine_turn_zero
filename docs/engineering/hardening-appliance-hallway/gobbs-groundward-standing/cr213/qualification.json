@@ -1,0 +1,523 @@
+{
+  "origin": {
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "three_a": [
+      [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ]
+    ],
+    "three_b": [
+      [
+        6.187101451878825,
+        1.8983202279143248,
+        -0.78
+      ],
+      [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      [
+        5.842418738324553,
+        1.95909709009775,
+        -0.78
+      ]
+    ],
+    "gallery_regard": [
+      {
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "yaw": -20.0,
+        "lower_pivot": 0
+      },
+      {
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "yaw": 20.0,
+        "lower_pivot": 0
+      }
+    ],
+    "lower_pivot_degrees": 9,
+    "lower_pose_a": {
+      "left": [
+        3.1764568011995373,
+        1.18,
+        -3.093067117038231
+      ],
+      "right": [
+        2.826510107894801,
+        1.18,
+        -3.0869587747851823
+      ]
+    },
+    "lower_pose_b": {
+      "left": [
+        6.176456801199537,
+        1.9269328829617685,
+        -0.78
+      ],
+      "right": [
+        5.826510107894801,
+        1.9330412252148172,
+        -0.78
+      ]
+    },
+    "source_stanchion_mount": null,
+    "full_w_m_strokes": null,
+    "inclined_reading": {
+      "along_v": 0.052168564059330916,
+      "along_n": 0.031181210702128828
+    },
+    "reliable_flat_reading": {
+      "along_v": -0.06077686218342526,
+      "along_n": 0.0
+    },
+    "signed_up_b": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "chart_determinant": 1
+  },
+  "upper_trial_comparison": [
+    {
+      "inverse": 0.0,
+      "degrees": -45,
+      "ordered_a": [
+        [
+          3.187101451878825,
+          1.1942716372275552,
+          -3.1938654477622923
+        ],
+        [
+          3.0,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          2.842418738324553,
+          1.2372473686166954,
+          -3.150889716373152
+        ]
+      ],
+      "ordered_b": [
+        [
+          6.187101451878825,
+          1.8261345522377073,
+          -0.7942716372275553
+        ],
+        [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        [
+          5.842418738324553,
+          1.8691102836268474,
+          -0.8372473686166955
+        ]
+      ],
+      "relative_yt_minus_xt": 0.042975731389140126,
+      "reciprocal_signed_relative": 0.042975731389140126,
+      "repeated_pitch_error": 0.10665311318647676
+    },
+    {
+      "inverse": 0.0,
+      "degrees": 45,
+      "ordered_a": [
+        [
+          3.187101451878825,
+          1.1188654477622924,
+          -3.0807283627724447
+        ],
+        [
+          3.0,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          2.842418738324553,
+          1.075889716373152,
+          -3.037752631383304
+        ]
+      ],
+      "ordered_b": [
+        [
+          6.187101451878825,
+          1.939271637227555,
+          -0.7188654477622924
+        ],
+        [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        [
+          5.842418738324553,
+          1.9822473686166955,
+          -0.6758897163731521
+        ]
+      ],
+      "relative_yt_minus_xt": -0.04297573138914035,
+      "reciprocal_signed_relative": -0.04297573138914035,
+      "repeated_pitch_error": 0.10665311318647709
+    }
+  ],
+  "public_archived_seventh_stages": [
+    {
+      "index": 1,
+      "term": null,
+      "address": [
+        0,
+        0
+      ],
+      "election": {
+        "cross": 0,
+        "waist": 0
+      },
+      "refused": [
+        "reversed corners",
+        "twice mapped corners",
+        "unelected upper twist",
+        "changed fraction",
+        "substituted plane center"
+      ],
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "preceding": 0,
+      "source_turn": 0,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "orientation": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.773957299203321
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.773957299203321,
+          0.0,
+          0.6332377902572627
+        ]
+      ],
+      "opening_candidate": null,
+      "operative_fifth": null,
+      "corners_a": [
+        [
+          4.223131822924598,
+          0.6039117953136977,
+          0.5848661103113793
+        ],
+        [
+          6.7560829839536485,
+          0.6039117953136977,
+          -2.5109630865019046
+        ],
+        [
+          4.098740074685365,
+          2.656088204686302,
+          -4.685152739539591
+        ],
+        [
+          1.5657889136563148,
+          2.656088204686302,
+          -1.5893235427263068
+        ]
+      ],
+      "corners_b": [
+        [
+          7.223131822924598,
+          5.604866110311379,
+          -0.20391179531369774
+        ],
+        [
+          9.756082983953648,
+          2.509036913498095,
+          -0.20391179531369774
+        ],
+        [
+          7.098740074685365,
+          0.3348472604604087,
+          -2.2560882046863022
+        ],
+        [
+          4.565788913656315,
+          3.4306764572736927,
+          -2.2560882046863022
+        ]
+      ],
+      "inherited_origin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "inherited_basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "material_inverse": 8.005932084973442e-16,
+      "signed_point_inverse": 2.220446049250313e-16,
+      "duplicate_point_error": 5.884871676179202,
+      "source_holding": null,
+      "authenticated_file": null,
+      "material_developed_address": null,
+      "local_regard_trials": [
+        -20.0,
+        20.0
+      ],
+      "while_varying_regard": "Gallery and SEVENTH are independent read lanes. No mounted transfer is claimed."
+    },
+    {
+      "index": 2,
+      "term": null,
+      "address": [
+        0,
+        0
+      ],
+      "election": {
+        "cross": 0,
+        "waist": 0
+      },
+      "refused": [
+        "reversed corners",
+        "twice mapped corners",
+        "unelected upper twist",
+        "changed fraction",
+        "substituted plane center"
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "preceding": 1,
+      "source_turn": 0,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "orientation": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.773957299203321
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.773957299203321,
+          0.0,
+          0.6332377902572627
+        ]
+      ],
+      "opening_candidate": null,
+      "operative_fifth": null,
+      "corners_a": [
+        [
+          5.560557190255125,
+          0.6039117953136977,
+          1.6791232290363556
+        ],
+        [
+          8.093508351284175,
+          0.6039117953136977,
+          -1.4167059677769285
+        ],
+        [
+          5.436165442015891,
+          2.656088204686302,
+          -3.5908956208146146
+        ],
+        [
+          2.903214280986841,
+          2.656088204686302,
+          -0.4950664240013305
+        ]
+      ],
+      "corners_b": [
+        [
+          8.560557190255125,
+          6.699123229036355,
+          -0.20391179531369774
+        ],
+        [
+          11.093508351284175,
+          3.6032940322230713,
+          -0.20391179531369774
+        ],
+        [
+          8.436165442015891,
+          1.429104379185385,
+          -2.2560882046863022
+        ],
+        [
+          5.903214280986841,
+          4.524933575998669,
+          -2.2560882046863022
+        ]
+      ],
+      "inherited_origin": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "inherited_basis": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.773957299203321
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.773957299203321,
+          0.0,
+          0.6332377902572627
+        ]
+      ],
+      "material_inverse": 8.005932084973442e-16,
+      "signed_point_inverse": 2.220446049250313e-16,
+      "duplicate_point_error": 7.04963994291286,
+      "source_holding": null,
+      "authenticated_file": null,
+      "material_developed_address": null,
+      "local_regard_trials": [
+        -20.0,
+        20.0
+      ],
+      "while_varying_regard": "Gallery and SEVENTH are independent read lanes. No mounted transfer is claimed."
+    }
+  ],
+  "terminal_ancestry_qualified": false,
+  "current_successor": {
+    "acquired": false,
+    "opening": {
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "a": [
+        3,
+        6,
+        -2
+      ],
+      "b": [
+        6.0,
+        3.0199999999999996,
+        -5.6
+      ],
+      "eligible_native": false,
+      "mounted_entry": null,
+      "next_approaching_ceiling": [
+        3,
+        12,
+        -2
+      ]
+    },
+    "prior_turn": null
+  },
+  "installed_missing_stage": {
+    "A": {
+      "prepared": null,
+      "standing": "Material Line held",
+      "recorded": null,
+      "first_missing": "Current recipient's authenticated /02 File, TERM, Road and acquired section."
+    },
+    "B": {
+      "prepared": null,
+      "standing": "Material Line held",
+      "recorded": null,
+      "first_missing": "Current recipient's authenticated /02 File, TERM, Road and acquired section."
+    }
+  },
+  "input_cards_unchanged": true,
+  "acquired_turn": null,
+  "candidate": "efd8c43c8096306210ddbd3fe4cd6129810e9073",
+  "probe_scope": "Read-only public registered anatomy, computational view and archived comparison frames.",
+  "probe_source_elixir": "alias PublicSituationMachineTurnZero.Architecture.{\n  AtRestMaterialRegard, AtRestStorybooking, AtRestSuccessor, CardMotor, CardRelationings, CardThreshold,\n  ContinuityProduction, EmbodiedRegarding, ProjectioningManifold, ResponsiveApproach, TerminalBearinging,\n  TheatreStanding, TraversalingPurchase\n}\nalias PublicSituationMachineTurnZero.Workshop.RoomRibbon\nimport PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, cross: 2, dot: 2, norm: 1, sub: 2]\n\npinned = CardRelationings.continuing()[\"pivot\"]\n%{\"axis\" => [1,0,0] = pitch_axis, \"step\" => 45} = pinned[\"upper\"]\n%{\"axis\" => [0,-1,0], \"step\" => 90} = pinned[\"lower\"]\nread = &EmbodiedRegarding.read(&1,\"monitorPlane\",nil,&2)\nzero = read.(0,\"A\")\nseat = zero[\"seat\"]\nsacral = zero[\"sacral\"]\ntrue = {seat,sacral} == {pinned[\"seat\"],pinned[\"sacral\"]}\nhips = [zero[\"hips\"][\"left\"],sacral,zero[\"hips\"][\"right\"]]\nmedium = TraversalingPurchase.medium()\ntrue = hips == [medium[\"hips\"][\"left\"],medium[\"sacral\"],medium[\"hips\"][\"right\"]]\nclose = fn a,b -> norm(sub(a,b)) < 1.0e-12 end\nb_point = &CardRelationings.point(&1,\"B\")\nunmap = &CardRelationings.native_point(&1,\"B\")\nb_vector = &sub(b_point.(&1),b_point.([0,0,0]))\nsigned_up = b_vector.([0,1,0])\ntrue = signed_up == [0.0,0.0,-1.0]\n[x,y,z] = Enum.map([[1,0,0],[0,1,0],[0,0,1]],b_vector)\ntrue = abs(dot(cross(x,y),z)-1) < 1.0e-12\n[_,v,n] = CardThreshold.source()[\"here\"][\"basis\"]\n[_,flat_v,flat_n] = ProjectioningManifold.reliable()[\"here\"][\"basis\"]\nhip_delta = sub(List.last(hips),hd(hips))\ninclined = %{along_v: dot(hip_delta,v), along_n: dot(hip_delta,n)}\nflat = %{along_v: dot(hip_delta,flat_v), along_n: dot(hip_delta,flat_n)}\ntrue = flat.along_n == 0.0\ntrue = abs(inclined.along_v - dot(b_vector.(hip_delta),b_vector.(v))) < 1.0e-12\ntrue = abs(inclined.along_n - dot(b_vector.(hip_delta),b_vector.(n))) < 1.0e-12\ntrue = abs(inclined.along_v-0.052168564059) < 1.0e-12\ntrue = abs(inclined.along_n-0.031181210702) < 1.0e-12\n\nlower = read.(9,\"A\")\ntrue = lower[\"seat\"] == seat and lower[\"sacral\"] == sacral\ntrue = lower[\"hips\"] != zero[\"hips\"]\nfor side <- [\"left\",\"right\"] do\n  true = Enum.at(lower[\"hips\"][side],1) == Enum.at(zero[\"hips\"][side],1)\nend\nlower_b = read.(9,\"B\")\ntrue = close.(unmap.(lower_b[\"seat\"]),seat)\ntrue = Enum.all?([\"left\",\"right\"], &(close.(unmap.(lower_b[\"hips\"][&1]),lower[\"hips\"][&1])))\ngallery = fn yaw ->\n  state = ResponsiveApproach.command(ResponsiveApproach.initial(),\"roundabout\",%{\"delta\"=>yaw})\n  true = state.yaw == yaw and state.human_pivot == 0 and state.table_tilt == 0\n  native = read.(state.human_pivot,\"A\")\n  true = Map.take(native,~w(seat sacral hips)) == Map.take(zero,~w(seat sacral hips))\n  %{yaw: state.yaw, lower_pivot: state.human_pivot, seat: native[\"seat\"], hips: native[\"hips\"]}\nend\ncontrols = Enum.map([-20,20],gallery)\n\npitch = fn point,degrees ->\n  add(sacral,RoomRibbon.rotate(sub(point,sacral),pitch_axis,degrees*:math.pi()/180))\nend\ntrials = for degrees <- [-45,45] do\n  a = Enum.map(hips,&pitch.(&1,degrees))\n  [l,s,r] = a\n  true = close.(s,sacral)\n  b = Enum.map(a,b_point)\n  [lb,_,rb] = b\n  inverse = Enum.zip_with(a,b,&norm(sub(&1,unmap.(&2)))) |> Enum.max()\n  relative = Enum.at(r,1)-Enum.at(l,1)\n  signed_height = dot(sub(rb,lb),signed_up)\n  true = abs(signed_height-relative) < 1.0e-12 and inverse < 1.0e-12\n  true = (relative > 0) == (degrees < 0)\n  twice = Enum.map(a,&pitch.(&1,degrees))\n  repeated = Enum.zip_with(a,twice,&norm(sub(&1,&2))) |> Enum.max()\n  true = repeated > 0.01\n  %{degrees: degrees, ordered_a: a, ordered_b: b, relative_yt_minus_xt: relative,\n    reciprocal_signed_relative: signed_height, inverse: inverse, repeated_pitch_error: repeated}\nend\n[negative,positive] = trials\ntrue = Enum.at(hd(negative.ordered_a),1)>1.18 and Enum.at(List.last(negative.ordered_a),1)>1.18\ntrue = abs(negative.relative_yt_minus_xt+positive.relative_yt_minus_xt)<1.0e-12\n\ncards=CardMotor.initial()\nsnapshot=:erlang.term_to_binary(cards,[:deterministic])\n[course|_]=TraversalingPurchase.comparison_courses()\n[t1,t2]=course[\"turns\"]\nfirst=t1[\"index\"]\n^first=t2[\"preceding\"]\ntrue=t2[\"precedingOrigin\"] == t1[\"origin\"] and t2[\"precedingBasis\"] == t1[\"basis\"]\nnil=TerminalBearinging.between(course[\"ship\"],t1,t2)\nrows=for turn <- [t1,t2] do\n  {:ok,replayed}=AtRestStorybooking.replay(turn)\n  {:ok,^replayed}=AtRestStorybooking.replay(turn)\n  [_,_,_,_]=a=replayed[\"carried\"]\n  b=Enum.map(a,b_point)\n  inverse=Enum.zip_with(a,b,&norm(sub(&1,unmap.(&2)))) |> Enum.max()\n  true=inverse<1.0e-12\n  twice=Enum.map(b,b_point)\n  duplicate=Enum.zip_with(a,twice,&norm(sub(&1,unmap.(&2)))) |> Enum.max()\n  true=duplicate>1\n  :unavailable=AtRestStorybooking.replay(put_in(turn,[\"deformation\",\"carried\"],Enum.reverse(a)))\n  :unavailable=AtRestStorybooking.replay(put_in(turn,[\"deformation\",\"carried\"],twice))\n  :unavailable=AtRestStorybooking.replay(put_in(turn,[\"regarding\",\"cross\"],45))\n  :unavailable=AtRestStorybooking.replay(put_in(turn,[\"regarding\",\"interpolation\"],0.25))\n  :unavailable=AtRestStorybooking.replay(put_in(turn,[\"plane\",\"center\"],add(turn[\"plane\"][\"center\"],[0,0,1])))\n  %{index: turn[\"index\"],preceding: turn[\"preceding\"],source_turn: turn[\"sourceTurn\"],\n    pocket: turn[\"aperture\"],address: turn[\"address\"],plane_center: turn[\"plane\"][\"center\"],\n    orientation: turn[\"plane\"][\"basis\"],election: turn[\"regarding\"],\n    opening_candidate: nil, operative_fifth: nil, corners_a: a,corners_b: b,\n    inherited_origin: turn[\"precedingOrigin\"], inherited_basis: turn[\"precedingBasis\"],\n    material_inverse: replayed[\"inverse\"],signed_point_inverse: inverse,duplicate_point_error: duplicate,\n    source_holding: nil,authenticated_file: nil,term: nil,material_developed_address: nil,\n    local_regard_trials: Enum.map(controls, & &1.yaw),\n    while_varying_regard: \"Gallery and SEVENTH are independent read lanes. No mounted transfer is claimed.\",\n    refused: [\"reversed corners\",\"twice mapped corners\",\"unelected upper twist\",\"changed fraction\",\"substituted plane center\"]}\nend\nnil=TheatreStanding.current_turn(cards)\nnil=TerminalBearinging.read(cards)\nsuccessor=AtRestSuccessor.read(cards,\"personal\")\n%{acquired: false,prior_turn: nil,opening: %{eligible_native: false,mounted_entry: nil}}=successor\nrefusals=for chart<-[\"A\",\"B\"],into: %{} do\n  nil=ContinuityProduction.source_line(cards,%{holding: \"personal\"},chart)\n  result=AtRestMaterialRegard.read(cards,%{holding: \"personal\"},%{chart: chart,turn: 0,registration: nil},%{})\n  %{recorded: nil,prepared: nil}=result\n  {chart,result}\nend\n^snapshot=:erlang.term_to_binary(cards,[:deterministic])\nIO.puts(Jason.encode!(%{\n  origin: %{seat: seat,sacral: sacral,three_a: hips,three_b: Enum.map(hips,b_point),\n    gallery_regard: controls,lower_pivot_degrees: 9,lower_pose_a: lower[\"hips\"],lower_pose_b: lower_b[\"hips\"],\n    source_stanchion_mount: nil,full_w_m_strokes: nil,inclined_reading: inclined,reliable_flat_reading: flat,signed_up_b: signed_up,chart_determinant: 1},\n  upper_trial_comparison: trials, public_archived_seventh_stages: rows, terminal_ancestry_qualified: false,\n  current_successor: Map.take(successor,[:opening,:prior_turn,:acquired]),\n  installed_missing_stage: refusals,input_cards_unchanged: true,acquired_turn: nil\n},pretty: true))\n",
+  "reproduce": [
+    "Write probe_source_elixir to a scratch .exs file.",
+    "In the verified candidate checkout, activate the prepared runtime and run MIX_ENV=test mix run --no-start PATH_TO_PROBE.exs.",
+    "With the existing disposable test database, run mix test test/public_situation_machine_turn_zero/architecture/{embodied_regarding,seated_section,recursive_pocketing}_test.exs test/public_situation_machine_turn_zero/cr210_native_fitment_test.exs."
+  ],
+  "focused_exunit": {
+    "tests": 11,
+    "failures": 0,
+    "seed": 818847
+  }
+}
