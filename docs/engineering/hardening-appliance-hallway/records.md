@@ -1218,3 +1218,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-202 · Head A CENTER and reciprocal embodied Receiving](earline-head-cr202/README.md) · Connected CENTER and signed local visual return in both charts, with receipt-bound visual source held.
 
 - [Conjoint CR-202 · Head A ZEROETH Receiving](earline-head-cr202-harbor/receiving.md) · Whole Harbor FIVE, signed CENTER clipping and bounded Wrist trial.
+
+- **CR-202 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr202-receiving.md).
