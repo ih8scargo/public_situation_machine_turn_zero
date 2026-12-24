@@ -1204,3 +1204,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [CR-200 · Head A First PUFFING and embodied COB at S](earline-head-cr200/README.md) · Ordinary held-reference contacts and Return, native body-and-Table comparisons, carry-forward ledger and exact held Sleeve/Wrist junction.
 
 - **CR-201 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr201-receiving.md).
+
+- [CR-201 · Head A ZEROETH Bearing-change Receiving at S](earline-head-cr201/receiving.md) · Exact later Gobbs CR-200 served seal, conjoint Closure, last ONE Rod custody.
