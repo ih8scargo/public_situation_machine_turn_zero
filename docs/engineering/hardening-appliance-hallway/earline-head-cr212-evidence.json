@@ -1,0 +1,163 @@
+{
+  "served_source": "45e0837b512e430260ade6f780f2e1d4a2a17000",
+  "archive_path": [
+    9.631708492794834,
+    -0.2620304580651292,
+    -1.23
+  ],
+  "archive_record": "connected[0].records",
+  "scope": "Archived finite FIVE surface. Derived affine normal-segment controls only. No owner-local opening, fit, native execution or succession.",
+  "point_residual": 0.0,
+  "inverse_residual": 8.881784197001252e-16,
+  "vector_residual": 4.47545209131181e-16,
+  "charts": {
+    "A": {
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "ordered_corners": [
+        [
+          5.910251297906979,
+          -0.3700000000000001,
+          1.0012409443131354
+        ],
+        [
+          5.086471334364037,
+          -0.3700000000000001,
+          -2.913013336091394
+        ],
+        [
+          5.086471334364037,
+          3.63,
+          -2.913013336091394
+        ],
+        [
+          5.910251297906979,
+          3.63,
+          1.0012409443131354
+        ]
+      ],
+      "half_spans": [
+        1.9999999999999998,
+        2.0
+      ],
+      "opposite_regards": [
+        [
+          1.9999999999999991,
+          0.0
+        ],
+        [
+          -1.9999999999999993,
+          0.0
+        ]
+      ],
+      "controls": {
+        "center": {
+          "parameter": 0.5,
+          "reverse_parameter": 0.5,
+          "local": [
+            0.0,
+            0.0
+          ],
+          "edge_margin": 1.9999999999999998
+        },
+        "edge": {
+          "parameter": 0.4999999999999998,
+          "reverse_parameter": 0.5000000000000002,
+          "local": [
+            1.999999999999999,
+            0.0
+          ],
+          "edge_margin": 8.881784197001252e-16
+        },
+        "outside": {
+          "parameter": 0.4999999999999994,
+          "reverse_parameter": 0.5000000000000007,
+          "local": [
+            3.9999999999999987,
+            0.0
+          ],
+          "edge_margin": -1.999999999999999
+        }
+      }
+    },
+    "B": {
+      "center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "ordered_corners": [
+        [
+          8.910251297906978,
+          6.021240944313135,
+          0.77
+        ],
+        [
+          8.086471334364038,
+          2.1069866639086055,
+          0.77
+        ],
+        [
+          8.086471334364038,
+          2.1069866639086055,
+          -3.23
+        ],
+        [
+          8.910251297906978,
+          6.021240944313135,
+          -3.23
+        ]
+      ],
+      "half_spans": [
+        1.9999999999999996,
+        2.0
+      ],
+      "opposite_regards": [
+        [
+          1.9999999999999996,
+          0.0
+        ],
+        [
+          -1.9999999999999996,
+          0.0
+        ]
+      ],
+      "controls": {
+        "center": {
+          "parameter": 0.5,
+          "reverse_parameter": 0.5,
+          "local": [
+            0.0,
+            0.0
+          ],
+          "edge_margin": 1.9999999999999996
+        },
+        "edge": {
+          "parameter": 0.5,
+          "reverse_parameter": 0.5,
+          "local": [
+            1.9999999999999996,
+            0.0
+          ],
+          "edge_margin": 0.0
+        },
+        "outside": {
+          "parameter": 0.5,
+          "reverse_parameter": 0.5000000000000001,
+          "local": [
+            3.999999999999999,
+            0.0
+          ],
+          "edge_margin": -1.9999999999999996
+        }
+      }
+    }
+  },
+  "registered_wrist_root": null,
+  "registered_bearing": null,
+  "occupied_profile": null,
+  "second_pin": null
+}
