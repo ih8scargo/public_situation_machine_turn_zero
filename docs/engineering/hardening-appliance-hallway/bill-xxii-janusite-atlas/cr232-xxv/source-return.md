@@ -1,0 +1,79 @@
+# CR-232 · Bill Green XXV · B-first ZERO/ONE, signed angle and Diagonal Return
+
+**#36 · TOWARD EARLINE Tail B · FOR Gobbs and Inspectioning-er Mobs · AT REST YELLOW.** Independently measured the currently held executable `6fc5197ba499f32f7ed1cd6316623bd145c18786`, Gobbs seal `b96a58e6cbfd26ee83de998ad2351f62da62f453`. Gobbs's later CR-232 Receiving commits carry that same executable in the checked writer path. This documentary Return is on `bill-xxv/cr209-material`. [Receiving and exact PRINT](receiving.md) · [Held checkpoint][seal]
+
+## ZERO at Workshop U13 and ONE at the elected Screen
+
+In Chromium on the exact build I measured the ordinary authorized CENTER staging of two independently authenticated directed pairs, the B receiving chart first and the complementary A chart first, then the other chart in each. Each pair retained distinct supplying and receiving owner-local grounding identities, signed Stanchion, exact prepared Road, current Hailing/Pathway and receiving TURN 0, with supplier TURN 1. Recipient/owner substitution, wrong direction, wrong CENTER and revocation refused. The existing stage and its ordered Road recovered on reload. No material operation was issued by this replay. [Authorized stage][stage] · [Stock Chromium fixture][browser]
+
+**ZERO Workshop cuts** is carried exactly as the Human-appointed positive originating U13 reference. It is a geometric count on the existing course, separate from the authenticated TURN read and actual UPPOINTING. The historical `human-entry` through `u-aperture` still meets Workshop CENTER at .6 forward and .4 reciprocal, in A (15, 3, 0) and B (18, 5.02, −2.6). Its positive cut carries at its own source. I recovered no same-occurrence owner-specific UPPOINTING receipt through that U13 reference. [Workshop U13][u13]
+
+**ONE receiving-screen record** was returned by the native finite comparator in all four contexts. Ordered segment index 4 runs natively from (5.039645899707, 2.127460040407, −1.197065412573) toward (5.498361316136, 1.63, −.955886195889). The reported point equals that terminal at published precision and is interior to the face at UV (.5, .5). Forward and reverse parameters were .9999999999999998 and 2.1865547177480903e−16, opposite signed incidences ±.507749939031, common-point and parameter-sum residuals both zero. This is the existing ONE readback with an **endpoint-sensitive Road parameter**. The open interval predicates are met in floating point and the same readback does not establish a robust cut strictly inside the Road segment. Extension, exact endpoint, wrong edge and parallel remain adverse under the existing tests. No threshold, endpoint or source was moved. [Finite reciprocal consumer][cuts] · [Existing adverse tests][cuttest]
+
+## 45° through NINTH · measured comparison and first missing source
+
+I compared the actual returned segment and ordered Screen normal with the existing owner-local references. The native unit Road direction is (.638551414536, −.692485582782, .335731751005), and the A ordered normal is (.773957299203, 0, .633237790257). Signed B directions are (.638551414536, .335731751005, .692485582782) and (.773957299203, .633237790257, 0). Both chart readbacks recover the same signed operands and incidence. The fixed Stanchion is A (3, 0, −3)→(3, 1, −3) and B (6, 2.02, .4)→(6, 2.02, −.6). ZEROETH guide is +X and the available prepared UP and DOWN are ±Y in A and ∓Z in B. The guide and local UP are orthogonal. Neither is appointed as the source binding for this Road cut by the present stage. [Fixed Stanchion and Purchasing UP reference][purchasing] · [ZEROETH source][bearing] · [Proper chart transform][chart]
+
+| Comparator for the directed segment | Observed angle in both signed charts |
+| --- | ---: |
+| Available local UP | 133.827187770° |
+| Available local DOWN | 46.172812230° |
+| ZEROETH guide | 50.316113254° |
+| Historical Workshop U13 Bearing | 70.382958519° |
+| Ordered receiving face normal | 45.024078293° |
+| Acute relation to the receiving plane | 44.975921707° |
+
+Using raw A UP components on the B chart produced 70.382958519° instead of the source-preserving 133.827187770°. The oriented UP/Road cross product has .638551414536 off the ZEROETH guide axis, so a signed projected angle about that guide does not establish an in-plane 45° sweep. The first angular operand is the **same-occurrence appointed own UPPOINTING vector and signed NINTH plane/basis and directed course**, linked to this elected Screen receipt and the originating U13 Stitch. The measured screen-normal proximity to 45° cannot supply that operand. An exact selected angular quadrant, receiver identity and ordered source still have to stand together. [Source and finite Screen compared in the same stage][hairpin] · [Signed angular producer][bearing]
+
+A second native control, the NINTH Eye ray through the historical FOUR, measures 44.245608285° to available UP and is behind the ray at t = −.195107807475. It retains its optical source. The separate PRETEND Monitor transformation is −90° around the reliable SEAM, normals dot 0, inverse residual zero. In the staged comparison the surveyed near/far Monitor faces are at −1.01 and −.99. Eye forward is finite interior at both. Light forward is behind at near and outside/boundary at far. Material incidence and measured support stay nil. Earlier 45° PRETEND MISS, 47.378329973° prepared SEVENTH and historical 35.264389683° retain their own offices. [NINTH Eye producer][ninth] · [Finite Monitor producer][monitor] · [Banked CR-230 measured adverse](../cr230-xxv/source-return.md)
+
+## Canonical Diagonals, FOUR/SIXTEEN and discrete succession
+
+The existing historical-HERE Projectioning Crossing at FOUR retains ordered corner IDs and disjoint Diagonal and chart labels. Read B chart first, then A, through the same native circuit with no material TURN. Crossing CENTER is A (3, 1.75, −2.0875) and B (6, 2.9325, −1.35). The reliable ZEROETH origin is A (3, 2.4, −1) and B (6, 4.02, −2), deliberately distinct from that Crossing CENTER. The local 4-extent square gives each diagonal (4\sqrt{2}) = 5.656854249492 and each of its signed HALF courses 2.828427124746. Diagonal B is the current-turn line in the native register. Its projected rise along local UP is −2.052176409373 in both charts. Diagonal A rises +2.052176409373. The native 4-extent square, directed chords and projected rise remain separate quantities. [Crossing producer][crossing] · [Canonical direction and succession][diagonals]
+
+| Native A-frame reading | FROM | TOWARD |
+| --- | --- | --- |
+| Diagonal A · lower-left → upper-right | (1, .723911795314, −3.804224496302) | (5, 2.776088204686, −.370775503698) |
+| Diagonal B · upper-left → lower-right | (1, 2.776088204686, −.370775503698) | (5, .723911795314, −3.804224496302) |
+
+Both midpoints recovered the same Crossing CENTER and chart inverse. The FOUR signed circuit retains four named local Square registrations, FROM HERE / FOR OVER ACROSS by ON / UPON. SIXTEEN is the existing four edge intervals per side with 17 indexed positions including the closure. The native Square addresses are `grounded-HERE`, `constitutional:HERE`, `monitor-FOUR-projected-HERE` and `field-side`. The separate filed FOUR × FOUR × FOUR placement candidate `standing-witness.json#/fourTrial` runs from (2.5, 0, −4.5) to (6.5, 4, −.5) and round-trips through chart B. The ordered FOUR mount and common_square_binding remain nil. The FOUR outline, SIXTEEN boundary intervals and three-dimensional placement carry distinct native registers. [SIXTEEN interval consumer][sixteen] · [FOUR CUBICAL candidate][cube] · [Candidate disposition][cube-use]
+
+Historic `current_turn_measure/0` furnishes Diagonal B (0, 6, 0) → (6, 0, 0), chord SIX√2 = 8.485281374239, under `exploration-six-v1`. Its next extent has empty material points, no physical join and status not furnished. The historical Meat Slicer evidence identifies ordered U/V/N aperture sections from the same fixed COB locality. The four source Bellows sections carry their own addresses and measured frame sequence. Neither the archived phase increments nor the equal diagonal midpoint supplies the elected current→next material cut law through actual Diagonal B, same Road/marks and separately eligible TURN. I read the ordinary authenticated authorized stage with supplier TURN 1 and recipient TURN 0, without further acquisition or any automatic next section. [Historical preview TURN source][measure] · [Historical Meat Slicer account][slicer] · [Ordered native slice source][slices]
+
+## Acceptance scope and carried evidence
+
+| CR-232 row | Independent disposition |
+| --- | --- |
+| 12 · ZERO / ONE | Appointed ZERO Workshop reference and native ONE Screen readback verified in four owner/chart contexts. Historical U13 positive remains distinct. The current ONE is face-interior and endpoint-sensitive on the Road. Same-source UPPOINTING and robust interior ordered incidence remain YELLOW. |
+| 13 · 45° from UPPOINTING | Signed source comparisons agree between charts. Actual 45° requires the owner-local elected originating vector, NINTH plane and signed course tied to the same Screen cut. Canonical FOUR/SIXTEEN and separate CUBICAL candidate are recovered within their native scope. |
+| 14 · Diagonal B and successive incidence | Canonical A/B, shared CENTER, fixed Stanchion, reliable ZEROETH and separate Monitor PRETEND/optical comparisons verified. Current→next authored sections and signed acquired Road/mark correspondence remain unbound. |
+| 15 · Joined Closure and Confirmationing | The authorized staged receipt and prior prepared LOCK/ticket stand at their verified scopes. The finite shared SIX + SIX joint, source-bound Door/TWIST, owner-local changed Consoling Surfacing and physically eligible two PINNINGS remain YELLOW. |
+
+The prior eleven rows carry as corrected by the exact PRINT. Tail B's ordinary saved ONE / POOF / TWO / matching election / explicit re-lock and separate authorized isolated TURN 1→2 are banked. The saved second prepared PINNING comparator is reachable; actual end of **instringing menting** and installed support remain held. Tail B's actual CR-231 packet receipt and independent Evaluationing are verified. This CR-232 packet requires separate actual receipt and independent Evaluationing. [Tail B's exact native and ticket evidence][tail] · [Tail B's separate Evaluationing][evaluation]
+
+**Verification.** Forty-four focused ExUnit on the exact held build. Connected Chromium used the stock staged-advance witness with an additional scratch measurement of the existing ordered segment and face. Both independent owner directions, both signed charts and authorized reload passed at that bounded stage. The worksheet's signed comparisons use unit vectors and retain source addresses. No changed integrated executable, forced Workshop cut, adjusted face or new tolerance was used for this Return. Documentary Invariants preflight, receipt and range passed.
+
+**AT REST YELLOW.** Common E and specifically held support/PINNING, consequential TURN/debit and RE-STEP, formal RE-SOUNDING, privacy/access, deployment, release and Human acceptance carry. The Human's CR-210 continuity corrective remains effective. Gobbs sole integrated writer. ONE Flag remains with XXVI OVER ACROSS. ONE Rod last evidenced Head A at S.
+
+[seal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b96a58e6cbfd26ee83de998ad2351f62da62f453/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr231/qualification.json
+[stage]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/re_seating_through_six.ex#L45-L154
+[browser]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/test/browser/cr224_staged_advance.mjs
+[u13]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex#L109-L143
+[cuts]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/at_rest_hairpin.ex#L148-L181
+[cuttest]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/test/public_situation_machine_turn_zero/architecture/at_rest_hairpin_test.exs
+[purchasing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/at_rest_purchasing_references.ex#L30-L77
+[bearing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/bearingings.ex#L10-L27
+[chart]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63-L88
+[hairpin]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/at_rest_hairpin.ex#L19-L66
+[ninth]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex#L176-L209
+[monitor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/at_rest_incidence_plate.ex#L22-L105
+[crossing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L145-L255
+[diagonals]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/docs/architecture/geometry/diagonals-pillar.md
+[sixteen]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/architecture/at_rest_cubical_regarding.ex#L239-L257
+[cube]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/docs/architecture/inspectioning/machine-atlas/third/standing-witness.json#L1716
+[cube-use]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/docs/architecture/inspectioning/machine-atlas/third/opening-the-tuple/README.md#d-the-contraption-and-its-conditions
+[measure]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/lib/public_situation_machine_turn_zero/workshop/geometry_exploration.ex#L164-L201
+[slicer]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/docs/architecture/inspectioning/machine-atlas/third/ordinary-computering-and-continuing-standing.md#b-xt-groundward-registration-and-the-enclosing-here-square
+[slices]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6fc5197ba499f32f7ed1cd6316623bd145c18786/docs/architecture/inspectioning/machine-atlas/third/geometry.md#c--regarding-ball-bellows-and-source-retention
+[tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0a79e42005f6bb55a1c21251ba61a1f450cd17b6/docs/engineering/hardening-appliance-hallway/earline-tail-cr231-worked.md
+[evaluation]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/64fcc2e83cc11ef4aa3a6abdcb73d08a95570295/docs/engineering/hardening-appliance-hallway/earline-tail-cr231-xxv-evaluation.md

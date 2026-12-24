@@ -1424,4 +1424,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-232
 
-- [Receiving](bill-xxii-janusite-atlas/cr232-xxv/receiving.md).
+- [Receiving](bill-xxii-janusite-atlas/cr232-xxv/receiving.md) · [B-first ZERO/ONE, signed NINTH angle and Diagonal Return](bill-xxii-janusite-atlas/cr232-xxv/source-return.md).
