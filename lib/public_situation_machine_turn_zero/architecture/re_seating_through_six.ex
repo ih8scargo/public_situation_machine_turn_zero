@@ -40,7 +40,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
 
   @doc "Stage toward the receiving owner's exact current CENTER from the verified Hailing."
   def stage(
-        %{registration: registration, projected_hailing: hailing, prepared_screen: screen},
+        %{registration: registration, projected_hailing: hailing, prepared_screen: screen} =
+          receipt,
         %{kind: "acquired", turn: turn, term: term, file: file, folder: folder},
         origin,
         {receiver, saved, cards},
@@ -95,6 +96,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
          direction: %{from: origin["identity"], toward: receiver["identity"]},
          supplying_here: retained_here(origin, sign),
          receiving_here: retained_here(receiver, sign),
+         paired_cob: paired_cob(receipt, chart),
          center: %{
            point: center,
            native: native.(center),
@@ -154,6 +156,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
       camera: sign.(Computatorium.reference().camera),
       next_turn: continuation["nextTurn"]
     }
+  end
+
+  # Only fields already presented by the accepted Hailing are carried into the pair.
+  defp paired_cob(%{issuing: from, receiving: toward, reference_bar: bar}, chart) do
+    %{
+      ft: cob_endpoint(from, chart, "FT · Furnishing Traversaling"),
+      tf: cob_endpoint(toward, chart, "TF · Traversaling Furnishing"),
+      reference_course: %{
+        source: bar.reference.source,
+        chord: bar.reference.chord,
+        points: if(chart == "A", do: bar.reference.here, else: bar.reference.over_across)
+      }
+    }
+  end
+
+  defp paired_cob(_, _), do: nil
+
+  defp cob_endpoint(%{chart: prior, screen: screen} = rendered, chart, role) do
+    signed =
+      Enum.map(screen, fn point ->
+        point |> CardRelationings.native_point(prior) |> CardRelationings.point(chart)
+      end)
+
+    Map.take(rendered, [:turn, :provenance])
+    |> Map.merge(%{role: role, opening: signed, phase: rendered.phase.office})
   end
 
   defp retained_here(frame, sign) do

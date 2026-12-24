@@ -236,6 +236,7 @@ export class DirectedHarbor {
     this.centerReceipt = this.stagedCenter = this.clipRequest = null
     this.part("center-clip").hidden = this.part("center-return").hidden = true
     this.part("center-extent").value = "center"
+    this.part("center-wrist").value = "straight"
     this.part("center-status").textContent = this.part("center-reading").textContent = ""
     this.clearCenterDrawing()
     this.part("status").textContent = this.part("result").textContent = ""
@@ -278,7 +279,7 @@ export class DirectedHarbor {
     status.textContent = "Checking the accepted CENTER and signed Surfacing."
     host.appliance.sendPreference("at-rest-center-clip", {
       action, source:host.source, reference:stagedCenter.reference, chart:stagedCenter.chart,
-      choice:part("center-extent").value
+      choice:part("center-extent").value, wrist_pose:part("center-wrist").value
     }, reply => {
       if (this.clipRequest !== request || this.stagedCenter !== stagedCenter) return
       this.clipRequest = null
@@ -291,13 +292,23 @@ export class DirectedHarbor {
       }
       if (reply.returned && reply.registration === stagedCenter.registration) {
         status.textContent = "Returned to the same accepted CENTER."
+        part("center-wrist").value = "straight"
         part("center-regard").focus()
         return
       }
-      const {surface, clip, visual, wrist_trial:wrist, chart, registration, receiver, term, turn, pathway} = reply.clip
+      const {surface, clip, visual, grounded, cob_pair:pair, wrist_trial:wrist, chart, registration, receiver, term, turn, pathway} = reply.clip
       const point = p => "[" + p.map(n => Number(n.toFixed(9))).join(", ") + "]"
       const finite = cut => cut ? `${cut.finite ? "finite encounter" : "finite MISS"} ${point(cut.point)} · t=${cut.parameter.toFixed(9)}` : "parallel or no finite cut"
       const leg = measure => `${point(measure.from)} → ${point(measure.toward)} · ${measure.developed.toFixed(9)} EX-TENTS · bearing ${point(measure.bearing)} · normal ${measure.signed_normal.toFixed(9)} · lateral ${measure.lateral.toFixed(9)}`
+      const endpoint = ({role, opening, phase, turn, directioning, trial, provenance}) => [
+        `${role} · ${directioning} · TURN ${turn} · ${phase}`,
+        `Selected source ${provenance} · Opening ${opening.map(point).join(" → ")}`,
+        `${trial.source} · ${trial.axis_source}`,
+        `HALF HERE ${point(trial.incoming.from)} → ${point(trial.incoming.toward)} · 1.5 EX-TENTS`,
+        `HALF reserved ${point(trial.reserved.from)} → ${point(trial.reserved.toward)} · 1.5 EX-TENTS`,
+        `Developed ${trial.developed.toFixed(9)} · chord ${trial.chord.toFixed(9)} · bend ${trial.bend.toFixed(9)}° · inverse ${trial.inverse.toExponential(3)}`,
+        `Water Table ${trial.cuts.map(cut => `${cut.face} ${cut.bore ? "bore" : cut.finite ? "stock" : "outside"}`).join(" · ")} · fitted clearance held`
+      ]
       status.textContent = "Clipped signed FIVE through own visual COB."
       part("center-return").hidden = false
       reading.textContent = [
@@ -308,6 +319,17 @@ export class DirectedHarbor {
         `Held CENTER ${point(surface.center)} · basis ${surface.basis.map(point).join(" · ")}`,
         `Signed extent ${clip.signed_extent.toFixed(9)} · tip ${point(clip.tip)} · toward-HERE axis ${point(clip.axis)}`,
         `Returned CENTER ${point(clip.returned)} · chart inverse ${surface.inverse.toExponential(3)}`,
+        `Groundward HERE HERE · ${grounded.source} · center ${point(grounded.center)}`,
+        `Groundward corners ${grounded.corners.map(point).join(" → ")}`,
+        `OVER ACROSS ${point(grounded.delta)} · Return ${point(grounded.return_delta)} · ${grounded.span.toFixed(9)} EX-TENTS · inverse ${grounded.inverse.toExponential(3)}`,
+        `Fixed Camera ${point(grounded.camera)}`,
+        ...(pair ? [
+          ...endpoint(pair.ft),
+          ...endpoint(pair.tf),
+          `Retained reference ${pair.reference_course.source} · chord ${pair.reference_course.chord.toFixed(9)}`,
+          `${pair.traversaling_course.source} · exact reference-to-traversaling arc joint held`,
+          "Dollop, Table-edge Opening and fitted Seat-to-Wrist registrations held."
+        ] : []),
         `Own COB ${point(visual.from)} → ${point(visual.via)} → Eye ${point(visual.toward)}`,
         `${visual.source} · ${finite(visual.finite)}`,
         `Held CENTER to Pointer · ${finite(visual.center_finite)}`,
@@ -320,6 +342,13 @@ export class DirectedHarbor {
       ].join("\n")
       if (host.appliance.aperture.dataset.renderer === "three") {
         const drawing = this.centerDrawing = this.stroke(surface.corners, 0x76d7cd, {closed:true})
+        drawing.add(this.stroke(grounded.corners, 0xa5ba73, {closed:true}))
+        drawing.add(this.stroke([grounded.center, surface.center], 0xa5ba73))
+        if (pair) {
+          const drawTrial = trial => [trial.incoming.from, trial.table, trial.reserved.toward]
+          drawing.add(this.stroke(drawTrial(pair.ft.trial), 0xffdc82))
+          drawing.add(this.stroke(drawTrial(pair.tf.trial), 0xcd92dc))
+        }
         if (clip.signed_extent !== 0) drawing.add(this.stroke([surface.center, clip.tip], 0xffdc82))
         drawing.add(this.stroke([visual.from, visual.via, visual.toward], 0x90b7ff))
         host.appliance.scene.add(drawing)

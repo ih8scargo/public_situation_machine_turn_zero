@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBodilySection,
+    AtRestCornering,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -135,11 +136,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
   def read(_, _, _), do: nil
 
   @doc "Read an already validated Harbor CENTER and the registered surface around it."
+  def harbor_clip(stage, choice, pose \\ "straight")
+
   def harbor_clip(
         %{chart: chart, center: %{point: center, corners: [a, b, c, d] = corners}} = stage,
-        choice
+        choice,
+        pose
       )
-      when chart in ~w(A B) and choice in ~w(center toward-here out) do
+      when chart in ~w(A B) and choice in ~w(center toward-here out) and
+             pose in ~w(straight upstanding) do
     sign = &CardRelationings.point(&1, chart)
     native = &CardRelationings.native_point(&1, chart)
     pointer = sign.(ResponsiveApproach.source()["pointer"]["point"])
@@ -211,12 +216,97 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
           finite: monitor_cut.(tip),
           center_finite: monitor_cut.(center)
         },
+        grounded: groundward_relation(center, sign, inverse),
+        cob_pair: pair_read(stage, chart, pose),
         wrist_trial: wrist_trial(stage.receiving_here.center, chart)
       }
     end
   end
 
-  def harbor_clip(_, _), do: nil
+  def harbor_clip(_, _, _), do: nil
+
+  defp groundward_relation(center, sign, inverse) do
+    square = Enum.find(CardRelationings.source()["squares"], &(&1["id"] == "grounded-HERE"))
+    here = sign.(square["center"])
+    corners = Enum.map(Enum.take(square["boundary"], 4), sign)
+    direction = sub(center, here)
+
+    %{
+      source: "lawful-relationings.json#/squares/grounded-HERE",
+      office: square["office"],
+      center: here,
+      corners: corners,
+      toward: center,
+      delta: direction,
+      return_delta: scale(direction, -1),
+      bearing: unit(direction),
+      span: norm(direction),
+      inverse: Enum.max(Enum.map([here | corners], inverse)),
+      camera: sign.(Computatorium.reference().camera)
+    }
+  end
+
+  defp pair_read(%{paired_cob: %{ft: ft, tf: tf} = pair} = stage, chart, pose) do
+    table = AtRestCornering.water_table(chart)
+    sign = &CardRelationings.point(&1, chart)
+    ground = Enum.find(CardRelationings.source()["squares"], &(&1["id"] == "grounded-HERE"))
+    from = sign.(ground["center"])
+    optical = sign.(NinthPerch.read().optics.five_control.from)
+    axis = unit(sub(optical, table.structural))
+    fixed = functional_trial(table, chart, axis, axis, "straight")
+    local_axis = if pose == "straight", do: axis, else: table.normal
+    local = functional_trial(table, chart, axis, local_axis, pose)
+
+    %{
+      registration: stage.registration,
+      chart: chart,
+      ft: Map.merge(ft, %{ground_center: from, trial: fixed, directioning: "held comparison"}),
+      tf: Map.merge(tf, %{ground_center: from, trial: local, directioning: "owner-local Regard"}),
+      reference_course: pair.reference_course,
+      traversaling_course: %{
+        source: "ReSeatingThroughSix.stage/5 · retained authored pathway",
+        receipt: DirectedHarbor.seal(stage.path),
+        matched_arc: nil
+      },
+      dollop: nil,
+      table_edge_opening: nil
+    }
+  end
+
+  defp pair_read(_, _, _), do: nil
+
+  defp functional_trial(table, chart, incoming, outgoing, pose) do
+    joint = table.structural
+    from = sub(joint, scale(incoming, 1.5))
+    toward = add(joint, scale(outgoing, 1.5))
+
+    curve = %{
+      approaching: [from, joint, toward],
+      held: joint,
+      source: "XXV PRETEND trial · native structural Table and NINTH optical continuation",
+      axis_source: if(pose == "straight", do: "NINTH optics", else: "native Water Table normal"),
+      station: nil
+    }
+
+    result = AtRestCornering.bend(curve, chart, "forward", table)
+
+    %{
+      source: curve.source,
+      axis_source: curve.axis_source,
+      pose: pose,
+      table: joint,
+      table_source: table.source,
+      incoming: %{from: from, toward: joint, bearing: incoming, developed: 1.5},
+      reserved: %{from: joint, toward: toward, bearing: outgoing, developed: 1.5},
+      developed: result.developed,
+      chord: result.chord,
+      bend: :math.acos(max(-1.0, min(1.0, dot(incoming, outgoing)))) * 180 / :math.pi(),
+      inverse: result.inverse,
+      cuts: result.cuts,
+      wrist_origin: nil,
+      fitted_clearance: nil
+    }
+  end
 
   defp wrist_trial(here, chart) do
     signed = &CardRelationings.point(&1, chart)

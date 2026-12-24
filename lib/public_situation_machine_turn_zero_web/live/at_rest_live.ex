@@ -1636,7 +1636,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            socket}
 
         "regard" ->
-          case AtRestEmbodiedCob.harbor_clip(stage, params["choice"]) do
+          case AtRestEmbodiedCob.harbor_clip(
+                 stage,
+                 params["choice"],
+                 Map.get(params, "wrist_pose", "straight")
+               ) do
             %{} = clip ->
               {:reply, %{clip: clip}, socket}
 
