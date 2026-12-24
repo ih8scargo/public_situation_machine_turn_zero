@@ -2199,3 +2199,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr207-xxvi.md) adopts the common PROJECTIONING OAG basis on Gobbs’s exact served CR-206 and carries the completed XXVI CR-206 Platings and successor cross-read.
 
 [Worked Return](bill-xxii-janusite-atlas/cr207-conjoint-oag-xxvi.md) · [Conjoint OAG Plating](bill-xxii-janusite-atlas/cr207-oag-plating.svg) · [Signed source ledger](bill-xxii-janusite-atlas/cr207-oag-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr207-conjoint-oag/return.json). The filed endpoint derivative, sampled end frame, finite E25-to-HERE aim and held-stock rigid refusal carry in the shared OAG basis. Actual turning/PINNING support, metric reserve, material E14 and Head attachment remain unbound.
+
+## XXVI · CR-208 · CENTER-through-CENTER, Bow String and signed COB elevation
+
+[ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr208-xxvi.md) re-anchors the conjoint OAG against Gobbs’s served CR-207, retains the eight ROOMINGs and distinguishes the COB’s appointed office from the OAG read.
