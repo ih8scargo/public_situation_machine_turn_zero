@@ -216,7 +216,7 @@ export class DirectedHarbor {
   }
 
   clear(reset=false,forget=reset) {
-    if (this.ticket || this.request) {
+    if (this.ticket || this.request || this.stagedCenter) {
       this.host.appliance.sendPreference("at-rest-harbor-exchange",{action:"return"},()=>{})
     }
     this.request = this.ticket = null
