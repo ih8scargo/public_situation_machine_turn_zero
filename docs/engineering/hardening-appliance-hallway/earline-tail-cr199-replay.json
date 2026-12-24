@@ -1,0 +1,2012 @@
+{
+  "build": "b722ae6df513b4c28a366cf95dd575c9b05003ca",
+  "owners": [
+    {
+      "table": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "finished": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "span": [
+          2.98,
+          3.02
+        ],
+        "support": "responsive-registration.json#/screens/cabinet",
+        "structural": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "bounding_top": [
+          [
+            7.5,
+            1.5199999999999996,
+            -2.62
+          ],
+          [
+            7.5,
+            4.52,
+            -2.62
+          ],
+          [
+            10.5,
+            4.52,
+            -2.62
+          ],
+          [
+            10.5,
+            1.5199999999999996,
+            -2.62
+          ]
+        ],
+        "enclosed_radius": 1.5,
+        "bore_radius": 0.32,
+        "thickness": 0.040000000000000036,
+        "finite_road_intersections": [],
+        "underside_clearance_of_highest_road_knot": 0.34076227842937756,
+        "flatness": 0.0
+      },
+      "chart": "B",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "road": {
+        "first": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "last": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "filed_developed": 3.592112571238583,
+        "reported_chord": 3.318600685547896,
+        "segment_count": 5,
+        "corner": {
+          "entrance": {
+            "index": 3,
+            "from": [
+              6.9788823931769075,
+              3.024667902418657,
+              -2.2392377215706225
+            ],
+            "extent": 0.7184407898543829,
+            "point": [
+              7.519750077955546,
+              3.4674362836243873,
+              -2.0731790671944004
+            ],
+            "tangent": [
+              0.7528354353157822,
+              0.6162907054532258,
+              0.2311375644607816
+            ],
+            "inverse_residual": 2.220446049250313e-16,
+            "distance": 2.1552784889998002,
+            "predecessor": 2,
+            "reverse_tangent": [
+              -0.7528354353157822,
+              -0.6162907054532258,
+              -0.2311375644607816
+            ]
+          },
+          "departure": {
+            "index": 4,
+            "from": [
+              7.519750077955546,
+              3.4674362836243873,
+              -2.0731790671944004
+            ],
+            "extent": 0.7184652774932644,
+            "point": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "tangent": [
+              0.723619968894134,
+              0.4948023445788774,
+              0.48119100201156906
+            ],
+            "inverse_residual": 0.0,
+            "distance": 2.8737437664930647,
+            "predecessor": 3,
+            "reverse_tangent": [
+              -0.723619968894134,
+              -0.4948023445788774,
+              -0.48119100201156906
+            ]
+          }
+        },
+        "reverse_first": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "reverse_last": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "prepared_prefix": [
+          0,
+          0.44901407140482286
+        ]
+      },
+      "marks": {
+        "count": 56,
+        "first": 1,
+        "last": 56,
+        "reservation": 56,
+        "geometry_binding": null,
+        "first_one_extent_gap": 0.5509859285951771
+      },
+      "twist": {
+        "degrees": 180,
+        "applied": false,
+        "supported_cup": null
+      },
+      "stationary_xt_and_collar_references": [
+        {
+          "address": "xtToXt",
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "direction": [
+            -1.2164523417336266,
+            -5.875393067726684,
+            0.0
+          ],
+          "toward": [
+            4.783547658266373,
+            -3.855393067726684,
+            -2.0
+          ],
+          "extent": 5.999999999999999,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "xtTowardYt",
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "ytTowardYt",
+          "from": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "toward": [
+            8.498361316135508,
+            4.06411380411087,
+            -7.23
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "ytToXt",
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        }
+      ],
+      "owner_hash": "673e262c85865fa92ca0dcf85b80afa0288d1c6cdad9baa720c7d7b776dcbe3f",
+      "exact_source": {
+        "holding": "personal",
+        "turn": 1,
+        "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "material": "card-pretend/9",
+        "authored_revision": "23347002c0a6e37e8181c68bf93aa12ae5f0bf1450a6b7c0c67075f15a6ce4ed",
+        "file_id": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "no_election_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "xt_square": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "source": "ProjectioningManifold.reliable/0 \u00b7 here",
+        "center": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "corners": [
+          [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          [
+            8.0,
+            4.02,
+            -2.0
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            -2.0
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            -2.0
+          ]
+        ],
+        "road_crossings": [
+          {
+            "span": 1,
+            "hit": {
+              "signed": 0.21420828296872108,
+              "parameter": 0.0,
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          {
+            "span": 4,
+            "hit": {
+              "signed": -0.3457190267875041,
+              "parameter": 0.21167208491356718,
+              "point": [
+                7.629797510483473,
+                3.5426853507734317,
+                -2.0
+              ],
+              "inside": true,
+              "uv": [
+                0.9074493776208683,
+                0.11932866230664196
+              ]
+            }
+          }
+        ]
+      },
+      "comparisons": [
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "bearing": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "degrees": 0,
+            "center": [
+              9.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "center",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              9.0,
+              2.6699999999999995,
+              -3.5324999999999998
+            ]
+          },
+          "direction": [
+            3.0,
+            0.6500000000000004,
+            -2.3024999999999998
+          ],
+          "groundward": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "local_seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "hips": {
+              "left": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "right": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.6429004098447249,
+            "parameter": -0.22225892173495287,
+            "finite": false,
+            "point": [
+              5.333223234795142,
+              1.8755317008722803,
+              -0.718248832705271
+            ],
+            "inside": true,
+            "uv": [
+              0.33330580869878534,
+              0.19215552600184646
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        },
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "bearing": [
+              0.9876883405951378,
+              0.15643446504023117,
+              0.0
+            ],
+            "degrees": -9,
+            "center": [
+              9.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "left",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              9.0,
+              2.6699999999999995,
+              -3.5324999999999998
+            ]
+          },
+          "direction": [
+            2.9726239686179596,
+            0.6521545403958502,
+            -2.3024999999999998
+          ],
+          "groundward": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "local_seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "hips": {
+              "left": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "right": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.6417950356013735,
+            "parameter": -0.22308183415793828,
+            "finite": false,
+            "point": [
+              5.3642376242008964,
+              1.8723616285782154,
+              -0.716354076851347
+            ],
+            "inside": true,
+            "uv": [
+              0.3410594060502241,
+              0.1912322350775038
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        },
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "bearing": [
+              0.9876883405951378,
+              -0.15643446504023117,
+              0.0
+            ],
+            "degrees": 9,
+            "center": [
+              9.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "right",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              9.0,
+              2.6699999999999995,
+              -3.5324999999999998
+            ]
+          },
+          "direction": [
+            3.0273760313820404,
+            0.6521545403958502,
+            -2.3024999999999998
+          ],
+          "groundward": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "local_seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "hips": {
+              "left": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "right": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.6417950356013735,
+            "parameter": -0.22308183415793828,
+            "finite": false,
+            "point": [
+              5.297271370851474,
+              1.8723616285782154,
+              -0.716354076851347
+            ],
+            "inside": true,
+            "uv": [
+              0.32431784271286845,
+              0.1912322350775038
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        },
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "bearing": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "degrees": 0,
+            "center": [
+              9.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "up",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              9.0,
+              2.6699999999999995,
+              -3.5324999999999998
+            ]
+          },
+          "direction": [
+            3.0,
+            0.5692442739245287,
+            -2.336401210866617
+          ],
+          "groundward": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "local_seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "hips": {
+              "left": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "right": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.7134311784126965,
+            "parameter": -0.17194650637498038,
+            "finite": false,
+            "point": [
+              5.484160480875059,
+              2.0028761619001862,
+              -0.7943627634345942
+            ],
+            "inside": true,
+            "uv": [
+              0.37104012021876476,
+              0.2292448962829291
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        },
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "bearing": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "degrees": 0,
+            "center": [
+              9.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "down",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              9.0,
+              2.6699999999999995,
+              -3.5324999999999998
+            ]
+          },
+          "direction": [
+            3.0,
+            0.7350648068671735,
+            -2.2816491481025363
+          ],
+          "groundward": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "local_seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "hips": {
+              "left": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "right": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.5813608282539913,
+            "parameter": -0.26982384258996034,
+            "finite": false,
+            "point": [
+              5.190528472230119,
+              1.7365971823912787,
+              -0.6352075113143276
+            ],
+            "inside": true,
+            "uv": [
+              0.29763211805752976,
+              0.1516905245469613
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        }
+      ],
+      "receipt_sha256": "cae325091afb3623f6f3c221adab849a221b076fc15afcfc37d31092b50fe4f5",
+      "filed_return": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "mounted_sacral_return": null,
+      "enrolled_cup": {
+        "presentation": "RE-SOUNDING Cup UP OVER the Horn FROM HERE",
+        "mounting": null,
+        "motion": "FROM THIS ONE Tuple Ship TOWARD Standing FROM HERE",
+        "original_cup": [
+          3,
+          1.81,
+          -3.69
+        ]
+      }
+    },
+    {
+      "table": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "finished": [
+          6,
+          3.02,
+          -2
+        ],
+        "span": [
+          2.98,
+          3.02
+        ],
+        "support": "responsive-registration.json#/screens/cabinet",
+        "structural": [
+          6,
+          3,
+          -2
+        ],
+        "bounding_top": [
+          [
+            4.5,
+            3.02,
+            -3.5
+          ],
+          [
+            4.5,
+            3.02,
+            -0.5
+          ],
+          [
+            7.5,
+            3.02,
+            -0.5
+          ],
+          [
+            7.5,
+            3.02,
+            -3.5
+          ]
+        ],
+        "enclosed_radius": 1.5,
+        "bore_radius": 0.32,
+        "thickness": 0.040000000000000036,
+        "finite_road_intersections": [],
+        "underside_clearance_of_highest_road_knot": 0.34076227842937756,
+        "flatness": 0.0
+      },
+      "chart": "A",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "road": {
+        "first": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "last": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "filed_developed": 3.592112571238583,
+        "reported_chord": 3.318600685547896,
+        "segment_count": 5,
+        "corner": {
+          "entrance": {
+            "index": 3,
+            "from": [
+              3.9788823931769075,
+              2.6392377215706224,
+              -1.9953320975813427
+            ],
+            "extent": 0.7184407898543829,
+            "point": [
+              4.519750077955546,
+              2.4731790671944003,
+              -1.552563716375612
+            ],
+            "tangent": [
+              0.7528354353157821,
+              -0.2311375644607814,
+              0.6162907054532261
+            ],
+            "inverse_residual": 0.0,
+            "distance": 2.1552784889998002,
+            "predecessor": 2,
+            "reverse_tangent": [
+              -0.7528354353157821,
+              0.2311375644607814,
+              -0.6162907054532261
+            ]
+          },
+          "departure": {
+            "index": 4,
+            "from": [
+              4.519750077955546,
+              2.4731790671944003,
+              -1.552563716375612
+            ],
+            "extent": 0.7184652774932644,
+            "point": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "tangent": [
+              0.7236199688941343,
+              -0.4811910020115693,
+              0.4948023445788772
+            ],
+            "inverse_residual": 0.0,
+            "distance": 2.8737437664930647,
+            "predecessor": 3,
+            "reverse_tangent": [
+              -0.7236199688941343,
+              0.4811910020115693,
+              -0.4948023445788772
+            ]
+          }
+        },
+        "reverse_first": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "reverse_last": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "prepared_prefix": [
+          0,
+          0.44901407140482286
+        ]
+      },
+      "marks": {
+        "count": 33,
+        "first": 1,
+        "last": 33,
+        "reservation": 33,
+        "geometry_binding": null,
+        "first_one_extent_gap": 0.5509859285951771
+      },
+      "twist": {
+        "degrees": 180,
+        "applied": false,
+        "supported_cup": null
+      },
+      "stationary_xt_and_collar_references": [
+        {
+          "address": "xtToXt",
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "direction": [
+            -1.2164523417336266,
+            0.0,
+            -5.875393067726684
+          ],
+          "toward": [
+            1.7835476582663734,
+            2.4,
+            -8.875393067726684
+          ],
+          "extent": 5.999999999999999,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "xtTowardYt",
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "direction": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "toward": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "ytTowardYt",
+          "from": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "direction": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "toward": [
+            5.498361316135508,
+            7.63,
+            -0.9558861958891294
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        },
+        {
+          "address": "ytToXt",
+          "from": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "direction": [
+            0.0,
+            -6.0,
+            0.0
+          ],
+          "toward": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "extent": 6.0,
+          "inverse_residual": 0.0
+        }
+      ],
+      "owner_hash": "be5caededb184b30623fdb0a4e393b00eea4c5d8a85fe7bfbfa1b82e5b1a2197",
+      "exact_source": {
+        "holding": "personal",
+        "turn": 1,
+        "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "material": "card-pretend/9",
+        "authored_revision": "763b836fee6945766d97b32faa7b85976900f307eddd48a6c121f8e84972834f",
+        "file_id": "garden-notes",
+        "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "no_election_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "xt_square": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "source": "ProjectioningManifold.reliable/0 \u00b7 here",
+        "center": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "corners": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -5.0
+          ],
+          [
+            1.0,
+            2.4,
+            -5.0
+          ]
+        ],
+        "road_crossings": [
+          {
+            "span": 1,
+            "hit": {
+              "signed": 0.21420828296872108,
+              "parameter": 0.0,
+              "point": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          {
+            "span": 4,
+            "hit": {
+              "signed": -0.3457190267875041,
+              "parameter": 0.21167208491356718,
+              "point": [
+                4.629797510483473,
+                2.4,
+                -1.4773146492265679
+              ],
+              "inside": true,
+              "uv": [
+                0.9074493776208683,
+                0.11932866230664196
+              ]
+            }
+          }
+        ]
+      },
+      "comparisons": [
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "bearing": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "degrees": 0,
+            "center": [
+              6.0,
+              1.75,
+              -2.0875
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "center",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              6.0,
+              3.9324999999999997,
+              -2.35
+            ]
+          },
+          "direction": [
+            3.0,
+            2.3024999999999998,
+            0.6499999999999999
+          ],
+          "groundward": [
+            3,
+            0,
+            -3
+          ],
+          "local_seat": [
+            3,
+            1,
+            -3
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "hips": {
+              "left": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "right": [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.6429004098447249,
+            "parameter": -0.22225892173495287,
+            "finite": false,
+            "point": [
+              2.3332232347951414,
+              1.1182488327052709,
+              -3.1444682991277193
+            ],
+            "inside": true,
+            "uv": [
+              0.33330580869878534,
+              0.19215552600184646
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        },
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "bearing": [
+              0.9876883405951378,
+              0.0,
+              0.15643446504023087
+            ],
+            "degrees": -9,
+            "center": [
+              6.0,
+              1.75,
+              -2.0875
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "left",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              6.0,
+              3.9324999999999997,
+              -2.35
+            ]
+          },
+          "direction": [
+            2.9726239686179596,
+            2.3024999999999998,
+            0.6521545403958506
+          ],
+          "groundward": [
+            3,
+            0,
+            -3
+          ],
+          "local_seat": [
+            3,
+            1,
+            -3
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "hips": {
+              "left": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "right": [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.6417950356013735,
+            "parameter": -0.22308183415793828,
+            "finite": false,
+            "point": [
+              2.3642376242008964,
+              1.116354076851347,
+              -3.147638371421784
+            ],
+            "inside": true,
+            "uv": [
+              0.3410594060502241,
+              0.1912322350775038
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        },
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "bearing": [
+              0.9876883405951378,
+              0.0,
+              -0.15643446504023087
+            ],
+            "degrees": 9,
+            "center": [
+              6.0,
+              1.75,
+              -2.0875
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "right",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              6.0,
+              3.9324999999999997,
+              -2.35
+            ]
+          },
+          "direction": [
+            3.0273760313820404,
+            2.3024999999999998,
+            0.6521545403958506
+          ],
+          "groundward": [
+            3,
+            0,
+            -3
+          ],
+          "local_seat": [
+            3,
+            1,
+            -3
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "hips": {
+              "left": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "right": [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.6417950356013735,
+            "parameter": -0.22308183415793828,
+            "finite": false,
+            "point": [
+              2.297271370851474,
+              1.116354076851347,
+              -3.147638371421784
+            ],
+            "inside": true,
+            "uv": [
+              0.32431784271286845,
+              0.1912322350775038
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        },
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "bearing": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "degrees": 0,
+            "center": [
+              6.0,
+              1.75,
+              -2.0875
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "up",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              6.0,
+              3.9324999999999997,
+              -2.35
+            ]
+          },
+          "direction": [
+            3.0,
+            2.336401210866617,
+            0.5692442739245283
+          ],
+          "groundward": [
+            3,
+            0,
+            -3
+          ],
+          "local_seat": [
+            3,
+            1,
+            -3
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "hips": {
+              "left": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "right": [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.7134311784126965,
+            "parameter": -0.17194650637498038,
+            "finite": false,
+            "point": [
+              2.484160480875059,
+              1.1943627634345941,
+              -3.0171238380998133
+            ],
+            "inside": true,
+            "uv": [
+              0.37104012021876476,
+              0.2292448962829291
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        },
+        {
+          "table": {
+            "source": "FOUR historical HERE first basis \u00b7 Human CR-198 THREE \u00b7 ClaspedSections.table/1",
+            "from": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "bearing": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "degrees": 0,
+            "center": [
+              6.0,
+              1.75,
+              -2.0875
+            ],
+            "radius": 1.5,
+            "bore": 0.32,
+            "displacement": [
+              3.0,
+              0.0,
+              0.0
+            ]
+          },
+          "reference": "02cc9c6820a9ca3ee0e682236f8f3269fe2d17596f5d283995537d6774d63150",
+          "move": "down",
+          "target": {
+            "id": "field-side",
+            "source": "lawful-relationings.json#/squares/3 \u00b7 Field Side",
+            "point": [
+              6.0,
+              3.9324999999999997,
+              -2.35
+            ]
+          },
+          "direction": [
+            3.0,
+            2.2816491481025363,
+            0.735064806867173
+          ],
+          "groundward": [
+            3,
+            0,
+            -3
+          ],
+          "local_seat": [
+            3,
+            1,
+            -3
+          ],
+          "pittoning": {
+            "source": "TraversalingPurchase.medium/0 \u00b7 own registered sacral and hips",
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "hips": {
+              "left": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "right": [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            }
+          },
+          "crossing_cut": {
+            "signed": -1.5813608282539913,
+            "parameter": -0.26982384258996034,
+            "finite": false,
+            "point": [
+              2.190528472230119,
+              1.0352075113143275,
+              -3.283402817608721
+            ],
+            "inside": true,
+            "uv": [
+              0.29763211805752976,
+              0.1516905245469613
+            ]
+          },
+          "seventh": null,
+          "bar_candidate": null,
+          "curvature": null
+        }
+      ],
+      "receipt_sha256": "4b6564cbade7778bacbfc0207c6fda92cb49da5661f954289f22516413e6875c",
+      "filed_return": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "mounted_sacral_return": null,
+      "enrolled_cup": {
+        "presentation": "RE-SOUNDING Cup UP OVER the Horn FROM HERE",
+        "mounting": null,
+        "motion": "FROM THIS ONE Tuple Ship TOWARD Standing FROM HERE",
+        "original_cup": [
+          3,
+          1.81,
+          -3.69
+        ]
+      }
+    }
+  ],
+  "adjacent": {
+    "owner": "d6ce133d60fc7be473b1c75c49d13e737b46a894eb0257f86cd46a35c085654e",
+    "file": {
+      "holding": "personal",
+      "turn": 2,
+      "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+      "material": "card-pretend/14",
+      "authored_revision": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38",
+      "file_id": "garden-notes",
+      "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "carried_prior_pin": [
+      8.498361316135508,
+      4.06411380411087,
+      -1.23
+    ],
+    "retained_receipt_hashes": [
+      "a36f558a0ec231d0d017eb1d10b970c00b56f11e8c23bfba91110bc0da5fe3e9",
+      "688290887c8229a3f2870ef77a3bac5fb3f065ba7398570a2cb2872ac32c65cf"
+    ],
+    "prior_frame": {
+      "head": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "terminal": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "head_basis": [
+        [
+          -0.20594499088573537,
+          -0.9785635701011319,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.9785635701011324,
+          -0.2059449908857358,
+          0.0
+        ]
+      ],
+      "forward_columns": [
+        [
+          0.9999946470888885,
+          -0.003271970899724558,
+          0.0
+        ],
+        [
+          0.003271970899724058,
+          0.9999946470888882,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inverse_columns": [
+        [
+          0.9999946470888885,
+          0.003271970899724058,
+          0.0
+        ],
+        [
+          -0.003271970899724558,
+          0.9999946470888882,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "return_residual": 1.3322676295501878e-15,
+      "signed_degrees": 0.18747045774816762,
+      "terminal_basis": [
+        [
+          -0.20274205695560443,
+          -0.9792321779544473,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.9792321779544473,
+          -0.20274205695560443,
+          0.0
+        ]
+      ]
+    },
+    "unchanged_rows": 4
+  },
+  "grades": [
+    {
+      "inverse": 4.577566798522237e-16,
+      "degrees": -45.0,
+      "station": -5,
+      "grip": [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 1.1102230246251565e-16,
+      "degrees": -36.0,
+      "station": -4,
+      "grip": [
+        1.4,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 4.965068306494546e-16,
+      "degrees": -27.0,
+      "station": -3,
+      "grip": [
+        1.8,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 6.280369834735101e-16,
+      "degrees": -18.0,
+      "station": -2,
+      "grip": [
+        2.2,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 6.280369834735101e-16,
+      "degrees": -9.0,
+      "station": -1,
+      "grip": [
+        2.6,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 0.0,
+      "degrees": 0.0,
+      "station": 0,
+      "grip": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 9.930136612989092e-16,
+      "degrees": 9.0,
+      "station": 1,
+      "grip": [
+        3.4,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 9.992007221626409e-16,
+      "degrees": 18.0,
+      "station": 2,
+      "grip": [
+        3.8,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 9.992007221626409e-16,
+      "degrees": 27.0,
+      "station": 3,
+      "grip": [
+        4.2,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 6.280369834735101e-16,
+      "degrees": 36.0,
+      "station": 4,
+      "grip": [
+        4.6,
+        1.0999999999999999,
+        -1.0
+      ]
+    },
+    {
+      "inverse": 6.280369834735101e-16,
+      "degrees": 45.0,
+      "station": 5,
+      "grip": [
+        5.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    }
+  ],
+  "horn_refusal": "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor.",
+  "lettering": [
+    {
+      "id": "inscription-letter-1",
+      "letter": "T",
+      "ordinal": 1,
+      "word": "THE"
+    },
+    {
+      "id": "inscription-letter-2",
+      "letter": "H",
+      "ordinal": 2,
+      "word": "THE"
+    },
+    {
+      "id": "inscription-letter-3",
+      "letter": "E",
+      "ordinal": 3,
+      "word": "THE"
+    },
+    {
+      "id": "inscription-letter-4",
+      "letter": "P",
+      "ordinal": 4,
+      "word": "PUBLIC"
+    },
+    {
+      "id": "inscription-letter-5",
+      "letter": "U",
+      "ordinal": 5,
+      "word": "PUBLIC"
+    },
+    {
+      "id": "inscription-letter-6",
+      "letter": "B",
+      "ordinal": 6,
+      "word": "PUBLIC"
+    },
+    {
+      "id": "inscription-letter-7",
+      "letter": "L",
+      "ordinal": 7,
+      "word": "PUBLIC"
+    },
+    {
+      "id": "inscription-letter-8",
+      "letter": "I",
+      "ordinal": 8,
+      "word": "PUBLIC"
+    },
+    {
+      "id": "inscription-letter-9",
+      "letter": "C",
+      "ordinal": 9,
+      "word": "PUBLIC"
+    },
+    {
+      "id": "inscription-letter-10",
+      "letter": "S",
+      "ordinal": 10,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-11",
+      "letter": "I",
+      "ordinal": 11,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-12",
+      "letter": "T",
+      "ordinal": 12,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-13",
+      "letter": "U",
+      "ordinal": 13,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-14",
+      "letter": "A",
+      "ordinal": 14,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-15",
+      "letter": "T",
+      "ordinal": 15,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-16",
+      "letter": "I",
+      "ordinal": 16,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-17",
+      "letter": "O",
+      "ordinal": 17,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-18",
+      "letter": "N",
+      "ordinal": 18,
+      "word": "SITUATION"
+    },
+    {
+      "id": "inscription-letter-19",
+      "letter": "M",
+      "ordinal": 19,
+      "word": "MACHINE"
+    },
+    {
+      "id": "inscription-letter-20",
+      "letter": "A",
+      "ordinal": 20,
+      "word": "MACHINE"
+    },
+    {
+      "id": "inscription-letter-21",
+      "letter": "C",
+      "ordinal": 21,
+      "word": "MACHINE"
+    },
+    {
+      "id": "inscription-letter-22",
+      "letter": "H",
+      "ordinal": 22,
+      "word": "MACHINE"
+    },
+    {
+      "id": "inscription-letter-23",
+      "letter": "I",
+      "ordinal": 23,
+      "word": "MACHINE"
+    },
+    {
+      "id": "inscription-letter-24",
+      "letter": "N",
+      "ordinal": 24,
+      "word": "MACHINE"
+    },
+    {
+      "id": "inscription-letter-25",
+      "letter": "E",
+      "ordinal": 25,
+      "word": "MACHINE"
+    }
+  ],
+  "append_retain_and_replay": true,
+  "ledger_comparator_counts": [
+    2,
+    3,
+    3
+  ],
+  "native_airplane_distance": null,
+  "passive_reference_fixed": true,
+  "onward_y_t": null,
+  "same_occurrence_peer_cup_return": null,
+  "no_new_turn": true,
+  "ordinary_connected": {
+    "build": "b722ae6df513b4c28a366cf95dd575c9b05003ca",
+    "outputs": [
+      {
+        "input": "touch",
+        "turn": 1,
+        "fixedTarget": true,
+        "tablePivot": true,
+        "releaseReselect": true,
+        "returnExact": true,
+        "cancelTested": true
+      },
+      {
+        "input": "keyboard",
+        "turn": 1,
+        "fixedTarget": true,
+        "tablePivot": true,
+        "releaseReselect": true,
+        "returnExact": true,
+        "cancelTested": false
+      }
+    ]
+  },
+  "checks": {
+    "native_seed": 199,
+    "native_passed": 48,
+    "javascript_passed": 5,
+    "failures": 0,
+    "detent_scope": "inherited receipt guard checks, no audio playback or new sweep"
+  }
+}
