@@ -1230,3 +1230,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-204 · EARLINE FROM HERE, FROM HERE · Tail B · receiving.** [Return](earline-tail-cr204-receiving.md).
 
 - [CR-204 · Head A paired COB Standing and Wrist trial](earline-head-cr204/README.md) · Two directed ordinary clip and Return scopes, signed Groundward/FIVE and independently articulated reserved halves.
+
+- **CR-204 · EARLINE FROM HERE, FROM HERE · Tail B · inspection.** [Return](earline-tail-cr204-inspection.md).
