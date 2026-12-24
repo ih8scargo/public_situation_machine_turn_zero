@@ -1,0 +1,162 @@
+{
+  "candidate": "ae712e495f9386699eaad16dc6e3aa34288e6155",
+  "previousSeal": "905a3f087a4c4b6bfcf18e89ce3d204eb932dc1f",
+  "baselineExecutable": "adfc2c09916b520b063cf6e73173a5662fa71918",
+  "evidence": {
+    "exunit": {
+      "full": {
+        "tests": 802,
+        "failures": 1,
+        "skipped": 1
+      },
+      "focused": {
+        "tests": 13,
+        "failures": 0,
+        "skipped": 0
+      },
+      "account": "Full ExUnit ran 802 with one RoomFromHere timeout and 1 skipped. Isolated retry of that file plus Groundward Registrationing and recursive Pocketing passed all 13 tests. The timeout remains recorded in the initial full run."
+    },
+    "javascript": {
+      "tests": 336,
+      "failures": 0
+    },
+    "native": {
+      "check": "test/public_situation_machine_turn_zero/grounding/groundward_registration_test.exs",
+      "authenticOwner": true,
+      "authoredFile": true,
+      "nativeCrossLock": true,
+      "exactReciprocalReturn": true,
+      "refused": [
+        "different authored File",
+        "missing LOCK",
+        "stale LOCK",
+        "absent authenticated root"
+      ],
+      "unchanged": [
+        "both owner rows",
+        "material TURN"
+      ],
+      "meetingDetent": null,
+      "appointedNetting": null
+    },
+    "connected": {
+      "check": "test/browser/cr217_netting_registration.mjs",
+      "route": "/machine/at-rest",
+      "witness": "two isolated authenticated profiles using the existing ordinary NINTH Netting panel and Chromium desktop pointer at 1280×920",
+      "ownerChartCombinations": 4,
+      "exactAbaReturn": true,
+      "stableLock": true,
+      "materialTurn": 0,
+      "adverse": [
+        "foreign current source",
+        "stale nominal reference"
+      ],
+      "initialAttempts": "Concurrent keyboard runs timed out during browser authentication or thing selection. Sequential pointer interactions passed on the exact candidate.",
+      "sharedEReceiver": null,
+      "locativeDetent": null,
+      "appointedNetting": null
+    },
+    "arithmetic": {
+      "source": "filed Civic Cross and Groundward edge, arithmetic control",
+      "rows": [
+        {
+          "displacement": 0,
+          "a": [
+            -1.4,
+            -1.4,
+            -3.4,
+            -3.4
+          ],
+          "b": [
+            -1.4,
+            -1.4,
+            -3.4,
+            -3.4
+          ]
+        },
+        {
+          "displacement": 1.4,
+          "a": [
+            0,
+            0,
+            -2,
+            -2
+          ],
+          "b": [
+            0,
+            0,
+            -2,
+            -2
+          ]
+        },
+        {
+          "displacement": 2.4,
+          "a": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "b": [
+            1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "displacement": 3.4,
+          "a": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "displacement": 4.4,
+          "a": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "b": [
+            3,
+            3,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "Full ExUnit ran 802 with one RoomFromHere timeout and 1 skipped. Isolated retry of that file plus Groundward Registrationing and recursive Pocketing passed all 13 tests. The timeout remains recorded in the initial full run. All 336 JavaScript tests and the native arithmetic comparator passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact route in isolated Phoenix and desktop Chromium. Two authenticated owners retained distinct current File and LOCK in A/B/A. The ordinary panel reported the held threshold. TURN 0 and exact same valid LOCK were preserved."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Carry the CR-215 prior native authorized directed fixture and separate connected owner-local evidence. Current independent paired connected replay and holding of actual source thresholds remain open."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back after publication of the held seal and issue pointer."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preflight read back 138 dependency closures. Hallway entry and current Invariants local course passed; historical connected protection retains its exact CR-215 witness scope."
+    }
+  }
+}
