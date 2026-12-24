@@ -1,0 +1,3595 @@
+{
+  "cages": [
+    {
+      "first": [
+        0,
+        0,
+        0
+      ],
+      "id": "inscription-letter-1",
+      "last": [
+        0.27783708426708853,
+        0,
+        0.02430759518046717
+      ],
+      "glyph": "T",
+      "sample_count": 9,
+      "developed": 0.2792471422510687,
+      "chord": 0.2788983767925061
+    },
+    {
+      "first": [
+        0.27783708426708853,
+        0,
+        0.02430759518046717
+      ],
+      "id": "inscription-letter-2",
+      "last": [
+        0.54723222932107,
+        0,
+        0.09649180674254652
+      ],
+      "glyph": "H",
+      "sample_count": 9,
+      "developed": 0.2792471422510688,
+      "chord": 0.2788983767925061
+    },
+    {
+      "first": [
+        0.54723222932107,
+        0,
+        0.09649180674254652
+      ],
+      "id": "inscription-letter-3",
+      "last": [
+        0.7999999999999999,
+        0,
+        0.21435935394489808
+      ],
+      "glyph": "E",
+      "sample_count": 9,
+      "developed": 0.2792471422510687,
+      "chord": 0.2788983767925061
+    },
+    {
+      "first": [
+        0.7999999999999999,
+        0,
+        0.21435935394489808
+      ],
+      "id": "inscription-letter-4",
+      "last": [
+        1.0284601754984628,
+        0,
+        0.3743288910096352
+      ],
+      "glyph": "P",
+      "sample_count": 9,
+      "developed": 0.2792471422510688,
+      "chord": 0.2788983767925062
+    },
+    {
+      "first": [
+        1.0284601754984628,
+        0,
+        0.3743288910096352
+      ],
+      "id": "inscription-letter-5",
+      "last": [
+        1.225671108990365,
+        0,
+        0.5715398245015371
+      ],
+      "glyph": "U",
+      "sample_count": 9,
+      "developed": 0.2792471422510689,
+      "chord": 0.27889837679250623
+    },
+    {
+      "first": [
+        1.225671108990365,
+        0,
+        0.5715398245015371
+      ],
+      "id": "inscription-letter-6",
+      "last": [
+        1.3856406460551018,
+        0,
+        0.7999999999999998
+      ],
+      "glyph": "B",
+      "sample_count": 9,
+      "developed": 0.27924714225106856,
+      "chord": 0.278898376792506
+    },
+    {
+      "first": [
+        1.3856406460551018,
+        0,
+        0.7999999999999998
+      ],
+      "id": "inscription-letter-7",
+      "last": [
+        1.5035081932574534,
+        0,
+        1.0527677706789298
+      ],
+      "glyph": "L",
+      "sample_count": 9,
+      "developed": 0.2792471422510687,
+      "chord": 0.2788983767925061
+    },
+    {
+      "first": [
+        1.5035081932574534,
+        0,
+        1.0527677706789298
+      ],
+      "id": "inscription-letter-8",
+      "last": [
+        1.5756924048195329,
+        0,
+        1.3221629157329113
+      ],
+      "glyph": "I",
+      "sample_count": 9,
+      "developed": 0.27924714225106884,
+      "chord": 0.2788983767925063
+    },
+    {
+      "first": [
+        1.5756924048195329,
+        0,
+        1.3221629157329113
+      ],
+      "id": "inscription-letter-9",
+      "last": [
+        1.6,
+        0,
+        1.5999999999999999
+      ],
+      "glyph": "C",
+      "sample_count": 9,
+      "developed": 0.2792471422510688,
+      "chord": 0.2788983767925061
+    },
+    {
+      "first": [
+        1.6,
+        0,
+        1.5999999999999999
+      ],
+      "id": "inscription-letter-10",
+      "last": [
+        1.6,
+        0.02430759518046717,
+        1.8778370842670886
+      ],
+      "glyph": "S",
+      "sample_count": 9,
+      "developed": 0.27924714225106895,
+      "chord": 0.27889837679250634
+    },
+    {
+      "first": [
+        1.6,
+        0.02430759518046717,
+        1.8778370842670886
+      ],
+      "id": "inscription-letter-11",
+      "last": [
+        1.6,
+        0.09649180674254652,
+        2.14723222932107
+      ],
+      "glyph": "I",
+      "sample_count": 9,
+      "developed": 0.27924714225106867,
+      "chord": 0.27889837679250606
+    },
+    {
+      "first": [
+        1.6,
+        0.09649180674254652,
+        2.14723222932107
+      ],
+      "id": "inscription-letter-12",
+      "last": [
+        1.6,
+        0.21435935394489808,
+        2.4000000000000004
+      ],
+      "glyph": "T",
+      "sample_count": 9,
+      "developed": 0.27924714225106906,
+      "chord": 0.2788983767925065
+    },
+    {
+      "first": [
+        1.6,
+        0.21435935394489808,
+        2.4000000000000004
+      ],
+      "id": "inscription-letter-13",
+      "last": [
+        1.6,
+        0.3743288910096352,
+        2.628460175498463
+      ],
+      "glyph": "U",
+      "sample_count": 9,
+      "developed": 0.2792471422510685,
+      "chord": 0.2788983767925059
+    },
+    {
+      "first": [
+        1.6,
+        0.3743288910096352,
+        2.628460175498463
+      ],
+      "id": "inscription-letter-14",
+      "last": [
+        1.6,
+        0.5715398245015371,
+        2.825671108990365
+      ],
+      "glyph": "A",
+      "sample_count": 9,
+      "developed": 0.2792471422510689,
+      "chord": 0.27889837679250623
+    },
+    {
+      "first": [
+        1.6,
+        0.5715398245015371,
+        2.825671108990365
+      ],
+      "id": "inscription-letter-15",
+      "last": [
+        1.6,
+        0.7999999999999998,
+        2.985640646055102
+      ],
+      "glyph": "T",
+      "sample_count": 9,
+      "developed": 0.27924714225106856,
+      "chord": 0.278898376792506
+    },
+    {
+      "first": [
+        1.6,
+        0.7999999999999998,
+        2.985640646055102
+      ],
+      "id": "inscription-letter-16",
+      "last": [
+        1.6,
+        1.0527677706789298,
+        3.1035081932574538
+      ],
+      "glyph": "I",
+      "sample_count": 9,
+      "developed": 0.2792471422510688,
+      "chord": 0.27889837679250623
+    },
+    {
+      "first": [
+        1.6,
+        1.0527677706789298,
+        3.1035081932574538
+      ],
+      "id": "inscription-letter-17",
+      "last": [
+        1.6,
+        1.3221629157329113,
+        3.175692404819533
+      ],
+      "glyph": "O",
+      "sample_count": 9,
+      "developed": 0.27924714225106884,
+      "chord": 0.2788983767925063
+    },
+    {
+      "first": [
+        1.6,
+        1.3221629157329113,
+        3.175692404819533
+      ],
+      "id": "inscription-letter-18",
+      "last": [
+        1.6,
+        1.5999999999999999,
+        3.2
+      ],
+      "glyph": "N",
+      "sample_count": 9,
+      "developed": 0.2792471422510687,
+      "chord": 0.2788983767925061
+    },
+    {
+      "first": [
+        1.6,
+        1.5999999999999999,
+        3.2
+      ],
+      "id": "inscription-letter-19",
+      "last": [
+        1.6401153405090825,
+        1.956033494330103,
+        3.2
+      ],
+      "glyph": "M",
+      "sample_count": 9,
+      "developed": 0.35902739004319795,
+      "chord": 0.3582863235305852
+    },
+    {
+      "first": [
+        1.6401153405090825,
+        1.956033494330103,
+        3.2
+      ],
+      "id": "inscription-letter-20",
+      "last": [
+        1.7584498113561295,
+        2.294213982588093,
+        3.2
+      ],
+      "glyph": "A",
+      "sample_count": 9,
+      "developed": 0.359027390043198,
+      "chord": 0.3582863235305853
+    },
+    {
+      "first": [
+        1.7584498113561295,
+        2.294213982588093,
+        3.2
+      ],
+      "id": "inscription-letter-21",
+      "last": [
+        1.9490696280511521,
+        2.5975836829739736,
+        3.2
+      ],
+      "glyph": "C",
+      "sample_count": 9,
+      "developed": 0.3590273900431974,
+      "chord": 0.35828632353058476
+    },
+    {
+      "first": [
+        1.9490696280511521,
+        2.5975836829739736,
+        3.2
+      ],
+      "id": "inscription-letter-22",
+      "last": [
+        2.2024163170260262,
+        2.850930371948848,
+        3.2
+      ],
+      "glyph": "H",
+      "sample_count": 9,
+      "developed": 0.35902739004319817,
+      "chord": 0.3582863235305856
+    },
+    {
+      "first": [
+        2.2024163170260262,
+        2.850930371948848,
+        3.2
+      ],
+      "id": "inscription-letter-23",
+      "last": [
+        2.505786017411907,
+        3.0415501886438707,
+        3.2
+      ],
+      "glyph": "I",
+      "sample_count": 9,
+      "developed": 0.3590273900431978,
+      "chord": 0.35828632353058515
+    },
+    {
+      "first": [
+        2.505786017411907,
+        3.0415501886438707,
+        3.2
+      ],
+      "id": "inscription-letter-24",
+      "last": [
+        2.843966505669897,
+        3.159884659490918,
+        3.2
+      ],
+      "glyph": "N",
+      "sample_count": 9,
+      "developed": 0.3590273900431977,
+      "chord": 0.35828632353058515
+    },
+    {
+      "first": [
+        2.843966505669897,
+        3.159884659490918,
+        3.2
+      ],
+      "id": "inscription-letter-25",
+      "last": [
+        3.2,
+        3.2,
+        3.2
+      ],
+      "glyph": "E",
+      "sample_count": 9,
+      "developed": 0.3590273900431979,
+      "chord": 0.3582863235305852
+    }
+  ],
+  "owner_scope": "fresh synthetic B acquired Line, with separately checked public Harbor geometry",
+  "executable": "54ff1314a19d0ac3d6aa37d383bda2d5bed6c777",
+  "charts": {
+    "A": {
+      "terminal": {
+        "normal": [
+          -6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        "point": [
+          3.2,
+          3.2,
+          3.2
+        ],
+        "wall": {
+          "id": "RE-STEP-Wall-FOUR",
+          "origin": [
+            0,
+            0,
+            0.55
+          ],
+          "signed_distance": 2.6500000000000004,
+          "reverse_tangent_infinite_ray": null
+        },
+        "sampled_tangent": [
+          0.999901651759575,
+          0.014024507423559133,
+          0.0
+        ],
+        "incoming_tangent": [
+          1,
+          6.123233995736766e-17,
+          0
+        ],
+        "sampled_to_registered_angle": 0.8035714285705525,
+        "exact_inverse": 0.0,
+        "reversed_tangent": [
+          -1,
+          -6.123233995736766e-17,
+          0
+        ],
+        "ordered_reverse_cage_path_ends": [
+          [
+            3.2,
+            3.2,
+            3.2
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "straight_comparison_to_held_ground": {
+          "bearing": [
+            -0.028653412753062667,
+            -0.4584546040490023,
+            -0.8882557953449419
+          ],
+          "developed": 6.979971346646059,
+          "endpoints": [
+            [
+              3.2,
+              3.2,
+              3.2
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "angle_from_reverse_tangent": 88.35805565065482
+        }
+      },
+      "distinct_refs": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "e25": [
+          3.2,
+          3.2,
+          3.2
+        ],
+        "e14": [
+          2.65,
+          1.0999999999999999,
+          -1.0
+        ],
+        "ground": [
+          3,
+          0,
+          -3
+        ],
+        "camera": [
+          6,
+          6,
+          -2
+        ],
+        "sep": 4.727843060001041,
+        "structural_point": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "structural_tip": [
+          8.007071067811866,
+          4.419213562373095,
+          -0.5807864376269051
+        ],
+        "structural_extent": 0.01,
+        "clip_choices": {
+          "center": {
+            "extent": 0.0,
+            "corners": [
+              [
+                5.910251297906979,
+                -0.3700000000000001,
+                1.0012409443131354
+              ],
+              [
+                5.086471334364037,
+                -0.3700000000000001,
+                -2.913013336091394
+              ],
+              [
+                5.086471334364037,
+                3.63,
+                -2.913013336091394
+              ],
+              [
+                5.910251297906979,
+                3.63,
+                1.0012409443131354
+              ]
+            ],
+            "tip": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "from_ground": 3.6162287690519475,
+            "center_held": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "candidate_monitor": {
+              "parameter": 0.02856901090672664,
+              "finite": false,
+              "point": [
+                5.426985604445889,
+                1.63,
+                -1.0
+              ]
+            }
+          },
+          "out": {
+            "extent": -1.999999999999999,
+            "corners": [
+              [
+                5.910251297906979,
+                -0.3700000000000001,
+                1.0012409443131354
+              ],
+              [
+                5.086471334364037,
+                -0.3700000000000001,
+                -2.913013336091394
+              ],
+              [
+                5.086471334364037,
+                3.63,
+                -2.913013336091394
+              ],
+              [
+                5.910251297906979,
+                3.63,
+                1.0012409443131354
+              ]
+            ],
+            "tip": [
+              5.91025129790698,
+              1.63,
+              1.0012409443131347
+            ],
+            "from_ground": 5.2092601884929035,
+            "center_held": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "candidate_monitor": {
+              "parameter": 0.02856901090672664,
+              "finite": false,
+              "point": [
+                5.426985604445889,
+                1.63,
+                -1.0
+              ]
+            }
+          },
+          "toward-here": {
+            "extent": 1.999999999999999,
+            "corners": [
+              [
+                5.910251297906979,
+                -0.3700000000000001,
+                1.0012409443131354
+              ],
+              [
+                5.086471334364037,
+                -0.3700000000000001,
+                -2.913013336091394
+              ],
+              [
+                5.086471334364037,
+                3.63,
+                -2.913013336091394
+              ],
+              [
+                5.910251297906979,
+                3.63,
+                1.0012409443131354
+              ]
+            ],
+            "tip": [
+              5.086471334364036,
+              1.63,
+              -2.9130133360913932
+            ],
+            "from_ground": 2.6491185909318578,
+            "center_held": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "candidate_monitor": {
+              "parameter": 0.02856901090672664,
+              "finite": false,
+              "point": [
+                5.426985604445889,
+                1.63,
+                -1.0
+              ]
+            }
+          }
+        }
+      },
+      "current_acquired": {
+        "head": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "turn": 1,
+        "opening": 1,
+        "two": [
+          3,
+          1,
+          -3
+        ],
+        "mounting": null,
+        "directions": {
+          "xt_toward_yt": {
+            "reverse": [
+              [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "current_endpoints": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.0,
+                8.4,
+                -3.0
+              ]
+            ],
+            "e25_to_from": 6.2545983084447565,
+            "e25_to_toward": 8.094442537939225,
+            "angle_to_reversed_filed_tangent": 90.00000000000001,
+            "angle_to_direct_ground_bearing": 117.28743080315422
+          },
+          "yt_toward_yt": {
+            "reverse": [
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "current_endpoints": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "e25_to_from": 5.001875129657873,
+            "e25_to_toward": 6.494517288658947,
+            "angle_to_reversed_filed_tangent": 90.00000000000001,
+            "angle_to_direct_ground_bearing": 117.28743080315422
+          }
+        },
+        "pin_as_registered": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "predecessor": null,
+        "e25_to_acquired_tail": 5.001875129657873,
+        "e25_to_pin": 6.2545983084447565,
+        "three": [
+          6,
+          3.02,
+          -2
+        ],
+        "seventh": [
+          [
+            7.5849172975083565,
+            0.6039117953136977,
+            0.6545259044134071
+          ],
+          [
+            6.773949069685939,
+            0.6039117953136977,
+            -3.2624028074043823
+          ],
+          [
+            3.4118053347626596,
+            2.656088204686302,
+            -2.5662982961916656
+          ],
+          [
+            4.222773562585077,
+            2.656088204686302,
+            1.3506304156261233
+          ]
+        ]
+      },
+      "standing_oag": {
+        "eye": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "e_alignment": null,
+        "courses": [
+          {
+            "id": "xt-to-xt",
+            "reverse": {
+              "vector": [
+                0,
+                0,
+                1
+              ],
+              "elevation": 0.0,
+              "horizontal": [
+                0,
+                0,
+                1
+              ],
+              "native_azimuth": 90.0,
+              "preview_azimuth": 180.0
+            },
+            "source": "source-world.json#/fixed/zero_one/0–1",
+            "forward": {
+              "vector": [
+                0,
+                0,
+                -1
+              ],
+              "elevation": 0.0,
+              "horizontal": [
+                0,
+                0,
+                -1
+              ],
+              "native_azimuth": 270.0,
+              "preview_azimuth": 0.0
+            },
+            "inverse": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                0,
+                -2
+              ]
+            ],
+            "extent": 1.0,
+            "actual_support": null,
+            "endpoints": [
+              [
+                3,
+                0,
+                -2
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "bar_angle": 90.0,
+            "bar_angle_reverse": -90.0,
+            "comparator": "monitor-FOUR-projected-HERE",
+            "forward_cut": {
+              "signed": -1.0,
+              "parameter": -1.0,
+              "point": [
+                3.0,
+                0.0,
+                -1.0
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.09999999999999998
+              ],
+              "within_signed_segment": false
+            },
+            "reverse_cut": {
+              "signed": 1.0,
+              "parameter": 2.0,
+              "point": [
+                3.0,
+                0.0,
+                -1.0
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.09999999999999998
+              ],
+              "within_signed_segment": false
+            }
+          },
+          {
+            "id": "xt-toward-yt",
+            "reverse": {
+              "vector": [
+                -0.0,
+                -6.0,
+                -0.0
+              ],
+              "elevation": -90.0,
+              "horizontal": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": null,
+              "preview_azimuth": null
+            },
+            "source": "CollarRegistration.prospective/3 · xtTowardYt",
+            "forward": {
+              "vector": [
+                0.0,
+                6.0,
+                0.0
+              ],
+              "elevation": 90.0,
+              "horizontal": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": null,
+              "preview_azimuth": null
+            },
+            "inverse": [
+              [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "extent": 6.0,
+            "actual_support": null,
+            "endpoints": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.0,
+                8.4,
+                -3.0
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "bar_angle": null,
+            "bar_angle_reverse": null,
+            "comparator": "monitor-FOUR-projected-HERE",
+            "forward_cut": null,
+            "reverse_cut": null
+          },
+          {
+            "id": "yt-toward-yt",
+            "reverse": {
+              "vector": [
+                -0.0,
+                -6.0,
+                -0.0
+              ],
+              "elevation": -90.0,
+              "horizontal": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": null,
+              "preview_azimuth": null
+            },
+            "source": "CollarRegistration.prospective/3 · ytTowardYt",
+            "forward": {
+              "vector": [
+                0.0,
+                6.0,
+                0.0
+              ],
+              "elevation": 90.0,
+              "horizontal": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": null,
+              "preview_azimuth": null
+            },
+            "inverse": [
+              [
+                4.1609359488049815,
+                7.63,
+                -2.0501433146141057
+              ],
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            ],
+            "extent": 6.0,
+            "actual_support": null,
+            "endpoints": [
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              [
+                4.1609359488049815,
+                7.63,
+                -2.0501433146141057
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "bar_angle": null,
+            "bar_angle_reverse": null,
+            "comparator": "monitor-FOUR-projected-HERE",
+            "forward_cut": null,
+            "reverse_cut": null
+          }
+        ],
+        "bar": {
+          "fold": 0.0,
+          "limit": 5,
+          "source": "Computatorium.reference/0 · bar",
+          "course": {
+            "reverse": {
+              "vector": [
+                -2.4000000000000004,
+                -0.0,
+                0
+              ],
+              "elevation": 0.0,
+              "horizontal": [
+                -2.4000000000000004,
+                0.0,
+                -0.0
+              ],
+              "native_azimuth": 180.0,
+              "preview_azimuth": 270.0
+            },
+            "source": "Computatorium.reference/0 · bar",
+            "forward": {
+              "vector": [
+                2.4000000000000004,
+                0.0,
+                0
+              ],
+              "elevation": 0.0,
+              "horizontal": [
+                2.4000000000000004,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": 0.0,
+              "preview_azimuth": 90.0
+            },
+            "inverse": [
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "extent": 2.4000000000000004,
+            "endpoints": [
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "inverse_residual": 0.0
+          },
+          "station": 0,
+          "extent": 2.4000000000000004,
+          "inverse_residual": 0.0,
+          "grip": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "physical_hinge": null,
+          "grip_stations": [
+            {
+              "fold": -45.0,
+              "station": -5,
+              "grip": [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": false
+            },
+            {
+              "fold": -36.0,
+              "station": -4,
+              "grip": [
+                1.4,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": false
+            },
+            {
+              "fold": -27.0,
+              "station": -3,
+              "grip": [
+                1.8,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": -18.0,
+              "station": -2,
+              "grip": [
+                2.2,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": -9.0,
+              "station": -1,
+              "grip": [
+                2.6,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 0.0,
+              "station": 0,
+              "grip": [
+                3.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 9.0,
+              "station": 1,
+              "grip": [
+                3.4,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 18.0,
+              "station": 2,
+              "grip": [
+                3.8,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 27.0,
+              "station": 3,
+              "grip": [
+                4.2,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 36.0,
+              "station": 4,
+              "grip": [
+                4.6,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": false
+            },
+            {
+              "fold": 45.0,
+              "station": 5,
+              "grip": [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              "within_bar_extent": false
+            }
+          ],
+          "lexical_stations": {
+            "source": "796f32226e0d0100975ac71136027cf0d746c907 · December 17 Body and Bar addendum",
+            "i11": [
+              0.4,
+              0.44
+            ],
+            "i16": [
+              0.6,
+              0.64
+            ]
+          },
+          "pose_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "posed_endpoints": [
+            [
+              1.8,
+              1.0999999999999999,
+              -1.0
+            ],
+            [
+              4.2,
+              1.0999999999999999,
+              -1.0
+            ]
+          ],
+          "seam_extent": 4.0
+        },
+        "accepted_harbor_input": null
+      },
+      "lexical_reservation": {
+        "ordered": [
+          {
+            "letter": "T",
+            "exact": true,
+            "for_address": 1,
+            "four_address": 1
+          },
+          {
+            "letter": "H",
+            "exact": true,
+            "for_address": 2,
+            "four_address": 2
+          },
+          {
+            "letter": "I",
+            "exact": true,
+            "for_address": 3,
+            "four_address": 3
+          },
+          {
+            "letter": "S",
+            "exact": true,
+            "for_address": 4,
+            "four_address": 4
+          },
+          {
+            "letter": "O",
+            "exact": true,
+            "for_address": 5,
+            "four_address": 5
+          },
+          {
+            "letter": "N",
+            "exact": true,
+            "for_address": 6,
+            "four_address": 6
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 7,
+            "four_address": 7
+          },
+          {
+            "letter": "M",
+            "exact": true,
+            "for_address": 8,
+            "four_address": 8
+          },
+          {
+            "letter": "A",
+            "exact": true,
+            "for_address": 9,
+            "four_address": 9
+          },
+          {
+            "letter": "C",
+            "exact": true,
+            "for_address": 10,
+            "four_address": 10
+          },
+          {
+            "letter": "H",
+            "exact": true,
+            "for_address": 11,
+            "four_address": 11
+          },
+          {
+            "letter": "I",
+            "exact": true,
+            "for_address": 12,
+            "four_address": 12
+          },
+          {
+            "letter": "N",
+            "exact": true,
+            "for_address": 13,
+            "four_address": 13
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 14,
+            "four_address": 14
+          },
+          {
+            "letter": "F",
+            "exact": true,
+            "for_address": 15,
+            "four_address": 15
+          },
+          {
+            "letter": "O",
+            "exact": true,
+            "for_address": 16,
+            "four_address": 16
+          },
+          {
+            "letter": "R",
+            "exact": true,
+            "for_address": 17,
+            "four_address": 18
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 18,
+            "four_address": 19
+          },
+          {
+            "letter": "V",
+            "exact": true,
+            "for_address": 19,
+            "four_address": 20
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 20,
+            "four_address": 21
+          },
+          {
+            "letter": "R",
+            "exact": true,
+            "for_address": 21,
+            "four_address": 22
+          },
+          {
+            "letter": "Y",
+            "exact": true,
+            "for_address": 22,
+            "four_address": 23
+          },
+          {
+            "letter": "O",
+            "exact": true,
+            "for_address": 23,
+            "four_address": 24
+          },
+          {
+            "letter": "N",
+            "exact": true,
+            "for_address": 24,
+            "four_address": 25
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 25,
+            "four_address": 26
+          }
+        ],
+        "reserve": {
+          "letter": "U",
+          "office": "ONE reserved FOR Projectioning · lexical candidate",
+          "signed_metric_interval": null,
+          "lexical_address": 17,
+          "material_debit": null
+        },
+        "metric_bar_measure": null
+      },
+      "held_u13": {
+        "line": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            2
+          ]
+        ],
+        "source": "2e5b56aa67143f9d87478053747b5038d5642751 · CR-149 ONE through FIVE",
+        "identity": "inscription-letter-13",
+        "bearing": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "B": {
+      "terminal": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "point": [
+          6.2,
+          8.219999999999999,
+          -2.8000000000000003
+        ],
+        "wall": {
+          "id": "RE-STEP-Wall-FOUR",
+          "origin": [
+            3.0,
+            5.569999999999999,
+            0.3999999999999999
+          ],
+          "signed_distance": 2.6499999999999995,
+          "reverse_tangent_infinite_ray": null
+        },
+        "sampled_tangent": [
+          0.999901651759575,
+          0.0,
+          -0.014024507423558995
+        ],
+        "incoming_tangent": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "sampled_to_registered_angle": 0.8035714285705525,
+        "exact_inverse": 8.881784197001252e-16,
+        "reversed_tangent": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "ordered_reverse_cage_path_ends": [
+          [
+            6.2,
+            8.219999999999999,
+            -2.8000000000000003
+          ],
+          [
+            3.0,
+            5.02,
+            0.3999999999999999
+          ]
+        ],
+        "straight_comparison_to_held_ground": {
+          "bearing": [
+            -0.028653412753062667,
+            -0.8882557953449417,
+            0.4584546040490023
+          ],
+          "developed": 6.9799713466460584,
+          "endpoints": [
+            [
+              6.2,
+              8.219999999999999,
+              -2.8000000000000003
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "angle_from_reverse_tangent": 88.35805565065482
+        }
+      },
+      "distinct_refs": {
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "e25": [
+          6.2,
+          8.219999999999999,
+          -2.8000000000000003
+        ],
+        "e14": [
+          5.65,
+          4.02,
+          -0.7
+        ],
+        "ground": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "camera": [
+          9.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "sep": 4.72784306000104,
+        "structural_point": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "structural_tip": [
+          11.007071067811866,
+          4.439213562373094,
+          -4.019213562373095
+        ],
+        "structural_extent": 0.009999999999999998,
+        "clip_choices": {
+          "center": {
+            "extent": 0.0,
+            "corners": [
+              [
+                8.910251297906978,
+                6.021240944313135,
+                0.77
+              ],
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                0.77
+              ],
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                -3.23
+              ],
+              [
+                8.910251297906978,
+                6.021240944313135,
+                -3.23
+              ]
+            ],
+            "tip": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "from_ground": 3.6162287690519475,
+            "center_held": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "candidate_monitor": {
+              "parameter": 0.02856901090672664,
+              "finite": false,
+              "point": [
+                8.426985604445889,
+                4.02,
+                -1.23
+              ]
+            }
+          },
+          "out": {
+            "extent": -1.999999999999999,
+            "corners": [
+              [
+                8.910251297906978,
+                6.021240944313135,
+                0.77
+              ],
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                0.77
+              ],
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                -3.23
+              ],
+              [
+                8.910251297906978,
+                6.021240944313135,
+                -3.23
+              ]
+            ],
+            "tip": [
+              8.910251297906978,
+              6.021240944313135,
+              -1.23
+            ],
+            "from_ground": 5.2092601884929035,
+            "center_held": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "candidate_monitor": {
+              "parameter": 0.02856901090672664,
+              "finite": false,
+              "point": [
+                8.426985604445889,
+                4.02,
+                -1.23
+              ]
+            }
+          },
+          "toward-here": {
+            "extent": 1.999999999999999,
+            "corners": [
+              [
+                8.910251297906978,
+                6.021240944313135,
+                0.77
+              ],
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                0.77
+              ],
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                -3.23
+              ],
+              [
+                8.910251297906978,
+                6.021240944313135,
+                -3.23
+              ]
+            ],
+            "tip": [
+              8.086471334364038,
+              2.1069866639086055,
+              -1.23
+            ],
+            "from_ground": 2.649118590931859,
+            "center_held": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "candidate_monitor": {
+              "parameter": 0.02856901090672664,
+              "finite": false,
+              "point": [
+                8.426985604445889,
+                4.02,
+                -1.23
+              ]
+            }
+          }
+        }
+      },
+      "current_acquired": {
+        "head": [
+          7.27512825676143,
+          2.0729565250927093,
+          -0.09555216603213146
+        ],
+        "tail": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "turn": 1,
+        "opening": 1,
+        "two": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "mounting": null,
+        "directions": {
+          "xt_toward_yt": {
+            "reverse": [
+              [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "current_endpoints": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ]
+            ],
+            "e25_to_from": 6.254598308444755,
+            "e25_to_toward": 8.094442537939225,
+            "angle_to_reversed_filed_tangent": 90.0,
+            "angle_to_direct_ground_bearing": 117.28743080315422
+          },
+          "yt_toward_yt": {
+            "reverse": [
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -7.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "current_endpoints": [
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -7.23
+              ]
+            ],
+            "e25_to_from": 5.001875129657872,
+            "e25_to_toward": 6.494517288658947,
+            "angle_to_reversed_filed_tangent": 90.0,
+            "angle_to_direct_ground_bearing": 117.28743080315422
+          }
+        },
+        "pin_as_registered": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "predecessor": null,
+        "e25_to_acquired_tail": 5.001875129657872,
+        "e25_to_pin": 6.254598308444755,
+        "three": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "seventh": [
+          [
+            10.584917297508357,
+            5.674525904413406,
+            -0.20391179531369774
+          ],
+          [
+            9.773949069685939,
+            1.7575971925956173,
+            -0.20391179531369774
+          ],
+          [
+            6.41180533476266,
+            2.453701703808334,
+            -2.2560882046863022
+          ],
+          [
+            7.222773562585077,
+            6.370630415626123,
+            -2.2560882046863022
+          ]
+        ]
+      },
+      "standing_oag": {
+        "eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "e_alignment": null,
+        "courses": [
+          {
+            "id": "xt-to-xt",
+            "reverse": {
+              "vector": [
+                -0.0,
+                1.0,
+                -0.0
+              ],
+              "elevation": 0.0,
+              "horizontal": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "native_azimuth": 90.0,
+              "preview_azimuth": 180.0
+            },
+            "source": "source-world.json#/fixed/zero_one/0–1",
+            "forward": {
+              "vector": [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              "elevation": 0.0,
+              "horizontal": [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              "native_azimuth": 270.0,
+              "preview_azimuth": 0.0
+            },
+            "inverse": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "extent": 1.0,
+            "actual_support": null,
+            "endpoints": [
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "bar_angle": 90.0,
+            "bar_angle_reverse": -90.0,
+            "comparator": "monitor-FOUR-projected-HERE",
+            "forward_cut": {
+              "signed": -1.0,
+              "parameter": -1.0,
+              "point": [
+                6.0,
+                4.02,
+                0.3999999999999999
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.09999999999999998
+              ],
+              "within_signed_segment": false
+            },
+            "reverse_cut": {
+              "signed": 1.0,
+              "parameter": 2.0,
+              "point": [
+                6.0,
+                4.02,
+                0.3999999999999999
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.09999999999999998
+              ],
+              "within_signed_segment": false
+            }
+          },
+          {
+            "id": "xt-toward-yt",
+            "reverse": {
+              "vector": [
+                -0.0,
+                -0.0,
+                6.0
+              ],
+              "elevation": -90.0,
+              "horizontal": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": null,
+              "preview_azimuth": null
+            },
+            "source": "CollarRegistration.prospective/3 · xtTowardYt",
+            "forward": {
+              "vector": [
+                0.0,
+                0.0,
+                -6.0
+              ],
+              "elevation": 90.0,
+              "horizontal": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": null,
+              "preview_azimuth": null
+            },
+            "inverse": [
+              [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "extent": 6.0,
+            "actual_support": null,
+            "endpoints": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "bar_angle": null,
+            "bar_angle_reverse": null,
+            "comparator": "monitor-FOUR-projected-HERE",
+            "forward_cut": null,
+            "reverse_cut": null
+          },
+          {
+            "id": "yt-toward-yt",
+            "reverse": {
+              "vector": [
+                -0.0,
+                -0.0,
+                6.0
+              ],
+              "elevation": -90.0,
+              "horizontal": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": null,
+              "preview_azimuth": null
+            },
+            "source": "CollarRegistration.prospective/3 · ytTowardYt",
+            "forward": {
+              "vector": [
+                0.0,
+                0.0,
+                -6.0
+              ],
+              "elevation": 90.0,
+              "horizontal": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": null,
+              "preview_azimuth": null
+            },
+            "inverse": [
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -7.23
+              ],
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            ],
+            "extent": 6.0,
+            "actual_support": null,
+            "endpoints": [
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -7.23
+              ]
+            ],
+            "inverse_residual": 8.881784197001252e-16,
+            "bar_angle": null,
+            "bar_angle_reverse": null,
+            "comparator": "monitor-FOUR-projected-HERE",
+            "forward_cut": null,
+            "reverse_cut": null
+          }
+        ],
+        "bar": {
+          "fold": 0.0,
+          "limit": 5,
+          "source": "Computatorium.reference/0 · bar",
+          "course": {
+            "reverse": {
+              "vector": [
+                -2.4000000000000004,
+                -0.0,
+                -0.0
+              ],
+              "elevation": 0.0,
+              "horizontal": [
+                -2.4000000000000004,
+                -0.0,
+                0.0
+              ],
+              "native_azimuth": 180.0,
+              "preview_azimuth": 270.0
+            },
+            "source": "Computatorium.reference/0 · bar",
+            "forward": {
+              "vector": [
+                2.4000000000000004,
+                0.0,
+                0.0
+              ],
+              "elevation": 0.0,
+              "horizontal": [
+                2.4000000000000004,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": 0.0,
+              "preview_azimuth": 90.0
+            },
+            "inverse": [
+              [
+                7.2,
+                4.02,
+                -0.7
+              ],
+              [
+                4.8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "extent": 2.4000000000000004,
+            "endpoints": [
+              [
+                4.8,
+                4.02,
+                -0.7
+              ],
+              [
+                7.2,
+                4.02,
+                -0.7
+              ]
+            ],
+            "inverse_residual": 2.220446049250313e-16
+          },
+          "station": 0,
+          "extent": 2.4000000000000004,
+          "inverse_residual": 0.0,
+          "grip": [
+            6.0,
+            4.02,
+            -0.7
+          ],
+          "physical_hinge": null,
+          "grip_stations": [
+            {
+              "fold": -45.0,
+              "station": -5,
+              "grip": [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": false
+            },
+            {
+              "fold": -36.0,
+              "station": -4,
+              "grip": [
+                4.4,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": false
+            },
+            {
+              "fold": -27.0,
+              "station": -3,
+              "grip": [
+                4.8,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": -18.0,
+              "station": -2,
+              "grip": [
+                5.2,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": -9.0,
+              "station": -1,
+              "grip": [
+                5.6,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 0.0,
+              "station": 0,
+              "grip": [
+                6.0,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 9.0,
+              "station": 1,
+              "grip": [
+                6.4,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 18.0,
+              "station": 2,
+              "grip": [
+                6.8,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 27.0,
+              "station": 3,
+              "grip": [
+                7.2,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": true
+            },
+            {
+              "fold": 36.0,
+              "station": 4,
+              "grip": [
+                7.6,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": false
+            },
+            {
+              "fold": 45.0,
+              "station": 5,
+              "grip": [
+                8.0,
+                4.02,
+                -0.7
+              ],
+              "within_bar_extent": false
+            }
+          ],
+          "lexical_stations": {
+            "source": "796f32226e0d0100975ac71136027cf0d746c907 · December 17 Body and Bar addendum",
+            "i11": [
+              0.4,
+              0.44
+            ],
+            "i16": [
+              0.6,
+              0.64
+            ]
+          },
+          "pose_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "posed_endpoints": [
+            [
+              4.8,
+              4.02,
+              -0.7
+            ],
+            [
+              7.2,
+              4.02,
+              -0.7
+            ]
+          ],
+          "seam_extent": 4.0
+        },
+        "accepted_harbor_input": null
+      },
+      "lexical_reservation": {
+        "ordered": [
+          {
+            "letter": "T",
+            "exact": true,
+            "for_address": 1,
+            "four_address": 1
+          },
+          {
+            "letter": "H",
+            "exact": true,
+            "for_address": 2,
+            "four_address": 2
+          },
+          {
+            "letter": "I",
+            "exact": true,
+            "for_address": 3,
+            "four_address": 3
+          },
+          {
+            "letter": "S",
+            "exact": true,
+            "for_address": 4,
+            "four_address": 4
+          },
+          {
+            "letter": "O",
+            "exact": true,
+            "for_address": 5,
+            "four_address": 5
+          },
+          {
+            "letter": "N",
+            "exact": true,
+            "for_address": 6,
+            "four_address": 6
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 7,
+            "four_address": 7
+          },
+          {
+            "letter": "M",
+            "exact": true,
+            "for_address": 8,
+            "four_address": 8
+          },
+          {
+            "letter": "A",
+            "exact": true,
+            "for_address": 9,
+            "four_address": 9
+          },
+          {
+            "letter": "C",
+            "exact": true,
+            "for_address": 10,
+            "four_address": 10
+          },
+          {
+            "letter": "H",
+            "exact": true,
+            "for_address": 11,
+            "four_address": 11
+          },
+          {
+            "letter": "I",
+            "exact": true,
+            "for_address": 12,
+            "four_address": 12
+          },
+          {
+            "letter": "N",
+            "exact": true,
+            "for_address": 13,
+            "four_address": 13
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 14,
+            "four_address": 14
+          },
+          {
+            "letter": "F",
+            "exact": true,
+            "for_address": 15,
+            "four_address": 15
+          },
+          {
+            "letter": "O",
+            "exact": true,
+            "for_address": 16,
+            "four_address": 16
+          },
+          {
+            "letter": "R",
+            "exact": true,
+            "for_address": 17,
+            "four_address": 18
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 18,
+            "four_address": 19
+          },
+          {
+            "letter": "V",
+            "exact": true,
+            "for_address": 19,
+            "four_address": 20
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 20,
+            "four_address": 21
+          },
+          {
+            "letter": "R",
+            "exact": true,
+            "for_address": 21,
+            "four_address": 22
+          },
+          {
+            "letter": "Y",
+            "exact": true,
+            "for_address": 22,
+            "four_address": 23
+          },
+          {
+            "letter": "O",
+            "exact": true,
+            "for_address": 23,
+            "four_address": 24
+          },
+          {
+            "letter": "N",
+            "exact": true,
+            "for_address": 24,
+            "four_address": 25
+          },
+          {
+            "letter": "E",
+            "exact": true,
+            "for_address": 25,
+            "four_address": 26
+          }
+        ],
+        "reserve": {
+          "letter": "U",
+          "office": "ONE reserved FOR Projectioning · lexical candidate",
+          "signed_metric_interval": null,
+          "lexical_address": 17,
+          "material_debit": null
+        },
+        "metric_bar_measure": null
+      },
+      "held_u13": {
+        "line": [
+          [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          [
+            18.0,
+            7.02,
+            -2.6
+          ]
+        ],
+        "source": "2e5b56aa67143f9d87478053747b5038d5642751 · CR-149 ONE through FIVE",
+        "identity": "inscription-letter-13",
+        "bearing": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "complete_filed_bunting_a": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0.03490381605529779,
+      0,
+      3.807566721453881e-4
+    ],
+    [
+      0.0697910197845376,
+      0,
+      0.0015228454690275229
+    ],
+    [
+      0.10464500676822891,
+      0,
+      0.0034257228182344337
+    ],
+    [
+      0.13944918839625306,
+      0,
+      0.006088483053207128
+    ],
+    [
+      0.17418699976314334,
+      0,
+      0.009509858844288566
+    ],
+    [
+      0.20884190755208254,
+      0,
+      0.01368822180190339
+    ],
+    [
+      0.2433974179038667,
+      0,
+      0.018621583251582943
+    ],
+    [
+      0.27783708426708853,
+      0,
+      0.02430759518046717
+    ],
+    [
+      0.27783708426708853,
+      0,
+      0.02430759518046717
+    ],
+    [
+      0.3121445152258052,
+      0,
+      0.03074355135483131
+    ],
+    [
+      0.34630338230096464,
+      0,
+      0.037926388608106626
+    ],
+    [
+      0.38029742772187697,
+      0,
+      0.04585268829878171
+    ],
+    [
+      0.4141104721640332,
+      0,
+      0.054518677937490705
+    ],
+    [
+      0.4477264224495874,
+      0,
+      0.06392023298251406
+    ],
+    [
+      0.481129279206837,
+      0,
+      0.07405287880283691
+    ],
+    [
+      0.5143031444850585,
+      0,
+      0.0849117928078309
+    ],
+    [
+      0.54723222932107,
+      0,
+      0.09649180674254652
+    ],
+    [
+      0.54723222932107,
+      0,
+      0.09649180674254652
+    ],
+    [
+      0.5799008612539226,
+      0,
+      0.10878740914752233
+    ],
+    [
+      0.6122934917841437,
+      0,
+      0.12179274798194123
+    ],
+    [
+      0.6443947037739797,
+      0,
+      0.13550163340888463
+    ],
+    [
+      0.6761892187851192,
+      0,
+      0.14990754074136012
+    ],
+    [
+      0.7076619043504021,
+      0,
+      0.1650036135476988
+    ],
+    [
+      0.7387977811760543,
+      0,
+      0.18078266691484526
+    ],
+    [
+      0.7695820302710202,
+      0,
+      0.19723719086798772
+    ],
+    [
+      0.7999999999999999,
+      0,
+      0.21435935394489808
+    ],
+    [
+      0.7999999999999999,
+      0,
+      0.21435935394489808
+    ],
+    [
+      0.8300372130568342,
+      0,
+      0.23214100692328543
+    ],
+    [
+      0.8596793733549183,
+      0,
+      0.25057368669938285
+    ],
+    [
+      0.8889123728313635,
+      0,
+      0.2696486203159276
+    ],
+    [
+      0.9177222981616737,
+      0,
+      0.2893567291376131
+    ],
+    [
+      0.9460954373817319,
+      0,
+      0.30968863317202794
+    ],
+    [
+      0.974018286413953,
+      0,
+      0.33063465553402377
+    ],
+    [
+      1.0014775554944946,
+      0,
+      0.3521848270513891
+    ],
+    [
+      1.0284601754984628,
+      0,
+      0.3743288910096352
+    ],
+    [
+      1.0284601754984628,
+      0,
+      0.3743288910096352
+    ],
+    [
+      1.0549533041601102,
+      0,
+      0.39705630803363623
+    ],
+    [
+      1.0809443321850563,
+      0,
+      0.4203562611038015
+    ],
+    [
+      1.1064208892516312,
+      0,
+      0.44421766070439106
+    ],
+    [
+      1.131370849898476,
+      0,
+      0.4686291501015239
+    ],
+    [
+      1.1557823392956088,
+      0,
+      0.49357911074836897
+    ],
+    [
+      1.1796437388961987,
+      0,
+      0.5190556678149436
+    ],
+    [
+      1.2029436919663636,
+      0,
+      0.5450466958398897
+    ],
+    [
+      1.225671108990365,
+      0,
+      0.5715398245015371
+    ],
+    [
+      1.225671108990365,
+      0,
+      0.5715398245015371
+    ],
+    [
+      1.2478151729486109,
+      0,
+      0.5985224445055055
+    ],
+    [
+      1.2693653444659763,
+      0,
+      0.625981713586047
+    ],
+    [
+      1.2903113668279722,
+      0,
+      0.6539045626182681
+    ],
+    [
+      1.310643270862387,
+      0,
+      0.6822777018383261
+    ],
+    [
+      1.3303513796840725,
+      0,
+      0.7110876271686364
+    ],
+    [
+      1.3494263133006172,
+      0,
+      0.7403206266450818
+    ],
+    [
+      1.3678589930767144,
+      0,
+      0.7699627869431656
+    ],
+    [
+      1.3856406460551018,
+      0,
+      0.7999999999999998
+    ],
+    [
+      1.3856406460551018,
+      0,
+      0.7999999999999998
+    ],
+    [
+      1.4027628091320126,
+      0,
+      0.83041796972898
+    ],
+    [
+      1.4192173330851547,
+      0,
+      0.8612022188239454
+    ],
+    [
+      1.4349963864523014,
+      0,
+      0.892338095649598
+    ],
+    [
+      1.45009245925864,
+      0,
+      0.9238107812148808
+    ],
+    [
+      1.4644983665911155,
+      0,
+      0.9556052962260204
+    ],
+    [
+      1.478207252018059,
+      0,
+      0.9877065082158563
+    ],
+    [
+      1.4912125908524776,
+      0,
+      1.0200991387460774
+    ],
+    [
+      1.5035081932574534,
+      0,
+      1.0527677706789298
+    ],
+    [
+      1.5035081932574534,
+      0,
+      1.0527677706789298
+    ],
+    [
+      1.515088207192169,
+      0,
+      1.0856968555149413
+    ],
+    [
+      1.5259471211971631,
+      0,
+      1.1188707207931632
+    ],
+    [
+      1.536079767017486,
+      0,
+      1.1522735775504125
+    ],
+    [
+      1.5454813220625094,
+      0,
+      1.185889527835967
+    ],
+    [
+      1.5541473117012183,
+      0,
+      1.2197025722781232
+    ],
+    [
+      1.5620736113918934,
+      0,
+      1.2536966176990356
+    ],
+    [
+      1.5692564486451688,
+      0,
+      1.2878554847741948
+    ],
+    [
+      1.5756924048195329,
+      0,
+      1.3221629157329113
+    ],
+    [
+      1.5756924048195329,
+      0,
+      1.3221629157329113
+    ],
+    [
+      1.581378416748417,
+      0,
+      1.3566025820961332
+    ],
+    [
+      1.5863117781980967,
+      0,
+      1.3911580924479174
+    ],
+    [
+      1.5904901411557115,
+      0,
+      1.4258130002368568
+    ],
+    [
+      1.593911516946793,
+      0,
+      1.4605508116037467
+    ],
+    [
+      1.5965742771817657,
+      0,
+      1.4953549932317713
+    ],
+    [
+      1.5984771545309726,
+      0,
+      1.5302089802154626
+    ],
+    [
+      1.5996192433278547,
+      0,
+      1.5650961839447022
+    ],
+    [
+      1.6,
+      0,
+      1.5999999999999999
+    ],
+    [
+      1.6,
+      0,
+      1.5999999999999999
+    ],
+    [
+      1.6,
+      3.807566721453881e-4,
+      1.634903816055298
+    ],
+    [
+      1.6,
+      0.0015228454690275229,
+      1.6697910197845378
+    ],
+    [
+      1.6,
+      0.0034257228182344337,
+      1.704645006768229
+    ],
+    [
+      1.6,
+      0.006088483053207128,
+      1.739449188396253
+    ],
+    [
+      1.6,
+      0.009509858844288566,
+      1.7741869997631434
+    ],
+    [
+      1.6,
+      0.01368822180190339,
+      1.8088419075520825
+    ],
+    [
+      1.6,
+      0.018621583251582943,
+      1.8433974179038668
+    ],
+    [
+      1.6,
+      0.02430759518046717,
+      1.8778370842670886
+    ],
+    [
+      1.6,
+      0.02430759518046717,
+      1.8778370842670886
+    ],
+    [
+      1.6,
+      0.03074355135483131,
+      1.9121445152258052
+    ],
+    [
+      1.6,
+      0.037926388608106626,
+      1.9463033823009646
+    ],
+    [
+      1.6,
+      0.04585268829878171,
+      1.980297427721877
+    ],
+    [
+      1.6,
+      0.054518677937490705,
+      2.0141104721640333
+    ],
+    [
+      1.6,
+      0.06392023298251406,
+      2.0477264224495872
+    ],
+    [
+      1.6,
+      0.07405287880283691,
+      2.0811292792068374
+    ],
+    [
+      1.6,
+      0.0849117928078309,
+      2.1143031444850586
+    ],
+    [
+      1.6,
+      0.09649180674254652,
+      2.14723222932107
+    ],
+    [
+      1.6,
+      0.09649180674254652,
+      2.14723222932107
+    ],
+    [
+      1.6,
+      0.10878740914752233,
+      2.179900861253923
+    ],
+    [
+      1.6,
+      0.12179274798194123,
+      2.212293491784144
+    ],
+    [
+      1.6,
+      0.13550163340888463,
+      2.2443947037739798
+    ],
+    [
+      1.6,
+      0.14990754074136012,
+      2.2761892187851194
+    ],
+    [
+      1.6,
+      0.1650036135476988,
+      2.307661904350402
+    ],
+    [
+      1.6,
+      0.18078266691484526,
+      2.3387977811760545
+    ],
+    [
+      1.6,
+      0.19723719086798772,
+      2.36958203027102
+    ],
+    [
+      1.6,
+      0.21435935394489808,
+      2.4000000000000004
+    ],
+    [
+      1.6,
+      0.21435935394489808,
+      2.4000000000000004
+    ],
+    [
+      1.6,
+      0.23214100692328543,
+      2.4300372130568344
+    ],
+    [
+      1.6,
+      0.25057368669938285,
+      2.4596793733549185
+    ],
+    [
+      1.6,
+      0.2696486203159276,
+      2.4889123728313636
+    ],
+    [
+      1.6,
+      0.2893567291376131,
+      2.517722298161674
+    ],
+    [
+      1.6,
+      0.30968863317202794,
+      2.546095437381732
+    ],
+    [
+      1.6,
+      0.33063465553402377,
+      2.574018286413953
+    ],
+    [
+      1.6,
+      0.3521848270513891,
+      2.601477555494495
+    ],
+    [
+      1.6,
+      0.3743288910096352,
+      2.628460175498463
+    ],
+    [
+      1.6,
+      0.3743288910096352,
+      2.628460175498463
+    ],
+    [
+      1.6,
+      0.39705630803363623,
+      2.6549533041601103
+    ],
+    [
+      1.6,
+      0.4203562611038015,
+      2.6809443321850566
+    ],
+    [
+      1.6,
+      0.44421766070439106,
+      2.7064208892516315
+    ],
+    [
+      1.6,
+      0.4686291501015239,
+      2.731370849898476
+    ],
+    [
+      1.6,
+      0.49357911074836897,
+      2.755782339295609
+    ],
+    [
+      1.6,
+      0.5190556678149436,
+      2.7796437388961985
+    ],
+    [
+      1.6,
+      0.5450466958398897,
+      2.802943691966364
+    ],
+    [
+      1.6,
+      0.5715398245015371,
+      2.825671108990365
+    ],
+    [
+      1.6,
+      0.5715398245015371,
+      2.825671108990365
+    ],
+    [
+      1.6,
+      0.5985224445055055,
+      2.8478151729486108
+    ],
+    [
+      1.6,
+      0.625981713586047,
+      2.8693653444659764
+    ],
+    [
+      1.6,
+      0.6539045626182681,
+      2.8903113668279725
+    ],
+    [
+      1.6,
+      0.6822777018383261,
+      2.910643270862387
+    ],
+    [
+      1.6,
+      0.7110876271686364,
+      2.9303513796840726
+    ],
+    [
+      1.6,
+      0.7403206266450818,
+      2.9494263133006173
+    ],
+    [
+      1.6,
+      0.7699627869431656,
+      2.9678589930767147
+    ],
+    [
+      1.6,
+      0.7999999999999998,
+      2.985640646055102
+    ],
+    [
+      1.6,
+      0.7999999999999998,
+      2.985640646055102
+    ],
+    [
+      1.6,
+      0.83041796972898,
+      3.0027628091320127
+    ],
+    [
+      1.6,
+      0.8612022188239454,
+      3.019217333085155
+    ],
+    [
+      1.6,
+      0.892338095649598,
+      3.0349963864523013
+    ],
+    [
+      1.6,
+      0.9238107812148808,
+      3.0500924592586403
+    ],
+    [
+      1.6,
+      0.9556052962260204,
+      3.0644983665911156
+    ],
+    [
+      1.6,
+      0.9877065082158563,
+      3.078207252018059
+    ],
+    [
+      1.6,
+      1.0200991387460774,
+      3.0912125908524777
+    ],
+    [
+      1.6,
+      1.0527677706789298,
+      3.1035081932574538
+    ],
+    [
+      1.6,
+      1.0527677706789298,
+      3.1035081932574538
+    ],
+    [
+      1.6,
+      1.0856968555149413,
+      3.1150882071921693
+    ],
+    [
+      1.6,
+      1.1188707207931632,
+      3.125947121197163
+    ],
+    [
+      1.6,
+      1.1522735775504125,
+      3.136079767017486
+    ],
+    [
+      1.6,
+      1.185889527835967,
+      3.1454813220625093
+    ],
+    [
+      1.6,
+      1.2197025722781232,
+      3.154147311701218
+    ],
+    [
+      1.6,
+      1.2536966176990356,
+      3.1620736113918935
+    ],
+    [
+      1.6,
+      1.2878554847741948,
+      3.169256448645169
+    ],
+    [
+      1.6,
+      1.3221629157329113,
+      3.175692404819533
+    ],
+    [
+      1.6,
+      1.3221629157329113,
+      3.175692404819533
+    ],
+    [
+      1.6,
+      1.3566025820961332,
+      3.1813784167484176
+    ],
+    [
+      1.6,
+      1.3911580924479174,
+      3.186311778198097
+    ],
+    [
+      1.6,
+      1.4258130002368568,
+      3.1904901411557116
+    ],
+    [
+      1.6,
+      1.4605508116037467,
+      3.193911516946793
+    ],
+    [
+      1.6,
+      1.4953549932317713,
+      3.1965742771817656
+    ],
+    [
+      1.6,
+      1.5302089802154626,
+      3.198477154530973
+    ],
+    [
+      1.6,
+      1.5650961839447022,
+      3.1996192433278545
+    ],
+    [
+      1.6,
+      1.5999999999999999,
+      3.2
+    ],
+    [
+      1.6,
+      1.5999999999999999,
+      3.2
+    ],
+    [
+      1.6006293977871153,
+      1.6448740100413906,
+      3.2
+    ],
+    [
+      1.6025170959714936,
+      1.6897127155795069,
+      3.2
+    ],
+    [
+      1.6056616094118092,
+      1.7344808398867961,
+      3.2
+    ],
+    [
+      1.6100604641708118,
+      1.7791431617652926,
+      3.2
+    ],
+    [
+      1.6157101994616871,
+      1.823664543256799,
+      3.2
+    ],
+    [
+      1.622606370370823,
+      1.8680099572875783,
+      3.2
+    ],
+    [
+      1.6307435513548314,
+      1.9121445152258052,
+      3.2
+    ],
+    [
+      1.6401153405090825,
+      1.956033494330103,
+      3.2
+    ],
+    [
+      1.6401153405090825,
+      1.956033494330103,
+      3.2
+    ],
+    [
+      1.6507143646043816,
+      1.9996423650675632,
+      3.2
+    ],
+    [
+      1.6625322848878406,
+      2.042936818279759,
+      3.2
+    ],
+    [
+      1.675559803643366,
+      2.0858827921753837,
+      3.2
+    ],
+    [
+      1.6897866715066119,
+      2.1284464991282674,
+      3.2
+    ],
+    [
+      1.7052016955286406,
+      2.1705944522597007,
+      3.2
+    ],
+    [
+      1.7217927479819413,
+      2.212293491784144,
+      3.2
+    ],
+    [
+      1.73954677590189,
+      2.253510811097594,
+      3.2
+    ],
+    [
+      1.7584498113561295,
+      2.294213982588093,
+      3.2
+    ],
+    [
+      1.7584498113561295,
+      2.294213982588093,
+      3.2
+    ],
+    [
+      1.7784869824338043,
+      2.33437098314806,
+      3.2
+    ],
+    [
+      1.799642524945994,
+      2.3739502193683837,
+      3.2
+    ],
+    [
+      1.8218997948281457,
+      2.4129205523944472,
+      3.2
+    ],
+    [
+      1.8452412812347454,
+      2.4512513224245387,
+      3.2
+    ],
+    [
+      1.8696486203159275,
+      2.4889123728313636,
+      3.2
+    ],
+    [
+      1.8951026096651837,
+      2.5258740738876893,
+      3.2
+    ],
+    [
+      1.9215832234268015,
+      2.5621073460774495,
+      3.2
+    ],
+    [
+      1.9490696280511521,
+      2.5975836829739736,
+      3.2
+    ],
+    [
+      1.9490696280511521,
+      2.5975836829739736,
+      3.2
+    ],
+    [
+      1.9775401986854282,
+      2.6322751736673404,
+      3.2
+    ],
+    [
+      2.0069725361869355,
+      2.6661545247232064,
+      3.2
+    ],
+    [
+      2.037343484745557,
+      2.6991950816558425,
+      3.2
+    ],
+    [
+      2.068629150101524,
+      2.731370849898476,
+      3.2
+    ],
+    [
+      2.1008049183441577,
+      2.7626565152544433,
+      3.2
+    ],
+    [
+      2.133845475276794,
+      2.7930274638130648,
+      3.2
+    ],
+    [
+      2.16772482633266,
+      2.8224598013145723,
+      3.2
+    ],
+    [
+      2.2024163170260262,
+      2.850930371948848,
+      3.2
+    ],
+    [
+      2.2024163170260262,
+      2.850930371948848,
+      3.2
+    ],
+    [
+      2.2378926539225508,
+      2.8784167765731987,
+      3.2
+    ],
+    [
+      2.2741259261123106,
+      2.9048973903348165,
+      3.2
+    ],
+    [
+      2.3110876271686367,
+      2.9303513796840726,
+      3.2
+    ],
+    [
+      2.3487486775754616,
+      2.954758718765255,
+      3.2
+    ],
+    [
+      2.387079447605553,
+      2.9781002051718546,
+      3.2
+    ],
+    [
+      2.4260497806316166,
+      3.000357475054006,
+      3.2
+    ],
+    [
+      2.46562901685194,
+      3.0215130175661957,
+      3.2
+    ],
+    [
+      2.505786017411907,
+      3.0415501886438707,
+      3.2
+    ],
+    [
+      2.505786017411907,
+      3.0415501886438707,
+      3.2
+    ],
+    [
+      2.546489188902406,
+      3.06045322409811,
+      3.2
+    ],
+    [
+      2.5877065082158563,
+      3.078207252018059,
+      3.2
+    ],
+    [
+      2.6294055477402996,
+      3.0947983044713596,
+      3.2
+    ],
+    [
+      2.671553500871733,
+      3.1102133284933884,
+      3.2
+    ],
+    [
+      2.7141172078246165,
+      3.124440196356634,
+      3.2
+    ],
+    [
+      2.757063181720241,
+      3.1374677151121593,
+      3.2
+    ],
+    [
+      2.8003576349324373,
+      3.1492856353956187,
+      3.2
+    ],
+    [
+      2.843966505669897,
+      3.159884659490918,
+      3.2
+    ],
+    [
+      2.843966505669897,
+      3.159884659490918,
+      3.2
+    ],
+    [
+      2.8878554847741946,
+      3.169256448645169,
+      3.2
+    ],
+    [
+      2.931990042712422,
+      3.1773936296291776,
+      3.2
+    ],
+    [
+      2.9763354567432008,
+      3.1842898005383127,
+      3.2
+    ],
+    [
+      3.0208568382347076,
+      3.1899395358291884,
+      3.2
+    ],
+    [
+      3.065519160113204,
+      3.1943383905881912,
+      3.2
+    ],
+    [
+      3.1102872844204934,
+      3.1974829040285067,
+      3.2
+    ],
+    [
+      3.1551259899586097,
+      3.199370602212885,
+      3.2
+    ],
+    [
+      3.2,
+      3.2,
+      3.2
+    ]
+  ],
+  "cage_path_developed": 7.539640290821614,
+  "cage_chord": 5.542562584220408,
+  "cage_bridges": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "same_owner_native_return": true,
+  "compatible_prepared_two": false,
+  "terminal_to_pinning_binding": null,
+  "e25_turning_bearing_registration": null,
+  "human_stop": true
+}
