@@ -1,0 +1,99 @@
+{
+  "candidate": "6b36df5cfb1c39115ad5681bed494706aafa4490",
+  "enteringSeal": "adc6f062e195d45ecf89439d30067256898ae28e",
+  "enteringCandidate": "3741d99dd6620172c760b007066afe7a3e867e93",
+  "priorIndependentConnected": {
+    "candidate": "772fac800a6f8641ffab4d183e9d80b0f2223fb3",
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/adbfdf1672044fc97cbd02451aded08f0d88b99c/docs/correspondencing/inspectioning-er-mobs-cr221-independent-entering-worked-return.md"
+  },
+  "native": {
+    "tests": 13,
+    "failures": 0,
+    "paths": [
+      "test/public_situation_machine_turn_zero/grounding/observationing_harbor_test.exs",
+      "test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs",
+      "test/public_situation_machine_turn_zero/grounding/groundward_registration_test.exs",
+      "test/public_situation_machine_turn_zero/grounding/continuing_undertaking_test.exs"
+    ]
+  },
+  "javascript": {
+    "tests": 336,
+    "failures": 0
+  },
+  "cord": {
+    "source": {
+      "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+      "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json"
+    },
+    "points": 17,
+    "intervals": 16,
+    "developed": 0.7969971277010066,
+    "chord": 0.7496665925596523,
+    "excess": 0.047330535141354324,
+    "loadedCurvature": null
+  },
+  "ordinary": {
+    "check": "test/browser/cr222_staged_harbor.mjs",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "route": "/machine/at-rest",
+    "viewport": [
+      1280,
+      920
+    ],
+    "build": "6b36df5cfb1c39115ad5681bed494706aafa4490",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0
+      }
+    ]
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "13 focused ExUnit, 336 JS and archived Bow sample recomputation."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected ordinary Harbor witnessed two directed disposable pairs, both signed chart starts, source preview before staging, no premature shared study, same authorized marks after exact CENTER, unchanged TURN and reread after reload. Wrong recipient, wrong-direction, wrong CENTER and withdrawn grant refused."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent connected CR-220 is banked at 772fac800. The entering CR-221 integrated candidate and this new witness still need their independent connected replay."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Remote gate and exact retrieval follow held publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Invariants preflight, scoped local conformity and Hallway entry passed. Actual result/evaluation, material and occupied qualifications retain their own gates."
+    }
+  }
+}
