@@ -1135,7 +1135,7 @@ export class AtRestConjoint {
       this.harborOag.textContent = "Standing OAG reference. A current accepted Harbor stage is required for the conjoint terminal."
       return []
     }
-    const {groundward, five, selection, eye, bar, terminal, incidence, table_reference:table} = oag
+    const {groundward, five, selection, eye, bar, terminal, incidence, center_through:centerThrough, table_reference:table} = oag
     const point = p => p.map(n => Number(n.toFixed(9))).join(", ")
     const line = points => points.map(point).join(" → ")
     const angle = value => value == null ? "undefined" : value.toFixed(6) + "°"
@@ -1147,6 +1147,7 @@ export class AtRestConjoint {
       `Selected ${selection.choice} [${point(selection.tip)}] · azimuth ${angle(eye.toward_selected.native_azimuth)} · elevation ${angle(eye.toward_selected.elevation)}`,
       `Working Bar [${line(bar.course.endpoints)}] · Eye-relative angle ${angle(bar.signed_eye_angle)} · ${bar.lexical_choice}${bar.grip ? " · grip ["+point(bar.grip)+"]" : ""}`,
       `Corner ${incidence.address + 1} · near ${incidence.near.status} · further ${incidence.far.status}`,
+      ...this.harborCenterThrough(centerThrough, point, line),
       terminal.standing
     ]
     if (terminal.from) {
@@ -1163,6 +1164,65 @@ export class AtRestConjoint {
     }
     this.harborOag.textContent = lines.join("\n")
     return lines
+  }
+
+  harborCenterThrough(center, point, line) {
+    if (!center) return []
+    const {gallery, centers, selected, rows, bow, reference_six:six, yt_to_xt:wall, particular, cob} = center
+    const measure = value => value.toFixed(12)
+    const cut = value => value.parameter == null
+      ? value.status
+      : `${value.status} · t=${measure(value.parameter)} · UV(${point(value.uv)}) · signed ${measure(value.signed)}`
+    const encounter = face => `${face.source} · ${cut(face.forward)} · reciprocal ${cut(face.reciprocal)}`
+    const arc = course => `${course.source} · ${line(course.endpoints)} · reciprocal ${line(course.reciprocal)} · developed ${measure(course.developed)} · chord ${measure(course.chord)} EX-TENTS`
+    const result = [
+      `${center.office} · ${gallery.id} · ${selected.id}`,
+      `Surveyed threshold [${point(gallery.threshold)}] · ${gallery.threshold_source} · Table [${point(gallery.table)}] · ${gallery.table_source}`,
+      `Groundward [${point(centers.groundward.center)}] · FIVE [${point(centers.five.center)}] · full Screen [${point(centers.full_screen.center)}] · ${centers.full_screen.source}`,
+      `Monitor FOUR [${point(centers.projected_four_center)}] · Screen edge midpoint [${point(centers.screen_edge_midpoint)}]`
+    ]
+    for (const [label, regard] of [["FIVE", selected.five], ["Full Screen", selected.screen]]) {
+      result.push(
+        `${label} · ${line(regard.ray.endpoints)} · reciprocal ${line(regard.ray.reciprocal)} · inverse ${measure(regard.ray.inverse)}`,
+        `Near FOUR · ${encounter(regard.near)}`,
+        `${label} · ${encounter(regard.far)}`
+      )
+    }
+    result.push(
+      ...rows.map(row => `${row.id} · FIVE ${row.five.far.forward.status} · Screen ${row.screen.far.forward.status}`),
+      `Bow String · YT TOWARD XT · ${bow.stock.identity} · ${bow.stock.source}`,
+      `Reference Return ${line(bow.appointed_return.endpoints)} · ${encounter(bow.reference_cut)}`,
+      `Original stock reverse · ${encounter(bow.stock_reverse_cut)}`,
+      `Same reference through accepted FIVE · ${encounter(bow.accepted_five_cut)}`,
+      bow.recorded_screen
+        ? `Same reference through retained own Screen · ${encounter(bow.recorded_screen.reference_cut)}`
+        : "Retained own Screen requires the exact qualified local /02 receipt.",
+      bow.refusal,
+      `Reference Arc OF SIX · ${arc(six)}`,
+      `YT TO XT Collar · ${arc(wall)}`,
+      particular.retained
+        ? `Particular retained · ${particular.retained.phase} · TURN ${particular.retained.turn} · TERM ${particular.retained.term} · ${arc(particular.retained)}`
+        : "Particular retained Arc held.",
+      particular.prospective
+        ? `Particular PRETEND · TURN ${particular.prospective.turn} · ${arc(particular.prospective)}`
+        : "Particular prospective Arc held.",
+      `${particular.selected_comparison.source} · ${line(particular.selected_comparison.endpoints)}`,
+      cob.office
+    )
+    if (cob.comparison) {
+      const {actual, pretend, up, out, normal_to_five:normal, reciprocal_up:reverseUp, reciprocal_out:reverseOut} = cob.comparison
+      result.push(
+        `${actual.phase} [${point(actual.center)}] · ${actual.source} · TURN ${actual.turn}`,
+        `${pretend.phase} [${point(pretend.center)}] · ${pretend.source}`,
+        `Screen-center comparison · UP BY ${measure(up)} · OUT BY ${measure(out)} · FIVE normal ${measure(normal)} · reciprocal UP ${measure(reverseUp)} · OUT ${measure(reverseOut)} EX-TENTS`
+      )
+    }
+    const inquiry = cob.endpoint_inquiry
+    result.push(
+      `.01 endpoint inquiry · ${inquiry.source} · rotated [${point(inquiry.rotated)}] · unrotated [${point(inquiry.unrotated)}] · Δ [${point(inquiry.delta)}] · ${measure(inquiry.magnitude)} EX-TENTS`,
+      cob.refusal
+    )
+    return result
   }
 
   renderStudies(container, reading, group) {

@@ -1,0 +1,284 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
+  @moduledoc "Signed Gallery, Screen and COB readbacks of the current accepted Harbor."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBodilySection,
+    AtRestConjoint,
+    Bearingings,
+    BowStringRegard,
+    CardRelationings,
+    ClaspedSections,
+    Computatorium,
+    FurnishingSurface,
+    ProjectioningManifold,
+    SameMaterialSource,
+    TransverseCircuit
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @epsilon 1.0e-9
+  @targets ~w(center lower-left lower-right upper-right upper-left)
+
+  def valid_target?(target), do: target in @targets
+
+  def read(clip, cards, holding, stage, target) do
+    %{chart: chart, grounded: groundward, surface: five, groundward_incidence: incidence} = clip
+    gallery = incidence.gallery
+    bow = BowStringRegard.read(TransverseCircuit.longhouse_wall(), chart)
+    retained = retained(cards, holding, clip.turn, bow, chart)
+    near = incidence.near
+    screen = bow.screen
+
+    rows =
+      Enum.zip_with(
+        [@targets, [five.center | five.corners], [screen.center | screen.corners]],
+        fn [id, five_point, screen_point] ->
+          %{
+            id: id,
+            five: comparison(gallery.threshold, five_point, near, five, chart),
+            screen: comparison(gallery.threshold, screen_point, near, screen, chart)
+          }
+        end
+      )
+
+    fixed = AtRestConjoint.reliable_six(AtRestBodilySection.read().seat)
+    wall = Enum.find(Computatorium.registration().inscriptions, &(&1.id == "yt-to-xt"))
+
+    %{
+      office: "CENTER THROUGH CENTER · signed optical Regard",
+      chart: chart,
+      turn: clip.turn,
+      receiver: clip.receiver,
+      registration: clip.registration,
+      gallery: Map.take(gallery, [:id, :threshold, :threshold_source, :table, :table_source]),
+      centers: %{
+        groundward: Map.take(groundward, [:source, :center]),
+        five: Map.take(five, [:source, :center]),
+        full_screen: Map.take(screen, [:source, :center]),
+        projected_four_center: screen.projected_four,
+        screen_edge_midpoint: bow.triangle.edge_midpoint
+      },
+      rows: rows,
+      selected: Enum.find(rows, &(&1.id == target)),
+      bow: bow_read(bow, retained, five, chart),
+      reference_six: course(fixed["path"], fixed["office"], chart),
+      yt_to_xt: course(wall.points, wall.source, chart),
+      particular: %{
+        retained: retained && retained.course,
+        prospective: prospective(cards, stage, chart),
+        selected_comparison:
+          line(five.center, clip.clip.tip, "Accepted FIVE · " <> clip.clip.choice, chart)
+      },
+      cob: cob_read(retained, five, chart)
+    }
+  end
+
+  defp comparison(from, toward, near, face, chart) do
+    %{
+      ray: line(from, toward, face.source, chart),
+      near: encounters(near, from, toward),
+      far: encounters(face, from, toward)
+    }
+  end
+
+  defp encounters(face, from, toward) do
+    %{
+      source: face.source,
+      forward: cut(face.corners, from, toward),
+      reciprocal: cut(face.corners, toward, from)
+    }
+  end
+
+  defp cut([a, b, _, d] = corners, from, toward) do
+    direction = sub(toward, from)
+
+    case ProjectioningManifold.incidence(corners, from, direction) do
+      nil ->
+        normal = unit(cross(sub(b, a), sub(d, a)))
+
+        status =
+          cond do
+            norm(direction) < @epsilon -> "coincident endpoints"
+            abs(dot(sub(from, a), normal)) < @epsilon -> "coplanar"
+            true -> "parallel MISS"
+          end
+
+        %{status: status}
+
+      %{parameter: t, uv: uv, inside: interior} = read ->
+        face =
+          cond do
+            interior -> "interior"
+            Enum.all?(uv, &(&1 >= -@epsilon and &1 <= 1.0 + @epsilon)) -> "boundary"
+            true -> "outside"
+          end
+
+        domain =
+          cond do
+            t < -@epsilon -> "behind origin"
+            abs(t) <= @epsilon -> "at origin"
+            t > 1.0 + @epsilon -> "beyond endpoint"
+            abs(t - 1.0) <= @epsilon -> "at endpoint"
+            true -> "within segment"
+          end
+
+        Map.merge(read, %{
+          face: face,
+          domain: domain,
+          status: face <> " · " <> domain,
+          finite: face != "outside" and t >= -@epsilon and t <= 1.0 + @epsilon
+        })
+    end
+  end
+
+  defp bow_read(bow, retained, prepared, chart) do
+    [from, center] = bow.bow_string.center_return
+    [_, original_end] = bow.bow_string.original_return
+
+    %{
+      stock: bow.bow_string,
+      triangle: bow.triangle,
+      full_screen: bow.screen,
+      appointed_return: line(from, center, bow.screen.source, chart),
+      reference_cut: encounters(bow.screen, from, center),
+      stock_reverse_cut: encounters(bow.screen, from, original_end),
+      recorded_screen:
+        if(retained,
+          do: %{
+            screen: retained.screen,
+            reference_cut: encounters(retained.screen, from, center),
+            own_center_comparison:
+              comparison(from, retained.screen.center, bow.screen, retained.screen, chart)
+          }
+        ),
+      accepted_five_cut: encounters(prepared, from, center),
+      support: nil,
+      refusal: "A supported own Bow String and its signed paired Arc PINNINGs remain unbound."
+    }
+  end
+
+  defp retained(cards, holding, index, bow, chart) do
+    with %{turn: %{"ship" => ^holding, "index" => ^index} = turn, binding: binding} <-
+           SameMaterialSource.read(cards),
+         %{"path" => [_, _ | _] = path, "interval" => interval, "source" => source} <-
+           FurnishingSurface.acquired_road(turn) do
+      reading = BowStringRegard.with_recorded(bow, turn, chart)
+
+      %{
+        screen: reading.own_screen,
+        course:
+          Map.merge(course(path, source, chart), %{
+            phase: "recorded · qualified computational /02 Road",
+            term: binding.term,
+            turn: index,
+            interval: interval
+          })
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp prospective(cards, stage, chart) do
+    with %{succession: %{road: registration, phase: phase, next_turn: next}} <- stage,
+         %{} = proposal <- FurnishingSurface.ordinary_proposal(cards),
+         %{
+           "path" => [_, _ | _] = path,
+           "interval" => interval,
+           "registration" => ^registration,
+           "source" => source
+         } <- FurnishingSurface.road_registration(proposal) do
+      Map.merge(course(path, source, chart), %{phase: phase, turn: next, interval: interval})
+    else
+      _ -> nil
+    end
+  end
+
+  defp cob_read(retained, prepared, chart) do
+    %{
+      office: "Human COB · BOBBINING STRINGING · OAG Regarding",
+      comparison:
+        if(retained) do
+          actual = retained.screen
+          delta = sub(prepared.center, actual.center)
+          axes = Computatorium.axes()
+          up = unit(ClaspedSections.vector(axes.up, chart))
+          out = unit(ClaspedSections.vector(axes.out, chart))
+
+          %{
+            actual: Map.take(actual, [:center, :source, :phase, :turn]),
+            pretend: %{center: prepared.center, source: prepared.source, phase: "prepared"},
+            line:
+              line(
+                actual.center,
+                prepared.center,
+                "Recorded Screen → prepared FIVE centers",
+                chart
+              ),
+            up: dot(delta, up),
+            out: dot(delta, out),
+            reciprocal_up: dot(scale(delta, -1), up),
+            reciprocal_out: dot(scale(delta, -1), out),
+            normal_to_five: dot(delta, List.last(prepared.basis))
+          }
+        end,
+      endpoint_inquiry: fifth_endpoint_comparison(chart),
+      parameter: nil,
+      cushioning: nil,
+      refusal:
+        "The COB's own paired actual/PRETEND elevation endpoints, finite support and lawful interpolation parameter remain unbound."
+    }
+  end
+
+  defp fifth_endpoint_comparison(chart) do
+    five = FurnishingSurface.fifth_projection(chart)
+    extent = 0.01
+    rotated = add(five.point, scale(unit(five.offset), extent))
+    unrotated = add(five.point, scale(five.outward, extent))
+    delta = sub(rotated, unrotated)
+
+    %{
+      source: five.source <> " · structural rotated offset and ZERO→Table OUT",
+      unit: "EX-TENT",
+      from: five.point,
+      extent: extent,
+      rotated: rotated,
+      unrotated: unrotated,
+      delta: delta,
+      reciprocal: scale(delta, -1),
+      magnitude: norm(delta)
+    }
+  end
+
+  defp course(path, source, chart) do
+    %{"path" => signed, "chord" => chord, "developed" => developed} = Bearingings.arc(path, chart)
+
+    Map.merge(line(hd(signed), List.last(signed), source, chart), %{
+      path: signed,
+      reciprocal_path: Enum.reverse(signed),
+      developed: developed,
+      chord: chord
+    })
+  end
+
+  defp line(from, toward, source, chart) do
+    displacement = sub(toward, from)
+
+    inverse = fn point ->
+      restored = point |> CardRelationings.native_point(chart) |> CardRelationings.point(chart)
+      norm(sub(point, restored))
+    end
+
+    %{
+      source: source,
+      endpoints: [from, toward],
+      reciprocal: [toward, from],
+      displacement: displacement,
+      reciprocal_displacement: scale(displacement, -1),
+      extent: norm(displacement),
+      inverse: max(inverse.(from), inverse.(toward))
+    }
+  end
+end

@@ -242,7 +242,7 @@ export class DirectedHarbor {
     this.part("groundward-face").hidden = true
     this.part("groundward-wedge").value = "0"
     this.part("groundward-controls").open = false
-    for (const key of ["corner", "room", "place", "e", "e-view"]) this.part("groundward-" + key).selectedIndex = 0
+    for (const key of ["corner", "room", "target", "place", "e", "e-view"]) this.part("groundward-" + key).selectedIndex = 0
     this.clearCenterDrawing()
     this.part("status").textContent = this.part("result").textContent = ""
     if (forget) {
@@ -287,7 +287,8 @@ export class DirectedHarbor {
     host.appliance.sendPreference("at-rest-center-clip", {
       action, source:host.source, reference:stagedCenter.reference, chart:stagedCenter.chart,
       choice:part("center-extent").value, wrist_pose:part("center-wrist").value,
-      corner:Number(part("groundward-corner").value), place:part("groundward-place").value,
+      corner:Number(part("groundward-corner").value), center_target:part("groundward-target").value,
+      place:part("groundward-place").value,
       e_view:part("groundward-e-view").value,
       wedge:Number(part("groundward-wedge").value),
       ...(rooming ? {rooming} : {}), ...(eSource ? {e_source:eSource} : {})
@@ -307,7 +308,7 @@ export class DirectedHarbor {
         status.textContent = "Returned to the same accepted CENTER."
         part("center-wrist").value = "straight"
         part("groundward-wedge").value = "0"
-        for (const key of ["corner", "room", "place", "e", "e-view"]) part("groundward-" + key).selectedIndex = 0
+        for (const key of ["corner", "room", "target", "place", "e", "e-view"]) part("groundward-" + key).selectedIndex = 0
         part("center-regard").focus()
         return
       }
@@ -386,6 +387,13 @@ export class DirectedHarbor {
         }
         if (clip.signed_extent !== 0) drawing.add(this.stroke([surface.center, clip.tip], 0xffdc82))
         drawing.add(this.stroke([visual.from, visual.via, visual.toward], 0x90b7ff))
+        if (oag?.center_through) {
+          const {selected, bow} = oag.center_through
+          drawing.add(this.stroke(selected.five.ray.endpoints, 0x65d3ad))
+          drawing.add(this.stroke(selected.screen.ray.endpoints, 0xedbb7d))
+          drawing.add(this.stroke(bow.full_screen.corners, 0xedbb7d, {closed:true}))
+          drawing.add(this.stroke(bow.appointed_return.endpoints, 0xc2a4e5))
+        }
         if (oag?.terminal?.from) {
           drawing.add(this.stroke(oag.terminal.from.endpoints, 0xe7b659))
           drawing.add(this.stroke(oag.terminal.turning.endpoints, 0x88d0ab))

@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestArrangement,
     AtRestBoundedFurnishing,
     AtRestComingAboard,
+    AtRestCenterThrough,
     AtRestConjoint,
     AtRestFiniteRegistration,
     AtRestFurnishing,
@@ -1649,18 +1650,26 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
               read = harbor_groundward_incidence(socket, clip, crossing, params)
 
-              if read do
+              target = Map.get(params, "center_target", "center")
+
+              if read && AtRestCenterThrough.valid_target?(target) do
                 clip = Map.put(clip, :groundward_incidence, read)
 
-                {:reply,
-                 %{
-                   clip: Map.put(clip, :oag, AtRestOagRegarding.authorized_harbor(clip, holding))
-                 }, socket}
+                oag =
+                  AtRestOagRegarding.authorized_harbor(
+                    clip,
+                    holding,
+                    socket.assigns.cards,
+                    stage,
+                    target
+                  )
+
+                {:reply, %{clip: Map.put(clip, :oag, oag)}, socket}
               else
                 {:reply,
                  %{
                    refusal:
-                     "Choose a filed corner, Gallery ROOMING, current TERM and supported E or Purchasing wedge."
+                     "Choose a filed CENTER or corner, Gallery ROOMING, current TERM and supported E or Purchasing wedge."
                  }, socket}
               end
 
