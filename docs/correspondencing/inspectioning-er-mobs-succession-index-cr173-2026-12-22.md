@@ -243,3 +243,9 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-207 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b327809b7015d5e6ab14e1c07aa554be74c271df/docs/correspondencing/inspectioning-er-mobs-receiving-cr207-oag-plating-2026-12-23.md) · Exact CR-206 entering build and conjoint OAG interface.
 
 [Independent CR-207 OAG worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/26ba148e68a90fda52ab9c5959b4fef27a30071c/docs/correspondencing/inspectioning-er-mobs-cr207-oag-plating-entering-worked-return-2026-12-23.md) · Exact CR-206 replay held both Returns and acquired TURN 1 on desktop and emulated touch in both charts. The first open interface is the revalidated Harbor/LetterClosure result into the existing OAG. Held E14–E25 separation 4.727843060, translated XT misses Groundward, supported PINNING FROM still open.
+
+## CR-208 · Human hand-delivery
+
+[Independent CR-208 ZEROETH Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/096b793d81103ff3d9b954b0e480a1d2829c0e1b/docs/correspondencing/inspectioning-er-mobs-receiving-cr208-center-through-center-2026-12-23.md) · Exact CR-207 entering seal and CUSHIONING source inquiry.
+
+[Independent CR-208 worked Return · COB CUSHIONING and full Screen CENTER](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f62230df633a7938a25f9fff3415edee10114602/docs/correspondencing/inspectioning-er-mobs-cr208-cob-cushioning-entering-worked-return-2026-12-23.md) · Exact CR-207 Harbor→OAG replay held both Returns and acquired TURN 1 in both charts. Native .005411961001 is the difference between two .01 FIVE tips with different OUT bearings. The owner-local actual/PRETEND COB pair and full Screen-center invariant through local Arc variation remain open.
