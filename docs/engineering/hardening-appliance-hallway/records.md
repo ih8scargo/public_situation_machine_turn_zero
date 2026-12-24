@@ -2185,3 +2185,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 ## XXVI · CR-205 · Groundward first, sixteen corner sources and Gallery Return
 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr205-xxvi.md) carries the exact paired CR-204 served source into Groundward/Weddinging, signed resolved incidence, eight existing Table previews and the two E-Merging-Menting Regards.
+
+[Worked Return and directed Arrow](bill-xxii-janusite-atlas/cr205-groundward-incidence-xxvi.md) · [Source Platings](bill-xxii-janusite-atlas/cr205-groundward-plates.svg) · [Machine-readable signed operands](bill-xxii-janusite-atlas/cr205-groundward-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr205-groundward-incidence/return.json). Four filed Square sources and sixteen ordered corner slots preserve separate signed depth and finite bounds. Eight native PRETEND floor-to-Table rows Return to the retained Gallery reference. Both projected E views preserve one display source. Owner-local incidence, resolved material E and physical Place calibration remain open.
