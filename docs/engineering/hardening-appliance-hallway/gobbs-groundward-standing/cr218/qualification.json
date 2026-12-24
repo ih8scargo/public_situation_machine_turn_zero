@@ -1,0 +1,75 @@
+{
+  "candidate": "e41f6f0c3a110b5bd45ecbc4d0f70e2165acddbc",
+  "enteringSeal": "b3bea18acdccf98017aa4264da92dffa65d4a7ee",
+  "enteringCandidate": "ae712e495f9386699eaad16dc6e3aa34288e6155",
+  "native": {
+    "test": "test/public_situation_machine_turn_zero/grounding/groundward_registration_test.exs",
+    "tests": 15,
+    "failures": 0,
+    "check": [
+      "authentic owner and LOCK",
+      "exact ordered signed finite edge",
+      "8 roomings at radial THREE",
+      "last-edge equality",
+      "reverse and finite outside",
+      "stale and foreign",
+      "terminal float and genuine negative MISS",
+      "same TURN receipt and exact retry"
+    ]
+  },
+  "connected": {
+    "check": "test/browser/cr218_netting_registration.mjs",
+    "route": "/machine/at-rest",
+    "viewport": [
+      1280,
+      920
+    ],
+    "owners": 2,
+    "exercises": [
+      {
+        "chart": "A",
+        "input": "pointer"
+      },
+      {
+        "chart": "B",
+        "input": "keyboard"
+      }
+    ],
+    "materialTurn": 0,
+    "materialAdvance": 0,
+    "storedReceipts": 2,
+    "recordedIncidences": 16,
+    "finiteRoomingRayHits": 0,
+    "exactABAReturn": true,
+    "reloadSameReceipt": true,
+    "oncePerOwnerTurn": true,
+    "adverse": [
+      "partial keyboard input",
+      "repeat after re-hold",
+      "foreign source"
+    ],
+    "acquiredDetent": "existing guarded path outside locative sweep"
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "15 scoped ExUnit tests, zero failures. All 336 JavaScript checks passed. Native signed edge, ordered roomings, strict equality and affine clearance, true finite/behind refusals and exact same-TURN custody passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact candidate served in isolated loopback Phoenix. Two authenticated owners exercised ordinary Netting using pointer in A and keyboard in B, with same LOCK and TURN 0 during qualification. Exact receipt returned after reload. Each stored receipt carries all eight computed ROOMING incidence results."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Carry independent exact predecessor scopes. Independent end-to-end replay of this candidate remains open."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact files and #35 pointer are read back after publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Invariants preflight and Hallway entry passed. Scoped local inherited conformity passed. CR-217 and CR-215 retain their earlier separate browser/postflight scopes."
+    }
+  }
+}
