@@ -1,0 +1,161 @@
+{
+  "candidate": "6f03e7face42d647fef8c4c38202bbac01734d05",
+  "enteringSeal": "56fda6dafd1905ec039baedf098e54b72a98e06d",
+  "enteringCandidate": "7de539b9301dfe166cb13ace32af8541cc7d9a1f",
+  "entryCorrection": {
+    "preservedReceiving": "b73bdf6872abd5433b63e631d2d2448650c50c18",
+    "originalEntry": "gobbs-cr226-oag-reference",
+    "reason": "The original declaration listed three CR-225 documentation paths. The new entry declares the actual CR-226 paths from the published Receiving checkpoint.",
+    "operativeComparison": "The original and corrected candidate differ only in the addition of the corrected preflight and Hallway entry. The native and JavaScript test sources and application source are identical."
+  },
+  "native": {
+    "tests": 20,
+    "failures": 0,
+    "billRoadToClosestFiniteGauge": 2.6351307626637808,
+    "billEqualParameterStrictPointSeparation": "greater than 2.7 at printed precision"
+  },
+  "javascript": {
+    "tests": 336,
+    "failures": 0
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "check": "test/browser/cr224_staged_advance.mjs",
+    "build": "6f03e7face42d647fef8c4c38202bbac01734d05",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        }
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        }
+      }
+    ]
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "20 focused ExUnit and 336 JavaScript on identical operative/test blobs, with signed finite Gauge, Bill\u2019s adverse comparison, exact inverse and held arrival. Current scoped Invariants local gate passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact current candidate, two authenticated directed pairs and both chart starts. OAG own HERE, signed CENTER, held arrival, inverse and exact reload, wrong recipient/direction/CENTER, and withdrawal. Recipient TURN 0."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill\u2019s independent prior adverse geometry read and exercised as a native control. Independent exact CR-226 connected replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate and exact readback follow held seal publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Invariants preflight/local, protected inherited witnesses, and Hallway entry; actual supporting station, Hairpin, the operating Tool scope and formal Sounding remain separately held."
+    }
+  }
+}
