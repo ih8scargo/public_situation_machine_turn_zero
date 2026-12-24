@@ -1307,3 +1307,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-206 · Gobbs [Receiving](gobbs-groundward-standing/cr206/receiving.md) · E14/E25 terminal, U17 lexical reserve, signed Purchasing Bearing and developed Cord.
 
 [CR-206 Worked Return](gobbs-groundward-standing/cr206/return.md) · [Signed evidence](gobbs-groundward-standing/cr206/evidence.json) · [Carry-forward ledger](gobbs-groundward-standing/cr206/carry-forward.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr206-letter-closure-cord/return.json). Ordinary accepted Harbor carries the held E14/E25 comparison, exact 25+ONE lexical complement and each owner's native Cord with independent developed and chord readback. The exact ordered metric Law and qualified material E remain held. AT REST YELLOW.
+
+- CR-207 · Gobbs [Receiving](gobbs-groundward-standing/cr207/receiving.md) · shared accepted Harbor/OAG, E25 turning and PINNING FROM.
+
+[CR-207 Worked Return](gobbs-groundward-standing/cr207/return.md) · [Signed evidence](gobbs-groundward-standing/cr207/evidence.json) · [Carry-forward ledger](gobbs-groundward-standing/cr207/carry-forward.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr207-conjoint-oag-terminal/return.json). Same current authorized clip and E14 source into the native OAG, recovered E25 terminal and computational signed turning TOWARD HERE. The physical PIN seat, support and E14/E25 material join remain held. AT REST YELLOW.
