@@ -1417,3 +1417,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-230
 
 - [Receiving](bill-xxii-janusite-atlas/cr230-xxv/receiving.md) · [B-first fixed Standing, signed surveyed Doors and reciprocal TWIST source Return](bill-xxii-janusite-atlas/cr230-xxv/source-return.md).
+
+### Bill Green XXV · CR-231
+
+- [Receiving](bill-xxii-janusite-atlas/cr231-xxv/receiving.md).
