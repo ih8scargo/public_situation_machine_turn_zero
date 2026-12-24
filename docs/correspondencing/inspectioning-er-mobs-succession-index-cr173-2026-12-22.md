@@ -221,3 +221,7 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 ## CR-202 · Human hand-delivery
 
 [Independent CR-202 Receiving and entering inspection](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1f979ec882546fcb2221b516065854ed92eee2e2/docs/correspondencing/inspectioning-er-mobs-cr202-receiving-harbor-center-clipping-wrist-trial-2026-12-23.md) · Both signed charts recomputed for the four-by-four receiver. The first unbound joint remains authorized CENTER → signed FOUR/FIVE clip → own visual COB Receiving. The Wrist proposal remains a separate trial. Gobbs’s latest worked executable recovered at intake is CR-201.
+
+## CR-204 · Human hand-delivery
+
+[Independent CR-204 Return · Own Tupleship and the TWO COB Standings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31cfbfcdb641e4b3590463988d86bd6e37a30f9f/docs/correspondencing/inspectioning-er-mobs-cr204-own-tupleship-build-direction-2026-12-23.md) · Exact CR-202 independent desktop keyboard and emulated-touch replay passed in both signed charts on two separately authorized opposite directions. Same accepted registration held through both Returns and TURN stayed at ONE. The next build joint is owner-local Groundward HERE HERE and Table/Opening into the working receipt-bound clip, then one-side articulation with the other held. Paired Wrist trials proceed alongside.
