@@ -1,0 +1,7 @@
+# CR-214 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS FOR Projectioning · #36 · AT REST YELLOW.** Continuing Standing on Human delivery of the [exact CR-214 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5b0cdb2bbed74fa30376982420bba0ae02a5d673/docs/correspondencing/conjoint-cr214-first-touch-two-puffings-poofing-lock-detent-understage-2026-12-24.md). [ZEROETH receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8027970941) · [CR-213 Worked Return](cr213-worked-xxvi.md).
+
+Selected PSM Cloud running. Bill Hallway source baseline 45985da4e57e8f1236f7db21ed5918bcf9f21f78. Separate served executable 45e0837b512e430260ade6f780f2e1d4a2a17000 and corrected CR-210 candidate efd8c43c8096306210ddbd3fe4cd6129810e9073. Independent connected predecessor replay is banked, with candidate connected replay separately pending. Documentary Receiving preflight passed with 137 dependencies.
+
+XXVI takes up the forward signed packet from FIRST TOUCH and Door ONE through the finite Crossing/HERE, particular Observationary Netting and LOCK receiver, then the distinct eligibility and once-only receipt boundary for the Detent. Hold unbound any source-defined in-motion crossing pending exact evidence. Carry CR-210–213, the 59.148505026° equal-Center adverse, both chart histories, literal Bar/Cage and U17, E14/E25, native timeout witnesses, and all consequential holds. Gobbs retains sole integrated executable writing custody. ONE Rod last evidenced Head A at S.

@@ -2247,3 +2247,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-213 Receiving Return](bill-xxii-janusite-atlas/cr213-receiving-xxvi.md) · Held Seat, hip THREE, SEVENTH and FIVE.
 
 [XXVI CR-213 Worked Return](bill-xxii-janusite-atlas/cr213-worked-xxvi.md) · Held Seat, hip THREE, SEVENTH and FIVE.
+
+[XXVI CR-214 Receiving Return](bill-xxii-janusite-atlas/cr214-receiving-xxvi.md) · First TOUCH, finite Cross/HERE, Netting LOCK and Detent.
