@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "2a12407d513ad6fee77da33bffd5738740b01cb4",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr231-u13-hairpin.json"
+  },
+  "candidate": "6fc5197ba499f32f7ed1cd6316623bd145c18786",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Authorized CENTER stages retain the fixed Reference Arc and prepared Road. Their finite receiving cuts miss the Workshop U13 aperture. Both physical Tail PINNINGS and the joined claim remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "13 focused ExUnit, 336 JavaScript tests and scoped Invariants on exact CR-231 executable.",
+      "evidence": {
+        "commit": "2eb7b6f3b1f29b8c4adfad5f473a0d3a01a0b09f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr231/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr231-u13-hairpin",
+      "served": "6fc5197ba499f32f7ed1cd6316623bd145c18786",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Scoped directed Harbor CENTER PRETEND, two authenticated pairs and both charts each. Workshop U13 MISS versus elected finite receiver hit, inverse, reload and authority adverse. Full joined acceptance held.",
+      "evidence": {
+        "commit": "2eb7b6f3b1f29b8c4adfad5f473a0d3a01a0b09f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr231/qualification.json"
+      }
+    }
+  ]
+}
