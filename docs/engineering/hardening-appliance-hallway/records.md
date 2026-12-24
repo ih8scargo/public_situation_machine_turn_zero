@@ -1307,6 +1307,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE · Head A at S · [CR-225 Toe, Hailing and Lanterning Return](earline-head-cr225-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-226 directed YT and Understage Return](earline-head-cr226-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-227 Two Incidences and PRETEND THREE Return](earline-head-cr227-return.md).
+- EARLINE FROM HERE · Head A at S · [CR-227 continuing Two Continuity Lines Evaluationing](earline-head-cr227-continuity-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-211 Receiving Return](earline-head-cr211-receiving.md).
 - EARLINE FROM HERE · Head A at S · [CR-211 finite occupied section source Return](earline-head-cr211-source-return.md).
 - EARLINE FROM HERE · Head A at S · [Standing-Down Handoff after CR-211](earline-head-standing-down-cr211.md).
