@@ -1,0 +1,7 @@
+# CR-204 · Bill Green XXVI · ZEROETH Receiving
+
+ONE Flag OVER ACROSS takes up two independently addressed COB Standings, two provisional Wrist trials and the Groundward FROM to whole FIVE TOWARD relation. Carry the served CR-202 authorized clip and same registration through both ordinary Returns at TURN 1, the separate guarded material fixture, and the full CR-203 two-square commission. The entering served source is Gobbs’s `41d0ab63e94fcb0298da8241613aea6857cec0e9` unless a newer qualifying seal is read.
+
+XXVI furnishes signed sections into the existing Atlas and the assigned XT route. The two 1.5-EX-TENT halves are a separate comparison for each owner. The Dollop source, native Opening-to-PRETENDING-Table edge, same-owner Wrist and any simultaneous installation must earn their own evidence. Human STOP carries.
+
+[Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb4412a06fce8ead29e292a8b2ddb3f6991e7769/docs/correspondencing/conjoint-cr204-two-cob-standings-paired-wrist-three-half-here-half-projectioning-2026-12-23.md) · [CR-203 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c67e7ae8b70bdf6f924696dfe9b0a607e6c720b8/docs/correspondencing/conjoint-cr203-here-here-groundward-standing-square-five-over-across-2026-12-23.md) · [Gobbs worked executable](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8018792302)

@@ -2175,3 +2175,7 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr202-xxvi.md) carries the worked ordinary CR-201 receipt/Return and takes up the four-corner Harbor Purchasing Surfacing and provisional two-leg Table/Wrist comparison.
 
 [Worked Return and directed Arrow](bill-xxii-janusite-atlas/cr202-harbor-clip-wrist-xxvi.md) · [Signed source Platings](bill-xxii-janusite-atlas/cr202-harbor-plates.svg) · [Signed evidence](bill-xxii-janusite-atlas/cr202-harbor-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr202-harbor-clip-wrist/return.json). Four ordered 4-EX-TENT edges retain the 16-square-EX-TENT Harbor. The candidate CENTER ray misses finite Monitor and comparable Slate sections. The two-leg Wrist controls meet the Table at its bore. Same-receipt visual linkage, owner-bound installed Wrist and onward release remain held.
+
+## XXVI · CR-204 · Two COB Standings and paired Wrist trial
+
+[ZEROETH Receiving](bill-xxii-janusite-atlas/receiving-cr204-xxvi.md) carries the served Harbor CENTER clip and the CR-203 independent Groundward FROM and whole FIVE TOWARD into the paired HALF HERE and reserved HALF Projectioning inquiry.
