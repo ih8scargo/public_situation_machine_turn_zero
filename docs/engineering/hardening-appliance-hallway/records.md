@@ -2259,3 +2259,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-216 Receiving Return](bill-xxii-janusite-atlas/cr216-receiving-xxvi.md) · NINTH Annex, twenty Motor faces and FOUR Roller Feet under Registrationing HOLD.
 
 [XXVI CR-216 Worked Return](bill-xxii-janusite-atlas/cr216-worked-xxvi.md) · NINTH Annex, twenty Motor faces and FOUR Roller Feet under Registrationing HOLD.
+
+[XXVI CR-217 Receiving Return](bill-xxii-janusite-atlas/cr217-receiving-xxvi.md) · DOWN UNDER last-edge Detent, axle and Netting Registrationing.

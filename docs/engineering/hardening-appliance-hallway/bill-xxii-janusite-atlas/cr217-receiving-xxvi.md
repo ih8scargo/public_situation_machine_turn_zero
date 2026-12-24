@@ -1,0 +1,7 @@
+# CR-217 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS FOR Projectioning · #36 · AT REST YELLOW.** Human-delivered [exact CR-217 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/543498efb6ac94180fe04d7902edc2bb62f66748/docs/correspondencing/conjoint-cr217-there-here-engagingmenting-down-under-detent-netting-groundward-2026-12-24.md). [ZEROETH receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8029556146) · [CR-216 Worked Return](cr216-worked-xxvi.md).
+
+Selected PSM Cloud running. Bill Hallway baseline 90f7e2cd16efcb2695a9d0e5d1746744b788f2a5. Gobbs exact CR-215 candidate adfc2c09916b520b063cf6e73173a5662fa71918 retains separately scoped own-root browser and authorized directed native CENTER results. Common E/Cross and occupied material fit remain held. Documentary Receiving preflight passed with 137 dependencies.
+
+XXVI takes up the signed source crosswalk for the elected OVER ACROSS threshold and DOWN UNDER last-edge classifier, distinguished from the acquired receipt. Recover Netting File File → own Groundward File, the central axle and eight appointed three-extent source points where evidenced, and separate FT/TF and peer direction. No prescribed square dimensions. Carry CR-215 FIRST and the Human HOLD, CR-216 inventory and all prior material, hardware and authorization holds. Gobbs sole integrated writer. ONE Rod last evidenced Head A at S.
