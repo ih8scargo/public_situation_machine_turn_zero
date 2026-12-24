@@ -14,6 +14,9 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-212 · Independent Interim Worked Return](inspectioning-er-mobs-cr212-independent-interim-worked-return.md) · Exact CR-210 candidate native B correction and scoped /01 controls verified. Two-depth source matrix furnished; candidate connected and occupied support remain pending. AT REST YELLOW.
 
 
+[CR-213 · Independent Interim Worked Return](inspectioning-er-mobs-cr213-independent-interim-worked-return.md) · Held Seat, signed UP and once-only SEVENTH transfer independently checked; two-depth matrix furnished. Candidate connected and occupied support remain pending. AT REST YELLOW.
+
+
 ## Incoming Human Appointmenting · CR-213
 
 [Inspectioning-er Mobs · CR-213 Receiving Return](inspectioning-er-mobs-receiving-cr213.md) · Held Seat, hip–sacral THREE, SEVENTH and Wrist/FIVE two-depth source comparison received. Consequential holds carry.
