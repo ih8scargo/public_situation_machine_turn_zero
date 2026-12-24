@@ -1,0 +1,97 @@
+{
+  "candidate": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+  "packet": "d40df64576231b7e7dd6985d3e42f365110a5a52",
+  "packetReceipt": 8049203275,
+  "historicalU13": {
+    "forward": {
+      "t": 0.6,
+      "p": [
+        15.0,
+        3.0,
+        0.0
+      ],
+      "B": [
+        18.0,
+        5.02,
+        -2.6
+      ],
+      "uv": [
+        0.4999999999999997,
+        0.5
+      ],
+      "denominator": 5,
+      "strictInterior": true
+    },
+    "reverse": {
+      "t": 0.4,
+      "p": [
+        15.0,
+        3.0,
+        0.0
+      ],
+      "B": [
+        18.0,
+        5.02,
+        -2.6
+      ],
+      "uv": [
+        0.4999999999999997,
+        0.5
+      ],
+      "denominator": -5,
+      "strictInterior": true
+    },
+    "boundary": {
+      "t": 0.6,
+      "p": [
+        16.2,
+        3.0,
+        0.0
+      ],
+      "B": [
+        19.2,
+        5.02,
+        -2.6
+      ],
+      "uv": [
+        0.9999999999999994,
+        0.5
+      ],
+      "denominator": 5,
+      "strictInterior": false
+    }
+  },
+  "sourceLines": {
+    "lib/public_situation_machine_turn_zero/grounding.ex": [
+      1159,
+      1295
+    ],
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex": [
+      2060,
+      2071
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/en_furnishing.ex": [
+      37
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/re_seating_through_six.ex": [
+      90,
+      149
+    ],
+    "lib/public_situation_machine_turn_zero/architecture/directed_harbor.ex": [
+      98,
+      197
+    ]
+  },
+  "sharedApertureIdentity": null,
+  "changedConsolingSurfacing": null,
+  "joinedConnected": "unexecuted",
+  "nativeWitness": {
+    "tests": 8,
+    "failures": 0,
+    "seed": 255475,
+    "paths": [
+      "test/public_situation_machine_turn_zero/architecture/en_furnishing_test.exs",
+      "test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs"
+    ]
+  }
+}
