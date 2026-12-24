@@ -9,7 +9,7 @@ const route="http://127.0.0.1:"+process.env.GOBBS_EMBODIED_PORT+"/machine/at-res
 assert.match(route,/^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 const fixture=JSON.parse(readFileSync(join(scratch,"browser-fixture.json"),"utf8"))
 const results=[]
-for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]) {
+for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],["elector",1280,920,false]]) {
   const profile=mkdtempSync(join(scratch,"chromium-"))
   const chrome=spawn(process.env.GOBBS_EMBODIED_CHROMIUM??"chromium",[
     "--headless=new","--no-sandbox","--disable-background-networking","--no-first-run",
@@ -71,7 +71,8 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
       await until("!!document.querySelector('.phx-connected #steward-authenticated')")
     }
     await signIn()
-    await until(app+"?.context?.standing?.turn === 1")
+    const elected = side === "elector"
+    await until(app+"?.context?.standing?.turn === "+(elected ? 0 : 1))
     assert.equal(await evaluate(query("#at-rest")+".dataset.build"),fixture.build)
     await open("#at-rest-things")
     await activate("#at-rest-choice-ninth-perch")
@@ -106,7 +107,7 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
       return {turn: x.standing.turn, sequence: x.standing.sequence, acquired: x.restep.acquired}
     })()`)
     const before = await context()
-    assert.equal(before.turn,1)
+    assert.equal(before.turn,elected ? 0 : 1)
     const enter = async () => {
       await evaluate(`(() => {
         const input = ${query(invitation)}
@@ -117,6 +118,11 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
       await until(`!${query(plate)}.hidden && !${query(receive)}.hidden`)
     }
 
+    if (elected) {
+      await open("#at-rest-native-iii")
+      await keyboard('[data-native-iii="material-lock"]')
+      await until(`Boolean(${app}?.context?.restep?.token)`)
+    }
     await open("#at-rest-understage")
     await until("!document.querySelector('[data-docent-furnishing]').hidden")
     const netting = "[data-en-netting]"
@@ -159,6 +165,28 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]
     if (touch) await press(pad)
     else await keyboard(cob("tap"))
     await until(`${query(status)}.textContent.includes("Fresh tap recorded")`)
+    if (elected) {
+      assert.equal(await evaluate(query(cob("sweep"))+".disabled"),false)
+      const handoff = await evaluate(app+".docenting.furnishing.embodied.handoff")
+      assert.ok(handoff)
+      await keyboard(cob("sweep"))
+      await until(`${app}?.context?.restep?.acquired?.turn === 1`)
+      const acquired = await context()
+      assert.ok(acquired.acquired.saved_rooming.pending)
+      const refused = await evaluate(`new Promise(resolve => {
+        const aperture = ${app};
+        aperture.sendPreference("at-rest-native-iii", {
+          action:"restep-sweep", face:"A", from:[300,0], toward:[300,54],
+          embodied_contact:${JSON.stringify(handoff)}
+        }, reply => resolve(Boolean(reply.refusal) && reply.context.standing.turn === 1))
+      })`)
+      assert.equal(refused,true)
+      assert.deepEqual(await context(),acquired)
+      assert.equal(exceptions.length,0)
+      results.push({side,width,height,keyboard:true,embodiedContact:true,previousTurn:0,acquiredTurn:1,replayRefused:true})
+      ws.close()
+      continue
+    }
     assert.equal(await evaluate(query(cob("sweep"))+".disabled"),true)
 
     await regard(cob("receive"))

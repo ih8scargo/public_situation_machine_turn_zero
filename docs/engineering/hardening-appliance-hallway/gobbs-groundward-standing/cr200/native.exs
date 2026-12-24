@@ -398,7 +398,22 @@ write = fn name, payload ->
   File.rename!(path <> ".next", path)
 end
 
-write.("browser-fixture.json", %{a: a.name, b: b.name, build: build, openings: openings})
+election_file = Path.join(scratch, "election-fixture.json")
+System.put_env("PSM_CR173_RESOUNDING_FIXTURE", election_file)
+Code.require_file("test/browser/gobbs_cr173_pedal_fixture.exs")
+elector_name = election_file |> File.read!() |> Jason.decode!() |> Map.fetch!("keyboard")
+
+%{acquired: nil, prepared: %{preceding: 0}} =
+  AtRestRestep.read(cards.(login.(elector_name)), holding, nil)
+
+write.("browser-fixture.json", %{
+  a: a.name,
+  b: b.name,
+  elector: elector_name,
+  build: build,
+  openings: openings
+})
+
 browser_path = Path.join(scratch, "browser-done.json")
 
 true =
@@ -444,6 +459,16 @@ accepted =
 
 ^before = Enum.map([login.(entering["a"]), login.(entering["b"]), foreign], cards)
 
+%{acquired: %{turn: 1, saved_rooming: %{"pending" => pending}}} =
+  AtRestRestep.read(cards.(login.(elector_name)), holding, nil)
+
+true = is_binary(pending)
+
+File.write!(
+  Path.join(scratch, "election-passed"),
+  "one ordinary embodied TURN; native adverse and replay controls passed"
+)
+
 write.("native-result.json", %{
   executable: build,
   both_directions: accepted,
@@ -456,13 +481,6 @@ write.("native-result.json", %{
   preview_read_only: true,
   studies: studies,
   embodied: embodied,
+  ordinary_embodied_election: %{previous_turn: 0, accepted_turn: 1, signed_pending_receipt: true},
   analytical_plane_controls: plane_controls
 })
-
-System.put_env("PSM_CR173_RESOUNDING_FIXTURE", Path.join(scratch, "election-fixture.json"))
-Code.require_file("test/browser/gobbs_cr173_pedal_fixture.exs")
-
-File.write!(
-  Path.join(scratch, "election-passed"),
-  "single qualified native TURN; repeat and invalid guards refused"
-)
