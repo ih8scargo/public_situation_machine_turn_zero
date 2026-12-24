@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "992e8ac2e117058156b138ab973df8e05966007b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr223-folding-regarding.json"
+  },
+  "candidate": "e8ed20513b5705abfa247ed3e1068d536d073c60",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The current directed staged source retains its File while the signed structural .01 comparison and fixed Gallery plan read through the same authenticated receiver."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "Prepared Workshop pivot, upper rail, machine Wrist reference and unapplied 180-degree study carry in the existing Purchasing and staged Harbor. Actual fitted fold, work outcome and consequential RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "15 focused ExUnit, 336 JavaScript, native ±chart comparison, fixed Gallery pivot/Return, rail and pivot inverse and negative support. Native FOUR-A condition refuses an acquired course.",
+      "evidence": {
+        "commit": "6efb4039a361232ba7d83c098661c59ba630c0e8",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr223/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr223-folding-regarding",
+      "served": "e8ed20513b5705abfa247ed3e1068d536d073c60",
+      "check": "test/browser/cr223_folding_regarding.mjs",
+      "covers": [
+        "AC-20",
+        "AC-47"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact connected stage for two authenticated directed pairs and both charts. Stage reads distinct structural .01 endpoints, fixed Stanchion and invariant Gallery survey, prepared rail and negative support, held fold/half-turn, qualified shared study, withdrawal and exact source reload at recipient TURN 0.",
+      "evidence": {
+        "commit": "6efb4039a361232ba7d83c098661c59ba630c0e8",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr223/qualification.json"
+      }
+    }
+  ]
+}
