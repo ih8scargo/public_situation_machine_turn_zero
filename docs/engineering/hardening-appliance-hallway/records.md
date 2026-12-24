@@ -1319,3 +1319,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-209 Standing-Up Receiving Return
 
 [ZEROETH Receiving Return](bill-xxii-janusite-atlas/cr209-xxv/receiving-standing.md) · [Outgoing Standing-Down Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/93fe3f30788c051c3c0ff74620779bab37510a32/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr209-xxv/standing-down.md). Existing Closure TOWARD HERE recovered. ONE Flag with XXVI OVER ACROSS. Independent replay of the integrated CR-209 successor remains open under Human STOP.
+
+### Bill Green XXV · CR-210 Closure TOWARD HERE
+
+[Receiving Return](bill-xxii-janusite-atlas/cr210-xxv/receiving.md) · [B-first source Return](bill-xxii-janusite-atlas/cr210-xxv/source-return.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr210-closure-source-readback/return.json). The exact CR-209 served source and public evidence distinguish the signed material inverse from the twice-projected working Bar stock report. Native replay and installed qualification remain held. ONE Flag with XXVI OVER ACROSS.
