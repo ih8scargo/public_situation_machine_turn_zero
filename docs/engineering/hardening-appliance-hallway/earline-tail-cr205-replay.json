@@ -1,0 +1,3837 @@
+{
+  "build": "7909b9a5871bb8f10312d5006303f47d8e384923",
+  "inverse": {
+    "corner_max": 2.220446049250313E-16,
+    "rooming_table_max": 8.881784197001252E-16
+  },
+  "e": {
+    "source_display": {
+      "path": "assets/js/workshop/inspection.js",
+      "bitmap": [
+        "11111",
+        "11000",
+        "11000",
+        "11110",
+        "11000",
+        "11000",
+        "11111"
+      ]
+    },
+    "ordinary_letter_registry": [
+      "C",
+      "I",
+      "T",
+      "M",
+      "W",
+      "V",
+      "R"
+    ],
+    "registered_lexical_source_count": 2,
+    "oag_functional_refusal": {
+      "A": {
+        "binding": null,
+        "source": "1782ba199180b277d5523bf4a90ac797ee473cd5",
+        "segment_addresses": null,
+        "lexical_address": 14,
+        "first_required": "Two ordered E segments attached to this Road occurrence and the retained Bar pivot"
+      },
+      "B": {
+        "binding": null,
+        "source": "1782ba199180b277d5523bf4a90ac797ee473cd5",
+        "segment_addresses": null,
+        "lexical_address": 14,
+        "first_required": "Two ordered E segments attached to this Road occurrence and the retained Bar pivot"
+      }
+    },
+    "selected_acquired_e": null
+  },
+  "frames": {
+    "A": {
+      "monitor": {
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "center": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ]
+      },
+      "rooming": [
+        {
+          "id": "ROOMING/01",
+          "table": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "floor": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              5.717356518251885,
+              0,
+              0.9430402395075528
+            ],
+            [
+              6.294243704427226,
+              0,
+              0.23795590084880286
+            ],
+            [
+              6.826163448243326,
+              0,
+              -0.41216823048198653
+            ],
+            [
+              2.534941632722929,
+              0,
+              2.003845201350538
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "bearing": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "threshold_source": "responsive-registration.json#/doors/0/threshold",
+          "floor_source": "responsive-registration.json#/floor/0",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            5.321871897609963,
+            1.63,
+            -1.1002866292282119
+          ],
+          "table_path_inverse": 0.0,
+          "azimuth_a": 50.71059313749964,
+          "native_pocket_keys": [
+            "rooming:pretend/01/pocketing/01",
+            "rooming:pretend/01/pocketing/02"
+          ],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/02",
+          "table": [
+            1.480484634122634,
+            1.025,
+            -0.33603456263259623
+          ],
+          "floor": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              2.534941632722929,
+              0,
+              2.003845201350538
+            ],
+            [
+              4.056200738496239,
+              0,
+              1.4967588327594352
+            ],
+            [
+              4.85309470885867,
+              0,
+              1.2311275093052914
+            ],
+            [
+              -1.0934877303550268,
+              0,
+              -0.011948889248326822
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "bearing": [
+            0.31622776601683794,
+            0,
+            0.9486832980505138
+          ],
+          "threshold_source": "responsive-registration.json#/doors/1/threshold",
+          "floor_source": "responsive-registration.json#/floor/1",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            3.948683298050514,
+            1.63,
+            -0.15395010584845892
+          ],
+          "table_path_inverse": 0.0,
+          "azimuth_a": 18.43494882292201,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/03",
+          "table": [
+            -0.06248861483570689,
+            1.025,
+            -2.675449899160662
+          ],
+          "floor": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              -1.0934877303550268,
+              0,
+              -0.011948889248326822
+            ],
+            [
+              0.39889646060724687,
+              0,
+              0.8171534390640474
+            ],
+            [
+              1.1331885725493385,
+              0,
+              1.2250935012540982
+            ],
+            [
+              -2.093978114152094,
+              0,
+              -5.014400808233659
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "bearing": [
+            -0.48564293117863205,
+            0,
+            0.8741572761215377
+          ],
+          "threshold_source": "responsive-registration.json#/doors/2/threshold",
+          "floor_source": "responsive-registration.json#/floor/2",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            1.543071206464104,
+            1.63,
+            -0.37752817163538666
+          ],
+          "table_path_inverse": 2.220446049250313E-16,
+          "azimuth_a": -29.054604099077146,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/04",
+          "table": [
+            1.1129181310567142,
+            1.025,
+            -5.4207221153639455
+          ],
+          "floor": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              -2.093978114152094,
+              0,
+              -5.014400808233659
+            ],
+            [
+              -1.5930398849362701,
+              0,
+              -2.50970966215454
+            ],
+            [
+              -1.4283023314201957,
+              0,
+              -1.6860218945741672
+            ],
+            [
+              2.432732507322237,
+              0,
+              -8.24776553785818
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "bearing": [
+            -0.9805806756909202,
+            0,
+            0.19611613513818404
+          ],
+          "threshold_source": "responsive-registration.json#/doors/3/threshold",
+          "floor_source": "responsive-registration.json#/floor/3",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            0.05825797292723944,
+            1.63,
+            -2.411651594585448
+          ],
+          "table_path_inverse": 4.440892098500626E-16,
+          "azimuth_a": -78.69006752597979,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/05",
+          "table": [
+            3.8502485791445116,
+            1.025,
+            -5.9720416838879675
+          ],
+          "floor": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              2.432732507322237,
+              0,
+              -8.24776553785818
+            ],
+            [
+              0.6680723667989854,
+              0,
+              -6.9872940089130005
+            ],
+            [
+              -0.015463749014672012,
+              0,
+              -6.49905392618896
+            ],
+            [
+              6.118013230111298,
+              0,
+              -6.668359513805726
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "bearing": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "threshold_source": "responsive-registration.json#/doors/4/threshold",
+          "floor_source": "responsive-registration.json#/floor/4",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            1.2562854188427106,
+            1.63,
+            -5.441200413620205
+          ],
+          "table_path_inverse": 4.440892098500626E-16,
+          "azimuth_a": -144.46232220802563,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/06",
+          "table": [
+            5.613721405799577,
+            1.025,
+            -4.604786564968698
+          ],
+          "floor": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              6.118013230111298,
+              0,
+              -6.668359513805726
+            ],
+            [
+              5.198069686071755,
+              0,
+              -7.0626210326798144
+            ],
+            [
+              4.425987860856586,
+              0,
+              -7.393513243486316
+            ],
+            [
+              7.723150987287433,
+              0,
+              -4.146000181100371
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "bearing": [
+            0.39391929857916763,
+            0,
+            -0.9191450300180578
+          ],
+          "threshold_source": "responsive-registration.json#/doors/5/threshold",
+          "floor_source": "responsive-registration.json#/floor/5",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            4.181757895737503,
+            1.63,
+            -5.757435090054173
+          ],
+          "table_path_inverse": 4.440892098500626E-16,
+          "azimuth_a": 156.80140948635182,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/07",
+          "table": [
+            6.05885208006253,
+            1.025,
+            -2.774932427980235
+          ],
+          "floor": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              7.723150987287433,
+              0,
+              -4.146000181100371
+            ],
+            [
+              7.1063305502888205,
+              0,
+              -5.115289439241047
+            ],
+            [
+              6.655355136846566,
+              0,
+              -5.823965088936018
+            ],
+            [
+              7.453405252900157,
+              0,
+              -1.1787971028403352
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "bearing": [
+            0.8436614877321074,
+            0,
+            -0.5368754921931592
+          ],
+          "threshold_source": "responsive-registration.json#/doors/6/threshold",
+          "floor_source": "responsive-registration.json#/floor/6",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            5.530984463196322,
+            1.63,
+            -4.610626476579478
+          ],
+          "table_path_inverse": 4.440892098500626E-16,
+          "azimuth_a": 122.47119229084849,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/08",
+          "table": [
+            5.390253923717347,
+            1.025,
+            -1.0785856211109275
+          ],
+          "floor": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              7.453405252900157,
+              0,
+              -1.1787971028403352
+            ],
+            [
+              7.543083736413579,
+              0,
+              -2.1652604214879787
+            ],
+            [
+              7.6191337630892955,
+              0,
+              -3.0018107149208504
+            ],
+            [
+              5.717356518251885,
+              0,
+              0.9430402395075528
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "bearing": [
+            0.9958932064677039,
+            0,
+            0.09053574604251853
+          ],
+          "threshold_source": "responsive-registration.json#/doors/7/threshold",
+          "floor_source": "responsive-registration.json#/floor/7",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            5.987679619403112,
+            1.63,
+            -2.7283927618724446
+          ],
+          "table_path_inverse": 0.0,
+          "azimuth_a": 84.8055710922652,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        }
+      ],
+      "crossing": {
+        "source": "CardThreshold.source/0 · historical HERE frame",
+        "common_square_binding": null,
+        "center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "diagonals": {
+          "b": {
+            "chord": 5.65685424949238,
+            "halves": [
+              {
+                "from": [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "direction": [
+                  2.0,
+                  -1.0260882046863022,
+                  -1.7167244963020827
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "extent": 2.82842712474619
+              },
+              {
+                "from": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "direction": [
+                  2.0,
+                  -1.0260882046863025,
+                  -1.7167244963020827
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "extent": 2.82842712474619
+              }
+            ],
+            "unit_diagonal": 1.4142135623730951
+          },
+          "a": {
+            "chord": 5.65685424949238,
+            "halves": [
+              {
+                "from": [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "direction": [
+                  2.0,
+                  1.0260882046863025,
+                  1.7167244963020827
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "extent": 2.82842712474619
+              },
+              {
+                "from": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "direction": [
+                  2.0,
+                  1.0260882046863022,
+                  1.7167244963020827
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "extent": 2.82842712474619
+              }
+            ],
+            "unit_diagonal": 1.4142135623730951
+          }
+        },
+        "entrances": [
+          {
+            "local": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "from": [
+              1.0,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "direction": [
+              2.0,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "corner": "lower-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "local": [
+              0.0,
+              3.9999999999999987,
+              2.220446049250313E-16
+            ],
+            "from": [
+              1.0,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "direction": [
+              2.0,
+              -1.0260882046863022,
+              -1.7167244963020827
+            ],
+            "corner": "upper-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "local": [
+              4.0,
+              3.9999999999999987,
+              2.220446049250313E-16
+            ],
+            "from": [
+              5.0,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "direction": [
+              -2.0,
+              -1.0260882046863022,
+              -1.7167244963020827
+            ],
+            "corner": "upper-right",
+            "inverse_residual": 0.0
+          },
+          {
+            "local": [
+              4.0,
+              0.0,
+              0.0
+            ],
+            "from": [
+              5.0,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "direction": [
+              -2.0,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "corner": "lower-right",
+            "inverse_residual": 0.0
+          }
+        ],
+        "edge_extent": 4
+      },
+      "ground": {
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "corners": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -1
+          ],
+          [
+            5,
+            0,
+            -5
+          ],
+          [
+            1,
+            0,
+            -5
+          ]
+        ],
+        "center": [
+          3,
+          0,
+          -3
+        ]
+      },
+      "distinct_native_frames": {
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "monitor": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        "staging": [
+          3.0,
+          3.8142135623730935,
+          0.41421356237309603
+        ]
+      },
+      "native_square_comparators": [
+        {
+          "id": "grounded-HERE",
+          "source": "lawful-relationings.json#/squares",
+          "parallel": null,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "slots": [
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  0.0,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "slot": 1,
+              "corner": [
+                1,
+                0,
+                -1
+              ],
+              "half_diagonal": [
+                -2.0,
+                0.0,
+                2.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  0.0,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  0.0,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "slot": 2,
+              "corner": [
+                5,
+                0,
+                -1
+              ],
+              "half_diagonal": [
+                2.0,
+                0.0,
+                2.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  0.0,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  0.0,
+                  -5.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "slot": 3,
+              "corner": [
+                5,
+                0,
+                -5
+              ],
+              "half_diagonal": [
+                2.0,
+                0.0,
+                -2.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  0.0,
+                  -5.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  0.0,
+                  -5.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "slot": 4,
+              "corner": [
+                1,
+                0,
+                -5
+              ],
+              "half_diagonal": [
+                -2.0,
+                0.0,
+                -2.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  0.0,
+                  -5.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            }
+          ],
+          "corners": [
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              5,
+              0,
+              -1
+            ],
+            [
+              5,
+              0,
+              -5
+            ],
+            [
+              1,
+              0,
+              -5
+            ]
+          ],
+          "center": [
+            3.0,
+            0.0,
+            -3.0
+          ],
+          "native_placed_center": [
+            3,
+            0,
+            -3
+          ],
+          "placed_to_source_center": 0.0,
+          "edge_extents": [
+            4.0,
+            4.0
+          ],
+          "rectangle_center_hit": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              3.0,
+              0.0,
+              -3.0
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "translated_plane_miss": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              7.0,
+              0.0,
+              -3.0
+            ],
+            "inside": false,
+            "uv": [
+              1.5,
+              0.5
+            ]
+          },
+          "backwards_plane_cut": {
+            "signed": 1.0,
+            "parameter": -1.0,
+            "point": [
+              3.0,
+              0.0,
+              -3.0
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        {
+          "id": "constitutional:HERE",
+          "source": "lawful-relationings.json#/squares",
+          "parallel": null,
+          "office": "UP OVER ACROSS FROM HERE",
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5130441023431512,
+              0.8583622481510416
+            ],
+            [
+              0.0,
+              -0.8583622481510416,
+              0.5130441023431512
+            ]
+          ],
+          "slots": [
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  1.0,
+                  0.7239117953136973,
+                  -3.8042244963020826
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  -2.847966875347559E-17
+                ]
+              },
+              "slot": 1,
+              "corner": [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "half_diagonal": [
+                -2.0,
+                -1.0260882046863022,
+                -1.7167244963020827
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  5.0,
+                  0.7239117953136973,
+                  -3.8042244963020826
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  -2.847966875347559E-17
+                ]
+              },
+              "slot": 2,
+              "corner": [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "half_diagonal": [
+                2.0,
+                -1.0260882046863022,
+                -1.7167244963020827
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  5.0,
+                  2.7760882046863022,
+                  -0.3707755036979171
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "slot": 3,
+              "corner": [
+                5,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "half_diagonal": [
+                2.0,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  1.0,
+                  2.7760882046863022,
+                  -0.3707755036979171
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "slot": 4,
+              "corner": [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "half_diagonal": [
+                -2.0,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            }
+          ],
+          "corners": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "center": [
+            3.0,
+            1.7499999999999998,
+            -2.0875
+          ],
+          "native_placed_center": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "placed_to_source_center": 2.220446049250313E-16,
+          "edge_extents": [
+            4.0,
+            3.999999999999999
+          ],
+          "rectangle_center_hit": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              3.0,
+              1.7499999999999998,
+              -2.0875
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "translated_plane_miss": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              7.0,
+              1.7499999999999998,
+              -2.0875
+            ],
+            "inside": false,
+            "uv": [
+              1.5,
+              0.5
+            ]
+          },
+          "backwards_plane_cut": {
+            "signed": 1.0,
+            "parameter": -1.0,
+            "point": [
+              3.0,
+              1.7499999999999998,
+              -2.0875
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        {
+          "id": "monitor-FOUR-projected-HERE",
+          "source": "lawful-relationings.json#/squares",
+          "parallel": null,
+          "office": "HERE HERE · transverse purchase",
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "slots": [
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "slot": 1,
+              "corner": [
+                1,
+                0.3999999999999999,
+                -1
+              ],
+              "half_diagonal": [
+                -2.0,
+                -2.0000000000000004,
+                0.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "slot": 2,
+              "corner": [
+                5,
+                0.3999999999999999,
+                -1
+              ],
+              "half_diagonal": [
+                2.0,
+                -2.0000000000000004,
+                0.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  4.4,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "slot": 3,
+              "corner": [
+                5,
+                4.4,
+                -1
+              ],
+              "half_diagonal": [
+                2.0,
+                2.0,
+                0.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  4.4,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  4.4,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "slot": 4,
+              "corner": [
+                1,
+                4.4,
+                -1
+              ],
+              "half_diagonal": [
+                -2.0,
+                2.0,
+                0.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  4.4,
+                  -1.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            }
+          ],
+          "corners": [
+            [
+              1,
+              0.3999999999999999,
+              -1
+            ],
+            [
+              5,
+              0.3999999999999999,
+              -1
+            ],
+            [
+              5,
+              4.4,
+              -1
+            ],
+            [
+              1,
+              4.4,
+              -1
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4000000000000004,
+            -1.0
+          ],
+          "native_placed_center": [
+            3,
+            2.4,
+            -1
+          ],
+          "placed_to_source_center": 4.440892098500626E-16,
+          "edge_extents": [
+            4.0,
+            4.0
+          ],
+          "rectangle_center_hit": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              3.0,
+              2.4000000000000004,
+              -1.0
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5000000000000001
+            ]
+          },
+          "translated_plane_miss": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              7.0,
+              2.4000000000000004,
+              -1.0
+            ],
+            "inside": false,
+            "uv": [
+              1.5,
+              0.5000000000000001
+            ]
+          },
+          "backwards_plane_cut": {
+            "signed": 1.0,
+            "parameter": -1.0,
+            "point": [
+              3.0,
+              2.4000000000000004,
+              -1.0
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5000000000000001
+            ]
+          }
+        },
+        {
+          "id": "field-side",
+          "source": "lawful-relationings.json#/squares",
+          "parallel": null,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -0.8583622481510415,
+              0.5130441023431513
+            ],
+            [
+              0.0,
+              -0.5130441023431513,
+              -0.8583622481510415
+            ]
+          ],
+          "slots": [
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  1.0,
+                  4.466724496302083,
+                  -2.1135882046863026
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "slot": 1,
+              "corner": [
+                1,
+                4.466724496302083,
+                -2.1135882046863026
+              ],
+              "half_diagonal": [
+                -2.0,
+                1.7167244963020831,
+                -1.0260882046863027
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  1.0,
+                  4.466724496302083,
+                  -2.1135882046863026
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  5.0,
+                  4.466724496302083,
+                  -2.1135882046863026
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "slot": 2,
+              "corner": [
+                5,
+                4.466724496302083,
+                -2.1135882046863026
+              ],
+              "half_diagonal": [
+                2.0,
+                1.7167244963020831,
+                -1.0260882046863027
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  5.0,
+                  4.466724496302083,
+                  -2.1135882046863026
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.4999999999999998,
+                "point": [
+                  5.0,
+                  1.0332755036979175,
+                  -0.061411795313697115
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "slot": 3,
+              "corner": [
+                5,
+                1.0332755036979173,
+                -0.06141179531369745
+              ],
+              "half_diagonal": [
+                2.0,
+                -1.7167244963020827,
+                1.0260882046863025
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  5.0,
+                  1.0332755036979173,
+                  -0.06141179531369745
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.4999999999999998,
+                "point": [
+                  1.0,
+                  1.0332755036979175,
+                  -0.061411795313697115
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "slot": 4,
+              "corner": [
+                1,
+                1.0332755036979173,
+                -0.06141179531369745
+              ],
+              "half_diagonal": [
+                -2.0,
+                -1.7167244963020827,
+                1.0260882046863025
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  1.0,
+                  1.0332755036979173,
+                  -0.06141179531369745
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            }
+          ],
+          "corners": [
+            [
+              1,
+              4.466724496302083,
+              -2.1135882046863026
+            ],
+            [
+              5,
+              4.466724496302083,
+              -2.1135882046863026
+            ],
+            [
+              5,
+              1.0332755036979173,
+              -0.06141179531369745
+            ],
+            [
+              1,
+              1.0332755036979173,
+              -0.06141179531369745
+            ]
+          ],
+          "center": [
+            3.0,
+            2.75,
+            -1.0875
+          ],
+          "native_placed_center": [
+            6,
+            3.9324999999999997,
+            -2.35
+          ],
+          "placed_to_source_center": 3.4629774039112644,
+          "edge_extents": [
+            4.0,
+            4.0
+          ],
+          "rectangle_center_hit": {
+            "signed": -2.0,
+            "parameter": 0.5000000000000001,
+            "point": [
+              3.0,
+              2.75,
+              -1.0875
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5000000000000001
+            ]
+          },
+          "translated_plane_miss": {
+            "signed": -2.0,
+            "parameter": 0.5000000000000001,
+            "point": [
+              7.0,
+              2.75,
+              -1.0875
+            ],
+            "inside": false,
+            "uv": [
+              1.5,
+              0.5000000000000001
+            ]
+          },
+          "backwards_plane_cut": {
+            "signed": 1.0,
+            "parameter": -1.0000000000000002,
+            "point": [
+              3.0,
+              2.75,
+              -1.0875
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5000000000000001
+            ]
+          }
+        }
+      ]
+    },
+    "B": {
+      "monitor": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "center": [
+          6.0,
+          4.02,
+          0.0
+        ]
+      },
+      "rooming": [
+        {
+          "id": "ROOMING/01",
+          "table": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "floor": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              8.717356518251885,
+              5.963040239507553,
+              0.3999999999999999
+            ],
+            [
+              9.294243704427226,
+              5.257955900848803,
+              0.3999999999999999
+            ],
+            [
+              9.826163448243326,
+              4.607831769518013,
+              0.3999999999999999
+            ],
+            [
+              5.534941632722929,
+              7.023845201350538,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "bearing": [
+            0.773957299203321,
+            0.6332377902572626,
+            0.0
+          ],
+          "threshold_source": "responsive-registration.json#/doors/0/threshold",
+          "floor_source": "responsive-registration.json#/floor/0",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            8.321871897609963,
+            3.9197133707717877,
+            -1.23
+          ],
+          "table_path_inverse": 0.0,
+          "azimuth_a": 50.71059313749964,
+          "native_pocket_keys": [
+            "rooming:pretend/01/pocketing/01",
+            "rooming:pretend/01/pocketing/02"
+          ],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/02",
+          "table": [
+            4.480484634122634,
+            4.683965437367403,
+            -0.625
+          ],
+          "floor": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              5.534941632722929,
+              7.023845201350538,
+              0.3999999999999999
+            ],
+            [
+              7.056200738496239,
+              6.516758832759435,
+              0.3999999999999999
+            ],
+            [
+              7.85309470885867,
+              6.251127509305291,
+              0.3999999999999999
+            ],
+            [
+              1.9065122696449732,
+              5.008051110751673,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "bearing": [
+            0.316227766016838,
+            0.948683298050514,
+            0.0
+          ],
+          "threshold_source": "responsive-registration.json#/doors/1/threshold",
+          "floor_source": "responsive-registration.json#/floor/1",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            6.948683298050514,
+            4.866049894151541,
+            -1.23
+          ],
+          "table_path_inverse": 0.0,
+          "azimuth_a": 18.43494882292201,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/03",
+          "table": [
+            2.937511385164293,
+            2.3445501008393377,
+            -0.625
+          ],
+          "floor": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              1.9065122696449732,
+              5.008051110751673,
+              0.3999999999999999
+            ],
+            [
+              3.3988964606072467,
+              5.837153439064047,
+              0.3999999999999999
+            ],
+            [
+              4.133188572549338,
+              6.245093501254098,
+              0.3999999999999999
+            ],
+            [
+              0.9060218858479061,
+              0.0055991917663407165,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "bearing": [
+            -0.4856429311786319,
+            0.8741572761215375,
+            0.0
+          ],
+          "threshold_source": "responsive-registration.json#/doors/2/threshold",
+          "floor_source": "responsive-registration.json#/floor/2",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            4.543071206464104,
+            4.642471828364613,
+            -1.23
+          ],
+          "table_path_inverse": 2.220446049250313E-16,
+          "azimuth_a": -29.054604099077146,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/04",
+          "table": [
+            4.112918131056714,
+            -0.400722115363946,
+            -0.625
+          ],
+          "floor": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              0.9060218858479061,
+              0.0055991917663407165,
+              0.3999999999999999
+            ],
+            [
+              1.4069601150637299,
+              2.5102903378454595,
+              0.3999999999999999
+            ],
+            [
+              1.5716976685798043,
+              3.3339781054258326,
+              0.3999999999999999
+            ],
+            [
+              5.432732507322237,
+              -3.227765537858181,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "bearing": [
+            -0.9805806756909203,
+            0.19611613513818416,
+            0.0
+          ],
+          "threshold_source": "responsive-registration.json#/doors/3/threshold",
+          "floor_source": "responsive-registration.json#/floor/3",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            3.0582579729272394,
+            2.6083484054145516,
+            -1.23
+          ],
+          "table_path_inverse": 4.440892098500626E-16,
+          "azimuth_a": -78.69006752597979,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/05",
+          "table": [
+            6.850248579144512,
+            -0.952041683887968,
+            -0.625
+          ],
+          "floor": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              5.432732507322237,
+              -3.227765537858181,
+              0.3999999999999999
+            ],
+            [
+              3.6680723667989854,
+              -1.9672940089130009,
+              0.3999999999999999
+            ],
+            [
+              2.984536250985328,
+              -1.4790539261889606,
+              0.3999999999999999
+            ],
+            [
+              9.118013230111298,
+              -1.648359513805726,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "bearing": [
+            -0.5812381937190967,
+            -0.813733471206735,
+            0.0
+          ],
+          "threshold_source": "responsive-registration.json#/doors/4/threshold",
+          "floor_source": "responsive-registration.json#/floor/4",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            4.256285418842711,
+            -0.42120041362020544,
+            -1.23
+          ],
+          "table_path_inverse": 4.440892098500626E-16,
+          "azimuth_a": -144.46232220802563,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/06",
+          "table": [
+            8.613721405799577,
+            0.41521343503130126,
+            -0.625
+          ],
+          "floor": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              9.118013230111298,
+              -1.648359513805726,
+              0.3999999999999999
+            ],
+            [
+              8.198069686071754,
+              -2.042621032679815,
+              0.3999999999999999
+            ],
+            [
+              7.425987860856586,
+              -2.3735132434863164,
+              0.3999999999999999
+            ],
+            [
+              10.723150987287433,
+              0.8739998188996285,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "bearing": [
+            0.3939192985791675,
+            -0.9191450300180577,
+            0.0
+          ],
+          "threshold_source": "responsive-registration.json#/doors/5/threshold",
+          "floor_source": "responsive-registration.json#/floor/5",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            7.181757895737503,
+            -0.7374350900541735,
+            -1.23
+          ],
+          "table_path_inverse": 4.440892098500626E-16,
+          "azimuth_a": 156.80140948635182,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/07",
+          "table": [
+            9.058852080062529,
+            2.2450675720197646,
+            -0.625
+          ],
+          "floor": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              10.723150987287433,
+              0.8739998188996285,
+              0.3999999999999999
+            ],
+            [
+              10.10633055028882,
+              -0.09528943924104727,
+              0.3999999999999999
+            ],
+            [
+              9.655355136846566,
+              -0.8039650889360184,
+              0.3999999999999999
+            ],
+            [
+              10.453405252900158,
+              3.8412028971596643,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "bearing": [
+            0.8436614877321071,
+            -0.5368754921931593,
+            0.0
+          ],
+          "threshold_source": "responsive-registration.json#/doors/6/threshold",
+          "floor_source": "responsive-registration.json#/floor/6",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            8.530984463196322,
+            0.4093735234205216,
+            -1.23
+          ],
+          "table_path_inverse": 4.440892098500626E-16,
+          "azimuth_a": 122.47119229084849,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        },
+        {
+          "id": "ROOMING/08",
+          "table": [
+            8.390253923717346,
+            3.941414378889072,
+            -0.625
+          ],
+          "floor": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              10.453405252900158,
+              3.8412028971596643,
+              0.3999999999999999
+            ],
+            [
+              10.543083736413578,
+              2.854739578512021,
+              0.3999999999999999
+            ],
+            [
+              10.619133763089295,
+              2.018189285079149,
+              0.3999999999999999
+            ],
+            [
+              8.717356518251885,
+              5.963040239507553,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "bearing": [
+            0.995893206467704,
+            0.09053574604251846,
+            0.0
+          ],
+          "threshold_source": "responsive-registration.json#/doors/7/threshold",
+          "floor_source": "responsive-registration.json#/floor/7",
+          "table_source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "threshold": [
+            8.987679619403112,
+            2.291607238127555,
+            -1.23
+          ],
+          "table_path_inverse": 0.0,
+          "azimuth_a": 84.8055710922652,
+          "native_pocket_keys": [],
+          "own_pocketing_qualification": null
+        }
+      ],
+      "crossing": {
+        "source": "CardThreshold.source/0 · historical HERE frame",
+        "common_square_binding": null,
+        "center": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        "diagonals": {
+          "b": {
+            "chord": 5.65685424949238,
+            "halves": [
+              {
+                "from": [
+                  4.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "direction": [
+                  2.0,
+                  -1.7167244963020827,
+                  1.0260882046863022
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "extent": 2.82842712474619
+              },
+              {
+                "from": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "direction": [
+                  2.0,
+                  -1.7167244963020827,
+                  1.0260882046863025
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  8.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "extent": 2.82842712474619
+              }
+            ],
+            "unit_diagonal": 1.4142135623730951
+          },
+          "a": {
+            "chord": 5.65685424949238,
+            "halves": [
+              {
+                "from": [
+                  4.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "direction": [
+                  2.0,
+                  1.7167244963020827,
+                  -1.0260882046863025
+                ],
+                "office": "HALF FOR HERE",
+                "toward": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "extent": 2.82842712474619
+              },
+              {
+                "from": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "direction": [
+                  2.0,
+                  1.7167244963020827,
+                  -1.0260882046863022
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "toward": [
+                  8.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "extent": 2.82842712474619
+              }
+            ],
+            "unit_diagonal": 1.4142135623730951
+          }
+        },
+        "entrances": [
+          {
+            "local": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "from": [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "direction": [
+              2.0,
+              1.7167244963020827,
+              -1.0260882046863025
+            ],
+            "corner": "lower-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "local": [
+              0.0,
+              3.9999999999999987,
+              2.220446049250313E-16
+            ],
+            "from": [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "direction": [
+              2.0,
+              -1.7167244963020827,
+              1.0260882046863022
+            ],
+            "corner": "upper-left",
+            "inverse_residual": 0.0
+          },
+          {
+            "local": [
+              4.0,
+              3.9999999999999987,
+              2.220446049250313E-16
+            ],
+            "from": [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "direction": [
+              -2.0,
+              -1.7167244963020827,
+              1.0260882046863022
+            ],
+            "corner": "upper-right",
+            "inverse_residual": 0.0
+          },
+          {
+            "local": [
+              4.0,
+              0.0,
+              0.0
+            ],
+            "from": [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "direction": [
+              -2.0,
+              1.7167244963020827,
+              -1.0260882046863025
+            ],
+            "corner": "lower-right",
+            "inverse_residual": 0.0
+          }
+        ],
+        "edge_extent": 4
+      },
+      "ground": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "corners": [
+          [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ]
+        ],
+        "center": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ]
+      },
+      "distinct_native_frames": {
+        "here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "monitor": [
+          6.0,
+          4.02,
+          0.0
+        ],
+        "staging": [
+          6.0,
+          5.434213562373095,
+          -3.4142135623730936
+        ]
+      },
+      "native_square_comparators": [
+        {
+          "id": "grounded-HERE",
+          "source": "lawful-relationings.json#/squares",
+          "parallel": null,
+          "office": "FROM OUT OF THE GROUND FROM HERE",
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "slots": [
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "slot": 1,
+              "corner": [
+                4.0,
+                4.02,
+                0.3999999999999999
+              ],
+              "half_diagonal": [
+                -2.0,
+                2.0,
+                0.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "slot": 2,
+              "corner": [
+                8.0,
+                4.02,
+                0.3999999999999999
+              ],
+              "half_diagonal": [
+                2.0,
+                2.0,
+                0.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "slot": 3,
+              "corner": [
+                8.0,
+                0.019999999999999574,
+                0.3999999999999999
+              ],
+              "half_diagonal": [
+                2.0,
+                -2.0,
+                0.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "slot": 4,
+              "corner": [
+                4.0,
+                0.019999999999999574,
+                0.3999999999999999
+              ],
+              "half_diagonal": [
+                -2.0,
+                -2.0,
+                0.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            }
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              0.3999999999999999
+            ],
+            [
+              8.0,
+              4.02,
+              0.3999999999999999
+            ],
+            [
+              8.0,
+              0.019999999999999574,
+              0.3999999999999999
+            ],
+            [
+              4.0,
+              0.019999999999999574,
+              0.3999999999999999
+            ]
+          ],
+          "center": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "native_placed_center": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "placed_to_source_center": 0.0,
+          "edge_extents": [
+            4.0,
+            4.0
+          ],
+          "rectangle_center_hit": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "translated_plane_miss": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              10.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "inside": false,
+            "uv": [
+              1.5,
+              0.5
+            ]
+          },
+          "backwards_plane_cut": {
+            "signed": 1.0,
+            "parameter": -1.0,
+            "point": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        {
+          "id": "constitutional:HERE",
+          "source": "lawful-relationings.json#/squares",
+          "parallel": null,
+          "office": "UP OVER ACROSS FROM HERE",
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.8583622481510416,
+              -0.5130441023431512
+            ],
+            [
+              -0.0,
+              0.5130441023431512,
+              0.8583622481510416
+            ]
+          ],
+          "slots": [
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "slot": 1,
+              "corner": [
+                4.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              "half_diagonal": [
+                -2.0,
+                -1.7167244963020827,
+                1.0260882046863025
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "slot": 2,
+              "corner": [
+                8.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              "half_diagonal": [
+                2.0,
+                -1.7167244963020827,
+                1.0260882046863025
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5000000000000002,
+                "point": [
+                  8.0,
+                  4.649224496302082,
+                  -2.376088204686302
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "slot": 3,
+              "corner": [
+                8.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              "half_diagonal": [
+                2.0,
+                1.7167244963020827,
+                -1.0260882046863022
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5000000000000002,
+                "point": [
+                  4.0,
+                  4.649224496302082,
+                  -2.376088204686302
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "slot": 4,
+              "corner": [
+                4.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              "half_diagonal": [
+                -2.0,
+                1.7167244963020827,
+                -1.0260882046863022
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            }
+          ],
+          "corners": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "center": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "native_placed_center": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "placed_to_source_center": 0.0,
+          "edge_extents": [
+            4.0,
+            3.999999999999999
+          ],
+          "rectangle_center_hit": {
+            "signed": -2.0,
+            "parameter": 0.4999999999999999,
+            "point": [
+              6.0,
+              2.9324999999999997,
+              -1.3499999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "translated_plane_miss": {
+            "signed": -2.0,
+            "parameter": 0.4999999999999999,
+            "point": [
+              10.0,
+              2.9324999999999997,
+              -1.3499999999999999
+            ],
+            "inside": false,
+            "uv": [
+              1.5,
+              0.5
+            ]
+          },
+          "backwards_plane_cut": {
+            "signed": 1.0,
+            "parameter": -0.9999999999999998,
+            "point": [
+              6.0,
+              2.9324999999999997,
+              -1.3499999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        {
+          "id": "monitor-FOUR-projected-HERE",
+          "source": "lawful-relationings.json#/squares",
+          "parallel": null,
+          "office": "HERE HERE · transverse purchase",
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "slots": [
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  4.02,
+                  0.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "slot": 1,
+              "corner": [
+                4.0,
+                4.02,
+                0.0
+              ],
+              "half_diagonal": [
+                -2.0,
+                0.0,
+                2.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  4.02,
+                  0.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  4.02,
+                  0.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "slot": 2,
+              "corner": [
+                8.0,
+                4.02,
+                0.0
+              ],
+              "half_diagonal": [
+                2.0,
+                0.0,
+                2.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  4.02,
+                  0.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  4.02,
+                  -4.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "slot": 3,
+              "corner": [
+                8.0,
+                4.02,
+                -4.0
+              ],
+              "half_diagonal": [
+                2.0,
+                0.0,
+                -2.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  4.02,
+                  -4.0
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  4.02,
+                  -4.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "slot": 4,
+              "corner": [
+                4.0,
+                4.02,
+                -4.0
+              ],
+              "half_diagonal": [
+                -2.0,
+                0.0,
+                -2.0
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  4.02,
+                  -4.0
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            }
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              -4.0
+            ],
+            [
+              4.0,
+              4.02,
+              -4.0
+            ]
+          ],
+          "center": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "native_placed_center": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "placed_to_source_center": 0.0,
+          "edge_extents": [
+            4.0,
+            4.0
+          ],
+          "rectangle_center_hit": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "translated_plane_miss": {
+            "signed": -2.0,
+            "parameter": 0.5,
+            "point": [
+              10.0,
+              4.02,
+              -2.0
+            ],
+            "inside": false,
+            "uv": [
+              1.5,
+              0.5
+            ]
+          },
+          "backwards_plane_cut": {
+            "signed": 1.0,
+            "parameter": -1.0,
+            "point": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        {
+          "id": "field-side",
+          "source": "lawful-relationings.json#/squares",
+          "parallel": null,
+          "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5130441023431515,
+              0.8583622481510416
+            ],
+            [
+              0.0,
+              -0.8583622481510416,
+              0.5130441023431515
+            ]
+          ],
+          "slots": [
+            {
+              "positive": {
+                "signed": 2.0000000000000004,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  4.0,
+                  2.906411795313697,
+                  -4.066724496302083
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "slot": 1,
+              "corner": [
+                4.0,
+                2.906411795313697,
+                -4.066724496302083
+              ],
+              "half_diagonal": [
+                -2.0,
+                -1.0260882046863027,
+                -1.7167244963020831
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0000000000000004,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  4.0,
+                  2.906411795313697,
+                  -4.066724496302083
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0000000000000004,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  8.0,
+                  2.906411795313697,
+                  -4.066724496302083
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "slot": 2,
+              "corner": [
+                8.0,
+                2.906411795313697,
+                -4.066724496302083
+              ],
+              "half_diagonal": [
+                2.0,
+                -1.0260882046863027,
+                -1.7167244963020831
+              ],
+              "center_span": 2.8284271247461903,
+              "negative": {
+                "signed": -2.0000000000000004,
+                "parameter": 0.5000000000000001,
+                "point": [
+                  8.0,
+                  2.906411795313697,
+                  -4.066724496302083
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0000000000000004,
+                "parameter": 0.5000000000000002,
+                "point": [
+                  8.0,
+                  4.958588204686302,
+                  -0.6332755036979173
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "slot": 3,
+              "corner": [
+                8.0,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              "half_diagonal": [
+                2.0,
+                1.0260882046863027,
+                1.7167244963020822
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0000000000000004,
+                "parameter": 0.5,
+                "point": [
+                  8.0,
+                  4.958588204686302,
+                  -0.6332755036979174
+                ],
+                "inside": false,
+                "uv": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            },
+            {
+              "positive": {
+                "signed": 2.0000000000000004,
+                "parameter": 0.5000000000000002,
+                "point": [
+                  4.0,
+                  4.958588204686302,
+                  -0.6332755036979173
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "slot": 4,
+              "corner": [
+                4.0,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              "half_diagonal": [
+                -2.0,
+                1.0260882046863027,
+                1.7167244963020822
+              ],
+              "center_span": 2.82842712474619,
+              "negative": {
+                "signed": -2.0000000000000004,
+                "parameter": 0.5,
+                "point": [
+                  4.0,
+                  4.958588204686302,
+                  -0.6332755036979174
+                ],
+                "inside": false,
+                "uv": [
+                  0.0,
+                  1.0
+                ]
+              },
+              "strict_finite_receiver": false
+            }
+          ],
+          "corners": [
+            [
+              4.0,
+              2.906411795313697,
+              -4.066724496302083
+            ],
+            [
+              8.0,
+              2.906411795313697,
+              -4.066724496302083
+            ],
+            [
+              8.0,
+              4.958588204686302,
+              -0.6332755036979174
+            ],
+            [
+              4.0,
+              4.958588204686302,
+              -0.6332755036979174
+            ]
+          ],
+          "center": [
+            6.0,
+            3.9324999999999997,
+            -2.3499999999999996
+          ],
+          "native_placed_center": [
+            9.0,
+            2.6699999999999995,
+            -3.5324999999999998
+          ],
+          "placed_to_source_center": 3.4629774039112644,
+          "edge_extents": [
+            4.0,
+            3.9999999999999996
+          ],
+          "rectangle_center_hit": {
+            "signed": -2.0000000000000004,
+            "parameter": 0.5000000000000001,
+            "point": [
+              6.0,
+              3.9325,
+              -2.3499999999999996
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5000000000000002
+            ]
+          },
+          "translated_plane_miss": {
+            "signed": -2.0000000000000004,
+            "parameter": 0.5000000000000001,
+            "point": [
+              10.0,
+              3.9325,
+              -2.3499999999999996
+            ],
+            "inside": false,
+            "uv": [
+              1.5,
+              0.5000000000000002
+            ]
+          },
+          "backwards_plane_cut": {
+            "signed": 1.0000000000000002,
+            "parameter": -1.0000000000000002,
+            "point": [
+              6.0,
+              3.9325,
+              -2.3499999999999996
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5000000000000002
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "comparison_order": [
+    "B",
+    "A"
+  ],
+  "round_six_base_a": [
+    4.5,
+    0,
+    -2.5
+  ],
+  "candidate_ordered_corners": 16,
+  "mounted_corner_slots": 0,
+  "native_resolution": {
+    "prepared": 45,
+    "difference": -9.735610317000003,
+    "appointed_seventh": 35.264389683,
+    "reciprocal": 9.735610317000003,
+    "material_head_confirmation": null,
+    "material_tail_pinning": null,
+    "sixth": "invariant SIXTH"
+  },
+  "device_place_registration": null,
+  "physical_monitor_measurement": null,
+  "actual_e_head_to_post": null,
+  "same_occurrence_e_tail_next_pin": null,
+  "human_stop": true,
+  "device_return": {
+    "build": "7909b9a5871bb8f10312d5006303f47d8e384923",
+    "visits": [
+      {
+        "role": "b",
+        "width": 1280,
+        "touch": false,
+        "mode": "retain",
+        "retainedExact": false,
+        "foreignRefused": false,
+        "staleTokenRefused": true,
+        "turn": 1,
+        "acquiredHeld": true,
+        "sourceHeld": true,
+        "localReturn": true
+      },
+      {
+        "role": "b",
+        "width": 360,
+        "touch": true,
+        "mode": "recover",
+        "retainedExact": true,
+        "foreignRefused": false,
+        "staleTokenRefused": true,
+        "turn": 1,
+        "acquiredHeld": true,
+        "sourceHeld": true,
+        "localReturn": true
+      },
+      {
+        "role": "b",
+        "width": 1100,
+        "touch": false,
+        "mode": "recover",
+        "retainedExact": true,
+        "foreignRefused": false,
+        "staleTokenRefused": true,
+        "turn": 1,
+        "acquiredHeld": true,
+        "sourceHeld": true,
+        "localReturn": true
+      },
+      {
+        "role": "a",
+        "width": 1100,
+        "touch": false,
+        "mode": "foreign",
+        "retainedExact": false,
+        "foreignRefused": true,
+        "staleTokenRefused": true,
+        "turn": 1,
+        "acquiredHeld": true,
+        "sourceHeld": true,
+        "localReturn": true
+      }
+    ],
+    "physicalDevice": false
+  },
+  "display_control": {
+    "scope": "Read-only source font E control, unbound to E14 material",
+    "source_cells": 78,
+    "face_desktop_pixel_width": 233.23615160349846,
+    "face_mobile_pixel_width": 65.59766763848393,
+    "edge_mobile_pixel_width": 15.811764705882354,
+    "near_plane_refusal": true,
+    "same_immobile_display_cells": true
+  },
+  "native_tests_passed": 17,
+  "gallery_javascript_tests_passed": 2,
+  "exact_prior_return": {
+    "registration": "d51901bef115afb2b41f867952aafabdea509c4cab38a8cf4bc428182bf1ec4b",
+    "outcome": "returned",
+    "issuer_turn": 1,
+    "recipient_turn": 0
+  },
+  "independent_connected_paired_receipt": "not restaged in Tail B clone; compatible prepared TWO was absent",
+  "new_material_turns": 0,
+  "new_integrated_joins": 0
+}
