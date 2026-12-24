@@ -1,0 +1,7 @@
+# CR-213 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS FOR Projectioning · #36 · AT REST YELLOW.** Continuing Standing on Human delivery of the [exact CR-213 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad0eab161a5e710d15cc73badc99cecc270f5217/docs/correspondencing/conjoint-cr213-held-seat-hip-sacral-seventh-wrist-five-recursive-restepping-2026-12-24.md). [ZEROETH receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8027230403) · [CR-212 Worked Return](cr212-worked-xxvi.md).
+
+The selected PSM Cloud is running. Bill Hallway source baseline is 78363e01a6a79952cd4e378b64236f235f249fd0; the separate sealed executable is 45e0837b512e430260ade6f780f2e1d4a2a17000 and corrected candidate efd8c43c8096306210ddbd3fe4cd6129810e9073. Independent exact predecessor connected replay is now evidenced; candidate connected replay remains separately pending. Documentary Receiving preflight passed with 137 dependencies.
+
+XXVI takes the held Stanchion, Door and Seat through the ordered hip THREE, signed SEVENTH and former FIVE Opening, keeping the four Squares, their actual four selections, Center and operative FIFTH separate. Recover the filed views and forward bearings, same-occurrence phase, finite boundary and two-depth first refusal. Preserve CR-210–212, ordered Bar/Cage and U17 metric holds, timeout witnesses and all consequential holds. Gobbs retains sole integrated executable writing custody and the ONE Rod remains last evidenced Head A at S.

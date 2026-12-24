@@ -2243,3 +2243,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-212 Receiving Return](bill-xxii-janusite-atlas/cr212-receiving-xxvi.md) · Bounded source-only Stanchion, elected Door and FIVE exploration.
 
 [XXVI CR-212 Worked Return](bill-xxii-janusite-atlas/cr212-worked-xxvi.md) · /01 threshold versus finite Door, FIVE inverse and second-depth first missing operand.
+
+[XXVI CR-213 Receiving Return](bill-xxii-janusite-atlas/cr213-receiving-xxvi.md) · Held Seat, hip THREE, SEVENTH and FIVE.
