@@ -1,0 +1,126 @@
+{
+  "executable": "45e0837b512e430260ade6f780f2e1d4a2a17000",
+  "preflight_dependencies": 138,
+  "fixture": "fresh disposable development database and private Cabinet",
+  "owner_and_peer_rows_unchanged": true,
+  "rows": [
+    {
+      "file": {
+        "id": "garden-notes",
+        "path": [
+          "garden"
+        ],
+        "source": "priv/grounding/garden-notes.txt",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "term": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+      "address": [
+        0,
+        0
+      ],
+      "turn": 1,
+      "chart": "A",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+      "ribbon": {
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.14368450284954332
+        ],
+        "road": "ribbon-source-25",
+        "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ]
+      },
+      "mounted_thickness": null,
+      "sleeve_clearance": null,
+      "road_interval": [
+        0,
+        0.44901407140482286
+      ],
+      "owner_local": true,
+      "foreign_owner_refused": true,
+      "posed_wrist": {
+        "length": 0.08260750571225339,
+        "inverse": 0,
+        "from": [
+          3.175,
+          1.36,
+          -2.6
+        ],
+        "toward": [
+          3.175,
+          1.35,
+          -2.5180000000000002
+        ]
+      },
+      "comparison_length": 1.5
+    },
+    {
+      "file": {
+        "id": "garden-notes",
+        "path": [
+          "garden"
+        ],
+        "source": "priv/grounding/garden-notes.txt",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      },
+      "term": "e0825e31a99c0cece0e6164a8e76f6a0e959b25f8c9bcad59f4ff126b8e106ca",
+      "address": [
+        0,
+        0
+      ],
+      "turn": 1,
+      "chart": "B",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+      "ribbon": {
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.14368450284954332
+        ],
+        "road": "ribbon-source-25",
+        "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ]
+      },
+      "mounted_thickness": null,
+      "sleeve_clearance": null,
+      "road_interval": [
+        0,
+        0.44901407140482286
+      ],
+      "owner_local": true,
+      "foreign_owner_refused": true,
+      "posed_wrist": {
+        "length": 0.08260750571225339,
+        "inverse": 0,
+        "from": [
+          6.175,
+          2.4199999999999995,
+          -0.9600000000000002
+        ],
+        "toward": [
+          6.175,
+          2.5019999999999993,
+          -0.9500000000000002
+        ]
+      },
+      "comparison_length": 1.5
+    }
+  ]
+}
