@@ -441,7 +441,7 @@ async function checkPrepared(profile, layout) {
   await open(cages)
   await button(cages.locator(`[data-cage-id="${face.id}"]`))
   await button(cages.locator("[data-cage-read-view]"))
-  await cages.locator("[data-cage-out-reading]").getByText(/finite FOUR references of 18/).waitFor()
+  await cages.locator("[data-cage-out-reading]").filter({hasText: /finite FOUR references of 18/}).waitFor()
   await cages.locator("[data-loading-occurrence]").selectOption(second.identity)
   await button(cages.locator("[data-loading-elect]"))
   await cages.locator("[data-loading-status]").getByText(/Prepared occurrence 2/).waitFor()
@@ -570,20 +570,107 @@ async function checkPrepared(profile, layout) {
     cage: a.cage_face, index: a.cage_index, geometry, reciprocal, exactReturn: true, reload: true}
 }
 
-try {
-  assert.equal(fixture.turn,2)
-  const layouts=[[1280,920,"pointer"],[390,844,"touch"],[844,390,"keyboard"]]
-  const resume=process.env.PSM_RESUME==="1"
-  const requestedLayout=process.env.PSM_LAYOUT
-  const selectedLayouts=requestedLayout ? layouts.filter(([, ,name])=>name===requestedLayout) : layouts
-  if(requestedLayout) assert.equal(selectedLayouts.length,1,"Unknown isolated layout")
-  const preparedLoading = fixture.preparedLoading ? await checkPrepared(fixture.successor, layouts[0]) : null
-  const results=resume?[]:[await check(fixture.visitor,0,layouts[0])]
-  if (!resume && !fixture.preparedLoading) results.push(await check(fixture.successor,1,layouts[0]))
-  for(const layout of resume?(requestedLayout?selectedLayouts:[layouts[2]]):selectedLayouts){
-    console.log(layout[2])
-    results.push(await check(fixture.teacher,2,layout))
+async function checkPublicCages(profile) {
+  const {context, page, button, open, hook} = await approach(profile, [1280, 920, "pointer"])
+  const regard = page.locator("#at-rest-conjoint")
+  const controls = name => regard.locator(`[data-conjoint-action="${name}"]`)
+  const localities = regard.locator("[data-conjoint-localities]")
+  const cages = localities.locator("[data-native-cages]")
+  const faceId = "inscription-letter-18"
+  const choose = cages.locator(`[data-cage-id="${faceId}"]`)
+  const status = cages.locator("[data-cage-out-reading]")
+  const request = (adverse = false) => hook.evaluate((el, adverse) => {
+    const app = window.liveSocket.owner(el).getHook(el).appliance
+    const fields = {action: "inscriptioning", token: app.conjointRegard.token,
+      source: app.context.selected.source, revision: app.root.dataset.build}
+    return new Promise(resolve => {
+      if (adverse) {
+        app.sendPreference("at-rest-conjoint", {...fields, token: "stale-regard"}, resolve)
+      } else {
+        app.sendPreference("at-rest-conjoint", fields, resolve)
+      }
+    })
+  }, adverse)
+  const ready = async () => {
+    await open(regard)
+    await page.waitForFunction(() => {
+      const el = document.querySelector("#at-rest-hook")
+      return window.liveSocket.owner(el).getHook(el).appliance.conjointRegard?.token
+    })
   }
-  assert.deepEqual(errors,[])
-  await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build,resume,results,preparedLoading}))
+  const read = async chart => {
+    await page.waitForFunction(chart => {
+      const el = document.querySelector("#at-rest-hook")
+      return window.liveSocket.owner(el).getHook(el).appliance.conjointRegard?.chart === chart
+    }, chart)
+    const packet = await request()
+    assert.deepEqual(packet.cages?.map(cage => cage.index), [17, 18, 19], packet.refusal)
+    const registration = packet.cages.find(cage => cage.id === faceId).face_registration
+    assert.equal(registration.chart, chart)
+    const [leading, trailing, ...excluded] = registration.faces
+    assert.equal(leading.id, registration.toes.leading.face)
+    assert.equal(trailing.id, registration.toes.trailing.face)
+    assert.equal(excluded.length, 16)
+    assert.ok(excluded.every(face => face.refusal === "finite planar convex FOUR unavailable"))
+    assert.ok([leading, trailing].every(face => face.ordered_four.length === 4 && face.inverse_residual < 1e-9))
+    assert.equal(packet.native_loading.mark, null)
+    return registration
+  }
+
+  const standing = await page.locator("#at-rest").getAttribute("data-standing")
+  await ready()
+  const from = await read("A")
+  await open(localities)
+  await open(cages)
+  await button(choose)
+  await button(cages.locator("[data-cage-read-view]"))
+  await status.filter({hasText: /View A.*2 finite FOUR references of 18/}).waitFor()
+  assert.ok((await request(true)).refusal)
+
+  await button(controls("B"))
+  const toward = await read("B")
+  assert.notDeepEqual(from.toes, toward.toes)
+  await open(localities)
+  await open(cages)
+  await button(choose)
+  await button(cages.locator("[data-cage-read-view]"))
+  await status.filter({hasText: /View B.*2 finite FOUR references of 18/}).waitFor()
+  await button(cages.locator("[data-cage-return]"))
+  assert.equal(await cages.getAttribute("open"), null)
+  assert.equal(await page.locator("#at-rest").getAttribute("data-standing"), standing)
+
+  await page.reload()
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+  await open(page.locator("#at-rest-things"))
+  await button(page.locator("#at-rest-choice-ninth-perch"))
+  await ready()
+  assert.deepEqual(await read("A"), from)
+  assert.equal(await page.locator("#at-rest").getAttribute("data-standing"), standing)
+  await context.close()
+  return {faces: 2, refusedSides: 16, charts: ["A", "B"], staleTokenRefused: true, unchangedAfterReload: true}
+}
+
+try {
+  if (process.env.PSM_PUBLIC_CAGE_ONLY === "1") {
+    const witnesses = []
+    for (const profile of fixture.map(pair => pair.pupil)) witnesses.push(await checkPublicCages(profile))
+    assert.deepEqual(errors, [])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, witnesses}))
+  } else {
+    assert.equal(fixture.turn,2)
+    const layouts=[[1280,920,"pointer"],[390,844,"touch"],[844,390,"keyboard"]]
+    const resume=process.env.PSM_RESUME==="1"
+    const requestedLayout=process.env.PSM_LAYOUT
+    const selectedLayouts=requestedLayout ? layouts.filter(([, ,name])=>name===requestedLayout) : layouts
+    if(requestedLayout) assert.equal(selectedLayouts.length,1,"Unknown isolated layout")
+    const preparedLoading = fixture.preparedLoading ? await checkPrepared(fixture.successor, layouts[0]) : null
+    const results=resume?[]:[await check(fixture.visitor,0,layouts[0])]
+    if (!resume && !fixture.preparedLoading) results.push(await check(fixture.successor,1,layouts[0]))
+    for(const layout of resume?(requestedLayout?selectedLayouts:[layouts[2]]):selectedLayouts){
+      console.log(layout[2])
+      results.push(await check(fixture.teacher,2,layout))
+    }
+    assert.deepEqual(errors,[])
+    await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build,resume,results,preparedLoading}))
+  }
 } finally { await browser.close() }
