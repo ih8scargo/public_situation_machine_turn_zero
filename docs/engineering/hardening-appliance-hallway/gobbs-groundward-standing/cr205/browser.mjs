@@ -251,6 +251,11 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       assert.equal(new Set(ground.choices.map(row=>row.source)).size,4)
       assert.equal(ground.survey.length,8)
       assert.equal(ground.sq_binding,null)
+      assert.equal(ground.axle.bore,true)
+      assert.equal(ground.axle.reverse_bore,false)
+      assert.equal(ground.axle.exterior_bore,false)
+      assert.equal(ground.axle.mount,null)
+      assert.ok(ground.axle.inverse<1e-9)
       assert.equal(ground.physical_place,null)
       assert.match(ground.resource,/External editing requires/)
       assert.ok(Math.abs(ground.unit_diagonal-Math.SQRT2)<1e-10)
@@ -264,9 +269,9 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       assert.match(rejectedE.refusal,/filed corner/)
       const slotRead = []
       const roomRead = new Map()
-      const readClip = async () => {
+      const readClip = async (operate = () => regard(clip)) => {
         await evaluate("window.observedCenterClip = null")
-        await regard(clip)
+        await operate()
         return until("window.observedCenterClip")
       }
       for (const row of ground.choices) {
@@ -291,10 +296,22 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       const beforePlace = (await readClip()).groundward_incidence
       await choose("[data-en-ex-groundward-place]","compact")
       await choose("[data-en-ex-groundward-e-view]","face-on")
-      if (!touch && chart === "A") {
-        await send("Emulation.setDeviceMetricsOverride",{width:320,height:620,deviceScaleFactor:2,mobile:false})
+      const changeDevice = !touch && chart === "A"
+      if (changeDevice) {
+        await send("Emulation.setDeviceMetricsOverride",{width:320,height:620,deviceScaleFactor:2,mobile:true})
+        await send("Emulation.setTouchEmulationEnabled",{enabled:true,maxTouchPoints:1})
       }
-      const compact = (await readClip()).groundward_incidence
+      const touchClip = async () => {
+        const [x,y] = await evaluate(`(() => {
+          const node = ${query(clip)};
+          node.scrollIntoView({block:"center"});
+          const box = node.getBoundingClientRect();
+          return [box.left + Math.min(20,box.width/2),box.top+box.height/2];
+        })()`)
+        await send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[{x,y}]})
+        await send("Input.dispatchTouchEvent",{type:"touchEnd",touchPoints:[]})
+      }
+      const compact = (await readClip(changeDevice ? touchClip : undefined)).groundward_incidence
       assert.equal(compact.place,"compact")
       assert.equal(compact.e.mode,"face-on")
       assert.deepEqual(compact.e.paths,beforePlace.e.paths)
@@ -303,7 +320,8 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
       assert.deepEqual(compact.far,beforePlace.far)
       assert.deepEqual(compact.gallery,beforePlace.gallery)
       assert.equal(await evaluate(query("[data-en-ex-groundward-face]")+".hidden"),false)
-      if (!touch && chart === "A") {
+      if (changeDevice) {
+        await send("Emulation.setTouchEmulationEnabled",{enabled:false})
         await send("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:false})
       }
       await choose("[data-en-ex-groundward-place]","desk")
@@ -340,10 +358,10 @@ for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true],
         pair:{ft:signedEndpoint(pair.ft),tf:signedEndpoint(pair.tf),
           reference:pair.reference_course, arcMatched:Boolean(pair.traversaling_course.matched_arc)},
         changed:changed.cob_pair.tf.trial,
-        groundwardIncidence:{near:ground.near,far:ground.far,sixBase:ground.six_base,
+        groundwardIncidence:{near:ground.near,far:ground.far,monitor:ground.monitor,axle:ground.axle,sixBase:ground.six_base,
           slots:slotRead, rooms:[...roomRead.values()].map(({id,table,threshold_source,floor_source,inverse,pocketing}) =>
             ({id,table,threshold_source,floor_source,inverse,pocketingCount:pocketing.length})),
-          sameEInBothViews:true, placePreviewRoundTrip:true, materialE:false},
+          sameEInBothViews:true, placePreviewRoundTrip:true, sequentialEmulatedInputChange:changeDevice, materialE:false},
         toward:readings["toward-here"].clip, out:readings.out.clip, six:stagedData.six.cut.hit.parameter
       }
     }

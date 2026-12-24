@@ -30,6 +30,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
       native = &CardRelationings.native_point(&1, chart)
       inverse = fn point -> norm(sub(point, sign.(native.(point)))) end
       near = Enum.map(near_native, sign)
+      stock = VolumetricStanding.registration()
+      axial = stock["axial"]
+
+      monitor =
+        surface(
+          "ProjectioningManifold.reliable/0#/monitor",
+          Enum.map(ProjectioningManifold.reliable()["monitor"]["corners"], sign),
+          inverse
+        )
 
       choices =
         for {square, face} <- Enum.with_index(squares),
@@ -55,7 +64,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
         choices: choices,
         diagonals: manifold.diagonals,
         resolution: ConjointZero.signed_resolution(),
-        six_base: sign.(VolumetricStanding.registration()["landinging"]["base"]),
+        six_base: sign.(stock["landinging"]["base"]),
+        monitor: monitor,
+        axle: %{
+          source: axial["source"],
+          stock: Enum.map(axial["stock"], sign),
+          ray:
+            Enum.map(axial["ray"], fn point ->
+              point |> CardRelationings.native_point("B") |> sign.()
+            end),
+          bore: axial["referenceRayThroughBore"],
+          reverse_bore: axial["reverseControl"],
+          exterior_bore: axial["exteriorControl"],
+          inverse: axial["inverseResidual"],
+          mount: axial["commonMount"]
+        },
         unit_diagonal: :math.sqrt(2),
         ground_diagonal: norm(sub(Enum.at(ground.corners, 2), hd(ground.corners))),
         sq_binding: manifold.common_square_binding,
