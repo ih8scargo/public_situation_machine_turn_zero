@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Incoming Human Appointmenting · CR-222
+
+[Inspectioning-er Mobs · CR-222 Receiving Return](inspectioning-er-mobs-receiving-cr222.md) · SIX received at independent Hallway Stationing. Exact CR-221 Netting replay and source-scoped NINTH Outing and RE-SEATING verification.
+
+
 ## Independent Worked Return · CR-221
 
 [Inspectioning-er Mobs · CR-221 Entering Worked Return](inspectioning-er-mobs-cr221-independent-entering-worked-return.md) · Exact CR-220 entering bilateral Chromium and native source checks. Pointed EX-TENT, cubical scope, curved finite threshold and RE-STEP distinctions.
