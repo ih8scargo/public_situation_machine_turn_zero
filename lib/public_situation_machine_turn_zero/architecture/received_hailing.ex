@@ -514,6 +514,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         },
         registration: r.id,
         recepting_square: r[:recepting_square],
+        rainbow_comparison: rainbow_comparison(r, a, b),
         projected_hailing: projected_hailing(r),
         prepared_screen: prepared_readback(r, b),
         particular: r.particular,
@@ -550,6 +551,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       end
     end
   end
+
+  # Only the existing accepted section and the recipient's own opening are in scope.
+  defp rainbow_comparison(%{recepting_square: %{medium: %{bearing: bearing}}}, a, b) do
+    sign = &CardRelationings.point(&1, "B")
+    cross = &transport(&1, a.plane, b.plane)
+    [from, toward] = [sign.(cross.(a.plane["center"])), sign.(b.plane["center"])]
+
+    %{
+      source: "ReceivedHailing.read/2 · registered Screen transport · signed B",
+      issuing: %{
+        square: Enum.map(a.plane["corners"], &sign.(cross.(&1))),
+        center: from,
+        turn: a.turn
+      },
+      receiving: %{
+        square: Enum.map(b.plane["corners"], sign),
+        center: toward,
+        turn: b.turn,
+        own_sacral: bearing.toward
+      },
+      comparison: [from, toward, bearing.toward],
+      inverse:
+        norm(sub(a.plane["center"], transport(cross.(a.plane["center"]), b.plane, a.plane))),
+      peer_pittoning: nil
+    }
+  end
+
+  defp rainbow_comparison(_, _, _), do: nil
 
   defp selectioning(%{prepared_receiver: receiver}, %{side: "before"} = gap) do
     %{

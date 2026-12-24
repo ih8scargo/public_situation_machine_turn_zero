@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SameMaterialCourse,
     SameMaterialGeometry,
     SameMaterialSource,
+    AtRestObservationaryNetting,
     AtRestPurchasingSurfacing,
     HeldPurchase,
     ReciprocalBearings,
@@ -1746,6 +1747,67 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
 
     {:reply, reply, assign(socket, :ninth_preparation, preparation)}
+  end
+
+  def handle_event("at-rest-observationary-regard", params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, cards: cards} = socket.assigns
+
+    with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"] do
+      binding = {context.scope, context.geometry_revision, context.receiver_revision, source}
+      crossing = socket.assigns.sources["projectioning-crossing"]
+
+      case {params["action"], socket.assigns[:observationary_hold]} do
+        {"release", _} ->
+          {:reply, %{returned: true}, assign(socket, :observationary_hold, nil)}
+
+        {"hold", previous} ->
+          with false <- match?({^binding, _}, previous),
+               %{} = held <- AtRestObservationaryNetting.reference(crossing, params["target"]),
+               %{} = reading <-
+                 AtRestObservationaryNetting.preview(
+                   cards,
+                   context.restep,
+                   held,
+                   params["chart"],
+                   "center",
+                   0
+                 ) do
+            {:reply, %{reading: reading}, assign(socket, :observationary_hold, {binding, held})}
+          else
+            _ ->
+              {:reply,
+               %{refusal: "Return the current PRETEND hold before taking a different reference."},
+               socket}
+          end
+
+        {"regard", {^binding, held}} ->
+          with true <- held.reference == params["reference"],
+               %{} = reading <-
+                 AtRestObservationaryNetting.preview(
+                   cards,
+                   context.restep,
+                   held,
+                   params["chart"],
+                   params["move"],
+                   params["table"]
+                 ) do
+            {:reply, %{reading: reading}, socket}
+          else
+            _ -> {:reply, %{refusal: "Recover the currently held signed Crossing."}, socket}
+          end
+
+        _ ->
+          {:reply, %{refusal: "Recover the currently held signed Crossing."}, socket}
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "Select the current signed NINTH in your own Groundward Holding."},
+         assign(socket, :observationary_hold, nil)}
+    end
   end
 
   def handle_event("at-rest-en-furnishing", params, socket) do

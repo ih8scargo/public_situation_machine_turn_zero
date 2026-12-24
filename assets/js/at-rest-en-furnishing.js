@@ -26,6 +26,51 @@ export class AtRestEnFurnishing {
       appliance.listen(this.element(field), "change", () => this.renderOverlays())
     }
     appliance.listen(this.element("purchasing"), "toggle", () => this.renderOverlays())
+    const netting = this.element("netting")
+    const hold = this.element("netting-hold")
+    const endPress = () => {
+      clearTimeout(this.nettingPress?.timer)
+      this.nettingPress = null
+    }
+    appliance.listen(hold, "pointerdown", event => {
+      if (event.pointerType !== "touch" || !event.isPrimary) return
+      endPress()
+      this.nettingLongPress = false
+      this.nettingPress = {
+        x: event.clientX, y: event.clientY, timer: setTimeout(() => {
+          this.nettingLongPress = true
+          this.readNetting("hold")
+        }, 500)
+      }
+    })
+    appliance.listen(hold, "pointermove", event => {
+      const press = this.nettingPress
+      if (press && Math.hypot(press.x - event.clientX, press.y - event.clientY) > 12) endPress()
+    })
+    appliance.listen(hold, "pointerup", endPress)
+    appliance.listen(hold, "pointercancel", () => {
+      endPress()
+      this.nettingLongPress = false
+      if (this.netting) this.element("netting-status").textContent = "Gesture cancelled. Held reference retained."
+    })
+    appliance.listen(hold, "click", () => {
+      if (!this.nettingLongPress) this.readNetting("hold")
+      this.nettingLongPress = false
+    })
+    appliance.listen(netting, "toggle", () => {
+      if (!netting.open) {
+        endPress()
+        if (this.netting || this.nettingRequest) this.readNetting("release")
+      }
+    })
+    appliance.listen(netting, "click", event => {
+      const move = event.target.closest("[data-en-net-move]")?.dataset.enNetMove
+      if (move) this.readNetting("regard", move)
+    })
+    for (const field of ["netting-chart", "netting-table"]) {
+      appliance.listen(this.element(field), "change", () => this.readNetting("regard"))
+    }
+    appliance.listen(this.element("netting-release"), "click", () => this.readNetting("release"))
     const dependencies = this.element("dependencies")
     appliance.listen(dependencies, "toggle", () => {
       if (!dependencies.open) this.leaveDependencies(true)
@@ -363,7 +408,7 @@ export class AtRestEnFurnishing {
       this.element(reading.purchasing_surfacing ? "purchasing-open" : "confirm").focus({preventScroll: true})
       this.element("folder").textContent = reading.folder
       const purchasing = reading.purchasing_surfacing
-      this.element("purchasing").hidden = this.element("purchasing-open").hidden = !purchasing
+      this.element("netting").hidden = this.element("purchasing").hidden = this.element("purchasing-open").hidden = !purchasing
       this.element("purchasing-relation").replaceChildren(...(purchasing?.charts.A.relations ?? [])
         .map((relation, index) => new Option(relation.name, String(index))))
       this.element("celestial").textContent = reading.celestial.title
@@ -1099,6 +1144,7 @@ export class AtRestEnFurnishing {
       desired.set(`local/${this.localZero}`, {path:[[x,y,z], [x + Math.cos(radians),y,z - Math.sin(radians)]], color:0xeebc83})
     }
     this.renderPurchasing(desired)
+    this.renderNetting(desired)
     for (const [key, mesh] of this.drawn) {
       if (desired.has(key)) continue
       this.appliance.scene.remove(mesh)
@@ -1125,6 +1171,92 @@ export class AtRestEnFurnishing {
     this.element("overlay-status").textContent = selections.length
       ? `${this.partial ? "Partial" : "Full"} Regarding · ${selections.map(([id]) => id).join(" + ")} · ${desired.size} displayed paths${cartridge}`
       : "Overlay Bank at its entering selection."
+  }
+
+  readNetting(action, move = this.nettingMove ?? "center") {
+    if (!this.source || !this.reading?.purchasing_surfacing ||
+        (this.nettingRequest && action !== "release")) return
+    const request = this.nettingRequest = {}
+    const status = this.element("netting-status")
+    if (action === "release") this.clearNetting()
+    this.appliance.sendPreference("at-rest-observationary-regard", {
+      action, source: this.source,
+      target: this.element("netting-target").value,
+      chart: this.element("netting-chart").value,
+      table: Number(this.element("netting-table").value),
+      reference: this.netting?.reference,
+      move
+    }, reply => {
+      if (this.nettingRequest !== request) return
+      this.nettingRequest = null
+      if (reply.refusal) {
+        this.clearNetting()
+        status.textContent = reply.refusal
+      } else if (reply.reading) {
+        this.netting = reply.reading
+        this.nettingMove = action === "hold" ? "center" : move
+        status.textContent = "PRETEND reference held. Existing material lock carries separately."
+      } else {
+        status.textContent = "Returned from the PRETEND Crossing."
+      }
+      this.element("netting-target").disabled = this.element("netting-hold").disabled = !!this.netting
+      this.element("netting-motion").hidden = !this.netting
+      this.renderOverlays()
+    })
+  }
+
+  clearNetting() {
+    clearTimeout(this.nettingPress?.timer)
+    this.nettingPress = this.netting = null
+    this.nettingMove = "center"
+    this.element("netting-target").disabled = this.element("netting-hold").disabled = false
+    this.element("netting-motion").hidden = true
+    this.element("netting-reading").textContent = ""
+    this.element("netting-status").textContent = ""
+  }
+
+  renderNetting(desired) {
+    const read = this.netting
+    if (!read || !this.element("netting").open) return
+    const point = p => "[" + vector(p) + "]"
+    const result = cut => cut ? `${cut.finite ? "finite" : "MISS"} · parameter ${cut.parameter.toFixed(8)}` : "parallel"
+    const table = read.table
+    const study = [
+      `Held ${read.target.id} · ${read.reference} · ${read.chart}`,
+      `${read.target.source} · fixed target ${point(read.target.point)}`,
+      `Eye ${point(read.origin)} · displacement ${point(read.origin_displacement)}`,
+      `Changed Tunneling ${point(read.tunneling.direction)} · extent ${read.tunneling.span.toFixed(8)}`,
+      `FOUR ${result(read.crossing.cut)}`,
+      `Groundward ${point(read.groundward)} · Seat ${point(read.seat)} · sacral ${point(read.pittoning.sacral)}`,
+      `Left hip ${point(read.pittoning.hips.left)} · right hip ${point(read.pittoning.hips.right)}`,
+      `HALF FOR HERE · ${point(read.half.from)} → ${point(read.half.toward)} · ${read.half.extent.toFixed(2)} EX-TENT`,
+      `Table THREE ${point(table.displacement)} · stand ${point(table.center)} · tabletop ${table.degrees}° bearing ${point(table.bearing)}`,
+      read.seventh ? `SEVENTH ${result(read.seventh.cut)} · ${read.seventh.source}` : "Exact prepared SEVENTH held",
+      ...(read.seventh?.segments ?? []).map((segment, index) =>
+        `Segment ${index + 1} · ${point(segment.from)} → ${point(segment.toward)} · bearing ${point(segment.bearing)} · origin offset ${point(segment.origin_offset)} · along ${segment.tunneling_along.toFixed(8)}`),
+      read.curvature ? `Native Bar station ${read.curvature.station} · rotation ${read.curvature.degrees.toFixed(8)}° · ${read.curvature.source}`
+        : "Curvature awaits a prepared native course",
+      read.input,
+      "PRETEND only. Observationary Netting requires a separately elected native RE-STEP."
+    ]
+    this.element("netting-reading").textContent = study.join("\n")
+
+    const key = `netting/${read.reference}/${read.chart}/${this.nettingMove}/${table.degrees}`
+    desired.set(key + "/tunneling", {path: [read.origin, read.target.point], color: 0xffcf89})
+    desired.set(key + "/crossing", {path: [...read.crossing.corners, read.crossing.corners[0]], color: 0x8ed0c4})
+    desired.set(key + "/pittoning", {
+      path: [read.pittoning.hips.left, read.pittoning.sacral, read.pittoning.hips.right, read.pittoning.hips.left],
+      color: 0x8ed0c4
+    })
+    desired.set(key + "/half", {path: [read.half.from, read.half.toward], color: 0x8ed0c4})
+    desired.set(key + "/table", {path: [table.from, table.center], color: 0x90b7ff})
+    desired.set(key + "/tabletop", {
+      path: [table.center, table.center.map((value, index) => value + table.bearing[index] * table.radius)],
+      color: 0x90b7ff
+    })
+    if (read.curvature) desired.set(key + "/curve", {path: read.curvature.approaching, color: 0xeebc83})
+    read.seventh?.segments.forEach(({from, toward}, index) =>
+      desired.set(key + "/seventh/" + index, {path: [from, toward], color: 0xf3ca83}))
   }
 
   renderPurchasing(desired) {
@@ -1179,6 +1311,9 @@ export class AtRestEnFurnishing {
   }
 
   clear() {
+    if (this.netting || this.nettingRequest) this.readNetting("release")
+    this.nettingRequest = null
+    this.clearNetting()
     this.leaveDependencies(true)
     this.clearHelmet()
     this.element("helmet").open = false
@@ -1211,6 +1346,8 @@ export class AtRestEnFurnishing {
     for (const key of ["overlay-status", "reference", "placement", "positions", "received", "status"]) this.element(key).textContent = ""
     this.element("subtract").replaceChildren()
     this.element("withdraw").disabled = true
+    this.element("netting").open = false
+    this.element("netting").hidden = true
     this.element("purchasing").open = false
     this.element("purchasing").hidden = this.element("purchasing-open").hidden = true
     this.element("purchasing-chart").value = "A"

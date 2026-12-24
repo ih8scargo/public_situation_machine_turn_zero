@@ -1,0 +1,216 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNetting do
+  @moduledoc "Transient PRETEND Regard from signed NINTH over the native Crossing."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    ClaspedSections,
+    Computatorium,
+    DirectedHarbor,
+    FurnishingSurface,
+    ProjectioningManifold,
+    ResponsiveApproach,
+    TransverseRegarding,
+    TraversalingPurchase
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @targets ~w(crossing field-side)
+  @moves %{
+    "center" => {0, 0},
+    "left" => {-1, 0},
+    "right" => {1, 0},
+    "up" => {0, 1},
+    "down" => {0, -1}
+  }
+
+  def options, do: @targets
+
+  def reference(%{source: crossing_source, origin: center, registration: registration}, id)
+      when id in @targets do
+    field = Enum.find(CardRelationings.source()["squares"], &(&1["id"] == "field-side"))
+    [a, _, c | _] = field["boundary"]
+    across = hd(registration["basis"])
+
+    target =
+      case id do
+        "crossing" ->
+          %{source: crossing_source, point: center}
+
+        "field-side" ->
+          %{
+            source: "lawful-relationings.json#/squares/3 · Field Side",
+            point: scale(add(a, c), 0.5)
+          }
+      end
+
+    %{
+      id: id,
+      source: target.source,
+      target: target.point,
+      reference: DirectedHarbor.seal({target, crossing_source, center}),
+      crossing: %{
+        source: crossing_source,
+        center: center,
+        corners: registration["corners"],
+        across: across
+      }
+    }
+  end
+
+  def reference(_, _), do: nil
+
+  def preview(cards, restep, held, chart, move, table_turn)
+      when chart in ~w(A B) and is_map_key(@moves, move) and table_turn in [-9, 0, 9] do
+    {horizontal, vertical} = Map.fetch!(@moves, move)
+    reference = Computatorium.reference()
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    medium = TraversalingPurchase.medium()
+    sign = &CardRelationings.point(&1, chart)
+    vector = &sub(sign.(&1), sign.([0, 0, 0]))
+    sacral = medium["sacral"]
+    eye = medium["eye"]
+    [xt, yt, _] = ProjectioningManifold.reliable()["here"]["basis"]
+
+    yaw =
+      RoomRibbon.rotate(sub(eye, sacral), medium["gimbalizing"]["axis"], radians(horizontal * 9))
+
+    origin = add(sacral, RoomRibbon.rotate(yaw, xt, radians(vertical * 9)))
+    target = held.target
+    direction = sub(target, origin)
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    section = prepared_seventh(restep, proposal)
+
+    %{
+      chart: chart,
+      reference: held.reference,
+      target: %{id: held.id, source: held.source, point: sign.(target)},
+      origin: sign.(origin),
+      origin_displacement: vector.(sub(origin, eye)),
+      tunneling: %{direction: vector.(direction), span: norm(direction)},
+      crossing: %{
+        source: held.crossing.source,
+        corners: Enum.map(held.crossing.corners, sign),
+        cut: finite_cut(held.crossing.corners, origin, direction, sign)
+      },
+      seventh: seventh_read(section, origin, direction, sign, vector),
+      curvature: curvature(reference, pose, proposal, section, horizontal, held.id, chart),
+      seat: sign.(medium["seat"]),
+      half: %{
+        source: "Computatorium · HALF FOR HERE · native HERE basis",
+        from: sign.(medium["seat"]),
+        toward: sign.(add(medium["seat"], scale(yt, Computatorium.measures().re_step_here))),
+        extent: Computatorium.measures().re_step_here
+      },
+      groundward: sign.(medium["groundward"]),
+      pittoning: %{
+        source: "TraversalingPurchase.medium/0 · own registered sacral and hips",
+        sacral: sign.(sacral),
+        hips: Map.new(medium["hips"], fn {side, point} -> {side, sign.(point)} end)
+      },
+      table: table(held.crossing, table_turn, sign, vector),
+      input: "Explicit desktop or touch controls · device tracking unavailable",
+      election: :pretend
+    }
+  end
+
+  def preview(_, _, _, _, _, _), do: nil
+
+  defp prepared_seventh(
+         %{prepared: %{draft_revision: term, preceding: turn, pocket: pocket, address: address}},
+         %{
+           "draftDigest" => term,
+           "from" => turn,
+           "pocket" => pocket,
+           "address" => address,
+           "plane" => plane,
+           "control" => control
+         }
+       ) do
+    {_, _, _, _, _, corners} =
+      TraversalingPurchase.seventh_transfer(plane["center"], plane["basis"], control)
+
+    corners
+  end
+
+  defp prepared_seventh(_, _), do: nil
+
+  defp seventh_read([first | _] = corners, origin, direction, sign, vector) do
+    segments =
+      Enum.zip_with(corners, tl(corners) ++ [first], fn from, toward ->
+        axis = sub(toward, from)
+
+        %{
+          from: sign.(from),
+          toward: sign.(toward),
+          bearing: vector.(unit(axis)),
+          span: norm(axis),
+          tunneling_along: dot(unit(axis), direction),
+          origin_offset: vector.(sub(origin, from))
+        }
+      end)
+
+    %{
+      source: "TraversalingPurchase.seventh_transfer/3 · current prepared authorized reference",
+      segments: segments,
+      cut: finite_cut(corners, origin, direction, sign)
+    }
+  end
+
+  defp seventh_read(nil, _, _, _, _), do: nil
+
+  defp finite_cut(corners, origin, direction, sign) do
+    with %{parameter: parameter, inside: inside} = cut <-
+           ProjectioningManifold.incidence(corners, origin, direction) do
+      cut
+      |> Map.update!(:point, sign)
+      |> Map.put(:finite, inside and parameter >= 0 and parameter <= 1)
+    end
+  end
+
+  defp curvature(reference, pose, proposal, [_, _, _, _], horizontal, id, chart) do
+    endpoint = if id == "crossing", do: "from", else: "toward"
+    limit = TransverseRegarding.limit()
+    station = min(limit, max(-limit, pose.bar_scan + horizontal))
+
+    state = %{pose | bar_scan: station, curvature_lock: endpoint}
+    curve = TransverseRegarding.locked_curve(reference, state, proposal, chart)
+
+    Map.take(curve, [
+      :source,
+      :axis_source,
+      :held,
+      :degrees,
+      :station,
+      :approaching,
+      :returning,
+      :road
+    ])
+  end
+
+  defp curvature(_, _, _, _, _, _, _), do: nil
+
+  defp table(crossing, angle, sign, vector) do
+    native = ClaspedSections.table("A")
+    direction = unit(crossing.across)
+    center = add(crossing.center, scale(direction, 3))
+    up = Computatorium.axes().up
+    local_u = RoomRibbon.rotate(direction, up, radians(angle))
+
+    %{
+      source: "FOUR historical HERE first basis · Human CR-198 THREE · ClaspedSections.table/1",
+      from: sign.(crossing.center),
+      center: sign.(center),
+      displacement: vector.(sub(center, crossing.center)),
+      degrees: angle,
+      bearing: vector.(local_u),
+      radius: native.radius,
+      bore: native.bore
+    }
+  end
+
+  defp radians(degrees), do: degrees * :math.pi() / 180
+end

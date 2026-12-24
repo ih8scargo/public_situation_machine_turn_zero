@@ -1,0 +1,223 @@
+import assert from "node:assert/strict"
+import {spawn} from "node:child_process"
+import {existsSync,mkdtempSync,readFileSync,rmSync,writeFileSync,renameSync} from "node:fs"
+import {join} from "node:path"
+import {setTimeout as delay} from "node:timers/promises"
+
+const scratch=process.env.GOBBS_NETTING_SCRATCH
+const route="http://127.0.0.1:"+process.env.GOBBS_NETTING_PORT+"/machine/at-rest"
+assert.match(route,/^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+const fixture=JSON.parse(readFileSync(join(scratch,"browser-fixture.json"),"utf8"))
+const results=[]
+for(const [side,width,height,touch] of [["a",1280,920,false],["b",390,844,true]]) {
+  const profile=mkdtempSync(join(scratch,"chromium-"))
+  const chrome=spawn(process.env.GOBBS_NETTING_CHROMIUM??"chromium",[
+    "--headless=new","--no-sandbox","--disable-background-networking","--no-first-run",
+    "--use-angle=swiftshader","--enable-unsafe-swiftshader","--remote-debugging-port=0",
+    "--user-data-dir="+profile,"about:blank"
+  ],{stdio:"ignore"})
+  try {
+    const portFile=join(profile,"DevToolsActivePort")
+    for(let i=0;!existsSync(portFile)&&i<100;i++) await delay(60)
+    const port=readFileSync(portFile,"utf8").split("\n")[0]
+    const pages=await fetch("http://127.0.0.1:"+port+"/json/list").then(r=>r.json())
+    const ws=new WebSocket(pages.find(page=>page.type==="page").webSocketDebuggerUrl)
+    await new Promise((ok,reject)=>{ws.addEventListener("open",ok);ws.addEventListener("error",reject)})
+    const pending=new Map()
+    const exceptions=[]
+    let id=0
+    ws.addEventListener("message",({data})=>{
+      const msg=JSON.parse(data)
+      if(msg.id){pending.get(msg.id)(msg);pending.delete(msg.id)}
+      if(msg.method==="Runtime.exceptionThrown") exceptions.push(msg.params.exceptionDetails)
+    })
+    async function send(method,params={}) {
+      const key=++id
+      const reply=await new Promise(ok=>{pending.set(key,ok);ws.send(JSON.stringify({id:key,method,params}))})
+      assert.ok(!reply.error,JSON.stringify(reply.error))
+      return reply.result
+    }
+    async function evaluate(expression) {
+      const {result,exceptionDetails}=await send("Runtime.evaluate",{expression,awaitPromise:true,returnByValue:true})
+      assert.ok(!exceptionDetails,JSON.stringify(exceptionDetails))
+      return result.value
+    }
+    async function until(expression) {
+      for(let i=0;i<240;i++){
+        const answer=await evaluate(expression)
+        if(answer) return answer
+        await delay(100)
+      }
+      throw new Error("Native browser condition did not settle: "+expression)
+    }
+    const query=s=>"document.querySelector("+JSON.stringify(s)+")"
+    const app="window.liveSocket?.owner(document.querySelector('#at-rest-hook'))?.getHook(document.querySelector('#at-rest-hook'))?.appliance"
+    const activate=s=>evaluate(query(s)+".click()")
+    const open=async s=>{if(!await evaluate(query(s)+".open")) await activate(s+" > summary")}
+    await send("Page.enable")
+    await send("Runtime.enable")
+    await send("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:touch})
+    if(touch) await send("Emulation.setTouchEmulationEnabled",{enabled:true,maxTouchPoints:1})
+    await send("Page.navigate",{url:route})
+    const signIn = async () => {
+      await until("!!document.querySelector('.phx-connected #steward-credentials')")
+      await open("#steward-profile")
+      await evaluate(`(()=>{
+        const form=document.querySelector("#steward-credentials");
+        form.querySelector("#profile_name").value=${JSON.stringify(fixture[side])};
+        form.querySelector("#profile_password").value="synthetic-private-passphrase";
+        form.requestSubmit(form.querySelector('[name="profile[action]"][value="return"]'));
+      })()`)
+      await until("!!document.querySelector('.phx-connected #steward-authenticated')")
+    }
+    await signIn()
+    await until(app+"?.context?.standing?.turn === 1")
+    assert.equal(await evaluate(query("#at-rest")+".dataset.build"),fixture.build)
+    await open("#at-rest-things")
+    await activate("#at-rest-choice-ninth-perch")
+    await until(app+"?.context?.selected?.id === 'ninth-perch'")
+    const press = async (selector, holdMs = 0) => {
+      if (!touch) return activate(selector)
+
+      const [x, y] = await evaluate(`(() => {
+        const button = ${query(selector)};
+        button.scrollIntoView({block: "center", behavior: "instant"});
+        const bounds = button.getBoundingClientRect();
+        return [bounds.left + Math.min(24, bounds.width / 2), (bounds.top + bounds.bottom) / 2];
+      })()`)
+      await send("Input.dispatchTouchEvent", {type:"touchStart", touchPoints:[{x, y}]})
+      if (holdMs) await delay(holdMs)
+      await send("Input.dispatchTouchEvent", {type:"touchEnd", touchPoints:[]})
+    }
+    const keyboard = async selector => {
+      assert.equal(await evaluate(`(() => {const node = ${query(selector)}; node.focus(); return document.activeElement === node})()`), true, selector)
+      await send("Input.dispatchKeyEvent", {type:"keyDown", key:"Enter", code:"Enter", windowsVirtualKeyCode:13, text:"\r", unmodifiedText:"\r"})
+      await send("Input.dispatchKeyEvent", {type:"keyUp", key:"Enter", code:"Enter", windowsVirtualKeyCode:13})
+    }
+    const harbor = "[data-en-harbor]"
+    const exchange = "[data-en-exchange]"
+    const plate = "[data-en-ex-recepting]"
+    const reading = "[data-en-ex-recepting-reading]"
+    const invitation = "[data-en-ex-invitation]"
+    const metadata = '[data-docent="furnishing-ex-metadata"]'
+    const receive = '[data-docent="furnishing-ex-receive-hailing"]'
+    const context = () => evaluate(`(() => {
+      const x = ${app}.context
+      return {turn: x.standing.turn, sequence: x.standing.sequence, acquired: x.restep.acquired}
+    })()`)
+    const before = await context()
+    assert.equal(before.turn,1)
+    const enter = async () => {
+      await evaluate(`(() => {
+        const input = ${query(invitation)}
+        input.value = ${JSON.stringify(fixture.openings[side].invitation)}
+        input.dispatchEvent(new Event("input", {bubbles:true}))
+      })()`)
+      await (touch ? press(metadata) : keyboard(metadata))
+      await until(`!${query(plate)}.hidden && !${query(receive)}.hidden`)
+    }
+
+    await open("#at-rest-understage")
+    await until("!document.querySelector('[data-docent-furnishing]').hidden")
+    const netting = "[data-en-netting]"
+    const netReading = "[data-en-netting-reading]"
+    const hold = "[data-en-netting-hold]"
+    const release = "[data-en-netting-release]"
+    const ask = '[data-docent="furnishing-ask"]'
+    const purchasing = "[data-en-purchasing-open]"
+    const regard = selector => touch ? press(selector) : keyboard(selector)
+    const text = () => evaluate(query(netReading)+".textContent")
+
+    await regard(ask)
+    await until(`!${query(purchasing)}.hidden`)
+    await regard(purchasing)
+    await open(netting)
+    if (touch) await press(hold,650)
+    else await keyboard(hold)
+    await until(`${query(netReading)}.textContent.includes("Held field-side")`)
+    const initial = await text()
+    const fixed = initial.split("\n").slice(0,2)
+    const steady = initial.split("\n").find(line=>line.startsWith("Groundward"))
+    assert.match(initial,/SEVENTH/)
+    for (const move of ["left","right","up","down"]) {
+      const previous = await text()
+      await regard(`[data-en-net-move="${move}"]`)
+      await until(`${query(netReading)}.textContent !== ${JSON.stringify(previous)} && ${query(netReading)}.textContent.includes("Held field-side")`)
+      const next = await text()
+      assert.deepEqual(next.split("\n").slice(0,2),fixed)
+      assert.equal(next.split("\n").find(line=>line.startsWith("Groundward")),steady)
+      assert.notEqual(next.split("\n").find(line=>line.startsWith("Segment 1")),
+        initial.split("\n").find(line=>line.startsWith("Segment 1")))
+    }
+    assert.equal(await evaluate(query("[data-en-netting-target]")+".disabled"),true)
+    await evaluate(`(() => {
+      const select = ${query("[data-en-netting-table]")}
+      select.value = "9"
+      select.dispatchEvent(new Event("change",{bubbles:true}))
+    })()`)
+    await until(`${query(netReading)}.textContent.includes("tabletop 9°")`)
+    assert.equal((await text()).split("\n").find(line=>line.startsWith("Table THREE")).split("· tabletop")[0],
+      initial.split("\n").find(line=>line.startsWith("Table THREE")).split("· tabletop")[0])
+    await regard(release)
+    await until(`!${query(hold)}.disabled && ${query(netReading)}.textContent === ""`)
+    await evaluate(query("[data-en-netting-target]")+'.value = "crossing"')
+    await regard(hold)
+    await until(`${query(netReading)}.textContent.includes("Held crossing")`)
+    assert.notEqual((await text()).split("\n")[0],fixed[0])
+    await regard(release)
+    await until(`${query(netReading)}.textContent === ""`)
+    assert.deepEqual(await context(), before)
+
+    await open(harbor)
+    await open(exchange)
+    await enter()
+    await (touch ? activate(plate+" > summary") : keyboard(plate+" > summary"))
+    await until(`${query(reading)}.textContent.includes("Prepared aperture")`)
+    const prepared = await evaluate(query(reading)+".textContent")
+    assert.ok(prepared.includes(fixture.openings[side].reference))
+    assert.match(prepared,/Corner 4/)
+    assert.match(prepared,/Own MEDIUM B/)
+    assert.match(prepared,/Inverse residual/)
+
+    const choose = async value => {
+      await evaluate(`(() => {
+        const select = ${query("[data-en-ex-recepting-chart]")}
+        select.value = "${value}"
+        select.dispatchEvent(new Event("change", {bubbles:true}))
+      })()`)
+      await until(`${query(reading)}.textContent.includes("TWO · ${value} ·")`)
+    }
+    await choose("A")
+    const native = await evaluate(query(reading)+".textContent")
+    assert.notEqual(native, prepared)
+    await choose("B")
+    assert.equal(await evaluate(query(reading)+".textContent"), prepared)
+
+    await (touch ? activate(exchange+" > summary") : keyboard(exchange+" > summary"))
+    await until(`${query(plate)}.hidden && ${query(reading)}.textContent === ""`)
+    assert.deepEqual(await context(), before)
+
+    await open(exchange)
+    await enter()
+    await (touch ? press(receive) : keyboard(receive))
+    await until(`${query("[data-en-ex-status]")}.textContent.includes("this one Hailing received") && !${query(plate)}.hidden`)
+    await (touch ? activate(plate+" > summary") : keyboard(plate+" > summary"))
+    await until(`${query(reading)}.textContent.includes("Explicit Hailing received at own TWO")`)
+    const received = await evaluate(query(reading)+".textContent")
+    assert.ok(received.includes(fixture.openings[side].reference))
+    assert.match(received,/issuing Screen center.*receiving Screen center.*own sacral/)
+    assert.deepEqual(await context(), before)
+    assert.equal(exceptions.length,0)
+    results.push({side,width,height,touch, keyboard:!touch, chartReturn:true, localReturn:true, explicitReceipt:true, fixedTarget:true, fourDirections:true, heldLongPress:touch, releaseReselect:true, acquiredUnchanged:true})
+    ws.close()
+  } finally {
+    const exited = new Promise(resolve => chrome.once("exit",resolve))
+    chrome.kill()
+    await exited
+    rmSync(profile,{recursive:true,force:true})
+  }
+}
+
+const target = join(scratch,"browser-done.json")
+writeFileSync(target+".next",JSON.stringify(results,null,2))
+renameSync(target+".next",target)

@@ -506,6 +506,7 @@ export class DirectedHarbor {
     const condition = opening.lanterning
     const offered = receipt?.reseating?.issuing?.condition
     const optics = receipt?.optical_approach?.finite_following
+    const rainbow = receipt?.rainbow_comparison
     reading.textContent = [
       receipt ? "Explicit Hailing received at own TWO" : "Prepared aperture · awaiting your election",
       `${opening.source} · ${opening.reference}`,
@@ -532,6 +533,11 @@ export class DirectedHarbor {
         ? `Common forward point ${format(optics.common_forward_point)}`
         : "Common forward point held"] : []),
       ...(receipt?.issuing_tail_in_b ? [`Offered Tail in B ${format(receipt.issuing_tail_in_b)} · Fin and sweep held`] : []),
+      ...(rainbow ? [
+        `B · accepted Hailing · issuing Screen center ${format(rainbow.issuing.center)} → receiving Screen center ${format(rainbow.receiving.center)} → own sacral ${format(rainbow.receiving.own_sacral)}`,
+        `Independent issuing TURN ${rainbow.issuing.turn} and receiving TURN ${rainbow.receiving.turn} · center transport inverse ${rainbow.inverse.toExponential(3)}`,
+        "Reciprocal Seat and hip source remains held."
+      ] : []),
       "Peer MEDIUM bearing and C/U purchase await an authorized source. Mounted fit and Sounding held."
     ].join("\n")
 
@@ -544,6 +550,11 @@ export class DirectedHarbor {
         group.add(this.stroke([medium.from, medium.toward], 0x90b7ff))
         group.add(this.stroke(opening.glass.front, 0xffdc82, {closed: true}))
         group.add(this.stroke(opening.glass.back, 0xeaaf75, {closed: true}))
+        if (rainbow) {
+          group.add(this.stroke(rainbow.issuing.square, 0xf3ca83, {closed: true}))
+          group.add(this.stroke(rainbow.receiving.square, 0x8ed0c4, {closed: true}))
+          group.add(this.stroke(rainbow.comparison, 0xffdc82))
+        }
         for (const boundary of [opening.fifth?.entry, opening.fifth?.exit]) {
           if (!boundary) continue
           for (const cut of boundary.rim_cut) group.add(this.stroke(cut.ends, 0xeaaf75))
