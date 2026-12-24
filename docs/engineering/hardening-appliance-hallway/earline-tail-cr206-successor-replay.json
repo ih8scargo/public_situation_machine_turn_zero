@@ -1,0 +1,1546 @@
+{
+  "executable": "54ff1314a19d0ac3d6aa37d383bda2d5bed6c777",
+  "native_owner_read": true,
+  "archived_public_harbor_geometry": true,
+  "independent_connected_harbor": false,
+  "compatible_prepared_two": false,
+  "foreign_line_refused": true,
+  "before_after_records_exact": true,
+  "charts": {
+    "A": {
+      "out": {
+        "offset": [
+          0.007071067811865476,
+          0.005,
+          0.004999999999999999
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "from": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "toward": [
+          8.007071067811866,
+          4.419213562373095,
+          -0.5807864376269051
+        ],
+        "extent": 0.01
+      },
+      "e": {
+        "id": "bar-e14",
+        "mode": "spatial",
+        "source": "Computatorium.reference/0 · FurnishingSurface.geometry/1",
+        "receipt": null,
+        "head_of_string": null,
+        "paths": [
+          [
+            [
+              2.65,
+              0.7499999999999999,
+              -1.0
+            ],
+            [
+              2.65,
+              1.4499999999999997,
+              -1.0
+            ]
+          ],
+          [
+            [
+              2.65,
+              1.4499999999999997,
+              -1.0
+            ],
+            [
+              3.35,
+              1.4499999999999997,
+              -1.0
+            ]
+          ],
+          [
+            [
+              2.65,
+              1.0999999999999999,
+              -1.0
+            ],
+            [
+              3.2275,
+              1.0999999999999999,
+              -1.0
+            ]
+          ],
+          [
+            [
+              2.65,
+              0.7499999999999999,
+              -1.0
+            ],
+            [
+              3.35,
+              0.7499999999999999,
+              -1.0
+            ]
+          ]
+        ],
+        "face_on": [
+          [
+            [
+              -0.35,
+              -0.35
+            ],
+            [
+              -0.35,
+              0.35
+            ]
+          ],
+          [
+            [
+              -0.35,
+              0.35
+            ],
+            [
+              0.35,
+              0.35
+            ]
+          ],
+          [
+            [
+              -0.35,
+              0
+            ],
+            [
+              0.22749999999999998,
+              0
+            ]
+          ],
+          [
+            [
+              -0.35,
+              -0.35
+            ],
+            [
+              0.35,
+              -0.35
+            ]
+          ]
+        ],
+        "frame_origin": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "station_binding": null,
+        "word": "MACHINE"
+      },
+      "turn": 1,
+      "law": {
+        "ordered_signed_measure": null,
+        "refusals": [
+          "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+          "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+          "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+          "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+          "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+        ],
+        "bar_extents": 26,
+        "letter_extents": 25
+      },
+      "trial": {
+        "binding": null,
+        "source": "BarLettering.read/4 · owner-local station 0, PRETEND E14",
+        "inverse": 0.0,
+        "seven": [
+          {
+            "letter": "M",
+            "point": [
+              1.6401153405090825,
+              1.956033494330103,
+              3.2
+            ],
+            "registered_bar": {
+              "parameter": -0.06661860812121564,
+              "distance": 4.226425127989051,
+              "closest": [
+                1.8,
+                2.4,
+                -1
+              ]
+            },
+            "cage": "inscription-letter-19",
+            "bar_address": 8
+          },
+          {
+            "letter": "A",
+            "point": [
+              1.7584498113561295,
+              2.294213982588093,
+              3.2
+            ],
+            "registered_bar": {
+              "parameter": -0.017312578601612706,
+              "distance": 4.201537468553174,
+              "closest": [
+                1.8,
+                2.4,
+                -1
+              ]
+            },
+            "cage": "inscription-letter-20",
+            "bar_address": 9
+          },
+          {
+            "letter": "C",
+            "point": [
+              1.9490696280511521,
+              2.5975836829739736,
+              3.2
+            ],
+            "registered_bar": {
+              "parameter": 0.06211234502131336,
+              "distance": 4.204644968576724,
+              "closest": [
+                1.9490696280511521,
+                2.4,
+                -1.0
+              ]
+            },
+            "cage": "inscription-letter-21",
+            "bar_address": 10
+          },
+          {
+            "letter": "H",
+            "point": [
+              2.2024163170260262,
+              2.850930371948848,
+              3.2
+            ],
+            "registered_bar": {
+              "parameter": 0.16767346542751088,
+              "distance": 4.224137568823478,
+              "closest": [
+                2.2024163170260262,
+                2.4,
+                -1.0
+              ]
+            },
+            "cage": "inscription-letter-22",
+            "bar_address": 11
+          },
+          {
+            "letter": "I",
+            "point": [
+              2.505786017411907,
+              3.0415501886438707,
+              3.2
+            ],
+            "registered_bar": {
+              "parameter": 0.29407750725496123,
+              "distance": 4.248715881834062,
+              "closest": [
+                2.505786017411907,
+                2.4,
+                -1.0
+              ]
+            },
+            "cage": "inscription-letter-23",
+            "bar_address": 12
+          },
+          {
+            "letter": "N",
+            "point": [
+              2.843966505669897,
+              3.159884659490918,
+              3.2
+            ],
+            "registered_bar": {
+              "parameter": 0.43498604402912366,
+              "distance": 4.268187518810488,
+              "closest": [
+                2.843966505669897,
+                2.4,
+                -1.0
+              ]
+            },
+            "cage": "inscription-letter-24",
+            "bar_address": 13
+          },
+          {
+            "letter": "E",
+            "point": [
+              3.2,
+              3.2,
+              3.2
+            ],
+            "registered_bar": {
+              "parameter": 0.5833333333333333,
+              "distance": 4.27551166528639,
+              "closest": [
+                3.2,
+                2.4,
+                -1.0
+              ]
+            },
+            "cage": "inscription-letter-25",
+            "bar_address": 14
+          }
+        ],
+        "post_center": [
+          2.65,
+          1.0999999999999999,
+          -1.0
+        ],
+        "e25": [
+          3.2,
+          3.2,
+          3.2
+        ],
+        "e25_incoming": [
+          1,
+          6.123233995736766e-17,
+          0
+        ],
+        "delta": [
+          0.5500000000000003,
+          2.1000000000000005,
+          4.2
+        ],
+        "reciprocal_delta": [
+          -0.5500000000000003,
+          -2.1000000000000005,
+          -4.2
+        ],
+        "separation": 4.727843060001041
+      },
+      "reserve": {
+        "letter": "U",
+        "office": "ONE reserved FOR Projectioning · lexical candidate",
+        "lexical_address": 17,
+        "signed_metric_interval": null,
+        "material_debit": null
+      },
+      "rooms": [
+        {
+          "id": "ROOMING/01",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/02",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/03",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/04",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/05",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/06",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/07",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/08",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        }
+      ],
+      "angle_sweep": [
+        {
+          "fraction": -1.0,
+          "incidence": {
+            "signed": 2.0238303701631097,
+            "parameter": 0.9999999999999993,
+            "point": [
+              5.910251297906978,
+              1.6299999999999988,
+              1.0012409443131318
+            ],
+            "inside": false,
+            "uv": [
+              9.148680194060492e-16,
+              0.4999999999999997
+            ]
+          },
+          "azimuth": 160.1487349792439,
+          "elevation": 22.861588531595356
+        },
+        {
+          "fraction": -0.875,
+          "incidence": {
+            "signed": 2.023830370163109,
+            "parameter": 0.9999999999999998,
+            "point": [
+              5.858765050185545,
+              1.6299999999999994,
+              0.7566000517878511
+            ],
+            "inside": true,
+            "uv": [
+              0.06250000000000032,
+              0.4999999999999999
+            ]
+          },
+          "azimuth": 159.08331169544866,
+          "elevation": 23.906207312399903
+        },
+        {
+          "fraction": -0.75,
+          "incidence": {
+            "signed": 2.023830370163109,
+            "parameter": 0.9999999999999998,
+            "point": [
+              5.807278802464111,
+              1.6299999999999994,
+              0.5119591592625676
+            ],
+            "inside": true,
+            "uv": [
+              0.1250000000000004,
+              0.4999999999999999
+            ]
+          },
+          "azimuth": 157.90305633809004,
+          "elevation": 25.03557752964038
+        },
+        {
+          "fraction": -0.625,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0,
+            "point": [
+              5.755792554742677,
+              1.63,
+              0.267318266737286
+            ],
+            "inside": true,
+            "uv": [
+              0.18750000000000006,
+              0.5
+            ]
+          },
+          "azimuth": 156.58953113498484,
+          "elevation": 26.257698043766098
+        },
+        {
+          "fraction": -0.5,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 0.9999999999999996,
+            "point": [
+              5.704306307021243,
+              1.6299999999999992,
+              0.022677374212001222
+            ],
+            "inside": true,
+            "uv": [
+              0.25000000000000044,
+              0.49999999999999983
+            ]
+          },
+          "azimuth": 155.12045940181588,
+          "elevation": 27.580841041529197
+        },
+        {
+          "fraction": -0.375,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0,
+            "point": [
+              5.65282005929981,
+              1.63,
+              -0.22196351831328043
+            ],
+            "inside": true,
+            "uv": [
+              0.31250000000000006,
+              0.5
+            ]
+          },
+          "azimuth": 153.4687962490491,
+          "elevation": 29.01320586671145
+        },
+        {
+          "fraction": -0.25,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0,
+            "point": [
+              5.6013338115783755,
+              1.63,
+              -0.4666044108385634
+            ],
+            "inside": true,
+            "uv": [
+              0.3750000000000001,
+              0.5
+            ]
+          },
+          "azimuth": 151.60157726705302,
+          "elevation": 30.562338423651706
+        },
+        {
+          "fraction": -0.125,
+          "incidence": {
+            "signed": 2.023830370163109,
+            "parameter": 0.9999999999999998,
+            "point": [
+              5.549847563856941,
+              1.6299999999999994,
+              -0.7112453033638468
+            ],
+            "inside": true,
+            "uv": [
+              0.43750000000000017,
+              0.4999999999999999
+            ]
+          },
+          "azimuth": 149.47852147581543,
+          "elevation": 32.23420239703986
+        },
+        {
+          "fraction": 0.0,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "azimuth": 147.05040177662514,
+          "elevation": 34.03174815933158
+        },
+        {
+          "fraction": 0.125,
+          "incidence": {
+            "signed": 2.023830370163108,
+            "parameter": 1.0000000000000002,
+            "point": [
+              5.446875068414075,
+              1.6300000000000003,
+              -1.200527088414412
+            ],
+            "inside": true,
+            "uv": [
+              0.5624999999999999,
+              0.5000000000000001
+            ]
+          },
+          "azimuth": 144.25728749327268,
+          "elevation": 35.95278493748864
+        },
+        {
+          "fraction": 0.25,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0,
+            "point": [
+              5.395388820692641,
+              1.63,
+              -1.4451679809396953
+            ],
+            "inside": true,
+            "uv": [
+              0.625,
+              0.5
+            ]
+          },
+          "azimuth": 141.0269628250368,
+          "elevation": 37.98694187694188
+        },
+        {
+          "fraction": 0.375,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0,
+            "point": [
+              5.343902572971206,
+              1.63,
+              -1.6898088734649783
+            ],
+            "inside": true,
+            "uv": [
+              0.6874999999999999,
+              0.5
+            ]
+          },
+          "azimuth": 137.27422259517147,
+          "elevation": 40.11155048685387
+        },
+        {
+          "fraction": 0.5,
+          "incidence": {
+            "signed": 2.0238303701631075,
+            "parameter": 1.0000000000000004,
+            "point": [
+              5.292416325249773,
+              1.6300000000000006,
+              -1.9344497659902609
+            ],
+            "inside": true,
+            "uv": [
+              0.7499999999999998,
+              0.5000000000000002
+            ]
+          },
+          "azimuth": 132.90246766590278,
+          "elevation": 42.28648556396869
+        },
+        {
+          "fraction": 0.625,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0,
+            "point": [
+              5.240930077528339,
+              1.63,
+              -2.1790906585155447
+            ],
+            "inside": true,
+            "uv": [
+              0.8124999999999999,
+              0.5
+            ]
+          },
+          "azimuth": 127.81015305878852,
+          "elevation": 44.448513784108144
+        },
+        {
+          "fraction": 0.75,
+          "incidence": {
+            "signed": 2.023830370163108,
+            "parameter": 1.0000000000000002,
+            "point": [
+              5.189443829806905,
+              1.6300000000000003,
+              -2.4237315510408273
+            ],
+            "inside": true,
+            "uv": [
+              0.8749999999999998,
+              0.5000000000000001
+            ]
+          },
+          "azimuth": 121.90594466620419,
+          "elevation": 46.50669653928002
+        },
+        {
+          "fraction": 0.875,
+          "incidence": {
+            "signed": 2.023830370163108,
+            "parameter": 1.0000000000000002,
+            "point": [
+              5.1379575820854715,
+              1.6300000000000003,
+              -2.6683724435661107
+            ],
+            "inside": true,
+            "uv": [
+              0.9374999999999999,
+              0.5000000000000001
+            ]
+          },
+          "azimuth": 115.13666971160733,
+          "elevation": 48.34190144027222
+        },
+        {
+          "fraction": 1.0,
+          "incidence": {
+            "signed": 2.023830370163107,
+            "parameter": 1.0000000000000007,
+            "point": [
+              5.086471334364038,
+              1.630000000000001,
+              -2.9130133360913932
+            ],
+            "inside": false,
+            "uv": [
+              0.9999999999999998,
+              0.5000000000000002
+            ]
+          },
+          "azimuth": 107.5282359352899,
+          "elevation": 49.81488372959203
+        }
+      ],
+      "acquired_cord": {
+        "path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.459013423462734,
+            2.614208282968721,
+            -2.490463056130661
+          ],
+          [
+            3.9788823931769075,
+            2.6392377215706224,
+            -1.9953320975813427
+          ],
+          [
+            4.519750077955546,
+            2.4731790671944003,
+            -1.552563716375612
+          ],
+          [
+            5.039645899706738,
+            2.127460040406896,
+            -1.1970654125734312
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "address": [
+          0.0,
+          0.0
+        ],
+        "mark": {
+          "count": 56,
+          "next_address": 57,
+          "required_extent": 1,
+          "shortfall": 0.5509859285951771,
+          "spatial_mark": null
+        },
+        "source": "ContinuityProduction.source_line/5 · current owner acquired Road",
+        "inverse": 2.220446049250313e-16,
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "developed": 3.592112571238583,
+        "filed_after_prefix": 3.14309849983376,
+        "paid_out_balance": null,
+        "straight": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            5.704270848333436,
+            1.5665382665956211,
+            -0.7874147604544612
+          ]
+        ],
+        "chord": 3.318600685547896,
+        "retained_prefix": 0.44901407140482286
+      },
+      "e_material_binding": null,
+      "acquired_head_tail": [
+        {
+          "reference": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "office": "HEAD OF STRING",
+          "glyph": "0"
+        },
+        {
+          "reference": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "office": "TAIL OF STRING",
+          "glyph": "I"
+        }
+      ]
+    },
+    "B": {
+      "out": {
+        "offset": [
+          0.0070710678118654745,
+          0.004999999999999999,
+          -0.005
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "from": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "toward": [
+          11.007071067811866,
+          4.439213562373094,
+          -4.019213562373095
+        ],
+        "extent": 0.009999999999999998
+      },
+      "e": {
+        "id": "bar-e14",
+        "mode": "spatial",
+        "source": "Computatorium.reference/0 · FurnishingSurface.geometry/1",
+        "receipt": null,
+        "head_of_string": null,
+        "paths": [
+          [
+            [
+              5.65,
+              4.02,
+              -0.35
+            ],
+            [
+              5.65,
+              4.02,
+              -1.0499999999999998
+            ]
+          ],
+          [
+            [
+              5.65,
+              4.02,
+              -1.0499999999999998
+            ],
+            [
+              6.35,
+              4.02,
+              -1.0499999999999998
+            ]
+          ],
+          [
+            [
+              5.65,
+              4.02,
+              -0.7
+            ],
+            [
+              6.2275,
+              4.02,
+              -0.7
+            ]
+          ],
+          [
+            [
+              5.65,
+              4.02,
+              -0.35
+            ],
+            [
+              6.35,
+              4.02,
+              -0.35
+            ]
+          ]
+        ],
+        "face_on": [
+          [
+            [
+              -0.35,
+              -0.35
+            ],
+            [
+              -0.35,
+              0.35
+            ]
+          ],
+          [
+            [
+              -0.35,
+              0.35
+            ],
+            [
+              0.35,
+              0.35
+            ]
+          ],
+          [
+            [
+              -0.35,
+              0
+            ],
+            [
+              0.22749999999999998,
+              0
+            ]
+          ],
+          [
+            [
+              -0.35,
+              -0.35
+            ],
+            [
+              0.35,
+              -0.35
+            ]
+          ]
+        ],
+        "frame_origin": [
+          6.0,
+          4.02,
+          -0.7
+        ],
+        "station_binding": null,
+        "word": "MACHINE"
+      },
+      "turn": 1,
+      "law": {
+        "ordered_signed_measure": null,
+        "refusals": [
+          "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+          "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+          "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+          "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+          "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+        ],
+        "bar_extents": 26,
+        "letter_extents": 25
+      },
+      "trial": {
+        "binding": null,
+        "source": "BarLettering.read/4 · owner-local station 0, PRETEND E14",
+        "inverse": 0.0,
+        "seven": [
+          {
+            "letter": "M",
+            "point": [
+              4.640115340509082,
+              8.219999999999999,
+              -1.556033494330103
+            ],
+            "registered_bar": {
+              "parameter": -0.06661860812121574,
+              "distance": 4.22642512798905,
+              "closest": [
+                4.8,
+                4.02,
+                -2.0
+              ]
+            },
+            "cage": "inscription-letter-19",
+            "bar_address": 8
+          },
+          {
+            "letter": "A",
+            "point": [
+              4.7584498113561295,
+              8.219999999999999,
+              -1.8942139825880933
+            ],
+            "registered_bar": {
+              "parameter": -0.017312578601612612,
+              "distance": 4.201537468553173,
+              "closest": [
+                4.8,
+                4.02,
+                -2.0
+              ]
+            },
+            "cage": "inscription-letter-20",
+            "bar_address": 9
+          },
+          {
+            "letter": "C",
+            "point": [
+              4.949069628051152,
+              8.219999999999999,
+              -2.1975836829739737
+            ],
+            "registered_bar": {
+              "parameter": 0.06211234502131346,
+              "distance": 4.204644968576723,
+              "closest": [
+                4.949069628051152,
+                4.02,
+                -2.0
+              ]
+            },
+            "cage": "inscription-letter-21",
+            "bar_address": 10
+          },
+          {
+            "letter": "H",
+            "point": [
+              5.202416317026026,
+              8.219999999999999,
+              -2.450930371948848
+            ],
+            "registered_bar": {
+              "parameter": 0.167673465427511,
+              "distance": 4.224137568823477,
+              "closest": [
+                5.202416317026026,
+                4.02,
+                -2.0
+              ]
+            },
+            "cage": "inscription-letter-22",
+            "bar_address": 11
+          },
+          {
+            "letter": "I",
+            "point": [
+              5.505786017411907,
+              8.219999999999999,
+              -2.641550188643871
+            ],
+            "registered_bar": {
+              "parameter": 0.29407750725496135,
+              "distance": 4.248715881834061,
+              "closest": [
+                5.505786017411907,
+                4.02,
+                -2.0
+              ]
+            },
+            "cage": "inscription-letter-23",
+            "bar_address": 12
+          },
+          {
+            "letter": "N",
+            "point": [
+              5.843966505669897,
+              8.219999999999999,
+              -2.759884659490918
+            ],
+            "registered_bar": {
+              "parameter": 0.4349860440291238,
+              "distance": 4.268187518810487,
+              "closest": [
+                5.843966505669897,
+                4.02,
+                -2.0
+              ]
+            },
+            "cage": "inscription-letter-24",
+            "bar_address": 13
+          },
+          {
+            "letter": "E",
+            "point": [
+              6.2,
+              8.219999999999999,
+              -2.8000000000000003
+            ],
+            "registered_bar": {
+              "parameter": 0.5833333333333334,
+              "distance": 4.275511665286389,
+              "closest": [
+                6.2,
+                4.02,
+                -2.0
+              ]
+            },
+            "cage": "inscription-letter-25",
+            "bar_address": 14
+          }
+        ],
+        "post_center": [
+          5.65,
+          4.02,
+          -0.7
+        ],
+        "e25": [
+          6.2,
+          8.219999999999999,
+          -2.8000000000000003
+        ],
+        "e25_incoming": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "delta": [
+          0.5499999999999998,
+          4.199999999999999,
+          -2.1000000000000005
+        ],
+        "reciprocal_delta": [
+          -0.5499999999999998,
+          -4.199999999999999,
+          2.1000000000000005
+        ],
+        "separation": 4.72784306000104
+      },
+      "reserve": {
+        "letter": "U",
+        "office": "ONE reserved FOR Projectioning · lexical candidate",
+        "lexical_address": 17,
+        "signed_metric_interval": null,
+        "material_debit": null
+      },
+      "rooms": [
+        {
+          "id": "ROOMING/01",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/02",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/03",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/04",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/05",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/06",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/07",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        },
+        {
+          "id": "ROOMING/08",
+          "fixed_native_paths": true,
+          "qualified_material": false
+        }
+      ],
+      "angle_sweep": [
+        {
+          "fraction": -1.0,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1.0,
+            "point": [
+              8.910251297906978,
+              6.021240944313135,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              0.0,
+              0.5
+            ]
+          },
+          "azimuth": 160.1487349792439,
+          "elevation": 22.86158853159537
+        },
+        {
+          "fraction": -0.875,
+          "incidence": {
+            "signed": 2.023830370163108,
+            "parameter": 1.0000000000000007,
+            "point": [
+              8.858765050185545,
+              5.776600051787854,
+              -1.230000000000001
+            ],
+            "inside": true,
+            "uv": [
+              0.0624999999999994,
+              0.5000000000000002
+            ]
+          },
+          "azimuth": 159.08331169544866,
+          "elevation": 23.9062073123999
+        },
+        {
+          "fraction": -0.75,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0000000000000004,
+            "point": [
+              8.807278802464111,
+              5.53195915926257,
+              -1.2300000000000006
+            ],
+            "inside": true,
+            "uv": [
+              0.12499999999999967,
+              0.5000000000000002
+            ]
+          },
+          "azimuth": 157.90305633809004,
+          "elevation": 25.035577529640396
+        },
+        {
+          "fraction": -0.625,
+          "incidence": {
+            "signed": 2.023830370163109,
+            "parameter": 1.0000000000000002,
+            "point": [
+              8.755792554742676,
+              5.287318266737286,
+              -1.2300000000000004
+            ],
+            "inside": true,
+            "uv": [
+              0.1874999999999998,
+              0.5000000000000001
+            ]
+          },
+          "azimuth": 156.5895311349848,
+          "elevation": 26.257698043766123
+        },
+        {
+          "fraction": -0.5,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1.0,
+            "point": [
+              8.704306307021243,
+              5.042677374212002,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.2500000000000001,
+              0.5
+            ]
+          },
+          "azimuth": 155.12045940181588,
+          "elevation": 27.58084104152922
+        },
+        {
+          "fraction": -0.375,
+          "incidence": {
+            "signed": 2.0238303701631097,
+            "parameter": 0.9999999999999998,
+            "point": [
+              8.65282005929981,
+              4.798036481686719,
+              -1.2299999999999995
+            ],
+            "inside": true,
+            "uv": [
+              0.3125000000000001,
+              0.4999999999999999
+            ]
+          },
+          "azimuth": 153.4687962490491,
+          "elevation": 29.01320586671147
+        },
+        {
+          "fraction": -0.25,
+          "incidence": {
+            "signed": 2.0238303701631084,
+            "parameter": 1.0000000000000004,
+            "point": [
+              8.601333811578376,
+              4.553395589161438,
+              -1.2300000000000006
+            ],
+            "inside": true,
+            "uv": [
+              0.37499999999999956,
+              0.5000000000000002
+            ]
+          },
+          "azimuth": 151.60157726705302,
+          "elevation": 30.562338423651717
+        },
+        {
+          "fraction": -0.125,
+          "incidence": {
+            "signed": 2.023830370163109,
+            "parameter": 1.0000000000000002,
+            "point": [
+              8.549847563856941,
+              4.308754696636154,
+              -1.2300000000000004
+            ],
+            "inside": true,
+            "uv": [
+              0.4374999999999999,
+              0.5000000000000001
+            ]
+          },
+          "azimuth": 149.47852147581543,
+          "elevation": 32.234202397039866
+        },
+        {
+          "fraction": 0.0,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1.0,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "azimuth": 147.0504017766251,
+          "elevation": 34.0317481593316
+        },
+        {
+          "fraction": 0.125,
+          "incidence": {
+            "signed": 2.0238303701631097,
+            "parameter": 0.9999999999999998,
+            "point": [
+              8.446875068414075,
+              3.8194729115855868,
+              -1.2299999999999995
+            ],
+            "inside": true,
+            "uv": [
+              0.5625,
+              0.4999999999999999
+            ]
+          },
+          "azimuth": 144.25728749327268,
+          "elevation": 35.952784937488666
+        },
+        {
+          "fraction": 0.25,
+          "incidence": {
+            "signed": 2.02383037016311,
+            "parameter": 0.9999999999999996,
+            "point": [
+              8.395388820692641,
+              3.5748320190603033,
+              -1.2299999999999993
+            ],
+            "inside": true,
+            "uv": [
+              0.625,
+              0.49999999999999983
+            ]
+          },
+          "azimuth": 141.02696282503678,
+          "elevation": 37.98694187694191
+        },
+        {
+          "fraction": 0.375,
+          "incidence": {
+            "signed": 2.023830370163109,
+            "parameter": 1.0000000000000002,
+            "point": [
+              8.343902572971206,
+              3.330191126535021,
+              -1.2300000000000004
+            ],
+            "inside": true,
+            "uv": [
+              0.6875,
+              0.5000000000000001
+            ]
+          },
+          "azimuth": 137.27422259517144,
+          "elevation": 40.1115504868539
+        },
+        {
+          "fraction": 0.5,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1.0,
+            "point": [
+              8.292416325249773,
+              3.085550234009738,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.7499999999999999,
+              0.5
+            ]
+          },
+          "azimuth": 132.90246766590275,
+          "elevation": 42.286485563968725
+        },
+        {
+          "fraction": 0.625,
+          "incidence": {
+            "signed": 2.0238303701631097,
+            "parameter": 0.9999999999999998,
+            "point": [
+              8.24093007752834,
+              2.840909341484455,
+              -1.2299999999999995
+            ],
+            "inside": true,
+            "uv": [
+              0.8124999999999999,
+              0.4999999999999999
+            ]
+          },
+          "azimuth": 127.81015305878852,
+          "elevation": 44.44851378410817
+        },
+        {
+          "fraction": 0.75,
+          "incidence": {
+            "signed": 2.02383037016311,
+            "parameter": 0.9999999999999996,
+            "point": [
+              8.189443829806905,
+              2.5962684489591714,
+              -1.2299999999999993
+            ],
+            "inside": true,
+            "uv": [
+              0.875,
+              0.49999999999999983
+            ]
+          },
+          "azimuth": 121.90594466620418,
+          "elevation": 46.50669653928007
+        },
+        {
+          "fraction": 0.875,
+          "incidence": {
+            "signed": 2.0238303701631106,
+            "parameter": 0.9999999999999993,
+            "point": [
+              8.137957582085471,
+              2.351627556433889,
+              -1.2299999999999989
+            ],
+            "inside": true,
+            "uv": [
+              0.9374999999999999,
+              0.4999999999999997
+            ]
+          },
+          "azimuth": 115.13666971160733,
+          "elevation": 48.34190144027227
+        },
+        {
+          "fraction": 1.0,
+          "incidence": {
+            "signed": 2.0238303701631093,
+            "parameter": 1.0,
+            "point": [
+              8.086471334364038,
+              2.1069866639086055,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              1.0,
+              0.5
+            ]
+          },
+          "azimuth": 107.52823593528984,
+          "elevation": 49.81488372959209
+        }
+      ],
+      "acquired_cord": {
+        "path": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            6.459013423462734,
+            2.5295369438693385,
+            -2.214208282968721
+          ],
+          [
+            6.9788823931769075,
+            3.024667902418657,
+            -2.2392377215706225
+          ],
+          [
+            7.519750077955546,
+            3.4674362836243873,
+            -2.0731790671944004
+          ],
+          [
+            8.039645899706738,
+            3.8229345874265683,
+            -1.7274600404068963
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ],
+        "address": [
+          0.0,
+          0.0
+        ],
+        "mark": {
+          "count": 56,
+          "next_address": 57,
+          "required_extent": 1,
+          "shortfall": 0.5509859285951771,
+          "spatial_mark": null
+        },
+        "source": "ContinuityProduction.source_line/5 · current owner acquired Road",
+        "inverse": 2.220446049250313e-16,
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "developed": 3.592112571238583,
+        "filed_after_prefix": 3.14309849983376,
+        "paid_out_balance": null,
+        "straight": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            8.704270848333437,
+            4.232585239545538,
+            -1.1665382665956212
+          ]
+        ],
+        "chord": 3.318600685547896,
+        "retained_prefix": 0.44901407140482286
+      },
+      "e_material_binding": null,
+      "acquired_head_tail": [
+        {
+          "reference": [
+            7.27512825676143,
+            2.0729565250927093,
+            -0.09555216603213146
+          ],
+          "office": "HEAD OF STRING",
+          "glyph": "0"
+        },
+        {
+          "reference": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "office": "TAIL OF STRING",
+          "glyph": "I"
+        }
+      ]
+    }
+  },
+  "human_stop": true
+}
