@@ -213,7 +213,12 @@ try {
     await scene.and(diorama.locator('[data-scene="' + priorLayer + '"]')).waitFor()
     assert.equal((await pupil.native("ninth-pivot-reference",pivotPacket)).admitted,false)
     assert.equal(dimension.zero_i.occurrence.turn,0)
-    assert.equal(dimension.zero_i.charts.A.endpoints,null)
+    if (dimension.restep_framing.approaching.phase === "prepared") {
+      assert.equal(dimension.zero_i.occurrence.term,dimension.restep_framing.approaching.term)
+      assert.equal(dimension.zero_i.charts.A.endpoints.length,2)
+    } else {
+      assert.equal(dimension.zero_i.charts.A.endpoints,null)
+    }
     const zeroI = diorama.locator("[data-zero-i-panel]")
     await pupil.press(zeroI.locator(":scope > summary"))
     await pupil.press(zeroI.locator("[data-zero-i-regard]"))
