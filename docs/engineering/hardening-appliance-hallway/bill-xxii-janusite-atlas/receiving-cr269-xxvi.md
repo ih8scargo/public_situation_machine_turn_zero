@@ -1,0 +1,5 @@
+# CR-269 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · A-first · AT REST YELLOW.** [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c8cf8136ea1caf4ebd244b128441b115c6e76c2b/docs/correspondencing/conjoint-cr269-corrective-gate-through-aperture-holding-in-standing-turn-zero-tongue-traversaling-seat-tunnel-roundabout-all-six-2026-12-25.md) · [ZEROETH #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8077165503). PSM Cloud worktree recovered. Gobbs CR-268 seal 093c9eb72d0077388787f9b809f8b2f53621e532, executable 19d8ef6b3a513cf5261750ada000734a859a78e5. Live AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad. Committed Invariants preflight passed with 140 dependencies.
+
+Recover A FT toward B's independently elected Gate THROUGH the Aperture, native Tongue Closure Conditioning FOR TURN ZERO and Tunnel-relative Regarding about the invariant Seat. The incoming corrective preserves actual material, same-occurrence binding and independent Hailing and SOUNDING holds.

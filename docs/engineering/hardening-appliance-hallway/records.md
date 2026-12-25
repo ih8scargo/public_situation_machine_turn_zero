@@ -1527,3 +1527,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-268 · Receiving Return](gobbs-groundward-standing/cr268-aperture-sounding/receiving.md) · Exact Human PRINT and scoped preflight.
 
 [Gobbs CR-268 · First Worked Return](gobbs-groundward-standing/cr268-aperture-sounding/interim.md) · Own Receiving Course resource disposition and first missing directed Square. Separate successor proposal for Human Regard.
+
+### Bill Green XXVI · CR-269 Gate THROUGH the Aperture and invariant Seat
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr269-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr269-source/entry.json).
