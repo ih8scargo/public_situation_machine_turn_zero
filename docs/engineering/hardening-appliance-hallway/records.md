@@ -2341,3 +2341,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-235 Worked Return](bill-xxii-janusite-atlas/cr235-worked-xxvi.md) · Fourth Atlas 24–28, signed Projectioning line and three-TURN readiness source packet.
 
 [XXVI CR-235 Addendum Receiving Return](bill-xxii-janusite-atlas/cr235-addendum-receiving-xxvi.md) · Two Needle Purchasings, finite signed profile and Grounding–E source packet.
+
+[XXVI CR-235 Addendum Worked Return](bill-xxii-janusite-atlas/cr235-addendum-worked-xxvi.md) · Two Needle Purchasings, finite signed profile and Grounding–E source packet.
