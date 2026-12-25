@@ -1,0 +1,104 @@
+{
+  "candidate": "f43917af5246f6e8883afcda5fe94f1d6f087f02",
+  "atlas": "f43917af5246f6e8883afcda5fe94f1d6f087f02",
+  "seal": "fa0099bea5a2310a2bbe4776cd67313501d0291a",
+  "later_documentary_tip": "f5acf73ddf5f258160623ba9c73a7a1517966b48",
+  "test": {
+    "seed": 163744,
+    "passes": 11,
+    "failures": 0,
+    "files": [
+      "resounding_readiness_test.exs",
+      "at_rest_hairpin_test.exs",
+      "at_rest_ninth_resolution_test.exs"
+    ]
+  },
+  "reference": {
+    "order": [
+      "upper-left XT",
+      "upper-right YT"
+    ],
+    "A": {
+      "issuing": [
+        1,
+        2.4,
+        -5
+      ],
+      "receiving": [
+        5,
+        2.4,
+        -5
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "positive_midpoint": [
+        0,
+        0,
+        -4
+      ],
+      "negative_midpoint": [
+        0,
+        0,
+        4
+      ]
+    },
+    "B": {
+      "issuing": [
+        4,
+        0.019999999999999574,
+        -2
+      ],
+      "receiving": [
+        8,
+        0.019999999999999574,
+        -2
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "positive_midpoint": [
+        0,
+        -4,
+        0
+      ],
+      "negative_midpoint": [
+        0,
+        4,
+        0
+      ]
+    },
+    "forward": [
+      4,
+      0,
+      0
+    ],
+    "reverse": [
+      -4,
+      0,
+      0
+    ],
+    "corner_inverse_residual": 0,
+    "half_turn_inverse_residual": 0,
+    "mounted": null,
+    "invalid_corner": null
+  },
+  "twist": {
+    "degrees": 180,
+    "applied": false,
+    "receiving_axis": null,
+    "supported_cup": null
+  },
+  "plating_c": {
+    "prepared_dot": 0.6294999596038312,
+    "prepared_degrees": 50.98675990920438,
+    "conditional_perpendicular_axis_dot": -0.6294999596038312,
+    "conditional_degrees": 129.01324009079562,
+    "actual": null
+  },
+  "connected": "banked prepared replay only, ordinary joined evidence open"
+}
