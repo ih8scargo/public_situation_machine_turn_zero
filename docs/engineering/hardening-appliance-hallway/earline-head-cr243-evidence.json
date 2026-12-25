@@ -1,0 +1,66 @@
+{
+  "lanterning_inaugural": 2,
+  "footing_lights": 2,
+  "choices": [
+    [
+      "ONE",
+      1
+    ],
+    [
+      "TWO",
+      2
+    ],
+    [
+      "THREE",
+      3
+    ]
+  ],
+  "synthetic_scope": "pure incoming_selection; no auth, write or browser operation",
+  "same_inputs_deterministic": true,
+  "distinct_roads": true,
+  "wrong_four": "nil",
+  "reverse_order": "nil",
+  "wrong_term": "nil",
+  "mismatched_receipt": "nil",
+  "candidate": "94a90fe446839c681f3d86631d4a4fdb8f9d9e82",
+  "seal": "75bd4bf9da178d0ef414bcac54c532141e1b48f8",
+  "exunit": {
+    "seed": 4747,
+    "passed": 2
+  },
+  "js": {
+    "passed": 12
+  },
+  "storybooking": {
+    "office": "SLEEPERING POTIONING",
+    "state": "prepared",
+    "source": "GIRAFFE-VIDEO-ONE-EDITORIAL-NOTES.md#L16",
+    "phases": [
+      "BEFORE",
+      "CONDITIONED",
+      "RETURN"
+    ],
+    "native_control": null,
+    "audio": "held"
+  },
+  "table": {
+    "center": [
+      6,
+      3,
+      -2
+    ],
+    "y": [
+      2.98,
+      3.02
+    ],
+    "outer_radius": 1.5,
+    "bore_radius": 0.32,
+    "pivot_outer": 0.32,
+    "pivot_inner": 0.18,
+    "pivot_y": [
+      2.94,
+      3.06
+    ]
+  },
+  "actual_native_diorama_route": null
+}
