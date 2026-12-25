@@ -641,6 +641,11 @@ export class DirectedHarbor {
         if (hairpin) {
           const course = hairpin.traversaling ? "Authored Traversaling Arc" : "Authored TWO held"
           status.textContent += ` · U13 Reference Arc / ${course} · Two Tail PINNINGS held.`
+          if (hairpin.glass_sides) {
+            const depths = hairpin.glass_sides.paired_depths
+            const sameSide = depths.filter(sample => sample.relation === "same_side").length
+            status.textContent += ` · Filed Glass · ${sameSide} of ${depths.length} same-side sample pairs · Resurfacing Table/COB source join held.`
+          }
         }
         const ninth = stage.ninth_resolution
         if (ninth && ninth.receiving.cut_count !== null) {

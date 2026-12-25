@@ -18,7 +18,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpin do
 
   def read(stage, %{reference: groundward, receiving: receiving}, frame, saved, cards) do
     chart = stage.chart
-    %{reference: reference, excursion: excursion} = AtRestGlass.paired_arcs(cards, chart)
+
+    %{reference: reference, excursion: excursion, sided_comparison: sided} =
+      AtRestGlass.paired_arcs(cards, chart)
+
     workshop = stage.u13.workshop
 
     projectioning = RoomingFashion.read(frame, saved, cards)["projectioning"]
@@ -35,6 +38,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpin do
       receiving: %{screen: stage.center.screen, point: stage.center.point, turn: stage.turn},
       reference: Map.put(reference, :course, course(reference.points, workshop, stage.center)),
       historical_excursion: excursion,
+      glass_sides: sided,
       traversaling: traversaling,
       u13: %{
         id: workshop.id,

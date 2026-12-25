@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFitment,
     AtRestRibbon,
+    AtRestTableGauge,
     HelicalNext,
     Bearingings,
     CardRelationings,
@@ -40,10 +41,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
                  __DIR__
                )
   @external_resource @composition
-  @paired_arcs @composition
-               |> File.read!()
-               |> Jason.decode!()
-               |> Map.fetch!("things")
+  @things @composition |> File.read!() |> Jason.decode!() |> Map.fetch!("things")
+  @plan_table Enum.find(@things, &(&1["id"] == "table-six-wedging"))
+  @paired_arcs @things
                |> Enum.filter(&(&1["id"] in ["glass-reference", "glass-particular"]))
                |> Map.new(fn %{"id" => id, "source" => source, "paths" => [path]} ->
                  {id, %{source: source <> " · " <> id, path: path}}
@@ -60,6 +60,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
       reference: paired_arc(reference.source, reference.path, chart),
       pocketing: arc_registration(reference.path, excursion.path, turn, chart, helical),
       excursion: paired_arc(excursion.source, excursion.path, chart),
+      sided_comparison: sided_comparison(reference.path, excursion.path, chart),
       local_frame: HeadTailRegistration.acquired(turn, chart),
       acquired: acquired_arc(turn, FurnishingSurface.acquired_road(turn), chart),
       framing: regarding_framing(chart),
@@ -70,6 +71,76 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
           "The other Seat Pan, independent Light and second directed YT await a common signed placement."
       }
     }
+  end
+
+  defp sided_comparison(reference, particular, chart) do
+    framing = regarding_framing(chart)
+    [first, second, _, last] = framing.native_boundary
+    normal = unit(cross(sub(second, first), sub(last, first)))
+    signed_normal = signed_vector(normal, chart)
+    signed_origin = CardRelationings.point(first, chart)
+    table = AtRestTableGauge.table().finished_table
+    finished = CardRelationings.point(table, chart)
+    plan = CardRelationings.point(@plan_table["anchor"], chart)
+
+    paired =
+      Enum.zip_with(reference, particular, fn ref, arc ->
+        ref_depth = dot(sub(ref, first), normal)
+        arc_depth = dot(sub(arc, first), normal)
+
+        %{
+          reference_depth: ref_depth,
+          particular_depth: arc_depth,
+          relation: sides(ref_depth, arc_depth),
+          inverse_residual:
+            max(
+              abs(
+                ref_depth -
+                  dot(sub(CardRelationings.point(ref, chart), signed_origin), signed_normal)
+              ),
+              abs(
+                arc_depth -
+                  dot(sub(CardRelationings.point(arc, chart), signed_origin), signed_normal)
+              )
+            )
+        }
+      end)
+
+    %{
+      phase: "filed Glass comparison",
+      glass: %{
+        source: framing.geometry_source,
+        corners: framing.signed_boundary,
+        normal: signed_normal
+      },
+      paired_depths: paired,
+      crossings: %{
+        reference: crossings(reference, framing.native_boundary, chart),
+        particular: crossings(particular, framing.native_boundary, chart)
+      },
+      table: %{
+        finished_reference: finished,
+        finished_source: "AtRestTableGauge.table/0#finished_table",
+        centered_plan_reference: plan,
+        centered_plan_source: "one-working-machine/composition.json · table-six-wedging",
+        separation: norm(sub(finished, plan)),
+        bound_common_center: nil
+      },
+      actual_ft_cob_arc: nil
+    }
+  end
+
+  defp sides(a, b) when abs(a) < 1.0e-9 or abs(b) < 1.0e-9, do: :on_glass
+  defp sides(a, b) when a * b < 0, do: :opposite_sides
+  defp sides(_, _), do: :same_side
+
+  defp crossings(path, face, chart) do
+    for {[from, toward], index} <- Enum.with_index(Enum.chunk_every(path, 2, 1, :discard)),
+        %{parameter: t, point: point, inside: inside} <-
+          [ProjectioningManifold.incidence(face, from, sub(toward, from))],
+        t >= 0 and t <= 1 do
+      %{segment: index, parameter: t, point: CardRelationings.point(point, chart), inside: inside}
+    end
   end
 
   # Compare ordered sections in the same chart. Neither the first nor the

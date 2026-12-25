@@ -128,6 +128,7 @@ try {
     assert.equal(await page.locator("canvas").count(), 1);
     assert.ok(Number(await page.locator("canvas").getAttribute("data-projected")) > 4);
     assert.ok(await page.locator("article").count() >= 2);
+    if (id === "d") await includes("main", /historical Reference and particular Arc contain same-side samples/);
     if (id === "b" || id === "c") await includes("main", /Same apparatus from each HERE/);
   }
 

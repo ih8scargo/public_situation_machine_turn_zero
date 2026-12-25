@@ -1,7 +1,12 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpinTest do
   use ExUnit.Case, async: true
 
-  alias PublicSituationMachineTurnZero.Architecture.{AtRestHairpin, CardRelationings}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestGlass,
+    AtRestHairpin,
+    CardMotor,
+    CardRelationings
+  }
 
   @face [[-1, -1, 0], [1, -1, 0], [1, 1, 0], [-1, 1, 0]]
 
@@ -63,5 +68,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpinTest do
         ] do
       assert AtRestHairpin.finite_reciprocal(segment, @face) == []
     end
+  end
+
+  test "filed Glass rejects interpreting the historical arc pair as opposite sides" do
+    a = AtRestGlass.paired_arcs(CardMotor.initial(), "A").sided_comparison
+    b = AtRestGlass.paired_arcs(CardMotor.initial(), "B").sided_comparison
+    assert Enum.any?(a.paired_depths, &(&1.relation == :same_side))
+
+    for {here, there} <- Enum.zip(a.paired_depths, b.paired_depths) do
+      assert here.relation == there.relation
+      assert_in_delta here.reference_depth, there.reference_depth, 1.0e-9
+      assert_in_delta here.particular_depth, there.particular_depth, 1.0e-9
+      assert there.inverse_residual < 1.0e-9
+    end
+
+    assert a.table.finished_reference != a.table.centered_plan_reference
+    assert a.table.bound_common_center == nil
+    assert a.actual_ft_cob_arc == nil
   end
 end

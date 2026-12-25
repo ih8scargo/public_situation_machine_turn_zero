@@ -446,6 +446,17 @@ try {
       ninth.receiving.cut.workshop_reference.full_degrees) < 1e-9)
     const oppositeClip = await clipPacket(reciprocal)
     await checkClip(reciprocal, oppositeClip)
+    const glass = hairpin.glass_sides
+    assert.equal(glass.actual_ft_cob_arc, null)
+    assert.equal(glass.table.bound_common_center, null)
+    assert.ok(glass.paired_depths.some(sample => sample.relation === "same_side"))
+    assert.ok(glass.paired_depths.every(sample => sample.inverse_residual < 1e-9))
+    const oppositeGlass = reciprocal.hairpin.glass_sides
+    assert.deepEqual(oppositeGlass.paired_depths.map(row => row.relation), glass.paired_depths.map(row => row.relation))
+    glass.paired_depths.forEach((sample, index) => {
+      assert.ok(Math.abs(sample.reference_depth - oppositeGlass.paired_depths[index].reference_depth) < 1e-9)
+      assert.ok(Math.abs(sample.particular_depth - oppositeGlass.paired_depths[index].particular_depth) < 1e-9)
+    })
     const otherStation = reciprocal.oag_station
     assert.notDeepEqual(otherStation.gauge.point, station.gauge.point)
     otherStation.gauge.native.forEach((value, index) =>
@@ -493,6 +504,59 @@ try {
     assert.deepEqual(await pupil.snapshot(), prior)
     assert.deepEqual(await teacher.snapshot(), teacherPrior)
 
+    const conjoint = pupil.page.locator("#at-rest-conjoint")
+    const wallPanel = conjoint.locator("[data-seated-wall]")
+    const open = async panel => {
+      if (await panel.getAttribute("open") === null) await pupil.press(panel.locator(":scope > summary"))
+    }
+    const openConjoint = async () => {
+      await open(conjoint)
+      await pupil.page.waitForFunction(() => {
+        const hook = document.querySelector("#at-rest-hook")
+        return Boolean(hook && window.liveSocket.owner(hook).getHook(hook).appliance.conjointRegard.measurement?.local_opening)
+      })
+      return pupil.page.locator("#at-rest-hook").evaluate(node => {
+        const regard = window.liveSocket.owner(node).getHook(node).appliance.conjointRegard
+        return {chart: regard.chart, token: regard.token, opening: regard.measurement?.local_opening}
+      })
+    }
+    const beforeWall = await openConjoint()
+    assert.equal(beforeWall.opening.wall_facing, null)
+    const elect = fields => pupil.native("at-rest-conjoint", {
+      action: "elect-wall", revision: build, token: beforeWall.token, chart: beforeWall.chart,
+      local_reference: beforeWall.opening.reference, order: ["one", "two"], ...fields
+    })
+    for (const fields of [{order: ["two", "one"]}, {token: "stale"}, {chart: "C"}, {local_reference: "other File"}]) {
+      assert.ok((await elect(fields)).refusal)
+    }
+    await open(wallPanel)
+    await pupil.press(wallPanel.locator("[data-wall-elect]"))
+    await pupil.page.locator("#at-rest-conjoint:not([open])").waitFor()
+    await open(conjoint)
+    await pupil.page.locator('#at-rest-conjoint[data-chart="A"]').waitFor()
+    const readOpening = () => pupil.page.locator("#at-rest-hook").evaluate(node =>
+      window.liveSocket.owner(node).getHook(node).appliance.conjointRegard.measurement.local_opening)
+    const afterWall = await readOpening()
+    assert.equal(afterWall.turn, beforeWall.opening.turn)
+    assert.deepEqual(afterWall.two, beforeWall.opening.two)
+    assert.equal(afterWall.file.id, beforeWall.opening.file.id)
+    assert.ok((await elect({})).refusal)
+    await pupil.press(conjoint.locator('[data-conjoint-action="B"]'))
+    await pupil.page.locator('#at-rest-conjoint[data-chart="B"]').waitFor()
+    const afterWallB = await readOpening()
+    assert.equal(afterWallB.turn, afterWall.turn)
+    assert.equal(Boolean(afterWallB.wall_facing), Boolean(afterWall.wall_facing))
+    assert.equal(Boolean(afterWallB.receiving_course), Boolean(afterWall.receiving_course))
+    assert.equal((await pupil.snapshot()).standing.turn, prior.standing.turn)
+    assert.equal((await pupil.snapshot()).restep?.token, prior.restep?.token)
+    const fourWedge = {
+      before: Boolean(beforeWall.opening.wall_facing), wrongOrderChartFileAndTokenRefused: true,
+      oldTokenRefused: true, charts: ["A", "B"], turn: afterWall.turn,
+      ownerFileSame: afterWall.file.id === beforeWall.opening.file.id,
+      wallFacing: Boolean(afterWall.wall_facing), receivingCourse: Boolean(afterWall.receiving_course),
+      chartWidth: afterWall.wall_facing?.width ?? null, inverse: afterWallB.wall_facing?.inverse_residual ?? null
+    }
+
     await teacher.act("revoke", /withdrawn/)
     assertRefused(await clipEvent(pupil, {action: "regard", ...restoredClip}))
     assertRefused(await clipEvent(pupil, {action: "return", ...restoredClip}))
@@ -504,7 +568,8 @@ try {
     assert.equal(returned.standing.turn, prior.standing.turn)
     assert.equal(returned.restep?.token, prior.restep?.token)
     evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
-      wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true,
+      wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true, fourWedge,
+      glass: hairpin.glass_sides,
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
         wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true, stanchions: visibleStanchions,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
