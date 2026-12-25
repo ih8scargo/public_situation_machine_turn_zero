@@ -58,11 +58,13 @@ export function renderZeroI(root, read, chart) {
       " · Table " + point(structural.table) + " · signed offset " + point(structural.offset) +
       " · point " + point(structural.point) : null,
     source && surface ? [
-      "Prepared owner-local FOUR Purchasing Surfacing · " + source.phase,
+      "Prepared owner-local FOUR Purchasing Surfacing · " + (source.phase?.office ?? source.phase),
       "Source " + source.source + " · Course " + source.course,
       "File " + source.file + " · TERM " + source.term + " · TURN " + source.turn + " · Road " + source.road,
       "Harbor registration " + source.registration + " · Screen " + source.screen,
       source.receipt ? "Existing FIVE receipt " + source.receipt + " · grant " + source.grant : null,
+      source.five_mounting ? "FIVE mounting · " + source.five_mounting.phase +
+        " · " + source.five_mounting.first_missing : null,
       "Own HERE " + point(surface.here) + " · CENTER " + point(surface.center),
       "Ordered corners " + surface.corners.map(point).join(" → "),
       "FROM " + surface.from_edge.map(point).join(" → ") + " · TOWARD " + surface.toward_edge.map(point).join(" → "),

@@ -204,9 +204,24 @@ async function inspectSurfacing(pupil, teacher, pair) {
   const five = (action, address = reference) => pupil.native("at-rest-incoming-five", {action, ...address})
   assert.ok((await five("read-five")).refusal)
   assert.ok((await five("elect-five", {...reference, reference:"old occurrence"})).refusal)
-  const result = await five("elect-five")
+  await pupil.part("harbor-chart").selectOption(chart)
+  await pupil.fill(invitation)
+  await pupil.act("metadata", /Shared lesson.*repeated/)
+  await pupil.act("stage-center", /Shared lesson.*repeated/)
+  const panel = pupil.part("ex-five-surface")
+  await pupil.press(pupil.part("ex-five-elect"))
+  await panel.waitFor()
+  const visible = panel.locator("[data-en-ex-five-zero-i]")
+  await pupil.press(visible.locator(":scope > summary"))
+  const reading = visible.locator("[data-en-ex-five-zero-i-reading]")
+  await reading.getByText(/Prepared owner-local FOUR Purchasing Surfacing · prepared/).waitFor()
+  await reading.getByText(/FIVE mounting · unavailable.*Purchasing Point through CENTER/).waitFor()
+  const electedStage = await stage(chart)
+  const electedRef = {chart, reference:electedStage.center_clip}
+  const result = await five("read-five", electedRef)
   const elected = result.ordinary_five
   assert.ok(elected, result.refusal)
+  assert.equal(elected.receipt, await panel.getAttribute("data-receipt"))
   assert.equal(elected.receiving_turn, 0)
   const purchase = elected.purchase_section
   assert.equal(purchase.elected_face, null)
@@ -215,8 +230,12 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.equal(purchase.zero_i.purchasing_surface.receipt, elected.receipt)
   assert.equal(purchase.zero_i.purchasing_surface.grant, elected.source.reference)
   assert.equal(purchase.zero_i.purchasing_surface.screen, elected.screen)
-  assert.ok((await five("elect-five")).refusal)
-  assert.deepEqual((await five("return-five")).returned, elected.retained_four)
+  assert.equal(purchase.zero_i.purchasing_surface.five_mounting.phase, "unavailable")
+  assert.equal(purchase.zero_i.purchasing_surface.five_mounting.first_missing, purchase.first_missing)
+  assert.ok((await five("elect-five", electedRef)).refusal)
+  await pupil.press(pupil.part("ex-five-return"))
+  await panel.waitFor({state:"hidden"})
+  assert.deepEqual((await five("return-five", electedRef)).returned, elected.retained_four)
   assert.deepEqual(await pupil.snapshot(), beforePupil)
   assert.deepEqual(await teacher.snapshot(), beforeTeacher)
 
@@ -227,7 +246,8 @@ async function inspectSurfacing(pupil, teacher, pair) {
   const readback = await five("read-five", {chart:opposite, reference:restored.center_clip})
   assert.equal(readback.ordinary_five?.receipt, elected.receipt)
   assert.equal(readback.ordinary_five?.purchase_section.zero_i.purchasing_surface.screen, elected.screen)
-  return {chart, surfaces, sourceAbsent:true, singleFive:true, recipientTurn:elected.receiving_turn,
+  return {chart, surfaces, sourceAbsent:true, singleFive:true, receivingReadVisible:true,
+    fiveMounting:purchase.zero_i.purchasing_surface.five_mounting.phase, recipientTurn:elected.receiving_turn,
     exactReturn:true, exactReload:true, wrongOccurrenceRefused:true}
 }
 

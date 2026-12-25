@@ -33,6 +33,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
+  @five_mount_missing "The Human's particular Purchasing Point through CENTER, the ordered finite FIVE face, and its native Seat/Stanchion attachment are unavailable for this receipt."
+
   @doc "Compose existing owner-local reads without an election, material operation or private visit."
   def read(%{wall_facing: %{} = wall, chart: chart} = opening, cards, proposal, road) do
     bar = Computatorium.reference().bar
@@ -146,7 +148,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
            receiver: %{corners: corners, origin: center},
            wall_facing: %{source: source, authored_revision: term, seat: seat, bearing: bearing},
            receiving_course: %{reference: course, file_framing: %{phase: phase}}
-         },
+         } = opening,
          %{term: term, road: road}
        )
        when is_binary(file) and is_binary(source) and is_binary(term) and is_binary(road) and
@@ -158,6 +160,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       frame: frame,
       course: course,
       file: file,
+      file_revision: opening.file["revision"],
+      saved_revision: opening[:saved_revision],
+      holding: opening[:holding],
+      address: get_in(opening, [:wall_facing, :wedge, :address]),
       term: term,
       road: road,
       turn: turn,
@@ -256,8 +262,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         ordered_toes: nil,
         fold: nil,
         directed_e: nil,
-        first_missing:
-          "Same-occurrence ordered FIVE face and mounting, then both ordered Toes, directed E and eligible LOCK."
+        first_missing: @five_mount_missing
       }
     }
   end
@@ -265,7 +270,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   defp selected_surface(%{purchasing_surface: %{} = surface} = reading, record) do
     %{
       reading
-      | purchasing_surface: Map.merge(surface, %{grant: record["grant"], receipt: record["id"]})
+      | purchasing_surface:
+          Map.merge(surface, %{
+            grant: record["grant"],
+            receipt: record["id"],
+            extent: record["extent"],
+            five_mounting: %{phase: "unavailable", first_missing: @five_mount_missing}
+          })
     }
   end
 
