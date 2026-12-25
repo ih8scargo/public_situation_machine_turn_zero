@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-253 sealed FIVE verification
+
+[CR-253 Sealed FIVE Verification](inspectioning-er-mobs-cr253-sealed-five-verification.md) · AT REST YELLOW. On `7ff95171` / `f8cd5a50`, both owner directions and both signed charts independently passed same-receipt prepared FOUR, exact FOUR Return and reload with recipient TURN ZERO. Actual elected finite FIVE faces, authorized Purchasing Points and native mounts remained unavailable for both owners. Preflight, seal receipt readback and four focused ExUnit passed.
+
 ## Independent Worked Return · CR-253 closure replay
 
 [CR-253 Closure Replay Return](inspectioning-er-mobs-cr253-closure-replay-return.md) · AT REST YELLOW. Full stock Harbor replay passed independently in both reciprocal owner directions and charts, including one B58, exact Return/reload and the independent EIGHTH view. Stock B04 passed both owners through ZERO/ONE/TWO, exact retained predecessor and reload. Both receipt-bound finite FIVE faces and mounts remain unbound on `2ba6b1af`. New sealed Gobbs delta due. All particular holds carry.
