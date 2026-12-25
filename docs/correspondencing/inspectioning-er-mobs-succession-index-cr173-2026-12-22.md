@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Incoming Human Appointmenting · CR-241
+
+[Independent ZEROETH Receiving Return](inspectioning-er-mobs-receiving-cr241.md) · Exact Human hand-delivery 52c2f1e37e09cdd2f02688703be1280e06f16f82. Three native U offices, Roundabout tracking, whole Computatorium gauging and far-start Fashioning within the lawful native extent. AT REST YELLOW. All holds carry.
+
+
 ## Incoming Human Appointmenting · CR-240
 
 [Independent ZEROETH Receiving Return](inspectioning-er-mobs-receiving-cr240.md) · Exact Human hand-delivery `74d855c585c900043f017af1473f163c59d4dfd6`. Interim Head and Interim Interim Tail through ordinary FOUR and FIVE. Same side of this Glass in the appointed source scope. AT REST YELLOW. All holds carry.
