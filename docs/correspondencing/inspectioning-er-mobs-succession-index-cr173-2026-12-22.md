@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-264 exact sealed ordinary B58
+
+[CR-264 exact sealed ordinary B58 replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c5afad27738532fe392cca390b0bc4651a2db9c9/docs/correspondencing/inspectioning-er-mobs-cr264-first-sealed-worked-return.md) · Both owners and chart orders passed on the final executable. Existing B58, ordered Screen FOUR, signed planar COB preview and exact Return verified. Material point and mounting remain held.
+
 ## Independent entering Registrationing · CR-266
 
 [Seat ONE toward Eye TWO](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/996a5fd2fd804a68f556ddd50d10050bc1fab642/docs/correspondencing/inspectioning-er-mobs-cr266-entering-registrationing.md) · Filed model operands, reciprocal chart arithmetic and unchanged-components adverse. Exact native changed replays remain open.
