@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="288pt" viewBox="0 0 864 288" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 288 
+L 864 288 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 181.315824 165.6 
+L 176.414286 167.233846 
+L 176.414286 165.636308 
+L 115.961978 165.636308 
+L 115.961978 165.563692 
+L 176.414286 165.563692 
+L 176.414286 163.966154 
+z
+" clip-path="url(#pa8c232b8d2)" style="fill: #126663; stroke: #126663; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 157.102222 114.820028 
+L 155.286203 119.657032 
+L 154.044914 118.651381 
+L 115.990189 165.622856 
+L 115.933767 165.577144 
+L 153.988492 118.60567 
+L 152.747204 117.60002 
+z
+" clip-path="url(#pa8c232b8d2)" style="fill: #9b3554; stroke: #9b3554; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 115.961978 165.6 
+L 93.451209 165.6 
+" clip-path="url(#pa8c232b8d2)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #915109; stroke-width: 1.2"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="172.601978" y="156.16" transform="rotate(-0 172.601978 156.16)">A reference</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #9b3554" x="151.616856" y="99.737809" transform="rotate(-0 151.616856 99.737809)">B in A</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="92.725055" y="237.489231" transform="rotate(-0 92.725055 237.489231)">Dot +0.629500 · 50.99°</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="150.454286" y="74.64" transform="rotate(-0 150.454286 74.64)">From furnishing A</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 440.807936 216.379972 
+L 436.452918 213.59998 
+L 437.694206 212.59433 
+L 399.639481 165.622856 
+L 399.695903 165.577144 
+L 437.750629 212.548619 
+L 438.991917 211.542968 
+z
+" clip-path="url(#pe5f12f3b66)" style="fill: #126663; stroke: #126663; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 465.021538 165.6 
+L 460.12 167.233846 
+L 460.12 165.636308 
+L 399.667692 165.636308 
+L 399.667692 165.563692 
+L 460.12 165.563692 
+L 460.12 163.966154 
+z
+" clip-path="url(#pe5f12f3b66)" style="fill: #9b3554; stroke: #9b3554; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 399.667692 165.6 
+L 377.156923 165.6 
+" clip-path="url(#pe5f12f3b66)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #915109; stroke-width: 1.2"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="435.32257" y="231.462191" transform="rotate(-0 435.32257 231.462191)">A in B</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #9b3554" x="456.307692" y="156.16" transform="rotate(-0 456.307692 156.16)">B reference</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="376.430769" y="237.489231" transform="rotate(-0 376.430769 237.489231)">Dot +0.629500 · 50.99°</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="434.16" y="74.64" transform="rotate(-0 434.16 74.64)">From receiving B</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 742.364077 193.72874 
+L 737.236558 193.093852 
+L 737.924149 191.651857 
+L 683.35778 165.632773 
+L 683.389034 165.567227 
+L 737.955404 191.586312 
+L 738.642995 190.144318 
+z
+" clip-path="url(#p5d22609dc9)" style="fill: #126663; stroke: #126663; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 742.364077 137.47126 
+L 738.642995 141.055682 
+L 737.955404 139.613688 
+L 683.389034 165.632773 
+L 683.35778 165.567227 
+L 737.924149 139.548143 
+L 737.236558 138.106148 
+z
+" clip-path="url(#p5d22609dc9)" style="fill: #9b3554; stroke: #9b3554; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 683.373407 165.6 
+L 660.862637 165.6 
+" clip-path="url(#p5d22609dc9)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #915109; stroke-width: 1.2"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="734.498654" y="206.294156" transform="rotate(-0 734.498654 206.294156)">A normal</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #9b3554" x="734.498654" y="124.905844" transform="rotate(-0 734.498654 124.905844)">B normal</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="660.136484" y="237.489231" transform="rotate(-0 660.136484 237.489231)">Dot +0.629500 · 50.99°</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="717.865714" y="74.64" transform="rotate(-0 717.865714 74.64)">Conjoint normal-plane inset</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="43.2" y="17.28" transform="rotate(-0 43.2 17.28)">C · Aperture facing comparison</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="43.2" y="33.12" transform="rotate(-0 43.2 33.12)">Unit normal-plane insets · translations and actual seated camera placements remain YELLOW</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa8c232b8d2">
+   <rect x="86.915824" y="80.64" width="127.076923" height="169.92"/>
+  </clipPath>
+  <clipPath id="pe5f12f3b66">
+   <rect x="370.621538" y="80.64" width="127.076923" height="169.92"/>
+  </clipPath>
+  <clipPath id="p5d22609dc9">
+   <rect x="654.327253" y="80.64" width="127.076923" height="169.92"/>
+  </clipPath>
+ </defs>
+</svg>

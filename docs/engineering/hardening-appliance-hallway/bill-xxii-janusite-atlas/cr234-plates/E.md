@@ -1,0 +1,14 @@
+# E · Hailing, Correspondencing and Consoling Surfacing
+
+[Orienting A](A.md) · [Matched C](C.md) · [Lanterning G](G.md) · [PRETEND fixture rings](Rings.md) · [Fourth register](../cr234-worked-xxvi.md)
+
+**CR234-E-01 · BANKED held-source BEFORE · YELLOW ordinary changed FIVE and exact Return · rows 6, 8, 10, 16–19.** Current held candidate has these differentiated source offices:
+
+| Observation | Exact source and phase |
+| --- | --- |
+| Furnishing BEFORE | `ConditionalCorrespondencing.pending_return/4` uses exact prepared View A, current LOCK, pending election/PINNING, File/TERM/TURN, Horn/Cupping and conditional Return. Released false and OUT-reading nil. |
+| Authorized offered extent | `AtRestStorybooking.acquired_draft/3` checks consumed saved TWO and lineage; `ReceivedHailing.offer/5` selects ordered acquired faces. First missing operand is the exact retained Screen ID and ordered scope carried through the phase change into this Hailing. |
+| Receiver BEFORE | Ordinary NINTH Purchasing reader reads local held cards/geometry, then own FIVE. Preview, accepted registration and CENTER study have differentiated scopes. Native Hailing FROM issuing FIVE via addressed TENTH / own TWO is separate. |
+| PROSPECTIVE — NOT QUALIFIED | The same exact retained authorized ordered subset comes upon receiving own FIVE FROM seated NINTH through ONE eligible ordinary Selectioning TOWARD Standing on the existing Tongue. The receiving own Consoling changes, furnishing own surface persists. Reconstruct on current read-only reload, then exact authorized prior Surface Return. No second CENTER election. |
+
+A same-source comparison requires the ordinary event witness and both local deterministic COB OUT-Reading-Mentings. Exact before/after is unavailable on this candidate; the [PRETEND rings](Rings.md) provide synthetic content for that distinction without exposing unselected teacher material. Adverse: wrong/missing source ID, different phase or grant, wrong Door, unrelated draft, expired/withdrawn source, duplicate action, accepted-only metadata, display-only preview, extra CENTER command, hidden/private extent leakage. Positive readback and adverse refusal belong to the same current qualifying course. [Builder exact inspection](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0b9197fe9cf07e9a204dbe1aa1eb7c7a352d218f/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr233/interim.md) · [Ordinary Tongue](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/38948b56a2fe3c0529a4cb26af4fd2c051fd44b3/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L859) · [Corrected predecessor proposal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/96a1dd3e9e1501fa15bafe32308d4185137a41fc/docs/correspondencing/projectioning-mobs/for-gobbs-cr231-consoling-surfacing-before-after-2026-12-24.md)

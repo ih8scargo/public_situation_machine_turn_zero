@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="849.6pt" height="446.4pt" viewBox="0 0 849.6 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 446.4 
+L 849.6 446.4 
+L 849.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 212.36173 311.882704 
+C 235.288724 311.882704 257.279775 302.773713 273.491609 286.561879 
+C 289.703442 270.350046 298.812434 248.358995 298.812434 225.432 
+C 298.812434 202.505005 289.703442 180.513954 273.491609 164.302121 
+C 257.279775 148.090287 235.288724 138.981296 212.36173 138.981296 
+C 189.434735 138.981296 167.443684 148.090287 151.231851 164.302121 
+C 135.020017 180.513954 125.911026 202.505005 125.911026 225.432 
+C 125.911026 248.358995 135.020017 270.350046 151.231851 286.561879 
+C 167.443684 302.773713 189.434735 311.882704 212.36173 311.882704 
+L 212.36173 311.882704 
+z
+" clip-path="url(#p2fd25e7162)" style="fill: none; stroke: #90a9a8; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m930f7c67e1" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #126663; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p2fd25e7162)">
+     <use xlink:href="#m930f7c67e1" x="212.36173" y="138.981296" style="fill: #ffffff; stroke: #126663; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="212.36173" y="160.483888" transform="rotate(-0 212.36173 160.483888)">T1 · Open</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="212.36173" y="175.769077" transform="rotate(-0 212.36173 175.769077)">source</text>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p2fd25e7162)">
+     <use xlink:href="#m930f7c67e1" x="298.812434" y="225.432" style="fill: #ffffff; stroke: #126663; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="297.08342" y="211.599887" transform="rotate(-0 297.08342 211.599887)">T2 · Bend</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="297.08342" y="241.857634" transform="rotate(-0 297.08342 241.857634)">furnished 1</text>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p2fd25e7162)">
+     <use xlink:href="#m930f7c67e1" x="212.36173" y="311.882704" style="fill: #ffffff; stroke: #126663; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="212.36173" y="295.346987" transform="rotate(-0 212.36173 295.346987)">T3 · Rest</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="212.36173" y="279.509923" transform="rotate(-0 212.36173 279.509923)">furnished 2</text>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m3999462a64" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #9b3554; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p2fd25e7162)">
+     <use xlink:href="#m3999462a64" x="125.911026" y="225.432" style="fill: #ffffff; stroke: #9b3554; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #9b3554" x="127.64004" y="211.599887" transform="rotate(-0 127.64004 211.599887)">Unselected</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #9b3554" x="127.64004" y="241.857634" transform="rotate(-0 127.64004 241.857634)">withheld</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="212.36173" y="213.328901" transform="rotate(-0 212.36173 213.328901)">Teacher COB</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="212.36173" y="233.212563" transform="rotate(-0 212.36173 233.212563)">Furnishing account</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="212.36173" y="92.672" transform="rotate(-0 212.36173 92.672)">Furnishing Traversaling Tuple Ship</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 637.23827 311.882704 
+C 660.165265 311.882704 682.156316 302.773713 698.368149 286.561879 
+C 714.579983 270.350046 723.688974 248.358995 723.688974 225.432 
+C 723.688974 202.505005 714.579983 180.513954 698.368149 164.302121 
+C 682.156316 148.090287 660.165265 138.981296 637.23827 138.981296 
+C 614.311276 138.981296 592.320225 148.090287 576.108391 164.302121 
+C 559.896558 180.513954 550.787566 202.505005 550.787566 225.432 
+C 550.787566 248.358995 559.896558 270.350046 576.108391 286.561879 
+C 592.320225 302.773713 614.311276 311.882704 637.23827 311.882704 
+L 637.23827 311.882704 
+z
+" clip-path="url(#p1ea1ef3395)" style="fill: none; stroke: #90a9a8; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p1ea1ef3395)">
+     <use xlink:href="#m930f7c67e1" x="637.23827" y="138.981296" style="fill: #ffffff; stroke: #126663; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="637.23827" y="160.483888" transform="rotate(-0 637.23827 160.483888)">T2 · Bend</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="637.23827" y="175.769077" transform="rotate(-0 637.23827 175.769077)">received 1</text>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p1ea1ef3395)">
+     <use xlink:href="#m930f7c67e1" x="723.688974" y="225.432" style="fill: #ffffff; stroke: #126663; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="721.95996" y="211.599887" transform="rotate(-0 721.95996 211.599887)">T3 · Rest</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #126663" x="721.95996" y="241.857634" transform="rotate(-0 721.95996 241.857634)">received 2</text>
+   </g>
+   <g id="PathCollection_7">
+    <defs>
+     <path id="m1af30ffc90" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #915109; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p1ea1ef3395)">
+     <use xlink:href="#m1af30ffc90" x="637.23827" y="311.882704" style="fill: #ffffff; stroke: #915109; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #915109" x="637.23827" y="295.346987" transform="rotate(-0 637.23827 295.346987)">S1 · Trace</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #915109" x="637.23827" y="279.509923" transform="rotate(-0 637.23827 279.509923)">student work</text>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p1ea1ef3395)">
+     <use xlink:href="#m1af30ffc90" x="550.787566" y="225.432" style="fill: #ffffff; stroke: #915109; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #915109" x="552.51658" y="211.599887" transform="rotate(-0 552.51658 211.599887)">S2 · Flag gap</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #915109" x="552.51658" y="241.857634" transform="rotate(-0 552.51658 241.857634)">student work</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="637.23827" y="213.328901" transform="rotate(-0 637.23827 213.328901)">Student COB</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="637.23827" y="233.212563" transform="rotate(-0 637.23827 233.212563)">Receiving account</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15242b" x="637.23827" y="92.672" transform="rotate(-0 637.23827 92.672)">Traversaling Furnishing Tuple Ship</text>
+   </g>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="42.48" y="26.784" transform="rotate(-0 42.48 26.784)">PRETEND fixture rings · differentiated material</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="42.48" y="51.336" transform="rotate(-0 42.48 51.336)">Two owner-local occurrences · a bounded synthetic exercise · normalized radius 1</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #126663" x="42.48" y="383.904" transform="rotate(-0 42.48 383.904)">Teacher Lanterning candidate</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="42.48" y="401.76" transform="rotate(-0 42.48 401.76)">“Bend → Rest were furnished.”</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #915109" x="458.784" y="383.904" transform="rotate(-0 458.784 383.904)">Student Lanterning candidate</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15242b" x="458.784" y="401.76" transform="rotate(-0 458.784 401.76)">“The student’s trace flags the Bend→Rest gap.”</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9b3554" x="42.48" y="426.312" transform="rotate(-0 42.48 426.312)">PROSPECTIVE — NOT QUALIFIED · Example notices only. No emitted Bug or Bell.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2fd25e7162">
+   <rect x="77.498631" y="102.672" width="269.726197" height="245.52"/>
+  </clipPath>
+  <clipPath id="p1ea1ef3395">
+   <rect x="502.375172" y="102.672" width="269.726197" height="245.52"/>
+  </clipPath>
+ </defs>
+</svg>
