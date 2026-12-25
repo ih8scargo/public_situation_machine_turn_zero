@@ -12,7 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegardingTest do
     assert %{parameter: 0.75, within_extent: true, residual: 1.0} =
              AtRestOagRegarding.finite_bar_endpoint([0.5, 1, 0], Enum.reverse(bar))
 
-    assert %{parameter: 1.5, within_extent: false, closest: [2.0, 0.0, 0.0], residual: 1.0} =
+    assert %{parameter: 1.5, within_extent: false, closest: [2, 0, 0], residual: 1.0} =
              AtRestOagRegarding.finite_bar_endpoint([3, 0, 0], bar)
 
     refute AtRestOagRegarding.finite_bar_endpoint([0, 0, 0], [[2, 0, 0], [2, 0, 0]])
