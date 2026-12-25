@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-261 particular Stitching and EYE BAR
+
+Focused exact independent replay of Gobbs’s first and corrected seals. Both inscriptions and the separate finite Glass comparison, both synthetic signed-face File Returns, and four authenticated prepared CENTER chart readbacks passed. The additive Bend and OAG and same-occurrence material scope remain held. [Independent Worked Return](inspectioning-er-mobs-cr261-particular-stitching-eye-bar-worked-return.md)
+
 ## Human morphology correction · CR-261 EYE BAR FOR REGARDING
 
 [CR-261 independent morphology readback](inspectioning-er-mobs-cr261-eye-bar-correction-receiving.md) · AT REST YELLOW. Exact `eaeb592e`. AMBER is the EX-TENTION-ING LINE FOR PROJECTIONING; CYAN is THIS ONE EYE BAR FOR REGARDING. The separately aimed PRETEND Ray, registered Eye Bar and retained Light/Monitor are distinct. Taking up the changed `82969fa6` / `5aaebc5a` seal.
