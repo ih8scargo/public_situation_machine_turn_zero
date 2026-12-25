@@ -139,7 +139,7 @@ try {
     assert.equal((await foreign.native("ninth-pivot-reference",comparisonPacket)).admitted,false)
     const section = dimension.throughing
     const framing = diorama.locator("[data-restep-framing]")
-    await pupil.press(framing.locator("summary"))
+    await pupil.press(framing.locator(":scope > summary"))
     const frameRegard = framing.locator("[data-framing-current]")
     await frameRegard.getByText(/Current · entering/).waitFor()
     const priorFrame = await frameRegard.textContent()

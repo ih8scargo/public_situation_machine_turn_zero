@@ -309,6 +309,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
 
   defp approaching(index, %{prepared: %{preceding: index, plane: plane} = prep} = restep) do
     if native = frame(plane, plane["center"], plane["corners"]) do
+      source = prep.documented_source
+      descriptor = if is_map(source), do: source["descriptor"]
+      folder = if is_map(source), do: source["path"]
+
       %{
         phase:
           if(is_binary(restep[:token]),
@@ -316,9 +320,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
             else: "prepared"
           ),
         after_turn: index,
-        source: prep.documented_source,
-        file: get_in(prep, [:documented_source, "descriptor"]),
-        folder: get_in(prep, [:documented_source, "path"]),
+        source: source,
+        file: descriptor,
+        folder: folder,
         term: prep.draft_revision,
         pocket: prep.pocket,
         address: prep.address,
