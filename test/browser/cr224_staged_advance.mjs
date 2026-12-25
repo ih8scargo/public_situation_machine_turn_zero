@@ -101,6 +101,8 @@ try {
       assert.equal(supplying.material_acquired, true)
       assert.equal(receiving.material_acquired, false)
     }
+    await pupil.press(pupil.control("ask"))
+    await pupil.part("readiness").getByText(/Owner-local TURNs ready to regard.*TURN 0 current/).waitFor()
     const wrongRead = await pupil.native("at-rest-en-furnishing", {chart: "outside"})
     assert.match(wrongRead.refusal, /current signed NINTH/)
     const wrongSource = await pupil.native("at-rest-en-furnishing", {chart: "A", source: "outside"})
@@ -140,12 +142,12 @@ try {
     const clipEvent = (side, fields) => side.native("at-rest-center-clip", fields)
     const assertRefused = reply => assert.match(reply.refusal, /current signed Harbor CENTER/)
     const clipPacket = async stage => {
-      const {center_clip: reference, stage: restaged} = await pupil.send({
+      const {center_clip: reference, stage: restaged, shared_study} = await pupil.send({
         action: "stage-center", ...invitation, chart: stage.chart,
         registration: stage.registration, center: stage.center.point
       })
       assert.ok(reference)
-      assert.deepEqual(restaged, stage)
+      assert.deepEqual(JSON.parse(JSON.stringify({...restaged, shared_study})), stage)
       return {chart: stage.chart, reference, choice: "center"}
     }
     const checkClip = async (stage, packet) => {
@@ -164,6 +166,10 @@ try {
       return clip
     }
     assert.equal(await pupil.part("ex-center-clip").isVisible(), true)
+    await pupil.press(pupil.part("ex-center-regard"))
+    await pupil.part("ex-center-status").getByText(/Clipped signed FIVE/).waitFor()
+    await pupil.press(pupil.part("ex-center-return"))
+    await pupil.part("ex-center-status").getByText(/Returned to the same accepted CENTER/).waitFor()
     const firstClip = await clipPacket(staged)
     const currentClip = await clipPacket(staged)
     const clipped = await checkClip(staged, currentClip)
