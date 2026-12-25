@@ -1,0 +1,7 @@
+# CR-248 · Gobbs FROM HERE · ZEROETH
+
+**AT REST YELLOW.** Received `8c9c2424f6d15fd2cb3510d092ee0bba399c1866`. Recovered Engineering Coming-Aboard, CR-002 and Current Standing at `4168d25017f931231f112a837841c5f1105d53a1`, current development AGENTS and morphology registers `ef3edcb0` and `c98a4fa7`. Station #35 and sole integrated executable custody carry.
+
+The exact latest CR-247 builder candidate `8d2470fc` and held seal `eb1ded73` supersede the PRINT's earlier Gobbs scan. The independent CR-246 corrected replay is evidenced on `af432e5c`. Tail B's four-corner adverse on that earlier build identified a missing guard at the finite needle incidence entry, distinct from CR-247's narrower comparison-side guard. Signed same-point B68, actual prior contact film, archived renderer guard, held opaque sweep and the unrelated ROOM adverse carry in their scopes.
+
+Recover owner-local current and approaching Framing and differentiated discrete TURNs through the existing NINTH view, and expose the Human's .20 developed FOLD appointment without inventing its .10 OUT and .10 UP attachment operands. Actual PINCHING mechanism, two attached Purchasings, FOLD/Common E, supports, new material TURN, release and deployment remain held. Preserve nineteen acceptance rows, seven Platings, both owners and charts, differentiated CR-210/230, ONE Flag XXVI OVER ACROSS and ONE Rod last evidenced Head A at S.
