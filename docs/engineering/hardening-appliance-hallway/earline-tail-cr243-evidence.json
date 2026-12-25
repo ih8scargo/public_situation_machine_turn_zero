@@ -1,0 +1,319 @@
+{
+  "authority": "0256769cae16d2c3d0593e9f8c13a764a6056c96",
+  "exactEnteringB58": "94a90fe446839c681f3d86631d4a4fdb8f9d9e82",
+  "gobbsEnteringSeal": "75bd4bf9da178d0ef414bcac54c532141e1b48f8",
+  "nativeTests": {
+    "passed": 36,
+    "failed": 0,
+    "fullSuite": false
+  },
+  "connectedB58": [
+    {
+      "chart": "B",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "affine": {
+        "deterministic": true,
+        "priorFour": true,
+        "unregisteredRefused": true,
+        "inverse": 0,
+        "physicalFeetUncalibrated": true
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "wrongDirection": true,
+      "wrongRecipient": true,
+      "beforeStageHeld": true,
+      "wrongCenterHeld": true
+    },
+    {
+      "chart": "A",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "affine": {
+        "deterministic": true,
+        "priorFour": true,
+        "unregisteredRefused": true,
+        "inverse": 0,
+        "physicalFeetUncalibrated": true
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "wrongDirection": true,
+      "wrongRecipient": true,
+      "beforeStageHeld": true,
+      "wrongCenterHeld": true
+    }
+  ],
+  "fixtureOwnMaterialAfterReplay": {
+    "profiles": [
+      {
+        "pair": 1,
+        "role": "pupil",
+        "noLocalPiece": true,
+        "materialTurn": null
+      },
+      {
+        "pair": 1,
+        "role": "teacher",
+        "noLocalPiece": false,
+        "materialTurn": 1
+      },
+      {
+        "pair": 2,
+        "role": "pupil",
+        "noLocalPiece": true,
+        "materialTurn": null
+      },
+      {
+        "pair": 2,
+        "role": "teacher",
+        "noLocalPiece": false,
+        "materialTurn": 1
+      }
+    ],
+    "syntheticOnly": true,
+    "readOnly": true
+  },
+  "nativeDimensions": {
+    "wall": {
+      "source": "RE-STEP-Wall-FOUR",
+      "face": [
+        [
+          -0.8,
+          -1,
+          0.55
+        ],
+        [
+          0.8,
+          -1,
+          0.55
+        ],
+        [
+          0.8,
+          1,
+          0.55
+        ],
+        [
+          -0.8,
+          1,
+          0.55
+        ]
+      ],
+      "terminalToHelixMounted": null
+    },
+    "helix": {
+      "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+      "preparedStations": 17,
+      "mountedWheel": null,
+      "currentOnward": "refused"
+    },
+    "stock": {
+      "views": [
+        "flat",
+        "gallery-close",
+        "side",
+        "plan",
+        "transverse",
+        "oblique",
+        "half",
+        "tunneling",
+        "tunneling-under",
+        "groundside",
+        "fieldside"
+      ],
+      "tableY": [
+        2.98,
+        3.02
+      ],
+      "tableRadii": [
+        0.32,
+        1.5
+      ],
+      "pivotY": [
+        2.94,
+        3.06
+      ],
+      "pivotRadii": [
+        0.18,
+        0.32
+      ],
+      "boreIncludesPivotComparison": true,
+      "centerTestScope": "Table and pivot meshes only"
+    },
+    "signedAnchors": [
+      {
+        "b": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "a": [
+          6,
+          3,
+          -2
+        ],
+        "source": "structural Table"
+      },
+      {
+        "b": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "a": [
+          6,
+          3.02,
+          -2
+        ],
+        "source": "finished Table"
+      },
+      {
+        "b": [
+          3.0,
+          5.569999999999999,
+          0.3999999999999999
+        ],
+        "a": [
+          0,
+          0,
+          0.55
+        ],
+        "source": "Wall face origin"
+      },
+      {
+        "b": [
+          6.0,
+          4.02,
+          0.0
+        ],
+        "a": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        "source": "reliable Monitor"
+      },
+      {
+        "b": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "a": [
+          3,
+          1,
+          -3
+        ],
+        "source": "fixed Seat"
+      }
+    ],
+    "pocketsByDoor": {
+      "ROOMING/01": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "ROOMING/02": [],
+      "ROOMING/03": [],
+      "ROOMING/04": [],
+      "ROOMING/05": [],
+      "ROOMING/06": [],
+      "ROOMING/07": [],
+      "ROOMING/08": []
+    },
+    "platformThreePoint04": "distinct appointed offices; same-occurrence native face/bounds/support pending"
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "atlasSourceAddressedRead": {
+    "gates": 5,
+    "charts": [
+      "A",
+      "B"
+    ],
+    "nonzeroChord": 2.451873874,
+    "zeroChord": true,
+    "onlyGet": true,
+    "errors": 0
+  },
+  "sleeperingPotioning": {
+    "preparedStorybooking": true,
+    "executedNativeBinding": false,
+    "firstMissing": "Same authorized local Clippered Aperture and native reversible presentation producer for the particular light/Bell effect.",
+    "testAssignment": [
+      "current owner / selected source",
+      "signed charts and both owner directions",
+      "stale/released source",
+      "foreign receiver",
+      "withdrawn permission",
+      "required notices and audit retain their scope",
+      "exact earlier eligible presentation"
+    ],
+    "nativeB58RefusalsOnly": true
+  },
+  "holds": [
+    "general one-jump Clippering",
+    "three same-occurrence Platform .04 source bindings and clearance",
+    "lawful physical feet calibration",
+    "mounted Wall to Helix",
+    "actual fit and supported transfer",
+    "formal Sounding",
+    "consequential RE-STEP",
+    "release and acceptance"
+  ]
+}
