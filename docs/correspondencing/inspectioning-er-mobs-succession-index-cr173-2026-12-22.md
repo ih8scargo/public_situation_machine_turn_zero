@@ -68,6 +68,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-248 Receiving and Source Return](inspectioning-er-mobs-receiving-cr248.md) · AT REST YELLOW. Exact CR-247 candidate holds nonplanar and collapsed faces in its prepared consumer, with a new convex finite-hit adverse. CR-248 native Framing and .10 OUT/.10 UP operands await a source-qualified candidate. All consequential holds carry.
 
 
+## Incoming Human Appointmenting · CR-251
+
+[CR-251 independent Receiving and source Return](inspectioning-er-mobs-cr251-receiving.md) · ZEROETH · AT REST YELLOW. Known EIGHTH facet, reciprocal fixed-Eye and orbit scope qualified independently. Original 90543 refusal addresses and O2/O3 correspondence remain due. Exact changed `61d13842` under `ded704bd` recovered for independent replay. All holds carry.
+
+
 ## Independent Worked Return · CR-249 B04 supplement
 
 [CR-249 B04 supplement Worked Return](inspectioning-er-mobs-cr249-b04-supplement-return.md) · ZEROETH · AT REST YELLOW. Recovered the four original runners and both historical fixture scopes. On exact `85ea81a7`, both eligible disposable owners reached TURN TWO once, refused duplicates and reloaded their exact receipts. Ordinary Framing omits the predecessor revision and shows the departure plane under the predecessor label. Harbor ONE/ZERO and unavailable TWO retain their separate scope. All holds carry, including CR-210 before Invariants preflight.
