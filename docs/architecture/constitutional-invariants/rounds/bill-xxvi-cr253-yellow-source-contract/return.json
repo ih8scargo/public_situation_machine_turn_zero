@@ -3,18 +3,19 @@
     "commit": "695e2445327512c8ccad432a3a5c572ff9b734e0",
     "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr253-yellow-source-contract/entry.json"
   },
-  "candidate": "2e7842df8eef8fdeb86312413e03d096984d3a86",
+  "candidate": "0fb1df7251dab2ac84f9ef105b5de698fdefcb07",
   "executable": {
     "commit": "2ba6b1afbd9b00d44b28b44cf0c33828b8e7c8b8",
     "profile": "Read-only production-source tracing and signed geometric controls on the exact served executable"
   },
   "register": {
-    "commit": "2e7842df8eef8fdeb86312413e03d096984d3a86",
+    "commit": "0fb1df7251dab2ac84f9ef105b5de698fdefcb07",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr253-yellow-source-contract/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr253-yellow-source-contract/return.json",
     "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr253-yellow-source-contract-xxvi.md",
     "docs/engineering/hardening-appliance-hallway/records.md"
   ],
@@ -290,7 +291,7 @@
       "result": "passed",
       "account": "Committed preflight passed. Exact-source inspection and signed finite comparisons passed in their documentary scope.",
       "evidence": {
-        "commit": "2e7842df8eef8fdeb86312413e03d096984d3a86",
+        "commit": "0fb1df7251dab2ac84f9ef105b5de698fdefcb07",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr253-yellow-source-contract-xxvi.md"
       }
     },
@@ -310,7 +311,7 @@
       "result": "passed",
       "account": "The unmodified gate resolved exact protected sources and the committed preflight passed.",
       "evidence": {
-        "commit": "2e7842df8eef8fdeb86312413e03d096984d3a86",
+        "commit": "0fb1df7251dab2ac84f9ef105b5de698fdefcb07",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr253-yellow-source-contract-xxvi.md"
       }
     }
