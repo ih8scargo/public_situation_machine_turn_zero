@@ -1,0 +1,5 @@
+# Gobbs FROM HERE · CR-269 Receiving Return
+
+**AT REST YELLOW.** Received the [exact CR-269 corrective PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c8cf8136ea1caf4ebd244b128441b115c6e76c2b/docs/correspondencing/conjoint-cr269-corrective-gate-through-aperture-holding-in-standing-turn-zero-tongue-traversaling-seat-tunnel-roundabout-all-six-2026-12-25.md) from the Human. Live governing AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad recovered. The [CR-268 sealed resource disposition](../cr268-aperture-sounding/interim.md) and independent Hailing guard carry. Hallway entry and local Invariants preflight passed at 7995bff6dd0312035c3ae8223485fa0a988c81cd with 138 dependencies.
+
+Begin at the owner-local Receiving Course. Recover the exact inaugural Seat and locative receipt before registering the native Tongue comparison FOR TURN ZERO. Keep the finite Aperture and Gate THROUGH it distinct, and hold the particular Square and Tunnel swing where the source does not qualify. HOLDING IN STANDING retains the invariant original Seat and owner locality.
