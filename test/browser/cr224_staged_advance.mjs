@@ -595,6 +595,7 @@ try {
     const fiveAction = (side, action, fields = {}) => side.native("at-rest-incoming-five", {
       action, chart: fields.chart, reference: fields.reference
     })
+    const fiveRefused = reply => assert.match(reply.refusal, /current grant, retained Screen and signed local FOUR/)
     const sourceStage = (side, chart) => side.send({
       action: "stage-center", ...invitation, chart, registration: renewed.receipt.registration,
       center: renewed.receipt.projected_hailing.charts[chart].own_two
@@ -607,7 +608,8 @@ try {
     assert.ok(signed.reference_read.inverse < 1e-12)
     const replayDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"finished-table"})
     assert.deepEqual(replayDatum, signed)
-    assertRefused(await clipEvent(pupil, {action:"reference", ...stageRef, target:"unregistered"}))
+    assert.match((await clipEvent(pupil, {action:"reference", ...stageRef, target:"unregistered"})).refusal,
+      /Choose a registered datum/)
     const zeroDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"four"})
     assert.ok(zeroDatum.reference_read.chord < 1e-12)
     assert.ok(chartStage.stage.interim_standing.selection?.available,
@@ -618,11 +620,11 @@ try {
         sourceScreen: typeof chartStage.stage.center.screen,
         paired: Boolean(chartStage.stage.paired_cob)}))
     assert.equal(chartStage.stage.interim_standing.selection.elected, undefined)
-    assertRefused(await fiveAction(pupil, "read-five", stageRef))
-    assertRefused(await fiveAction(foreign, "elect-five", stageRef))
-    assertRefused(await fiveAction(teacher, "elect-five", stageRef))
-    assertRefused(await fiveAction(pupil, "elect-five", {...stageRef, chart: chart === "A" ? "B" : "A"}))
-    assertRefused(await fiveAction(pupil, "elect-five", {...stageRef, reference:"old occurrence"}))
+    fiveRefused(await fiveAction(pupil, "read-five", stageRef))
+    fiveRefused(await fiveAction(foreign, "elect-five", stageRef))
+    fiveRefused(await fiveAction(teacher, "elect-five", stageRef))
+    fiveRefused(await fiveAction(pupil, "elect-five", {...stageRef, chart: chart === "A" ? "B" : "A"}))
+    fiveRefused(await fiveAction(pupil, "elect-five", {...stageRef, reference:"old occurrence"}))
 
     await pupil.part("harbor-chart").selectOption(chart)
     await pupil.act("metadata", /Shared lesson.*repeated/)
@@ -647,7 +649,7 @@ try {
     assert.deepEqual(localRead.ordinary_five.source.extent, shared.source.extent)
     assert.equal(localRead.ordinary_five.receiving_turn, 0)
     assert.deepEqual(localRead.ordinary_five.retained_four.corners, currentStage.stage.center.corners)
-    assertRefused(await fiveAction(pupil, "elect-five", sameRef))
+    fiveRefused(await fiveAction(pupil, "elect-five", sameRef))
     const exactReturn = await fiveAction(pupil, "return-five", sameRef)
     assert.deepEqual(exactReturn.returned, localRead.ordinary_five.retained_four)
     const supplier = await teacher.send({action:"outcome", ...outgoing})
@@ -667,9 +669,9 @@ try {
     await teacher.act("revoke", /withdrawn/)
     assertRefused(await clipEvent(pupil, {action: "regard", ...restoredClip}))
     assertRefused(await clipEvent(pupil, {action: "return", ...restoredClip}))
-    assertRefused(await fiveAction(pupil, "read-five", oppositeRef))
-    assertRefused(await fiveAction(pupil, "elect-five", oppositeRef))
-    assertRefused(await fiveAction(pupil, "return-five", oppositeRef))
+    fiveRefused(await fiveAction(pupil, "read-five", oppositeRef))
+    fiveRefused(await fiveAction(pupil, "elect-five", oppositeRef))
+    fiveRefused(await fiveAction(pupil, "return-five", oppositeRef))
     const expired = await pupil.send({action: "metadata", ...invitation})
     assert.match(expired.refusal, /reference is unavailable/)
     const retired = await teacher.send({action: "outcome", ...outgoing})
