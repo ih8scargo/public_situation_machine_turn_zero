@@ -2,6 +2,11 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Current Standing-Down Handoff · CR-252
+
+[Final Independent Standing-Down Handoff](inspectioning-er-mobs-standing-down-cr252-2026-12-25.md) · Substantive work ceased by Human direction. Last independently verified corrective executable `bdd5815e` under `fe3afda5`. Newer builder checkpoint `2ba6b1af` is pending successor verification. All holds carry, including CR-210 before Invariants preflight. The successor awaits Human appointment.
+
+
 1. [Final Standing-Down Handoff and actual outgoing acknowledgment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/806dee5bce9312105f219b3b5048bff38f878d02/docs/correspondencing/inspectioning-er-mobs-standing-down-cr173-2026-12-22.md) — the Human directed cessation. Substantive work stopped. This is the outgoing witness anticipated in the prepared package.
 2. [Official Standing and incoming Archway](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94b6c5369d20c58bc51445513828867730a4d867/docs/correspondencing/inspectioning-er-mobs-official-standing-and-handoff-cr173-2026-12-22.md) — recover on Human appointment as **Inspectioning-er Mobs**. Preserve **Work MOBS** as the name on earlier Returns.
 3. [Complete Second Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b0d546f27647b2467e44b2309de7efc78a967de/docs/correspondencing/work-mobs-cr173-second-return-2026-12-22.md) — last substantive checkpoint FOR Human adjudication. The single proposed Atlas entry remains unelected. The [independent First Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/467fdf3a107c72c6f3c9e439cfb7eab0822b49c6/docs/correspondencing/work-mobs-independent-inspectioning-cr173-first-return-2026-12-22.md) remains intact.
