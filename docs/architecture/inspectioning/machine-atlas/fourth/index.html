@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fourth Machine Atlas · CR-234</title>
+  <link rel="stylesheet" href="atlas.css">
+</head>
+<body class="viewer">
+  <a class="skip" href="#inspection">Skip to inspection</a>
+  <header class="topline">
+    <a class="wordmark" href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/38948b56a2fe3c0529a4cb26af4fd2c051fd44b3/docs/architecture/inspectioning/machine-atlas/README.md">THE MACHINE ATLAS</a>
+    <span class="round">FOURTH INSPECTIONING <span aria-hidden="true">/</span> CR-234</span>
+    <strong class="holding">AT REST YELLOW</strong>
+  </header>
+  <main class="workspace">
+    <aside class="sidebar" aria-label="Atlas navigation">
+      <h2>Platings</h2>
+      <nav id="plates" aria-label="Plating families"></nav>
+      <div class="rail-foot"><a id="bank-link">Banked Registrationings ↗</a><a id="print-all" href="README.md">Source register ↗</a></div>
+    </aside>
+    <section class="inspection" id="inspection" aria-labelledby="plate-title" tabindex="-1">
+      <header class="plate-head">
+        <div class="plate-heading"><p id="plate-index" class="eyebrow"></p><h1 id="plate-title"></h1><p id="plate-deck" class="plate-deck"></p></div>
+        <a class="button" id="print-plate">Printable plate ↗</a>
+      </header>
+      <section class="sheet" aria-label="Source drawing">
+        <div class="sheet-bar">
+          <label>Owner <select id="owner"><option value="a">A</option><option value="b">B</option></select></label>
+          <label>Chart <select id="chart"><option value="a">A · native</option><option value="b">B · reciprocal</option></select></label>
+          <label id="mode-wrap">Evidence <select id="mode"><option value="pretend">PRETEND</option><option value="real">REAL / filed</option></select></label>
+          <label id="up-wrap">Reference <select id="up"><option value="up">UP</option><option value="down">DOWN UNDER</option></select></label>
+          <label id="direction-wrap">Direction <select id="direction"><option value="forward">Forward</option><option value="reverse">Reciprocal</option></select></label>
+          <label>Record <select id="record"><option value="current">Current qualification</option><option value="prior">Prior evidence</option></select></label>
+          <label id="view-wrap">View <select id="view"><option value="front">A-facing reference</option><option value="across">B-facing reference</option><option value="overhead">Overhead</option></select></label>
+        </div>
+        <figure class="drawing">
+          <canvas id="diagram" width="1020" height="470" role="img" aria-label="Inherited World projection"></canvas>
+          <figcaption id="diagram-caption"></figcaption>
+        </figure>
+        <div id="plate-scope" class="plate-scope" hidden></div>
+        <div id="plate-b" class="plate-b" hidden>
+          <div id="stages" class="stages" aria-label="Ordered address advances"></div>
+          <div id="measurements" class="measurements" aria-live="polite"></div>
+        </div>
+        <div class="legend" aria-label="Drawing key"><span class="key banked">BANKED</span><span class="key yellow">YELLOW</span><span class="key adverse">ADVERSE / REFUSED</span><span class="key prospective">PROSPECTIVE</span></div>
+      </section>
+      <details class="explore">
+        <summary>Motor Card inquiry · separate from acceptance</summary>
+        <p>CR-233 inspected all 20 native Here/Across faces at ordinals 0–9, with 178 nonrecording controls. The maximum signed-chart source inverse residual was 1.26e−15 EX-TENT. Distinct native depths projected within 5.69e−14 pixels. A coincident projected point leaves native depth unqualified.</p>
+        <a id="motor-evidence">Exact exploratory Return ↗</a>
+      </details>
+    </section>
+    <aside class="register" aria-label="Joint register">
+      <h2>Joint register</h2>
+      <div id="joint-list"></div>
+      <article id="joint-detail" class="joint-detail" aria-live="polite"></article>
+    </aside>
+  </main>
+  <footer class="bottom"><span>Read-only Inspectioning</span><a id="appointment-link">Human appointment ↗</a><a id="prior-regard" href="#plate=a">Return to prior Regard</a></footer>
+  <noscript><p>Use the <a href="README.md">source register and printable Platings</a> for read-only inspection.</p></noscript>
+  <script src="register.js" defer></script><script src="geometry.js" defer></script><script src="atlas.js" defer></script>
+</body>
+</html>

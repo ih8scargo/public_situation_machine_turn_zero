@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [Fourth Inspectioning · navigable Platings and held joints](fourth/index.html) · [Printable register](fourth/README.md).
+
 > [Second Inspectioning · FROM SIX INWARD AND FROM SIX OUTWARD](second/README.md) carries forward this Atlas. Its Human appointment of NINE's INNER FACE and conditional OUTER FACE supersedes the narrower readings in this historical return. The original geometry, measurements and two-TURN witness remain in custody.
 
 **FOR Human Inspectioning.** This return maps which place may be furnished FOR the Human, which relation identifies the Human standing FROM HERE, and which courses can be Regarded THROUGH the standing geometry. The Atlas derives observations from the existing World and the named historical fixtures. Inscriptioning placements are proposals for Human appointmenting. The operative Machine retains corrective Round ONE at its Human stop.

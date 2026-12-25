@@ -1,0 +1,88 @@
+import assert from "node:assert/strict";
+import { access } from "node:fs/promises";
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright");
+const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM || undefined, args: ["--no-sandbox"]});
+const base = process.env.PSM_FOURTH_ATLAS_URL ||
+  "http://127.0.0.1:4384/docs/architecture/inspectioning/machine-atlas/fourth/index.html";
+const page = await browser.newPage({viewport: {width: 1440, height: 1000}, reducedMotion: "reduce"});
+const errors = [], network = [];
+page.on("pageerror", error => errors.push(error.message));
+page.on("request", request => network.push({url: request.url(), method: request.method()}));
+const select = async (key, value) => {
+  await page.locator(`#${key}`).selectOption(value);
+  await page.waitForFunction(([key, value]) => new URLSearchParams(location.hash.slice(1)).get(key) === value, [key, value]);
+};
+const includes = async (selector, text) => assert.match(await page.locator(selector).innerText(), text);
+try {
+  const response = await page.goto(base);
+  assert.equal(response.status(), 200);
+  await includes("h1", /One Working Machine/);
+  assert.equal(await page.locator("#plates a").count(), 7);
+  assert.ok(Number(await page.locator("#diagram").getAttribute("data-projected")) > 10);
+  if (process.env.PSM_ATLAS_SCREENSHOT) await page.screenshot({path: process.env.PSM_ATLAS_SCREENSHOT, fullPage: true});
+
+  await page.getByRole("link", {name: /Elevation & the .13 course/}).click();
+  await includes("h1", /\.13 Relationing/);
+  await includes("#stages", /24.*25.*26/s);
+  await page.locator("#stages a").last().click();
+  await includes("#measurements", /2\.89 → 3\.02/);
+  await select("owner", "b");
+  await select("chart", "b");
+  await select("up", "down");
+  await includes("#measurements", /−135\.754391715°/);
+  await select("direction", "reverse");
+  await includes("#measurements", /3\.02 → 2\.89/);
+  await includes("#measurements", /\+\.13/);
+  await includes("#measurements", /44\.245608285°/);
+  await select("mode", "real");
+  await includes("#measurements", /Both outside stock/);
+  await includes("#diagram-caption", /Owner B scope · chart B/);
+  await page.getByRole("link", {name: /Projected FOUR and finite stock/}).click();
+  await includes("#joint-detail", /ADVERSE \/ REFUSED/);
+  const bRegard = page.url();
+  await page.reload();
+  assert.equal(page.url(), bRegard);
+  await includes("#joint-detail", /Both|miss finite height/i);
+  if (process.env.PSM_ATLAS_PLATE_B_SCREENSHOT) {
+    await page.screenshot({path: process.env.PSM_ATLAS_PLATE_B_SCREENSHOT, fullPage: true});
+  }
+
+  await page.getByRole("link", {name: /Aperture & furnishing TWIST/}).click();
+  const scale = await page.locator("#diagram").getAttribute("data-scale");
+  await select("view", "overhead");
+  assert.equal(await page.locator("#diagram").getAttribute("data-scale"), scale);
+  await page.locator("#prior-regard").click();
+  await page.getByRole("link", {name: /Screen & Consoling/}).click();
+  await page.getByRole("link", {name: /Ordinary FIVE & Consoling/}).click();
+  await includes("#joint-detail", /operative AFTER remains open/i);
+  await includes("#plate-scope", /Furnishing BEFORE.*Receiving BEFORE.*Receiving AFTER/s);
+  await select("record", "prior");
+  await includes("#joint-detail", /Prior evidence view/);
+  const overviewScale = Number(await page.locator("#diagram").getAttribute("data-scale"));
+  await page.getByRole("link", {name: "gallery-door", exact: true}).click();
+  assert.ok(page.url().includes("focus=gallery-door"));
+  assert.ok(Number(await page.locator("#diagram").getAttribute("data-scale")) > overviewScale);
+
+  for (const id of "abcdefg") {
+    const legacy = base.replace(/index\.html$/, `plates/${id}.html`);
+    const result = await page.goto(legacy);
+    assert.equal(result.status(), 200);
+    assert.equal(await page.locator("canvas").count(), 1);
+    assert.ok(Number(await page.locator("canvas").getAttribute("data-projected")) > 4);
+    assert.ok(await page.locator("article").count() >= 2);
+  }
+
+  await page.setViewportSize({width: 390, height: 844});
+  await page.goto(base + "#plate=b&direction=reverse&stage=25");
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
+  await includes("#measurements", /2\.89 → 2\.76/);
+  assert.deepEqual(errors, []);
+  assert.ok(network.every(item => item.method === "GET" && item.url.startsWith(new URL(base).origin)));
+  if (process.env.PSM_ATLAS_SCREENSHOT) await access(process.env.PSM_ATLAS_SCREENSHOT);
+  console.log(JSON.stringify({plates: 7, staticPlates: 7, signedElevation: true, sameScaleMatchedViews: true,
+    exactReload: true, linkedReturn: true, nativeFocus: true, mobileWidth: 390, requests: network.length,
+    readOnly: true, pageErrors: errors.length}));
+} finally {
+  await browser.close();
+}
