@@ -2361,3 +2361,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-239 Worked Return](bill-xxii-janusite-atlas/cr239-worked-xxvi.md) · Glass sides, Resurfacing Table CENTER, FT COB Arc and signed FOUR WEDGE source ledger.
 
 [XXVI CR-240 Receiving Return](bill-xxii-janusite-atlas/cr240-receiving-xxvi.md) · Interim Head and Interim Interim Tail through FOUR and FIVE, same-side Glass and Table source ledger.
+
+[XXVI CR-240 Worked Return](bill-xxii-janusite-atlas/cr240-worked-xxvi.md) · Interim Head and Interim Interim Tail through FOUR and FIVE, same-side Glass and Table source ledger.
