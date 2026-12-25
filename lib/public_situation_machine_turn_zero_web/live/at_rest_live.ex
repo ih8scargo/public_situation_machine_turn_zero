@@ -1761,7 +1761,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                 turn: dimension.restep_framing.turn
               })
 
-            Map.put(dimension, :five_comparison, comparison)
+            dimension
+            |> Map.put(:five_comparison, comparison)
+            |> Map.put(
+              :zero_i,
+              AtRestOagRegarding.own_zero_i(socket.assigns.cards, holding, context.restep, %{
+                role: "recognized NINTH",
+                reference: source,
+                file: current.receipt && current.receipt.file,
+                term: current.receipt && current.receipt.term,
+                turn: dimension.restep_framing.turn
+              })
+            )
           end)
 
       {:noreply, assign(socket, ninth_diorama: reading, ninth_diorama_refusal: nil)}

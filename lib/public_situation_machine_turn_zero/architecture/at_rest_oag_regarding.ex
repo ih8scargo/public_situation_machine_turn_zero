@@ -11,7 +11,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     ClaspedSections,
     Computatorium,
     FurnishingSurface,
+    HeadTailRegistration,
+    NinthPerch,
     ProjectioningManifold,
+    SameMaterialSource,
     SeamContacts,
     SeventhReference,
     TransverseRegarding,
@@ -62,8 +65,145 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
 
   def acquired_line(nil, _), do: nil
 
+  @doc "Read the corrected temporary offices and the scoped finite references in both signed charts."
+  def zero_i(cards, strings, occurrence) do
+    endpoints = zero_i_endpoints(strings)
+    [near, far] = NinthPerch.read().aperture
+    separation = norm(sub(hd(far), hd(near)))
+
+    %{
+      phase: if(endpoints, do: occurrence.phase, else: "current endpoint pair unavailable"),
+      occurrence: occurrence,
+      inscription: SeventhReference.inscription_ancestry(),
+      offices: [
+        %{glyph: "0", office: "INTERIM HEAD OF STRING · standing UP", letter: "I11", eye: "I26"},
+        %{
+          glyph: "I",
+          office: "INTERIM INTERIM TAIL OF STRING · toward PINNING DOWN",
+          letter: "I16",
+          eye: "I27"
+        }
+      ],
+      lexical: %{
+        i11: %{interval: [0.40, 0.44], center: 0.42},
+        u13: %{interval: [0.48, 0.52], center: 0.50},
+        i16: %{interval: [0.60, 0.64], center: 0.62},
+        boundary_midpoint: 0.50,
+        center_midpoint: 0.52,
+        normalized_difference: 0.02
+      },
+      toes: %{ordered: nil, toe_to_u: nil, toe_to_toe: nil},
+      receiver: nil,
+      lock_receipt: nil,
+      first_missing:
+        if(endpoints,
+          do:
+            "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          else: "An authorized same-occurrence Head and ordered Road Tail pair."
+        ),
+      aperture_source: "NinthPerch.read/0 · ordered finite Near and Far apertures",
+      aperture_separation: separation,
+      particular_refusal: nil,
+      aperture_hold:
+        "The known Near and Far apertures stand. Their same-occurrence 0–I passage correspondence and particular refusal remain held.",
+      charts:
+        Map.new(~w(A B), fn chart ->
+          sign = &CardRelationings.point(&1, chart)
+          signed = if(endpoints, do: Enum.map(endpoints, sign))
+
+          {chart,
+           %{
+             endpoints: signed,
+             reciprocal: if(signed, do: Enum.reverse(signed)),
+             endpoint_displacement: if(signed, do: sub(List.last(signed), hd(signed))),
+             endpoint_separation: if(signed, do: norm(sub(List.last(signed), hd(signed)))),
+             endpoint_source: if(endpoints, do: strings.road),
+             crossing:
+               if(signed,
+                 do: crossing_preview(cards, Enum.map(signed, &%{reference: &1}), chart)
+               ),
+             near: Enum.map(near, sign),
+             far: Enum.map(far, sign),
+             near_frame: opening_axes(near, chart),
+             far_frame: opening_axes(far, chart),
+             inverse_residual:
+               Enum.map(near ++ far ++ (endpoints || []), fn point ->
+                 norm(sub(point, CardRelationings.native_point(sign.(point), chart)))
+               end)
+               |> Enum.max()
+           }}
+        end)
+    }
+  end
+
+  def own_zero_i(cards, holding, %{prepared: %{draft_revision: term}}, occurrence) do
+    with %{"draftDigest" => ^term} = proposal <- FurnishingSurface.ordinary_proposal(cards) do
+      road = FurnishingSurface.road_registration(proposal)
+      strings = HeadTailRegistration.read(proposal, road, nil)
+
+      zero_i(
+        cards,
+        HeadTailRegistration.interim_strings(strings, "A"),
+        Map.merge(occurrence, %{term: term, phase: "prepared owner-local 0–I"})
+      )
+    else
+      _ -> own_zero_i(cards, holding, nil, occurrence)
+    end
+  end
+
+  def own_zero_i(cards, holding, _, occurrence) do
+    with %{binding: binding, turn: %{"ship" => ^holding, "reciprocalSuccession" => receipt}} <-
+           SameMaterialSource.read(cards),
+         %{
+           "headTail" => %{
+             "head" => %{"projected" => %{"point" => head}},
+             "tail" => %{"point" => tail}
+           }
+         } <- receipt,
+         ^tail <- get_in(receipt, ~w(stringingCustody chaining terminal)) do
+      strings = %{
+        chart: "A",
+        road: binding.road["registration"],
+        interim_head: %{point: head},
+        interim_interim_tail: %{point: tail}
+      }
+
+      zero_i(
+        cards,
+        strings,
+        Map.merge(occurrence, %{term: binding.term, phase: "retained owner-local 0–I references"})
+      )
+    else
+      _ -> zero_i(cards, nil, occurrence)
+    end
+  end
+
+  defp zero_i_endpoints(%{
+         chart: chart,
+         interim_head: %{point: head},
+         interim_interim_tail: %{point: tail}
+       })
+       when chart in ~w(A B) do
+    if point?(head) and point?(tail),
+      do: Enum.map([head, tail], &CardRelationings.native_point(&1, chart))
+  end
+
+  defp zero_i_endpoints(_), do: nil
+
+  defp opening_axes([a, b, _, d], chart) do
+    tangent = unit(sub(b, a))
+    transverse = unit(sub(d, a))
+
+    %{
+      tangent: ClaspedSections.vector(tangent, chart),
+      transverse: ClaspedSections.vector(transverse, chart),
+      normal: ClaspedSections.vector(unit(MaterialRibbon.cross(tangent, transverse)), chart)
+    }
+  end
+
   @doc "Read the existing finite Bar records against the checked interim endpoints."
-  def crossing_preview(cards, [%{reference: head}, %{reference: tail}], chart) do
+  def crossing_preview(cards, [%{reference: head}, %{reference: tail}], chart)
+      when chart in ~w(A B) do
     %{
       bar: %{
         endpoints: registered,
@@ -82,14 +222,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       working: %{
         source: source,
         endpoints: working,
-        head: endpoint_read(head, working),
-        tail: endpoint_read(tail, working)
+        head: finite_bar_endpoint(head, working),
+        tail: finite_bar_endpoint(tail, working)
       },
       registered: %{
         source: filing,
         endpoints: registered,
-        head: endpoint_read(head, registered),
-        tail: endpoint_read(tail, registered)
+        head: finite_bar_endpoint(head, registered),
+        tail: finite_bar_endpoint(tail, registered)
       },
       midpoint_delta: difference,
       midpoint_distance: norm(difference),
@@ -100,18 +240,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
 
   def crossing_preview(_, _, _), do: nil
 
-  defp endpoint_read(point, [from, toward]) do
-    direction = sub(toward, from)
-    parameter = dot(sub(point, from), direction) / dot(direction, direction)
-    closest = add(from, scale(direction, max(0, min(1, parameter))))
+  @doc "Compare a signed endpoint to an ordered finite Bar without extrapolating its closest point."
+  def finite_bar_endpoint(point, [from, toward]) do
+    with true <- Enum.all?([point, from, toward], &point?/1),
+         direction = sub(toward, from),
+         squared = dot(direction, direction),
+         true <- squared > 1.0e-18 do
+      parameter = dot(sub(point, from), direction) / squared
+      closest = add(from, scale(direction, max(0, min(1, parameter))))
 
-    %{
-      parameter: parameter,
-      within_extent: parameter >= 0 and parameter <= 1,
-      closest: closest,
-      residual: norm(sub(point, closest))
-    }
+      %{
+        parameter: parameter,
+        within_extent: parameter >= 0 and parameter <= 1,
+        closest: closest,
+        residual: norm(sub(point, closest))
+      }
+    else
+      _ -> nil
+    end
   end
+
+  def finite_bar_endpoint(_, _), do: nil
+
+  defp point?([x, y, z]), do: is_number(x) and is_number(y) and is_number(z)
+  defp point?(_), do: false
 
   def read(%{chart: chart, seam_regarding: seam, motor_course: motor} = reading, cards, sources) do
     [tip, zero | _] = motor.interfaces

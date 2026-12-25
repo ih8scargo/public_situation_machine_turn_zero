@@ -1,4 +1,5 @@
 import {mountFiveComparison} from "./five-purchase-comparison.js"
+import {renderZeroI} from "./zero-i.js"
 import {marker} from "./at-rest-architecture.js"
 
 // Keep the ordinary Harbor as the owner of all drawings, focus and Return.
@@ -377,6 +378,7 @@ export class DirectedHarbor {
         part("five-elect").hidden = true
         part("five-read").hidden = false
         const {comparison, structural, first_missing, independent} = five.purchase_section
+        renderZeroI(part("five-zero-i-reading"), five.purchase_section.zero_i, five.chart)
         mountFiveComparison(part("five-comparison"), independent, (chart, admit) => {
           if (!["A","B"].includes(chart) || this.stagedCenter !== stagedCenter) return admit(false)
           host.appliance.sendPreference("at-rest-incoming-five", {
@@ -411,6 +413,7 @@ export class DirectedHarbor {
       } else {
         part("five-cob").textContent = part("five-section").textContent = ""
         part("five-comparison").replaceChildren()
+        part("five-zero-i-reading").replaceChildren()
         delete part("five-surface").dataset.receipt
         part("five-status").textContent = reply.refusal ?? "Returned to the exact signed FOUR."
         if (reply.returned) part("five-read").focus()

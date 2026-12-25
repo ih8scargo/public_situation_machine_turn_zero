@@ -41,7 +41,7 @@ export function dimensionalRenderer(canvas) {
       canvas.width = Math.round(width * density)
       canvas.height = Math.round(height * density)
       ctx.setTransform(density, 0, 0, density, 0, 0)
-      const {layer, section, reference, marker, framing, eighth, eighthSection} = state.dimension
+      const {layer, section, reference, marker, framing, eighth, eighthSection, zeroI} = state.dimension
       const project = point => projection(point, camera, width, height)
       const trace = (points, color, fill = false) => {
         if (points.length < 2 || points.some(point => point.depth <= 0)) return
@@ -88,6 +88,20 @@ export function dimensionalRenderer(canvas) {
       } else if (eighth) {
         line(outline(eighth.face), "#ffca81")
         line([eighth.frame.origin, add(eighth.frame.origin, scale(eighth.frame.u, .38))], "#85d9c4")
+      } else if (zeroI) {
+        line(outline(zeroI.near), "#75c6be")
+        line(outline(zeroI.far), "#d5b483")
+        if (zeroI.crossing) {
+          line(zeroI.crossing.working.endpoints, "#7cb3dc")
+          line(zeroI.crossing.registered.endpoints, "#e5c79c")
+        }
+        for (const [index, endpoint] of (zeroI.endpoints ?? []).entries()) {
+          const p = project(endpoint)
+          if (p.depth <= 0) continue
+          ctx.fillStyle = "#ff645c"
+          ctx.font = "bold 17px system-ui"
+          ctx.fillText(index ? "I" : "0", p.x, p.y)
+        }
       } else if (framing) {
         if (framing.current) line(outline(framing.current.corners), "#648b96")
         line(outline(framing.selected.corners), "#85d9c4")

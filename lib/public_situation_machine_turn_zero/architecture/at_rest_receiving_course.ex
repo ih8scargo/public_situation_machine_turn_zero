@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     AtRestCenterThrough,
     AtRestFootings,
     AtRestNeedlePurchases,
+    AtRestOagRegarding,
     AtRestPurchaseComparison,
     AtRestOnOn,
     AtRestRegarding,
@@ -118,6 +119,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         ordered_center_residual: residual,
         ordered_center_matches: residual < 1.0e-9,
         interim_strings: strings,
+        filed_reference: Map.take(course.file_framing, [:toward, :phase]),
         five: %{phase: "prepared local comparison", ordinary_change: nil, receipt: nil}
       }
     else
@@ -126,6 +128,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def staged_four(_, _, _), do: nil
+
+  def zero_i(cards, %{ordered_center_matches: true, interim_strings: strings} = four, stage) do
+    AtRestOagRegarding.zero_i(cards, strings, %{
+      role: "receiving owner · signed FOUR and existing FIVE",
+      phase: "prospective 0–I references through signed FOUR",
+      reference: four.course,
+      file: get_in(four, [:filed_reference, :toward, :file]),
+      term: strings.term,
+      road: strings.road,
+      turn: stage.turn,
+      screen: stage.center.screen
+    })
+  end
+
+  def zero_i(_, _, _), do: nil
 
   @doc "Bind one incoming Selectioning to the current grant, signed local FOUR and its retained Screen."
   def incoming_selection(
@@ -180,6 +197,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       cob: stage.paired_cob,
       receiving_turn: stage.turn,
       purchase_section: %{
+        zero_i: stage[:zero_i],
         structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
         comparison: profile,
         independent:

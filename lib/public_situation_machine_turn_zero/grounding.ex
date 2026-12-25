@@ -1181,6 +1181,19 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
                     four = harbor_local_four(stage, interim, receiving, recipient)
 
+                    stage =
+                      case receiving do
+                        {:ok, _, _, _, _, cards} ->
+                          Map.put(
+                            stage,
+                            :zero_i,
+                            AtRestReceivingCourse.zero_i(cards, four, stage)
+                          )
+
+                        _ ->
+                          stage
+                      end
+
                     election =
                       AtRestReceivingCourse.incoming_selection(stage, four, meta, binding)
 
@@ -1218,6 +1231,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                            |> Map.put(:interim_standing, %{
                              prospective: interim,
                              four: four,
+                             zero_i: stage[:zero_i],
                              ordinary_five: nil,
                              selection:
                                AtRestReceivingCourse.incoming_status(

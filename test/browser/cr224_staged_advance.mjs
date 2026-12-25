@@ -194,7 +194,7 @@ try {
     await scene.and(diorama.locator('[data-scene="eighth"][data-bearing="26"][data-aim="12"]')).waitFor()
     const pivotRead = await readEighth()
     assert.notEqual(eyeFor(pivotRead),eyeFor(fixedEye))
-    assert.match(pivotRead,/first missing operand is the signed same-occurrence O2\/O3-to-facet correspondence/)
+    assert.match(pivotRead,/first missing operand is the signed same-occurrence Bar-to-Aperture correspondence/)
     assert.ok(pivotRead.includes("chart " + chart))
     assert.equal((await pupil.native("ninth-pivot-reference",{...pivotPacket,bearing:100})).admitted,false)
     await pupil.press(eighth.locator("[data-eighth-near]"))
@@ -212,6 +212,14 @@ try {
     else await pupil.press(eighth.locator("[data-eighth-return]"))
     await scene.and(diorama.locator('[data-scene="' + priorLayer + '"]')).waitFor()
     assert.equal((await pupil.native("ninth-pivot-reference",pivotPacket)).admitted,false)
+    assert.equal(dimension.zero_i.occurrence.turn,0)
+    assert.equal(dimension.zero_i.charts.A.endpoints,null)
+    const zeroI = diorama.locator("[data-zero-i-panel]")
+    await pupil.press(zeroI.locator(":scope > summary"))
+    await pupil.press(zeroI.locator("[data-zero-i-regard]"))
+    await scene.and(diorama.locator('[data-scene="zero-i"]')).waitFor()
+    await pupil.press(zeroI.locator("[data-zero-i-return]"))
+    await scene.and(diorama.locator('[data-scene="' + priorLayer + '"]')).waitFor()
 
     await teacher.press(teacher.page.locator("#regard-ninth-diorama"))
     const ownDiorama = teacher.page.locator("#diorama-dimensional")
@@ -808,6 +816,19 @@ try {
       assert.equal(standing.prospective.road, beforeStrings.prospective.road)
       assert.equal(standing.prospective.interim_interim_tail.confirmation, null)
       assert.ok(standing.four)
+      const zeroI = standing.zero_i
+      assert.equal(zeroI.occurrence.term,standing.four.interim_strings.term)
+      assert.equal(zeroI.occurrence.turn,section.stage.turn)
+      assert.deepEqual(zeroI.offices.map(item=>item.glyph),["0","I"])
+      assert.equal(zeroI.lexical.normalized_difference,.02)
+      assert.equal(zeroI.toes.ordered,null)
+      assert.equal(zeroI.particular_refusal,null)
+      assert.equal(zeroI.lock_receipt,null)
+      assert.equal(zeroI.charts[reread].near.length,4)
+      assert.equal(zeroI.charts[reread].far.length,4)
+      assert.ok(zeroI.aperture_separation > 0)
+      assert.ok(zeroI.charts[reread].inverse_residual < 1e-9)
+      assert.ok(Number.isFinite(zeroI.charts[reread].crossing.working.head.parameter))
       assert.equal(standing.four.five.ordinary_change, null)
       assert.equal(standing.ordinary_five, null)
       assert.deepEqual(standing.four.interim_strings.interim_head, standing.prospective.interim_head)
@@ -873,6 +894,9 @@ try {
     await inspectPinching(receivingJoints, pupil.press, chart)
     assert.equal(await fivePanel.getAttribute("data-receipt"), electedId)
     assert.ok(electedId)
+    const receivedZeroI = fivePanel.locator("[data-en-ex-five-zero-i]")
+    await pupil.press(receivedZeroI.locator(":scope > summary"))
+    await receivedZeroI.locator("[data-en-ex-five-zero-i-reading]").getByText(/ordered four Toe placements/).waitFor()
     assert.equal(await pupil.part("ex-five-text").textContent(), shared.source.particular)
     assert.match(await pupil.part("ex-five-cob").textContent(), /FT.*TURN 1.*TF.*TURN 0/)
     await pupil.press(pupil.part("ex-five-return"))
@@ -887,6 +911,9 @@ try {
     const localRead = await fiveAction(pupil, "read-five", sameRef)
     assert.equal(localRead.ordinary_five.receipt, electedId)
     const purchase = localRead.ordinary_five.purchase_section
+    assert.equal(purchase.zero_i.occurrence.screen,localRead.ordinary_five.screen)
+    assert.equal(purchase.zero_i.occurrence.turn,0)
+    assert.equal(purchase.zero_i.particular_refusal,null)
     assert.equal(purchase.elected_face, null)
     assert.equal(purchase.ordered_toes, null)
     assert.equal(purchase.comparison.actual_purchases, null)
@@ -935,6 +962,8 @@ try {
       ordinaryFive: {bothCharts: true, priorReturn: true, exactReload: true,
         unchangedMaterial: true, pairedAccounts: true, duplicateRefused:true, withdrawnRefused:true},
       independentPurchasing: {modes:true, h35:true, exactReturn:true, receivingScope:true},
+      zeroI: {scope:purchase.zero_i.occurrence.role, bothCharts:true, fourthAndFifth:true,
+        nearFar:purchase.zero_i.aperture_separation, held:purchase.zero_i.first_missing, exactReturn:true},
       pinchingWorkshop: {touchNinth:true, keyboardFive:true, bothCharts:true, priorReceipt:true,
         changedLine:true, independentPoint:true, invalidParameterRefused:true, reverse:true, exactReturn:true},
       nativeAffordmentings: {sceneFraming:true, eighthOpaque:true, facets:dimension.eighth.facets.length,

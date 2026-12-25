@@ -110,7 +110,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
         facets: world.facets,
         reference: "cb:yt-pipe/outer/28-29/2-3",
         refusal:
-          "O2 → O3 · first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held."
+          "0–I · first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
       },
       coil: %{source: heli.source, points: Enum.map(heli.roundabout.spatial, & &1.a)},
       footings: Enum.map(footings, &Map.take(&1, [:id, :points, :frame, :entrance])),

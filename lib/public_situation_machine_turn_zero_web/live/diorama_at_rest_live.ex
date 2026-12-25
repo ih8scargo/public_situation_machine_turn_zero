@@ -283,6 +283,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         </div>
         <pre data-eighth-reading style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
       </details>
+      <details :if={@ninth} class="dimensional-contact-proof" data-zero-i-panel>
+        <summary>0–I through the WHAT FOR UPON WHAT FOR Bar</summary>
+        <div data-zero-i-reading></div>
+        <div class="diorama-controls">
+          <button type="button" data-zero-i-regard>Regard 0–I and the Near/Far apertures</button>
+          <button type="button" data-zero-i-return>Return from 0–I</button>
+        </div>
+      </details>
       <section :if={@ninth} class="dimensional-contact-proof" data-five-comparison></section>
       <div class="dimensional-below">
         <section>

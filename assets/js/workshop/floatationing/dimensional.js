@@ -5,6 +5,7 @@ import {dimensionalRenderer} from "./dimensional_renderer.js"
 import {contactTimeline, drawContacts} from "./pivot_contacts.js"
 import {pick} from "./inspection.js"
 import {turnAbout} from "./aperture.js"
+import {renderZeroI} from "../../zero-i.js"
 
 const format = value => Number(value.toFixed(6)).toString()
 const point = vector => vector.map(format).join(", ")
@@ -92,7 +93,9 @@ export function mountDimensional(host, request) {
     throughing: {title:"Paired Throughing section", note:"Detached material inlet and finite optical diagonal are separate readings. The pivot obstruction stays visible. No mounted receiver or lawful material extent is established."},
     footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."},
     framing: {title:"Owner-local RE-STEPPING Framing", note:"The selected native frame stands at its filed position, with fixed Seat, HERE and Table."},
-    eighth: {title:"EIGHTH · signed camera PIVOTING", note:"The addressed stock stays opaque. The highlighted facet is an authorized EIGHTH reference."}
+    eighth: {title:"EIGHTH · signed camera PIVOTING", note:"The addressed stock stays opaque. The highlighted facet is an authorized EIGHTH reference."},
+    "zero-i": {title:"0–I through the WHAT FOR UPON WHAT FOR Bar",
+      note:"Temporary red references, finite Bar and separate Near/Far bounds. The same-occurrence passage and refusal link are held."}
   }
 
   function paint() {
@@ -105,7 +108,7 @@ export function mountDimensional(host, request) {
     const centers = {table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
       wall: data.wall.origin, footings: data.footings[0].entrance,
       throughing: optical ? data.aperture.monitor.center : tableCenter,
-      framing: sceneFrame?.frame.A.origin, eighth: eighth?.frame.origin}
+      framing: sceneFrame?.frame.A.origin, eighth: eighth?.frame.origin, "zero-i":data.aperture.monitor.center}
     const target = centers[layer]
     const lens = Math.min(view === "overview" ? 1.9 : 2.2, canvas.clientWidth / canvas.clientHeight * 2.25)
     const baseEye = layer === "eighth" ? add(target, scale(eighth.frame.normal,pivot.distance))
@@ -151,6 +154,7 @@ export function mountDimensional(host, request) {
       detail.eighth = eighth
       if (pivot.section) detail.eighthSection = [...eighth.frame.u, dot(eighth.frame.origin,eighth.frame.u)]
     }
+    if (layer === "zero-i") detail.zeroI = data.zero_i.charts.A
     renderedState = {camera, dimension: detail}
     if (drawing) rendered = drawing.draw(data, renderedState)
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))
@@ -244,6 +248,7 @@ export function mountDimensional(host, request) {
 
   function show() {
     if (data.restep_framing) renderRestepFraming(get("restep-framing"), data.restep_framing, reference.chart)
+    if (data.zero_i) renderZeroI(get("zero-i-reading"), data.zero_i, reference.chart)
 
     const from = datums.get(reference.from)
     const toward = datums.get(reference.toward)
@@ -323,6 +328,17 @@ export function mountDimensional(host, request) {
       view = saved.view
       sceneReturns.delete(scene)
       show()
+    }
+    if (data.zero_i) {
+      on(get("zero-i-regard"), "click", () => {
+        remember("zero-i")
+        layer = "zero-i"
+        view = "overview"
+        paint()
+      })
+      on(get("zero-i-return"), "click", () => {
+        if (layer === "zero-i") leave("zero-i")
+      })
     }
     for (const button of buttons("framing-regard")) on(button, "click", () => {
       const selected = data.restep_framing.cells[Number(button.dataset.framingRegard)]
