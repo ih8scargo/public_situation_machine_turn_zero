@@ -8,6 +8,7 @@
   const engineering = source(seal, "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr233/interim.md");
   const appointment = source("7e2c3430f04be2e80c3f2b7d09aa76bb1e416aea", "docs/correspondencing/conjoint-cr234-fourth-machine-atlas-navigable-platings-yellow-joints-three-point-thirteen-up-down-2026-12-24.md");
   const continuation = source("3953f507edfffa8e9458dbd27561cdee43d3cd39", "docs/correspondencing/conjoint-cr235-projectioning-manifold-four-framing-24-28-re-clasping-at-rest-three-turns-2026-12-24.md");
+  const stanchion = "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5bb304e6c512df663bdda2cdd742a04acc36c533/docs/correspondencing/conjoint-cr237-same-horse-stanchion-aperture-xt-toward-yt-pinning-both-tuple-ships-2026-12-24.md";
   const evidence = {
     engineering, appointment, continuation,
     needle: source("6347216541066e3f2483b67b2965f5acac26af89", "docs/correspondencing/conjoined-cr235-addendum-two-needle-purchasings-e-merging-menting-grounding-folder-2026-12-24.md"),
@@ -42,6 +43,10 @@
       deck: "Follow 24 → 25 → 26 in order. Compare the retained Tail, three .13 PRETEND advances and opposite UP and DOWN UNDER from the same source.",
       paths: ["seat", "here-square"], frame: "Native signed elevation · EX-TENT",
       joints: [
+        joint("b-stanchion", "Horse Stanchion and XT→YT", "OWNER-LOCAL READ", "Ordinary NINTH · same apparatus for both owners",
+          "The directed Collar line starts at the owner's own PINNING. Each chart represents that owner's ordered XT→YT endpoints, with inverse Return.",
+          "Recover the same-occurrence receiving YT, selected Door and ordered finite interface. The 27→28 station and mounted Seat remain unbound.", "1, 9, 13, 14",
+          [["CR-237 same apparatus", stanchion], ["Ordinary Collar lineage", code("collar_registration")]]),
         joint("b-elevation", "UP / DOWN UNDER · 24–26", "BANKED", "Ordered arithmetic staging, paired historical optical control",
           "Native staged heights are 2.63 → 2.76 → 2.89 → 3.02. The 24/25/26 correspondence is the Human’s appointment. The physical mount remains unqualified.",
           "Join each lexical address, actual and prepared endpoints, selected owner frame and eligible support. Use source-qualified UPPOINTING for the same NINTH occurrence.", "12–14", [["Staged advance producer", code("at_rest_staged_advance", 56)], ["Paired elevation reader", code("at_rest_center_through", 228)], ["Three .13 authority", evidence.newElevation], ["Exact optical control", evidence.optical], ["Independent Plating B", evidence.independentB]]),
@@ -66,8 +71,8 @@
           "Both fixed HEREs and the exact prepared receiving terminal carry. The common finite SIX + SIX interface is unbound.",
           "Recover both owner-local ordered screens, same shared joint, YT TOWARD YT TOWARD HERE and signed inverse in the same authorized occurrence.", "2, 9, 12", [["RE-SEATING THROUGH SIX", code("re_seating_through_six")], ["Exact terminal", engineering]]),
         joint("c-twist", "One 180° furnishing TWIST", "PROSPECTIVE — NOT QUALIFIED", "Readiness; applied false",
-          "Inherited readiness appoints 180°. The current same-occurrence Door, axis, intermediate ordered faces and supported Cup remain unqualified.",
-          "Show finite OUTER FACING, exact one furnishing pivot, receiving seated NINTH and Return. Preserve the fixed Seat and Stanchion.", "3, 15, 17", [["Native readiness", code("resounding_readiness")], ["Door and World stock", evidence.geometry]])
+          "One 180° furnishing TWIST uses the same 90° UPPOINTING axis from the supplying owner’s Traversaling Seat. The two Stanchions stay fixed. Actual mounted axis, Door, signed intermediates and supported Cup remain open.",
+          "Show finite OUTER FACING, exact one furnishing pivot, receiving seated NINTH and Return. Preserve the fixed Seat and Stanchion.", "3, 15, 17", [["Native readiness", code("resounding_readiness")], ["Door and World stock", evidence.geometry], ["CR-237 same apparatus", stanchion]])
       ]
     },
     {

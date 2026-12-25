@@ -1,7 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestReadinessTest do
   use ExUnit.Case, async: true
 
-  alias PublicSituationMachineTurnZero.Architecture.{AtRestReadiness, CardMotor}
+  alias PublicSituationMachineTurnZero.Architecture.{AtRestReadiness, CardMotor, DirectedHarbor}
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
@@ -48,5 +48,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReadinessTest do
     assert standings.(1, 2, [0]) == ~w(retained current prepared)
     assert standings.(2, nil, [1]) == ~w(unavailable retained current)
     assert standings.(0, 2, [2]) == ~w(current unavailable unavailable)
+  end
+
+  test "ordinary prepared TURN requires the same owner Folder, source path and File descriptor" do
+    cards = CardMotor.initial()
+    folder = "ordinary-test-folder"
+    path = ["notes"]
+    descriptor = %{"id" => "cabinet", "revision" => "shared-revision"}
+    file = DirectedHarbor.seal({:file_file, folder, path, descriptor})
+
+    ground = %{
+      turn: 0,
+      folder: folder,
+      holding: "personal",
+      files: %{prepared: %{status: "registered", file: file}}
+    }
+
+    restep = %{
+      prepared: %{preceding: 0, documented_source: %{"path" => path, "descriptor" => descriptor}}
+    }
+
+    states = fn ground, restep ->
+      AtRestReadiness.local(ground, cards, restep, "B").turns |> Enum.map(& &1.standing)
+    end
+
+    assert states.(ground, restep) == ~w(current prepared unavailable)
+
+    assert states.(%{ground | folder: "other-owner"}, restep) ==
+             ~w(current unavailable unavailable)
+
+    for changed <- [
+          put_in(restep, [:prepared, :documented_source, "path"], ["other"]),
+          put_in(restep, [:prepared, :documented_source, "descriptor", "id"], "other"),
+          put_in(restep, [:prepared, :preceding], 1)
+        ] do
+      assert states.(ground, changed) == ~w(current unavailable unavailable)
+    end
+
+    assert states.(nil, restep) == ~w(unavailable unavailable unavailable)
   end
 end

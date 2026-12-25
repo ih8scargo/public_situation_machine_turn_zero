@@ -93,6 +93,7 @@ try {
       assert.ok(local.turns.every(turn => turn.acquired_by_view === false))
       return local
     }
+    const stanchionCells = []
     for (const chart of ["A", "B"]) {
       const supplying = await readOwn(teacher, chart)
       const receiving = await readOwn(pupil, chart)
@@ -100,7 +101,33 @@ try {
       assert.equal(receiving.turns.find(turn => turn.standing === "current").index, 0)
       assert.equal(supplying.material_acquired, true)
       assert.equal(receiving.material_acquired, false)
+      assert.equal(supplying.stanchion.apparatus, receiving.stanchion.apparatus)
+      assert.deepEqual(supplying.stanchion.reference, receiving.stanchion.reference)
+      assert.ok(receiving.stanchion.acquired === null)
+      for (const local of [supplying, receiving]) {
+        assert.equal(local.stanchion.mounted_axis, null)
+        assert.equal(local.stanchion.shared_aperture, null)
+        assert.equal(local.stanchion.physical_pinnings, null)
+        for (const line of [local.stanchion.acquired, local.stanchion.prepared].filter(Boolean)) {
+          assert.deepEqual(line.inverse, [...line.forward].reverse())
+          assert.deepEqual(line.reverse_direction.map(value => -value || 0), line.direction.map(value => value || 0))
+          assert.equal(line.aperture.length, 4)
+          assert.equal(line.local_incidence.disposition, line.inverse_incidence.disposition)
+        }
+      }
+      stanchionCells.push({chart, supplying: supplying.stanchion, receiving: receiving.stanchion})
     }
+    for (const side of ["supplying", "receiving"]) {
+      const [a, b] = stanchionCells.map(cell => cell[side])
+      for (const phase of ["acquired", "prepared"]) {
+        assert.equal(a[phase]?.occurrence, b[phase]?.occurrence)
+        if (a[phase]) assert.notDeepEqual(a[phase].forward, b[phase].forward)
+      }
+    }
+    const visibleStanchions = stanchionCells.map(({chart, supplying, receiving}) => ({
+      chart, supplying: supplying.acquired?.local_incidence.disposition ?? null,
+      receiving: receiving.prepared?.local_incidence.disposition ?? null
+    }))
     await pupil.press(pupil.control("ask"))
     await pupil.part("readiness").getByText(/Owner-local TURNs ready to regard.*TURN 0 current/).waitFor()
     const wrongRead = await pupil.native("at-rest-en-furnishing", {chart: "outside"})
@@ -449,7 +476,7 @@ try {
     evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
       wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true,
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
-        wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true,
+        wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true, stanchions: visibleStanchions,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
       readiness: {lineResidual: ready.line.projection_residual, lineSeparation: ready.line.separation,
         inverse: ready.line.inverse_residual, framingChord: ready.framing.chord,

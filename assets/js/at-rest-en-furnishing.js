@@ -462,6 +462,13 @@ export class AtRestEnFurnishing {
         const turns = local.turns.map(turn => `TURN ${turn.index} ${turn.standing}`).join(" · ")
         const stance = local.ready_to_regard ? "Owner-local TURNs ready to regard" : "Groundward source unavailable"
         readiness.textContent = `${stance} · own chart ${local.chart} · ${turns} · RE-STEP eligibility has a separate guard.`
+        if (local.stanchion) {
+          const line = local.stanchion.acquired || local.stanchion.prepared
+          const detail = line
+            ? `${line.phase} · XT ${line.forward[0].join(", ")} → YT ${line.forward[1].join(", ")} · local aperture ${line.local_incidence.disposition.replaceAll("_", " ")}`
+            : "XT→YT awaiting the exact owner-local opening"
+          readiness.textContent += ` ${local.stanchion.apparatus} · ${detail} · mounted pivot and shared Aperture held.`
+        }
       } else readiness.textContent = ""
       this.element("intent").hidden = false
       this.status(this.question())

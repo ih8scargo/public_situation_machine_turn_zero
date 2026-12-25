@@ -38,6 +38,9 @@ try {
   await select("mode", "real");
   await includes("#measurements", /Both outside stock/);
   await includes("#diagram-caption", /Owner B scope · chart B/);
+  await page.getByRole("link", {name: /Horse Stanchion and XT→YT/}).click();
+  await page.locator("#joint-detail").getByText(/owner's own PINNING/).waitFor();
+  await includes("#joint-detail", /receiving YT.*selected Door/);
   await page.getByRole("link", {name: /Projected FOUR and finite stock/}).click();
   await includes("#joint-detail", /ADVERSE \/ REFUSED/);
   const bRegard = page.url();
@@ -57,6 +60,9 @@ try {
   await page.locator("#prior-regard").click();
   assert.equal(page.url(), bRegard);
   await page.getByRole("link", {name: /Aperture & furnishing TWIST/}).click();
+  await page.getByRole("link", {name: /One 180° furnishing TWIST/}).click();
+  await page.locator("#joint-detail").getByText(/same 90° UPPOINTING axis/).waitFor();
+  await includes("#joint-detail", /two Stanchions stay fixed/);
   const scale = await page.locator("#diagram").getAttribute("data-scale");
   await select("view", "overhead");
   assert.equal(await page.locator("#diagram").getAttribute("data-scale"), scale);
@@ -116,6 +122,7 @@ try {
     assert.equal(await page.locator("canvas").count(), 1);
     assert.ok(Number(await page.locator("canvas").getAttribute("data-projected")) > 4);
     assert.ok(await page.locator("article").count() >= 2);
+    if (id === "b" || id === "c") await includes("main", /Same apparatus from each HERE/);
   }
 
   await page.setViewportSize({width: 390, height: 844});
@@ -127,7 +134,7 @@ try {
   if (process.env.PSM_ATLAS_SCREENSHOT) await access(process.env.PSM_ATLAS_SCREENSHOT);
   console.log(JSON.stringify({plates: 7, staticPlates: 7, signedElevation: true, allFamilyManifold: true, framingStations: 5, readinessCells: 6, needleProfiles: true, sameScaleMatchedViews: true,
     exactReload: true, linkedReturn: true, priorAfterReload: true, keyboardFocus: true, nativeFocus: true, mobileWidth: 390, requests: network.length,
-    readOnly: true, pageErrors: errors.length}));
+    readOnly: true, sameApparatusAndAxis: true, pageErrors: errors.length}));
 } finally {
   await browser.close();
 }
