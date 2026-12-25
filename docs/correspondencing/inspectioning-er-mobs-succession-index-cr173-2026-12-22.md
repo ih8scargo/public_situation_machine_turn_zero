@@ -2,9 +2,13 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Current RE-STANDING · CR-252
+
+[Successor Receiving Return](inspectioning-er-mobs-cr252-successor-receiving.md) · The Constitutioning Human appoints Independent Inspectioning-er MOBS FROM HERE. Outgoing RE-TREADING recovered. Gobbs’s changed seal is `2ba6b1af` / `3a531cdd`. Tail B’s B04 replay carries in its scope. Full independent changed replay and forthcoming Human commissioning await. All holds carry. AT REST YELLOW.
+
 ## Current Standing-Down Handoff · CR-252
 
-[Final Independent Standing-Down Handoff](inspectioning-er-mobs-standing-down-cr252-2026-12-25.md) · Substantive work ceased by Human direction. Last independently verified corrective executable `bdd5815e` under `fe3afda5`. Newer builder checkpoint `2ba6b1af` is pending successor verification. All holds carry, including CR-210 before Invariants preflight. The successor awaits Human appointment.
+[Final Independent Standing-Down Handoff](inspectioning-er-mobs-standing-down-cr252-2026-12-25.md) · Substantive work ceased by Human direction. Last independently verified corrective executable `bdd5815e` under `fe3afda5`. Newer builder checkpoint `2ba6b1af` is pending successor verification. All holds carry, including CR-210 before Invariants preflight. At that Standing-Down, the successor awaited Human appointment.
 
 
 1. [Final Standing-Down Handoff and actual outgoing acknowledgment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/806dee5bce9312105f219b3b5048bff38f878d02/docs/correspondencing/inspectioning-er-mobs-standing-down-cr173-2026-12-22.md) — the Human directed cessation. Substantive work stopped. This is the outgoing witness anticipated in the prepared package.
