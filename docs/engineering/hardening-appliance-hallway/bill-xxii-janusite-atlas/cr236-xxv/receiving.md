@@ -1,0 +1,7 @@
+# CR-236 · Bill Green XXV · Receiving Return
+
+**ZEROETH · #36 · B-first Closure TOWARD HERE · AT REST YELLOW.** Exact Human PRINT `47a9dea5eaba43303a74fafc5696f8e9c7ad84ce` recovered. SAME lawful readiness from each owner’s own HERE. Scope is read-only six-cell readiness, B-first signed geometry and exact raw authenticated clip/Return and one ordinary election when eligible. Earline holds independent conjoint test-relevance Inspectioning, Gobbs holds integrated native/Atlas/test custody. [ZEROETH #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8051391090)
+
+Live AGENTS `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`, Engineering Archway `223bca8321a6ebdfa6acb4293d91d81b9c854d1d`, morphology registers `1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca` and `b5e01541a9abf2e85a230ef7756984a31cba4750` recovered. Entering combined appliance/Atlas `f43917af5246f6e8883afcda5fe94f1d6f087f02`, seal `fa0099bea5a2310a2bbe4776cd67313501d0291a`. Prior exact banked terminal, signed .01 profile and raw/presenter guard evidence carry. [Entering qualification](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa0099bea5a2310a2bbe4776cd67313501d0291a/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/needle-purchasings/qualification.json) · [XXV Addendum Worked Return](../cr235-addendum-xxv/source-return.md)
+
+Common E and all particular holds carry. ONE Flag remains XXVI OVER ACROSS. ONE Rod last evidenced Head A at S.
