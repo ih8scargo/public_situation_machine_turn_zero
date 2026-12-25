@@ -1,0 +1,101 @@
+const number = value => Number(value.toFixed(9)).toString()
+const point = vector => "(" + vector.map(number).join(", ") + ")"
+const ordered = values => values.join(" → ")
+
+function faceRead(frame) {
+  return [
+    "Origin " + point(frame.origin) + " · right / up / out " + frame.basis.map(point).join(" / "),
+    "Ordered face " + ordered(frame.corners.map(point))
+  ]
+}
+
+function draw(canvas, from, toward) {
+  const ink = canvas.getContext("2d")
+  if (!ink) return
+  const flat = ([x,y,z]) => [x + .44*z, -y - .22*z]
+  const box = [from,toward].flatMap(frame => [frame.origin, ...frame.corners]).map(flat)
+  const ranges = [0,1].map(axis => [Math.min(...box.map(p => p[axis])), Math.max(...box.map(p => p[axis]))])
+  const zoom = Math.min((canvas.width-124)/Math.max(1,ranges[0][1]-ranges[0][0]),
+    (canvas.height-113)/Math.max(1,ranges[1][1]-ranges[1][0]))
+  const project = p => flat(p).map((n,i) => (i ? canvas.height : canvas.width)/2 + zoom*(n-(ranges[i][0]+ranges[i][1])/2))
+  ink.fillStyle = "#101e2a"
+  ink.fillRect(0,0,canvas.width,canvas.height)
+  const colors = ["#85d9c4","#ffca81"]
+  for (const [i,frame] of [from,toward].entries()) {
+    const color = colors[i]
+    ink.lineWidth = 2
+    ink.strokeStyle = ink.fillStyle = color
+    ink.beginPath()
+    frame.corners.forEach((corner,j) => ink[j ? "lineTo" : "moveTo"](...project(corner)))
+    ink.closePath()
+    ink.stroke()
+    const origin = project(frame.origin)
+    for (const [j,axis] of frame.basis.entries()) {
+      const label = ["right","up","out"][j]
+      const end = project(frame.origin.map((v,k) => v + axis[k]*.65))
+      ink.beginPath()
+      ink.moveTo(...origin)
+      ink.lineTo(...end)
+      ink.stroke()
+      ink.font = "13px system-ui"
+      ink.fillText(label,end[0]+3,end[1]+4)
+    }
+    ink.font = "15px system-ui"
+    ink.fillText(i ? "Approaching Framing 2" : "Here Framing 1", 18 + i*195, canvas.height-18)
+  }
+}
+
+export function renderRestepFraming(root, data, chart) {
+  const {current, approaching, fold, story} = data
+  const reference = data.datums[chart]
+  const now = root.querySelector("[data-framing-current]")
+  now.dataset.chart = chart
+  now.dataset.turn = String(data.turn)
+  now.dataset.phase = current.phase
+  now.textContent = [
+    data.scope + " · chart " + chart + " · discrete TURN " + data.turn,
+    "Current · " + current.phase + " · " + current.source,
+    ...(current.frame ? faceRead(current.frame[chart]) : []),
+    ...(current.receipt ? ["Filed TERM " + current.receipt.term + " · File " + current.receipt.file.id +
+      " · Grounding Folder " + current.receipt.folder + " · material " + current.receipt.material +
+      " · " + current.receipt.pocket + " / " + current.receipt.address,
+    "Verified predecessor TURN " + current.succession.preceding + " · receipt retained.",
+    ...(current.succession.frame ? ["Predecessor", ...faceRead(current.succession.frame[chart])] : [])] : ["No acquired material receipt in this read."]),
+    ...(current.cob ? [current.cob.traversaling + " · " + current.cob.furnishing,
+      ...(current.cob.course ? ["Retained COB FROM " + point(current.cob.course[chart].from) +
+        " TOWARD " + point(current.cob.course[chart].toward)] : []),
+      "Stringing · " + (current.cob.stringing.scope ?? "source held") + " · extent " + (current.cob.stringing.extent ?? "held"),
+      "Chaining · " + (current.cob.chaining.source ?? "source held") + " · " +
+        (current.cob.chaining.road?.registration ?? "ordered reservation held")
+    ] : []),
+    "Approaching after TURN " + approaching.after_turn + " · " + approaching.phase + " · " + approaching.source,
+    ...(approaching.frame ? ["Proposed TERM " + approaching.term + " · " + approaching.pocket + " / " + approaching.address,
+      ...faceRead(approaching.frame[chart])] : []),
+    data.next_rule,
+    "Fixed Seat " + point(reference.seat) + " · Groundward " + point(reference.groundward) +
+      " · HERE " + point(reference.here) + " · Eye " + point(reference.eye),
+    "Structural Table " + point(reference.structural) + " · finished Table " + point(reference.finished) +
+      " · signed difference " + point(reference.finished_offset),
+    "One B68 sample " + point(reference.sample) + " · structural offset " + point(reference.sample_offset) +
+      " · chart inverse residual " + reference.inverse.toExponential(2)
+  ].join("\n")
+  root.querySelector("[data-framing-fold]").textContent = [
+    fold.phase + " · " + fold.source,
+    ...fold.legs.map(leg => leg.extent.toFixed(2) + " " + leg.office + " · signed endpoints and direction held"),
+    "Appointed developed FOLD " + fold.developed.toFixed(2) + " · actual chord unbound.",
+    "Conditional endpoint chord · perpendicular " + number(fold.comparison_chords.perpendicular) +
+      " · same direction " + number(fold.comparison_chords.same_way) + " · opposed " + number(fold.comparison_chords.opposed),
+    "Reciprocal order · UP then OUT in reverse. Actual joint settings and reverse FOLD require the same source.",
+    fold.refusal, fold.pinching
+  ].join("\n")
+  draw(root.querySelector("[data-framing-story]"),story.from[chart],story.toward[chart])
+  root.querySelector("[data-framing-archived]").textContent = [
+    "Historical PRETEND source · " + story.source + " · revision " + story.revision,
+    ...faceRead(story.from[chart]), ...faceRead(story.toward[chart]),
+    "In source frame · signed rotation " + story.transition.angle + "° about " + point(story.transition.axis) +
+      " · translation " + point(story.transition.displacement),
+    "Chart " + chart + " vectors · axis " + point(story.charts[chart].axis) +
+      " · translation " + point(story.charts[chart].displacement),
+    "Independent archived Framing comparison. Current owner-local succession keeps its own qualification."
+  ].join("\n")
+}

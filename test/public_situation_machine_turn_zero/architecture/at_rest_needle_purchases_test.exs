@@ -49,6 +49,37 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNeedlePurchasesTest 
     end
   end
 
+  test "finite needle entry refuses Tail B's malformed fourth corner and zero edge in both charts" do
+    for chart <- ~w(A B) do
+      p = AtRestNeedlePurchases.profile(CardMotor.initial(), chart)
+      [front, back] = p.faces
+      [a, b, c, [x, y, z]] = front.corners
+      displaced = Enum.zip_with([x, y, z], p.normal, fn value, axis -> value + 0.01 * axis end)
+
+      for corners <- [[a, b, c, displaced], [a, a, c, List.last(front.corners)]] do
+        assert AtRestNeedlePurchases.finite_pair(
+                 [%{front | corners: corners}, back],
+                 p.line.from,
+                 p.line.toward
+               ) == nil
+      end
+
+      assert AtRestNeedlePurchases.finite_pair(p.faces, p.line.from, p.line.toward) ==
+               p.finite_pair
+    end
+  end
+
+  test "a valid skew four-corner source uses its actual boundary" do
+    alias PublicSituationMachineTurnZero.Architecture.ProjectioningManifold
+    face = [[0, 0, 0], [2, 0, 0], [1, 1, 0], [0, 1, 0]]
+
+    assert %{inside: false} =
+             ProjectioningManifold.finite_incidence(face, [1.9, 0.8, -1], [0, 0, 1])
+
+    assert %{inside: true} =
+             ProjectioningManifold.finite_incidence(face, [0.6, 0.8, -1], [0, 0, 1])
+  end
+
   test "parallel, one face only and exterior paths leave the paired result unavailable" do
     faces =
       for {id, z} <- [{"first", -0.01}, {"second", 0.01}] do

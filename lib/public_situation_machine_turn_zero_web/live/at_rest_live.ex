@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestConjoint,
     AtRestFiniteRegistration,
     AtRestFurnishing,
+    AtRestFramingRead,
     AtRestGlass,
     SameMaterialCourse,
     SameMaterialGeometry,
@@ -1733,6 +1734,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             generation: context.generation,
             source: source
           })
+          |> then(fn dimension ->
+            Map.put(
+              dimension,
+              :restep_framing,
+              AtRestFramingRead.read(
+                socket.assigns.cards,
+                holding,
+                context.restep,
+                dimension.throughing.point.native
+              )
+            )
+          end)
           |> Map.put(
             :five_comparison,
             socket.assigns.cards

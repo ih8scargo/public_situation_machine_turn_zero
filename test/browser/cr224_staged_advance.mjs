@@ -93,6 +93,35 @@ try {
     assert.equal((await pupil.native("ninth-pivot-reference", {...comparisonPacket, revision:"old"})).admitted,false)
     assert.equal((await foreign.native("ninth-pivot-reference",comparisonPacket)).admitted,false)
     const section = dimension.throughing
+    const framing = diorama.locator("[data-restep-framing]")
+    await pupil.press(framing.locator("summary"))
+    const frameRegard = framing.locator("[data-framing-current]")
+    await frameRegard.getByText(/Current · entering/).waitFor()
+    const priorFrame = await frameRegard.textContent()
+    assert.equal(dimension.restep_framing.turn,0)
+    assert.equal(dimension.restep_framing.current.receipt,null)
+    assert.equal(dimension.restep_framing.fold.chord,null)
+    await framing.locator("[data-framing-fold]").getByText(/First missing operand/).waitFor()
+    await diorama.locator("select[data-chart]").selectOption("B")
+    await pupil.press(diorama.locator("button[data-reference]"))
+    assert.equal(await frameRegard.getAttribute("data-chart"),"B")
+    assert.equal(await frameRegard.getAttribute("data-turn"),"0")
+    await pupil.press(diorama.locator("button[data-return]"))
+    assert.equal(await frameRegard.textContent(),priorFrame)
+
+    await teacher.press(teacher.page.locator("#regard-ninth-diorama"))
+    const ownDiorama = teacher.page.locator("#diorama-dimensional")
+    await ownDiorama.waitFor()
+    const ownFrame = JSON.parse(await ownDiorama.getAttribute("data-dimensional")).restep_framing
+    assert.equal(ownFrame.turn,1)
+    assert.equal(ownFrame.current.phase,"acquired")
+    assert.equal(ownFrame.current.succession.preceding,0)
+    assert.ok(ownFrame.current.receipt.material)
+    assert.equal(ownFrame.approaching.after_turn,1)
+    assert.equal(ownFrame.approaching.receipt,null)
+    await teacher.press(teacher.page.locator("#return-ninth-diorama"))
+    await ownDiorama.waitFor({state:"detached"})
+    assert.deepEqual(await teacher.snapshot(),teacherPrior)
     const joints = diorama.locator("[data-five-comparison]")
     const jointReading = joints.locator("[data-five-reading]")
     await jointReading.getByText(/Fixed reliable CENTER/).waitFor()
@@ -787,6 +816,8 @@ try {
       ordinaryFive: {bothCharts: true, priorReturn: true, exactReload: true,
         unchangedMaterial: true, pairedAccounts: true, duplicateRefused:true, withdrawnRefused:true},
       independentPurchasing: {modes:true, h35:true, exactReturn:true, receivingScope:true},
+      restepFraming: {entering:dimension.restep_framing.turn, acquired:ownFrame.turn,
+        approaching:ownFrame.approaching.phase, exactChartReturn:true, foldChord:dimension.restep_framing.fold.chord},
       ninthDiorama: {stationings:section.stationings.length, chartRoundTrip:section.point.inverse,
         source:section.obstruction.source, signedClearance:section.obstruction.signed_clearance,
         isolatedBoreMargin:section.table_bore_margin, exactPriorNinth:true, physicalMaximum:null},

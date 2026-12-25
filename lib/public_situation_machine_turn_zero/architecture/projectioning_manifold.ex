@@ -282,6 +282,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
     end
   end
 
+  @doc "A finite ordered quadrilateral with a nonzero basis and one consistently wound plane."
+  def finite_basis([a, b, c, d] = corners) do
+    epsilon = 1.0e-9
+
+    with true <- Enum.all?(corners, &point3?/1),
+         edge = sub(b, a),
+         plane = cross(edge, sub(d, a)),
+         true <- norm(plane) > epsilon,
+         normal = unit(plane),
+         true <- abs(dot(normal, sub(c, a))) < epsilon,
+         edges = Enum.zip_with(corners, [b, c, d, a], &sub(&2, &1)),
+         turns = Enum.zip_with(edges, tl(edges) ++ [hd(edges)], &dot(cross(&1, &2), normal)),
+         true <- Enum.all?(turns, &(&1 > epsilon)) do
+      u = unit(edge)
+      %{u: u, v: cross(normal, u), normal: normal}
+    else
+      _ -> nil
+    end
+  end
+
+  def finite_basis(_), do: nil
+
+  @doc "Signed particular incidence bounded by every edge of the verified four-point source."
+  def finite_incidence([a, b, c, d] = corners, origin, direction) do
+    with true <- point3?(origin) and point3?(direction),
+         %{normal: normal} <- finite_basis(corners),
+         %{point: point} = hit <- incidence(corners, origin, direction) do
+      bounds = Enum.zip(corners, [b, c, d, a])
+
+      inside =
+        Enum.all?(bounds, fn {from, toward} ->
+          dot(cross(unit(sub(toward, from)), sub(point, from)), normal) > 1.0e-9
+        end)
+
+      u = sub(b, a)
+      v = sub(d, a)
+      local = sub(point, a)
+      area = norm(cross(u, v))
+
+      %{
+        hit
+        | uv: [dot(cross(local, v), normal) / area, dot(cross(u, local), normal) / area],
+          inside: inside
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def finite_incidence(_, _, _), do: nil
+
+  defp point3?([x, y, z]), do: is_number(x) and is_number(y) and is_number(z)
+  defp point3?(_), do: false
+
   def receiving(pocket, address, bearing, preceding) do
     native = CardThreshold.pocket_reference(pocket, address, "A")
     [pocket_u, pocket_v, pocket_normal] = pocket["basis"]

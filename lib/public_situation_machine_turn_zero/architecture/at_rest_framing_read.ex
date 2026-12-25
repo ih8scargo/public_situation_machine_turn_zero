@@ -1,0 +1,244 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
+  @moduledoc "Read-only NINTH framing and ordered FOLD comparison in the current authenticated Holding."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    Computatorium,
+    FurnishingSurface,
+    ProjectioningManifold,
+    SameMaterialSource,
+    TheatreStanding,
+    TraversalingPurchase
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
+  @story "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+  @story_path Path.expand("../../../" <> @story, __DIR__)
+  @external_resource @story_path
+  @story_bytes File.read!(@story_path)
+  @assembly Jason.decode!(@story_bytes)["assembly"]
+  @story_revision :sha256 |> :crypto.hash(@story_bytes) |> Base.encode16(case: :lower)
+  @fold_source "CR-248 · 8c9c2424f6d15fd2cb3510d092ee0bba399c1866"
+
+  def read(cards, holding, restep, b68) do
+    turn = TheatreStanding.current_turn(cards)
+    index = (turn && turn["index"]) || 0
+    current = current(cards, turn, holding, restep)
+    approaching = approaching(index, restep)
+    medium = TraversalingPurchase.medium()
+    optics = Computatorium.registration().optics
+    [story_from, story_to | _] = @assembly["frames"]
+    [transition | _] = @assembly["transitions"]
+
+    %{
+      turn: index,
+      current: current,
+      approaching: approaching,
+      scope: "This owner's current Holding · one COB · read-only",
+      next_rule: "Only the authorized same-occurrence successor receipt can change TURN.",
+      story: %{
+        source: @story,
+        revision: @story_revision,
+        from: frame(story_from, story_from["origin"], story_from["face"]),
+        toward: frame(story_to, story_to["origin"], story_to["face"]),
+        transition:
+          Map.take(transition, ~w(id predecessor successor angle axis displacement inverse)),
+        charts:
+          Map.new(~w(A B), fn chart ->
+            {chart,
+             %{
+               axis: direction(transition["axis"], chart),
+               displacement: direction(transition["displacement"], chart)
+             }}
+          end)
+      },
+      datums:
+        Map.new(~w(A B), fn chart ->
+          {chart,
+           %{
+             here: point(medium["here"]["center"], chart),
+             groundward: point(medium["groundward"], chart),
+             seat: point(medium["seat"], chart),
+             eye: point(medium["eye"], chart),
+             structural: point(optics.structural_table, chart),
+             finished: point(optics.finished_table, chart),
+             sample: point(b68, chart),
+             sample_offset: direction(sub(b68, optics.structural_table), chart),
+             finished_offset:
+               direction(sub(optics.finished_table, optics.structural_table), chart),
+             inverse: norm(sub(b68, CardRelationings.native_point(point(b68, chart), chart)))
+           }}
+        end),
+      fold: %{
+        source: @fold_source,
+        phase: "Appointed order · native attachment held",
+        legs: [
+          %{
+            office: "OUT through the particular FIVE point",
+            extent: 0.10,
+            from: nil,
+            toward: nil,
+            direction: nil
+          },
+          %{
+            office: "UP by Projectioning FROM HERE",
+            extent: 0.10,
+            from: nil,
+            toward: nil,
+            direction: nil
+          }
+        ],
+        developed: 0.20,
+        chord: nil,
+        comparison_chords: %{
+          perpendicular: conditional_chord(0),
+          same_way: conditional_chord(1),
+          opposed: conditional_chord(-1)
+        },
+        reverse_extent: 0.20,
+        refusal:
+          "First missing operand · the same-occurrence particular FIVE point and mounted OUT basis. UP registration and occupied sweep follow.",
+        pinching:
+          "PINCHING · FOR Human Discussioning. Actual mechanism, contact and force remain unqualified."
+      }
+    }
+  end
+
+  defp current(_, nil, _, _) do
+    here = ProjectioningManifold.reliable()["here"]
+
+    %{
+      phase: "entering",
+      turn: 0,
+      source: "ProjectioningManifold.reliable/0 · HERE",
+      frame: frame(here, here["center"], here["corners"]),
+      receipt: nil,
+      succession: nil,
+      cob: nil
+    }
+  end
+
+  defp current(cards, turn, holding, %{acquired: %{} = acquired}) do
+    with %{binding: b, turn: %{"ship" => ^holding} = source} <- SameMaterialSource.read(cards),
+         true <-
+           b.turn == acquired.turn && b.material == acquired.material &&
+             b.term == acquired.draft_revision &&
+             b.address == acquired.address && b.pocket == acquired.pocket,
+         true <- acquired.plane == Map.take(source["plane"], ~w(center basis corners)),
+         %{} = native <-
+           frame(source["plane"], source["plane"]["center"], source["plane"]["corners"]) do
+      receipt = Map.take(b, [:term, :material, :file, :folder, :pocket, :address])
+      prior = get_in(source, ~w(reciprocalSuccession predecessor))
+      custody = acquired.stringing_custody
+      road = FurnishingSurface.acquired_road(source)
+
+      %{
+        phase: "acquired",
+        turn: b.turn,
+        source: "SameMaterialSource.read/1 · retained reciprocalSuccession",
+        frame: native,
+        receipt: receipt,
+        succession: %{
+          preceding: b.predecessor,
+          predecessor: Map.take(prior || %{}, ~w(material revision turn)),
+          frame: prior_frame(source["precedingPlane"])
+        },
+        cob: %{
+          traversaling: "Regard the retained source within this discrete TURN",
+          furnishing: "Filed source remains in this owner's custody",
+          course: course(road["path"]),
+          stringing:
+            Map.take(
+              custody["stringing"] || %{},
+              ~w(appointment extent occasion scope physicalIssue physicalGather)
+            ),
+          chaining:
+            Map.take(
+              custody["chaining"] || %{},
+              ~w(source road terminal disposition physicalSecuring)
+            ),
+          reservation: b.road
+        }
+      }
+    else
+      _ -> unavailable(turn)
+    end
+  end
+
+  defp current(_, turn, _, _), do: unavailable(turn)
+
+  defp unavailable(turn),
+    do: %{
+      phase: "unavailable",
+      turn: turn["index"],
+      source: "Current qualified owner-local receipt unavailable",
+      frame: nil,
+      receipt: nil,
+      succession: nil,
+      cob: nil
+    }
+
+  defp approaching(index, %{prepared: %{preceding: index, plane: plane} = prep} = restep) do
+    if native = frame(plane, plane["center"], plane["corners"]) do
+      %{
+        phase:
+          if(is_binary(restep[:token]),
+            do: "elected · material succession held",
+            else: "prepared"
+          ),
+        after_turn: index,
+        source: prep.documented_source,
+        term: prep.draft_revision,
+        pocket: prep.pocket,
+        address: prep.address,
+        frame: native,
+        receipt: nil
+      }
+    else
+      missing_next(index)
+    end
+  end
+
+  defp approaching(index, _), do: missing_next(index)
+
+  defp missing_next(index),
+    do: %{
+      phase: "unavailable",
+      after_turn: index,
+      source: "Matching signed successor preparation unavailable",
+      frame: nil,
+      receipt: nil
+    }
+
+  defp prior_frame(%{} = plane), do: frame(plane, plane["center"], plane["corners"])
+  defp prior_frame(_), do: nil
+
+  defp frame(%{"basis" => [_, _, _] = basis}, [_, _, _] = origin, corners) do
+    if ProjectioningManifold.finite_basis(corners) do
+      Map.new(~w(A B), fn chart ->
+        {chart,
+         %{
+           origin: point(origin, chart),
+           basis: Enum.map(basis, &direction(&1, chart)),
+           corners: Enum.map(corners, &point(&1, chart))
+         }}
+      end)
+    end
+  end
+
+  defp frame(_, _, _), do: nil
+
+  defp course([first | _] = path) do
+    last = List.last(path)
+
+    Map.new(~w(A B), fn chart ->
+      {chart, %{from: point(first, chart), toward: point(last, chart)}}
+    end)
+  end
+
+  defp course(_), do: nil
+  defp conditional_chord(cosine), do: 0.10 * :math.sqrt(2 + 2 * cosine)
+  defp point(value, chart), do: CardRelationings.point(value, chart)
+  defp direction(v, chart), do: sub(point(v, chart), point([0, 0, 0], chart))
+end

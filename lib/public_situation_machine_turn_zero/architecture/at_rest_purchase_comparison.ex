@@ -5,7 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparison d
   alias PublicSituationMachineTurnZero.Workshop.Lanterning
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [cross: 2, dot: 2, norm: 1, sub: 2, unit: 1]
+    only: [norm: 1, sub: 2]
 
   @epsilon 1.0e-9
   @half_source "docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr009/circuits.md"
@@ -53,8 +53,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparison d
          line: line
        })
        when chart in ["A", "B"] do
-    with {:ok, basis} <- face_basis(face.native_corners),
-         {:ok, _} <- face_basis(other.native_corners),
+    with %{} = basis <- ProjectioningManifold.finite_basis(face.native_corners),
+         %{} <- ProjectioningManifold.finite_basis(other.native_corners),
          true <- face.id != other.id && first.face != second.face,
          {:ok, p} <- contact(first, [face, other], line, chart),
          {:ok, q} <- contact(second, [face, other], line, chart),
@@ -64,6 +64,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparison d
       {:ok, basis, face, [p, q]}
     else
       {:error, reason} -> {:error, reason}
+      nil -> {:error, "The filed four-point face is degenerate, nonplanar or out of order."}
       _ -> {:error, "Two distinct, ordered finite profile contacts are required."}
     end
   end
@@ -71,34 +72,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparison d
   defp operands(_),
     do: {:error, "The current filed profile has no two qualified finite comparison contacts."}
 
-  defp face_basis([a, b, c, d] = corners) do
-    with true <-
-           Enum.all?(corners, fn
-             [x, y, z] -> is_number(x) && is_number(y) && is_number(z)
-             _ -> false
-           end),
-         edge = sub(b, a),
-         plane = cross(edge, sub(d, a)),
-         true <- norm(plane) > @epsilon,
-         normal = unit(plane),
-         true <- abs(dot(normal, sub(c, a))) < @epsilon,
-         vectors = Enum.zip_with(corners, [b, c, d, a], &sub(&2, &1)),
-         winding =
-           Enum.zip_with(vectors, tl(vectors) ++ [hd(vectors)], &dot(cross(&1, &2), normal)),
-         true <- Enum.all?(winding, &(&1 > @epsilon)) do
-      u = unit(edge)
-      {:ok, %{u: u, v: cross(normal, u), normal: normal}}
-    else
-      _ -> {:error, "The filed four-point face is degenerate, nonplanar or out of order."}
-    end
-  end
-
-  defp face_basis(_), do: {:error, "The filed face must supply exactly four ordered corners."}
-
   defp contact(%{face: id, forward: %{point: point, parameter: parameter}}, faces, line, chart) do
     with %{corners: corners} <- Enum.find(faces, &(&1.id == id)),
          %{inside: true, point: hit, parameter: t} <-
-           ProjectioningManifold.incidence(corners, line.from, sub(line.toward, line.from)),
+           ProjectioningManifold.finite_incidence(corners, line.from, sub(line.toward, line.from)),
          true <-
            t > 0 && t < 1 && abs(t - parameter) < @epsilon && norm(sub(point, hit)) < @epsilon do
       {:ok, %{face: id, point: CardRelationings.native_point(hit, chart), parameter: t}}

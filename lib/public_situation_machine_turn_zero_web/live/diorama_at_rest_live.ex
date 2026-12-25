@@ -241,6 +241,21 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         </div>
         <output data-contact-status role="status"></output>
       </section>
+      <details :if={@ninth} class="dimensional-contact-proof" data-restep-framing>
+        <summary>RE-STEPPING Framing and discrete TURN</summary>
+        <p>Use Signed RE-Referencing to change chart and Return.</p>
+        <pre data-framing-current style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+        <pre data-framing-fold style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+        <h3>Archived Storybook Framing</h3>
+        <canvas
+          data-framing-story
+          width="640"
+          height="270"
+          role="img"
+          aria-label="Separate archived current and approaching signed faces and their local axes"
+        ></canvas>
+        <pre data-framing-archived style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+      </details>
       <section :if={@ninth} class="dimensional-contact-proof" data-five-comparison></section>
       <div class="dimensional-below">
         <section>

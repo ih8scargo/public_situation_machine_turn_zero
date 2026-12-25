@@ -103,14 +103,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNeedlePurchases do
   end
 
   @doc "Read at most one finite reciprocal incidence for each of two filed planes."
-  def finite_pair(faces, from, toward) do
+  def finite_pair(
+        [%{id: _, corners: _}, %{id: _, corners: _}] = faces,
+        [x, y, z] = from,
+        [u, v, w] = toward
+      )
+      when is_number(x) and is_number(y) and is_number(z) and is_number(u) and is_number(v) and
+             is_number(w) do
     hits =
       Enum.map(faces, fn face ->
         with %{inside: true, parameter: t} = forward <-
-               ProjectioningManifold.incidence(face.corners, from, sub(toward, from)),
+               ProjectioningManifold.finite_incidence(face.corners, from, sub(toward, from)),
              true <- t > 0 and t < 1,
              %{inside: true, parameter: t_reverse} = reverse <-
-               ProjectioningManifold.incidence(face.corners, toward, sub(from, toward)),
+               ProjectioningManifold.finite_incidence(face.corners, toward, sub(from, toward)),
              true <- t_reverse > 0 and t_reverse < 1,
              true <- forward.signed * reverse.signed < 0,
              true <- abs(t + t_reverse - 1) < @epsilon,
@@ -136,6 +142,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNeedlePurchases do
       _ -> nil
     end
   end
+
+  def finite_pair(_, _, _), do: nil
 
   # The filed face is closed and traverses each of its two straight ordered edges.
   defp corners(closed_polygon) do

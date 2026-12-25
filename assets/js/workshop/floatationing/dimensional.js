@@ -1,3 +1,4 @@
+import {renderRestepFraming} from "../../restep-framing.js"
 import {mountFiveComparison} from "../../five-purchase-comparison.js"
 import {add, dot, look, subtract} from "./renderer.js"
 import {dimensionalRenderer} from "./dimensional_renderer.js"
@@ -165,6 +166,8 @@ export function mountDimensional(host, request) {
   }
 
   function show() {
+    if (data.restep_framing) renderRestepFraming(get("restep-framing"), data.restep_framing, reference.chart)
+
     const from = datums.get(reference.from)
     const toward = datums.get(reference.toward)
     const a = affine(data.chart, reference.chart, from.point)
