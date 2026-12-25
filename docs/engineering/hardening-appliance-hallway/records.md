@@ -1405,3 +1405,9 @@ Authenticated NINTH distinguishes the historical Storybook frames, the current o
 [Receiving](gobbs-groundward-standing/cr249/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr249-pinching-workshop/entry.json) · [Worked Return](gobbs-groundward-standing/cr249/interim.md) · [Exact qualification](gobbs-groundward-standing/cr249/qualification.json) · [Held seal](returns/gobbs-cr249-pinching-workshop.json).
 
 Two filed Lines support the authenticated owner-local PRETEND Workshop and an emitted directed comparison. The B04-compatible disposable witness follows both owners independently through ZERO, ONE and TWO with exact native Framing. Historical B04 and the Harbor ONE/ZERO occurrence carry in their own scopes. Mounted attachment and consequential release remain held. AT REST YELLOW.
+
+## CR-250 · Native Framing, EIGHTH PIVOTING and FIVE PINCHING
+
+[Receiving](gobbs-groundward-standing/cr250/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr250-native-regarding/entry.json) · [Worked Return](gobbs-groundward-standing/cr250/interim.md) · [Exact qualification](gobbs-groundward-standing/cr250/qualification.json) · [Held seal](returns/gobbs-cr250-native-regarding.json).
+
+Ordinary NINTH furnishes selected native TURN Framing and the individually reversible signed EIGHTH regard. The existing FIVE Workshop draws the directed emitted Line. O2 correspondence, legacy aperture adverses and physical release remain held. AT REST YELLOW.
