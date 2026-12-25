@@ -40,7 +40,7 @@ async function verify(page, chart, index) {
     await gallery("inward").click()
     await gallery("authorize").click()
     await gallery("quill").waitFor()
-    assert.match(await gallery("authority").textContent(), /TURN 0.*Surveyed Door jamb.*Quiet/)
+    assert.match(await gallery("authority").textContent(), /TURN 0.*Filed survey Door jamb.*Quiet/)
     const note = `Independent synthetic placement ${index + 1}`
     assert.equal(await gallery("placement").textContent(), "")
     await gallery("text").fill("declined draft")
@@ -93,6 +93,7 @@ try {
     page.setDefaultTimeout(90000)
     const errors = []
     page.on("pageerror", error => errors.push(error.message))
+    await page.route("**/phoenix/live_reload/**", route => route.abort())
     await page.routeWebSocket(/\/phoenix\/live_reload\//, socket => socket.close())
     assert.equal((await page.goto(url, {waitUntil: "domcontentloaded", timeout: 90000})).status(), 200)
     if (ordinary) {
