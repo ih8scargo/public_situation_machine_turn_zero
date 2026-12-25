@@ -671,7 +671,7 @@ function mountQuadrangling(data, local, get, on) {
     const choice = corner.value === "" ? null : regard.choices[Number(corner.value)]
     const raised = geometry.raised_b
     const measure = cut => cut.point
-      ? `${cut.status} · t=${format(cut.parameter)} · (${point(cut.point)}) · margins ${point(cut.margins)}`
+      ? `${cut.status} · t=${format(cut.parameter)} · (${point(cut.point)}) · ${cut.margins ? "margins " + point(cut.margins) : "UV " + point(cut.uv)}`
       : cut.status
     const joined = view.value === "conjoint"
     const scoped = local?.[chart.value]
