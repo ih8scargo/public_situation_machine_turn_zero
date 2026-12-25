@@ -1856,6 +1856,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   def handle_event("ninth-pivot-reference", %{"action" => "gallery-flooring"} = params, socket) do
     socket = refresh_context(socket)
 
+    durable? =
+      params["election"] in ~w(durable-read durable-place durable-condition durable-lantern durable-propose durable-inquire)
+
     with %{
            identity: :recognized,
            holding: holding,
@@ -1873,11 +1876,31 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- params["scope"] == scope and params["generation"] == generation,
          true <- params["source"] == source and params["revision"] == digest,
          true <- params["visibility"] == "own" do
-      read = GalleryFlooring.own(params, socket.assigns)
-      {reply, placement} = GalleryFlooring.operate(read, socket.assigns.gallery_placement, params)
-      {:reply, %{gallery: reply}, assign(socket, :gallery_placement, placement)}
+      if durable? do
+        reply =
+          case Grounding.rooming_line_placement(
+                 socket.assigns.owner,
+                 holding,
+                 Enum.take(socket.assigns.context.receiver_revision, 3),
+                 params
+               ) do
+            {:ok, reading} -> reading
+            {:error, reason} -> %{status: reason}
+          end
+
+        {:reply, %{durable_line: reply}, socket}
+      else
+        read = GalleryFlooring.own(params, socket.assigns)
+
+        {reply, placement} =
+          GalleryFlooring.operate(read, socket.assigns.gallery_placement, params)
+
+        {:reply, %{gallery: reply}, assign(socket, :gallery_placement, placement)}
+      end
     else
-      _ -> {:reply, %{gallery: %{status: :source_held}}, socket}
+      _ ->
+        lane = if durable?, do: :durable_line, else: :gallery
+        {:reply, %{lane => %{status: :source_held}}, socket}
     end
   end
 

@@ -15,12 +15,30 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
   const level = field("level"), room = field("room"), chart = field("chart")
   const text = field("text")
   let depth = 0, sequence = 0, authorized = null, answer = ""
+  const durableField = name => field("durable-" + name)
+  const durableText = durableField("text")
+  const durableRefusal = {
+    line_source_held: "Recover your signed first ROOMING and the exact authorized Groundward File for this surveyed jamb.",
+    line_placement_held: "Recover the current placement and supply a nonempty bounded Noticingmenting.",
+    line_revision_held: "Read the current revision before electing again.",
+    line_condition_held: "Elect Inquire on request for this exact placement."
+  }
+  let retained = null, durableRequest = 0, durableStatus = ""
+
+  function clearDurable() {
+    durableRequest++
+    retained = null
+    durableStatus = ""
+    if (durableText) durableText.value = ""
+  }
+
 
   function clear() {
     sequence++
     authorized = null
     answer = ""
     if (text) text.value = ""
+    clearDurable()
   }
 
   function revise() {
@@ -73,6 +91,79 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
         answer = statuses[response?.status] ?? statuses.source_held
       }
       camera.paint()
+    })
+  }
+
+
+  function readDurable(election) {
+    const ticket = ++durableRequest
+    const placement = retained?.placement?.id ?? null
+
+    request({
+      ...data.access, action: "gallery-flooring", revision: data.digest,
+      level: Number(level.value), room: gallery.rooms[Number(room.value)].id,
+      chart: chart.value, kind: field("kind").value, visibility: "own",
+      election: "durable-" + election, binding: retained?.binding, expected: retained?.revision,
+      text: election === "place" ? durableText.value : undefined, antecedent: placement, placement,
+      setting: election === "condition" ? durableField("setting").value : undefined,
+      condition_revision: retained?.condition?.revision ?? 0
+    }, ({durable_line: reading} = {}) => {
+      if (ticket !== durableRequest) return
+      if (reading?.status === "ok") {
+        retained = reading
+        durableStatus = reading.visibility + " · signed Line " + points(reading.signed) +
+          " · placement ledger revision " + reading.revision + " · " + reading.audience
+        if (election === "place") durableText.value = ""
+      } else {
+        retained = null
+        durableStatus = durableRefusal[reading?.status] ?? durableRefusal.line_source_held
+      }
+      camera.paint()
+    })
+  }
+
+  function renderDurable(available) {
+    if (!durableText) return
+    durableField("read").disabled = !available
+    durableField("status").textContent = durableStatus
+    durableField("controls").hidden = !retained
+    if (!retained) {
+      durableField("placement").textContent = ""
+      durableField("history").replaceChildren()
+      durableField("question").textContent = ""
+      durableField("state").textContent = ""
+      return
+    }
+
+    const {placement, condition, history, own_lanterning, proposal, can_inquire, question} = retained
+    durableField("placement").textContent = placement ?
+      "Own placement revision " + placement.placement_revision + " · " + placement.text : "Ready for your Quilling."
+    durableField("state").textContent =
+      (condition ? "Own Conditioning revision " + condition.revision + " · " +
+        (condition.setting === "quiet" ? "Quiet waiting" : "Inquire on request") +
+        (condition.placement === placement?.id ? "" : " · elected on your earlier placement") :
+        "Own Conditioning awaiting election") +
+      (own_lanterning ? " · Own Lanterning retained" : "") +
+      (proposal ? " · Common Revisioning proposal pending" : "")
+    durableField("condition").disabled = !placement
+    durableField("lantern").disabled = !placement || own_lanterning
+    durableField("propose").disabled = !placement || Boolean(proposal)
+    durableField("inquire").disabled = !can_inquire
+    durableField("question").textContent = question ?? ""
+    durableField("history").replaceChildren(...history.slice(0, -1).map(item => {
+      const row = document.createElement("li")
+      row.textContent = "Revision " + item.placement_revision + " · " + item.text
+      return row
+    }))
+  }
+
+  if (durableText) {
+    for (const action of ["read", "place", "condition", "lantern", "propose", "inquire"]) {
+      on(durableField(action), "click", () => readDurable(action))
+    }
+    on(durableField("decline"), "click", () => {
+      durableText.value = ""
+      durableText.focus()
     })
   }
 
@@ -134,6 +225,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
         field("quill").hidden = !authorized
         field("inquire").disabled = !authorized?.placement
         field("question").textContent = authorized?.question ?? ""
+        renderDurable(floor.level === 0 && Boolean(station))
         field("placement").textContent = authorized?.placement
           ? "Own HERE · PRETEND placement revision " + authorized.placement.revision + " · " + authorized.placement.text
           : ""

@@ -36,6 +36,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     InauguralComingAboard,
     NinthConjoint,
     RoomingFashion,
+    RoomingLinePlacement,
     TheatreStanding,
     ZeroethIssuing
   }
@@ -467,6 +468,53 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   def rooming_operation(_, _, _, _, _), do: {:error, :unauthorized}
+
+  @doc "Read or elect an own Line placement under the existing RoomingFashion row lock."
+  def rooming_line_placement(entrance, holding, [_, _, _] = expected, params)
+      when is_map(params) do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: id} <- CoStewardingProfile.active(entrance) do
+      Repo.transaction(fn ->
+        row =
+          if params["election"] == "durable-read" or params["election"] == "durable-inquire",
+            do: Repo.get(Standing, id, log: false),
+            else: locked(id)
+
+        with %Standing{} <- row,
+             %CoStewardingProfile{owner_id: ^id} <- CoStewardingProfile.active(entrance),
+             true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+             {:ok, scope, lane, frame, saved, cards} <- rooming_state(row, id, holding),
+             root <- registration_root(id, scope, lane, cards, row.revision),
+             file <- rooming_line_file(root, lane, cards, id),
+             {:ok, source} <- RoomingLinePlacement.source(frame, cards, root, file, params),
+             {:ok, next, readback} <- RoomingLinePlacement.apply(source, saved, params) do
+          if next != saved do
+            roomings = Map.put(lane["roomingFashion"] || %{}, frame["identity"], next)
+            standing = put_in(row.standing, ["lanes", scope, "roomingFashion"], roomings)
+            _ = save(row, id, standing, row.revision, DateTime.utc_now())
+          end
+
+          readback
+        else
+          {:error, reason} when is_atom(reason) -> Repo.rollback(reason)
+          _ -> Repo.rollback(:line_source_held)
+        end
+      end)
+    else
+      _ -> {:error, :line_source_held}
+    end
+  end
+
+  def rooming_line_placement(_, _, _, _), do: {:error, :line_source_held}
+
+  defp rooming_line_file(root, lane, cards, id) do
+    if root.turn == 0 do
+      draft = FurnishingSurface.read(cards)
+      registered_file(root, lane, draft["draftSource"], "authored PRETEND", id)
+    else
+      registered_acquired_file(root, lane, AuthoredOrigin.read(cards)["record"], id)
+    end
+  end
 
   @doc "The authenticated custodian appoints an existing profile for draft-only work in this exact ROOMING."
   def appoint_rooming_agent(entrance, holding, frame_id, agent_name)

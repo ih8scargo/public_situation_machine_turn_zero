@@ -307,6 +307,40 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 <p data-gallery-question role="status"></p>
                 <p data-gallery-placement></p>
               </div>
+              <details data-gallery-durable>
+                <summary>Quilling Stitching Needle · own Pocketing</summary>
+                <button type="button" data-gallery-durable-read>Read my retained Line</button>
+                <p data-gallery-durable-status role="status"></p>
+                <div data-gallery-durable-controls hidden>
+                  <label>
+                    Own Noticingmenting <textarea data-gallery-durable-text maxlength="240" rows="3"></textarea>
+                  </label>
+                  <div class="diorama-controls">
+                    <button type="button" data-gallery-durable-place>Quill and place WITHIN my Pocketing</button>
+                    <button type="button" data-gallery-durable-decline>Decline draft</button>
+                  </div>
+                  <p data-gallery-durable-placement></p>
+                  <div class="diorama-controls">
+                    <label>
+                      Own Conditioning
+                      <select data-gallery-durable-setting>
+                        <option value="quiet">Quiet waiting</option>
+                        <option value="inquire_on_request">Inquire on request</option>
+                      </select>
+                    </label>
+                    <button type="button" data-gallery-durable-condition disabled>Elect own Conditioning</button>
+                    <button type="button" data-gallery-durable-lantern disabled>Lantern only HERE</button>
+                    <button type="button" data-gallery-durable-propose disabled>Retain a common Revisioning proposal</button>
+                    <button type="button" data-gallery-durable-inquire disabled>Inquire through this placement</button>
+                  </div>
+                  <p data-gallery-durable-state></p>
+                  <p data-gallery-durable-question role="status"></p>
+                  <details>
+                    <summary>Earlier own placements on this Line</summary>
+                    <ol data-gallery-durable-history></ol>
+                  </details>
+                </div>
+              </details>
             </section>
           </section>
           <section data-glass-panel hidden>
