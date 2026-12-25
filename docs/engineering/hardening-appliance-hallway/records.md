@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+**CR-253 · Bill Green XXVI OVER ACROSS · [Particular Purchasing Point and Seat/Stanchion trace](bill-xxii-janusite-atlas/cr253-point-stanchion-receipt-xxvi.md)** · Two independent native receipt reads verify bounded point geometry through CENTER and owner-local Seat in both charts. Actual point appointment and native material attachment remain unavailable.
+
 **CR-253 · Bill Green XXVI OVER ACROSS · [First sealed FIVE delta review](bill-xxii-janusite-atlas/cr253-first-sealed-five-delta-xxvi.md)** · Both native ordered Observationing FIVE faces match their own existing receipt-backed FOUR/Screen in both charts. Actual elected FIVE mounting remains unavailable. Changed Head A H24 awaits separate Evaluationing.
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
