@@ -3,19 +3,21 @@
     "commit": "87230999e04d69ab1590a1bd07a38b7958c4844d",
     "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr254-intake/entry.json"
   },
-  "candidate": "cca1f1a0ff386eabb9de5b549b246e7fc2071475",
+  "candidate": "498656f70e6e835ab5ad0e6d50dd91d89719de53",
   "executable": {
     "commit": "61b3af1cabfe24b9447c7356c749e1d043e43fee",
     "profile": "Documentary intake on the retained exact candidate"
   },
   "register": {
-    "commit": "cca1f1a0ff386eabb9de5b549b246e7fc2071475",
+    "commit": "498656f70e6e835ab5ad0e6d50dd91d89719de53",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr254-intake/entry.json",
-    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr254-xxvi.md"
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr254-intake/return.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr254-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
   ],
   "dependencyClosure": [
     "CI-001",
@@ -298,7 +300,7 @@
       "result": "passed",
       "account": "Exact Human PRINT, checkout, review branch, #36 Standing and separate CR-252 H24 read back. Committed preflight passed.",
       "evidence": {
-        "commit": "cca1f1a0ff386eabb9de5b549b246e7fc2071475",
+        "commit": "498656f70e6e835ab5ad0e6d50dd91d89719de53",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr254-xxvi.md"
       }
     },
@@ -318,7 +320,7 @@
       "result": "passed",
       "account": "The unmodified gate resolved exact protected sources and the committed preflight passed.",
       "evidence": {
-        "commit": "cca1f1a0ff386eabb9de5b549b246e7fc2071475",
+        "commit": "498656f70e6e835ab5ad0e6d50dd91d89719de53",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr254-xxvi.md"
       }
     }
