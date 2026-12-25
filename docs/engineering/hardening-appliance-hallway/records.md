@@ -1431,3 +1431,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### Gobbs FROM HERE · Standing-Down after CR-252
 
 [Successor Handoff](gobbs-groundward-standing/standing-down-cr252.md) · [Standing-Down Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-cr252/return.json) · [Gobbs Stationing #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35). Exact served `2ba6b1afbd9b00d44b28b44cf0c33828b8e7c8b8` and Engineering seal `3a531cdd7e7e0059465b25485c8d47e45f7b4fea`. AT REST YELLOW. Successor appointmenting remains with the Human.
+
+### Gobbs FROM HERE · Coming-Aboard after CR-252
+
+[Receiving Return](gobbs-groundward-standing/receiving-after-cr252.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-after-cr252/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-after-cr252/return.json). Gobbs RE-STOOD at #35 on the verified CR-252 Handoff. AT REST YELLOW pending Human delivery of the forthcoming commissioning.
