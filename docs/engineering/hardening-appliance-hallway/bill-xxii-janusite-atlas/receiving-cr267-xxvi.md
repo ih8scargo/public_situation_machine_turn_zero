@@ -1,0 +1,7 @@
+# CR-267 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · A-first · AT REST YELLOW.** [Human hand-delivery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0857237d5b1fb31f6d29a9da47cccdedcbe8c0fc/docs/correspondencing/conjoint-cr267-one-extent-interpolationing-five-rainbow-cubical-letter-caging-projectioning-law-helical-coiling-human-approach-all-six-2026-12-25.md) · [ZEROETH #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8076758837).
+
+Gobbs CR-266 seal 8ea95ff814ecbca863de577be25ac5f2c06130b5 and executable 093c3e064aedf0f4f0185596164bf56363448cb5 govern the signed source comparison. Governing AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad. PSM Cloud worktree recovered, committed Invariants preflight passed with 140 dependencies. [XXVI CR-266 signed register](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9ce837a27b97804479fa6c1f83dd2d5138d38c3b/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr266-body-offset-xxvi.md) carries with its separate independent lanes.
+
+Begin A-first FT, the directed FEED, half references, signed cage and coil arithmetic, and the reciprocal sacral/EIGHTH boundary. Preserve inherited Light stop and Eye miss, exact independent owner anchors, invitation and Lanterning custody, and the inherited Sounding Return refusal. Physical/material acceptance and release remain held.

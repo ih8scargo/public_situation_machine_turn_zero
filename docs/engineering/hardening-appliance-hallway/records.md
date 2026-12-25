@@ -1519,3 +1519,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-266 · Receiving Return](gobbs-groundward-standing/cr266-body-offset/receiving.md) · Human hand-delivered, scoped Invariants preflight passed.
 
 [Gobbs CR-266 · First Worked Return](gobbs-groundward-standing/cr266-body-offset/interim.md) · MEDIUM Seat → Eye signed Registrationing in both native charts. First-arrival grant and physical calibration held.
+
+### Bill Green XXVI · CR-267 signed FEED, Cage and Coil
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr267-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr267-source/entry.json).
