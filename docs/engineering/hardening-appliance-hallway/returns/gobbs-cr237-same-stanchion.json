@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "742f04f47caeddcb055469e2a7db985a56c1bafd",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr237-same-stanchion.json"
+  },
+  "candidate": "de9e3286b9b2bab0b360feca0f0dab5fc7b0997e",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The common owner-local Stanchion read yields signed Collar endpoints for both independent roles. The observed local comparisons are parallel, while the shared Aperture, retained Screen and physical support remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "12 focused ExUnit, exact prepared source positive and wrong Folder/File/path/phase, inherited finite tests and local Invariants.",
+      "evidence": {
+        "commit": "05b1fd6d94be31a8bb87cec0cb2714d37c85b384",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr237/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr237-same-stanchion",
+      "served": "de9e3286b9b2bab0b360feca0f0dab5fc7b0997e",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two signed charts per independently authenticated pair, stable local owner occurrence, ordinary NINTH read before Hailing, and CENTER clip, exact reload and adverse replay. Supplying local aperture: parallel. Receiving author-prepared aperture: parallel. Seven-family Atlas passed.",
+      "evidence": {
+        "commit": "05b1fd6d94be31a8bb87cec0cb2714d37c85b384",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr237/qualification.json"
+      }
+    }
+  ]
+}
