@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+**CR-253 · Bill Green XXVI OVER ACROSS · [Receipt-bound FIVE follow-up](bill-xxii-janusite-atlas/cr253-five-receipts-xxvi.md)** · Two distinct disposable election/Screen receipts and their ordered retained FOURs recovered in both charts. Elected FIVE face absent in both. Head A’s separate H24 source Evaluationing carried.
+
 **CR-253 · Bill Green XXVI OVER ACROSS · [Worked source Return and Head A H24 packet](bill-xxii-janusite-atlas/cr253-worked-xxvi.md)** · Owner-local Fashioning and FOUR/FIVE/Screen sources traced. Structural FIVE and finite controls recomputed. Same-occurrence binding remains YELLOW.
 
 **CR-253 · Bill Green XXVI OVER ACROSS · [Receiving Return](bill-xxii-janusite-atlas/receiving-cr253-xxvi.md)** · Exact Human PRINT and CR-252 source seal recovered. Documentary intake preflight passed. Specific holds carry.
