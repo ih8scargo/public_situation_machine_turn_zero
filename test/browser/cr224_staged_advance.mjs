@@ -213,6 +213,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
   await pupil.press(pupil.part("ex-five-elect"))
   await panel.waitFor()
   const visible = panel.locator("[data-en-ex-five-zero-i]")
+  await pupil.reveal(panel.locator(":scope > details"), visible.locator(":scope > summary"))
   const reading = visible.locator("[data-en-ex-five-zero-i-reading] pre")
   await pupil.reveal(visible, reading)
   const rendered = await reading.textContent()
