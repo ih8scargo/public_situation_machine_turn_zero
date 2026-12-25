@@ -95,7 +95,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
           seat: sign.(body["seat"]),
           sacral: sign.(body["sacral"]),
           hips: Map.new(body["hips"], fn {name, point} -> {name, sign.(point)} end),
-          eye: eye
+          eye: eye,
+          seat_to_eye: seated_eye_offset(chart)
         },
         wrist: %{
           side: side,
@@ -134,6 +135,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodiedCob do
   end
 
   def read(_, _, _), do: nil
+
+  @doc "Register the fixed MEDIUM Seat-to-Eye reference in either native chart."
+  def seated_eye_offset(chart) when chart in ~w(A B) do
+    body = TraversalingPurchase.medium()
+    seat = body["seat"]
+    eye = body["eye"]
+    axes = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+    basis = Enum.map(axes, &ClaspedSections.vector(&1, chart))
+    origin = CardRelationings.point(seat, chart)
+    target = CardRelationings.point(eye, chart)
+    delta = sub(target, origin)
+    ordinates = Enum.map(basis, &dot(&1, delta))
+
+    reconstructed =
+      Enum.zip(basis, ordinates)
+      |> Enum.reduce(origin, fn {axis, amount}, point -> add(point, scale(axis, amount)) end)
+
+    returned = CardRelationings.native_point(reconstructed, chart)
+
+    %{
+      id: "medium-seat-to-eye",
+      source: "TraversalingPurchase.medium / CardRelationings",
+      source_revision: DirectedHarbor.seal({seat, eye, CardRelationings.source()["chart"]}),
+      chart: chart,
+      origin: origin,
+      target: target,
+      parent_axes: ["native X", "Groundward +Y / UP", "native Z"],
+      basis: basis,
+      handedness: dot(cross(Enum.at(basis, 0), Enum.at(basis, 1)), Enum.at(basis, 2)),
+      offset: ordinates,
+      chart_vector: delta,
+      units: "EX-TENTS",
+      inverse: returned,
+      residual: norm(sub(returned, eye)),
+      standing: "PRETEND · fixed MEDIUM model",
+      hold: "Actual Eye-to-Seat calibration and material support held"
+    }
+  end
+
+  def seated_eye_offset(_), do: %{refusal: "Seat → Eye requires native chart A or B"}
 
   @doc "Read an already validated Harbor CENTER and the registered surface around it."
   def harbor_clip(stage, choice, pose \\ "straight")

@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegardingTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestEmbodiedCob,
     CardRelationings,
     ConjointZero,
     EmbodiedRegarding,
@@ -49,6 +50,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegardingTest do
     assert a.openings.human.issue_point == nil
     assert a.openings.machine.pupil == nil
     refute a.body.eye == a.ninth.origin
+  end
+
+  test "Seat-to-Eye preserves its signed model offset and inverse in both charts" do
+    a = AtRestEmbodiedCob.seated_eye_offset("A")
+    b = AtRestEmbodiedCob.seated_eye_offset("B")
+
+    assert a.source_revision == b.source_revision
+    assert a.origin == [3, 1, -3]
+    assert b.origin == CardRelationings.point(a.origin, "B")
+    assert b.target == CardRelationings.point(a.target, "B")
+    refute a.chart_vector == b.chart_vector
+
+    for reading <- [a, b] do
+      assert [transverse, up, depth] = reading.offset
+      assert_in_delta transverse, 0, 1.0e-12
+      assert_in_delta depth, 0, 1.0e-12
+      assert_in_delta up, 0.63, 1.0e-12
+      assert reading.residual < 1.0e-12
+      assert abs(reading.handedness) == 1
+    end
+
+    assert %{refusal: _} = AtRestEmbodiedCob.seated_eye_offset("C")
   end
 
   test "Station 24 refuses on the intact Pan and reads the detached aperture independently" do

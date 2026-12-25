@@ -224,6 +224,7 @@ export class AtRestEmbodiedCob {
     if (this.receiving && this.tableVisualFrom)
       path("table-to-own-cob-regard", [this.tableVisualFrom, receiving.via, receiving.toward], 0xe7c783)
     path("outbound", [outbound.from, outbound.toward], 0xffdc82)
+    const offset = body.seat_to_eye
     output.textContent = [
       `Chart ${r.chart} · active target ${r.target.id} · ${r.target.source}`,
       `Finger ONE ${xyz(finger.origin)} → ${xyz(finger.tip)} · native HALF pointer ${xyz(pointer.origin)} → ${xyz(pointer.tip)}`,
@@ -231,6 +232,12 @@ export class AtRestEmbodiedCob {
       `AT REST Sleeve ${sleeve.reference} · ${xyz(sleeve.entry)} → ${xyz(sleeve.exit)} · axis ${xyz(sleeve.axis)} · radius unregistered`,
       `Pointer → Screen ${pointer.seam?.finite ? "finite" : "MISS"}${pointer.seam ? " · parameter " + size(pointer.seam.parameter) : ""}`,
       `Archived joints ${body.source} · Groundward ${xyz(body.groundward)} → ZERO ${xyz(body.zero)} · Seat ${xyz(body.seat)} · sacral ${xyz(body.sacral)}`,
+      ...(offset?.offset ? [
+        `Seat → Eye · ${offset.standing} · ${xyz(offset.offset)} ${offset.units} along ${offset.parent_axes.join(", ")}`,
+        `Chart ${offset.chart} vector ${xyz(offset.chart_vector)} · basis ${offset.basis.map(xyz).join(" / ")} · handedness ${offset.handedness}`,
+        `Return ${xyz(offset.inverse)} · residual ${offset.residual.toExponential(3)} ${offset.units} · source ${offset.source_revision}`,
+        offset.hold
+      ] : []),
       `${wrist.side} Wrist ${xyz(wrist.from)} → ${xyz(wrist.toward)} · ${wrist.pose} · ${wrist.pivot}° · ${wrist.office}`,
       `Archived reach margin ${size(wrist.reach_margin)} · physical Sleeve fit held`,
       `Outbound from COB → FIVE ${xyz(outbound.toward)} · ${outbound.source}`,
