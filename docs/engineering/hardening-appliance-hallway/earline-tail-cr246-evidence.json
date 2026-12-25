@@ -1,0 +1,228 @@
+{
+  "upper": {
+    "name": "upper",
+    "B": {
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "origin": [
+        9.2,
+        3.0199999999999996,
+        -2.68
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "contact": [
+        9.2,
+        3.0199999999999996,
+        -2.66
+      ]
+    },
+    "distance": 0.020000000000000014,
+    "stockSource": "cb:pivot-three",
+    "firstEnumeratedMeshFaceIndex": 3,
+    "A": {
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "origin": [
+        6.2,
+        3.08,
+        -2
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "contact": [
+        6.2,
+        3.06,
+        -2.0
+      ]
+    },
+    "tiedFirstFaceIndices": [
+      3,
+      31
+    ],
+    "inverseAndGeometricReturn": true,
+    "reversedFromSameOriginMisses": true
+  },
+  "lower": {
+    "name": "lower",
+    "B": {
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin": [
+        9.2,
+        3.0199999999999996,
+        -2.4
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "contact": [
+        9.2,
+        3.0199999999999996,
+        -2.54
+      ]
+    },
+    "distance": 0.1400000000000001,
+    "stockSource": "cb:pivot-three",
+    "firstEnumeratedMeshFaceIndex": 4,
+    "A": {
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "origin": [
+        6.2,
+        2.8,
+        -2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "contact": [
+        6.2,
+        2.94,
+        -2.0
+      ]
+    },
+    "tiedFirstFaceIndices": [
+      4,
+      35
+    ],
+    "inverseAndGeometricReturn": true,
+    "reversedFromSameOriginMisses": true
+  },
+  "lowerCrossCheck": {
+    "name": "Tail B lower cross-check",
+    "B": {
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin": [
+        9.2,
+        3.026,
+        -2.4
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "contact": [
+        9.2,
+        3.026,
+        -2.54
+      ]
+    },
+    "distance": 0.1400000000000001,
+    "stockSource": "cb:pivot-three",
+    "firstEnumeratedMeshFaceIndex": 4,
+    "A": {
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "origin": [
+        6.2,
+        2.8,
+        -1.994
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "contact": [
+        6.2,
+        2.94,
+        -1.994
+      ]
+    },
+    "tiedFirstFaceIndices": [
+      4
+    ],
+    "inverseAndGeometricReturn": true,
+    "reversedFromSameOriginMisses": true
+  },
+  "oldConsumer": {
+    "b": [
+      9.2,
+      3.02,
+      -2.6
+    ],
+    "a": [
+      6.2,
+      3.0,
+      -2.0
+    ],
+    "obstruction": {
+      "source": "cb:pivot-three",
+      "parameter": 0,
+      "point": [
+        6.2,
+        3.0,
+        -2.0
+      ],
+      "signed_clearance": -0.019615705608065095
+    },
+    "shownLength": 3.0594770795023116,
+    "normalizedLength": 9.930136612989092e-16,
+    "twiceTransformed": [
+      12.2,
+      2.4199999999999995,
+      -2.62
+    ],
+    "mountedMaximum": null
+  },
+  "authority": "5fd8218803b586b043dd3097dfc563d6633264ea",
+  "exactWitnessCandidate": "8e6518d381e0ac4343a382659db36ba70d119fd3",
+  "builderHeldSeal": "810280d6dd2ff6c66c370dc23eaeeead1dd9505d",
+  "builderBranchReadback": {
+    "tip": "ce8cc02e34ce79bfc525728a2a8e07b9b40cbd77",
+    "changesSinceWitness": "Only documentary entries and returns",
+    "correctedExecutableAvailable": false
+  },
+  "sourceBlobs": {
+    "throughing_section.ex": "dd2593120735581b0bfdd84905b26f87c34d6779",
+    "co_building.ex": "e19c54736dcc8dfe670599e63e7067fb5999c56e",
+    "co_building_geometry.ex": "68234b09984c0723129faec2516b01897e640923",
+    "lawful-relationings.json": "66eb4f7e4ba19db65c4302a5916aa5e442dfdc9b"
+  },
+  "method": "MIX_ENV=dev mix run --no-start on the exact candidate. Used native polygon ray distances, all tied first indices, normals, signed mesh rays, inverses and reverse-origin misses.",
+  "xxv": {
+    "packet": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8057167976",
+    "packetReadbackSha256": "803f5af728cdfafdc80fca88584170fcc8e6b0c54c5380a63b6cdf144330a09e",
+    "direction": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8057170767",
+    "actualReceipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8057201008",
+    "sourceEvaluation": "matches detached geometry and mixed-chart adverse"
+  },
+  "unexecuted": [
+    "Corrected source and consumer replay",
+    "Actual designated frames, time base and paired clip",
+    "Frame-to-native eligibility and owner-local Return",
+    "Stale, foreign and withdrawn frame selection tests",
+    "Denied export, stop and frame disposal"
+  ]
+}
