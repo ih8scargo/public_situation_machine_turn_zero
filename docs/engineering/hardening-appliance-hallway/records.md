@@ -1443,3 +1443,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-253 corrective · Receipt-linked Observationing FIVE · Gobbs FROM HERE
 
 [Receiving Return](gobbs-groundward-standing/cr253-observationing-five/receiving.md) · [Hallway Entry](entries/gobbs-cr253-observationing-five.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr253-observationing-five/entry.json). [Worked Return](gobbs-groundward-standing/cr253-observationing-five/interim.md) · [Exact qualification](gobbs-groundward-standing/cr253-observationing-five/qualification.json) · [Hallway Return](returns/gobbs-cr253-observationing-five.json). The existing registered face and five addresses carry through the B58 stage. Material mounting and joined EIGHTH remain held.
+
+### CR-253 continued · FIVE and its owner-local Seat/Stanchion · Gobbs FROM HERE
+
+[Source Recovery Return](gobbs-groundward-standing/cr253-five-seat-attachment.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr253-five-seat-attachment/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr253-five-seat-attachment/return.json). Both B58 occurrences carry the same local FOUR into Observationing FIVE. The signed Seat-to-CENTER offset is recoverable. The receipt-bound native material attachment remains unavailable for each recipient. AT REST YELLOW.
