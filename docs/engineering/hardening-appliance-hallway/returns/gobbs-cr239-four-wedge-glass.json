@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "add19561ad646f59757c51c9c5de383ec3e266c6",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr239-four-wedge-glass.json"
+  },
+  "candidate": "66ba25c821b96876b8d54663e527b908ed69d7cb",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The exact connected signed FOUR verifies the native local Wall Facing and receiving course. Historical Glass sides remain adverse and the actual Table and COB joint is held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "23 focused ExUnit, two authenticated native FOUR before/after witnesses and exact signed Glass/Table comparison.",
+      "evidence": {
+        "commit": "00611e85e86c9ece63a4c795e181abea43f721cf",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr239/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr239-four-wedge-glass",
+      "served": "66ba25c821b96876b8d54663e527b908ed69d7cb",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both connected directed pairs preserve clip/Return, scoped signed FOUR selection and WALL/WEDGE readback. Wrong token/order/chart/File refuse. Both charts, exact reload, seven Platings.",
+      "evidence": {
+        "commit": "00611e85e86c9ece63a4c795e181abea43f721cf",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr239/qualification.json"
+      }
+    }
+  ]
+}
