@@ -1750,6 +1750,31 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("ninth-pivot-reference", %{"action" => "five-comparison"} = params, socket) do
+    socket = refresh_context(socket)
+
+    admitted =
+      with %{
+             identity: :recognized,
+             holding: holding,
+             ninth_diorama: %{
+               access: access,
+               digest: revision,
+               five_comparison: %{face: face}
+             }
+           }
+           when is_binary(holding) <- socket.assigns,
+           true <- params["scope"] == access.scope && params["generation"] == access.generation,
+           true <- params["source"] == access.source && params["revision"] == revision,
+           true <- params["face"] == face && params["chart"] in ["A", "B"] do
+        true
+      else
+        _ -> false
+      end
+
+    {:reply, %{admitted: admitted}, socket}
+  end
+
   def handle_event("ninth-pivot-reference", params, socket) do
     socket = refresh_context(socket)
     %{ninth_diorama: reading, identity: identity, holding: holding} = socket.assigns

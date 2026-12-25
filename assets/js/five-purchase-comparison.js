@@ -105,7 +105,7 @@ function draw(canvas, source, pose) {
   ctx.fillText("Fixed CENTER",230,height-15)
 }
 
-export function mountFiveComparison(root, source) {
+export function mountFiveComparison(root, source, authorize = (_, reply) => reply(true)) {
   if (!root) return
   root.replaceChildren()
   const title = document.createElement("h3")
@@ -123,7 +123,7 @@ export function mountFiveComparison(root, source) {
     <div class="diorama-controls">
       <label>Central PITONING angle <input data-central type="number" min="-180" max="180" value="0" step="any"></label>
       <label>Relative Knuckle angle <input data-knuckle type="number" min="-180" max="180" value="0" step="any"></label>
-      <label>Signed chart <select data-chart><option>A</option><option>B</option></select></label>
+      <label>Signed chart <select data-five-chart><option>A</option><option>B</option></select></label>
     </div>
     <div class="diorama-controls" aria-label="PRETEND comparison order">
       <button type="button" data-pose="central">Central only</button>
@@ -137,14 +137,14 @@ export function mountFiveComparison(root, source) {
     <fieldset>
       <legend>H35 · conditioned comparison</legend>
       <label>Footholding <select data-footing></select></label>
-      <button type="button" data-condition="adjust">Regard adjustment</button>
-      <button type="button" data-condition="decline">Decline adjustment</button>
-      <button type="button" data-condition="return">Return from conditioning</button>
+      <button type="button" data-five-condition-action="adjust">Regard adjustment</button>
+      <button type="button" data-five-condition-action="decline">Decline adjustment</button>
+      <button type="button" data-five-condition-action="return">Return from conditioning</button>
       <p data-five-condition role="status"></p>
     </fieldset>`
   root.append(panel)
   const select = key => panel.querySelector("[data-" + key + "]")
-  const central = select("central"), knuckle = select("knuckle"), chart = select("chart")
+  const central = select("central"), knuckle = select("knuckle"), chart = select("five-chart")
   const footing = select("footing"), output = select("five-reading")
   const canvas = panel.querySelector("canvas")
   canvas.style.cssText = "width:100%;max-width:560px;height:auto"
@@ -187,7 +187,16 @@ export function mountFiveComparison(root, source) {
       " · " + condition.inscription + " " + (condition.shoe ?? "") + " " + source.lanterning.source +
       " · actual pressure, joint motion, presence and live effects remain separate."
   }
-  for (const button of panel.querySelectorAll("[data-pose]")) button.addEventListener("click", () => {
+  let request = 0
+  const current = action => {
+    const serial = ++request
+    authorize(chart.value, admitted => {
+      if (!panel.isConnected || serial !== request) return
+      if (admitted) action()
+      else mountFiveComparison(root, {refusal:"This source is no longer available in the current owner scope."})
+    })
+  }
+  for (const button of panel.querySelectorAll("[data-pose]")) button.addEventListener("click", () => current(() => {
     const q1 = central.valueAsNumber, q2 = knuckle.valueAsNumber
     const pose = poseFive(source,q1,q2,button.dataset.pose)
     if (pose.refusal) {
@@ -196,9 +205,9 @@ export function mountFiveComparison(root, source) {
     }
     Object.assign(state,{mode:button.dataset.pose,q1,q2})
     render()
-  })
-  chart.addEventListener("change", () => { state.chart = chart.value; render() })
-  select("five-return").addEventListener("click", () => {
+  }))
+  chart.addEventListener("change", () => current(() => { state.chart = chart.value; render() }))
+  select("five-return").addEventListener("click", () => current(() => {
     Object.assign(state,original)
     central.value = knuckle.value = "0"
     chart.value = original.chart
@@ -206,9 +215,9 @@ export function mountFiveComparison(root, source) {
     render()
     conditionRead()
     central.focus()
-  })
-  for (const button of panel.querySelectorAll("[data-condition]")) button.addEventListener("click", () => {
-    const value = button.dataset.condition === "adjust" ? footing.value : String(original.footing)
+  }))
+  for (const button of panel.querySelectorAll("[data-five-condition-action]")) button.addEventListener("click", () => current(() => {
+    const value = button.dataset.fiveConditionAction === "adjust" ? footing.value : String(original.footing)
     if (!Object.hasOwn(source.lanterning.options,value)) {
       select("five-condition").textContent = "Condition unavailable in the filed Lanterning."
       return
@@ -216,7 +225,7 @@ export function mountFiveComparison(root, source) {
     state.footing = Number(value)
     footing.value = value
     conditionRead()
-  })
+  }))
   render()
   conditionRead()
 }

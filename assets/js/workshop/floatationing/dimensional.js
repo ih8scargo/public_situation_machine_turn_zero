@@ -26,7 +26,10 @@ export function mountDimensional(host, request) {
   const on = (node, name, callback) => node.addEventListener(name, callback, {signal: controller.signal})
   const datums = new Map(data.datums.map(datum => [datum.id, datum]))
   const through = data.throughing
-  if (data.five_comparison) mountFiveComparison(get("five-comparison"), data.five_comparison)
+  if (data.five_comparison) mountFiveComparison(get("five-comparison"), data.five_comparison, (chart, reply) => {
+    request({...data.access, action:"five-comparison", chart, face: data.five_comparison.face, revision: data.digest},
+      result => reply(result?.admitted === true))
+  })
   const findTrial = id => through.trials.find(trial => trial.id === id)
   const contactCanvas = get("contacts")
   const contactReturn = get("contact-return")

@@ -377,7 +377,18 @@ export class DirectedHarbor {
         part("five-elect").hidden = true
         part("five-read").hidden = false
         const {comparison, structural, first_missing, independent} = five.purchase_section
-        mountFiveComparison(part("five-comparison"), independent)
+        mountFiveComparison(part("five-comparison"), independent, (chart, admit) => {
+          if (!["A","B"].includes(chart) || this.stagedCenter !== stagedCenter) return admit(false)
+          host.appliance.sendPreference("at-rest-incoming-five", {
+            action: "read-five", reference: stagedCenter.reference, source: host.source, chart: stagedCenter.chart
+          }, readback => {
+            const current = readback.ordinary_five
+            const eligible = this.stagedCenter === stagedCenter && current?.receipt === five.receipt &&
+              current.purchase_section.independent.face === independent.face
+            admit(eligible)
+            if (!eligible && this.stagedCenter === stagedCenter) this.incomingFive("read")
+          })
+        })
         const contacts = comparison.finite_pair?.contacts ?? []
         const point = vector => vector.map(n => n.toFixed(6)).join(", ")
         drawFiveProfile(part("five-profile"), comparison)
