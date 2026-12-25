@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+**CR-253 · Bill Green XXVI OVER ACROSS · [YELLOW-joints source contract and changed H24](bill-xxii-janusite-atlas/cr253-yellow-source-contract-xxvi.md)** · A-first receipt-to-face, point and mount contract, signed finite controls, dependent Crossing/EIGHTH and parallel Toe and HALF source obligations. Exact production face/mount still unavailable. Tail B's connected baseline carries.
+
 **CR-253 · Bill Green XXVI OVER ACROSS · [Receipt-bound FIVE follow-up](bill-xxii-janusite-atlas/cr253-five-receipts-xxvi.md)** · Two distinct disposable election/Screen receipts and their ordered retained FOURs recovered in both charts. Elected FIVE face absent in both. Head A’s separate H24 source Evaluationing carried.
 
 **CR-253 · Bill Green XXVI OVER ACROSS · [Worked source Return and Head A H24 packet](bill-xxii-janusite-atlas/cr253-worked-xxvi.md)** · Owner-local Fashioning and FOUR/FIVE/Screen sources traced. Structural FIVE and finite controls recomputed. Same-occurrence binding remains YELLOW.
