@@ -1523,3 +1523,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-265
 
 - [Receiving Return](bill-xxii-janusite-atlas/cr265-xxv/receiving.md) · [B-first Line, Needle and recipient Closure](bill-xxii-janusite-atlas/cr265-xxv/source-return.md).
+
+- [Standing-Down and successor handoff after CR-265](bill-xxii-janusite-atlas/cr265-xxv/standing-down.md). The XXV entering evidence, later Gobbs seals and Earline's separate evaluations carry at their filed scopes.
