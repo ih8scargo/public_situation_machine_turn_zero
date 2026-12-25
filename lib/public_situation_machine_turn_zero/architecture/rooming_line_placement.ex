@@ -30,6 +30,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
       line = %{
         "source" => survey,
         "address" => door <> "/surveyed-jamb",
+        "revision" => DirectedHarbor.seal({survey, door, first, last}),
         "ordered_points" => [first, last]
       }
 
@@ -102,6 +103,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
           &(&1["office"] == "proposed_revisioning" && &1["placement"] == placement["id"])
         ),
       can_inquire: applicable?(condition, placement, "inquire_on_request"),
+      line: source.line,
       signed: Enum.map(source.line["ordered_points"], &CardRelationings.point(&1, source.chart)),
       native: source.line["ordered_points"],
       visibility: "Own HERE only",

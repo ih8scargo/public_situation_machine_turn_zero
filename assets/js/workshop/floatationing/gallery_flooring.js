@@ -111,7 +111,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
       if (ticket !== durableRequest) return
       if (reading?.status === "ok") {
         retained = reading
-        durableStatus = reading.visibility + " · signed Line " + points(reading.signed) +
+        durableStatus = reading.visibility + " · " + reading.line.address + " · signed Line " + points(reading.signed) +
           " · placement ledger revision " + reading.revision + " · " + reading.audience
         if (election === "place") durableText.value = ""
       } else {

@@ -1,3 +1,5 @@
+Code.require_file("../../browser/appliance_observationing_harbor_fixture.exs", __DIR__)
+
 defmodule PublicSituationMachineTurnZero.Grounding.RoomingLinePlacementTest do
   use PublicSituationMachineTurnZeroWeb.ConnCase, async: false
 
@@ -21,7 +23,6 @@ defmodule PublicSituationMachineTurnZero.Grounding.RoomingLinePlacementTest do
     previous = Map.new(variables, fn {key, _} -> {key, System.get_env(key)} end)
     System.put_env(variables)
     Application.put_env(app, :dev_routes, true)
-    Code.require_file("../../browser/appliance_observationing_harbor_fixture.exs", __DIR__)
 
     on_exit(fn ->
       for {key, value} <- previous do
