@@ -1522,4 +1522,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-265
 
-- [Receiving Return](bill-xxii-janusite-atlas/cr265-xxv/receiving.md).
+- [Receiving Return](bill-xxii-janusite-atlas/cr265-xxv/receiving.md) · [B-first Line, Needle and recipient Closure](bill-xxii-janusite-atlas/cr265-xxv/source-return.md).
