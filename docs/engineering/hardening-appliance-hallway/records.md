@@ -1523,3 +1523,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### Bill Green XXVI · CR-267 signed FEED, Cage and Coil
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr267-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr267-source/entry.json).
+
+[Worked Return and Head A H24 packet](bill-xxii-janusite-atlas/cr267-feed-coil-xxvi.md) · [Runnable counterpart](bill-xxii-janusite-atlas/cr267-feed-coil-xxvi.py) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr267-source/return.json).
