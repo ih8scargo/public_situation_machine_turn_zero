@@ -40,6 +40,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReadiness do
     }
   end
 
+  @doc "Read the recognized owner's ordinary NINTH readiness without an incoming Hailing."
+  def local(groundward, cards, restep, chart) when chart in ["A", "B"] do
+    current = get_in(groundward, [:turn])
+    file = get_in(groundward, [:files, :prepared])
+
+    prepared =
+      with %{status: "registered", revision: revision} <- file,
+           %{
+             prepared: %{
+               preceding: ^current,
+               documented_source: %{"descriptor" => %{"revision" => ^revision}}
+             }
+           } <-
+             restep,
+           true <- is_integer(current) do
+        current + 1
+      else
+        _ -> nil
+      end
+
+    retained =
+      if is_integer(current),
+        do: Enum.map(TraversalingPurchase.course(cards)["turns"] || [], & &1["index"]),
+        else: []
+
+    %{
+      chart: chart,
+      owner_local: true,
+      ready_to_regard: is_integer(current),
+      ready_to_restep: nil,
+      material_acquired: is_binary(get_in(groundward, [:material])),
+      turns: turn_states(current, prepared, retained)
+    }
+  end
+
   def projection_line(cards, chart) when chart in ~w(A B) do
     view = CardMotor.view(cards, chart)
     [first | _] = hd(view.card["paths"])

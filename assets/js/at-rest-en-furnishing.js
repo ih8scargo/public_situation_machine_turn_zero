@@ -450,10 +450,19 @@ export class AtRestEnFurnishing {
     this.entering ??= {...view, center: view.center.clone()}
     const occasion = {}
     this.request = occasion
-    this.appliance.sendPreference("at-rest-en-furnishing", {source}, ({reading, refusal}) => {
+    const chart = this.element("harbor-chart")?.value || "A"
+    this.appliance.sendPreference("at-rest-en-furnishing", {source, chart}, ({reading, refusal}) => {
       if (this.request !== occasion || this.source !== source) return
       if (!reading) return this.reset(refusal || "The signed NINTH office is unavailable.")
       this.reading = reading
+      const readiness = this.element("readiness")
+      readiness.hidden = !reading.readiness
+      if (reading.readiness) {
+        const local = reading.readiness
+        const turns = local.turns.map(turn => `TURN ${turn.index} ${turn.standing}`).join(" · ")
+        const stance = local.ready_to_regard ? "Owner-local TURNs ready to regard" : "Groundward source unavailable"
+        readiness.textContent = `${stance} · own chart ${local.chart} · ${turns} · RE-STEP eligibility has a separate guard.`
+      } else readiness.textContent = ""
       this.element("intent").hidden = false
       this.status(this.question())
       this.element(reading.purchasing_surfacing ? "purchasing-open" : "confirm").focus({preventScroll: true})
@@ -1555,6 +1564,9 @@ export class AtRestEnFurnishing {
   }
 
   clear() {
+    const readiness = this.element("readiness")
+    readiness.hidden = true
+    readiness.textContent = ""
     this.embodied.clear()
     this.element("embodied").open = false
     this.element("embodied").hidden = true

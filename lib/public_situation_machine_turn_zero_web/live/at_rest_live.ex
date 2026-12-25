@@ -35,6 +35,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestOnOn,
     AtRestScore,
     AtRestRecursive,
+    AtRestReadiness,
     AtRestRestep,
     SeatedWedging,
     AtRestStorybooking,
@@ -1654,20 +1655,39 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              action,
              packet
            ) do
-      reply =
-        AtRestHailingMarble.present(action, reply, socket.assigns.cards, socket.assigns.sources)
-
       case Map.pop(reply, :guard) do
-        {nil, %{stage: %{six: %{cut: %{}}} = stage} = read} when action == "stage-center" ->
+        {nil, %{stage: %{six: %{cut: %{}}} = raw_stage} = read} when action == "stage-center" ->
           reference = Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
 
-          {:reply, Map.put(read, :center_clip, reference),
-           assign(socket, :harbor_center, {scope, packet, stage, reference})}
+          displayed =
+            AtRestHailingMarble.present(
+              action,
+              read,
+              socket.assigns.cards,
+              socket.assigns.sources
+            )
+
+          {:reply, Map.put(displayed, :center_clip, reference),
+           assign(socket, :harbor_center, {scope, packet, raw_stage, reference})}
 
         {nil, read} ->
-          {:reply, read, socket}
+          {:reply,
+           AtRestHailingMarble.present(
+             action,
+             read,
+             socket.assigns.cards,
+             socket.assigns.sources
+           ), socket}
 
         {guard, read} ->
+          read =
+            AtRestHailingMarble.present(
+              action,
+              read,
+              socket.assigns.cards,
+              socket.assigns.sources
+            )
+
           ticket = Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
 
           next =
@@ -1700,25 +1720,25 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          scope <-
            {owner, holding, source, context.scope, context.geometry_revision,
             context.receiver_revision},
-         {^scope, staged_packet, stage, reference} <- socket.assigns[:harbor_center],
-         true <- reference == params["reference"] and stage.chart == params["chart"],
+         {^scope, staged_packet, raw_stage, reference} <- socket.assigns[:harbor_center],
+         true <- reference == params["reference"] and raw_stage.chart == params["chart"],
          action when action in ["regard", "return"] <- params["action"],
-         {:ok, %{stage: ^stage}} <-
-           Grounding.harbor_exchange(
+         {:ok, %{stage: ^raw_stage}} <-
+           Grounding.harbor_center_read(
              owner,
              holding,
              Enum.take(context.receiver_revision, 3),
-             "stage-center",
              staged_packet
            ) do
       case action do
         "return" ->
-          {:reply, %{returned: true, registration: stage.registration, chart: stage.chart},
+          {:reply,
+           %{returned: true, registration: raw_stage.registration, chart: raw_stage.chart},
            socket}
 
         "regard" ->
           case AtRestEmbodiedCob.harbor_clip(
-                 stage,
+                 raw_stage,
                  params["choice"],
                  Map.get(params, "wrist_pose", "straight")
                ) do
@@ -1738,7 +1758,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                     clip,
                     source_context,
                     socket.assigns.cards,
-                    stage,
+                    raw_stage,
                     target
                   )
 
@@ -2063,7 +2083,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     with true <- socket.assigns.succession && socket.assigns.identity != :return_required,
          true <- current_packet?(socket, params),
          %{id: "ninth-perch", source: source} <- socket.assigns.context.selected,
-         true <- source == params["source"] do
+         true <- source == params["source"],
+         chart when chart in ["A", "B"] <- Map.get(params, "chart", "A") do
       reference =
         socket.assigns[:en_furnishing_reference] ||
           PublicSituationMachineTurnZero.Architecture.EnFurnishing.reference()
@@ -2074,16 +2095,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           %{cards: cards, context: context, sources: sources} = socket.assigns
           held = HeldPurchase.current(cards, "A", context.restep)
           crossing = sources["projectioning-crossing"]
+          groundward = current_groundward_registration(socket)
 
           reference
           |> Map.put(:purchase_reading, HeldPurchase.describe(held))
+          |> Map.put(:readiness, AtRestReadiness.local(groundward, cards, context.restep, chart))
           |> Map.put(
             :purchasing_surfacing,
             AtRestPurchasingSurfacing.read(
               cards,
               context.restep,
               crossing,
-              current_groundward_registration(socket),
+              groundward,
               purchasing_netting(socket, crossing)
             )
           )

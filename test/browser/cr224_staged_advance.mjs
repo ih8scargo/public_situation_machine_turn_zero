@@ -60,14 +60,15 @@ async function enter(profile, method) {
   })
   const fill = token => part("ex-invitation").fill(token)
   await open()
-  const send = fields => page.locator("#at-rest-hook").evaluate((node, fields) => {
+  const native = (event, fields) => page.locator("#at-rest-hook").evaluate((node, {event, fields}) => {
     const app = window.liveSocket.owner(node).getHook(node).appliance
-    return new Promise(resolve => app.sendPreference("at-rest-harbor-exchange", {
-      source: app.context.selected.source, purpose: "harbor-regard", ...fields
+    return new Promise(resolve => app.sendPreference(event, {
+      source: app.context.selected.source, ...fields
     }, resolve))
-  }, fields)
+  }, {event, fields})
+  const send = fields => native("at-rest-harbor-exchange", {purpose: "harbor-regard", ...fields})
   const result = async () => JSON.parse(await part("ex-result").textContent())
-  return {ctx, page, part, control, act, snapshot, fill, press, open, send, result}
+  return {ctx, page, part, control, act, snapshot, fill, press, open, send, result, native}
 }
 
 try {
@@ -81,11 +82,36 @@ try {
     const prior = await pupil.snapshot()
     const teacherPrior = await teacher.snapshot()
 
+    const readOwn = async (side, chart) => {
+      const {reading} = await side.native("at-rest-en-furnishing", {chart})
+      const local = reading.readiness
+      assert.equal(local.owner_local, true)
+      assert.equal(local.chart, chart)
+      assert.equal(local.ready_to_regard, true)
+      assert.equal(local.ready_to_restep, null)
+      assert.deepEqual(local.turns.map(turn => turn.index), [0, 1, 2])
+      assert.ok(local.turns.every(turn => turn.acquired_by_view === false))
+      return local
+    }
+    for (const chart of ["A", "B"]) {
+      const supplying = await readOwn(teacher, chart)
+      const receiving = await readOwn(pupil, chart)
+      assert.equal(supplying.turns.find(turn => turn.standing === "current").index, 1)
+      assert.equal(receiving.turns.find(turn => turn.standing === "current").index, 0)
+      assert.equal(supplying.material_acquired, true)
+      assert.equal(receiving.material_acquired, false)
+    }
+    const wrongRead = await pupil.native("at-rest-en-furnishing", {chart: "outside"})
+    assert.match(wrongRead.refusal, /current signed NINTH/)
+    const wrongSource = await pupil.native("at-rest-en-furnishing", {chart: "A", source: "outside"})
+    assert.match(wrongSource.refusal, /current signed NINTH/)
+    assert.deepEqual(await teacher.snapshot(), teacherPrior)
+    assert.deepEqual(await pupil.snapshot(), prior)
+
     const outside = await foreign.send({action: "metadata", ...invitation})
     assert.match(outside.refusal, /reference is unavailable/)
     const wrongDirection = await teacher.send({action: "metadata", ...invitation})
     assert.match(wrongDirection.refusal, /reference is unavailable/)
-    await foreign.ctx.close()
 
     await teacher.part("ex-kind").selectOption("acquired")
     await teacher.act("own", /native square units|Looking continues/)
@@ -111,6 +137,41 @@ try {
     await pupil.act("metadata", /Receipt of Hailing/)
     await pupil.act("stage-center", /Shared lesson.*repeated/)
     const staged = await pupil.result()
+    const clipEvent = (side, fields) => side.native("at-rest-center-clip", fields)
+    const assertRefused = reply => assert.match(reply.refusal, /current signed Harbor CENTER/)
+    const clipPacket = async stage => {
+      const {center_clip: reference, stage: restaged} = await pupil.send({
+        action: "stage-center", ...invitation, chart: stage.chart,
+        registration: stage.registration, center: stage.center.point
+      })
+      assert.ok(reference)
+      assert.deepEqual(restaged, stage)
+      return {chart: stage.chart, reference, choice: "center"}
+    }
+    const checkClip = async (stage, packet) => {
+      const {clip, refusal} = await clipEvent(pupil, {action: "regard", ...packet})
+      assert.ok(clip, refusal)
+      assert.equal(clip.registration, stage.registration)
+      assert.equal(clip.chart, stage.chart)
+      assert.equal(clip.term, stage.path.term)
+      assert.equal(clip.turn, stage.turn)
+      assert.equal(clip.clip.signed_extent, 0)
+      assert.deepEqual(clip.clip.returned, clip.surface.center)
+      assert.deepEqual(await clipEvent(pupil, {action: "regard", ...packet}), {clip})
+      assert.deepEqual(await clipEvent(pupil, {action: "return", ...packet}), {
+        returned: true, registration: stage.registration, chart: stage.chart
+      })
+      return clip
+    }
+    assert.equal(await pupil.part("ex-center-clip").isVisible(), true)
+    const firstClip = await clipPacket(staged)
+    const currentClip = await clipPacket(staged)
+    const clipped = await checkClip(staged, currentClip)
+    assertRefused(await clipEvent(pupil, {action: "regard", ...firstClip}))
+    assertRefused(await clipEvent(pupil, {action: "regard", ...currentClip, chart: chart === "A" ? "B" : "A"}))
+    assertRefused(await clipEvent(foreign, {action: "regard", ...currentClip}))
+    await foreign.ctx.close()
+
     const shared = staged.shared_study
     assert.equal(staged.chart, chart)
     assert.equal(staged.acquisition, null)
@@ -328,6 +389,8 @@ try {
       ninth.receiving.cut.workshop_reference.signed_degrees) < 1e-9)
     assert.ok(Math.abs(otherNinth.receiving.cut.workshop_reference.full_degrees -
       ninth.receiving.cut.workshop_reference.full_degrees) < 1e-9)
+    const oppositeClip = await clipPacket(reciprocal)
+    await checkClip(reciprocal, oppositeClip)
     const otherStation = reciprocal.oag_station
     assert.notDeepEqual(otherStation.gauge.point, station.gauge.point)
     otherStation.gauge.native.forEach((value, index) =>
@@ -347,6 +410,8 @@ try {
 
     await pupil.page.reload()
     await pupil.open()
+    assertRefused(await clipEvent(pupil, {action: "return", ...oppositeClip}))
+    assert.equal((await readOwn(pupil, chart)).turns[0].standing, "current")
     await pupil.part("harbor-chart").selectOption(chart)
     await pupil.fill(pair.invitation)
     await pupil.act("metadata", /Shared lesson.*repeated/)
@@ -360,7 +425,14 @@ try {
     assert.deepEqual(restoredStage.ninth_resolution, ninth)
     assert.deepEqual(restoredStage.readiness, ready)
 
+    const restoredClip = await clipPacket(restoredStage)
+    assert.deepEqual(await checkClip(restoredStage, restoredClip), clipped)
+    assert.deepEqual(await pupil.snapshot(), prior)
+    assert.deepEqual(await teacher.snapshot(), teacherPrior)
+
     await teacher.act("revoke", /withdrawn/)
+    assertRefused(await clipEvent(pupil, {action: "regard", ...restoredClip}))
+    assertRefused(await clipEvent(pupil, {action: "return", ...restoredClip}))
     const expired = await pupil.send({action: "metadata", ...invitation})
     assert.match(expired.refusal, /reference is unavailable/)
     const retired = await teacher.send({action: "outcome", ...outgoing})
@@ -370,6 +442,8 @@ try {
     assert.equal(returned.restep?.token, prior.restep?.token)
     evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
       wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true,
+      clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
+        wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
       readiness: {lineResidual: ready.line.projection_residual, lineSeparation: ready.line.separation,
         inverse: ready.line.inverse_residual, framingChord: ready.framing.chord,

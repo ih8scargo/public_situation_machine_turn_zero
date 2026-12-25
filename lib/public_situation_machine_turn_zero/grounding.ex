@@ -759,6 +759,23 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   def harbor_exchange(_, _, _, _, _), do: {:error, :unauthorized_pathway}
 
+  @doc "Revalidate an already staged CENTER without recording the study again."
+  def harbor_center_read(
+        entrance,
+        holding,
+        [_, _, _] = expected,
+        %{"purpose" => "harbor-regard"} = request
+      ) do
+    with true <- enabled?() and Cabinet.enabled?(),
+         %CoStewardingProfile{owner_id: caller} <- CoStewardingProfile.active(entrance) do
+      consult_harbor(entrance, caller, holding, expected, "read-center", request)
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  def harbor_center_read(_, _, _, _), do: {:error, :unauthorized_pathway}
+
   defp harbor_source(owner, {:ok, scope, lane, frame, saved, cards}, %{"kind" => kind})
        when kind in ["saved", "acquired"] do
     acquired = kind == "acquired"
@@ -1065,7 +1082,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                hailingReceived: is_binary(stored["acceptance"])
              }}
 
-          incoming when incoming in ["metadata", "respond", "stage-center"] ->
+          incoming when incoming in ["metadata", "respond", "stage-center", "read-center"] ->
             with true <-
                    is_nil(stored["response"]) or
                      (incoming in ["metadata", "stage-center"] and is_binary(stored["acceptance"])),
@@ -1091,106 +1108,107 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               receipt = hailing_seam_disposition(receipt, stored["response"])
 
               cond do
-                incoming == "stage-center" ->
-                  case ReSeatingThroughSix.stage(
-                         receipt,
-                         source,
-                         frame,
-                         {toward, toward_saved, visitor},
-                         request
-                       ) do
-                    {:ok, stage} ->
-                      supplying = registration_root(owner, scope, lane, cards, origin.revision)
+                incoming in ["stage-center", "read-center"] ->
+                  with {:ok, stage} <-
+                         ReSeatingThroughSix.stage(
+                           receipt,
+                           source,
+                           frame,
+                           {toward, toward_saved, visitor},
+                           request
+                         ),
+                       binding <-
+                         study_binding(
+                           receipt,
+                           stored,
+                           source,
+                           toward,
+                           visitor,
+                           stage.path.receipt
+                         ),
+                       true <-
+                         incoming == "stage-center" or
+                           (is_nil(stored["response"]) and toward_saved["harborStudy"] == binding) do
+                    supplying = registration_root(owner, scope, lane, cards, origin.revision)
 
-                      receiving =
-                        registration_root(
-                          recipient,
-                          toward_scope,
+                    receiving =
+                      registration_root(
+                        recipient,
+                        toward_scope,
+                        toward_lane,
+                        visitor,
+                        receiver.revision
+                      )
+
+                    files = %{
+                      acquired:
+                        registered_acquired_file(
+                          supplying,
+                          lane,
+                          AuthoredOrigin.read(cards)["record"],
+                          owner
+                        )
+                    }
+
+                    prepared = %{
+                      prepared:
+                        registered_file(
+                          receiving,
                           toward_lane,
-                          visitor,
-                          receiver.revision
+                          get_in(toward_saved, ["two", "authored"]),
+                          "authored PRETEND",
+                          recipient
                         )
+                    }
 
-                      files = %{
-                        acquired:
-                          registered_acquired_file(
-                            supplying,
-                            lane,
-                            AuthoredOrigin.read(cards)["record"],
-                            owner
-                          )
-                      }
+                    relation =
+                      AtRestPlaneRegister.directed_groundward(
+                        stage,
+                        Map.put(supplying, :files, files),
+                        Map.put(receiving, :files, prepared)
+                      )
 
-                      prepared = %{
-                        prepared:
-                          registered_file(
-                            receiving,
+                    current_study =
+                      if is_nil(stored["response"]) do
+                        if incoming == "stage-center" and toward_saved["harborStudy"] != binding do
+                          store_pathway_room(
+                            receiver,
+                            toward_scope,
                             toward_lane,
-                            get_in(toward_saved, ["two", "authored"]),
-                            "authored PRETEND",
-                            recipient
+                            toward,
+                            Map.put(toward_saved, "harborStudy", binding)
                           )
-                      }
-
-                      relation =
-                        AtRestPlaneRegister.directed_groundward(
-                          stage,
-                          Map.put(supplying, :files, files),
-                          Map.put(receiving, :files, prepared)
-                        )
-
-                      current_study =
-                        if is_nil(stored["response"]) do
-                          binding =
-                            study_binding(
-                              receipt,
-                              stored,
-                              source,
-                              toward,
-                              visitor,
-                              stage.path.receipt
-                            )
-
-                          if toward_saved["harborStudy"] != binding do
-                            store_pathway_room(
-                              receiver,
-                              toward_scope,
-                              toward_lane,
-                              toward,
-                              Map.put(toward_saved, "harborStudy", binding)
-                            )
-                          end
-
-                          DirectedHarbor.shared_study(source, meta, receipt)
                         end
 
-                      {:ok,
-                       %{
-                         stage:
-                           stage
-                           |> Map.put(:groundward_registration, relation)
-                           |> Map.put(
-                             :hairpin,
-                             AtRestHairpin.read(stage, relation, toward, toward_saved, visitor)
-                           )
-                           |> Map.put(
-                             :staged_advance,
-                             AtRestStagedAdvance.harbor(
-                               stage,
-                               relation,
-                               receipt,
-                               get_in(toward_saved, ["two", "digest"])
-                             )
-                           )
-                           |> Map.put(
-                             :prepared_purchasing,
-                             AtRestPurchasingReferences.staged(visitor, stage)
-                           ),
-                         shared_study: current_study
-                       }}
+                        DirectedHarbor.shared_study(source, meta, receipt)
+                      end
 
-                    {:error, :unauthorized_pathway} = error ->
-                      error
+                    {:ok,
+                     %{
+                       stage:
+                         stage
+                         |> Map.put(:groundward_registration, relation)
+                         |> Map.put(
+                           :hairpin,
+                           AtRestHairpin.read(stage, relation, toward, toward_saved, visitor)
+                         )
+                         |> Map.put(
+                           :staged_advance,
+                           AtRestStagedAdvance.harbor(
+                             stage,
+                             relation,
+                             receipt,
+                             get_in(toward_saved, ["two", "digest"])
+                           )
+                         )
+                         |> Map.put(
+                           :prepared_purchasing,
+                           AtRestPurchasingReferences.staged(visitor, stage)
+                         ),
+                       shared_study: current_study
+                     }}
+                  else
+                    _ -> {:error, :unauthorized_pathway}
                   end
 
                 incoming == "metadata" and is_binary(accepted) and is_nil(receipt) ->
