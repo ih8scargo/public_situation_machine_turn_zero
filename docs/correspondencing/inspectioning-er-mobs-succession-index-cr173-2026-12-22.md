@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-256 first sealed executable
+
+[CR-256 First Sealed Worked Return](inspectioning-er-mobs-cr256-first-sealed-worked-return.md) · AT REST YELLOW. Exact `65b34e5b` / `6acc8e9a`. Both owner starts and charts passed targeted and stock Harbor evidence validation, including all sixteen routes, five optical Pointing targets, exact Return/reload and reciprocal B04 ZERO→ONE→TWO. Twelve focused ExUnit, 343 JavaScript, 7+7 Platings and full local Invariants passed. The same B58 identifies the material point, ordered face, Seat/Stanchion transform and finite support as missing for each owner. Actual Stitchings, acquired HALF Lines, joined Crossing/EIGHTH, mounted Common E and loaded FOLD remain held.
+
 ## Independent Worked Return · CR-256 entering seal
 
 [CR-256 Entering Worked Return](inspectioning-er-mobs-cr256-entering-worked-return.md) · AT REST YELLOW. Exact `0fa9da7a` / `ec2b061b` passed reciprocal stock and targeted Harbor, signed optical routes and exact Return/reload. The B04 browser passed A through TWO and B through ONE. The final B TWO browser readback was interrupted. The full local Invariants gate and 7+7 Platings passed. Both material FIVE contacts and the material conjunction remain held.
