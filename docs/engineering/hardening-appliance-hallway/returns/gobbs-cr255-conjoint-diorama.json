@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "f8c9d8a778321a0ec22bb2eab2d4851f53964396",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr255-conjoint-diorama.json"
+  },
+  "candidate": "0fa9da7a2f9bee78baea9adda894b6db300c8b2c",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing Diorama shows one Crossing, both owner roles and four Toe and two HALF offices. Same-B58 owner-local Seat and optical geometry revalidate through ordinary Harbor. Hold actual material FIVE, supported Toe/U13, operative Crossing, EIGHTH disposition and acquired HALF attachments."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Focused conjoint ExUnit, JavaScript suite, changed-file format and syntax, and exact round preflight passed.",
+      "evidence": {
+        "commit": "ba82a575c3960e1c557998736f259eac81e24867",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr255-conjoint-diorama/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr255-conjoint-diorama",
+      "served": "0fa9da7a2f9bee78baea9adda894b6db300c8b2c",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both authenticated starts and both charts passed all sixteen Harbor corner selections, wrong occurrence and invalid address refusal, existing B58 and explicit optical choice, exact Return/reload, and conjoint receipt/Seat read, point selection and reciprocal owner privacy.",
+      "evidence": {
+        "commit": "ba82a575c3960e1c557998736f259eac81e24867",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr255-conjoint-diorama/qualification.json"
+      }
+    }
+  ]
+}
