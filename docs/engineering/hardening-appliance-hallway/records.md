@@ -1389,3 +1389,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-240 continuing · EARLINE FROM HERE, FROM HERE · Tail B.** [Actual XXV packet Evaluationing](earline-tail-cr240-xxv-evaluation.md).
 
 - **CR-240 changed successor · EARLINE FROM HERE, FROM HERE · Tail B.** [Independent Interim Head/Tail through local signed FOUR and Atlas](earline-tail-cr240-successor.md) · [Evidence](earline-tail-cr240-successor-evidence.json).
+
+- EARLINE FROM HERE · Head A at S · [CR-241 three U, Gallery and scoped extent survey](earline-head-cr241-return.md).
