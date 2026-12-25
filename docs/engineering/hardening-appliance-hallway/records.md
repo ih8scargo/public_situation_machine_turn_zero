@@ -1474,4 +1474,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-243
 
-- [Receiving](bill-xxii-janusite-atlas/cr243-xxv/receiving.md).
+- [Receiving](bill-xxii-janusite-atlas/cr243-xxv/receiving.md) · [B-first dimensional operands and B58 replay](bill-xxii-janusite-atlas/cr243-xxv/source-return.md) · [Signed operand evidence](bill-xxii-janusite-atlas/cr243-xxv/dimensional-operands.json).
