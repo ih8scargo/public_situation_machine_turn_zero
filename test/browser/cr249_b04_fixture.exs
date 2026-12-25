@@ -8,7 +8,7 @@ alias PublicSituationMachineTurnZero.Architecture.{
   TheatreStanding
 }
 
-"psm_thirtieth_restep_cr222" = database = Repo.config()[:database]
+"psm_thirtieth_restep_gobbs_bars_yt_cr249_" <> _ = database = Repo.config()[:database]
 ^database = System.fetch_env!("PSM_DEV_DATABASE")
 true = AtRestRestep.synthetic?()
 System.put_env("PSM_COMPOSITION_FIXTURE_DB", database)

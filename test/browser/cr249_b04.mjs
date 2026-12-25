@@ -92,19 +92,24 @@ try {
         assert.equal(cell.predecessor.turn, 1)
         assert.equal(cell.predecessor.revision, current.cells[1].term)
         assert.equal(current.cells[1].file.id, cell.file.id)
+        assert.equal(current.cells[1].file.revision, cell.file.revision)
       }
 
       const host = page.locator("#diorama-dimensional")
       const framing = host.locator("[data-restep-framing]")
       await framing.locator(":scope > summary").click()
       const row = framing.locator('[data-framing-cell="' + index + '"]')
+      const selectChart = async target => {
+        await host.locator("select[data-chart]").selectOption(target)
+        await host.locator("button[data-reference]").click()
+        assert.equal(await row.getAttribute("data-chart"), target)
+      }
+      if (chart === "B") await selectChart("B")
       const before = await row.locator("pre").textContent()
-      await host.locator("select[data-chart]").selectOption("B")
-      await host.locator("button[data-reference]").click()
-      assert.equal(await row.getAttribute("data-chart"), "B")
+      await selectChart(chart === "A" ? "B" : "A")
       assert.notEqual(await row.locator("pre").textContent(), before)
       await host.locator("button[data-return]").click()
-      assert.equal(await row.getAttribute("data-chart"), "A")
+      assert.equal(await row.getAttribute("data-chart"), chart)
       assert.equal(await row.locator("pre").textContent(), before)
       assert.deepEqual(await read(page), current)
 
