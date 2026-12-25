@@ -73,6 +73,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-251 independent Receiving and source Return](inspectioning-er-mobs-cr251-receiving.md) · ZEROETH · AT REST YELLOW. Known EIGHTH facet, reciprocal fixed-Eye and orbit scope qualified independently. Original 90543 refusal addresses and O2/O3 correspondence remain due. Exact changed `61d13842` under `ded704bd` recovered for independent replay. All holds carry.
 
 
+## Incoming Human Appointmenting · CR-252
+
+[CR-252 Independent Receiving](inspectioning-er-mobs-cr252-receiving.md) · ZEROETH · AT REST YELLOW. Exact 0–I corrective executable and seal recovered. The changed ordinary scene, authorized FOUR/FIVE and finite Bar guard are in independent replay. The actual Crossing, particular aperture refusal and ordered HALF Line holds carry.
+
+
 ## Independent Worked Return · CR-251 and 0–I supplement
 
 [CR-251 independent Worked Return and 0–I correction](inspectioning-er-mobs-cr251-worked-return.md) · AT REST YELLOW. Both authenticated chart starts passed selected EIGHTH LOCK, independent Bearing/orbit, signed reciprocal, touch and exact Return on `20c496dc`. Separate changed CR-250 B04 prepared→elected→acquired Framing passed both owners. 0–I and the finite Bars recovered at their source scope. Opposite receiver, Crossing LOCK and the joined near/far aperture refusal remain held. CR-210 remains held before Invariants preflight.
