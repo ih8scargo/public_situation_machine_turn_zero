@@ -48,6 +48,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-245 Receiving Return](inspectioning-er-mobs-receiving-cr245.md) · ZEROETH · AT REST YELLOW. CR-244 and the Special Report carry. Exact named dependency inventory rechecked; independent local video proof first once supplied and separate eligible conferencing thereafter. All consequential holds carry.
 
 
+## Incoming Human Appointmenting · CR-247
+
+[Independent CR-247 Receiving and source Return](inspectioning-er-mobs-receiving-cr247.md) · ZEROETH · AT REST YELLOW. CR-246 separately received. Bendingable HALF, central PITONING and relative Knuckle await the same-source finite two-point native packet. All holds carry.
+
+
 ## Independent Worked Return · CR-242
 
 [Independent dimensional Retreading and exact successor Worked Return](inspectioning-er-mobs-cr242-dimensions-incoming-five-worked-return.md) · Medium hand-delivery ef08b747 and continuing exact CR-242 successor 94a90fe4 under seal 75bd4bf9. Dimensional readings remain for Discussioning. AT REST YELLOW. All holds carry.
