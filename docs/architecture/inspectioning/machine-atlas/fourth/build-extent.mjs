@@ -16,11 +16,12 @@ alias PublicSituationMachineTurnZero.Workshop.RailRecovery
 stock = Enum.find(RailRecovery.apparatus(), &(&1.id == "RE-STEP-Wall-FOUR"))
 plan = RoundaboutPlan.read()
 pockets = Map.new(plan.doors, &{&1["id"], InauguralComingAboard.pockets(&1["id"])})
-course = HelicalNext.reference().roundabout
+helix = HelicalNext.reference()
+course = helix.roundabout
 terminal = List.last(course.spatial).a
 IO.puts(Jason.encode!(%{plan: plan, wall: AtRestHarbor.wall_source(), wallStock: stock,
   pretend: ReciprocalBearings.out(), pockets: pockets, course: course.spatial,
-  railJunction: [terminal, course.rail.destination["point"]]}))
+  helicalStations: helix.stations, railJunction: [terminal, course.rail.destination["point"]]}))
 `], {encoding:"utf8"}).trim().split("\n").at(-1));
 const {plan, wall, wallStock, pockets} = native;
 const sub = (a, b) => a.map((value, i) => value - b[i]);
@@ -94,13 +95,32 @@ add(wall.id, "RE-STEPPING Wall · stock face", "AtRestHarbor.wall_source/0", "Na
 add("rail-terminal", "Rail · archived line and terminal AT", "third/rail-source.json", "Archived signed Rail",
   [{id: "whole", source: "third/rail-source.json#/samples", points: rail.samples.map(row => row.point),
     developed: rail.samples.at(-1).distance - rail.samples[0].distance}],
-  {related: ["rail", "fitted-rail-junction", wall.id],
+  {related: ["rail", "fitted-rail-junction", wall.id, ...[0,24,48,72,96,168].map(index => rail.samples[index].id)],
     detail: {revision: rail.revision, terminal: rail.samples.at(-1), retainedStations: [0,24,48,72,96]},
     stop: "Rail termination is filed. The occupied junction and continuing Line require finite receiving support."});
+for (const address of [0,24,48,72,96,168]) {
+  const sample = rail.samples[address];
+  const index = [0,24,48,72,96,168].indexOf(address);
+  const stops = [0,24,48,72,96,168];
+  const next = [stops[index-1],stops[index+1]].filter(Number.isInteger);
+  add(sample.id, "Rail /" + address, "third/rail-source.json#/samples/" + address,
+    "Archived Rail stop", next.map(target => ({
+      id: "to-" + target, source: "third/rail-source.json#/samples",
+      points: (target > address ? rail.samples.slice(address,target+1) :
+        rail.samples.slice(target,address+1).reverse()).map(row => row.point),
+      developed: Math.abs(rail.samples[target].distance - sample.distance)
+    })), {related: ["rail-terminal", ...next.map(target => rail.samples[target].id)], detail:sample});
+}
+for (const [index, station] of native.helicalStations.entries()) {
+  add("helical/" + index, station.id ?? ("Gallery helical stop " + index),
+    "HelicalNext.reference/0#/stations/" + index, "Prepared helical Regarding", [],
+    {related: ["gallery-spatial", ...[index-1,index+1].filter(i => i >= 0 &&
+      i < native.helicalStations.length).map(i => "helical/" + i)], detail: station});
+}
 add("gallery-spatial", "Placed Gallery · developed Course", "HelicalNext.reference/0#/roundabout/spatial",
   "Filed spatial reference", [{id: "placed", source: "operating-witness.json#/assembly/coil",
     points: native.course.map(row => row.a), developed: native.course.at(-1).developed - native.course[0].developed}],
-  {related: ["roundabout-gallery", "rail-terminal", "fitted-rail-junction"]});
+  {related: ["roundabout-gallery", "rail-terminal", "fitted-rail-junction", ...native.helicalStations.map((_, index) => "helical/" + index)]});
 add("fitted-rail-junction", "Actual Elevationing · Gallery terminal to Rail", "ReciprocalBearings.attach/5",
   "Filed actual-line comparison · occupied transfer held",
   [{id: "terminal-chord", source: "HelicalNext.reference/0#/roundabout", points: native.railJunction}],

@@ -15,6 +15,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutPlan do
        |> Map.fetch!("things")
        |> Enum.find(&(&1["id"] == "roundabout-gallery"))
 
+  @tracking RoomToyBox.tracking_reference()
+
   def read do
     %{
       three: three,
@@ -25,7 +27,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutPlan do
       inner: inner,
       gauge4: gauge4,
       within_points: diagonal
-    } = RoomToyBox.tracking_reference()
+    } = @tracking
 
     [rim] = @rim["paths"]
     samples = Enum.drop(rim, -1)

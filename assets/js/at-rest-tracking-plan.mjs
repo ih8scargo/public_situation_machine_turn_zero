@@ -104,13 +104,22 @@ export class RoundaboutTracking {
     const offset = inPlane(sub(this.cursor, center))
     const transverse = dot(offset, across)
     const reference = inPlane(sub(this.reference, center))
-    const crossing = dot(reference, across) * transverse < -1e-10
+    const referenceSide = dot(reference, across)
+    const crossing = referenceSide * transverse < -1e-10
     const along = dot(offset, inPlane(forward)) / Math.hypot(...inPlane(forward))
+    const forwardScale = Math.hypot(...inPlane(forward))
+    const bottom = dot(inPlane(sub(purchasing[0], center)), inPlane(forward)) / forwardScale
+    const referenceAlong = dot(reference, inPlane(forward)) / forwardScale
+    const equatorCoordinate = crossing ?
+      referenceAlong + (along - referenceAlong) * referenceSide / (referenceSide - transverse) : null
+    const comparison = equatorCoordinate === null ? "" :
+      " · reference vector crosses equator at " + fix(equatorCoordinate) +
+        " · offset from bottom of Outer U " + fix(equatorCoordinate - bottom)
     this.out.textContent = [
       side + " · " + triplet(cursor.point) + " · inverse " + cursor.residual.toExponential(2),
       "Reference " + triplet(signedPoint(this.reference, chart, side).point),
       "Plan across " + fix(transverse) + " · along " + fix(along) +
-        (crossing ? " · opposite side of equator from reference" : ""),
+        comparison,
       "Table radius " + fix(radius) + " · comparison reach " + fix(pad)
     ].join("\n")
     const g = this.canvas.getContext("2d")
