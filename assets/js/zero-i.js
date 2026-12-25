@@ -66,6 +66,7 @@ export function renderZeroI(root, read, chart) {
       "Own HERE " + point(surface.here) + " · CENTER " + point(surface.center),
       "Ordered corners " + surface.corners.map(point).join(" → "),
       "FROM " + surface.from_edge.map(point).join(" → ") + " · TOWARD " + surface.toward_edge.map(point).join(" → "),
+      "Transverse course " + surface.transverse_course.map(point).join(" → "),
       "Tangent / transverse / normal " + [surface.tangent, surface.transverse, surface.normal].map(point).join(" / "),
       "Signed Bearing " + measure(surface.bearing) + "° · HERE to CENTER " + point(surface.here_to_center),
       "Prepared FOUR finite comparison · " + surface.segment_comparison.phase

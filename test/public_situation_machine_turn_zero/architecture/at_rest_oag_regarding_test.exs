@@ -144,6 +144,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegardingTest do
     b = reading.charts["B"].purchasing_surface
     assert a.corners == corners
     assert b.corners == Enum.map(corners, &CardRelationings.point(&1, "B"))
+    assert a.from_edge == [[0, 0, 0], [2, 0, 0]]
+    assert a.toward_edge == [[0, 2, 0], [2, 2, 0]]
+    assert a.transverse_course == [[1, 0, 0], [1, 1, 0], [1, 2, 0]]
+    assert b.transverse_course == Enum.map(a.transverse_course, &CardRelationings.point(&1, "B"))
     assert a.bearing == 30 and b.bearing == -30
     assert a.segment_comparison.phase == "finite geometric hit · PRETEND"
     assert b.segment_comparison.phase == a.segment_comparison.phase
