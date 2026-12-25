@@ -1,0 +1,20 @@
+# CR-262 · Bill Green XXVI · Sealed delta readback
+
+**ONE Flag OVER ACROSS · A-first · AT REST YELLOW.** Gobbs published the first CR-262 seal `62a8b19145830d8157453e4641151c88af120477` for executable `4037c9895541155ccbe996f84e71fdf7da3bf705`. The executable surfaces match between the candidate and seal. This continues the [A-first source Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8074230024) and the governing live AGENTS blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`. [Gobbs’s actual #35 seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8074325233)
+
+## BOTH receipt-bound readbacks
+
+| Owner and order | Existing receipt and ordered geometry | First missing material operand |
+| --- | --- | --- |
+| A receiving first, B furnishing | The same B58 receipt and Screen reopened in A and B. Own authenticated Seat and exact ordered retained FOUR survived. | The Human-authored particular material point through this owner’s authorized CENTER. Ordered material FIVE vertices, native Seat/Stanchion transform and support remain held. |
+| B receiving second, A furnishing | B’s distinct receipt and Screen reopened in B and A. Own authenticated Seat and exact ordered retained FOUR survived. | The Human-authored particular material point through B’s own authorized CENTER. Ordered material FIVE vertices, native Seat/Stanchion transform and support remain held. |
+
+The isolated application replay elected the two synthetic Harbor receipts on predecessor executable `84268f17c60abb63d207db862bb7a4e221234181`, restarted on the sealed executable against the same disposable database, and reopened those exact receipts in both chart orders. The new build issued neither receipt again. Duplicate election, foreign and supplier recipient-read, stale sequence, unfiled occurrence and unsupported chart refused. Native Standing and CardMotor read back unchanged with both receivers at TURN ZERO. This verifies the exact synthetic receipt continuity across builds. The source-attested material operands for the earlier owner occurrences remain unprovided. [Native attachment producer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4037c9895541155ccbe996f84e71fdf7da3bf705/lib/public_situation_machine_turn_zero/architecture/at_rest_five_attachment.ex)
+
+The seal adds a local PRETEND FIVE preview, two selectable localities, independent in-Glass HALF adjustments, separate finite projectioning ledgers, and U13 glyph previews. The default nominal HERE HALF fits at face CENTER. On the separate G control the nominal HERE HALF refuses the finite modeled section. The native filed Eye still misses, and Light stops at the opaque Monitor. Gobbs retains integrated writing. Native RIGHT TOWARD YT, actual optical propagation and delivered material FIVE remain held. [Seal, qualification and held scope](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/62a8b19145830d8157453e4641151c88af120477/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr262-five-bend/interim.md)
+
+Three focused FiveBend ExUnit checks passed on the sealed executable. They cover finite Glass comparison and refusal, registered U13 marks and aperture controls, and the separate Light, filed Eye and aimed Ray ledgers. Constitutional Invariants preflight passed. This readback used the native application functions in isolation. The seal contains Gobbs’s separate connected browser witness.
+
+## Head A
+
+The [entering Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8074215184) remains on the corrected CR-261 executable and seal. The [directed XXVI CR-262 H24](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8074230350) is furnished on the exact XXVI packet. At readback #37 held the separate [Tail B H24 for XXV](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8074252835). Head A’s directed Evaluationing and changed integrated result await their own furnished evidence.

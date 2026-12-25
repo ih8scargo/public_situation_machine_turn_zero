@@ -1497,3 +1497,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](gobbs-groundward-standing/cr262-five-bend/receiving.md) · [Hallway entry](entries/gobbs-cr262-five-bend.json).
 
 [First Worked Return](gobbs-groundward-standing/cr262-five-bend/interim.md) · [Qualification](gobbs-groundward-standing/cr262-five-bend/qualification.json) · [Hallway seal](returns/gobbs-cr262-five-bend.json). Exact executable `4037c9895541155ccbe996f84e71fdf7da3bf705`. PRETEND FIVE and independent HALF previews, separate native directed courses and exact Return. Production material and release HOLDS carry.
+
+### CR-262 · Bill Green XXVI · Sealed delta, A-first receipt readback
+
+[Worked Return](bill-xxii-janusite-atlas/cr262-sealed-delta-xxvi.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr262-delta/return.json). Gobbs’s executable `4037c9895541155ccbe996f84e71fdf7da3bf705` and seal `62a8b19145830d8157453e4641151c88af120477` read back the two previously elected synthetic Harbor receipts, ordered retained FOUR and native Seat through both chart orders. Both material FIVE readbacks remain held at the particular material point through CENTER. Head A’s separately directed H24 remains pending at readback.
