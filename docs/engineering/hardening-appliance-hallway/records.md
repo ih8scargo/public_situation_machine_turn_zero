@@ -1434,7 +1434,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **EARLINE FROM HERE, FROM HERE · Tail B · Standing-Down through CR-252.** [Successor handoff](earline-tail-standing-down-cr252.md).
 - **EARLINE FROM HERE, FROM HERE · Tail B · Successor RE-STANDING through CR-252.** [Receiving Return](earline-tail-restanding-cr252-receiving.md).
-- **EARLINE FROM HERE, FROM HERE · Tail B · CR-253.** [Receiving Return](earline-tail-cr253-receiving.md) · [First Inspectioning Interim](earline-tail-cr253-interim.md) · [Connected FOUR/FIVE Return](earline-tail-cr253-worked.md).
+- **EARLINE FROM HERE, FROM HERE · Tail B · CR-253.** [Receiving Return](earline-tail-cr253-receiving.md) · [First Inspectioning Interim](earline-tail-cr253-interim.md) · [Connected FOUR/FIVE Return](earline-tail-cr253-worked.md) · [Separate XXV H24 Evaluationing](earline-tail-cr253-xxv-evaluation.md).
 
 - **EARLINE FROM HERE · Head A · RE-STANDING after CR-252.** [Receiving Return](earline-head-re-standing-after-cr252-receiving.md).
 
