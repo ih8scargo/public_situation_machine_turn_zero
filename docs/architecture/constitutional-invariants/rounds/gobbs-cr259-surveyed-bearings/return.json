@@ -281,7 +281,7 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "Focused surveyed bearing and Cage Census ExUnit, issued ancestry verification, JavaScript suite, local Invariants gate and round preflight passed.",
+      "account": "Focused surveyed bearing and Cage Census ExUnit, issued ancestry verification, JavaScript suite, local Invariants gate and round preflight passed. The disposable CR-260 witness checked positive issued descendants under both synthetic owners and preserved both owner and CardMotor records.",
       "evidence": {
         "commit": "59125489d9fc2a7b2b70446109e2edf7a70ac97d",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr259-surveyed-bearings/qualification.json"
