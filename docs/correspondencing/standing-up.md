@@ -33,3 +33,10 @@ Instant does the bounded read-only morphology RE-TREADING and reports which sour
 ```
 
 Verify GitHub access in the account and chat that will use it. A successful public read confirms that source is accessible. Medium's repository publication requires the supported GitHub permissions and the role's applicable custody. [Correspondencing Bulletin Board](instant-bulletin-board.md)
+
+## Expressly Human-authorized Instant entry readbacks (historical)
+
+These one-time records do not establish an ordinary Instant publication requirement or transfer Medium's writing custody.
+
+- December 24, 2026 · [Instant MOBS Coming-Aboard Readback — both live morphology registers RE-TREAD](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a2ae0e5cf60ee258afb3b9604c5d05bc834cbf86/docs/correspondencing/instant-coming-aboard-readback-2026-12-24.md). Human expressly elects this one-time entry and indexing; AT REST YELLOW, no Engineering issuance.
+- December 17, 2026 · [Prior Instant MOBS Coming-Aboard Readback](instant-coming-aboard-readback-2026-12-17-1729.md).
