@@ -2373,3 +2373,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-242 Worked Return](bill-xxii-janusite-atlas/cr242-worked-xxvi.md) · Clippering, ordinary incoming FIVE, AFFINE source and native predicate ledger.
 
 [XXVI CR-243 Receiving Return](bill-xxii-janusite-atlas/cr243-receiving-xxvi.md) · Forward dimensional Diorama signed source operands and view handoff.
+
+[XXVI CR-243 Worked Return](bill-xxii-janusite-atlas/cr243-worked-xxvi.md) · Forward dimensional Diorama signed source operands and view handoff.
