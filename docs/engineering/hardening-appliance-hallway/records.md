@@ -1387,3 +1387,9 @@ The detached Line has positive isolated Table-bore clearance and signed interfer
 [Receiving](gobbs-groundward-standing/cr246/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr246-pivot-contacts/entry.json) · [Worked Return](gobbs-groundward-standing/cr246/interim.md) · [Exact qualification and frame manifest](gobbs-groundward-standing/cr246/qualification.json) · [Held seal](returns/gobbs-cr246-pivot-contacts.json).
 
 One B68 point retains both charts. Two independent detached trials end at their respective pivot cap seams. Local silent Projectioning and the authenticated native frame Return carry the physical refusal. Full ExUnit passed on the exact candidate. Mounted support, the distinct aperture adverses and consequential acceptance remain held. AT REST YELLOW.
+
+## CR-247 · Independent FIVE purchasing comparisons
+
+[Receiving](gobbs-groundward-standing/cr247/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr247-independent-purchases/entry.json) · [Worked Return](gobbs-groundward-standing/cr247/interim.md) · [Exact qualification](gobbs-groundward-standing/cr247/qualification.json) · [Held seal](returns/gobbs-cr247-independent-purchases.json).
+
+Authenticated NINTH and the existing receiving FIVE furnish the ordered filed profile and independently adjustable central and relative comparisons. The signed inverse, exact Return and H35 condition read remain prepared. Actual mounted joints, swept physical support, ordered Toes and Common E retain their holds. AT REST YELLOW.

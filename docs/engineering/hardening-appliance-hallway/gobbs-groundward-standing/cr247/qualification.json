@@ -1,0 +1,262 @@
+{
+  "candidate": "8d2470fcebe18288f39255d794f5f2996ab977da",
+  "baseline": "0377b656480632eb8e54078f528bc1163e604dde",
+  "appointment": "31d8fd657c5cc486a71652302928e216253b8993",
+  "centerClarification": "268c74a4d51f1e54f2a392223477fcd5b04d3553",
+  "liveStandingAtReadback": "1c5ad303abb88f4a45aab9603a092989e2481b1a",
+  "changedPaths": [
+    "assets/js/at-rest-directed-harbor.js",
+    "assets/js/five-purchase-comparison.js",
+    "assets/js/workshop/floatationing/dimensional.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr247-independent-purchases/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr247-independent-purchases.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr247/receiving.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_purchase_comparison.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "lib/public_situation_machine_turn_zero_web/live/diorama_at_rest_live.ex",
+    "test/browser/cr224_staged_advance.mjs",
+    "test/js/five_purchase_comparison_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_purchase_comparison_test.exs"
+  ],
+  "ordinaryRoute": "/machine/at-rest",
+  "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+  "browserCheck": "test/browser/cr224_staged_advance.mjs",
+  "ordinary": [
+    {
+      "chart": "B",
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "independentPurchasing": {
+        "modes": true,
+        "h35": true,
+        "exactReturn": true,
+        "receivingScope": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "recipientMaterialTurn": 0
+    },
+    {
+      "chart": "A",
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "independentPurchasing": {
+        "modes": true,
+        "h35": true,
+        "exactReturn": true,
+        "receivingScope": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "recipientMaterialTurn": 0
+    }
+  ],
+  "numericalComparison": {
+    "scope": "Filed card · synthetic numerical witness",
+    "face": "eighteenth:configuration/here/0",
+    "points": [
+      {
+        "parameter": 0.4946587437421943,
+        "face": "eighteenth:configuration/here/0",
+        "point": [
+          3.1876183151356683,
+          1.2752776846599971,
+          -3.0299691601290046
+        ]
+      },
+      {
+        "parameter": 0.5053412562578056,
+        "face": "eighteenth:configuration/across/0",
+        "point": [
+          3.1927749071652043,
+          1.2688681771506305,
+          -3.0088000216248263
+        ]
+      }
+    ],
+    "center": [
+      3.1901966111504363,
+      1.2720729309053138,
+      -3.0193845908769155
+    ],
+    "poses": {
+      "original": {
+        "q1": 0,
+        "q2": 0,
+        "chord": 0.02271133313746218,
+        "inverseResidual": 0,
+        "gapFromOtherOrder": 0
+      },
+      "central": {
+        "q1": 35,
+        "q2": 0,
+        "chord": 0.022711333137462483,
+        "inverseResidual": 4.440892098500626e-16,
+        "gapFromOtherOrder": 0
+      },
+      "knuckle": {
+        "q1": 0,
+        "q2": -20,
+        "chord": 0.022711333137462365,
+        "inverseResidual": 2.220446049250313e-16,
+        "gapFromOtherOrder": 0
+      },
+      "ordered": {
+        "q1": 35,
+        "q2": -20,
+        "chord": 0.022711333137462368,
+        "inverseResidual": 4.965068306494546e-16,
+        "gapFromOtherOrder": 0.004248391873146325
+      },
+      "reverse": {
+        "q1": 35,
+        "q2": -20,
+        "chord": 0.02271133313746234,
+        "inverseResidual": 6.280369834735101e-16,
+        "gapFromOtherOrder": 0.004248391873146325
+      }
+    }
+  },
+  "finiteChecks": "All twenty chart/Card source combinations pass. Malformed fourth corner, repeated contact or reversed order refuse. The authorized viewer rejects wrong face, stale revision, foreign context and an expired prior view.",
+  "physicalRefusal": "The same-occurrence mounted selected face, central PITONING and relative Knuckle attachment, axis bounds and occupied swept envelope remain unbound. The two detached reference comparisons furnish no material length, capture or acquired TURN.",
+  "workshop": {
+    "build": "8d2470fcebe18288f39255d794f5f2996ab977da",
+    "results": [
+      {
+        "input": "keyboard",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      },
+      {
+        "input": "touch",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      }
+    ]
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "carriedAcceptanceRows": 19,
+  "aperture": {
+    "legacyExactFollowup": "Final legacy harness readiness timeout after reload",
+    "precedingCR247Candidate": "95501d204bb644eaa8ced3a6e63ea71f432ce91e",
+    "legacyExpected": "cb:glass/face/0",
+    "legacyObserved": "cb:monitor/face/0",
+    "namedGlassAndAssistance": {
+      "glass": "cb:glass/face/0",
+      "sweepWhileDragging": null,
+      "assistance": {
+        "address": "rail/assistance-aperture",
+        "card": "assistance/this-extent",
+        "preview": true,
+        "appointment": null,
+        "confirmation": null,
+        "exercise": null,
+        "scope": "Preview only",
+        "availability": "YELLOW · Table receiver, constitutional station and signed authored interval not appointed"
+      }
+    },
+    "scope": "The named-source opaque sweep remains unqualified. No pointer expectation or stock mask changed."
+  },
+  "archive": {
+    "rendererSHA256": "958accf7c9915bc5b77f6d77b485eb58f3076b8f5908da6f904a1743ab83af24",
+    "scope": "Unchanged historic renderer and inventory; exact affected archive tests passed."
+  },
+  "focusedExUnit": {
+    "tests": 21,
+    "failures": 0,
+    "scope": "Native finite profiles, typed comparison, readiness, Hairpin, SeventhReference and Steering snapshots."
+  },
+  "javaScript": {
+    "tests": 338,
+    "failures": 0
+  },
+  "inheritedFullExUnit": {
+    "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+    "tests": 831,
+    "failures": 0,
+    "skipped": 1,
+    "scope": "CR-246 exact full partitioned suite carries on its recorded candidate."
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "Finite-source, typed and chart affine tests, 338 JS, exact Workshop dimension and scoped Atlas regression. Separate legacy aperture adverse preserved."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected two owner directions and charts. Both independent controls, both orders, exact local and NINTH Return, H35 conditioning and scoped adverse source controls. B58 preserves current receipt and prior FOUR with unchanged recipient material TURN."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Verified exact historic resource digest and affected SeventhReference and Steering Account checks. No archive or allow-list change."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent changed-candidate connected replay and actual H24 Evaluationings remain separate."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No hosted executable or owner preview. Hosted Invariants readback is a separate CI lane."
+    }
+  }
+}
