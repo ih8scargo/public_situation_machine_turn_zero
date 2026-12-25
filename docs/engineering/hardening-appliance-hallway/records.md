@@ -1471,3 +1471,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving](gobbs-groundward-standing/cr256-clothespin-pretend/receiving.md) · [Hallway entry](entries/gobbs-cr256-clothespin-pretend.json). The Human appointed recovery and integration of the Projectioning-er trial for the existing Diorama under all current holds.
 
 [Worked Return](gobbs-groundward-standing/cr256-clothespin-pretend/interim.md) · [Qualification](gobbs-groundward-standing/cr256-clothespin-pretend/qualification.json) · [Hallway Return](returns/gobbs-cr256-clothespin-pretend.json). Executable `f8efca688a4dc0b2efcd18d7d6fffaeee6b27fc3`. Both Workshop routes passed the recovered PRETEND trial with synthetic camera frames. Physical phone trial and all native material/release holds carry.
+
+### CR-258 · Gobbs FROM HERE · Native Caging and Groundward Regard
+
+[Receiving Return](gobbs-groundward-standing/cr258-groundward-caging/receiving.md) · [Hallway entry](entries/gobbs-cr258-groundward-caging.json). Entered from the sealed Clothespin Diorama. All native custody, material and release holds carry.
