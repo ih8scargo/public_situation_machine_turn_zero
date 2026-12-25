@@ -1,0 +1,132 @@
+{
+  "executable": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+  "entering_seal": "66d1862a44c2d5bcbc5a1a405a89448694f3a6de",
+  "standing": "AT REST YELLOW",
+  "native": [
+    {
+      "receiving_first_chart": "B",
+      "prior_pending_matches_lock": true,
+      "saved_two_matches_pending": true,
+      "prepared_screen_available": true,
+      "consumed_ticket_matches_acquisition": true,
+      "retained_two_matches_prior": true,
+      "pending_slots_cleared": true,
+      "acquired_draft_matches_file_and_revision": true,
+      "authorized_extent": [
+        3,
+        10
+      ],
+      "authorized_slice_matches": true,
+      "supplying_turn": 1,
+      "recipient_has_piece": false,
+      "recipient_authored_tongue_source": "prepared",
+      "recipient_tongue_available": false
+    },
+    {
+      "receiving_first_chart": "A",
+      "prior_pending_matches_lock": true,
+      "saved_two_matches_pending": true,
+      "prepared_screen_available": true,
+      "consumed_ticket_matches_acquisition": true,
+      "retained_two_matches_prior": true,
+      "pending_slots_cleared": true,
+      "acquired_draft_matches_file_and_revision": true,
+      "authorized_extent": [
+        3,
+        10
+      ],
+      "authorized_slice_matches": true,
+      "supplying_turn": 1,
+      "recipient_has_piece": false,
+      "recipient_authored_tongue_source": "prepared",
+      "recipient_tongue_available": false
+    }
+  ],
+  "connected": {
+    "build": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+    "evidence": [
+      {
+        "chart": "B",
+        "native": {
+          "prior_pending_matches_lock": true,
+          "saved_two_matches_pending": true,
+          "prepared_screen_available": true,
+          "consumed_ticket_matches_acquisition": true,
+          "retained_two_matches_prior": true,
+          "pending_slots_cleared": true,
+          "acquired_draft_matches_file_and_revision": true,
+          "authorized_extent": [
+            3,
+            10
+          ],
+          "authorized_slice_matches": true,
+          "supplying_turn": 1,
+          "recipient_has_piece": false,
+          "recipient_authored_tongue_source": "prepared",
+          "recipient_tongue_available": false
+        },
+        "ordinaryFiveUnchangedByHailing": true,
+        "ordinaryFiveUnchangedByStageAndReturn": true,
+        "bothChartsUnderCurrentGrant": true,
+        "ordinaryBarRegarded": true,
+        "ordinaryTongueAvailable": false,
+        "ordinaryTongueReceiptPresent": false,
+        "ordinaryFiveUnchangedByBarRead": true,
+        "recipientMaterialTurn": 0,
+        "withdrawnRefused": true
+      },
+      {
+        "chart": "A",
+        "native": {
+          "prior_pending_matches_lock": true,
+          "saved_two_matches_pending": true,
+          "prepared_screen_available": true,
+          "consumed_ticket_matches_acquisition": true,
+          "retained_two_matches_prior": true,
+          "pending_slots_cleared": true,
+          "acquired_draft_matches_file_and_revision": true,
+          "authorized_extent": [
+            3,
+            10
+          ],
+          "authorized_slice_matches": true,
+          "supplying_turn": 1,
+          "recipient_has_piece": false,
+          "recipient_authored_tongue_source": "prepared",
+          "recipient_tongue_available": false
+        },
+        "ordinaryFiveUnchangedByHailing": true,
+        "ordinaryFiveUnchangedByStageAndReturn": true,
+        "bothChartsUnderCurrentGrant": true,
+        "ordinaryBarRegarded": true,
+        "ordinaryTongueAvailable": false,
+        "ordinaryTongueReceiptPresent": false,
+        "ordinaryFiveUnchangedByBarRead": true,
+        "recipientMaterialTurn": 0,
+        "withdrawnRefused": true
+      }
+    ]
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "Exact supplier pending return and saved TWO through consumption and ordered acquired source matches in two isolated fixture directions."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Targeted connected comparison on exact appliance confirmed unchanged ordinary FIVE and no eligible receiving Tongue or receipt. Signed FOUR and two-chart prepared staging carry at TURN ZERO."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Tail B exact entering successor replay banked; this targeted re-tread is submitted for Inspectioning-er review."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate follows publication of held Return."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact executable, Atlas, tests and protected sources unchanged. No receiver material or Tongue election occurred."
+    }
+  }
+}
