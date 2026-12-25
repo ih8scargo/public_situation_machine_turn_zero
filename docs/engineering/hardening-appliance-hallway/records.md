@@ -1503,3 +1503,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **Standing-Down after CR-265 · EARLINE FROM HERE · Head A.** [Verified successor handoff and open exact scopes](earline-head-standing-down-cr265.md).
 
 - **Coming-Aboard after CR-265 · EARLINE FROM HERE · Head A.** [Incoming Receiving Return](earline-head-coming-aboard-after-cr265.md).
+
+- **EARLINE FROM HERE, FROM HERE · Tail B · CR-265 successor Coming-Aboard.** [Receiving Return](earline-tail-cr265-successor-receiving.md).
