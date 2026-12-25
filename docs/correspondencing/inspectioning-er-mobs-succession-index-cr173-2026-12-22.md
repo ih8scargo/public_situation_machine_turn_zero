@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Human morphology correction · CR-261 EYE BAR FOR REGARDING
+
+[CR-261 independent morphology readback](inspectioning-er-mobs-cr261-eye-bar-correction-receiving.md) · AT REST YELLOW. Exact `eaeb592e`. AMBER is the EX-TENTION-ING LINE FOR PROJECTIONING; CYAN is THIS ONE EYE BAR FOR REGARDING. The separately aimed PRETEND Ray, registered Eye Bar and retained Light/Monitor are distinct. Taking up the changed `82969fa6` / `5aaebc5a` seal.
+
 ## Independent Worked Return · CR-261 entering reciprocal Furnishing and Glass
 
 [CR-261 reciprocal Furnishing and finite Glass Return](inspectioning-er-mobs-cr261-entering-glass-worked-return.md) · AT REST YELLOW. Exact `b428ab81` / `8f5b00c6`. Both separately elected synthetic Harbor directions passed same-source, authorized TWO, exact reload and adverse controls. 20 focused ExUnit and three Glass checks passed. Filed Light hit and opaque Monitor stop reproduced; separately aimed registered Eye trial and finite miss read back. Candidate face appointment card filed. Actual signed face-to-issued-File Stitching, nested Return and mounted V remain held.
