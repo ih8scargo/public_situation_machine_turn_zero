@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "96ed257dce2a9a9d98d831fafda0787c26f07fee",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr263-floorings-and-line.json"
+  },
+  "candidate": "42e97f25b42c8484663d6c86ef4f92ecd70b96fe",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The ordinary Diorama reads independent UP and INWARD, an authenticated own Line and private session-local Placementing with Return. Native Flooring fit, durable authority, public scope, material and J1–J7 remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Ten focused native checks verify sparse signed Floorings, survey geometry, bounded Line and existing Glass controls. JavaScript suite, local Invariants gate and round preflight passed.",
+      "evidence": {
+        "commit": "10cc224d8b3bac76447f9d98a881bc36ce0209f8",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr263-floorings-and-line/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr263-floorings-and-line",
+      "served": "42e97f25b42c8484663d6c86ef4f92ecd70b96fe",
+      "check": "test/browser/cr263_gallery_flooring.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two independent synthetic NINTH owners and both chart orders exercised sparse UP and INWARD, authorized own Line, session-local private Placementing, draft decline, deliberate inquiry, chart reentry and exact view/canvas/focus/NINTH Return. Wrong ROOMING, foreign and stale source, and public visibility were refused. Native Standing and CardMotor snapshots unchanged.",
+      "evidence": {
+        "commit": "10cc224d8b3bac76447f9d98a881bc36ce0209f8",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr263-floorings-and-line/qualification.json"
+      }
+    }
+  ]
+}
