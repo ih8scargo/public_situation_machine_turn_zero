@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-256 entering seal
+
+[CR-256 Entering Worked Return](inspectioning-er-mobs-cr256-entering-worked-return.md) · AT REST YELLOW. Exact `0fa9da7a` / `ec2b061b` passed reciprocal stock and targeted Harbor, signed optical routes and exact Return/reload. The B04 browser passed A through TWO and B through ONE. The final B TWO browser readback was interrupted. The full local Invariants gate and 7+7 Platings passed. Both material FIVE contacts and the material conjunction remain held.
+
 ## Incoming Human Appointmenting · CR-256
 
 [CR-256 Independent Receiving](inspectioning-er-mobs-cr256-receiving.md) · ZEROETH · AT REST YELLOW. Exact Human PRINT received. `0fa9da7a` / `ec2b061b` recovered for changed conjoint, stock Harbor/B04 and source-bounded Pointing, Toe, E and OUT-to-UP review. Both actual material FIVE mounts and support remain held.
