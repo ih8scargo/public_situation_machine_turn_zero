@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-255
+
+[CR-255 Independent Receiving](inspectioning-er-mobs-cr255-receiving.md) · ZEROETH · AT REST YELLOW. Exact Human PRINT received. Entering `0221b686` / `9b0a73bae1` recovered for independent replay and source comparison with the Human-furnished conjoint Diorama. Four supported Toe Stitchings and acquired HALF attachments remain to be qualified.
+
 ## Independent Worked Return · CR-254 entering seal
 
 [CR-254 Entering Worked Return](inspectioning-er-mobs-cr254-entering-worked-return.md) · AT REST YELLOW. Exact `61b3af1` / `387e03e7` passed reciprocal stock Harbor, B04, ordinary Observationing FIVE and all sixteen valid NINTH addresses in both signed charts for both owners. Four Near and one Further prospective cuts per chart. Exact returns and the separately filed invalid-corner failure carry. Conditional UP TWO and native prepared HALF ordering verified. Actual material FIVE mount remains unavailable. Preflight, receipt readback, four ExUnit and all seven interactive/printable Platings passed.
