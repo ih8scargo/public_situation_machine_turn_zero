@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+**CR-256 · Bill Green XXVI OVER ACROSS · [Worked Return and Head A H24](bill-xxii-janusite-atlas/cr256-pointing-fold-xxvi.md)** · Exact changed native A-first and reciprocal replay. Same-B58 Seats, sixteen routes, Toe/HALF and E/U/FOLD controls. Supported material junctions HELD. AT REST YELLOW.
+
 **CR-256 · Bill Green XXVI OVER ACROSS · [Receiving Return](bill-xxii-janusite-atlas/receiving-cr256-xxvi.md)** · A-first COB Pointing, four Toe Stitchings, both acquired HALF Lines per owner, lawful FOLD and E. AT REST YELLOW.
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
