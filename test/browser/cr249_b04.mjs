@@ -90,12 +90,21 @@ try {
       assert.deepEqual(cell.geometry.A.head, actual.head)
       assert.deepEqual(cell.geometry.A.tail, actual.tail)
       assert.equal(cell.isolated_budget.remaining, actual.remaining)
+      assert.deepEqual(cell.continuity.lines.map(line => line.id), ["half-here", "half-across"])
+      assert.equal(cell.continuity.acquired, null)
+      for (const signed of ["A","B"]) {
+        const [here, across] = cell.continuity.lines.map(line => line.charts[signed])
+        assert.deepEqual(here.toward, across.from)
+        assert.ok(here.inverse_residual < 1e-9 && across.inverse_residual < 1e-9)
+      }
+      assert.deepEqual(current.current.succession.departure_frame,cell.departure_frame)
       if (index === 2) {
         assert.equal(current.cells[1].phase, "retained historical")
         assert.equal(current.cells[1].receipt, results[0].receipt)
         assert.ok(cell.predecessor_link)
         assert.equal(cell.predecessor.turn, 1)
         assert.equal(cell.predecessor.revision, current.cells[1].term)
+        assert.deepEqual(current.current.succession.frame,current.cells[1].frame)
         assert.equal(cell.successive_pin_tail.previous_term, current.cells[1].term)
         assert.deepEqual(cell.successive_pin_tail.charts.A.from, current.cells[1].geometry.A.tail)
         assert.deepEqual(cell.successive_pin_tail.charts.A.toward, cell.geometry.A.tail)
@@ -117,6 +126,11 @@ try {
       }
       if (chart === "B") await selectChart("B")
       const before = await row.locator("pre").textContent()
+      assert.match(before,/HALF FOR HERE/)
+      assert.match(before,/HALF FOR HERE FROM OVER ACROSS FROM HERE/)
+      const currentText = await framing.locator("[data-framing-current]").textContent()
+      if (cell.departure_frame) assert.match(currentText,/Current course departure plane/)
+      if (index === 2) assert.match(currentText,/Retained predecessor frame/)
       await selectChart(chart === "A" ? "B" : "A")
       assert.notEqual(await row.locator("pre").textContent(), before)
       await host.locator("button[data-return]").click()

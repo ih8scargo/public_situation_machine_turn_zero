@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     Computatorium,
     FurnishingSurface,
     HeadTailRegistration,
+    InscriptionResolution,
     NinthPerch,
     ProjectioningManifold,
     SameMaterialSource,
@@ -70,6 +71,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     endpoints = zero_i_endpoints(strings)
     [near, far] = NinthPerch.read().aperture
     separation = norm(sub(hd(far), hd(near)))
+    filed = filed_toes()
 
     %{
       phase: if(endpoints, do: occurrence.phase, else: "current endpoint pair unavailable"),
@@ -122,8 +124,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
                if(signed,
                  do: crossing_preview(cards, Enum.map(signed, &%{reference: &1}), chart)
                ),
+             filed_toes: signed_filed_toes(filed, chart),
              near: Enum.map(near, sign),
              far: Enum.map(far, sign),
+             aperture_comparison: %{
+               near: segment_opening(Enum.map(near, sign), signed),
+               far: segment_opening(Enum.map(far, sign), signed)
+             },
              near_frame: opening_axes(near, chart),
              far_frame: opening_axes(far, chart),
              inverse_residual:
@@ -134,6 +141,94 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
            }}
         end)
     }
+  end
+
+  defp filed_toes do
+    head = InscriptionResolution.curved_cage("inscription-letter-11")
+    u = InscriptionResolution.curved_cage("inscription-letter-13")
+    tail = InscriptionResolution.curved_cage("inscription-letter-16")
+
+    %{
+      ordered:
+        for cage <- [head, tail],
+            {office, key} <- [{"Leading", "from"}, {"Trailing", "toward"}] do
+          native = cage["native"]
+          toe = if key == "from", do: "leadingToe", else: "trailingToe"
+
+          %{
+            letter: cage["id"],
+            source: cage["source"],
+            office: office,
+            address: native[key]["address"],
+            point: native[toe],
+            basis: native[key]["basis"]
+          }
+        end,
+      u: %{
+        letter: u["id"],
+        source: u["source"],
+        point: u["native"]["glyph"]["point"],
+        basis: u["native"]["glyph"]["basis"]
+      }
+    }
+  end
+
+  defp signed_filed_toes(filed, chart) do
+    sign = &CardRelationings.point(&1, chart)
+
+    placement = fn row ->
+      %{
+        row
+        | point: sign.(row.point),
+          basis: Enum.map(row.basis, &ClaspedSections.vector(&1, chart))
+      }
+    end
+
+    [_, t1, l2, _] = ordered = Enum.map(filed.ordered, placement)
+    u = placement.(filed.u)
+    residual = fn vector -> %{vector: vector, distance: norm(vector)} end
+
+    %{
+      phase: "Filed inscription cage comparison · PRETEND",
+      ordered: ordered,
+      u: u,
+      residuals: %{
+        t1_u13: residual.(sub(t1.point, u.point)),
+        l2_u13: residual.(sub(l2.point, u.point)),
+        l2_t1: residual.(sub(l2.point, t1.point))
+      },
+      inverse_residual:
+        Enum.zip_with([filed.u | filed.ordered], [u | ordered], fn native, signed ->
+          norm(sub(native.point, CardRelationings.native_point(signed.point, chart)))
+        end)
+        |> Enum.max()
+    }
+  end
+
+  @doc "Compare a finite ordered segment with the interior of a registered opening."
+  def segment_opening(_, nil), do: %{phase: "ordered segment unavailable", incidence: nil}
+
+  def segment_opening(corners, [head, tail]) do
+    displacement = sub(tail, head)
+
+    if norm(displacement) <= 1.0e-9 do
+      %{phase: "coincident endpoints", incidence: nil}
+    else
+      case ProjectioningManifold.finite_incidence(corners, head, displacement) do
+        nil ->
+          %{phase: "no planar incidence", incidence: nil}
+
+        %{parameter: t, inside: inside} = hit ->
+          phase =
+            cond do
+              t < 0 or t > 1 -> "outside ordered segment"
+              not inside -> "outside finite opening"
+              true -> "finite geometric hit · PRETEND"
+            end
+
+          %{phase: phase, incidence: hit}
+      end
+    end
   end
 
   def own_zero_i(cards, holding, %{prepared: %{draft_revision: term}}, occurrence) do

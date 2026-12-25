@@ -221,6 +221,15 @@ try {
     }
     const zeroI = diorama.locator("[data-zero-i-panel]")
     await pupil.press(zeroI.locator(":scope > summary"))
+    await zeroI.getByText(/Filed inscription cage comparison/).waitFor()
+    await zeroI.getByText(/Same-occurrence Bar receiver and Crossing LOCK held/).waitFor()
+    const zeroRead = dimension.zero_i.charts[chart]
+    assert.equal(zeroRead.filed_toes.ordered.length,4)
+    assert.equal(zeroRead.filed_toes.u.letter,"inscription-letter-13")
+    assert.ok(zeroRead.filed_toes.inverse_residual < 1e-9)
+    assert.ok(zeroRead.aperture_comparison.near.phase)
+    assert.ok(zeroRead.aperture_comparison.far.phase)
+    assert.equal(dimension.zero_i.particular_refusal,null)
     await pupil.press(zeroI.locator("[data-zero-i-regard]"))
     await scene.and(diorama.locator('[data-scene="zero-i"]')).waitFor()
     await pupil.press(zeroI.locator("[data-zero-i-return]"))

@@ -36,9 +36,58 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegardingTest do
     refute reading.charts["B"].endpoints |> Enum.uniq() |> length() == 1
     assert reading.lexical.normalized_difference == 0.02
     assert reading.aperture_separation > 0
+    [a, b] = Enum.map(~w(A B), &reading.charts[&1].filed_toes)
+
+    assert Enum.map(a.ordered, &{&1.letter, &1.office}) == [
+             {"inscription-letter-11", "Leading"},
+             {"inscription-letter-11", "Trailing"},
+             {"inscription-letter-16", "Leading"},
+             {"inscription-letter-16", "Trailing"}
+           ]
+
+    assert a.u.letter == "inscription-letter-13"
+    assert a.inverse_residual < 1.0e-9 and b.inverse_residual < 1.0e-9
+
+    for key <- ~w(t1_u13 l2_u13 l2_t1)a do
+      assert_in_delta a.residuals[key].distance, b.residuals[key].distance, 1.0e-9
+    end
+
     assert is_nil(reading.toes.ordered)
     assert is_nil(reading.particular_refusal)
     assert is_nil(reading.receiver)
     assert is_nil(reading.lock_receipt)
+  end
+
+  test "registered finite Near and Far admit only ordered segments that reach their interior" do
+    alias PublicSituationMachineTurnZero.Architecture.NinthPerch
+
+    import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+      only: [add: 2, scale: 2, sub: 2]
+
+    [near, far] = NinthPerch.read().aperture
+    center = fn [a, b, c, d] -> scale(add(add(a, b), add(c, d)), 0.25) end
+    near_center = center.(near)
+    far_center = center.(far)
+    delta = sub(far_center, near_center)
+    segment = [sub(near_center, delta), add(far_center, delta)]
+
+    for opening <- [near, far] do
+      forward = AtRestOagRegarding.segment_opening(opening, segment)
+      reverse = AtRestOagRegarding.segment_opening(opening, Enum.reverse(segment))
+      assert forward.phase == "finite geometric hit · PRETEND"
+      assert reverse.phase == forward.phase
+      assert_in_delta forward.incidence.parameter + reverse.incidence.parameter, 1, 1.0e-9
+
+      exterior = sub(hd(opening), center.(opening)) |> scale(3)
+
+      assert %{phase: "outside finite opening"} =
+               AtRestOagRegarding.segment_opening(opening, Enum.map(segment, &add(&1, exterior)))
+    end
+
+    assert %{phase: "outside ordered segment"} =
+             AtRestOagRegarding.segment_opening(far, [hd(segment), near_center])
+
+    assert %{phase: "coincident endpoints", incidence: nil} =
+             AtRestOagRegarding.segment_opening(near, [near_center, near_center])
   end
 end

@@ -143,7 +143,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
               :pocket,
               :address,
               :file,
-              :folder
+              :folder,
+              :continuity
             ])
             |> Map.put(:turn, index)
 
@@ -200,6 +201,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
         receipt: link["current"],
         predecessor: predecessor,
         predecessor_link: link["prior"],
+        departure_frame: prior_frame(turn["precedingPlane"]),
         successive_pin_tail:
           case {joined, pin, tail} do
             {true, [_, _, _], [_, _, _]} ->
@@ -208,7 +210,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
             _ ->
               nil
           end,
-        half_refusal: "Ordered owner-local HALF attachments require a separate source binding.",
+        continuity: continuity_reference(),
         event: OrdinaryFraming.restep_event(cards, turn),
         election: Map.take(saved, ~w(frame election pending pin receiver)),
         road: %{registration: road_id, interval: road["interval"], developed: road["developed"]},
@@ -290,7 +292,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
         succession: %{
           preceding: b.predecessor,
           predecessor: Map.take(prior || %{}, ~w(material revision turn)),
-          frame: prior_frame(source["precedingPlane"])
+          frame: retained_prior_frame(cards, holding, b.predecessor, prior),
+          departure_frame: prior_frame(source["precedingPlane"])
         },
         cob: %{
           traversaling: "Regard the retained source within this discrete TURN",
@@ -349,7 +352,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
         frame: native,
         road: prep[:reservation],
         budget: prep[:budget],
-        receipt: nil
+        receipt: nil,
+        continuity: continuity_reference()
       }
     else
       missing_next(index)
@@ -366,6 +370,53 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
       frame: nil,
       receipt: nil
     }
+
+  defp retained_prior_frame(cards, holding, index, %{} = binding) when index > 0 do
+    with %{"ship" => ^holding, "turns" => turns} <- TraversalingPurchase.course(cards),
+         %{"ship" => ^holding, "reciprocalSuccession" => receipt} = prior <-
+           Enum.find(turns, &(&1["index"] == index)),
+         true <- AcquiredTail.filed?(cards, prior),
+         true <-
+           Map.take(binding, ~w(turn material revision)) ==
+             Map.take(receipt, ~w(turn material revision)) do
+      prior_frame(prior["plane"])
+    else
+      _ -> nil
+    end
+  end
+
+  defp retained_prior_frame(_, _, _, _), do: nil
+
+  defp continuity_reference do
+    lines =
+      Computatorium.joining_lines()
+      |> Enum.filter(&(&1.id in ~w(half-here half-across)))
+      |> Enum.map(fn %{id: id, office: office, source: source, points: native} ->
+        charts =
+          Map.new(~w(A B), fn chart ->
+            [from, toward] = Enum.map(native, &point(&1, chart))
+            inverse = Enum.map([from, toward], &CardRelationings.native_point(&1, chart))
+
+            {chart,
+             %{
+               from: from,
+               toward: toward,
+               displacement: sub(toward, from),
+               inverse_residual: Enum.zip_with(native, inverse, &norm(sub(&1, &2))) |> Enum.max()
+             }}
+          end)
+
+        %{id: id, office: office, source: source, charts: charts}
+      end)
+
+    %{
+      phase: "Filed commissioned partition · PRETEND",
+      lines: lines,
+      acquired: nil,
+      first_missing:
+        "Owner-local File / TERM / TURN with ordered HALF endpoint addresses tied to this PIN and TAIL."
+    }
+  end
 
   defp prior_frame(%{} = plane), do: frame(plane, plane["center"], plane["corners"])
   defp prior_frame(_), do: nil

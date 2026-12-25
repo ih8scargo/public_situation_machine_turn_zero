@@ -147,7 +147,9 @@ export function mountDimensional(host, request) {
         selected:sceneFrame.frame.A, current:compareFrame ? current.frame?.A : null,
         fixed:[data.restep_framing.datums.A.here, data.restep_framing.datums.A.seat, tableCenter],
         successive:sceneFrame.successive_pin_tail?.charts.A,
-        road:sceneFrame.course?.A.ordered_road
+        road:sceneFrame.course?.A.ordered_road,
+        departure:compareFrame ? sceneFrame.departure_frame?.A : null,
+        halfReferences:sceneFrame.continuity?.lines.map(line => line.charts.A) ?? []
       }
     }
     if (layer === "eighth") {

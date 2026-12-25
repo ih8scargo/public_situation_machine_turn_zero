@@ -38,6 +38,12 @@ export function renderZeroI(root, read, chart) {
       })
     ]
   }) : []
+  const filed = signed.filed_toes
+  const aperture = name => {
+    const {phase, incidence} = signed.aperture_comparison[name]
+    const detail = incidence ? " · t " + measure(incidence.parameter) + " · " + point(incidence.point) : ""
+    return name + " ordered segment · " + phase + detail
+  }
   report.textContent = [
     read.phase + " · " + occurrence.role + " · chart " + chart,
     "TURN " + occurrence.turn + " · TERM " + (occurrence.term ?? "held") +
@@ -48,7 +54,18 @@ export function renderZeroI(root, read, chart) {
     "I11 .40–.44 · U13 .48–.52 · I16 .60–.64",
     "Normalized start midpoint " + measure(lexical.boundary_midpoint) + " · center midpoint " +
       measure(lexical.center_midpoint) + " · difference " + measure(lexical.normalized_difference),
-    "Four separately signed Toes and U13 residuals held.",
+    "Same-occurrence four signed Toes and U13 residuals held.",
+    filed.phase,
+    ...filed.ordered.map(toe => toe.letter + " · " + toe.office + " · " + toe.source +
+      " · address " + measure(toe.address) + " · " + point(toe.point) +
+      " · basis " + toe.basis.map(point).join(" / ")),
+    filed.u.letter + " · " + filed.u.source + " · " + point(filed.u.point) +
+      " · basis " + filed.u.basis.map(point).join(" / "),
+    ...[["T1 − U13", "t1_u13"], ["L2 − U13", "l2_u13"], ["L2 − T1", "l2_t1"]].map(([label, key]) => {
+      const residual = filed.residuals[key]
+      return label + " · " + point(residual.vector) + " · distance " + measure(residual.distance)
+    }),
+    "Filed comparison chart inverse " + filed.inverse_residual.toExponential(2),
     ...endpoints,
     crossing ? "Registered minus working Bar midpoint " + point(crossing.midpoint_delta) +
       " · distance " + measure(crossing.midpoint_distance) : null,
@@ -63,7 +80,9 @@ export function renderZeroI(root, read, chart) {
     "Far tangent / transverse / normal " + Object.values(signed.far_frame).map(point).join(" / "),
     "Near-to-Far axial separation " + measure(read.aperture_separation) +
       " · chart inverse " + signed.inverse_residual.toExponential(2),
-    "Bar receiver and LOCK receipt held.",
+    aperture("near"),
+    aperture("far"),
+    "Same-occurrence Bar receiver and Crossing LOCK held.",
     read.first_missing,
     read.aperture_hold
   ].filter(Boolean).join("\n")

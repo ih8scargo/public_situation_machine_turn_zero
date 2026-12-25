@@ -108,7 +108,11 @@ export function dimensionalRenderer(canvas) {
         for (const axis of framing.selected.basis) {
           line([framing.selected.origin, add(framing.selected.origin, scale(axis, .45))], "#85d9c4")
         }
+        if (framing.departure) line(outline(framing.departure.corners), "#a18bbe")
         if (framing.road) line(framing.road, "#a2c282")
+        for (const [index, half] of framing.halfReferences.entries()) {
+          line([half.from, half.toward], ["#db98cb", "#9ba9e5"][index])
+        }
         if (framing.successive) line([framing.successive.from, framing.successive.toward], "#ffca81")
         for (const datum of framing.fixed) {
           const p = project(datum)

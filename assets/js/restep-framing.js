@@ -21,6 +21,13 @@ function renderCells(root, data, chart) {
     const geometry = cell.geometry?.[chart]
     const successive = cell.successive_pin_tail?.charts[chart]
     const budget = cell.isolated_budget
+    const continuity = cell.continuity
+    const halves = continuity?.lines.map(line => {
+      const signed = line.charts[chart]
+      return line.office + " · " + line.source + " · " + point(signed.from) + " → " +
+        point(signed.toward) + " · displacement " + point(signed.displacement) +
+        " · inverse " + signed.inverse_residual.toExponential(2)
+    })
     node.querySelector("pre").textContent = [
       typeof cell.source === "string" ? cell.source : "Matching owner-local authored File and prepared receiver",
       ...(frame ? faceRead(frame) : []),
@@ -55,7 +62,8 @@ function renderCells(root, data, chart) {
           " · displacement " + point(successive.displacement) +
           " · direction " + (successive.direction ? point(successive.direction) : "unavailable at zero displacement")] :
         geometry ? ["Successive same-source PIN → TAIL join held for this frame."] : []),
-      ...(cell.half_refusal ? [cell.half_refusal] : []),
+      ...(cell.departure_frame ? ["Course departure plane · precedingPlane", ...faceRead(cell.departure_frame[chart])] : []),
+      ...(continuity ? [continuity.phase, ...halves, continuity.first_missing] : []),
       ...(Number.isInteger(budget?.remaining) ? ["Isolated computational budget " +
         (budget.remaining + budget.issued) + " → " + budget.remaining] : []),
       ...(cell.budget ? ["Physical Stringing and Chaining · " + (cell.budget.holds?.stringing ?? "held")] : [])
@@ -115,7 +123,8 @@ export function renderRestepFraming(root, data, chart) {
       " · " + current.receipt.pocket + " / " + current.receipt.address,
     "Verified predecessor TURN " + current.succession.preceding + " · TERM " +
       (current.succession.predecessor?.revision ?? "originating") + " · receipt retained.",
-    ...(current.succession.frame ? ["Predecessor", ...faceRead(current.succession.frame[chart])] : [])] : ["No acquired material receipt in this read."]),
+    ...(current.succession.frame ? ["Retained predecessor frame", ...faceRead(current.succession.frame[chart])] : []),
+    ...(current.succession.departure_frame ? ["Current course departure plane · precedingPlane", ...faceRead(current.succession.departure_frame[chart])] : [])] : ["No acquired material receipt in this read."]),
     ...(current.cob ? [current.cob.traversaling + " · " + current.cob.furnishing,
       ...(current.cob.course ? ["Retained COB FROM " + point(current.cob.course[chart].from) +
         " TOWARD " + point(current.cob.course[chart].toward)] : []),
