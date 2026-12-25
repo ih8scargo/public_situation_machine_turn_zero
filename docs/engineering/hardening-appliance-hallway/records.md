@@ -1411,3 +1411,9 @@ Two filed Lines support the authenticated owner-local PRETEND Workshop and an em
 [Receiving](gobbs-groundward-standing/cr250/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr250-native-regarding/entry.json) · [Worked Return](gobbs-groundward-standing/cr250/interim.md) · [Exact qualification](gobbs-groundward-standing/cr250/qualification.json) · [Held seal](returns/gobbs-cr250-native-regarding.json).
 
 Ordinary NINTH furnishes selected native TURN Framing and the individually reversible signed EIGHTH regard. The existing FIVE Workshop draws the directed emitted Line. O2 correspondence, legacy aperture adverses and physical release remain held. AT REST YELLOW.
+
+## CR-251 · Source-locked EIGHTH Regarding
+
+[Receiving](gobbs-groundward-standing/cr251/receiving.md) · [Source correspondence](gobbs-groundward-standing/cr251/source-map.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr251-aperture/entry.json) · [Worked Return](gobbs-groundward-standing/cr251/interim.md) · [Exact qualification](gobbs-groundward-standing/cr251/qualification.json) · [Held seal](returns/gobbs-cr251-aperture.json).
+
+Ordinary NINTH admits the exact EIGHTH facet under a view LOCK. Fixed-Eye Bearing, detached orbit, Near/Far, visual Section and exact Return retain separately scoped authority. The raw original, O2 mapping and occupied passage retain their holds. AT REST YELLOW.
