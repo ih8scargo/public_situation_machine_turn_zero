@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "6eeb3459ba21d89eb16bfd8a27e92b4943bad03a",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr265-own-line-needle.json"
+  },
+  "candidate": "fc565d2a6c327f3475b1a4a8230a92976635ffb6",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing Gallery retains an authenticated private Needle placement, separate own Conditioning and Lanterning, and a pending own proposal in the current Pocketing. Elected recipient grants, common acceptance and material consequence remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Focused native checks cover independently authenticated owners, a source-authorized private write, exact replay and semantic before/after, stale/foreign/unsupported refusal and the inherited FIVE/Gallery comparisons. JavaScript suite, local Invariants gate and round preflight passed.",
+      "evidence": {
+        "commit": "25100f7103476ab087fc53b1663e013aa4374fc2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr265-own-line-needle/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr265-own-line-needle",
+      "served": "fc565d2a6c327f3475b1a4a8230a92976635ffb6",
+      "check": "test/browser/cr265_own_line_needle.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two independently authenticated synthetic first Pocketings exercised both chart orders, durable private Placementing, separately elected quiet waiting and inquiry on request, own Lanterning, pending own common proposal, public, foreign, stale and wrong ROOMING refusals, exact canvas/focus/NINTH Return and retained private reentry. Native database tests verify idempotent repeat, supersession, source A–B–A, profile reauthentication, original File and both owners' unchanged material Standing and CardMotor except the intended owner-local RoomingFashion record.",
+      "evidence": {
+        "commit": "25100f7103476ab087fc53b1663e013aa4374fc2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr265-own-line-needle/qualification.json"
+      }
+    }
+  ]
+}
