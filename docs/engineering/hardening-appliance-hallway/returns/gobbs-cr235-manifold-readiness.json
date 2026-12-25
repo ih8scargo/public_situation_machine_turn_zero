@@ -18,7 +18,7 @@
       "result": "passed",
       "account": "9 focused exact native, all 20 Card faces, whole ordered 24–28, source guards, deterministic Atlas generation and local Invariants.",
       "evidence": {
-        "commit": "51bad7c07ca277bb32a72f68d106f31aed4c0d5b",
+        "commit": "d5a3f980d833d7498ef9ea26c8099bcd8a17a28d",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/qualification.json"
       }
     },
@@ -35,7 +35,7 @@
       "result": "passed",
       "account": "Exact authorized CENTER study, two directed fixture pairs and both charts each. Prepared terminal, 3-TURN scoped read and projection line, exact reload and authority adverse. Separately verified Atlas layer and keyboard/return.",
       "evidence": {
-        "commit": "51bad7c07ca277bb32a72f68d106f31aed4c0d5b",
+        "commit": "d5a3f980d833d7498ef9ea26c8099bcd8a17a28d",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/qualification.json"
       }
     }

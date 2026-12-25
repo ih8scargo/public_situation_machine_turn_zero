@@ -3,19 +3,20 @@
     "commit": "a8b9d803a2163291375132e3176c836ae87ba9b9",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr235-manifold-readiness/entry.json"
   },
-  "candidate": "5f7a6a1b31c4f16784018445af5ee236a20ebf50",
+  "candidate": "d5a3f980d833d7498ef9ea26c8099bcd8a17a28d",
   "executable": {
     "commit": "4bb1b7fc461a13d0d50bd06edee2c18e56f20fe7",
     "profile": "cr235-manifold-readiness"
   },
   "register": {
-    "commit": "5f7a6a1b31c4f16784018445af5ee236a20ebf50",
+    "commit": "d5a3f980d833d7498ef9ea26c8099bcd8a17a28d",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "assets/js/at-rest-directed-harbor.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-cr235-manifold-readiness/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr235-manifold-readiness/return.json",
     "docs/architecture/inspectioning/machine-atlas/fourth/README.md",
     "docs/architecture/inspectioning/machine-atlas/fourth/atlas.css",
     "docs/architecture/inspectioning/machine-atlas/fourth/atlas.js",
@@ -32,7 +33,10 @@
     "docs/architecture/inspectioning/machine-atlas/fourth/plates/g.html",
     "docs/architecture/inspectioning/machine-atlas/fourth/register.js",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr235-manifold-readiness.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/interim.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/qualification.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr235-manifold-readiness.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_hailing_marble.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_readiness.ex",
     "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
@@ -295,7 +299,7 @@
       "result": "passed",
       "account": "9 focused exact native, all 20 Card faces, whole ordered 24–28, source guards, deterministic Atlas generation and local Invariants.",
       "evidence": {
-        "commit": "51bad7c07ca277bb32a72f68d106f31aed4c0d5b",
+        "commit": "d5a3f980d833d7498ef9ea26c8099bcd8a17a28d",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/qualification.json"
       }
     },
@@ -303,7 +307,7 @@
       "result": "passed",
       "account": "Exact authorized CENTER study, two directed fixture pairs and both charts each. Prepared terminal, 3-TURN scoped read and projection line, exact reload and authority adverse. Separately verified Atlas layer and keyboard/return.",
       "evidence": {
-        "commit": "51bad7c07ca277bb32a72f68d106f31aed4c0d5b",
+        "commit": "d5a3f980d833d7498ef9ea26c8099bcd8a17a28d",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/qualification.json"
       }
     },
@@ -319,7 +323,7 @@
       "result": "passed",
       "account": "Scoped verified Invariants, unchanged guard eligibility, retained nineteen operative rows, source-authority and privacy safeguards.",
       "evidence": {
-        "commit": "51bad7c07ca277bb32a72f68d106f31aed4c0d5b",
+        "commit": "d5a3f980d833d7498ef9ea26c8099bcd8a17a28d",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/qualification.json"
       }
     }
