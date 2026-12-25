@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Incoming Human Appointmenting · CR-234
+
+[Inspectioning-er Mobs · CR-234 Receiving Return](inspectioning-er-mobs-receiving-cr234.md) · SIX receives the exact Fourth Atlas appointment. Scoped changed CR-233 terminal replay and separate Plating verification are in scope.
+
+
 ## Independent Entering Return · CR-233
 
 [Inspectioning-er Mobs · CR-233 Entering Worked Return](inspectioning-er-mobs-cr233-independent-entering-worked-return.md) · Raw prior endpoint agrees with the appointed terminal criterion at existing tolerance. Exact pending Screen → one ordinary Selectioning → receiving FIVE remains unjoined. Separate twenty-face Motor Card inquiry filed.

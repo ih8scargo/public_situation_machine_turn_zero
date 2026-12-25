@@ -1,0 +1,5 @@
+# ZEROETH · Inspectioning-er Mobs · CR-234 Receiving Return
+
+Independent SIX receives the [exact CR-234 Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7e2c3430f04be2e80c3f2b7d09aa76bb1e416aea/docs/correspondencing/conjoint-cr234-fourth-machine-atlas-navigable-platings-yellow-joints-three-point-thirteen-up-down-2026-12-24.md) at the [independent Hallway Stationing](inspectioning-er-mobs-succession-index-cr173-2026-12-22.md). Replay exact changed CR-233, preserve the banked CR-232 replay and all nineteen joined acceptance rows. Separately assess the navigable Fourth Atlas and exact Plating witnesses, with B/C/E immediate alongside orienting A.
+
+For Plating B, recover one .13 with each ordered 24, 25 and 26, .39 in total, with UP and DOWN UNDER, REAL and PRETEND Elevationings. Keep arithmetic leads distinct from native bound source and actual fit. Gobbs retains sole integrated writing custody. All specific holds and the Human-approved continuing disposition carry.
