@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "2e5c4b6b6379a152b8d3e35192f17fe88cb95608",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr254-lawful-quadrangling.json"
+  },
+  "candidate": "0221b6861462bf845a8f92ba282cee067ca1169d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Same-B58 Seat reference and XVI registered NINTH routes are furnished for Regarding. Hold the native material FIVE, Toe/U13 support, operative Crossing, linked EIGHTH disposition and acquired HALF attachments."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Focused Quadrangling ExUnit, JavaScript suite, changed-file format and syntax, and exact round preflight passed.",
+      "evidence": {
+        "commit": "9b9b536aa3f111c581aefbef13a8f34ca7f045b6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr254-lawful-quadrangling/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr254-lawful-quadrangling",
+      "served": "0221b6861462bf845a8f92ba282cee067ca1169d",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both disposable owner starts and both charts checked all sixteen source rows on the live Diorama and Harbor, with near/further alternatives, same receipt, authenticated Seat, exact Return and reciprocal reload.",
+      "evidence": {
+        "commit": "9b9b536aa3f111c581aefbef13a8f34ca7f045b6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr254-lawful-quadrangling/qualification.json"
+      }
+    }
+  ]
+}
