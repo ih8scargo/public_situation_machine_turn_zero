@@ -1,3 +1,4 @@
+import {mountDimensional} from "./dimensional.js"
 import {apertureCourse, apertureIncidence, crossingPose, framingWitness, signedAperture, tableRegarding, turnAbout} from "./aperture.js"
 import {add, cabHit, cabRays, cross, dot, frame, look, projection, renderer, scale, scene, sectionDistance, sectionPlane, subtract, unit} from "./renderer.js"
 import {address, coordinate, registry} from "./sources.js"
@@ -77,13 +78,15 @@ function transition(current, command) {
 
 export const DioramaAtRest = {
   mounted() {
-    this.workshop = mount(this.el, (request, reply) => this.pushEvent("storybooking", request, reply))
+    this.workshop = this.el.dataset.dimensional
+      ? mountDimensional(this.el)
+      : mount(this.el, (request, reply) => this.pushEvent("storybooking", request, reply))
   },
   updated() {
-    this.workshop?.refreshFieldside()
+    this.workshop?.refreshFieldside?.()
   },
   reconnected() {
-    this.workshop?.sync()
+    this.workshop?.sync?.()
   },
   destroyed() {
     this.workshop?.destroy()

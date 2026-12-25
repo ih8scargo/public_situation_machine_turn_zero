@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   alias PublicSituationMachineTurnZero.Floatationing.{
     Commissioning90544,
     Diorama,
+    DimensionalRegarding,
     Storybooking,
     StorybookingStaging
   }
@@ -11,6 +12,18 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   alias PublicSituationMachineTurnZero.Workshop.{GeometryExploration, Lanterning}
 
   @impl true
+  def mount(%{"regard" => "dimension"}, %{"storybooking_id" => _}, socket) do
+    world = Diorama.build()
+
+    {:ok,
+     assign(socket,
+       page_title: "Dimensional Diorama",
+       dimensional: DimensionalRegarding.read(world),
+       build:
+         Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])[:build]
+     )}
+  end
+
   def mount(_params, %{"storybooking_id" => browser_id}, socket) do
     world = Diorama.build()
     registration = Storybooking.registration(world, Commissioning90544.witness())
@@ -42,6 +55,11 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   end
 
   @impl true
+  def handle_event("storybooking", _, %{assigns: %{dimensional: _}} = socket) do
+    {:reply, %{status: :held, reason: "Dimensional Regarding · no Storybooking operation."},
+     socket}
+  end
+
   def handle_event("storybooking", %{"action" => "sync"}, socket) do
     {:reply, %{status: :ok, state: Storybooking.read(socket.assigns.story)}, socket}
   end
@@ -77,6 +95,133 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   end
 
   @impl true
+  def render(%{dimensional: _} = assigns) do
+    ~H"""
+    <Layouts.app flash={@flash} active_locality={:appliance} show_navigation={false}>
+      <main
+        id="diorama-dimensional"
+        class="diorama dimensional"
+        phx-hook="DioramaAtRest"
+        phx-update="ignore"
+        data-dimensional={Jason.encode!(@dimensional)}
+        data-build={@build}
+      >
+        <header class="dimensional-heading">
+          <div>
+            <a href="/machine/at-rest">Machine at Rest</a>
+            <h1>Dimensional Diorama</h1>
+            <p>Resurfacing Table · Projectioning Crossing · RE-STEPPING Wall</p>
+          </div>
+          <strong>AT REST YELLOW</strong>
+        </header>
+        <div class="dimensional-grid">
+          <section class="dimensional-stage" aria-labelledby="dimensional-view-title">
+            <div class="dimensional-bar">
+              <h2 id="dimensional-view-title">Resurfacing Table</h2>
+              <div class="diorama-controls" aria-label="View">
+                <button type="button" data-view="overview" aria-pressed="true">Overview</button>
+                <button type="button" data-view="above" aria-pressed="false">Above</button>
+                <button type="button" data-view="across" aria-pressed="false">Over across</button>
+                <button type="button" data-view="section" aria-pressed="false">Through · section</button>
+                <button type="button" data-view="under" aria-pressed="false">Down under</button>
+              </div>
+            </div>
+            <div class="dimensional-canvas">
+              <canvas data-world aria-label="Dimensional native stock and source paths" role="img"></canvas>
+              <div class="dimensional-key" aria-hidden="true">
+                <span class="key-table">Table stock</span>
+                <span class="key-pivot">Pivot</span>
+                <span class="key-datum">Source reference</span>
+              </div>
+            </div>
+            <p data-view-note>
+              Table and bore in the fixed native World. All stock views use the same geometry.
+            </p>
+            <p data-render-error role="status" hidden>
+              Rendering is unavailable. The source dimensions and signed readings remain available.
+            </p>
+          </section>
+          <aside class="dimensional-controls" aria-label="Dimensional source controls">
+            <section>
+              <h2>Regard</h2>
+              <div class="dimensional-localities" aria-label="Source group">
+                <button type="button" data-layer="table" aria-pressed="true">Table and Platform</button>
+                <button type="button" data-layer="route" aria-pressed="false">COB and coiling course</button>
+                <button type="button" data-layer="wall" aria-pressed="false">Wall stock</button>
+                <button type="button" data-layer="footings" aria-pressed="false">Footing trials</button>
+              </div>
+            </section>
+            <section>
+              <h2>Table stock</h2>
+              <dl class="dimensional-dimensions">
+                <div>
+                  <dt>Outer radius</dt><dd data-table="radius"></dd>
+                </div>
+                <div>
+                  <dt>Bore radius</dt><dd data-table="bore"></dd>
+                </div>
+                <div>
+                  <dt>Thickness</dt><dd data-table="thickness"></dd>
+                </div>
+                <div>
+                  <dt>Stock limits</dt><dd data-table="limits"></dd>
+                </div>
+              </dl>
+              <p>Pivot occupies the bore region. Through-passage remains held.</p>
+            </section>
+            <section>
+              <h2>Signed RE-Referencing</h2>
+              <div class="dimensional-fields">
+                <label>From <select data-from></select></label>
+                <label>Toward <select data-toward></select></label>
+                <label>Chart
+                <select data-chart><option>A</option><option>B</option></select></label>
+              </div>
+              <button type="button" data-reference>Regard this relation</button>
+              <button type="button" data-return disabled>Return</button>
+              <output data-signed aria-live="polite"></output>
+            </section>
+          </aside>
+        </div>
+        <div class="dimensional-below">
+          <section>
+            <h2>Three .04 Platform offices</h2>
+            <dl>
+              <dt>WITHIN</dt><dd>Named enclosure and bounds still require a native match.</dd>
+              <dt>OVER ACROSS</dt><dd>
+                Signed endpoints on the appointed face still require a native match.
+              </dd>
+              <dt>FROM DOWN UNDER</dt><dd>
+                Signed offset, face normal and support still require a native match.
+              </dd>
+            </dl>
+            <p data-aperture></p>
+          </section>
+          <section>
+            <h2>SLEEPERING POTIONING</h2>
+            <p>
+              Prepared visual comparison of the two appointed Footing lights and the Bell indicator.
+            </p>
+            <div class="dimensional-lights" data-phase="before">
+              <span class="bug" aria-hidden="true"></span><span class="bug" aria-hidden="true"></span>
+              <span class="bell">Bell · visual</span>
+            </div>
+            <div class="diorama-controls">
+              <button type="button" data-condition="before" aria-pressed="true">Before</button>
+              <button type="button" data-condition="conditioned" aria-pressed="false">Conditioned</button>
+              <button type="button" data-condition="return" disabled>Return</button>
+            </div>
+            <output data-condition-status aria-live="polite"></output>
+            <p>
+              Native light and Ear Cupping/Bell binding remain held. Authorized source, presence, access and receipts carry.
+            </p>
+          </section>
+        </div>
+      </main>
+    </Layouts.app>
+    """
+  end
+
   def render(assigns) do
     assigns = assign(assigns, :lanterning, Lanterning.registry())
 
@@ -98,6 +243,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         <header class="diorama-heading">
           <p class="diorama-overline">Engineering Hall · Storybooking</p>
           <h1>Diorama at Rest</h1>
+          <a href="/workshop/diorama-at-rest?regard=dimension">Dimensional Regarding</a>
           <p>Standing FROM ZERO <span aria-hidden="true">·</span> Regarding only</p>
         </header>
 

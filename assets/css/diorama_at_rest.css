@@ -387,3 +387,45 @@ body:has(.diorama) {
   background: #dce9efbf;
   transform-origin: left center;
 }
+
+.dimensional { width: min(1320px, calc(100% - 2.5rem)); }
+.dimensional-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1.4rem; }
+.dimensional-heading a { color: #b4c9c7; }
+.dimensional-heading h1 { font: 500 clamp(2rem, 6vw, 4.4rem)/1.01 Georgia, serif; letter-spacing: -.045em; margin: .35rem 0; }
+.dimensional-heading p, .dimensional section > p { color: var(--muted); }
+.dimensional-heading strong { color: #f3c688; white-space: nowrap; font-size: .72rem; border: 1px solid #6b563d; padding: .45rem .6rem; border-radius: .35rem; }
+.dimensional-grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 2.2fr) minmax(17rem, 1fr); align-items: start; }
+.dimensional-stage, .dimensional-controls section, .dimensional-below > section { border: 1px solid var(--line); border-radius: .65rem; background: var(--panel); overflow: hidden; }
+.dimensional h2 { color: var(--ink); font-size: 1rem; font-weight: 720; }
+.dimensional-bar { padding: 1rem; display: grid; gap: .65rem; }
+.dimensional .diorama-controls { justify-content: flex-start; }
+.dimensional-canvas { position: relative; background: #0a1217; }
+.dimensional-canvas canvas { display: block; width: 100%; height: clamp(340px, 45vw, 540px); cursor: crosshair; touch-action: pan-y pinch-zoom; }
+.dimensional-key { position: absolute; left: .8rem; bottom: .75rem; display: flex; flex-wrap: wrap; gap: .65rem; pointer-events: none; }
+.dimensional-key span { display: inline-flex; gap: .4rem; align-items: center; padding: .22rem .4rem; border-radius: .3rem; background: #142128e8; font-size: .67rem; }
+.dimensional-key span::before { content: ""; width: .55rem; height: .55rem; border-radius: 2px; background: var(--key); }
+.key-table { --key: #c77e47; } .key-pivot { --key: #87c4b4; } .key-datum { --key: #f6d999; }
+.dimensional-stage > p { padding: .75rem 1rem; font-size: .82rem; margin: 0; }
+.dimensional-controls { display: grid; gap: .8rem; }
+.dimensional-controls section, .dimensional-below > section { padding: .9rem 1rem; }
+.dimensional-controls section > p, .dimensional-below p { margin-top: .65rem; font-size: .82rem; line-height: 1.45; }
+.dimensional-localities { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; margin-top: .65rem; }
+.dimensional-dimensions { margin: .6rem 0 0; font-size: .82rem; }
+.dimensional-dimensions > div { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); gap: .4rem; padding: .3rem 0; }
+.dimensional dt { color: #b8cbcb; font-weight: 700; }
+.dimensional dd { margin: 0; }
+.dimensional-fields { display: grid; gap: .45rem; margin: .65rem 0; }
+.dimensional-fields label { display: grid; grid-template-columns: 3.5rem minmax(0,1fr); align-items: center; font-size: .76rem; }
+.dimensional output { display: block; white-space: pre-line; overflow-wrap: anywhere; color: #c0d2d0; font: .76rem/1.53 ui-monospace, monospace; margin-top: .7rem; }
+.dimensional-below { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+.dimensional-below dl { display: grid; grid-template-columns: auto 1fr; gap: .4rem .8rem; margin-top: .65rem; font-size: .8rem; }
+.dimensional-lights { display: flex; align-items: center; gap: .85rem; margin: .9rem 0; min-height: 2.35rem; color: #ffe0a5; }
+.dimensional-lights .bug { flex: 0 0 auto; width: .85rem; height: .85rem; border-radius: 50%; background: #ffc773; box-shadow: 0 0 15px #ffae529e; }
+.dimensional-lights .bell { border: 1px solid #957343; padding: .18rem .45rem; border-radius: .3rem; }
+.dimensional-lights[data-phase="conditioned"] .bug { background: #a2804e; box-shadow: none; }
+.dimensional-lights[data-phase="conditioned"] .bell { color: #c5b99f; border-color: #665c4f; }
+@media (max-width: 850px) {
+  .dimensional { width: min(100% - 1rem, 1320px); }
+  .dimensional-grid, .dimensional-below { grid-template-columns: 1fr; }
+  .dimensional-heading { align-items: flex-start; }
+}
