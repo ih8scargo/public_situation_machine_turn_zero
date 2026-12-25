@@ -207,6 +207,7 @@
               |> Map.put("table", PublicSituationMachineTurnZero.Architecture.Computatorium.registration().optics.structural_table)
               |> Jason.encode!()
             }
+            data-tracking={Jason.encode!(PublicSituationMachineTurnZero.Architecture.RoundaboutPlan.read())}
             aria-label="ROUNDABOUT Gallery from NINTH"
             data-reference={Jason.encode!(PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.gallery_reference())}
             hidden
@@ -258,6 +259,18 @@
                 <div data-bug-rays></div>
                 <div data-plan-source></div>
               </details>
+            </div>
+            <div class="gallery-tracking">
+              <strong>ROUNDABOUT tracking · horizontal EX-TENT</strong>
+              <p id="roundabout-keys">Drag or use arrow keys. Hold Shift for fine tracking. Press Escape or choose Return to center.</p>
+              <canvas width="400" height="400" tabindex="0" data-tracking-pad aria-label="ROUNDABOUT tracking surface" aria-describedby="roundabout-keys"></canvas>
+              <div class="gallery-actions">
+                <button type="button" data-tracking-purchase="0">Regard Purchasing 1</button>
+                <button type="button" data-tracking-purchase="1">Regard Purchasing 2</button>
+                <button type="button" data-tracking-return>Return to center</button>
+              </div>
+              <p>Gold rim · Outer U in mint · Inner U in blue · U within U in purple · dotted equator. Purchasing points are prospective. Door positions use the surveyed compass.</p>
+              <output data-tracking-readout aria-live="off"></output>
             </div>
           </section>
           <details :if={@succession} id="at-rest-door-regard" class="at-rest-door-regard" hidden>

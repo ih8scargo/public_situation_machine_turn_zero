@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maximum EX-TENT · Fourth Machine Atlas</title>
+  <link rel="stylesheet" href="atlas.css">
+  <style>
+    .survey-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; }
+    .survey-controls label { display: grid; gap: .25rem; min-width: 0; }
+    .survey-controls select { max-width: min(35vw, 22rem); }
+    .survey-drawing { display: block; width: min(100%, 44rem); height: auto; background: #101d24; }
+    #branches { display: grid; gap: .65rem; padding-inline-start: 1.4rem; }
+    #branch-data, #row-detail { white-space: pre-wrap; overflow-wrap: anywhere; }
+    #related { display: flex; flex-wrap: wrap; gap: .65rem 1rem; }
+    @media (max-width: 40rem) { .survey-controls select { max-width: 75vw; } }
+  </style>
+</head>
+<body class="article">
+<main>
+  <header>
+    <a href="index.html#plate=a">Fourth Machine Atlas</a> ·
+    <a href="index.html#plate=b">Elevationing</a> ·
+    <a href="index.html#plate=d">Table and ROUNDABOUT</a>
+    <h1>What may I do through by the COB from here?</h1>
+    <p>CR-241 · AT REST YELLOW · Source survey</p>
+    <p id="coverage" role="status">Reading filed sources…</p>
+    <p><a href="extent.json">Machine-readable locality and branch evidence</a></p>
+  </header>
+  <article aria-labelledby="row-heading">
+    <div class="survey-controls">
+      <label>Locality <select id="locality"></select></label>
+      <label>Chart <select id="survey-chart"><option>A</option><option>B</option></select></label>
+      <label>Direction <select id="survey-direction"><option value="out">From first sample</option><option value="in">From far end toward HERE</option></select></label>
+      <label>Path <select id="branch"></select></label>
+    </div>
+    <h2 id="row-heading"></h2>
+    <p id="row-standing"></p>
+    <p id="row-stop"></p>
+    <nav id="related" aria-label="Related localities"></nav>
+    <figure>
+      <canvas width="700" height="275" class="survey-drawing" id="trace" aria-label="Plan and elevation of selected source path" role="img"></canvas>
+      <figcaption>Horizontal X/Z plan and X/Y elevation in native World axes. Chart coordinates are reported below.</figcaption>
+    </figure>
+    <p><button type="button" id="step">Advance one sample</button> <button type="button" id="reset">Return to first sample in this direction</button></p>
+    <output id="sample" aria-live="polite"></output>
+    <pre id="branch-data"></pre>
+    <details><summary>Filed path components</summary><ol id="branches"></ol></details>
+    <details><summary>Source particulars</summary><pre id="row-detail"></pre></details>
+  </article>
+  <article>
+    <h2>Whole Computatorium gauging</h2>
+    <p>Read Field-side support with Groundward HERE HERE, the Fold and Needle, the main Projectioning-er Thing and the COB. The small FOUR, Table reference, Gauge and ticks retain their own sources. Gauging depends on their engagement in the same occurrence.</p>
+    <ul>
+      <li><a href="#locality=groundward-zero">REAL REAL Groundward source</a> · <a href="#locality=here-square">HERE square</a> · <a href="#locality=fold">Fold</a></li>
+      <li><a href="#locality=rp-computer">REAL PRETEND</a> · <a href="#locality=pp-computer">PRETEND PRETEND</a> · <a href="#locality=main-projection">Main Projectioning-er Thing</a></li>
+      <li><a href="#locality=needle">Needle</a> · <a href="#locality=FOUR">FOUR</a> · <a href="#locality=table">Table</a> · <a href="#locality=cob">COB</a> · <a href="index.html#plate=f">Inherited Gauge and HALF sources</a></li>
+    </ul>
+    <p>The two owners’ independently authenticated occurrences and role order belong to the live Machine. The Atlas reads source coordinates in either chart. It carries no owner-local grant or TURN. Missing authorized and acquired maxima are listed as unknown. An inward trace reverses only a filed path. The Fashioning operation still requires its signed current grant and admitted far endpoint.</p>
+  </article>
+</main>
+<script type="module" src="extent-survey.mjs"></script>
+</body>
+</html>

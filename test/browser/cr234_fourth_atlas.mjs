@@ -26,6 +26,28 @@ try {
   assert.ok(Number(await page.locator("#diagram").getAttribute("data-projected")) > 10);
   if (process.env.PSM_ATLAS_SCREENSHOT) await page.screenshot({path: process.env.PSM_ATLAS_SCREENSHOT, fullPage: true});
 
+  const survey = await browser.newPage();
+  await survey.goto(base);
+  await survey.getByRole("link", {name: /Maximum EX-TENT survey/}).click();
+  await survey.locator("#coverage").getByText(/166 composition objects.*8 registered Doors.*2 registered Pocketings/).waitFor();
+  await survey.locator("#locality").selectOption("Purchasing crossing");
+  await survey.locator("#row-heading").getByText(/Prospective Purchasings/).waitFor();
+  const forward = await survey.locator("#sample").textContent();
+  await survey.locator("#survey-direction").selectOption("in");
+  await survey.waitForFunction(() => location.hash.includes("direction=in"));
+  assert.notEqual(await survey.locator("#sample").textContent(), forward);
+  await survey.locator("#step").click();
+  await survey.locator("#sample").getByText(/Sample 2 \/ 2/).waitFor();
+  await survey.locator("#survey-chart").selectOption("B");
+  await survey.locator("#sample").getByText(/Sample 1 \/ 2 · B/).waitFor();
+  const surveyLocation = survey.url();
+  await survey.reload();
+  assert.equal(survey.url(), surveyLocation);
+  await survey.locator("#sample").getByText(/Sample 1 \/ 2 · B/).waitFor();
+  await survey.locator("#locality").selectOption("RE-STEP-Wall-FOUR");
+  await survey.locator("#branch-data").getByText(/Endpoint chord 1\.600000000/).waitFor();
+  await survey.close();
+
   await page.getByRole("link", {name: /Elevation & the .13 course/}).click();
   await includes("h1", /\.13 Relationing/);
   await includes("#stages", /24.*25.*26/s);

@@ -119,35 +119,27 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
 
   def geometry_inputs(state), do: Map.take(state, [:door, :pins, :travel, :projection?])
 
-  def model(%{door: door, pins: pins, travel: travel, projection?: projection?}) do
-    old = C.model(%{C.new() | door: door})
+  def tracking_reference do
+    %{three: table, one: seat} = C.model(C.new())
+    tracking_reference(table, seat)
+  end
 
-    inherited =
-      Enum.filter(old.parts, fn p ->
-        p.group in ~w(metal aperture sources) or
-          p.id in ~w(cb:monitor cb:glass cb:stage-door cb:wedge-A cb:wedge-B cb:standing-material cb:yt-pipe cb:ground-side cb:field-side cb:HERE cb:standing-circle)
-      end)
+  defp native_gauge(gauge) do
+    Enum.map(gauge.points, fn point ->
+      {:ok, native} = M.transform(point, "motor-to-steeling-u13-v1")
+      native
+    end)
+  end
 
-    get = fn id -> C.selected(old, id) end
-    table = old.three
-    seat = old.one
+  defp tracking_reference(table, seat) do
     eye = M.add(seat, [0, 0.63, 0])
     forward = M.unit(M.sub(table, eye))
     across = M.unit(M.cross([0, 1, 0], forward))
     plane = M.unit(M.cross(across, forward))
     four = M.add(table, forward)
-    gauge6 = Enum.find(M.gauges(), &(&1.axis == "x" and &1.label == 6))
-    five = M.add(table, M.scale(forward, gauge6.radius))
-
-    native = fn gauge ->
-      Enum.map(gauge.points, fn p ->
-        {:ok, q} = M.transform(p, "motor-to-steeling-u13-v1")
-        q
-      end)
-    end
 
     gauge4 = Enum.find(M.gauges(), &(&1.axis == "x" and &1.label == 4))
-    quarter = native.(gauge4)
+    quarter = native_gauge(gauge4)
 
     on_u = fn [_, y, z], hand ->
       M.add(table, M.add(M.scale(across, hand * z), M.scale(forward, y)))
@@ -171,6 +163,56 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
       M.sub(four, M.scale(within_dir, within_len / 2)),
       M.add(four, M.scale(within_dir, within_len / 2))
     ]
+
+    %{
+      three: table,
+      four: four,
+      eye: eye,
+      forward: forward,
+      across: across,
+      plane: plane,
+      outer_source: outer_source,
+      outer_points: outer_points,
+      inner: inner,
+      gauge4: gauge4,
+      quarter: quarter,
+      within_points: within_points,
+      within_dir: within_dir,
+      within_len: within_len
+    }
+  end
+
+  def model(%{door: door, pins: pins, travel: travel, projection?: projection?}) do
+    old = C.model(%{C.new() | door: door})
+
+    inherited =
+      Enum.filter(old.parts, fn p ->
+        p.group in ~w(metal aperture sources) or
+          p.id in ~w(cb:monitor cb:glass cb:stage-door cb:wedge-A cb:wedge-B cb:standing-material cb:yt-pipe cb:ground-side cb:field-side cb:HERE cb:standing-circle)
+      end)
+
+    get = fn id -> C.selected(old, id) end
+    table = old.three
+    seat = old.one
+
+    %{
+      four: four,
+      eye: eye,
+      forward: forward,
+      across: across,
+      plane: plane,
+      outer_source: outer_source,
+      outer_points: outer_points,
+      inner: inner,
+      gauge4: gauge4,
+      quarter: quarter,
+      within_points: within_points,
+      within_dir: within_dir,
+      within_len: within_len
+    } = tracking_reference(table, seat)
+
+    gauge6 = Enum.find(M.gauges(), &(&1.axis == "x" and &1.label == 6))
+    five = M.add(table, M.scale(forward, gauge6.radius))
 
     ribbon = RoomRibbon.model(table, four)
     bar = G.sweep([@minimum, @maximum], 0.08, 0.04) |> Map.fetch!(:cells) |> hd()
@@ -291,11 +333,10 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
         [3.25 + M.dot(q, f.tangent), 2.4 + M.dot(q, f.u), -1.04]
       end)
 
-    gauge6 = Enum.find(M.gauges(), &(&1.axis == "x" and &1.label == 6))
     center = M.scale(M.add(@minimum, @maximum), 0.5)
 
     central_arc =
-      Enum.map(native.(gauge6), fn [_, y, z] ->
+      Enum.map(native_gauge(gauge6), fn [_, y, z] ->
         M.add(center, M.add(M.scale(across, z), M.scale(forward, y)))
       end)
 

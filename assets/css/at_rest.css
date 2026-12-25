@@ -757,3 +757,15 @@
   margin-block: .65rem;
 }
 #at-rest-gallery-plan [data-material-cross] { color: #ffe0a1; overflow-wrap: anywhere; }
+
+.gallery-tracking { flex: 1 1 19rem; min-inline-size: 0; }
+.gallery-tracking canvas {
+  display: block;
+  inline-size: min(100%, 25rem);
+  block-size: auto;
+  margin-block: .5rem;
+  border-radius: 50%;
+  background: #142731;
+  touch-action: none;
+}
+.gallery-tracking output { display: block; white-space: pre-line; overflow-wrap: anywhere; }

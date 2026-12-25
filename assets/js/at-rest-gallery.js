@@ -1,3 +1,4 @@
+import {RoundaboutTracking} from "./at-rest-tracking-plan.mjs"
 import {lantern, describeBug, across} from "./at-rest-bars.js"
 import {registerDoors, position, monitorPoint, collarFrame} from "./at-rest-gallery-plan.mjs"
 
@@ -18,6 +19,7 @@ export class GalleryPlan {
     this.body = JSON.parse(panel.dataset.body)
     this.ring = find("[data-ring]")
     this.side = find("[data-chart]")
+    this.tracking = new RoundaboutTracking(app, panel, this.side)
     this.bugs = this.rows.map(row=>lantern(row,this.body.table,this.monitor.center))
     for (const control of [this.ring,this.side]) app.listen(control,"change",()=>this.draw())
     this.range = find("input")
@@ -92,16 +94,20 @@ export class GalleryPlan {
       this.stop()
       this.key = key
       this.index = 0
+      this.tracking.returnToCenter()
       this.range.value = 0
     }
     this.panel.hidden = !context || context.standing.identity !== "recognized" ||
       Boolean(reciprocalNinth) || !this.app.element("native-iii").open ||
       (selected !== "ninth-perch" && !["seated","within","rooming"].includes(native.phase))
-    if (this.panel.hidden) this.stop()
-    else this.draw()
+    if (this.panel.hidden) {
+      this.stop()
+      this.tracking.returnToCenter()
+    } else this.draw()
   }
 
   draw() {
+    this.tracking.draw()
     const t = this.range.valueAsNumber / 100
     const {native, selected, things} = this.app
     this.rows.forEach((row,i) => {
