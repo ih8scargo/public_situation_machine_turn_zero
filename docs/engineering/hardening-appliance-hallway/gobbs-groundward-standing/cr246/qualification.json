@@ -1,0 +1,529 @@
+{
+  "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+  "baseline": "810280d6dd2ff6c66c370dc23eaeeead1dd9505d",
+  "appointments": {
+    "CR-245": "da5799f2c79dff8b4e6d47ffa304b8cb5ba941ff",
+    "CR-246": "5fd8218803b586b043dd3097dfc563d6633264ea"
+  },
+  "changedPaths": [
+    "assets/css/diorama_at_rest.css",
+    "assets/js/workshop/floatationing/dimensional.js",
+    "assets/js/workshop/floatationing/dimensional_renderer.js",
+    "assets/js/workshop/floatationing/diorama.js",
+    "assets/js/workshop/floatationing/pivot_contacts.js",
+    "assets/js/workshop/floatationing/renderer.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr246-pivot-contacts/entry.json",
+    "docs/architecture/inspectioning/machine-atlas/fourth/plates/b.html",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr246-pivot-contacts.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr246/receiving.md",
+    "lib/public_situation_machine_turn_zero/floatationing/throughing_section.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/diorama_at_rest_live.ex",
+    "scripts/cr246-contact-clip.mjs",
+    "test/browser/cr224_staged_advance.mjs",
+    "test/browser/diorama_at_rest.mjs",
+    "test/public_situation_machine_turn_zero/floatationing/throughing_section_test.exs"
+  ],
+  "ordinaryRoute": "/machine/at-rest",
+  "workshopRoute": "/workshop/diorama-at-rest?regard=dimension",
+  "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+  "browserCheck": "test/browser/cr224_staged_advance.mjs",
+  "ownerScope": "Two synthetic authenticated owner pairs and opposite receiving charts. Public synthetic contact packet through current owner-local NINTH scope.",
+  "nativeGeometry": "lib/public_situation_machine_turn_zero/floatationing/throughing_section.ex",
+  "ordinaryConnected": [
+    {
+      "chart": "B",
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "purchaseSection": {
+        "faces": 2,
+        "separation": 0.020000000000000483,
+        "structuralGap": 0.005411961001461838,
+        "electedFace": null,
+        "orderedToes": null
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      }
+    },
+    {
+      "chart": "A",
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "purchaseSection": {
+        "faces": 2,
+        "separation": 0.020000000000000483,
+        "structuralGap": 0.0054119610014619415,
+        "electedFace": null,
+        "orderedToes": null
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      }
+    }
+  ],
+  "frameReference": [
+    "Two distinct native contact faces",
+    "both receiving charts and owners",
+    "exact prior source Return from each face",
+    "wrong chart, wrong face, stale revision, foreign owner, duplicate regard, absent and retired prior refused"
+  ],
+  "workshop": {
+    "build": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+    "results": [
+      {
+        "input": "keyboard",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      },
+      {
+        "input": "touch",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      }
+    ]
+  },
+  "media": {
+    "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+    "worldRevision": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+    "frameProducerSha256": "10f7a37bb796d5591685cf773a061614f40d5c0410750e1c7513539be78e93f3",
+    "chart": "A",
+    "authorization": "Explicit local export of the public synthetic Workshop source. No live capture.",
+    "clip": {
+      "file": "paired-pivot-contacts.mp4",
+      "sha256": "db33ee532d827d493a45d7a001f18cf3166e7c8113727fc29fda9ebcf6bd8af0",
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "frames": 144,
+      "seconds": 6,
+      "frameRate": "24/1",
+      "timeBase": "1/12288",
+      "width": 1200,
+      "height": 676
+    },
+    "contacts": [
+      {
+        "frame": 36,
+        "timeSeconds": 1.5,
+        "file": "lower-contact.png",
+        "sha256": "b09853ecedacd4e03dbd7b923492251690889c0dbb30410e4368bfad709b03de",
+        "normal": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "id": "lower",
+        "source": "dbcc3c5eb8bd8433cb06aab47e651ff2e8a9d29f",
+        "direction": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "standing": "Detached PRETEND first contact",
+        "extent": 0.14000000000000012,
+        "charts": {
+          "A": {
+            "reverse": [
+              [
+                6.2,
+                2.94,
+                -2
+              ],
+              [
+                6.2,
+                2.8,
+                -2
+              ]
+            ],
+            "forward": [
+              [
+                6.2,
+                2.8,
+                -2
+              ],
+              [
+                6.2,
+                2.94,
+                -2
+              ]
+            ],
+            "inverse": 0,
+            "delta": [
+              0,
+              0.14000000000000012,
+              0
+            ],
+            "reciprocal_delta": [
+              0,
+              -0.14000000000000012,
+              0
+            ]
+          },
+          "B": {
+            "reverse": [
+              [
+                9.2,
+                3.0199999999999996,
+                -2.54
+              ],
+              [
+                9.2,
+                3.0199999999999996,
+                -2.4
+              ]
+            ],
+            "forward": [
+              [
+                9.2,
+                3.0199999999999996,
+                -2.4
+              ],
+              [
+                9.2,
+                3.0199999999999996,
+                -2.54
+              ]
+            ],
+            "inverse": 8.881784197001252e-16,
+            "delta": [
+              0,
+              0,
+              -0.14000000000000012
+            ],
+            "reciprocal_delta": [
+              0,
+              0,
+              0.14000000000000012
+            ]
+          }
+        },
+        "face": "cb:pivot-three/face/4",
+        "stock_hash": "eee0fe5f0f866174458756b5b9acb568c0ec19210640c89dd24084ae1f3ab8ee"
+      },
+      {
+        "frame": 108,
+        "timeSeconds": 4.5,
+        "file": "upper-contact.png",
+        "sha256": "94df507b5df8bd9cda160a0a447f212585c0ba4a9244ee9aca231c04f5ee2053",
+        "normal": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "id": "upper",
+        "source": "3a83bdd22c5d1c8c3e12137a46e65b7612d0ee7b",
+        "direction": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "standing": "Detached PRETEND first contact",
+        "extent": 0.020000000000000018,
+        "charts": {
+          "A": {
+            "reverse": [
+              [
+                6.2,
+                3.06,
+                -2
+              ],
+              [
+                6.2,
+                3.08,
+                -2
+              ]
+            ],
+            "forward": [
+              [
+                6.2,
+                3.08,
+                -2
+              ],
+              [
+                6.2,
+                3.06,
+                -2
+              ]
+            ],
+            "inverse": 0,
+            "delta": [
+              0,
+              -0.020000000000000018,
+              0
+            ],
+            "reciprocal_delta": [
+              0,
+              0.020000000000000018,
+              0
+            ]
+          },
+          "B": {
+            "reverse": [
+              [
+                9.2,
+                3.0199999999999996,
+                -2.66
+              ],
+              [
+                9.2,
+                3.0199999999999996,
+                -2.68
+              ]
+            ],
+            "forward": [
+              [
+                9.2,
+                3.0199999999999996,
+                -2.68
+              ],
+              [
+                9.2,
+                3.0199999999999996,
+                -2.66
+              ]
+            ],
+            "inverse": 8.881784197001252e-16,
+            "delta": [
+              0,
+              0,
+              0.020000000000000018
+            ],
+            "reciprocal_delta": [
+              0,
+              0,
+              -0.020000000000000018
+            ]
+          }
+        },
+        "face": "cb:pivot-three/face/3",
+        "stock_hash": "eee0fe5f0f866174458756b5b9acb568c0ec19210640c89dd24084ae1f3ab8ee"
+      }
+    ],
+    "separateInteriorPoint": {
+      "legacy": {
+        "rejected": "Same point in A and B. No material segment or direction.",
+        "candidate": "8e6518d381e0ac4343a382659db36ba70d119fd3"
+      },
+      "native": [
+        6.2,
+        3,
+        -2
+      ],
+      "inverse": 9.930136612989092e-16,
+      "charts": {
+        "A": [
+          6.2,
+          3,
+          -2
+        ],
+        "B": [
+          9.2,
+          3.0199999999999996,
+          -2.6
+        ]
+      }
+    },
+    "mountedMaximum": null
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "carriedJoinedRows": 19,
+  "fullJavaScript": {
+    "command": "node --test test/js/*.mjs",
+    "tests": 336,
+    "failures": 0
+  },
+  "fullExUnit": {
+    "candidate": "db018a4ab1259ef2d24d96806e548d6afb8e1d71",
+    "completedAtReadback": true,
+    "tests": 831,
+    "failures": 3,
+    "skipped": 1,
+    "observedFailures": [
+      "test all appointments bind unchanged ROOM, source letters and profile, preserve TC bodies and render independently of Regarding (PublicSituationMachineTurnZero.OpeningSliceProjectionTest)",
+      "test one compact reservation passes where a resolved unit cannot, then resolves with no acquisition (PublicSituationMachineTurnZero.OpeningSliceProjectionTest)",
+      "test retained base keeps Doorway presentation exact and follows signed base inputs (PublicSituationMachineTurnZero.RoomFromHereTest)"
+    ]
+  },
+  "fullExUnitFinalFollowup": "unexecuted",
+  "liveHandoffReadback": "542092500430f7db4d4d95106a5fdeafbe75b6f1",
+  "isolatedRoomRun": {
+    "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+    "completedAtReadback": false,
+    "tests": null,
+    "failures": null,
+    "skipped": 0,
+    "observedFailures": [
+      "test retained base keeps Doorway presentation exact and follows signed base inputs (PublicSituationMachineTurnZero.RoomFromHereTest)"
+    ],
+    "account": "Opening compact reservation passed. ROOM retained base still exceeded the original timeout."
+  },
+  "isolatedOpeningTimeoutRetread": {
+    "candidate": "db018a4ab1259ef2d24d96806e548d6afb8e1d71",
+    "command": "mix test --max-cases 1 test/public_situation_machine_turn_zero/opening_slice_projection_test.exs:99",
+    "account": "The formerly timed-out assertion passed alone in 39.5 seconds at the original 60-second limit."
+  },
+  "targetedExUnit": {
+    "tests": 19,
+    "failures": 0,
+    "account": "Native Diorama, typed Throughing, SeventhReference and SteeringAccount."
+  },
+  "archive": {
+    "firstChange": "360edfd33db7f1275988b66e945b93be943d3b2b",
+    "restoredBlobFrom": "e8a7afeb5cb48b0079e15a6548f9fd2ab045748b",
+    "priorDigest": "217297eb354e49c4cec2524ca065645f0d11aebd7c988daee857751edf26ea53",
+    "account": "The historical renderer SHA-256 958accf7c9915bc5b77f6d77b485eb58f3076b8f5908da6f904a1743ab83af24 was restored at its allow-listed path. The unchanged inventory and actual signed Steering and SeventhReference snapshots passed."
+  },
+  "aperture": {
+    "legacyPointer": {
+      "test": "test/browser/diorama_at_rest.mjs",
+      "result": "failed",
+      "candidate": "db018a4ab1259ef2d24d96806e548d6afb8e1d71",
+      "expected": "cb:glass/face/0",
+      "observed": "cb:monitor/face/0",
+      "account": "The historic bearing is exterior from the CAB reference. Exact finite stock intersections report Monitor faces 0 and 1 only. A separate named face read does not alter the ray."
+    },
+    "namedSource": {
+      "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+      "legacyHarnessResult": "readiness timeout",
+      "connectedScopedRead": {
+        "glass": "cb:glass/face/0",
+        "sweepWhileDragging": null,
+        "assistance": {
+          "address": "rail/assistance-aperture",
+          "card": "assistance/this-extent",
+          "preview": true,
+          "appointment": null,
+          "confirmation": null,
+          "exercise": null,
+          "scope": "Preview only",
+          "availability": "YELLOW · Table receiver, constitutional station and signed authored interval not appointed"
+        }
+      },
+      "check": "DIORAMA_APERTURE=1 DIORAMA_GLASS_SOURCE=1 node test/browser/diorama_at_rest.mjs"
+    }
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "19 focused ExUnit, 336 JS, local Workshop dimension in keyboard/touch, seven interactive and seven printable Platings. Synthetic MP4 timed and decoded with two designated, source-pinned frames. Separate full-suite and aperture adverse outcomes carry."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected NINTH and B58 with both owner directions and charts. Paired signed read and exact prior view from each frame. Current source admission, face/chart/revision and duplicate, withdrawn and missing-prior refusals. No changed receiving material TURN."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent changed-candidate exact replay and separately governed Evaluationings remain due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No deployed executable or owner preview. Hosted mandatory Invariants is a separate document/source readback."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The historical renderer SHA-256 958accf7c9915bc5b77f6d77b485eb58f3076b8f5908da6f904a1743ab83af24 was restored at its allow-listed path. The unchanged inventory and actual signed Steering and SeventhReference snapshots passed."
+    }
+  }
+}
