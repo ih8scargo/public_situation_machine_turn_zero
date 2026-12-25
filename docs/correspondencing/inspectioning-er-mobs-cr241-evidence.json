@@ -1,0 +1,888 @@
+{
+  "executable": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+  "primary_seal": "66d1862a44c2d5bcbc5a1a405a89448694f3a6de",
+  "read_only_seal": "bfac9092a3458c4922bad89d873525357a0371b2",
+  "independent_authenticated_fixture_observations": [
+    {
+      "direction": "A→B",
+      "initial_chart": "B",
+      "receiver_material_turn": 0,
+      "clip_return": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "four_wedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      },
+      "interim_strings": [
+        {
+          "chart": "A",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        },
+        {
+          "chart": "B",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        }
+      ],
+      "turn_cells": {
+        "receiving": [
+          {
+            "index": 0,
+            "standing": "current",
+            "acquired_by_view": false
+          },
+          {
+            "index": 1,
+            "standing": "prepared",
+            "acquired_by_view": false
+          },
+          {
+            "index": 2,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          }
+        ],
+        "furnishing": [
+          {
+            "index": 0,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          },
+          {
+            "index": 1,
+            "standing": "current",
+            "acquired_by_view": false
+          },
+          {
+            "index": 2,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          }
+        ]
+      }
+    },
+    {
+      "direction": "B→A",
+      "initial_chart": "A",
+      "receiver_material_turn": 0,
+      "clip_return": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "four_wedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      },
+      "interim_strings": [
+        {
+          "chart": "A",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        },
+        {
+          "chart": "B",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        }
+      ],
+      "turn_cells": {
+        "receiving": [
+          {
+            "index": 0,
+            "standing": "current",
+            "acquired_by_view": false
+          },
+          {
+            "index": 1,
+            "standing": "prepared",
+            "acquired_by_view": false
+          },
+          {
+            "index": 2,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          }
+        ],
+        "furnishing": [
+          {
+            "index": 0,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          },
+          {
+            "index": 1,
+            "standing": "current",
+            "acquired_by_view": false
+          },
+          {
+            "index": 2,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          }
+        ]
+      }
+    }
+  ],
+  "registered_geometry_and_rehearsal": {
+    "rim_radius": 1.5,
+    "outer_plan_radius": 1.6286305870065005,
+    "lower_midpoint": [
+      4.955397764677949,
+      2.5229649792029303,
+      -2.3482007451073503
+    ],
+    "table_three": [
+      6,
+      3,
+      -2
+    ],
+    "roundabout_center": [
+      6.0,
+      3.0199999999999996,
+      -2.0000000000000004
+    ],
+    "roundabout_anchor": [
+      6.045454545454546,
+      3.0199999999999996,
+      -2.0000000000000004
+    ],
+    "sectors": 32,
+    "lower_midpoint_to_table": 1.2000000000000002,
+    "lower_midpoint_to_four": 2.2,
+    "outer_width": 2.3999999999999986,
+    "outer_depth": 2.3999999999999995,
+    "outer_plan_width": 2.3999999999999986,
+    "outer_plan_depth": 2.202214875013915,
+    "beyond_rim": 0.12863058700650054,
+    "native_diagonal": 1.6970562748477138,
+    "projected_diagonal": 1.291341322449979,
+    "native_angle": 44.999999999999986,
+    "projected_angle": 21.679264802516165,
+    "inner_radius": 1.0,
+    "outer_end_to_end": {
+      "chord": 2.399999999999998,
+      "developed": 7.1999999999999975,
+      "signed_vertical": 0.0
+    },
+    "ribbon": {
+      "chord": 4.085902593063129,
+      "developed": 30.697738470980465,
+      "signed_vertical": -2.25
+    },
+    "wall_lines": [],
+    "chart_inverse_maximums": {
+      "A": 0.0,
+      "B": 9.155133597044475e-16
+    },
+    "far_start_rehearsal": 1.0,
+    "return_rehearsal": 0.0,
+    "selected_material_unchanged": true,
+    "source_first_door": "gallery-door:1",
+    "limits": {
+      "new_trackpad_qualified": false,
+      "source_scope": "prospective_rehearsal"
+    }
+  },
+  "registered_re_step_wall_source": {
+    "width": 1.6,
+    "source": "RE-STEP-Wall-FOUR",
+    "face": [
+      [
+        -0.8,
+        -1,
+        0.55
+      ],
+      [
+        0.8,
+        -1,
+        0.55
+      ],
+      [
+        0.8,
+        1,
+        0.55
+      ],
+      [
+        -0.8,
+        1,
+        0.55
+      ]
+    ],
+    "elevation": 2.0,
+    "diagonal": 2.5612496949731396
+  },
+  "scoped_rooming_branches": {
+    "scope": "detached_surveyed_stock",
+    "door_comparisons": [
+      {
+        "id": "ROOMING/01",
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "charts": {
+          "A": {
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "toward": [
+              5.321871897609963,
+              1.63,
+              -1.1002866292282119
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -0.678128102390037,
+              -1.3900000000000001,
+              0.8997133707717881
+            ],
+            "reciprocal": [
+              0.678128102390037,
+              1.3900000000000001,
+              -0.8997133707717881
+            ]
+          },
+          "B": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "toward": [
+              8.321871897609963,
+              3.9197133707717877,
+              -1.23
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -0.678128102390037,
+              0.8997133707717881,
+              1.3900000000000001
+            ],
+            "reciprocal": [
+              0.678128102390037,
+              -0.8997133707717881,
+              -1.3900000000000001
+            ]
+          }
+        },
+        "threshold": [
+          5.321871897609963,
+          1.63,
+          -1.1002866292282119
+        ],
+        "signed_vertical": -1.3900000000000001,
+        "chord": 1.7892573523103505,
+        "horizontal_chord": 1.1266507323907644,
+        "phases": [
+          "regarding",
+          "selectioning",
+          "clasping",
+          "re-seated",
+          "regarding"
+        ],
+        "authority_maximum": null,
+        "acquired_extent": null,
+        "finite_support": null
+      },
+      {
+        "id": "ROOMING/02",
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "charts": {
+          "A": {
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "toward": [
+              3.948683298050514,
+              1.63,
+              -0.15395010584845892
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -2.051316701949486,
+              -1.3900000000000001,
+              1.846049894151541
+            ],
+            "reciprocal": [
+              2.051316701949486,
+              1.3900000000000001,
+              -1.846049894151541
+            ]
+          },
+          "B": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "toward": [
+              6.948683298050514,
+              4.866049894151541,
+              -1.23
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -2.051316701949486,
+              1.846049894151541,
+              1.3900000000000001
+            ],
+            "reciprocal": [
+              2.051316701949486,
+              -1.846049894151541,
+              -1.3900000000000001
+            ]
+          }
+        },
+        "threshold": [
+          3.948683298050514,
+          1.63,
+          -0.15395010584845892
+        ],
+        "signed_vertical": -1.3900000000000001,
+        "chord": 3.0899677058820263,
+        "horizontal_chord": 2.759673970488875,
+        "phases": [
+          "regarding",
+          "selectioning",
+          "clasping",
+          "re-seated",
+          "regarding"
+        ],
+        "authority_maximum": null,
+        "acquired_extent": null,
+        "finite_support": null
+      },
+      {
+        "id": "ROOMING/03",
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "charts": {
+          "A": {
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "toward": [
+              1.543071206464104,
+              1.63,
+              -0.37752817163538666
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -4.456928793535896,
+              -1.3900000000000001,
+              1.6224718283646133
+            ],
+            "reciprocal": [
+              4.456928793535896,
+              1.3900000000000001,
+              -1.6224718283646133
+            ]
+          },
+          "B": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "toward": [
+              4.543071206464104,
+              4.642471828364613,
+              -1.23
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -4.456928793535896,
+              1.6224718283646133,
+              1.3900000000000001
+            ],
+            "reciprocal": [
+              4.456928793535896,
+              -1.6224718283646133,
+              -1.3900000000000001
+            ]
+          }
+        },
+        "threshold": [
+          1.543071206464104,
+          1.63,
+          -0.37752817163538666
+        ],
+        "signed_vertical": -1.3900000000000001,
+        "chord": 4.9425427772034665,
+        "horizontal_chord": 4.743061153357202,
+        "phases": [
+          "regarding",
+          "selectioning",
+          "clasping",
+          "re-seated",
+          "regarding"
+        ],
+        "authority_maximum": null,
+        "acquired_extent": null,
+        "finite_support": null
+      },
+      {
+        "id": "ROOMING/04",
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "charts": {
+          "A": {
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "toward": [
+              0.05825797292723944,
+              1.63,
+              -2.411651594585448
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -5.941742027072761,
+              -1.3900000000000001,
+              -0.411651594585448
+            ],
+            "reciprocal": [
+              5.941742027072761,
+              1.3900000000000001,
+              0.411651594585448
+            ]
+          },
+          "B": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "toward": [
+              3.0582579729272394,
+              2.6083484054145516,
+              -1.23
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -5.941742027072761,
+              -0.411651594585448,
+              1.3900000000000001
+            ],
+            "reciprocal": [
+              5.941742027072761,
+              0.411651594585448,
+              -1.3900000000000001
+            ]
+          }
+        },
+        "threshold": [
+          0.05825797292723944,
+          1.63,
+          -2.411651594585448
+        ],
+        "signed_vertical": -1.3900000000000001,
+        "chord": 6.116032648016805,
+        "horizontal_chord": 5.955984834736189,
+        "phases": [
+          "regarding",
+          "selectioning",
+          "clasping",
+          "re-seated",
+          "regarding"
+        ],
+        "authority_maximum": null,
+        "acquired_extent": null,
+        "finite_support": null
+      },
+      {
+        "id": "ROOMING/05",
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "charts": {
+          "A": {
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "toward": [
+              1.2562854188427106,
+              1.63,
+              -5.441200413620205
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -4.743714581157289,
+              -1.3900000000000001,
+              -3.441200413620205
+            ],
+            "reciprocal": [
+              4.743714581157289,
+              1.3900000000000001,
+              3.441200413620205
+            ]
+          },
+          "B": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "toward": [
+              4.256285418842711,
+              -0.42120041362020544,
+              -1.23
+            ],
+            "inverse_residual": 2.220446049250313e-16,
+            "directed": [
+              -4.743714581157289,
+              -3.441200413620205,
+              1.3900000000000001
+            ],
+            "reciprocal": [
+              4.743714581157289,
+              3.441200413620205,
+              -1.3900000000000001
+            ]
+          }
+        },
+        "threshold": [
+          1.2562854188427106,
+          1.63,
+          -5.441200413620205
+        ],
+        "signed_vertical": -1.3900000000000001,
+        "chord": 6.023021526956727,
+        "horizontal_chord": 5.860434140418621,
+        "phases": [
+          "regarding",
+          "selectioning",
+          "clasping",
+          "re-seated",
+          "regarding"
+        ],
+        "authority_maximum": null,
+        "acquired_extent": null,
+        "finite_support": null
+      },
+      {
+        "id": "ROOMING/06",
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "charts": {
+          "A": {
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "toward": [
+              4.181757895737503,
+              1.63,
+              -5.757435090054173
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -1.818242104262497,
+              -1.3900000000000001,
+              -3.757435090054173
+            ],
+            "reciprocal": [
+              1.818242104262497,
+              1.3900000000000001,
+              3.757435090054173
+            ]
+          },
+          "B": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "toward": [
+              7.181757895737503,
+              -0.7374350900541735,
+              -1.23
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -1.818242104262497,
+              -3.757435090054173,
+              1.3900000000000001
+            ],
+            "reciprocal": [
+              1.818242104262497,
+              3.757435090054173,
+              -1.3900000000000001
+            ]
+          }
+        },
+        "threshold": [
+          4.181757895737503,
+          1.63,
+          -5.757435090054173
+        ],
+        "signed_vertical": -1.3900000000000001,
+        "chord": 4.399593481866629,
+        "horizontal_chord": 4.17424517795533,
+        "phases": [
+          "regarding",
+          "selectioning",
+          "clasping",
+          "re-seated",
+          "regarding"
+        ],
+        "authority_maximum": null,
+        "acquired_extent": null,
+        "finite_support": null
+      },
+      {
+        "id": "ROOMING/07",
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "charts": {
+          "A": {
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "toward": [
+              5.530984463196322,
+              1.63,
+              -4.610626476579478
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -0.4690155368036777,
+              -1.3900000000000001,
+              -2.610626476579478
+            ],
+            "reciprocal": [
+              0.4690155368036777,
+              1.3900000000000001,
+              2.610626476579478
+            ]
+          },
+          "B": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "toward": [
+              8.530984463196322,
+              0.4093735234205216,
+              -1.23
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -0.4690155368036777,
+              -2.610626476579478,
+              1.3900000000000001
+            ],
+            "reciprocal": [
+              0.4690155368036777,
+              2.610626476579478,
+              -1.3900000000000001
+            ]
+          }
+        },
+        "threshold": [
+          5.530984463196322,
+          1.63,
+          -4.610626476579478
+        ],
+        "signed_vertical": -1.3900000000000001,
+        "chord": 2.9945694471795146,
+        "horizontal_chord": 2.6524226989642927,
+        "phases": [
+          "regarding",
+          "selectioning",
+          "clasping",
+          "re-seated",
+          "regarding"
+        ],
+        "authority_maximum": null,
+        "acquired_extent": null,
+        "finite_support": null
+      },
+      {
+        "id": "ROOMING/08",
+        "from": [
+          6,
+          3.02,
+          -2
+        ],
+        "charts": {
+          "A": {
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "toward": [
+              5.987679619403112,
+              1.63,
+              -2.7283927618724446
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -0.012320380596888114,
+              -1.3900000000000001,
+              -0.7283927618724446
+            ],
+            "reciprocal": [
+              0.012320380596888114,
+              1.3900000000000001,
+              0.7283927618724446
+            ]
+          },
+          "B": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "toward": [
+              8.987679619403112,
+              2.291607238127555,
+              -1.23
+            ],
+            "inverse_residual": 0.0,
+            "directed": [
+              -0.012320380596888114,
+              -0.7283927618724446,
+              1.3900000000000001
+            ],
+            "reciprocal": [
+              0.012320380596888114,
+              0.7283927618724446,
+              -1.3900000000000001
+            ]
+          }
+        },
+        "threshold": [
+          5.987679619403112,
+          1.63,
+          -2.7283927618724446
+        ],
+        "signed_vertical": -1.3900000000000001,
+        "chord": 1.5693335551520653,
+        "horizontal_chord": 0.7284969508009076,
+        "phases": [
+          "regarding",
+          "selectioning",
+          "clasping",
+          "re-seated",
+          "regarding"
+        ],
+        "authority_maximum": null,
+        "acquired_extent": null,
+        "finite_support": null
+      }
+    ],
+    "complete_owner_local_inventory": false,
+    "total_native_inventory": null
+  },
+  "verified_test_counts": {
+    "focused_exunit": 30,
+    "liveview_exunit": 3,
+    "liveview_exunit_failures": 0,
+    "liveview_initial_timeout": true,
+    "connected_directed_pairs": 2
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "limits": {
+    "authorized_fashioning_maxima": null,
+    "complete_native_inventory": false,
+    "roundabout_device_tracking": null,
+    "changed_ordinary_five": null
+  }
+}
