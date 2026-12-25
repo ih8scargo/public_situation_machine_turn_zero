@@ -1506,4 +1506,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-261
 
-- [Receiving Return](bill-xxii-janusite-atlas/cr261-xxv/receiving.md) · [B-first Closure and Glass Return](bill-xxii-janusite-atlas/cr261-xxv/source-return.md) · [Finite face appointment FOR Human](bill-xxii-janusite-atlas/cr261-xxv/face-appointment.md).
+- [Receiving Return](bill-xxii-janusite-atlas/cr261-xxv/receiving.md) · [B-first Closure and Glass Return · EYE BAR wording corrected](bill-xxii-janusite-atlas/cr261-xxv/source-return.md) · [Finite face appointment FOR Human](bill-xxii-janusite-atlas/cr261-xxv/face-appointment.md).
