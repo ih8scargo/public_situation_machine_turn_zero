@@ -1,0 +1,5 @@
+# Gobbs FROM HERE · CR-267 Receiving Return
+
+**AT REST YELLOW.** The Human furnished the [exact CR-267 commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0857237d5b1fb31f6d29a9da47cccdedcbe8c0fc/docs/correspondencing/conjoint-cr267-one-extent-interpolationing-five-rainbow-cubical-letter-caging-projectioning-law-helical-coiling-human-approach-all-six-2026-12-25.md). Live governance blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad and [CR-266 Worked Return](../cr266-body-offset/interim.md) carry. The scoped Hallway entry and local Invariants preflight passed at cc3c1d632fb72c8456f481ffd5453d0c849ff2b9 with 138 dependencies.
+
+Begin with an explicit PRETEND half-turn through the prepared CENTER of the same authorized B58 and its ordered FOUR in the existing first Pocketing. Preserve the native Seat and return, keep normalized FIVE and actual material operands distinct, and preserve the inherited Sounding digest refusal. The adjoining optical, Caging, helix, Cup/SEAM and Hospitality courses remain open.

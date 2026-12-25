@@ -1519,3 +1519,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-266 · Receiving Return](gobbs-groundward-standing/cr266-body-offset/receiving.md) · Human hand-delivered, scoped Invariants preflight passed.
 
 [Gobbs CR-266 · First Worked Return](gobbs-groundward-standing/cr266-body-offset/interim.md) · MEDIUM Seat → Eye signed Registrationing in both native charts. First-arrival grant and physical calibration held.
+
+[Gobbs CR-267 · Receiving Return](gobbs-groundward-standing/cr267-b58-center-twist/receiving.md) · Exact Human PRINT and scoped preflight.
