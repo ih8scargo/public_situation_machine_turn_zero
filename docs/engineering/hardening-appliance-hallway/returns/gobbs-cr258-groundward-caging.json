@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "facdc65ef368ab430f0d2afb4c2a5fdd80a3e9c1",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr258-groundward-caging.json"
+  },
+  "candidate": "1df410ad824e0347c47b0b97794d37fc75154579",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing Diorama serves the complete native cage census, signed reciprocal reading and reversible Groundward access. Keep fitted and supported interfaces, exact custody links, J1–J7 and all acquisition holds continuing."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "The source census ExUnit, JavaScript suite, local Invariants gate and round preflight passed. The native tests enumerate every directed address, sign, interior inverse and boundary.",
+      "evidence": {
+        "commit": "546d04e1a879346ca9592029cbd37edf66672ee1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr258-groundward-caging/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr258-groundward-caging",
+      "served": "1df410ad824e0347c47b0b97794d37fc75154579",
+      "check": "test/browser/cr258_cage_regarding.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact executable served by the isolated ordinary NINTH fixture. Both synthetic Holding starts exercised both charts, exact directed face, reciprocal and boundary, same-face Groundward source, exact rendered camera and NINTH Return, and foreign-source refusal. The private NINTH has no Clothespin mount.",
+      "evidence": {
+        "commit": "546d04e1a879346ca9592029cbd37edf66672ee1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr258-groundward-caging/qualification.json"
+      }
+    }
+  ]
+}
