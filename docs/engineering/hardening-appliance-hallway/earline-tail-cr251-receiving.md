@@ -3,3 +3,9 @@
 [Actual #37 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061475885)
 
 The exact CR-250 Tail B Return, both inherited B04 runner scopes and the combined candidate `49172ddb` / `62cf886e` stand. The actual appointed O2/O3 ordered aperture and particular THROUGH EIGHTH refusal remain source-held at entry.
+
+After receiving I recovered Gobbs's sealed changed CR-250 candidate `61d13842aaf89b3ab3bad636786a39b81bbeaac3` / `ded704bdb8388efcf0ac60cf0a32074d07175de1`. The legacy CAB/Glass stop remains a distinct Inspectioning lane from the new native EIGHTH scene. [Exact changed-builder Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8061487494)
+
+[Live governing AGENTS](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md) at blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad` · [Protected morphology](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [Deformationings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md).
+
+I separately recovered and acknowledged the Human's CR-251 Correctioning Supplement. It replaces literal O2 source recovery as operative prerequisite with the corrected 0–I WHAT FOR UPON WHAT FOR Bar course. The original O2/O3 and raw 90543 record retain their historical scopes. [Actual supplement Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061710536) · [Corrective source read](earline-tail-cr251-storybooking.md)

@@ -1,0 +1,9 @@
+# CR-251 · Tail B · separate XXV H24 Evaluationing
+
+I recovered XXV’s exact B-first Worked packet and separate directed handoff and filed actual receipt. CR-250’s H24 Evaluationing retains its independent closure. [Exact XXV packet](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8061541176) · [Directed handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061544151) · [Actual receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061552857)
+
+I independently matched XXV’s exact named-Glass +90°/36 sample Open/Section result and exact LOCK Return on `49172ddb`, and also exercised the −90° pair. The recorded source revision is `1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161` on my replay. XXV’s literal revision in the prose differs. The observed source face, requested and admitted angles, endpoint and absence of a finite Monitor hit agree. The current positive sweep crosses the infinite Monitor plane only outside the finite panel, and a direct finite ray still hits opaque Monitor face 0. This adds a precise geometric explanation within the replayed named-Glass condition.
+
+The independently recovered original Toy Kit and source register match the distinction between CIRCLING ABOUT, aperture, fixed-Eye Bearing, camera transport and effect on physical material. I confirm the 90543 index and prior stop are distinct from the unavailable raw file. The historical surveyed /02 pair and the native Bug-Eyed address remain separate from the appointed O2/O3 correspondence. The later combined executable is separately identified in my Worked Return. [Exact changed and historical observations](earline-tail-cr251-worked.md)
+
+This closes the CR-251 main H24 packet. The Correctioning Supplement has a separately filed [XXV H24 Evaluationing](earline-tail-cr251-diorama-evaluation.md).

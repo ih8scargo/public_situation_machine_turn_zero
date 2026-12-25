@@ -1,0 +1,645 @@
+{
+  "appointingPrint": "cc9d8a64660e2dbe768ba10fee46a89f750e2fe9",
+  "correctingPrint": "35e470f369f94cbd6a3df3c63757c05766fdaf50",
+  "legacyExecutable": "49172ddbf87dcb690cc34522599d74127d510d1d",
+  "cr250Successor": "61d13842aaf89b3ab3bad636786a39b81bbeaac3",
+  "cr251Executable": "20c496dc669be9e4877366da2d22ffb7c84ccd2b",
+  "cr251Seal": "026c8b5451bbc365ed145dfe12522aae59148c4a",
+  "historicalSource": {
+    "inventoryFound": true,
+    "rawExactPathHttp": 404,
+    "rawInCheckedReachableGitHistory": false,
+    "historicalO2O3Bound": false,
+    "literalO2OperativePrerequisite": false
+  },
+  "correctedSource": {
+    "sameOccurrenceToesBarReceiverAndLock": false,
+    "sameOccurrenceNearFarAndRefusal": false,
+    "scope": "source read only",
+    "supplementH24": {
+      "packet": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8061756150",
+      "receipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061768179",
+      "packetSha256": "655f8ed293926c6b739143ef53e0333a82864b30f5be719eead987d0c5d4c847",
+      "separateEvaluation": "earline-tail-cr251-diorama-evaluation.md"
+    }
+  },
+  "workshop": {
+    "retainedSource": "cb:glass/face/0",
+    "cab": {
+      "signedAngle": -0.2617993877991494,
+      "samples": 6,
+      "developed": 0.41693459445918846,
+      "reverse": true,
+      "mouse": true,
+      "touch": true,
+      "keyboard": true,
+      "exactCancel": true,
+      "exactReturn": true
+    },
+    "glass": {
+      "approach": 0.25,
+      "results": [
+        {
+          "section": "open",
+          "requested": 1.5707963267948966,
+          "angle": 1.5707963267948966,
+          "samples": 36,
+          "source": "cb:glass/face/0",
+          "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+          "obstruction": null,
+          "eye": [
+            1.2667827328037926,
+            1.7211712636108447,
+            -1.034
+          ],
+          "target": [
+            3,
+            2.4,
+            -1.034
+          ],
+          "authority": "Regarding only"
+        },
+        {
+          "section": "slice",
+          "requested": 1.5707963267948966,
+          "angle": 1.5707963267948966,
+          "samples": 36,
+          "source": "cb:glass/face/0",
+          "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+          "obstruction": null,
+          "eye": [
+            1.2667827328037926,
+            1.7211712636108447,
+            -1.034
+          ],
+          "target": [
+            3,
+            2.4,
+            -1.034
+          ],
+          "authority": "Regarding only"
+        },
+        {
+          "section": "open",
+          "requested": -1.5707963267948966,
+          "angle": -1.5707963267948966,
+          "samples": 36,
+          "source": "cb:glass/face/0",
+          "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+          "obstruction": null,
+          "eye": [
+            4.733217267196207,
+            1.7211712636108447,
+            -1.034
+          ],
+          "target": [
+            3,
+            2.4,
+            -1.034
+          ],
+          "authority": "Regarding only"
+        },
+        {
+          "section": "slice",
+          "requested": -1.5707963267948966,
+          "angle": -1.5707963267948966,
+          "samples": 36,
+          "source": "cb:glass/face/0",
+          "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+          "obstruction": null,
+          "eye": [
+            4.733217267196207,
+            1.7211712636108447,
+            -1.034
+          ],
+          "target": [
+            3,
+            2.4,
+            -1.034
+          ],
+          "authority": "Regarding only"
+        }
+      ],
+      "equalOpenAndSection": true,
+      "exactReturn": true,
+      "immutableWorld": true
+    }
+  },
+  "finiteMonitor": {
+    "scope": "Numerical replay of unchanged Monitor stock using actual preceding connected Glass sweep",
+    "eye": [
+      3,
+      1.7211712636108447,
+      -2.7672172671962074
+    ],
+    "face0": [
+      [
+        1.8,
+        1.5,
+        -1.01
+      ],
+      [
+        1.8,
+        3.3,
+        -1.01
+      ],
+      [
+        4.2,
+        3.3,
+        -1.01
+      ],
+      [
+        4.2,
+        1.5,
+        -1.01
+      ]
+    ],
+    "actualSweepSamples": 36,
+    "infinitePlaneOutsideFiniteFace": [
+      {
+        "sample": 36,
+        "infinitePlaneHit": [
+          1.266259050940861,
+          1.7211712636108447,
+          -1.01
+        ],
+        "finiteX": [
+          1.8,
+          4.2
+        ],
+        "finiteY": [
+          1.5,
+          3.3
+        ],
+        "inside": false
+      }
+    ],
+    "positiveOpaqueRay": {
+      "id": "cb:monitor/face/0",
+      "point": [
+        3,
+        2.4,
+        -1.01
+      ],
+      "distance": 0.9999999999999998,
+      "transparent": false,
+      "frame": {
+        "origin": [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "v": [
+          1,
+          0,
+          0
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ]
+      }
+    }
+  },
+  "cr250SuccessorOrdinary": [
+    {
+      "chart": "B",
+      "turn": 1,
+      "recipientMaterialTurn": 0,
+      "sameAfterReload": true,
+      "restepFraming": {
+        "entering": 0,
+        "acquired": 1,
+        "approaching": "unavailable",
+        "exactChartReturn": true,
+        "foldChord": null
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "pinchingWorkshop": {
+        "touchNinth": true,
+        "keyboardFive": true,
+        "bothCharts": true,
+        "priorReceipt": true,
+        "changedLine": true,
+        "independentPoint": true,
+        "invalidParameterRefused": true,
+        "reverse": true,
+        "exactReturn": true
+      },
+      "nativeAffordmentings": {
+        "sceneFraming": true,
+        "eighthOpaque": true,
+        "facets": 32,
+        "facet": "cb:yt-pipe/outer/28-29/2-3",
+        "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+        "pivot": 26,
+        "reciprocal": -26,
+        "exactReturn": true,
+        "pivotRead": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nSigned origin (5.191537, 3.005116, -3.153055) \u00b7 pivot axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Bearing (-0.73132, 0.891116, -2.769672) \u00b7 elected Bearing (-1.427551, 1.739476, -1.984016)\nAngle 26\u00b0 \u00b7 reciprocal -26\u00b0 \u00b7 inverse residual 6.28e-16\nFixed Seat (6, 2.02, -0.6)\nO2 \u2192 O3 \u00b7 first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held."
+      }
+    },
+    {
+      "chart": "A",
+      "turn": 1,
+      "recipientMaterialTurn": 0,
+      "sameAfterReload": true,
+      "restepFraming": {
+        "entering": 0,
+        "acquired": 1,
+        "approaching": "unavailable",
+        "exactChartReturn": true,
+        "foldChord": null
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "pinchingWorkshop": {
+        "touchNinth": true,
+        "keyboardFive": true,
+        "bothCharts": true,
+        "priorReceipt": true,
+        "changedLine": true,
+        "independentPoint": true,
+        "invalidParameterRefused": true,
+        "reverse": true,
+        "exactReturn": true
+      },
+      "nativeAffordmentings": {
+        "sceneFraming": true,
+        "eighthOpaque": true,
+        "facets": 32,
+        "facet": "cb:yt-pipe/outer/28-29/2-3",
+        "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+        "pivot": 26,
+        "reciprocal": -26,
+        "exactReturn": true,
+        "pivotRead": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nSigned origin (2.191537, 3.553055, -2.014884) \u00b7 pivot axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Bearing (-0.73132, 2.769672, 0.891116) \u00b7 elected Bearing (-1.427551, 1.984016, 1.739476)\nAngle 26\u00b0 \u00b7 reciprocal -26\u00b0 \u00b7 inverse residual 6.28e-16\nFixed Seat (3, 1, -3)\nO2 \u2192 O3 \u00b7 first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held."
+      }
+    }
+  ],
+  "cr251Ordinary": {
+    "localPort": 4376,
+    "runnerPortOnlyAdaptation": true,
+    "owners": [
+      {
+        "chart": "B",
+        "turn": 1,
+        "recipientMaterialTurn": 0,
+        "sameAfterReload": true,
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "ninthDiorama": {
+          "stationings": 24,
+          "chartRoundTrip": 9.930136612989092e-16,
+          "source": "cb:pivot-three",
+          "signedClearance": -0.019615705608065095,
+          "isolatedBoreMargin": 0.09362413427358118,
+          "exactPriorNinth": true,
+          "physicalMaximum": null
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "nativeAffordmentings": {
+          "sceneFraming": true,
+          "eighthOpaque": true,
+          "facets": 32,
+          "facet": "cb:yt-pipe/outer/28-29/2-3",
+          "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+          "pivot": 26,
+          "reciprocal": -26,
+          "exactReturn": true,
+          "pivotRead": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (6.619088, 1.265639, -1.169038) \u00b7 apparent approach 3\nOrbit 26\u00b0 \u00b7 reciprocal -26\u00b0 \u00b7 inverse residual 6.28e-16\nFixed-Eye Bearing (-0.47585, 0.579825, -0.661339) \u2192 (-0.615515, 0.455442, -0.643206) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 2.54e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\nO2 \u2192 O3 \u00b7 first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held."
+        },
+        "eighthLock": {
+          "currentSource": true,
+          "fixedEye": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (5.922857, 2.113999, -0.383383) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.297039, -0.923224) \u2192 (-0.399164, 0.15865, -0.903049) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 1.14e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\nO2 \u2192 O3 \u00b7 first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held.",
+          "detachedOrbit": true,
+          "nearFar": true,
+          "sectionOpen": true,
+          "touch": true,
+          "cancel": "Return",
+          "unchangedStanding": true,
+          "opening": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (5.922857, 2.113999, -0.383383) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.297039, -0.923224) \u2192 (-0.243773, 0.297039, -0.923224) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\nO2 \u2192 O3 \u00b7 first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held."
+        }
+      },
+      {
+        "chart": "A",
+        "turn": 1,
+        "recipientMaterialTurn": 0,
+        "sameAfterReload": true,
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "ninthDiorama": {
+          "stationings": 24,
+          "chartRoundTrip": 9.930136612989092e-16,
+          "source": "cb:pivot-three",
+          "signedClearance": -0.019615705608065095,
+          "isolatedBoreMargin": 0.09362413427358118,
+          "exactPriorNinth": true,
+          "physicalMaximum": null
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "nativeAffordmentings": {
+          "sceneFraming": true,
+          "eighthOpaque": true,
+          "facets": 32,
+          "facet": "cb:yt-pipe/outer/28-29/2-3",
+          "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+          "pivot": 26,
+          "reciprocal": -26,
+          "exactReturn": true,
+          "pivotRead": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (3.619088, 1.569038, -3.754361) \u00b7 apparent approach 3\nOrbit 26\u00b0 \u00b7 reciprocal -26\u00b0 \u00b7 inverse residual 6.28e-16\nFixed-Eye Bearing (-0.47585, 0.661339, 0.579825) \u2192 (-0.615515, 0.643206, 0.455442) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 2.54e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\nO2 \u2192 O3 \u00b7 first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held."
+        },
+        "eighthLock": {
+          "currentSource": true,
+          "fixedEye": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (2.922857, 0.783383, -2.906001) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.923224, 0.297039) \u2192 (-0.399164, 0.903049, 0.15865) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 1.14e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\nO2 \u2192 O3 \u00b7 first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held.",
+          "detachedOrbit": true,
+          "nearFar": true,
+          "sectionOpen": true,
+          "touch": true,
+          "cancel": "Escape",
+          "unchangedStanding": true,
+          "opening": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (2.922857, 0.783383, -2.906001) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.923224, 0.297039) \u2192 (-0.243773, 0.923224, 0.297039) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\nO2 \u2192 O3 \u00b7 first missing operand is the signed same-occurrence O2/O3-to-facet correspondence. Authorized EIGHTH Regarding stands. Passage remains held."
+        }
+      }
+    ]
+  },
+  "originalB04ChangedOrdinary": {
+    "test": "test/browser/cr250_b04_ordinary.mjs",
+    "exit": 0,
+    "owners": [
+      {
+        "chartOrder": [
+          "B",
+          "A"
+        ],
+        "wrongOwnerAndStaleRefused": true,
+        "priorTurn": 1,
+        "preparedThenElected": true,
+        "exactSavedPin": true,
+        "exactFramingReload": true,
+        "predecessorTerm": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+        "deliberateSweep": {
+          "turn": 2,
+          "refusal": null,
+          "exactSameCorners": true,
+          "replayRefused": true
+        }
+      },
+      {
+        "chartOrder": [
+          "A",
+          "B"
+        ],
+        "wrongOwnerAndStaleRefused": true,
+        "priorTurn": 1,
+        "preparedThenElected": true,
+        "exactSavedPin": true,
+        "exactFramingReload": true,
+        "predecessorTerm": "42de6bc020f5c94c7a519cd721cec18e4ec0543f443a1d82e54797e3827fa1a2",
+        "deliberateSweep": {
+          "turn": 2,
+          "refusal": null,
+          "exactSameCorners": true,
+          "replayRefused": true
+        }
+      }
+    ],
+    "authenticatedFrameReload": [
+      {
+        "chart": "B",
+        "nativeFrames": [
+          {
+            "turn": 0,
+            "selected": [
+              "framing",
+              "0"
+            ],
+            "signedChart": "A",
+            "comparison": true,
+            "exactLayerReturn": true
+          },
+          {
+            "turn": 1,
+            "selected": [
+              "framing",
+              "1"
+            ],
+            "signedChart": "A",
+            "comparison": true,
+            "exactLayerReturn": true
+          },
+          {
+            "turn": 2,
+            "selected": [
+              "framing",
+              "2"
+            ],
+            "signedChart": "A",
+            "comparison": true,
+            "exactLayerReturn": true
+          }
+        ],
+        "phases": [
+          "originating reference",
+          "retained historical",
+          "acquired \u00b7 current"
+        ],
+        "exactReturn": true,
+        "samePriorTerm": true,
+        "sourceBoundHistory": true,
+        "planeCorners": 4,
+        "successiveFrom": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "successorHead": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "pinToTail": {
+          "A": {
+            "chord": 0,
+            "direction": null
+          },
+          "B": {
+            "chord": 0,
+            "direction": null
+          }
+        },
+        "halfRefusal": "Ordered owner-local HALF attachments require a separate source binding.",
+        "retainedRoadChord": 3.318600685547896
+      },
+      {
+        "chart": "A",
+        "nativeFrames": [
+          {
+            "turn": 0,
+            "selected": [
+              "framing",
+              "0"
+            ],
+            "signedChart": "B",
+            "comparison": true,
+            "exactLayerReturn": true
+          },
+          {
+            "turn": 1,
+            "selected": [
+              "framing",
+              "1"
+            ],
+            "signedChart": "B",
+            "comparison": true,
+            "exactLayerReturn": true
+          },
+          {
+            "turn": 2,
+            "selected": [
+              "framing",
+              "2"
+            ],
+            "signedChart": "B",
+            "comparison": true,
+            "exactLayerReturn": true
+          }
+        ],
+        "phases": [
+          "originating reference",
+          "retained historical",
+          "acquired \u00b7 current"
+        ],
+        "exactReturn": true,
+        "samePriorTerm": true,
+        "sourceBoundHistory": true,
+        "planeCorners": 4,
+        "successiveFrom": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "successorHead": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "pinToTail": {
+          "A": {
+            "chord": 0,
+            "direction": null
+          },
+          "B": {
+            "chord": 0,
+            "direction": null
+          }
+        },
+        "halfRefusal": "Ordered owner-local HALF attachments require a separate source binding.",
+        "retainedRoadChord": 3.318600685547896
+      }
+    ]
+  },
+  "focusedTests": {
+    "on": "61d13842aaf89b3ab3bad636786a39b81bbeaac3",
+    "native": {
+      "passed": 13,
+      "failed": 0
+    },
+    "js": {
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "h24": {
+    "packet": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8061541176",
+    "receipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061552857",
+    "packetSha256": "0e5f9fd83344000fe42b2db1a4c517af566a7d8a6e14333246a46c491884deb0",
+    "separateEvaluation": "earline-tail-cr251-xxv-evaluation.md"
+  }
+}
