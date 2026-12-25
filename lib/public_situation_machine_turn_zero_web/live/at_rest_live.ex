@@ -1838,7 +1838,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                      params["here"],
                      params["across"]
                    ) do
-              Map.merge(read, %{status: :preview, comparison: comparison})
+              AtRestFivePocketing.place(read, comparison, chart)
             else
               _ -> %{status: :source_held}
             end

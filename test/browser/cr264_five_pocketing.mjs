@@ -58,16 +58,21 @@ async function verify(page, chart, index) {
       }, reply => resolve(reply.five_pocketing)))
       const own = await read({})
       const reciprocal = await read({chart: chart === "A" ? "B" : "A"})
+      const placed = await read({election: "preview", binding: own.binding, point: "fieldward_pair", here: 0.25, across: 0.5})
       const refused = await Promise.all([
         read({source: "foreign"}), read({revision: "stale"}), read({visibility: "public"}),
         read({chart: "C"}), read({election: "preview", binding: "foreign", point: "center", here: 0.25, across: 0.5}),
         read({election: "preview", binding: own.binding, point: "center", here: 0.6, across: 0.5})
       ])
-      return {own, reciprocal, refused}
+      return {own, reciprocal, placed, refused}
     }, chart)
     assert.equal(result.own.binding, result.reciprocal.binding)
     assert.deepEqual(result.own.pocket, result.reciprocal.pocket)
     assert.equal(result.own.cob.count, 1)
+    assert.equal(result.placed.status, "preview")
+    assert.notDeepEqual(result.placed.within.from, result.placed.within.toward)
+    assert.ok(result.placed.within.margin.every(value => value >= 0))
+    assert.equal(result.placed.within.actual_transform, null)
     assert.equal(result.own.cob.envelope, null)
     assert.equal(result.own.cob.support, null)
     assert.equal(result.own.b58, null)

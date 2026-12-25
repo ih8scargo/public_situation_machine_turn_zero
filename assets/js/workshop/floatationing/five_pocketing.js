@@ -70,7 +70,9 @@ export function mountFivePocketing(data, get, on, chart) {
       " · Seat " + point(read.seat.point) + " · " + read.phase + " · TURN " + read.turn +
       (read.b58 ? " · B58 " + read.b58.receipt + " · Screen CENTER " + point(read.b58.center) : " · B58 held") +
       (read.file?.revision ? " · File revision " + read.file.revision : " · File revision held") +
-      (preview ? " · FIVE endpoints " + point(read.comparison.here) + " / " + point(read.comparison.across) : "") +
+      (preview ? " · planar trial " + point(read.within.from) + " → " + point(read.within.toward) +
+        " · signed return " + point(read.within.inverse) + " · margin " + point(read.within.margin) +
+        " · FIVE endpoints " + point(read.comparison.here) + " / " + point(read.comparison.across) : "") +
       " · COB envelope, material contact and FIVE-to-Seat transform held. " + read.first_missing
   }
 

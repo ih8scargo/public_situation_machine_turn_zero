@@ -194,6 +194,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFivePocketing do
 
   def own(_, _, _, _, _), do: %{status: :source_held}
 
+  @doc "Project the selected normalized point onto the signed first Pocketing plane."
+  def place(%{pocket: %{id: pocket, room: door, address: [u, v]}} = read, comparison, chart)
+      when chart in ~w(A B) do
+    span = CardThreshold.source()["address"]["addressHalf"]
+    [x, y, _] = comparison.native
+    target = [u + x * span / 2, v + y * span]
+
+    with [%{"key" => ^pocket} = source | _] <- InauguralComingAboard.pockets(door),
+         %{} = section <- footprint(source, target, chart) do
+      Map.merge(read, %{
+        status: :preview,
+        comparison: comparison,
+        within: %{
+          source: section.source,
+          construction:
+            "At the first locative address, add normalized X × addressHalf/2 to U and Y × addressHalf to V. Depth remains in the normalized FIVE domain.",
+          from: read.cob.anchor,
+          toward: section.point,
+          address: target,
+          inverse: section.inverse,
+          margin: section.margin,
+          envelope: nil,
+          actual_transform: nil
+        }
+      })
+    else
+      _ ->
+        %{
+          status: :outside_footprint,
+          first_missing:
+            "The selected PRETEND address must lie within the signed first Pocketing boundary."
+        }
+    end
+  end
+
   defp footprint(source, [u, v] = address, chart) do
     span = CardThreshold.source()["address"]["addressHalf"]
 
