@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "a8b9d803a2163291375132e3176c836ae87ba9b9",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr235-manifold-readiness.json"
+  },
+  "candidate": "4bb1b7fc461a13d0d50bd06edee2c18e56f20fe7",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Comparison line, native framing and scoped TURN read extend the authorized CENTER study. Exact physical binding, ordinary furnishing and consequences remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "9 focused exact native, all 20 Card faces, whole ordered 24–28, source guards, deterministic Atlas generation and local Invariants.",
+      "evidence": {
+        "commit": "51bad7c07ca277bb32a72f68d106f31aed4c0d5b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr235-manifold-readiness",
+      "served": "4bb1b7fc461a13d0d50bd06edee2c18e56f20fe7",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact authorized CENTER study, two directed fixture pairs and both charts each. Prepared terminal, 3-TURN scoped read and projection line, exact reload and authority adverse. Separately verified Atlas layer and keyboard/return.",
+      "evidence": {
+        "commit": "51bad7c07ca277bb32a72f68d106f31aed4c0d5b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/qualification.json"
+      }
+    }
+  ]
+}
