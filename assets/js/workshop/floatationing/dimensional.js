@@ -27,7 +27,7 @@ export function mountDimensional(host, request) {
   const canvas = get("world")
   const controller = new AbortController()
   const on = (node, name, callback) => node.addEventListener(name, callback, {signal: controller.signal})
-  if (data.quadrangling) mountQuadrangling(data.quadrangling, get, on)
+  if (data.quadrangling) mountQuadrangling(data.quadrangling, data.conjoint_local, get, on)
   const datums = new Map(data.datums.map(datum => [datum.id, datum]))
   const through = data.throughing
   if (data.five_comparison) mountFiveComparison(get("five-comparison"), data.five_comparison, (chart, reply) => {
@@ -576,11 +576,15 @@ export function mountDimensional(host, request) {
   }}
 }
 
-function mountQuadrangling(data, get, on) {
+function mountQuadrangling(data, local, get, on) {
   const view = get("quadrangling-view")
   const chart = get("quadrangling-chart")
   const corner = get("quadrangling-corner")
   const back = get("quadrangling-return")
+  const owner = get("conjoint-owner")
+  const optical = get("conjoint-point")
+  const detail = get("conjoint-detail")
+  const toes = get("conjoint-toes")
   const output = get("quadrangling-read")
   const ctx = get("quadrangling-diagram").getContext("2d")
   let prior = null
@@ -589,18 +593,30 @@ function mountQuadrangling(data, get, on) {
     corner.add(new Option(`${row.address} · ${row.source} · corner ${row.corner}`, row.address))
   }
 
-  function draw(geometry) {
+  function draw(geometry, conjoint, purchasing, opticalPoint) {
     if (!ctx) return
     const [origin, right, , upper] = geometry.flat
     const u = scale(subtract(right, origin), 0.25)
     const v = scale(subtract(upper, origin), 0.25)
     const up = scale(subtract(geometry.two_cube[4], origin), 0.5)
-    const project = p => {
+    const oblique = p => {
       const local = subtract(p, origin)
-      return [
-        24 + 36 * dot(local, u) + 13 * dot(local, v),
-        123 - 16 * dot(local, v) - 26 * dot(local, up)
-      ]
+      return [dot(local, u) + 0.36 * dot(local, v), 0.45 * dot(local, v) + 0.72 * dot(local, up)]
+    }
+    const joined = view.value === "conjoint"
+    const domain = joined
+      ? [...geometry.circuit, ...geometry.two_cube, ...conjoint.crossing.corners,
+        ...(purchasing ? [...purchasing.corners, ...(purchasing.seat ? [purchasing.seat] : [])] : [])]
+      : []
+    const points = domain.map(oblique)
+    const bounds = axis => [Math.min(...points.map(p => p[axis])), Math.max(...points.map(p => p[axis]))]
+    const [x0, x1] = bounds(0)
+    const [y0, y1] = bounds(1)
+    const zoom = Math.min((ctx.canvas.width - 32) / (x1 - x0), (ctx.canvas.height - 32) / (y1 - y0))
+    const project = p => {
+      const [x, y] = oblique(p)
+      return joined ? [16 + (x - x0) * zoom, ctx.canvas.height - 16 - (y - y0) * zoom]
+        : [24 + 36 * x, 123 - 36 * y]
     }
     const line = (points, color, width) => {
       ctx.strokeStyle = color
@@ -612,7 +628,7 @@ function mountQuadrangling(data, get, on) {
     }
     ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height)
     line(geometry.circuit, "#607480", 2)
-    if (view.value === "cube") {
+    if (view.value === "cube" || joined) {
       const [a, b, c, d, e, f, g, h] = geometry.two_cube
       for (const path of [[a,b,c,d,a], [e,f,g,h,e], [a,e], [b,f], [c,g], [d,h]]) {
         line(path, "#287754", 2)
@@ -624,15 +640,77 @@ function mountQuadrangling(data, get, on) {
       line([first.from, first.toward, second.toward], "#237092", 2)
       if (view.value === "raised") line(geometry.raised_b.endpoints, "#b84c29", 3)
     }
+    if (joined) {
+      const [first, second] = geometry.ascending_b
+      const [other, rest] = geometry.descending_a
+      line([first.from, first.toward, second.toward], "#237092", 2)
+      line([other.from, other.toward, rest.toward], "#826095", 2)
+      const crossing = conjoint.crossing.corners
+      line([...crossing, crossing[0]], "#465769", 2)
+      if (purchasing) {
+        line([...purchasing.corners, purchasing.corners[0]], "#236b85", 2)
+        for (const [mark, color] of [[purchasing.center, "#236b85"], [purchasing.seat, "#574782"], [opticalPoint, "#b84c29"]]) {
+          if (!mark) continue
+          ctx.beginPath()
+          ctx.fillStyle = color
+          ctx.arc(...project(mark), 3.5, 0, 2 * Math.PI)
+          ctx.fill()
+        }
+      }
+    }
   }
 
   function read() {
-    const {geometry, regard, ground} = data[chart.value]
+    const {geometry, regard, ground, conjoint} = data[chart.value]
     const choice = corner.value === "" ? null : regard.choices[Number(corner.value)]
     const raised = geometry.raised_b
     const measure = cut => cut.point
       ? `${cut.status} · t=${format(cut.parameter)} · (${point(cut.point)}) · margins ${point(cut.margins)}`
       : cut.status
+    const joined = view.value === "conjoint"
+    const scoped = local?.[chart.value]
+    const receiving = owner.value === "receiving"
+    const purchasing = receiving ? scoped?.purchasing : null
+    const selectedTarget = purchasing?.targets.find(target => target.id === optical.value)
+    const visibleOwner = conjoint.owners.find(ship => ship.role === owner.value)
+    const choices = purchasing?.targets ?? []
+    if (optical.options.length !== choices.length + 1) {
+      optical.replaceChildren(new Option("Choose an address", ""),
+        ...choices.map(target => new Option(target.id === "center" ? "CENTER" : target.id, target.id)))
+    }
+    optical.disabled = !purchasing
+    for (const field of ["conjoint-owner-field", "conjoint-point-field", "conjoint-read"]) get(field).hidden = !joined
+    toes.replaceChildren(...conjoint.owners.flatMap(ship => ship.toes.map(toe => {
+      const item = document.createElement("li")
+      item.textContent = (ship.role === "receiving" ? "Receiving owner" : "Reciprocal owner") +
+        " · " + toe.office + " · HELD"
+      return item
+    })))
+    detail.textContent = [
+      "One Crossing · " + conjoint.crossing.source + " · opposite receiver HELD",
+      ...conjoint.square_offices,
+      "Native squares · " + conjoint.native_squares.map(square => square.id).join(" / "),
+      conjoint.folding.office + " · " + conjoint.folding.source + " · mounted support HELD",
+      "FOUR OVER ACROSS THREE · THREE OVER ACROSS FOUR",
+      conjoint.transverse.offices.join(" / "),
+      "135° real Return relation · 45° PRETENDING · actual U13 mount and Return HELD",
+      ...conjoint.transverse.phases,
+      "Retained cage comparison · " + conjoint.retained_cage.source + " · leading (" +
+        point(conjoint.retained_cage.leading) + ") · trailing (" + point(conjoint.retained_cage.trailing) + ")",
+      visibleOwner.toes[0].first_missing,
+      ...visibleOwner.halves.map(line => line.office + " · HELD · " + line.first_missing),
+      receiving && scoped?.acquired && scoped.acquired.source + " · " + scoped.acquired.disposition +
+        " · endpoints " + scoped.acquired.endpoints.map(point).join(" → "),
+      purchasing ? "Existing receiving B58 · " + purchasing.receipt + " · Screen " + purchasing.provenance.screen
+        : receiving ? "Receiving B58 unavailable here. Recover the existing receipt in the ordinary Harbor."
+          : "Reciprocal owner · open from that owner's own authenticated Harbor and existing B58.",
+      purchasing && "Retained FOUR and Observationing FIVE · " + purchasing.source + " · CENTER (" +
+        point(purchasing.center) + ") · inverse " + purchasing.inverse.toExponential(2),
+      purchasing?.seat && "Authenticated Seat occurrence " + purchasing.seat_occasion + " · (" + point(purchasing.seat) + ")",
+      selectedTarget && "Observationing address " + selectedTarget.id + " · (" + point(selectedTarget.point) + ")",
+      purchasing && "Material appointment HELD · " + purchasing.first_missing,
+      "Purchasing correspondence through Crossing · HELD · both actual material points and the qualified receiver required"
+    ].filter(Boolean).join("\n")
     const half = h => `${h.office} · (${point(h.from)}) → (${point(h.toward)})`
     const lines = [
       `${geometry.founding} · ${geometry.straight_sixth.office} · SIX EX-TENTS`,
@@ -650,19 +728,26 @@ function mountQuadrangling(data, get, on) {
     ]
     output.textContent = lines.filter(Boolean).join("\n")
     back.disabled = !prior
-    draw(geometry)
+    draw(geometry, conjoint, purchasing, selectedTarget?.point)
   }
 
-  on(corner, "change", () => {
-    if (corner.value !== "" && !prior) prior = {chart: chart.value, view: view.value}
-    if (corner.value === "" && prior) restore()
+  const elect = () => {
+    if ((corner.value !== "" || optical.value !== "") && !prior) {
+      prior = {chart: chart.value, view: view.value, owner: owner.value}
+    }
+    if (corner.value === "" && optical.value === "" && prior) restore()
     else read()
-  })
+  }
+  on(corner, "change", elect)
+  on(optical, "change", elect)
+  on(owner, "change", read)
   on(chart, "change", read)
   on(view, "change", read)
   function restore() {
     chart.value = prior.chart
     view.value = prior.view
+    owner.value = prior.owner
+    optical.value = ""
     prior = null
     corner.value = ""
     read()

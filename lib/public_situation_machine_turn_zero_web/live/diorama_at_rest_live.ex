@@ -174,11 +174,12 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             </div>
           </section>
           <details data-quadrangling>
-            <summary>Lawful Quadrangling and NINTH</summary>
+            <summary>Conjoint AT-REST Diorama · Quadrangling and NINTH</summary>
             <div class="dimensional-fields">
               <label>
                 Comparison
                 <select data-quadrangling-view>
+                  <option value="conjoint">Conjoint · both Tuple Ships</option>
                   <option value="flat">Flat FOUR</option>
                   <option value="raised">UP TWO · straight ascending B</option>
                   <option value="cube">TWO cube</option>
@@ -194,6 +195,17 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                   <option value="">Choose a corner</option>
                 </select>
               </label>
+              <label data-conjoint-owner-field>
+                Tuple Ship
+                <select data-conjoint-owner>
+                  <option value="receiving">Receiving owner</option>
+                  <option value="reciprocal">Reciprocal owner</option>
+                </select>
+              </label>
+              <label data-conjoint-point-field>
+                Observationing FIVE address
+                <select data-conjoint-point disabled><option value="">Choose an address</option></select>
+              </label>
               <button data-quadrangling-return type="button" disabled>Return from NINTH</button>
             </div>
             <canvas
@@ -201,9 +213,14 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               width="256"
               height="144"
               class="max-w-full"
-              aria-label="Registered FOUR plan, optional UP TWO comparison and TWO cube"
+              aria-label="One Crossing, signed FOUR plan, HALF comparisons and available receiving geometry"
               role="img"
             ></canvas>
+            <div data-conjoint-read class="my-2">
+              <h3>Toe Stitchings and HALF Lines</h3>
+              <ul data-conjoint-toes class="list-disc pl-4"></ul>
+              <output data-conjoint-detail class="block whitespace-pre-line" aria-live="polite"></output>
+            </div>
             <output data-quadrangling-read aria-live="polite" class="block whitespace-pre-line"></output>
           </details>
           <section data-throughing-panel hidden>

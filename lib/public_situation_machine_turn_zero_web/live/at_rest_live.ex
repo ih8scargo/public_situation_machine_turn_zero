@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestComingAboard,
     AtRestCenterThrough,
     AtRestConjoint,
+    AtRestConjointDiorama,
     AtRestFiniteRegistration,
     AtRestFurnishing,
     AtRestFramingRead,
@@ -1774,6 +1775,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
               })
             )
           end)
+
+      local = ninth_conjoint_sources(socket, source)
+      reading = Map.put(reading, :conjoint_local, local)
 
       {:noreply, assign(socket, ninth_diorama: reading, ninth_diorama_refusal: nil)}
     else
@@ -3887,6 +3891,35 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       _ -> socket
     end
+  end
+
+  defp ninth_conjoint_sources(socket, source) do
+    %{context: context, owner: owner, holding: holding, cards: cards} = socket.assigns
+
+    scope =
+      {owner, holding, source, context.scope, context.geometry_revision,
+       context.receiver_revision}
+
+    five =
+      with {^scope, packet, _stage, _reference} <- socket.assigns[:harbor_center],
+           {:ok, %{ordinary_five: five}} <-
+             Grounding.harbor_center_read(
+               owner,
+               holding,
+               Enum.take(context.receiver_revision, 3),
+               packet,
+               "read-five"
+             ) do
+        five
+      else
+        _ -> nil
+      end
+
+    AtRestConjointDiorama.authenticated(
+      cards,
+      %{owner: owner, holding: holding, context: context},
+      five
+    )
   end
 
   defp harbor_groundward_incidence(socket, clip, crossing, params) do

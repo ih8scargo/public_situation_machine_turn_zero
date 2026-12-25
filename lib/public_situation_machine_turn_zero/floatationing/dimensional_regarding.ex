@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
   @moduledoc "Read-only dimensional sources for the existing Diorama."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestConjointDiorama,
     AtRestHarbor,
     AtRestQuadrangling,
     AtRestScene,
@@ -88,7 +89,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
 
     %{
       digest: world.digest,
-      quadrangling: quadrangling(),
+      quadrangling: quadrangling(footings),
       throughing: ThroughingSection.read(world, table, pivot),
       stock: stock,
       datums: world_datums,
@@ -127,17 +128,26 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
     }
   end
 
-  defp quadrangling do
+  defp quadrangling(footings) do
     crossing = AtRestScene.projectioning_crossing()
     ground = Enum.find(CardRelationings.source()["squares"], &(&1["id"] == "grounded-HERE"))
 
     Map.new(~w(A B), fn chart ->
       manifold = ProjectioningManifold.crossing_regard(crossing, chart)
       origin = CardRelationings.point(ground["center"], chart)
+      geometry = AtRestQuadrangling.comparison(chart)
 
       {chart,
        %{
-         geometry: AtRestQuadrangling.comparison(chart),
+         geometry: geometry,
+         conjoint:
+           AtRestConjointDiorama.read(
+             chart,
+             crossing,
+             manifold.native_squares,
+             geometry,
+             footings
+           ),
          regard: AtRestQuadrangling.regarding(manifold, origin),
          ground: "lawful-relationings.json#/squares/grounded-HERE"
        }}

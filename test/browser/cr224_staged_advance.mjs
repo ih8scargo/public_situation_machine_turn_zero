@@ -368,7 +368,38 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.deepEqual(reciprocal.surface.center, readback.ordinary_five.retained_four.point)
   assert.deepEqual(reciprocal.surface.corners, readback.ordinary_five.retained_four.corners)
   assert.ok(reciprocal.surface.inverse < 1e-9)
-  return {chart, surfaces, sourceAbsent:true, singleFive:true, receivingReadVisible:true,
+
+  await pupil.press(pupil.page.locator("#regard-ninth-diorama"))
+  await diorama.waitFor()
+  const joined = JSON.parse(await diorama.getAttribute("data-dimensional"))
+  assert.equal(joined.quadrangling.A.conjoint.owners.flatMap(ship => ship.toes).length, 4)
+  assert.equal(joined.quadrangling.A.conjoint.half_offices.length, 2)
+  for (const side of ["A", "B"]) {
+    const mounted = joined.conjoint_local[side].purchasing
+    assert.ok(mounted, "the Diorama must revalidate the owner-local existing B58")
+    assert.equal(mounted.receipt, elected.receipt)
+    assert.equal(mounted.provenance.screen, elected.screen)
+    assert.equal(mounted.provenance.term, local.term)
+    assert.equal(mounted.material_point, null)
+    assert.equal(mounted.support, null)
+    assert.equal(mounted.targets.length, 5)
+  }
+  assert.deepEqual(joined.conjoint_local[opposite].purchasing.corners, reciprocal.surface.corners)
+  await pupil.press(quadrangling.locator("summary"))
+  const optical = quadrangling.locator("[data-conjoint-point]")
+  await optical.locator("option").nth(5).waitFor({state:"attached"})
+  assert.equal(await quadrangling.locator("[data-conjoint-toes] li").count(), 4)
+  await optical.selectOption("lower-left")
+  assert.match(await quadrangling.locator("[data-conjoint-detail]").textContent(),
+    /Observationing address lower-left.*Material appointment HELD/s)
+  await pupil.press(quadrangling.locator("[data-quadrangling-return]"))
+  assert.equal(await optical.inputValue(), "")
+  await quadrangling.locator("[data-conjoint-owner]").selectOption("reciprocal")
+  assert.equal(await optical.isDisabled(), true)
+  assert.doesNotMatch(await quadrangling.locator("[data-conjoint-detail]").textContent(), /Existing receiving B58/)
+  await pupil.press(pupil.page.locator("#return-ninth-diorama"))
+  await diorama.waitFor({state:"detached"})
+  return {chart, surfaces, conjointDiorama:true, sourceAbsent:true, singleFive:true, receivingReadVisible:true,
     fiveMounting:purchase.zero_i.purchasing_surface.five_mounting.phase, recipientTurn:elected.receiving_turn,
     observationingFive:{targets:observationing.targets.map(target => target.id),
       sameReceiptAndScreen:true, explicitTowardHere:true, exactOpticalReturn:true, inverse:observationing.surface.inverse,
