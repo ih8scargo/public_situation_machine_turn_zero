@@ -1,0 +1,173 @@
+{
+  "candidate": "bdd5815eda3a55a8360782f9206d3065b4f54c7a",
+  "baseline": "026c8b5451bbc365ed145dfe12522aae59148c4a",
+  "authority": "35e470f369f94cbd6a3df3c63757c05766fdaf50",
+  "sources": {
+    "two_zeroes": "8fd2bad802738b3b99d524530403bafee2b32706",
+    "corrected_zero_i": "b4ccae405cb47d6d9fcc8080404231d32e90d815",
+    "ordinary_bar": "1805ad3256e68b12e079c398c0d7383739afda73",
+    "native_reference": "NinthPerch.read/0 and AtRestOagRegarding.crossing_preview/3"
+  },
+  "native": {
+    "tests": 24,
+    "failures": 0
+  },
+  "javascript": {
+    "tests": 340,
+    "failures": 0
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "ordinary": {
+    "runner": "test/browser/cr224_staged_advance.mjs",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "observations": [
+      {
+        "chart": "B",
+        "zeroI": {
+          "scope": "receiving owner · signed FOUR and existing FIVE",
+          "bothCharts": true,
+          "fourthAndFifth": true,
+          "nearFar": 0.12,
+          "held": "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          "exactReturn": true
+        },
+        "eighthLock": {
+          "currentSource": true,
+          "fixedEye": "cb:yt-pipe/outer/28-29/2-3 · cb:yt-pipe · revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets · stations 28 → 29 · sectors 2 → 3 · chart B\nOrdered boundary (5.080761, 2.939239, -3.145) → (5.108261, 2.911739, -3.161109) → (5.299365, 3.068574, -3.161109) → (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) · orbit axis (0.77301, 0.634393, 0) · outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) · detached orbit Eye (5.922857, 2.113999, -0.383383) · apparent approach 3\nOrbit 0° · reciprocal 0° · inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.297039, -0.923224) → (-0.399164, 0.15865, -0.903049) · axis (-0.585687, 0.713662, 0.384262)\nBearing turn 12° · reciprocal -12° · inverse residual 1.14e-16\nOpen · opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\n0–I · first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held.",
+          "detachedOrbit": true,
+          "nearFar": true,
+          "sectionOpen": true,
+          "touch": true,
+          "cancel": "Return",
+          "unchangedStanding": true,
+          "opening": "cb:yt-pipe/outer/28-29/2-3 · cb:yt-pipe · revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets · stations 28 → 29 · sectors 2 → 3 · chart B\nOrdered boundary (5.080761, 2.939239, -3.145) → (5.108261, 2.911739, -3.161109) → (5.299365, 3.068574, -3.161109) → (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) · orbit axis (0.77301, 0.634393, 0) · outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) · detached orbit Eye (5.922857, 2.113999, -0.383383) · apparent approach 3\nOrbit 0° · reciprocal 0° · inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.297039, -0.923224) → (-0.243773, 0.297039, -0.923224) · axis (-0.585687, 0.713662, 0.384262)\nBearing turn 0° · reciprocal 0° · inverse residual 0.00e+0\nOpen · opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\n0–I · first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "recipientMaterialTurn": 0
+      },
+      {
+        "chart": "A",
+        "zeroI": {
+          "scope": "receiving owner · signed FOUR and existing FIVE",
+          "bothCharts": true,
+          "fourthAndFifth": true,
+          "nearFar": 0.12,
+          "held": "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          "exactReturn": true
+        },
+        "eighthLock": {
+          "currentSource": true,
+          "fixedEye": "cb:yt-pipe/outer/28-29/2-3 · cb:yt-pipe · revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets · stations 28 → 29 · sectors 2 → 3 · chart A\nOrdered boundary (2.080761, 3.545, -2.080761) → (2.108261, 3.561109, -2.108261) → (2.299365, 3.561109, -1.951426) → (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) · orbit axis (0.77301, 0, 0.634393) · outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) · detached orbit Eye (2.922857, 0.783383, -2.906001) · apparent approach 3\nOrbit 0° · reciprocal 0° · inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.923224, 0.297039) → (-0.399164, 0.903049, 0.15865) · axis (-0.585687, -0.384262, 0.713662)\nBearing turn 12° · reciprocal -12° · inverse residual 1.14e-16\nOpen · opaque stock retained.\nFixed Seat (3, 1, -3)\n0–I · first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held.",
+          "detachedOrbit": true,
+          "nearFar": true,
+          "sectionOpen": true,
+          "touch": true,
+          "cancel": "Escape",
+          "unchangedStanding": true,
+          "opening": "cb:yt-pipe/outer/28-29/2-3 · cb:yt-pipe · revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets · stations 28 → 29 · sectors 2 → 3 · chart A\nOrdered boundary (2.080761, 3.545, -2.080761) → (2.108261, 3.561109, -2.108261) → (2.299365, 3.561109, -1.951426) → (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) · orbit axis (0.77301, 0, 0.634393) · outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) · detached orbit Eye (2.922857, 0.783383, -2.906001) · apparent approach 3\nOrbit 0° · reciprocal 0° · inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.923224, 0.297039) → (-0.243773, 0.923224, 0.297039) · axis (-0.585687, -0.384262, 0.713662)\nBearing turn 0° · reciprocal 0° · inverse residual 0.00e+0\nOpen · opaque stock retained.\nFixed Seat (3, 1, -3)\n0–I · first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "recipientMaterialTurn": 0
+      }
+    ]
+  },
+  "held": {
+    "firstMissing": "Same-occurrence ordered four Toe placements and common U13 frame, then Bar receiver/LOCK and exact Aperture refusal.",
+    "historical": "CR-171 O2/O3 retains its exact scope. The original 90543 archive remains unverified and the literal O2 search is no longer an operative prerequisite.",
+    "priorAperture": "CR-250 Monitor-vs-Glass pointer and named-Glass opaque sweep remain separately held."
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "24 focused ExUnit, 340 JavaScript, all 7+7 Platings."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Corrected 0–I and finite Bars authorized through existing FOUR/FIVE, same Scope, receipt and TURN. Signed NINTH scene, explicit separate openings, unchanged EIGHTH view LOCK and exact Return in both signed charts and owner directions."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Historical O2, archived renderer, prior B04 documents and protected morphology untouched."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent exact supplemental replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted Invariants separate. No hosted appliance release or production fixture."
+    }
+  }
+}

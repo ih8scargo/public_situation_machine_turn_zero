@@ -1417,3 +1417,9 @@ Ordinary NINTH furnishes selected native TURN Framing and the individually rever
 [Receiving](gobbs-groundward-standing/cr251/receiving.md) · [Source correspondence](gobbs-groundward-standing/cr251/source-map.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr251-aperture/entry.json) · [Worked Return](gobbs-groundward-standing/cr251/interim.md) · [Exact qualification](gobbs-groundward-standing/cr251/qualification.json) · [Held seal](returns/gobbs-cr251-aperture.json).
 
 Ordinary NINTH admits the exact EIGHTH facet under a view LOCK. Fixed-Eye Bearing, detached orbit, Near/Far, visual Section and exact Return retain separately scoped authority. The raw original, O2 mapping and occupied passage retain their holds. AT REST YELLOW.
+
+## CR-251 correctioning supplement · 0–I through the WHAT FOR UPON WHAT FOR Bar
+
+[Receiving](gobbs-groundward-standing/cr251-zero-i/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr251-zero-i/entry.json) · [Worked Return](gobbs-groundward-standing/cr251-zero-i/interim.md) · [Exact qualification](gobbs-groundward-standing/cr251-zero-i/qualification.json) · [Held seal](returns/gobbs-cr251-zero-i.json).
+
+Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected temporary 0–I references, finite Bar read and separate Near/Far Apertures. The particular same-occurrence Toe/U, receiving LOCK and EIGHTH passage refusal link remain held. Historical O2 has its own scope. AT REST YELLOW.
