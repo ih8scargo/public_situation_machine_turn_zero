@@ -1470,6 +1470,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-259 · EARLINE FROM HERE · Head A.** [Independent entering Worked Return](earline-head-cr259-entering-worked.md) · [Separate CR-259 XXVI H24](earline-head-cr259-entering-worked.md#separate-cr-259-xxvi-h24-evaluationing) · [Separate CR-258 XXVI H24](earline-head-cr258-xxvi-evaluation.md).
 
-- **CR-261 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr261-receiving.md) · [Reciprocal Worked Return](earline-tail-cr261-worked.md) · [Separate XXV CR-259/260 H24](earline-tail-cr261-worked.md#separate-xxv-cr-259260-h24-evaluationing) · [Separate CR-261 XXV H24 Evaluationing](earline-tail-cr261-xxv-evaluation.md).
+- **CR-261 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr261-receiving.md) · [Reciprocal Worked Return](earline-tail-cr261-worked.md) · [Separate XXV CR-259/260 H24](earline-tail-cr261-worked.md#separate-xxv-cr-259260-h24-evaluationing) · [Separate CR-261 XXV H24 Evaluationing](earline-tail-cr261-xxv-evaluation.md) · [Human correction · EYE BAR FOR REGARDING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/eaeb592e36b6b417b351fd7b161939d528dd1401/docs/correspondencing/cr261-human-morphology-correction-eye-bar-for-regarding-2026-12-25.md).
 
 - **CR-261 · EARLINE FROM HERE · Head A.** [Independent entering Worked Return and directed-face comparison](earline-head-cr261-entering-worked.md).
