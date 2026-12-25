@@ -1,0 +1,21 @@
+{
+  "candidate": "66ba25c821b96876b8d54663e527b908ed69d7cb",
+  "seal": "92bfa038f8c09392c457c91e657b85e0ac3171fb",
+  "authoringProbe": {
+    "scope": "In-memory Card Motor at registered own working Table; no authenticated receiver action",
+    "phases": ["before", "first_nonempty", "revision"],
+    "square": [0, 1, 1],
+    "markCounts": [0, 23, 31],
+    "seatTurn": [0, 0, 0],
+    "signedFour": [null, null, null],
+    "firstHead": [null, null, null],
+    "acquiredCourse": [null, null, null]
+  },
+  "nativeFocused": [
+    {"suites": ["head_tail_registration", "clasped_passage", "ribbon_section"], "seed": 250447, "passed": 8, "failures": 0},
+    {"suites": ["card_motor"], "seed": 531067, "passed": 6, "failures": 0}
+  ],
+  "four": "Prior local two-owner/both-chart signed witness banked; fresh accepted Hailing is prepared with elected_joint=false",
+  "glass": "SAME SIDE for this appointed pair and cb:glass; archived sign measurements preserved; actual Table-centered COB and common binding nil",
+  "joinedOrdinary": "Open: current ordered YT/Door and Head/Tail must bind retained Screen and current ordered grant before attributing changed FIVE"
+}
