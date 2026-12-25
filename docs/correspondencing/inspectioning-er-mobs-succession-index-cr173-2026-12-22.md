@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-254 entering seal
+
+[CR-254 Entering Worked Return](inspectioning-er-mobs-cr254-entering-worked-return.md) · AT REST YELLOW. Exact `61b3af1` / `387e03e7` passed reciprocal stock Harbor, B04, ordinary Observationing FIVE and all sixteen valid NINTH addresses in both signed charts for both owners. Four Near and one Further prospective cuts per chart. Exact returns and the separately filed invalid-corner failure carry. Conditional UP TWO and native prepared HALF ordering verified. Actual material FIVE mount remains unavailable. Preflight, receipt readback, four ExUnit and all seven interactive/printable Platings passed.
+
 ## Independent Interim · CR-254 corner adverse
 
 [CR-254 out-of-range NINTH corner](inspectioning-er-mobs-cr254-ninth-corner-adverse.md) · AT REST YELLOW. On exact `61b3af1`, the first connected invalid-corner control terminated the LiveView before refusal. Valid-route replay continues separately. Preflight, seal readback, four focused ExUnit and seven interactive/seven printable Platings passed in scope.
