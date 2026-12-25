@@ -1444,4 +1444,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-236
 
-- [Receiving](bill-xxii-janusite-atlas/cr236-xxv/receiving.md).
+- [Receiving](bill-xxii-janusite-atlas/cr236-xxv/receiving.md) · [Exact B-first readiness, clip and Atlas test applicability Return](bill-xxii-janusite-atlas/cr236-xxv/source-return.md).
