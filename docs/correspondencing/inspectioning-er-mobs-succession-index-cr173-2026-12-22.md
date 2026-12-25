@@ -28,6 +28,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Traversaling Seat special report](inspectioning-er-mobs-cr244-traversaling-seat-special-report.md) · ZEROETH · AT REST YELLOW. November/December workshop and Motor Card antecedents, exact CR-243 dependency and consumer inventory, local capture limits and printable plan for separate video-production and opt-in conferencing workshops. Gobbs retains integrated Engineering writing. Existing holds carry.
 
 
+## Independent Worked Return · CR-244 · paired Throughing and Traversaling Seat
+
+[Independent CR-244 Worked Return](inspectioning-er-mobs-cr244-worked-return.md) · AT REST YELLOW. Entering build and changed seal evaluated separately. The changed paired section gives two chart expressions of one point as the ends of a Line. Pivot refusal remains independently reproduced. The signed historical Steering resource mismatch carries. Both appointments and all consequential holds carry.
+
+
 ## Independent source Return · Square Axle and Table-bore passage
 
 [Square Axle and Table-bore inspection](inspectioning-er-mobs-square-axle-bore-source-return.md) · AT REST YELLOW. The reciprocal joint is registered for qualification. The historical square gauge clears when centered. The offset Line trial intersects native pivot stock. First missing witness is the ordered supported section through the actual opening to a named receiving face, signed in both charts. All holds carry, including CR-210 before Invariants preflight.
