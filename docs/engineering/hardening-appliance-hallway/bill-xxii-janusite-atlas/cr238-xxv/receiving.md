@@ -1,0 +1,7 @@
+# CR-238 · Bill Green XXV · Receiving Return
+
+**ZEROETH · #36 · B-first Closure TOWARD HERE · AT REST YELLOW.** Received the exact Human PRINT 39c4cbfa8e4a625baac0fe3500f4a3114422ef72. Preserve common CENTER and the prepared angular differentiation, independently recover TF Electioning toward FT as phase-qualified evidence, and verify current scope in both owner directions and signed charts. [ZEROETH #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8052239422)
+
+Live AGENTS 0da81fce5a9ea30c3f80327ba69382cf193ab1ad, Engineering Archway 223bca8321a6ebdfa6acb4293d91d81b9c854d1d and both live morphology registers 1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca / b5e01541a9abf2e85a230ef7756984a31cba4750 recovered. Entering reviewed appliance and Atlas de9e3286b9b2bab0b360feca0f0dab5fc7b0997e and held seal 6c2bb6d42d91b5977e54a38e9e29cb8906a84e73. Prior exact clip/Return and earlier entered adverse retain respective evidence. [Reviewed qualification](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2bb6d42d91b5977e54a38e9e29cb8906a84e73/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr237/qualification.json) · [XXV prior successor](../cr237-xxv/clip-followup.md)
+
+All nineteen rows and particular holds carry. Common E HOLD. ONE Flag XXVI OVER ACROSS. ONE Rod last evidenced Head A at S. Gobbs retains sole integrated writing.
