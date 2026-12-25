@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent entering Registrationing · CR-266
+
+[Seat ONE toward Eye TWO](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/996a5fd2fd804a68f556ddd50d10050bc1fab642/docs/correspondencing/inspectioning-er-mobs-cr266-entering-registrationing.md) · Filed model operands, reciprocal chart arithmetic and unchanged-components adverse. Exact native changed replays remain open.
+
 ## Incoming Human Appointmenting · CR-266
 
 [CR-266 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/678a2f5f92609f22960ee2897276cd686d21feeb/docs/correspondencing/inspectioning-er-mobs-cr266-receiving.md) · Direct Human hand-delivery. Exact body-model Registrationing and inherited changed native replays taken up.
