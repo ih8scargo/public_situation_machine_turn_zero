@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "c0099c9c69be00c590f2d2a77fad20d983773736",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr242-incoming-selection.json"
+  },
+  "candidate": "94a90fe446839c681f3d86631d4a4fdb8f9d9e82",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The eligible incoming Harbor Selectioning and signed datum read retain the exact current grant and local FOUR. Actual material transfer, full direct navigation inventory, lawful far-start Fashioning and physical support remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "13 focused ExUnit, 18 migrated Harbor and Pathway ExUnit, 334 JavaScript checks under repository workflow selection. Source-read and seven-family Atlas passed.",
+      "evidence": {
+        "commit": "2e11df2027e4067e4ab2b1a3bd6c7fb838008f35",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr242/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr242-incoming-selection",
+      "served": "94a90fe446839c681f3d86631d4a4fdb8f9d9e82",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact authenticated NINTH through staged FOUR to one receiving FIVE in both pairing directions and charts, retained supplier receipt, reciprocal Return, reload and negative owner/chart/duplicate/withdrawal.",
+      "evidence": {
+        "commit": "2e11df2027e4067e4ab2b1a3bd6c7fb838008f35",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr242/qualification.json"
+      }
+    }
+  ]
+}
