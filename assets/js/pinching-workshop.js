@@ -114,12 +114,14 @@ export function mountPinchingWorkshop(panel, source, authorize, signedFive) {
     const point = p => pretty(signedFive(source, p, state.chart))
     const vector = p => pretty(signedFive(source, p, state.chart, true))
     const occurrence = workshop.occurrence
+    const file = occurrence.file?.id ?? occurrence.file ?? "unavailable"
     output.dataset.chart = state.chart
     output.dataset.order = state.order
     output.textContent = [
       workshop.phase + " · " + source.source + " · " + workshop.revision,
       occurrence.role + " · " + occurrence.reference + " · TURN " + occurrence.turn,
-      "File " + (occurrence.file ?? "unavailable") + " · TERM " + (occurrence.term ?? "unavailable"),
+      "File " + file + (occurrence.file?.revision ? " · revision " + occurrence.file.revision : "") +
+        " · TERM " + (occurrence.term ?? "unavailable"),
       workshop.relation,
       "Fixed reliable CENTER " + point(source.center) + " · selected Card face CENTER " + point(source.selected_face_center),
       ...source.points.map(hit => "Constructed finite hit · " + hit.face + " · " + point(hit.point)),

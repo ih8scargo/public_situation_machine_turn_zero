@@ -20,11 +20,12 @@ function renderCells(root, data, chart) {
     const geometry = cell.geometry?.[chart]
     const budget = cell.isolated_budget
     node.querySelector("pre").textContent = [
-      cell.source,
+      typeof cell.source === "string" ? cell.source : "Matching owner-local authored File and prepared receiver",
       ...(frame ? faceRead(frame) : []),
       ...(cell.holding ? ["Holding " + cell.holding] : []),
       ...(cell.term ? ["TERM " + cell.term + " · File " + (cell.file?.id ?? "held") +
         " · File revision " + (cell.file?.revision ?? "held") + " · folder " + (cell.folder ?? "held")] : []),
+      ...(cell.pocket && !cell.receipt ? ["Prepared receiver " + cell.pocket + " / " + cell.address] : []),
       ...(cell.receipt ? ["Receipt " + cell.receipt + " · " + cell.material + " · " + cell.pocket + " / " + cell.address,
         "Predecessor " + (cell.predecessor?.turn ?? 0) + " · " + (cell.predecessor?.revision ?? "originating") +
         " · " + (cell.predecessor_link ?? "originating"),
@@ -40,6 +41,7 @@ function renderCells(root, data, chart) {
       ...(geometry ? [
         "Head " + (geometry.head ? point(geometry.head) : "unavailable") +
           " · Tail " + (geometry.tail ? point(geometry.tail) : "unavailable"),
+        "Inherited FROM · " + (geometry.inherited_from ? point(geometry.inherited_from) : "source held or originating"),
         "Filed Seat " + (geometry.seat ? point(geometry.seat) : "unavailable") +
           " · filed Return " + (geometry.return ? point(geometry.return) : "unavailable"),
         "Ordered section " + geometry.section.map(path => ordered(path.map(point))).join(" / "),

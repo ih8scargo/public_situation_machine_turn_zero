@@ -24,10 +24,20 @@ async function fixture(name) {
 
 const acknowledge = name => writeFile(join(scratch, name + "-seen"), "ok", {mode:0o600})
 
-async function openNinth(page) {
+async function openNinth(page, profile) {
   const root = page.locator("#at-rest")
   assert.equal(await root.getAttribute("data-build"), build)
-  await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+  const authenticated = page.locator(".phx-connected #steward-authenticated")
+  const form = page.locator(".phx-connected #steward-credentials")
+  await authenticated.or(form).first().waitFor({state:"attached"})
+  if (await authenticated.count() === 0) {
+    const profilePanel = page.locator("#steward-profile")
+    if (await profilePanel.getAttribute("open") === null) await profilePanel.locator(":scope > summary").click()
+    await form.locator("#profile_name").fill(profile)
+    await form.locator("#profile_password").fill("synthetic-private-passphrase")
+    await form.locator('[name="profile[action]"][value="return"]').click()
+  }
+  await authenticated.waitFor({state:"attached"})
   const things = page.locator("#at-rest-things")
   if (await things.getAttribute("open") === null) await things.locator(":scope > summary").click()
   await page.locator("#at-rest-choice-ninth-perch").click()
@@ -47,12 +57,7 @@ try {
     const page = await context.newPage()
     page.on("pageerror", error => errors.push(error.message))
     await page.goto(url)
-    await page.locator("#steward-profile > summary").click()
-    const form = page.locator("#steward-credentials")
-    await form.locator("#profile_name").fill(profile)
-    await form.locator("#profile_password").fill("synthetic-private-passphrase")
-    await form.locator('[name="profile[action]"][value="return"]').click()
-    await openNinth(page)
+    await openNinth(page, profile)
     const zero = await read(page)
     assert.equal(zero.turn, 0)
     assert.deepEqual(zero.cells.map(row => row.phase), ["entering", "unavailable", "unavailable"])
@@ -63,7 +68,7 @@ try {
       const step = chart + "-" + index
       await fixture(step + "-prepared")
       await page.reload()
-      await openNinth(page)
+      await openNinth(page, profile)
       const prepared = await read(page)
       assert.equal(prepared.turn, index - 1)
       assert.equal(prepared.cells[index].phase, "prepared")
@@ -71,7 +76,7 @@ try {
 
       const actual = await fixture(step + "-acquired")
       await page.reload()
-      await openNinth(page)
+      await openNinth(page, profile)
       const current = await read(page)
       assert.equal(current.turn, index)
       const cell = current.cells[index]
@@ -114,7 +119,7 @@ try {
       assert.deepEqual(await read(page), current)
 
       await page.reload()
-      await openNinth(page)
+      await openNinth(page, profile)
       assert.deepEqual(await read(page), current)
       results.push({...actual, signedChartInverse: current.datums[chart].inverse, exactReturn:true, exactReload:true})
       await acknowledge(step + "-acquired")

@@ -1,5 +1,6 @@
 # Loopback-only disposable replay of the ordinary Card writer and /02 receiver ticket.
 alias PublicSituationMachineTurnZero.{Grounding, Repo}
+alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
 alias PublicSituationMachineTurnZero.Architecture.{
   AtRestRestep,
@@ -20,6 +21,15 @@ holding = "personal"
 cards = fn profile -> Grounding.diorama_standing(profile.token).cards end
 turn = fn profile -> TheatreStanding.current_turn(cards.(profile)) end
 index = fn profile -> (turn.(profile) || %{})["index"] || 0 end
+
+authorize = fn profile ->
+  {:ok, token} =
+    CoStewardingProfile.authenticate(profile.name, "synthetic-private-passphrase",
+      preserve_standing: true
+    )
+
+  %{profile | token: token}
+end
 
 write = fn name, value ->
   target = Path.join(scratch, name)
@@ -197,11 +207,11 @@ for {chart, profile} <- profiles do
   await.(chart <> "-0-seen")
 
   for current <- 0..1 do
-    prepare.(profile, current)
+    prepare.(authorize.(profile), current)
     step = chart <> "-" <> to_string(current + 1)
     write.(step <> "-prepared.json", %{turn: current})
     await.(step <> "-prepared-seen")
-    write.(step <> "-acquired.json", acquire.(profile, foreign, current))
+    write.(step <> "-acquired.json", acquire.(authorize.(profile), authorize.(foreign), current))
     await.(step <> "-acquired-seen")
   end
 end

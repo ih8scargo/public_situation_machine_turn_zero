@@ -133,7 +133,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
 
           index == current.turn + 1 and approaching.frame ->
             approaching
-            |> Map.take([:phase, :source, :term, :frame, :road, :budget])
+            |> Map.take([
+              :phase,
+              :source,
+              :term,
+              :frame,
+              :road,
+              :budget,
+              :pocket,
+              :address,
+              :file,
+              :folder
+            ])
             |> Map.put(:turn, index)
 
           true ->
@@ -196,6 +207,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
              %{
                head: signed_point(get_in(head_tail, ~w(head projected toward)), chart),
                tail: signed_point(get_in(head_tail, ~w(tail point)), chart),
+               inherited_from: signed_point(get_in(receipt, ~w(predecessor tail)), chart),
                section: Enum.map(section.native.paths, &Enum.map(&1, sign)),
                seat: signed_point(turn["seat"], chart),
                return: signed_point(turn["return"], chart)
@@ -305,6 +317,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
           ),
         after_turn: index,
         source: prep.documented_source,
+        file: get_in(prep, [:documented_source, "descriptor"]),
+        folder: get_in(prep, [:documented_source, "path"]),
         term: prep.draft_revision,
         pocket: prep.pocket,
         address: prep.address,
