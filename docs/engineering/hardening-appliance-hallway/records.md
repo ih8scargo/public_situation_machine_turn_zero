@@ -1495,3 +1495,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-256
 
 - [Receiving Return](bill-xxii-janusite-atlas/cr256-xxv/receiving.md) · [B-first COB Pointing and supported Return](bill-xxii-janusite-atlas/cr256-xxv/source-return.md).
+
+### Bill Green XXV · CR-258
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr258-xxv/receiving.md) · [B-first Groundward and directed-face Return](bill-xxii-janusite-atlas/cr258-xxv/source-return.md).
