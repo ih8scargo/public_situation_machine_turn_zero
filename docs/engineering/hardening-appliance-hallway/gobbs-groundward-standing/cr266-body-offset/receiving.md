@@ -1,0 +1,5 @@
+# Gobbs FROM HERE · CR-266 Receiving Return
+
+**AT REST YELLOW.** The Human delivered the [CR-266 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8255b0e4cc2a6f6a7b9aa7d24e7cc4d831494637/docs/correspondencing/conjoint-cr266-hospitality-of-approach-body-model-reliable-offset-arithmetic-registrationing-all-six-2026-12-25.md) and appointed immediate laboring. The [successor Receiving Return](../receiving-after-cr265.md), CR-265 private Needle, CR-264 normalized FIVE, and native material and independent replay holds carry. Live governing AGENTS blob  was read at entry. Local Invariants preflight passed with 138 dependencies at entry .
+
+Begin with the native MEDIUM Seat→Eye reference in the existing Embodied COB read. Keep both signed charts, exact source and inverse, bounded PRETEND and explicit physical and authority holds. Recover the existing first-approach greeting and retain its own session scope. A finite furnished source and authorized bridge to the visitor session are distinct prerequisites for a joined arrival read.
