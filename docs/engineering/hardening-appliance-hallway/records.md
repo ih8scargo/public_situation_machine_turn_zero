@@ -1318,6 +1318,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE · Head A at S · [CR-233 Road AT Screen and one ordinary election Return](earline-head-cr233-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-234 Fourth Atlas Plating Evaluationing](earline-head-cr234-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-235 Projectioning and two-owner readiness Evaluationing](earline-head-cr235-return.md).
+- EARLINE FROM HERE, FROM HERE · Tail B · CR-235 · [Receiving Return](earline-tail-cr235-receiving.md) · [Worked Interim Return](earline-tail-cr235-worked.md) · [Three-TURN readiness comparison](earline-tail-cr235-readiness.md) · [Exact evidence](earline-tail-cr235-evidence.json).
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-234 · [Receiving Return](earline-tail-cr234-receiving.md) · [Worked Interim Return and XXV Evaluationing](earline-tail-cr234-worked.md) · [Detached Plating register](earline-tail-cr234-platings.md) · [Exact evidence](earline-tail-cr234-evidence.json).
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-233 · [Receiving Return](earline-tail-cr233-receiving.md) · [Road terminal and ordinary election Worked Interim Return](earline-tail-cr233-worked.md) · [Exact evidence](earline-tail-cr233-evidence.json). · [Separate XXV Evaluationing](earline-tail-cr233-xxv-evaluation.md)
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-232 · [Receiving Return](earline-tail-cr232-receiving.md) · [ZERO/ONE and UPPOINTING Worked Return](earline-tail-cr232-worked.md) · [Exact evidence](earline-tail-cr232-evidence.json).
