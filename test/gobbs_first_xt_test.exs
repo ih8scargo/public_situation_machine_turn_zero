@@ -4,6 +4,8 @@ defmodule PublicSituationMachineTurnZero.GobbsFirstXtTest do
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
     AtRestStorybooking,
+    AtRestReceivingCourse,
+    AtRestNativeIII,
     CardMotor,
     CardRelationings,
     FurnishingSurface,
@@ -30,7 +32,7 @@ defmodule PublicSituationMachineTurnZero.GobbsFirstXtTest do
     first = opening(ready, "FIRST synthetic File occurrence", 0)
     retained = opening(first, "SECOND synthetic File occurrence", 1)
     fresh = opening(first, "THIRD synthetic File occurrence", 1, -1.25)
-    %{first: first, retained: retained, fresh: fresh}
+    %{ready: ready, first: first, retained: retained, fresh: fresh}
   end
 
   test "inaugural event follows the signed Seat and Pocketing through retained and fresh SECOND XT",
@@ -57,6 +59,39 @@ defmodule PublicSituationMachineTurnZero.GobbsFirstXtTest do
         assert Enum.map(a.first_xt_lineage[key], &CardRelationings.point(&1, "B")) ==
                  b.first_xt_lineage[key]
       end
+    end
+  end
+
+  test "TURN ZERO closure retains its own inaugural Seat and signed Tongue Return", %{
+    ready: cards
+  } do
+    %{first: %{sequence: occasion}} = AtRestNativeIII.locative_receipts(cards)
+    wall = %{holding: "first-xt-test", turn: 0, wedge: %{from_occasion: occasion}}
+    a = AtRestReceivingCourse.turn_zero_closure(cards, wall, "A")
+    b = AtRestReceivingCourse.turn_zero_closure(cards, wall, "B")
+
+    assert a.status == :reference
+    assert a.source_revision == b.source_revision
+    assert a.locative_occasion == occasion
+    assert b.seat == CardRelationings.point(a.seat, "B")
+    assert b.sacral == CardRelationings.point(a.sacral, "B")
+
+    for read <- [a, b] do
+      assert read.operation == :none
+      assert read.tunnel_swing == nil
+      assert read.tongue.engagement == nil
+      assert read.tongue.seat_residual < 1.0e-9
+      assert read.tongue.inverse_residual < 1.0e-9
+      assert read.tongue.return_path == Enum.reverse(read.tongue.ordered_path)
+    end
+
+    for invalid <- [
+          %{wall | holding: "foreign"},
+          %{wall | turn: 1},
+          put_in(wall.wedge.from_occasion, occasion + 1)
+        ] do
+      assert %{status: :held, operation: :none} =
+               AtRestReceivingCourse.turn_zero_closure(cards, invalid, "A")
     end
   end
 

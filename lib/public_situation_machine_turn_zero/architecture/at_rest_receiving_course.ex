@@ -3,16 +3,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCenterThrough,
+    AtRestConjoint,
     AtRestFiveAttachment,
     AtRestEmbodiedCob,
     AtRestFootings,
     AtRestNeedlePurchases,
+    AtRestNativeIII,
     AtRestOagRegarding,
     AtRestPurchaseComparison,
     AtRestOnOn,
     AtRestRegarding,
     AtRestTableGauge,
     CardRelationings,
+    CardThreshold,
     ClaspedPassage,
     CollarRegistration,
     Computatorium,
@@ -99,6 +102,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         square: nil,
         first_missing:
           "Bind this TF Seat occasion to one existing directed finite Square at the Horse Stanchion.",
+        gate: %{standing: :held, direction: "TOWARD HERE FROM OVER ACROSS THERE"},
+        closure: turn_zero_closure(cards, wall, chart),
         hailing: :requires_separate_current_grant,
         sounding: SteeringAccount.sounding_resource_disposition()
       },
@@ -109,6 +114,83 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def read(_, _, _, _), do: nil
+
+  @doc "Read the retained own TURN ZERO Seat and the non-operative Tongue reference."
+  def turn_zero_closure(
+        cards,
+        %{holding: holding, turn: 0, wedge: %{from_occasion: confirmation}},
+        chart
+      )
+      when is_binary(holding) and is_integer(confirmation) and chart in ~w(A B) do
+    with %{
+           "seat" => [_, _, _] = seat,
+           "sacral" => [_, _, _] = sacral,
+           "seatOccasion" => occasion,
+           "confirmation" => ^confirmation,
+           "pocket" => pocket,
+           "address" => address,
+           "pocketSource" => source
+         } <- FirstXtLineage.issuing_origin(cards, holding),
+         %{
+           first: %{
+             holding: ^holding,
+             sequence: ^confirmation,
+             pocket: ^pocket,
+             address: ^address
+           }
+         } <-
+           AtRestNativeIII.locative_receipts(cards) do
+      taken = CardRelationings.point(seat, chart)
+      pivot = CardRelationings.point(sacral, chart)
+
+      %{
+        status: :reference,
+        seat: taken,
+        seat_occasion: occasion,
+        locative_occasion: confirmation,
+        pocket: pocket,
+        signed_chart: chart,
+        source_revision: DirectedHarbor.seal({source, occasion, confirmation, seat, sacral}),
+        sacral: pivot,
+        seat_to_sacral: sub(pivot, taken),
+        tongue: tongue_reference(seat, chart),
+        tunnel_swing: nil,
+        operation: :none
+      }
+    else
+      _ -> turn_zero_closure(nil, nil, nil)
+    end
+  end
+
+  def turn_zero_closure(_, _, _), do: %{status: :held, operation: :none}
+
+  defp tongue_reference([x, _, _] = seat, chart) do
+    [%{"path" => [[seam_x, _, _] = seam | _]} | _] =
+      CardThreshold.source()["seam"]["halfSections"]
+
+    # The existing transport is defined in the native Y/Z section.
+    if x == seam_x and norm(sub(seat, seam)) > 1.0e-9 do
+      comparison = AtRestConjoint.reliable_six(seat)
+      path = signed(comparison["path"], chart)
+      return = Enum.reverse(path)
+
+      %{
+        source: "AtRestConjoint.reliable_six/1 · CardThreshold native SEAM and anchored Tongue",
+        from: hd(path),
+        toward: List.last(path),
+        ordered_path: path,
+        return_path: return,
+        developed: comparison["developed"],
+        seat_residual: comparison["seatResidual"],
+        inverse_residual:
+          Enum.zip_with(path, comparison["path"], fn point, native ->
+            norm(sub(CardRelationings.native_point(point, chart), native))
+          end)
+          |> Enum.max(),
+        engagement: nil
+      }
+    end
+  end
 
   @doc "Relate the locally elected FOUR to a current authorized prepared CENTER without taking an election."
   def staged_four(

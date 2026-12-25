@@ -530,6 +530,20 @@ export class AtRestConjoint {
           `${sounding.corresponding} of ${sounding.total} correspond${browser}. Quiet Regarding remains available within this course.`]
       )
     }
+    if (aperture?.gate) {
+      const closure = aperture.closure
+      const tongue = closure?.tongue
+      rows.push(
+        ["Gate THROUGH the Aperture", `${aperture.gate.direction} · HELD pending the owner’s particular directed Square.`],
+        ["HOLDING IN STANDING", closure?.status === "reference" ?
+          `TURN ZERO · original Seat [${point(closure.seat)}] · first locative occasion ${closure.locative_occasion} · signed View ${closure.signed_chart}` :
+          "Exact TURN ZERO Seat and matching locative receipt required."],
+        ["Tongue · Closure Conditioning FOR TURN ZERO", tongue ?
+          `PRETEND · SEAM [${point(tongue.from)}] toward fixed Seat [${point(tongue.toward)}] · developed ${tongue.developed.toFixed(6)} u · signed inverse ${tongue.inverse_residual.toExponential(3)} u · engagement held.` :
+          "Source-bound Tongue comparison held."],
+        ["Tunnel ROUNDABOUT", "The original Seat remains the reference. The Tunnel swing and its reciprocal view await their exact pivot and finite course."]
+      )
+    }
     if (eligibility) {
       const bounds = eligibility.height_domain
       const bound = bounds?.two_normalized_v.map(value => Number(value.toFixed(6)))
