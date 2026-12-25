@@ -1,0 +1,329 @@
+{
+  "entry": {
+    "commit": "f813d85c65539afa4e2162035eaaa6da1d6bfa00",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr259-entering/entry.json"
+  },
+  "candidate": "f86b094d079ffe4dde37c0733c0088fc1df8db5c",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-head-cr259-entering/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr258-xxvi-evaluation.md",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr259-entering-worked.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "b9924b7d737e98d394c205269cc3d6006bc4b6e4",
+    "profile": "Read-only round records. Runtime replay of exact 546d04e1a879346ca9592029cbd37edf66672ee1 / 72cb022c182e5d60f03e37d3b1ba31659d4f55cf; separate CR-258 XXVI evaluation on f8efca68/c050e392."
+  },
+  "register": {
+    "commit": "f86b094d079ffe4dde37c0733c0088fc1df8db5c",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "Actual loaded CLASP and attached support remain held."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "The operative Crossing and its same-occurrence receiver remain held."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Mounted axle and supported physical pivot remain held."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Both COBs' Toe offices stand in the view. Actual supported Stitchings remain held."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "Prior Head/Tail and acquired Roads carry. Actual ordered acquired HALF attachments remain held."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Consequential RE-STEP remains held."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Operative RE-SOUNDING remains held."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "The acquired material HALF endpoint attachments remain held."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Owner-local B58 names the material point, ordered vertices and basis, actual Seat transform and finite support. The physical point, mounting, contact and loaded FOLD remain held."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Consequential Motor succession remains held."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The filed source and its prior qualified scope carry. This round makes no operative source edit."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Independent connected and native tests ran on isolated exact loopback fixtures. Hosted workflow checks the published records range."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Native survey through both signs and finite negative, three-cell reciprocal comparison, and two exact separate directed H24 evaluations.",
+      "evidence": {
+        "commit": "f86b094d079ffe4dde37c0733c0088fc1df8db5c",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr259-entering-worked.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "139 dependencies, six focused ExUnit, 346 JavaScript, seven interactive and seven printable Platings. Native exact source and H24 checks passed.",
+      "evidence": {
+        "commit": "f86b094d079ffe4dde37c0733c0088fc1df8db5c",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr259-entering-worked.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact changed Cage replay on both owner starts and both charts passed, with exact lower camera/Seat and NINTH Return, foreign and stale refusal, and no private camera panel. Public Workshop Clothespin regression passed.",
+      "evidence": {
+        "commit": "f86b094d079ffe4dde37c0733c0088fc1df8db5c",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr259-entering-worked.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Earlier completed B04 and exact prior independent scopes carry. Actual material, support, Weddinging, authority and release holds remain.",
+      "evidence": {
+        "commit": "f86b094d079ffe4dde37c0733c0088fc1df8db5c",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr259-entering-worked.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Existing particular material, consent and consequential holds carry.",
+    "ONE Rod last evidenced with Head A at S. Operative Sounding and transfer require actual station and explicit custody. ONE Flag with XXVI.",
+    "Gobbs retains integrated writing. Same-occurrence Toe/U13 support, selected finite opposing receiver, Crossing LOCK, particular EIGHTH refusal, acquired HALF bindings and loaded FOLD remain held pending exact evidence.",
+    "Hold all consequential RE-STEP, purchase/debit, actual acquisition or attachment, protected access, deployment, release and Human acceptance.",
+    "Observationing FIVE has its own authorized point and signed geometry. Material mounting, actual four supported Toes/common U13, operative Crossing, particular EIGHTH admission/refusal, acquired HALF attachments and physical FOLD remain held. Conditional UP TWO is a geometry witness.",
+    "Human appoints the conjoint AT-REST relationings. Schematic Toe positions, suspension, hinge and point fractions carry only as PRETEND when unsupported. Keep physical FOLD and actual Sounding held.",
+    "Real phone/clothespin trial requires voluntary Human election. No actual body/camera capture, unauthorized source enumeration or native authority through browser-local PRETEND. New CR-258 fitment and integrated access interfaces require Gobbs’s exact seal.",
+    "Prospective Weddinging, calibrated physical Camera, illuminated THROUGH-ALONG, distinct V offices and native face-to-File join require their own elected and verified fitment."
+  ]
+}
