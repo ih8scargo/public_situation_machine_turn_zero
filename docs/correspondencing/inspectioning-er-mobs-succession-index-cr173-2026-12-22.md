@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Independent Worked Return · CR-235
+
+[Inspectioning-er Mobs · CR-235 Worked Return](inspectioning-er-mobs-cr235-independent-worked-return.md) · Exact Fourth Atlas, seven Platings, reproducibility and read-only navigation verified. Current deep link survives reload, prior Regard does not. Native ordered 24–28 and differentiated projected-depth line checked. Six owner/TURN readiness cells and CR-235 joined source remain open.
+
+
 ## Incoming Human Appointmenting · CR-235
 
 [Inspectioning-er Mobs · CR-235 Receiving Return](inspectioning-er-mobs-receiving-cr235.md) · Exact Fourth Atlas verification, 24–28 FOUR framing, and separate both-owner three-TURN readiness inquiry.
