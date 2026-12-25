@@ -3,3 +3,5 @@
 [Actual #37 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061179606)
 
 The sealed CR-249 combined candidate `49172ddb` / `62cf886e` was published after the CR-250 scan. Its changed native Workshop and owner-local Framing are eligible for independent exact replay. The original B04 runner and both prior H24 evaluations retain their own recovery.
+
+[Live governing AGENTS](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e686ffa25127c14e617450c1ea3461ab933718/AGENTS.md), exact blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`, and the [protected morphology](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) and [Deformationings registers](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md) carry in their exact appointment scope.

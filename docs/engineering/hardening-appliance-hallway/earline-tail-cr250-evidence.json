@@ -1,0 +1,558 @@
+{
+  "authority": "d27407eeefdad1445fcdc3e97f5e9e8c4486ed78",
+  "actualReceiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061179606",
+  "exactWitnessCandidate": "49172ddbf87dcb690cc34522599d74127d510d1d",
+  "exactCombinedSeal": "62cf886ef7532d300beeffed09eebb00477455f0",
+  "currentPublicationReadback": {
+    "tip": "62bb0900d6e29cd1dd735d6e1d4bdb89cb859e0a",
+    "scope": "CR-250 entry and Receiving only"
+  },
+  "originalB04Handoff": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8061283138",
+  "framingLabelHandoff": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8061320328",
+  "originalB04": {
+    "exactHistoricalRunnerHandoff": "ab1b11a7de8814dc6a8adc604e0ce49df2b94d31",
+    "originalBrowserRunnerUnchanged": true,
+    "originalBrowserRunnerSha256": "344272d48dcd4ef02d79476a383eaa6e877da678c407b210eefde72b82821b14",
+    "reloadAdaptation": "Change fixture JSON location and build assertion only.",
+    "ownerRows": [
+      {
+        "chart": "B",
+        "phases": [
+          "originating reference",
+          "retained historical",
+          "acquired · current"
+        ],
+        "exactReturn": true,
+        "samePriorTerm": true,
+        "sourceBoundHistory": true,
+        "planeCorners": 4,
+        "successiveFrom": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "successorHead": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "retainedRoadChord": 3.318600685547896,
+        "exactFreshReload": true,
+        "originalSweepChart": "A",
+        "orderedCornersRetained": true,
+        "duplicateRefused": true,
+        "matchedOriginalTongueAndPin": true
+      },
+      {
+        "chart": "A",
+        "phases": [
+          "originating reference",
+          "retained historical",
+          "acquired · current"
+        ],
+        "exactReturn": true,
+        "samePriorTerm": true,
+        "sourceBoundHistory": true,
+        "planeCorners": 4,
+        "successiveFrom": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "successorHead": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "retainedRoadChord": 3.318600685547896,
+        "exactFreshReload": true,
+        "originalSweepChart": "A",
+        "orderedCornersRetained": true,
+        "duplicateRefused": true,
+        "matchedOriginalTongueAndPin": true
+      }
+    ]
+  },
+  "separateContinuousB04": [
+    {
+      "chart": "A",
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "preparedBeforeSweeps": true,
+      "authenticatedExactReload": true,
+      "fixedFileDistinctTerms": true,
+      "matchedPriorTermRevision": true,
+      "successiveFrom": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "successorHead": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "successorTail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "successiveDisplacement": 0,
+      "successiveUnitDirection": null,
+      "isolatedRemaining": [
+        1,
+        0
+      ],
+      "wrongOwnerFaceStaleAndDuplicateRefused": true
+    },
+    {
+      "chart": "B",
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "preparedBeforeSweeps": true,
+      "authenticatedExactReload": true,
+      "fixedFileDistinctTerms": true,
+      "matchedPriorTermRevision": true,
+      "successiveFrom": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "successorHead": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "successorTail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "successiveDisplacement": 0,
+      "successiveUnitDirection": null,
+      "isolatedRemaining": [
+        1,
+        0
+      ],
+      "wrongOwnerFaceStaleAndDuplicateRefused": true
+    }
+  ],
+  "authenticatedHarborAndPinching": [
+    {
+      "chart": "B",
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "pinchingWorkshop": {
+        "touchNinth": true,
+        "keyboardFive": true,
+        "bothCharts": true,
+        "priorReceipt": true,
+        "changedLine": true,
+        "independentPoint": true,
+        "invalidParameterRefused": true,
+        "reverse": true,
+        "exactReturn": true
+      },
+      "restepFraming": {
+        "entering": 0,
+        "acquired": 1,
+        "approaching": "unavailable",
+        "exactChartReturn": true,
+        "foldChord": null
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0
+    },
+    {
+      "chart": "A",
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "pinchingWorkshop": {
+        "touchNinth": true,
+        "keyboardFive": true,
+        "bothCharts": true,
+        "priorReceipt": true,
+        "changedLine": true,
+        "independentPoint": true,
+        "invalidParameterRefused": true,
+        "reverse": true,
+        "exactReturn": true
+      },
+      "restepFraming": {
+        "entering": 0,
+        "acquired": 1,
+        "approaching": "unavailable",
+        "exactChartReturn": true,
+        "foldChord": null
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0
+    }
+  ],
+  "addressedEighth": {
+    "nativeFacetCount": 32,
+    "stations": {
+      "28": 8,
+      "29": 8,
+      "30": 8,
+      "31": 8
+    },
+    "knownFacet": {
+      "id": "cb:yt-pipe/outer/28-29/2-3",
+      "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+      "original": {
+        "frame": {
+          "normal": [
+            -0.2437733759399534,
+            0.9232239929591988,
+            0.29703871802731613
+          ],
+          "origin": [
+            2.0807611844574883,
+            3.545,
+            -2.0807611844574883
+          ],
+          "v": [
+            0.5856871009120607,
+            0.38426222664278786,
+            -0.7136617973527463
+          ],
+          "u": [
+            0.7730104533627368,
+            0,
+            0.6343932841636458
+          ]
+        },
+        "face": [
+          [
+            2.0807611844574883,
+            3.545,
+            -2.0807611844574883
+          ],
+          [
+            2.277758697074517,
+            3.545,
+            -1.919089504006691
+          ],
+          [
+            2.2993653084301626,
+            3.56110912703474,
+            -1.9514260830732235
+          ],
+          [
+            2.108261184457488,
+            3.56110912703474,
+            -2.108261184457488
+          ]
+        ]
+      },
+      "frame": {
+        "normal": [
+          0.2437733759399534,
+          -0.9232239929591988,
+          -0.2970387180273162
+        ],
+        "origin": [
+          2.1915365936049143,
+          3.55305456351737,
+          -2.0148844889987227
+        ],
+        "v": [
+          -0.5856871009120608,
+          -0.3842622266427879,
+          0.7136617973527464
+        ],
+        "u": [
+          0.7730104533627368,
+          0,
+          0.6343932841636458
+        ]
+      },
+      "face": [
+        [
+          2.0807611844574883,
+          3.545,
+          -2.0807611844574883
+        ],
+        [
+          2.108261184457488,
+          3.56110912703474,
+          -2.108261184457488
+        ],
+        [
+          2.2993653084301626,
+          3.56110912703474,
+          -1.9514260830732235
+        ],
+        [
+          2.277758697074517,
+          3.545,
+          -1.919089504006691
+        ]
+      ],
+      "material": "cb:yt-pipe",
+      "stations": [
+        28,
+        29
+      ],
+      "sectors": [
+        2,
+        3
+      ]
+    },
+    "distinctRoomLetterO2": {
+      "id": "O2",
+      "source": "janusite:577fba0b80d791636e583ebc868cf72baf53b9c32e18d501355f2a4fca8820cd/letter-3",
+      "office": "second_O_purchase_unfurnished",
+      "physical": null
+    },
+    "appointedO2EighthBinding": null,
+    "appointedO3Binding": null,
+    "sameOccurrenceRefusal": null,
+    "knownFacetPointingComparison": {
+      "angleDegrees": 22.5,
+      "electedBearingDeflectionDegrees": 22.086352769910597,
+      "chartA": {
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "axis": [
+          -0.5856871009120608,
+          -0.3842622266427879,
+          0.7136617973527464
+        ],
+        "original": [
+          2.1915365936049143,
+          3.55305456351737,
+          -2.0148844889987227
+        ],
+        "elected": [
+          1.5635074866859204,
+          3.3938711862318263,
+          -2.6160049462115884
+        ],
+        "reverse": [
+          2.1915365936049143,
+          3.55305456351737,
+          -2.0148844889987227
+        ]
+      },
+      "chartB": {
+        "eye": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "axis": [
+          -0.5856871009120608,
+          0.7136617973527464,
+          0.3842622266427879
+        ],
+        "original": [
+          5.191536593604914,
+          3.005115511001277,
+          -3.15305456351737
+        ],
+        "elected": [
+          4.5635074866859195,
+          2.403995053788411,
+          -2.9938711862318264
+        ],
+        "reverse": [
+          5.191536593604914,
+          3.005115511001277,
+          -3.1530545635173706
+        ]
+      },
+      "maxReturnResidual": 4.440892098500626e-16
+    },
+    "longitudinalReciprocalControl": {
+      "angleDegrees": -22.5,
+      "maximumResidual": 8.881784197001252e-16
+    },
+    "separateB68": {
+      "point": {
+        "legacy": {
+          "rejected": "Same point in A and B. No material segment or direction.",
+          "candidate": "8e6518d381e0ac4343a382659db36ba70d119fd3"
+        },
+        "native": [
+          6.2,
+          3,
+          -2
+        ],
+        "inverse": 9.930136612989092e-16,
+        "charts": {
+          "A": [
+            6.2,
+            3,
+            -2
+          ],
+          "B": [
+            9.2,
+            3.0199999999999996,
+            -2.6
+          ]
+        }
+      },
+      "obstruction": {
+        "source": "cb:pivot-three",
+        "parameter": 0,
+        "point": [
+          6.2,
+          3,
+          -2
+        ],
+        "signed_clearance": -0.019615705608065095
+      },
+      "mounted_maximum": null
+    }
+  },
+  "issuedPinchingControl": {
+    "sourceIds": [
+      "eighteenth:configuration/across/0 · ordered edge 0→1",
+      "eighteenth:configuration/here/0 · ordered edge 0→1"
+    ],
+    "settings": {
+      "first": 0.25,
+      "second": 0.6,
+      "central": 35,
+      "knuckle": -20,
+      "order": "ordered"
+    },
+    "parentOrigin": [
+      2.9535994615949814,
+      1.1215057141406455,
+      -3.142068339018123
+    ],
+    "signed": {
+      "A": {
+        "from": [
+          3.029570364067638,
+          1.2781948577292646,
+          -3.0003653700711594
+        ],
+        "toward": [
+          3.2336260595066824,
+          1.327944818520992,
+          -2.980713027714338
+        ],
+        "displacement": [
+          0.20405569543904445,
+          0.049749960791727554,
+          0.01965234235682134
+        ],
+        "direction": [
+          0.9673167665075174,
+          0.23583743204710142,
+          0.09316103734324742
+        ]
+      },
+      "B": {
+        "from": [
+          6.029570364067638,
+          2.01963462992884,
+          -0.8781948577292646
+        ],
+        "toward": [
+          6.233626059506682,
+          2.0392869722856615,
+          -0.9279448185209922
+        ],
+        "displacement": [
+          0.20405569543904445,
+          0.01965234235682134,
+          -0.049749960791727554
+        ],
+        "direction": [
+          0.9673167665075174,
+          0.09316103734324742,
+          -0.23583743204710142
+        ]
+      }
+    },
+    "orderedChord": 0.21095023109729033,
+    "reverseChord": 0.21241023975202536,
+    "inverseResidual": 4.440892098500626e-16,
+    "independentSettingChanges": true,
+    "physicalPoint": null,
+    "outOfRangeInvalidAngleAndZeroAxisRefused": true
+  },
+  "nativeChecks": {
+    "passed": 13,
+    "failed": 0,
+    "protectedReferenceIncluded": true
+  },
+  "jsChecks": {
+    "passed": 4,
+    "failed": 0
+  },
+  "xxv": {
+    "packet": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8061303634",
+    "directed": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061306724",
+    "actualReceipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061315309",
+    "sha256": "3a46752c586417ee80de187293971b158f42b375d32011caf8dbd0b9aa265e38"
+  },
+  "unexecuted": [
+    "new native CR-250 integrated candidate",
+    "exact ordinary O2/O3 and same-occurrence EIGHTH refusal overlay",
+    "physical attachments, finite occupied sweep and material FOLD",
+    "connected elected after LOCK before sweep",
+    "actual native acquired-frame drawing and ordered continuity HALF binding",
+    "new legacy aperture or opaque sweep replay"
+  ]
+}

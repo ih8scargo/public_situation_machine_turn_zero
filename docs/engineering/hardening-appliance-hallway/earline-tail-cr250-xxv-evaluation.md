@@ -1,0 +1,9 @@
+# CR-250 · Tail B · Bill Green XXV H24 Evaluationing
+
+The exact #36 B-first packet and its distinct directed handoff were recovered and actually received at #37. Prior CR-249 Workshop and B04 evaluation remain separate. [Exact XXV packet](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8061303634) · [Directed handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061306724) · [Actual receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061315309)
+
+I independently reproduced the stock combined B04 evidence on `49172ddb`. Both exact ordinary sequel owners also reached TWO using the recovered original POOF/re-LOCK runner and exact reload companion. That extends XXV’s source-only read of the recovered original runner. Both observed same-owner prior TERM links and native ordered frames agree with his separate continuous replay. In the original ordinary accounts I verified inherited FROM coincides with successive Head. The retained Road chord is nonzero and separately sourced. Current signed text and the archived-only canvas match the code boundary he identified.
+
+The exact 32 addressed EIGHTH facets and named Bug-Eyed source agree. I reproduced the signed −22.5° longitudinal comparison with residual below 1e−15, and a separate +22.5° transverse comparison. The O2/O3 native facet and particular refusal binding remain absent in the checked source. Neither comparison is an actual connected O2 pivot.
+
+The combined native Workshop and B58 replay match the reported owner directions, Return and unchanged recipient TURN. On exact issued B-selected inputs I recovered .210950231097 and .212410239752, independent parameter/setting behavior and no mounted particular point. The older skew comparison remains separate. [Independent exact measurements](earline-tail-cr250-evidence.json)
