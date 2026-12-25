@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "02e9b7622d60871e4884d84b4e88a8889a7731e8",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr262-five-bend.json"
+  },
+  "candidate": "4037c9895541155ccbe996f84e71fdf7da3bf705",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing Diorama exposes the proposed PRETEND FIVE and independently varied halves, and the separate Glass ledgers. Native incidence, support, election and J1–J7 remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Eight focused native checks verify the proposed FIVE, native comparison, face clipping, glyph height and opening controls, and ordered THROUGH-ALONG. JavaScript suite, local Invariants gate and round preflight passed.",
+      "evidence": {
+        "commit": "52336c6f42e5f171d012375f640abd9dc5f154e5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr262-five-bend/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr262-five-bend",
+      "served": "4037c9895541155ccbe996f84e71fdf7da3bf705",
+      "check": "test/browser/cr262_five_bend.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two isolated authenticated NINTH starts on the exact candidate exercised A and B, separate finite ledgers, ordered reverse and retained cell selection, explicit PRETEND FIVE lock and alternate, independent HALF preview and refusal, glyph office and finite refusal controls, and exact prior canvas, focus and NINTH Return. Native Standing and CardMotor snapshots unchanged.",
+      "evidence": {
+        "commit": "52336c6f42e5f171d012375f640abd9dc5f154e5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr262-five-bend/qualification.json"
+      }
+    }
+  ]
+}
