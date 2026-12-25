@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "809fe09c9245dbe5284addc5e4f03aea5970cd26",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr259-surveyed-bearings.json"
+  },
+  "candidate": "b428ab81651989b40d552e87291ff69680d4a26e",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing Diorama serves eight surveyed Bearings and one illuminated source course with exact reciprocal and Cage Return. The signed face-to-File appointment, mounted support and J1–J7 remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Focused surveyed bearing and Cage Census ExUnit, issued ancestry verification, JavaScript suite, local Invariants gate and round preflight passed.",
+      "evidence": {
+        "commit": "59125489d9fc2a7b2b70446109e2edf7a70ac97d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr259-surveyed-bearings/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr259-surveyed-bearings",
+      "served": "b428ab81651989b40d552e87291ff69680d4a26e",
+      "check": "test/browser/cr259_survey_regarding.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact executable served in isolated ordinary NINTH. Both authenticated synthetic starts exercised all eight surveyed Bearings, chart and virtual tilt, ordered course and reciprocal, and byte-identical rendered Cage Return with original focus. Previous exact Groundward Cage controls and private NINTH exclusion passed through the current exact build.",
+      "evidence": {
+        "commit": "59125489d9fc2a7b2b70446109e2edf7a70ac97d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr259-surveyed-bearings/qualification.json"
+      }
+    }
+  ]
+}
