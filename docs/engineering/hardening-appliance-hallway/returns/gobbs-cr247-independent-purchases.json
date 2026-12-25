@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "720a20002a2d564d147933ae75b84549ba64b258",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr247-independent-purchases.json"
+  },
+  "candidate": "8d2470fcebe18288f39255d794f5f2996ab977da",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing authenticated NINTH and receiving FIVE serve independently adjustable filed-profile comparisons under their current source guards. Distinct physical axes, occupied sweep, irreversible material operations and consequence remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Finite-source, typed and chart affine tests, 338 JS, exact Workshop dimension and scoped Atlas regression. Separate legacy aperture adverse preserved.",
+      "evidence": {
+        "commit": "eb02c1e8552633a79898e31c4c554d62974695d4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr247/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr247-independent-purchases",
+      "served": "8d2470fcebe18288f39255d794f5f2996ab977da",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Exact connected two owner directions and charts. Both independent controls, both orders, exact local and NINTH Return, H35 conditioning and scoped adverse source controls. B58 preserves current receipt and prior FOUR with unchanged recipient material TURN.",
+      "evidence": {
+        "commit": "eb02c1e8552633a79898e31c4c554d62974695d4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr247/qualification.json"
+      }
+    }
+  ]
+}
