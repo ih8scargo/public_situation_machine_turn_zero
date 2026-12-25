@@ -22,6 +22,10 @@ The .13 register distinguishes O24/N25/E26 in the FOUR inscription from 24/25/26
 - **24–28 framing.** The inherited ring supplies five ordered reference points and four segments. Its zero native rise, chord measures and reciprocal order remain separate from the three .13 PRETEND rises. THREE for Interpolationing and ONE for Projectioning are appointed roles. Station 28 stays reference-only until its ordered local interface and guard qualify.
 - **Three-TURN readiness.** The six cells present the publicly bounded directed fixture from either role direction. The supplying fixture shows current TURN 1; the receiving fixture shows current TURN 0 and prepared TURN 1. Unavailable prior and next states remain explicit. These comparisons do not change either owner's state.
 
+## CR-235 Two Needle Purchasings
+
+The **Two Needle Purchasings** layer exposes the selected and opposite ordered native polygons and their profile center. It draws the constructed affine line and conditional reciprocal finite contacts separately from any actual Toe, Pointer or marked material purchase. Both .01 half-depths and the .02 normal separation are native profile measurements. Travel along the comparison line is a distinct measurement. The ordinary authenticated study separately reads already-registered supplying and receiving File status and leaves the actual E-MERGING-MENTING source, Pointer-derived purchasing angles, ordered Toes and material purchases unqualified. The Atlas discloses only the public filed profiles, with no private Folder/Pointer payload.
+
 ## Reproduce
 
 From the repository root, with the project’s Elixir runtime available:

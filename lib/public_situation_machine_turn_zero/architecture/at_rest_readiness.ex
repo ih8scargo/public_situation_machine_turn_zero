@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReadiness do
   @moduledoc "Source comparisons for the already-authorized AT REST study."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestNeedlePurchases,
     CardMotor,
     CardRelationings,
     ClaspedSections,
@@ -29,6 +30,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReadiness do
       chart: stage.chart,
       line: projection_line(cards, stage.chart),
       framing: framing(stage.chart),
+      needle_purchases: AtRestNeedlePurchases.read(stage, cards),
       turns: %{
         furnishing: turn_states(supplying, nil),
         receiving: turn_states(receiving, prepared, retained)

@@ -197,6 +197,25 @@ try {
     assert.match(await pupil.part("ex-status").textContent(), /U13 Reference Arc.*Two Tail PINNINGS held/)
 
     const ready = staged.readiness
+    const needles = ready.needle_purchases
+    assert.equal(needles.registration, staged.registration)
+    assert.equal(needles.grounding.screen, staged.center.screen)
+    assert.equal(needles.grounding.receiving_file_registered, true)
+    assert.equal(needles.grounding.supplying_file_registered, true)
+    assert.equal(needles.grounding.turn, staged.turn)
+    assert.equal(needles.chart, chart)
+    assert.notEqual(needles.faces[0].id, needles.faces[1].id)
+    assert.ok(Math.abs(needles.faces[0].normal_offset - .01) < 1e-9)
+    assert.ok(Math.abs(needles.faces[1].normal_offset + .01) < 1e-9)
+    assert.ok(Math.abs(needles.separation - .02) < 1e-9)
+    assert.equal(needles.e_merging_menting.appointed_line, null)
+    assert.equal(needles.e_merging_menting.pointer_purchase, null)
+    assert.equal(needles.actual_purchases, null)
+    if (needles.finite_pair) {
+      const [from, toward] = needles.finite_pair.contacts
+      assert.ok(from.forward.parameter < toward.forward.parameter)
+      assert.deepEqual(needles.finite_pair.return_order, [toward.face, from.face])
+    }
     assert.equal(ready.registration, staged.registration)
     assert.equal(ready.chart, chart)
     assert.equal(ready.re_clasping, null)
@@ -290,6 +309,10 @@ try {
     assert.equal(reciprocal.hairpin.first_tail_pinning.locality.identity, hairpin.first_tail_pinning.locality.identity)
     assert.notDeepEqual(reciprocal.hairpin.traversaling.forward.path, hairpin.traversaling.forward.path)
     assert.deepEqual(reciprocal.readiness.turns, ready.turns)
+    const otherNeedles = reciprocal.readiness.needle_purchases
+    assert.equal(otherNeedles.faces[0].id, needles.faces[1].id)
+    assert.ok(Math.abs(otherNeedles.separation - needles.separation) < 1e-9)
+    assert.equal(otherNeedles.actual_purchases, null)
     assert.deepEqual(reciprocal.readiness.framing.points.map(point => point.native),
       ready.framing.points.map(point => point.native))
     assert.ok(reciprocal.readiness.line.projection_residual < 1e-9)
@@ -350,7 +373,10 @@ try {
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
       readiness: {lineResidual: ready.line.projection_residual, lineSeparation: ready.line.separation,
         inverse: ready.line.inverse_residual, framingChord: ready.framing.chord,
-        turns: ready.turns, reClasping: ready.re_clasping},
+        turns: ready.turns, reClasping: ready.re_clasping,
+        needles: {faces: needles.faces.map(face => face.id), separation: needles.separation,
+          travel: needles.finite_pair?.travel ?? null, inverse: needles.inverse_residual,
+          actualPurchases: needles.actual_purchases, groundingRegistered: needles.grounding.receiving_file_registered}},
       ninth: {workshopCuts: ninth.originating.prepared_cut_count, receivingCuts: ninth.receiving.cut_count,
         historicalCut: ninth.originating.historical_cut.inside,
         terminalArrival: {segment: arrival.segment, terminalResidual: arrival.terminal_residual,

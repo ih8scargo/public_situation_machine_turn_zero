@@ -48,6 +48,14 @@ try {
     await page.screenshot({path: process.env.PSM_ATLAS_PLATE_B_SCREENSHOT, fullPage: true});
   }
 
+  const apertureLink = page.getByRole("link", {name: /Aperture & furnishing TWIST/});
+  await apertureLink.focus();
+  await page.keyboard.press("Enter");
+  await page.waitForFunction(() => document.activeElement?.getAttribute("aria-current") === "page" &&
+    document.activeElement?.textContent.includes("Aperture"));
+  await page.reload();
+  await page.locator("#prior-regard").click();
+  assert.equal(page.url(), bRegard);
   await page.getByRole("link", {name: /Aperture & furnishing TWIST/}).click();
   const scale = await page.locator("#diagram").getAttribute("data-scale");
   await select("view", "overhead");
@@ -91,6 +99,16 @@ try {
     await page.screenshot({path: process.env.PSM_ATLAS_READINESS_SCREENSHOT, fullPage: true});
   }
 
+  await page.goto(base + "#plate=f&layer=needles&chart=b&card=9")
+  await includes("#layer-scope", /Motor Card 09.*chart B/)
+  await includes("#layer-values", /ACROSS.*HERE.*0\.020000 EX-TENT/s)
+  await includes("#layer-values", /actual Needle Purchasings remain YELLOW/)
+  await select("direction", "reverse")
+  await includes("#layer-values", /Conditional order/)
+  await page.getByRole("link", {name: /Screen & Consoling/}).click()
+  await includes("#layer-scope", /two filed Needle profiles/)
+  await page.reload()
+  await includes("#layer-values", /E-MERGING-MENTING/)
   for (const id of "abcdefg") {
     const legacy = base.replace(/index\.html$/, `plates/${id}.html`);
     const result = await page.goto(legacy);
@@ -107,8 +125,8 @@ try {
   assert.deepEqual(errors, []);
   assert.ok(network.every(item => item.method === "GET" && item.url.startsWith(new URL(base).origin)));
   if (process.env.PSM_ATLAS_SCREENSHOT) await access(process.env.PSM_ATLAS_SCREENSHOT);
-  console.log(JSON.stringify({plates: 7, staticPlates: 7, signedElevation: true, allFamilyManifold: true, framingStations: 5, readinessCells: 6, sameScaleMatchedViews: true,
-    exactReload: true, linkedReturn: true, nativeFocus: true, mobileWidth: 390, requests: network.length,
+  console.log(JSON.stringify({plates: 7, staticPlates: 7, signedElevation: true, allFamilyManifold: true, framingStations: 5, readinessCells: 6, needleProfiles: true, sameScaleMatchedViews: true,
+    exactReload: true, linkedReturn: true, priorAfterReload: true, keyboardFocus: true, nativeFocus: true, mobileWidth: 390, requests: network.length,
     readOnly: true, pageErrors: errors.length}));
 } finally {
   await browser.close();

@@ -8,7 +8,7 @@
   const allowed = {
     owner: ["a", "b"], chart: ["a", "b"], mode: ["pretend", "real"], up: ["up", "down"],
     direction: ["forward", "reverse"], record: ["current", "prior"], view: ["front", "across", "overhead"], stage: ["24", "25", "26"],
-    layer: ["sources", "manifold", "framing", "turns"], card: Array.from({length: 10}, (_, i) => String(i)),
+    layer: ["sources", "manifold", "framing", "turns", "needles"], card: Array.from({length: 10}, (_, i) => String(i)),
     roles: ["ab", "ba"], turn: ["a0", "a1", "a2", "b0", "b1", "b2"]
   };
   const colors = {teal: "#83d7c4", amber: "#f3cd80", rose: "#f6a19e", grey: "#6a9186"};
@@ -50,7 +50,27 @@
     let frame = base;
     let labels = [];
     let markers = [];
-    if (state.layer === "manifold") {
+    if (state.layer === "needles") {
+      const profile = native.needle_profiles[state.chart.toUpperCase()][Number(state.card)];
+      const [selected, other] = profile.faces;
+      const [from, toward] = profile.line.native;
+      const comparison = state.direction === "forward" ? [from, toward] : [toward, from];
+      const nativePoint = signedPoint => {
+        const {native: origin, table, basis} = native.chart;
+        return state.chart === "a" ? signedPoint : basis.map((axis, i) =>
+          origin[i] + axis.reduce((sum, component, j) => sum + component * (signedPoint[j] - table[j]), 0));
+      };
+      const endpoints = profile.finite_pair?.contacts || [];
+      active = [path(closed(selected.native_corners), "teal"), path(closed(other.native_corners), "amber", [6, 5]),
+        path(comparison, "grey", [5, 5])];
+      frame = active;
+      markers = endpoints.map(hit => ({point: nativePoint(hit.forward.point), color: "teal"}));
+      labels = [
+        {point: selected.native_corners[0], text: selected.office.toUpperCase() + " · selected", color: "teal", offset: -16},
+        {point: other.native_corners[0], text: other.office.toUpperCase() + " · counterpart", color: "amber", offset: 23},
+        {point: nativePoint(profile.center), text: "Common profile center", color: "teal", offset: 8}
+      ];
+    } else if (state.layer === "manifold") {
       const line = native.manifold[state.chart.toUpperCase()][Number(state.card)];
       const [from, toward] = state.direction === "forward" ? line.native_points : [...line.native_points].reverse();
       active = [path([from, toward]), path([line.native_points[0], line.native_points[1]], "amber", [8, 5], .75)];
@@ -171,7 +191,7 @@
       g.fillStyle = colors[label.color];
       g.fillText(label.text, Math.max(34, Math.min(x + 10, width - g.measureText(label.text).width - 36)), y + (label.offset ?? -8));
     }
-    const label = {manifold: "NATIVE DEPTH LINE", framing: "24–28 · NATIVE RING", turns: "THREE-TURN REFERENCE"}[state.layer]
+    const label = {manifold: "NATIVE DEPTH LINE", framing: "24–28 · NATIVE RING", needles: "TWO FILED NEEDLE PROFILES", turns: "THREE-TURN REFERENCE"}[state.layer]
       || (state.plate === "b" ? state.mode.toUpperCase() : "PUBLIC REFERENCE");
     const caption = `${plate.id.toUpperCase()} / CHART ${state.chart.toUpperCase()} · ${label}`;
     g.fillStyle = "#b1c2bb";
@@ -298,6 +318,23 @@
         ["Finite Monitor", line.monitor_comparison?.segment_interior ? "Prepared segment interior" : "No finite segment-interior hit"]
       ];
       output.append(valueList(values), make("p", "The second point is a constructed source-depth comparison in the same affine Card view. Actual COB matched source, fitted projection and physical elevation remain YELLOW."));
+    } else if (state.layer === "needles") {
+      const profile = native.needle_profiles[chart][Number(state.card)];
+      const selected = profile.faces[0], counterpart = profile.faces[1];
+      const cuts = profile.finite_pair?.contacts || [];
+      const order = state.direction === "forward" ? cuts.map(hit => hit.face) : profile.finite_pair?.return_order || [];
+      scope.textContent = `Motor Card ${state.card.padStart(2, "0")} · chart ${chart} · two filed Needle profiles, constructed line.`;
+      output.append(valueList([
+        ["Selected face", selected.office.toUpperCase()],
+        ["Counterpart", counterpart.office.toUpperCase()],
+        ["Selected / counterpart depth", `${decimal(selected.normal_offset, 6)} / ${decimal(counterpart.normal_offset, 6)} EX-TENT`],
+        ["Normal separation", `${decimal(profile.separation, 6)} EX-TENT`],
+        ["Finite comparison", profile.finite_pair ? `${decimal(profile.finite_pair.travel, 9)} EX-TENT along line` : "Paired cut unavailable"]
+      ]));
+      const orders = order.map(id => profile.faces.find(item => item.id === id).office.toUpperCase());
+      output.append(make("p", orders.length ? `Conditional order ${orders.join(" → ")}.` : "No distinct finite pair under this comparison."),
+        make("p", "Grounding EN-Standing-Menting Folder and the E-MERGING-MENTING Line keep their own source and phase. Actual Pointer angles, ordered Toes and directed E, authorized material and actual Needle Purchasings remain YELLOW."));
+      output.append(link("Human addendum ↗", evidence.needle));
     } else if (state.layer === "framing") {
       const framing = native.framing[chart];
       const points = state.direction === "reverse" ? [...framing.points].reverse() : framing.points;
@@ -436,8 +473,8 @@
     }
     $("view-wrap").hidden = plate.id !== "c" || state.layer !== "sources";
     $("mode-wrap").hidden = $("up-wrap").hidden = plate.id !== "b" || state.layer !== "sources";
-    $("direction-wrap").hidden = (plate.id !== "b" || state.layer !== "sources") && !["manifold", "framing"].includes(state.layer);
-    $("card-wrap").hidden = state.layer !== "manifold";
+    $("direction-wrap").hidden = (plate.id !== "b" || state.layer !== "sources") && !["manifold", "framing", "needles"].includes(state.layer);
+    $("card-wrap").hidden = !["manifold", "needles"].includes(state.layer);
     $("roles-wrap").hidden = state.layer !== "turns";
     for (const key of controls) $(key).value = state[key];
     if (plate.id === "b") {

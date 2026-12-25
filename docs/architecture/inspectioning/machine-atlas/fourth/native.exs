@@ -1,6 +1,7 @@
 alias PublicSituationMachineTurnZero.Architecture.{
   AtRestBodilySection,
   AtRestReadiness,
+  AtRestNeedlePurchases,
   CardMotor,
   CardRelationings,
   Computatorium,
@@ -69,6 +70,19 @@ IO.puts(
                 %{CardMotor.initial() | "ordinal" => ordinal},
                 chart
               )
+          )
+        }
+      ),
+    needle_profiles:
+      for(
+        chart <- ~w(A B),
+        into: %{},
+        do: {
+          chart,
+          for(
+            ordinal <- 0..9,
+            do:
+              AtRestNeedlePurchases.profile(%{CardMotor.initial() | "ordinal" => ordinal}, chart)
           )
         }
       ),

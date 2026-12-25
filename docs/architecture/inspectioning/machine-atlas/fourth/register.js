@@ -10,6 +10,7 @@
   const continuation = source("3953f507edfffa8e9458dbd27561cdee43d3cd39", "docs/correspondencing/conjoint-cr235-projectioning-manifold-four-framing-24-28-re-clasping-at-rest-three-turns-2026-12-24.md");
   const evidence = {
     engineering, appointment, continuation,
+    needle: source("6347216541066e3f2483b67b2965f5acac26af89", "docs/correspondencing/conjoined-cr235-addendum-two-needle-purchasings-e-merging-menting-grounding-folder-2026-12-24.md"),
     bank: source("ce1f4e2f66a98ecb9c176dfa7a93ba6e45d12a8a", "docs/correspondencing/medium-banked-registrationings-register.md"),
     independent: source("ce1f4e2f66a98ecb9c176dfa7a93ba6e45d12a8a", "docs/correspondencing/inspectioning-er-mobs-cr234-independent-worked-return.md"),
     independentB: source("ce1f4e2f66a98ecb9c176dfa7a93ba6e45d12a8a", "docs/correspondencing/inspectioning-er-mobs-cr234-plating-b.md"),

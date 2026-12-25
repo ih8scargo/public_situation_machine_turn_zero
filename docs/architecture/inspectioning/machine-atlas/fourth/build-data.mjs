@@ -19,6 +19,9 @@ assert.ok(["reliable", "near", "far"].every(key => !native.optical.cuts[key].inc
 for (const chart of ["A", "B"]) {
   assert.deepEqual(native.framing[chart].points.map(point => point.address), [24, 25, 26, 27, 28]);
   assert.equal(native.manifold[chart].length, 10);
+  assert.equal(native.needle_profiles[chart].length, 10);
+  assert.ok(native.needle_profiles[chart].every(profile =>
+    profile.faces.length === 2 && Math.abs(profile.separation - .02) < 1e-9 && !profile.actual_purchases));
   assert.ok(native.manifold[chart].every(line => line.projection_residual < 1e-9 && line.separation > 1));
 }
 const byId = new Map(archive.things.map(item => [item.id, item]));
@@ -59,7 +62,7 @@ for (const plate of plates) {
 <figure class="static-source"><canvas width="1020" height="480" role="img" aria-label="Default signed source diagram for Plating ${plate.id.toUpperCase()}" data-static-plate="${plate.id}"></canvas><figcaption>Public source projection · Chart A · inherited reference</figcaption></figure>
 ${b}
 <article><h2>CR-235 comparative layers</h2><p>The 24–28 source has five points and four intervals. The endpoint chord is ${native.framing.A.chord.toFixed(12)} EX-TENT, with zero native UP rise. THREE plus ONE is an appointed allocation. The 28 RE-CLASPING witness remains unqualified.</p>
-<p><a href="../index.html#plate=${plate.id}&amp;layer=manifold">Projectioning Manifold</a> · <a href="../index.html#plate=${plate.id}&amp;layer=framing">24–28 framing</a> · <a href="../index.html#plate=${plate.id}&amp;layer=turns">Three-TURN readiness</a></p></article>
+<p><a href="../index.html#plate=${plate.id}&amp;layer=manifold">Projectioning Manifold</a> · <a href="../index.html#plate=${plate.id}&amp;layer=framing">24–28 framing</a> · <a href="../index.html#plate=${plate.id}&amp;layer=turns">Three-TURN readiness</a> · <a href="../index.html#plate=${plate.id}&amp;layer=needles">Two Needle profiles and directed E</a></p></article>
 ${joints}<p><a href="${globalThis.AtlasRegister.evidence.geometry}">Pinned geometry source</a> · <a href="${plate.detached}">XXVI detached Plating</a></p></main>
 <script src="../register.js" defer></script><script src="../geometry.js" defer></script><script src="../atlas.js" defer></script>
 </body></html>\n`);
