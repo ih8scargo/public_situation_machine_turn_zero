@@ -282,7 +282,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
          %{} = native <-
            frame(source["plane"], source["plane"]["center"], source["plane"]["corners"]) do
       receipt = Map.take(b, [:term, :material, :file, :folder, :pocket, :address])
-      prior = get_in(source, ~w(reciprocalSuccession predecessor))
+      prior = get_in(source, ~w(reciprocalSuccession headTail predecessor))
       custody = acquired.stringing_custody
       road = FurnishingSurface.acquired_road(source)
 
