@@ -494,6 +494,7 @@ function dimensional(world, state, geometry) {
     }
   }
   trace("roundabout-gallery", world.rim, colors.trial, true)
+  trace("gallery-floor", world.floor, colors.trial, true)
   trace("seam", world.aperture.seam, colors.cut, true)
   trace("monitor-aperture", outline(world.aperture.monitor.corners), colors.trial, true)
   if (layer === "route") trace("helical-reference", world.coil.points, colors.coil)

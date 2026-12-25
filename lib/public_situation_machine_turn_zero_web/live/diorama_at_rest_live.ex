@@ -108,7 +108,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
       >
         <header class="dimensional-heading">
           <div>
-            <a href="/machine/at-rest">Machine at Rest</a>
+            <a href="/workshop/diorama-at-rest">Diorama at Rest</a>
             <h1>Dimensional Diorama</h1>
             <p>Resurfacing Table · Projectioning Crossing · RE-STEPPING Wall</p>
           </div>

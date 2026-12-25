@@ -46,10 +46,11 @@ export function mountDimensional(host) {
   const {monitor} = data.aperture
   get("aperture").textContent =
     "Registered Monitor center (" + point(monitor.center) + ") · normal (" + point(monitor.basis[2]) +
-    ") · Table thickness .04, Monitor stock .02 and Glass .009 retain separate sources."
+    ") · ordered corners " + monitor.corners.map(corner => "(" + point(corner) + ")").join(" → ") +
+    ". Table thickness .04, Monitor stock .02 and Glass .009 retain separate sources."
 
   const groups = {
-    table: {title:"Resurfacing Table", note:"Native annular stock, pivot, Seat and registered Aperture. The outline below the Table is the filed Roundabout plan."},
+    table: {title:"Resurfacing Table", note:"Native annular stock, pivot, Seat and registered Aperture. The Roundabout rim shares the finished Surfacing level. The Gallery floor is a separate source outline."},
     route: {title:"COB and coiling course", note:"The filed helical reference is shown in World coordinates. The first missing joint is the signed receiving attachment from the RE-STEPPING Wall frame."},
     wall: {title:"RE-STEPPING Wall stock", note:"Local recovery frame · FOUR Wall stock 1.6 × 2.0 × .10 EX-TENTS. Wall → PITON → FIVE Purchase Surface → FIVE Regarding Stand → SIX return reference remains a held sequence."},
     footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."}
@@ -60,7 +61,8 @@ export function mountDimensional(host) {
     const centers = {table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: [4.2, 1.6, -2.5],
       wall: data.wall.origin, footings: data.footings[0].entrance}
     const target = centers[layer]
-    const camera = look(add(target, offsets[view]), target, view === "overview" ? 1.45 : 2.1)
+    const lens = Math.min(view === "overview" ? 1.9 : 2.2, canvas.clientWidth / canvas.clientHeight * 2.25)
+    const camera = look(add(target, offsets[view]), target, lens)
     const section = layer === "table" && view === "section" ? [1, 0, 0, tableCenter[0]] : null
     const from = datums.get(reference.from)
     const toward = datums.get(reference.toward)

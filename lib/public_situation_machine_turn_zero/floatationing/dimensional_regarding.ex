@@ -93,6 +93,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
         pivot: pivot
       },
       six: world.six.edges,
+      floor: ResponsiveApproach.source()["floor"],
       floor_y: world.coordinates.ground_y,
       rim: gallery.rim,
       aperture: %{
