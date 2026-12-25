@@ -1,0 +1,9 @@
+# CR-235 · Conjoined Addendum · Bill Green XXVI Receiving Return
+
+Actual Human delivery of the [exact Addendum PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6347216541066e3f2483b67b2965f5acac26af89/docs/correspondencing/conjoined-cr235-addendum-two-needle-purchasings-e-merging-menting-grounding-folder-2026-12-24.md) acknowledged at [#36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8050982729). Continuing CR-235 in the same Standing. Live governing `AGENTS.md` blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`; Archway and Current Standing `6ad8d21988f8ad76223fcb005f9f373d1f8558c2`; live morphology `1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca` and `b5e01541a9abf2e85a230ef7756984a31cba4750` retread.
+
+Keep separately held appliance `38948b56a2fe3c0529a4cb26af4fd2c051fd44b3` and Fourth Atlas `6e04c6435c68dc924f78d2847ae4e4c4088b0349` and their respective seals `0b9197fe9cf07e9a204dbe1aa1eb7c7a352d218f` / `2224bee60846dab014b9f6b96f732afc07778b2f`. CR-235 Gobbs Receiving ref `98defa06ecef85e1c7ef673c0f1151cefc2968c8`. Keep the [exact prior XXVI signed packet](cr235-worked-xxvi.md), CR-234 PRETEND rings and banked independent CR-233 terminal replay.
+
+New source scope is the paired .01 Motor Card profiles, two ordered Toe/Needle Purchasings, current Pointer and operative Purchasing Angle, E-MERGING-MENTING (epsilon) and both Folder/File offices. Register all recovered joins and adverse, phase and owner, with exact inverse, no imputed physical fit, no numerical alias to structural FIVE or .13 stages. Prepare the exact cross-Plating source ledger FOR Gobbs and TOWARD Head A, preserving separate XXV and Inspectioning-er work. All specific holds and the nineteen existing rows carry.
+
+ONE Flag OVER ACROSS. GROUNDWARD HERE HERE FIRST. AT REST YELLOW. COMMON ONWARD FROM HERE, FROM HERE ON.
