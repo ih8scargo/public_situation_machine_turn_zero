@@ -1,0 +1,150 @@
+{
+  "baseline": "f8cd5a50be5aa65a323fc7d75b3834f3893676a0",
+  "candidate": "61b3af1cabfe24b9447c7356c749e1d043e43fee",
+  "entry": "cb310910fad3cdddc85ea8f2a32a8e607bdda810",
+  "authority": "0a8327cc07c67b7847a518a20f027627d7e51a03",
+  "corroboration": "c5fb2299f44f7a7166ae1348639f07f29de75f63",
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "runner": "test/browser/cr224_staged_advance.mjs",
+    "mode": "PSM_CR253_SURFACING_ONLY=1",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "launcher": "scripts/thirtieth-at-rest.exs",
+    "directions": [
+      {
+        "result": "passed",
+        "chart": "B",
+        "surfaces": [
+          {
+            "chart": "A",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          },
+          {
+            "chart": "B",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          }
+        ],
+        "sourceAbsent": true,
+        "singleFive": true,
+        "receivingReadVisible": true,
+        "fiveMounting": "unavailable",
+        "recipientTurn": 0,
+        "observationingFive": {
+          "targets": [
+            "center",
+            "lower-left",
+            "lower-right",
+            "upper-right",
+            "upper-left"
+          ],
+          "sameReceiptAndScreen": true,
+          "explicitTowardHere": true,
+          "exactOpticalReturn": true,
+          "inverse": 0,
+          "reciprocalInverse": 0,
+          "nearIncidence": "behind or at Groundward origin",
+          "furtherIncidence": "behind or at Groundward origin"
+        },
+        "exactReturn": true,
+        "exactReload": true,
+        "wrongOccurrenceRefused": true
+      },
+      {
+        "result": "passed",
+        "chart": "A",
+        "surfaces": [
+          {
+            "chart": "A",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          },
+          {
+            "chart": "B",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          }
+        ],
+        "sourceAbsent": true,
+        "singleFive": true,
+        "receivingReadVisible": true,
+        "fiveMounting": "unavailable",
+        "recipientTurn": 0,
+        "observationingFive": {
+          "targets": [
+            "center",
+            "lower-left",
+            "lower-right",
+            "upper-right",
+            "upper-left"
+          ],
+          "sameReceiptAndScreen": true,
+          "explicitTowardHere": true,
+          "exactOpticalReturn": true,
+          "inverse": 0,
+          "reciprocalInverse": 0,
+          "nearIncidence": "behind or at Groundward origin",
+          "furtherIncidence": "behind or at Groundward origin"
+        },
+        "exactReturn": true,
+        "exactReload": true,
+        "wrongOccurrenceRefused": true
+      }
+    ],
+    "prior_attempt": "The first B start timed out at the ordinary Hailing receipt control; the reciprocal replay used a fresh disposable fixture on the same build."
+  },
+  "focused_exunit": {
+    "tests": 4,
+    "failures": 0,
+    "test": "test/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding_test.exs"
+  },
+  "javascript": {
+    "syntax": "passed",
+    "modules": [
+      "assets/js/zero-i.js",
+      "assets/js/at-rest-directed-harbor.js"
+    ]
+  },
+  "inherited": {
+    "candidate": "7ff95171a23c69dbbede4a8c5f926a0c146dca3d",
+    "seal": "f8cd5a50be5aa65a323fc7d75b3834f3893676a0",
+    "nineteen_joined_rows": 19,
+    "interactive_platings": 7,
+    "printable_platings": 7
+  },
+  "standing": "AT REST YELLOW",
+  "material_first_missing": "The actual same-receipt native material face attachment and support at this owner's Seat/Stanchion. Observationing geometry and optical incidence do not supply this material transform."
+}
