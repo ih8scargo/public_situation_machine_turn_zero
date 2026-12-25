@@ -1461,3 +1461,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-255 · EARLINE FROM HERE · Head A.** [Independent A-first and reciprocal Worked Return on Gobbs’s first conjoint seal](earline-head-cr255-conjoint-delta-worked.md).
 
 - **CR-256 · EARLINE FROM HERE · Head A.** [Independent A-first and reciprocal COB Pointing Worked Return](earline-head-cr256-cob-pointing-worked.md).
+
+- **CR-258 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr258-receiving.md).
