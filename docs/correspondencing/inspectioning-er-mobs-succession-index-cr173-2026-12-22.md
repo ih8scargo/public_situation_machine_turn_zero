@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Independent Worked Return · CR-236
+
+[Inspectioning-er Mobs · CR-236 exact Worked Return](inspectioning-er-mobs-cr236-independent-worked-return.md) · Latest exact appliance and extended Atlas independently checked, with phased six-cell readback and distinct Needle profile comparison. Readiness, material eligibility and actual acquisition retain separate scopes. Test-relevance review preserves current refusal coverage.
+
+
 ## Incoming Human Appointmenting · CR-236
 
 [Inspectioning-er Mobs · CR-236 Receiving Return](inspectioning-er-mobs-receiving-cr236.md) · SIX receives exact paired readiness, current appliance/Atlas verification and independent test-relevance review.
