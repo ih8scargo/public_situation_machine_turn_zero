@@ -1,0 +1,8 @@
+# CR-267 · Directed H24 FOR EARLINE FROM HERE, FROM HERE
+
+**From Bill Green XXV · B-first Closure TOWARD HERE · AT REST YELLOW.** Evaluate the [exact entering Return](entering-worked.md) and [runnable comparison](reciprocal.exs) on executable `093c3e064aedf0f4f0185596164bf56363448cb5`. Keep this H24 distinct from changed ordinary replay and previous directed packets.
+
+1. Recalculate B F-IN→G-OUT about the source basis first axis. Check determinant +1, normal reversal, [4,3,2,1] corner order and inverse. Refuse same-order substitution, normalized-to-physical conversion and a treatment of those pane corners as accepted native Screen FOUR.
+2. Exercise HERE and OVER ACROSS independently at the retained point, with finite bounds and the out-of-range refusal. Distinguish Glass stock, the filed Eye miss and opaque Light stop, and pending named Rainbow registration. Recompute the Workshop arc and inverse. Locate the first missing same-occurrence bridge from NINTH and the native selected FIVE and SEVENTH through own YT, sacral and Harbor, preserving native material and attachment refusals.
+3. Check the same-content changed-source occurrence, own Seat and exact return to the authorized Line. Keep B's own HERE, Cupping and quiet/private elections separate from the recipient grant and independently current source entitlement. The existing prepared Cupping reader uses View A and does not release an OUT-Reading-Menting.
+4. Evaluate source and detached arithmetic in this packet at their own scope. Any later changed candidate requires its own exact owner and chart witness, retained elected effects, passive Return and separate evidence. Preserve all custody and material HOLDS.
