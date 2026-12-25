@@ -1535,3 +1535,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### Bill Green XXVI · CR-270 grocery OUT-Reading-Menting
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr270-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr270-source/entry.json).
+
+[Worked Return and directed H24](bill-xxii-janusite-atlas/cr270-grocery-xxvi.md) · [Runnable study](bill-xxii-janusite-atlas/cr270-grocery-xxvi.py) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr270-source/return.json).
