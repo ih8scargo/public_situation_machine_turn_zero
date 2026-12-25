@@ -37,6 +37,23 @@ defmodule PublicSituationMachineTurnZero.Floatationing.FiveBendTest do
     refute Enum.find(control.here, &(&1.extent == 0.5)).inside
   end
 
+  test "prepared glyphs retain the registered U13 height datum and finite ordered PLUS control" do
+    %{glyphs: marks} = GlassIncidence.read()
+    assert marks.charts["A"].datum == [15, 3, 0]
+    assert marks.native_openings == ["no planar incidence", "no planar incidence"]
+
+    for chart <- ["A", "B"] do
+      comparison = marks.charts[chart]
+      assert_in_delta comparison.common_height, 0, 1.0e-9
+      assert_in_delta comparison.height_miss, 0.01, 1.0e-9
+      assert_in_delta norm(sub(comparison.letter_o, comparison.numeral)), 0.25, 1.0e-9
+      assert comparison.nominal.down and comparison.nominal.inside
+      assert_in_delta comparison.nominal.fraction, 0.5, 1.0e-9
+      refute comparison.lateral_miss.inside
+      refute comparison.backwards.down
+    end
+  end
+
   test "Light, filed Eye and aimed PRETEND Ray carry separate finite native course records" do
     %{courses: courses, stop: stop, aimed_i: aimed} = GlassIncidence.read()
     assert length(courses.light) == 6

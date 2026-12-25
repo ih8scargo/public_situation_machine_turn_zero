@@ -285,6 +285,15 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                   <option value="I">I · letter I</option>
                 </select>
               </label>
+              <label>
+                Registrationing comparison
+                <select data-glass-glyph-check>
+                  <option value="nominal">Prepared reference</option>
+                  <option value="raised">O height +.01</option>
+                  <option value="lateral_miss">I lateral offset .061</option>
+                  <option value="backwards">I reversed UP</option>
+                </select>
+              </label>
               <div class="diorama-controls">
                 <button type="button" data-glass-glyph-preview>Preview the selected office</button>
                 <button type="button" data-glass-glyph-return>Decline · Return to Readying</button>

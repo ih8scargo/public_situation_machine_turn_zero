@@ -11,6 +11,7 @@ export function mountFiveBend(glass, field, on, chart, paint) {
   const arm = field("course")
   const segment = field("course-segment")
   const glyph = field("glyph")
+  const glyphCheck = field("glyph-check")
   let locked = null
   let ready = false
   let chosenCell = ""
@@ -21,7 +22,7 @@ export function mountFiveBend(glass, field, on, chart, paint) {
     select.value = String(model.allocation)
   }
 
-  for (const control of [candidate, here, across, glyph]) on(control, "change", paint)
+  for (const control of [candidate, here, across, glyph, glyphCheck]) on(control, "change", paint)
   on(arm, "change", () => { chosenCell = ""; paint() })
   on(segment, "change", () => { chosenCell = segment.value; paint() })
   on(field("glyph-preview"), "click", () => { ready = true; paint() })
@@ -56,9 +57,9 @@ export function mountFiveBend(glass, field, on, chart, paint) {
     aimed: "Separately aimed PRETEND Ray · finite Glass comparison"
   }
   const glyphs = {
-    O: "LETTER O · Head Registrationing at U13 height. Exact signed O center and height relation held.",
+    O: "LETTER O · Head Registrationing at U13 height. Native same-occurrence O center and height relation held.",
     0: "NUMERAL 0 · interim Head standing UP · I11/I26. Its same-occurrence U13 height relation is held.",
-    "+": "PLUS · interim interim Tail locality over the aperture. Exact ring, signed center and finite opening held.",
+    "+": "PLUS · interim interim Tail locality over the aperture. Actual ring, signed center and finite opening held.",
     I: "LETTER I · interim interim Tail · I16/I27 · DOWN, then lay. Same-occurrence aperture and support held."
   }
 
@@ -66,6 +67,7 @@ export function mountFiveBend(glass, field, on, chart, paint) {
     reset() {
       locked = null
       ready = false
+      glyphCheck.value = "nominal"
       field("bend-panel").open = false
       field("glyph-panel").open = false
       here.value = across.value = String(model.allocation)
@@ -119,9 +121,31 @@ export function mountFiveBend(glass, field, on, chart, paint) {
         if (String(index) === chosenCell) item.setAttribute("aria-current", "step")
         return item
       }))
+      const marks = glass.glyphs
+      const mark = marks.charts[side]
+      const check = glyphCheck.value
+      const markTrial = mark[check] ?? mark.nominal
+      let geometry = ""
+      if (ready) {
+        geometry = ({
+          O: () => " · O " + point(check === "raised" ? mark.raised_o : mark.letter_o) +
+            " · 0 " + point(mark.numeral) + " · U13 " + point(mark.datum) + " · height residual " +
+            format(check === "raised" ? mark.height_miss : mark.common_height) +
+            (check === "raised" ? " · height refused" : " · bounded PRETEND height agrees"),
+          0: () => " · Head 0 " + point(mark.numeral) + " · U13 " + point(mark.datum) +
+            " · signed UP " + point(mark.up) + " · bounded PRETEND",
+          "+": () => " · PRETEND opening " + point(mark.aperture) + " · radius " + format(marks.radius) +
+            " · signed U13-derived basis " + mark.aperture_basis.map(point).join(" / "),
+          I: () => " · " + markTrial.points.map(point).join(" → ") + " · cut t=" + format(markTrial.fraction) +
+            (!markTrial.down ? " · refused · UP reverses the DOWN order"
+              : !markTrial.inside ? " · refused · outside the finite PRETEND opening"
+                : " · PRETEND opening hit and " + format(markTrial.lay) + " lay") +
+            " · native Near/Far " + marks.native_openings.join(" / ")
+        })[glyph.value]() + " · chart " + side + " · " + marks.source
+      }
       field("glyph-reading").textContent =
-        (ready ? "Deliberate PRETEND preview · " : "Ready for Human selection · ") + glyphs[glyph.value] +
-        " U / U13 retains its receiving office. TURN and material remain unchanged."
+        (ready ? "Deliberate PRETEND preview · " : "Ready for Human selection · ") + glyphs[glyph.value] + geometry +
+        " · U / U13 retains its receiving office. TURN and material remain unchanged."
     }
   }
 }

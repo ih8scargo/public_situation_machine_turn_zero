@@ -67,6 +67,18 @@ async function verify(page, chart) {
     assert.match(await glass("glyph-reading").textContent(), /^Ready/)
   }
 
+  await glass("glyph").selectOption("O")
+  await glass("glyph-check").selectOption("raised")
+  await glass("glyph-preview").click()
+  assert.match(await glass("glyph-reading").textContent(), /height residual 0.01 · height refused/)
+  await glass("glyph").selectOption("I")
+  await glass("glyph-check").selectOption("lateral_miss")
+  assert.match(await glass("glyph-reading").textContent(), /refused · outside the finite PRETEND opening/)
+  await glass("glyph-check").selectOption("backwards")
+  assert.match(await glass("glyph-reading").textContent(), /UP reverses the DOWN order/)
+  await glass("glyph-check").selectOption("nominal")
+  assert.match(await glass("glyph-reading").textContent(), /PRETEND opening hit and 0.1 lay/)
+  await glass("glyph-return").click()
   await glass("leave").click()
   assert.equal(await pixels(), before)
   assert.equal(await field('layer="glass"').evaluate(el => document.activeElement === el), true)

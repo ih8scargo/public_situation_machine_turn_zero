@@ -57,6 +57,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
       aimed_i: trial,
       bend:
         FiveBend.read(face, basis, filed_eye, eye_cut, projection.cut.point, (back - front) / 2),
+      glyphs: FiveBend.marks(),
       courses: %{
         light: LatticeCourse.trace(projection.origin, ray["first_opaque"]["point"], lower),
         aimed: LatticeCourse.trace(trial.origin, trial.cut.point, lower),
