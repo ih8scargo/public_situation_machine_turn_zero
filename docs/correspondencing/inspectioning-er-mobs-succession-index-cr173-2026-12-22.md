@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-268
+
+[CR-268 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8a5ee058470d21a856f2520416e76d2a2b5db1b6/docs/correspondencing/inspectioning-er-mobs-cr268-receiving.md) · Direct Human hand-delivery. CR-267 half-turn seal recovered for connected replay. CR-266 inherited SOUNDING resource adverse carries. Exact TF Square and CR-268 changed witness remain open.
+
 ## Incoming Human Appointmenting · CR-267
 
 [CR-267 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df1826667997ccc0ac997fd3f66c9d19539a9a5c/docs/correspondencing/inspectioning-er-mobs-cr267-receiving.md) · Direct Human hand-delivery. CR-264 and CR-265 exact independent Returns carry. CR-267 changed replay awaits its exact served/held seal.
