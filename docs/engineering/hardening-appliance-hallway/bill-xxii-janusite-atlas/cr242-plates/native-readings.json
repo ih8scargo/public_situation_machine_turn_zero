@@ -1,0 +1,1739 @@
+{
+  "scope": "CR-242 XXVI source-only recovery and offline affine arithmetic",
+  "candidate": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+  "builderQualification": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e693f67d8864be2e2f4323db0dd9211ada198848/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr241/qualification.json",
+  "ordinaryEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bfac9092a3458c4922bad89d873525357a0371b2/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr240/ordinary-five-retread/qualification.json",
+  "applicableOwnerScopes": [
+    {
+      "role": "FT A-owner toward B-owner",
+      "chart": "A",
+      "sourceOffsets": "filed geometry only",
+      "ownHeldRecord": null
+    },
+    {
+      "role": "FT A-owner toward B-owner",
+      "chart": "B",
+      "sourceOffsets": "filed geometry only",
+      "ownHeldRecord": null
+    },
+    {
+      "role": "FT B-owner toward A-owner",
+      "chart": "A",
+      "sourceOffsets": "filed geometry only",
+      "ownHeldRecord": null
+    },
+    {
+      "role": "FT B-owner toward A-owner",
+      "chart": "B",
+      "sourceOffsets": "filed geometry only",
+      "ownHeldRecord": null
+    }
+  ],
+  "count": {
+    "nativePredicatesAudited": 19,
+    "wholeComputatoriumTotal": null,
+    "complete": false,
+    "remaining": "Unenumerated native operations/branches, all owner-live inputs and unexercised runtime cases."
+  },
+  "calibration": {
+    "feetPerExtent": null,
+    "actualPhysicalChairMeasurement": null,
+    "uniformExample": "Given measured axis distance 3 ft and a calibrated positive k feet/EX-TENT, distance is 3/k EX-TENTS.",
+    "directionDependent": "Apply measured invertible L and translation for points, L only for displacements. Invert the full matrix; do not assume one uniform factor."
+  },
+  "nativeChartB": {
+    "linearRows": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "translation": [
+      3.0,
+      5.02,
+      0.3999999999999999
+    ],
+    "inverseLinearRows": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "inverseTranslation": [
+      -3.0,
+      0.3999999999999999,
+      -5.02
+    ],
+    "determinant": 1,
+    "pointMaxInverseResidual": 4.440892098500626e-16,
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/lawful-relationings.json#/chart"
+  },
+  "historicalTranslations": {
+    "vertical": [
+      0,
+      6,
+      0
+    ],
+    "defaultOblique": [
+      1,
+      6,
+      1.5
+    ],
+    "linear": "identity",
+    "inverse": "subtract same offset",
+    "domain": "provisional lower-slot 1…5 source trial; oblique x [-1,1], z [-2,2]",
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/workshop/projection.ex"
+  },
+  "points": {
+    "groundward-zero": {
+      "A": [
+        3,
+        0,
+        -3
+      ],
+      "B": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/4",
+      "phase": "Invariant reference"
+    },
+    "groundward-file": {
+      "A": [
+        3.7600000000000002,
+        -0.32000000000000006,
+        -2.5100000000000002
+      ],
+      "B": [
+        6.76,
+        2.5099999999999993,
+        0.72
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/131",
+      "phase": "Source-backed comparison"
+    },
+    "ordinary-folder": {
+      "A": [
+        3,
+        2.4,
+        -1
+      ],
+      "B": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/130",
+      "phase": "Source-backed comparison"
+    },
+    "seat-contact": {
+      "A": [
+        3.0000000000000004,
+        1.0999999999999999,
+        -3.0900000000000003
+      ],
+      "B": [
+        6.0,
+        1.9299999999999993,
+        -0.7
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/7",
+      "phase": "Measured witness"
+    },
+    "sacral": {
+      "A": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "B": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/8",
+      "phase": "YELLOW · Proposed registration"
+    },
+    "eye": {
+      "A": [
+        3,
+        1.63,
+        -3
+      ],
+      "B": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/12",
+      "phase": "Measured witness"
+    },
+    "main-projection": {
+      "A": [
+        3,
+        3.63,
+        -1
+      ],
+      "B": [
+        6.0,
+        4.02,
+        -3.23
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/39",
+      "phase": "Appointed Projectioning office · YELLOW origin and dimensions"
+    },
+    "table": {
+      "A": [
+        6,
+        3.02,
+        -2
+      ],
+      "B": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/59",
+      "phase": "Source-backed comparison"
+    },
+    "aperture": {
+      "A": [
+        3,
+        1.63,
+        -2.5
+      ],
+      "B": [
+        6.0,
+        2.5199999999999996,
+        -1.23
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/67",
+      "phase": "Measured witness"
+    },
+    "longhouse-wall": {
+      "A": [
+        2.91,
+        3.5545584412271576,
+        -0.7454415587728429
+      ],
+      "B": [
+        5.91,
+        4.274558441227157,
+        -3.1545584412271577
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/57",
+      "phase": "YELLOW · Proposed registration"
+    },
+    "table-corner-1": {
+      "A": [
+        7.5,
+        3,
+        -0.5
+      ],
+      "B": [
+        10.5,
+        4.52,
+        -2.6
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/134",
+      "phase": "Source-backed comparison"
+    },
+    "table-corner-2": {
+      "A": [
+        4.5,
+        3,
+        -0.5
+      ],
+      "B": [
+        7.5,
+        4.52,
+        -2.6
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/135",
+      "phase": "Source-backed comparison"
+    },
+    "table-corner-3": {
+      "A": [
+        4.5,
+        3,
+        -3.5
+      ],
+      "B": [
+        7.5,
+        1.5199999999999996,
+        -2.6
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/136",
+      "phase": "Source-backed comparison"
+    },
+    "table-corner-4": {
+      "A": [
+        7.5,
+        3,
+        -3.5
+      ],
+      "B": [
+        10.5,
+        1.5199999999999996,
+        -2.6
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/137",
+      "phase": "Source-backed comparison"
+    },
+    "gallery-floor": {
+      "A": [
+        3.7600000000000002,
+        -0.32000000000000006,
+        -2.5100000000000002
+      ],
+      "B": [
+        6.76,
+        2.5099999999999993,
+        0.72
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/one-working-machine/composition.json#/things/54",
+      "phase": "Measured witness"
+    },
+    "Seat ONE": {
+      "A": [
+        3,
+        1,
+        -3
+      ],
+      "B": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/lawful-relationings.json#/seat",
+      "phase": "native fixed Seat registration"
+    },
+    "Stanchion foot": {
+      "A": [
+        3,
+        0,
+        -3
+      ],
+      "B": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle/bounds",
+      "phase": "native midpoint of lower stock face"
+    },
+    "Stanchion crown": {
+      "A": [
+        3,
+        0.94,
+        -3
+      ],
+      "B": [
+        6.0,
+        2.0199999999999996,
+        -0.54
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle/bounds",
+      "phase": "native midpoint of upper stock face"
+    },
+    "Structural Table": {
+      "A": [
+        6,
+        3,
+        -2
+      ],
+      "B": [
+        9.0,
+        3.0199999999999996,
+        -2.6
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/cup/centers/table",
+      "phase": "native structural reference"
+    },
+    "Projectioning Crossing": {
+      "A": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "B": [
+        6.0,
+        2.9324999999999997,
+        -1.35
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/twentieth-c-relationings.json#/here/center",
+      "phase": "native FOUR historical HERE frame"
+    },
+    "SEAM midpoint": {
+      "A": [
+        3,
+        2.4,
+        -1
+      ],
+      "B": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/twentieth-c-relationings.json#/seam/throat",
+      "phase": "native signed throat reference"
+    },
+    "field-side source": {
+      "A": [
+        3.0,
+        2.75,
+        -1.0875
+      ],
+      "B": [
+        6.0,
+        3.9324999999999997,
+        -2.35
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/lawful-relationings.json#/squares/3/sourceBoundary",
+      "phase": "filed Field-side independent source"
+    },
+    "field-side placed": {
+      "A": [
+        6,
+        3.9324999999999997,
+        -2.35
+      ],
+      "B": [
+        9.0,
+        2.6699999999999995,
+        -3.5324999999999998
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/lawful-relationings.json#/squares/3/center",
+      "phase": "filed placement, actual joined transform unresolved"
+    },
+    "Monitor rear": {
+      "A": [
+        3.0,
+        2.4,
+        -1.01
+      ],
+      "B": [
+        6.0,
+        4.01,
+        -2.0
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:monitor/bounds",
+      "phase": "native finite stock face center"
+    },
+    "Monitor front": {
+      "A": [
+        3.0,
+        2.4,
+        -0.99
+      ],
+      "B": [
+        6.0,
+        4.029999999999999,
+        -2.0
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:monitor/bounds",
+      "phase": "native finite stock face center"
+    },
+    "Glass rear": {
+      "A": [
+        3.0,
+        2.4,
+        -1.034
+      ],
+      "B": [
+        6.0,
+        3.9859999999999998,
+        -2.0
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:glass/bounds",
+      "phase": "native finite stock face center"
+    },
+    "Glass front": {
+      "A": [
+        3.0,
+        2.4,
+        -1.025
+      ],
+      "B": [
+        6.0,
+        3.9949999999999997,
+        -2.0
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:glass/bounds",
+      "phase": "native finite stock face center"
+    },
+    "rooming:pretend/01/pocketing/01": {
+      "A": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "B": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/0/center",
+      "phase": "filed prepared Pocketing reference"
+    },
+    "rooming:pretend/01/pocketing/02": {
+      "A": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "B": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/1/center",
+      "phase": "filed prepared Pocketing reference"
+    }
+  },
+  "offsets": [
+    {
+      "from": "groundward-zero",
+      "toward": "Seat ONE",
+      "scope": "native vertical rise",
+      "signedDeltaA": [
+        0,
+        1,
+        0
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "returnDeltaA": [
+        0,
+        -1,
+        0
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "chord": 1.0,
+      "upComponent": 1,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Stanchion foot",
+      "toward": "Stanchion crown",
+      "scope": "native stock height",
+      "signedDeltaA": [
+        0,
+        0.94,
+        0
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.0,
+        -0.94
+      ],
+      "returnDeltaA": [
+        0,
+        -0.94,
+        0
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.0,
+        0.94
+      ],
+      "chord": 0.94,
+      "upComponent": 0.94,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Stanchion crown",
+      "toward": "Seat ONE",
+      "scope": "reference comparison, stock support not inferred",
+      "signedDeltaA": [
+        0,
+        0.06000000000000005,
+        0
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.0,
+        -0.06000000000000005
+      ],
+      "returnDeltaA": [
+        0,
+        -0.06000000000000005,
+        0
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.0,
+        0.06000000000000005
+      ],
+      "chord": 0.06000000000000005,
+      "upComponent": 0.06000000000000005,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "groundward-zero",
+      "toward": "groundward-file",
+      "scope": "lower filed Folder offset",
+      "signedDeltaA": [
+        0.7600000000000002,
+        -0.32000000000000006,
+        0.48999999999999977
+      ],
+      "signedDeltaB": [
+        0.7599999999999998,
+        0.48999999999999977,
+        0.32000000000000006
+      ],
+      "returnDeltaA": [
+        -0.7600000000000002,
+        0.32000000000000006,
+        -0.48999999999999977
+      ],
+      "returnDeltaB": [
+        -0.7599999999999998,
+        -0.48999999999999977,
+        -0.32000000000000006
+      ],
+      "chord": 0.9592184318495971,
+      "upComponent": -0.32000000000000006,
+      "chartInverseResidual": 4.440892098500626e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "groundward-file",
+      "toward": "ordinary-folder",
+      "scope": "distinct Folder offices, illustrative offset",
+      "signedDeltaA": [
+        -0.7600000000000002,
+        2.7199999999999998,
+        1.5100000000000002
+      ],
+      "signedDeltaB": [
+        -0.7599999999999998,
+        1.5100000000000002,
+        -2.7199999999999998
+      ],
+      "returnDeltaA": [
+        0.7600000000000002,
+        -2.7199999999999998,
+        -1.5100000000000002
+      ],
+      "returnDeltaB": [
+        0.7599999999999998,
+        -1.5100000000000002,
+        2.7199999999999998
+      ],
+      "chord": 3.202514636968893,
+      "upComponent": 2.7199999999999998,
+      "chartInverseResidual": 4.440892098500626e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Seat ONE",
+      "toward": "seat-contact",
+      "scope": "native reference comparison",
+      "signedDeltaA": [
+        4.440892098500626e-16,
+        0.09999999999999987,
+        -0.0900000000000003
+      ],
+      "signedDeltaB": [
+        0.0,
+        -0.0900000000000003,
+        -0.09999999999999987
+      ],
+      "returnDeltaA": [
+        -4.440892098500626e-16,
+        -0.09999999999999987,
+        0.0900000000000003
+      ],
+      "returnDeltaB": [
+        -0.0,
+        0.0900000000000003,
+        0.09999999999999987
+      ],
+      "chord": 0.1345362404707372,
+      "upComponent": 0.09999999999999987,
+      "chartInverseResidual": 4.440892098500626e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "seat-contact",
+      "toward": "sacral",
+      "scope": "body source comparison",
+      "signedDeltaA": [
+        -4.440892098500626e-16,
+        0.0,
+        -0.08499999999999952
+      ],
+      "signedDeltaB": [
+        0.0,
+        -0.08499999999999952,
+        0.0
+      ],
+      "returnDeltaA": [
+        4.440892098500626e-16,
+        -0.0,
+        0.08499999999999952
+      ],
+      "returnDeltaB": [
+        -0.0,
+        0.08499999999999952,
+        -0.0
+      ],
+      "chord": 0.08499999999999952,
+      "upComponent": 0.0,
+      "chartInverseResidual": 4.440892098500626e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Seat ONE",
+      "toward": "Monitor front",
+      "scope": "seated native comparison, no physical calibration",
+      "signedDeltaA": [
+        0.0,
+        1.4,
+        2.01
+      ],
+      "signedDeltaB": [
+        0.0,
+        2.01,
+        -1.4
+      ],
+      "returnDeltaA": [
+        -0.0,
+        -1.4,
+        -2.01
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -2.01,
+        1.4
+      ],
+      "chord": 2.44951015511265,
+      "upComponent": 1.4,
+      "chartInverseResidual": 2.220446049250313e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "eye",
+      "toward": "main-projection",
+      "scope": "Eye and independent Light source comparison",
+      "signedDeltaA": [
+        0,
+        2.0,
+        2
+      ],
+      "signedDeltaB": [
+        0.0,
+        2.0,
+        -2.0
+      ],
+      "returnDeltaA": [
+        0,
+        -2.0,
+        -2
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -2.0,
+        2.0
+      ],
+      "chord": 2.8284271247461903,
+      "upComponent": 2.0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "eye",
+      "toward": "aperture",
+      "scope": "native near reference",
+      "signedDeltaA": [
+        0,
+        0.0,
+        0.5
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "returnDeltaA": [
+        0,
+        -0.0,
+        -0.5
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.5,
+        -0.0
+      ],
+      "chord": 0.5,
+      "upComponent": 0.0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "aperture",
+      "toward": "Glass front",
+      "scope": "source reference comparison, mount open",
+      "signedDeltaA": [
+        0.0,
+        0.77,
+        1.475
+      ],
+      "signedDeltaB": [
+        0.0,
+        1.475,
+        -0.77
+      ],
+      "returnDeltaA": [
+        -0.0,
+        -0.77,
+        -1.475
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -1.475,
+        0.77
+      ],
+      "chord": 1.6638885179001628,
+      "upComponent": 0.77,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Projectioning Crossing",
+      "toward": "SEAM midpoint",
+      "scope": "ordered source comparison",
+      "signedDeltaA": [
+        0,
+        0.6499999999999999,
+        1.0875
+      ],
+      "signedDeltaB": [
+        0.0,
+        1.0875,
+        -0.6499999999999999
+      ],
+      "returnDeltaA": [
+        0,
+        -0.6499999999999999,
+        -1.0875
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -1.0875,
+        0.6499999999999999
+      ],
+      "chord": 1.2669476113873057,
+      "upComponent": 0.6499999999999999,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "SEAM midpoint",
+      "toward": "Glass front",
+      "scope": "signed optical offsets, distinct faces",
+      "signedDeltaA": [
+        0.0,
+        0.0,
+        -0.02499999999999991
+      ],
+      "signedDeltaB": [
+        0.0,
+        -0.02499999999999991,
+        0.0
+      ],
+      "returnDeltaA": [
+        -0.0,
+        -0.0,
+        0.02499999999999991
+      ],
+      "returnDeltaB": [
+        -0.0,
+        0.02499999999999991,
+        -0.0
+      ],
+      "chord": 0.02499999999999991,
+      "upComponent": 0.0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Glass rear",
+      "toward": "Glass front",
+      "scope": "finite stock depth",
+      "signedDeltaA": [
+        0.0,
+        0.0,
+        0.009000000000000119
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.008999999999999897,
+        0.0
+      ],
+      "returnDeltaA": [
+        -0.0,
+        -0.0,
+        -0.009000000000000119
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.008999999999999897,
+        -0.0
+      ],
+      "chord": 0.009000000000000119,
+      "upComponent": 0.0,
+      "chartInverseResidual": 2.220446049250313e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Monitor rear",
+      "toward": "Monitor front",
+      "scope": "finite Monitor stock depth",
+      "signedDeltaA": [
+        0.0,
+        0.0,
+        0.020000000000000018
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.019999999999999574,
+        0.0
+      ],
+      "returnDeltaA": [
+        -0.0,
+        -0.0,
+        -0.020000000000000018
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.019999999999999574,
+        -0.0
+      ],
+      "chord": 0.020000000000000018,
+      "upComponent": 0.0,
+      "chartInverseResidual": 4.440892098500626e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Glass front",
+      "toward": "Monitor rear",
+      "scope": "normal separation",
+      "signedDeltaA": [
+        0.0,
+        0.0,
+        0.014999999999999902
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.015000000000000124,
+        0.0
+      ],
+      "returnDeltaA": [
+        -0.0,
+        -0.0,
+        -0.014999999999999902
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.015000000000000124,
+        -0.0
+      ],
+      "chord": 0.014999999999999902,
+      "upComponent": 0.0,
+      "chartInverseResidual": 2.220446049250313e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "SEAM midpoint",
+      "toward": "table",
+      "scope": "native source center offset",
+      "signedDeltaA": [
+        3,
+        0.6200000000000001,
+        -1
+      ],
+      "signedDeltaB": [
+        3.0,
+        -1.0,
+        -0.6200000000000001
+      ],
+      "returnDeltaA": [
+        -3,
+        -0.6200000000000001,
+        1
+      ],
+      "returnDeltaB": [
+        -3.0,
+        1.0,
+        0.6200000000000001
+      ],
+      "chord": 3.222483514310042,
+      "upComponent": 0.6200000000000001,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Structural Table",
+      "toward": "table",
+      "scope": "vertical datum change",
+      "signedDeltaA": [
+        0,
+        0.020000000000000018,
+        0
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.0,
+        -0.020000000000000018
+      ],
+      "returnDeltaA": [
+        0,
+        -0.020000000000000018,
+        0
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.0,
+        0.020000000000000018
+      ],
+      "chord": 0.020000000000000018,
+      "upComponent": 0.020000000000000018,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "groundward-zero",
+      "toward": "table",
+      "scope": "Filed Groundward to finished Table offsets",
+      "signedDeltaA": [
+        3,
+        3.02,
+        1
+      ],
+      "signedDeltaB": [
+        3.0,
+        1.0,
+        -3.02
+      ],
+      "returnDeltaA": [
+        -3,
+        -3.02,
+        -1
+      ],
+      "returnDeltaB": [
+        -3.0,
+        -1.0,
+        3.02
+      ],
+      "chord": 4.372687960511246,
+      "upComponent": 3.02,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "table",
+      "toward": "rooming:pretend/01/pocketing/02",
+      "scope": "prepared Aperture CENTER vs native finished Table",
+      "signedDeltaA": [
+        -0.501638683864492,
+        -1.3900000000000001,
+        1.0441138041108706
+      ],
+      "signedDeltaB": [
+        -0.501638683864492,
+        1.0441138041108706,
+        1.3900000000000001
+      ],
+      "returnDeltaA": [
+        0.501638683864492,
+        1.3900000000000001,
+        -1.0441138041108706
+      ],
+      "returnDeltaB": [
+        0.501638683864492,
+        -1.0441138041108706,
+        -1.3900000000000001
+      ],
+      "chord": 1.8093963095696237,
+      "upComponent": -1.3900000000000001,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "rooming:pretend/01/pocketing/01",
+      "toward": "rooming:pretend/01/pocketing/02",
+      "scope": "filed saved reference, Wall failure separately",
+      "signedDeltaA": [
+        1.3374253673305265,
+        0.0,
+        1.0942571187249763
+      ],
+      "signedDeltaB": [
+        1.3374253673305265,
+        1.0942571187249763,
+        0.0
+      ],
+      "returnDeltaA": [
+        -1.3374253673305265,
+        -0.0,
+        -1.0942571187249763
+      ],
+      "returnDeltaB": [
+        -1.3374253673305265,
+        -1.0942571187249763,
+        -0.0
+      ],
+      "chord": 1.728035085019827,
+      "upComponent": 0.0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "aperture",
+      "toward": "rooming:pretend/01/pocketing/02",
+      "scope": "distinct native and prepared apertures",
+      "signedDeltaA": [
+        2.498361316135508,
+        0.0,
+        1.5441138041108706
+      ],
+      "signedDeltaB": [
+        2.498361316135508,
+        1.5441138041108706,
+        0.0
+      ],
+      "returnDeltaA": [
+        -2.498361316135508,
+        -0.0,
+        -1.5441138041108706
+      ],
+      "returnDeltaB": [
+        -2.498361316135508,
+        -1.5441138041108706,
+        -0.0
+      ],
+      "chord": 2.9370217408129773,
+      "upComponent": 0.0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "field-side source",
+      "toward": "field-side placed",
+      "scope": "center correspondence only, no physical deformation inferred",
+      "signedDeltaA": [
+        3.0,
+        1.1824999999999997,
+        -1.2625000000000002
+      ],
+      "signedDeltaB": [
+        3.0,
+        -1.2625000000000002,
+        -1.1824999999999997
+      ],
+      "returnDeltaA": [
+        -3.0,
+        -1.1824999999999997,
+        1.2625000000000002
+      ],
+      "returnDeltaB": [
+        -3.0,
+        1.2625000000000002,
+        1.1824999999999997
+      ],
+      "chord": 3.4629774039112644,
+      "upComponent": 1.1824999999999997,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "gallery-floor",
+      "toward": "groundward-file",
+      "scope": "coincident compiled references, separate offices",
+      "signedDeltaA": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "signedDeltaB": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "returnDeltaA": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "returnDeltaB": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "chord": 0.0,
+      "upComponent": 0.0,
+      "chartInverseResidual": 4.440892098500626e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Seat ONE",
+      "toward": "longhouse-wall",
+      "scope": "historical Longhouse receiving reference",
+      "signedDeltaA": [
+        -0.08999999999999986,
+        2.5545584412271576,
+        2.2545584412271573
+      ],
+      "signedDeltaB": [
+        -0.08999999999999986,
+        2.2545584412271573,
+        -2.5545584412271576
+      ],
+      "returnDeltaA": [
+        0.08999999999999986,
+        -2.5545584412271576,
+        -2.2545584412271573
+      ],
+      "returnDeltaB": [
+        0.08999999999999986,
+        -2.2545584412271573,
+        2.5545584412271576
+      ],
+      "chord": 3.4083577562447216,
+      "upComponent": 2.5545584412271576,
+      "chartInverseResidual": 2.220446049250313e-16,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Structural Table",
+      "toward": "table-corner-1",
+      "scope": "prepared four corner controls",
+      "signedDeltaA": [
+        1.5,
+        0,
+        1.5
+      ],
+      "signedDeltaB": [
+        1.5,
+        1.5,
+        0.0
+      ],
+      "returnDeltaA": [
+        -1.5,
+        0,
+        -1.5
+      ],
+      "returnDeltaB": [
+        -1.5,
+        -1.5,
+        -0.0
+      ],
+      "chord": 2.1213203435596424,
+      "upComponent": 0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Structural Table",
+      "toward": "table-corner-2",
+      "scope": "prepared four corner controls",
+      "signedDeltaA": [
+        -1.5,
+        0,
+        1.5
+      ],
+      "signedDeltaB": [
+        -1.5,
+        1.5,
+        0.0
+      ],
+      "returnDeltaA": [
+        1.5,
+        0,
+        -1.5
+      ],
+      "returnDeltaB": [
+        1.5,
+        -1.5,
+        -0.0
+      ],
+      "chord": 2.1213203435596424,
+      "upComponent": 0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Structural Table",
+      "toward": "table-corner-3",
+      "scope": "prepared four corner controls",
+      "signedDeltaA": [
+        -1.5,
+        0,
+        -1.5
+      ],
+      "signedDeltaB": [
+        -1.5,
+        -1.5,
+        0.0
+      ],
+      "returnDeltaA": [
+        1.5,
+        0,
+        1.5
+      ],
+      "returnDeltaB": [
+        1.5,
+        1.5,
+        -0.0
+      ],
+      "chord": 2.1213203435596424,
+      "upComponent": 0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    },
+    {
+      "from": "Structural Table",
+      "toward": "table-corner-4",
+      "scope": "prepared four corner controls",
+      "signedDeltaA": [
+        1.5,
+        0,
+        -1.5
+      ],
+      "signedDeltaB": [
+        1.5,
+        -1.5,
+        0.0
+      ],
+      "returnDeltaA": [
+        -1.5,
+        0,
+        1.5
+      ],
+      "returnDeltaB": [
+        -1.5,
+        1.5,
+        -0.0
+      ],
+      "chord": 2.1213203435596424,
+      "upComponent": 0,
+      "chartInverseResidual": 0.0,
+      "validDomain": "this filed 3D source/frame only",
+      "actualFeet": null,
+      "ownerAuthorization": "Use exact owner/role/source and current context before operative reference change."
+    }
+  ],
+  "glassControls": {
+    "stockBounds": [
+      [
+        2.2,
+        1.75,
+        -1.034
+      ],
+      [
+        3.8,
+        3.05,
+        -1.025
+      ]
+    ],
+    "filedPairSignedFrontDepths": [
+      [
+        -1.9750000000000005,
+        -1.721382581379033,
+        -1.4775115379253831,
+        -1.2527586970745177,
+        -1.0557611844574883
+      ],
+      [
+        -1.9750000000000005,
+        -1.721382581379033,
+        -1.4775115379253831,
+        -1.2527586970745177,
+        -1.0557611844574883
+      ]
+    ],
+    "samePlaneProjectionDistinctStockPointsA": [
+      [
+        3.0,
+        2.4,
+        -1.034
+      ],
+      [
+        3.0,
+        2.4,
+        -1.025
+      ]
+    ],
+    "sourceDepthDifference": 0.009000000000000119,
+    "abstractProjectionRank": 2,
+    "opticalInverse": "nonunique without original depth",
+    "eyeToSeamFinitePlaneOnly": [
+      {
+        "pointA": [
+          3.0,
+          2.38691,
+          -1.034
+        ],
+        "pointB": [
+          6.0,
+          3.9859999999999998,
+          -1.98691
+        ],
+        "t": 0.983,
+        "reverseParameter": 0.017000000000000015
+      },
+      {
+        "pointA": [
+          3.0,
+          2.3903749999999997,
+          -1.025
+        ],
+        "pointB": [
+          6.0,
+          3.9949999999999997,
+          -1.9903749999999998
+        ],
+        "t": 0.9875,
+        "reverseParameter": 0.012499999999999956
+      }
+    ],
+    "edgeShiftOutsideFiniteControl": {
+      "startA": [
+        3.8499999999999996,
+        1.63,
+        -3
+      ],
+      "towardA": [
+        3.8499999999999996,
+        2.4,
+        -1
+      ],
+      "passage": false
+    },
+    "mountedPerOwner": null,
+    "actualTableCobJoint": null,
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex#L388-L428"
+  },
+  "auditedPublicPredicates": [
+    {
+      "id": "registered-regard",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1583-L1588",
+      "phase": "explicit view",
+      "condition": "Address resolves in the loaded source registry.",
+      "fulfilled": "Elect that registered view, refresh context and arrangement.",
+      "unfulfilled": "No registered Thing at this address.",
+      "evidence": "source-retread",
+      "maximumScope": "loaded catalog only",
+      "return": "Use specific originating-view Return",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "elect-view-scope",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L3911-L3929",
+      "phase": "explicit view",
+      "condition": "Current loaded Thing reaches elect/3.",
+      "fulfilled": "Write owner-scoped presentation arrangement and reset dependent previews.",
+      "unfulfilled": "Unregistered addresses cannot reach this producer.",
+      "evidence": "source-retread",
+      "maximumScope": "exact public or entitled Thing",
+      "return": "A general transactional prior-view stack is not demonstrated here",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "owner-arrangement",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/at_rest_arrangement.ex#L28-L48",
+      "phase": "presentation",
+      "condition": "Resolves same owner; source equality selects merge versus replace.",
+      "fulfilled": "Preserve matching source fields while recording current presentation.",
+      "unfulfilled": "Changed source replaces that address patch; unresolved owner does not write.",
+      "evidence": "source-retread",
+      "maximumScope": "single presentation address",
+      "return": "Keep exact prior reference for a reversible elected route",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "current-packet",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L3688-L3692",
+      "phase": "binding",
+      "condition": "All signed scope, geometry and receiver revisions match.",
+      "fulfilled": "Proceed to the operation's own qualified checks.",
+      "unfulfilled": "Stale binding fails its guarded consumer.",
+      "evidence": "source and banked connected stale controls",
+      "maximumScope": "current signed revision only",
+      "return": "Recover valid current source",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "docenting-stand",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1591-L1611",
+      "phase": "prepared Regard",
+      "condition": "Succession, acceptable identity, exact current selected source, chart and eligible station.",
+      "fulfilled": "Read signed station and mark the docent pose.",
+      "unfulfilled": "Current signed native Regarding Stand required.",
+      "evidence": "banked station-24 ordinary read in eight contexts",
+      "maximumScope": "eligible selected station",
+      "return": "docenting-return",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "docenting-return",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1614-L1622",
+      "phase": "view Return",
+      "condition": "Current packet and selected source still match.",
+      "fulfilled": "Clear docent pose and acknowledge Return.",
+      "unfulfilled": "Recover current signed Regard.",
+      "evidence": "banked station-24 Return",
+      "maximumScope": "same exact selected source",
+      "return": "Clear current docent pose",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "roundabout-bound",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/assets/js/at-rest-tracking-plan.mjs#L19-L25",
+      "phase": "continuous Regarding",
+      "condition": "Device point is in the normalized pad.",
+      "fulfilled": "Project into the filed plan; current direction may be regarded.",
+      "unfulfilled": "Outside-disk point is unavailable.",
+      "evidence": "builder CR-241 tracked reversible comparison",
+      "maximumScope": "1.628630587007 EX-TENTS pad reference",
+      "return": "Return-to-center is an independent local control",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "roundabout-cancel",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/assets/js/at-rest-tracking-plan.mjs#L37-L53",
+      "phase": "continuous Regarding",
+      "condition": "Primary pointer follows one captured in-domain gesture.",
+      "fulfilled": "Update cursor while valid.",
+      "unfulfilled": "Outside, cancellation, lost pointer capture ends the local trace.",
+      "evidence": "builder CR-241",
+      "maximumScope": "current plan only",
+      "return": "Restore elected tracking reference on cancel",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "rooming-within",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1012-L1032",
+      "phase": "prepared Regard",
+      "condition": "Current selected surveyed Door/source and native ROOMING+Gallery registration.",
+      "fulfilled": "Read FROM WITHIN the selected registered ROOMING.",
+      "unfulfilled": "Elect the current surveyed Gallery Door first.",
+      "evidence": "source plus CR-241 survey",
+      "maximumScope": "specific supported read scope",
+      "return": "No material acquisition by this read",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "center-regard-return",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1712-L1747",
+      "phase": "prepared Center",
+      "condition": "Recognized current matching NINTH, chart, stage and accepted current bindings including fresh read.",
+      "fulfilled": "Return exact prepared registration or read its eligible clip.",
+      "unfulfilled": "Scope or re-read failure prevents a clip/Return.",
+      "evidence": "B44 and B51 prepared CENTER controls",
+      "maximumScope": "prepared signed CENTER only",
+      "return": "Return exact same stage",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "local-bar-offer",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L823-L856",
+      "phase": "owner-local current Bar",
+      "condition": "Exact face, owner and generation; regarded station; ordinary local select available and exact authored source.",
+      "fulfilled": "Read local Bar and offer eligible local Tongue.",
+      "unfulfilled": "Stale Bar or no eligible local Tongue.",
+      "evidence": "CR-240 controlled negative at receiving TURN ZERO",
+      "maximumScope": "current eligible local station only",
+      "return": "Keep ordinary signed read and existing local furnishing law",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "prepared-own-tongue",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex#L118-L153",
+      "phase": "local Tongue source",
+      "condition": "Local eligibility or same-Holding acquired authored origin and exact Road.",
+      "fulfilled": "Resolve the supported local prepared or acquired source phase.",
+      "unfulfilled": "No current source.",
+      "evidence": "CR-240 audit prepared receiving source without receiver Piece",
+      "maximumScope": "same own source only",
+      "return": "Recover current own reference",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "local-tongue-writer",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L1615-L1669",
+      "phase": "explicit local select",
+      "condition": "Existing local Piece, recognized current Bar/chart/face, exact current source and changed station or chart.",
+      "fulfilled": "Record local Tongue threshold with consequential RE-STEP HELD.",
+      "unfulfilled": "Refuses stale, ineligible, repeated or missing Piece in that local office.",
+      "evidence": "CR-240 audit no eligible incoming route",
+      "maximumScope": "current local Bar source; incoming election remains a distinct unresolved source",
+      "return": "Existing native local Tongue reload has source/owner guard",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "ordinary-incoming-outcome",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L860-L904",
+      "phase": "current handler; incoming case open",
+      "condition": "Existing writer consumes a current local Bar election. Incoming Screen/grant is absent from this authored event payload.",
+      "fulfilled": "Local route only. The CR-242 appointed same-source incoming receipt requires its own lawful operands.",
+      "unfulfilled": "No current incoming ordinary FIVE receipt established.",
+      "evidence": "CR-240 exact retread",
+      "maximumScope": "grant marks 3–10 established furnishing-side; no new receiving authorization attributed",
+      "return": "Actual prior Surface Return unregistered",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "card-re-reference",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L1408-L1421",
+      "phase": "explicit reference",
+      "condition": "Read current Card reference; include retained FIFTH purchase when present.",
+      "fulfilled": "Focus on registered WEDGING reference, with retained purchase in its own scope.",
+      "unfulfilled": "Absent FIFTH leaves the bare registered reference.",
+      "evidence": "source-retread",
+      "maximumScope": "current Card reference only",
+      "return": "return-reference",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "card-return-reference",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L1423-L1437",
+      "phase": "explicit reference Return",
+      "condition": "Current signed view has a held reference_return.",
+      "fulfilled": "Merge exact held fields into that view and clear return slot.",
+      "unfulfilled": "No earlier Regarding is held.",
+      "evidence": "source-retread",
+      "maximumScope": "held view only",
+      "return": "Existing native exact reference restore",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "reference-source-conditional",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex#L165-L225",
+      "phase": "prospective station",
+      "condition": "Current ordinary String digest, permitted IF/THEN predicates, branch and count.",
+      "fulfilled": "Recover the stationed rule; an antecedent no longer current is reported as preceding STAGING.",
+      "unfulfilled": "Unappointed or missing rule yields refusal or no rule; no results from preceding STAGING.",
+      "evidence": "source-retread",
+      "maximumScope": "current owner-authorized station only",
+      "return": "Recover exact source and local prior view",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "seam-optics",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/at_rest_seam_accounts.ex#L91-L127",
+      "phase": "local prepared roots",
+      "condition": "Owner-local chart and matching finite receiver are required; mounted support needs separate evidence.",
+      "fulfilled": "Resolve available referenced optics and local Road/gauge.",
+      "unfulfilled": "Mounted B joint, common Light, arrival and accepted interval remain held.",
+      "evidence": "source and earlier Glass comparisons",
+      "maximumScope": "separate finite witness only",
+      "return": "Preserve both owner roots and signed return",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    },
+    {
+      "id": "stationed-if-then-branches",
+      "code": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19bacfcba3a5f980629639bbc273bc1fdce6daee/lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex#L235-L299",
+      "phase": "same-source conditional read",
+      "condition": "Exact revision, antecedent and File binding; directed finite Tail with opposite near/far depth activates presence where required.",
+      "fulfilled": "Evaluate the appointed seated/purchase branch, retaining distinct presence/and/or/through behavior and current result.",
+      "unfulfilled": "THROUGH holds before presence; failed File or unmet condition yields unsatisfied, with nil effect.",
+      "evidence": "source-retread",
+      "maximumScope": "native present signed matched station only",
+      "return": "Re-reference from eligible own prior view, no unearned effect",
+      "scope": "Public behavior only; exact private inputs and credentials remain owner-authorized."
+    }
+  ]
+}
