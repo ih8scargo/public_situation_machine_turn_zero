@@ -3,7 +3,8 @@ const point = vector => '(' + vector.map(value => Number(value.toFixed(6))).join
 export function mountFivePocketing(data, get, on, chart) {
   const field = name => get("five-pocketing-" + name)
   const squares = [...field("diagram").querySelectorAll("[data-five-square]")]
-  const model = () => data.quadrangling[chart.value].conjoint.five_pocketing
+  const chartName = () => chart.value === "B" ? "B" : "A"
+  const model = () => data.quadrangling[chartName()].conjoint.five_pocketing
   const arms = ["here", "across"].map(field)
   const candidate = field("point")
   const lengths = () => arms.map(input => Number(input.value))
@@ -20,7 +21,7 @@ export function mountFivePocketing(data, get, on, chart) {
 
   function renderGeometry() {
     const {panes, squares: records, region, source} = model()
-    const selected = records.find(square => square.id === field("square").value)
+    const selected = records.find(square => square.id === field("square").value) ?? records[0]
     const direction = selected.office === "INLET" ? [selected.id, selected.paired] : [selected.paired, selected.id]
     for (const button of squares) {
       button.setAttribute("aria-pressed", String(button.dataset.fiveSquare === selected.id))
@@ -82,7 +83,7 @@ export function mountFivePocketing(data, get, on, chart) {
     const [here, across] = lengths()
     const binding = own?.binding
     request({
-      ...data.access, action: "five-pocketing", election, chart: chart.value,
+      ...data.access, action: "five-pocketing", election, chart: chartName(),
       revision: data.digest, visibility: "own", binding, point: lock, here, across
     }, ({five_pocketing: reply} = {}) => {
       if (current !== generation || !reply) return
@@ -109,7 +110,7 @@ export function mountFivePocketing(data, get, on, chart) {
     renderGeometry()
   })
   on(field("lock"), "click", () => {
-    lock = candidate.value
+    lock = candidate.value || "center"
     updateComparison()
   })
   on(field("decline"), "click", reset)
