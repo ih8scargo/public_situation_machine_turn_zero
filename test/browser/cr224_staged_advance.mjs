@@ -26,9 +26,20 @@ async function enter(profile, method, hasTouch = method === "touch") {
   const details = async el => {
     if (await el.getAttribute("open") === null) await press(el.locator(":scope > summary"))
   }
+  const reveal = async (el, target) => {
+    for (let attempt = 0; attempt < 5; attempt++) {
+      await details(el)
+      try {
+        await target.waitFor({state: "visible", timeout: 2000})
+        return
+      } catch (error) {
+        if (error.name !== "TimeoutError" || attempt === 4) throw error
+      }
+    }
+  }
   assert.equal((await page.goto(entrance)).status(), 200)
-  await details(page.locator(".phx-connected #steward-profile"))
   const form = page.locator("#steward-credentials")
+  await reveal(page.locator(".phx-connected #steward-profile"), form.locator("#profile_name"))
   await form.locator("#profile_name").fill(profile)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
   await form.locator('[name="profile[action]"][value="return"]').click()
@@ -36,8 +47,9 @@ async function enter(profile, method, hasTouch = method === "touch") {
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
   const open = async () => {
     await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
-    await details(page.locator("#at-rest-things"))
-    await press(page.locator("#at-rest-choice-ninth-perch"))
+    const ninth = page.locator("#at-rest-choice-ninth-perch")
+    await reveal(page.locator("#at-rest-things"), ninth)
+    await press(ninth)
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
     await details(page.locator("#at-rest-understage"))
     await details(part("harbor"))
