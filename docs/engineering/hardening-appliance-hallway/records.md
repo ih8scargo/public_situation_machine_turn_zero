@@ -1456,7 +1456,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-255 · EARLINE FROM HERE · Head A.** [Separate XXVI H24 Evaluationing](earline-head-cr255-xxvi-evaluation.md).
 
-- **CR-256 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr256-receiving.md) · [Changed conjoint connected and source Return](earline-tail-cr256-worked.md) · [Separate XXV H24 Evaluationing](earline-tail-cr256-xxv-evaluation.md).
+- **CR-256 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr256-receiving.md) · [Changed conjoint connected and source Return](earline-tail-cr256-worked.md) · [Same-B58 OUT-to-UP handover](earline-tail-cr256-interim.md) · [Separate XXV H24 Evaluationing](earline-tail-cr256-xxv-evaluation.md).
 
 - **CR-255 · EARLINE FROM HERE · Head A.** [Independent A-first and reciprocal Worked Return on Gobbs’s first conjoint seal](earline-head-cr255-conjoint-delta-worked.md).
 
