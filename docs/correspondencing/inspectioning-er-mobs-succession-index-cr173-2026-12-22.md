@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-258
+
+[CR-258 Independent Receiving](inspectioning-er-mobs-cr258-receiving.md) · ZEROETH · AT REST YELLOW. Human hand-delivery at `b5f8cf6f`. Latest independently worked `f8efca68` / `c050e392` and completed entering B04 carry. Exact 512-cage census, lawful Groundward and seat-relative source access, inverse and no acquisition are under independent inspection.
+
 ## Independent Worked Return · CR-257 sealed Clothespin PRETEND
 
 [CR-257 sealed Clothespin Worked Return](inspectioning-er-mobs-cr257-clothespin-worked-return.md) · AT REST YELLOW. Exact `f8efca68` / `c050e392`. Both Workshop routes passed manual and synthetic-camera replays. Independent keyboard, touch, decline, visibility cleanup and zero outgoing writes passed. Targeted and stock Harbor and B04 verified both owner starts, both charts, exact Return/reload and adverse guards. 346 JS, 12 focused ExUnit, 7+7 Platings and full local Invariants passed. Actual phone, mounted contact, material FOLD and release remain held.
