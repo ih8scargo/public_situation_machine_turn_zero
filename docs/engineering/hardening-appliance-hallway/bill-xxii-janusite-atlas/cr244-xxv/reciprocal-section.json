@@ -1,0 +1,5099 @@
+{
+  "candidate": "9726a976ab8f7915feca862f2a388a629bce6859",
+  "fixed_shaft": {
+    "floor": [
+      [
+        [
+          2.64,
+          0.12,
+          -3.36
+        ],
+        [
+          2.9,
+          0.16,
+          -2.6
+        ]
+      ],
+      [
+        [
+          3.1,
+          0.12,
+          -3.36
+        ],
+        [
+          3.36,
+          0.16,
+          -2.6
+        ]
+      ],
+      [
+        [
+          2.9,
+          0.12,
+          -3.36
+        ],
+        [
+          3.1,
+          0.16,
+          -3.1
+        ]
+      ],
+      [
+        [
+          2.9,
+          0.12,
+          -2.9
+        ],
+        [
+          3.1,
+          0.16,
+          -2.6
+        ]
+      ]
+    ],
+    "origin": [
+      3,
+      0.12,
+      -3
+    ],
+    "width": 0.1200000000000001,
+    "source": "OneCubicalDoorway.model/2 · doorway:pretend-tc · four v13 floor sections",
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "axle": [
+      [
+        2.94,
+        0.12,
+        -3.06
+      ],
+      [
+        3.06,
+        0.16,
+        -2.94
+      ]
+    ],
+    "bore": 0.2,
+    "stock": {
+      "bounds": [
+        [
+          2.94,
+          0,
+          -3.06
+        ],
+        [
+          3.06,
+          0.94,
+          -2.94
+        ]
+      ],
+      "revision": "8fafe992bf9f7abd76c28dc3227d74f3058b50c5cb57d2ab4bc588c503cdcc2a"
+    },
+    "inverse_residual": 4.652682298944613e-16,
+    "reciprocal": [
+      [
+        5.9399999999999995,
+        1.9599999999999995,
+        0.2799999999999998
+      ],
+      [
+        5.9399999999999995,
+        2.0799999999999996,
+        0.2799999999999998
+      ],
+      [
+        5.9399999999999995,
+        1.9599999999999995,
+        0.23999999999999977
+      ],
+      [
+        5.9399999999999995,
+        2.0799999999999996,
+        0.23999999999999977
+      ],
+      [
+        6.0600000000000005,
+        1.9599999999999995,
+        0.2799999999999998
+      ],
+      [
+        6.0600000000000005,
+        2.0799999999999996,
+        0.2799999999999998
+      ],
+      [
+        6.0600000000000005,
+        1.9599999999999995,
+        0.23999999999999977
+      ],
+      [
+        6.0600000000000005,
+        2.0799999999999996,
+        0.23999999999999977
+      ]
+    ],
+    "axial_interval": [
+      0.12,
+      0.16
+    ],
+    "measured_in": "Native extent"
+  },
+  "square_controls": [
+    {
+      "shift": 0,
+      "trial": "aligned",
+      "half_width": 0.06000000000000005,
+      "margin": 0.03999999999999995
+    },
+    {
+      "shift": 0,
+      "trial": "45 degree centered",
+      "half_width": 0.08485281374238579,
+      "margin": 0.015147186257614215
+    },
+    {
+      "shift": 0.02,
+      "trial": "45 degree +.020 shift",
+      "half_width": 0.08485281374238579,
+      "margin": -0.004852813742385786
+    }
+  ],
+  "table_y": [
+    2.98,
+    3.02
+  ],
+  "pivot_y": [
+    2.94,
+    3.06
+  ],
+  "table_bore_apothem": 0.31385128972903376,
+  "pivot_inner_apothem": 0.17654135047258146,
+  "detached_line_radial_corner": 0.22022715545545216,
+  "conservative_table_clearance": 0.0936241342735816,
+  "negative_pivot_inner_radius_margin_at_witness": -0.020000000000000184,
+  "centered_solid_shaft": "Shared interior when the detached profile is centered at the same section",
+  "historical_square_wall_exceedance": 0.12,
+  "assembly_status": "No lawful mounted throughing; fabrication, alignment, deflection and supported outlet unavailable",
+  "stock_ids": [
+    {
+      "id": "cb:monitor/face/0",
+      "signed": [
+        {
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "chart": "B",
+          "corners": {
+            "native": [
+              [
+                1.7999999999999998,
+                1.5,
+                -1.0099999999999998
+              ],
+              [
+                1.7999999999999998,
+                3.3,
+                -1.0099999999999998
+              ],
+              [
+                4.2,
+                3.3,
+                -1.0099999999999998
+              ],
+              [
+                4.2,
+                1.5,
+                -1.0099999999999998
+              ]
+            ],
+            "signed": [
+              [
+                4.8,
+                4.01,
+                -1.1
+              ],
+              [
+                4.8,
+                4.01,
+                -2.9
+              ],
+              [
+                7.2,
+                4.01,
+                -2.9
+              ],
+              [
+                7.2,
+                4.01,
+                -1.1
+              ]
+            ],
+            "inverse": 3.1401849173675503e-16
+          }
+        },
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "chart": "A",
+          "corners": {
+            "native": [
+              [
+                1.8,
+                1.5,
+                -1.01
+              ],
+              [
+                1.8,
+                3.3,
+                -1.01
+              ],
+              [
+                4.2,
+                3.3,
+                -1.01
+              ],
+              [
+                4.2,
+                1.5,
+                -1.01
+              ]
+            ],
+            "signed": [
+              [
+                1.8,
+                1.5,
+                -1.01
+              ],
+              [
+                1.8,
+                3.3,
+                -1.01
+              ],
+              [
+                4.2,
+                3.3,
+                -1.01
+              ],
+              [
+                4.2,
+                1.5,
+                -1.01
+              ]
+            ],
+            "inverse": 0.0
+          }
+        }
+      ],
+      "transparent": false,
+      "source_hash": "a88eb119656f5fcb96f46c367ea7b78d5ee647c39a72c56f709ded42e622bc6a",
+      "native_face": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          1.8,
+          3.3,
+          -1.01
+        ],
+        [
+          4.2,
+          3.3,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -1.01
+        ]
+      ],
+      "native_normal": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "cb:glass/face/0",
+      "signed": [
+        {
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "chart": "B",
+          "corners": {
+            "native": [
+              [
+                2.2,
+                1.75,
+                -1.0339999999999998
+              ],
+              [
+                2.2,
+                3.05,
+                -1.0339999999999998
+              ],
+              [
+                3.8,
+                3.05,
+                -1.0339999999999998
+              ],
+              [
+                3.8,
+                1.75,
+                -1.0339999999999998
+              ]
+            ],
+            "signed": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                5.2,
+                3.9859999999999998,
+                -2.65
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -1.35
+              ]
+            ],
+            "inverse": 2.220446049250313e-16
+          }
+        },
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "chart": "A",
+          "corners": {
+            "native": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                2.2,
+                3.05,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ],
+              [
+                3.8,
+                1.75,
+                -1.034
+              ]
+            ],
+            "signed": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                2.2,
+                3.05,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ],
+              [
+                3.8,
+                1.75,
+                -1.034
+              ]
+            ],
+            "inverse": 0.0
+          }
+        }
+      ],
+      "transparent": true,
+      "source_hash": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+      "native_face": [
+        [
+          2.2,
+          1.75,
+          -1.034
+        ],
+        [
+          2.2,
+          3.05,
+          -1.034
+        ],
+        [
+          3.8,
+          3.05,
+          -1.034
+        ],
+        [
+          3.8,
+          1.75,
+          -1.034
+        ]
+      ],
+      "native_normal": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    }
+  ],
+  "registered_EIGHT_cells": 512,
+  "corner_direction_schedule": 24,
+  "native_eight_bounds": [
+    [
+      0.5,
+      0,
+      -6.5
+    ],
+    [
+      8.5,
+      8,
+      1.5
+    ]
+  ],
+  "native_six_bounds": [
+    [
+      1.5,
+      0,
+      -5.5
+    ],
+    [
+      7.5,
+      6,
+      0.5
+    ]
+  ],
+  "lower_margins": [
+    1.0,
+    0,
+    1.0
+  ],
+  "upper_margins": [
+    1.0,
+    2,
+    1.0
+  ],
+  "five_native_resolution": {
+    "extent": 0.01,
+    "inverse_residual": 8.881784197001252e-16,
+    "mounted_receiver": null,
+    "origin_address": "structural FIVE point",
+    "bearing_address": "structural FIVE rotated offset"
+  },
+  "charts": [
+    {
+      "chart": "B",
+      "corners": [
+        {
+          "id": "EIGHT/0/0/0",
+          "axis": "X",
+          "native_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            3.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/0",
+          "axis": "Y",
+          "native_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            1,
+            0
+          ],
+          "signed_corner": [
+            3.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/0",
+          "axis": "Z",
+          "native_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            0,
+            1
+          ],
+          "signed_corner": [
+            3.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/7",
+          "axis": "X",
+          "native_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            3.5,
+            6.52,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/7",
+          "axis": "Y",
+          "native_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            1,
+            0
+          ],
+          "signed_corner": [
+            3.5,
+            6.52,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/7",
+          "axis": "Z",
+          "native_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            0,
+            -1
+          ],
+          "signed_corner": [
+            3.5,
+            6.52,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/0",
+          "axis": "X",
+          "native_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            3.5,
+            -1.4800000000000004,
+            -7.6
+          ],
+          "signed_inward": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/0",
+          "axis": "Y",
+          "native_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            -1,
+            0
+          ],
+          "signed_corner": [
+            3.5,
+            -1.4800000000000004,
+            -7.6
+          ],
+          "signed_inward": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/0",
+          "axis": "Z",
+          "native_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            0,
+            1
+          ],
+          "signed_corner": [
+            3.5,
+            -1.4800000000000004,
+            -7.6
+          ],
+          "signed_inward": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/7",
+          "axis": "X",
+          "native_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            3.5,
+            6.52,
+            -7.6
+          ],
+          "signed_inward": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/7",
+          "axis": "Y",
+          "native_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            -1,
+            0
+          ],
+          "signed_corner": [
+            3.5,
+            6.52,
+            -7.6
+          ],
+          "signed_inward": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/7",
+          "axis": "Z",
+          "native_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            0,
+            -1
+          ],
+          "signed_corner": [
+            3.5,
+            6.52,
+            -7.6
+          ],
+          "signed_inward": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/0",
+          "axis": "X",
+          "native_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            11.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/0",
+          "axis": "Y",
+          "native_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            1,
+            0
+          ],
+          "signed_corner": [
+            11.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/0",
+          "axis": "Z",
+          "native_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            0,
+            1
+          ],
+          "signed_corner": [
+            11.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/7",
+          "axis": "X",
+          "native_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            11.5,
+            6.52,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/7",
+          "axis": "Y",
+          "native_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            1,
+            0
+          ],
+          "signed_corner": [
+            11.5,
+            6.52,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/7",
+          "axis": "Z",
+          "native_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            0,
+            -1
+          ],
+          "signed_corner": [
+            11.5,
+            6.52,
+            0.3999999999999999
+          ],
+          "signed_inward": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/0",
+          "axis": "X",
+          "native_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            11.5,
+            -1.4800000000000004,
+            -7.6
+          ],
+          "signed_inward": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/0",
+          "axis": "Y",
+          "native_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            -1,
+            0
+          ],
+          "signed_corner": [
+            11.5,
+            -1.4800000000000004,
+            -7.6
+          ],
+          "signed_inward": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/0",
+          "axis": "Z",
+          "native_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            0,
+            1
+          ],
+          "signed_corner": [
+            11.5,
+            -1.4800000000000004,
+            -7.6
+          ],
+          "signed_inward": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "axis": "X",
+          "native_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            11.5,
+            6.52,
+            -7.6
+          ],
+          "signed_inward": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "axis": "Y",
+          "native_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            -1,
+            0
+          ],
+          "signed_corner": [
+            11.5,
+            6.52,
+            -7.6
+          ],
+          "signed_inward": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "axis": "Z",
+          "native_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            0,
+            -1
+          ],
+          "signed_corner": [
+            11.5,
+            6.52,
+            -7.6
+          ],
+          "signed_inward": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      ],
+      "five": {
+        "native": [
+          8.0,
+          4.414213562373096,
+          -0.5857864376269051
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "point": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "extent": 0.010000000000000385,
+        "ultimate_tip": [
+          11.007071067811866,
+          4.439213562373094,
+          -4.019213562373095
+        ],
+        "same_named_face_center": null,
+        "actual_two_toes": null,
+        "mounted_receiver": null
+      },
+      "anchors": {
+        "native": [
+          [
+            6.0,
+            3.0,
+            -2.0
+          ],
+          [
+            6.0,
+            4.0,
+            -2.0
+          ],
+          [
+            3.0,
+            0.0,
+            -3.0
+          ],
+          [
+            3.0,
+            1.0,
+            -3.0
+          ],
+          [
+            6.059999999999999,
+            3.0,
+            -2.0
+          ],
+          [
+            5.940000000000001,
+            3.0,
+            -2.0
+          ]
+        ],
+        "signed": [
+          [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          [
+            9.0,
+            3.0199999999999996,
+            -3.6
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            9.059999999999999,
+            3.0199999999999996,
+            -2.6
+          ],
+          [
+            8.940000000000001,
+            3.0199999999999996,
+            -2.6
+          ]
+        ],
+        "inverse": 8.881784197001252e-16
+      },
+      "key_offset": [
+        0.05999999999999961,
+        0.0,
+        0.0
+      ],
+      "reversed_key_offset": [
+        -0.05999999999999961,
+        0.0,
+        0.0
+      ],
+      "same_anchors_after_half_turn": true,
+      "line_section": {
+        "native": [
+          [
+            6.100000000000001,
+            3.0,
+            -2.01
+          ],
+          [
+            6.100000000000001,
+            3.0,
+            -1.9900000000000002
+          ],
+          [
+            6.219999999999999,
+            3.0,
+            -2.01
+          ],
+          [
+            6.219999999999999,
+            3.0,
+            -1.9900000000000002
+          ]
+        ],
+        "signed": [
+          [
+            9.100000000000001,
+            3.01,
+            -2.6
+          ],
+          [
+            9.100000000000001,
+            3.0299999999999994,
+            -2.6
+          ],
+          [
+            9.219999999999999,
+            3.01,
+            -2.6
+          ],
+          [
+            9.219999999999999,
+            3.0299999999999994,
+            -2.6
+          ]
+        ],
+        "inverse": 9.155133597044475e-16
+      },
+      "forward_control": {
+        "native": [
+          [
+            6.16,
+            2.8,
+            -2.0
+          ],
+          [
+            6.16,
+            2.94,
+            -2.0
+          ],
+          [
+            6.16,
+            2.98,
+            -2.0
+          ],
+          [
+            6.16,
+            3.02,
+            -2.0
+          ],
+          [
+            6.16,
+            3.06,
+            -2.0
+          ],
+          [
+            6.16,
+            3.08,
+            -2.0
+          ]
+        ],
+        "signed": [
+          [
+            9.16,
+            3.0199999999999996,
+            -2.4
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.54
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.58
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.62
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.66
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.68
+          ]
+        ],
+        "inverse": 0.0
+      },
+      "reciprocal_from_y_toward_x": {
+        "native": [
+          [
+            6.16,
+            3.08,
+            -2.0
+          ],
+          [
+            6.16,
+            3.06,
+            -2.0
+          ],
+          [
+            6.16,
+            3.02,
+            -2.0
+          ],
+          [
+            6.16,
+            2.98,
+            -2.0
+          ],
+          [
+            6.16,
+            2.94,
+            -2.0
+          ],
+          [
+            6.16,
+            2.8,
+            -2.0
+          ]
+        ],
+        "signed": [
+          [
+            9.16,
+            3.0199999999999996,
+            -2.68
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.66
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.62
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.58
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.54
+          ],
+          [
+            9.16,
+            3.0199999999999996,
+            -2.4
+          ]
+        ],
+        "inverse": 0.0
+      },
+      "b_first_inlet_normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "forward_inlet_normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "detached_first_obstruction": "cb:pivot-three",
+      "maximum_geometric_reverse_before_pivot": 0.020000000000000018,
+      "maximum_geometric_forward_before_pivot": 0.14000000000000012,
+      "allowed_supported_extent": null,
+      "named_fitted_receiving_face": null,
+      "purchase_constructions": [
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 4.440892098500626e-16,
+          "ordinal": 0,
+          "travel": 0.03983861652474294,
+          "separation": 0.020000000000000483,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/0",
+            "eighteenth:configuration/here/0"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/0",
+            "eighteenth:configuration/here/0"
+          ],
+          "face_offsets": [
+            0.01000000000000024,
+            -0.01000000000000024
+          ],
+          "forward_native_centers": [
+            [
+              3.185673946382238,
+              1.2664513782154603,
+              -3.037951294687799
+            ],
+            [
+              3.1947192759186347,
+              1.2776944835951674,
+              -3.000817887066032
+            ]
+          ],
+          "projected_residual": 0.0,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 4.440892098500626e-16,
+          "ordinal": 1,
+          "travel": 0.03983861652474273,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/1",
+            "eighteenth:configuration/here/1"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/1",
+            "eighteenth:configuration/here/1"
+          ],
+          "face_offsets": [
+            0.010000000000000644,
+            -0.010000000000000316
+          ],
+          "forward_native_centers": [
+            [
+              3.5660671686831096,
+              1.6105972400260877,
+              -2.7267204764416304
+            ],
+            [
+              3.5751124982195064,
+              1.6218403454057948,
+              -2.6895870688198635
+            ]
+          ],
+          "projected_residual": 5.684341886080802e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 2,
+          "travel": 0.039838616524742944,
+          "separation": 0.020000000000001288,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/2",
+            "eighteenth:configuration/here/2"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/2",
+            "eighteenth:configuration/here/2"
+          ],
+          "face_offsets": [
+            0.010000000000000644,
+            -0.010000000000000644
+          ],
+          "forward_native_centers": [
+            [
+              3.946460390983982,
+              1.9547431018367156,
+              -2.4154896581954617
+            ],
+            [
+              3.955505720520378,
+              1.9659862072164227,
+              -2.3783562505736944
+            ]
+          ],
+          "projected_residual": 0.0,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 2.220446049250313e-16,
+          "ordinal": 3,
+          "travel": 0.03983861652474321,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/3",
+            "eighteenth:configuration/here/3"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/3",
+            "eighteenth:configuration/here/3"
+          ],
+          "face_offsets": [
+            0.010000000000000316,
+            -0.010000000000000644
+          ],
+          "forward_native_centers": [
+            [
+              4.326853613284855,
+              2.298888963647343,
+              -2.104258839949294
+            ],
+            [
+              4.3358989428212515,
+              2.31013206902705,
+              -2.0671254323275265
+            ]
+          ],
+          "projected_residual": 5.684341886080802e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 2.220446049250313e-16,
+          "ordinal": 4,
+          "travel": 0.03983861652474327,
+          "separation": 0.02000000000000063,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/4",
+            "eighteenth:configuration/here/4"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/4",
+            "eighteenth:configuration/here/4"
+          ],
+          "face_offsets": [
+            0.010000000000000314,
+            -0.010000000000000314
+          ],
+          "forward_native_centers": [
+            [
+              4.707246835585726,
+              2.6430348254579705,
+              -1.7930280217031251
+            ],
+            [
+              4.716292165122123,
+              2.654277930837678,
+              -1.7558946140813578
+            ]
+          ],
+          "projected_residual": 2.842170943040401e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 2.220446049250313e-16,
+          "ordinal": 5,
+          "travel": 0.039838616524743145,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/5",
+            "eighteenth:configuration/here/5"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/5",
+            "eighteenth:configuration/here/5"
+          ],
+          "face_offsets": [
+            0.010000000000000644,
+            -0.010000000000000316
+          ],
+          "forward_native_centers": [
+            [
+              5.087640057886599,
+              2.9871806872685984,
+              -1.4817972034569564
+            ],
+            [
+              5.096685387422996,
+              2.9984237926483055,
+              -1.4446637958351891
+            ]
+          ],
+          "projected_residual": 6.355287432313019e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 3.3306690738754696e-16,
+          "ordinal": 6,
+          "travel": 0.03983861652474231,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/6",
+            "eighteenth:configuration/here/6"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/6",
+            "eighteenth:configuration/here/6"
+          ],
+          "face_offsets": [
+            0.010000000000000644,
+            -0.010000000000000316
+          ],
+          "forward_native_centers": [
+            [
+              5.468033280187472,
+              3.3313265490792263,
+              -1.1705663852107877
+            ],
+            [
+              5.477078609723868,
+              3.3425696544589334,
+              -1.1334329775890213
+            ]
+          ],
+          "projected_residual": 5.684341886080802e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 9.485749680535094e-16,
+          "ordinal": 7,
+          "travel": 0.03983861652474191,
+          "separation": 0.02000000000000063,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/7",
+            "eighteenth:configuration/here/7"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/7",
+            "eighteenth:configuration/here/7"
+          ],
+          "face_offsets": [
+            0.009999999999999985,
+            -0.010000000000000644
+          ],
+          "forward_native_centers": [
+            [
+              5.848426502488344,
+              3.6754724108898538,
+              -0.859335566964619
+            ],
+            [
+              5.857471832024739,
+              3.686715516269561,
+              -0.8222021593428526
+            ]
+          ],
+          "projected_residual": 2.842170943040401e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 9.485749680535094e-16,
+          "ordinal": 8,
+          "travel": 0.03983861652474287,
+          "separation": 0.02000000000000063,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/8",
+            "eighteenth:configuration/here/8"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/8",
+            "eighteenth:configuration/here/8"
+          ],
+          "face_offsets": [
+            0.010000000000000644,
+            -0.009999999999999985
+          ],
+          "forward_native_centers": [
+            [
+              6.228819724789217,
+              4.019618272700481,
+              -0.5481047487184512
+            ],
+            [
+              6.237865054325612,
+              4.030861378080189,
+              -0.5109713410966839
+            ]
+          ],
+          "projected_residual": 4.0194366942304644e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 9.485749680535094e-16,
+          "ordinal": 9,
+          "travel": 0.03983861652474327,
+          "separation": 0.02000000000000063,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/9",
+            "eighteenth:configuration/here/9"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/9",
+            "eighteenth:configuration/here/9"
+          ],
+          "face_offsets": [
+            0.009999999999999985,
+            -0.010000000000000644
+          ],
+          "forward_native_centers": [
+            [
+              6.6092129470900876,
+              4.363764134511109,
+              -0.23687393047228245
+            ],
+            [
+              6.618258276626484,
+              4.375007239890817,
+              -0.19974052285051513
+            ]
+          ],
+          "projected_residual": 6.355287432313019e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        }
+      ],
+      "reciprocal_regarding": {
+        "door": "gallery-door:1",
+        "native_source": "DoublePassageStudy.model/0 · v10",
+        "phases": [
+          {
+            "source": "double-outward",
+            "from": [
+              5.45,
+              3.3199999999999994,
+              -2.25
+            ],
+            "toward": [
+              6.0,
+              3.3199999999999994,
+              -3.2
+            ],
+            "inside": [
+              [
+                5.406288803637345,
+                3.9849999999999994,
+                -2.2589354213967785
+              ],
+              [
+                5.488237497873052,
+                3.9849999999999994,
+                -2.2588661676318904
+              ],
+              [
+                5.4109688882503155,
+                3.9849999999999994,
+                -2.2410573329046968
+              ],
+              [
+                5.493350623543337,
+                3.9849999999999994,
+                -2.241125616939046
+              ]
+            ],
+            "outside": [
+              [
+                7.437165103068006,
+                3.9849999999999994,
+                -3.4599604808827245
+              ],
+              [
+                7.361953067506344,
+                3.9849999999999994,
+                -3.459960402457107
+              ],
+              [
+                7.438049061235716,
+                3.9849999999999994,
+                -3.4400395755549416
+              ],
+              [
+                7.362851823848662,
+                3.9849999999999994,
+                -3.4400396609786252
+              ]
+            ]
+          },
+          {
+            "source": "double-around",
+            "from": [
+              6.0,
+              3.3199999999999994,
+              -3.2
+            ],
+            "toward": [
+              6.0,
+              3.3199999999999994,
+              -3.2
+            ],
+            "inside": [],
+            "outside": []
+          },
+          {
+            "source": "double-return",
+            "from": [
+              6.0,
+              3.3199999999999994,
+              -3.2
+            ],
+            "toward": [
+              6.55,
+              3.3199999999999994,
+              -1.55
+            ],
+            "inside": [
+              [
+                6.589425515739011,
+                3.9849999999999994,
+                -1.5583953747407269
+              ],
+              [
+                6.5047848196376385,
+                3.9849999999999994,
+                -1.5584871679952117
+              ],
+              [
+                6.594970408929864,
+                3.9849999999999994,
+                -1.5415902221856064
+              ],
+              [
+                6.509885155705878,
+                3.9849999999999994,
+                -1.5415000230882199
+              ]
+            ],
+            "outside": [
+              [
+                7.564039406082011,
+                3.9849999999999994,
+                -3.008429794274631
+              ],
+              [
+                7.6313372920923594,
+                3.9849999999999994,
+                -3.0084397188036056
+              ],
+              [
+                7.5686402132317765,
+                3.9849999999999994,
+                -2.9915857011401727
+              ],
+              [
+                7.635978655073743,
+                3.9849999999999994,
+                -2.9915738163623367
+              ]
+            ]
+          }
+        ],
+        "reverse_phases": [
+          {
+            "source": "double-return",
+            "from": [
+              6.55,
+              3.3199999999999994,
+              -1.55
+            ],
+            "toward": [
+              6.0,
+              3.3199999999999994,
+              -3.2
+            ],
+            "inside": [
+              [
+                6.589425515739011,
+                3.9849999999999994,
+                -1.5583953747407269
+              ],
+              [
+                6.5047848196376385,
+                3.9849999999999994,
+                -1.5584871679952117
+              ],
+              [
+                6.594970408929864,
+                3.9849999999999994,
+                -1.5415902221856064
+              ],
+              [
+                6.509885155705878,
+                3.9849999999999994,
+                -1.5415000230882199
+              ]
+            ],
+            "outside": [
+              [
+                7.564039406082011,
+                3.9849999999999994,
+                -3.008429794274631
+              ],
+              [
+                7.6313372920923594,
+                3.9849999999999994,
+                -3.0084397188036056
+              ],
+              [
+                7.5686402132317765,
+                3.9849999999999994,
+                -2.9915857011401727
+              ],
+              [
+                7.635978655073743,
+                3.9849999999999994,
+                -2.9915738163623367
+              ]
+            ]
+          },
+          {
+            "source": "double-around",
+            "from": [
+              6.0,
+              3.3199999999999994,
+              -3.2
+            ],
+            "toward": [
+              6.0,
+              3.3199999999999994,
+              -3.2
+            ],
+            "inside": [],
+            "outside": []
+          },
+          {
+            "source": "double-outward",
+            "from": [
+              6.0,
+              3.3199999999999994,
+              -3.2
+            ],
+            "toward": [
+              5.45,
+              3.3199999999999994,
+              -2.25
+            ],
+            "inside": [
+              [
+                5.406288803637345,
+                3.9849999999999994,
+                -2.2589354213967785
+              ],
+              [
+                5.488237497873052,
+                3.9849999999999994,
+                -2.2588661676318904
+              ],
+              [
+                5.4109688882503155,
+                3.9849999999999994,
+                -2.2410573329046968
+              ],
+              [
+                5.493350623543337,
+                3.9849999999999994,
+                -2.241125616939046
+              ]
+            ],
+            "outside": [
+              [
+                7.437165103068006,
+                3.9849999999999994,
+                -3.4599604808827245
+              ],
+              [
+                7.361953067506344,
+                3.9849999999999994,
+                -3.459960402457107
+              ],
+              [
+                7.438049061235716,
+                3.9849999999999994,
+                -3.4400395755549416
+              ],
+              [
+                7.362851823848662,
+                3.9849999999999994,
+                -3.4400396609786252
+              ]
+            ]
+          }
+        ],
+        "central_corridor_clear": true,
+        "material_receipt": null
+      },
+      "first_profile_stock_contact": {
+        "model_witness": "A point on the detached .12 x .02 profile, with the centerline recorded separately",
+        "reverse": [
+          [
+            9.2,
+            3.0199999999999996,
+            -2.68
+          ],
+          [
+            9.2,
+            3.0199999999999996,
+            -2.66
+          ]
+        ],
+        "forward": [
+          [
+            9.2,
+            3.0199999999999996,
+            -2.4
+          ],
+          [
+            9.2,
+            3.0199999999999996,
+            -2.54
+          ]
+        ],
+        "prior_return_reverse": [
+          [
+            9.2,
+            3.0199999999999996,
+            -2.66
+          ],
+          [
+            9.2,
+            3.0199999999999996,
+            -2.68
+          ]
+        ],
+        "surface": "cb:pivot-three face planes",
+        "centerline_only_does_not_prove_clearance": true
+      }
+    },
+    {
+      "chart": "A",
+      "corners": [
+        {
+          "id": "EIGHT/0/0/0",
+          "axis": "X",
+          "native_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "signed_inward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/0",
+          "axis": "Y",
+          "native_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            1,
+            0
+          ],
+          "signed_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "signed_inward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/0",
+          "axis": "Z",
+          "native_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            0,
+            1
+          ],
+          "signed_corner": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "signed_inward": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/7",
+          "axis": "X",
+          "native_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "signed_inward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/7",
+          "axis": "Y",
+          "native_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            1,
+            0
+          ],
+          "signed_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "signed_inward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/0/0/7",
+          "axis": "Z",
+          "native_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            0,
+            -1
+          ],
+          "signed_corner": [
+            0.5,
+            0,
+            1.5
+          ],
+          "signed_inward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/0",
+          "axis": "X",
+          "native_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "signed_inward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/0",
+          "axis": "Y",
+          "native_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            -1,
+            0
+          ],
+          "signed_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "signed_inward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/0",
+          "axis": "Z",
+          "native_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            0,
+            1
+          ],
+          "signed_corner": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "signed_inward": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/7",
+          "axis": "X",
+          "native_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "signed_inward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/7",
+          "axis": "Y",
+          "native_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            -1,
+            0
+          ],
+          "signed_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "signed_inward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/0/7/7",
+          "axis": "Z",
+          "native_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            0,
+            -1
+          ],
+          "signed_corner": [
+            0.5,
+            8,
+            1.5
+          ],
+          "signed_inward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/0",
+          "axis": "X",
+          "native_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "signed_inward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/0",
+          "axis": "Y",
+          "native_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            1,
+            0
+          ],
+          "signed_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "signed_inward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/0",
+          "axis": "Z",
+          "native_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            0,
+            1
+          ],
+          "signed_corner": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "signed_inward": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/7",
+          "axis": "X",
+          "native_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "signed_inward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/7",
+          "axis": "Y",
+          "native_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            1,
+            0
+          ],
+          "signed_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "signed_inward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/7/0/7",
+          "axis": "Z",
+          "native_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            0,
+            -1
+          ],
+          "signed_corner": [
+            8.5,
+            0,
+            1.5
+          ],
+          "signed_inward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/0",
+          "axis": "X",
+          "native_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "signed_inward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/0",
+          "axis": "Y",
+          "native_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            -1,
+            0
+          ],
+          "signed_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "signed_inward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/0",
+          "axis": "Z",
+          "native_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "inward": [
+            0,
+            0,
+            1
+          ],
+          "signed_corner": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "signed_inward": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "axis": "X",
+          "native_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            -1,
+            0,
+            0
+          ],
+          "signed_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "signed_inward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "axis": "Y",
+          "native_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            -1,
+            0
+          ],
+          "signed_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "signed_inward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "axis": "Z",
+          "native_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "indexed_cell_center": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "inward": [
+            0,
+            0,
+            -1
+          ],
+          "signed_corner": [
+            8.5,
+            8,
+            1.5
+          ],
+          "signed_inward": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "five": {
+        "native": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "source": "FurnishingSurface.fifth_projection/0",
+        "point": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "extent": 0.01000000000000044,
+        "ultimate_tip": [
+          8.007071067811866,
+          4.419213562373095,
+          -0.5807864376269051
+        ],
+        "same_named_face_center": null,
+        "actual_two_toes": null,
+        "mounted_receiver": null
+      },
+      "anchors": {
+        "native": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            6.06,
+            3,
+            -2
+          ],
+          [
+            5.94,
+            3,
+            -2
+          ]
+        ],
+        "signed": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            6.06,
+            3,
+            -2
+          ],
+          [
+            5.94,
+            3,
+            -2
+          ]
+        ],
+        "inverse": 0.0
+      },
+      "key_offset": [
+        0.05999999999999961,
+        0,
+        0
+      ],
+      "reversed_key_offset": [
+        -0.05999999999999961,
+        0,
+        0
+      ],
+      "same_anchors_after_half_turn": true,
+      "line_section": {
+        "native": [
+          [
+            6.1000000000000005,
+            3,
+            -2.01
+          ],
+          [
+            6.1000000000000005,
+            3,
+            -1.99
+          ],
+          [
+            6.22,
+            3,
+            -2.01
+          ],
+          [
+            6.22,
+            3,
+            -1.99
+          ]
+        ],
+        "signed": [
+          [
+            6.1000000000000005,
+            3,
+            -2.01
+          ],
+          [
+            6.1000000000000005,
+            3,
+            -1.99
+          ],
+          [
+            6.22,
+            3,
+            -2.01
+          ],
+          [
+            6.22,
+            3,
+            -1.99
+          ]
+        ],
+        "inverse": 0.0
+      },
+      "forward_control": {
+        "native": [
+          [
+            6.16,
+            2.8,
+            -2
+          ],
+          [
+            6.16,
+            2.94,
+            -2
+          ],
+          [
+            6.16,
+            2.98,
+            -2
+          ],
+          [
+            6.16,
+            3.02,
+            -2
+          ],
+          [
+            6.16,
+            3.06,
+            -2
+          ],
+          [
+            6.16,
+            3.08,
+            -2
+          ]
+        ],
+        "signed": [
+          [
+            6.16,
+            2.8,
+            -2
+          ],
+          [
+            6.16,
+            2.94,
+            -2
+          ],
+          [
+            6.16,
+            2.98,
+            -2
+          ],
+          [
+            6.16,
+            3.02,
+            -2
+          ],
+          [
+            6.16,
+            3.06,
+            -2
+          ],
+          [
+            6.16,
+            3.08,
+            -2
+          ]
+        ],
+        "inverse": 0.0
+      },
+      "reciprocal_from_y_toward_x": {
+        "native": [
+          [
+            6.16,
+            3.08,
+            -2
+          ],
+          [
+            6.16,
+            3.06,
+            -2
+          ],
+          [
+            6.16,
+            3.02,
+            -2
+          ],
+          [
+            6.16,
+            2.98,
+            -2
+          ],
+          [
+            6.16,
+            2.94,
+            -2
+          ],
+          [
+            6.16,
+            2.8,
+            -2
+          ]
+        ],
+        "signed": [
+          [
+            6.16,
+            3.08,
+            -2
+          ],
+          [
+            6.16,
+            3.06,
+            -2
+          ],
+          [
+            6.16,
+            3.02,
+            -2
+          ],
+          [
+            6.16,
+            2.98,
+            -2
+          ],
+          [
+            6.16,
+            2.94,
+            -2
+          ],
+          [
+            6.16,
+            2.8,
+            -2
+          ]
+        ],
+        "inverse": 0.0
+      },
+      "b_first_inlet_normal": [
+        0,
+        -1,
+        0
+      ],
+      "forward_inlet_normal": [
+        0,
+        1,
+        0
+      ],
+      "detached_first_obstruction": "cb:pivot-three",
+      "maximum_geometric_reverse_before_pivot": 0.020000000000000018,
+      "maximum_geometric_forward_before_pivot": 0.14000000000000012,
+      "allowed_supported_extent": null,
+      "named_fitted_receiving_face": null,
+      "purchase_constructions": [
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 0,
+          "travel": 0.022711333137462177,
+          "separation": 0.020000000000000483,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/0",
+            "eighteenth:configuration/here/0"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/0",
+            "eighteenth:configuration/here/0"
+          ],
+          "face_offsets": [
+            0.010000000000000165,
+            -0.010000000000000314
+          ],
+          "forward_native_centers": [
+            [
+              3.1876183151356683,
+              1.2752776846599971,
+              -3.0299691601290046
+            ],
+            [
+              3.1927749071652043,
+              1.2688681771506305,
+              -3.0088000216248263
+            ]
+          ],
+          "projected_residual": 0.0,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 1,
+          "travel": 0.022711333137462177,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/1",
+            "eighteenth:configuration/here/1"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/1",
+            "eighteenth:configuration/here/1"
+          ],
+          "face_offsets": [
+            0.010000000000000316,
+            -0.010000000000000644
+          ],
+          "forward_native_centers": [
+            [
+              3.56801153743654,
+              1.6194235464706246,
+              -2.7187383418828364
+            ],
+            [
+              3.573168129466076,
+              1.613014038961258,
+              -2.697569203378658
+            ]
+          ],
+          "projected_residual": 0.0,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 2,
+          "travel": 0.02271133313746214,
+          "separation": 0.020000000000001288,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/2",
+            "eighteenth:configuration/here/2"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/2",
+            "eighteenth:configuration/here/2"
+          ],
+          "face_offsets": [
+            0.010000000000000644,
+            -0.010000000000000644
+          ],
+          "forward_native_centers": [
+            [
+              3.9484047597374126,
+              1.9635694082812525,
+              -2.4075075236366676
+            ],
+            [
+              3.953561351766948,
+              1.9571599007718856,
+              -2.3863383851324893
+            ]
+          ],
+          "projected_residual": 0.0,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 3,
+          "travel": 0.022711333137462177,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/3",
+            "eighteenth:configuration/here/3"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/3",
+            "eighteenth:configuration/here/3"
+          ],
+          "face_offsets": [
+            0.010000000000000644,
+            -0.010000000000000316
+          ],
+          "forward_native_centers": [
+            [
+              4.328797982038285,
+              2.30771527009188,
+              -2.0962767053904994
+            ],
+            [
+              4.333954574067821,
+              2.3013057625825133,
+              -2.075107566886321
+            ]
+          ],
+          "projected_residual": 5.684341886080802e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 4,
+          "travel": 0.022711333137462177,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/4",
+            "eighteenth:configuration/here/4"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/4",
+            "eighteenth:configuration/here/4"
+          ],
+          "face_offsets": [
+            0.01000000000000048,
+            -0.01000000000000048
+          ],
+          "forward_native_centers": [
+            [
+              4.709191204339157,
+              2.6518611319025074,
+              -1.7850458871443307
+            ],
+            [
+              4.714347796368693,
+              2.6454516243931407,
+              -1.7638767486401523
+            ]
+          ],
+          "projected_residual": 8.038873388460929e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 5,
+          "travel": 0.022711333137461973,
+          "separation": 0.020000000000001125,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/5",
+            "eighteenth:configuration/here/5"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/5",
+            "eighteenth:configuration/here/5"
+          ],
+          "face_offsets": [
+            0.010000000000000644,
+            -0.010000000000000477
+          ],
+          "forward_native_centers": [
+            [
+              5.089584426640029,
+              2.9960069937131353,
+              -1.473815068898162
+            ],
+            [
+              5.094741018669565,
+              2.9895974862037686,
+              -1.4526459303939838
+            ]
+          ],
+          "projected_residual": 2.842170943040401e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 6,
+          "travel": 0.022711333137462177,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/6",
+            "eighteenth:configuration/here/6"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/6",
+            "eighteenth:configuration/here/6"
+          ],
+          "face_offsets": [
+            0.01000000000000048,
+            -0.01000000000000048
+          ],
+          "forward_native_centers": [
+            [
+              5.469977648940902,
+              3.340152855523763,
+              -1.1625842506519937
+            ],
+            [
+              5.475134240970438,
+              3.3337433480143965,
+              -1.1414151121478153
+            ]
+          ],
+          "projected_residual": 1.1368683772161603e-13,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 7,
+          "travel": 0.022711333137461973,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/7",
+            "eighteenth:configuration/here/7"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/7",
+            "eighteenth:configuration/here/7"
+          ],
+          "face_offsets": [
+            0.01000000000000048,
+            -0.01000000000000048
+          ],
+          "forward_native_centers": [
+            [
+              5.850370871241774,
+              3.6842987173343906,
+              -0.8513534324058252
+            ],
+            [
+              5.85552746327131,
+              3.677889209825024,
+              -0.830184293901647
+            ]
+          ],
+          "projected_residual": 5.684341886080802e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 8,
+          "travel": 0.022711333137462222,
+          "separation": 0.020000000000000958,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/8",
+            "eighteenth:configuration/here/8"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/8",
+            "eighteenth:configuration/here/8"
+          ],
+          "face_offsets": [
+            0.01000000000000048,
+            -0.01000000000000048
+          ],
+          "forward_native_centers": [
+            [
+              6.230764093542646,
+              4.0284445791450185,
+              -0.5401226141596567
+            ],
+            [
+              6.235920685572182,
+              4.022035071635651,
+              -0.5189534756554786
+            ]
+          ],
+          "projected_residual": 2.842170943040401e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        },
+        {
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "inverse": 0.0,
+          "ordinal": 9,
+          "travel": 0.022711333137462222,
+          "separation": 0.020000000000000916,
+          "actual_purchases": null,
+          "ordered_return_contact_ids": [
+            "eighteenth:configuration/across/9",
+            "eighteenth:configuration/here/9"
+          ],
+          "b_first_direction_ids": [
+            "eighteenth:configuration/across/9",
+            "eighteenth:configuration/here/9"
+          ],
+          "face_offsets": [
+            0.01000000000000046,
+            -0.01000000000000046
+          ],
+          "forward_native_centers": [
+            [
+              6.611157315843518,
+              4.372590440955646,
+              -0.22889179591348796
+            ],
+            [
+              6.616313907873054,
+              4.3661809334462784,
+              -0.20772265740930984
+            ]
+          ],
+          "projected_residual": 2.842170943040401e-14,
+          "wrong_order": "Only the reversed source IDs equal the B-first return order",
+          "duplicate_parallel_edge_refuse": true
+        }
+      ],
+      "reciprocal_regarding": {
+        "door": "gallery-door:1",
+        "native_source": "DoublePassageStudy.model/0 · v10",
+        "phases": [
+          {
+            "source": "double-outward",
+            "from": [
+              2.45,
+              2.65,
+              -1.7
+            ],
+            "toward": [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            "inside": [
+              [
+                2.406288803637345,
+                2.6589354213967784,
+                -1.035
+              ],
+              [
+                2.488237497873052,
+                2.6588661676318903,
+                -1.035
+              ],
+              [
+                2.4109688882503155,
+                2.6410573329046967,
+                -1.035
+              ],
+              [
+                2.4933506235433374,
+                2.641125616939046,
+                -1.035
+              ]
+            ],
+            "outside": [
+              [
+                4.437165103068006,
+                3.8599604808827244,
+                -1.035
+              ],
+              [
+                4.361953067506344,
+                3.859960402457107,
+                -1.035
+              ],
+              [
+                4.438049061235716,
+                3.8400395755549415,
+                -1.035
+              ],
+              [
+                4.362851823848662,
+                3.840039660978625,
+                -1.035
+              ]
+            ]
+          },
+          {
+            "source": "double-around",
+            "from": [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            "toward": [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            "inside": [],
+            "outside": []
+          },
+          {
+            "source": "double-return",
+            "from": [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            "toward": [
+              3.55,
+              1.95,
+              -1.7
+            ],
+            "inside": [
+              [
+                3.5894255157390105,
+                1.9583953747407268,
+                -1.035
+              ],
+              [
+                3.5047848196376385,
+                1.9584871679952116,
+                -1.035
+              ],
+              [
+                3.5949704089298646,
+                1.9415902221856063,
+                -1.035
+              ],
+              [
+                3.509885155705878,
+                1.9415000230882198,
+                -1.035
+              ]
+            ],
+            "outside": [
+              [
+                4.564039406082011,
+                3.408429794274631,
+                -1.035
+              ],
+              [
+                4.6313372920923594,
+                3.4084397188036055,
+                -1.035
+              ],
+              [
+                4.5686402132317765,
+                3.3915857011401727,
+                -1.035
+              ],
+              [
+                4.635978655073743,
+                3.3915738163623366,
+                -1.035
+              ]
+            ]
+          }
+        ],
+        "reverse_phases": [
+          {
+            "source": "double-return",
+            "from": [
+              3.55,
+              1.95,
+              -1.7
+            ],
+            "toward": [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            "inside": [
+              [
+                3.5894255157390105,
+                1.9583953747407268,
+                -1.035
+              ],
+              [
+                3.5047848196376385,
+                1.9584871679952116,
+                -1.035
+              ],
+              [
+                3.5949704089298646,
+                1.9415902221856063,
+                -1.035
+              ],
+              [
+                3.509885155705878,
+                1.9415000230882198,
+                -1.035
+              ]
+            ],
+            "outside": [
+              [
+                4.564039406082011,
+                3.408429794274631,
+                -1.035
+              ],
+              [
+                4.6313372920923594,
+                3.4084397188036055,
+                -1.035
+              ],
+              [
+                4.5686402132317765,
+                3.3915857011401727,
+                -1.035
+              ],
+              [
+                4.635978655073743,
+                3.3915738163623366,
+                -1.035
+              ]
+            ]
+          },
+          {
+            "source": "double-around",
+            "from": [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            "toward": [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            "inside": [],
+            "outside": []
+          },
+          {
+            "source": "double-outward",
+            "from": [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            "toward": [
+              2.45,
+              2.65,
+              -1.7
+            ],
+            "inside": [
+              [
+                2.406288803637345,
+                2.6589354213967784,
+                -1.035
+              ],
+              [
+                2.488237497873052,
+                2.6588661676318903,
+                -1.035
+              ],
+              [
+                2.4109688882503155,
+                2.6410573329046967,
+                -1.035
+              ],
+              [
+                2.4933506235433374,
+                2.641125616939046,
+                -1.035
+              ]
+            ],
+            "outside": [
+              [
+                4.437165103068006,
+                3.8599604808827244,
+                -1.035
+              ],
+              [
+                4.361953067506344,
+                3.859960402457107,
+                -1.035
+              ],
+              [
+                4.438049061235716,
+                3.8400395755549415,
+                -1.035
+              ],
+              [
+                4.362851823848662,
+                3.840039660978625,
+                -1.035
+              ]
+            ]
+          }
+        ],
+        "central_corridor_clear": true,
+        "material_receipt": null
+      },
+      "first_profile_stock_contact": {
+        "model_witness": "A point on the detached .12 x .02 profile, with the centerline recorded separately",
+        "reverse": [
+          [
+            6.2,
+            3.08,
+            -2
+          ],
+          [
+            6.2,
+            3.06,
+            -2
+          ]
+        ],
+        "forward": [
+          [
+            6.2,
+            2.8,
+            -2
+          ],
+          [
+            6.2,
+            2.94,
+            -2
+          ]
+        ],
+        "prior_return_reverse": [
+          [
+            6.2,
+            3.06,
+            -2
+          ],
+          [
+            6.2,
+            3.08,
+            -2
+          ]
+        ],
+        "surface": "cb:pivot-three face planes",
+        "centerline_only_does_not_prove_clearance": true
+      }
+    }
+  ],
+  "authenticated_roles": [
+    {
+      "receiver_channel": "B",
+      "furnisher_channel": "A",
+      "distinct_scope": true,
+      "receiving_turn": 0,
+      "furnishing_turn": 1,
+      "ordered_grant": [
+        3,
+        10
+      ],
+      "old_stage_refused": true,
+      "renewed_staging": true,
+      "withdrawn_refused": true,
+      "charts": [
+        {
+          "chart": "B",
+          "source_ordered_toes": {
+            "source": "FT acquired HeadTail carrier in exact owner TERM/TURN",
+            "native_order": [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ],
+            "signed_order": [
+              [
+                6.0,
+                1.8262278508526681,
+                -2.4609255408575494
+              ],
+              [
+                6.091795970983256,
+                1.928127786940537,
+                -2.5037640643574317
+              ]
+            ],
+            "reciprocal_signed_traversal": [
+              [
+                6.091795970983256,
+                1.928127786940537,
+                -2.5037640643574317
+              ],
+              [
+                6.0,
+                1.8262278508526681,
+                -2.4609255408575494
+              ]
+            ],
+            "differentiated": true,
+            "actual_joint_toe_purchase": null,
+            "e_line": null,
+            "tf_piece_or_acquired_toes": null
+          },
+          "collar": [
+            {
+              "role": "FT",
+              "chart": "B",
+              "tracks": {
+                "xtToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    4.783547658266373,
+                    -3.855393067726684,
+                    -2.0
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ]
+              },
+              "prepared_or_filed": true,
+              "installed_throughing": null
+            },
+            {
+              "role": "TF",
+              "chart": "B",
+              "tracks": {
+                "xtToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    9.799426741543577,
+                    -2.6237437952199265,
+                    -2.0
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ]
+              },
+              "prepared_or_filed": true,
+              "installed_throughing": null
+            }
+          ],
+          "first_missing": "TF's same-occurrence elected Door and ordered receiving YT on its mounted Seat axis",
+          "section_read": {
+            "return": true,
+            "inverse": 3.552713678800501e-15,
+            "bounds": [
+              2,
+              10
+            ],
+            "door": "ROOMING/01",
+            "near": [
+              7.456825672044403,
+              1.63,
+              -1.3613703098003382
+            ],
+            "far": [
+              15.29068309567998,
+              1.63,
+              -2.9833067654451737
+            ],
+            "chord": 7.999999999999999,
+            "order": [
+              3,
+              10
+            ],
+            "signed_forward": [
+              [
+                10.456825672044403,
+                3.6586296901996613,
+                -1.23
+              ],
+              [
+                18.29068309567998,
+                2.036693234554826,
+                -1.23
+              ]
+            ],
+            "signed_inward": [
+              [
+                18.29068309567998,
+                2.036693234554826,
+                -1.23
+              ],
+              [
+                10.456825672044403,
+                3.6586296901996613,
+                -1.23
+              ]
+            ],
+            "owner_role": "FT",
+            "inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "outside_grant_counterface": [
+              10,
+              11
+            ],
+            "governing_gate": "Authorized acquired grant for prepared read",
+            "lawful_fashioning_maximum": null,
+            "denial": "No bound far-start ordinary owner File/Pocket producer",
+            "receiver_owned_acquisition": false
+          }
+        },
+        {
+          "chart": "A",
+          "source_ordered_toes": {
+            "source": "FT acquired HeadTail carrier in exact owner TERM/TURN",
+            "native_order": [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ],
+            "signed_order": [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ],
+            "reciprocal_signed_traversal": [
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ],
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ]
+            ],
+            "differentiated": true,
+            "actual_joint_toe_purchase": null,
+            "e_line": null,
+            "tf_piece_or_acquired_toes": null
+          },
+          "collar": [
+            {
+              "role": "FT",
+              "chart": "A",
+              "tracks": {
+                "xtToXt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    1.7835476582663734,
+                    2.4,
+                    -8.875393067726684
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "prepared_or_filed": true,
+              "installed_throughing": null
+            },
+            {
+              "role": "TF",
+              "chart": "A",
+              "tracks": {
+                "xtToXt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    6.799426741543576,
+                    2.4,
+                    -7.643743795219926
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "prepared_or_filed": true,
+              "installed_throughing": null
+            }
+          ],
+          "first_missing": "TF's same-occurrence elected Door and ordered receiving YT on its mounted Seat axis",
+          "section_read": {
+            "return": true,
+            "inverse": 3.552713678800501e-15,
+            "bounds": [
+              2,
+              10
+            ],
+            "door": "ROOMING/01",
+            "near": [
+              7.456825672044403,
+              1.63,
+              -1.3613703098003382
+            ],
+            "far": [
+              15.29068309567998,
+              1.63,
+              -2.9833067654451737
+            ],
+            "chord": 7.999999999999999,
+            "order": [
+              3,
+              10
+            ],
+            "signed_forward": [
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ],
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ]
+            ],
+            "signed_inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "owner_role": "FT",
+            "inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "outside_grant_counterface": [
+              10,
+              11
+            ],
+            "governing_gate": "Authorized acquired grant for prepared read",
+            "lawful_fashioning_maximum": null,
+            "denial": "No bound far-start ordinary owner File/Pocket producer",
+            "receiver_owned_acquisition": false
+          }
+        }
+      ]
+    },
+    {
+      "receiver_channel": "A",
+      "furnisher_channel": "B",
+      "distinct_scope": true,
+      "receiving_turn": 0,
+      "furnishing_turn": 1,
+      "ordered_grant": [
+        3,
+        10
+      ],
+      "old_stage_refused": true,
+      "renewed_staging": true,
+      "withdrawn_refused": true,
+      "charts": [
+        {
+          "chart": "A",
+          "source_ordered_toes": {
+            "source": "FT acquired HeadTail carrier in exact owner TERM/TURN",
+            "native_order": [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ],
+            "signed_order": [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ],
+            "reciprocal_signed_traversal": [
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ],
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ]
+            ],
+            "differentiated": true,
+            "actual_joint_toe_purchase": null,
+            "e_line": null,
+            "tf_piece_or_acquired_toes": null
+          },
+          "collar": [
+            {
+              "role": "FT",
+              "chart": "A",
+              "tracks": {
+                "xtToXt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    1.7835476582663734,
+                    2.4,
+                    -8.875393067726684
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "prepared_or_filed": true,
+              "installed_throughing": null
+            },
+            {
+              "role": "TF",
+              "chart": "A",
+              "tracks": {
+                "xtToXt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    6.799426741543576,
+                    2.4,
+                    -7.643743795219926
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "prepared_or_filed": true,
+              "installed_throughing": null
+            }
+          ],
+          "first_missing": "TF's same-occurrence elected Door and ordered receiving YT on its mounted Seat axis",
+          "section_read": {
+            "return": true,
+            "inverse": 3.552713678800501e-15,
+            "bounds": [
+              2,
+              10
+            ],
+            "door": "ROOMING/01",
+            "near": [
+              7.456825672044403,
+              1.63,
+              -1.3613703098003382
+            ],
+            "far": [
+              15.29068309567998,
+              1.63,
+              -2.9833067654451737
+            ],
+            "chord": 7.999999999999999,
+            "order": [
+              3,
+              10
+            ],
+            "signed_forward": [
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ],
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ]
+            ],
+            "signed_inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "owner_role": "FT",
+            "inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "outside_grant_counterface": [
+              10,
+              11
+            ],
+            "governing_gate": "Authorized acquired grant for prepared read",
+            "lawful_fashioning_maximum": null,
+            "denial": "No bound far-start ordinary owner File/Pocket producer",
+            "receiver_owned_acquisition": false
+          }
+        },
+        {
+          "chart": "B",
+          "source_ordered_toes": {
+            "source": "FT acquired HeadTail carrier in exact owner TERM/TURN",
+            "native_order": [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ],
+            "signed_order": [
+              [
+                6.0,
+                1.8262278508526681,
+                -2.4609255408575494
+              ],
+              [
+                6.091795970983256,
+                1.928127786940537,
+                -2.5037640643574317
+              ]
+            ],
+            "reciprocal_signed_traversal": [
+              [
+                6.091795970983256,
+                1.928127786940537,
+                -2.5037640643574317
+              ],
+              [
+                6.0,
+                1.8262278508526681,
+                -2.4609255408575494
+              ]
+            ],
+            "differentiated": true,
+            "actual_joint_toe_purchase": null,
+            "e_line": null,
+            "tf_piece_or_acquired_toes": null
+          },
+          "collar": [
+            {
+              "role": "FT",
+              "chart": "B",
+              "tracks": {
+                "xtToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    4.783547658266373,
+                    -3.855393067726684,
+                    -2.0
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ]
+              },
+              "prepared_or_filed": true,
+              "installed_throughing": null
+            },
+            {
+              "role": "TF",
+              "chart": "B",
+              "tracks": {
+                "xtToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    9.799426741543577,
+                    -2.6237437952199265,
+                    -2.0
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ]
+              },
+              "prepared_or_filed": true,
+              "installed_throughing": null
+            }
+          ],
+          "first_missing": "TF's same-occurrence elected Door and ordered receiving YT on its mounted Seat axis",
+          "section_read": {
+            "return": true,
+            "inverse": 3.552713678800501e-15,
+            "bounds": [
+              2,
+              10
+            ],
+            "door": "ROOMING/01",
+            "near": [
+              7.456825672044403,
+              1.63,
+              -1.3613703098003382
+            ],
+            "far": [
+              15.29068309567998,
+              1.63,
+              -2.9833067654451737
+            ],
+            "chord": 7.999999999999999,
+            "order": [
+              3,
+              10
+            ],
+            "signed_forward": [
+              [
+                10.456825672044403,
+                3.6586296901996613,
+                -1.23
+              ],
+              [
+                18.29068309567998,
+                2.036693234554826,
+                -1.23
+              ]
+            ],
+            "signed_inward": [
+              [
+                18.29068309567998,
+                2.036693234554826,
+                -1.23
+              ],
+              [
+                10.456825672044403,
+                3.6586296901996613,
+                -1.23
+              ]
+            ],
+            "owner_role": "FT",
+            "inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "outside_grant_counterface": [
+              10,
+              11
+            ],
+            "governing_gate": "Authorized acquired grant for prepared read",
+            "lawful_fashioning_maximum": null,
+            "denial": "No bound far-start ordinary owner File/Pocket producer",
+            "receiver_owned_acquisition": false
+          }
+        }
+      ]
+    }
+  ],
+  "connected_b58": [
+    {
+      "chart": "B",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "fourWedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      },
+      "interimStrings": [
+        {
+          "chart": "A",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        },
+        {
+          "chart": "B",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        }
+      ],
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "affine": {
+        "deterministic": true,
+        "priorFour": true,
+        "unregisteredRefused": true,
+        "inverse": 0,
+        "physicalFeetUncalibrated": true
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0,
+      "structuralSeparation": 0.005411961001461838,
+      "readiness": {
+        "lineResidual": 0,
+        "lineSeparation": 1.0630145812734648,
+        "inverse": 4.440892098500626e-16,
+        "framingChord": 0.9949769241492338,
+        "turns": {
+          "receiving": [
+            {
+              "index": 0,
+              "standing": "current",
+              "acquired_by_view": false
+            },
+            {
+              "index": 1,
+              "standing": "prepared",
+              "acquired_by_view": false
+            },
+            {
+              "index": 2,
+              "standing": "unavailable",
+              "acquired_by_view": false
+            }
+          ],
+          "furnishing": [
+            {
+              "index": 0,
+              "standing": "unavailable",
+              "acquired_by_view": false
+            },
+            {
+              "index": 1,
+              "standing": "current",
+              "acquired_by_view": false
+            },
+            {
+              "index": 2,
+              "standing": "unavailable",
+              "acquired_by_view": false
+            }
+          ]
+        },
+        "reClasping": null,
+        "needles": {
+          "faces": [
+            "eighteenth:configuration/across/0",
+            "eighteenth:configuration/here/0"
+          ],
+          "separation": 0.020000000000000483,
+          "travel": 0.03983861652474294,
+          "inverse": 4.440892098500626e-16,
+          "actualPurchases": null,
+          "groundingRegistered": true
+        }
+      }
+    },
+    {
+      "chart": "A",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "fourWedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      },
+      "interimStrings": [
+        {
+          "chart": "A",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        },
+        {
+          "chart": "B",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        }
+      ],
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "affine": {
+        "deterministic": true,
+        "priorFour": true,
+        "unregisteredRefused": true,
+        "inverse": 0,
+        "physicalFeetUncalibrated": true
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0,
+      "structuralSeparation": 0.0054119610014619415,
+      "readiness": {
+        "lineResidual": 0,
+        "lineSeparation": 1.0630145812734648,
+        "inverse": 0,
+        "framingChord": 0.9949769241492338,
+        "turns": {
+          "receiving": [
+            {
+              "index": 0,
+              "standing": "current",
+              "acquired_by_view": false
+            },
+            {
+              "index": 1,
+              "standing": "prepared",
+              "acquired_by_view": false
+            },
+            {
+              "index": 2,
+              "standing": "unavailable",
+              "acquired_by_view": false
+            }
+          ],
+          "furnishing": [
+            {
+              "index": 0,
+              "standing": "unavailable",
+              "acquired_by_view": false
+            },
+            {
+              "index": 1,
+              "standing": "current",
+              "acquired_by_view": false
+            },
+            {
+              "index": 2,
+              "standing": "unavailable",
+              "acquired_by_view": false
+            }
+          ]
+        },
+        "reClasping": null,
+        "needles": {
+          "faces": [
+            "eighteenth:configuration/here/0",
+            "eighteenth:configuration/across/0"
+          ],
+          "separation": 0.020000000000000483,
+          "travel": 0.022711333137462177,
+          "inverse": 0,
+          "actualPurchases": null,
+          "groundingRegistered": true
+        }
+      }
+    }
+  ],
+  "workshop": {
+    "exact_browser": {
+      "build": "9726a976ab8f7915feca862f2a388a629bce6859",
+      "results": [
+        {
+          "input": "keyboard",
+          "views": 5,
+          "sourceGroups": 4,
+          "affineInverse": 0,
+          "previousRestored": true,
+          "conditioningReturned": true,
+          "storybookingRefused": true,
+          "sourceUnchanged": true
+        },
+        {
+          "input": "touch",
+          "views": 5,
+          "sourceGroups": 4,
+          "affineInverse": 0,
+          "previousRestored": true,
+          "conditioningReturned": true,
+          "storybookingRefused": true,
+          "sourceUnchanged": true
+        }
+      ]
+    },
+    "private_endpoint_workshop_path": 404,
+    "ordinary_aperture": {
+      "selection_expected": "cb:glass/face/0",
+      "selection_observed": "cb:monitor/face/0",
+      "result": "preserved adverse"
+    },
+    "authenticated_ninth_diorama_integration": null,
+    "actual_conditioning_effect": null
+  },
+  "atlas": {
+    "result": "same assertion passed after focus-scale wait",
+    "evidence": {
+      "plates": 7,
+      "staticPlates": 7,
+      "signedElevation": true,
+      "allFamilyManifold": true,
+      "framingStations": 5,
+      "readinessCells": 6,
+      "needleProfiles": true,
+      "sameScaleMatchedViews": true,
+      "exactReload": true,
+      "linkedReturn": true,
+      "priorAfterReload": true,
+      "keyboardFocus": true,
+      "nativeFocus": true,
+      "mobileWidth": 390,
+      "requests": 65,
+      "readOnly": true,
+      "sameApparatusAndAxis": true,
+      "preparedAngularPhases": true,
+      "pageErrors": 0
+    }
+  },
+  "tests": {
+    "focused_exunit": 42,
+    "failures": 0,
+    "full_suite_qualified": false
+  },
+  "independent_cross_read": "Tail B #35 issuecomment-8056614459 independently reports the lower-face witness with z=-1.994, distinct from XXV point at z=-2."
+}
