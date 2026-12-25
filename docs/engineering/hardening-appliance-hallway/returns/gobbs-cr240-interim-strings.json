@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "ceaf9aae3b7a2f8749673ef2a5f0a90817dd8355",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr240-interim-strings.json"
+  },
+  "candidate": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The same prospective Interim Head and Interim Interim Tail source reads through the signed local FOUR in both directions. Ordinary changed FIVE, physical support and the actual Table and COB joint remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "27 focused ExUnit, 336 JavaScript, both authenticated native before/after source readbacks and same-side Glass precedent.",
+      "evidence": {
+        "commit": "927cd17546a0043f3bb3e22f20b4cff78b0ccee0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr240/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr240-interim-strings",
+      "served": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both authenticated directions in both charts. Same prospective Head and ordered Tail through signed local FOUR under renewed CENTER with matching ordered corners, ordinary changed FIVE and confirmation held, browser unauthorized guards and Atlas scope preserved.",
+      "evidence": {
+        "commit": "927cd17546a0043f3bb3e22f20b4cff78b0ccee0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr240/qualification.json"
+      }
+    }
+  ]
+}
