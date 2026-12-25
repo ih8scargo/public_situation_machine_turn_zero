@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-256
+
+[CR-256 Independent Receiving](inspectioning-er-mobs-cr256-receiving.md) · ZEROETH · AT REST YELLOW. Exact Human PRINT received. `0fa9da7a` / `ec2b061b` recovered for changed conjoint, stock Harbor/B04 and source-bounded Pointing, Toe, E and OUT-to-UP review. Both actual material FIVE mounts and support remain held.
+
 ## Independent Worked Return · CR-255 entering seal
 
 [CR-255 Entering Worked Return](inspectioning-er-mobs-cr255-entering-worked-return.md) · AT REST YELLOW. Exact `0221b686` / `9b0a73bae1` passed the corrected invalid selection, all sixteen native routes in both signed charts for both owners, same-B58 Seat readback, stock Harbor, B04 and exact Return/reload. Seven focused ExUnit, 343 JavaScript, seven interactive/seven printable Platings and Invariants readback passed. Actual material FIVE, four supported Toe Stitchings and both acquired HALF Lines per owner remain source-held.
