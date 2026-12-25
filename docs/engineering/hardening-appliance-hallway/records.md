@@ -1503,3 +1503,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](gobbs-groundward-standing/cr263-floorings-and-line/receiving.md) · [Hallway entry](entries/gobbs-cr263-floorings-and-line.json).
 
 [First Worked Return](gobbs-groundward-standing/cr263-floorings-and-line/interim.md) · [Qualification](gobbs-groundward-standing/cr263-floorings-and-line/qualification.json) · [Hallway seal](returns/gobbs-cr263-floorings-and-line.json). Exact executable `42e97f25b42c8484663d6c86ef4f92ecd70b96fe`. Independent UP and INWARD and private session-local Line Placementing with exact Return. Common change, physical support, material and release HOLDS carry.
+
+### CR-264 · Bill Green XXVI · A-first two-pane FIVE and COB WITHIN
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr264-xxvi.md) · [Worked Return](bill-xxii-janusite-atlas/cr264-two-panes-pocketing-xxvi.md) · [Finite source fixture](bill-xxii-janusite-atlas/cr264-two-panes-pocketing-xxvi.exs) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr264-source/return.json). Reopened the two existing owner-local B58 receipts on `42e97f25b42c8484663d6c86ef4f92ecd70b96fe` with ordered FOUR, first Pocketing, authenticated Seat, and finite optical Purchasing Angle. The two pane/four Square instrument compares strictly bounded FIVE and a prepared COB envelope WITHIN own Pocketing. Native pane registration, material FIVE and actual supported COB fit remain held. New CR-264 Head A H24 carries separately from the completed CR-263 directed and changed replays.
