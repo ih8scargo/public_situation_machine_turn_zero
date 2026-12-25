@@ -1515,3 +1515,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-263
 
 - [Receiving Return](bill-xxii-janusite-atlas/cr263-xxv/receiving.md) · [B-first Flooring, Line and Exchange Return](bill-xxii-janusite-atlas/cr263-xxv/source-return.md).
+
+### Bill Green XXV · CR-264
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr264-xxv/receiving.md).
