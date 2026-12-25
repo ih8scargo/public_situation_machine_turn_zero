@@ -186,6 +186,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               <button type="button" data-layer="wall" aria-pressed="false">Wall stock</button>
               <button type="button" data-layer="footings" aria-pressed="false">Footing trials</button>
               <button type="button" data-layer="throughing" aria-pressed="false">Paired Throughing section</button>
+              <button type="button" data-layer="gallery" aria-pressed="false">ROUNDABOUT Gallery · Floorings and Line</button>
               <button type="button" data-layer="glass" aria-pressed="false">Glass incidence and reciprocal Furnishing</button>
               <button type="button" data-layer="survey" aria-pressed="false">Eight surveyed ROOMING bearings</button>
               <button type="button" data-layer="cage" aria-pressed="false">EIGHT · Cage Regard</button>
@@ -243,6 +244,70 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               </div>
               <button type="button" data-cage-return>Return to selected face</button>
             </details>
+          </section>
+          <section data-gallery-panel hidden aria-label="ROUNDABOUT Gallery">
+            <h2>ROUNDABOUT Gallery</h2>
+            <div class="dimensional-fields">
+              <label>
+                Flooring
+                <select data-gallery-level>
+                  <option :for={level <- @dimensional.gallery_flooring.levels} value={level.level}>
+                    {level.id} · {level.status}
+                  </option>
+                </select>
+              </label>
+              <label>
+                ROOMING address
+                <select data-gallery-room>
+                  <option
+                    :for={{room, index} <- Enum.with_index(@dimensional.gallery_flooring.rooms)}
+                    value={index}
+                  >
+                    {room.id}
+                  </option>
+                </select>
+              </label>
+              <label>
+                Signed chart
+                <select data-gallery-chart><option>A</option><option>B</option></select>
+              </label>
+            </div>
+            <div class="diorama-controls">
+              <button type="button" data-gallery-up>UP through Floorings</button>
+              <button type="button" data-gallery-down>DOWN through Floorings</button>
+              <button type="button" data-gallery-inward>INWARD through Particularizing</button>
+              <button type="button" data-gallery-outward>OUTWARD through Particularizing</button>
+              <button type="button" data-gallery-leave>Return to prior Regard</button>
+            </div>
+            <p data-gallery-reading role="status"></p>
+            <details>
+              <summary>Signed Gallery, survey Door and Flooring source</summary>
+              <p data-gallery-source></p>
+            </details>
+            <a href="/this-tuple-ship-field">Public Tuple Ship Field Exchange</a>
+            <section :if={@ninth} data-gallery-own hidden aria-label="Own Line Placementing">
+              <h3>Own HERE · Line Placementing</h3>
+              <label>
+                Source Line
+                <select data-gallery-kind>
+                  <option value="door">Surveyed Door jamb</option>
+                  <option value="road">Own acquired Road</option>
+                </select>
+              </label>
+              <button type="button" data-gallery-authorize>Regard my authorized Line</button>
+              <p data-gallery-authority role="status"></p>
+              <div data-gallery-quill hidden>
+                <label>
+                  Own Noticingmenting <textarea data-gallery-text maxlength="240" rows="3"></textarea>
+                </label>
+                <p>Own HERE only · this session’s PRETEND Placementing.</p>
+                <button type="button" data-gallery-place>ELECT own Placementing</button>
+                <button type="button" data-gallery-decline>Decline draft</button>
+                <button type="button" data-gallery-inquire disabled>Inquire through this Line</button>
+                <p data-gallery-question role="status"></p>
+                <p data-gallery-placement></p>
+              </div>
+            </section>
           </section>
           <section data-glass-panel hidden>
             <h2>Finite Glass incidence</h2>

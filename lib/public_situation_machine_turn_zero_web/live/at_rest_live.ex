@@ -90,7 +90,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     CageAppointment,
     CageRegarding,
     DimensionalRegarding,
-    Diorama
+    Diorama,
+    GalleryFlooring
   }
 
   @impl true
@@ -190,6 +191,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         address: nil,
         context: nil,
         ninth_diorama: nil,
+        gallery_placement: nil,
         ninth_contact: nil,
         eighth_view_lock: nil,
         ninth_diorama_refusal: nil,
@@ -1791,6 +1793,34 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          assign(socket,
            ninth_diorama_refusal: "Recover the current recognized NINTH and Holding."
          )}
+    end
+  end
+
+  def handle_event("ninth-pivot-reference", %{"action" => "gallery-flooring"} = params, socket) do
+    socket = refresh_context(socket)
+
+    with %{
+           identity: :recognized,
+           holding: holding,
+           context: %{
+             selected: %{id: "ninth-perch", source: source},
+             scope: scope,
+             generation: generation
+           },
+           ninth_diorama: %{
+             access: %{source: source, scope: scope, generation: generation},
+             digest: digest
+           }
+         }
+         when is_binary(holding) <- socket.assigns,
+         true <- params["scope"] == scope and params["generation"] == generation,
+         true <- params["source"] == source and params["revision"] == digest,
+         true <- params["visibility"] == "own" do
+      read = GalleryFlooring.own(params, socket.assigns)
+      {reply, placement} = GalleryFlooring.operate(read, socket.assigns.gallery_placement, params)
+      {:reply, %{gallery: reply}, assign(socket, :gallery_placement, placement)}
+    else
+      _ -> {:reply, %{gallery: %{status: :source_held}}, socket}
     end
   end
 
@@ -4444,6 +4474,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         conjoint_regard: if(previous == context, do: socket.assigns.conjoint_regard),
         harbor_center: if(previous == context, do: socket.assigns[:harbor_center]),
         ninth_diorama: if(previous == context, do: socket.assigns.ninth_diorama),
+        gallery_placement:
+          if(
+            is_map(previous) and previous.scope == context.scope and
+              previous.receiver_revision == context.receiver_revision,
+            do: socket.assigns.gallery_placement
+          ),
         ninth_contact: if(previous == context, do: socket.assigns.ninth_contact),
         eighth_view_lock: if(previous == context, do: socket.assigns.eighth_view_lock),
         groundward_reading: groundward_reading,

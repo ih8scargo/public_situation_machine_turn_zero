@@ -1,3 +1,4 @@
+import {mountGalleryFlooring} from "./gallery_flooring.js"
 import {mountFiveBend} from "./five_bend.js"
 import {mountSurveyRegarding} from "./survey_regarding.js"
 import {mountCageRegarding} from "./cage_regarding.js"
@@ -212,6 +213,31 @@ export function mountDimensional(host, request) {
     bend.render(glassReverse)
   }
 
+  let beforeGallery = null
+  const gallery = mountGalleryFlooring(data, get, on, request, {
+    paint,
+    leave() {
+      const prior = beforeGallery
+      beforeGallery = null
+      if (!prior) return
+      layer = prior.layer
+      view = prior.view
+      paint()
+      prior.focus.focus()
+    }
+  })
+
+  function enterGallery(focus) {
+    if (layer !== "gallery") {
+      beforeGallery = {layer, view, focus}
+      layer = "gallery"
+      view = "overview"
+      gallery.enter()
+      paint()
+    }
+    get("gallery-level").focus()
+  }
+
   for (const node of [inputs.from, inputs.toward]) {
     for (const datum of data.datums) node.add(new Option(datum.label, datum.id))
   }
@@ -241,6 +267,7 @@ export function mountDimensional(host, request) {
     wall: {title:"RE-STEPPING Wall stock", note:"Local recovery frame · FOUR Wall stock 1.6 × 2.0 × .10 EX-TENTS. Wall → PITON → FIVE Purchase Surface → FIVE Regarding Stand → SIX return reference remains a held sequence."},
     throughing: {title:"Paired Throughing section", note:"Detached material inlet and finite optical diagonal are separate readings. The pivot obstruction stays visible. No mounted receiver or lawful material extent is established."},
     footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."},
+    gallery: {title:"ROUNDABOUT Gallery", note:"The surveyed floor and fixed Seat retain their native registration. The helical station and source Flooring have distinct offices."},
     glass: {title:"Glass incidence", note:"The amber Projectioning line and cyan EYE BAR FOR REGARDING have distinct sources. The separately aimed PRETEND Ray is a Glass comparison."},
     survey: {title:"Surveyed ROOMING Regard", note:"The surveyed Eye, finite Door and illuminated native course share the existing Diorama. Virtual Regard retains the fixed Seat and acquires zero TURN."},
     cage: {title:"EIGHT · Native Cage Regard", note:"Native enclosure and fixed Post. The highlighted face is a geometric reference. Regard and Return preserve the source and acquire no TURN."},
@@ -259,7 +286,7 @@ export function mountDimensional(host, request) {
     const offsets = {overview: [5, 4, 8], above: [0, 8, 0], across: [4, 1, 4], section: [6, 3, 4], under: [4, -3.5, 5]}
     const bounds = data.caging.enclosure.bounds
     const enclosureCenter = scale(add(...bounds), .5)
-    const centers = {glass: glass.projectioning.cut.point, survey: enclosureCenter, cage: cage.reading?.face.origin ?? enclosureCenter, table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
+    const centers = {gallery: enclosureCenter, glass: glass.projectioning.cut.point, survey: enclosureCenter, cage: cage.reading?.face.origin ?? enclosureCenter, table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
       wall: data.wall.origin, footings: data.footings[0].entrance,
       throughing: optical ? data.aperture.monitor.center : tableCenter,
       framing: sceneFrame?.frame.A.origin, eighth: eighth?.frame.origin, "zero-i":data.aperture.monitor.center}
@@ -299,6 +326,7 @@ export function mountDimensional(host, request) {
       marker = path?.[1] ?? through.point.native
     }
     const detail = {layer, section, reference: path, marker}
+    if (layer === "gallery") detail.gallery = gallery.frame()
     if (layer === "glass") detail.glass = {reading: glass, trial: glassTrial, reverse: glassReverse, ...bend.geometry()}
     if (surveyFrame) detail.survey = surveyFrame
     if (layer === "cage") detail.cage = cage.reading
@@ -329,6 +357,8 @@ export function mountDimensional(host, request) {
     get("survey-from-cage").disabled = cage.ground
     survey.render(surveyFrame, drawing ? rendered?.surveyOptical : null)
     showGlass(layer === "glass")
+    gallery.render(layer === "gallery")
+    host.querySelector('button[data-layer="gallery"]').disabled = cage.ground
     host.querySelector('button[data-layer="glass"]').disabled = cage.ground
     host.querySelector("#dimensional-view-title").textContent = groups[layer].title
     canvas.dataset.scene = layer
@@ -464,6 +494,8 @@ export function mountDimensional(host, request) {
     const next = button.dataset.layer
     if (next === "survey") return enterSurvey(button)
     if (next === "glass") return enterGlass(button)
+    if (next === "gallery") return enterGallery(button)
+    beforeGallery = null
     furnishingRequest++
     beforeGlass = null
     if (layer === "cage" && next === "cage") return
