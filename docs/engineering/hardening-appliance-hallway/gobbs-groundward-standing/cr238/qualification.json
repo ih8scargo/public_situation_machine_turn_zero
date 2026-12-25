@@ -1,0 +1,454 @@
+{
+  "authority": "39c4cbfa8e4a625baac0fe3500f4a3114422ef72",
+  "candidate": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+  "atlas": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+  "nativeWitnessTree": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+  "standing": "AT REST YELLOW",
+  "nativeFocused": 22,
+  "javaScript": 336,
+  "connected": {
+    "build": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "clipReturn": {
+          "bothCharts": true,
+          "priorReferenceRefused": true,
+          "wrongRecipientRefused": true,
+          "wrongChartRefused": true,
+          "exactReload": true,
+          "withdrawnRefused": true
+        },
+        "ownerLocalBeforeHailing": true,
+        "stanchions": [
+          {
+            "chart": "A",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          },
+          {
+            "chart": "B",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          }
+        ],
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "readiness": {
+          "lineResidual": 0,
+          "lineSeparation": 1.0630145812734648,
+          "inverse": 4.440892098500626e-16,
+          "framingChord": 0.9949769241492338,
+          "turns": {
+            "receiving": [
+              {
+                "index": 0,
+                "standing": "current",
+                "acquired_by_view": false
+              },
+              {
+                "index": 1,
+                "standing": "prepared",
+                "acquired_by_view": false
+              },
+              {
+                "index": 2,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              }
+            ],
+            "furnishing": [
+              {
+                "index": 0,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              },
+              {
+                "index": 1,
+                "standing": "current",
+                "acquired_by_view": false
+              },
+              {
+                "index": 2,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              }
+            ]
+          },
+          "reClasping": null,
+          "needles": {
+            "faces": [
+              "eighteenth:configuration/across/0",
+              "eighteenth:configuration/here/0"
+            ],
+            "separation": 0.020000000000000483,
+            "travel": 0.03983861652474294,
+            "inverse": 4.440892098500626e-16,
+            "actualPurchases": null,
+            "groundingRegistered": true
+          }
+        },
+        "ninth": {
+          "workshopCuts": 0,
+          "receivingCuts": 1,
+          "historicalCut": true,
+          "terminalArrival": {
+            "segment": 4,
+            "terminalResidual": 0,
+            "faceResidual": 0,
+            "parameterResidual": 0,
+            "pointResidual": 0,
+            "forwardSign": 0.5077499390312827,
+            "reverseSign": -0.5077499390312827
+          },
+          "signedDegrees": -137.32037923210038,
+          "fullDegrees": 133.82718776981432,
+          "axialComponent": 0.3357317510046103,
+          "parameter": 0.9999999999999998,
+          "reverseParameter": 2.1865547177480903e-16,
+          "pointResidual": 0,
+          "endpointMargin": 2.1865547177480903e-16,
+          "segmentInteriorAtTolerance": false,
+          "parameterResidual": 0,
+          "diagonalBChord": 5.65685424949238,
+          "corners": 4,
+          "signedIntervals": 16
+        },
+        "hairpin": {
+          "reference": "motor-witness.json \u00b7 glass-reference",
+          "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+          "course": {
+            "receiving": 1,
+            "workshop": 0
+          },
+          "workshopResidual": 0,
+          "chartInverseResidual": 2.220446049250313e-16,
+          "firstMissing": "Source-appointed mounted U13 Stitch and pivot in this elected receiving frame"
+        },
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "angular": {
+          "separation": 0,
+          "centerLine": null,
+          "preparedAngle": 50.98675990920438,
+          "dots": [
+            0.6294999596038312,
+            -0.7770005153529664,
+            0.7770005153529665,
+            -0.6294999596038313
+          ],
+          "after": null,
+          "exactReload": true
+        },
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "clipReturn": {
+          "bothCharts": true,
+          "priorReferenceRefused": true,
+          "wrongRecipientRefused": true,
+          "wrongChartRefused": true,
+          "exactReload": true,
+          "withdrawnRefused": true
+        },
+        "ownerLocalBeforeHailing": true,
+        "stanchions": [
+          {
+            "chart": "A",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          },
+          {
+            "chart": "B",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          }
+        ],
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "readiness": {
+          "lineResidual": 0,
+          "lineSeparation": 1.0630145812734648,
+          "inverse": 0,
+          "framingChord": 0.9949769241492338,
+          "turns": {
+            "receiving": [
+              {
+                "index": 0,
+                "standing": "current",
+                "acquired_by_view": false
+              },
+              {
+                "index": 1,
+                "standing": "prepared",
+                "acquired_by_view": false
+              },
+              {
+                "index": 2,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              }
+            ],
+            "furnishing": [
+              {
+                "index": 0,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              },
+              {
+                "index": 1,
+                "standing": "current",
+                "acquired_by_view": false
+              },
+              {
+                "index": 2,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              }
+            ]
+          },
+          "reClasping": null,
+          "needles": {
+            "faces": [
+              "eighteenth:configuration/here/0",
+              "eighteenth:configuration/across/0"
+            ],
+            "separation": 0.020000000000000483,
+            "travel": 0.022711333137462177,
+            "inverse": 0,
+            "actualPurchases": null,
+            "groundingRegistered": true
+          }
+        },
+        "ninth": {
+          "workshopCuts": 0,
+          "receivingCuts": 1,
+          "historicalCut": true,
+          "terminalArrival": {
+            "segment": 4,
+            "terminalResidual": 0,
+            "faceResidual": 0,
+            "parameterResidual": 0,
+            "pointResidual": 0,
+            "forwardSign": 0.5077499390312827,
+            "reverseSign": -0.5077499390312827
+          },
+          "signedDegrees": -137.32037923210038,
+          "fullDegrees": 133.82718776981432,
+          "axialComponent": 0.3357317510046103,
+          "parameter": 0.9999999999999998,
+          "reverseParameter": 2.1865547177480903e-16,
+          "pointResidual": 0,
+          "endpointMargin": 2.1865547177480903e-16,
+          "segmentInteriorAtTolerance": false,
+          "parameterResidual": 0,
+          "diagonalBChord": 5.65685424949238,
+          "corners": 4,
+          "signedIntervals": 16
+        },
+        "hairpin": {
+          "reference": "motor-witness.json \u00b7 glass-reference",
+          "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+          "course": {
+            "receiving": 1,
+            "workshop": 0
+          },
+          "workshopResidual": 0,
+          "chartInverseResidual": 0,
+          "firstMissing": "Source-appointed mounted U13 Stitch and pivot in this elected receiving frame"
+        },
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "angular": {
+          "separation": 0,
+          "centerLine": null,
+          "preparedAngle": 50.98675990920438,
+          "dots": [
+            0.6294999596038312,
+            -0.7770005153529664,
+            0.7770005153529665,
+            -0.6294999596038313
+          ],
+          "after": null,
+          "exactReload": true
+        },
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      }
+    ]
+  },
+  "atlasReplay": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "independentEntering": "b4c86e59a7ed8d964b01a3e0194fdc3f779741e6",
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "22 focused ExUnit tests, including ordered mirror contrast, 336 JavaScript and local Invariants."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Both authenticated owner directions and both charts preserved the prepared common CENTER, signed angular difference, read-only clip and Return. Later election, lock and resolved fit remain held. All seven Atlas Platings replayed read-only."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Exact CR-237 entering independent replay banked. Independent CR-238 successor replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted workflow receipt follows publication of held seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Existing guards and protected archive carry. No extra rotation, physical eligibility or material acquisition is emitted by the prepared comparison."
+    }
+  }
+}
