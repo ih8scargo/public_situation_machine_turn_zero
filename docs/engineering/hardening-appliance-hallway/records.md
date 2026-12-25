@@ -1375,3 +1375,9 @@ One source-bound incoming Harbor election is available after signed local FOUR. 
 [Receiving](gobbs-groundward-standing/cr243/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr243-dimensional-diorama/entry.json) · [Held Return](gobbs-groundward-standing/cr243/interim.md) · [Exact verification](gobbs-groundward-standing/cr243/qualification.json) · [Hallway seal](returns/gobbs-cr243-dimensional-diorama.json).
 
 The native Workshop dimensional view furnishes annular Table and pivot sectioning, signed source datums, independent Wall and Footing trial views, and a reversible prepared Conditioning comparison. Native light/Bell actuation, general CLIPPERING and physical joints remain held. AT REST YELLOW.
+
+## CR-244 · Gobbs authenticated NINTH and paired Throughing
+
+[Receiving](gobbs-groundward-standing/cr244/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr244-ninth-throughing/entry.json) · [Held Return](gobbs-groundward-standing/cr244/interim.md) · [Exact verification](gobbs-groundward-standing/cr244/qualification.json) · [Hallway seal](returns/gobbs-cr244-ninth-throughing.json).
+
+The detached Line has positive isolated Table-bore clearance and signed interference at the forward pivot inlet. The authenticated NINTH view exposes the two paired references and 24 source addresses. Mounted Throughing, ordered TWO purchasing, general CLIPPERING and native Conditioning remain held. AT REST YELLOW.

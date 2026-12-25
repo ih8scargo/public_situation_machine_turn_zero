@@ -1,0 +1,225 @@
+{
+  "candidate": "8e6518d381e0ac4343a382659db36ba70d119fd3",
+  "baseline": "df1fac4de05b605068ae41be2f14cf32448ecc6e",
+  "appointment": "1e01d5121084926272f642723cd2419d2d2b4575",
+  "mediumRetread": "c3560d0a2a5316d5c9d41fb6b38e98f733474d45",
+  "priorIndependentB58Only": {
+    "candidate": "94a90fe446839c681f3d86631d4a4fdb8f9d9e82",
+    "source": "0277e13cea803918bdffd2438fe1623bd04837b4"
+  },
+  "changedPaths": [
+    "assets/css/diorama_at_rest.css",
+    "assets/js/at-rest-directed-harbor.js",
+    "assets/js/workshop/floatationing/dimensional.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr244-ninth-throughing/entry.json",
+    "docs/architecture/inspectioning/machine-atlas/fourth/plates/b.html",
+    "docs/architecture/inspectioning/machine-atlas/fourth/plates/e.html",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr244-ninth-throughing.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr244/receiving.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+    "lib/public_situation_machine_turn_zero/floatationing/dimensional_regarding.ex",
+    "lib/public_situation_machine_turn_zero/floatationing/throughing_section.ex",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "lib/public_situation_machine_turn_zero_web/live/diorama_at_rest_live.ex",
+    "test/browser/cr224_staged_advance.mjs"
+  ],
+  "ordinaryRoute": "/machine/at-rest",
+  "profile": "cr244-ninth-throughing",
+  "geometryRevision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+  "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+  "browserCheck": "test/browser/cr224_staged_advance.mjs",
+  "fixtureScope": "Two synthetic authenticated pairs, opposite owner directions and receiving charts, unchanged material, no private payload in this record.",
+  "nativeStock": {
+    "section": "lib/public_situation_machine_turn_zero/floatationing/throughing_section.ex",
+    "B68": "3c8825a1173ac2afa5bf0fafc8cf756c89cc512e",
+    "B69": "d2c17f8414d02e1fa2b7ce5e9890777173ad163d"
+  },
+  "ordinaryConnected": [
+    {
+      "chart": "B",
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 8.881784197001252e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "purchaseSection": {
+        "faces": 2,
+        "separation": 0.020000000000000483,
+        "structuralGap": 0.005411961001461838,
+        "electedFace": null,
+        "orderedToes": null
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      }
+    },
+    {
+      "chart": "A",
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 8.881784197001252e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "purchaseSection": {
+        "faces": 2,
+        "separation": 0.020000000000000483,
+        "structuralGap": 0.0054119610014619415,
+        "electedFace": null,
+        "orderedToes": null
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      }
+    }
+  ],
+  "workshopRead": {
+    "build": "8e6518d381e0ac4343a382659db36ba70d119fd3",
+    "results": [
+      {
+        "input": "keyboard",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      },
+      {
+        "input": "touch",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      }
+    ]
+  },
+  "ordinaryWorkshopApertureAdverse": {
+    "testedCandidate": "8e6518d381e0ac4343a382659db36ba70d119fd3",
+    "result": "failed",
+    "expected": "cb:glass/face/0",
+    "observed": "cb:monitor/face/0",
+    "finalCandidateRerun": "same adverse"
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "carriedJoinedRows": 19,
+  "focusedExUnit": {
+    "tests": 26,
+    "failures": 0,
+    "testNames": [
+      "floatationing/diorama",
+      "architecture/at_rest_hairpin",
+      "architecture/at_rest_needle_purchases",
+      "architecture/at_rest_readiness",
+      "architecture/responsive_approach"
+    ]
+  },
+  "fullExUnit": {
+    "testedCandidate": "6b23bde10e542f5a81dfb9df6629e5ee9bcc419f",
+    "command": "mix test on a fresh migrated test database",
+    "result": "failed",
+    "completedAtReadback": false,
+    "tests": null,
+    "observedFailures": 2,
+    "failingTests": [
+      "test all appointments bind unchanged ROOM, source letters and profile, preserve TC bodies and render independently of Regarding (PublicSituationMachineTurnZero.OpeningSliceProjectionTest)",
+      "test a prepared reference reads signed Bar variance independently of two exact material acts (PublicSituationMachineTurnZero.Architecture.SeventhReferenceTest)"
+    ]
+  },
+  "archiveReadback": {
+    "focusedCheck": "test/public_situation_machine_turn_zero/architecture/seventh_reference_test.exs:77",
+    "result": "failed",
+    "inheritedRendererSha256": "217297eb354e49c4cec2524ca065645f0d11aebd7c988daee857751edf26ea53",
+    "allowListedRendererSha256": "958accf7c9915bc5b77f6d77b485eb58f3076b8f5908da6f904a1743ab83af24"
+  },
+  "fullJavaScript": {
+    "command": "node --test test/js/*.mjs",
+    "tests": 336,
+    "failures": 0
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "26 focused ExUnit, 336 JS, exact candidate native Workshop dimensional keyboard/touch/pointer, and seven interactive and seven printable Fourth Atlas Platings passed. Separate ordinary Workshop aperture adverse retained, plus the broader ExUnit lane's separately recorded outcome."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Two authenticated local connected pairs at exact candidate. Both B58 owner directions and charts, one ordinary receipt per receiving occurrence, both COB accounts, exact prior FOUR and reciprocal reload, withdrawal and wrong-source refusals. Both NINTH opens returned to prior view. Prepared Line/optical and 24-address reads furnish no general CLIPPERING, activated Conditioning or actual purchase."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent exact changed-candidate replay and both independent Evaluationings remain due. The CR-244 Traversaling Seat special source study does not replay this candidate."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No hosted executable or owner preview. The hosted GitHub readback lane is separate from the connected local candidate."
+    },
+    "protected-archive": {
+      "result": "failed",
+      "account": "SeventhReference snapshot refuses the historical renderer digest. Final candidate renderer and steering inventory are byte-identical to the CR-243 baseline. The historical allow-listed renderer digest does not match those inherited bytes. Existing archive validation remains active."
+    }
+  }
+}
