@@ -1,6 +1,6 @@
 # File an entry and an exact Return
 
-**CR-261 · Bill Green XXVI OVER ACROSS · [Receiving](bill-xxii-janusite-atlas/receiving-cr261-xxvi.md) · [Worked Return and Head A H24](bill-xxii-janusite-atlas/cr261-furnishing-glass-stitching-xxvi.md)** · Four Squares, independent HERE and finite Glass, positive detached signed Stitching under both synthetic owners. Production appointment and joined connected Return HELD.
+**CR-261 · Bill Green XXVI OVER ACROSS · [Receiving](bill-xxii-janusite-atlas/receiving-cr261-xxvi.md) · [Worked Return and Head A H24](bill-xxii-janusite-atlas/cr261-furnishing-glass-stitching-xxvi.md)** · Four Squares, independent HERE and finite Glass, positive detached signed Stitching under both synthetic owners. Eye Bar Inscriptioning corrected under the Human’s exact CR-261 wording. Production appointment and joined connected Return HELD.
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
