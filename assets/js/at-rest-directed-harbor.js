@@ -203,6 +203,11 @@ export class DirectedHarbor {
     listen(this.part("center-return"), "click", () => this.regardCenter("return"))
     for (const action of ["elect", "read", "return"])
       listen(this.part("five-"+action), "click", () => this.incomingFive(action))
+    listen(this.part("reference-read"), "click", () => this.referenceDatum())
+    listen(this.part("reference-return"), "click", () => {
+      this.part("reference-target").value = "four"
+      this.referenceDatum()
+    })
     listen(this.part("marble-chart"), "change", () => this.presentMarble())
     listen(this.part("recepting"), "toggle", () => this.presentRecepting())
     listen(this.part("recepting-chart"), "change", () => this.presentRecepting())
@@ -235,7 +240,9 @@ export class DirectedHarbor {
     this.part("choice").textContent = this.part("comparison").textContent = ""
     this.control("fashion").hidden = this.control("hail").hidden = this.part("answer").hidden = true
     this.control("stage-center").hidden = true
-    this.centerReceipt = this.stagedCenter = this.clipRequest = this.fiveRequest = null
+    this.centerReceipt = this.stagedCenter = this.clipRequest = this.fiveRequest = this.referenceRequest = null
+    this.part("reference-values").textContent = ""
+    this.part("reference-target").value = "four"
     this.part("incoming-five").hidden = true
     this.part("five-surface").hidden = true
     this.part("five-return").hidden = true
@@ -280,6 +287,28 @@ export class DirectedHarbor {
     this.discard(this.centerDrawing)
     this.centerDrawing = null
     this.host.appliance.invalidate()
+  }
+
+  referenceDatum() {
+    const {host, part, stagedCenter} = this
+    if (!stagedCenter || this.referenceRequest) return
+    const request = this.referenceRequest = Symbol()
+    host.appliance.sendPreference("at-rest-center-clip", {
+      action: "reference", target: part("reference-target").value,
+      source: host.source, reference: stagedCenter.reference, chart: stagedCenter.chart
+    }, reply => {
+      if (this.referenceRequest !== request || this.stagedCenter !== stagedCenter) return
+      this.referenceRequest = null
+      const row = reply.reference_read
+      const point = p => p.map(n => n.toFixed(6)).join(", ")
+      part("reference-values").textContent = row ? [
+        row.source + " · " + row.chart,
+        point(row.from) + " → " + point(row.toward),
+        "Signed offset " + point(row.vector) + " · " + row.units,
+        "Native UP " + row.native_up.toFixed(6) + " · chord " + row.chord.toFixed(6),
+        "Inverse residual " + row.inverse.toExponential(3) + " · physical feet uncalibrated"
+      ].join("\n") : reply.refusal
+    })
   }
 
   incomingFive(action) {
@@ -726,6 +755,9 @@ export class DirectedHarbor {
         part("incoming-five").hidden = !selection || !reply.center_clip
         part("five-elect").hidden = Boolean(selection?.elected)
         part("five-read").hidden = !selection?.elected
+        part("reference-values").textContent = ""
+        part("reference-target").value = "four"
+        this.referenceRequest = null
         part("five-status").textContent = ""
         part("five-surface").hidden = part("five-return").hidden = true
         part("five-text").textContent = part("five-cob").textContent = ""

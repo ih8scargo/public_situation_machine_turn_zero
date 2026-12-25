@@ -132,17 +132,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
           direction: direction,
           paired_cob: %{ft: %{}, tf: %{}}
         },
-        %{ordered_center_matches: true, interim_strings: %{term: term, road: road}},
+        %{
+          ordered_center_matches: true,
+          course: local_course,
+          interim_strings: %{term: local_term, road: local_road}
+        },
         %{reference: grant, extent: [first, last]},
         %{"nonce" => nonce, "term" => term} = binding
       )
-      when is_binary(screen) and is_binary(grant) and first > 0 and last >= first do
+      when is_binary(screen) and is_binary(grant) and is_binary(local_course) and
+             is_binary(local_term) and is_binary(local_road) and first > 0 and last >= first do
     record = %{
       "nonce" => nonce,
       "binding" => binding,
       "grant" => grant,
       "screen" => screen,
       "road" => road,
+      "receiving" => %{"course" => local_course, "term" => local_term, "road" => local_road},
       "extent" => [first, last]
     }
 
@@ -169,6 +175,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       cob: stage.paired_cob,
       receiving_turn: stage.turn
     }
+  end
+
+  @doc "Read a registered 3D datum in the already revalidated Harbor stage."
+  def signed_reference(%{chart: chart, center: center, receiving_here: here, path: path}, target) do
+    optics = Computatorium.registration().optics
+
+    [[_, _, _] = low, [_, _, _] = high] =
+      Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
+
+    monitor = scale(add(low, high), 0.5)
+
+    references = %{
+      "four" => {center.native, "Accepted Harbor CENTER of signed FOUR"},
+      "here" => {CardRelationings.native_point(here.center, chart), "Filed HERE square"},
+      "table" => {optics.structural_table, optics.source},
+      "finished-table" => {optics.finished_table, optics.source},
+      "monitor" => {monitor, "Computatorium.native_world/0 · cb:monitor stock bounds"},
+      "camera" => {optics.invariant_camera, optics.source}
+    }
+
+    with {native, source} <- references[target] do
+      point = CardRelationings.point(native, chart)
+      offset = sub(point, center.point)
+      zero = CardRelationings.point([0, 0, 0], chart)
+
+      %{
+        chart: chart,
+        target: target,
+        source: source,
+        term: path.term,
+        from: center.point,
+        toward: point,
+        vector: offset,
+        linear_columns:
+          Enum.map(
+            [[1, 0, 0], [0, 1, 0], [0, 0, 1]],
+            &sub(CardRelationings.point(&1, chart), zero)
+          ),
+        translation: zero,
+        native_up: Enum.at(sub(native, center.native), 1),
+        chord: norm(offset),
+        inverse: norm(sub(CardRelationings.native_point(point, chart), native)),
+        units: "EX-TENT",
+        feet_per_extent: nil
+      }
+    end
   end
 
   defp here_here(opening, wall, road, %{from: from, toward: toward} = comparison) do

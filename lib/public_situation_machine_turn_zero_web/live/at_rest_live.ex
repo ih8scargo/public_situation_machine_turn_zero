@@ -1759,7 +1759,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             context.receiver_revision},
          {^scope, staged_packet, raw_stage, reference} <- socket.assigns[:harbor_center],
          true <- reference == params["reference"] and raw_stage.chart == params["chart"],
-         action when action in ["regard", "return"] <- params["action"],
+         action when action in ["regard", "return", "reference"] <- params["action"],
          {:ok, %{stage: ^raw_stage}} <-
            Grounding.harbor_center_read(
              owner,
@@ -1768,6 +1768,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              staged_packet
            ) do
       case action do
+        "reference" ->
+          case AtRestReceivingCourse.signed_reference(raw_stage, params["target"]) do
+            %{} = reading ->
+              {:reply, %{reference_read: reading}, socket}
+
+            _ ->
+              {:reply, %{refusal: "Choose a registered datum in this signed Harbor stage."},
+               socket}
+          end
+
         "return" ->
           {:reply,
            %{returned: true, registration: raw_stage.registration, chart: raw_stage.chart},

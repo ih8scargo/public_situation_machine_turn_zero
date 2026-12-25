@@ -601,7 +601,22 @@ try {
     })
     const chartStage = await sourceStage(pupil, chart)
     const stageRef = {reference: chartStage.center_clip, chart}
-    assert.ok(chartStage.stage.interim_standing.selection?.available)
+    const signed = await clipEvent(pupil, {action:"reference", ...stageRef, target:"finished-table"})
+    assert.equal(signed.reference_read.units, "EX-TENT")
+    assert.equal(signed.reference_read.feet_per_extent, null)
+    assert.ok(signed.reference_read.inverse < 1e-12)
+    const replayDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"finished-table"})
+    assert.deepEqual(replayDatum, signed)
+    assertRefused(await clipEvent(pupil, {action:"reference", ...stageRef, target:"unregistered"}))
+    const zeroDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"four"})
+    assert.ok(zeroDatum.reference_read.chord < 1e-12)
+    assert.ok(chartStage.stage.interim_standing.selection?.available,
+      JSON.stringify({four: chartStage.stage.interim_standing.four?.ordered_center_matches,
+        localCourse: typeof chartStage.stage.interim_standing.four?.course,
+        localTerm: typeof chartStage.stage.interim_standing.four?.interim_strings?.term,
+        localRoad: typeof chartStage.stage.interim_standing.four?.interim_strings?.road,
+        sourceScreen: typeof chartStage.stage.center.screen,
+        paired: Boolean(chartStage.stage.paired_cob)}))
     assert.equal(chartStage.stage.interim_standing.selection.elected, undefined)
     assertRefused(await fiveAction(pupil, "read-five", stageRef))
     assertRefused(await fiveAction(foreign, "elect-five", stageRef))
@@ -667,6 +682,8 @@ try {
       glass: hairpin.glass_sides, interimStrings: through,
       ordinaryFive: {bothCharts: true, priorReturn: true, exactReload: true,
         unchangedMaterial: true, pairedAccounts: true, duplicateRefused:true, withdrawnRefused:true},
+      affine: {deterministic:true, priorFour:true, unregisteredRefused:true,
+        inverse:signed.reference_read.inverse, physicalFeetUncalibrated:true},
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
         wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true, stanchions: visibleStanchions,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
