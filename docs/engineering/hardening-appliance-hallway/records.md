@@ -1511,3 +1511,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### Bill Green XXVI · Standing-Down after CR-265
 
 [Standing-Down Handoff](bill-xxii-janusite-atlas/standing-down-xxvi-cr265.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-standing-down-cr265/return.json). Last XXVI Works seal 1f2b8e0e6629eff9ba496c431e4f8aced4653db9. Carries the separate CR-264 Evaluationing, directed CR-265 H24 and Gobbs’s newer exact CR-264 and CR-265 seals. Outgoing review-writing custody is relinquished upon verified publication. Human appointmenting governs succession.
+
+[Successor Receiving Return](bill-xxii-janusite-atlas/receiving-xxvi-succession-cr265.md) · Bill Green XXVI re-appointed, A-first, ONE Flag OVER ACROSS. Exact CR-265 scopes and pending independent checks carried.
