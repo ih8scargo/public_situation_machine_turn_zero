@@ -1,0 +1,40 @@
+{
+  "entry": {
+    "commit": "6de65233124ceb0c937ad5ddef743cd7307c1bf6",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr268-aperture-sounding.json"
+  },
+  "candidate": "19d8ef6b3a513cf5261750ada000734a859a78e5",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "Existing owner read distinguishes held TF Square, separate Hailing and historical consumer resource correspondence."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Seven focused native checks passed, including correspondence with signed restore; local Invariants passed.",
+      "evidence": {
+        "commit": "83494ac71cc6402f4a3a2c612ad17836c81fdcd1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr268-aperture-sounding/interim.md"
+      }
+    },
+    {
+      "kind": "native",
+      "result": "failed",
+      "account": "Inherited exact-positive Sounding assertion reports the ordinary browser entry unavailable.",
+      "evidence": {
+        "commit": "83494ac71cc6402f4a3a2c612ad17836c81fdcd1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr268-aperture-sounding/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "Exact changed two-owner browser play and independent replay remain due."
+    }
+  ]
+}
