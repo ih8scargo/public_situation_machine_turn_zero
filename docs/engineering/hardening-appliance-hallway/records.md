@@ -2365,3 +2365,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-240 Worked Return](bill-xxii-janusite-atlas/cr240-worked-xxvi.md) · Interim Head and Interim Interim Tail through FOUR and FIVE, same-side Glass and Table source ledger.
 
 [XXVI CR-241 Receiving Return](bill-xxii-janusite-atlas/cr241-receiving-xxvi.md) · Roundabout Gallery, three U offices, Wall and FT extent source ledger.
+
+[XXVI CR-241 Worked Return](bill-xxii-janusite-atlas/cr241-worked-xxvi.md) · Roundabout Gallery, three U offices, Wall and FT extent source ledger.
