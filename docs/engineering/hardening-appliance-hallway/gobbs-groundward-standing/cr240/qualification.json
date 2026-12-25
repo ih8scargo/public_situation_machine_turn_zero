@@ -1,0 +1,1247 @@
+{
+  "candidate": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+  "atlas": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+  "standing": "AT REST YELLOW",
+  "focusedNative": 27,
+  "javaScript": 336,
+  "nativeInterim": [
+    {
+      "charts": [
+        {
+          "resolved": false,
+          "chart": "B",
+          "locked": false,
+          "interim_strings": {
+            "prospective": {
+              "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+              "chart": "B",
+              "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+              "interim_interim_tail": {
+                "phase": "prospective ordered Road terminal",
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "confirmation": null,
+                "finite_comparison": "finite comparative contact"
+              },
+              "interim_head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "phase": "prospective Head reference",
+                "point": [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "authored_square": 1,
+              "first_head_is_current": true,
+              "originating_turn": 0
+            },
+            "four": null,
+            "ordinary_five": null
+          },
+          "same_receiver_occurrence": true,
+          "receiver_file_registered": true,
+          "receiver_turn": 0,
+          "root_door": "ROOMING/01",
+          "local_opening_available": true,
+          "local_wall_facing_registered": false,
+          "local_receiving_course_registered": false,
+          "local_opening_turn": 0,
+          "local_yt_reference_native": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.630000000000001,
+              -0.9558861958891294
+            ]
+          ],
+          "local_reference_has_native_line": true,
+          "prepared_center_separation": 0.0,
+          "prepared_unsigned_angle": 50.98675990920438,
+          "authorized_tf_election": false,
+          "exact_stage_readback": true,
+          "wrong_center_refused": true
+        },
+        {
+          "resolved": false,
+          "chart": "A",
+          "locked": false,
+          "interim_strings": {
+            "prospective": {
+              "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+              "chart": "A",
+              "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+              "interim_interim_tail": {
+                "phase": "prospective ordered Road terminal",
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "confirmation": null,
+                "finite_comparison": "finite comparative contact"
+              },
+              "interim_head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "phase": "prospective Head reference",
+                "point": [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "authored_square": 1,
+              "first_head_is_current": true,
+              "originating_turn": 0
+            },
+            "four": null,
+            "ordinary_five": null
+          },
+          "same_receiver_occurrence": true,
+          "receiver_file_registered": true,
+          "receiver_turn": 0,
+          "root_door": "ROOMING/01",
+          "local_opening_available": true,
+          "local_wall_facing_registered": false,
+          "local_receiving_course_registered": false,
+          "local_opening_turn": 0,
+          "local_yt_reference_native": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.63,
+              -0.9558861958891294
+            ]
+          ],
+          "local_reference_has_native_line": true,
+          "prepared_center_separation": 0.0,
+          "prepared_unsigned_angle": 50.98675990920438,
+          "authorized_tf_election": false,
+          "exact_stage_readback": true,
+          "wrong_center_refused": true
+        }
+      ],
+      "seated": true,
+      "first_chart": "B",
+      "first_door": "ROOMING/01",
+      "locative_successor_door": "ROOMING/01",
+      "locative_successor_placement": "from-within",
+      "seated_turn": 0,
+      "local_square": 1,
+      "local_four_elected": false,
+      "current_four_passes": false,
+      "material_unchanged": true,
+      "wrong_owner_refused": true,
+      "withdrawn_refused": true,
+      "after_four": [
+        {
+          "chart": "A",
+          "inverse_residual": 0.0,
+          "opening": true,
+          "course": true,
+          "wall": true,
+          "turn": 0,
+          "signed_width": 4.0
+        },
+        {
+          "chart": "B",
+          "inverse_residual": 0.0,
+          "opening": true,
+          "course": true,
+          "wall": true,
+          "turn": 0,
+          "signed_width": 4.0
+        }
+      ],
+      "fresh_hailing": {
+        "status": "prepared stage",
+        "interim_strings": {
+          "prospective": {
+            "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+            "chart": "B",
+            "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+            "interim_interim_tail": {
+              "phase": "prospective ordered Road terminal",
+              "from": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "confirmation": null,
+              "finite_comparison": "finite comparative contact"
+            },
+            "interim_head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "phase": "prospective Head reference",
+              "point": [
+                7.27512825676143,
+                2.0729565250927093,
+                -0.09555216603213146
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "authored_square": 3,
+            "first_head_is_current": true,
+            "originating_turn": 0
+          },
+          "four": {
+            "phase": "signed owner-local FOUR",
+            "course": "271cd2087e81d1af16564e4f85d796d9fe892985578c8fb1e410e6db21493ee5",
+            "wall": "ef2ba7d680dfc11ff05d0508828121ef4835ed77f62758ae92041379258899e4",
+            "five": {
+              "phase": "prepared local comparison",
+              "receipt": null,
+              "ordinary_change": null
+            },
+            "interim_strings": {
+              "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+              "chart": "B",
+              "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+              "interim_interim_tail": {
+                "phase": "prospective ordered Road terminal",
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "confirmation": null,
+                "finite_comparison": "finite comparative contact"
+              },
+              "interim_head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "phase": "prospective Head reference",
+                "point": [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              }
+            },
+            "ordered_center_matches": true,
+            "ordered_center_residual": 0.0
+          },
+          "ordinary_five": null
+        },
+        "same_registration": true,
+        "elected_joint": false
+      },
+      "old_stage_refused_after_four": true
+    },
+    {
+      "charts": [
+        {
+          "resolved": false,
+          "chart": "A",
+          "locked": false,
+          "interim_strings": {
+            "prospective": {
+              "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+              "chart": "A",
+              "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+              "interim_interim_tail": {
+                "phase": "prospective ordered Road terminal",
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "confirmation": null,
+                "finite_comparison": "finite comparative contact"
+              },
+              "interim_head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "phase": "prospective Head reference",
+                "point": [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "authored_square": 1,
+              "first_head_is_current": true,
+              "originating_turn": 0
+            },
+            "four": null,
+            "ordinary_five": null
+          },
+          "same_receiver_occurrence": true,
+          "receiver_file_registered": true,
+          "receiver_turn": 0,
+          "root_door": "ROOMING/01",
+          "local_opening_available": true,
+          "local_wall_facing_registered": false,
+          "local_receiving_course_registered": false,
+          "local_opening_turn": 0,
+          "local_yt_reference_native": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.63,
+              -0.9558861958891294
+            ]
+          ],
+          "local_reference_has_native_line": true,
+          "prepared_center_separation": 0.0,
+          "prepared_unsigned_angle": 50.98675990920438,
+          "authorized_tf_election": false,
+          "exact_stage_readback": true,
+          "wrong_center_refused": true
+        },
+        {
+          "resolved": false,
+          "chart": "B",
+          "locked": false,
+          "interim_strings": {
+            "prospective": {
+              "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+              "chart": "B",
+              "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+              "interim_interim_tail": {
+                "phase": "prospective ordered Road terminal",
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "confirmation": null,
+                "finite_comparison": "finite comparative contact"
+              },
+              "interim_head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "phase": "prospective Head reference",
+                "point": [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                "toward": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              },
+              "authored_square": 1,
+              "first_head_is_current": true,
+              "originating_turn": 0
+            },
+            "four": null,
+            "ordinary_five": null
+          },
+          "same_receiver_occurrence": true,
+          "receiver_file_registered": true,
+          "receiver_turn": 0,
+          "root_door": "ROOMING/01",
+          "local_opening_available": true,
+          "local_wall_facing_registered": false,
+          "local_receiving_course_registered": false,
+          "local_opening_turn": 0,
+          "local_yt_reference_native": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.630000000000001,
+              -0.9558861958891294
+            ]
+          ],
+          "local_reference_has_native_line": true,
+          "prepared_center_separation": 0.0,
+          "prepared_unsigned_angle": 50.98675990920438,
+          "authorized_tf_election": false,
+          "exact_stage_readback": true,
+          "wrong_center_refused": true
+        }
+      ],
+      "seated": true,
+      "first_chart": "A",
+      "first_door": "ROOMING/01",
+      "locative_successor_door": "ROOMING/01",
+      "locative_successor_placement": "from-within",
+      "seated_turn": 0,
+      "local_square": 1,
+      "local_four_elected": false,
+      "current_four_passes": false,
+      "material_unchanged": true,
+      "wrong_owner_refused": true,
+      "withdrawn_refused": true,
+      "after_four": [
+        {
+          "chart": "A",
+          "inverse_residual": 0.0,
+          "opening": true,
+          "course": true,
+          "wall": true,
+          "turn": 0,
+          "signed_width": 4.0
+        },
+        {
+          "chart": "B",
+          "inverse_residual": 0.0,
+          "opening": true,
+          "course": true,
+          "wall": true,
+          "turn": 0,
+          "signed_width": 4.0
+        }
+      ],
+      "fresh_hailing": {
+        "status": "prepared stage",
+        "interim_strings": {
+          "prospective": {
+            "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+            "chart": "A",
+            "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+            "interim_interim_tail": {
+              "phase": "prospective ordered Road terminal",
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "confirmation": null,
+              "finite_comparison": "finite comparative contact"
+            },
+            "interim_head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "phase": "prospective Head reference",
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "authored_square": 3,
+            "first_head_is_current": true,
+            "originating_turn": 0
+          },
+          "four": {
+            "phase": "signed owner-local FOUR",
+            "course": "1d2d798c4dcc74f43d71525e39863978621138668e887f6441ad31e238446b56",
+            "wall": "6dfacb78c00331f2480e69675d5f9251f5159f1f5e0792e6466d02f2b4a09e68",
+            "five": {
+              "phase": "prepared local comparison",
+              "receipt": null,
+              "ordinary_change": null
+            },
+            "interim_strings": {
+              "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+              "chart": "A",
+              "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+              "interim_interim_tail": {
+                "phase": "prospective ordered Road terminal",
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "confirmation": null,
+                "finite_comparison": "finite comparative contact"
+              },
+              "interim_head": {
+                "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+                "phase": "prospective Head reference",
+                "point": [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                "toward": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              }
+            },
+            "ordered_center_matches": true,
+            "ordered_center_residual": 0.0
+          },
+          "ordinary_five": null
+        },
+        "same_registration": true,
+        "elected_joint": false
+      },
+      "old_stage_refused_after_four": true
+    }
+  ],
+  "connected": {
+    "build": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+    "evidence": [
+      {
+        "chart": "B",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "fourWedge": {
+          "before": false,
+          "wrongOrderChartFileAndTokenRefused": true,
+          "oldTokenRefused": true,
+          "charts": [
+            "A",
+            "B"
+          ],
+          "turn": 0,
+          "ownerFileSame": true,
+          "wallFacing": true,
+          "receivingCourse": true,
+          "chartWidth": 4,
+          "inverse": 0
+        },
+        "glass": {
+          "table": {
+            "separation": 0.020000000000000018,
+            "bound_common_center": null,
+            "centered_plan_reference": [
+              9,
+              3.0199999999999996,
+              -2.6
+            ],
+            "centered_plan_source": "one-working-machine/composition.json \u00b7 table-six-wedging",
+            "finished_reference": [
+              9,
+              3.0199999999999996,
+              -2.62
+            ],
+            "finished_source": "AtRestTableGauge.table/0#finished_table",
+            "finished_to_prepared_aperture": 1.8093963095696237,
+            "prepared_aperture_center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "phase": "filed originating Glass comparison",
+          "glass": {
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "source": "Computatorium.native_world/0#/stock/cb:glass/bounds",
+            "corners": [
+              [
+                5.2,
+                3.9949999999999997,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9949999999999997,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9949999999999997,
+                -2.65
+              ],
+              [
+                5.2,
+                3.9949999999999997,
+                -2.65
+              ]
+            ]
+          },
+          "crossings": {
+            "reference": [],
+            "particular": []
+          },
+          "actual_ft_cob_arc": null,
+          "appointed_relation": "same_side_of_this_glass",
+          "filed_pair_same_side": true,
+          "paired_depths": [
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.9750000000000005,
+              "reference_depth": -1.9750000000000005
+            },
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.721382581379033,
+              "reference_depth": -1.721382581379033
+            },
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.4775115379253831,
+              "reference_depth": -1.4775115379253831
+            },
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.2527586970745177,
+              "reference_depth": -1.2527586970745177
+            },
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.0557611844574883,
+              "reference_depth": -1.0557611844574883
+            }
+          ]
+        },
+        "interimStrings": [
+          {
+            "chart": "A",
+            "phase": "signed owner-local FOUR",
+            "orderedCenterResidual": 0,
+            "orderedCenterMatches": true,
+            "fiveHeld": true
+          },
+          {
+            "chart": "B",
+            "phase": "signed owner-local FOUR",
+            "orderedCenterResidual": 0,
+            "orderedCenterMatches": true,
+            "fiveHeld": true
+          }
+        ],
+        "clipReturn": {
+          "bothCharts": true,
+          "priorReferenceRefused": true,
+          "wrongRecipientRefused": true,
+          "wrongChartRefused": true,
+          "exactReload": true,
+          "withdrawnRefused": true
+        },
+        "ownerLocalBeforeHailing": true,
+        "stanchions": [
+          {
+            "chart": "A",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          },
+          {
+            "chart": "B",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          }
+        ],
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "readiness": {
+          "lineResidual": 0,
+          "lineSeparation": 1.0630145812734648,
+          "inverse": 4.440892098500626e-16,
+          "framingChord": 0.9949769241492338,
+          "turns": {
+            "receiving": [
+              {
+                "index": 0,
+                "standing": "current",
+                "acquired_by_view": false
+              },
+              {
+                "index": 1,
+                "standing": "prepared",
+                "acquired_by_view": false
+              },
+              {
+                "index": 2,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              }
+            ],
+            "furnishing": [
+              {
+                "index": 0,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              },
+              {
+                "index": 1,
+                "standing": "current",
+                "acquired_by_view": false
+              },
+              {
+                "index": 2,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              }
+            ]
+          },
+          "reClasping": null,
+          "needles": {
+            "faces": [
+              "eighteenth:configuration/across/0",
+              "eighteenth:configuration/here/0"
+            ],
+            "separation": 0.020000000000000483,
+            "travel": 0.03983861652474294,
+            "inverse": 4.440892098500626e-16,
+            "actualPurchases": null,
+            "groundingRegistered": true
+          }
+        },
+        "ninth": {
+          "workshopCuts": 0,
+          "receivingCuts": 1,
+          "historicalCut": true,
+          "terminalArrival": {
+            "segment": 4,
+            "terminalResidual": 0,
+            "faceResidual": 0,
+            "parameterResidual": 0,
+            "pointResidual": 0,
+            "forwardSign": 0.5077499390312827,
+            "reverseSign": -0.5077499390312827
+          },
+          "signedDegrees": -137.32037923210038,
+          "fullDegrees": 133.82718776981432,
+          "axialComponent": 0.3357317510046103,
+          "parameter": 0.9999999999999998,
+          "reverseParameter": 2.1865547177480903e-16,
+          "pointResidual": 0,
+          "endpointMargin": 2.1865547177480903e-16,
+          "segmentInteriorAtTolerance": false,
+          "parameterResidual": 0,
+          "diagonalBChord": 5.65685424949238,
+          "corners": 4,
+          "signedIntervals": 16
+        },
+        "hairpin": {
+          "reference": "motor-witness.json \u00b7 glass-reference",
+          "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+          "course": {
+            "receiving": 1,
+            "workshop": 0
+          },
+          "workshopResidual": 0,
+          "chartInverseResidual": 2.220446049250313e-16,
+          "firstMissing": "Source-appointed mounted U13 Stitch and pivot in this elected receiving frame"
+        },
+        "structuralSeparation": 0.005411961001461838,
+        "normalsDot": 0.6294999596038312,
+        "angular": {
+          "separation": 0,
+          "centerLine": null,
+          "preparedAngle": 50.98675990920438,
+          "dots": [
+            0.6294999596038312,
+            -0.7770005153529664,
+            0.7770005153529665,
+            -0.6294999596038313
+          ],
+          "after": null,
+          "exactReload": true
+        },
+        "fixedRail": [
+          [
+            5.52,
+            1.5299999999999994,
+            -1.63
+          ],
+          [
+            6.48,
+            1.5299999999999994,
+            -1.63
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          0,
+          -1
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      },
+      {
+        "chart": "A",
+        "sharedSource": [
+          3,
+          10
+        ],
+        "turn": 1,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "fourWedge": {
+          "before": false,
+          "wrongOrderChartFileAndTokenRefused": true,
+          "oldTokenRefused": true,
+          "charts": [
+            "A",
+            "B"
+          ],
+          "turn": 0,
+          "ownerFileSame": true,
+          "wallFacing": true,
+          "receivingCourse": true,
+          "chartWidth": 4,
+          "inverse": 0
+        },
+        "glass": {
+          "table": {
+            "separation": 0.020000000000000018,
+            "bound_common_center": null,
+            "centered_plan_reference": [
+              6,
+              3,
+              -2
+            ],
+            "centered_plan_source": "one-working-machine/composition.json \u00b7 table-six-wedging",
+            "finished_reference": [
+              6,
+              3.02,
+              -2
+            ],
+            "finished_source": "AtRestTableGauge.table/0#finished_table",
+            "finished_to_prepared_aperture": 1.8093963095696237,
+            "prepared_aperture_center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "phase": "filed originating Glass comparison",
+          "glass": {
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "source": "Computatorium.native_world/0#/stock/cb:glass/bounds",
+            "corners": [
+              [
+                2.2,
+                1.75,
+                -1.025
+              ],
+              [
+                3.8,
+                1.75,
+                -1.025
+              ],
+              [
+                3.8,
+                3.05,
+                -1.025
+              ],
+              [
+                2.2,
+                3.05,
+                -1.025
+              ]
+            ]
+          },
+          "crossings": {
+            "reference": [],
+            "particular": []
+          },
+          "actual_ft_cob_arc": null,
+          "appointed_relation": "same_side_of_this_glass",
+          "filed_pair_same_side": true,
+          "paired_depths": [
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.9750000000000005,
+              "reference_depth": -1.9750000000000005
+            },
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.721382581379033,
+              "reference_depth": -1.721382581379033
+            },
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.4775115379253831,
+              "reference_depth": -1.4775115379253831
+            },
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.2527586970745177,
+              "reference_depth": -1.2527586970745177
+            },
+            {
+              "relation": "same_side",
+              "inverse_residual": 0,
+              "particular_depth": -1.0557611844574883,
+              "reference_depth": -1.0557611844574883
+            }
+          ]
+        },
+        "interimStrings": [
+          {
+            "chart": "A",
+            "phase": "signed owner-local FOUR",
+            "orderedCenterResidual": 0,
+            "orderedCenterMatches": true,
+            "fiveHeld": true
+          },
+          {
+            "chart": "B",
+            "phase": "signed owner-local FOUR",
+            "orderedCenterResidual": 0,
+            "orderedCenterMatches": true,
+            "fiveHeld": true
+          }
+        ],
+        "clipReturn": {
+          "bothCharts": true,
+          "priorReferenceRefused": true,
+          "wrongRecipientRefused": true,
+          "wrongChartRefused": true,
+          "exactReload": true,
+          "withdrawnRefused": true
+        },
+        "ownerLocalBeforeHailing": true,
+        "stanchions": [
+          {
+            "chart": "A",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          },
+          {
+            "chart": "B",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          }
+        ],
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "readiness": {
+          "lineResidual": 0,
+          "lineSeparation": 1.0630145812734648,
+          "inverse": 0,
+          "framingChord": 0.9949769241492338,
+          "turns": {
+            "receiving": [
+              {
+                "index": 0,
+                "standing": "current",
+                "acquired_by_view": false
+              },
+              {
+                "index": 1,
+                "standing": "prepared",
+                "acquired_by_view": false
+              },
+              {
+                "index": 2,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              }
+            ],
+            "furnishing": [
+              {
+                "index": 0,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              },
+              {
+                "index": 1,
+                "standing": "current",
+                "acquired_by_view": false
+              },
+              {
+                "index": 2,
+                "standing": "unavailable",
+                "acquired_by_view": false
+              }
+            ]
+          },
+          "reClasping": null,
+          "needles": {
+            "faces": [
+              "eighteenth:configuration/here/0",
+              "eighteenth:configuration/across/0"
+            ],
+            "separation": 0.020000000000000483,
+            "travel": 0.022711333137462177,
+            "inverse": 0,
+            "actualPurchases": null,
+            "groundingRegistered": true
+          }
+        },
+        "ninth": {
+          "workshopCuts": 0,
+          "receivingCuts": 1,
+          "historicalCut": true,
+          "terminalArrival": {
+            "segment": 4,
+            "terminalResidual": 0,
+            "faceResidual": 0,
+            "parameterResidual": 0,
+            "pointResidual": 0,
+            "forwardSign": 0.5077499390312827,
+            "reverseSign": -0.5077499390312827
+          },
+          "signedDegrees": -137.32037923210038,
+          "fullDegrees": 133.82718776981432,
+          "axialComponent": 0.3357317510046103,
+          "parameter": 0.9999999999999998,
+          "reverseParameter": 2.1865547177480903e-16,
+          "pointResidual": 0,
+          "endpointMargin": 2.1865547177480903e-16,
+          "segmentInteriorAtTolerance": false,
+          "parameterResidual": 0,
+          "diagonalBChord": 5.65685424949238,
+          "corners": 4,
+          "signedIntervals": 16
+        },
+        "hairpin": {
+          "reference": "motor-witness.json \u00b7 glass-reference",
+          "road": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+          "course": {
+            "receiving": 1,
+            "workshop": 0
+          },
+          "workshopResidual": 0,
+          "chartInverseResidual": 0,
+          "firstMissing": "Source-appointed mounted U13 Stitch and pivot in this elected receiving frame"
+        },
+        "structuralSeparation": 0.0054119610014619415,
+        "normalsDot": 0.6294999596038312,
+        "angular": {
+          "separation": 0,
+          "centerLine": null,
+          "preparedAngle": 50.98675990920438,
+          "dots": [
+            0.6294999596038312,
+            -0.7770005153529664,
+            0.7770005153529665,
+            -0.6294999596038313
+          ],
+          "after": null,
+          "exactReload": true
+        },
+        "fixedRail": [
+          [
+            2.52,
+            2.03,
+            -3.49
+          ],
+          [
+            3.48,
+            2.03,
+            -3.49
+          ]
+        ],
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "stageHeights": [
+          2.63,
+          2.76,
+          2.89,
+          3.02
+        ],
+        "fittedStepHeld": true,
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "retainedTailSource": "ReceivedHailing \u00b7 disclosed issuing Tail",
+        "oag": {
+          "direction": "YT TOWARD YT FROM HERE",
+          "native": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "distance": 3.2280350850198274,
+          "inverseResidual": 0,
+          "held": true
+        },
+        "incidences": {
+          "nearDepth": -1.01,
+          "farDepth": -0.99,
+          "rotation": -90,
+          "eyeNear": "forward finite interior",
+          "lightNear": "behind",
+          "materialHeld": true
+        },
+        "pretendThree": {
+          "stations": [
+            0,
+            2.081632653061223,
+            2.448979591836733,
+            3
+          ],
+          "falseLockSeparation": 2.783022613365598,
+          "arrivalHeld": true
+        }
+      }
+    ]
+  },
+  "atlasReplay": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "27 focused ExUnit, 336 JavaScript, both authenticated native before/after source readbacks and same-side Glass precedent."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Both authenticated directions in both charts. Same prospective Head and ordered Tail through signed local FOUR under renewed CENTER with matching ordered corners, ordinary changed FIVE and confirmation held, browser unauthorized guards and Atlas scope preserved."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Head A exact entering source and CR-239 B39\u2013B42 banked. Independent changed candidate replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate follows publication of hold."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "No protected archive changed. Readback preserves source and material guards, with only the appointed same-side label updated for this Glass."
+    }
+  }
+}
