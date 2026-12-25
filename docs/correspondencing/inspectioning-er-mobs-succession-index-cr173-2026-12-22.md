@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-264
+
+[CR-264 Independent Receiving](inspectioning-er-mobs-cr264-receiving.md) · AT REST YELLOW. Human hand-delivery at `d6cf4501`. TWO panes, FOUR directed Squares, between-pane FIVE and CENTER, exact owner-local COB WITHIN Pocketing and Human election/Return. CR-263 changed replay taken up. CR-264 exact seal awaited.
+
 ## Incoming Human Appointmenting · CR-263
 
 [CR-263 Independent Receiving](inspectioning-er-mobs-cr263-receiving.md) · AT REST YELLOW. Human hand-delivery at `66de17be`. The CR-262 replay and Projectioning-er recoveries carry. Ready for two-owner reciprocal UP/INWARD and receipt reentry, exact Line/Needle/Pocketing and private-by-default audience controls, one lawful own Conditioning change, and exact signed Return. Awaiting the integrated seal.
