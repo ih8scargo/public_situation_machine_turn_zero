@@ -1,0 +1,229 @@
+{
+  "zeroeth": 8052238225,
+  "exact_held_seal": "6c2bb6d42d91b5977e54a38e9e29cb8906a84e73",
+  "exact_appliance_and_fourth_atlas": "de9e3286b9b2bab0b360feca0f0dab5fc7b0997e",
+  "prior_xxv_followup": {
+    "commit": "dae07c19422f48fbad6e59c59c31ca5d17face4c",
+    "blob": "858d5daec04e8520242ad49561b8918d1bf6cf37",
+    "actual_separate_receipt_and_evaluation": 8052247438
+  },
+  "head_a_cross_read": "987e3d1c6ff87ac6ba824faa0576e0048eee8ebb",
+  "xxvi_cross_read": "f1664eb60d10bb912e8099695805046ebadd24ca",
+  "native": [
+    {
+      "summary": "17 tests, 0 failures"
+    },
+    {
+      "summary": "14 tests, 0 failures"
+    }
+  ],
+  "connected": {
+    "controls": [
+      {
+        "chart": "B",
+        "stanchions": [
+          {
+            "chart": "A",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          },
+          {
+            "chart": "B",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          }
+        ],
+        "clipReturn": {
+          "bothCharts": true,
+          "priorReferenceRefused": true,
+          "wrongRecipientRefused": true,
+          "wrongChartRefused": true,
+          "exactReload": true,
+          "withdrawnRefused": true
+        },
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "wrongCenterHeld": true,
+        "beforeStageHeld": true,
+        "ownerLocalBeforeHailing": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "foldHeld": true,
+        "fittedStepHeld": true
+      },
+      {
+        "chart": "A",
+        "stanchions": [
+          {
+            "chart": "A",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          },
+          {
+            "chart": "B",
+            "supplying": "parallel",
+            "receiving": "parallel"
+          }
+        ],
+        "clipReturn": {
+          "bothCharts": true,
+          "priorReferenceRefused": true,
+          "wrongRecipientRefused": true,
+          "wrongChartRefused": true,
+          "exactReload": true,
+          "withdrawnRefused": true
+        },
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "wrongCenterHeld": true,
+        "beforeStageHeld": true,
+        "ownerLocalBeforeHailing": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "foldHeld": true,
+        "fittedStepHeld": true
+      }
+    ],
+    "prepared_angular_probes": [
+      {
+        "angular": {
+          "chart": "B",
+          "ftCenter": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "tfCenter": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "centerDelta": 0,
+          "before": 0.6294999596038312,
+          "plus": -0.7770005153529664,
+          "minus": 0.7770005153529665,
+          "half": -0.6294999596038313,
+          "theoreticalOpposition": -1.0000000000000002,
+          "tfAngleDegrees": 50.986759909204395,
+          "commonDot": 0.6294999596038311,
+          "fixedFiledSeatCenterShift": 2.7787365528008086,
+          "cushionMargin": -0.027539882582141254,
+          "actualSelectedFold": false,
+          "actualHandoff": false,
+          "actualSupportedCup": false
+        },
+        "startChart": "B"
+      },
+      {
+        "angular": {
+          "chart": "A",
+          "ftCenter": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "tfCenter": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "centerDelta": 0,
+          "before": 0.6294999596038312,
+          "plus": -0.7770005153529664,
+          "minus": 0.7770005153529665,
+          "half": -0.6294999596038313,
+          "theoreticalOpposition": -1.0000000000000002,
+          "tfAngleDegrees": 50.986759909204395,
+          "commonDot": 0.6294999596038311,
+          "fixedFiledSeatCenterShift": 2.7787365528008086,
+          "cushionMargin": -0.027539882582141254,
+          "actualSelectedFold": false,
+          "actualHandoff": false,
+          "actualSupportedCup": false
+        },
+        "startChart": "B"
+      },
+      {
+        "angular": {
+          "chart": "A",
+          "ftCenter": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "tfCenter": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "centerDelta": 0,
+          "before": 0.6294999596038312,
+          "plus": -0.7770005153529664,
+          "minus": 0.7770005153529665,
+          "half": -0.6294999596038313,
+          "theoreticalOpposition": -1.0000000000000002,
+          "tfAngleDegrees": 50.986759909204395,
+          "commonDot": 0.6294999596038311,
+          "fixedFiledSeatCenterShift": 2.7787365528008086,
+          "cushionMargin": -0.027539882582141254,
+          "actualSelectedFold": false,
+          "actualHandoff": false,
+          "actualSupportedCup": false
+        },
+        "startChart": "A"
+      },
+      {
+        "angular": {
+          "chart": "B",
+          "ftCenter": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "tfCenter": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "centerDelta": 0,
+          "before": 0.6294999596038312,
+          "plus": -0.7770005153529664,
+          "minus": 0.7770005153529665,
+          "half": -0.6294999596038313,
+          "theoreticalOpposition": -1.0000000000000002,
+          "tfAngleDegrees": 50.986759909204395,
+          "commonDot": 0.6294999596038311,
+          "fixedFiledSeatCenterShift": 2.7787365528008086,
+          "cushionMargin": -0.027539882582141254,
+          "actualSelectedFold": false,
+          "actualHandoff": false,
+          "actualSupportedCup": false
+        },
+        "startChart": "A"
+      }
+    ],
+    "qualification": "Fresh loopback synthetic and only diagnostic assertions appended to exact source test. Read-only. Actual elected/locked TF and ordinary FIVE/COBs unavailable on joined source."
+  },
+  "unmodified_exact_atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "pageErrors": 0
+  }
+}
