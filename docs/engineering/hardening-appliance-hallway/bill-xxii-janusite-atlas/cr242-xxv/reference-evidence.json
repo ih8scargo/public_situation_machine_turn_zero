@@ -1,0 +1,4687 @@
+{
+  "workshop": [
+    {
+      "id": "vertical",
+      "translation": [
+        0,
+        6,
+        0
+      ],
+      "units": "provisional workshop units",
+      "linear_columns": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "inverse_translation": [
+        0,
+        -6,
+        0
+      ]
+    },
+    {
+      "id": "oblique",
+      "translation": [
+        1.0,
+        6,
+        1.5
+      ],
+      "units": "provisional workshop units",
+      "linear_columns": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "inverse_translation": [
+        -1.0,
+        -6,
+        -1.5
+      ]
+    }
+  ],
+  "candidate": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+  "affine_charts": [
+    {
+      "chart": "A",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        {
+          "from": {
+            "id": "seat",
+            "native": [
+              3,
+              1,
+              -3
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "monitor-stock",
+            "native": [
+              3.0,
+              2.4,
+              -1.01
+            ],
+            "source": "Computatorium.native_world/0#/stock/cb:monitor",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.0,
+            1.4,
+            1.99
+          ],
+          "signed_vector": [
+            0.0,
+            1.4,
+            1.99
+          ],
+          "native_elevation": 1.4,
+          "chord": 2.43312556190592,
+          "reciprocal": [
+            -0.0,
+            -1.4,
+            -1.99
+          ],
+          "chosen_datum_translation": [
+            -3,
+            -1,
+            3
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "eye-origin",
+            "native": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "light-origin",
+            "native": [
+              3,
+              3.63,
+              -1
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.0,
+            2.0,
+            2.0
+          ],
+          "signed_vector": [
+            0.0,
+            2.0,
+            2.0
+          ],
+          "native_elevation": 2.0,
+          "chord": 2.8284271247461903,
+          "reciprocal": [
+            -0.0,
+            -2.0,
+            -2.0
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            -1.63,
+            3.0
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "glass-front",
+            "native": [
+              3.0,
+              2.4,
+              -1.025
+            ],
+            "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "glass-back",
+            "native": [
+              3.0,
+              2.4,
+              -1.034
+            ],
+            "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.0,
+            0.0,
+            -0.009000000000000119
+          ],
+          "signed_vector": [
+            0.0,
+            0.0,
+            -0.009000000000000119
+          ],
+          "native_elevation": 0.0,
+          "chord": 0.009000000000000119,
+          "reciprocal": [
+            -0.0,
+            -0.0,
+            0.009000000000000119
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            -2.4,
+            1.025
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "filed-table-plan",
+            "native": [
+              6,
+              3,
+              -2
+            ],
+            "source": "RoomToyBox.tracking_reference/0 · THREE",
+            "phase": "historical plan"
+          },
+          "toward": {
+            "id": "finished-table",
+            "native": [
+              6,
+              3.02,
+              -2
+            ],
+            "source": "AtRestTableGauge.table/0#finished_table",
+            "phase": "native finished datum"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0,
+            0.020000000000000018,
+            0
+          ],
+          "signed_vector": [
+            0,
+            0.020000000000000018,
+            0
+          ],
+          "native_elevation": 0.020000000000000018,
+          "chord": 0.020000000000000018,
+          "reciprocal": [
+            0,
+            -0.020000000000000018,
+            0
+          ],
+          "chosen_datum_translation": [
+            -6,
+            -3,
+            2
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "working-seam",
+            "native": [
+              1.0,
+              1.0999999999999999,
+              -1.0
+            ],
+            "source": "AtRestScene.read/0#working-seam",
+            "phase": "reference"
+          },
+          "toward": {
+            "id": "ninth-perch",
+            "native": [
+              1.97,
+              3.91,
+              -1.0
+            ],
+            "source": "AtRestScene.read/0#ninth-perch",
+            "phase": "reference"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.97,
+            2.8100000000000005,
+            0.0
+          ],
+          "signed_vector": [
+            0.97,
+            2.8100000000000005,
+            0.0
+          ],
+          "native_elevation": 2.8100000000000005,
+          "chord": 2.972709202057948,
+          "reciprocal": [
+            -0.97,
+            -2.8100000000000005,
+            -0.0
+          ],
+          "chosen_datum_translation": [
+            -1.0,
+            -1.0999999999999999,
+            1.0
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "registered-groundward-zero",
+            "native": [
+              3,
+              0,
+              -3
+            ],
+            "source": "TraversalingPurchase.medium/0#/groundward",
+            "phase": "source register"
+          },
+          "toward": {
+            "id": "seat",
+            "native": [
+              3,
+              1,
+              -3
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0,
+            1,
+            0
+          ],
+          "signed_vector": [
+            0,
+            1,
+            0
+          ],
+          "native_elevation": 1,
+          "chord": 1.0,
+          "reciprocal": [
+            0,
+            -1,
+            0
+          ],
+          "chosen_datum_translation": [
+            -3,
+            0,
+            3
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "filed-glass-face-head",
+            "native": [
+              3.0,
+              2.4,
+              -1.025
+            ],
+            "source": "AtRestGlass.read/1#glass/head",
+            "phase": "filed stock"
+          },
+          "toward": {
+            "id": "literal-near",
+            "native": [
+              3.0,
+              2.4,
+              -1.034
+            ],
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.0,
+            0.0,
+            -0.009000000000000119
+          ],
+          "signed_vector": [
+            0.0,
+            0.0,
+            -0.009000000000000119
+          ],
+          "native_elevation": 0.0,
+          "chord": 0.009000000000000119,
+          "reciprocal": [
+            -0.0,
+            -0.0,
+            0.009000000000000119
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            -2.4,
+            1.025
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "cob-center",
+            "native": [
+              3,
+              2.4,
+              -1
+            ],
+            "source": "TraversalingPurchase.medium/0#/wedging/center",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "finished-table",
+            "native": [
+              6,
+              3.02,
+              -2
+            ],
+            "source": "AtRestTableGauge.table/0#finished_table",
+            "phase": "native finished datum"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            3,
+            0.6200000000000001,
+            -1
+          ],
+          "signed_vector": [
+            3,
+            0.6200000000000001,
+            -1
+          ],
+          "native_elevation": 0.6200000000000001,
+          "chord": 3.222483514310042,
+          "reciprocal": [
+            -3,
+            -0.6200000000000001,
+            1
+          ],
+          "chosen_datum_translation": [
+            -3,
+            -2.4,
+            1
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "sacral-point",
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "seat",
+            "native": [
+              3,
+              1,
+              -3
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0,
+            -0.09999999999999987,
+            0.17499999999999982
+          ],
+          "signed_vector": [
+            0,
+            -0.09999999999999987,
+            0.17499999999999982
+          ],
+          "native_elevation": -0.09999999999999987,
+          "chord": 0.20155644370746353,
+          "reciprocal": [
+            0,
+            0.09999999999999987,
+            -0.17499999999999982
+          ],
+          "chosen_datum_translation": [
+            -3,
+            -1.0999999999999999,
+            3.175
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "left-hip",
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "right-hip",
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            -0.34468271355427227,
+            0.0,
+            0.06077686218342526
+          ],
+          "signed_vector": [
+            -0.34468271355427227,
+            0.0,
+            0.06077686218342526
+          ],
+          "native_elevation": 0.0,
+          "chord": 0.3499999999999994,
+          "reciprocal": [
+            0.34468271355427227,
+            -0.0,
+            -0.06077686218342526
+          ],
+          "chosen_datum_translation": [
+            -3.187101451878825,
+            -1.18,
+            3.121679772085675
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        }
+      ],
+      "linear_columns": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "determinant": 1,
+      "native_source_origin": [
+        0,
+        0,
+        0
+      ],
+      "optical": {
+        "p": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "q": [
+          3.2413567043333695,
+          1.45,
+          -1.09666856061521
+        ],
+        "inverse": null,
+        "pixels": [
+          [
+            300.0,
+            320.0
+          ],
+          [
+            300.0,
+            320.0
+          ]
+        ],
+        "depth_gap": 1.063014581273465
+      }
+    },
+    {
+      "chart": "B",
+      "translation": [
+        3.0,
+        5.02,
+        0.3999999999999999
+      ],
+      "offsets": [
+        {
+          "from": {
+            "id": "seat",
+            "native": [
+              3,
+              1,
+              -3
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "monitor-stock",
+            "native": [
+              3.0,
+              2.4,
+              -1.01
+            ],
+            "source": "Computatorium.native_world/0#/stock/cb:monitor",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.0,
+            1.4,
+            1.99
+          ],
+          "signed_vector": [
+            0.0,
+            1.9900000000000002,
+            -1.4
+          ],
+          "native_elevation": 1.4,
+          "chord": 2.43312556190592,
+          "reciprocal": [
+            -0.0,
+            -1.9900000000000002,
+            1.4
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            3.0,
+            1.0
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "eye-origin",
+            "native": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "light-origin",
+            "native": [
+              3,
+              3.63,
+              -1
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.0,
+            2.0,
+            2.0
+          ],
+          "signed_vector": [
+            0.0,
+            2.0,
+            -2.0
+          ],
+          "native_elevation": 2.0,
+          "chord": 2.8284271247461903,
+          "reciprocal": [
+            -0.0,
+            -2.0,
+            2.0
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            3.0,
+            1.63
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "glass-front",
+            "native": [
+              3.0,
+              2.4,
+              -1.025
+            ],
+            "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "glass-back",
+            "native": [
+              3.0,
+              2.4,
+              -1.0339999999999998
+            ],
+            "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.0,
+            0.0,
+            -0.008999999999999897
+          ],
+          "signed_vector": [
+            0.0,
+            -0.008999999999999897,
+            0.0
+          ],
+          "native_elevation": 0.0,
+          "chord": 0.008999999999999897,
+          "reciprocal": [
+            -0.0,
+            0.008999999999999897,
+            -0.0
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            1.025,
+            2.4
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "filed-table-plan",
+            "native": [
+              6,
+              3,
+              -2
+            ],
+            "source": "RoomToyBox.tracking_reference/0 · THREE",
+            "phase": "historical plan"
+          },
+          "toward": {
+            "id": "finished-table",
+            "native": [
+              6,
+              3.02,
+              -2
+            ],
+            "source": "AtRestTableGauge.table/0#finished_table",
+            "phase": "native finished datum"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0,
+            0.020000000000000018,
+            0
+          ],
+          "signed_vector": [
+            0.0,
+            0.0,
+            -0.020000000000000018
+          ],
+          "native_elevation": 0.020000000000000018,
+          "chord": 0.020000000000000018,
+          "reciprocal": [
+            -0.0,
+            -0.0,
+            0.020000000000000018
+          ],
+          "chosen_datum_translation": [
+            -6.0,
+            2.0,
+            3.0
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "working-seam",
+            "native": [
+              1.0,
+              1.0999999999999999,
+              -1.0
+            ],
+            "source": "AtRestScene.read/0#working-seam",
+            "phase": "reference"
+          },
+          "toward": {
+            "id": "ninth-perch",
+            "native": [
+              1.97,
+              3.91,
+              -1.0
+            ],
+            "source": "AtRestScene.read/0#ninth-perch",
+            "phase": "reference"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.97,
+            2.8100000000000005,
+            0.0
+          ],
+          "signed_vector": [
+            0.9699999999999998,
+            0.0,
+            -2.8100000000000005
+          ],
+          "native_elevation": 2.8100000000000005,
+          "chord": 2.972709202057948,
+          "reciprocal": [
+            -0.9699999999999998,
+            -0.0,
+            2.8100000000000005
+          ],
+          "chosen_datum_translation": [
+            -1.0,
+            1.0,
+            1.0999999999999999
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "registered-groundward-zero",
+            "native": [
+              3,
+              0,
+              -3
+            ],
+            "source": "TraversalingPurchase.medium/0#/groundward",
+            "phase": "source register"
+          },
+          "toward": {
+            "id": "seat",
+            "native": [
+              3,
+              1,
+              -3
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0,
+            1,
+            0
+          ],
+          "signed_vector": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "native_elevation": 1,
+          "chord": 1.0,
+          "reciprocal": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            3.0,
+            0.0
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "filed-glass-face-head",
+            "native": [
+              3.0,
+              2.4,
+              -1.025
+            ],
+            "source": "AtRestGlass.read/1#glass/head",
+            "phase": "filed stock"
+          },
+          "toward": {
+            "id": "literal-near",
+            "native": [
+              3.0,
+              2.4,
+              -1.034
+            ],
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0.0,
+            0.0,
+            -0.009000000000000119
+          ],
+          "signed_vector": [
+            0.0,
+            -0.008999999999999897,
+            0.0
+          ],
+          "native_elevation": 0.0,
+          "chord": 0.009000000000000119,
+          "reciprocal": [
+            -0.0,
+            0.008999999999999897,
+            -0.0
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            1.025,
+            2.4
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "cob-center",
+            "native": [
+              3,
+              2.4,
+              -1
+            ],
+            "source": "TraversalingPurchase.medium/0#/wedging/center",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "finished-table",
+            "native": [
+              6,
+              3.02,
+              -2
+            ],
+            "source": "AtRestTableGauge.table/0#finished_table",
+            "phase": "native finished datum"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            3,
+            0.6200000000000001,
+            -1
+          ],
+          "signed_vector": [
+            3.0,
+            -1.0,
+            -0.6200000000000001
+          ],
+          "native_elevation": 0.6200000000000001,
+          "chord": 3.222483514310042,
+          "reciprocal": [
+            -3.0,
+            1.0,
+            0.6200000000000001
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            1.0,
+            2.4
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "sacral-point",
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "seat",
+            "native": [
+              3,
+              1,
+              -3
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            0,
+            -0.09999999999999987,
+            0.17499999999999982
+          ],
+          "signed_vector": [
+            0.0,
+            0.17499999999999982,
+            0.09999999999999987
+          ],
+          "native_elevation": -0.09999999999999987,
+          "chord": 0.20155644370746353,
+          "reciprocal": [
+            -0.0,
+            -0.17499999999999982,
+            -0.09999999999999987
+          ],
+          "chosen_datum_translation": [
+            -3.0,
+            3.175,
+            1.0999999999999999
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        },
+        {
+          "from": {
+            "id": "left-hip",
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "toward": {
+            "id": "right-hip",
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point"
+          },
+          "units": "EX-TENT",
+          "native_vector": [
+            -0.34468271355427227,
+            0.0,
+            0.06077686218342526
+          ],
+          "signed_vector": [
+            -0.34468271355427227,
+            0.06077686218342526,
+            0.0
+          ],
+          "native_elevation": 0.0,
+          "chord": 0.3499999999999994,
+          "reciprocal": [
+            0.34468271355427227,
+            -0.06077686218342526,
+            -0.0
+          ],
+          "chosen_datum_translation": [
+            -3.187101451878825,
+            3.121679772085675,
+            1.18
+          ],
+          "inverse_residual": 0.0,
+          "physical_calibration": null
+        }
+      ],
+      "linear_columns": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "determinant": 1.0,
+      "native_source_origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "optical": {
+        "p": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "q": [
+          3.2413567043333695,
+          2.05,
+          -1.09666856061521
+        ],
+        "inverse": null,
+        "pixels": [
+          [
+            300.0,
+            320.0
+          ],
+          [
+            300.0,
+            320.0
+          ]
+        ],
+        "depth_gap": 1.063014581273465
+      },
+      "wrong_frame_control": {
+        "treated_b_point_as_native_error": 3.54572982614299,
+        "reversed_sign_vector_error": 4.866251123811841,
+        "control_only": true
+      }
+    }
+  ],
+  "illustrative_only": {
+    "input": [
+      3,
+      2,
+      -1
+    ],
+    "output": [
+      12,
+      4,
+      1
+    ],
+    "columns": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        4
+      ]
+    ],
+    "inverse": [
+      3.0,
+      2.0,
+      -1.0
+    ],
+    "translation": [
+      4,
+      -2,
+      5
+    ],
+    "singular_refuses": true
+  },
+  "feet": {
+    "sample_feet": 3,
+    "feet_per_extent": null,
+    "eligible_machine_measure": null,
+    "symbolic_uniform_only": "3 / k EX-TENTS"
+  },
+  "native_finish": [
+    6,
+    3.02,
+    -2
+  ],
+  "first_missing_physical_offset": "Adopted physical calibration and matching owner-local measurements",
+  "authenticated_contexts": [
+    {
+      "receiver_channel": "B",
+      "furnisher_channel": "A",
+      "distinct_scope": true,
+      "receiver_turn": 0,
+      "furnisher_turn": 1,
+      "same_grant": [
+        3,
+        10
+      ],
+      "stale_stage_refused": true,
+      "fresh_stage_retained": true,
+      "withdrawn_refused": true,
+      "charts": [
+        {
+          "chart": "B",
+          "roles": [
+            {
+              "role": "TF",
+              "opening": {
+                "source": "civic-registration.json#/registration/inscription · the-public-bend",
+                "mounted": null,
+                "developed": 2.5132242802596187,
+                "boundary_gap": 0.0
+              },
+              "door": {
+                "id": "ROOMING/01",
+                "source": "responsive-registration.json#/doors/0",
+                "registered_card_9": true,
+                "wrong_source_card_and_address_refused": true
+              },
+              "netting": {
+                "election": "pretend",
+                "seventh": {
+                  "source": "TraversalingPurchase.seventh_transfer/3 · current prepared authorized reference",
+                  "segments": [
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        8.560557190255125,
+                        6.699123229036355,
+                        -0.20391179531369774
+                      ],
+                      "bearing": [
+                        0.6332377902572626,
+                        -0.773957299203321,
+                        0.0
+                      ],
+                      "toward": [
+                        11.093508351284175,
+                        3.6032940322230713,
+                        -0.20391179531369774
+                      ],
+                      "origin_offset": [
+                        -2.5605571902551247,
+                        -4.679123229036356,
+                        -1.0260882046863022
+                      ],
+                      "tunneling_along": -0.7062360355230307
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        11.093508351284175,
+                        3.6032940322230713,
+                        -0.20391179531369774
+                      ],
+                      "bearing": [
+                        -0.6643357273170709,
+                        -0.5435474132594216,
+                        -0.5130441023431511
+                      ],
+                      "toward": [
+                        8.436165442015891,
+                        1.429104379185385,
+                        -2.2560882046863022
+                      ],
+                      "origin_offset": [
+                        -5.093508351284175,
+                        -1.5832940322230717,
+                        -1.0260882046863022
+                      ],
+                      "tunneling_along": -0.43442172231804416
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        8.436165442015891,
+                        1.429104379185385,
+                        -2.2560882046863022
+                      ],
+                      "bearing": [
+                        -0.6332377902572626,
+                        0.773957299203321,
+                        0.0
+                      ],
+                      "toward": [
+                        5.903214280986841,
+                        4.524933575998669,
+                        -2.2560882046863022
+                      ],
+                      "origin_offset": [
+                        -2.4361654420158914,
+                        0.5908956208146146,
+                        1.0260882046863022
+                      ],
+                      "tunneling_along": 0.7062360355230307
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        5.903214280986841,
+                        4.524933575998669,
+                        -2.2560882046863022
+                      ],
+                      "bearing": [
+                        0.6643357273170709,
+                        0.5435474132594216,
+                        0.5130441023431511
+                      ],
+                      "toward": [
+                        8.560557190255125,
+                        6.699123229036355,
+                        -0.20391179531369774
+                      ],
+                      "origin_offset": [
+                        0.09678571901315891,
+                        -2.5049335759986695,
+                        1.0260882046863022
+                      ],
+                      "tunneling_along": 0.43442172231804416
+                    }
+                  ]
+                },
+                "targeting": "CardThreshold.source/0 · historical HERE frame",
+                "actual_elected_cross": false,
+                "crossing_span": 0.9203565885025218,
+                "first_hold": "Recover the exact current authored File and its elected native Cross LOCK.",
+                "installed_shared_e": null
+              },
+              "offsets": [
+                {
+                  "id": "upper-seam",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "nominal-four",
+                  "native": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+                  "phase": "Reliable projected plane",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    0.0
+                  ]
+                },
+                {
+                  "id": "monitor-stock",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0099999999999998
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.01,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "literal-near",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0339999999999998
+                  ],
+                  "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9859999999999998,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "seat",
+                  "native": [
+                    3.0,
+                    1.0,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ]
+                },
+                {
+                  "id": "glass-e-zero",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9949999999999997,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "glass-front",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9949999999999997,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "glass-back",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0339999999999998
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9859999999999998,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "sacral-point",
+                  "native": [
+                    3.0,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ]
+                },
+                {
+                  "id": "left-hip",
+                  "native": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ]
+                },
+                {
+                  "id": "right-hip",
+                  "native": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ]
+                },
+                {
+                  "id": "eye-origin",
+                  "native": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "light-origin",
+                  "native": [
+                    3.0,
+                    3.63,
+                    -1.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -3.23
+                  ]
+                },
+                {
+                  "id": "cob-center",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "TraversalingPurchase.medium/0#/wedging/center",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                }
+              ],
+              "local_five": {
+                "piece": false,
+                "enabled_by_card_guard": false,
+                "local_tongue_source": true
+              },
+              "reference_names": [
+                "crossing",
+                "field-side"
+              ],
+              "aperture_points": [
+                [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ]
+              ],
+              "reference_return": {
+                "same_center": true,
+                "same_bearing": true,
+                "duplicate_refused": true,
+                "persisted_unchanged": true
+              }
+            },
+            {
+              "role": "FT",
+              "opening": {
+                "source": "civic-registration.json#/registration/inscription · the-public-bend",
+                "mounted": null,
+                "developed": 2.5132242802596187,
+                "boundary_gap": 0.0
+              },
+              "door": {
+                "id": "ROOMING/01",
+                "source": "responsive-registration.json#/doors/0",
+                "registered_card_9": true,
+                "wrong_source_card_and_address_refused": true
+              },
+              "netting": {
+                "election": "pretend",
+                "seventh": null,
+                "targeting": "CardThreshold.source/0 · historical HERE frame",
+                "actual_elected_cross": false,
+                "crossing_span": 0.9203565885025218,
+                "first_hold": "Recover the exact current authored File and its elected native Cross LOCK.",
+                "installed_shared_e": null
+              },
+              "offsets": [
+                {
+                  "id": "upper-seam",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "nominal-four",
+                  "native": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+                  "phase": "Reliable projected plane",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    0.0
+                  ]
+                },
+                {
+                  "id": "monitor-stock",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0099999999999998
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.01,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "literal-near",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0339999999999998
+                  ],
+                  "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9859999999999998,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "seat",
+                  "native": [
+                    3.0,
+                    1.0,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ]
+                },
+                {
+                  "id": "glass-e-zero",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9949999999999997,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "glass-front",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9949999999999997,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "glass-back",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0339999999999998
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9859999999999998,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "sacral-point",
+                  "native": [
+                    3.0,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ]
+                },
+                {
+                  "id": "left-hip",
+                  "native": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ]
+                },
+                {
+                  "id": "right-hip",
+                  "native": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ]
+                },
+                {
+                  "id": "eye-origin",
+                  "native": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "light-origin",
+                  "native": [
+                    3.0,
+                    3.63,
+                    -1.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -3.23
+                  ]
+                },
+                {
+                  "id": "cob-center",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "TraversalingPurchase.medium/0#/wedging/center",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "five-point",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+                  "phase": "Retained purchase · bodily contact held",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                }
+              ],
+              "local_five": {
+                "piece": true,
+                "enabled_by_card_guard": true,
+                "local_tongue_source": true
+              },
+              "reference_names": [
+                "crossing",
+                "field-side"
+              ],
+              "aperture_points": [
+                [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ]
+              ],
+              "reference_return": {
+                "same_center": true,
+                "same_bearing": true,
+                "duplicate_refused": true,
+                "persisted_unchanged": true
+              }
+            }
+          ],
+          "same_side_glass": true,
+          "ordinary_shared_first_missing": "TF's same-occurrence elected Door and ordered receiving YT on its mounted Seat axis",
+          "scoped_inward_read": {
+            "return": true,
+            "inverse": 3.552713678800501e-15,
+            "bounds": [
+              2,
+              10
+            ],
+            "door": "ROOMING/01",
+            "near": [
+              7.456825672044403,
+              1.63,
+              -1.3613703098003382
+            ],
+            "far": [
+              15.29068309567998,
+              1.63,
+              -2.9833067654451737
+            ],
+            "chord": 7.999999999999999,
+            "order": [
+              3,
+              10
+            ],
+            "signed_forward": [
+              [
+                10.456825672044403,
+                3.6586296901996613,
+                -1.23
+              ],
+              [
+                18.29068309567998,
+                2.036693234554826,
+                -1.23
+              ]
+            ],
+            "signed_inward": [
+              [
+                18.29068309567998,
+                2.036693234554826,
+                -1.23
+              ],
+              [
+                10.456825672044403,
+                3.6586296901996613,
+                -1.23
+              ]
+            ],
+            "owner_role": "FT",
+            "inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "outside_grant_counterface": [
+              10,
+              11
+            ],
+            "governing_gate": "Authorized acquired grant for prepared read",
+            "lawful_fashioning_maximum": null,
+            "denial": "No bound far-start ordinary owner File/Pocket producer",
+            "receiver_owned_acquisition": false
+          },
+          "needle_vector": [
+            0.0,
+            -0.013414965814815494,
+            0.014833701230217322
+          ]
+        },
+        {
+          "chart": "A",
+          "roles": [
+            {
+              "role": "TF",
+              "opening": {
+                "source": "civic-registration.json#/registration/inscription · the-public-bend",
+                "mounted": null,
+                "developed": 2.5132242802596187,
+                "boundary_gap": 0.0
+              },
+              "door": {
+                "id": "ROOMING/01",
+                "source": "responsive-registration.json#/doors/0",
+                "registered_card_9": true,
+                "wrong_source_card_and_address_refused": true
+              },
+              "netting": {
+                "election": "pretend",
+                "seventh": {
+                  "source": "TraversalingPurchase.seventh_transfer/3 · current prepared authorized reference",
+                  "segments": [
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        5.560557190255125,
+                        0.6039117953136977,
+                        1.6791232290363556
+                      ],
+                      "bearing": [
+                        0.6332377902572627,
+                        0.0,
+                        -0.7739572992033212
+                      ],
+                      "toward": [
+                        8.093508351284175,
+                        0.6039117953136977,
+                        -1.4167059677769285
+                      ],
+                      "origin_offset": [
+                        -2.5605571902551247,
+                        1.0260882046863022,
+                        -4.679123229036356
+                      ],
+                      "tunneling_along": -0.7062360355230307
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        8.093508351284175,
+                        0.6039117953136977,
+                        -1.4167059677769285
+                      ],
+                      "bearing": [
+                        -0.664335727317071,
+                        0.5130441023431512,
+                        -0.5435474132594217
+                      ],
+                      "toward": [
+                        5.436165442015891,
+                        2.656088204686302,
+                        -3.5908956208146146
+                      ],
+                      "origin_offset": [
+                        -5.093508351284175,
+                        1.0260882046863022,
+                        -1.5832940322230715
+                      ],
+                      "tunneling_along": -0.43442172231804416
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        5.436165442015891,
+                        2.656088204686302,
+                        -3.5908956208146146
+                      ],
+                      "bearing": [
+                        -0.6332377902572627,
+                        0.0,
+                        0.7739572992033212
+                      ],
+                      "toward": [
+                        2.903214280986841,
+                        2.656088204686302,
+                        -0.4950664240013305
+                      ],
+                      "origin_offset": [
+                        -2.4361654420158914,
+                        -1.0260882046863022,
+                        0.5908956208146146
+                      ],
+                      "tunneling_along": 0.7062360355230307
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        2.903214280986841,
+                        2.656088204686302,
+                        -0.4950664240013305
+                      ],
+                      "bearing": [
+                        0.664335727317071,
+                        -0.5130441023431512,
+                        0.5435474132594217
+                      ],
+                      "toward": [
+                        5.560557190255125,
+                        0.6039117953136977,
+                        1.6791232290363556
+                      ],
+                      "origin_offset": [
+                        0.09678571901315891,
+                        -1.0260882046863022,
+                        -2.5049335759986695
+                      ],
+                      "tunneling_along": 0.43442172231804416
+                    }
+                  ]
+                },
+                "targeting": "CardThreshold.source/0 · historical HERE frame",
+                "actual_elected_cross": false,
+                "crossing_span": 0.9203565885025218,
+                "first_hold": "Recover the exact current authored File and its elected native Cross LOCK.",
+                "installed_shared_e": null
+              },
+              "offsets": [
+                {
+                  "id": "upper-seam",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ]
+                },
+                {
+                  "id": "nominal-four",
+                  "native": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+                  "phase": "Reliable projected plane",
+                  "chart_point": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ]
+                },
+                {
+                  "id": "monitor-stock",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.01
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.01
+                  ]
+                },
+                {
+                  "id": "literal-near",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ],
+                  "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ]
+                },
+                {
+                  "id": "seat",
+                  "native": [
+                    3,
+                    1,
+                    -3
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    1,
+                    -3
+                  ]
+                },
+                {
+                  "id": "glass-e-zero",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ]
+                },
+                {
+                  "id": "glass-front",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ]
+                },
+                {
+                  "id": "glass-back",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ]
+                },
+                {
+                  "id": "sacral-point",
+                  "native": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                },
+                {
+                  "id": "left-hip",
+                  "native": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ]
+                },
+                {
+                  "id": "right-hip",
+                  "native": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ]
+                },
+                {
+                  "id": "eye-origin",
+                  "native": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ]
+                },
+                {
+                  "id": "light-origin",
+                  "native": [
+                    3,
+                    3.63,
+                    -1
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    3.63,
+                    -1
+                  ]
+                },
+                {
+                  "id": "cob-center",
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "TraversalingPurchase.medium/0#/wedging/center",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "local_five": {
+                "piece": false,
+                "enabled_by_card_guard": false,
+                "local_tongue_source": true
+              },
+              "reference_names": [
+                "crossing",
+                "field-side"
+              ],
+              "aperture_points": [
+                [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ]
+              ],
+              "reference_return": {
+                "same_center": true,
+                "same_bearing": true,
+                "duplicate_refused": true,
+                "persisted_unchanged": true
+              }
+            },
+            {
+              "role": "FT",
+              "opening": {
+                "source": "civic-registration.json#/registration/inscription · the-public-bend",
+                "mounted": null,
+                "developed": 2.5132242802596187,
+                "boundary_gap": 0.0
+              },
+              "door": {
+                "id": "ROOMING/01",
+                "source": "responsive-registration.json#/doors/0",
+                "registered_card_9": true,
+                "wrong_source_card_and_address_refused": true
+              },
+              "netting": {
+                "election": "pretend",
+                "seventh": null,
+                "targeting": "CardThreshold.source/0 · historical HERE frame",
+                "actual_elected_cross": false,
+                "crossing_span": 0.9203565885025218,
+                "first_hold": "Recover the exact current authored File and its elected native Cross LOCK.",
+                "installed_shared_e": null
+              },
+              "offsets": [
+                {
+                  "id": "upper-seam",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ]
+                },
+                {
+                  "id": "nominal-four",
+                  "native": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+                  "phase": "Reliable projected plane",
+                  "chart_point": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ]
+                },
+                {
+                  "id": "monitor-stock",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.01
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.01
+                  ]
+                },
+                {
+                  "id": "literal-near",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ],
+                  "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ]
+                },
+                {
+                  "id": "seat",
+                  "native": [
+                    3,
+                    1,
+                    -3
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    1,
+                    -3
+                  ]
+                },
+                {
+                  "id": "glass-e-zero",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ]
+                },
+                {
+                  "id": "glass-front",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ]
+                },
+                {
+                  "id": "glass-back",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ]
+                },
+                {
+                  "id": "sacral-point",
+                  "native": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                },
+                {
+                  "id": "left-hip",
+                  "native": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ]
+                },
+                {
+                  "id": "right-hip",
+                  "native": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ]
+                },
+                {
+                  "id": "eye-origin",
+                  "native": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ]
+                },
+                {
+                  "id": "light-origin",
+                  "native": [
+                    3,
+                    3.63,
+                    -1
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    3.63,
+                    -1
+                  ]
+                },
+                {
+                  "id": "cob-center",
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "TraversalingPurchase.medium/0#/wedging/center",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                },
+                {
+                  "id": "five-point",
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+                  "phase": "Retained purchase · bodily contact held",
+                  "chart_point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "local_five": {
+                "piece": true,
+                "enabled_by_card_guard": true,
+                "local_tongue_source": true
+              },
+              "reference_names": [
+                "crossing",
+                "field-side"
+              ],
+              "aperture_points": [
+                [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ]
+              ],
+              "reference_return": {
+                "same_center": true,
+                "same_bearing": true,
+                "duplicate_refused": true,
+                "persisted_unchanged": true
+              }
+            }
+          ],
+          "same_side_glass": true,
+          "ordinary_shared_first_missing": "TF's same-occurrence elected Door and ordered receiving YT on its mounted Seat axis",
+          "scoped_inward_read": {
+            "return": true,
+            "inverse": 3.552713678800501e-15,
+            "bounds": [
+              2,
+              10
+            ],
+            "door": "ROOMING/01",
+            "near": [
+              7.456825672044403,
+              1.63,
+              -1.3613703098003382
+            ],
+            "far": [
+              15.29068309567998,
+              1.63,
+              -2.9833067654451737
+            ],
+            "chord": 7.999999999999999,
+            "order": [
+              3,
+              10
+            ],
+            "signed_forward": [
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ],
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ]
+            ],
+            "signed_inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "owner_role": "FT",
+            "inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "outside_grant_counterface": [
+              10,
+              11
+            ],
+            "governing_gate": "Authorized acquired grant for prepared read",
+            "lawful_fashioning_maximum": null,
+            "denial": "No bound far-start ordinary owner File/Pocket producer",
+            "receiver_owned_acquisition": false
+          },
+          "needle_vector": [
+            0.0,
+            0.013414965814815494,
+            -0.014833701230217322
+          ]
+        }
+      ],
+      "local_four": [
+        {
+          "width": 4.0,
+          "inverse": 0.0,
+          "course": true,
+          "turn": 0,
+          "chart": "B",
+          "wall": true,
+          "terminal_line": [
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "provisional_tail": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "inverse_local_course": true
+        },
+        {
+          "width": 4.0,
+          "inverse": 0.0,
+          "course": true,
+          "turn": 0,
+          "chart": "A",
+          "wall": true,
+          "terminal_line": [
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "provisional_tail": [
+            3,
+            2.4,
+            -1
+          ],
+          "inverse_local_course": true
+        }
+      ]
+    },
+    {
+      "receiver_channel": "A",
+      "furnisher_channel": "B",
+      "distinct_scope": true,
+      "receiver_turn": 0,
+      "furnisher_turn": 1,
+      "same_grant": [
+        3,
+        10
+      ],
+      "stale_stage_refused": true,
+      "fresh_stage_retained": true,
+      "withdrawn_refused": true,
+      "charts": [
+        {
+          "chart": "A",
+          "roles": [
+            {
+              "role": "TF",
+              "opening": {
+                "source": "civic-registration.json#/registration/inscription · the-public-bend",
+                "mounted": null,
+                "developed": 2.5132242802596187,
+                "boundary_gap": 0.0
+              },
+              "door": {
+                "id": "ROOMING/01",
+                "source": "responsive-registration.json#/doors/0",
+                "registered_card_9": true,
+                "wrong_source_card_and_address_refused": true
+              },
+              "netting": {
+                "election": "pretend",
+                "seventh": {
+                  "source": "TraversalingPurchase.seventh_transfer/3 · current prepared authorized reference",
+                  "segments": [
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        5.560557190255125,
+                        0.6039117953136977,
+                        1.6791232290363556
+                      ],
+                      "bearing": [
+                        0.6332377902572627,
+                        0.0,
+                        -0.7739572992033212
+                      ],
+                      "toward": [
+                        8.093508351284175,
+                        0.6039117953136977,
+                        -1.4167059677769285
+                      ],
+                      "origin_offset": [
+                        -2.5605571902551247,
+                        1.0260882046863022,
+                        -4.679123229036356
+                      ],
+                      "tunneling_along": -0.7062360355230307
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        8.093508351284175,
+                        0.6039117953136977,
+                        -1.4167059677769285
+                      ],
+                      "bearing": [
+                        -0.664335727317071,
+                        0.5130441023431512,
+                        -0.5435474132594217
+                      ],
+                      "toward": [
+                        5.436165442015891,
+                        2.656088204686302,
+                        -3.5908956208146146
+                      ],
+                      "origin_offset": [
+                        -5.093508351284175,
+                        1.0260882046863022,
+                        -1.5832940322230715
+                      ],
+                      "tunneling_along": -0.43442172231804416
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        5.436165442015891,
+                        2.656088204686302,
+                        -3.5908956208146146
+                      ],
+                      "bearing": [
+                        -0.6332377902572627,
+                        0.0,
+                        0.7739572992033212
+                      ],
+                      "toward": [
+                        2.903214280986841,
+                        2.656088204686302,
+                        -0.4950664240013305
+                      ],
+                      "origin_offset": [
+                        -2.4361654420158914,
+                        -1.0260882046863022,
+                        0.5908956208146146
+                      ],
+                      "tunneling_along": 0.7062360355230307
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        2.903214280986841,
+                        2.656088204686302,
+                        -0.4950664240013305
+                      ],
+                      "bearing": [
+                        0.664335727317071,
+                        -0.5130441023431512,
+                        0.5435474132594217
+                      ],
+                      "toward": [
+                        5.560557190255125,
+                        0.6039117953136977,
+                        1.6791232290363556
+                      ],
+                      "origin_offset": [
+                        0.09678571901315891,
+                        -1.0260882046863022,
+                        -2.5049335759986695
+                      ],
+                      "tunneling_along": 0.43442172231804416
+                    }
+                  ]
+                },
+                "targeting": "CardThreshold.source/0 · historical HERE frame",
+                "actual_elected_cross": false,
+                "crossing_span": 0.9203565885025218,
+                "first_hold": "Recover the exact current authored File and its elected native Cross LOCK.",
+                "installed_shared_e": null
+              },
+              "offsets": [
+                {
+                  "id": "upper-seam",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ]
+                },
+                {
+                  "id": "nominal-four",
+                  "native": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+                  "phase": "Reliable projected plane",
+                  "chart_point": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ]
+                },
+                {
+                  "id": "monitor-stock",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.01
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.01
+                  ]
+                },
+                {
+                  "id": "literal-near",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ],
+                  "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ]
+                },
+                {
+                  "id": "seat",
+                  "native": [
+                    3,
+                    1,
+                    -3
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    1,
+                    -3
+                  ]
+                },
+                {
+                  "id": "glass-e-zero",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ]
+                },
+                {
+                  "id": "glass-front",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ]
+                },
+                {
+                  "id": "glass-back",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ]
+                },
+                {
+                  "id": "sacral-point",
+                  "native": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                },
+                {
+                  "id": "left-hip",
+                  "native": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ]
+                },
+                {
+                  "id": "right-hip",
+                  "native": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ]
+                },
+                {
+                  "id": "eye-origin",
+                  "native": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ]
+                },
+                {
+                  "id": "light-origin",
+                  "native": [
+                    3,
+                    3.63,
+                    -1
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    3.63,
+                    -1
+                  ]
+                },
+                {
+                  "id": "cob-center",
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "TraversalingPurchase.medium/0#/wedging/center",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "local_five": {
+                "piece": false,
+                "enabled_by_card_guard": false,
+                "local_tongue_source": true
+              },
+              "reference_names": [
+                "crossing",
+                "field-side"
+              ],
+              "aperture_points": [
+                [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ]
+              ],
+              "reference_return": {
+                "same_center": true,
+                "same_bearing": true,
+                "duplicate_refused": true,
+                "persisted_unchanged": true
+              }
+            },
+            {
+              "role": "FT",
+              "opening": {
+                "source": "civic-registration.json#/registration/inscription · the-public-bend",
+                "mounted": null,
+                "developed": 2.5132242802596187,
+                "boundary_gap": 0.0
+              },
+              "door": {
+                "id": "ROOMING/01",
+                "source": "responsive-registration.json#/doors/0",
+                "registered_card_9": true,
+                "wrong_source_card_and_address_refused": true
+              },
+              "netting": {
+                "election": "pretend",
+                "seventh": null,
+                "targeting": "CardThreshold.source/0 · historical HERE frame",
+                "actual_elected_cross": false,
+                "crossing_span": 0.9203565885025218,
+                "first_hold": "Recover the exact current authored File and its elected native Cross LOCK.",
+                "installed_shared_e": null
+              },
+              "offsets": [
+                {
+                  "id": "upper-seam",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ]
+                },
+                {
+                  "id": "nominal-four",
+                  "native": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+                  "phase": "Reliable projected plane",
+                  "chart_point": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ]
+                },
+                {
+                  "id": "monitor-stock",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.01
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.01
+                  ]
+                },
+                {
+                  "id": "literal-near",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ],
+                  "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ]
+                },
+                {
+                  "id": "seat",
+                  "native": [
+                    3,
+                    1,
+                    -3
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    1,
+                    -3
+                  ]
+                },
+                {
+                  "id": "glass-e-zero",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ]
+                },
+                {
+                  "id": "glass-front",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ]
+                },
+                {
+                  "id": "glass-back",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    2.4,
+                    -1.034
+                  ]
+                },
+                {
+                  "id": "sacral-point",
+                  "native": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                },
+                {
+                  "id": "left-hip",
+                  "native": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ]
+                },
+                {
+                  "id": "right-hip",
+                  "native": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ]
+                },
+                {
+                  "id": "eye-origin",
+                  "native": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ]
+                },
+                {
+                  "id": "light-origin",
+                  "native": [
+                    3,
+                    3.63,
+                    -1
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    3.63,
+                    -1
+                  ]
+                },
+                {
+                  "id": "cob-center",
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "TraversalingPurchase.medium/0#/wedging/center",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                },
+                {
+                  "id": "five-point",
+                  "native": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+                  "phase": "Retained purchase · bodily contact held",
+                  "chart_point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "local_five": {
+                "piece": true,
+                "enabled_by_card_guard": true,
+                "local_tongue_source": true
+              },
+              "reference_names": [
+                "crossing",
+                "field-side"
+              ],
+              "aperture_points": [
+                [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ]
+              ],
+              "reference_return": {
+                "same_center": true,
+                "same_bearing": true,
+                "duplicate_refused": true,
+                "persisted_unchanged": true
+              }
+            }
+          ],
+          "same_side_glass": true,
+          "ordinary_shared_first_missing": "TF's same-occurrence elected Door and ordered receiving YT on its mounted Seat axis",
+          "scoped_inward_read": {
+            "return": true,
+            "inverse": 3.552713678800501e-15,
+            "bounds": [
+              2,
+              10
+            ],
+            "door": "ROOMING/01",
+            "near": [
+              7.456825672044403,
+              1.63,
+              -1.3613703098003382
+            ],
+            "far": [
+              15.29068309567998,
+              1.63,
+              -2.9833067654451737
+            ],
+            "chord": 7.999999999999999,
+            "order": [
+              3,
+              10
+            ],
+            "signed_forward": [
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ],
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ]
+            ],
+            "signed_inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "owner_role": "FT",
+            "inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "outside_grant_counterface": [
+              10,
+              11
+            ],
+            "governing_gate": "Authorized acquired grant for prepared read",
+            "lawful_fashioning_maximum": null,
+            "denial": "No bound far-start ordinary owner File/Pocket producer",
+            "receiver_owned_acquisition": false
+          },
+          "needle_vector": [
+            0.0,
+            0.013414965814815494,
+            -0.014833701230217322
+          ]
+        },
+        {
+          "chart": "B",
+          "roles": [
+            {
+              "role": "TF",
+              "opening": {
+                "source": "civic-registration.json#/registration/inscription · the-public-bend",
+                "mounted": null,
+                "developed": 2.5132242802596187,
+                "boundary_gap": 0.0
+              },
+              "door": {
+                "id": "ROOMING/01",
+                "source": "responsive-registration.json#/doors/0",
+                "registered_card_9": true,
+                "wrong_source_card_and_address_refused": true
+              },
+              "netting": {
+                "election": "pretend",
+                "seventh": {
+                  "source": "TraversalingPurchase.seventh_transfer/3 · current prepared authorized reference",
+                  "segments": [
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        8.560557190255125,
+                        6.699123229036355,
+                        -0.20391179531369774
+                      ],
+                      "bearing": [
+                        0.6332377902572626,
+                        -0.773957299203321,
+                        0.0
+                      ],
+                      "toward": [
+                        11.093508351284175,
+                        3.6032940322230713,
+                        -0.20391179531369774
+                      ],
+                      "origin_offset": [
+                        -2.5605571902551247,
+                        -4.679123229036356,
+                        -1.0260882046863022
+                      ],
+                      "tunneling_along": -0.7062360355230307
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        11.093508351284175,
+                        3.6032940322230713,
+                        -0.20391179531369774
+                      ],
+                      "bearing": [
+                        -0.6643357273170709,
+                        -0.5435474132594216,
+                        -0.5130441023431511
+                      ],
+                      "toward": [
+                        8.436165442015891,
+                        1.429104379185385,
+                        -2.2560882046863022
+                      ],
+                      "origin_offset": [
+                        -5.093508351284175,
+                        -1.5832940322230717,
+                        -1.0260882046863022
+                      ],
+                      "tunneling_along": -0.43442172231804416
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        8.436165442015891,
+                        1.429104379185385,
+                        -2.2560882046863022
+                      ],
+                      "bearing": [
+                        -0.6332377902572626,
+                        0.773957299203321,
+                        0.0
+                      ],
+                      "toward": [
+                        5.903214280986841,
+                        4.524933575998669,
+                        -2.2560882046863022
+                      ],
+                      "origin_offset": [
+                        -2.4361654420158914,
+                        0.5908956208146146,
+                        1.0260882046863022
+                      ],
+                      "tunneling_along": 0.7062360355230307
+                    },
+                    {
+                      "span": 3.9999999999999996,
+                      "from": [
+                        5.903214280986841,
+                        4.524933575998669,
+                        -2.2560882046863022
+                      ],
+                      "bearing": [
+                        0.6643357273170709,
+                        0.5435474132594216,
+                        0.5130441023431511
+                      ],
+                      "toward": [
+                        8.560557190255125,
+                        6.699123229036355,
+                        -0.20391179531369774
+                      ],
+                      "origin_offset": [
+                        0.09678571901315891,
+                        -2.5049335759986695,
+                        1.0260882046863022
+                      ],
+                      "tunneling_along": 0.43442172231804416
+                    }
+                  ]
+                },
+                "targeting": "CardThreshold.source/0 · historical HERE frame",
+                "actual_elected_cross": false,
+                "crossing_span": 0.9203565885025218,
+                "first_hold": "Recover the exact current authored File and its elected native Cross LOCK.",
+                "installed_shared_e": null
+              },
+              "offsets": [
+                {
+                  "id": "upper-seam",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "nominal-four",
+                  "native": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+                  "phase": "Reliable projected plane",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    0.0
+                  ]
+                },
+                {
+                  "id": "monitor-stock",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0099999999999998
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.01,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "literal-near",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0339999999999998
+                  ],
+                  "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9859999999999998,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "seat",
+                  "native": [
+                    3.0,
+                    1.0,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ]
+                },
+                {
+                  "id": "glass-e-zero",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9949999999999997,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "glass-front",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9949999999999997,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "glass-back",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0339999999999998
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9859999999999998,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "sacral-point",
+                  "native": [
+                    3.0,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ]
+                },
+                {
+                  "id": "left-hip",
+                  "native": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ]
+                },
+                {
+                  "id": "right-hip",
+                  "native": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ]
+                },
+                {
+                  "id": "eye-origin",
+                  "native": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "light-origin",
+                  "native": [
+                    3.0,
+                    3.63,
+                    -1.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -3.23
+                  ]
+                },
+                {
+                  "id": "cob-center",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "TraversalingPurchase.medium/0#/wedging/center",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                }
+              ],
+              "local_five": {
+                "piece": false,
+                "enabled_by_card_guard": false,
+                "local_tongue_source": true
+              },
+              "reference_names": [
+                "crossing",
+                "field-side"
+              ],
+              "aperture_points": [
+                [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ]
+              ],
+              "reference_return": {
+                "same_center": true,
+                "same_bearing": true,
+                "duplicate_refused": true,
+                "persisted_unchanged": true
+              }
+            },
+            {
+              "role": "FT",
+              "opening": {
+                "source": "civic-registration.json#/registration/inscription · the-public-bend",
+                "mounted": null,
+                "developed": 2.5132242802596187,
+                "boundary_gap": 0.0
+              },
+              "door": {
+                "id": "ROOMING/01",
+                "source": "responsive-registration.json#/doors/0",
+                "registered_card_9": true,
+                "wrong_source_card_and_address_refused": true
+              },
+              "netting": {
+                "election": "pretend",
+                "seventh": null,
+                "targeting": "CardThreshold.source/0 · historical HERE frame",
+                "actual_elected_cross": false,
+                "crossing_span": 0.9203565885025218,
+                "first_hold": "Recover the exact current authored File and its elected native Cross LOCK.",
+                "installed_shared_e": null
+              },
+              "offsets": [
+                {
+                  "id": "upper-seam",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "nominal-four",
+                  "native": [
+                    3.0,
+                    0.3999999999999999,
+                    -1.0
+                  ],
+                  "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+                  "phase": "Reliable projected plane",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    0.0
+                  ]
+                },
+                {
+                  "id": "monitor-stock",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0099999999999998
+                  ],
+                  "source": "Computatorium.native_world/0#/stock/cb:monitor",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.01,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "literal-near",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0339999999999998
+                  ],
+                  "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9859999999999998,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "seat",
+                  "native": [
+                    3.0,
+                    1.0,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ]
+                },
+                {
+                  "id": "glass-e-zero",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9949999999999997,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "glass-front",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.025
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9949999999999997,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "glass-back",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0339999999999998
+                  ],
+                  "source": "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    3.9859999999999998,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "sacral-point",
+                  "native": [
+                    3.0,
+                    1.0999999999999999,
+                    -3.175
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ]
+                },
+                {
+                  "id": "left-hip",
+                  "native": [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ]
+                },
+                {
+                  "id": "right-hip",
+                  "native": [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ]
+                },
+                {
+                  "id": "eye-origin",
+                  "native": [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "light-origin",
+                  "native": [
+                    3.0,
+                    3.63,
+                    -1.0
+                  ],
+                  "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -3.23
+                  ]
+                },
+                {
+                  "id": "cob-center",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "TraversalingPurchase.medium/0#/wedging/center",
+                  "phase": "Registered local point",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                },
+                {
+                  "id": "five-point",
+                  "native": [
+                    3.0,
+                    2.4,
+                    -1.0
+                  ],
+                  "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+                  "phase": "Retained purchase · bodily contact held",
+                  "chart_point": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ]
+                }
+              ],
+              "local_five": {
+                "piece": true,
+                "enabled_by_card_guard": true,
+                "local_tongue_source": true
+              },
+              "reference_names": [
+                "crossing",
+                "field-side"
+              ],
+              "aperture_points": [
+                [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ]
+              ],
+              "reference_return": {
+                "same_center": true,
+                "same_bearing": true,
+                "duplicate_refused": true,
+                "persisted_unchanged": true
+              }
+            }
+          ],
+          "same_side_glass": true,
+          "ordinary_shared_first_missing": "TF's same-occurrence elected Door and ordered receiving YT on its mounted Seat axis",
+          "scoped_inward_read": {
+            "return": true,
+            "inverse": 3.552713678800501e-15,
+            "bounds": [
+              2,
+              10
+            ],
+            "door": "ROOMING/01",
+            "near": [
+              7.456825672044403,
+              1.63,
+              -1.3613703098003382
+            ],
+            "far": [
+              15.29068309567998,
+              1.63,
+              -2.9833067654451737
+            ],
+            "chord": 7.999999999999999,
+            "order": [
+              3,
+              10
+            ],
+            "signed_forward": [
+              [
+                10.456825672044403,
+                3.6586296901996613,
+                -1.23
+              ],
+              [
+                18.29068309567998,
+                2.036693234554826,
+                -1.23
+              ]
+            ],
+            "signed_inward": [
+              [
+                18.29068309567998,
+                2.036693234554826,
+                -1.23
+              ],
+              [
+                10.456825672044403,
+                3.6586296901996613,
+                -1.23
+              ]
+            ],
+            "owner_role": "FT",
+            "inward": [
+              [
+                15.29068309567998,
+                1.63,
+                -2.9833067654451737
+              ],
+              [
+                7.456825672044403,
+                1.63,
+                -1.3613703098003382
+              ]
+            ],
+            "outside_grant_counterface": [
+              10,
+              11
+            ],
+            "governing_gate": "Authorized acquired grant for prepared read",
+            "lawful_fashioning_maximum": null,
+            "denial": "No bound far-start ordinary owner File/Pocket producer",
+            "receiver_owned_acquisition": false
+          },
+          "needle_vector": [
+            0.0,
+            -0.013414965814815494,
+            0.014833701230217322
+          ]
+        }
+      ],
+      "local_four": [
+        {
+          "width": 4.0,
+          "inverse": 0.0,
+          "course": true,
+          "turn": 0,
+          "chart": "A",
+          "wall": true,
+          "terminal_line": [
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "provisional_tail": [
+            3,
+            2.4,
+            -1
+          ],
+          "inverse_local_course": true
+        },
+        {
+          "width": 4.0,
+          "inverse": 0.0,
+          "course": true,
+          "turn": 0,
+          "chart": "B",
+          "wall": true,
+          "terminal_line": [
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "provisional_tail": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "inverse_local_course": true
+        }
+      ]
+    }
+  ],
+  "native_if_then_probe": {
+    "census": "bounded source predicate probe with disposable stand values",
+    "roles": [
+      {
+        "chart": "B",
+        "explicit_election_reads_valid_source": true,
+        "refusal_variants": [
+          {
+            "condition": "revision",
+            "direct_refusal": "stale_revision"
+          },
+          {
+            "condition": "geometry_revision",
+            "direct_refusal": "stale_geometry_revision"
+          },
+          {
+            "condition": "scope",
+            "direct_refusal": "foreign_receiver"
+          },
+          {
+            "condition": "owner_scope",
+            "direct_refusal": "foreign_owner"
+          },
+          {
+            "condition": "turn",
+            "direct_refusal": "stale_turn"
+          },
+          {
+            "condition": "draft_digest",
+            "direct_refusal": "stale_draft"
+          },
+          {
+            "condition": "receiver_revision",
+            "direct_refusal": "stale_receiver"
+          },
+          {
+            "condition": "generation",
+            "direct_refusal": "stale_receiver"
+          },
+          {
+            "condition": "draft_order",
+            "direct_refusal": "stale_receiver"
+          },
+          {
+            "condition": "chart",
+            "direct_refusal": "unregistered_chart"
+          },
+          {
+            "condition": "mode",
+            "direct_refusal": "unregistered_mode"
+          },
+          {
+            "condition": "elected",
+            "direct_refusal": "missing_election"
+          },
+          {
+            "condition": "ordinal",
+            "direct_refusal": "unregistered_ordinal"
+          },
+          {
+            "condition": "line",
+            "direct_refusal": "wrong_line_source"
+          },
+          {
+            "condition": "conjoint",
+            "direct_refusal": "wrong_conjoint_source"
+          },
+          {
+            "condition": "bearings",
+            "direct_refusal": "wrong_bearing_source"
+          },
+          {
+            "condition": "source",
+            "direct_refusal": "wrong_source"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "explicit_election_reads_valid_source": true,
+        "refusal_variants": [
+          {
+            "condition": "revision",
+            "direct_refusal": "stale_revision"
+          },
+          {
+            "condition": "geometry_revision",
+            "direct_refusal": "stale_geometry_revision"
+          },
+          {
+            "condition": "scope",
+            "direct_refusal": "foreign_receiver"
+          },
+          {
+            "condition": "owner_scope",
+            "direct_refusal": "foreign_owner"
+          },
+          {
+            "condition": "turn",
+            "direct_refusal": "stale_turn"
+          },
+          {
+            "condition": "draft_digest",
+            "direct_refusal": "stale_draft"
+          },
+          {
+            "condition": "receiver_revision",
+            "direct_refusal": "stale_receiver"
+          },
+          {
+            "condition": "generation",
+            "direct_refusal": "stale_receiver"
+          },
+          {
+            "condition": "draft_order",
+            "direct_refusal": "stale_receiver"
+          },
+          {
+            "condition": "chart",
+            "direct_refusal": "unregistered_chart"
+          },
+          {
+            "condition": "mode",
+            "direct_refusal": "unregistered_mode"
+          },
+          {
+            "condition": "elected",
+            "direct_refusal": "missing_election"
+          },
+          {
+            "condition": "ordinal",
+            "direct_refusal": "unregistered_ordinal"
+          },
+          {
+            "condition": "line",
+            "direct_refusal": "wrong_line_source"
+          },
+          {
+            "condition": "conjoint",
+            "direct_refusal": "wrong_conjoint_source"
+          },
+          {
+            "condition": "bearings",
+            "direct_refusal": "wrong_bearing_source"
+          },
+          {
+            "condition": "source",
+            "direct_refusal": "wrong_source"
+          }
+        ]
+      }
+    ],
+    "distinct_mutations": 17,
+    "whole_machine_condition_count": null
+  },
+  "trackpad_browser": {
+    "build": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+    "results": [
+      {
+        "input": "pointer and keyboard",
+        "owner": 1,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "surveyedDoors": 8,
+        "recordUnchanged": true
+      },
+      {
+        "input": "touch and keyboard",
+        "owner": 2,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "surveyedDoors": 8,
+        "recordUnchanged": true
+      }
+    ]
+  },
+  "connected_observationary_browser": {
+    "build": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+    "results": [
+      {
+        "pair": 1,
+        "role": "pupil",
+        "chart": "B",
+        "span": 0.9203565885025218,
+        "preparedSeventh": true,
+        "held": "held",
+        "repeatAndReturn": true,
+        "wrongOrReleasedRefused": true,
+        "recordUnchanged": true
+      },
+      {
+        "pair": 1,
+        "role": "pupil",
+        "chart": "A",
+        "span": 0.9203565885025218,
+        "preparedSeventh": true,
+        "held": "held",
+        "repeatAndReturn": true,
+        "wrongOrReleasedRefused": true,
+        "recordUnchanged": true
+      },
+      {
+        "pair": 1,
+        "role": "teacher",
+        "chart": "B",
+        "span": 0.9203565885025218,
+        "preparedSeventh": false,
+        "held": "held",
+        "repeatAndReturn": true,
+        "wrongOrReleasedRefused": true,
+        "recordUnchanged": true
+      },
+      {
+        "pair": 1,
+        "role": "teacher",
+        "chart": "A",
+        "span": 0.9203565885025218,
+        "preparedSeventh": false,
+        "held": "held",
+        "repeatAndReturn": true,
+        "wrongOrReleasedRefused": true,
+        "recordUnchanged": true
+      },
+      {
+        "pair": 2,
+        "role": "pupil",
+        "chart": "A",
+        "span": 0.9203565885025218,
+        "preparedSeventh": true,
+        "held": "held",
+        "repeatAndReturn": true,
+        "wrongOrReleasedRefused": true,
+        "recordUnchanged": true
+      },
+      {
+        "pair": 2,
+        "role": "pupil",
+        "chart": "B",
+        "span": 0.9203565885025218,
+        "preparedSeventh": true,
+        "held": "held",
+        "repeatAndReturn": true,
+        "wrongOrReleasedRefused": true,
+        "recordUnchanged": true
+      },
+      {
+        "pair": 2,
+        "role": "teacher",
+        "chart": "A",
+        "span": 0.9203565885025218,
+        "preparedSeventh": false,
+        "held": "held",
+        "repeatAndReturn": true,
+        "wrongOrReleasedRefused": true,
+        "recordUnchanged": true
+      },
+      {
+        "pair": 2,
+        "role": "teacher",
+        "chart": "B",
+        "span": 0.9203565885025218,
+        "preparedSeventh": false,
+        "held": "held",
+        "repeatAndReturn": true,
+        "wrongOrReleasedRefused": true,
+        "recordUnchanged": true
+      }
+    ]
+  },
+  "atlas_browser": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "connected_harbor": [
+    {
+      "chart": "B",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "fourWedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      },
+      "interimStrings": [
+        {
+          "chart": "A",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        },
+        {
+          "chart": "B",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        }
+      ],
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0
+    },
+    {
+      "chart": "A",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "fourWedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      },
+      "interimStrings": [
+        {
+          "chart": "A",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        },
+        {
+          "chart": "B",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        }
+      ],
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0
+    }
+  ],
+  "first_missing": {
+    "direct_connected_clippering": "One lawful destination election and source-registered originating relation, held-reference lifetime, reciprocal lookup and native prior Surface Return.",
+    "incoming_ordinary_five": "Eligible incoming receiving Tongue carrying the retained furnishing Screen, current grant and ordered YT in one authorized occurrence; no forced local receiver Piece.",
+    "seam_seventh": "Current Cross LOCK, mounted shared E and both owner-bound apertures and actual supported PINNINGS.",
+    "physical_affine_calibration": "Matching native physical measurement, calibration and owner-local authorized reference writer.",
+    "whole_native_branch_coverage": null
+  }
+}
