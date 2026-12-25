@@ -1503,3 +1503,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](gobbs-groundward-standing/cr263-floorings-and-line/receiving.md) · [Hallway entry](entries/gobbs-cr263-floorings-and-line.json).
 
 [First Worked Return](gobbs-groundward-standing/cr263-floorings-and-line/interim.md) · [Qualification](gobbs-groundward-standing/cr263-floorings-and-line/qualification.json) · [Hallway seal](returns/gobbs-cr263-floorings-and-line.json). Exact executable `42e97f25b42c8484663d6c86ef4f92ecd70b96fe`. Independent UP and INWARD and private session-local Line Placementing with exact Return. Common change, physical support, material and release HOLDS carry.
+
+[Gobbs CR-264 Receiving Return](gobbs-groundward-standing/cr264-five-within-pocketing/receiving.md) · [Engineering entry](entries/gobbs-cr264-five-within-pocketing.json).
