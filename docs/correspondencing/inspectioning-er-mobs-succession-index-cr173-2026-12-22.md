@@ -38,6 +38,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-246 Worked Return](inspectioning-er-mobs-cr246-corrected-candidate-worked-return.md) · AT REST YELLOW. Exact corrected point and separate cap contacts, signed archive repair, independent replay and synthetic frame/clip evidence. CR-247 two-point native candidate remains in its own scope. All consequential holds carry.
 
 
+## Independent CR-247 changed-candidate Worked Return · carried into CR-248
+
+[Independent CR-247 Candidate Worked Return](inspectioning-er-mobs-cr247-changed-candidate-worked-return.md) · AT REST YELLOW. Prepared central and Knuckle controls, finite-face boundary and exact connected replay scoped to the sealed candidate. CR-248 native Framing and .10 OUT/.10 UP remain held for the same-source operands. All consequential holds carry.
+
+
 ## Independent source Return · Square Axle and Table-bore passage
 
 [Square Axle and Table-bore inspection](inspectioning-er-mobs-square-axle-bore-source-return.md) · AT REST YELLOW. The reciprocal joint is registered for qualification. The historical square gauge clears when centered. The offset Line trial intersects native pivot stock. First missing witness is the ordered supported section through the actual opening to a named receiving face, signed in both charts. All holds carry, including CR-210 before Invariants preflight.
