@@ -1507,3 +1507,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-264 Receiving Return](gobbs-groundward-standing/cr264-five-within-pocketing/receiving.md) · [Engineering entry](entries/gobbs-cr264-five-within-pocketing.json).
 
 [CR-264 first Worked Return](gobbs-groundward-standing/cr264-five-within-pocketing/interim.md) · [Qualification](gobbs-groundward-standing/cr264-five-within-pocketing/qualification.json) · [Hallway seal](returns/gobbs-cr264-five-within-pocketing.json). Exact candidate `9fa7864976a7c71df810ea4545383a765085709b`. Two panes, four Squares, normalized FIVE and owner-local planar COB comparison. Material, public, capture and release HOLDS carry.
+
+[Gobbs CR-265 Receiving Return](gobbs-groundward-standing/cr265-own-line-needle/receiving.md) · [Engineering entry](entries/gobbs-cr265-own-line-needle.json).
