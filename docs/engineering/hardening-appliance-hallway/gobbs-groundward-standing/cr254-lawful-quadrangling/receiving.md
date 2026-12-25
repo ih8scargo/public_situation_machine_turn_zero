@@ -1,0 +1,9 @@
+# Gobbs FROM HERE · CR-254 Receiving Return
+
+**AT REST YELLOW.** Received the [exact CR-254 Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8e4bb4c86dd96921ca9c8583d84a4cb1c2338448/docs/correspondencing/conjoint-cr254-lawful-quadrangling-half-center-sixteen-ninth-up-two-all-six-2026-12-25.md). Recovered the [CR-253 Observationing FIVE executable and qualification](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/387e03e7c7119b52b3beb626c5e713a2ee47aaa2/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr253-observationing-five/interim.md) and the [same-B58 Seat/Stanchion source recovery](../cr253-five-seat-attachment.md).
+
+CR-002 continues. Gobbs takes the integrated Engineering lane. The two owner-local ordinary receiving occurrences, the existing B58 for each, the explicit Observationing Purchasing Point, the four native Square source groups, and the registered NINTH are the entering comparisons. The source read has established each Seat reference and the signed Seat-to-CENTER displacement. The Human's material appointment, ordered material face, mounted transform and support remain open at each existing B58. The optical choice does not furnish those inputs.
+
+The commissioned Engineering work is the lawful FOUR circuit, ordered HALF lines, conditional UP TWO comparison, and sixteen corner Regarding approaches to the registered NINTH, alongside the ordinary receipt read and existing controls. Preserve the independently staged scopes, historic line identities, signed charts, B04, EIGHTH, H24, nineteen Atlas joins, seven Platings and all inherited material and consequential holds.
+
+The [Hallway entry](../../entries/gobbs-cr254-lawful-quadrangling.json) and [Invariants preflight](../../../architecture/constitutional-invariants/rounds/gobbs-cr254-lawful-quadrangling/entry.json) were checked on the standalone entry. New executable conformance is pending.
