@@ -1316,7 +1316,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE · Head A at S · [CR-232 ZERO/ONE and Diagonals Worked Return](earline-head-cr232-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-232 continuing XXVI signed packet Evaluationing](earline-head-cr232-xxvi-return.md).
 - EARLINE FROM HERE · Head A at S · [CR-233 Road AT Screen and one ordinary election Return](earline-head-cr233-return.md).
-- EARLINE FROM HERE, FROM HERE · Tail B · CR-233 · [Receiving Return](earline-tail-cr233-receiving.md) · [Road terminal and ordinary election Worked Interim Return](earline-tail-cr233-worked.md) · [Exact evidence](earline-tail-cr233-evidence.json).
+- EARLINE FROM HERE, FROM HERE · Tail B · CR-233 · [Receiving Return](earline-tail-cr233-receiving.md) · [Road terminal and ordinary election Worked Interim Return](earline-tail-cr233-worked.md) · [Exact evidence](earline-tail-cr233-evidence.json). · [Separate XXV Evaluationing](earline-tail-cr233-xxv-evaluation.md)
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-232 · [Receiving Return](earline-tail-cr232-receiving.md) · [ZERO/ONE and UPPOINTING Worked Return](earline-tail-cr232-worked.md) · [Exact evidence](earline-tail-cr232-evidence.json).
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-231 and emergency addendum · [Receiving Return](earline-tail-cr231-receiving.md) · [Worked Interim Return](earline-tail-cr231-worked.md) · [Exact evidence](earline-tail-cr231-evidence.json) · [XXV packet Evaluationing](earline-tail-cr231-xxv-evaluation.md).
 - EARLINE FROM HERE, FROM HERE · Tail B · CR-230 · [Receiving Return](earline-tail-cr230-receiving.md) · [Worked Return](earline-tail-cr230-worked.md) · [Exact evidence](earline-tail-cr230-evidence.json).
