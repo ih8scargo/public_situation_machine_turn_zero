@@ -182,6 +182,30 @@
       <p class="at-rest-state"><span></span> AT REST · RE-CLASPING-ABLE</p>
     </header>
 
+    <section
+      :if={
+        @succession && @identity == :recognized && @context.selected &&
+          @context.selected.id == "ninth-perch"
+      }
+      aria-label="NINTH Dimensional Regarding"
+    >
+      <button
+        :if={is_nil(@ninth_diorama)}
+        id="regard-ninth-diorama"
+        type="button"
+        phx-click="regard-ninth-diorama"
+        phx-value-source={@context.selected.source}
+        phx-value-generation={@context.generation}
+      >Regard the Dimensional Diorama from NINTH</button>
+      <PublicSituationMachineTurnZeroWeb.DioramaAtRestLive.dimensional_view
+        :if={@ninth_diorama}
+        dimensional={@ninth_diorama}
+        build={@build}
+        ninth={true}
+      />
+    </section>
+    <p :if={@ninth_diorama_refusal} role="status">{@ninth_diorama_refusal}</p>
+
     <div class="at-rest-operative-entry">
       <details id="at-rest-native-iii" class="at-rest-help at-rest-rehearsal" phx-update="ignore">
         <summary>Come Aboard</summary>
@@ -574,6 +598,17 @@
                     <h4>FIVE · Consoling Surfacing</h4>
                     <p data-en-ex-five-text></p>
                     <div data-en-ex-five-cob></div>
+                    <details>
+                      <summary>TWO .01 Purchasings · source section</summary>
+                      <canvas
+                        data-en-ex-five-profile
+                        width="560"
+                        height="240"
+                        role="img"
+                        aria-label="Face-on constructed Card profile and separate signed normal section"
+                      ></canvas>
+                      <pre data-en-ex-five-section style="white-space:pre-wrap"></pre>
+                    </details>
                   </section>
                 </fieldset>
                 <fieldset data-en-ex-center-clip hidden>

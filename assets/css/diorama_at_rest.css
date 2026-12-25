@@ -429,3 +429,9 @@ body:has(.diorama) {
   .dimensional-grid, .dimensional-below { grid-template-columns: 1fr; }
   .dimensional-heading { align-items: flex-start; }
 }
+
+.dimensional-controls [data-throughing] { font-size: .75rem; }
+.dimensional-below [data-station] { display: block; max-width: 100%; margin-top: .5rem; }
+.at-rest .dimensional { width: 100%; }
+
+[data-en-ex-five-profile] { display: block; max-width: 100%; height: auto; background: #15242b; border-radius: .4rem; }

@@ -2,6 +2,51 @@ import {marker} from "./at-rest-architecture.js"
 
 // Keep the ordinary Harbor as the owner of all drawings, focus and Return.
 // The only continuations are short-lived, server-bound preview references.
+function drawFiveProfile(canvas, comparison) {
+  const ink = canvas.getContext("2d")
+  if (!ink) return
+  const {width, height} = canvas
+  const [face] = comparison.faces
+  const [corner, right,, top] = face.corners
+  const diff = (a, b) => a.map((value,i) => value-b[i])
+  const unit = vector => vector.map(value => value / Math.hypot(...vector))
+  const dot = (a,b) => a.reduce((sum,value,i) => sum+value*b[i],0)
+  const u = unit(diff(right,corner)), v = unit(diff(top,corner))
+  const positions = face.corners.map(point => [dot(diff(point,face.center),u),dot(diff(point,face.center),v)])
+  const extent = Math.max(...positions.flat().map(Math.abs))
+  if (!Number.isFinite(extent) || extent === 0) return
+
+  ink.clearRect(0,0,width,height)
+  ink.font = "13px system-ui"
+  ink.fillStyle = "#e4edea"
+  ink.fillText("Constructed face · Regard from NINTH", 18, 27)
+  ink.fillText("Signed normal section · EX-TENT", width/2+18, 27)
+  ink.beginPath()
+  positions.forEach(([x,y],i) => ink[i ? "lineTo" : "moveTo"](width/4+x*78/extent,height*.55-y*78/extent))
+  ink.closePath()
+  ink.strokeStyle = "#88c4bd"
+  ink.stroke()
+  ink.beginPath()
+  ink.arc(width/4,height*.55,3,0,2*Math.PI)
+  ink.fill()
+  const start = width/2 + 31, end = width - 31
+  const middle = (start+end)/2
+  const y = height*.55
+  ink.beginPath()
+  ink.moveTo(start,y)
+  ink.lineTo(end,y)
+  ink.strokeStyle = "#d8bb80"
+  ink.stroke()
+  comparison.faces.forEach(({normal_offset}) => {
+    const x = middle + normal_offset * (end-start)/.03
+    ink.beginPath()
+    ink.moveTo(x,y-24)
+    ink.lineTo(x,y+24)
+    ink.stroke()
+    ink.fillText(normal_offset.toFixed(2),x-16,y+44)
+  })
+}
+
 export function describeOwn(h) {
   if (!h.selected) return "No particular for this source. Ordered passage is empty."
   if (!h.offices) return "Looking continues. No qualified acquired section for this source."
@@ -247,7 +292,7 @@ export class DirectedHarbor {
     this.part("five-surface").hidden = true
     this.part("five-return").hidden = true
     this.part("five-status").textContent = ""
-    this.part("five-text").textContent = this.part("five-cob").textContent = ""
+    this.part("five-text").textContent = this.part("five-cob").textContent = this.part("five-section").textContent = ""
     this.host.appliance.conjointRegard?.showHarborOag(null)
     this.part("center-clip").hidden = this.part("center-return").hidden = true
     this.part("center-extent").value = "center"
@@ -329,6 +374,19 @@ export class DirectedHarbor {
       if (five) {
         part("five-elect").hidden = true
         part("five-read").hidden = false
+        const {comparison, structural, first_missing} = five.purchase_section
+        const contacts = comparison.finite_pair?.contacts ?? []
+        const point = vector => vector.map(n => n.toFixed(6)).join(", ")
+        drawFiveProfile(part("five-profile"), comparison)
+        part("five-section").textContent = [
+          comparison.source + " · chart " + comparison.chart + " · ordered native Card profile",
+          ...comparison.faces.map(face => face.id + " · normal " + face.normal_offset.toFixed(6) +
+            " · four points " + face.corners.map(point).join(" / ")),
+          "Separation " + comparison.separation.toFixed(6) + " EX-TENT",
+          ...contacts.map(contact => contact.face + " · " + point(contact.forward.point)),
+          "Separate structural comparison · gap " + structural.magnitude.toFixed(12) + " EX-TENT",
+          first_missing
+        ].join("\n")
         part("five-cob").textContent = [five.cob.ft, five.cob.tf]
           .map(cob => cob.role + " · TURN " + cob.turn + " · " + cob.phase).join(" / ")
         part("five-status").textContent =
@@ -336,7 +394,7 @@ export class DirectedHarbor {
           " · receiving TURN " + five.receiving_turn
         part("five-surface").dataset.receipt = five.receipt
       } else {
-        part("five-cob").textContent = ""
+        part("five-cob").textContent = part("five-section").textContent = ""
         delete part("five-surface").dataset.receipt
         part("five-status").textContent = reply.refusal ?? "Returned to the exact signed FOUR."
         if (reply.returned) part("five-read").focus()
@@ -760,7 +818,7 @@ export class DirectedHarbor {
         this.referenceRequest = null
         part("five-status").textContent = ""
         part("five-surface").hidden = part("five-return").hidden = true
-        part("five-text").textContent = part("five-cob").textContent = ""
+        part("five-text").textContent = part("five-cob").textContent = part("five-section").textContent = ""
         delete part("five-surface").dataset.receipt
         part("center-clip").hidden = !reply.center_clip
         control("stage-center").hidden = false

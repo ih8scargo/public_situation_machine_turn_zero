@@ -19,6 +19,8 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
     RailRecovery
   }
 
+  alias PublicSituationMachineTurnZero.Floatationing.ThroughingSection
+
   def read(world) do
     model = CoBuilding.model(CoBuilding.new())
 
@@ -84,6 +86,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
 
     %{
       digest: world.digest,
+      throughing: ThroughingSection.read(world, table, pivot),
       stock: stock,
       datums: world_datums,
       table: %{
@@ -126,6 +129,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
 
   defp piece(part) do
     geometry = part.source_geometry
+    depths = for face <- geometry.faces, [_, _, z] <- face, do: z
     heights = for face <- geometry.faces, [_, y, _] <- face, do: y
 
     Map.merge(
@@ -135,6 +139,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
         hash: part.source_hash,
         faces: geometry.faces,
         height: [Enum.min(heights), Enum.max(heights)],
+        depth: [Enum.min(depths), Enum.max(depths)],
         transparent: part.id == "cb:glass"
       }
     )

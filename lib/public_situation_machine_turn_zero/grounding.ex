@@ -1313,7 +1313,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          stage,
          meta,
          receiver,
-         {:ok, scope, lane, frame, saved, _}
+         {:ok, scope, lane, frame, saved, cards}
        ) do
     records = saved["harborSelections"] || %{}
 
@@ -1321,10 +1321,10 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       {"elect-five", nil} ->
         next = Map.put(saved, "harborSelections", Map.put(records, nonce, election))
         store_pathway_room(receiver, scope, lane, frame, next)
-        {:ok, %{ordinary_five: AtRestReceivingCourse.incoming_read(election, stage, meta)}}
+        {:ok, %{ordinary_five: AtRestReceivingCourse.incoming_read(election, stage, meta, cards)}}
 
       {"read-five", ^election} ->
-        {:ok, %{ordinary_five: AtRestReceivingCourse.incoming_read(election, stage, meta)}}
+        {:ok, %{ordinary_five: AtRestReceivingCourse.incoming_read(election, stage, meta, cards)}}
 
       _ ->
         {:error, :unauthorized_pathway}

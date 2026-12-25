@@ -2,7 +2,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   @moduledoc "The signed prepared Receiving Bar course of the current seated FOUR election."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestCenterThrough,
     AtRestFootings,
+    AtRestNeedlePurchases,
     AtRestOnOn,
     AtRestRegarding,
     AtRestTableGauge,
@@ -162,7 +164,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   def incoming_status(_, _), do: nil
 
   # The selected marks are read again from the live grant. No text is copied into the receipt.
-  def incoming_read(record, stage, meta) do
+  def incoming_read(record, stage, meta, cards) do
     %{
       receipt: record["id"],
       phase: "FIVE · Consoling Surfacing",
@@ -173,7 +175,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       screen: stage.center.screen,
       retained_four: Map.take(stage.center, [:point, :corners]),
       cob: stage.paired_cob,
-      receiving_turn: stage.turn
+      receiving_turn: stage.turn,
+      purchase_section: %{
+        structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
+        comparison: AtRestNeedlePurchases.profile(cards, stage.chart),
+        elected_face: nil,
+        ordered_toes: nil,
+        fold: nil,
+        directed_e: nil,
+        first_missing:
+          "Same-occurrence ordered FIVE face and mounting, then both ordered Toes, directed E and eligible LOCK."
+      }
     }
   end
 

@@ -82,6 +82,40 @@ try {
     const prior = await pupil.snapshot()
     const teacherPrior = await teacher.snapshot()
 
+    const openDiorama = pupil.page.locator("#regard-ninth-diorama")
+    const diorama = pupil.page.locator("#diorama-dimensional")
+    await pupil.press(openDiorama)
+    await diorama.waitFor()
+    const dimension = JSON.parse(await diorama.getAttribute("data-dimensional"))
+    const section = dimension.throughing
+    assert.equal(section.stationings.length, 24)
+    assert.equal(new Set(section.stationings.map(row => row.id)).size, 24)
+    assert.equal(section.obstruction.source, "cb:pivot-three")
+    assert.ok(section.obstruction.signed_clearance < 0)
+    assert.ok(Math.abs(section.table_bore_margin - .093624) < .000002)
+    assert.equal(section.mounted_maximum, null)
+    assert.ok(section.charts.B.inverse < 1e-12)
+    assert.deepEqual(section.charts.B.forward, [...section.charts.B.reverse].reverse())
+    await pupil.press(diorama.getByRole("button", {name:"Paired Throughing section"}))
+    await diorama.locator("[data-throughing]").getByText(/First sampled obstruction cb:pivot-three/).waitFor()
+    await diorama.locator("[data-through-direction]").selectOption("reverse")
+    await diorama.locator("select[data-chart]").selectOption(chart)
+    await pupil.press(diorama.getByRole("button", {name:"Regard this relation"}))
+    await diorama.locator("[data-throughing]").getByText(/Mounted maximum unbound/).waitFor()
+    await diorama.locator("[data-through-subject]").selectOption("optical")
+    await diorama.locator("[data-throughing]").getByText(/ordered Monitor square/).waitFor()
+    await diorama.locator("[data-station]").selectOption(section.stationings[23].id)
+    await diorama.locator("[data-station-reading]").getByText(/native address comparison/).waitFor()
+    if (process.env.CR244_CAPTURE && chart === "B") {
+      await pupil.press(diorama.getByRole("button", {name:"Paired Throughing section"}))
+      await diorama.locator("[data-through-subject]").selectOption("line")
+      await diorama.screenshot({path:process.env.CR244_CAPTURE})
+    }
+    await pupil.press(pupil.page.locator("#return-ninth-diorama"))
+    await diorama.waitFor({state:"detached"})
+    await openDiorama.waitFor()
+    assert.deepEqual(await pupil.snapshot(),prior)
+
     const readOwn = async (side, chart) => {
       const {reading} = await side.native("at-rest-en-furnishing", {chart})
       const local = reading.readiness
@@ -648,6 +682,13 @@ try {
     const sameRef = {reference:currentStage.center_clip, chart}
     const localRead = await fiveAction(pupil, "read-five", sameRef)
     assert.equal(localRead.ordinary_five.receipt, electedId)
+    const purchase = localRead.ordinary_five.purchase_section
+    assert.equal(purchase.elected_face, null)
+    assert.equal(purchase.ordered_toes, null)
+    assert.equal(purchase.comparison.actual_purchases, null)
+    assert.equal(purchase.comparison.faces.length, 2)
+    assert.ok(Math.abs(purchase.comparison.separation - .02) < 1e-9)
+    assert.ok(Math.abs(purchase.structural.magnitude - .005411961001) < 1e-9)
     assert.deepEqual(localRead.ordinary_five.source.extent, shared.source.extent)
     assert.equal(localRead.ordinary_five.receiving_turn, 0)
     assert.deepEqual(localRead.ordinary_five.retained_four.corners, currentStage.stage.center.corners)
@@ -686,6 +727,11 @@ try {
       glass: hairpin.glass_sides, interimStrings: through,
       ordinaryFive: {bothCharts: true, priorReturn: true, exactReload: true,
         unchangedMaterial: true, pairedAccounts: true, duplicateRefused:true, withdrawnRefused:true},
+      ninthDiorama: {stationings:section.stationings.length, chartRoundTrip:section.charts.B.inverse,
+        source:section.obstruction.source, signedClearance:section.obstruction.signed_clearance,
+        isolatedBoreMargin:section.table_bore_margin, exactPriorNinth:true, physicalMaximum:null},
+      purchaseSection: {faces:purchase.comparison.faces.length, separation:purchase.comparison.separation,
+        structuralGap:purchase.structural.magnitude, electedFace:purchase.elected_face, orderedToes:purchase.ordered_toes},
       affine: {deterministic:true, priorFour:true, unregisteredRefused:true,
         inverse:signed.reference_read.inverse, physicalFeetUncalibrated:true},
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,

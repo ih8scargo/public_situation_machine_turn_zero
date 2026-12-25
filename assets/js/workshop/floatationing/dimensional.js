@@ -22,11 +22,16 @@ export function mountDimensional(host) {
   const controller = new AbortController()
   const on = (node, name, callback) => node.addEventListener(name, callback, {signal: controller.signal})
   const datums = new Map(data.datums.map(datum => [datum.id, datum]))
+  const through = data.throughing
+  const station = get("station")
+  for (const row of through.stationings) station.add(new Option(row.id, row.id))
+  const signedPath = (row, direction) => direction === "reverse" ? row.reverse : row.forward
   const defaultRef = {from: "seat", toward: "table", chart: "A"}
   let reference = defaultRef
   let previous = null
   let layer = "table", view = "overview", condition = "before"
   let drawing, rendered, renderedState
+  let stationReading = null
   const tableCenter = data.table.structural
   const inputs = {from: get("from"), toward: get("toward"), chart: get("chart")}
 
@@ -44,36 +49,77 @@ export function mountDimensional(host) {
     host.querySelector('[data-table="' + key + '"]').textContent = value
   }
   const {monitor} = data.aperture
+  const stock = new Map(data.stock.map(piece => [piece.id,piece]))
   get("aperture").textContent =
     "Registered Monitor center (" + point(monitor.center) + ") · normal (" + point(monitor.basis[2]) +
     ") · ordered corners " + monitor.corners.map(corner => "(" + point(corner) + ")").join(" → ") +
-    ". Table thickness .04, Monitor stock .02 and Glass .009 retain separate sources."
+    ". Native stock Z intervals · Glass " + point(stock.get("cb:glass").depth) +
+    " · Monitor " + point(stock.get("cb:monitor").depth) +
+    ". Retained ordinary Workshop adverse: the expected Glass-face hit selected Monitor face 0."
+
 
   const groups = {
     table: {title:"Resurfacing Table", note:"Native annular stock, pivot, Seat and registered Aperture. The Roundabout rim shares the finished Surfacing level. The Gallery floor is a separate source outline."},
     route: {title:"COB and coiling course", note:"The filed helical reference is shown in World coordinates. The first missing joint is the signed receiving attachment from the RE-STEPPING Wall frame."},
     wall: {title:"RE-STEPPING Wall stock", note:"Local recovery frame · FOUR Wall stock 1.6 × 2.0 × .10 EX-TENTS. Wall → PITON → FIVE Purchase Surface → FIVE Regarding Stand → SIX return reference remains a held sequence."},
+    throughing: {title:"Paired Throughing section", note:"Detached material inlet and finite optical diagonal are separate readings. The pivot obstruction stays visible. No mounted receiver or lawful material extent is established."},
     footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."}
   }
 
   function paint() {
     const offsets = {overview: [5, 4, 8], above: [0, 8, 0], across: [4, 1, 4], section: [6, 3, 4], under: [4, -3.5, 5]}
     const centers = {table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: [4.2, 1.6, -2.5],
-      wall: data.wall.origin, footings: data.footings[0].entrance}
+      wall: data.wall.origin, footings: data.footings[0].entrance,
+      throughing: get("through-subject").value === "optical" ? data.aperture.monitor.center : tableCenter}
     const target = centers[layer]
     const lens = Math.min(view === "overview" ? 1.9 : 2.2, canvas.clientWidth / canvas.clientHeight * 2.25)
     const camera = look(add(target, offsets[view]), target, lens)
-    const section = layer === "table" && view === "section" ? [1, 0, 0, tableCenter[0]] : null
+    const section = layer === "table" && view === "section" ? [1, 0, 0, tableCenter[0]] :
+      layer === "throughing" && get("through-subject").value === "line" && view === "section"
+        ? [0, 0, 1, tableCenter[2]] : null
     const from = datums.get(reference.from)
     const toward = datums.get(reference.toward)
-    const detail = {layer, section, reference: [from.point, toward.point]}
+    const detail = {layer, section, reference: [from.point, toward.point],
+      comparison: get("through-subject").value,
+      station: stationReading ? stationReading.charts.A.forward : null}
     renderedState = {camera, dimension: detail}
     if (drawing) rendered = drawing.draw(data, renderedState)
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))
     for (const button of buttons("view")) button.setAttribute("aria-pressed", String(view === button.dataset.view))
     host.querySelector("#dimensional-view-title").textContent = groups[layer].title
     get("view-note").textContent = groups[layer].note +
-      (section ? " X = " + format(section[3]) + " cut shows retained half and the Table/pivot interfaces." : "")
+      (section ? " " + (section[0] ? "X" : "Z") + " = " + format(section[3]) +
+        " cut shows retained half and the Table/pivot interfaces." : "")
+    showPaired()
+  }
+
+  function showPaired() {
+    const optical = get("through-subject").value === "optical"
+    const row = optical ? through.optical.charts[reference.chart] : through.charts[reference.chart]
+    const reverse = get("through-direction").value === "reverse"
+    const output = get("throughing")
+    get("throughing-panel").hidden = layer !== "throughing"
+    const points = signedPath(row, reverse ? "reverse" : "forward")
+    const block = through.obstruction
+    output.textContent = [
+      reference.chart + " · (" + point(points[0]) + ") → (" + point(points[1]) + ")",
+      "Signed vector (" + point(reverse ? row.reciprocal_delta : row.delta) + ") · inverse " + row.inverse.toExponential(2),
+      ...(optical ? [through.optical.source, through.optical.standing] :
+        [through.source, "Isolated Table margin ≥ " + format(through.table_bore_margin) + " EX-TENT",
+          "Pivot inner apothem " + format(through.pivot_bore_apothem) + " EX-TENT",
+          ...(block ? ["First sampled obstruction " + block.source + " · signed point clearance " +
+            format(block.signed_clearance) + " EX-TENT · at the detached forward inlet"] : []),
+          "Square trial · aligned " + format(through.axle_coupon.aligned) + " · centered 45° " +
+            format(through.axle_coupon.forty_five) + " · .020 shifted " + format(through.axle_coupon.shifted),
+          through.first_missing, "Mounted maximum unbound. The requested reverse endpoints do not establish a second supported inlet."])
+    ].join("\n")
+
+    const chosen = through.stationings.find(entry => entry.id === station.value)
+    const stationChart = chosen.charts[reference.chart]
+    get("station-reading").textContent = chosen.from + " → " + chosen.toward + " · chart " + reference.chart +
+      " · (" + point(stationChart.forward[0]) + ") → (" + point(stationChart.forward[1]) +
+      ") · inverse " + stationChart.inverse.toExponential(2) + " · native address comparison"
+
   }
 
   function show() {
@@ -114,11 +160,18 @@ export function mountDimensional(host) {
 
   for (const button of buttons("layer")) on(button, "click", () => {
     layer = button.dataset.layer
-    view = "overview"
+    view = layer === "throughing" ? "section" : "overview"
     paint()
   })
   for (const button of buttons("view")) on(button, "click", () => {
     view = button.dataset.view
+    paint()
+  })
+  for (const key of ["through-direction", "through-subject"]) on(get(key), "change", paint)
+  on(station, "change", () => {
+    stationReading = through.stationings.find(row => row.id === station.value)
+    layer = "route"
+    view = "overview"
     paint()
   })
   on(get("reference"), "click", () => elect(Object.fromEntries(Object.entries(inputs).map(([key,node]) => [key,node.value]))))
@@ -166,5 +219,12 @@ export function mountDimensional(host) {
   resize.observe(canvas)
   showCondition()
   show()
-  return {destroy() { controller.abort(); resize.disconnect(); drawing?.destroy() }}
+  return {destroy() {
+    controller.abort()
+    resize.disconnect()
+    drawing?.destroy()
+    if (host.querySelector("#return-ninth-diorama")) {
+      requestAnimationFrame(() => document.getElementById("regard-ninth-diorama")?.focus())
+    }
+  }}
 }

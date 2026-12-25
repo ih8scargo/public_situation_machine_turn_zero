@@ -82,6 +82,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   embed_templates "at_rest_live*.html"
 
+  alias PublicSituationMachineTurnZero.Floatationing.{DimensionalRegarding, Diorama}
+
   @impl true
   def render(%{shell: shell} = assigns) when is_binary(shell), do: at_rest_live_shell(assigns)
   def render(assigns), do: at_rest_live_ordinary(assigns)
@@ -178,6 +180,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         scope: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
         address: nil,
         context: nil,
+        ninth_diorama: nil,
+        ninth_diorama_refusal: nil,
         rehearsal: AtRestComingAboard.initial(),
         native_iii: AtRestNativeIII.initial(),
         restep_lock: nil,
@@ -1708,6 +1712,29 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              "This Harbor reference is unavailable. Recover the current signed source or private invitation."
          }, socket}
     end
+  end
+
+  def handle_event("regard-ninth-diorama", params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, identity: identity, holding: holding} = socket.assigns
+
+    with true <- socket.assigns.succession && identity == :recognized && is_binary(holding),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- params["source"] == source,
+         true <- params["generation"] == to_string(context.generation) do
+      reading = socket.assigns.ninth_diorama || DimensionalRegarding.read(Diorama.build())
+      {:noreply, assign(socket, ninth_diorama: reading, ninth_diorama_refusal: nil)}
+    else
+      _ ->
+        {:noreply,
+         assign(socket,
+           ninth_diorama_refusal: "Recover the current recognized NINTH and Holding."
+         )}
+    end
+  end
+
+  def handle_event("return-ninth-diorama", _, socket) do
+    {:noreply, assign(socket, ninth_diorama: nil, ninth_diorama_refusal: nil)}
   end
 
   def handle_event("at-rest-incoming-five", params, socket) do
@@ -4128,6 +4155,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         on_on: on_on,
         conjoint_regard: if(previous == context, do: socket.assigns.conjoint_regard),
         harbor_center: if(previous == context, do: socket.assigns[:harbor_center]),
+        ninth_diorama: if(previous == context, do: socket.assigns.ninth_diorama),
         groundward_reading: groundward_reading,
         draft_source: draft_source,
         holding: get_in(standing, ["folder", "id"])
