@@ -1,0 +1,15 @@
+# Gobbs FROM HERE · CR-269 first Worked Return
+
+**AT REST YELLOW.** Native candidate c5c9d8120fb7b552d9f22db23f27a8dc042319cb. The existing owner Receiving Course now reads HOLDING IN STANDING and the non-operative Tongue reference FOR TURN ZERO, with the Gate THROUGH the Aperture separately held. The corrective direction is TOWARD HERE FROM OVER ACROSS THERE. [Recovered Storybooking](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f60eeecbdb7b8e5f4ca52d03f5d2099728c01870/docs/correspondencing/retreading-correspondencing-mobs.md#L531-L537) distinguishes lawful Regarding from elected RE-STEP, where the prior aperture closes and the Bar comes ROUNDABOUT.
+
+| Joint | Registrationing and disposition |
+| --- | --- |
+| HOLDING IN STANDING | The native FirstXtLineage inaugurated Seat and AtRestNativeIII first locative receipt must agree on Holding, confirmation occasion, Pocketing and address, and the prepared Wall's predecessor occasion must agree. The current course must be TURN ZERO. Native Seat and sacral PITTONING retain their original anchors. CardRelationings transports those points into A and B, preserving the signed Seat-to-sacral vector and source revision. No change to the owner or acquired state. |
+| Gate THROUGH Aperture | The finite Aperture remains a geometric opening. The distinguishable Gate is the particular Closure Conditioning standing through it. HELD at the first missing same-occurrence link between the authenticated TF Seat and a particular ordered finite Horse Stanchion Square and directed face. The saved WEDGE, existing optical stops and normalized pane offices retain their separate identities. |
+| Tongue FOR TURN ZERO | Reuses AtRestConjoint.reliable_six/1 and native CardThreshold halfSections. The anchored scaled SEAM-to-Seat transport remains constrained to its native Y/Z section. Register the signed ordered path, first/final point, developed extent in modeled units, Seat residual and chart inverse residual. The reversed path returns the original trace without motion. The native fixture passed endpoint and inverse tolerances below 1e−9 modeled EX-TENTS in both charts. The held Gate join confers no engagement, closure qualification or TF election. |
+| Tunnel ROUNDABOUT | The original Seat remains fixed for both Regardings. A signed pivot, axis and actual finite Tunnel course through the appointed Gate are still missing. No angle was borrowed from the optical or B58 studies. The reciprocal PRETEND Seat-pivot and material-frame swing are both held at those operands. |
+| Independent offices | CR-268 protected Hailing and historical signed SOUNDING disposition carry. No new signed successor, Hailing entitlement, B58 fit, material receipt, TURN, or RE-STEP stands by this read. |
+
+Nine focused native tests passed, including the real native inaugural fixture in A and B, and foreign Holding, changed predecessor occasion and TURN 1 refusal. JavaScript syntax passed. The changed ordinary two-owner browser witness and independent replay remain due. No physical mounting, signed successor or release is inferred.
+
+Local Invariants verification passed on this candidate.

@@ -1529,3 +1529,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-268 · First Worked Return](gobbs-groundward-standing/cr268-aperture-sounding/interim.md) · Own Receiving Course resource disposition and first missing directed Square. Separate successor proposal for Human Regard.
 
 [Gobbs CR-269 · Receiving Return](gobbs-groundward-standing/cr269-turn-zero-closure/receiving.md) · Exact Human corrective PRINT and scoped preflight.
+
+[Gobbs CR-269 · First Worked Return](gobbs-groundward-standing/cr269-turn-zero-closure/interim.md) · HOLDING IN STANDING, fixed TURN ZERO Seat and signed Tongue reference. Particular Gate and Tunnel swing held.
