@@ -3,13 +3,13 @@
     "commit": "1689a6694cc879a3a8e12c483cab200e3c39fffb",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr261-particular-stitching/entry.json"
   },
-  "candidate": "82969fa6b4503104d60bdc42583549453d51f03c",
+  "candidate": "84268f17c60abb63d207db862bb7a4e221234181",
   "executable": {
-    "commit": "82969fa6b4503104d60bdc42583549453d51f03c",
+    "commit": "84268f17c60abb63d207db862bb7a4e221234181",
     "profile": "cr261-particular-stitching"
   },
   "register": {
-    "commit": "82969fa6b4503104d60bdc42583549453d51f03c",
+    "commit": "84268f17c60abb63d207db862bb7a4e221234181",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -18,9 +18,13 @@
     "assets/js/workshop/floatationing/dimensional.js",
     "assets/js/workshop/floatationing/dimensional_renderer.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-cr261-particular-stitching/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr261-particular-stitching/return.json",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr261-particular-stitching.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr261-particular-stitching/interim.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr261-particular-stitching/qualification.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr261-particular-stitching/receiving.md",
     "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr261-particular-stitching.json",
     "lib/public_situation_machine_turn_zero/floatationing/cage_appointment.ex",
     "lib/public_situation_machine_turn_zero/floatationing/dimensional_regarding.ex",
     "lib/public_situation_machine_turn_zero/floatationing/glass_incidence.ex",
@@ -285,15 +289,15 @@
       "result": "passed",
       "account": "Finite Glass, Cage Census, native Groundward and issued lineage ExUnit, JavaScript suite, local Invariants gate and round preflight passed.",
       "evidence": {
-        "commit": "28db7ab1d2f2d6ad7921d55321be5a2777602957",
+        "commit": "8203f16455305c9073b18b14d33618f2c5b44d1b",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr261-particular-stitching/qualification.json"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "Both isolated synthetic face appointments and an unappointed control on the exact ordinary NINTH executable exercised both charts, signed Glass, nested issued File Return, wrong-source and opposite-face refusal, and exact unchanged Standing and CardMotor snapshots.",
+      "account": "Exact corrected build served in two synthetic directed appointments and an unappointed NINTH session. Amber/cyan canvas inscriptions, distinct PRETEND Ray, both charts and exact issued File/face/canvas/Seat Return passed. Native Standing and CardMotor snapshots unchanged.",
       "evidence": {
-        "commit": "28db7ab1d2f2d6ad7921d55321be5a2777602957",
+        "commit": "8203f16455305c9073b18b14d33618f2c5b44d1b",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr261-particular-stitching/qualification.json"
       }
     },
@@ -309,7 +313,7 @@
       "result": "passed",
       "account": "The Atlas browser gate verified seven interactive and seven printable Platings and existing read-only controls. The nineteen joined rows retain their source and addresses.",
       "evidence": {
-        "commit": "28db7ab1d2f2d6ad7921d55321be5a2777602957",
+        "commit": "8203f16455305c9073b18b14d33618f2c5b44d1b",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr261-particular-stitching/qualification.json"
       }
     }
