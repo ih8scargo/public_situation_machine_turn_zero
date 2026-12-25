@@ -10,7 +10,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
     ProjectioningManifold
   }
 
-  alias PublicSituationMachineTurnZero.Floatationing.Commissioning90544
+  alias PublicSituationMachineTurnZero.Floatationing.{Commissioning90544, FiveBend, LatticeCourse}
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, norm: 1, sub: 2, scale: 2]
@@ -23,8 +23,10 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
       )
 
     [ray | _] = beam["rays"]
-    stock = Computatorium.native_world()["stock"]["cb:glass"]
-    [[left, down, front], [right, up, _]] = stock["bounds"]
+    world = Computatorium.native_world()
+    stock = world["stock"]["cb:glass"]
+    [lower, _] = world["eight"]
+    [[left, down, front], [right, up, back]] = stock["bounds"]
     face = [[left, down, front], [right, down, front], [right, up, front], [left, up, front]]
     basis = ProjectioningManifold.finite_basis(face)
     projection = arm(ray["origin"], ray["target"], face)
@@ -53,6 +55,13 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
         meeting: false
       },
       aimed_i: trial,
+      bend:
+        FiveBend.read(face, basis, filed_eye, eye_cut, projection.cut.point, (back - front) / 2),
+      courses: %{
+        light: LatticeCourse.trace(projection.origin, ray["first_opaque"]["point"], lower),
+        aimed: LatticeCourse.trace(trial.origin, trial.cut.point, lower),
+        filed_eye: LatticeCourse.trace(filed_eye.origin, eye_cut.point, lower)
+      },
       parallel_miss: ProjectioningManifold.incidence(face, eye, [1, 0, 0]) == nil,
       filed_residual: norm(sub(projection.cut.point, ray["Glass"]["point"])),
       trial_residual: norm(sub(projection.cut.point, trial.cut.point)),

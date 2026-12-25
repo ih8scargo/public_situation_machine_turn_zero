@@ -1,3 +1,4 @@
+import {mountFiveBend} from "./five_bend.js"
 import {mountSurveyRegarding} from "./survey_regarding.js"
 import {mountCageRegarding} from "./cage_regarding.js"
 import {renderRestepFraming} from "../../restep-framing.js"
@@ -113,10 +114,12 @@ export function mountDimensional(host, request) {
   let beforeGlass = null
   let glassTrial = false, glassReverse = false, furnishingRequest = 0
   const glassField = name => get("glass-" + name)
+  const bend = mountFiveBend(glass, glassField, on, glassChart, paint)
 
   function enterGlass(focus) {
     if (layer !== "glass") {
       beforeGlass = {layer, view, focus}
+      bend.reset()
       layer = "glass"
       view = "overview"
       paint()
@@ -178,17 +181,17 @@ export function mountDimensional(host, request) {
       })
   })
 
-  const glassCells = glassField("cells")
   function showGlass(active) {
     glassField("panel").hidden = !active
     if (!active) return
     const side = glass.charts[glassChart.value]
+    const aimed = glassTrial || glassField("course").value === "aimed"
     glassField("trial").setAttribute("aria-pressed", String(glassTrial))
     glassField("reverse").setAttribute("aria-pressed", String(glassReverse))
     glassField("reading").textContent =
       glass.face + " · chart " + glassChart.value + " · " + glass.source +
       " · G (" + point(side.return) + ") · " +
-      (glassTrial ? "The separately aimed PRETEND Ray FOR Regarding reaches the finite comparison point."
+      (aimed ? "The separately aimed PRETEND Ray FOR Regarding reaches the finite comparison point."
         : "The separately aimed PRETEND Ray FOR Regarding awaits election.") + " Opaque Monitor stops the retained Light · no receiving patch."
     const reading = arm => point(glassReverse ? arm.reverse : arm.direction)
     glassField("evidence").textContent =
@@ -203,17 +206,10 @@ export function mountDimensional(host, request) {
       " · origin " + point(side.filed_eye.origin) + " · direction " + point(side.filed_eye.direction) +
       (glass.filed_eye.finite_glass_hit ? " · finite Glass hit" : " · finite Glass miss") +
       " · native meeting held" +
-      (glassTrial ? " · Separately aimed PRETEND Ray origin " + point(side.aimed_i.origin) + " · direction " + reading(side.aimed_i) +
+      (aimed ? " · Separately aimed PRETEND Ray origin " + point(side.aimed_i.origin) + " · direction " + reading(side.aimed_i) +
        " · t " + format(glass.aimed_i.cut.parameter) + " · " + format(glass.aimed_i.extent) +
        " EX-TENTS · parallel control misses · shared point residual " + format(glass.trial_residual) : "")
-    const rows = glassReverse ? glass.cells.toReversed() : glass.cells
-    glassCells.replaceChildren(...rows.map(row => {
-      const item = document.createElement("li")
-      item.textContent = row.cell + " · " + format(glassReverse ? Math.min(row.toward, glass.stop.t) : row.from) +
-        " → " + format(glassReverse ? row.from : Math.min(row.toward, glass.stop.t)) +
-        (row.toward >= glass.stop.t ? " · opaque Monitor stop" : "")
-      return item
-    }))
+    bend.render(glassReverse)
   }
 
   for (const node of [inputs.from, inputs.toward]) {
@@ -303,7 +299,7 @@ export function mountDimensional(host, request) {
       marker = path?.[1] ?? through.point.native
     }
     const detail = {layer, section, reference: path, marker}
-    if (layer === "glass") detail.glass = {reading: glass, trial: glassTrial, reverse: glassReverse}
+    if (layer === "glass") detail.glass = {reading: glass, trial: glassTrial, reverse: glassReverse, ...bend.geometry()}
     if (surveyFrame) detail.survey = surveyFrame
     if (layer === "cage") detail.cage = cage.reading
     if (layer === "framing") {

@@ -2,7 +2,6 @@ defmodule PublicSituationMachineTurnZero.Floatationing.SurveyRegarding do
   @moduledoc "Filed ROOMING bearings and a read-only native lattice comparison."
 
   alias PublicSituationMachineTurnZero.Architecture.{
-    CageCensus,
     CardRelationings,
     CivicInstrument,
     ProjectioningManifold,
@@ -10,9 +9,9 @@ defmodule PublicSituationMachineTurnZero.Floatationing.SurveyRegarding do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, sub: 2, scale: 2, norm: 1, dot: 2]
+    only: [add: 2, sub: 2, scale: 2, norm: 1]
 
-  @epsilon 1.0e-9
+  alias PublicSituationMachineTurnZero.Floatationing.LatticeCourse
   @source "responsive-registration.json#/doors · civic-registration.json#/registration/eye"
 
   def read(%{eight: %{bounds: [lower, _]}}) do
@@ -72,51 +71,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.SurveyRegarding do
   end
 
   defp lattice(door, eye, lower) do
-    direction = door["bearing"]
-    hit = ProjectioningManifold.incidence(door["points"], eye, direction)
-    point_at = &add(eye, scale(direction, &1))
-
-    cuts =
-      for {base, axis} <- Enum.with_index(lower),
-          delta = Enum.at(direction, axis),
-          abs(delta) > @epsilon,
-          plane <- 1..7,
-          t = (base + plane - Enum.at(eye, axis)) / delta,
-          t > @epsilon and t < hit.parameter - @epsilon,
-          do: t
-
-    [0.0 | Enum.sort(cuts ++ [hit.parameter])]
-    |> Enum.chunk_every(2, 1, :discard)
-    |> Enum.map(fn [a, b] ->
-      from = point_at.(a)
-      toward = point_at.(b)
-      indices = Enum.zip_with(point_at.((a + b) / 2), lower, &floor(&1 - &2))
-      cell = CageCensus.resolve(indices)
-
-      %{
-        address: cell["id"],
-        from: from,
-        toward: toward,
-        extent: b - a,
-        entry: crossing_face(cell, from),
-        exit: crossing_face(cell, toward),
-        signed:
-          Map.new(
-            ["A", "B"],
-            &{&1, Enum.map([from, toward], fn p -> CardRelationings.point(p, &1) end)}
-          )
-      }
-    end)
-  end
-
-  defp crossing_face(cell, point) do
-    Enum.find_value(cell["faces"], fn face ->
-      [_, _, normal] = face["basis"]
-      delta = sub(point, face["origin"])
-
-      if abs(dot(delta, normal)) < @epsilon do
-        Map.take(face, ["id", "interface", "opposite", "basis", "basisB"])
-      end
-    end)
+    hit = ProjectioningManifold.incidence(door["points"], eye, door["bearing"])
+    LatticeCourse.trace(eye, hit.point, lower)
   end
 end

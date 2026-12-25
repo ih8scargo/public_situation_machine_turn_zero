@@ -541,3 +541,7 @@ body:has(.diorama) {
 [data-survey-ledger] { margin-block: .65rem; padding-inline-start: 1.2rem; font-size: .8rem; }
 [data-survey-ledger] [aria-current="step"] { font-weight: 700; }
 [data-survey-source] { margin-top: .65rem; overflow-wrap: anywhere; }
+
+.cr262-glyph { font-variant-numeric: slashed-zero; }
+[data-glass-bend-panel], [data-glass-glyph-panel] { margin-block: .75rem; }
+[data-glass-cells] [aria-current="step"] { font-weight: 700; }

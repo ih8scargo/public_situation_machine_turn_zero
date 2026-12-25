@@ -260,9 +260,50 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               Amber · {@dimensional.glass_incidence.inscriptions.projectioning}<br />
               Cyan · {@dimensional.glass_incidence.inscriptions.eye_bar}
             </p>
+            <details data-glass-bend-panel>
+              <summary>PRETEND Purchasing Point at FIVE</summary>
+              <div class="dimensional-fields">
+                <label>Turning locality <select data-glass-bend-candidate></select></label>
+                <label>HALF FOR HERE <select data-glass-bend-here disabled></select></label>
+                <label>HALF FOR OVER ACROSS <select data-glass-bend-across disabled></select></label>
+              </div>
+              <div class="diorama-controls">
+                <button type="button" data-glass-bend-lock>Elect PRETEND FIVE lock</button>
+                <button type="button" data-glass-bend-release disabled>Release PRETEND lock</button>
+              </div>
+              <p data-glass-bend-point role="status"></p>
+              <p data-glass-bend-lengths></p>
+            </details>
+            <details data-glass-glyph-panel>
+              <summary>Readying FOR Human Fashioning</summary>
+              <label>
+                Stringing office
+                <select data-glass-glyph class="cr262-glyph">
+                  <option value="O">O · letter O</option>
+                  <option value="0">0 · numeral ZERO</option>
+                  <option value="+">+ · PLUS</option>
+                  <option value="I">I · letter I</option>
+                </select>
+              </label>
+              <div class="diorama-controls">
+                <button type="button" data-glass-glyph-preview>Preview the selected office</button>
+                <button type="button" data-glass-glyph-return>Decline · Return to Readying</button>
+              </div>
+              <p data-glass-glyph-reading role="status"></p>
+            </details>
             <details>
               <summary>Signed Glass source and THROUGH-ALONG</summary>
               <p data-glass-evidence></p>
+              <label>
+                Directed course
+                <select data-glass-course>
+                  <option value="light">Filed Light</option>
+                  <option value="filed_eye">Filed Eye</option>
+                  <option value="aimed">Separately aimed PRETEND Ray</option>
+                </select>
+              </label>
+              <label>Regard an intermediate cell <select data-glass-course-segment></select></label>
+              <p data-glass-course-status></p>
               <ol data-glass-cells></ol>
             </details>
             <details :if={@ninth} data-furnishing>

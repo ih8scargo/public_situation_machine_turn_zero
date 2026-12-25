@@ -86,7 +86,7 @@ export function dimensionalRenderer(canvas) {
       for (const face of drawn.sort((a, b) => b.depth - a.depth)) trace(face.points, face.fill, true)
       let cageVisibility, surveyOptical
       if (glass) {
-        const {reading, trial, reverse} = glass
+        const {reading, trial, reverse, bendTrial, focused, arm} = glass
         const directed = points => reverse ? points.toReversed() : points
         line(outline(reading.outline), "#82b3bd")
         const amber = "#ffc781", cyan = "#72e5f2"
@@ -111,10 +111,29 @@ export function dimensionalRenderer(canvas) {
         const [barFrom, barToward] = reading.eye_bar.endpoints
         line(directed([origin, cut.point, reading.stop.point]), amber)
         line(directed([barFrom, barToward]), cyan)
-        if (trial) {
+        if (trial || arm === "aimed" || arm === "filed_eye") {
           ctx.setLineDash([4, 4])
-          line(directed([reading.aimed_i.origin, reading.aimed_i.cut.point]), "#b5c9d2")
+          const course = reading.courses[arm === "filed_eye" ? "filed_eye" : "aimed"]
+          if (course.length) {
+            line(directed([course[0].from, ...course.map(cell => cell.toward)]),
+              arm === "filed_eye" ? cyan : "#b5c9d2")
+          }
           ctx.setLineDash([])
+        }
+        if (focused) {
+          ctx.lineWidth = 4
+          line(directed(focused), "#e8f2f4")
+          ctx.lineWidth = 1
+        }
+        if (bendTrial.locked) {
+          const {proposed, here, across} = bendTrial
+          ctx.setLineDash([3, 3])
+          line(directed([proposed.origin, proposed.pivot]), cyan)
+          ctx.setLineDash([])
+          ctx.lineWidth = 3
+          line(directed([here.point, proposed.pivot]), here.inside ? "#f8f0a1" : "#f3958b")
+          line(directed([proposed.pivot, across.point]), across.inside ? "#fff0b2" : "#f3958b")
+          ctx.lineWidth = 1
         }
         inscription(origin, cut.point, reading.inscriptions.projectioning, amber, -12)
         inscription(barFrom, barToward, reading.inscriptions.eye_bar, cyan, 15)
