@@ -2343,3 +2343,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-235 Addendum Receiving Return](bill-xxii-janusite-atlas/cr235-addendum-receiving-xxvi.md) · Two Needle Purchasings, finite signed profile and Grounding–E source packet.
 
 [XXVI CR-235 Addendum Worked Return](bill-xxii-janusite-atlas/cr235-addendum-worked-xxvi.md) · Two Needle Purchasings, finite signed profile and Grounding–E source packet.
+
+[XXVI CR-236 Receiving Return](bill-xxii-janusite-atlas/cr236-receiving-xxvi.md) · Whole-machine owner-local Readying-Menting, exact signed geometry and test-relevance source ledger.
