@@ -125,12 +125,123 @@ async function inspectPinching(root, press, chart) {
   assert.equal(await field("reading").textContent(), initial)
 }
 
+function checkPurchasingSurface(stage, chart) {
+  const {four, zero_i: zeroI} = stage.interim_standing
+  const surface = zeroI.purchasing_surface
+  assert.ok(surface, "the authorized local FOUR must carry its own prepared surface")
+  assert.equal(surface.frame, stage.direction.toward)
+  assert.notEqual(surface.frame, stage.direction.from)
+  assert.equal(surface.term, four.interim_strings.term)
+  assert.equal(surface.road, four.interim_strings.road)
+  assert.equal(surface.screen, stage.center.screen)
+  assert.equal(surface.registration, stage.registration)
+  assert.equal(zeroI.receiver, null)
+  assert.equal(zeroI.particular_refusal, null)
+  assert.equal(zeroI.lock_receipt, null)
+  assert.equal(surface.receipt, undefined)
+  const signed = zeroI.charts[chart].purchasing_surface
+  assert.equal(signed.corners.length, 4)
+  for (const [index, corner] of signed.corners.entries()) {
+    const expected = stage.center.corners[index]
+    assert.ok(Math.hypot(...corner.map((coordinate, axis) => coordinate - expected[axis])) < 1e-9)
+  }
+  const [a, b, c, d] = signed.corners
+  assert.deepEqual(signed.from_edge, [a, b])
+  assert.deepEqual(signed.toward_edge, [d, c])
+  assert.deepEqual(signed.transverse_course[1], signed.center)
+  assert.ok(signed.inverse_residual < 1e-9)
+  return {phase:surface.phase, sameLocalFrame:true, sameRetainedScreen:true, signedBearing:signed.bearing,
+    inverse:signed.inverse_residual, finiteComparison:signed.segment_comparison.phase}
+}
+
+async function inspectSurfacing(pupil, teacher, pair) {
+  const {chart, invitation} = pair
+  const diorama = pupil.page.locator("#diorama-dimensional")
+  await pupil.press(pupil.page.locator("#regard-ninth-diorama"))
+  await diorama.waitFor()
+  const own = JSON.parse(await diorama.getAttribute("data-dimensional")).zero_i
+  assert.equal(own.purchasing_surface, null)
+  assert.equal(own.charts.A.structural_five.source, "FurnishingSurface.fifth_projection/0")
+  await pupil.press(diorama.locator("button[data-return]"))
+  await diorama.waitFor({state:"detached"})
+  await pupil.open()
+  await pupil.part("harbor-chart").selectOption(chart)
+  await pupil.fill(invitation)
+  await pupil.act("metadata", /Private Regard/)
+  await pupil.act("receive-hailing", /Receipt of Hailing/)
+  const accepted = (await pupil.send({action:"metadata", invitation})).receipt
+  assert.ok(accepted)
+  const stage = async side => pupil.send({
+    action:"stage-center", invitation, chart:side, registration:accepted.registration,
+    center:accepted.projected_hailing.charts[side].own_two
+  })
+  const before = await stage(chart)
+  assert.ok(before.stage, before.refusal)
+  assert.equal(before.stage.interim_standing.four, null)
+
+  const conjoint = pupil.page.locator("#at-rest-conjoint")
+  if (await conjoint.getAttribute("open") === null) await pupil.press(conjoint.locator(":scope > summary"))
+  await pupil.page.waitForFunction(() => {
+    const hook = document.querySelector("#at-rest-hook")
+    return Boolean(hook && window.liveSocket.owner(hook).getHook(hook).appliance.conjointRegard.measurement?.local_opening)
+  })
+  const wall = conjoint.locator("[data-seated-wall]")
+  if (await wall.getAttribute("open") === null) await pupil.press(wall.locator(":scope > summary"))
+  await pupil.press(wall.locator("[data-wall-elect]"))
+  await pupil.page.locator("#at-rest-conjoint:not([open])").waitFor()
+
+  const surfaces = []
+  for (const side of ["A", "B"]) {
+    const reading = await stage(side)
+    assert.ok(reading.stage, reading.refusal)
+    surfaces.push({chart:side, ...checkPurchasingSurface(reading.stage, side)})
+  }
+  const beforePupil = await pupil.snapshot()
+  const beforeTeacher = await teacher.snapshot()
+  const current = await stage(chart)
+  const reference = {chart, reference:current.center_clip}
+  const five = (action, address = reference) => pupil.native("at-rest-incoming-five", {action, ...address})
+  assert.ok((await five("read-five")).refusal)
+  assert.ok((await five("elect-five", {...reference, reference:"old occurrence"})).refusal)
+  const result = await five("elect-five")
+  const elected = result.ordinary_five
+  assert.ok(elected, result.refusal)
+  assert.equal(elected.receiving_turn, 0)
+  const purchase = elected.purchase_section
+  assert.equal(purchase.elected_face, null)
+  assert.equal(purchase.ordered_toes, null)
+  assert.equal(purchase.zero_i.particular_refusal, null)
+  assert.equal(purchase.zero_i.purchasing_surface.receipt, elected.receipt)
+  assert.equal(purchase.zero_i.purchasing_surface.grant, elected.source.reference)
+  assert.equal(purchase.zero_i.purchasing_surface.screen, elected.screen)
+  assert.ok((await five("elect-five")).refusal)
+  assert.deepEqual((await five("return-five")).returned, elected.retained_four)
+  assert.deepEqual(await pupil.snapshot(), beforePupil)
+  assert.deepEqual(await teacher.snapshot(), beforeTeacher)
+
+  await pupil.page.reload()
+  await pupil.open()
+  const opposite = chart === "A" ? "B" : "A"
+  const restored = await stage(opposite)
+  const readback = await five("read-five", {chart:opposite, reference:restored.center_clip})
+  assert.equal(readback.ordinary_five?.receipt, elected.receipt)
+  assert.equal(readback.ordinary_five?.purchase_section.zero_i.purchasing_surface.screen, elected.screen)
+  return {chart, surfaces, sourceAbsent:true, singleFive:true, recipientTurn:elected.receiving_turn,
+    exactReturn:true, exactReload:true, wrongOccurrenceRefused:true}
+}
+
 try {
   const evidence = []
   for (const pair of fixture) {
     const chart = pair.chart
     const teacher = await enter(pair.teacher, "pointer", true)
     const pupil = await enter(pair.pupil, "keyboard")
+    if (process.env.PSM_CR253_SURFACING_ONLY === "1") {
+      evidence.push(await inspectSurfacing(pupil, teacher, pair))
+      await pupil.ctx.close()
+      await teacher.ctx.close()
+      continue
+    }
     const foreign = await enter(pair.foreign, "pointer")
     const outgoing = {outgoing: pair.outgoing}
     const invitation = {invitation: pair.invitation}
@@ -852,24 +963,6 @@ try {
       assert.equal(zeroI.toes.ordered,null)
       assert.equal(zeroI.particular_refusal,null)
       assert.equal(zeroI.lock_receipt,null)
-      const surface = zeroI.purchasing_surface
-      assert.ok(surface, "the authorized local FOUR must carry its own prepared surface")
-      assert.equal(surface.frame, section.stage.direction.toward)
-      assert.notEqual(surface.frame, section.stage.direction.from)
-      assert.equal(surface.term, standing.four.interim_strings.term)
-      assert.equal(surface.road, standing.four.interim_strings.road)
-      assert.equal(surface.screen, section.stage.center.screen)
-      assert.equal(surface.registration, section.stage.registration)
-      assert.equal(zeroI.receiver, null)
-      assert.equal(surface.receipt, undefined)
-      const selectedSurface = zeroI.charts[reread].purchasing_surface
-      assert.equal(selectedSurface.corners.length, 4)
-      for (let index = 0; index < 4; index++) {
-        const actual = selectedSurface.corners[index]
-        const expected = section.stage.center.corners[index]
-        assert.ok(Math.hypot(...actual.map((coordinate, axis) => coordinate - expected[axis])) < 1e-9)
-      }
-      assert.ok(selectedSurface.inverse_residual < 1e-9)
       assert.equal(zeroI.charts[reread].near.length,4)
       assert.equal(zeroI.charts[reread].far.length,4)
       assert.ok(zeroI.aperture_separation > 0)
@@ -881,9 +974,7 @@ try {
       assert.deepEqual(standing.four.interim_strings.interim_interim_tail, standing.prospective.interim_interim_tail)
       through.push({chart: reread, phase: standing.four.phase, orderedCenterResidual: standing.four.ordered_center_residual,
         orderedCenterMatches: standing.four.ordered_center_matches, fiveHeld: standing.ordinary_five === null,
-        purchasingSurface: {phase:surface.phase, sameLocalFrame:true, sameRetainedScreen:true,
-          signedBearing:selectedSurface.bearing, inverse:selectedSurface.inverse_residual,
-          finiteComparison:selectedSurface.segment_comparison.phase}})
+        purchasingSurface:checkPurchasingSurface(section.stage, reread)})
     }
 
     await pupil.open()
