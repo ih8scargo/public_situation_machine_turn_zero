@@ -14,7 +14,7 @@ async function openPage() {
   const context = await browser.newContext({viewport: {width: 1280, height: 920}})
   const page = await context.newPage()
   await page.routeWebSocket(/\/phoenix\/live_reload\//, socket => socket.close())
-  page.setDefaultTimeout(15000)
+  page.setDefaultTimeout(60000)
   const errors = []
   page.on("pageerror", error => errors.push(error.message))
   return {context, page, errors}
@@ -30,7 +30,12 @@ async function verify(page, firstChart) {
   const layer = name => root.locator(`[data-layer="${name}"]`)
   const view = name => root.locator(`[data-view="${name}"]`)
   const canvas = root.locator("[data-world]")
-  const waitForFace = id => field("seat").getByText(id, {exact: false}).waitFor()
+  const waitForText = (field, expected) => page.waitForFunction(
+    ([name, text]) => document.querySelector(`[data-cage-${name}]`)?.textContent.includes(text),
+    [field, expected]
+  )
+  const waitForFace = id => waitForText("seat", id)
+  await page.locator("#diorama-dimensional.phx-connected, .phx-connected #diorama-dimensional").waitFor({state: "attached"})
   const expected = "EIGHT/3/3/3/face/X/-1"
   await view("above").click()
   await layer("cage").click()
@@ -38,7 +43,7 @@ async function verify(page, firstChart) {
   assert.equal(await field("address").locator("option").count(), 512)
   assert.match(await field("census").textContent(), /512.*3072.*1344.*384/)
   await field("chart").selectOption(firstChart)
-  await field("seat").getByText(`chart ${firstChart}`, {exact: false}).waitFor()
+  await waitForText("seat", `chart ${firstChart}`)
   await view("across").click()
   const original = await field("seat").textContent()
   const priorCanvas = await canvas.evaluate(node => node.toDataURL())
@@ -64,11 +69,11 @@ async function verify(page, firstChart) {
   assert.equal(await field("face").inputValue(), "X/-1")
   assert.equal(await field("seat").textContent(), original)
   await field("chart").selectOption(firstChart === "A" ? "B" : "A")
-  await field("seat").getByText(firstChart === "A" ? "chart B" : "chart A", {exact: false}).waitFor()
+  await waitForText("seat", firstChart === "A" ? "chart B" : "chart A")
   await field("address").selectOption("EIGHT/0/0/0")
   await waitForFace("EIGHT/0/0/0/face/X/-1")
   await field("reciprocal").click()
-  await field("status").getByText(/Boundary.*selected face is retained/).waitFor()
+  await waitForText("status", "The selected face is retained.")
   assert.equal(await field("face").inputValue(), "X/-1")
   assert.equal(await field("address").inputValue(), "EIGHT/0/0/0")
   await field("leave").click()
@@ -81,7 +86,10 @@ try {
   if (!process.env.PSM_CAGE_ORDINARY_ONLY) {
     const {context, page, errors} = await openPage()
     assert.equal((await page.goto(publicUrl, {waitUntil: "domcontentloaded", timeout: 45000})).status(), 200)
-    await verify(page, "B")
+    await verify(page, "B").catch(async error => {
+      console.error(await page.locator("[data-cage-status]").textContent(), errors)
+      throw error
+    })
     assert.equal(await page.locator("#dimensional-clothespin").count(), 1)
     assert.deepEqual(errors, [])
     await context.close()

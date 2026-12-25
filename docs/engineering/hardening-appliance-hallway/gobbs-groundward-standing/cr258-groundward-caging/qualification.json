@@ -1,0 +1,32 @@
+{
+  "round": "CR-258",
+  "entry": "facdc65ef368ab430f0d2afb4c2a5fdd80a3e9c1",
+  "candidate": "1df410ad824e0347c47b0b97794d37fc75154579",
+  "local": {
+    "native_exunit": "passed",
+    "addresses": 512,
+    "directed_faces": 3072,
+    "paired_interfaces": 1344,
+    "boundary_faces": 384,
+    "javascript_passed": 346,
+    "invariants_local": "passed",
+    "interactive_platings": 7,
+    "printable_platings": 7
+  },
+  "workshop": {
+    "route": "/workshop/diorama-at-rest?regard=dimension",
+    "result": "passed",
+    "account": "Cloud development listener. Both charts, reciprocal face, boundary, Groundward source and exact rendered camera Return. The public PRETEND panel remains present."
+  },
+  "ordinary": {
+    "result": "passed",
+    "account": "Exact executable served by the isolated ordinary NINTH fixture. Both synthetic Holding starts exercised both charts, exact directed face, reciprocal and boundary, same-face Groundward source, exact rendered camera and NINTH Return, and foreign-source refusal. The private NINTH has no Clothespin mount.",
+    "route": "/machine/at-rest",
+    "cases": [
+      {"start": "A", "result": "passed"},
+      {"start": "B", "result": "passed"}
+    ]
+  },
+  "independent": "due",
+  "held": "J1–J7 and the per-face appointments, same-Thing Groundward custody links, loaded or fitted enclosure and Cup, actual device evidence, acquisition, Human furnishing and release."
+}
