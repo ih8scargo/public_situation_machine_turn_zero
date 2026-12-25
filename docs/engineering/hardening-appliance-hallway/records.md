@@ -1375,3 +1375,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-238 continuing · EARLINE FROM HERE, FROM HERE · Tail B.** [Actual XXV packet Evaluationing](earline-tail-cr238-xxv-evaluation.md).
 
 - **CR-239 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving](earline-tail-cr239-receiving.md) · [Signed FOUR/WEDGE, Glass and Table Worked Return](earline-tail-cr239-worked.md) · [Exact evidence](earline-tail-cr239-evidence.json).
+
+- EARLINE FROM HERE · Head A at S · [CR-239 Glass/Table, signed FOUR and source relevance](earline-head-cr239-return.md).
