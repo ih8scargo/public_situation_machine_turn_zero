@@ -1471,3 +1471,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-242
 
 - [Receiving](bill-xxii-janusite-atlas/cr242-xxv/receiving.md) · [B-first Clippering, SEAM and affine](bill-xxii-janusite-atlas/cr242-xxv/source-return.md) · [Reference and guard evidence](bill-xxii-janusite-atlas/cr242-xxv/reference-evidence.json).
+
+### Bill Green XXV · CR-243
+
+- [Receiving](bill-xxii-janusite-atlas/cr243-xxv/receiving.md).
