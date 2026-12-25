@@ -1,0 +1,31 @@
+{
+  "entry": {
+    "commit": "9f267298df79809dc8b433cf2b21ddf870d8bd05",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr256-clothespin-pretend.json"
+  },
+  "candidate": "f8efca688a4dc0b2efcd18d7d6fffaeee6b27fc3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Both Workshop Diorama modes present a local PRETEND Toy Box trial. No authenticated material read or operation is furnished by this trial."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "passed",
+      "account": "Recovered patch reviewed and formatted. Focused ExUnit, JavaScript suite, scoped native Invariants and prior source controls passed. Both existing Workshop Diorama routes passed phone-width Chromium with synthetic frames, including manual operation, off-ring guard, tracking loss, reacquisition and track cleanup. The witness is local Workshop PRETEND.",
+      "evidence": {
+        "commit": "8710ecf366c8a78bbf3d975eb7b35095623ba5b0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr256-clothespin-pretend/qualification.json"
+      }
+    },
+    {
+      "kind": "workshop-connected",
+      "result": "unexecuted",
+      "account": "The declared machine entrance has no camera trial. The two Workshop browser routes were checked separately."
+    }
+  ]
+}
