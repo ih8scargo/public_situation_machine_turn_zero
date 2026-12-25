@@ -1522,6 +1522,8 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-265
 
+- [B-first changed replay on Gobbs’s CR-265 seal](bill-xxii-janusite-atlas/cr265-xxv/changed-replay.md). Both authenticated chart orders and exact Return passed, with the focused native source-occurrence check filed separately in scope.
+
 - [Successor Receiving Return TOWARD HERE](bill-xxii-janusite-atlas/cr265-xxv/successor-receiving.md). Recovers the exact handoff and distinguishes the entering XXV evidence from Gobbs's changed seal and the pending replay.
 
 - [Receiving Return](bill-xxii-janusite-atlas/cr265-xxv/receiving.md) · [B-first Line, Needle and recipient Closure](bill-xxii-janusite-atlas/cr265-xxv/source-return.md).
