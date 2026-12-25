@@ -42,7 +42,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
       receipt: "existing",
       grant: "approved",
       extent: [1, 2],
-      recipient: %{term: "local", screen: "own"},
+      chart: "A",
+      recipient: %{
+        holding: "recipient",
+        term: "local",
+        screen: "own",
+        turn: 0,
+        registration: "occurrence"
+      },
+      material_contract: %{status: "held"},
       seat: %{native: [3, 1, -3], occasion: 2},
       material_point: nil,
       ordered_vertices: nil,
@@ -56,6 +64,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
 
     observationing = %{
       receipt: "existing",
+      chart: "A",
+      receiver: "own",
+      registration: "occurrence",
+      pointing_origin: %{center: [3, 0, -3]},
       surface: %{center: center, corners: corners, source: "ordinary Harbor", inverse: 0.0},
       targets: [%{id: "center", point: center}]
     }
@@ -63,6 +75,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
     five = %{
       receipt: "existing",
       chart: "A",
+      screen: "own",
+      receiving_turn: 0,
+      source: %{reference: "approved", extent: [1, 2]},
+      retained_four: %{point: center, corners: corners},
       purchase_section: %{
         observationing_five: observationing,
         zero_i: %{purchasing_surface: %{five_mounting: attachment}}
@@ -81,6 +97,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDioramaTest 
       assert read[chart].purchasing.provenance.term == "local"
       assert read[chart].purchasing.material_point == nil
       assert read[chart].purchasing.support == nil
+      assert read[chart].purchasing.material_contract.status == "held"
+      [address] = read[chart].purchasing.targets
+      assert address.crossing.toward == CardRelationings.point(center, chart)
+      assert is_binary(address.crossing.forward.status)
+      assert is_binary(address.crossing.reciprocal.status)
       assert read[chart].acquired == nil
     end
 

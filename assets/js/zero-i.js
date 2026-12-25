@@ -80,6 +80,8 @@ export function renderZeroI(root, read, chart, observationingFive) {
       source.five_mounting?.seat ? "Authenticated Seat occurrence " + source.five_mounting.seat.occasion +
         " · " + point(source.five_mounting.seat.signed) +
         " · Seat to Observationing CENTER " + point(source.five_mounting.seat.to_observationing_center) : null,
+      source.five_mounting?.material_contract ?
+        "Same B58 material evidence · " + source.five_mounting.material_contract.requirements.map(item => item.evidence).join(" / ") : null,
       "Own HERE " + point(surface.here) + " · CENTER " + point(surface.center),
       "Ordered corners " + surface.corners.map(point).join(" → "),
       "FROM " + surface.from_edge.map(point).join(" → ") + " · TOWARD " + surface.toward_edge.map(point).join(" → "),

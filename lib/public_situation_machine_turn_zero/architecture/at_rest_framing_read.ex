@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
     OperativeStringing,
     OrdinaryFraming,
     ProjectioningManifold,
+    AtRestFoldSupport,
     SameMaterialSource,
     TheatreStanding,
     TraversalingPurchase
@@ -107,6 +108,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
           opposed: conditional_chord(-1)
         },
         reverse_extent: 0.20,
+        support_handover: AtRestFoldSupport.read(),
         refusal:
           "First missing operand · the same-occurrence particular FIVE point and mounted OUT basis. UP registration and occupied sweep follow.",
         pinching:

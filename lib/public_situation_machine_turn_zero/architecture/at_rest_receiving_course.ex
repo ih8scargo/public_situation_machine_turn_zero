@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCenterThrough,
+    AtRestFiveAttachment,
     AtRestEmbodiedCob,
     AtRestFootings,
     AtRestNeedlePurchases,
@@ -279,6 +280,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       |> Map.take([:chart, :registration, :receiver, :term, :turn, :pathway, :surface])
       |> Map.merge(%{
         receipt: receipt,
+        pointing_origin: Map.take(clip.grounded, [:source, :center]),
         targets: AtRestCenterThrough.five_targets(surface),
         particular_point: nil
       })
@@ -295,67 +297,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
             grant: record["grant"],
             receipt: record["id"],
             extent: record["extent"],
-            five_mounting: five_attachment(surface, record, stage, cards)
+            five_mounting:
+              AtRestFiveAttachment.read(surface, record, stage, cards, @five_mount_missing)
           })
     }
   end
 
   defp selected_surface(reading, _, _, _), do: reading
-
-  defp five_attachment(surface, record, stage, cards) do
-    seat =
-      with %{
-             "seatOccasion" => occasion,
-             "confirmation" => confirmation,
-             "seat" => [_, _, _] = native
-           } <-
-             FirstXtLineage.issuing_origin(cards, surface.holding) do
-        signed = CardRelationings.point(native, stage.chart)
-
-        %{
-          source: "FirstXtLineage.issuing_origin/2",
-          occasion: occasion,
-          confirmation: confirmation,
-          native: native,
-          signed: signed,
-          to_observationing_center: sub(stage.center.point, signed)
-        }
-      else
-        _ -> nil
-      end
-
-    %{
-      phase: if(seat, do: "Seat authenticated · material held", else: "unavailable"),
-      first_missing:
-        if(seat,
-          do: @five_mount_missing,
-          else: "Authenticated inaugural Seat event for this Holding."
-        ),
-      receipt: record["id"],
-      grant: record["grant"],
-      extent: record["extent"],
-      recipient:
-        Map.take(surface, [
-          :holding,
-          :file,
-          :file_revision,
-          :saved_revision,
-          :course,
-          :frame,
-          :term,
-          :turn,
-          :road,
-          :screen,
-          :registration
-        ]),
-      chart: stage.chart,
-      seat: seat,
-      material_point: nil,
-      ordered_vertices: nil,
-      seat_transform: nil,
-      support: nil
-    }
-  end
 
   @doc "Read a registered 3D datum in the already revalidated Harbor stage."
   def signed_reference(%{chart: chart, center: center, receiving_here: here, path: path}, target) do

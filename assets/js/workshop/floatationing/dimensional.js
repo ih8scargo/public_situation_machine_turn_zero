@@ -593,7 +593,7 @@ function mountQuadrangling(data, local, get, on) {
     corner.add(new Option(`${row.address} · ${row.source} · corner ${row.corner}`, row.address))
   }
 
-  function draw(geometry, conjoint, purchasing, opticalPoint) {
+  function draw(geometry, conjoint, purchasing, opticalAddress) {
     if (!ctx) return
     const [origin, right, , upper] = geometry.flat
     const u = scale(subtract(right, origin), 0.25)
@@ -606,7 +606,8 @@ function mountQuadrangling(data, local, get, on) {
     const joined = view.value === "conjoint"
     const domain = joined
       ? [...geometry.circuit, ...geometry.two_cube, ...conjoint.crossing.corners,
-        ...(purchasing ? [...purchasing.corners, ...(purchasing.seat ? [purchasing.seat] : [])] : [])]
+        ...(purchasing ? [...purchasing.corners, ...(purchasing.seat ? [purchasing.seat] : [])] : []),
+        ...(opticalAddress ? [opticalAddress.crossing.from] : [])]
       : []
     const points = domain.map(oblique)
     const bounds = axis => [Math.min(...points.map(p => p[axis])), Math.max(...points.map(p => p[axis]))]
@@ -649,7 +650,12 @@ function mountQuadrangling(data, local, get, on) {
       line([...crossing, crossing[0]], "#465769", 2)
       if (purchasing) {
         line([...purchasing.corners, purchasing.corners[0]], "#236b85", 2)
-        for (const [mark, color] of [[purchasing.center, "#236b85"], [purchasing.seat, "#574782"], [opticalPoint, "#b84c29"]]) {
+        if (opticalAddress) {
+          ctx.setLineDash([4, 3])
+          line([opticalAddress.crossing.from, opticalAddress.point], "#b84c29", 2)
+          ctx.setLineDash([])
+        }
+        for (const [mark, color] of [[purchasing.center, "#236b85"], [purchasing.seat, "#574782"], [opticalAddress?.point, "#b84c29"]]) {
           if (!mark) continue
           ctx.beginPath()
           ctx.fillStyle = color
@@ -693,7 +699,8 @@ function mountQuadrangling(data, local, get, on) {
       conjoint.folding.office + " · " + conjoint.folding.source + " · mounted support HELD",
       "FOUR OVER ACROSS THREE · THREE OVER ACROSS FOUR",
       conjoint.transverse.offices.join(" / "),
-      "135° real Return relation · 45° PRETENDING · actual U13 mount and Return HELD",
+      "Middle U · 135° + 45° = 180° · issuing FROM and returning TOWARD Sacral PITTONING through Sail Cloth",
+      "45° PRETENDING · actual U13 mount and finite Return HELD",
       ...conjoint.transverse.phases,
       "Retained cage comparison · " + conjoint.retained_cage.source + " · leading (" +
         point(conjoint.retained_cage.leading) + ") · trailing (" + point(conjoint.retained_cage.trailing) + ")",
@@ -701,6 +708,10 @@ function mountQuadrangling(data, local, get, on) {
       ...visibleOwner.halves.map(line => line.office + " · HELD · " + line.first_missing),
       receiving && scoped?.acquired && scoped.acquired.source + " · " + scoped.acquired.disposition +
         " · endpoints " + scoped.acquired.endpoints.map(point).join(" → "),
+      receiving && scoped?.acquired?.retained_toes &&
+        scoped.acquired.retained_toes.source + " · " +
+        scoped.acquired.retained_toes.ordered.map(toe => toe.office + " (" + point(toe.reference) + ")").join(" / ") +
+        " · supported Stitchings HELD",
       purchasing ? "Existing receiving B58 · " + purchasing.receipt + " · Screen " + purchasing.provenance.screen
         : receiving ? "Receiving B58 unavailable here. Recover the existing receipt in the ordinary Harbor."
           : "Reciprocal owner · open from that owner's own authenticated Harbor and existing B58.",
@@ -708,7 +719,14 @@ function mountQuadrangling(data, local, get, on) {
         point(purchasing.center) + ") · inverse " + purchasing.inverse.toExponential(2),
       purchasing?.seat && "Authenticated Seat occurrence " + purchasing.seat_occasion + " · (" + point(purchasing.seat) + ")",
       selectedTarget && "Observationing address " + selectedTarget.id + " · (" + point(selectedTarget.point) + ")",
+      selectedTarget && "Optical COB Pointing · Crossing " + measure(selectedTarget.crossing.forward) +
+        " · reciprocal " + measure(selectedTarget.crossing.reciprocal),
       purchasing && "Material appointment HELD · " + purchasing.first_missing,
+      purchasing && "Same B58 requires " + purchasing.material_contract.requirements.map(item => item.evidence).join(" / "),
+      "E · " + conjoint.e.source + " · native span (" + point(conjoint.e.span[0]) + ") → (" +
+        point(conjoint.e.span[1]) + ") · same-E pivot and Common E receiver HELD",
+      "FOLD · .10 OUT then .10 UP · reverse UP then OUT · loaded handover HELD",
+      "Detached handover · .45 OUT ends / .55 UP starts · gap " + format(conjoint.fold_support.adverse.gap),
       "Purchasing correspondence through Crossing · HELD · both actual material points and the qualified receiver required"
     ].filter(Boolean).join("\n")
     const half = h => `${h.office} · (${point(h.from)}) → (${point(h.toward)})`
@@ -728,7 +746,7 @@ function mountQuadrangling(data, local, get, on) {
     ]
     output.textContent = lines.filter(Boolean).join("\n")
     back.disabled = !prior
-    draw(geometry, conjoint, purchasing, selectedTarget?.point)
+    draw(geometry, conjoint, purchasing, selectedTarget)
   }
 
   const elect = () => {
