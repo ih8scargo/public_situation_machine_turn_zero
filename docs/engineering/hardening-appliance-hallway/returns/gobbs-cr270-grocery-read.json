@@ -1,0 +1,31 @@
+{
+  "entry": {
+    "commit": "e1c1fce6f26dc23998b2c47a3c33e936f2e1cc23",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr270-grocery-read.json"
+  },
+  "candidate": "f653318dac996460b695ebf550ec49c9637014f5",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing own Gallery Line affords a read-only deterministic PRETEND quantity comparison with source trace and no state changes."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Four focused native tests, 346 JavaScript checks and local Invariants passed.",
+      "evidence": {
+        "commit": "b1ff220837d2c27e1e4b25bbc72da4a19d6975e0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr270-grocery-read/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "Fresh signed two-owner browser replay and independent qualification remain due."
+    }
+  ]
+}
