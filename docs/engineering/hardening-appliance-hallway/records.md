@@ -1494,4 +1494,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - **CR-264 · EARLINE FROM HERE · Head A.** [Separate directed XXVI H24 Evaluationing](earline-head-cr264-xxvi-evaluation.md).
 
-- **CR-265 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr265-receiving.md).
+- **CR-265 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr265-receiving.md) · [Entering Worked Return](earline-tail-cr265-worked.md) · [Separate CR-264 XXV H24 Evaluationing](earline-tail-cr265-cr264-xxv-evaluation.md).
