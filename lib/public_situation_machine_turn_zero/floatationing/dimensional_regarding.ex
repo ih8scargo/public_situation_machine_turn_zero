@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
 
   alias PublicSituationMachineTurnZero.Floatationing.{
     CageRegarding,
+    GlassIncidence,
     SurveyRegarding,
     ThroughingSection
   }
@@ -95,6 +96,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
       digest: world.digest,
       caging: CageRegarding.reference(world),
       survey: SurveyRegarding.read(world),
+      glass_incidence: GlassIncidence.read(),
       quadrangling: quadrangling(footings),
       throughing: ThroughingSection.read(world, table, pivot),
       stock: stock,

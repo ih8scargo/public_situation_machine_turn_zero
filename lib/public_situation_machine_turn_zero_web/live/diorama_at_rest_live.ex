@@ -186,6 +186,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               <button type="button" data-layer="wall" aria-pressed="false">Wall stock</button>
               <button type="button" data-layer="footings" aria-pressed="false">Footing trials</button>
               <button type="button" data-layer="throughing" aria-pressed="false">Paired Throughing section</button>
+              <button type="button" data-layer="glass" aria-pressed="false">Glass incidence and reciprocal Furnishing</button>
               <button type="button" data-layer="survey" aria-pressed="false">Eight surveyed ROOMING bearings</button>
               <button type="button" data-layer="cage" aria-pressed="false">EIGHT · Cage Regard</button>
             </div>
@@ -227,7 +228,43 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                   {row["office"]} · {row["source"]}
                 </li>
               </ul>
+              <div :if={@ninth} data-cage-appointment>
+                <button type="button" data-cage-appointment-preview>Regard candidate appointment</button>
+                <section data-cage-appointment-panel hidden aria-label="Directed face appointment">
+                  <p data-cage-appointment-status role="status"></p>
+                  <p data-cage-appointment-source></p>
+                  <button type="button" data-cage-appointment-open disabled>Elect read of appointed issued File</button>
+                  <button type="button" data-cage-appointment-decline>Decline · return to face</button>
+                  <div data-cage-appointment-file hidden>
+                    <p data-cage-appointment-file-read></p>
+                    <button type="button" data-cage-appointment-return>Return from issued File</button>
+                  </div>
+                </section>
+              </div>
               <button type="button" data-cage-return>Return to selected face</button>
+            </details>
+          </section>
+          <section data-glass-panel hidden>
+            <h2>Finite Glass incidence</h2>
+            <div class="dimensional-fields">
+              <label>Signed chart
+              <select data-glass-chart><option>A</option><option>B</option></select></label>
+            </div>
+            <div class="diorama-controls">
+              <button type="button" data-glass-trial aria-pressed="false">Elect aimed I comparison</button>
+              <button type="button" data-glass-reverse aria-pressed="false">Reciprocal Regard</button>
+              <button type="button" data-glass-leave>Return to prior Regard</button>
+            </div>
+            <p data-glass-reading role="status"></p>
+            <details>
+              <summary>Signed Glass source and THROUGH-ALONG</summary>
+              <p data-glass-evidence></p>
+              <ol data-glass-cells></ol>
+            </details>
+            <details :if={@ninth} data-furnishing>
+              <summary>Reciprocal Furnishing and FOUR Squares</summary>
+              <button type="button" data-furnishing-read>Regard current authorized Furnishing</button>
+              <dl data-furnishing-reading aria-live="polite"></dl>
             </details>
           </section>
           <section data-survey-panel hidden aria-label="Surveyed bearings and THROUGH-ALONG">

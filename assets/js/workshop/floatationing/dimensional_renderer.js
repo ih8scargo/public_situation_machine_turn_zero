@@ -43,7 +43,7 @@ export function dimensionalRenderer(canvas) {
       canvas.width = Math.round(width * density)
       canvas.height = Math.round(height * density)
       ctx.setTransform(density, 0, 0, density, 0, 0)
-      const {layer, section, reference, marker, framing, eighth, eighthSection, zeroI, cage, survey} = state.dimension
+      const {layer, section, reference, marker, framing, eighth, eighthSection, zeroI, cage, survey, glass} = state.dimension
       const project = point => projection(point, camera, width, height)
       const trace = (points, color, fill = false) => {
         if (points.length < 2 || points.some(point => point.depth <= 0)) return
@@ -85,7 +85,20 @@ export function dimensionalRenderer(canvas) {
       })
       for (const face of drawn.sort((a, b) => b.depth - a.depth)) trace(face.points, face.fill, true)
       let cageVisibility, surveyOptical
-      if (survey) {
+      if (glass) {
+        const {reading, trial, reverse} = glass
+        const directed = points => reverse ? points.toReversed() : points
+        line(outline(reading.outline), "#82b3bd")
+        line(directed([reading.projectioning.origin, reading.projectioning.cut.point, reading.stop.point]), "#ffc781")
+        if (trial) line(directed([reading.aimed_i.origin, reading.aimed_i.cut.point]), "#a7d5bd")
+        const p = project(reading.projectioning.cut.point)
+        if (p.depth > near) {
+          ctx.fillStyle = "#f9daa4"
+          ctx.beginPath()
+          ctx.arc(p.x, p.y, 4, 0, 2 * Math.PI)
+          ctx.fill()
+        }
+      } else if (survey) {
         const {row, native, course, selected} = survey
         line(outline(row.outline), "#82b3bd")
         const optical = (from, toward) => {

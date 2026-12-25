@@ -108,6 +108,108 @@ export function mountDimensional(host, request) {
   }
   on(get("survey-from-cage"), "click", event => enterSurvey(event.currentTarget, true))
 
+  const glass = data.glass_incidence
+  const glassChart = get("glass-chart")
+  let beforeGlass = null
+  let glassTrial = false, glassReverse = false, furnishingRequest = 0
+  const glassField = name => get("glass-" + name)
+
+  function enterGlass(focus) {
+    if (layer !== "glass") {
+      beforeGlass = {layer, view, focus}
+      layer = "glass"
+      view = "overview"
+      paint()
+    }
+    glassChart.focus()
+  }
+
+  on(glassField("leave"), "click", () => {
+    const prior = beforeGlass
+    furnishingRequest++
+    beforeGlass = null
+    if (!prior) return
+    layer = prior.layer
+    view = prior.view
+    paint()
+    prior.focus.focus()
+  })
+  on(glassField("trial"), "click", () => { glassTrial = !glassTrial; paint() })
+  on(glassField("reverse"), "click", () => { glassReverse = !glassReverse; paint() })
+  on(glassChart, "change", () => {
+    furnishingRequest++
+    get("furnishing-reading")?.replaceChildren()
+    paint()
+  })
+
+  const readFurnishing = get("furnishing-read")
+  if (readFurnishing) on(readFurnishing, "click", () => {
+    const id = ++furnishingRequest
+    const output = get("furnishing-reading")
+    output.textContent = "Reading current authorized Furnishing…"
+    request({...data.access, action: "furnishing-regard", revision: data.digest, chart: glassChart.value},
+      ({cage: reading} = {}) => {
+        if (id !== furnishingRequest || layer !== "glass") return
+        if (reading?.status !== "ok") {
+          output.textContent = "Recover the current authorized NINTH."
+          return
+        }
+        const {here, staged} = reading
+        const corners = square => square?.corners?.map(point).join(" → ") ?? "Held"
+        const file = source => source?.status === "registered" ? source.revision : "Held"
+        const rows = [
+          ["Own Groundward HERE", corners(here) + " · TURN " + (reading.turn ?? "held")],
+          ["ONE · supplier’s HERE", corners(staged?.supplied_here)],
+          ["A’s TOWARD File", file(staged?.toward_file)],
+          ["B’s independent Groundward HERE", corners(staged?.receiving_here)],
+          ["B’s saved TWO", file(staged?.saved_two)],
+          ["TWO · WEDGE OVER ACROSS", "Held · supplier’s projected HERE requires its appointed transverse Bearing."],
+          ["THREE · prospective THERE", staged ? corners({corners: staged.there.ordered_receiver}) : "Held · authorized CENTER stage required."],
+          ["FOUR · COB Placementing", "Held · finite placement region and support required."],
+          ["Signed Return", staged ? point(staged.there.return_displacement) + " · " + staged.phase
+            : "Held · two independent current source frames and authorized Crossing required."]
+        ]
+        output.replaceChildren(...rows.flatMap(([label, value]) => {
+          const term = document.createElement("dt"), detail = document.createElement("dd")
+          term.textContent = label
+          detail.textContent = value
+          return [term, detail]
+        }))
+      })
+  })
+
+  const glassCells = glassField("cells")
+  function showGlass(active) {
+    glassField("panel").hidden = !active
+    if (!active) return
+    const side = glass.charts[glassChart.value]
+    glassField("trial").setAttribute("aria-pressed", String(glassTrial))
+    glassField("reverse").setAttribute("aria-pressed", String(glassReverse))
+    glassField("reading").textContent =
+      glass.face + " · chart " + glassChart.value + " · " + glass.source +
+      " · G (" + point(side.return) + ") · " +
+      (glassTrial ? "New aimed I reaches the same finite comparison point · PRETEND."
+        : "Aimed I awaiting election.") + " Opaque Monitor stops the retained Light · no receiving patch."
+    const reading = arm => point(glassReverse ? arm.reverse : arm.direction)
+    glassField("evidence").textContent =
+      "Ordered Glass corners " + side.face.map(point).join(" → ") + " · signed basis " +
+      side.basis.map(point).join(" / ") + " · Projectioning origin " + point(side.projectioning.origin) +
+      " · direction " + reading(side.projectioning) + " · t " + format(glass.projectioning.cut.parameter) +
+      " · UV (" + point(glass.projectioning.cut.uv) + ") · " + format(glass.projectioning.extent) +
+      " EX-TENTS · stop " + glass.stop.id + " at t " + format(glass.stop.t) +
+      (glassTrial ? " · New I origin " + point(side.aimed_i.origin) + " · direction " + reading(side.aimed_i) +
+       " · t " + format(glass.aimed_i.cut.parameter) + " · " + format(glass.aimed_i.extent) +
+       " EX-TENTS · parallel control misses · shared point residual " + format(glass.trial_residual) : "")
+    const rows = glassReverse ? glass.cells.toReversed() : glass.cells
+    glassCells.replaceChildren(...rows.map(row => {
+      const item = document.createElement("li")
+      item.textContent = row.cell + " · " + format(glassReverse ? Math.min(row.toward, glass.stop.t) : row.from) +
+        " → " + format(glassReverse ? row.from : Math.min(row.toward, glass.stop.t)) +
+        (row.toward >= glass.stop.t ? " · opaque Monitor stop" : "")
+      return item
+    }))
+  }
+
   for (const node of [inputs.from, inputs.toward]) {
     for (const datum of data.datums) node.add(new Option(datum.label, datum.id))
   }
@@ -137,6 +239,7 @@ export function mountDimensional(host, request) {
     wall: {title:"RE-STEPPING Wall stock", note:"Local recovery frame · FOUR Wall stock 1.6 × 2.0 × .10 EX-TENTS. Wall → PITON → FIVE Purchase Surface → FIVE Regarding Stand → SIX return reference remains a held sequence."},
     throughing: {title:"Paired Throughing section", note:"Detached material inlet and finite optical diagonal are separate readings. The pivot obstruction stays visible. No mounted receiver or lawful material extent is established."},
     footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."},
+    glass: {title:"Glass incidence", note:"Retained Projectioning and an elected I comparison share the finite Glass reference. The mounted common incidence remains held."},
     survey: {title:"Surveyed ROOMING Regard", note:"The surveyed Eye, finite Door and illuminated native course share the existing Diorama. Virtual Regard retains the fixed Seat and acquires zero TURN."},
     cage: {title:"EIGHT · Native Cage Regard", note:"Native enclosure and fixed Post. The highlighted face is a geometric reference. Regard and Return preserve the source and acquire no TURN."},
     framing: {title:"Owner-local RE-STEPPING Framing", note:"The selected native frame stands at its filed position, with fixed Seat, HERE and Table."},
@@ -154,7 +257,7 @@ export function mountDimensional(host, request) {
     const offsets = {overview: [5, 4, 8], above: [0, 8, 0], across: [4, 1, 4], section: [6, 3, 4], under: [4, -3.5, 5]}
     const bounds = data.caging.enclosure.bounds
     const enclosureCenter = scale(add(...bounds), .5)
-    const centers = {survey: enclosureCenter, cage: cage.reading?.face.origin ?? enclosureCenter, table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
+    const centers = {glass: glass.projectioning.cut.point, survey: enclosureCenter, cage: cage.reading?.face.origin ?? enclosureCenter, table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
       wall: data.wall.origin, footings: data.footings[0].entrance,
       throughing: optical ? data.aperture.monitor.center : tableCenter,
       framing: sceneFrame?.frame.A.origin, eighth: eighth?.frame.origin, "zero-i":data.aperture.monitor.center}
@@ -194,6 +297,7 @@ export function mountDimensional(host, request) {
       marker = path?.[1] ?? through.point.native
     }
     const detail = {layer, section, reference: path, marker}
+    if (layer === "glass") detail.glass = {reading: glass, trial: glassTrial, reverse: glassReverse}
     if (surveyFrame) detail.survey = surveyFrame
     if (layer === "cage") detail.cage = cage.reading
     if (layer === "framing") {
@@ -222,6 +326,8 @@ export function mountDimensional(host, request) {
     cage.render(layer === "cage", drawing ? rendered?.cageVisibility : "")
     get("survey-from-cage").disabled = cage.ground
     survey.render(surveyFrame, drawing ? rendered?.surveyOptical : null)
+    showGlass(layer === "glass")
+    host.querySelector('button[data-layer="glass"]').disabled = cage.ground
     host.querySelector("#dimensional-view-title").textContent = groups[layer].title
     canvas.dataset.scene = layer
     canvas.dataset.framingTurn = layer === "framing" ? sceneFrame.turn : ""
@@ -355,6 +461,9 @@ export function mountDimensional(host, request) {
     }
     const next = button.dataset.layer
     if (next === "survey") return enterSurvey(button)
+    if (next === "glass") return enterGlass(button)
+    furnishingRequest++
+    beforeGlass = null
     if (layer === "cage" && next === "cage") return
     beforeSurvey = null
     beforeCage = next === "cage" ? {layer, view} : null

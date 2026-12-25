@@ -87,6 +87,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   embed_templates "at_rest_live*.html"
 
   alias PublicSituationMachineTurnZero.Floatationing.{
+    CageAppointment,
     CageRegarding,
     DimensionalRegarding,
     Diorama
@@ -1793,7 +1794,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
-  def handle_event("ninth-pivot-reference", %{"action" => "cage-regard"} = params, socket) do
+  def handle_event("ninth-pivot-reference", %{"action" => action} = params, socket)
+      when action in ["cage-regard", "cage-appointment", "furnishing-regard"] do
     socket = refresh_context(socket)
 
     reading =
@@ -1814,7 +1816,27 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            when is_binary(holding) <- socket.assigns,
            true <- params["scope"] == scope && params["generation"] == gen,
            true <- params["source"] == source && params["revision"] == digest do
-        CageRegarding.read(params, caging)
+        case action do
+          "cage-regard" ->
+            CageRegarding.read(params, caging)
+
+          "cage-appointment" ->
+            cage = CageRegarding.read(params, caging)
+            local = Map.take(socket.assigns, [:owner, :holding, :cards])
+
+            local =
+              Map.put(local, :expected, Enum.take(socket.assigns.context.receiver_revision, 3))
+
+            CageAppointment.preview(
+              cage,
+              params["election"],
+              local,
+              caging.summary["officeAppointments"]
+            )
+
+          "furnishing-regard" ->
+            furnishing_regard(socket, params["chart"])
+        end
       else
         _ -> %{status: :unavailable}
       end
@@ -3925,6 +3947,47 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       _ -> socket
     end
   end
+
+  defp furnishing_regard(socket, chart) when chart in ["A", "B"] do
+    %{context: context, owner: owner, holding: holding} = socket.assigns
+    expected = Enum.take(context.receiver_revision, 3)
+    local = current_groundward_registration(socket)
+    here = AtRestPlaneRegister.local_groundward(local, chart)
+
+    scope =
+      {owner, holding, context.selected.source, context.scope, context.geometry_revision,
+       context.receiver_revision}
+
+    staged =
+      with {^scope, packet, %{chart: ^chart} = old, _} <- socket.assigns[:harbor_center],
+           {:ok, %{stage: ^old}} <-
+             Grounding.harbor_center_read(owner, holding, expected, packet),
+           %{supplying: supplying, receiving: receiving, there: there} <-
+             old[:groundward_registration] do
+        %{
+          supplied_here: supplying.grounded_here,
+          toward_file: get_in(supplying, [:files, :acquired]),
+          receiving_here: receiving.grounded_here,
+          saved_two: get_in(receiving, [:files, :prepared]),
+          there: there,
+          receiver: old.center,
+          phase: "authorized prepared CENTER · supported passage held"
+        }
+      else
+        _ -> nil
+      end
+
+    %{
+      status: :ok,
+      chart: chart,
+      here: here && here.grounded_here,
+      turn: local && local.turn,
+      term: local && local.term,
+      staged: staged
+    }
+  end
+
+  defp furnishing_regard(_, _), do: %{status: :unavailable}
 
   defp ninth_conjoint_sources(socket, source) do
     %{context: context, owner: owner, holding: holding, cards: cards} = socket.assigns

@@ -54,6 +54,72 @@ export function mountCageRegarding(data, get, on, request, camera) {
     })
   }
 
+  const appointment = get("cage-appointment")
+  let appointmentSequence = 0
+  function closeAppointment() {
+    appointmentSequence++
+    if (!appointment) return
+    get("cage-appointment-panel").hidden = true
+    get("cage-appointment-file").hidden = true
+    get("cage-appointment-file-read").textContent = ""
+  }
+
+  function readAppointment(election) {
+    if (ground === null || !reading) return
+    const id = ++appointmentSequence
+    const panel = get("cage-appointment-panel")
+    const file = get("cage-appointment-file")
+    const fileRead = get("cage-appointment-file-read")
+    const open = get("cage-appointment-open")
+    const result = get("cage-appointment-status")
+    panel.hidden = false
+    file.hidden = true
+    fileRead.textContent = ""
+    open.disabled = true
+    result.textContent = "Reading current signed appointment…"
+    request({...data.access, action: "cage-appointment", election, revision: data.digest,
+      census: summary.sourceDigest, address: reading.address, face: reading.face.id, chart: reading.chart,
+      direction: "selected"}, ({cage: reply} = {}) => {
+      if (id !== appointmentSequence || ground === null) return
+      const current = reply?.status
+      result.dataset.result = current ?? "unavailable"
+      result.textContent = {
+        available: "Explicit isolated appointment available. Your election opens the issued File read.",
+        open: "Appointed issued File · read-only · TURN ZERO.",
+        different_face: "This directed face is outside the particular Stitching candidate.",
+        unappointed: "Held · exact authorized office, seam or Stitching, and owner-local issued File appointment required.",
+        source_refused: "Held · current File, frame, locative ancestry or issued receipt no longer matches.",
+        unavailable: "The current authorized NINTH has changed."
+      }[current] ?? "The current authorized NINTH has changed."
+      get("cage-appointment-source").textContent = reply?.face
+        ? reply.face + " · " + reply.interface + " · chart " + reply.chart +
+          " · origin " + point(reply.origin) + " · ordered corners " + points(reply.corners) +
+          " · " + (reply.office ? reply.office.office + " · " + reply.office.source + " · " +
+            reply.stitch + " · " + reply.extent + " EX-TENT · " + reply.relation : reply.purpose)
+        : ""
+      open.disabled = current !== "available"
+      if (current === "open") {
+        fileRead.textContent = reply.rooming + " · issued lineage depth " + reply.issued_depth +
+          " · File " + reply.file.reference + " · revision " + reply.file.revision +
+          " · receipt " + reply.file.receipt + " · TURN " + reply.turn + " · acquired TERM held"
+        file.hidden = false
+        get("cage-appointment-return").focus()
+      } else if (election === "return") {
+        get("cage-appointment-decline").focus()
+      }
+    })
+  }
+
+  if (appointment) {
+    on(get("cage-appointment-preview"), "click", () => readAppointment("preview"))
+    on(get("cage-appointment-open"), "click", () => readAppointment("open"))
+    on(get("cage-appointment-return"), "click", () => readAppointment("return"))
+    on(get("cage-appointment-decline"), "click", () => {
+      closeAppointment()
+      get("cage-appointment-preview").focus()
+    })
+  }
+
   for (const control of [address, face, chart]) on(control, "change", () => select("selected"))
   on(reciprocal, "click", () => select("reciprocal"))
   on(groundward, "click", () => {
@@ -64,6 +130,7 @@ export function mountCageRegarding(data, get, on, request, camera) {
   })
   on(get("cage-return"), "click", () => {
     const priorView = ground
+    closeAppointment()
     ground = null
     camera.change(priorView)
     groundward.focus()
@@ -79,6 +146,7 @@ export function mountCageRegarding(data, get, on, request, camera) {
     render(active, visibility) {
       get("cage-panel").hidden = !active
       if (!active) {
+        if (ground !== null) closeAppointment()
         ground = null
         return
       }
