@@ -1527,3 +1527,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### Bill Green XXVI · CR-268 Horse Stanchion Square and Hailing
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr268-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr268-source/entry.json).
+
+[Worked Return and directed H24 packet](bill-xxii-janusite-atlas/cr268-aperture-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr268-source/return.json).
