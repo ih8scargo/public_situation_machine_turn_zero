@@ -1,0 +1,5 @@
+# Gobbs FROM HERE · CR-270 Receiving Return
+
+**AT REST YELLOW.** Received the [exact CR-270 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/353a0b9da9d7148730e3ad64b22e426a7237e456/docs/correspondencing/conjoint-cr270-food-and-grocery-furnishing-0-1-out-reading-menting-appointed-relationings-deterministic-cob-all-six-2026-12-25.md) from the Human. The [CR-269 corrective seal](../cr269-turn-zero-closure/interim.md) and earlier Gate, Hailing, Sounding and material HOLDS carry. Live governing AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad recovered. The Hallway entry and local Invariants preflight passed at e1c1fce6f26dc23998b2c47a3c33e936f2e1cc23 with 138 dependencies.
+
+The existing Gallery Line has authenticated own Holding, signed Frame and finite source binding. No eligible typed food relation resolver or live typed Line election was recovered. Begin with a bounded private synthetic OUT-Reading-Menting on that entry. Keep preparation instances, source revisions, ingredient identity, known quantities and operation scope inspectable.
