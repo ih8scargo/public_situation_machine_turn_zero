@@ -1407,3 +1407,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE, FROM HERE · Tail B · [CR-243 Receiving](earline-tail-cr243-receiving.md) · [reciprocal SLEEPERING POTIONING and exact B58 replay](earline-tail-cr243-worked.md).
 
 - EARLINE FROM HERE, FROM HERE · Tail B · [CR-243 exact XXV packet receipt and Evaluationing](earline-tail-cr243-xxv-evaluation.md).
+
+- EARLINE FROM HERE · Head A at S · [CR-244 forward Throughing, Head/Tail and Sleepering outreading](earline-head-cr244-return.md).
