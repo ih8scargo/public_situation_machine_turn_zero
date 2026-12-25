@@ -1533,3 +1533,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-269 · First Worked Return](gobbs-groundward-standing/cr269-turn-zero-closure/interim.md) · HOLDING IN STANDING, fixed TURN ZERO Seat and signed Tongue reference. Particular Gate and Tunnel swing held.
 
 [Gobbs CR-270 · Receiving Return](gobbs-groundward-standing/cr270-grocery-read/receiving.md) · Exact Human PRINT and scoped preflight.
+
+[Gobbs CR-270 · First Worked Return](gobbs-groundward-standing/cr270-grocery-read/interim.md) · Deterministic prepared quantity read through the current own Gallery Line. Live typed appointments and disclosure held.
