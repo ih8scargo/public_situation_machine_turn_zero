@@ -1542,3 +1542,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Entering Worked Return](bill-xxii-janusite-atlas/cr268-xxv/entering-worked.md) and [runnable reciprocal witness](bill-xxii-janusite-atlas/cr268-xxv/square.exs).
 - [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr268-xxv/tail-b-h24.md).
 - [Changed disposition readback](bill-xxii-janusite-atlas/cr268-xxv/changed-disposition.md).
+
+### Bill Green XXV · CR-269
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr269-xxv/receiving.md).
