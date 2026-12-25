@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-253 entering replay
+
+[CR-253 First Worked Return](inspectioning-er-mobs-cr253-first-worked-return.md) · AT REST YELLOW. Exact `2ba6b1af` local Invariants, native/JavaScript checks, native Glass controls and seven interactive/printable Platings passed. Both authenticated NINTH starts show prepared 0–I and .12 Near/Far with particular refusal unavailable. Full Harbor and B04 interrupted at browser/runtime boundaries. First missing for BOTH Purchasing Surfacings is the receipt-bound ordered finite FIVE face and mounting. Later sealed Gobbs delta still due.
+
 ## Incoming Human Appointmenting · CR-253
 
 [CR-253 Independent Receiving](inspectioning-er-mobs-cr253-receiving.md) · ZEROETH · AT REST YELLOW. Exact Human PRINT received. Entering changed executable `2ba6b1af` / seal `3a531cdd` recovered for independent connected replay. CR-210 continues under applicable Invariants and specific holds, per the Human-approved continuity correction.
