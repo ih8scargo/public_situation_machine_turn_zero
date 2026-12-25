@@ -60,6 +60,11 @@ try {
   await page.locator("#prior-regard").click();
   assert.equal(page.url(), bRegard);
   await page.getByRole("link", {name: /Aperture & furnishing TWIST/}).click();
+  await page.getByRole("link", {name: /Prepared FT\/TF angular relation/}).click();
+  await page.locator("#joint-detail").getByText(/common CENTER supplies no directed/).waitFor();
+  await includes("#joint-detail", /separately parallel/);
+  await page.getByRole("link", {name: /TF Electioning TOWARD and later LOCKING/}).click();
+  await includes("#joint-detail", /elected Door, ordered receiving YT/);
   await page.getByRole("link", {name: /One 180° furnishing TWIST/}).click();
   await page.locator("#joint-detail").getByText(/same 90° UPPOINTING axis/).waitFor();
   await includes("#joint-detail", /two Stanchions stay fixed/);
@@ -135,7 +140,7 @@ try {
   if (process.env.PSM_ATLAS_SCREENSHOT) await access(process.env.PSM_ATLAS_SCREENSHOT);
   console.log(JSON.stringify({plates: 7, staticPlates: 7, signedElevation: true, allFamilyManifold: true, framingStations: 5, readinessCells: 6, needleProfiles: true, sameScaleMatchedViews: true,
     exactReload: true, linkedReturn: true, priorAfterReload: true, keyboardFocus: true, nativeFocus: true, mobileWidth: 390, requests: network.length,
-    readOnly: true, sameApparatusAndAxis: true, pageErrors: errors.length}));
+    readOnly: true, sameApparatusAndAxis: true, preparedAngularPhases: true, pageErrors: errors.length}));
 } finally {
   await browser.close();
 }

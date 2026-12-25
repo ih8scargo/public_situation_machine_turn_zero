@@ -9,6 +9,7 @@
   const appointment = source("7e2c3430f04be2e80c3f2b7d09aa76bb1e416aea", "docs/correspondencing/conjoint-cr234-fourth-machine-atlas-navigable-platings-yellow-joints-three-point-thirteen-up-down-2026-12-24.md");
   const continuation = source("3953f507edfffa8e9458dbd27561cdee43d3cd39", "docs/correspondencing/conjoint-cr235-projectioning-manifold-four-framing-24-28-re-clasping-at-rest-three-turns-2026-12-24.md");
   const stanchion = "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5bb304e6c512df663bdda2cdd742a04acc36c533/docs/correspondencing/conjoint-cr237-same-horse-stanchion-aperture-xt-toward-yt-pinning-both-tuple-ships-2026-12-24.md";
+  const angular = "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39c4cbfa8e4a625baac0fe3500f4a3114422ef72/docs/correspondencing/conjoint-cr238-prepared-aperture-angular-relationing-tf-electioning-toward-ft-rest-standing-2026-12-24.md";
   const evidence = {
     engineering, appointment, continuation,
     needle: source("6347216541066e3f2483b67b2965f5acac26af89", "docs/correspondencing/conjoined-cr235-addendum-two-needle-purchasings-e-merging-menting-grounding-folder-2026-12-24.md"),
@@ -64,9 +65,12 @@
       paths: ["seat", "gallery-door", "gallery-floor", "slate", "near-plane", "monitor", "aperture"],
       frame: "Inherited Gallery and Monitor stock · matched views",
       joints: [
-        joint("c-normal", "Ordered normal comparison", "ADVERSE / REFUSED", "Normalized facing in a separate unit plane",
-          "Both directed prepared fixtures report normal dot +.6294999596038312, or 50.986759909204°. The signed pair fails the opposed-face comparison.",
-          "Recover actual local source and frame for the shared Aperture. The normalized inset carries no common seat origin or shift.", "3, 9", [["Detached matched normal figures", evidence.detached + "C.md"], ["Exact CR-233 readback", engineering]]),
+        joint("c-normal", "Prepared FT/TF angular relation", "PREPARED · TF ELECTIONING TOWARD", "Common CENTER with distinct ordered normals",
+          "Both directed PRETEND fixtures share native CENTER (5.498361316136, 1.63, −.955886195889). The normals are 50.986759909204° apart, with dot +.6294999596038312. The common CENTER supplies no directed center-to-center ray.",
+          "Keep the prepared angular difference for TF Electioning TOWARD. This comparison remains adverse to final opposed fit. The ordinary local Collar aperture comparison is separately parallel.", "3, 9", [["Detached matched normal figures", evidence.detached + "C.md"], ["Exact CR-233 readback", engineering]]),
+        joint("c-election", "TF Electioning TOWARD and later LOCKING", "ACTUAL SOURCE HELD", "TF Seat and Stanchion remain fixed",
+          "Prepared approach carries the angular relation. Actual election, LOCKING, RE-CLASPING and resolved Aperture are separate phases.",
+          "Recover the same-occurrence elected Door, ordered receiving YT, mounted signed pivot and finite faces. Final opposition and physical eligibility stay guarded.", "3, 9, 14, 15", [["CR-238 prepared relation", angular], ["Native phase source", code("responsive_approach")]]),
         joint("c-shared", "SIX + SIX Correspondencing Aperture", "YELLOW", "Historical sources and paired CENTER PRETEND",
           "Both fixed HEREs and the exact prepared receiving terminal carry. The common finite SIX + SIX interface is unbound.",
           "Recover both owner-local ordered screens, same shared joint, YT TOWARD YT TOWARD HERE and signed inverse in the same authorized occurrence.", "2, 9, 12", [["RE-SEATING THROUGH SIX", code("re_seating_through_six")], ["Exact terminal", engineering]]),

@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestOnOn,
+    AtRestPurchasingReferences,
     CardMotor,
     DirectedHarbor,
     ProjectioningLaw,
@@ -188,5 +189,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert_in_delta reading.gauge.material_presentation.a.positive_mark_depth, -0.32, 1.0e-9
     assert_in_delta reading.gauge.material_presentation.a.negative_mark_depth, 0.32, 1.0e-9
     assert ResoundingReceiver.read(transfer, %{turn | "address" => [1, 0]}, eye).gauge == nil
+  end
+
+  test "coincident PRETEND centers retain orientation and mirrored order without acquiring a fit" do
+    ft = [[-1, -1, 0], [1, -1, 0], [1, 1, 0], [-1, 1, 0]]
+    tf = [[0, -1, 1], [0, -1, -1], [0, 1, -1], [0, 1, 1]]
+    [a, b, c, d] = tf
+
+    for chart <- ~w(A B) do
+      sign = fn face -> Enum.map(face, &CardRelationings.point(&1, chart)) end
+      facing = AtRestPurchasingReferences.prepared_angular(sign.(ft), sign.(tf), chart)
+
+      mirrored =
+        AtRestPurchasingReferences.prepared_angular(sign.(ft), sign.([a, d, c, b]), chart)
+
+      assert facing.prepared.separation == 0
+      assert facing.prepared.center_line == nil
+      assert_in_delta facing.prepared.unsigned_degrees, 90, 1.0e-9
+
+      assert facing.prepared.ft_normal_incidence.inside ==
+               mirrored.prepared.ft_normal_incidence.inside
+
+      assert facing.furnishing_comparison.signed_cross_component ==
+               -mirrored.furnishing_comparison.signed_cross_component
+
+      assert facing.elected == nil
+      assert facing.locked == nil
+      assert facing.resolved == nil
+    end
   end
 end

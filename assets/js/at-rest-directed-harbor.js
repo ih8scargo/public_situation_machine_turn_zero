@@ -657,6 +657,10 @@ export class DirectedHarbor {
         const prepared = stage.prepared_purchasing
         if (prepared) {
           status.textContent += " · .01 alongside .01 · structural comparison · elected fold held."
+          const angular = prepared.facing.angular_relation
+          const relation = angular.prepared
+          const center = relation.separation < 1e-9 ? "shared CENTER" : "separate CENTERs"
+          status.textContent += ` · Prepared FT/TF ${center} · normals ${relation.unsigned_degrees.toFixed(6)}° apart · TF Electioning TOWARD · Door and ordered YT held.`
           const {gallery} = prepared
           if (host.appliance.aperture.dataset.renderer === "three") {
             const group = this.drawing = this.stroke(gallery.stanchion, 0xffdc82)

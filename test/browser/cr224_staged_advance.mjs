@@ -378,6 +378,23 @@ try {
     assert.equal(prepared.structural_five.extent, 0.01)
     assert.ok(Math.abs(prepared.structural_five.magnitude - 0.005411961001) < 1e-12)
     assert.equal(prepared.up_one.extent, 1)
+    const angular = prepared.facing.angular_relation
+    assert.equal(angular.registration, staged.registration)
+    assert.ok(angular.prepared.separation < 1e-9)
+    assert.equal(angular.prepared.center_line, null)
+    assert.ok(angular.prepared.ft_normal_incidence.inside)
+    assert.ok(Math.abs(angular.prepared.ft_normal_incidence.parameter) < 1e-9)
+    assert.ok(angular.prepared.ft_normal_incidence.uv.every(value => Math.abs(value - 0.5) < 1e-9))
+    assert.ok(Math.abs(angular.prepared.unsigned_degrees - 50.986759909204) < 1e-9)
+    assert.deepEqual(angular.furnishing_comparison.samples.map(sample => sample.degrees), [0, 90, -90, 180])
+    const dots = [0.629499959604, -0.777000515353, 0.777000515353, -0.629499959604]
+    angular.furnishing_comparison.samples.forEach(({normal_dot: value}, index) => {
+      assert.ok(Math.abs(value - dots[index]) < 1e-9)
+    })
+    assert.ok(Math.abs(angular.furnishing_comparison.samples[3].shortfall_from_opposition -
+      angular.prepared.unsigned_degrees) < 1e-9)
+    for (const phase of ["elected", "locked", "resolved"]) assert.equal(angular[phase], null)
+    assert.match(await pupil.part("ex-status").textContent(), /shared CENTER.*50\.986760° apart.*TF Electioning TOWARD/)
     assert.equal(prepared.facing.selected_fold, null)
     assert.equal(prepared.recupping.degrees, 180)
     assert.equal(prepared.recupping.applied, false)
@@ -439,6 +456,13 @@ try {
       advance.stages.map(row => row.reference_height))
     assert.notDeepEqual(reciprocal.staged_advance.axis, advance.axis)
     assert.deepEqual(reciprocal.staged_advance.current.file, advance.current.file)
+    const oppositeAngular = reciprocal.prepared_purchasing.facing.angular_relation
+    assert.notDeepEqual(oppositeAngular.prepared.ft_center, angular.prepared.ft_center)
+    assert.ok(oppositeAngular.prepared.separation < 1e-9)
+    assert.equal(oppositeAngular.prepared.center_line, null)
+    oppositeAngular.furnishing_comparison.samples.forEach(({normal_dot: value}, index) => {
+      assert.ok(Math.abs(value - dots[index]) < 1e-9)
+    })
     assert.equal(reciprocal.prepared_purchasing.gallery.yaw, prepared.gallery.yaw)
     assert.deepEqual(reciprocal.prepared_purchasing.gallery.doors.map(door => door.threshold),
       prepared.gallery.doors.map(door => door.threshold))
@@ -456,6 +480,7 @@ try {
     assert.deepEqual((await pupil.result()).shared_study, shared)
     await pupil.act("stage-center", /Three .13 PRETEND advances.*Tail held/)
     const restoredStage = await pupil.result()
+    assert.deepEqual(restoredStage.prepared_purchasing.facing.angular_relation, angular)
     assert.deepEqual(restoredStage.staged_advance, advance)
     assert.deepEqual(restoredStage.oag_station, station)
     assert.deepEqual(restoredStage.incidence_plate, incidence)
@@ -513,6 +538,9 @@ try {
         firstMissing: hairpin.first_missing},
       structuralSeparation: prepared.structural_five.magnitude,
       normalsDot: prepared.facing.signed_normal_dot,
+      angular: {separation: angular.prepared.separation, centerLine: angular.prepared.center_line,
+        preparedAngle: angular.prepared.unsigned_degrees, dots: angular.furnishing_comparison.samples.map(s => s.normal_dot),
+        after: angular.resolved, exactReload: true},
       fixedRail: prepared.upper_rail.axis_points,
       cushionMargin: prepared.cushion.margin,
       foldHeld: prepared.facing.selected_fold === null, stageHeights: advance.stages.map(row => row.reference_height),
