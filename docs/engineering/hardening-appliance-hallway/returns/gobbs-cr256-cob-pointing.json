@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "227e422f40d40d920bea4df031c4194372df6821",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr256-cob-pointing.json"
+  },
+  "candidate": "65b34e5b69c87bb0f55763df89e45246f2034efa",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing Diorama checks the owner-local material evidence contract and finite optical COB Pointing through the same B58. Keep normalized handover coverage separate from loaded FOLD. Actual material FIVE, supported Toe/U13, operative Crossing, EIGHTH disposition, acquired HALF attachments and Common E remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Focused same-B58, conjoint and handover ExUnit, JavaScript suite, changed-file format and syntax, and exact round preflight passed.",
+      "evidence": {
+        "commit": "46dbeeb46a903af8d3e077789cac168c16488d8a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr256-cob-pointing/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr256-cob-pointing",
+      "served": "65b34e5b69c87bb0f55763df89e45246f2034efa",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both authenticated starts and both charts passed all sixteen Harbor corner selections, wrong occurrence and invalid address refusal, existing B58 and explicit optical choice, exact Return/reload, and recipient-local material contract with optical Crossing Pointing in the existing Diorama.",
+      "evidence": {
+        "commit": "46dbeeb46a903af8d3e077789cac168c16488d8a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr256-cob-pointing/qualification.json"
+      }
+    }
+  ]
+}
