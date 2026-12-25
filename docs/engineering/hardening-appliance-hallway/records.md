@@ -1503,3 +1503,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](gobbs-groundward-standing/cr263-floorings-and-line/receiving.md) · [Hallway entry](entries/gobbs-cr263-floorings-and-line.json).
 
 [First Worked Return](gobbs-groundward-standing/cr263-floorings-and-line/interim.md) · [Qualification](gobbs-groundward-standing/cr263-floorings-and-line/qualification.json) · [Hallway seal](returns/gobbs-cr263-floorings-and-line.json). Exact executable `42e97f25b42c8484663d6c86ef4f92ecd70b96fe`. Independent UP and INWARD and private session-local Line Placementing with exact Return. Common change, physical support, material and release HOLDS carry.
+
+### CR-265 · Bill Green XXVI · A-first own Line and Lanterning
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr265-xxvi.md) · [Worked Return](bill-xxii-janusite-atlas/cr265-line-lanterning-xxvi.md) · [Runnable detached verification](bill-xxii-janusite-atlas/cr265-line-lanterning-xxvi.exs) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr265-source/return.json). Authenticated native two-owner Line resolver, session-local placement/inquiry and separate native authored supersedes passed. The detached comparison checks the independent own predicate, local Lanterning and recipient-plus-referent gate. Durable Needle/Pocketing, actual elected audience delivery and accepted common change remain held. New CR-265 Head A H24 is separate from the CR-264 directed Evaluationing.
