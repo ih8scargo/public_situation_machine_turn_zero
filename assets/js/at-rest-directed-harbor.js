@@ -649,6 +649,11 @@ export class DirectedHarbor {
             status.textContent += " · Prepared Road arrives at the elected Screen."
           }
         }
+        if (stage.readiness) {
+          const ready = stage.readiness
+          const describe = row => row.map(turn => `${turn.index} ${turn.standing}`).join(" / ")
+          status.textContent += ` · 24–28 reference · furnishing ${describe(ready.turns.furnishing)} · receiving ${describe(ready.turns.receiving)}.`
+        }
         const prepared = stage.prepared_purchasing
         if (prepared) {
           status.textContent += " · .01 alongside .01 · structural comparison · elected fold held."

@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarble do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNinthResolution,
+    AtRestReadiness,
     AtRestRestep,
     AtRestStorybooking,
     HelicalNext,
@@ -65,11 +66,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHailingMarble do
   def present(
         "stage-center",
         %{stage: %{hairpin: %{}, chart: chart} = stage} = reply,
-        _cards,
+        cards,
         %{"projectioning-crossing" => crossing}
       )
       when chart in ["A", "B"] do
-    put_in(reply, [:stage, :ninth_resolution], AtRestNinthResolution.read(stage, crossing))
+    reply
+    |> put_in([:stage, :ninth_resolution], AtRestNinthResolution.read(stage, crossing))
+    |> put_in([:stage, :readiness], AtRestReadiness.read(stage, cards))
   end
 
   def present(_, reply, _, _), do: reply

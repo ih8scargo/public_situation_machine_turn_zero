@@ -1808,20 +1808,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   end
 
   def project(path, side, read) do
-    [a, b, c] = read.regarding.center
-    yaw = read.regarding.bearing * :math.pi() / 180
-    sign = if side == "A", do: 1, else: -1
-    eye = if read.optics["eye"] == "carried", do: 0.50, else: 0.30
-    magnification = if read.optics["regarding_cross"] == "FOUR", do: 2, else: 1
-    gain = 59 * magnification / read.optics["distance"]
+    %{center: [a, b, c], cosine: cosine, sine: sine, sign: sign, eye: eye, gain: gain} =
+      projection_frame(side, read)
 
     Enum.map(path, fn [x, y, z] ->
       dx = x - a
       dz = z - c
-      horizontal = dx * :math.cos(yaw) - dz * :math.sin(yaw)
-      depth = dx * :math.sin(yaw) + dz * :math.cos(yaw)
+      horizontal = dx * cosine - dz * sine
+      depth = dx * sine + dz * cosine
       [300 + sign * gain * (horizontal + 0.20 * depth), 320 - gain * (y - b + sign * eye * depth)]
     end)
+  end
+
+  @doc "Native direction of one unit of projected depth with horizontal and vertical compensation."
+  def projection_depth_direction(side, read) do
+    %{cosine: cosine, sine: sine, sign: sign, eye: eye} = projection_frame(side, read)
+    [-0.20 * cosine + sine, -sign * eye, 0.20 * sine + cosine]
+  end
+
+  defp projection_frame(side, read) do
+    yaw = read.regarding.bearing * :math.pi() / 180
+    magnification = if read.optics["regarding_cross"] == "FOUR", do: 2, else: 1
+
+    %{
+      center: read.regarding.center,
+      cosine: :math.cos(yaw),
+      sine: :math.sin(yaw),
+      sign: if(side == "A", do: 1, else: -1),
+      eye: if(read.optics["eye"] == "carried", do: 0.50, else: 0.30),
+      gain: 59 * magnification / read.optics["distance"]
+    }
   end
 
   def cob_paths(read) do

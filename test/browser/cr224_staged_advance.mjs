@@ -196,6 +196,23 @@ try {
     assert.equal(hairpin.second_tail_pinning.confirmation, null)
     assert.match(await pupil.part("ex-status").textContent(), /U13 Reference Arc.*Two Tail PINNINGS held/)
 
+    const ready = staged.readiness
+    assert.equal(ready.registration, staged.registration)
+    assert.equal(ready.chart, chart)
+    assert.equal(ready.re_clasping, null)
+    assert.equal(ready.acquisition, null)
+    assert.deepEqual(ready.framing.points.map(point => point.address), [24, 25, 26, 27, 28])
+    assert.deepEqual(ready.framing.return_order, [28, 27, 26, 25, 24])
+    assert.deepEqual(ready.framing.allocation, {interpolationing: 3, projectioning: 1, binding: null})
+    assert.equal(ready.framing.up_rise, 0)
+    assert.ok(ready.framing.inverse_residual < 1e-9)
+    assert.ok(ready.line.separation > 1)
+    assert.ok(ready.line.projection_residual < 1e-9)
+    assert.equal(ready.line.mounted, null)
+    assert.deepEqual(ready.turns.furnishing.map(turn => turn.standing), ["unavailable", "current", "unavailable"])
+    assert.deepEqual(ready.turns.receiving.map(turn => turn.standing), ["current", "prepared", "unavailable"])
+    assert.ok(Object.values(ready.turns).flat().every(turn => !turn.acquired_by_view))
+
     const ninth = staged.ninth_resolution
     assert.equal(ninth.registration, staged.registration)
     assert.equal(ninth.pathway, staged.path.receipt)
@@ -272,6 +289,10 @@ try {
     assert.equal(reciprocal.hairpin.traversaling.road, hairpin.traversaling.road)
     assert.equal(reciprocal.hairpin.first_tail_pinning.locality.identity, hairpin.first_tail_pinning.locality.identity)
     assert.notDeepEqual(reciprocal.hairpin.traversaling.forward.path, hairpin.traversaling.forward.path)
+    assert.deepEqual(reciprocal.readiness.turns, ready.turns)
+    assert.deepEqual(reciprocal.readiness.framing.points.map(point => point.native),
+      ready.framing.points.map(point => point.native))
+    assert.ok(reciprocal.readiness.line.projection_residual < 1e-9)
     const otherNinth = reciprocal.ninth_resolution
     assert.notDeepEqual(otherNinth.crossing.center, ninth.crossing.center)
     assert.equal(otherNinth.succession.prospective_road, ninth.succession.prospective_road)
@@ -314,6 +335,7 @@ try {
     assert.deepEqual(restoredStage.incidence_plate, incidence)
     assert.deepEqual(restoredStage.hairpin, hairpin)
     assert.deepEqual(restoredStage.ninth_resolution, ninth)
+    assert.deepEqual(restoredStage.readiness, ready)
 
     await teacher.act("revoke", /withdrawn/)
     const expired = await pupil.send({action: "metadata", ...invitation})
@@ -326,6 +348,9 @@ try {
     evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
       wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
+      readiness: {lineResidual: ready.line.projection_residual, lineSeparation: ready.line.separation,
+        inverse: ready.line.inverse_residual, framingChord: ready.framing.chord,
+        turns: ready.turns, reClasping: ready.re_clasping},
       ninth: {workshopCuts: ninth.originating.prepared_cut_count, receivingCuts: ninth.receiving.cut_count,
         historicalCut: ninth.originating.historical_cut.inside,
         terminalArrival: {segment: arrival.segment, terminalResidual: arrival.terminal_residual,
