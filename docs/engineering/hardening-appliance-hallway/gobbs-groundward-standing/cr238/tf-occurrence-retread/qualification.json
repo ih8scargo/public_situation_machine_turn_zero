@@ -1,0 +1,186 @@
+{
+  "executable": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+  "entering_seal": "8b9511b6217d258ec50adfc8f1320b28f37c8ac3",
+  "scope": "authenticated disposable native fixture; incumbent browser evidence banked",
+  "standing": "AT REST YELLOW",
+  "evidence": [
+    {
+      "seated": true,
+      "charts": [
+        {
+          "resolved": false,
+          "chart": "B",
+          "locked": false,
+          "same_receiver_occurrence": true,
+          "receiver_file_registered": true,
+          "receiver_turn": 0,
+          "root_door": "ROOMING/01",
+          "local_opening_available": true,
+          "local_wall_facing_registered": false,
+          "local_receiving_course_registered": false,
+          "local_opening_turn": 0,
+          "local_yt_reference_native": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.630000000000001,
+              -0.9558861958891294
+            ]
+          ],
+          "local_reference_has_native_line": true,
+          "prepared_center_separation": 0.0,
+          "prepared_unsigned_angle": 50.98675990920438,
+          "authorized_tf_election": false,
+          "exact_stage_readback": true,
+          "wrong_center_refused": true
+        },
+        {
+          "resolved": false,
+          "chart": "A",
+          "locked": false,
+          "same_receiver_occurrence": true,
+          "receiver_file_registered": true,
+          "receiver_turn": 0,
+          "root_door": "ROOMING/01",
+          "local_opening_available": true,
+          "local_wall_facing_registered": false,
+          "local_receiving_course_registered": false,
+          "local_opening_turn": 0,
+          "local_yt_reference_native": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.63,
+              -0.9558861958891294
+            ]
+          ],
+          "local_reference_has_native_line": true,
+          "prepared_center_separation": 0.0,
+          "prepared_unsigned_angle": 50.98675990920438,
+          "authorized_tf_election": false,
+          "exact_stage_readback": true,
+          "wrong_center_refused": true
+        }
+      ],
+      "first_chart": "B",
+      "first_door": "ROOMING/01",
+      "locative_successor_door": "ROOMING/01",
+      "locative_successor_placement": "from-within",
+      "seated_turn": 0,
+      "local_square": 1,
+      "local_four_elected": false,
+      "current_four_passes": false,
+      "material_unchanged": true,
+      "wrong_owner_refused": true,
+      "withdrawn_refused": true
+    },
+    {
+      "seated": true,
+      "charts": [
+        {
+          "resolved": false,
+          "chart": "A",
+          "locked": false,
+          "same_receiver_occurrence": true,
+          "receiver_file_registered": true,
+          "receiver_turn": 0,
+          "root_door": "ROOMING/01",
+          "local_opening_available": true,
+          "local_wall_facing_registered": false,
+          "local_receiving_course_registered": false,
+          "local_opening_turn": 0,
+          "local_yt_reference_native": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.63,
+              -0.9558861958891294
+            ]
+          ],
+          "local_reference_has_native_line": true,
+          "prepared_center_separation": 0.0,
+          "prepared_unsigned_angle": 50.98675990920438,
+          "authorized_tf_election": false,
+          "exact_stage_readback": true,
+          "wrong_center_refused": true
+        },
+        {
+          "resolved": false,
+          "chart": "B",
+          "locked": false,
+          "same_receiver_occurrence": true,
+          "receiver_file_registered": true,
+          "receiver_turn": 0,
+          "root_door": "ROOMING/01",
+          "local_opening_available": true,
+          "local_wall_facing_registered": false,
+          "local_receiving_course_registered": false,
+          "local_opening_turn": 0,
+          "local_yt_reference_native": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.630000000000001,
+              -0.9558861958891294
+            ]
+          ],
+          "local_reference_has_native_line": true,
+          "prepared_center_separation": 0.0,
+          "prepared_unsigned_angle": 50.98675990920438,
+          "authorized_tf_election": false,
+          "exact_stage_readback": true,
+          "wrong_center_refused": true
+        }
+      ],
+      "first_chart": "A",
+      "first_door": "ROOMING/01",
+      "locative_successor_door": "ROOMING/01",
+      "locative_successor_placement": "from-within",
+      "seated_turn": 0,
+      "local_square": 1,
+      "local_four_elected": false,
+      "current_four_passes": false,
+      "material_unchanged": true,
+      "wrong_owner_refused": true,
+      "withdrawn_refused": true
+    }
+  ],
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "Four authenticated directed-chart native probes retained exact prepared CENTER, occurrence and signed prospective YT. Current signed FOUR absent in each fixture. Wrong owner, wrong CENTER and withdrawn controls refused."
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "The exact prior connected browser witness is carried. This re-tread used the existing native operations on independently authenticated disposable fixture rows."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "This Gobbs read is for independent Inspectioning-er review."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate receipt follows held publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Before and after Card Motor records equal. Prepared shortfall, qualified permissions, occupied-fitment and consequence guards carry."
+    }
+  }
+}
