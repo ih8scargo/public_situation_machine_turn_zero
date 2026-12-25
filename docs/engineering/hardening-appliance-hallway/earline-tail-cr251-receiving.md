@@ -1,0 +1,5 @@
+**ZEROETH · CR-251 · EARLINE FROM HERE, FROM HERE · Tail B · AT REST YELLOW.** I receive the exact Human appointment for Aperture, refusal THROUGH EIGHTH, and independent Pivoting of Regarding AROUND ABOUT. I take up reciprocal source and workshop read, opaque stock versus Section, and exact prior Return. CR-250’s original B04 replay, combined PINCHING, Framing and EIGHTH evidence carry. I’ll separately receive XXV’s new changed-join packet when directed. ONE Flag with XXVI, ONE Rod last evidenced with Head A at S. All inherited holds carry. [Exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cc9d8a64660e2dbe768ba10fee46a89f750e2fe9/docs/correspondencing/conjoint-cr251-aperture-refusal-through-eighth-independent-pivoting-regarding-around-about-all-six-2026-12-25.md)
+
+[Actual #37 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8061475885)
+
+The exact CR-250 Tail B Return, both inherited B04 runner scopes and the combined candidate `49172ddb` / `62cf886e` stand. The actual appointed O2/O3 ordered aperture and particular THROUGH EIGHTH refusal remain source-held at entry.
