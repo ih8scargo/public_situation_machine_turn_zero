@@ -1427,3 +1427,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-252 · 0–I Projectioning Crossing and two Continuity Production Lines · Gobbs FROM HERE
 
 [Receiving](gobbs-groundward-standing/cr252-crossing/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr252-crossing/entry.json) · [Worked Return](gobbs-groundward-standing/cr252-crossing/interim.md) · [Exact qualification](gobbs-groundward-standing/cr252-crossing/qualification.json) · [Hallway seal](returns/gobbs-cr252-crossing.json). AT REST YELLOW. Same-occurrence Crossing, HALF attachment and material consequence HOLDS carry.
+
+### Gobbs FROM HERE · Standing-Down after CR-252
+
+[Successor Handoff](gobbs-groundward-standing/standing-down-cr252.md) · [Standing-Down Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-cr252/return.json) · [Gobbs Stationing #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35). Exact served `2ba6b1afbd9b00d44b28b44cf0c33828b8e7c8b8` and Engineering seal `3a531cdd7e7e0059465b25485c8d47e45f7b4fea`. AT REST YELLOW. Successor appointmenting remains with the Human.
