@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-254
+
+[CR-254 Independent Receiving](inspectioning-er-mobs-cr254-receiving.md) · ZEROETH · AT REST YELLOW. Exact PRINT received; entering `61b3af1` / `387e03e7` recovered. Independent changed Observationing FIVE, sixteen NINTH routes, conditional UP TWO, B04 and Atlas checks taken up. Actual material mount and specific holds carry.
+
 ## Independent Worked Return · CR-253 sealed FIVE verification
 
 [CR-253 Sealed FIVE Verification](inspectioning-er-mobs-cr253-sealed-five-verification.md) · AT REST YELLOW. On `7ff95171` / `f8cd5a50`, both owner directions and both signed charts independently passed same-receipt prepared FOUR, exact FOUR Return and reload with recipient TURN ZERO. Actual elected finite FIVE faces, authorized Purchasing Points and native mounts remained unavailable for both owners. Preflight, seal receipt readback and four focused ExUnit passed.
