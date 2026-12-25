@@ -1525,3 +1525,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-267 · First Worked Return](gobbs-groundward-standing/cr267-b58-center-twist/interim.md) · Same-B58 prepared CENTER half-turn and finite signed inverse. Material and connected replay held.
 
 [Gobbs CR-268 · Receiving Return](gobbs-groundward-standing/cr268-aperture-sounding/receiving.md) · Exact Human PRINT and scoped preflight.
+
+[Gobbs CR-268 · First Worked Return](gobbs-groundward-standing/cr268-aperture-sounding/interim.md) · Own Receiving Course resource disposition and first missing directed Square. Separate successor proposal for Human Regard.
