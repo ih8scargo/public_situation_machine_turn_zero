@@ -484,7 +484,10 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              %CoStewardingProfile{owner_id: ^id} <- CoStewardingProfile.active(entrance),
              true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
              {:ok, scope, lane, frame, saved, cards} <- rooming_state(row, id, holding),
-             root <- registration_root(id, scope, lane, cards, row.revision),
+             root <-
+               id
+               |> registration_root(scope, lane, cards, row.revision)
+               |> Map.put(:file_selection_revision, lane["lineFileRevision"] || 0),
              file <- rooming_line_file(root, lane, cards, id),
              {:ok, source} <- RoomingLinePlacement.source(frame, cards, root, file, params),
              {:ok, next, readback} <- RoomingLinePlacement.apply(source, saved, params) do
@@ -2820,6 +2823,11 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          now = DateTime.utc_now(),
          lane = RoomingFashion.consume_sweep(lane, pending, TheatreStanding.current_turn(next)),
          recorded = Continuity.motor(lane, role, operation, next, now),
+         recorded =
+           if(operation == "ordinary_text",
+             do: RoomingLinePlacement.track_file_selection(recorded, cards, next),
+             else: recorded
+           ),
          {:ok, lanes} <-
            preserve_ordinary(
              id,

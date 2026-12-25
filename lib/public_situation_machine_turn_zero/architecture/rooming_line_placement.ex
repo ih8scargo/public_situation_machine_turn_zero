@@ -5,10 +5,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
     CardRelationings,
     DirectedHarbor,
     FirstXtLineage,
+    FurnishingSurface,
     ResponsiveApproach
   }
 
   alias PublicSituationMachineTurnZero.Workshop.{ComingAboardAppliance, SnailBody, Surfacing}
+
+  @doc "Retain a new custody revision when the authenticated prepared File selection changes."
+  def track_file_selection(lane, before_cards, after_cards) do
+    keys = ~w(draftSource text)
+    before = Map.take(FurnishingSurface.read(before_cards), keys)
+    after_selection = Map.take(FurnishingSurface.read(after_cards), keys)
+
+    if before == after_selection do
+      lane
+    else
+      Map.update(lane, "lineFileRevision", 1, &(&1 + 1))
+    end
+  end
 
   def source(frame, cards, registration, file, params) do
     with %{"identity" => frame_id, "holding" => holding, "anchor" => anchor} <- frame,
@@ -44,6 +58,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
         "folder" => folder,
         "file" => occurrence,
         "file_revision" => file_revision,
+        "file_selection_revision" => registration.file_selection_revision,
         "groundward_occurrence" => registration.occurrence,
         "term" => registration.term,
         "turn" => registration.turn
