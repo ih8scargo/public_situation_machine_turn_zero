@@ -1,0 +1,39 @@
+{
+  "entry": {
+    "commit": "e293dbd92f681bed2ae57dad7e525c6c7b98ba19",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr243-dimensional-diorama.json"
+  },
+  "candidate": "9726a976ab8f7915feca862f2a388a629bce6859",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The native Workshop Diorama reads actual source stock and scoped dimensional references. Physical joints, ordinary shell integration and native Conditioning remain under their own gates."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "15 focused ExUnit, 3 Diorama JS, exact native workshop dimensional browser in keyboard/touch and pointer, and independently served source snapshot. Engineering-quarry and seven Atlas families passed. Ordinary Workshop aperture retained a Glass-vs-Monitor adverse.",
+      "evidence": {
+        "commit": "c3c6c65954687d6257fd7722730ae7db5f794c3b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr243/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr243-dimensional-diorama",
+      "served": "9726a976ab8f7915feca862f2a388a629bce6859",
+      "check": "test/browser/cr243_dimensional_diorama.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "unexecuted",
+      "account": "Private AT REST retains its existing route restrictions. The dimensional comparison runs on the existing Workshop route. The full private B58 replay was not rerun."
+    }
+  ]
+}
