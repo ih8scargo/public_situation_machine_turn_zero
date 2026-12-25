@@ -401,8 +401,12 @@ try {
     await click("diorama-return")
     const head = await position("diorama-world")
     const glass = {x: head.x + frameWidth * (120 / 858 - .5), y: head.y + frameWidth * (200 / 858 - .5)}
-    await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", clickCount: 1, ...glass})
-    await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, ...glass})
+    if (process.env.DIORAMA_GLASS_SOURCE === "1") {
+      await click("diorama-glass-reference")
+    } else {
+      await command("Input.dispatchMouseEvent", {type: "mousePressed", button: "left", clickCount: 1, ...glass})
+      await command("Input.dispatchMouseEvent", {type: "mouseReleased", button: "left", clickCount: 1, ...glass})
+    }
     assert.equal((await inspect()).selected.id, "cb:glass/face/0")
     await click("diorama-lock")
     await click("diorama-near")

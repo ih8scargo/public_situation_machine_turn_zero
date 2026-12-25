@@ -402,6 +402,12 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                   <button id="diorama-framing" type="button" data-aperture="framing">RE-STEPPING Framing</button>
                   <button id="diorama-near-square" type="button" data-action="near-square">Purchase the near Square</button>
                   <button id="diorama-reference" type="button" data-aperture="reference">CAB reference-only comparison</button>
+                  <button
+                    id="diorama-glass-reference"
+                    type="button"
+                    data-aperture="glass-reference"
+                    disabled
+                  >Regard registered Glass face</button>
                   <button id="diorama-rail-reciprocal" type="button" data-aperture="rail-opposed">Reciprocal RAIL Regarding</button>
                   <button id="diorama-opposed" type="button" data-aperture="opposed">Opposed aperture</button>
                   <button id="diorama-crossing" type="button" data-aperture="crossing">Flat ⇄ Crossing</button>

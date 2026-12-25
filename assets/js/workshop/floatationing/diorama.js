@@ -243,6 +243,23 @@ function mount(host, sendStory) {
           furnishedComparison: v.lock.limit, remainingComparison: v.lock.limit - v.travel,
           reciprocal: "Restore the retained LOCK and travel", physicalRetraction: "YELLOW · no measured mount"}})
     }
+    if (action === "glass-reference") {
+      if (!rendered || v.selected?.id !== "cab:reference/near" || v.lock) return
+      const {camera} = rendered
+      const part = world.stock.find(piece => piece.id === "cb:glass" && piece.transparent)
+      if (!part?.faces[0]) return
+      const center = scale(part.faces[0].reduce(add), 1 / part.faces[0].length)
+      const ray = unit(subtract(center, camera.eye))
+      const geometry = scene(world, {...v, section: "open"}, v.selected)
+      const hit = surfaceHits(geometry, camera.eye, ray, sectionPlane({section:"open"}))
+        .find(source => source.id === "cb:glass/face/0" && source.transparent)
+      if (hit) takeHit(hit)
+      else {
+        notice = "The exact published Glass face is unavailable from this view."
+        update()
+      }
+      return
+    }
     if (action === "reference") {
       crossing = -1
       table = null
@@ -392,17 +409,6 @@ function mount(host, sendStory) {
       notice = opaque ? `No admitted purchase here. First opaque stock · ${opaque.id}` : "Select inside the marked finite chart."
       update()
       return
-    }
-    // CAB glazing is a source reference. The independent sweep still uses the full opaque stock.
-    if (isCab(state.view)) {
-      const {camera, geometry, width, height} = rendered
-      const ray = screenRay(camera, x, y, width, height)
-      const hits = surfaceHits(geometry, camera.eye, ray, sectionPlane(state.view))
-      const first = hits[0]
-      if (first?.id === "cb:monitor/face/0") {
-        const glass = hits.find(hit => hit.id === "cb:glass/face/0" && hit.transparent)
-        if (glass) return takeHit(glass, activation)
-      }
     }
     choices = pick(rendered, state.view, x, y)
     if (choices.length === 1) return takeHit(choices[0], activation)
@@ -880,6 +886,7 @@ function mount(host, sendStory) {
 
   function update() {
     const v = state.view
+    if (!engineering) el("glass-reference").disabled = v.selected?.id !== "cab:reference/near" || Boolean(v.lock)
     for (const [key, value] of Object.entries({increment: v.increment, bearing: v.bearing, section: v.section,
       selectedSource: v.selected?.id ?? "", restDigest: world.six.digest, cabControl: v.cabCase,
       yaw: degrees(v.yaw), travel: v.travel, locked: Boolean(v.lock),

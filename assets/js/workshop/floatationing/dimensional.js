@@ -196,7 +196,10 @@ export function mountDimensional(host, request) {
   }
 
   for (const button of buttons("layer")) on(button, "click", () => {
-    if (button.dataset.layer !== "throughing") stopPreview()
+    if (button.dataset.layer !== "throughing") {
+      contactRequest++
+      stopPreview()
+    }
     layer = button.dataset.layer
     view = layer === "throughing" ? "section" : "overview"
     paint()

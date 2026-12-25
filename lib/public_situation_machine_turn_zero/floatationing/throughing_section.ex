@@ -83,7 +83,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.ThroughingSection do
       receiving_face: nil,
       mounted_maximum: nil,
       first_missing:
-        "Signed mounted key and finite inlet and receiving face. At the detached inlet the fixed pivot already occupies the Line.",
+        "Signed mounted key and finite inlet and receiving face. The independent interior sample already occupies pivot stock.",
       optical: %{
         source: "ProjectioningManifold.reliable/0 · ordered Monitor square",
         corners: [c1, c2, c3, c4],
