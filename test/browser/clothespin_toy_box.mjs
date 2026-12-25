@@ -70,7 +70,9 @@ async function exercise(path) {
     const lid = panel.locator("[data-toy-lid]")
     const angle = () => lid.getAttribute("transform")
     const cameraVideo = panel.locator("[data-clothespin-video]")
-    const status = message => panel.getByRole("status").getByText(message).waitFor()
+    const status = message => page.waitForFunction(pattern =>
+      new RegExp(pattern).test(document.querySelector("[data-clothespin-status]")?.textContent),
+    message.source)
     const jaws = async value => {
       const count = await page.evaluate(v => { window.jaws = v; return window.framesPainted }, value)
       await page.waitForFunction(n => window.framesPainted >= n + 6, count)
@@ -117,7 +119,8 @@ async function exercise(path) {
     assert.equal(await angle(), "rotate(55 107 127)")
     await jaws([98, 40])
     await jaws([98, 14])
-    await status(/Handle held/)
+    await status(/Open the jaws to let go/)
+    assert.equal(await panel.locator("[data-toy-grip]").getAttribute("aria-pressed"), "true")
     await button("Stop camera").click()
     assert.equal(await page.evaluate(() => window.cameraTrack.readyState), "ended")
     assert.equal(await cameraVideo.evaluate(video => video.srcObject), null)
