@@ -1510,3 +1510,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-266 · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr266-receiving.md) · [Entering Worked Return](earline-head-cr266-entering-worked.md).
 
 - **CR-266 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr266-receiving.md) · [Entering Worked Return](earline-tail-cr266-entering-worked.md).
+
+- **CR-267 · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr267-receiving.md).
