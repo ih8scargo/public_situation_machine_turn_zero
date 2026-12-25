@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestQuadranglingTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestGroundwardIncidence,
     AtRestQuadrangling,
     AtRestScene,
     CardRelationings,
@@ -60,6 +61,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestQuadranglingTest do
           delta <- sub(a_point, b_point) do
         assert_in_delta delta, 0, 1.0e-9
       end
+    end
+  end
+
+  test "an out-of-range or nonintegral corner yields no Groundward read" do
+    clip = %{chart: "A", grounded: %{}, surface: %{}}
+
+    for corner <- [-1, 16, "0", 1.5] do
+      assert is_nil(AtRestGroundwardIncidence.read(clip, nil, %{"corner" => corner}))
     end
   end
 

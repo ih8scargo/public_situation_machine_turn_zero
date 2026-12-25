@@ -180,6 +180,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
   const regardChart = quadrangling.locator("[data-quadrangling-chart]")
   const regardView = quadrangling.locator("[data-quadrangling-view]")
   const regardRead = quadrangling.locator("[data-quadrangling-read]")
+  await regardCorner.locator("option").nth(16).waitFor({state:"attached"})
   assert.equal(await regardCorner.locator("option").count(), 17)
   for (const side of ["A", "B"]) {
     await regardChart.selectOption(side)

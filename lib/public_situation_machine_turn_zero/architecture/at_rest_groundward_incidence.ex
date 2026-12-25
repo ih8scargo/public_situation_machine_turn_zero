@@ -87,6 +87,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
         gallery: gallery(room, sign, inverse),
         e: e_comparison(chart, params["e_source"], mode)
       }
+    else
+      _ -> nil
     end
   end
 
