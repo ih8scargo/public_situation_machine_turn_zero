@@ -89,6 +89,29 @@ try {
     await diorama.waitFor()
     const dimension = JSON.parse(await diorama.getAttribute("data-dimensional"))
     const section = dimension.throughing
+    const joints = diorama.locator("[data-five-comparison]")
+    const jointReading = joints.locator("[data-five-reading]")
+    await jointReading.getByText(/Fixed reliable CENTER/).waitFor()
+    const originalJoints = await jointReading.textContent()
+    await joints.locator("[data-central]").fill("35")
+    await joints.locator("[data-knuckle]").fill("-20")
+    await pupil.press(joints.locator("[data-pose=central]"))
+    assert.match(await jointReading.textContent(), /Central q1 35°.*\nRelative q2 0°/)
+    await pupil.press(joints.locator("[data-pose=knuckle]"))
+    assert.match(await jointReading.textContent(), /Central q1 0°.*\nRelative q2 -20°/)
+    await pupil.press(joints.locator("[data-pose=ordered]"))
+    const orderedJoints = await jointReading.textContent()
+    await pupil.press(joints.locator("[data-pose=reverse]"))
+    assert.notEqual(await jointReading.textContent(), orderedJoints)
+    await joints.locator("select[data-chart]").selectOption(chart)
+    assert.equal(await jointReading.getAttribute("data-chart"),chart)
+    await joints.locator("[data-footing]").selectOption("3")
+    await pupil.press(joints.locator("[data-condition=adjust]"))
+    await joints.locator("[data-five-condition]").getByText(/little loose/).waitFor()
+    await pupil.press(joints.locator("[data-condition=return]"))
+    await joints.locator("[data-five-condition]").getByText(/STEADY PLUS STEADY/).waitFor()
+    await pupil.press(joints.locator("[data-five-return]"))
+    assert.equal(await jointReading.textContent(),originalJoints)
     assert.equal(section.stationings.length, 24)
     assert.equal(new Set(section.stationings.map(row => row.id)).size, 24)
     assert.equal(section.obstruction.source, "cb:pivot-three")
@@ -688,11 +711,20 @@ try {
     await pupil.press(pupil.part("ex-five-elect"))
     await fivePanel.waitFor()
     const electedId = await fivePanel.getAttribute("data-receipt")
+    const receivingJoints = fivePanel.locator("[data-en-ex-five-comparison]")
+    await fivePanel.locator("details > summary").click()
+    const receivingReading = receivingJoints.locator("[data-five-reading]")
+    await receivingReading.getByText(/Current receiving FIVE/).waitFor()
+    assert.equal(await receivingReading.getAttribute("data-chart"),chart)
+    await receivingJoints.locator("[data-knuckle]").fill("12")
+    await pupil.press(receivingJoints.locator("[data-pose=knuckle]"))
+    assert.match(await receivingReading.textContent(), /Relative q2 12°/)
     assert.ok(electedId)
     assert.equal(await pupil.part("ex-five-text").textContent(), shared.source.particular)
     assert.match(await pupil.part("ex-five-cob").textContent(), /FT.*TURN 1.*TF.*TURN 0/)
     await pupil.press(pupil.part("ex-five-return"))
     await fivePanel.waitFor({state:"hidden"})
+    assert.equal(await receivingReading.count(),0)
     await pupil.part("ex-five-status").getByText("Returned to the exact signed FOUR.").waitFor()
     assert.deepEqual(await pupil.snapshot(), enteringPupil)
     assert.deepEqual(await teacher.snapshot(), enteringTeacher)
@@ -746,6 +778,7 @@ try {
       glass: hairpin.glass_sides, interimStrings: through,
       ordinaryFive: {bothCharts: true, priorReturn: true, exactReload: true,
         unchangedMaterial: true, pairedAccounts: true, duplicateRefused:true, withdrawnRefused:true},
+      independentPurchasing: {modes:true, h35:true, exactReturn:true, receivingScope:true},
       ninthDiorama: {stationings:section.stationings.length, chartRoundTrip:section.point.inverse,
         source:section.obstruction.source, signedClearance:section.obstruction.signed_clearance,
         isolatedBoreMargin:section.table_bore_margin, exactPriorNinth:true, physicalMaximum:null},

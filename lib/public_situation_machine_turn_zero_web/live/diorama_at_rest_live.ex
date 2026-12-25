@@ -241,6 +241,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         </div>
         <output data-contact-status role="status"></output>
       </section>
+      <section :if={@ninth} class="dimensional-contact-proof" data-five-comparison></section>
       <div class="dimensional-below">
         <section>
           <h2>Three .04 Platform offices</h2>

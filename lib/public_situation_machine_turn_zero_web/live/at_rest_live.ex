@@ -20,6 +20,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestOagRegarding,
     AtRestObservationaryNetting,
     AtRestNettingSweep,
+    AtRestNeedlePurchases,
+    AtRestPurchaseComparison,
     AtRestPlaneRegister,
     AtRestPurchasingSurfacing,
     HeldPurchase,
@@ -1725,11 +1727,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- params["generation"] == to_string(context.generation) do
       reading =
         socket.assigns.ninth_diorama ||
-          Map.put(DimensionalRegarding.read(Diorama.build()), :access, %{
+          DimensionalRegarding.read(Diorama.build())
+          |> Map.put(:access, %{
             scope: context.scope,
             generation: context.generation,
             source: source
           })
+          |> Map.put(
+            :five_comparison,
+            socket.assigns.cards
+            |> AtRestNeedlePurchases.profile("A")
+            |> AtRestPurchaseComparison.read("Current authenticated NINTH · filed Card")
+          )
 
       {:noreply, assign(socket, ninth_diorama: reading, ninth_diorama_refusal: nil)}
     else

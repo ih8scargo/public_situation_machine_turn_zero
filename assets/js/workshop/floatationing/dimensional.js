@@ -1,3 +1,4 @@
+import {mountFiveComparison} from "../../five-purchase-comparison.js"
 import {add, dot, look, subtract} from "./renderer.js"
 import {dimensionalRenderer} from "./dimensional_renderer.js"
 import {contactTimeline, drawContacts} from "./pivot_contacts.js"
@@ -25,6 +26,7 @@ export function mountDimensional(host, request) {
   const on = (node, name, callback) => node.addEventListener(name, callback, {signal: controller.signal})
   const datums = new Map(data.datums.map(datum => [datum.id, datum]))
   const through = data.throughing
+  if (data.five_comparison) mountFiveComparison(get("five-comparison"), data.five_comparison)
   const findTrial = id => through.trials.find(trial => trial.id === id)
   const contactCanvas = get("contacts")
   const contactReturn = get("contact-return")

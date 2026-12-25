@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     AtRestCenterThrough,
     AtRestFootings,
     AtRestNeedlePurchases,
+    AtRestPurchaseComparison,
     AtRestOnOn,
     AtRestRegarding,
     AtRestTableGauge,
@@ -165,6 +166,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   # The selected marks are read again from the live grant. No text is copied into the receipt.
   def incoming_read(record, stage, meta, cards) do
+    profile = AtRestNeedlePurchases.profile(cards, stage.chart)
+
     %{
       receipt: record["id"],
       phase: "FIVE · Consoling Surfacing",
@@ -178,7 +181,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       receiving_turn: stage.turn,
       purchase_section: %{
         structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
-        comparison: AtRestNeedlePurchases.profile(cards, stage.chart),
+        comparison: profile,
+        independent:
+          AtRestPurchaseComparison.read(profile, "Current receiving FIVE · existing grant"),
         elected_face: nil,
         ordered_toes: nil,
         fold: nil,

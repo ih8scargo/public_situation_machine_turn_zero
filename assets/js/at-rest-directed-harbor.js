@@ -1,3 +1,4 @@
+import {mountFiveComparison} from "./five-purchase-comparison.js"
 import {marker} from "./at-rest-architecture.js"
 
 // Keep the ordinary Harbor as the owner of all drawings, focus and Return.
@@ -290,6 +291,7 @@ export class DirectedHarbor {
     this.part("reference-target").value = "four"
     this.part("incoming-five").hidden = true
     this.part("five-surface").hidden = true
+    this.part("five-comparison").replaceChildren()
     this.part("five-return").hidden = true
     this.part("five-status").textContent = ""
     this.part("five-text").textContent = this.part("five-cob").textContent = this.part("five-section").textContent = ""
@@ -374,7 +376,8 @@ export class DirectedHarbor {
       if (five) {
         part("five-elect").hidden = true
         part("five-read").hidden = false
-        const {comparison, structural, first_missing} = five.purchase_section
+        const {comparison, structural, first_missing, independent} = five.purchase_section
+        mountFiveComparison(part("five-comparison"), independent)
         const contacts = comparison.finite_pair?.contacts ?? []
         const point = vector => vector.map(n => n.toFixed(6)).join(", ")
         drawFiveProfile(part("five-profile"), comparison)
@@ -395,6 +398,7 @@ export class DirectedHarbor {
         part("five-surface").dataset.receipt = five.receipt
       } else {
         part("five-cob").textContent = part("five-section").textContent = ""
+        part("five-comparison").replaceChildren()
         delete part("five-surface").dataset.receipt
         part("five-status").textContent = reply.refusal ?? "Returned to the exact signed FOUR."
         if (reply.returned) part("five-read").focus()
@@ -819,6 +823,7 @@ export class DirectedHarbor {
         part("five-status").textContent = ""
         part("five-surface").hidden = part("five-return").hidden = true
         part("five-text").textContent = part("five-cob").textContent = part("five-section").textContent = ""
+        part("five-comparison").replaceChildren()
         delete part("five-surface").dataset.receipt
         part("center-clip").hidden = !reply.center_clip
         control("stage-center").hidden = false
