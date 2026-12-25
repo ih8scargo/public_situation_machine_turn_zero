@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "347f23a6b0bafdc7426fd0871f1293ace299f5c6",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr249-pinching-workshop.json"
+  },
+  "candidate": "49172ddbf87dcb690cc34522599d74127d510d1d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Authenticated NINTH and the existing FIVE receipt furnish the PRETEND Workshop. Owner-local B04 Framing reads persisted registrations. Actual attachment, travel and release remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "22 focused ExUnit, 340 JavaScript and all 7+7 Platings.",
+      "evidence": {
+        "commit": "a5e42559d522235352a1d957bbd0f72301a6cb97",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr249/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr249-pinching-workshop",
+      "served": "49172ddbf87dcb690cc34522599d74127d510d1d",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Workshop at existing NINTH and receiving FIVE across both owner directions and charts, retaining B58. Separate authenticated disposable B04-compatible replay through ZERO, ONE, TWO and exact reload and Return in both scopes.",
+      "evidence": {
+        "commit": "a5e42559d522235352a1d957bbd0f72301a6cb97",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr249/qualification.json"
+      }
+    }
+  ]
+}
