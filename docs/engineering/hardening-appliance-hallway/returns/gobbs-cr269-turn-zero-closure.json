@@ -1,0 +1,31 @@
+{
+  "entry": {
+    "commit": "7995bff6dd0312035c3ae8223485fa0a988c81cd",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr269-turn-zero-closure.json"
+  },
+  "candidate": "c5c9d8120fb7b552d9f22db23f27a8dc042319cb",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "Retain the own invariant Seat and native TURN ZERO Tongue comparison. Particular Gate, Tunnel swing and engagement remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Nine focused native tests, syntax and local Invariants passed on the signed reference and adverse scope.",
+      "evidence": {
+        "commit": "68acdd6fd232f3df919a82fa93794c91343e7c55",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr269-turn-zero-closure/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "Fresh exact changed two-owner browser qualification remains due."
+    }
+  ]
+}
