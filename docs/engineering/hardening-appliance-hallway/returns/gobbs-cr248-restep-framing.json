@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "524d1d4f4b94e951954a7db23ce7a56a4439a1cb",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr248-restep-framing.json"
+  },
+  "candidate": "85ea81a766ec372c40eb7aa65b50fa0c7f48f4be",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "NINTH furnishes native current and approaching frame reads and the ordered FOLD appointment. Particular FIVE incidence verifies every corner. The actual .10 intervals, occupied movement and material consequences remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "22 focused ExUnit, 338 JS, keyboard and touch Workshop dimensional check, exact paused media Return and all seven interactive and printable Platings. Separate Monitor pointer adverse remains.",
+      "evidence": {
+        "commit": "0e88289c2bd52bfdd734b37be4aabe3708bf816a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr248/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr248-restep-framing",
+      "served": "85ea81a766ec372c40eb7aa65b50fa0c7f48f4be",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two owner directions and both charts. Entering TURN ZERO and same-owner acquired TURN ONE. Any approaching frame remains prospective. Exact chart/NINTH return, B58 single receiving election, FOUR after reload and recipient TURN ZERO.",
+      "evidence": {
+        "commit": "0e88289c2bd52bfdd734b37be4aabe3708bf816a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr248/qualification.json"
+      }
+    }
+  ]
+}
