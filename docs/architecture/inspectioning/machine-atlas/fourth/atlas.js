@@ -219,7 +219,7 @@
   const controls = Object.keys(allowed).filter(key => key !== "stage" && key !== "turn");
   for (const card of allowed.card) $("card").append(new Option(card.padStart(2, "0"), card));
   let currentUrl;
-  let previousUrl;
+  let previousUrl = history.state?.atlasPrevious;
   function read() {
     const input = new URLSearchParams(location.hash.slice(1));
     const state = {...defaults};
@@ -362,8 +362,16 @@
   function render() {
     const {state, plate, joint} = read();
     const next = url(state);
-    if (currentUrl && currentUrl !== next) previousUrl = currentUrl;
-    currentUrl = next;
+    if (currentUrl !== next) {
+      const recorded = history.state?.atlasPrevious;
+      if (recorded) {
+        previousUrl = recorded;
+      } else if (currentUrl) {
+        previousUrl = currentUrl;
+        history.replaceState({...history.state, atlasPrevious: previousUrl}, "");
+      }
+      currentUrl = next;
+    }
     $("prior-regard").href = previousUrl || "#plate=a";
     $("prior-regard").textContent = previousUrl ? "Return to prior Regard" : "Return to orienting A";
     drawLayerValues(state);
@@ -467,7 +475,10 @@
     const region = target.closest("#plates, #joint-list, #stages, #layer-values, .shape-list");
     if (!region) return;
     const selector = region.id ? `#${region.id}` : ".shape-list";
-    const returnFocus = () => document.querySelector(`${selector} [aria-current], ${selector} a`)?.focus();
+    const returnFocus = () => {
+      const active = document.querySelector(`${selector} [aria-current]`);
+      (active || document.querySelector(`${selector} a`))?.focus();
+    };
     if (target.hash === location.hash) returnFocus();
     else window.addEventListener("hashchange", returnFocus, {once: true});
   });
