@@ -1531,3 +1531,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### Bill Green XXVI · CR-269 Gate THROUGH the Aperture and invariant Seat
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr269-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr269-source/entry.json).
+
+[Worked Return and directed H24](bill-xxii-janusite-atlas/cr269-gate-tongue-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr269-source/return.json).
