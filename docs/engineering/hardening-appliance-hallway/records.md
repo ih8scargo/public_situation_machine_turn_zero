@@ -1466,4 +1466,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-241
 
-- [Receiving](bill-xxii-janusite-atlas/cr241-xxv/receiving.md).
+- [Receiving](bill-xxii-janusite-atlas/cr241-xxv/receiving.md) · [B-first Gallery and reciprocal extent](bill-xxii-janusite-atlas/cr241-xxv/source-return.md) · [Route evidence](bill-xxii-janusite-atlas/cr241-xxv/routes.json).
