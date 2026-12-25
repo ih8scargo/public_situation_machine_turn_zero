@@ -1423,3 +1423,7 @@ Ordinary NINTH admits the exact EIGHTH facet under a view LOCK. Fixed-Eye Bearin
 [Receiving](gobbs-groundward-standing/cr251-zero-i/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr251-zero-i/entry.json) · [Worked Return](gobbs-groundward-standing/cr251-zero-i/interim.md) · [Exact qualification](gobbs-groundward-standing/cr251-zero-i/qualification.json) · [Held seal](returns/gobbs-cr251-zero-i.json).
 
 Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected temporary 0–I references, finite Bar read and separate Near/Far Apertures. The particular same-occurrence Toe/U, receiving LOCK and EIGHTH passage refusal link remain held. Historical O2 has its own scope. AT REST YELLOW.
+
+### CR-252 · 0–I Projectioning Crossing and two Continuity Production Lines · Gobbs FROM HERE
+
+[Receiving](gobbs-groundward-standing/cr252-crossing/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr252-crossing/entry.json). AT REST YELLOW. Same-occurrence Crossing, HALF attachment and material consequence HOLDS carry.
