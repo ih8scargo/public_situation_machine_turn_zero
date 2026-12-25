@@ -1511,3 +1511,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-265 Receiving Return](gobbs-groundward-standing/cr265-own-line-needle/receiving.md) · [Engineering entry](entries/gobbs-cr265-own-line-needle.json).
 
 [CR-265 first Worked Return](gobbs-groundward-standing/cr265-own-line-needle/interim.md) · [Qualification](gobbs-groundward-standing/cr265-own-line-needle/qualification.json) · [Hallway seal](returns/gobbs-cr265-own-line-needle.json). Exact candidate `fc565d2a6c327f3475b1a4a8230a92976635ffb6`. Durable own Placementing UPON the exact signed Line through the existing Pocketing. Recipient, common acceptance and material HOLDS carry.
+
+### Bill Green XXVI · CR-266 body-model offsets and Hospitality of Approach
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr266-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr266-source/entry.json).
