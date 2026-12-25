@@ -1426,4 +1426,4 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 
 ### CR-252 · 0–I Projectioning Crossing and two Continuity Production Lines · Gobbs FROM HERE
 
-[Receiving](gobbs-groundward-standing/cr252-crossing/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr252-crossing/entry.json). AT REST YELLOW. Same-occurrence Crossing, HALF attachment and material consequence HOLDS carry.
+[Receiving](gobbs-groundward-standing/cr252-crossing/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr252-crossing/entry.json) · [Worked Return](gobbs-groundward-standing/cr252-crossing/interim.md) · [Exact qualification](gobbs-groundward-standing/cr252-crossing/qualification.json) · [Hallway seal](returns/gobbs-cr252-crossing.json). AT REST YELLOW. Same-occurrence Crossing, HALF attachment and material consequence HOLDS carry.

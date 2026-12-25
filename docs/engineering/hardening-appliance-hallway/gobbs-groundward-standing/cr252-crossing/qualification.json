@@ -1,0 +1,755 @@
+{
+  "candidate": "2ba6b1afbd9b00d44b28b44cf0c33828b8e7c8b8",
+  "baseline": "fe3afda56a8e0a6d4e96f4d51f11709d0d61ab54",
+  "corrective_executable": "bdd5815eda3a55a8360782f9206d3065b4f54c7a",
+  "authority": "29521d7c2608c911e112df2eb40a80264a9feff2",
+  "native": {
+    "focused_tests": 10,
+    "failures": 0
+  },
+  "javascript": {
+    "tests": 343,
+    "failures": 0,
+    "legacy_native_stock_used": true
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "signed_filed_read": {
+    "charts": {
+      "A": {
+        "filed_toes": {
+          "ordered": [
+            {
+              "address": 0.4,
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-11",
+              "basis": [
+                [
+                  0.0,
+                  0.18438021954266287,
+                  0.9828549916653012
+                ],
+                [
+                  0.0,
+                  0.9828549916653013,
+                  -0.1843802195426629
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "office": "Leading",
+              "point": [
+                1.1,
+                0.02430759518046717,
+                1.8778370842670886
+              ]
+            },
+            {
+              "address": 0.44,
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-11",
+              "basis": [
+                [
+                  0.0,
+                  0.33174954175335264,
+                  0.943367500789825
+                ],
+                [
+                  0.0,
+                  0.943367500789825,
+                  -0.3317495417533527
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "office": "Trailing",
+              "point": [
+                1.1,
+                0.09649180674254652,
+                2.14723222932107
+              ]
+            },
+            {
+              "address": 0.6,
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-16",
+              "basis": [
+                [
+                  0.0,
+                  0.8714279253502614,
+                  0.49052356815930803
+                ],
+                [
+                  0.0,
+                  0.49052356815930803,
+                  -0.8714279253502611
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "office": "Leading",
+              "point": [
+                1.1,
+                0.7999999999999998,
+                2.985640646055102
+              ]
+            },
+            {
+              "address": 0.64,
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-16",
+              "basis": [
+                [
+                  0.0,
+                  0.9359059267573223,
+                  0.35225004792124237
+                ],
+                [
+                  0.0,
+                  0.3522500479212424,
+                  -0.9359059267573224
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "office": "Trailing",
+              "point": [
+                1.1,
+                1.0527677706789298,
+                3.1035081932574538
+              ]
+            }
+          ],
+          "phase": "Filed inscription cage comparison · PRETEND",
+          "inverse_residual": 0.0,
+          "u": {
+            "source": "civic-registration.json#/registration/inscription/letters",
+            "letter": "inscription-letter-13",
+            "basis": [
+              [
+                0.0,
+                0.5735764363510456,
+                0.819152044288992
+              ],
+              [
+                0.0,
+                0.8191520442889921,
+                -0.5735764363510457
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "point": [
+              1.1,
+              0.2893567291376131,
+              2.517722298161674
+            ]
+          },
+          "residuals": {
+            "l2_t1": {
+              "vector": [
+                0.0,
+                0.7035081932574533,
+                0.838408416734032
+              ],
+              "distance": 1.09446445864214
+            },
+            "l2_u13": {
+              "vector": [
+                0.0,
+                0.5106432708623867,
+                0.4679183478934279
+              ],
+              "distance": 0.6926067646019289
+            },
+            "t1_u13": {
+              "vector": [
+                0.0,
+                -0.19286492239506658,
+                -0.3704900688406041
+              ],
+              "distance": 0.4176838151041654
+            }
+          }
+        },
+        "near": [
+          [
+            2.94,
+            3.54,
+            -1
+          ],
+          [
+            4.64,
+            3.54,
+            -1
+          ],
+          [
+            4.64,
+            4.28,
+            -1
+          ],
+          [
+            2.94,
+            4.28,
+            -1
+          ]
+        ],
+        "far": [
+          [
+            2.94,
+            3.54,
+            -0.88
+          ],
+          [
+            4.64,
+            3.54,
+            -0.88
+          ],
+          [
+            4.64,
+            4.28,
+            -0.88
+          ],
+          [
+            2.94,
+            4.28,
+            -0.88
+          ]
+        ],
+        "near_frame": {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "tangent": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "transverse": [
+            0.0,
+            0.9999999999999999,
+            0.0
+          ]
+        },
+        "far_frame": {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "tangent": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "transverse": [
+            0.0,
+            0.9999999999999999,
+            0.0
+          ]
+        },
+        "aperture_comparison": {
+          "near": {
+            "phase": "ordered segment unavailable",
+            "incidence": null
+          },
+          "far": {
+            "phase": "ordered segment unavailable",
+            "incidence": null
+          }
+        }
+      },
+      "B": {
+        "filed_toes": {
+          "ordered": [
+            {
+              "address": 0.4,
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-11",
+              "basis": [
+                [
+                  0.0,
+                  0.9828549916653007,
+                  -0.1843802195426627
+                ],
+                [
+                  0.0,
+                  -0.18438021954266315,
+                  -0.9828549916653013
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "office": "Leading",
+              "point": [
+                4.1,
+                6.897837084267088,
+                0.3756924048195329
+              ]
+            },
+            {
+              "address": 0.44,
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-11",
+              "basis": [
+                [
+                  0.0,
+                  0.943367500789825,
+                  -0.3317495417533527
+                ],
+                [
+                  0.0,
+                  -0.3317495417533527,
+                  -0.943367500789825
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "office": "Trailing",
+              "point": [
+                4.1,
+                7.167232229321069,
+                0.3035081932574535
+              ]
+            },
+            {
+              "address": 0.6,
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-16",
+              "basis": [
+                [
+                  0.0,
+                  0.49052356815930764,
+                  -0.8714279253502615
+                ],
+                [
+                  0.0,
+                  -0.871427925350261,
+                  -0.4905235681593081
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "office": "Leading",
+              "point": [
+                4.1,
+                8.005640646055102,
+                -0.3999999999999999
+              ]
+            },
+            {
+              "address": 0.64,
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-16",
+              "basis": [
+                [
+                  0.0,
+                  0.3522500479212418,
+                  -0.9359059267573224
+                ],
+                [
+                  0.0,
+                  -0.9359059267573224,
+                  -0.35225004792124226
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "office": "Trailing",
+              "point": [
+                4.1,
+                8.123508193257454,
+                -0.6527677706789299
+              ]
+            }
+          ],
+          "phase": "Filed inscription cage comparison · PRETEND",
+          "inverse_residual": 9.930136612989092e-16,
+          "u": {
+            "source": "civic-registration.json#/registration/inscription/letters",
+            "letter": "inscription-letter-13",
+            "basis": [
+              [
+                0.0,
+                0.8191520442889919,
+                -0.5735764363510456
+              ],
+              [
+                0.0,
+                -0.573576436351046,
+                -0.8191520442889921
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "point": [
+              4.1,
+              7.537722298161674,
+              0.11064327086238679
+            ]
+          },
+          "residuals": {
+            "l2_t1": {
+              "vector": [
+                0.0,
+                0.8384084167340333,
+                -0.7035081932574534
+              ],
+              "distance": 1.094464458642141
+            },
+            "l2_u13": {
+              "vector": [
+                0.0,
+                0.4679183478934288,
+                -0.5106432708623867
+              ],
+              "distance": 0.6926067646019296
+            },
+            "t1_u13": {
+              "vector": [
+                0.0,
+                -0.37049006884060454,
+                0.1928649223950667
+              ],
+              "distance": 0.41768381510416586
+            }
+          }
+        },
+        "near": [
+          [
+            5.9399999999999995,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.02,
+            -3.8800000000000003
+          ]
+        ],
+        "far": [
+          [
+            5.9399999999999995,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.14,
+            -3.8800000000000003
+          ]
+        ],
+        "near_frame": {
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "tangent": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "transverse": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "far_frame": {
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "tangent": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "transverse": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "aperture_comparison": {
+          "near": {
+            "phase": "ordered segment unavailable",
+            "incidence": null
+          },
+          "far": {
+            "phase": "ordered segment unavailable",
+            "incidence": null
+          }
+        }
+      }
+    },
+    "aperture_separation": 0.12,
+    "first_missing": "An authorized same-occurrence Head and ordered Road Tail pair."
+  },
+  "ordinary": {
+    "test": "test/browser/cr224_staged_advance.mjs",
+    "owner_observations": [
+      {
+        "chart": "B",
+        "zeroI": {
+          "scope": "receiving owner · signed FOUR and existing FIVE",
+          "bothCharts": true,
+          "fourthAndFifth": true,
+          "nearFar": 0.12,
+          "held": "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          "exactReturn": true
+        },
+        "unchangedMaterial": true,
+        "receiverTurn": 0,
+        "eighthFixedEyeAndOrbit": true,
+        "pretendPinchingExactReturn": true,
+        "visualAndNativeReadsQualified": true
+      },
+      {
+        "chart": "A",
+        "zeroI": {
+          "scope": "receiving owner · signed FOUR and existing FIVE",
+          "bothCharts": true,
+          "fourthAndFifth": true,
+          "nearFar": 0.12,
+          "held": "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          "exactReturn": true
+        },
+        "unchangedMaterial": true,
+        "receiverTurn": 0,
+        "eighthFixedEyeAndOrbit": true,
+        "pretendPinchingExactReturn": true,
+        "visualAndNativeReadsQualified": true
+      }
+    ]
+  },
+  "continuity": {
+    "test": "test/browser/cr249_b04.mjs",
+    "owner_observations": [
+      {
+        "chart": "A",
+        "observed": [
+          0,
+          1,
+          2
+        ],
+        "documentaryHalfReferences": [
+          "half-here",
+          "half-across"
+        ],
+        "departureCaptionDistinct": true,
+        "predecessorPlaneFromRetainedReceipt": true,
+        "exactReturnAndReload": true,
+        "distinctAcquiredHalfBinding": null
+      },
+      {
+        "chart": "B",
+        "observed": [
+          0,
+          1,
+          2
+        ],
+        "documentaryHalfReferences": [
+          "half-here",
+          "half-across"
+        ],
+        "departureCaptionDistinct": true,
+        "predecessorPlaneFromRetainedReceipt": true,
+        "exactReturnAndReload": true,
+        "distinctAcquiredHalfBinding": null
+      }
+    ],
+    "selected_native_frames": [
+      {
+        "chart": "A",
+        "turn": 1,
+        "exactReturn": true,
+        "canvasPainted": true,
+        "comparisonPainted": true
+      },
+      {
+        "chart": "A",
+        "turn": 2,
+        "exactReturn": true,
+        "canvasPainted": true,
+        "comparisonPainted": true
+      },
+      {
+        "chart": "B",
+        "turn": 1,
+        "exactReturn": true,
+        "canvasPainted": true,
+        "comparisonPainted": true
+      },
+      {
+        "chart": "B",
+        "turn": 2,
+        "exactReturn": true,
+        "canvasPainted": true,
+        "comparisonPainted": true
+      }
+    ]
+  },
+  "legacy_glass": {
+    "test": "test/js/cr252_aperture_test.mjs",
+    "historical_off_center": {
+      "pivot": [
+        3.6709947297107584,
+        2.9351111106130503,
+        -1.034
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+      "held_samples": 28,
+      "held_angle": 1.2217304763960306,
+      "obstruction": {
+        "id": "cb:monitor/face/0",
+        "point": [
+          1.8058132852065611,
+          1.7629952006744611,
+          -1.01
+        ],
+        "attempted": 1.2653637076958888
+      },
+      "identical_open_and_section": true,
+      "source_pointer_and_geometric_inverse": "passed"
+    },
+    "current_centered": {
+      "pivot": [
+        3,
+        2.4,
+        -1.034
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+      "sample_count_each_direction": 36,
+      "swept_angles_degrees": [
+        -90,
+        90
+      ],
+      "obstruction": null,
+      "direct_opaque_control": "cb:monitor/face/0",
+      "forward_plane_lookahead": {
+        "sample": 36,
+        "segment_parameter": 1.3174524425984695,
+        "x": 1.266259050940861,
+        "z": -1.01,
+        "monitor_x_extent": [
+          1.8,
+          4.2
+        ]
+      }
+    }
+  },
+  "protected_blobs": {
+    "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md": "ecbc5500c1a95100cb9af99e9312def647fa4a4a",
+    "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md": "35a896c2bd7c070fa3a467bd3a1dd72aa557e913",
+    "docs/architecture/inspectioning/gobbs-commissioning/round-one-through-geometry-witness.json": "11e84dc74a12b26c96bade89caac2855dd35a5f8",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr240/interim.md": "9c4f81f2fbde23f4c79f3f5ca6c15164edd4ad7a",
+    "assets/js/workshop/floatationing/diorama.js": "17405ee71e1bb13b64e3408a317cae3636d2890a",
+    "assets/js/workshop/floatationing/inspection.js": "eae3143879766b670fe190749978986d173a82d3"
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "10 focused ExUnit, 343 JavaScript with full legacy stock, and all seven interactive and seven printable Platings."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Both charts and owner directions through ordinary NINTH, authorized FOUR and existing FIVE. B04 native frame, source caption, separate commissioned HALF pair, exact Return and reload. Production attachment and operative Crossing/refusal remain held."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Protected morphology, historical Round ONE source, legacy picker and renderer files, and nineteen operative rows retained."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Inspectioning-er replay of the corrective and changed candidate remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted Invariants attestation runs after publication. The appliance standing remains held."
+    }
+  }
+}
