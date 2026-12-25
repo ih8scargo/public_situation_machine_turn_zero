@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "12488a58558dfd059256dc67e4d8e700e7234bd3",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr250-native-regarding.json"
+  },
+  "candidate": "61d13842aaf89b3ab3bad636786a39b81bbeaac3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Native owner-local Framing, signed EIGHTH PIVOTING with an explicit O2 refusal, and directed FIVE PINCHING. Actual attachment, occupied passage and release remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "22 focused ExUnit, 340 JavaScript, seven interactive and seven printable Platings, keyboard and touch Workshop. Legacy Glass-versus-Monitor adverse still observed.",
+      "evidence": {
+        "commit": "42303693c84fdac92004594854c35ae8e929a531",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr250/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr250-native-regarding",
+      "served": "61d13842aaf89b3ab3bad636786a39b81bbeaac3",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Authenticated owner-local Framing scene, signed EIGHTH regards and reciprocal camera return, and native FIVE PINCHING. Both owner directions and chart reads. The separate continuous B04 fixture qualified both owners. See the recovered ordinary POOF/re-LOCK sequel lane for its distinct first failure and persisted scope. Harbor ONE/ZERO maintained.",
+      "evidence": {
+        "commit": "42303693c84fdac92004594854c35ae8e929a531",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr250/qualification.json"
+      }
+    }
+  ]
+}
