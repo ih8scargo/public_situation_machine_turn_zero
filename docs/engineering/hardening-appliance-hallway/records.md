@@ -1483,3 +1483,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-253
 
 - [RE-STANDING and CR-253 Receiving Return](bill-xxii-janusite-atlas/cr253-xxv/receiving.md) · [B-first source Return](bill-xxii-janusite-atlas/cr253-xxv/source-return.md) · [B-first connected ordinary Return](bill-xxii-janusite-atlas/cr253-xxv/connected-return.md) · [Receipt-bound FIVE and Yellow Joints contract](bill-xxii-janusite-atlas/cr253-xxv/yellow-joints.md).
+
+### Bill Green XXV · CR-254
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr254-xxv/receiving.md) · [B-first reciprocal Quadrangling Return](bill-xxii-janusite-atlas/cr254-xxv/source-return.md).
