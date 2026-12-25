@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-262 first sealed FIVE and Human preview
+
+[CR-262 independent changed replay](inspectioning-er-mobs-cr262-first-sealed-worked-return.md) · AT REST YELLOW. Exact executable `4037c989` at seal `62a8b191`. Both synthetic NINTH owners in both charts, locked FIVE and independently varied in-Glass HALFs, signed course reverse, distinct O/0 and PLUS/I controls, deliberate PRETEND preview, exact Return and before/after native state verified. Actual optical 45° entrance-to-exit correspondence, material purchase and consequential Human TURN remain open.
+
 ## Incoming Human Appointmenting · CR-262
 
 [CR-262 Independent Receiving](inspectioning-er-mobs-cr262-receiving.md) · AT REST YELLOW. Human hand-delivery at `2ee7af71`. Recovered the banked CR-261 exact replays. Ready for the changed signed FIVE and two in-Glass HALFs, two CUBICAL ledgers, O/0 at U13, +/I aperture and deliberate Human TURN, both reciprocal owner/chart orders and exact Return. Awaiting the integrated CR-262 seal.
