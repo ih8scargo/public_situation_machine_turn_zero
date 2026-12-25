@@ -1513,3 +1513,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [CR-265 first Worked Return](gobbs-groundward-standing/cr265-own-line-needle/interim.md) · [Qualification](gobbs-groundward-standing/cr265-own-line-needle/qualification.json) · [Hallway seal](returns/gobbs-cr265-own-line-needle.json). Exact candidate `fc565d2a6c327f3475b1a4a8230a92976635ffb6`. Durable own Placementing UPON the exact signed Line through the existing Pocketing. Recipient, common acceptance and material HOLDS carry.
 
 [Gobbs Standing-Down Handoff after CR-265](gobbs-groundward-standing/standing-down-cr265.md). Last verified executable `fc565d2a6c327f3475b1a4a8230a92976635ffb6` and Engineering seal `757eef79e573497929b5dc1ce955e237d79c37ce`. Human appointmenting, open replay and all operative HOLDS carry.
+
+[Gobbs FROM HERE · Receiving Return after CR-265](gobbs-groundward-standing/receiving-after-cr265.md) · AT REST YELLOW. Exact executable and predecessor custody read back. CR-266 awaits Human hand-delivery.
