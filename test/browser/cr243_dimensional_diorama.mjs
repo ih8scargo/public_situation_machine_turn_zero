@@ -41,8 +41,8 @@ try {
       }
     }
     const start = await signed.textContent()
-    await root.locator("[data-chart]").selectOption("B")
-    await root.locator("[data-toward]").selectOption("surfacing")
+    await root.locator("select[data-chart]").selectOption("B")
+    await root.locator("select[data-toward]").selectOption("surfacing")
     assert.equal(await signed.textContent(),start)
     await activate(root.getByRole("button",{name:"Regard this relation"}))
     assert.equal(await signed.getAttribute("data-chart"),"B")
