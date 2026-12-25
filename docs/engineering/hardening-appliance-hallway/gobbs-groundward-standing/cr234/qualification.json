@@ -1,0 +1,288 @@
+{
+  "authority": "7e2c3430f04be2e80c3f2b7d09aa76bb1e416aea",
+  "atlasCandidate": "6e04c6435c68dc924f78d2847ae4e4c4088b0349",
+  "applianceExecutable": "38948b56a2fe3c0529a4cb26af4fd2c051fd44b3",
+  "applianceHeldSeal": "0b9197fe9cf07e9a204dbe1aa1eb7c7a352d218f",
+  "standing": "AT REST YELLOW",
+  "atlasBrowser": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 50,
+    "readOnly": true,
+    "pageErrors": 0
+  },
+  "extractedArchiveBrowser": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 50,
+    "readOnly": true,
+    "pageErrors": 0
+  },
+  "platingB": {
+    "stages": [
+      {
+        "height": 2.63,
+        "extent": 0.0
+      },
+      {
+        "height": 2.76,
+        "extent": 0.13
+      },
+      {
+        "height": 2.89,
+        "extent": 0.26
+      },
+      {
+        "height": 3.02,
+        "extent": 0.39
+      }
+    ],
+    "fourAddresses": [
+      {
+        "address": 24,
+        "fourLetter": "O"
+      },
+      {
+        "address": 25,
+        "fourLetter": "N"
+      },
+      {
+        "address": 26,
+        "fourLetter": "E"
+      }
+    ],
+    "upA": [
+      0,
+      1,
+      0
+    ],
+    "upB": [
+      0,
+      0,
+      -1
+    ],
+    "actualOwnerBinding": null,
+    "optical": {
+      "normal": [
+        0.9486832980505138,
+        0.0,
+        -0.31622776601683794
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "difference": 0.12658350974743104,
+      "target": [
+        4.5,
+        6.5,
+        1.5
+      ],
+      "angle": 44.24560828526318,
+      "cuts": {
+        "projected": {
+          "face": [
+            [
+              1,
+              0.3999999999999999,
+              -1
+            ],
+            [
+              5,
+              0.3999999999999999,
+              -1
+            ],
+            [
+              5,
+              4.4,
+              -1
+            ],
+            [
+              1,
+              4.4,
+              -1
+            ]
+          ],
+          "incidence": {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              3.6666666666666665,
+              3.7944444444444443,
+              -1.0
+            ],
+            "inside": true,
+            "uv": [
+              0.6666666666666666,
+              0.8486111111111111
+            ]
+          }
+        },
+        "near": {
+          "face": [
+            [
+              1.8,
+              1.5,
+              -1.01
+            ],
+            [
+              4.2,
+              1.5,
+              -1.01
+            ],
+            [
+              4.2,
+              3.3,
+              -1.01
+            ],
+            [
+              1.8,
+              3.3,
+              -1.01
+            ]
+          ],
+          "incidence": {
+            "signed": 4.5,
+            "parameter": 0.44222222222222224,
+            "point": [
+              3.663333333333333,
+              3.783622222222222,
+              -1.01
+            ],
+            "inside": false,
+            "uv": [
+              0.7763888888888888,
+              1.268679012345679
+            ]
+          }
+        },
+        "far": {
+          "face": [
+            [
+              1.8,
+              1.5,
+              -0.99
+            ],
+            [
+              4.2,
+              1.5,
+              -0.99
+            ],
+            [
+              4.2,
+              3.3,
+              -0.99
+            ],
+            [
+              1.8,
+              3.3,
+              -0.99
+            ]
+          ],
+          "incidence": {
+            "signed": 4.5,
+            "parameter": 0.4466666666666666,
+            "point": [
+              3.67,
+              3.8052666666666664,
+              -0.9900000000000002
+            ],
+            "inside": false,
+            "uv": [
+              0.7791666666666666,
+              1.2807037037037037
+            ]
+          }
+        },
+        "reliable": {
+          "face": [
+            [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              -1.6,
+              -1.0
+            ],
+            [
+              1.0,
+              -1.6,
+              -1.0
+            ]
+          ],
+          "incidence": {
+            "signed": -4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              3.6666666666666665,
+              3.7944444444444443,
+              -1.0
+            ],
+            "inside": false,
+            "uv": [
+              0.6666666666666666,
+              -0.3486111111111111
+            ]
+          }
+        }
+      },
+      "vector": [
+        1.5,
+        4.87,
+        4.5
+      ],
+      "upLeg": 4.87,
+      "horizontalLeg": 4.743416490252569
+    },
+    "nearMissToPointThirteen": 0.00341649025256896
+  },
+  "operativeRows": "All nineteen CR-233 rows carry; scoped row 12 prepared terminal retains independent exact replay. No native operation was changed or newly replayed by this Atlas.",
+  "independentEntering": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce1f4e2f66a98ecb9c176dfa7a93ba6e45d12a8a/docs/correspondencing/inspectioning-er-mobs-cr234-independent-worked-return.md",
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "Exact local Invariants, deterministic native source extraction, face bounds and reproducible printable Platings."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Read-only static Atlas browser entrance and extracted archive. Seven families, exact link/reload/Return, same-scale views, signed elevation, native address focus and narrow layout. No operative ordinary appliance qualification is inferred."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent exact CR-233 replay and detached Plating B already banked. Independent exact new Atlas viewer replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted gate follows publication of the exact Atlas seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Native appliance and protected register unchanged, linked public source Platings and no ordinary writes through Atlas."
+    }
+  }
+}
