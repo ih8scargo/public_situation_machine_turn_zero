@@ -536,3 +536,8 @@ body:has(.diorama) {
 .diorama .clothespin-panel .clothespin-setup p,
 .diorama .clothespin-panel [role="status"] { color: var(--toy-ink); }
 .clothespin-panel [role="status"] { min-height: 1.5em; }
+
+[data-survey-course-panel] { margin-top: .8rem; }
+[data-survey-ledger] { margin-block: .65rem; padding-inline-start: 1.2rem; font-size: .8rem; }
+[data-survey-ledger] [aria-current="step"] { font-weight: 700; }
+[data-survey-source] { margin-top: .65rem; overflow-wrap: anywhere; }

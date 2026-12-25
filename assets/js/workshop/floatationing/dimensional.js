@@ -1,3 +1,4 @@
+import {mountSurveyRegarding} from "./survey_regarding.js"
 import {mountCageRegarding} from "./cage_regarding.js"
 import {renderRestepFraming} from "../../restep-framing.js"
 import {mountFiveComparison} from "../../five-purchase-comparison.js"
@@ -82,6 +83,31 @@ export function mountDimensional(host, request) {
     }
   })
 
+  let beforeSurvey = null
+  const survey = mountSurveyRegarding(data, get, on, {
+    paint,
+    leave() {
+      if (!beforeSurvey) return
+      const previousRegard = beforeSurvey
+      layer = previousRegard.layer
+      view = previousRegard.view
+      beforeSurvey = null
+      paint()
+      previousRegard.focus.focus()
+    }
+  })
+
+  function enterSurvey(focus, course = false) {
+    if (layer !== "survey") {
+      beforeSurvey = {layer, view, focus}
+      layer = "survey"
+      view = "overview"
+      survey.enter(course)
+    }
+    get("survey-bearing").focus()
+  }
+  on(get("survey-from-cage"), "click", event => enterSurvey(event.currentTarget, true))
+
   for (const node of [inputs.from, inputs.toward]) {
     for (const datum of data.datums) node.add(new Option(datum.label, datum.id))
   }
@@ -111,6 +137,7 @@ export function mountDimensional(host, request) {
     wall: {title:"RE-STEPPING Wall stock", note:"Local recovery frame · FOUR Wall stock 1.6 × 2.0 × .10 EX-TENTS. Wall → PITON → FIVE Purchase Surface → FIVE Regarding Stand → SIX return reference remains a held sequence."},
     throughing: {title:"Paired Throughing section", note:"Detached material inlet and finite optical diagonal are separate readings. The pivot obstruction stays visible. No mounted receiver or lawful material extent is established."},
     footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."},
+    survey: {title:"Surveyed ROOMING Regard", note:"The surveyed Eye, finite Door and illuminated native course share the existing Diorama. Virtual Regard retains the fixed Seat and acquires zero TURN."},
     cage: {title:"EIGHT · Native Cage Regard", note:"Native enclosure and fixed Post. The highlighted face is a geometric reference. Regard and Return preserve the source and acquire no TURN."},
     framing: {title:"Owner-local RE-STEPPING Framing", note:"The selected native frame stands at its filed position, with fixed Seat, HERE and Table."},
     eighth: {title:"EIGHTH · signed camera PIVOTING", note:"The addressed stock stays opaque. The highlighted facet is an authorized EIGHTH reference."},
@@ -127,7 +154,7 @@ export function mountDimensional(host, request) {
     const offsets = {overview: [5, 4, 8], above: [0, 8, 0], across: [4, 1, 4], section: [6, 3, 4], under: [4, -3.5, 5]}
     const bounds = data.caging.enclosure.bounds
     const enclosureCenter = scale(add(...bounds), .5)
-    const centers = {cage: cage.reading?.face.origin ?? enclosureCenter, table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
+    const centers = {survey: enclosureCenter, cage: cage.reading?.face.origin ?? enclosureCenter, table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
       wall: data.wall.origin, footings: data.footings[0].entrance,
       throughing: optical ? data.aperture.monitor.center : tableCenter,
       framing: sceneFrame?.frame.A.origin, eighth: eighth?.frame.origin, "zero-i":data.aperture.monitor.center}
@@ -151,7 +178,9 @@ export function mountDimensional(host, request) {
     const orbitCamera = layer === "eighth"
       ? {...orient(initialCamera,eighth.frame.u,pivot.angle),eye}
       : initialCamera
-    const camera = layer === "eighth" ? orient(orbitCamera,eighth.frame.v,pivot.bearing) : orbitCamera
+    const surveyFrame = layer === "survey" ? survey.frame(lens) : null
+    const camera = surveyFrame && !surveyFrame.course ? surveyFrame.camera :
+      layer === "eighth" ? orient(orbitCamera,eighth.frame.v,pivot.bearing) : orbitCamera
     const section = layer === "table" && view === "section" ? [1, 0, 0, tableCenter[0]] :
       pairedView && !optical && view === "section"
         ? [0, 0, 1, tableCenter[2]] : null
@@ -165,6 +194,7 @@ export function mountDimensional(host, request) {
       marker = path?.[1] ?? through.point.native
     }
     const detail = {layer, section, reference: path, marker}
+    if (surveyFrame) detail.survey = surveyFrame
     if (layer === "cage") detail.cage = cage.reading
     if (layer === "framing") {
       const current = data.restep_framing.current
@@ -187,9 +217,11 @@ export function mountDimensional(host, request) {
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))
     for (const button of buttons("view")) {
       button.setAttribute("aria-pressed", String(view === button.dataset.view))
-      button.disabled = layer === "cage" && cage.ground
+      button.disabled = layer === "survey" || (layer === "cage" && cage.ground)
     }
     cage.render(layer === "cage", drawing ? rendered?.cageVisibility : "")
+    get("survey-from-cage").disabled = cage.ground
+    survey.render(surveyFrame, drawing ? rendered?.surveyOptical : null)
     host.querySelector("#dimensional-view-title").textContent = groups[layer].title
     canvas.dataset.scene = layer
     canvas.dataset.framingTurn = layer === "framing" ? sceneFrame.turn : ""
@@ -322,7 +354,9 @@ export function mountDimensional(host, request) {
       stopPreview()
     }
     const next = button.dataset.layer
+    if (next === "survey") return enterSurvey(button)
     if (layer === "cage" && next === "cage") return
+    beforeSurvey = null
     beforeCage = next === "cage" ? {layer, view} : null
     layer = next
     view = layer === "throughing" ? "section" : "overview"

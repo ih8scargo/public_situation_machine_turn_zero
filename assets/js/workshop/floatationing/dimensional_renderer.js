@@ -43,7 +43,7 @@ export function dimensionalRenderer(canvas) {
       canvas.width = Math.round(width * density)
       canvas.height = Math.round(height * density)
       ctx.setTransform(density, 0, 0, density, 0, 0)
-      const {layer, section, reference, marker, framing, eighth, eighthSection, zeroI, cage} = state.dimension
+      const {layer, section, reference, marker, framing, eighth, eighthSection, zeroI, cage, survey} = state.dimension
       const project = point => projection(point, camera, width, height)
       const trace = (points, color, fill = false) => {
         if (points.length < 2 || points.some(point => point.depth <= 0)) return
@@ -84,8 +84,41 @@ export function dimensionalRenderer(canvas) {
         return {points, depth, fill: surface.fill}
       })
       for (const face of drawn.sort((a, b) => b.depth - a.depth)) trace(face.points, face.fill, true)
-      let cageVisibility
-      if (layer === "cage") {
+      let cageVisibility, surveyOptical
+      if (survey) {
+        const {row, native, course, selected} = survey
+        line(outline(row.outline), "#82b3bd")
+        const optical = (from, toward) => {
+          const ray = subtract(toward, from)
+          const distance = Math.hypot(...ray)
+          const hits = surfaceHits(geometry, from, unit(ray), section)
+            .filter(hit => hit.distance < distance - 1e-7)
+          const opaque = hits.find(hit => !hit.transparent)
+          return opaque ? "Opaque stock · " + opaque.id
+            : hits.length ? "Transparent rendered stock · " + hits[0].id
+              : "No modeled stock hit on this segment"
+        }
+        surveyOptical = {}
+        if (course) {
+          for (const edge of world.caging.enclosure.edges) line(edge, "#6b9398")
+          line(world.caging.post, "#a2c282")
+          surveyOptical.segments = course.map((segment, index) => {
+            const result = optical(segment.from, segment.toward)
+            ctx.setLineDash(result.startsWith("Opaque") ? [4, 4] : [])
+            ctx.lineWidth = index === selected ? 5 : 2
+            line([segment.from, segment.toward], index === selected ? "#ffe5a0" : "#dba55b")
+            ctx.setLineDash([])
+            ctx.lineWidth = 1
+            return result
+          })
+        } else {
+          const endpoint = native.at(-1)
+          const p = project(endpoint)
+          const inView = p.depth > near && p.depth < far && p.x >= 0 && p.x <= width && p.y >= 0 && p.y <= height
+          surveyOptical.door = inView ? optical(native[0], endpoint) + "." : "Target center clips outside the finite virtual view."
+          line(native, "#ffd193")
+        }
+      } else if (layer === "cage") {
         for (const edge of world.caging.enclosure.edges) line(edge, "#6b9398")
         line(world.caging.post, "#a2c282")
         const seat = world.datums.find(datum => datum.id === "seat").point
@@ -168,7 +201,7 @@ export function dimensionalRenderer(canvas) {
           ctx.fill()
         }
       }
-      return {camera, geometry, width, height, cageVisibility}
+      return {camera, geometry, width, height, cageVisibility, surveyOptical}
     },
     destroy() { ctx.clearRect(0, 0, canvas.width, canvas.height) }
   }

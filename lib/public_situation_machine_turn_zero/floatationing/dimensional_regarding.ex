@@ -22,7 +22,11 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
     RailRecovery
   }
 
-  alias PublicSituationMachineTurnZero.Floatationing.{CageRegarding, ThroughingSection}
+  alias PublicSituationMachineTurnZero.Floatationing.{
+    CageRegarding,
+    SurveyRegarding,
+    ThroughingSection
+  }
 
   def read(world) do
     model = CoBuilding.model(CoBuilding.new())
@@ -90,6 +94,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
     %{
       digest: world.digest,
       caging: CageRegarding.reference(world),
+      survey: SurveyRegarding.read(world),
       quadrangling: quadrangling(footings),
       throughing: ThroughingSection.read(world, table, pivot),
       stock: stock,

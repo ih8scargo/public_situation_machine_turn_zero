@@ -186,6 +186,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               <button type="button" data-layer="wall" aria-pressed="false">Wall stock</button>
               <button type="button" data-layer="footings" aria-pressed="false">Footing trials</button>
               <button type="button" data-layer="throughing" aria-pressed="false">Paired Throughing section</button>
+              <button type="button" data-layer="survey" aria-pressed="false">Eight surveyed ROOMING bearings</button>
               <button type="button" data-layer="cage" aria-pressed="false">EIGHT · Cage Regard</button>
             </div>
           </section>
@@ -210,6 +211,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
             <div class="diorama-controls">
               <button type="button" data-cage-reciprocal>Regard reciprocal face</button>
               <button type="button" data-cage-groundward>Groundward · FROM DOWN UNDER</button>
+              <button type="button" data-survey-from-cage>Illuminate ROOMING/01 THROUGH-ALONG</button>
               <button type="button" data-cage-leave>Return to prior Regard</button>
             </div>
             <p data-cage-status role="status"></p>
@@ -226,6 +228,42 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 </li>
               </ul>
               <button type="button" data-cage-return>Return to selected face</button>
+            </details>
+          </section>
+          <section data-survey-panel hidden aria-label="Surveyed bearings and THROUGH-ALONG">
+            <h2>Surveyed ROOMING bearings</h2>
+            <div class="dimensional-fields">
+              <label>
+                Bearing
+                <select data-survey-bearing>
+                  <option :for={row <- @dimensional.survey.bearings} value={row.id}>{row.id}</option>
+                </select>
+              </label>
+              <label>Signed chart
+              <select data-survey-chart><option>A</option><option>B</option></select></label>
+              <label>
+                Virtual camera tilt
+                <select data-survey-tilt>
+                  <option value="0">Horizontal</option><option value="15">UP 15°</option><option value="-15">
+                    DOWN 15°
+                  </option>
+                </select>
+              </label>
+            </div>
+            <div class="diorama-controls">
+              <button type="button" data-survey-reverse aria-pressed="false">Reciprocal Regard</button>
+              <button type="button" data-survey-course aria-pressed="false">Illuminate ROOMING/01 THROUGH-ALONG</button>
+              <button type="button" data-survey-leave>Return to prior Regard</button>
+            </div>
+            <p data-survey-reading role="status"></p>
+            <section data-survey-course-panel hidden aria-label="Ordered native course">
+              <label>Regard a cell <select data-survey-segment></select></label>
+              <p data-survey-segment-reading></p>
+              <ol data-survey-ledger></ol>
+            </section>
+            <details data-survey-source>
+              <summary>Groundward survey and finite aperture</summary>
+              <p data-survey-evidence></p>
             </details>
           </section>
           <details data-quadrangling>
