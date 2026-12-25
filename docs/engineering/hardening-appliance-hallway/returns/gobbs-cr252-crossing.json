@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "8e04497ce440ccb343d0863166800bc9e59bee9c",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr252-crossing.json"
+  },
+  "candidate": "2ba6b1afbd9b00d44b28b44cf0c33828b8e7c8b8",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Native 0–I, finite Near and Far, source-matched Glass and Monitor, and Continuity Framing. Same-occurrence Crossing and HALF attachment remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "10 focused ExUnit, 343 JavaScript with full legacy stock, and all seven interactive and seven printable Platings.",
+      "evidence": {
+        "commit": "e4c65eeca28e77d52f9b9081c243a1c7023dc1f9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr252-crossing/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr252-crossing",
+      "served": "2ba6b1afbd9b00d44b28b44cf0c33828b8e7c8b8",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both charts and owner directions through ordinary NINTH, authorized FOUR and existing FIVE. B04 native frame, source caption, separate commissioned HALF pair, exact Return and reload. Production attachment and operative Crossing/refusal remain held.",
+      "evidence": {
+        "commit": "e4c65eeca28e77d52f9b9081c243a1c7023dc1f9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr252-crossing/qualification.json"
+      }
+    }
+  ]
+}
