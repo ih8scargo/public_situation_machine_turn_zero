@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "1596af5059f263fe94f997c5e10a2ef39b30c4c2",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr238-prepared-aperture.json"
+  },
+  "candidate": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The authenticated prepared FT and TF retain the common CENTER with unequal signed normals. Actual TF election, LOCKING and resolved support remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "22 focused ExUnit tests, including ordered mirror contrast, 336 JavaScript and local Invariants.",
+      "evidence": {
+        "commit": "bd75074734c0d0fe9e0f46e5747629b42c466618",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr238/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr238-prepared-aperture",
+      "served": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both authenticated owner directions and both charts preserved the prepared common CENTER, signed angular difference, read-only clip and Return. Later election, lock and resolved fit remain held. All seven Atlas Platings replayed read-only.",
+      "evidence": {
+        "commit": "bd75074734c0d0fe9e0f46e5747629b42c466618",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr238/qualification.json"
+      }
+    }
+  ]
+}
