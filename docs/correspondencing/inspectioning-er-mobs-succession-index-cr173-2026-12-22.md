@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Interim · CR-254 corner adverse
+
+[CR-254 out-of-range NINTH corner](inspectioning-er-mobs-cr254-ninth-corner-adverse.md) · AT REST YELLOW. On exact `61b3af1`, the first connected invalid-corner control terminated the LiveView before refusal. Valid-route replay continues separately. Preflight, seal readback, four focused ExUnit and seven interactive/seven printable Platings passed in scope.
+
 ## Incoming Human Appointmenting · CR-254
 
 [CR-254 Independent Receiving](inspectioning-er-mobs-cr254-receiving.md) · ZEROETH · AT REST YELLOW. Exact PRINT received; entering `61b3af1` / `387e03e7` recovered. Independent changed Observationing FIVE, sixteen NINTH routes, conditional UP TWO, B04 and Atlas checks taken up. Actual material mount and specific holds carry.
