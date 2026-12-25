@@ -2367,3 +2367,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-241 Receiving Return](bill-xxii-janusite-atlas/cr241-receiving-xxvi.md) · Roundabout Gallery, three U offices, Wall and FT extent source ledger.
 
 [XXVI CR-241 Worked Return](bill-xxii-janusite-atlas/cr241-worked-xxvi.md) · Roundabout Gallery, three U offices, Wall and FT extent source ledger.
+
+[XXVI CR-242 Receiving Return](bill-xxii-janusite-atlas/cr242-receiving-xxvi.md) · Clippering, ordinary incoming FIVE, AFFINE source and native predicate ledger.
