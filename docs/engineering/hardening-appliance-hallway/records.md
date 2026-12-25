@@ -1535,3 +1535,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Receiving Return](bill-xxii-janusite-atlas/cr267-xxv/receiving.md).
 - [B-first entering Worked Return](bill-xxii-janusite-atlas/cr267-xxv/entering-worked.md) and [runnable witness](bill-xxii-janusite-atlas/cr267-xxv/reciprocal.exs).
 - [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr267-xxv/tail-b-h24.md). Changed ordinary replay remains separate.
+
+### Bill Green XXV · CR-268
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr268-xxv/receiving.md).
