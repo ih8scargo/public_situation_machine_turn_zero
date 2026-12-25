@@ -1,0 +1,1259 @@
+{
+  "candidate": "9726a976ab8f7915feca862f2a388a629bce6859",
+  "localAddresses": 512,
+  "originalBounds": {
+    "upper": [
+      1.0,
+      2,
+      1.0
+    ],
+    "lower": [
+      1.0,
+      0,
+      1.0
+    ],
+    "six": [
+      [
+        1.5,
+        0,
+        -5.5
+      ],
+      [
+        7.5,
+        6,
+        0.5
+      ]
+    ],
+    "eight": [
+      [
+        0.5,
+        0,
+        -6.5
+      ],
+      [
+        8.5,
+        8,
+        1.5
+      ]
+    ]
+  },
+  "geometricCornerOffices": [
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/0/0/face/X/-1",
+      "cage": "EIGHT/0/0/0",
+      "cornerA": [
+        0.5,
+        0,
+        -6.5
+      ],
+      "cornerB": [
+        3.5,
+        -1.4800000000000004,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        1,
+        0,
+        0
+      ],
+      "inwardB": [
+        1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/0/0/face/Y/-1",
+      "cage": "EIGHT/0/0/0",
+      "cornerA": [
+        0.5,
+        0,
+        -6.5
+      ],
+      "cornerB": [
+        3.5,
+        -1.4800000000000004,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        0,
+        1,
+        0
+      ],
+      "inwardB": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/0/0/face/Z/-1",
+      "cage": "EIGHT/0/0/0",
+      "cornerA": [
+        0.5,
+        0,
+        -6.5
+      ],
+      "cornerB": [
+        3.5,
+        -1.4800000000000004,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        0,
+        0,
+        1
+      ],
+      "inwardB": [
+        -0.0,
+        1.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/0/7/face/X/-1",
+      "cage": "EIGHT/0/0/7",
+      "cornerA": [
+        0.5,
+        0,
+        1.5
+      ],
+      "cornerB": [
+        3.5,
+        6.52,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        1,
+        0,
+        0
+      ],
+      "inwardB": [
+        1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/0/7/face/Y/-1",
+      "cage": "EIGHT/0/0/7",
+      "cornerA": [
+        0.5,
+        0,
+        1.5
+      ],
+      "cornerB": [
+        3.5,
+        6.52,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        0,
+        1,
+        0
+      ],
+      "inwardB": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/0/7/face/Z/1",
+      "cage": "EIGHT/0/0/7",
+      "cornerA": [
+        0.5,
+        0,
+        1.5
+      ],
+      "cornerB": [
+        3.5,
+        6.52,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        0,
+        0,
+        -1
+      ],
+      "inwardB": [
+        -0.0,
+        -1.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/7/0/face/X/-1",
+      "cage": "EIGHT/0/7/0",
+      "cornerA": [
+        0.5,
+        8,
+        -6.5
+      ],
+      "cornerB": [
+        3.5,
+        -1.4800000000000004,
+        -7.6
+      ],
+      "inwardA": [
+        1,
+        0,
+        0
+      ],
+      "inwardB": [
+        1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/7/0/face/Y/1",
+      "cage": "EIGHT/0/7/0",
+      "cornerA": [
+        0.5,
+        8,
+        -6.5
+      ],
+      "cornerB": [
+        3.5,
+        -1.4800000000000004,
+        -7.6
+      ],
+      "inwardA": [
+        0,
+        -1,
+        0
+      ],
+      "inwardB": [
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/7/0/face/Z/-1",
+      "cage": "EIGHT/0/7/0",
+      "cornerA": [
+        0.5,
+        8,
+        -6.5
+      ],
+      "cornerB": [
+        3.5,
+        -1.4800000000000004,
+        -7.6
+      ],
+      "inwardA": [
+        0,
+        0,
+        1
+      ],
+      "inwardB": [
+        -0.0,
+        1.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/7/7/face/X/-1",
+      "cage": "EIGHT/0/7/7",
+      "cornerA": [
+        0.5,
+        8,
+        1.5
+      ],
+      "cornerB": [
+        3.5,
+        6.52,
+        -7.6
+      ],
+      "inwardA": [
+        1,
+        0,
+        0
+      ],
+      "inwardB": [
+        1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/7/7/face/Y/1",
+      "cage": "EIGHT/0/7/7",
+      "cornerA": [
+        0.5,
+        8,
+        1.5
+      ],
+      "cornerB": [
+        3.5,
+        6.52,
+        -7.6
+      ],
+      "inwardA": [
+        0,
+        -1,
+        0
+      ],
+      "inwardB": [
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/0/7/7/face/Z/1",
+      "cage": "EIGHT/0/7/7",
+      "cornerA": [
+        0.5,
+        8,
+        1.5
+      ],
+      "cornerB": [
+        3.5,
+        6.52,
+        -7.6
+      ],
+      "inwardA": [
+        0,
+        0,
+        -1
+      ],
+      "inwardB": [
+        -0.0,
+        -1.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/0/0/face/X/1",
+      "cage": "EIGHT/7/0/0",
+      "cornerA": [
+        8.5,
+        0,
+        -6.5
+      ],
+      "cornerB": [
+        11.5,
+        -1.4800000000000004,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        -1,
+        0,
+        0
+      ],
+      "inwardB": [
+        -1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/0/0/face/Y/-1",
+      "cage": "EIGHT/7/0/0",
+      "cornerA": [
+        8.5,
+        0,
+        -6.5
+      ],
+      "cornerB": [
+        11.5,
+        -1.4800000000000004,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        0,
+        1,
+        0
+      ],
+      "inwardB": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/0/0/face/Z/-1",
+      "cage": "EIGHT/7/0/0",
+      "cornerA": [
+        8.5,
+        0,
+        -6.5
+      ],
+      "cornerB": [
+        11.5,
+        -1.4800000000000004,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        0,
+        0,
+        1
+      ],
+      "inwardB": [
+        -0.0,
+        1.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/0/7/face/X/1",
+      "cage": "EIGHT/7/0/7",
+      "cornerA": [
+        8.5,
+        0,
+        1.5
+      ],
+      "cornerB": [
+        11.5,
+        6.52,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        -1,
+        0,
+        0
+      ],
+      "inwardB": [
+        -1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/0/7/face/Y/-1",
+      "cage": "EIGHT/7/0/7",
+      "cornerA": [
+        8.5,
+        0,
+        1.5
+      ],
+      "cornerB": [
+        11.5,
+        6.52,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        0,
+        1,
+        0
+      ],
+      "inwardB": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/0/7/face/Z/1",
+      "cage": "EIGHT/7/0/7",
+      "cornerA": [
+        8.5,
+        0,
+        1.5
+      ],
+      "cornerB": [
+        11.5,
+        6.52,
+        0.3999999999999999
+      ],
+      "inwardA": [
+        0,
+        0,
+        -1
+      ],
+      "inwardB": [
+        -0.0,
+        -1.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/7/0/face/X/1",
+      "cage": "EIGHT/7/7/0",
+      "cornerA": [
+        8.5,
+        8,
+        -6.5
+      ],
+      "cornerB": [
+        11.5,
+        -1.4800000000000004,
+        -7.6
+      ],
+      "inwardA": [
+        -1,
+        0,
+        0
+      ],
+      "inwardB": [
+        -1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/7/0/face/Y/1",
+      "cage": "EIGHT/7/7/0",
+      "cornerA": [
+        8.5,
+        8,
+        -6.5
+      ],
+      "cornerB": [
+        11.5,
+        -1.4800000000000004,
+        -7.6
+      ],
+      "inwardA": [
+        0,
+        -1,
+        0
+      ],
+      "inwardB": [
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/7/0/face/Z/-1",
+      "cage": "EIGHT/7/7/0",
+      "cornerA": [
+        8.5,
+        8,
+        -6.5
+      ],
+      "cornerB": [
+        11.5,
+        -1.4800000000000004,
+        -7.6
+      ],
+      "inwardA": [
+        0,
+        0,
+        1
+      ],
+      "inwardB": [
+        -0.0,
+        1.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/7/7/face/X/1",
+      "cage": "EIGHT/7/7/7",
+      "cornerA": [
+        8.5,
+        8,
+        1.5
+      ],
+      "cornerB": [
+        11.5,
+        6.52,
+        -7.6
+      ],
+      "inwardA": [
+        -1,
+        0,
+        0
+      ],
+      "inwardB": [
+        -1.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/7/7/face/Y/1",
+      "cage": "EIGHT/7/7/7",
+      "cornerA": [
+        8.5,
+        8,
+        1.5
+      ],
+      "cornerB": [
+        11.5,
+        6.52,
+        -7.6
+      ],
+      "inwardA": [
+        0,
+        -1,
+        0
+      ],
+      "inwardB": [
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "source": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "office": null,
+      "face": "EIGHT/7/7/7/face/Z/1",
+      "cage": "EIGHT/7/7/7",
+      "cornerA": [
+        8.5,
+        8,
+        1.5
+      ],
+      "cornerB": [
+        11.5,
+        6.52,
+        -7.6
+      ],
+      "inwardA": [
+        0,
+        0,
+        -1
+      ],
+      "inwardB": [
+        -0.0,
+        -1.0,
+        -0.0
+      ]
+    }
+  ],
+  "mechanicalStationingsQualified": false,
+  "preparedHalves": [
+    {
+      "inverse": 0.0,
+      "chart": "B",
+      "halfA": [
+        2.8284271247461903,
+        2.8284271247461903
+      ],
+      "orderedReturn": true
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "halfA": [
+        2.8284271247461903,
+        2.8284271247461903
+      ],
+      "orderedReturn": true
+    }
+  ],
+  "reciprocalLegReads": [
+    {
+      "id": "tunnel",
+      "limit": "The canonical Diagonal A orients this read. The mounted 45° coupling remains held.",
+      "source": "CollarRegistration.prospective/3 · XT TO XT",
+      "span": 6.0,
+      "inverse": 8.881784197001252e-16,
+      "from": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      "chart": "B",
+      "toward": [
+        9.799426741543577,
+        -2.6237437952199265,
+        -2.0
+      ]
+    },
+    {
+      "id": "flat",
+      "limit": "The bottom Flat inverse is verified. The actual bottom opening and same-surface join remain held.",
+      "source": "CollarRegistration.prospective/3 · YT TOWARD XT",
+      "span": 6.0,
+      "inverse": 0.0,
+      "from": [
+        6.0,
+        2.0199999999999996,
+        -8.0
+      ],
+      "chart": "B",
+      "toward": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ]
+    },
+    {
+      "id": "nozzle",
+      "limit": "Signed √2 Handle comparison. The common Nozzle–Handle attachment remains held.",
+      "source": "AtRestTableGauge.table/0 · finished Table Nozzle",
+      "span": 1.9999999999999998,
+      "inverse": 0.0,
+      "from": [
+        6.0,
+        4.02,
+        -0.7
+      ],
+      "chart": "B",
+      "toward": [
+        6.0,
+        5.02,
+        -1.6999999999999997
+      ]
+    },
+    {
+      "id": "wall",
+      "limit": "The native Wall has .90 of support. The common mount and the full ONE remain held.",
+      "source": "CollarRegistration.prospective/3 · YT TOWARD YT",
+      "span": 6.0,
+      "inverse": 8.881784197001252e-16,
+      "from": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "chart": "B",
+      "toward": [
+        7.1609359488049815,
+        2.969856685385894,
+        -7.23
+      ]
+    },
+    {
+      "id": "road-return",
+      "limit": "Separate right-side Return comparison. Mounted Road station, Traction and next Landinging remain held.",
+      "source": "GeometryExploration.references/0 · right side of the SIX comparison",
+      "span": 6.0,
+      "inverse": 0.0,
+      "from": [
+        9.0,
+        5.02,
+        -5.6
+      ],
+      "chart": "B",
+      "toward": [
+        9.0,
+        5.02,
+        0.3999999999999999
+      ]
+    },
+    {
+      "id": "tunnel",
+      "limit": "The canonical Diagonal A orients this read. The mounted 45° coupling remains held.",
+      "source": "CollarRegistration.prospective/3 · XT TO XT",
+      "span": 6.0,
+      "inverse": 0.0,
+      "from": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "chart": "A",
+      "toward": [
+        6.799426741543576,
+        2.4,
+        -7.643743795219926
+      ]
+    },
+    {
+      "id": "flat",
+      "limit": "The bottom Flat inverse is verified. The actual bottom opening and same-surface join remain held.",
+      "source": "CollarRegistration.prospective/3 · YT TOWARD XT",
+      "span": 6.0,
+      "inverse": 0.0,
+      "from": [
+        3.0,
+        8.4,
+        -3.0
+      ],
+      "chart": "A",
+      "toward": [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    },
+    {
+      "id": "nozzle",
+      "limit": "Signed √2 Handle comparison. The common Nozzle–Handle attachment remains held.",
+      "source": "AtRestTableGauge.table/0 · finished Table Nozzle",
+      "span": 1.9999999999999998,
+      "inverse": 0.0,
+      "from": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "chart": "A",
+      "toward": [
+        3.0,
+        2.0999999999999996,
+        0.0
+      ]
+    },
+    {
+      "id": "wall",
+      "limit": "The native Wall has .90 of support. The common mount and the full ONE remain held.",
+      "source": "CollarRegistration.prospective/3 · YT TOWARD YT",
+      "span": 6.0,
+      "inverse": 0.0,
+      "from": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "chart": "A",
+      "toward": [
+        4.1609359488049815,
+        7.63,
+        -2.0501433146141057
+      ]
+    },
+    {
+      "id": "road-return",
+      "limit": "Separate right-side Return comparison. Mounted Road station, Traction and next Landinging remain held.",
+      "source": "GeometryExploration.references/0 · right side of the SIX comparison",
+      "span": 6.0,
+      "inverse": 0.0,
+      "from": [
+        6,
+        6,
+        0
+      ],
+      "chart": "A",
+      "toward": [
+        6,
+        0,
+        0
+      ]
+    }
+  ],
+  "endpointLockReads": [
+    {
+      "chart": "B",
+      "lockings": {
+        "ACROSS": "free",
+        "OUT": "held",
+        "UP": "held"
+      },
+      "endpoint": "from"
+    },
+    {
+      "chart": "B",
+      "lockings": {
+        "ACROSS": "free",
+        "OUT": "held",
+        "UP": "held"
+      },
+      "endpoint": "toward"
+    },
+    {
+      "chart": "A",
+      "lockings": {
+        "ACROSS": "free",
+        "OUT": "held",
+        "UP": "held"
+      },
+      "endpoint": "from"
+    },
+    {
+      "chart": "A",
+      "lockings": {
+        "ACROSS": "free",
+        "OUT": "held",
+        "UP": "held"
+      },
+      "endpoint": "toward"
+    }
+  ],
+  "actualThreeLockingChain": null,
+  "pairedConstructedNeedleComparisons": [
+    {
+      "inverse": 4.440892098500626e-16,
+      "chart": "B",
+      "ordinal": 0,
+      "offsetSeparation": 0.020000000000000483
+    },
+    {
+      "inverse": 4.440892098500626e-16,
+      "chart": "B",
+      "ordinal": 1,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 0.0,
+      "chart": "B",
+      "ordinal": 2,
+      "offsetSeparation": 0.020000000000001288
+    },
+    {
+      "inverse": 2.220446049250313e-16,
+      "chart": "B",
+      "ordinal": 3,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 2.220446049250313e-16,
+      "chart": "B",
+      "ordinal": 4,
+      "offsetSeparation": 0.02000000000000063
+    },
+    {
+      "inverse": 2.220446049250313e-16,
+      "chart": "B",
+      "ordinal": 5,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 3.3306690738754696e-16,
+      "chart": "B",
+      "ordinal": 6,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 9.485749680535094e-16,
+      "chart": "B",
+      "ordinal": 7,
+      "offsetSeparation": 0.02000000000000063
+    },
+    {
+      "inverse": 9.485749680535094e-16,
+      "chart": "B",
+      "ordinal": 8,
+      "offsetSeparation": 0.02000000000000063
+    },
+    {
+      "inverse": 9.485749680535094e-16,
+      "chart": "B",
+      "ordinal": 9,
+      "offsetSeparation": 0.02000000000000063
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 0,
+      "offsetSeparation": 0.020000000000000483
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 1,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 2,
+      "offsetSeparation": 0.020000000000001288
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 3,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 4,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 5,
+      "offsetSeparation": 0.020000000000001125
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 6,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 7,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 8,
+      "offsetSeparation": 0.020000000000000958
+    },
+    {
+      "inverse": 0.0,
+      "chart": "A",
+      "ordinal": 9,
+      "offsetSeparation": 0.020000000000000916
+    }
+  ],
+  "actualOrderedToes": null,
+  "pairedObstruction": {
+    "squareAligned": 0.03999999999999995,
+    "squareAt45": 0.015147186257614215,
+    "squareAt45WithShift": -0.004852813742385786,
+    "detachedOnly": true,
+    "isolatedTableLowerBound": 0.09362413427358135,
+    "firstPart": "cb:pivot-three",
+    "firstPointA": [
+      6.2,
+      2.94,
+      -1.994
+    ],
+    "firstPointB": [
+      9.2,
+      3.026,
+      -2.54
+    ],
+    "inletA": [
+      6.2,
+      2.8,
+      -1.994
+    ],
+    "exactReturnDirectionA": [
+      0,
+      -1,
+      0
+    ],
+    "detachedDistanceToContact": 0.1400000000000001,
+    "lawfulMountedMaximum": null,
+    "supportedReceivingFace": null
+  },
+  "authority": "1e01d5121084926272f642723cd2419d2d2b4575",
+  "builderSeal": "df1fac4de05b605068ae41be2f14cf32448ecc6e",
+  "nativeTests": {
+    "passed": 44,
+    "failed": 0,
+    "fullSuite": false
+  },
+  "nativeWorkshopDimensionalBrowser": {
+    "build": "9726a976ab8f7915feca862f2a388a629bce6859",
+    "results": [
+      {
+        "input": "keyboard",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      },
+      {
+        "input": "touch",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      }
+    ]
+  },
+  "fourthAtlasBrowser": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "independentPrivateB58": [
+    {
+      "chart": "B",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "affine": {
+        "deterministic": true,
+        "priorFour": true,
+        "unregisteredRefused": true,
+        "inverse": 0,
+        "physicalFeetUncalibrated": true
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "wrongDirection": true,
+      "wrongRecipient": true,
+      "beforeStageHeld": true,
+      "wrongCenterHeld": true
+    },
+    {
+      "chart": "A",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "affine": {
+        "deterministic": true,
+        "priorFour": true,
+        "unregisteredRefused": true,
+        "inverse": 0,
+        "physicalFeetUncalibrated": true
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "wrongDirection": true,
+      "wrongRecipient": true,
+      "beforeStageHeld": true,
+      "wrongCenterHeld": true
+    }
+  ],
+  "isolatedMaterialReadback": {
+    "profiles": [
+      {
+        "pair": 1,
+        "role": "pupil",
+        "noLocalPiece": true,
+        "materialTurn": null
+      },
+      {
+        "pair": 1,
+        "role": "teacher",
+        "noLocalPiece": false,
+        "materialTurn": 1
+      },
+      {
+        "pair": 2,
+        "role": "pupil",
+        "noLocalPiece": true,
+        "materialTurn": null
+      },
+      {
+        "pair": 2,
+        "role": "teacher",
+        "noLocalPiece": false,
+        "materialTurn": 1
+      }
+    ],
+    "syntheticOnly": true,
+    "readOnly": true
+  },
+  "ordinaryApertureRegression": {
+    "builderAdverse": {
+      "expected": "cb:glass/face/0",
+      "actual": "cb:monitor/face/0"
+    },
+    "initialLocalChromium": "timed out waiting for namespace ready before the aperture witness",
+    "localSoftwareRenderer": "selected cb:glass/face/0 at the Glass assertion; failed later at Assistance Preview",
+    "assistancePreview": {
+      "expected": true,
+      "actual": false
+    },
+    "separateUnmaskedStockRayFromObservedCamera": {
+      "selected": "cb:glass/face/0",
+      "bearing": "exterior",
+      "section": "open",
+      "reconstructedSurfacingHits": [
+        {
+          "id": "cb:monitor/face/0",
+          "transparent": false,
+          "distance": 2.5978547896471422,
+          "point": [
+            3.8362959956239,
+            3.075461350502332,
+            -1.0099999999999993
+          ]
+        },
+        {
+          "id": "cb:monitor/face/1",
+          "transparent": false,
+          "distance": 2.623963883010429,
+          "point": [
+            3.844700980504542,
+            3.089988600256123,
+            -0.9900000000000002
+          ]
+        }
+      ]
+    },
+    "ordinaryAuthorizedClipperedConditioning": false
+  }
+}
