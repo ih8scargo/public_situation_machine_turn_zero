@@ -193,7 +193,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
 
   test "coincident PRETEND centers retain orientation and mirrored order without acquiring a fit" do
     ft = [[-1, -1, 0], [1, -1, 0], [1, 1, 0], [-1, 1, 0]]
-    tf = [[0, -1, 1], [0, -1, -1], [0, 1, -1], [0, 1, 1]]
+
+    tf =
+      Enum.map(
+        ft,
+        &PublicSituationMachineTurnZero.Workshop.RoomRibbon.rotate(&1, [0, 1, 0], :math.pi() / 3)
+      )
+
     [a, b, c, d] = tf
 
     for chart <- ~w(A B) do
@@ -203,9 +209,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
       mirrored =
         AtRestPurchasingReferences.prepared_angular(sign.(ft), sign.([a, d, c, b]), chart)
 
-      assert facing.prepared.separation == 0
+      assert facing.prepared.separation < 1.0e-9
       assert facing.prepared.center_line == nil
-      assert_in_delta facing.prepared.unsigned_degrees, 90, 1.0e-9
+      assert_in_delta facing.prepared.unsigned_degrees, 60, 1.0e-9
 
       assert facing.prepared.ft_normal_incidence.inside ==
                mirrored.prepared.ft_normal_incidence.inside
