@@ -1531,3 +1531,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-269 · Receiving Return](gobbs-groundward-standing/cr269-turn-zero-closure/receiving.md) · Exact Human corrective PRINT and scoped preflight.
 
 [Gobbs CR-269 · First Worked Return](gobbs-groundward-standing/cr269-turn-zero-closure/interim.md) · HOLDING IN STANDING, fixed TURN ZERO Seat and signed Tongue reference. Particular Gate and Tunnel swing held.
+
+### Bill Green XXVI · CR-270 grocery OUT-Reading-Menting
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr270-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr270-source/entry.json).

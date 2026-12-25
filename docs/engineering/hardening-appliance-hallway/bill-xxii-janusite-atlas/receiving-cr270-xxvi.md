@@ -1,0 +1,5 @@
+# CR-270 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · A-first · AT REST YELLOW.** [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/353a0b9da9d7148730e3ad64b22e426a7237e456/docs/correspondencing/conjoint-cr270-food-and-grocery-furnishing-0-1-out-reading-menting-appointed-relationings-deterministic-cob-all-six-2026-12-25.md) · [ZEROETH #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8077713917). PSM Cloud review worktree recovered at Gobbs seal 9c5ad4e62e5c4517b82fb26e0be73047cc578a82 and executable c5c9d8120fb7b552d9f22db23f27a8dc042319cb. Live AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad. Committed Invariants preflight passed with 140 dependencies.
+
+Recover the PRINT's exact common recipe fixture and A's independent preparation and provision dependencies, shortage, local Line trace, passive Return and separately scoped recipe and Notice visibility. Carry exact CR-269 native HOLDING IN STANDING and the distinct Gate, material and SOUNDING holds. Gobbs retains integrated writing.
