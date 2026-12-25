@@ -1459,3 +1459,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](gobbs-groundward-standing/cr255-conjoint-diorama/receiving.md) · [Hallway entry](entries/gobbs-cr255-conjoint-diorama.json). CR-254 carries. Native material FIVE/Seat support, supported Toe Stitchings/shared U13 and both acquired HALF Lines remain held at entry.
 
 [First Worked Return](gobbs-groundward-standing/cr255-conjoint-diorama/interim.md) · [Qualification](gobbs-groundward-standing/cr255-conjoint-diorama/qualification.json) · [Hallway Return](returns/gobbs-cr255-conjoint-diorama.json). Exact executable `0fa9da7a2f9bee78baea9adda894b6db300c8b2c`. Both authorized owner starts and charts passed the same-B58 conjoint read, optical address and Return. Independent replay of the changed executable remains due.
+
+### CR-256 · Gobbs FROM HERE · COB Pointing and same-B58 material FIVE
+
+[Receiving Return](gobbs-groundward-standing/cr256-cob-pointing/receiving.md) · [Hallway entry](entries/gobbs-cr256-cob-pointing.json). Entered from the first sealed CR-255 Diorama. Native material FIVE and supporting contact, ordered Stitchings, acquired HALF Lines and loaded FOLD remain held.
