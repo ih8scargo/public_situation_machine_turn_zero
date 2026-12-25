@@ -1477,3 +1477,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-261 · EARLINE FROM HERE · Head A.** [Independent changed-seal Worked Return and EYE BAR correction](earline-head-cr261-changed-worked.md) · [Separate XXVI H24 Evaluationing](earline-head-cr261-xxvi-evaluation.md).
 
 - **CR-262 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr262-receiving.md) · [B-first entering Worked Return](earline-tail-cr262-worked.md) · [Separate CR-262 XXV H24 Evaluationing](earline-tail-cr262-xxv-evaluation.md).
+
+- **CR-262 · EARLINE FROM HERE · Head A.** [Independent entering Worked Return](earline-head-cr262-entering-worked.md).
