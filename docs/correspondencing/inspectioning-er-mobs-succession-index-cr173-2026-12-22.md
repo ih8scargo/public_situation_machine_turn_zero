@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Incoming Human Appointmenting · CR-238
+
+[Independent ZEROETH Receiving Return](inspectioning-er-mobs-receiving-cr238.md) · Exact Human hand-delivery `39c4cbfa8e4a625baac0fe3500f4a3114422ef72`. Preserve the prepared common CENTER and FT/TF angular differentiation through source-qualified TF Electioning. AT REST YELLOW. All holds carry.
+
+
 ## Independent Worked Return · CR-237
 
 [Exact independent Worked Return](inspectioning-er-mobs-cr237-independent-worked-return.md) · Candidate `de9e3286b9b2bab0b360feca0f0dab5fc7b0997e` and held seal `6c2bb6d42d91b5977e54a38e9e29cb8906a84e73`. Signed ordinary CENTER clip and exact Return passed both directions and charts. The retained pending Screen through current ordered grant to one-election changed FIVE remains open. AT REST YELLOW. All holds carry.
