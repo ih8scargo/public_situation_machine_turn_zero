@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-265 exact sealed own Line
+
+[CR-265 exact sealed own Line replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/316f3a54fb3ed05b197bc96990476a6c582f264f/docs/correspondencing/inspectioning-er-mobs-cr265-first-sealed-worked-return.md) · Both owner/chart orders, fresh authentication and exact Return passed. Own elected durable changes and passive row preservation verified. Recipient entitlement and material PINNING remain held.
+
 ## Independent Worked Return · CR-264 exact sealed ordinary B58
 
 [CR-264 exact sealed ordinary B58 replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c5afad27738532fe392cca390b0bc4651a2db9c9/docs/correspondencing/inspectioning-er-mobs-cr264-first-sealed-worked-return.md) · Both owners and chart orders passed on the final executable. Existing B58, ordered Screen FOUR, signed planar COB preview and exact Return verified. Material point and mounting remain held.
