@@ -1428,4 +1428,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-233
 
-- [Receiving](bill-xxii-janusite-atlas/cr233-xxv/receiving.md).
+- [Receiving](bill-xxii-janusite-atlas/cr233-xxv/receiving.md) · [B-first terminal arrival, ordinary FIVE boundary and separate Motor Card Return](bill-xxii-janusite-atlas/cr233-xxv/source-return.md).
