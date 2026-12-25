@@ -325,6 +325,66 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               Amber · {@dimensional.glass_incidence.inscriptions.projectioning}<br />
               Cyan · {@dimensional.glass_incidence.inscriptions.eye_bar}
             </p>
+            <details data-five-pocketing-panel>
+              <summary>TWO Glass panes · FOUR Squares · FIVE WITHIN Pocketing</summary>
+              <div class="dimensional-fields">
+                <label>Regard
+                <select data-five-pocketing-view>
+                  <option value="along">Along both directed courses</option>
+                  <option value="section">Across the between-pane section</option>
+                </select></label>
+                <label>Finite Square
+                <select data-five-pocketing-square>
+                  <option value="G-IN">ONE · Groundward INLET</option>
+                  <option value="F-OUT">TWO · Fieldside OUTLET</option>
+                  <option value="F-IN">THREE · Fieldside INLET</option>
+                  <option value="G-OUT">FOUR · Groundward OUTLET</option>
+                </select></label>
+              </div>
+              <div
+                class="five-pocketing-diagram"
+                data-five-pocketing-diagram
+                aria-label="Normalized two-pane section"
+              >
+                <span>Groundward pane</span><strong>FIVE · CENTER</strong><span>Fieldside pane</span>
+                <button type="button" data-five-square="G-IN">G-IN</button><span>TOWARD Fieldside →</span><button
+                  type="button"
+                  data-five-square="F-OUT"
+                >F-OUT</button>
+                <button type="button" data-five-square="G-OUT">G-OUT</button><span>← TOWARD Groundward</span><button
+                  type="button"
+                  data-five-square="F-IN"
+                >F-IN</button>
+              </div>
+              <p data-five-pocketing-reading role="status"></p>
+              <details>
+                <summary>Ordered boundaries, signed basis and source</summary>
+                <p data-five-pocketing-source></p>
+              </details>
+              <div class="dimensional-fields">
+                <label>Particular Point
+                <select data-five-pocketing-point>
+                  <option value="center">CENTER</option>
+                  <option value="fieldward_pair">Mid-region on the G-IN → F-OUT course</option>
+                </select></label>
+                <label>HALF FOR HERE <select data-five-pocketing-here disabled></select></label>
+                <label>HALF FOR OVER ACROSS <select data-five-pocketing-across disabled></select></label>
+              </div>
+              <div class="diorama-controls">
+                <button type="button" data-five-pocketing-lock>Elect normalized PRETEND lock</button>
+                <button type="button" data-five-pocketing-decline>Decline · Return to Readying</button>
+              </div>
+              <p data-five-pocketing-comparison role="status"></p>
+              <section
+                :if={@ninth}
+                data-five-pocketing-own
+                aria-label="Own COB WITHIN the first Pocketing"
+              >
+                <button type="button" data-five-pocketing-regard>Read my first Pocketing</button>
+                <button type="button" data-five-pocketing-preview disabled>Elect own WITHIN preview</button>
+                <p data-five-pocketing-owner role="status"></p>
+              </section>
+            </details>
             <details data-glass-bend-panel>
               <summary>PRETEND Purchasing Point at FIVE</summary>
               <div class="dimensional-fields">

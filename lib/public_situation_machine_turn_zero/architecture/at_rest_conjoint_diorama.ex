@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDiorama do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFiveAttachment,
+    AtRestFivePocketing,
     AtRestFoldSupport,
     AtRestScene,
     CardRelationings,
@@ -34,6 +35,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDiorama do
         "FOUR · COB Placementing between HERE and THERE"
       ],
       native_squares: squares,
+      five_pocketing: AtRestFivePocketing.read(chart),
       square_office_binding: nil,
       folding: %{
         office: "Each COB comes to stand by Folding FROM WITHIN",

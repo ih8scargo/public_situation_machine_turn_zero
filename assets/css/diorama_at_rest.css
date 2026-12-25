@@ -549,3 +549,18 @@ body:has(.diorama) {
 [data-gallery-panel] details, [data-gallery-own] { margin-block: .7rem; }
 [data-gallery-panel] p { overflow-wrap: anywhere; }
 [data-gallery-text] { display: block; width: 100%; min-height: 4rem; }
+
+[data-five-pocketing-panel] { margin-block: .75rem; }
+[data-five-pocketing-panel] p { overflow-wrap: anywhere; }
+.five-pocketing-diagram {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  align-items: center;
+  gap: .25rem;
+  margin-block: .65rem;
+  padding: .5rem;
+  border: 1px solid currentColor;
+  text-align: center;
+}
+.five-pocketing-diagram[data-view="section"] { grid-template-rows: repeat(3, minmax(2.75rem, auto)); }
+.five-pocketing-diagram [aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -3px; }

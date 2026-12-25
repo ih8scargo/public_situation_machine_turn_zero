@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestCenterThrough,
     AtRestConjoint,
     AtRestConjointDiorama,
+    AtRestFivePocketing,
     AtRestFiniteRegistration,
     AtRestFurnishing,
     AtRestFramingRead,
@@ -1794,6 +1795,62 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            ninth_diorama_refusal: "Recover the current recognized NINTH and Holding."
          )}
     end
+  end
+
+  def handle_event("ninth-pivot-reference", %{"action" => "five-pocketing"} = params, socket) do
+    socket = refresh_context(socket)
+
+    reply =
+      with %{
+             identity: :recognized,
+             holding: holding,
+             context: %{
+               selected: %{id: "ninth-perch", source: source},
+               scope: scope,
+               generation: generation
+             },
+             ninth_diorama: %{
+               access: %{source: source, scope: scope, generation: generation},
+               digest: digest
+             }
+           }
+           when is_binary(holding) <- socket.assigns,
+           true <- params["scope"] == scope and params["generation"] == generation,
+           true <- params["source"] == source and params["revision"] == digest,
+           "own" <- params["visibility"],
+           chart when chart in ~w(A B) <- params["chart"] do
+        registration = current_groundward_registration(socket)
+        purchasing = get_in(ninth_conjoint_sources(socket, source), [chart, :purchasing])
+
+        read =
+          AtRestFivePocketing.own(socket.assigns.cards, holding, registration, purchasing, chart)
+
+        case {params["election"], read} do
+          {"regard", _} ->
+            read
+
+          {"preview", %{binding: binding}} ->
+            with ^binding <- params["binding"],
+                 %{} = comparison <-
+                   AtRestFivePocketing.comparison(
+                     chart,
+                     params["point"],
+                     params["here"],
+                     params["across"]
+                   ) do
+              Map.merge(read, %{status: :preview, comparison: comparison})
+            else
+              _ -> %{status: :source_held}
+            end
+
+          _ ->
+            %{status: :source_held}
+        end
+      else
+        _ -> %{status: :source_held}
+      end
+
+    {:reply, %{five_pocketing: reply}, socket}
   end
 
   def handle_event("ninth-pivot-reference", %{"action" => "gallery-flooring"} = params, socket) do

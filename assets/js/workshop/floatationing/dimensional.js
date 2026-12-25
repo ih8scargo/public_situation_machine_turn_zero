@@ -1,4 +1,5 @@
 import {mountGalleryFlooring} from "./gallery_flooring.js"
+import {mountFivePocketing} from "./five_pocketing.js"
 import {mountFiveBend} from "./five_bend.js"
 import {mountSurveyRegarding} from "./survey_regarding.js"
 import {mountCageRegarding} from "./cage_regarding.js"
@@ -116,6 +117,7 @@ export function mountDimensional(host, request) {
   let glassTrial = false, glassReverse = false, furnishingRequest = 0
   const glassField = name => get("glass-" + name)
   const bend = mountFiveBend(glass, glassField, on, glassChart, paint)
+  const fivePocketing = mountFivePocketing(data, get, on, request, glassChart)
 
   function enterGlass(focus) {
     if (layer !== "glass") {
@@ -131,6 +133,7 @@ export function mountDimensional(host, request) {
   on(glassField("leave"), "click", () => {
     const prior = beforeGlass
     furnishingRequest++
+    fivePocketing.reset()
     beforeGlass = null
     if (!prior) return
     layer = prior.layer
@@ -143,6 +146,7 @@ export function mountDimensional(host, request) {
   on(glassChart, "change", () => {
     furnishingRequest++
     get("furnishing-reading")?.replaceChildren()
+    fivePocketing.changeChart()
     paint()
   })
 
@@ -497,6 +501,7 @@ export function mountDimensional(host, request) {
     if (next === "gallery") return enterGallery(button)
     beforeGallery = null
     furnishingRequest++
+    fivePocketing.reset()
     beforeGlass = null
     if (layer === "cage" && next === "cage") return
     beforeSurvey = null
