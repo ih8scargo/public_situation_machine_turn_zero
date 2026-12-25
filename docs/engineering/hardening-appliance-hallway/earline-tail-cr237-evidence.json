@@ -1,0 +1,232 @@
+{
+  "human_print": "5bb304e6c512df663bdda2cdd742a04acc36c533",
+  "zeroeth_receipt": 8051580813,
+  "entering": "f43917af5246f6e8883afcda5fe94f1d6f087f02",
+  "entering_seal": "fa0099bea5a2310a2bbe4776cd67313501d0291a",
+  "changed_seal": "eeaac9bdffb19dae2188d6efda0bf3ab6f55c187",
+  "xxv": {
+    "seal": "8ccdc896972a68f6d63628649f183cabedacfd44",
+    "blob": "84dc19561b889e839063b9e5d0bc0c4348aa275b",
+    "separate_actual_receipt": 8051660133
+  },
+  "native": {
+    "entering": "14 tests, 0 failures",
+    "successor": "7 tests, 0 failures",
+    "initial_setup": "Four entering DB-dependent setup errors before isolated database migration.",
+    "prospective_line_and_terminal": [
+      {
+        "line": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ]
+        ],
+        "reverse": [
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3",
+        "chart": "B",
+        "prepared_length": 6.0,
+        "filed_stanchion": [
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "filed_axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "finite_control": {
+          "reverse": -0.0,
+          "forward": 1.0,
+          "original_signed_incidence": 2.0,
+          "mirrored_signed_incidence": -2.0,
+          "same_terminal_under_corner_reversal": true,
+          "road_reversal_refused": true,
+          "extension_refused": true
+        }
+      },
+      {
+        "line": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.0,
+            8.4,
+            -3.0
+          ]
+        ],
+        "reverse": [
+          [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3",
+        "chart": "A",
+        "prepared_length": 6.0,
+        "filed_stanchion": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "filed_axis": [
+          0,
+          1,
+          0
+        ],
+        "finite_control": {
+          "reverse": -0.0,
+          "forward": 1.0,
+          "original_signed_incidence": 2.0,
+          "mirrored_signed_incidence": -2.0,
+          "same_terminal_under_corner_reversal": true,
+          "road_reversal_refused": true,
+          "extension_refused": true
+        }
+      }
+    ]
+  },
+  "connected_synthetic": {
+    "build": "13aa1147af18542801bb1713bd9ea612226fdc9d",
+    "rotation_diagnostics": [
+      {
+        "preparedOnly": true,
+        "startChart": "B",
+        "rotation": {
+          "original": 0.6294999596038312,
+          "plus90": -0.7770005153529665,
+          "minus90": 0.7770005153529665,
+          "halfTurn": -0.6294999596038312,
+          "angle": 129.01324009079562
+        }
+      },
+      {
+        "preparedOnly": true,
+        "startChart": "B",
+        "signedCounterpart": {
+          "original": 0.6294999596038312,
+          "plus90": -0.7770005153529665,
+          "minus90": 0.7770005153529665,
+          "halfTurn": -0.6294999596038312,
+          "angle": 129.01324009079562
+        }
+      },
+      {
+        "preparedOnly": true,
+        "startChart": "A",
+        "rotation": {
+          "original": 0.6294999596038312,
+          "plus90": -0.7770005153529665,
+          "minus90": 0.7770005153529665,
+          "halfTurn": -0.6294999596038312,
+          "angle": 129.01324009079562
+        }
+      },
+      {
+        "preparedOnly": true,
+        "startChart": "A",
+        "signedCounterpart": {
+          "original": 0.6294999596038312,
+          "plus90": -0.7770005153529665,
+          "minus90": 0.7770005153529665,
+          "halfTurn": -0.6294999596038312,
+          "angle": 129.01324009079562
+        }
+      }
+    ],
+    "checks": [
+      {
+        "chart": "B",
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "clipReturn": {
+          "bothCharts": true,
+          "priorReferenceRefused": true,
+          "wrongRecipientRefused": true,
+          "wrongChartRefused": true,
+          "exactReload": true,
+          "withdrawnRefused": true
+        },
+        "ownerLocalBeforeHailing": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "normalsDot": 0.6294999596038312,
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "fittedStepHeld": true
+      },
+      {
+        "chart": "A",
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "beforeStageHeld": true,
+        "wrongCenterHeld": true,
+        "clipReturn": {
+          "bothCharts": true,
+          "priorReferenceRefused": true,
+          "wrongRecipientRefused": true,
+          "wrongChartRefused": true,
+          "exactReload": true,
+          "withdrawnRefused": true
+        },
+        "ownerLocalBeforeHailing": true,
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "recipientMaterialTurn": 0,
+        "normalsDot": 0.6294999596038312,
+        "cushionMargin": -0.027539882582141254,
+        "foldHeld": true,
+        "fittedStepHeld": true
+      }
+    ],
+    "instrumentation": "Exact successor browser test retained all scenario assertions. Scratch changed private loopback port and appended conditional signed-rotation assertions.",
+    "scope": "Checked staged authorized clip and read-only Return. Retained Screen ordinary election, changed own FIVE and both ordinary COB effects remain open."
+  },
+  "atlas": {
+    "viewer_and_verifier_tree_delta": [],
+    "banked_exact_prior": "earline-tail-cr235-addendum-worked.md"
+  }
+}
