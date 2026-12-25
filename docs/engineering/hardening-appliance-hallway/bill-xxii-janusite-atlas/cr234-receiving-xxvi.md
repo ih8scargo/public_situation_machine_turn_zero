@@ -1,0 +1,9 @@
+# CR-234 · Bill Green XXVI · Receiving Return · AT REST YELLOW
+
+Received the exact Human-delivered [Fourth Inspectioning PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7e2c3430f04be2e80c3f2b7d09aa76bb1e416aea/docs/correspondencing/conjoint-cr234-fourth-machine-atlas-navigable-platings-yellow-joints-three-point-thirteen-up-down-2026-12-24.md); actual ZEROETH at [#36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8050250704). Recovered live governing AGENTS `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`, Engineering Archway and Current Standing at `19a149fb4694572dfb792d9a5d76388c27bdcbe0`, and live morphology registers `1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca` and `b5e01541a9abf2e85a230ef7756984a31cba4750`.
+
+Entered Gobbs integrated candidate `38948b56a2fe3c0529a4cb26af4fd2c051fd44b3` with held seal `0b9197fe9cf07e9a204dbe1aa1eb7c7a352d218f`. Bank its prepared source-qualified final segment 4, originating ZERO at Workshop U13, reciprocal terminal AT the elected Screen and exact prepared reload at receiver TURN0. Preserve the separate earlier independent CR-232 replay and the [XXVI CR-233 source packet](cr233-worked-xxvi.md); actual Head A Evaluationing of that exact packet requires its own record. All nineteen CR-233 acceptance rows carry.
+
+Plating B registers ONE .13 WITH each 24,25,26 through the ordered course, reciprocal UP and DOWN UNDER, and separate REAL and PRETEND. The same-occurrence actual mounted signed 45° and physical .13 binding stay open. The source packet furnishes A/B/C and pertinent D/E/F/G evidence for the navigable Fourth Atlas; Gobbs retains integrated writer. Continuing allowed inspection and specific material, access and consequence holds carry. Packet TOWARD Head A FOR Gobbs and Inspectioning-er.
+
+ONE Flag OVER ACROSS. GROUNDWARD HERE HERE FIRST. COMMON ONWARD FROM HERE, FROM HERE ON.
