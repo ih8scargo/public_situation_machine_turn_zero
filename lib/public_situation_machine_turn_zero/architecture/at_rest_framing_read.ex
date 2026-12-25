@@ -31,7 +31,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
     current = current(cards, turn, holding, restep)
     approaching = approaching(index, restep)
     medium = TraversalingPurchase.medium()
-    optics = Computatorium.registration().optics
+    registration = Computatorium.registration()
+    optics = registration.optics
+    continuity = continuity_reference(registration.inscriptions)
     [story_from, story_to | _] = @assembly["frames"]
     [transition | _] = @assembly["transitions"]
 
@@ -39,7 +41,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
       turn: index,
       current: current,
       approaching: approaching,
-      cells: cells(cards, holding, current, approaching),
+      cells:
+        Enum.map(cells(cards, holding, current, approaching), fn cell ->
+          if cell.turn > 0 and cell.frame, do: Map.put(cell, :continuity, continuity), else: cell
+        end),
       scope: "This owner's current Holding · one COB · read-only",
       next_rule: "Only the authorized same-occurrence successor receipt can change TURN.",
       story: %{
@@ -143,8 +148,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
               :pocket,
               :address,
               :file,
-              :folder,
-              :continuity
+              :folder
             ])
             |> Map.put(:turn, index)
 
@@ -210,7 +214,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
             _ ->
               nil
           end,
-        continuity: continuity_reference(),
         event: OrdinaryFraming.restep_event(cards, turn),
         election: Map.take(saved, ~w(frame election pending pin receiver)),
         road: %{registration: road_id, interval: road["interval"], developed: road["developed"]},
@@ -352,8 +355,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
         frame: native,
         road: prep[:reservation],
         budget: prep[:budget],
-        receipt: nil,
-        continuity: continuity_reference()
+        receipt: nil
       }
     else
       missing_next(index)
@@ -387,9 +389,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
 
   defp retained_prior_frame(_, _, _, _), do: nil
 
-  defp continuity_reference do
+  defp continuity_reference(inscriptions) do
     lines =
-      Computatorium.joining_lines()
+      inscriptions
       |> Enum.filter(&(&1.id in ~w(half-here half-across)))
       |> Enum.map(fn %{id: id, office: office, source: source, points: native} ->
         charts =
