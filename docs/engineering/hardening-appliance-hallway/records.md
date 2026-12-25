@@ -1503,3 +1503,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-259
 
 - [Receiving Return](bill-xxii-janusite-atlas/cr259-xxv/receiving.md) · [Reciprocal Closure and CR-260 issued Pocketing supplement](bill-xxii-janusite-atlas/cr259-xxv/source-return.md).
+
+### Bill Green XXV · CR-261
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr261-xxv/receiving.md).
