@@ -223,6 +223,15 @@ try {
     assert.ok(ownFrame.current.receipt.material)
     assert.equal(ownFrame.approaching.after_turn,1)
     assert.equal(ownFrame.approaching.receipt,null)
+    const touchEighth = ownDiorama.locator("[data-eighth-panel]")
+    await touchEighth.locator(":scope > summary").tap()
+    await touchEighth.locator("[data-eighth-lock]").tap()
+    await ownDiorama.locator('[data-scene="eighth"][data-aim="0"]').waitFor()
+    await touchEighth.locator("[data-eighth-aim]").fill("7")
+    await touchEighth.locator("[data-eighth-regard]").tap()
+    await ownDiorama.locator('[data-scene="eighth"][data-bearing="0"][data-aim="7"]').waitFor()
+    await touchEighth.locator("[data-eighth-return]").tap()
+    await ownDiorama.locator('[data-scene="table"]').waitFor()
     await inspectPinching(ownDiorama.locator("[data-five-comparison]"), node => node.tap(), "A")
     await teacher.press(teacher.page.locator("#return-ninth-diorama"))
     await ownDiorama.waitFor({state:"detached"})
@@ -930,7 +939,7 @@ try {
         changedLine:true, independentPoint:true, invalidParameterRefused:true, reverse:true, exactReturn:true},
       nativeAffordmentings: {sceneFraming:true, eighthOpaque:true, facets:dimension.eighth.facets.length,
         facet:facet.id, revision:facet.revision, pivot:26, reciprocal:-26, exactReturn:true, pivotRead},
-      eighthLock: {currentSource:true, fixedEye:true, detachedOrbit:true, nearFar:true, sectionOpen:true,
+      eighthLock: {currentSource:true, fixedEye:true, detachedOrbit:true, nearFar:true, sectionOpen:true, touch:true,
         cancel:chart === "A" ? "Escape" : "Return", unchangedStanding:true, opening, fixedEye},
       restepFraming: {entering:dimension.restep_framing.turn, acquired:ownFrame.turn,
         approaching:ownFrame.approaching.phase, exactChartReturn:true, foldChord:dimension.restep_framing.fold.chord},
