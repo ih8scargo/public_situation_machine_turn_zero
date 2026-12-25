@@ -204,6 +204,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
   const five = (action, address = reference) => pupil.native("at-rest-incoming-five", {action, ...address})
   assert.ok((await five("read-five")).refusal)
   assert.ok((await five("elect-five", {...reference, reference:"old occurrence"})).refusal)
+  await pupil.open()
   await pupil.part("harbor-chart").selectOption(chart)
   await pupil.fill(invitation)
   await pupil.act("metadata", /Shared lesson.*repeated/)
