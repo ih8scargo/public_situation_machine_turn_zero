@@ -2353,3 +2353,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-237 Worked Return](bill-xxii-janusite-atlas/cr237-worked-xxvi.md) · Owner-local Stanchion and Aperture, XT to YT signed line, common-axis TWIST and FOLD source ledger.
 
 [XXVI CR-238 Receiving Return](bill-xxii-janusite-atlas/cr238-receiving-xxvi.md) · Prepared angular standing, TF Electioning TOWARD FT and same-source phase ledger.
+
+[XXVI CR-238 Worked Return](bill-xxii-janusite-atlas/cr238-worked-xxvi.md) · Prepared angular standing, TF Electioning TOWARD FT and same-source phase ledger.
