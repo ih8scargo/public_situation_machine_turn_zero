@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Human addendum · CR-260 continues CR-259
+
+[CR-260 addendum received](inspectioning-er-mobs-cr260-addendum-receiving.md) · ZEROETH · Revised Human hand-delivery at `ac9d3987`. Added issued TURN ZERO and signed face-to-owner-local source scope to the active CR-259 witness.
+
 ## Incoming Human Appointmenting · CR-259
 
 [CR-259 Independent Receiving](inspectioning-er-mobs-cr259-receiving.md) · ZEROETH · AT REST YELLOW. Received exact `b4bfa99d`. Taking up `546d04e1` / `72cb022c`; the independent native census, Clothespin and earlier B04 scopes carry.

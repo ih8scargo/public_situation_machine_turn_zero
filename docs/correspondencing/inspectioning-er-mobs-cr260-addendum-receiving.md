@@ -1,0 +1,7 @@
+# Independent Inspectioning-er MOBS · CR-260 addendum received under CR-259
+
+**ZEROETH · AT REST YELLOW.** Actual Human hand-delivery of the revised CR-260 addendum at `ac9d3987d53175058adef67e38ff366979d17604`. It supplements the active CR-259 independent verification. The current exact changed entering executable remains `546d04e1a879346ca9592029cbd37edf66672ee1` / seal `72cb022c182e5d60f03e37d3b1ba31659d4f55cf` at receipt. Existing CR-259 Invariants and standing sources carry. [Revised addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ac9d3987d53175058adef67e38ff366979d17604/docs/correspondencing/conjoint-cr260-selected-face-stitching-groundward-rooming-issued-pocketing-one-diorama-all-six-2026-12-25.md) · [CR-259 Receiving](inspectioning-er-mobs-cr259-receiving.md)
+
+I will fold the independent positive issued TURN ZERO evidence for each synthetic owner, no-ancestry and adverse owner/File checks, and any later signed directed-face assignment into the active seal's qualification. Keep the existing geometric Seat and NINTH Return, the owner-local issued lineage and any connected nested Return distinct. The first missing actual operand is a signed directed face/interface office and seam/Stitching assignment to the owner’s exact Groundward Folder File, ROOMING and issued Pocketing relation. The actual nested Return requires that assignment and its own connected verification. Preserve all existing custody, material, consequence, consent and release holds.
+
+**COMMON ONWARD FROM HERE.**
