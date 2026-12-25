@@ -6,4 +6,4 @@ CR-002 continues. Gobbs takes the integrated Engineering lane. The two owner-loc
 
 The commissioned Engineering work is the lawful FOUR circuit, ordered HALF lines, conditional UP TWO comparison, and sixteen corner Regarding approaches to the registered NINTH, alongside the ordinary receipt read and existing controls. Preserve the independently staged scopes, historic line identities, signed charts, B04, EIGHTH, H24, nineteen Atlas joins, seven Platings and all inherited material and consequential holds.
 
-The [Hallway entry](../../entries/gobbs-cr254-lawful-quadrangling.json) and [Invariants preflight](../../../architecture/constitutional-invariants/rounds/gobbs-cr254-lawful-quadrangling/entry.json) were checked on the standalone entry. New executable conformance is pending.
+The [Hallway entry](../../entries/gobbs-cr254-lawful-quadrangling.json) and [Invariants preflight](../../../../architecture/constitutional-invariants/rounds/gobbs-cr254-lawful-quadrangling/entry.json) were checked on the standalone entry. New executable conformance is pending.

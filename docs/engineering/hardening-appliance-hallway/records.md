@@ -1451,3 +1451,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-254 · Gobbs FROM HERE · lawful Quadrangling
 
 [Receiving Return](gobbs-groundward-standing/cr254-lawful-quadrangling/receiving.md) · [Hallway entry](entries/gobbs-cr254-lawful-quadrangling.json). CR-253 carries. Same-B58 material mounting, acquired HALF lines, operative Crossing, EIGHTH admission and consequential operations remain held.
+
+[Worked Return](gobbs-groundward-standing/cr254-lawful-quadrangling/interim.md) · [Qualification](gobbs-groundward-standing/cr254-lawful-quadrangling/qualification.json) · [Hallway Return](returns/gobbs-cr254-lawful-quadrangling.json). Exact executable `0221b6861462bf845a8f92ba282cee067ca1169d`. Both receiving-owner replays and both signed charts qualified the sixteen NINTH routes and same-B58 Seat read. Independent replay of the changed executable remains due.
