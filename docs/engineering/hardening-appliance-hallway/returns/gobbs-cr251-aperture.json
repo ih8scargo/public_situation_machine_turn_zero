@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "55ecc3552e128f0d7f23a32759d017f3c7697257",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr251-aperture.json"
+  },
+  "candidate": "20c496dc669be9e4877366da2d22ffb7c84ccd2b",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Selected EIGHTH facet LOCK, independent fixed-Eye Bearing and perspective orbit, Section/Open, and exact Return. No O2 source mapping or physical passage conferred."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "22 focused ExUnit, 340 JavaScript and all 7+7 Platings.",
+      "evidence": {
+        "commit": "458e8b0a0b5f61fae2c7f7aa1c60c9b55cbefede",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr251/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr251-aperture",
+      "served": "20c496dc669be9e4877366da2d22ffb7c84ccd2b",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Authenticated selected EIGHTH LOCK, independent fixed-Eye Bearing and detached orbit, Near/Far, Section/Open, chart and signed reciprocal Return, keyboard and touch, unchanged ordinary Framing, PINCHING and B58 receipt.",
+      "evidence": {
+        "commit": "458e8b0a0b5f61fae2c7f7aa1c60c9b55cbefede",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr251/qualification.json"
+      }
+    }
+  ]
+}
