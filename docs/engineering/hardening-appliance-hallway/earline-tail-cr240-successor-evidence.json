@@ -1,0 +1,340 @@
+{
+  "build": "bb4313f8cc2633e15413b53788d6f632dc6218d4",
+  "seal": "66d1862a44c2d5bcbc5a1a405a89448694f3a6de",
+  "native_passed": 18,
+  "connected_original_stock_test": [
+    {
+      "chart": "B",
+      "fourWedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      },
+      "glass": {
+        "table": {
+          "separation": 0.020000000000000018,
+          "bound_common_center": null,
+          "centered_plan_reference": [
+            9,
+            3.0199999999999996,
+            -2.6
+          ],
+          "centered_plan_source": "one-working-machine/composition.json \u00b7 table-six-wedging",
+          "finished_reference": [
+            9,
+            3.0199999999999996,
+            -2.62
+          ],
+          "finished_source": "AtRestTableGauge.table/0#finished_table",
+          "finished_to_prepared_aperture": 1.8093963095696237,
+          "prepared_aperture_center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "phase": "filed originating Glass comparison",
+        "glass": {
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "source": "Computatorium.native_world/0#/stock/cb:glass/bounds",
+          "corners": [
+            [
+              5.2,
+              3.9949999999999997,
+              -1.35
+            ],
+            [
+              6.8,
+              3.9949999999999997,
+              -1.35
+            ],
+            [
+              6.8,
+              3.9949999999999997,
+              -2.65
+            ],
+            [
+              5.2,
+              3.9949999999999997,
+              -2.65
+            ]
+          ]
+        },
+        "crossings": {
+          "reference": [],
+          "particular": []
+        },
+        "actual_ft_cob_arc": null,
+        "appointed_relation": "same_side_of_this_glass",
+        "filed_pair_same_side": true,
+        "paired_depths": [
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.9750000000000005,
+            "reference_depth": -1.9750000000000005
+          },
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.721382581379033,
+            "reference_depth": -1.721382581379033
+          },
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.4775115379253831,
+            "reference_depth": -1.4775115379253831
+          },
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.2527586970745177,
+            "reference_depth": -1.2527586970745177
+          },
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.0557611844574883,
+            "reference_depth": -1.0557611844574883
+          }
+        ]
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0,
+      "interimStrings": [
+        {
+          "chart": "A",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        },
+        {
+          "chart": "B",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        }
+      ]
+    },
+    {
+      "chart": "A",
+      "fourWedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      },
+      "glass": {
+        "table": {
+          "separation": 0.020000000000000018,
+          "bound_common_center": null,
+          "centered_plan_reference": [
+            6,
+            3,
+            -2
+          ],
+          "centered_plan_source": "one-working-machine/composition.json \u00b7 table-six-wedging",
+          "finished_reference": [
+            6,
+            3.02,
+            -2
+          ],
+          "finished_source": "AtRestTableGauge.table/0#finished_table",
+          "finished_to_prepared_aperture": 1.8093963095696237,
+          "prepared_aperture_center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "phase": "filed originating Glass comparison",
+        "glass": {
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "source": "Computatorium.native_world/0#/stock/cb:glass/bounds",
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.025
+            ],
+            [
+              3.8,
+              1.75,
+              -1.025
+            ],
+            [
+              3.8,
+              3.05,
+              -1.025
+            ],
+            [
+              2.2,
+              3.05,
+              -1.025
+            ]
+          ]
+        },
+        "crossings": {
+          "reference": [],
+          "particular": []
+        },
+        "actual_ft_cob_arc": null,
+        "appointed_relation": "same_side_of_this_glass",
+        "filed_pair_same_side": true,
+        "paired_depths": [
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.9750000000000005,
+            "reference_depth": -1.9750000000000005
+          },
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.721382581379033,
+            "reference_depth": -1.721382581379033
+          },
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.4775115379253831,
+            "reference_depth": -1.4775115379253831
+          },
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.2527586970745177,
+            "reference_depth": -1.2527586970745177
+          },
+          {
+            "relation": "same_side",
+            "inverse_residual": 0,
+            "particular_depth": -1.0557611844574883,
+            "reference_depth": -1.0557611844574883
+          }
+        ]
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0,
+      "interimStrings": [
+        {
+          "chart": "A",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        },
+        {
+          "chart": "B",
+          "phase": "signed owner-local FOUR",
+          "orderedCenterResidual": 0,
+          "orderedCenterMatches": true,
+          "fiveHeld": true
+        }
+      ]
+    }
+  ],
+  "signed_changed_producer_controls": [
+    {
+      "chart": "B",
+      "ordered_center_residual": 0.0,
+      "ordinary_five": null,
+      "tail_confirmation": null,
+      "wrong_term_road_turn_chart_refused": true,
+      "reversed_order_residual": 4.0,
+      "native_head": [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      "native_tail": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    },
+    {
+      "chart": "A",
+      "ordered_center_residual": 0.0,
+      "ordinary_five": null,
+      "tail_confirmation": null,
+      "wrong_term_road_turn_chart_refused": true,
+      "reversed_order_residual": 4.0,
+      "native_head": [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      "native_tail": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    }
+  ],
+  "atlas_original_stock_test": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  }
+}
