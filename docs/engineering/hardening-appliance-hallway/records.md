@@ -1373,3 +1373,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE · Head A at S · [CR-238 prepared Aperture phase and forward test relevance](earline-head-cr238-return.md).
 
 - **CR-238 continuing · EARLINE FROM HERE, FROM HERE · Tail B.** [Actual XXV packet Evaluationing](earline-tail-cr238-xxv-evaluation.md).
+
+- EARLINE FROM HERE · Head A at S · [CR-239 Glass/Table, signed FOUR and source relevance](earline-head-cr239-return.md).
