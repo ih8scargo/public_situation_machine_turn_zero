@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-270
+
+[CR-270 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b1817ff297e5f67da6b1ef9a08de91b8b100abff/docs/correspondencing/inspectioning-er-mobs-cr270-receiving.md) · Direct Human hand-delivery. Synthetic grocery arithmetic read back. Source-bound ordinary typed readout and exact native witness remain open.
+
 ## Incoming Human Appointmenting · CR-269
 
 [CR-269 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/658c0cc3114d02ad038c00f609422375ef9d6a4d/docs/correspondencing/inspectioning-er-mobs-cr269-receiving.md) · Direct Human hand-delivery. Gate THROUGH the Aperture, HOLDING IN STANDING, Tongue at TURN ZERO and invariant Seat received. CR-268 entering seal recovered. CR-269 changed witness awaits its exact seal.
