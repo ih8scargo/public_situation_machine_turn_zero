@@ -49,7 +49,9 @@ try {
     assert.equal(await signed.getAttribute("data-toward"),"surfacing")
     assert.match(await signed.textContent(), /Native UP 2\.02/)
     assert.match(await signed.textContent(), /inverse 0\.00e\+0/)
+    await activate(root.getByRole("button",{name:"Wall stock",exact:true}))
     await activate(root.locator("button[data-return]"))
+    assert.equal(await root.locator("[data-layer=table]").getAttribute("aria-pressed"),"true")
     assert.equal(await signed.textContent(),start)
     for (const [label, read] of [["COB and coiling course",/missing joint/],["Wall stock",/Local recovery frame/],
       ["Footing trials",/Shared source frame/] ]) {

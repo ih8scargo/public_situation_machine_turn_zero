@@ -105,11 +105,17 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
       },
       coil: %{source: heli.source, points: Enum.map(heli.roundabout.spatial, & &1.a)},
       footings: Enum.map(footings, &Map.take(&1, [:id, :points, :frame, :entrance])),
-      wall: Map.put(wall, :depth, 2 * List.last(wall_stock.half)),
+      wall:
+        Map.merge(wall, %{
+          depth: 2 * List.last(wall_stock.half),
+          bounds: wall_stock.points |> Enum.zip() |> Enum.map(&Tuple.to_list/1) |> bounds()
+        }),
       chart: Map.take(chart, ~w(basis native table source)),
       lanterning: %{presence: Lanterning.footing_lights(), appointment: Lanterning.appointment(2)}
     }
   end
+
+  defp bounds(points), do: [Enum.map(points, &Enum.min/1), Enum.map(points, &Enum.max/1)]
 
   defp crossing do
     PublicSituationMachineTurnZero.Architecture.CivicInstrument.source()["cross"]["point"]

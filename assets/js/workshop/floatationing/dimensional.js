@@ -107,7 +107,7 @@ export function mountDimensional(host) {
   function elect(next) {
     if (!datums.has(next.from) || !datums.has(next.toward) || !["A","B"].includes(next.chart)) return
     if (Object.keys(next).every(key => reference[key] === next[key])) return
-    previous = reference
+    previous = {reference, layer, view}
     reference = next
     show()
   }
@@ -124,7 +124,9 @@ export function mountDimensional(host) {
   on(get("reference"), "click", () => elect(Object.fromEntries(Object.entries(inputs).map(([key,node]) => [key,node.value]))))
   on(get("return"), "click", () => {
     if (!previous) return
-    reference = previous
+    reference = previous.reference
+    layer = previous.layer
+    view = previous.view
     previous = null
     show()
     get("reference").focus()

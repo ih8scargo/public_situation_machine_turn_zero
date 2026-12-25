@@ -472,7 +472,7 @@ function dimensional(world, state, geometry) {
     paths.push({id, path: points, clip})
   }
   if (layer === "wall") {
-    polygon(solid, world.wall.face, colors.native, false, {id: world.wall.id, label: "FOUR Wall stock face"})
+    addStock(solid, {id: world.wall.id, faces: rects(world.wall.bounds), label: "FOUR Wall stock"}, colors.native, false)
     trace(world.wall.id, outline(world.wall.face), colors.cut)
     return
   }
