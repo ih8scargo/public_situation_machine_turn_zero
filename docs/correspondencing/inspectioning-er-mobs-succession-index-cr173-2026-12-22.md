@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-261
+
+[CR-261 Independent Receiving](inspectioning-er-mobs-cr261-receiving.md) · ZEROETH · AT REST YELLOW. Actual Human hand-delivery at `16f9a3ea`. Exact prior `b428ab81` / `8f5b00c6` qualified. FOUR Squares, independently retained HEREs, finite Glass arms, actual selected-face source and any new seal are under independent Inspectioning.
+
 ## Independent Worked Return · CR-259 sealed Bearing Regard and CR-260 addendum
 
 [CR-259 Bearing Regard and CR-260 issued ancestry](inspectioning-er-mobs-cr259-sealed-bearing-worked-return.md) · AT REST YELLOW. Exact `b428ab81` / `8f5b00c6`. Eight surveyed bearings, eight ROOMING/01 segments and seven interfaces, both synthetic NINTH starts, public Workshop and exact Return. Two synthetic owners’ issued TURN ZERO source passed. Actual directed-face assignment and nested issued-File Return remain held. Five ExUnit plus supplemental fixture, 346 JS, 7+7 and full local Invariants passed.
