@@ -1491,3 +1491,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [First Worked Return](gobbs-groundward-standing/cr261-particular-stitching/interim.md) · [Qualification](gobbs-groundward-standing/cr261-particular-stitching/qualification.json) · [Hallway seal](returns/gobbs-cr261-particular-stitching.json). Exact executable `82969fa6b4503104d60bdc42583549453d51f03c`. Both isolated directed appointments, exact issued File Return and finite Glass comparison passed. Production Stitching, material and release HOLDS carry.
 
 [CR-261 EYE BAR correction](gobbs-groundward-standing/cr261-particular-stitching/interim.md#continuing-cr-261--eye-bar-for-regarding). Corrected executable `84268f17c60abb63d207db862bb7a4e221234181`. Amber EX-TENTION-ING Line, cyan EYE BAR and the separately aimed PRETEND Ray verified. The mounted and material HOLDS carry.
+
+### CR-262 · Gobbs FROM HERE · Purchasing Point at FIVE
+
+[Receiving Return](gobbs-groundward-standing/cr262-five-bend/receiving.md) · [Hallway entry](entries/gobbs-cr262-five-bend.json).

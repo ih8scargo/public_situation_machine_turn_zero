@@ -1,0 +1,7 @@
+# Gobbs FROM HERE · CR-262 Receiving Return
+
+**AT REST YELLOW.** Received the [exact CR-262 Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2ee7af719de1404e3635cb9170b455d1ba5e6398/docs/correspondencing/conjoint-cr262-purchasing-point-five-glass-bend-o-zero-plus-i-u13-human-turn-all-six-2026-12-25.md) under CR-002 in Gobbs’s sole integrated office. Live AGENTS `0da81fce5`, engineering entrance `223bca83`, Current Standing `84fdbb59`, locality `30451dce` and Morphologies `9ee87e85` / `6bd3fcdd` carry.
+
+The [first and corrected CR-261 seals](../cr261-particular-stitching/interim.md) carry. Exact entering executable `84268f17c60abb63d207db862bb7a4e221234181` and seal `3030000f215b3bd173982b04b54709f50a26e2bb`. Independent replay of that corrected scope is banked. Retain finite Glass comparison, native filed Eye miss, Monitor stop, distinct amber/cyan inscriptions, independently rooted HEREs, qualified synthetic issued File Return, surveyed course and custody. The first bounded candidate is the proposed PRETEND FIVE hit and 45-degree signed comparison, separate finite ledgers, independent HALF preview and exact Return. The native material purchase, U13 height and PLUS aperture linkage, Rail/Drawbridge and loaded LOCK/OAG retain their own prerequisites. J1–J7, consent, material, Human furnishing and release holds carry.
+
+[Invariants entry](../../../../architecture/constitutional-invariants/rounds/gobbs-cr262-five-bend/entry.json) · [Hallway entry](../../entries/gobbs-cr262-five-bend.json)
