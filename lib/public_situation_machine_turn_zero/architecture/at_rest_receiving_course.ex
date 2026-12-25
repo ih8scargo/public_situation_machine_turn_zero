@@ -98,18 +98,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   @doc "Relate the locally elected FOUR to a current authorized prepared CENTER without taking an election."
   def staged_four(
-        %{chart: chart, turn: turn, center: center},
+        %{chart: chart, turn: turn, center: center} = stage,
         %{
           chart: chart,
           turn: turn,
           receiver: receiver,
           receiving_course: %{interim_strings: strings} = course
-        },
+        } = opening,
         %{term: term, road: road}
       ) do
     with %{term: ^term, road: ^road} <- strings,
-         [_, _, _, _] = corners <- receiver.corners,
-         [_, _, _, _] <- center.corners do
+         corners = receiver.corners,
+         %{} <- ProjectioningManifold.finite_basis(corners),
+         %{} <- ProjectioningManifold.finite_basis(center.corners) do
       residual = Enum.zip_with(corners, center.corners, &norm(sub(&1, &2))) |> Enum.max()
 
       %{
@@ -120,6 +121,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         ordered_center_matches: residual < 1.0e-9,
         interim_strings: strings,
         filed_reference: Map.take(course[:file_framing] || %{}, [:toward, :phase]),
+        purchasing_surface: if(residual < 1.0e-9, do: prepared_surface(stage, opening, strings)),
         five: %{phase: "prepared local comparison", ordinary_change: nil, receipt: nil}
       }
     else
@@ -128,6 +130,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def staged_four(_, _, _), do: nil
+
+  defp prepared_surface(
+         %{
+           direction: %{toward: frame},
+           chart: chart,
+           registration: registration,
+           center: %{screen: screen},
+           receiving_here: %{center: here}
+         },
+         %{
+           frame: frame,
+           turn: turn,
+           file: %{"id" => file},
+           receiver: %{corners: corners, origin: center},
+           wall_facing: %{source: source, authored_revision: term, seat: seat, bearing: bearing},
+           receiving_course: %{reference: course, file_framing: %{phase: phase}}
+         },
+         %{term: term, road: road}
+       )
+       when is_binary(file) and is_binary(source) and is_binary(term) and is_binary(road) and
+              is_binary(registration) and is_binary(screen) do
+    native = &CardRelationings.native_point(&1, chart)
+
+    %{
+      source: source,
+      frame: frame,
+      course: course,
+      file: file,
+      term: term,
+      road: road,
+      turn: turn,
+      phase: phase,
+      bearing: bearing,
+      seat: seat,
+      registration: registration,
+      screen: screen,
+      native: %{corners: Enum.map(corners, native), center: native.(center), here: native.(here)}
+    }
+  end
+
+  defp prepared_surface(_, _, _), do: nil
 
   def zero_i(cards, %{ordered_center_matches: true, interim_strings: strings} = four, stage) do
     AtRestOagRegarding.zero_i(cards, strings, %{
@@ -138,7 +181,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       term: strings.term,
       road: strings.road,
       turn: stage.turn,
-      screen: stage.center.screen
+      screen: stage.center.screen,
+      purchasing_surface: four[:purchasing_surface]
     })
   end
 
@@ -197,7 +241,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       cob: stage.paired_cob,
       receiving_turn: stage.turn,
       purchase_section: %{
-        zero_i: stage[:zero_i],
+        zero_i: selected_surface(stage[:zero_i], record),
         structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
         comparison: profile,
         independent:
@@ -217,6 +261,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       }
     }
   end
+
+  defp selected_surface(%{purchasing_surface: %{} = surface} = reading, record) do
+    %{
+      reading
+      | purchasing_surface: Map.merge(surface, %{grant: record["grant"], receipt: record["id"]})
+    }
+  end
+
+  defp selected_surface(reading, _), do: reading
 
   @doc "Read a registered 3D datum in the already revalidated Harbor stage."
   def signed_reference(%{chart: chart, center: center, receiving_here: here, path: path}, target) do

@@ -1,7 +1,12 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegardingTest do
   use ExUnit.Case, async: true
 
-  alias PublicSituationMachineTurnZero.Architecture.{AtRestOagRegarding, CardMotor}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestOagRegarding,
+    AtRestReceivingCourse,
+    CardMotor,
+    CardRelationings
+  }
 
   test "finite Bar keeps order, rejects malformed and zero axes, and clamps only the closest point" do
     bar = [[0, 0, 0], [2, 0, 0]]
@@ -89,5 +94,90 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegardingTest do
 
     assert %{phase: "coincident endpoints", incidence: nil} =
              AtRestOagRegarding.segment_opening(near, [near_center, near_center])
+  end
+
+  test "prepared FOUR stays source-bound and chart-signed without appointing a Crossing receiver" do
+    corners = [[0, 0, 0], [2, 0, 0], [2, 2, 0], [0, 2, 0]]
+
+    strings = %{
+      chart: "A",
+      term: "local-term",
+      road: "local-road",
+      interim_head: %{point: [1, 1, -1]},
+      interim_interim_tail: %{point: [1, 1, 1]}
+    }
+
+    stage = %{
+      chart: "A",
+      turn: 0,
+      registration: "accepted",
+      direction: %{from: "other", toward: "local"},
+      receiving_here: %{center: [0, 0, -1]},
+      center: %{corners: corners, screen: "retained"}
+    }
+
+    opening = %{
+      chart: "A",
+      turn: 0,
+      frame: "local",
+      file: %{"id" => "local-file"},
+      wall_facing: %{
+        source: "local-source",
+        authored_revision: "local-term",
+        seat: %{},
+        bearing: 30
+      },
+      receiver: %{corners: corners, origin: [1, 1, 0]},
+      receiving_course: %{
+        reference: "local-course",
+        binding: %{reference: "local-wall"},
+        interim_strings: strings,
+        file_framing: %{phase: "prepared"}
+      }
+    }
+
+    cards = CardMotor.initial()
+    four = AtRestReceivingCourse.staged_four(stage, opening, strings)
+    reading = AtRestReceivingCourse.zero_i(cards, four, stage)
+    assert %{frame: "local", file: "local-file", screen: "retained"} = reading.purchasing_surface
+    a = reading.charts["A"].purchasing_surface
+    b = reading.charts["B"].purchasing_surface
+    assert a.corners == corners
+    assert b.corners == Enum.map(corners, &CardRelationings.point(&1, "B"))
+    assert a.bearing == 30 and b.bearing == -30
+    assert a.segment_comparison.phase == "finite geometric hit · PRETEND"
+    assert b.segment_comparison.phase == a.segment_comparison.phase
+
+    assert is_nil(reading.receiver) and is_nil(reading.lock_receipt) and
+             is_nil(reading.particular_refusal)
+
+    assert %{purchasing_surface: nil} =
+             AtRestReceivingCourse.staged_four(stage, %{opening | frame: "other"}, strings)
+
+    assert %{purchasing_surface: nil} =
+             AtRestReceivingCourse.staged_four(
+               stage,
+               put_in(opening.wall_facing.authored_revision, "stale"),
+               strings
+             )
+
+    for changed <- [Enum.reverse(corners), Enum.map(corners, fn [x, y, _] -> [x, y, 1] end)] do
+      assert %{ordered_center_matches: false, purchasing_surface: nil} =
+               AtRestReceivingCourse.staged_four(
+                 stage,
+                 put_in(opening.receiver.corners, changed),
+                 strings
+               )
+    end
+
+    assert is_nil(
+             AtRestReceivingCourse.staged_four(
+               stage,
+               put_in(opening.receiver.corners, List.duplicate([0, 0, 0], 4)),
+               strings
+             )
+           )
+
+    assert is_nil(AtRestReceivingCourse.staged_four(stage, opening, %{strings | road: "wrong"}))
   end
 end

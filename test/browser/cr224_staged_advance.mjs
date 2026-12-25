@@ -213,6 +213,8 @@ try {
     await scene.and(diorama.locator('[data-scene="' + priorLayer + '"]')).waitFor()
     assert.equal((await pupil.native("ninth-pivot-reference",pivotPacket)).admitted,false)
     assert.equal(dimension.zero_i.occurrence.turn,0)
+    assert.equal(dimension.zero_i.purchasing_surface, null)
+    assert.equal(dimension.zero_i.charts.A.structural_five.source, "FurnishingSurface.fifth_projection/0")
     if (dimension.restep_framing.approaching.phase === "prepared") {
       assert.equal(dimension.zero_i.occurrence.term,dimension.restep_framing.approaching.term)
       assert.equal(dimension.zero_i.charts.A.endpoints.length,2)
@@ -838,6 +840,24 @@ try {
       assert.equal(zeroI.toes.ordered,null)
       assert.equal(zeroI.particular_refusal,null)
       assert.equal(zeroI.lock_receipt,null)
+      const surface = zeroI.purchasing_surface
+      assert.ok(surface, "the authorized local FOUR must carry its own prepared surface")
+      assert.equal(surface.frame, section.stage.direction.toward)
+      assert.notEqual(surface.frame, section.stage.direction.from)
+      assert.equal(surface.term, standing.four.interim_strings.term)
+      assert.equal(surface.road, standing.four.interim_strings.road)
+      assert.equal(surface.screen, section.stage.center.screen)
+      assert.equal(surface.registration, section.stage.registration)
+      assert.equal(zeroI.receiver, null)
+      assert.equal(surface.receipt, undefined)
+      const selectedSurface = zeroI.charts[reread].purchasing_surface
+      assert.equal(selectedSurface.corners.length, 4)
+      for (let index = 0; index < 4; index++) {
+        const actual = selectedSurface.corners[index]
+        const expected = section.stage.center.corners[index]
+        assert.ok(Math.hypot(...actual.map((coordinate, axis) => coordinate - expected[axis])) < 1e-9)
+      }
+      assert.ok(selectedSurface.inverse_residual < 1e-9)
       assert.equal(zeroI.charts[reread].near.length,4)
       assert.equal(zeroI.charts[reread].far.length,4)
       assert.ok(zeroI.aperture_separation > 0)
@@ -848,7 +868,10 @@ try {
       assert.deepEqual(standing.four.interim_strings.interim_head, standing.prospective.interim_head)
       assert.deepEqual(standing.four.interim_strings.interim_interim_tail, standing.prospective.interim_interim_tail)
       through.push({chart: reread, phase: standing.four.phase, orderedCenterResidual: standing.four.ordered_center_residual,
-        orderedCenterMatches: standing.four.ordered_center_matches, fiveHeld: standing.ordinary_five === null})
+        orderedCenterMatches: standing.four.ordered_center_matches, fiveHeld: standing.ordinary_five === null,
+        purchasingSurface: {phase:surface.phase, sameLocalFrame:true, sameRetainedScreen:true,
+          signedBearing:selectedSurface.bearing, inverse:selectedSurface.inverse_residual,
+          finiteComparison:selectedSurface.segment_comparison.phase}})
     }
 
     await pupil.open()
@@ -911,6 +934,7 @@ try {
     const receivedZeroI = fivePanel.locator("[data-en-ex-five-zero-i]")
     await pupil.press(receivedZeroI.locator(":scope > summary"))
     await receivedZeroI.locator("[data-en-ex-five-zero-i-reading]").getByText(/ordered four Toe placements/).waitFor()
+    await receivedZeroI.locator("[data-en-ex-five-zero-i-reading]").getByText(/Prepared owner-local FOUR Purchasing Surfacing/).waitFor()
     assert.equal(await pupil.part("ex-five-text").textContent(), shared.source.particular)
     assert.match(await pupil.part("ex-five-cob").textContent(), /FT.*TURN 1.*TF.*TURN 0/)
     await pupil.press(pupil.part("ex-five-return"))
@@ -928,6 +952,9 @@ try {
     assert.equal(purchase.zero_i.occurrence.screen,localRead.ordinary_five.screen)
     assert.equal(purchase.zero_i.occurrence.turn,0)
     assert.equal(purchase.zero_i.particular_refusal,null)
+    assert.equal(purchase.zero_i.purchasing_surface.receipt, electedId)
+    assert.equal(purchase.zero_i.purchasing_surface.screen, localRead.ordinary_five.screen)
+    assert.equal(purchase.zero_i.purchasing_surface.grant, localRead.ordinary_five.source.reference)
     assert.equal(purchase.elected_face, null)
     assert.equal(purchase.ordered_toes, null)
     assert.equal(purchase.comparison.actual_purchases, null)

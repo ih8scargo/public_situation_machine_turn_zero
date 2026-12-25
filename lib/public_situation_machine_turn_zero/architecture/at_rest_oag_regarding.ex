@@ -68,6 +68,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
 
   @doc "Read the corrected temporary offices and the scoped finite references in both signed charts."
   def zero_i(cards, strings, occurrence) do
+    {surface, occurrence} = Map.pop(occurrence, :purchasing_surface)
     endpoints = zero_i_endpoints(strings)
     [near, far] = NinthPerch.read().aperture
     separation = norm(sub(hd(far), hd(near)))
@@ -76,6 +77,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     %{
       phase: if(endpoints, do: occurrence.phase, else: "current endpoint pair unavailable"),
       occurrence: occurrence,
+      purchasing_surface: if(surface, do: Map.delete(surface, :native)),
       inscription: SeventhReference.inscription_ancestry(),
       offices: [
         %{glyph: "0", office: "INTERIM HEAD OF STRING · standing UP", letter: "I11", eye: "I26"},
@@ -120,6 +122,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
              endpoint_displacement: if(signed, do: sub(List.last(signed), hd(signed))),
              endpoint_separation: if(signed, do: norm(sub(List.last(signed), hd(signed)))),
              endpoint_source: if(endpoints, do: strings.road),
+             purchasing_surface: signed_surface(surface, chart, signed),
+             structural_five: FurnishingSurface.fifth_projection(chart),
              crossing:
                if(signed,
                  do: crossing_preview(cards, Enum.map(signed, &%{reference: &1}), chart)
@@ -140,6 +144,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
                |> Enum.max()
            }}
         end)
+    }
+  end
+
+  defp signed_surface(nil, _, _), do: nil
+
+  defp signed_surface(%{native: native, bearing: bearing}, chart, segment) do
+    sign = &CardRelationings.point(&1, chart)
+    [a, b, c, d] = corners = Enum.map(native.corners, sign)
+    axes = opening_axes(native.corners, chart)
+    center = sign.(native.center)
+    here = sign.(native.here)
+
+    %{
+      corners: corners,
+      center: center,
+      here: here,
+      from_edge: [a, d],
+      toward_edge: [b, c],
+      tangent: axes.tangent,
+      transverse: axes.transverse,
+      normal: axes.normal,
+      here_to_center: sub(center, here),
+      bearing: if(chart == "A", do: bearing, else: -bearing),
+      segment_comparison: segment_opening(corners, segment),
+      inverse_residual:
+        Enum.zip_with(native.corners, corners, fn original, signed ->
+          norm(sub(original, CardRelationings.native_point(signed, chart)))
+        end)
+        |> Enum.max()
     }
   end
 
@@ -239,7 +272,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       zero_i(
         cards,
         HeadTailRegistration.interim_strings(strings, "A"),
-        Map.merge(occurrence, %{term: term, phase: "prepared owner-local 0–I"})
+        Map.merge(occurrence, %{
+          term: term,
+          road: road["registration"],
+          phase: "prepared owner-local 0–I"
+        })
       )
     else
       _ -> own_zero_i(cards, holding, nil, occurrence)
@@ -266,7 +303,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       zero_i(
         cards,
         strings,
-        Map.merge(occurrence, %{term: binding.term, phase: "retained owner-local 0–I references"})
+        Map.merge(occurrence, %{
+          term: binding.term,
+          road: binding.road["registration"],
+          phase: "retained owner-local 0–I references"
+        })
       )
     else
       _ -> zero_i(cards, nil, occurrence)

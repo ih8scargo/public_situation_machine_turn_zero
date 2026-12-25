@@ -39,6 +39,9 @@ export function renderZeroI(root, read, chart) {
     ]
   }) : []
   const filed = signed.filed_toes
+  const surface = signed.purchasing_surface
+  const structural = signed.structural_five
+  const source = read.purchasing_surface
   const aperture = name => {
     const {phase, incidence} = signed.aperture_comparison[name]
     const detail = incidence ? " · t " + measure(incidence.parameter) + " · " + point(incidence.point) : ""
@@ -51,6 +54,22 @@ export function renderZeroI(root, read, chart) {
     occurrence.road ? "Road " + occurrence.road : null,
     occurrence.screen ? "Same elected Screen " + occurrence.screen : null,
     signed.endpoint_source ? "Ordered endpoint source " + signed.endpoint_source : null,
+    structural ? "Structural FIVE · " + structural.source + " · ZERO " + point(structural.zero) +
+      " · Table " + point(structural.table) + " · signed offset " + point(structural.offset) +
+      " · point " + point(structural.point) : null,
+    source && surface ? [
+      "Prepared owner-local FOUR Purchasing Surfacing · " + source.phase,
+      "Source " + source.source + " · Course " + source.course,
+      "File " + source.file + " · TERM " + source.term + " · TURN " + source.turn + " · Road " + source.road,
+      "Harbor registration " + source.registration + " · Screen " + source.screen,
+      source.receipt ? "Existing FIVE receipt " + source.receipt + " · grant " + source.grant : null,
+      "Own HERE " + point(surface.here) + " · CENTER " + point(surface.center),
+      "Ordered corners " + surface.corners.map(point).join(" → "),
+      "FROM " + surface.from_edge.map(point).join(" → ") + " · TOWARD " + surface.toward_edge.map(point).join(" → "),
+      "Tangent / transverse / normal " + [surface.tangent, surface.transverse, surface.normal].map(point).join(" / "),
+      "Signed Bearing " + measure(surface.bearing) + "° · HERE to CENTER " + point(surface.here_to_center),
+      "Prepared FOUR finite comparison · " + surface.segment_comparison.phase
+    ].filter(Boolean).join("\n") : "Prepared owner-local FOUR source unavailable in this read.",
     "I11 .40–.44 · U13 .48–.52 · I16 .60–.64",
     "Normalized start midpoint " + measure(lexical.boundary_midpoint) + " · center midpoint " +
       measure(lexical.center_midpoint) + " · difference " + measure(lexical.normalized_difference),

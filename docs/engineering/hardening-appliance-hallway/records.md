@@ -1435,3 +1435,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### Gobbs FROM HERE · Coming-Aboard after CR-252
 
 [Receiving Return](gobbs-groundward-standing/receiving-after-cr252.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-after-cr252/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-after-cr252/return.json). Gobbs RE-STOOD at #35 on the verified CR-252 Handoff. AT REST YELLOW pending Human delivery of the forthcoming commissioning.
+
+### CR-253 · AT-REST Closure and BOTH Purchasing Surfacings · Gobbs FROM HERE
+
+[Receiving Return](gobbs-groundward-standing/cr253-at-rest-closure/receiving.md) · [Hallway Entry](entries/gobbs-cr253-at-rest-closure.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr253-at-rest-closure/entry.json). Exact CR-252 executable and sealed receipts carry. AT REST YELLOW.
