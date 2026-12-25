@@ -1479,3 +1479,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-244
 
 - [Receiving](bill-xxii-janusite-atlas/cr244-xxv/receiving.md) · [B-first reciprocal Line and obstruction](bill-xxii-janusite-atlas/cr244-xxv/source-return.md) · [Signed section evidence](bill-xxii-janusite-atlas/cr244-xxv/reciprocal-section.json).
+
+### Bill Green XXV · CR-253
+
+- [RE-STANDING and CR-253 Receiving Return](bill-xxii-janusite-atlas/cr253-xxv/receiving.md).
