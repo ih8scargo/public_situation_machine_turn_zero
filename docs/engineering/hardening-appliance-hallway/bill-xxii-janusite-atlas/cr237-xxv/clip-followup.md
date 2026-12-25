@@ -1,0 +1,20 @@
+# CR-237 · XXV independent verification of the clip and ordinary readiness successor
+
+**#36 · B-first Closure TOWARD HERE · AT REST YELLOW.** The CR-237 source Return tested entering f43917af5246f6e8883afcda5fe94f1d6f087f02. While that packet was being furnished, Gobbs published exact served appliance 13aa1147af18542801bb1713bd9ea612226fdc9d, seal eeaac9bdffb19dae2188d6efda0bf3ab6f55c187. The Atlas remains on its previous exact candidate f43917af5246f6e8883afcda5fe94f1d6f087f02. This follow-up covers changed appliance offices; the exact physical and Atlas evidence in the entering Return stays in its original scope. [XXV entering Return](source-return.md) · [Gobbs successor qualification][gobbs]
+
+The successor saves the raw authorized stage separately from display enrichment. Clip and visual Return check current scope, exact sender/receiver and chart, current source and matching raw stage against the still-authorized study. Stored study binding is revalidated in a non-recording read. The ordinary seated NINTH has an owner-local readiness read before Hailing. Source diff does not change the geometry on which the entering Stanchion, Aperture opposition, Needle FOLD and actual PINNING distinctions depend. [Successor authorization and ordinary producer][live]
+
+Eight focused native Readiness, Needle Purchasings and NINTH tests passed. The connected results below refer to fresh independently authenticated disposable pairs, B receiving first and A receiving second. Current supplier TURN ONE is the preserved synthetic acquired seed. Current recipient TURN ZERO and any prepared next read confer no acquisition or material election.
+
+## Connected verification on exact 13aa1147
+
+- Both independently authenticated directed pairs, each read in signed A and B, exposed ordinary owner-local TURN ZERO/ONE/TWO slots before Hailing. The current labels remained recipient ZERO and supplier ONE. The ordinary read reported ready_to_regard true, ready_to_restep empty and acquired_by_view false. Wrong chart and wrong source refused. Exact before/after Standing snapshots agreed.
+- Both pairs and charts completed live clip and visual Return with exact registration, current chart, TERM/TURN and returned CENTER. Repeat current read was equal. The old ephemeral reference refused after replacement and after reload. Wrong chart, unrelated requester and revoked grant refused. A fresh authorized read after reload reproduced the exact clip and the same prepared stage with its three-TURN/Needle/terminal values. Existing before-stage, wrong direction and wrong CENTER refusals carried.
+- Supplier and recipient Standing remained unchanged through the valid read and visual Return. Recipient stayed TURN ZERO and held RE-STEP token unchanged on both directed fixtures. This closes the entered raw-versus-presented clip obstruction in the verified scope. Actual acquired TURN TWO, own ordinary changed FIVE and its prior-surface Return, and the remaining physical joined rows were outside the positive scope. [Exact executed browser test][test]
+
+The retained furnishing Screen through the saved and consumed TWO and current ordered authorized grant is still needed before ONE ordinary Tongue election can change the receiving FIVE and yield both owner-local COB accounts and the ordinary prior-surface Return. Mounted same-apparatus XT TOWARD YT, fitted 180° furnishing TWIST, actual FOLD, shared SIX + SIX and both physical PINNINGS stay held. Common E and all particular holds carry. ONE Flag XXVI OVER ACROSS. ONE Rod last evidenced Head A at S.
+
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/eeaac9bdffb19dae2188d6efda0bf3ab6f55c187/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr236/interim.md
+[live]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/13aa1147af18542801bb1713bd9ea612226fdc9d/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1655-L1770
+
+[test]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/13aa1147af18542801bb1713bd9ea612226fdc9d/test/browser/cr224_staged_advance.mjs
