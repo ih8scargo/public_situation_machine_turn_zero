@@ -1,0 +1,230 @@
+{
+  "appliance": "66ba25c821b96876b8d54663e527b908ed69d7cb",
+  "held_seal": "92bfa038f8c09392c457c91e657b85e0ac3171fb",
+  "human_print": "74d855c585c900043f017af1473f163c59d4dfd6",
+  "zeroeth_actual_receipt": 8054247261,
+  "prior_xxv_successor": {
+    "packet": "038cb648896d85739797f790c8bc9cdc7398d844",
+    "blob": "2397b09e67aceadafaefa35641c8a05812a9e6b0",
+    "actual_receipt": 8054249402
+  },
+  "native_tests": 17,
+  "scope": "Two authenticated, role-reversed synthetic pairs per scoped run. Scratch fixture used existing seed/authoring and added only native assertions and Hailing/CENTER staging. No new FOUR election or consequential step in the diagnostic.",
+  "authenticated_owner_probes": [
+    {
+      "issuing": {
+        "square": 3,
+        "authored_file": false,
+        "signed_four": false,
+        "first_head": true,
+        "material_turn": 1,
+        "confirmed_tail": false
+      },
+      "prospective": {
+        "head_revision_matches": true,
+        "exact_authored_predecessor_present": false,
+        "native_head_point": true,
+        "tail_has_ordered_endpoints": true,
+        "toes_distinct": true,
+        "signed_inverse": 4.440892098500626e-16
+      },
+      "receiving": {
+        "square": 1,
+        "authored_file": true,
+        "signed_four": false,
+        "first_head": true,
+        "material_turn": null,
+        "confirmed_tail": false
+      },
+      "contexts": [
+        {
+          "inverse": 4.440892098500626e-16,
+          "chart": "B",
+          "acquired_head_tail_turn": 1,
+          "stale_term_refused": true,
+          "foreign_material_refused": true,
+          "receiving_acquired_arc": false,
+          "needle_offsets": [
+            0.01000000000000024,
+            -0.01000000000000024
+          ],
+          "needle_separation": 0.020000000000000483,
+          "actual_needle_purchases": null
+        },
+        {
+          "inverse": 0.0,
+          "chart": "A",
+          "acquired_head_tail_turn": 1,
+          "stale_term_refused": true,
+          "foreign_material_refused": true,
+          "receiving_acquired_arc": false,
+          "needle_offsets": [
+            0.010000000000000165,
+            -0.010000000000000314
+          ],
+          "needle_separation": 0.020000000000000483,
+          "actual_needle_purchases": null
+        }
+      ],
+      "direction_start_chart": "B",
+      "same_registered_file": false,
+      "stale_authoring_occasion_refused": true,
+      "read_only_card_snapshots_equal": true
+    },
+    {
+      "issuing": {
+        "square": 3,
+        "authored_file": false,
+        "signed_four": false,
+        "first_head": true,
+        "material_turn": 1,
+        "confirmed_tail": false
+      },
+      "prospective": {
+        "head_revision_matches": true,
+        "exact_authored_predecessor_present": false,
+        "native_head_point": true,
+        "tail_has_ordered_endpoints": true,
+        "toes_distinct": true,
+        "signed_inverse": 4.440892098500626e-16
+      },
+      "receiving": {
+        "square": 1,
+        "authored_file": true,
+        "signed_four": false,
+        "first_head": true,
+        "material_turn": null,
+        "confirmed_tail": false
+      },
+      "contexts": [
+        {
+          "inverse": 0.0,
+          "chart": "A",
+          "acquired_head_tail_turn": 1,
+          "stale_term_refused": true,
+          "foreign_material_refused": true,
+          "receiving_acquired_arc": false,
+          "needle_offsets": [
+            0.010000000000000165,
+            -0.010000000000000314
+          ],
+          "needle_separation": 0.020000000000000483,
+          "actual_needle_purchases": null
+        },
+        {
+          "inverse": 4.440892098500626e-16,
+          "chart": "B",
+          "acquired_head_tail_turn": 1,
+          "stale_term_refused": true,
+          "foreign_material_refused": true,
+          "receiving_acquired_arc": false,
+          "needle_offsets": [
+            0.01000000000000024,
+            -0.01000000000000024
+          ],
+          "needle_separation": 0.020000000000000483,
+          "actual_needle_purchases": null
+        }
+      ],
+      "direction_start_chart": "A",
+      "same_registered_file": false,
+      "stale_authoring_occasion_refused": true,
+      "read_only_card_snapshots_equal": true
+    }
+  ],
+  "independent_staged_owner_and_chart_reads": [
+    {
+      "charts": [
+        {
+          "chart": "B",
+          "retained_authorized_source": true,
+          "signed_registered_owners_distinct": true,
+          "supplier_acquired_file": true,
+          "receiver_prepared_file": true,
+          "wrong_center_refused": true,
+          "foreign_stage_refused": true,
+          "same_exact_raw_read": true,
+          "material_acquisition": null,
+          "local_opening_available": true,
+          "wall_facing_present": false,
+          "receiving_course_present": false,
+          "shared_tail": null,
+          "glass_table": {
+            "separation": 0.020000000000000018,
+            "bound_common_center": null
+          }
+        },
+        {
+          "chart": "A",
+          "retained_authorized_source": true,
+          "signed_registered_owners_distinct": true,
+          "supplier_acquired_file": true,
+          "receiver_prepared_file": true,
+          "wrong_center_refused": true,
+          "foreign_stage_refused": true,
+          "same_exact_raw_read": true,
+          "material_acquisition": null,
+          "local_opening_available": true,
+          "wall_facing_present": false,
+          "receiving_course_present": false,
+          "shared_tail": null,
+          "glass_table": {
+            "separation": 0.020000000000000018,
+            "bound_common_center": null
+          }
+        }
+      ],
+      "direction_start_chart": "B",
+      "unchanged_card_material_and_sequence": true
+    },
+    {
+      "charts": [
+        {
+          "chart": "A",
+          "retained_authorized_source": true,
+          "signed_registered_owners_distinct": true,
+          "supplier_acquired_file": true,
+          "receiver_prepared_file": true,
+          "wrong_center_refused": true,
+          "foreign_stage_refused": true,
+          "same_exact_raw_read": true,
+          "material_acquisition": null,
+          "local_opening_available": true,
+          "wall_facing_present": false,
+          "receiving_course_present": false,
+          "shared_tail": null,
+          "glass_table": {
+            "separation": 0.020000000000000018,
+            "bound_common_center": null
+          }
+        },
+        {
+          "chart": "B",
+          "retained_authorized_source": true,
+          "signed_registered_owners_distinct": true,
+          "supplier_acquired_file": true,
+          "receiver_prepared_file": true,
+          "wrong_center_refused": true,
+          "foreign_stage_refused": true,
+          "same_exact_raw_read": true,
+          "material_acquisition": null,
+          "local_opening_available": true,
+          "wall_facing_present": false,
+          "receiving_course_present": false,
+          "shared_tail": null,
+          "glass_table": {
+            "separation": 0.020000000000000018,
+            "bound_common_center": null
+          }
+        }
+      ],
+      "direction_start_chart": "A",
+      "unchanged_card_material_and_sequence": true
+    }
+  ],
+  "cross_read_head_a": "9b486433a3b0f9a104aa1a36df3c7a6aa0e4b275",
+  "test_relevance": {
+    "same_side_for_this_glass": "Current scoped positive compatibility; historical measurement and detached adverse unchanged.",
+    "previous_atlas_timing": "Existing immutable stock failure and synchronized exact-assertion pass are banked."
+  }
+}
