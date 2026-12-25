@@ -1393,3 +1393,9 @@ One B68 point retains both charts. Two independent detached trials end at their 
 [Receiving](gobbs-groundward-standing/cr247/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr247-independent-purchases/entry.json) · [Worked Return](gobbs-groundward-standing/cr247/interim.md) · [Exact qualification](gobbs-groundward-standing/cr247/qualification.json) · [Held seal](returns/gobbs-cr247-independent-purchases.json).
 
 Authenticated NINTH and the existing receiving FIVE furnish the ordered filed profile and independently adjustable central and relative comparisons. The signed inverse, exact Return and H35 condition read remain prepared. Actual mounted joints, swept physical support, ordered Toes and Common E retain their holds. AT REST YELLOW.
+
+## CR-248 · Discrete Framing and finite FIVE incidence
+
+[Receiving](gobbs-groundward-standing/cr248/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr248-restep-framing/entry.json) · [Worked Return](gobbs-groundward-standing/cr248/interim.md) · [Exact qualification](gobbs-groundward-standing/cr248/qualification.json) · [Held seal](returns/gobbs-cr248-restep-framing.json).
+
+Authenticated NINTH distinguishes the historical Storybook frames, the current owner receipt and the approaching frame. Both particular FIVE paths validate all four finite corners. The .20 FOLD remains an ordered appointment with both signed .10 attachments held. The exact changed candidate awaits independent replay. AT REST YELLOW.

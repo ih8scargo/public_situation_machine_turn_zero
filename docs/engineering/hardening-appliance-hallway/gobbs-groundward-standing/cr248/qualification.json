@@ -1,0 +1,210 @@
+{
+  "candidate": "85ea81a766ec372c40eb7aa65b50fa0c7f48f4be",
+  "baseline": "eb1ded73f4b6115ac4f2ed371b32ffe705de9a65",
+  "appointment": "8c9c2424f6d15fd2cb3510d092ee0bba399c1866",
+  "earlierByteEquivalentExecutable": "432585c7e5d7fef59f4fcf8f1b1f3207c653932f",
+  "liveStandingAtReadback": "63aaf5731d16e682da778e59faf1699224f09846",
+  "changedPaths": [
+    "assets/js/restep-framing.js",
+    "assets/js/workshop/floatationing/dimensional.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr248-restep-framing/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr248-restep-framing.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr248/receiving.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_framing_read.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_needle_purchases.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_purchase_comparison.ex",
+    "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/diorama_at_rest_live.ex",
+    "test/browser/cr224_staged_advance.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_framing_read_test.exs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_needle_purchases_test.exs"
+  ],
+  "ordinaryRoute": "/machine/at-rest",
+  "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+  "browserCheck": "test/browser/cr224_staged_advance.mjs",
+  "ordinary": [
+    {
+      "chart": "B",
+      "restepFraming": {
+        "entering": 0,
+        "acquired": 1,
+        "approaching": "unavailable",
+        "exactChartReturn": true,
+        "foldChord": null
+      },
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "independentPurchasing": {
+        "modes": true,
+        "h35": true,
+        "exactReturn": true,
+        "receivingScope": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "recipientMaterialTurn": 0
+    },
+    {
+      "chart": "A",
+      "restepFraming": {
+        "entering": 0,
+        "acquired": 1,
+        "approaching": "unavailable",
+        "exactChartReturn": true,
+        "foldChord": null
+      },
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "independentPurchasing": {
+        "modes": true,
+        "h35": true,
+        "exactReturn": true,
+        "receivingScope": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "recipientMaterialTurn": 0
+    }
+  ],
+  "geometry": {
+    "tests": "Both signed charts reproduce the former malformed-fourth and collapsed-basis refusals. Filed rectangle remains identical; skew actual boundary rejects an outside sample.",
+    "historicalStorybookSource": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+    "fold": {
+      "out": 0.1,
+      "up": 0.1,
+      "developed": 0.2,
+      "actualChord": null,
+      "actualEndpoints": null,
+      "firstMissing": "Same-occurrence selected FIVE point and mounted OUT basis."
+    }
+  },
+  "focusedExUnit": {
+    "tests": 22,
+    "failures": 0,
+    "scope": "FIVE incidence, paired purchase comparison, Framing, RE-STEP, incidence and affected Steering/SeventhReference tests."
+  },
+  "javaScript": {
+    "tests": 338,
+    "failures": 0
+  },
+  "workshop": {
+    "build": "85ea81a766ec372c40eb7aa65b50fa0c7f48f4be",
+    "results": [
+      {
+        "input": "keyboard",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      },
+      {
+        "input": "touch",
+        "views": 5,
+        "sourceGroups": 4,
+        "affineInverse": 0,
+        "previousRestored": true,
+        "conditioningReturned": true,
+        "storybookingRefused": true,
+        "sourceUnchanged": true
+      }
+    ]
+  },
+  "preview": {
+    "candidate": "85ea81a766ec372c40eb7aa65b50fa0c7f48f4be",
+    "localPublicPreview": true,
+    "framesAdvanced": true,
+    "pauseStopped": true,
+    "chartB": true,
+    "exactPausedFrameReturn": true,
+    "errors": 0
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "carriedAcceptanceRows": 19,
+  "legacyAperture": {
+    "expected": "cb:glass/face/0",
+    "observed": "cb:monitor/face/0",
+    "result": "failed",
+    "source": "test/browser/diorama_at_rest.mjs",
+    "remaining": "Opaque sweep and independent exact changed-candidate read."
+  },
+  "inheritedFullExUnit": {
+    "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+    "tests": 831,
+    "failures": 0,
+    "skipped": 1
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "22 focused ExUnit, 338 JS, keyboard and touch Workshop dimensional check, exact paused media Return and all seven interactive and printable Platings. Separate Monitor pointer adverse remains."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Two owner directions and both charts. Entering TURN ZERO and same-owner acquired TURN ONE. Any approaching frame remains prospective. Exact chart/NINTH return, B58 single receiving election, FOUR after reload and recipient TURN ZERO."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact archive resource and inventory remain byte-identical. Affected Steering/SeventhReference checks passed."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earlier independent corrected CR-246 replay is banked. Exact changed CR-248 independent replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No hosted executable or owner preview. The mandatory hosted Invariants check is a separate lane."
+    }
+  }
+}
