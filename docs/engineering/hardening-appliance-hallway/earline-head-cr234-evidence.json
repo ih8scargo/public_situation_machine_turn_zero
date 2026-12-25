@@ -1,0 +1,76 @@
+{
+  "candidate": "38948b56a2fe3c0529a4cb26af4fd2c051fd44b3",
+  "glassSource": "docs/architecture/inspectioning/one-working-machine/composition.json",
+  "glassGaps": [
+    0.0,
+    0.03750000000000009,
+    0.04999999999999982,
+    0.03750000000000009,
+    0.0
+  ],
+  "stages": [
+    {
+      "address": 24,
+      "fromElevation": "2.63",
+      "towardElevation": "2.76",
+      "advance": "0.13"
+    },
+    {
+      "address": 25,
+      "fromElevation": "2.76",
+      "towardElevation": "2.89",
+      "advance": "0.13"
+    },
+    {
+      "address": 26,
+      "fromElevation": "2.89",
+      "towardElevation": "3.02",
+      "advance": "0.13"
+    }
+  ],
+  "forwardA": [
+    0,
+    0.13,
+    0
+  ],
+  "forwardB": [
+    0,
+    0,
+    -0.13
+  ],
+  "reverseA": [
+    0,
+    -0.13,
+    0
+  ],
+  "reverseB": [
+    0,
+    0,
+    0.13
+  ],
+  "optical": {
+    "horizontal": 4.743416490252569,
+    "verticalExcess": 0.12658350974743104,
+    "shortfall": 0.00341649025256896,
+    "fromUp": 44.24560828526318,
+    "fromDownUnder": 135.7543917147368,
+    "reversedFromDownUnder": 44.24560828526318
+  },
+  "terminal": {
+    "segment": 4,
+    "forward": 0.9999999999999998,
+    "reverse": 2.1865547177480903e-16,
+    "strictInterior": false
+  },
+  "actualChangedFive": null,
+  "viewerQualification": null,
+  "nativeWitness": {
+    "tests": 6,
+    "failures": 0,
+    "seed": 854048,
+    "paths": [
+      "test/public_situation_machine_turn_zero/architecture/at_rest_ninth_resolution_test.exs",
+      "test/public_situation_machine_turn_zero/architecture/at_rest_hairpin_test.exs"
+    ]
+  }
+}
