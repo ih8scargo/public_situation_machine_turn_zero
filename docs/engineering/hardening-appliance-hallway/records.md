@@ -2337,3 +2337,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-234 Worked Return](bill-xxii-janusite-atlas/cr234-worked-xxvi.md) · Fourth Inspectioning Atlas and Plating B source packet.
 
 [XXVI CR-235 Receiving Return](bill-xxii-janusite-atlas/cr235-receiving-xxvi.md) · Fourth Atlas 24–28, signed Projectioning line and three-TURN readiness source packet.
+
+[XXVI CR-235 Worked Return](bill-xxii-janusite-atlas/cr235-worked-xxvi.md) · Fourth Atlas 24–28, signed Projectioning line and three-TURN readiness source packet.
