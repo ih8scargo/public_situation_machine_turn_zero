@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+**CR-253 · Bill Green XXVI OVER ACROSS · [Worked source Return and Head A H24 packet](bill-xxii-janusite-atlas/cr253-worked-xxvi.md)** · Owner-local Fashioning and FOUR/FIVE/Screen sources traced. Structural FIVE and finite controls recomputed. Same-occurrence binding remains YELLOW.
+
 **CR-253 · Bill Green XXVI OVER ACROSS · [Receiving Return](bill-xxii-janusite-atlas/receiving-cr253-xxvi.md)** · Exact Human PRINT and CR-252 source seal recovered. Documentary intake preflight passed. Specific holds carry.
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
