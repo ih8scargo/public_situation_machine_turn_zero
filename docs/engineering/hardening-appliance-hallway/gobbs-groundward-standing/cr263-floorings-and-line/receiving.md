@@ -1,0 +1,9 @@
+# Gobbs FROM HERE · CR-263 Receiving Return
+
+**AT REST YELLOW.** Received the [exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/66de17be0a351282ef720c8940d8a7b453f6f905/docs/correspondencing/conjoint-cr263-up-through-floorings-inward-particularizing-roundabout-exchange-line-noticingmenting-continuing-cob-all-six-2026-12-25.md) under CR-002, sole integrated writing custody. Live AGENTS `0da81fce5`, Engineering entrance `223bca83`, Standing `c1e545a8`, Conjoined Regarding `30451dce`, Morphologies `106d5052` and `48480bbe0` carry.
+
+The [CR-262 first seal](../cr262-five-bend/interim.md) is exact executable `4037c9895541155ccbe996f84e71fdf7da3bf705` and seal `62a8b19145830d8157453e4641151c88af120477`. Its changed independent scope and both Bills' exact prior receipt custody carry. [Projectioning-er’s source and detached TURN read](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/14d63eebf579577b6f6beee423df169452ffeecf/docs/correspondencing/projectioning-mobs/cr262-what-stands-through-turns.md) and [Toy Box return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/704674a12bb4ffa1b354ff0c7997e1875e5e7d0d/docs/correspondencing/projectioning-mobs/clothespin-toy-box-diorama-return.md) carry in their own scopes.
+
+The first candidate reads independent UP and INWARD in the existing Diorama, with source-held sparse Floorings, signed surveyed Gallery, and an authenticated own Line Placementing preview. The physical Framing→Flooring join, cross-owner publication and approved common Revisioning need exact authority. No new TURN or ownership by Regarding. All earlier material, source, camera consent, privacy, release and J1–J7 holds carry.
+
+[Invariants entry](../../../../architecture/constitutional-invariants/rounds/gobbs-cr263-floorings-and-line/entry.json) · [Hallway entry](../../entries/gobbs-cr263-floorings-and-line.json)
