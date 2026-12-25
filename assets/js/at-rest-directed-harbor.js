@@ -644,7 +644,7 @@ export class DirectedHarbor {
           if (hairpin.glass_sides) {
             const depths = hairpin.glass_sides.paired_depths
             const sameSide = depths.filter(sample => sample.relation === "same_side").length
-            status.textContent += ` · Filed Glass · ${sameSide} of ${depths.length} same-side sample pairs · Resurfacing Table/COB source join held.`
+            status.textContent += ` · THIS Glass · ${sameSide} of ${depths.length} filed sample pairs on the same side · actual Table/COB source join held.`
           }
         }
         const ninth = stage.ninth_resolution
@@ -658,6 +658,10 @@ export class DirectedHarbor {
           const ready = stage.readiness
           const describe = row => row.map(turn => `${turn.index} ${turn.standing}`).join(" / ")
           status.textContent += ` · 24–28 reference · furnishing ${describe(ready.turns.furnishing)} · receiving ${describe(ready.turns.receiving)}.`
+        }
+        if (stage.interim_standing?.prospective) {
+          status.textContent += " · Interim Head and prospective Interim Interim Tail on the current Road."
+          if (stage.interim_standing.four) status.textContent += " · Signed local FOUR recovered · ordinary changed FIVE held."
         }
         const prepared = stage.prepared_purchasing
         if (prepared) {

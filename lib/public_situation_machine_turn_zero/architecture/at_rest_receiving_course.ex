@@ -62,6 +62,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         pending_operation: wall.next_operation
       },
       road: opening.road.registration,
+      interim_strings: HeadTailRegistration.interim_strings(head_tail, chart),
       eligibility: eligibility(opening, wall, cards),
       positions: positions,
       upper_monitor: upper_monitor(opening.aperture_facing),
@@ -90,6 +91,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def read(_, _, _, _), do: nil
+
+  @doc "Relate the locally elected FOUR to a current authorized prepared CENTER without taking an election."
+  def staged_four(
+        %{chart: chart, turn: turn, center: center},
+        %{
+          chart: chart,
+          turn: turn,
+          receiver: receiver,
+          receiving_course: %{interim_strings: strings} = course
+        },
+        %{term: term, road: road}
+      ) do
+    with %{term: ^term, road: ^road} <- strings,
+         [_, _, _, _] = corners <- receiver.corners,
+         [_, _, _, _] <- center.corners do
+      residual = Enum.zip_with(corners, center.corners, &norm(sub(&1, &2))) |> Enum.max()
+
+      %{
+        phase: "signed owner-local FOUR",
+        course: course.reference,
+        wall: course.binding.reference,
+        ordered_center_residual: residual,
+        ordered_center_matches: residual < 1.0e-9,
+        interim_strings: strings,
+        five: %{phase: "prepared local comparison", ordinary_change: nil, receipt: nil}
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def staged_four(_, _, _), do: nil
 
   defp here_here(opening, wall, road, %{from: from, toward: toward} = comparison) do
     here = ProjectioningManifold.reliable()["here"]

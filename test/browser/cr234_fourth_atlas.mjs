@@ -13,7 +13,11 @@ const select = async (key, value) => {
   await page.locator(`#${key}`).selectOption(value);
   await page.waitForFunction(([key, value]) => new URLSearchParams(location.hash.slice(1)).get(key) === value, [key, value]);
 };
-const includes = async (selector, text) => assert.match(await page.locator(selector).innerText(), text);
+const includes = async (selector, text) => {
+  const result = page.locator(selector);
+  await result.filter({hasText: text}).waitFor({state: "attached"});
+  assert.match(await result.innerText(), text);
+};
 try {
   const response = await page.goto(base);
   assert.equal(response.status(), 200);
@@ -128,7 +132,8 @@ try {
     assert.equal(await page.locator("canvas").count(), 1);
     assert.ok(Number(await page.locator("canvas").getAttribute("data-projected")) > 4);
     assert.ok(await page.locator("article").count() >= 2);
-    if (id === "d") await includes("main", /historical Reference and particular Arc contain same-side samples/);
+    if (id === "d") await includes("main", /historical Reference and particular Arc stand on the same side of THIS originating Glass/);
+    if (id === "e") await includes("main", /Interim Head and Interim Interim Tail/);
     if (id === "b" || id === "c") await includes("main", /Same apparatus from each HERE/);
   }
 

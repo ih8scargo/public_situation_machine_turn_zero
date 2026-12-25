@@ -38,7 +38,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpin do
       receiving: %{screen: stage.center.screen, point: stage.center.point, turn: stage.turn},
       reference: Map.put(reference, :course, course(reference.points, workshop, stage.center)),
       historical_excursion: excursion,
-      glass_sides: sided,
+      glass_sides:
+        update_in(sided, [:table], fn table ->
+          table
+          |> Map.put(:prepared_aperture_center, stage.center.point)
+          |> Map.put(
+            :finished_to_prepared_aperture,
+            norm(sub(table.finished_reference, stage.center.point))
+          )
+        end),
       traversaling: traversaling,
       u13: %{
         id: workshop.id,
@@ -110,6 +118,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpin do
         address: proposal["address"],
         predecessor: frame["anchor"],
         head: stage.succession.head,
+        interim_strings:
+          head_tail
+          |> HeadTailRegistration.interim_strings(chart)
+          |> Map.merge(%{
+            originating_turn: turn,
+            authored_square: FurnishingSurface.read(cards)["square"],
+            first_head_is_current:
+              get_in(cards, ["inaugural_coming_aboard", "firstHead", "revision"]) == digest
+          }),
         terminal: Map.put(terminal, "signedPoint", signed_terminal),
         terminal_arrival: terminal_arrival,
         forward: forward,

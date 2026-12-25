@@ -30,6 +30,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
     {register(proposal, road, preceding, section), section}
   end
 
+  @doc "Read the prospective string offices in the current ordered Road and signed chart."
+  def interim_strings(registration, chart) do
+    head = registration["head"]
+    terminal = registration["roadTerminal"] || registration
+    tail = terminal["tail"]
+    sign = &CardRelationings.point(&1, chart)
+
+    %{
+      term: head["draftRevision"],
+      road: registration["road"]["registration"],
+      chart: chart,
+      interim_head: %{
+        phase: "prospective Head reference",
+        source: head["source"],
+        point: sign.(head["projected"]["point"]),
+        toward: sign.(head["projected"]["toward"])
+      },
+      interim_interim_tail: %{
+        phase: "prospective ordered Road terminal",
+        point: sign.(tail["point"]),
+        from: if(tail["from"], do: sign.(tail["from"])),
+        finite_comparison:
+          terminal["finite"]["standing"] || registration["receiving"]["finite"]["standing"],
+        confirmation: nil
+      }
+    }
+  end
+
   defp register(proposal, road, preceding, section) do
     receiver = proposal["plane"]
     head = RibbonSection.head(receiver["center"], nil)

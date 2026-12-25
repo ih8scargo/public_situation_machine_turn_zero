@@ -107,7 +107,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
       end)
 
     %{
-      phase: "filed Glass comparison",
+      phase: "filed originating Glass comparison",
+      appointed_relation: :same_side_of_this_glass,
+      filed_pair_same_side: Enum.all?(paired, &(&1.relation == :same_side)),
       glass: %{
         source: framing.geometry_source,
         corners: framing.signed_boundary,

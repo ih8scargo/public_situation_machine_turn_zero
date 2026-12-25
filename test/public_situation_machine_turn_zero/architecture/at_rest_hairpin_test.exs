@@ -70,10 +70,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHairpinTest do
     end
   end
 
-  test "filed Glass rejects interpreting the historical arc pair as opposite sides" do
+  test "filed historical arcs preserve the same side of the originating Glass" do
     a = AtRestGlass.paired_arcs(CardMotor.initial(), "A").sided_comparison
     b = AtRestGlass.paired_arcs(CardMotor.initial(), "B").sided_comparison
     assert Enum.any?(a.paired_depths, &(&1.relation == :same_side))
+    assert a.appointed_relation == :same_side_of_this_glass
+    assert a.filed_pair_same_side and b.filed_pair_same_side
 
     for {here, there} <- Enum.zip(a.paired_depths, b.paired_depths) do
       assert here.relation == there.relation

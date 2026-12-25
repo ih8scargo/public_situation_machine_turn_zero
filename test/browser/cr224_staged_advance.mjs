@@ -447,6 +447,9 @@ try {
     const oppositeClip = await clipPacket(reciprocal)
     await checkClip(reciprocal, oppositeClip)
     const glass = hairpin.glass_sides
+    assert.equal(glass.appointed_relation, "same_side_of_this_glass")
+    assert.equal(glass.filed_pair_same_side, true)
+    assert.ok(Math.abs(glass.table.finished_to_prepared_aperture - 1.809396309570) < 1e-9)
     assert.equal(glass.actual_ft_cob_arc, null)
     assert.equal(glass.table.bound_common_center, null)
     assert.ok(glass.paired_depths.some(sample => sample.relation === "same_side"))
@@ -521,6 +524,12 @@ try {
       })
     }
     const beforeWall = await openConjoint()
+    const beforeStrings = restoredStage.interim_standing
+    assert.equal(beforeStrings.four, null)
+    assert.equal(beforeStrings.ordinary_five, null)
+    assert.equal(beforeStrings.prospective.authored_square, 1)
+    assert.equal(beforeStrings.prospective.first_head_is_current, true)
+    assert.equal(beforeStrings.prospective.interim_interim_tail.confirmation, null)
     assert.equal(beforeWall.opening.wall_facing, null)
     const elect = fields => pupil.native("at-rest-conjoint", {
       action: "elect-wall", revision: build, token: beforeWall.token, chart: beforeWall.chart,
@@ -557,6 +566,30 @@ try {
       chartWidth: afterWall.wall_facing?.width ?? null, inverse: afterWallB.wall_facing?.inverse_residual ?? null
     }
 
+    assertRefused(await clipEvent(pupil, {action: "regard", ...restoredClip}))
+    const renewed = await pupil.send({action: "metadata", ...invitation})
+    assert.equal(renewed.receipt.registration, accepted.registration)
+    const through = []
+    for (const reread of ["A", "B"]) {
+      const section = await pupil.send({
+        action: "stage-center", ...invitation, chart: reread, registration: renewed.receipt.registration,
+        center: renewed.receipt.projected_hailing.charts[reread].own_two
+      })
+      assert.ok(section.stage, section.refusal)
+      const standing = section.stage.interim_standing
+      assert.equal(standing.prospective.authored_square, 3)
+      assert.equal(standing.prospective.term, beforeStrings.prospective.term)
+      assert.equal(standing.prospective.road, beforeStrings.prospective.road)
+      assert.equal(standing.prospective.interim_interim_tail.confirmation, null)
+      assert.ok(standing.four)
+      assert.equal(standing.four.five.ordinary_change, null)
+      assert.equal(standing.ordinary_five, null)
+      assert.deepEqual(standing.four.interim_strings.interim_head, standing.prospective.interim_head)
+      assert.deepEqual(standing.four.interim_strings.interim_interim_tail, standing.prospective.interim_interim_tail)
+      through.push({chart: reread, phase: standing.four.phase, orderedCenterResidual: standing.four.ordered_center_residual,
+        orderedCenterMatches: standing.four.ordered_center_matches, fiveHeld: standing.ordinary_five === null})
+    }
+
     await teacher.act("revoke", /withdrawn/)
     assertRefused(await clipEvent(pupil, {action: "regard", ...restoredClip}))
     assertRefused(await clipEvent(pupil, {action: "return", ...restoredClip}))
@@ -569,7 +602,7 @@ try {
     assert.equal(returned.restep?.token, prior.restep?.token)
     evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
       wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true, fourWedge,
-      glass: hairpin.glass_sides,
+      glass: hairpin.glass_sides, interimStrings: through,
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
         wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true, stanchions: visibleStanchions,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,

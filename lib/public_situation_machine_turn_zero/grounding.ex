@@ -21,6 +21,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestPreparedCrossing,
     AtRestRestep,
     AtRestOpening,
+    AtRestReceivingCourse,
     AtRestPlaneRegister,
     AtRestPurchasingReferences,
     AtRestHairpin,
@@ -1131,7 +1132,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                            (is_nil(stored["response"]) and toward_saved["harborStudy"] == binding) do
                     supplying = registration_root(owner, scope, lane, cards, origin.revision)
 
-                    receiving =
+                    receiving_root =
                       registration_root(
                         recipient,
                         toward_scope,
@@ -1153,7 +1154,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                     prepared = %{
                       prepared:
                         registered_file(
-                          receiving,
+                          receiving_root,
                           toward_lane,
                           get_in(toward_saved, ["two", "authored"]),
                           "authored PRETEND",
@@ -1165,8 +1166,29 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                       AtRestPlaneRegister.directed_groundward(
                         stage,
                         Map.put(supplying, :files, files),
-                        Map.put(receiving, :files, prepared)
+                        Map.put(receiving_root, :files, prepared)
                       )
+
+                    hairpin = AtRestHairpin.read(stage, relation, toward, toward_saved, visitor)
+                    interim = get_in(hairpin, [:traversaling, :interim_strings])
+
+                    elected_four =
+                      if is_map(interim) && FurnishingSurface.read(visitor)["square"] == 3 do
+                        with %{} = local <-
+                               harbor_source(recipient, receiving, %{"kind" => "saved"}),
+                             %{} = opening <-
+                               receiving_opening(
+                                 local,
+                                 toward,
+                                 toward_saved,
+                                 visitor,
+                                 stage.chart
+                               ) do
+                          AtRestReceivingCourse.staged_four(stage, opening, interim)
+                        else
+                          _ -> nil
+                        end
+                      end
 
                     current_study =
                       if is_nil(stored["response"]) do
@@ -1188,10 +1210,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                        stage:
                          stage
                          |> Map.put(:groundward_registration, relation)
-                         |> Map.put(
-                           :hairpin,
-                           AtRestHairpin.read(stage, relation, toward, toward_saved, visitor)
-                         )
+                         |> Map.put(:hairpin, hairpin)
+                         |> Map.put(:interim_standing, %{
+                           prospective: interim,
+                           four: elected_four,
+                           ordinary_five: nil
+                         })
                          |> Map.put(
                            :staged_advance,
                            AtRestStagedAdvance.harbor(
