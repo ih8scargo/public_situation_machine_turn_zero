@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-266
+
+[CR-266 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/678a2f5f92609f22960ee2897276cd686d21feeb/docs/correspondencing/inspectioning-er-mobs-cr266-receiving.md) · Direct Human hand-delivery. Exact body-model Registrationing and inherited changed native replays taken up.
+
 ## Incoming Human Appointmenting · Successor through CR-265
 
 [Independent Inspectioning-er MOBS successor Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d6fecb5219f491fb9c138054f221402eabfbef82/docs/correspondencing/inspectioning-er-mobs-successor-receiving-through-cr265.md) · ZEROETH · AT REST YELLOW. Human appointment received. Exact CR-264 and CR-265 builder seals recovered for independent replay. CR-266 PRINT awaits Human hand-delivery.
