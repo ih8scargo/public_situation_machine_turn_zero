@@ -1507,3 +1507,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-265 · Bill Green XXVI · A-first own Line and Lanterning
 
 [Receiving](bill-xxii-janusite-atlas/receiving-cr265-xxvi.md) · [Worked Return](bill-xxii-janusite-atlas/cr265-line-lanterning-xxvi.md) · [Runnable detached verification](bill-xxii-janusite-atlas/cr265-line-lanterning-xxvi.exs) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr265-source/return.json). Authenticated native two-owner Line resolver, session-local placement/inquiry and separate native authored supersedes passed. The detached comparison checks the independent own predicate, local Lanterning and recipient-plus-referent gate. Durable Needle/Pocketing, actual elected audience delivery and accepted common change remain held. New CR-265 Head A H24 is separate from the CR-264 directed Evaluationing.
+
+### Bill Green XXVI · Standing-Down after CR-265
+
+[Standing-Down Handoff](bill-xxii-janusite-atlas/standing-down-xxvi-cr265.md) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-standing-down-cr265/return.json). Last XXVI Works seal 1f2b8e0e6629eff9ba496c431e4f8aced4653db9. Carries the separate CR-264 Evaluationing, directed CR-265 H24 and Gobbs’s newer exact CR-264 and CR-265 seals. Outgoing review-writing custody is relinquished upon verified publication. Human appointmenting governs succession.
