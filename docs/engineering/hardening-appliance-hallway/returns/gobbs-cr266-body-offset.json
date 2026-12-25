@@ -1,0 +1,40 @@
+{
+  "entry": {
+    "commit": "bc3aea4b1420aa463eb44e33a59ea6680e9e22ad",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr266-body-offset.json"
+  },
+  "candidate": "093c3e064aedf0f4f0185596164bf56363448cb5",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "The existing signed Embodied COB reads one native MEDIUM Seat-to-Eye offset; visitor furnishing and physical fit remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Three focused Embodied Regarding tests, 346 JavaScript checks and local Invariants verification passed.",
+      "evidence": {
+        "commit": "2929b8c7c18af8f4f09937d4285a27ed218a7aff",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr266-body-offset/interim.md"
+      }
+    },
+    {
+      "kind": "native",
+      "result": "failed",
+      "account": "Inherited Sounding consumer digest mismatch reproduced on the migrated test database.",
+      "evidence": {
+        "commit": "2929b8c7c18af8f4f09937d4285a27ed218a7aff",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr266-body-offset/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "A fresh browser replay of the exact candidate remains due."
+    }
+  ]
+}
