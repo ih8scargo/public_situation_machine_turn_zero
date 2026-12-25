@@ -41,7 +41,7 @@ export function dimensionalRenderer(canvas) {
       canvas.width = Math.round(width * density)
       canvas.height = Math.round(height * density)
       ctx.setTransform(density, 0, 0, density, 0, 0)
-      const {layer, section, reference, marker} = state.dimension
+      const {layer, section, reference, marker, framing, eighth} = state.dimension
       const project = point => projection(point, camera, width, height)
       const trace = (points, color, fill = false) => {
         if (points.length < 2 || points.some(point => point.depth <= 0)) return
@@ -67,6 +67,12 @@ export function dimensionalRenderer(canvas) {
           fill: stockFill[piece.id] ?? "#4b6370", transparent: piece.transparent
         })
       }
+      if (eighth) {
+        for (const facet of world.eighth.facets) geometry.surfaces.push({
+          id:facet.id, label:facet.material, face:facet.face,
+          fill:facet.id === eighth.id ? "#867259" : "#465a64", transparent:false
+        })
+      }
       const drawn = geometry.surfaces.map(surface => {
         const points = surface.face.map(project)
         const depth = points.reduce((sum, point) => sum + point.depth, 0) / points.length
@@ -76,6 +82,23 @@ export function dimensionalRenderer(canvas) {
       if (layer === "wall") line(outline(world.wall.face), "#f2bf82")
       else if (layer === "footings") {
         for (const [index, footing] of world.footings.entries()) line(footing.points, index ? "#d1e68d" : "#8edace")
+      } else if (eighth) {
+        line(outline(eighth.face), "#ffca81")
+        line([eighth.frame.origin, add(eighth.frame.origin, scale(eighth.frame.u, .38))], "#85d9c4")
+      } else if (framing) {
+        if (framing.current) line(outline(framing.current.corners), "#648b96")
+        line(outline(framing.selected.corners), "#85d9c4")
+        for (const axis of framing.selected.basis) {
+          line([framing.selected.origin, add(framing.selected.origin, scale(axis, .45))], "#85d9c4")
+        }
+        if (framing.road) line(framing.road, "#a2c282")
+        if (framing.successive) line([framing.successive.from, framing.successive.toward], "#ffca81")
+        for (const datum of framing.fixed) {
+          const p = project(datum)
+          if (p.depth <= 0) continue
+          ctx.fillStyle = "#f6e6d1"
+          ctx.fillRect(p.x - 3,p.y - 3,6,6)
+        }
       } else {
         if (!section) for (const edge of world.six) line(edge, "#47657070")
         for (const path of [world.rim, world.floor, world.aperture.seam, outline(world.aperture.monitor.corners)]) {

@@ -153,6 +153,39 @@ try {
     assert.equal(await frameRegard.getAttribute("data-turn"),"0")
     await pupil.press(diorama.locator("button[data-return]"))
     assert.equal(await frameRegard.textContent(),priorFrame)
+    const scene = diorama.locator("canvas[data-world]")
+    const priorLayer = await scene.getAttribute("data-scene")
+    const originCell = framing.locator('[data-framing-cell="0"]')
+    await pupil.press(originCell.locator(":scope > summary"))
+    await pupil.press(originCell.locator("[data-framing-regard]"))
+    await scene.and(diorama.locator('[data-scene="framing"][data-framing-turn="0"]')).waitFor()
+    await pupil.press(framing.locator("[data-framing-compare]"))
+    assert.equal(await framing.locator("[data-framing-compare]").getAttribute("aria-pressed"),"true")
+    await pupil.press(framing.locator("[data-framing-return]"))
+    assert.equal(await scene.getAttribute("data-scene"),priorLayer)
+
+    assert.equal(dimension.eighth.facets.length,32)
+    const facet = dimension.eighth.facets.find(candidate => candidate.id === dimension.eighth.reference)
+    assert.equal(facet.face.length,4)
+    const pivotPacket = {...dimension.access, action:"eighth-regard", chart, face:facet.id,
+      facet_revision:facet.revision, revision:dimension.digest, angle:26}
+    assert.equal((await pupil.native("ninth-pivot-reference",{...pivotPacket,face:"O2"})).admitted,false)
+    assert.equal((await pupil.native("ninth-pivot-reference",{...pivotPacket,facet_revision:"old"})).admitted,false)
+    assert.equal((await foreign.native("ninth-pivot-reference",pivotPacket)).admitted,false)
+    await diorama.locator("select[data-chart]").selectOption(chart)
+    await pupil.press(diorama.locator("button[data-reference]"))
+    const eighth = diorama.locator("[data-eighth-panel]")
+    await pupil.press(eighth.locator(":scope > summary"))
+    await eighth.locator("[data-eighth-angle]").fill("26")
+    await pupil.press(eighth.locator("[data-eighth-regard]"))
+    await scene.and(diorama.locator('[data-scene="eighth"][data-bearing="26"]')).waitFor()
+    const pivotRead = await eighth.locator("[data-eighth-reading]").textContent()
+    assert.match(pivotRead,/first missing operand is the signed same-occurrence O2\/O3-to-facet correspondence/)
+    assert.ok(pivotRead.includes("chart " + chart))
+    await pupil.press(eighth.locator("[data-eighth-reciprocal]"))
+    await scene.and(diorama.locator('[data-scene="eighth"][data-bearing="-26"]')).waitFor()
+    await pupil.press(eighth.locator("[data-eighth-return]"))
+    await scene.and(diorama.locator('[data-scene="' + priorLayer + '"]')).waitFor()
 
     await teacher.press(teacher.page.locator("#regard-ninth-diorama"))
     const ownDiorama = teacher.page.locator("#diorama-dimensional")
@@ -869,6 +902,8 @@ try {
       independentPurchasing: {modes:true, h35:true, exactReturn:true, receivingScope:true},
       pinchingWorkshop: {touchNinth:true, keyboardFive:true, bothCharts:true, priorReceipt:true,
         changedLine:true, independentPoint:true, invalidParameterRefused:true, reverse:true, exactReturn:true},
+      nativeAffordmentings: {sceneFraming:true, eighthOpaque:true, facets:dimension.eighth.facets.length,
+        facet:facet.id, revision:facet.revision, pivot:26, reciprocal:-26, exactReturn:true, pivotRead},
       restepFraming: {entering:dimension.restep_framing.turn, acquired:ownFrame.turn,
         approaching:ownFrame.approaching.phase, exactChartReturn:true, foldChord:dimension.restep_framing.fold.chord},
       ninthDiorama: {stationings:section.stationings.length, chartRoundTrip:section.point.inverse,

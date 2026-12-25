@@ -53,15 +53,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparison d
   end
 
   defp workshop(profile, %{role: _, reference: _, turn: _} = occurrence) do
-    [parent, child] = Enum.sort_by(profile.faces, & &1.id)
+    [parent, child] = profile.faces
     parent_basis = ProjectioningManifold.finite_basis(parent.native_corners)
 
     lines =
-      Enum.map([parent, child], fn face ->
-        [from, toward | _] = face.native_corners
+      Enum.map([{parent, 0}, {child, if(profile.chart == "B", do: 1, else: 0)}], fn {face, index} ->
+        [from, toward] = Enum.slice(face.native_corners, index, 2)
 
         %{
-          id: face.id <> " · ordered edge 0→1",
+          id: face.id <> " · ordered edge #{index}→#{index + 1}",
+          edge: [index, index + 1],
           face: face.id,
           from: from,
           toward: toward,

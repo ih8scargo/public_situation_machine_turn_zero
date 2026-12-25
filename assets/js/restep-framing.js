@@ -16,8 +16,10 @@ function renderCells(root, data, chart) {
     node.dataset.chart = chart
     node.querySelector("summary").textContent = "TURN " + cell.turn + " · " + cell.phase
     const frame = cell.frame?.[chart]
+    node.querySelector("[data-framing-regard]").disabled = !frame
     const course = cell.course?.[chart]
     const geometry = cell.geometry?.[chart]
+    const successive = cell.successive_pin_tail?.charts[chart]
     const budget = cell.isolated_budget
     node.querySelector("pre").textContent = [
       typeof cell.source === "string" ? cell.source : "Matching owner-local authored File and prepared receiver",
@@ -32,7 +34,7 @@ function renderCells(root, data, chart) {
         "Ordinary occurrence " + (cell.event?.occasion ?? "unavailable") +
         " · election " + (cell.election?.election ?? "unavailable") +
         " · frame " + (cell.election?.frame ?? "unavailable")] : []),
-      ...(course ? ["COB FROM " + point(course.from) + " TOWARD " + point(course.toward),
+      ...(course ? ["Retained Road FROM " + point(course.from) + " TOWARD " + point(course.toward),
         "Signed difference " + point(course.displacement) + " · chord " + number(course.chord),
         "Directed unit basis " + (course.direction ? point(course.direction) : "held at zero extent"),
         "Ordered Road " + ordered(course.ordered_road.map(point))] : []),
@@ -40,13 +42,20 @@ function renderCells(root, data, chart) {
         " · developed " + cell.road.developed] : []),
       ...(geometry ? [
         "Head " + (geometry.head ? point(geometry.head) : "unavailable") +
-          " · Tail " + (geometry.tail ? point(geometry.tail) : "unavailable"),
+          " · Tail " + (geometry.tail ? point(geometry.tail) : "unavailable") +
+          " · PIN " + (geometry.pin ? point(geometry.pin) : "unavailable"),
         "Inherited FROM · " + (geometry.inherited_from ? point(geometry.inherited_from) : "source held or originating"),
         "Filed Seat " + (geometry.seat ? point(geometry.seat) : "unavailable") +
           " · filed Return " + (geometry.return ? point(geometry.return) : "unavailable"),
         "Ordered section " + geometry.section.map(path => ordered(path.map(point))).join(" / "),
         "Ordered marks " + cell.marks.map(mark => mark.address + " · " + mark.identity).join(" / ")
       ] : []),
+      ...(successive ? ["Successive PIN → TAIL · preceding TERM " + cell.successive_pin_tail.previous_term,
+        "FROM " + point(successive.from) + " TOWARD " + point(successive.toward) +
+          " · displacement " + point(successive.displacement) +
+          " · direction " + (successive.direction ? point(successive.direction) : "unavailable at zero displacement")] :
+        geometry ? ["Successive same-source PIN → TAIL join held for this frame."] : []),
+      ...(cell.half_refusal ? [cell.half_refusal] : []),
       ...(Number.isInteger(budget?.remaining) ? ["Isolated computational budget " +
         (budget.remaining + budget.issued) + " → " + budget.remaining] : []),
       ...(cell.budget ? ["Physical Stringing and Chaining · " + (cell.budget.holds?.stringing ?? "held")] : [])
@@ -104,7 +113,8 @@ export function renderRestepFraming(root, data, chart) {
     ...(current.receipt ? ["Filed TERM " + current.receipt.term + " · File " + current.receipt.file.id +
       " · Grounding Folder " + current.receipt.folder + " · material " + current.receipt.material +
       " · " + current.receipt.pocket + " / " + current.receipt.address,
-    "Verified predecessor TURN " + current.succession.preceding + " · receipt retained.",
+    "Verified predecessor TURN " + current.succession.preceding + " · TERM " +
+      (current.succession.predecessor?.revision ?? "originating") + " · receipt retained.",
     ...(current.succession.frame ? ["Predecessor", ...faceRead(current.succession.frame[chart])] : [])] : ["No acquired material receipt in this read."]),
     ...(current.cob ? [current.cob.traversaling + " · " + current.cob.furnishing,
       ...(current.cob.course ? ["Retained COB FROM " + point(current.cob.course[chart].from) +

@@ -96,6 +96,12 @@ try {
         assert.ok(cell.predecessor_link)
         assert.equal(cell.predecessor.turn, 1)
         assert.equal(cell.predecessor.revision, current.cells[1].term)
+        assert.equal(cell.successive_pin_tail.previous_term, current.cells[1].term)
+        assert.deepEqual(cell.successive_pin_tail.charts.A.from, current.cells[1].geometry.A.tail)
+        assert.deepEqual(cell.successive_pin_tail.charts.A.toward, cell.geometry.A.tail)
+        if (cell.successive_pin_tail.charts.A.chord === 0) {
+          assert.equal(cell.successive_pin_tail.charts.A.direction,null)
+        }
         assert.equal(current.cells[1].file.id, cell.file.id)
         assert.equal(current.cells[1].file.revision, cell.file.revision)
       }

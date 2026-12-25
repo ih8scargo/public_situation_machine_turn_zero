@@ -249,8 +249,11 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           <h3>Owner-local COB TURN registrations</h3>
           <details :for={turn <- 0..2} data-framing-cell={turn}>
             <summary></summary>
+            <button type="button" data-framing-regard={turn}>Regard this frame in the scene</button>
             <pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
           </details>
+          <button type="button" data-framing-compare>Compare with current frame</button>
+          <button type="button" data-framing-return>Return from Framing scene</button>
         </div>
         <pre data-framing-fold style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
         <h3>Archived Storybook Framing</h3>
@@ -262,6 +265,17 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           aria-label="Separate archived current and approaching signed faces and their local axes"
         ></canvas>
         <pre data-framing-archived style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+      </details>
+      <details :if={@ninth} class="dimensional-contact-proof" data-eighth-panel>
+        <summary>PIVOTING · EIGHTH</summary>
+        <div class="diorama-controls">
+          <label>Signed pivot angle
+          <input type="number" min="-90" max="90" step="any" value="0" data-eighth-angle /></label>
+          <button type="button" data-eighth-regard>Regard the EIGHTH facet</button>
+          <button type="button" data-eighth-reciprocal>Regard reciprocal Bearing</button>
+          <button type="button" data-eighth-return>Return from PIVOTING</button>
+        </div>
+        <pre data-eighth-reading style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
       </details>
       <section :if={@ninth} class="dimensional-contact-proof" data-five-comparison></section>
       <div class="dimensional-below">

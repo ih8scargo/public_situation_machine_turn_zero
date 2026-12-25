@@ -27,9 +27,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparisonTe
 
       for line <- read.workshop.lines do
         filed_face = Enum.find(profile.faces, &(&1.id == line.face))
-        assert [line.from, line.toward] == Enum.take(filed_face.native_corners, 2)
+
+        assert [line.from, line.toward] ==
+                 Enum.map(line.edge, &Enum.at(filed_face.native_corners, &1))
+
         assert line.parameter == [0, 1]
       end
+
+      assert Enum.map(read.workshop.lines, & &1.edge) ==
+               if(chart == "A", do: [[0, 1], [0, 1]], else: [[0, 1], [1, 2]])
 
       other =
         AtRestPurchaseComparison.read(profile, "fixture", %{occurrence | reference: "other"})

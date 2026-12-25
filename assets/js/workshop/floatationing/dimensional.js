@@ -4,6 +4,7 @@ import {add, dot, look, subtract} from "./renderer.js"
 import {dimensionalRenderer} from "./dimensional_renderer.js"
 import {contactTimeline, drawContacts} from "./pivot_contacts.js"
 import {pick} from "./inspection.js"
+import {turnAbout} from "./aperture.js"
 
 const format = value => Number(value.toFixed(6)).toString()
 const point = vector => vector.map(format).join(", ")
@@ -50,6 +51,12 @@ export function mountDimensional(host, request) {
   let layer = "table", view = "overview", condition = "before"
   let drawing, rendered, renderedState
   let stationReading = null
+  let sceneReturn = null
+  let sceneFrame = null
+  let compareFrame = false
+  let pivotAngle = 0
+  let pivotRequest = 0
+  const eighth = data.eighth?.facets.find(facet => facet.id === data.eighth.reference)
   const tableCenter = data.table.structural
   const inputs = {from: get("from"), toward: get("toward"), chart: get("chart")}
 
@@ -81,7 +88,9 @@ export function mountDimensional(host, request) {
     route: {title:"COB and coiling course", note:"The filed helical reference is shown in World coordinates. The first missing joint is the signed receiving attachment from the RE-STEPPING Wall frame."},
     wall: {title:"RE-STEPPING Wall stock", note:"Local recovery frame · FOUR Wall stock 1.6 × 2.0 × .10 EX-TENTS. Wall → PITON → FIVE Purchase Surface → FIVE Regarding Stand → SIX return reference remains a held sequence."},
     throughing: {title:"Paired Throughing section", note:"Detached material inlet and finite optical diagonal are separate readings. The pivot obstruction stays visible. No mounted receiver or lawful material extent is established."},
-    footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."}
+    footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."},
+    framing: {title:"Owner-local RE-STEPPING Framing", note:"The selected native frame stands at its filed position, with fixed Seat, HERE and Table."},
+    eighth: {title:"EIGHTH · signed camera PIVOTING", note:"The addressed stock stays opaque. The highlighted facet is an authorized EIGHTH reference."}
   }
 
   function paint() {
@@ -93,10 +102,16 @@ export function mountDimensional(host, request) {
     const offsets = {overview: [5, 4, 8], above: [0, 8, 0], across: [4, 1, 4], section: [6, 3, 4], under: [4, -3.5, 5]}
     const centers = {table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
       wall: data.wall.origin, footings: data.footings[0].entrance,
-      throughing: optical ? data.aperture.monitor.center : tableCenter}
+      throughing: optical ? data.aperture.monitor.center : tableCenter,
+      framing: sceneFrame?.frame.A.origin, eighth: eighth?.frame.origin}
     const target = centers[layer]
     const lens = Math.min(view === "overview" ? 1.9 : 2.2, canvas.clientWidth / canvas.clientHeight * 2.25)
-    const camera = look(add(target, offsets[view]), target, lens)
+    const baseEye = layer === "eighth" ? add(target, eighth.frame.normal.map(value => value * 3))
+      : add(target, offsets[view])
+    const eye = layer === "eighth"
+      ? turnAbout(baseEye, target, eighth.frame.u, pivotAngle * Math.PI / 180)
+      : baseEye
+    const camera = look(eye, target, lens)
     const section = layer === "table" && view === "section" ? [1, 0, 0, tableCenter[0]] :
       pairedView && !optical && view === "section"
         ? [0, 0, 1, tableCenter[2]] : null
@@ -110,15 +125,51 @@ export function mountDimensional(host, request) {
       marker = path?.[1] ?? through.point.native
     }
     const detail = {layer, section, reference: path, marker}
+    if (layer === "framing") {
+      const current = data.restep_framing.current
+      detail.framing = {
+        selected:sceneFrame.frame.A, current:compareFrame ? current.frame?.A : null,
+        fixed:[data.restep_framing.datums.A.here, data.restep_framing.datums.A.seat, tableCenter],
+        successive:sceneFrame.successive_pin_tail?.charts.A,
+        road:sceneFrame.course?.A.ordered_road
+      }
+    }
+    if (layer === "eighth") detail.eighth = eighth
     renderedState = {camera, dimension: detail}
     if (drawing) rendered = drawing.draw(data, renderedState)
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))
     for (const button of buttons("view")) button.setAttribute("aria-pressed", String(view === button.dataset.view))
     host.querySelector("#dimensional-view-title").textContent = groups[layer].title
+    canvas.dataset.scene = layer
+    canvas.dataset.framingTurn = layer === "framing" ? sceneFrame.turn : ""
+    canvas.dataset.bearing = layer === "eighth" ? String(pivotAngle) : ""
+    if (layer === "eighth") showEighth(baseEye, eye)
     get("view-note").textContent = groups[layer].note +
       (section ? " " + (section[0] ? "X" : "Z") + " = " + format(section[3]) +
         " cut shows retained half and the Table/pivot interfaces." : "")
     showPaired()
+  }
+
+  function showEighth(original, elected) {
+    const origin = eighth.frame.origin
+    const chart = reference.chart
+    const signed = p => "(" + point(affine(data.chart,chart,p).signed) + ")"
+    const vector = v => "(" + point(subtract(affine(data.chart,chart,add(origin,v)).signed,
+      affine(data.chart,chart,origin).signed)) + ")"
+    const restored = turnAbout(elected, origin, eighth.frame.u, -pivotAngle * Math.PI / 180)
+    get("eighth-reading").textContent = [
+      eighth.id + " · " + eighth.material + " · revision " + eighth.revision,
+      data.eighth.facets.length + " outer facets · stations " + eighth.stations.join(" → ") +
+        " · sectors " + eighth.sectors.join(" → ") + " · chart " + chart,
+      "Ordered boundary " + eighth.face.map(signed).join(" → "),
+      "Signed origin " + signed(origin) + " · pivot axis " + vector(eighth.frame.u) +
+        " · outward " + vector(eighth.frame.normal),
+      "Original Bearing " + vector(subtract(origin,original)) + " · elected Bearing " + vector(subtract(origin,elected)),
+      "Angle " + format(pivotAngle) + "° · reciprocal " + format(-pivotAngle) +
+        "° · inverse residual " + Math.hypot(...subtract(original,restored)).toExponential(2),
+      "Fixed Seat " + signed(datums.get("seat").point),
+      data.eighth.refusal
+    ].join("\n")
   }
 
   function showPaired() {
@@ -234,6 +285,73 @@ export function mountDimensional(host, request) {
     show()
     get("reference").focus()
   })
+  if (data.restep_framing) {
+    const remember = () => {
+      sceneReturn ??= {reference, previous, layer, view}
+    }
+    const leave = () => {
+      if (!sceneReturn) return
+      ;({reference, previous, layer, view} = sceneReturn)
+      sceneReturn = null
+      compareFrame = false
+      show()
+    }
+    for (const button of buttons("framing-regard")) on(button, "click", () => {
+      const selected = data.restep_framing.cells[Number(button.dataset.framingRegard)]
+      if (!selected?.frame) return
+      remember()
+      sceneFrame = selected
+      layer = "framing"
+      view = "overview"
+      paint()
+    })
+    on(get("framing-compare"), "click", () => {
+      if (layer !== "framing") return
+      compareFrame = !compareFrame
+      get("framing-compare").setAttribute("aria-pressed", String(compareFrame))
+      paint()
+    })
+    on(get("framing-return"), "click", () => { if (layer === "framing") leave() })
+    if (eighth) {
+      const angle = get("eighth-angle")
+      const output = get("eighth-reading")
+      output.textContent = data.eighth.refusal
+      const authorizePivot = (action, value, admitted) => {
+        if (!Number.isFinite(value) || Math.abs(value) > 90) {
+          output.textContent = "Enter a signed view angle between −90° and 90°. " + data.eighth.refusal
+          return
+        }
+        const serial = ++pivotRequest
+        request({...data.access, action, chart:reference.chart, revision:data.digest, face:eighth.id,
+          facet_revision:eighth.revision, angle:value}, result => {
+          if (serial !== pivotRequest || controller.signal.aborted) return
+          if (result?.admitted) admitted()
+          else {
+            if (layer === "eighth") leave()
+            output.textContent = "EIGHTH reference unavailable in the current owner scope."
+          }
+        })
+      }
+      const regard = value => authorizePivot("eighth-regard", value, () => {
+        remember()
+        pivotAngle = value
+        angle.value = String(value)
+        layer = "eighth"
+        view = "overview"
+        paint()
+      })
+      on(get("eighth-regard"), "click", () => regard(angle.valueAsNumber))
+      on(get("eighth-reciprocal"), "click", () => regard(-pivotAngle))
+      on(get("eighth-return"), "click", () => {
+        if (layer === "eighth") authorizePivot("eighth-return", pivotAngle, () => {
+          leave()
+          angle.value = "0"
+          pivotAngle = 0
+          output.textContent = data.eighth.refusal
+        })
+      })
+    }
+  }
   on(canvas, "click", event => {
     if (!rendered || !["route","table"].includes(layer)) return
     const box = canvas.getBoundingClientRect()

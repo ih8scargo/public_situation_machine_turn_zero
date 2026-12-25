@@ -1799,6 +1799,32 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     {:reply, %{admitted: admitted}, socket}
   end
 
+  def handle_event(
+        "ninth-pivot-reference",
+        %{"action" => action} = params,
+        socket
+      )
+      when action in ["eighth-regard", "eighth-return"] do
+    socket = refresh_context(socket)
+
+    admitted =
+      with %{identity: :recognized, holding: holding, ninth_diorama: reading}
+           when is_binary(holding) <- socket.assigns,
+           %{access: access, digest: digest, eighth: eighth} <- reading,
+           true <- params["scope"] == access.scope && params["generation"] == access.generation,
+           true <- params["source"] == access.source && params["revision"] == digest,
+           true <- params["chart"] in ["A", "B"] && params["face"] == eighth.reference,
+           %{revision: revision} <- Enum.find(eighth.facets, &(&1.id == eighth.reference)),
+           true <- params["facet_revision"] == revision,
+           angle when is_number(angle) and angle >= -90 and angle <= 90 <- params["angle"] do
+        true
+      else
+        _ -> false
+      end
+
+    {:reply, %{admitted: admitted}, socket}
+  end
+
   def handle_event("ninth-pivot-reference", params, socket) do
     socket = refresh_context(socket)
     %{ninth_diorama: reading, identity: identity, holding: holding} = socket.assigns

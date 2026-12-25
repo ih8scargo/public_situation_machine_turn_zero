@@ -174,6 +174,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
            "headTail" => %{"predecessor" => predecessor} = head_tail
          } <- receipt do
       saved = receipt["savedRooming"] || %{}
+      pin = receipt["pinning"]
+      tail = get_in(head_tail, ~w(tail point))
+      prior = Enum.find(cards["traversaling_purchase"]["turns"], &(&1["index"] == index - 1))
+      prior_receipt = prior && prior["reciprocalSuccession"]
+
+      joined =
+        prior_receipt && AcquiredTail.filed?(cards, prior) &&
+          predecessor == Map.take(prior_receipt, ~w(turn material revision)) &&
+          pin == get_in(receipt, ~w(predecessor tail)) &&
+          pin == get_in(prior_receipt, ~w(headTail tail point))
 
       %{
         turn: index,
@@ -190,6 +200,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
         receipt: link["current"],
         predecessor: predecessor,
         predecessor_link: link["prior"],
+        successive_pin_tail:
+          case {joined, pin, tail} do
+            {true, [_, _, _], [_, _, _]} ->
+              %{previous_term: prior_receipt["revision"], charts: course([pin, tail])}
+
+            _ ->
+              nil
+          end,
+        half_refusal: "Ordered owner-local HALF attachments require a separate source binding.",
         event: OrdinaryFraming.restep_event(cards, turn),
         election: Map.take(saved, ~w(frame election pending pin receiver)),
         road: %{registration: road_id, interval: road["interval"], developed: road["developed"]},
@@ -207,6 +226,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
              %{
                head: signed_point(get_in(head_tail, ~w(head projected toward)), chart),
                tail: signed_point(get_in(head_tail, ~w(tail point)), chart),
+               pin: signed_point(pin, chart),
                inherited_from: signed_point(get_in(receipt, ~w(predecessor tail)), chart),
                section: Enum.map(section.native.paths, &Enum.map(&1, sign)),
                seat: signed_point(turn["seat"], chart),

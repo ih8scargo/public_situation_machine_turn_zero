@@ -74,6 +74,42 @@ export function regardPinching(source, settings) {
 const fixed = n => Number(n.toFixed(6)).toString()
 const pretty = p => "(" + p.map(fixed).join(", ") + ")"
 
+function drawLines(canvas, result, center, signed) {
+  const ink = canvas.getContext("2d")
+  if (!ink) return
+  const view = native => {
+    const [x, y, z] = signed(native)
+    return [x + .55*z, -y - .38*z]
+  }
+  const paths = result.readings.flatMap(row => [
+    {points:[row.line.from,row.line.toward],color:"#72b0bb"},
+    {points:row.transformedLine,color:"#d7c18d"}
+  ])
+  paths.push({points:[result.from,result.toward],color:"#ff995f"})
+  const bounds = paths.flatMap(path => path.points).concat([center]).map(view)
+  const min = [0,1].map(axis => Math.min(...bounds.map(point => point[axis])))
+  const max = [0,1].map(axis => Math.max(...bounds.map(point => point[axis])))
+  const scale = Math.min(...[canvas.width,canvas.height].map((size,axis) =>
+    (size - 44) / Math.max(.15,max[axis] - min[axis])))
+  const plot = native => view(native).map((value,axis) =>
+    ([canvas.width,canvas.height][axis] / 2) + scale*(value - (min[axis]+max[axis])/2))
+  ink.fillStyle = "#14232c"
+  ink.fillRect(0,0,canvas.width,canvas.height)
+  for (const {points,color} of paths) {
+    ink.strokeStyle = color
+    ink.lineWidth = 2
+    ink.beginPath()
+    ink.moveTo(...plot(points[0]))
+    ink.lineTo(...plot(points[1]))
+    ink.stroke()
+  }
+  for (const [mark,color] of [[center,"#eee8dc"],[result.from,"#ff995f"],[result.toward,"#ff995f"]]) {
+    const [x,y] = plot(mark)
+    ink.fillStyle = color
+    ink.fillRect(x-3,y-3,6,6)
+  }
+}
+
 export function mountPinchingWorkshop(panel, source, authorize, signedFive) {
   const {workshop} = source
   const detail = document.createElement("details")
@@ -93,6 +129,9 @@ export function mountPinchingWorkshop(panel, source, authorize, signedFive) {
       <button type="button" data-pinching-action="decline">Decline edits</button>
       <button type="button" data-pinching-action="return">Return to initial Workshop regard</button>
     </div>
+    <canvas data-pinching-scene width="560" height="210" role="img"
+      aria-label="Fixed CENTER, original and moved member lines, and emitted FROM to TOWARD line"
+      style="width:100%;max-width:560px;height:auto"></canvas>
     <p data-pinching-status role="status"></p>
     <pre data-pinching-reading style="white-space:pre-wrap;overflow-wrap:anywhere" aria-live="polite"></pre>`
   panel.append(detail)
@@ -115,6 +154,7 @@ export function mountPinchingWorkshop(panel, source, authorize, signedFive) {
     const vector = p => pretty(signedFive(source, p, state.chart, true))
     const occurrence = workshop.occurrence
     const file = occurrence.file?.id ?? occurrence.file ?? "unavailable"
+    drawLines(field("scene"), result, source.center, native => signedFive(source,native,state.chart))
     output.dataset.chart = state.chart
     output.dataset.order = state.order
     output.textContent = [
