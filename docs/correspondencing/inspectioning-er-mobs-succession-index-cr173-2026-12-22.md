@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-259
+
+[CR-259 Independent Receiving](inspectioning-er-mobs-cr259-receiving.md) · ZEROETH · AT REST YELLOW. Received exact `b4bfa99d`. Taking up `546d04e1` / `72cb022c`; the independent native census, Clothespin and earlier B04 scopes carry.
+
 ## Independent Worked Return · CR-258 entering native census and Groundward
 
 [CR-258 entering census and Groundward Return](inspectioning-er-mobs-cr258-entering-worked-return.md) · AT REST YELLOW. On `f8efca68` / `c050e392`, independently verified 512 addresses, 3,072 directed faces, 1,344 reciprocal interior interfaces, 384 boundaries, both-chart inverse and invalid-address controls. Twelve focused ExUnit passed. Connected anonymous NINTH refused without originating File and returned exactly in three viewports, with no writes or camera panel. Owner-local File evidence and synthetic Workshop checks passed separately. Ordinary all-512 layered access and per-face registrations await exact changed work.
