@@ -1,0 +1,87 @@
+{
+  "candidate": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+  "appointment": "52c2f1e37e09cdd2f02688703be1280e06f16f82",
+  "enteringOrdinaryFiveRetread": "bfac9092a3458c4922bad89d873525357a0371b2",
+  "trackpad": [
+    {
+      "input": "pointer and keyboard",
+      "owner": 1,
+      "charts": [
+        "A",
+        "B"
+      ],
+      "surveyedDoors": 8,
+      "recordUnchanged": true
+    },
+    {
+      "input": "touch and keyboard",
+      "owner": 2,
+      "charts": [
+        "A",
+        "B"
+      ],
+      "surveyedDoors": 8,
+      "recordUnchanged": true
+    }
+  ],
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "survey": {
+    "path": "docs/architecture/inspectioning/machine-atlas/fourth/extent.json",
+    "compositionObjects": 166,
+    "registeredDoors": 8,
+    "registeredPocketings": 2,
+    "localityRecords": 228,
+    "filedPathComponents": 463,
+    "rowsWithMeasurements": 192,
+    "occurrenceQualifiedMaxima": 0,
+    "missingNativeInventoryCount": null
+  },
+  "tests": {
+    "focusedExUnit": 13,
+    "repositoryJavaScript": 334,
+    "stagedHarborDirections": 2
+  },
+  "firstMissingOrdinaryFive": "Receiving ordinary Tongue bound to the acquired material Piece in the same retained Screen, consumed TWO and ordered grant occurrence.",
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "13 focused ExUnit and 334 JavaScript passed using the repository workflow selection. The survey generator and all seven interactive and printable Atlas families passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected NINTH served build. Two independently authenticated fixture owners in charts A/B, eight registered Door references, forward crossing, pointer exit, touch cancellation, keyboard and retained center. Both staged Harbor directions passed their separate scope."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Inspectioning-er re-tread of the exact CR-241 successor remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The connected tests used the isolated local appliance and static Atlas. Hosted executable qualification remains open."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Survey, tracker and signed chart change leave native material records and selected standing unchanged in the exact connected comparisons. The CR-240 holds carry."
+    }
+  }
+}
