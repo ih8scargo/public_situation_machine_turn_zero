@@ -74,6 +74,7 @@ async function enter(profile, method) {
 try {
   const evidence = []
   for (const pair of fixture) {
+    const chart = pair.chart
     const teacher = await enter(pair.teacher, "pointer")
     const pupil = await enter(pair.pupil, "keyboard")
     const foreign = await enter(pair.foreign, "pointer")
@@ -194,7 +195,6 @@ try {
     const accepted = await pupil.result()
     assert.equal((await teacher.send({action: "outcome", ...outgoing})).shared_study, null)
 
-    const chart = pair.chart
     const wrong = await pupil.send({
       action: "stage-center", ...invitation, chart, registration: accepted.registration, center: [0, 0, 0]
     })
