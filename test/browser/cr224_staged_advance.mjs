@@ -628,6 +628,7 @@ try {
     fiveRefused(await fiveAction(pupil, "elect-five", {...stageRef, reference:"old occurrence"}))
 
     await pupil.part("harbor-chart").selectOption(chart)
+    await pupil.fill(pair.invitation)
     await pupil.act("metadata", /Shared lesson.*repeated/)
     await pupil.act("stage-center", /Shared lesson.*repeated/)
     const fivePanel = pupil.part("ex-five-surface")
