@@ -1,0 +1,31 @@
+{
+  "entry": {
+    "commit": "cc3c1d632fb72c8456f481ffd5453d0c849ff2b9",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr267-b58-center-twist.json"
+  },
+  "candidate": "c6c61d9c390b4be6e08d8c23f2c5c6d4c8e71cc0",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The same authenticated first Pocketing and selected B58 underpin an explicitly elected prepared CENTER half-turn. Actual application and connected replay are held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Seven focused native tests, 346 JavaScript checks and local Invariants verification passed.",
+      "evidence": {
+        "commit": "08f11ddbcce3a5ea8d8cb974da0afb193d8c7834",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr267-b58-center-twist/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "account": "Changed two-owner browser replay on actual current B58s remains due."
+    }
+  ]
+}
