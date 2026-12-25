@@ -72,7 +72,7 @@
           "Recover both owner-local ordered screens, same shared joint, YT TOWARD YT TOWARD HERE and signed inverse in the same authorized occurrence.", "2, 9, 12", [["RE-SEATING THROUGH SIX", code("re_seating_through_six")], ["Exact terminal", engineering]]),
         joint("c-twist", "One 180° furnishing TWIST", "PROSPECTIVE — NOT QUALIFIED", "Readiness; applied false",
           "One 180° furnishing TWIST uses the same 90° UPPOINTING axis from the supplying owner’s Traversaling Seat. The two Stanchions stay fixed. Actual mounted axis, Door, signed intermediates and supported Cup remain open.",
-          "Show finite OUTER FACING, exact one furnishing pivot, receiving seated NINTH and Return. Preserve the fixed Seat and Stanchion.", "3, 15, 17", [["Native readiness", code("resounding_readiness")], ["Door and World stock", evidence.geometry], ["CR-237 same apparatus", stanchion]])
+          "For the filed transverse prepared normals, conditional dots are +.629499959604 at 0°, −.777000515353 at +90°, +.777000515353 at −90°, and −.629499959604 at 180°. This still misses opposition.", "3, 15, 17", [["Native readiness", code("resounding_readiness")], ["Door and World stock", evidence.geometry], ["CR-237 same apparatus", stanchion]])
       ]
     },
     {

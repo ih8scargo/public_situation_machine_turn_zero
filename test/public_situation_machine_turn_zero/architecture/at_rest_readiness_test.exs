@@ -61,6 +61,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReadinessTest do
       turn: 0,
       folder: folder,
       holding: "personal",
+      occurrence: "ordinary-test-occurrence",
       files: %{prepared: %{status: "registered", file: file}}
     }
 

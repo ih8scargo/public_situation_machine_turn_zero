@@ -102,6 +102,7 @@ try {
       assert.equal(supplying.material_acquired, true)
       assert.equal(receiving.material_acquired, false)
       assert.equal(supplying.stanchion.apparatus, receiving.stanchion.apparatus)
+      assert.notEqual(supplying.stanchion.occurrence, receiving.stanchion.occurrence)
       assert.deepEqual(supplying.stanchion.reference, receiving.stanchion.reference)
       assert.ok(receiving.stanchion.acquired === null)
       for (const local of [supplying, receiving]) {
@@ -119,6 +120,8 @@ try {
     }
     for (const side of ["supplying", "receiving"]) {
       const [a, b] = stanchionCells.map(cell => cell[side])
+      assert.ok(a.occurrence)
+      assert.equal(a.occurrence, b.occurrence)
       for (const phase of ["acquired", "prepared"]) {
         assert.equal(a[phase]?.occurrence, b[phase]?.occurrence)
         if (a[phase]) assert.notDeepEqual(a[phase].forward, b[phase].forward)
@@ -128,6 +131,8 @@ try {
       chart, supplying: supplying.acquired?.local_incidence.disposition ?? null,
       receiving: receiving.prepared?.local_incidence.disposition ?? null
     }))
+    await teacher.press(teacher.control("ask"))
+    await teacher.part("readiness").getByText(/TURN 1 current.*Horse Stanchion and Aperture/).waitFor()
     await pupil.press(pupil.control("ask"))
     await pupil.part("readiness").getByText(/Owner-local TURNs ready to regard.*TURN 0 current/).waitFor()
     const wrongRead = await pupil.native("at-rest-en-furnishing", {chart: "outside"})

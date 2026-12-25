@@ -25,6 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStanchion do
 
     %{
       apparatus: "Horse Stanchion and Aperture · common ordinary law",
+      occurrence: ground.occurrence,
       reference: Enum.map([medium["groundward"], medium["seat"]], sign),
       own_seat: if(seated, do: sign.(seated["seat"])),
       elected_door: get_in(ground, [:locative, :door]),
@@ -52,10 +53,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStanchion do
   def prepared_source(_, _), do: nil
 
   defp acquired(ground, cards, chart) do
-    %{turn: index, term: term, holding: holding} = ground
-    turns = TraversalingPurchase.course(cards)["turns"] || []
-
-    with %{status: "registered"} <- get_in(ground, [:files, :acquired]),
+    with %{
+           turn: index,
+           term: term,
+           holding: holding,
+           files: %{acquired: %{status: "registered"}}
+         } <- ground,
          %{
            "index" => ^index,
            "ship" => ^holding,
@@ -63,11 +66,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStanchion do
          } =
            current <- TheatreStanding.current_turn(cards),
          true <- AcquiredTail.valid?(cards, current),
+         turns = TraversalingPurchase.course(cards)["turns"],
          %{"openedAt" => opening} = collar <- CollarRegistration.acquired(turns, current, chart),
          %{"plane" => %{"corners" => corners}} <- Enum.find(turns, &(&1["index"] == opening)) do
       signed = Enum.map(corners, &CardRelationings.point(&1, chart))
       phase = if opening == index, do: "acquired opening", else: "retained opening"
-      line(collar, signed, opening, term, phase, ground)
+
+      with %{} = read <- line(collar, signed, index, term, phase, ground),
+           do: Map.put(read, :opening_turn, opening)
     else
       _ -> nil
     end

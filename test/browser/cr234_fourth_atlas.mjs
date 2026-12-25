@@ -63,6 +63,7 @@ try {
   await page.getByRole("link", {name: /One 180° furnishing TWIST/}).click();
   await page.locator("#joint-detail").getByText(/same 90° UPPOINTING axis/).waitFor();
   await includes("#joint-detail", /two Stanchions stay fixed/);
+  await includes("#joint-detail", /−\.777000515353 at \+90°.*−\.629499959604 at 180°/);
   const scale = await page.locator("#diagram").getAttribute("data-scale");
   await select("view", "overhead");
   assert.equal(await page.locator("#diagram").getAttribute("data-scale"), scale);
