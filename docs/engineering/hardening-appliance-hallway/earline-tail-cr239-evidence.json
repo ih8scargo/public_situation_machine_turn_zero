@@ -1,0 +1,584 @@
+{
+  "zeroeth": 8053792353,
+  "exact": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+  "held_seal": "8b9511b6217d258ec50adfc8f1320b28f37c8ac3",
+  "native_retread": "4227f3154cff8d516c91790058dec35aac7861a8",
+  "native_tests": [
+    "24 tests, 0 failures",
+    "21 tests, 0 failures"
+  ],
+  "reference_glass_geometry": [
+    {
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "table": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "ref": {
+        "source": "motor-witness.json \u00b7 glass-reference",
+        "inverse": 2.220446049250313e-16,
+        "n": 5,
+        "from": [
+          4.7,
+          2.019999999999999,
+          -3.2
+        ],
+        "toward": [
+          5.080761184457488,
+          2.9392388155425113,
+          -3.2
+        ],
+        "near": -1.9750000000000005,
+        "far": -1.0557611844574883,
+        "chord": 0.9949769241492338,
+        "intersections": [],
+        "developed": 1.0193782594274308,
+        "distance_samples": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ]
+      },
+      "chart": "B",
+      "table_source": "AtRestTableGauge.table/0#finished_table",
+      "particular": {
+        "source": "motor-witness.json \u00b7 glass-particular",
+        "inverse": 2.220446049250313e-16,
+        "n": 5,
+        "from": [
+          4.7,
+          2.019999999999999,
+          -3.2
+        ],
+        "toward": [
+          5.080761184457488,
+          2.9392388155425113,
+          -3.2
+        ],
+        "near": -1.9750000000000005,
+        "far": -1.0557611844574883,
+        "chord": 0.9949769241492338,
+        "intersections": [],
+        "developed": 1.0254795281634137,
+        "distance_samples": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ]
+      },
+      "glass_source": "Computatorium.native_world/0#/stock/cb:glass/bounds/ordered upper face",
+      "glass_center": [
+        6.0,
+        3.9949999999999997,
+        -2.0
+      ],
+      "prepared_center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "reliable_monitor": [
+        6.0,
+        4.02,
+        0.0
+      ],
+      "table_signed": -0.9750000000000001,
+      "table_to_prepared": 1.8093963095696237,
+      "table_to_glass_center": 3.2148133693886494,
+      "table_to_monitor": 4.106628787704095,
+      "same_side_adverse": {
+        "first": -1.9750000000000005,
+        "other": -1.9750000000000005
+      },
+      "flattened_adverse": 0.0,
+      "sample_pair_projection_gap": 0.0,
+      "acquired_cob_arc": null
+    },
+    {
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "table": [
+        6,
+        3.02,
+        -2
+      ],
+      "ref": {
+        "source": "motor-witness.json \u00b7 glass-reference",
+        "inverse": 0.0,
+        "n": 5,
+        "from": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "toward": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "near": -1.9750000000000005,
+        "far": -1.0557611844574883,
+        "chord": 0.9949769241492338,
+        "intersections": [],
+        "developed": 1.0193782594274308,
+        "distance_samples": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ]
+      },
+      "chart": "A",
+      "table_source": "AtRestTableGauge.table/0#finished_table",
+      "particular": {
+        "source": "motor-witness.json \u00b7 glass-particular",
+        "inverse": 0.0,
+        "n": 5,
+        "from": [
+          1.7,
+          3.6,
+          -3.0000000000000004
+        ],
+        "toward": [
+          2.0807611844574883,
+          3.6,
+          -2.0807611844574883
+        ],
+        "near": -1.9750000000000005,
+        "far": -1.0557611844574883,
+        "chord": 0.9949769241492338,
+        "intersections": [],
+        "developed": 1.0254795281634137,
+        "distance_samples": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ]
+      },
+      "glass_source": "Computatorium.native_world/0#/stock/cb:glass/bounds/ordered upper face",
+      "glass_center": [
+        3.0,
+        2.4,
+        -1.025
+      ],
+      "prepared_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "reliable_monitor": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ],
+      "table_signed": -0.9750000000000001,
+      "table_to_prepared": 1.8093963095696237,
+      "table_to_glass_center": 3.2148133693886494,
+      "table_to_monitor": 4.106628787704095,
+      "same_side_adverse": {
+        "first": -1.9750000000000005,
+        "other": -1.9750000000000005
+      },
+      "flattened_adverse": 0.0,
+      "sample_pair_projection_gap": 0.0,
+      "acquired_cob_arc": null
+    }
+  ],
+  "connected_local_arcs": {
+    "build": "a65eebac5a8f39b36a7a7c22af0d712146c2cafd",
+    "didNotChangeStanding": true,
+    "readings": [
+      {
+        "pair": "B",
+        "role": "FT",
+        "face": "B",
+        "reference": [
+          -1.975000000000001,
+          -1.7213825813790335,
+          -1.4775115379253836,
+          -1.2527586970745181,
+          -1.0557611844574888
+        ],
+        "particular": [
+          -1.975000000000001,
+          -1.7213825813790335,
+          -1.4775115379253836,
+          -1.2527586970745181,
+          -1.0557611844574888
+        ],
+        "acquired": {
+          "turn": 1,
+          "samples": [
+            -1.9750000000000005,
+            -1.4654630561306616,
+            -0.970332097581343,
+            -0.5275637163756128,
+            -0.17206541257343178,
+            0.06911380411087009
+          ],
+          "crossings": [
+            {
+              "segment": 4,
+              "t": 0.71343383123539,
+              "point": [
+                8.366908996696253,
+                3.995,
+                -1.3725552178928924
+              ],
+              "finite": false
+            }
+          ],
+          "inverse": 2.220446049250313e-16,
+          "source": "InscriptionResolution \u00b7 twenty-five inherited JANUSITE addresses"
+        },
+        "localFrameAvailable": true
+      },
+      {
+        "pair": "B",
+        "role": "FT",
+        "face": "A",
+        "reference": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ],
+        "particular": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ],
+        "acquired": {
+          "turn": 1,
+          "samples": [
+            -1.975,
+            -1.4654630561306612,
+            -0.9703320975813428,
+            -0.5275637163756122,
+            -0.17206541257343133,
+            0.06911380411087054
+          ],
+          "crossings": [
+            {
+              "segment": 4,
+              "t": 0.7134338312353882,
+              "point": [
+                5.366908996696252,
+                1.7725552178928932,
+                -1.025
+              ],
+              "finite": false
+            }
+          ],
+          "inverse": 0,
+          "source": "InscriptionResolution \u00b7 twenty-five inherited JANUSITE addresses"
+        },
+        "localFrameAvailable": true
+      },
+      {
+        "pair": "B",
+        "role": "TF",
+        "face": "B",
+        "reference": [
+          -1.975000000000001,
+          -1.7213825813790335,
+          -1.4775115379253836,
+          -1.2527586970745181,
+          -1.0557611844574888
+        ],
+        "particular": [
+          -1.975000000000001,
+          -1.7213825813790335,
+          -1.4775115379253836,
+          -1.2527586970745181,
+          -1.0557611844574888
+        ],
+        "acquired": null,
+        "localFrameAvailable": false
+      },
+      {
+        "pair": "B",
+        "role": "TF",
+        "face": "A",
+        "reference": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ],
+        "particular": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ],
+        "acquired": null,
+        "localFrameAvailable": false
+      },
+      {
+        "pair": "A",
+        "role": "FT",
+        "face": "B",
+        "reference": [
+          -1.975000000000001,
+          -1.7213825813790335,
+          -1.4775115379253836,
+          -1.2527586970745181,
+          -1.0557611844574888
+        ],
+        "particular": [
+          -1.975000000000001,
+          -1.7213825813790335,
+          -1.4775115379253836,
+          -1.2527586970745181,
+          -1.0557611844574888
+        ],
+        "acquired": {
+          "turn": 1,
+          "samples": [
+            -1.9750000000000005,
+            -1.4654630561306616,
+            -0.970332097581343,
+            -0.5275637163756128,
+            -0.17206541257343178,
+            0.06911380411087009
+          ],
+          "crossings": [
+            {
+              "segment": 4,
+              "t": 0.71343383123539,
+              "point": [
+                8.366908996696253,
+                3.995,
+                -1.3725552178928924
+              ],
+              "finite": false
+            }
+          ],
+          "inverse": 2.220446049250313e-16,
+          "source": "InscriptionResolution \u00b7 twenty-five inherited JANUSITE addresses"
+        },
+        "localFrameAvailable": true
+      },
+      {
+        "pair": "A",
+        "role": "FT",
+        "face": "A",
+        "reference": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ],
+        "particular": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ],
+        "acquired": {
+          "turn": 1,
+          "samples": [
+            -1.975,
+            -1.4654630561306612,
+            -0.9703320975813428,
+            -0.5275637163756122,
+            -0.17206541257343133,
+            0.06911380411087054
+          ],
+          "crossings": [
+            {
+              "segment": 4,
+              "t": 0.7134338312353882,
+              "point": [
+                5.366908996696252,
+                1.7725552178928932,
+                -1.025
+              ],
+              "finite": false
+            }
+          ],
+          "inverse": 0,
+          "source": "InscriptionResolution \u00b7 twenty-five inherited JANUSITE addresses"
+        },
+        "localFrameAvailable": true
+      },
+      {
+        "pair": "A",
+        "role": "TF",
+        "face": "B",
+        "reference": [
+          -1.975000000000001,
+          -1.7213825813790335,
+          -1.4775115379253836,
+          -1.2527586970745181,
+          -1.0557611844574888
+        ],
+        "particular": [
+          -1.975000000000001,
+          -1.7213825813790335,
+          -1.4775115379253836,
+          -1.2527586970745181,
+          -1.0557611844574888
+        ],
+        "acquired": null,
+        "localFrameAvailable": false
+      },
+      {
+        "pair": "A",
+        "role": "TF",
+        "face": "A",
+        "reference": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ],
+        "particular": [
+          -1.9750000000000005,
+          -1.721382581379033,
+          -1.4775115379253831,
+          -1.2527586970745177,
+          -1.0557611844574883
+        ],
+        "acquired": null,
+        "localFrameAvailable": false
+      }
+    ]
+  },
+  "connected_phase_diagnostics": [
+    {
+      "cr239": "prepared",
+      "startChart": "B",
+      "chart": "B",
+      "center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "angularPhases": [
+        null,
+        null,
+        null
+      ],
+      "materialAcquisition": null,
+      "invalidElectionRefused": true
+    },
+    {
+      "cr239": "prepared",
+      "startChart": "A",
+      "chart": "A",
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "angularPhases": [
+        null,
+        null,
+        null
+      ],
+      "materialAcquisition": null,
+      "invalidElectionRefused": true
+    }
+  ],
+  "connected_ordinary": [
+    {
+      "chart": "B",
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "stanchions": [
+        {
+          "chart": "A",
+          "supplying": "parallel",
+          "receiving": "parallel"
+        },
+        {
+          "chart": "B",
+          "supplying": "parallel",
+          "receiving": "parallel"
+        }
+      ],
+      "ownerLocalBeforeHailing": true,
+      "sameAfterReload": true,
+      "recipientMaterialTurn": 0
+    },
+    {
+      "chart": "A",
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "stanchions": [
+        {
+          "chart": "A",
+          "supplying": "parallel",
+          "receiving": "parallel"
+        },
+        {
+          "chart": "B",
+          "supplying": "parallel",
+          "receiving": "parallel"
+        }
+      ],
+      "ownerLocalBeforeHailing": true,
+      "sameAfterReload": true,
+      "recipientMaterialTurn": 0
+    }
+  ],
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "scope": "Exact private browser, synthetic furnishing TURN ONE followed by authenticated read. Existing connected test augmented with explicit invalid FOUR control. Actual eligible signed FOUR and joined Table/COB remain open."
+}
