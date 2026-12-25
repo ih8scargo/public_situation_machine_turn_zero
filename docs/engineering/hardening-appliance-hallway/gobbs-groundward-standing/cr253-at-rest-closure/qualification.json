@@ -1,0 +1,134 @@
+{
+  "authority": {
+    "commissioning": "04d2a05ef29cd1bc8c3b51540c494539a50d0f63",
+    "receipt_bound_five_closure": "55b890a6e479ba74b93359ed46a1a575fa17b0ba"
+  },
+  "baseline": "2c1bc02f8ac50cfe302c0843160571e76d5a64bd",
+  "entry": "a96b3426cc9cb63c51cc16a7429ed4367e2fa508",
+  "candidate": "7ff95171a23c69dbbede4a8c5f926a0c146dca3d",
+  "native": {
+    "focused_exunit": {
+      "tests": 4,
+      "failures": 0,
+      "test": "test/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding_test.exs"
+    },
+    "detached_legacy": {
+      "tests": 3,
+      "failures": 0,
+      "test": "test/js/cr252_aperture_test.mjs",
+      "scope": "Archived opaque hit, centered miss and source-matched picker."
+    },
+    "aggregate_comparison": "841 tests, 0 failures, 1 skipped",
+    "aggregate_scope": "On interim candidate b5c2c7d9, migrated disposable test database and 180 second per-test allowance. Latest delta passed focused ExUnit.",
+    "precommit": "The aggregate command reformatted an inherited ordinary template outside the declaration, and its local gate refused that change. The template was restored. Scoped formatting, compile and local Invariants checks ran separately."
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "runner": "test/browser/cr224_staged_advance.mjs",
+    "mode": "PSM_CR253_SURFACING_ONLY=1",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "launcher": "scripts/thirtieth-at-rest.exs",
+    "directions": [
+      {
+        "receiving_start": "B",
+        "result": "passed",
+        "chart": "B",
+        "surfaces": [
+          {
+            "chart": "A",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          },
+          {
+            "chart": "B",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          }
+        ],
+        "sourceAbsent": true,
+        "singleFive": true,
+        "receivingReadVisible": true,
+        "fiveMounting": "unavailable",
+        "recipientTurn": 0,
+        "exactReturn": true,
+        "exactReload": true,
+        "wrongOccurrenceRefused": true
+      },
+      {
+        "receiving_start": "A",
+        "result": "passed",
+        "chart": "A",
+        "surfaces": [
+          {
+            "chart": "A",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          },
+          {
+            "chart": "B",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          }
+        ],
+        "sourceAbsent": true,
+        "singleFive": true,
+        "receivingReadVisible": true,
+        "fiveMounting": "unavailable",
+        "recipientTurn": 0,
+        "exactReturn": true,
+        "exactReload": true,
+        "wrongOccurrenceRefused": true
+      }
+    ],
+    "prior_round_candidate": "e7323225db1771eea6c62b2384f4374daa2f96b0",
+    "prior_round_scope": "Both direction starts, each in both charts, prepared surface, initial absence and single FIVE with exact Return and reload."
+  },
+  "inherited": {
+    "executable": "2ba6b1afbd9b00d44b28b44cf0c33828b8e7c8b8",
+    "seal": "3a531cdd7e7e0059465b25485c8d47e45f7b4fea",
+    "connected_four_five_eighth": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cd0cf32519073e7909f564c7ac2216ba262774d2/docs/engineering/hardening-appliance-hallway/earline-tail-cr253-worked.md",
+    "rows": 19,
+    "interactive_platings": 7,
+    "printable_platings": 7
+  },
+  "first_missing": {
+    "selected_five": "The particular Human Purchasing Point through CENTER, ordered finite FIVE face and its native Seat/Stanchion attachment at the same receipt.",
+    "toe_u13": "Four ordered supported I11/I16 endpoints and a common U13 frame tied to this owner, File, TERM, TURN and ordered Road.",
+    "crossing_eighth": "The actual authority and opposite finite receiver for the same ordered pair, then its operative Crossing LOCK and particular Near/Far operation.",
+    "acquired_half": "Both ordered native endpoint pairs with acquired owner/File/TERM/TURN and PIN/TAIL attachment.",
+    "physical": "Signed supported .10 OUT/.10 UP and physical FOLD attachment, clearance and Common E."
+  },
+  "standing": "AT REST YELLOW"
+}
