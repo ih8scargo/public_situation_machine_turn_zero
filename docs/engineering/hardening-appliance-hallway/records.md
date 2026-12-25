@@ -1497,3 +1497,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](gobbs-groundward-standing/cr262-five-bend/receiving.md) · [Hallway entry](entries/gobbs-cr262-five-bend.json).
 
 [First Worked Return](gobbs-groundward-standing/cr262-five-bend/interim.md) · [Qualification](gobbs-groundward-standing/cr262-five-bend/qualification.json) · [Hallway seal](returns/gobbs-cr262-five-bend.json). Exact executable `4037c9895541155ccbe996f84e71fdf7da3bf705`. PRETEND FIVE and independent HALF previews, separate native directed courses and exact Return. Production material and release HOLDS carry.
+
+### CR-263 · Bill Green XXVI · A-first Floorings and Line Placementing
+
+[Receiving](bill-xxii-janusite-atlas/receiving-cr263-xxvi.md) · [Worked Return](bill-xxii-janusite-atlas/cr263-floorings-line-xxvi.md) · [Executable source fixture](bill-xxii-janusite-atlas/cr263-floorings-line-xxvi.exs) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr263-source/return.json). Fixed inaugural reference, same named native ROOMING with distinct authenticated owner frames, separate UP and INWARD comparison, and detached private Conditioning, audience election and common proposal guards. The native framed Flooring/Line/Pocketing join and changed connected witness remain held. New Head A H24 is separate from CR-262.
