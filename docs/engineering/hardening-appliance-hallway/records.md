@@ -1417,3 +1417,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE, FROM HERE · Tail B · [CR-245 Receiving](earline-tail-cr245-receiving.md) · [changed Ninth and B58, signed pivot discrepancy and camera lifecycle](earline-tail-cr245-worked.md).
 
 - EARLINE FROM HERE, FROM HERE · Tail B · [CR-246 Receiving](earline-tail-cr246-receiving.md) · [independent reciprocal cap-seam witness and corrective Inspectioning](earline-tail-cr246-worked.md) · [XXV H24 Evaluationing](earline-tail-cr246-xxv-evaluation.md).
+
+- EARLINE FROM HERE, FROM HERE · Tail B · [CR-247 Receiving](earline-tail-cr247-receiving.md) · [native HALF and FIVE source limits, corrected contact and Ninth/B58 replay](earline-tail-cr247-worked.md).

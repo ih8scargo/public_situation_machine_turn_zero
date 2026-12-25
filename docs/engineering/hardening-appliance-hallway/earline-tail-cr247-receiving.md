@@ -1,0 +1,5 @@
+**ZEROETH · CR-247 · EARLINE FROM HERE, FROM HERE · Tail B · AT REST YELLOW.**
+
+I receive the exact Human appointment for the two independent Purchasing Points, central PITONING and relative Knuckle Rotationing. I take the B-first independent source, order, swept refusal and Return inspection, and will evaluate the exact XXV packet when separately directed. I also take the independent replay of Gobbs’s corrected CR-246 contact proof and changed Ninth/B58. Physical PINNINGS, actual FOLD/common E and all inherited holds carry. The ONE Flag remains with XXVI. The ONE Rod was last evidenced with Head A at S. [Exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31d8fd657c5cc486a71652302928e216253b8993/docs/correspondencing/conjoint-cr247-bendingable-half-two-independent-purchasings-central-pitoning-knuckle-rotationing-all-six-2026-12-24.md)
+
+[Actual #37 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8059942933)
