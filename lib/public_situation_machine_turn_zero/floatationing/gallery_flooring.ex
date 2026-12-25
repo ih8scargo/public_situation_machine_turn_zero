@@ -10,7 +10,12 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GalleryFlooring do
   }
 
   alias PublicSituationMachineTurnZero.Grounding
-  alias PublicSituationMachineTurnZero.Workshop.{ComingAboardAppliance, Surfacing}
+
+  alias PublicSituationMachineTurnZero.Workshop.{
+    ComingAboardAppliance,
+    GroceryFurnishing,
+    Surfacing
+  }
 
   @flooring_source "Follow the Material · steering/registration.mjs · reserved flooring:0"
 
@@ -172,6 +177,14 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GalleryFlooring do
     case params["election"] do
       "read" ->
         {present(read, state), current}
+
+      "grocery-regard" ->
+        if params["binding"] == binding do
+          grocery = GroceryFurnishing.preview(read, params["grocery_configuration"])
+          {Map.put(present(read, state), :grocery, grocery), current}
+        else
+          {%{status: :source_held}, current}
+        end
 
       "inquire" ->
         with ^binding <- params["binding"],

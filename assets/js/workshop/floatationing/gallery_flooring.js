@@ -15,6 +15,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
   const level = field("level"), room = field("room"), chart = field("chart")
   const text = field("text")
   let depth = 0, sequence = 0, authorized = null, answer = ""
+  let grocery = null, groceryRequest = 0
   const durableField = name => field("durable-" + name)
   const durableText = durableField("text")
   const durableRefusal = {
@@ -37,6 +38,8 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     sequence++
     authorized = null
     answer = ""
+    groceryRequest++
+    grocery = null
     if (text) text.value = ""
     clearDurable()
   }
@@ -88,6 +91,8 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
         if (election === "place") text.value = ""
       } else {
         authorized = null
+        groceryRequest++
+        grocery = null
         answer = statuses[response?.status] ?? statuses.source_held
       }
       camera.paint()
@@ -167,6 +172,53 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     })
   }
 
+  function renderGrocery() {
+    const panel = field("grocery")
+    if (!panel) return
+    panel.hidden = !authorized
+    const ready = grocery?.status === "ok"
+    field("grocery-status").textContent = ready ?
+      `Own HERE · prepared PRETEND · revision ${grocery.view_revision} · ${grocery.first_missing}` :
+      grocery ? "Current prepared inputs held." : ""
+    const trace = input => `${input.amount ?? "unknown"} ${input.unit ?? ""} · ${input.source.id}/${input.source.line} @ ${input.source.revision}${input.observed_as_of ? " · as of " + input.observed_as_of : ""}`
+    field("grocery-rows").replaceChildren(...(ready ? grocery.rows : []).map(row => {
+      const item = document.createElement("li")
+      const amounts = row.status === "resolved" ?
+        `need ${row.required / 1000} g · observed ${row.available / 1000} g · unmet ${row.unmet / 1000} g` :
+        `unresolved · ${row.reason.replaceAll("_", " ")}`
+      item.textContent = `${row.ingredient} · ${amounts} · Preparations: ${row.preparations.map(trace).join(" / ")} · Provisions: ${row.provisions.map(trace).join(" / ") || "held"}`
+      return item
+    }))
+  }
+
+  if (field("grocery")) {
+    on(field("grocery-read"), "click", () => {
+      if (!authorized) return
+      const ticket = ++groceryRequest
+      request({...data.access, action: "gallery-flooring", revision: data.digest,
+        level: Number(level.value), room: gallery.rooms[Number(room.value)].id, chart: chart.value,
+        kind: field("kind").value, visibility: "own", binding: authorized.binding,
+        election: "grocery-regard", grocery_configuration: field("grocery-configuration").value},
+      ({gallery: response} = {}) => {
+        if (ticket !== groceryRequest) return
+        grocery = response?.grocery ?? {status: "source_held"}
+        camera.paint()
+      })
+    })
+    on(field("grocery-configuration"), "change", () => {
+      groceryRequest++
+      grocery = null
+      camera.paint()
+    })
+    on(field("grocery-return"), "click", () => {
+      groceryRequest++
+      grocery = null
+      field("grocery").open = false
+      field("grocery").querySelector("summary").focus()
+      camera.paint()
+    })
+  }
+
   if (text) {
     on(field("kind"), "change", revise)
     on(field("authorize"), "click", () => own("read"))
@@ -226,6 +278,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
         field("inquire").disabled = !authorized?.placement
         field("question").textContent = authorized?.question ?? ""
         renderDurable(floor.level === 0 && Boolean(station))
+        renderGrocery()
         field("placement").textContent = authorized?.placement
           ? "Own HERE · PRETEND placement revision " + authorized.placement.revision + " · " + authorized.placement.text
           : ""

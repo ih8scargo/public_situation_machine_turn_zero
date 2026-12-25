@@ -307,6 +307,21 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 <p data-gallery-question role="status"></p>
                 <p data-gallery-placement></p>
               </div>
+              <details data-gallery-grocery hidden>
+                <summary>Food and Grocery Furnishing 0.1 · prepared PRETEND</summary>
+                <label>
+                  Prepared appointments
+                  <select data-gallery-grocery-configuration>
+                    <option value="initial">A · initial provisions</option>
+                    <option value="revised">A · revised tomato provision</option>
+                    <option value="independent">B · independent provisions</option>
+                  </select>
+                </label>
+                <button type="button" data-gallery-grocery-read>Regard grocery OUT-Reading-Menting</button>
+                <button type="button" data-gallery-grocery-return>Return from grocery Regard</button>
+                <p data-gallery-grocery-status role="status"></p>
+                <ul data-gallery-grocery-rows></ul>
+              </details>
               <details data-gallery-durable>
                 <summary>Quilling Stitching Needle · own Pocketing</summary>
                 <button type="button" data-gallery-durable-read>Read my retained Line</button>
