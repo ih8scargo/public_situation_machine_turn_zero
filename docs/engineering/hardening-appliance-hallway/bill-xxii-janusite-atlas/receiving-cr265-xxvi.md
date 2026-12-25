@@ -1,0 +1,5 @@
+# CR-265 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · A-first · AT REST YELLOW.** Human hand-delivery received at `b60d1c4a6f18f5b8af5f72a7dc556ef951e353e3`. Live development AGENTS blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`. Gobbs retains sole integrated writing. ONE Rod last evidenced Head A at S.
+
+Entering on `42e97f25b42c8484663d6c86ef4f92ecd70b96fe` / `260477b3a3f1c92220381bcb73bf0493ac927283`, with inherited CR-263 connected scope and CR-264 material holds. Head A’s distinct directed CR-264 H24 was recovered. The new work traces the current own Line and authored Needle material to own Pocketing, bounded own Conditioning, own Lanterning and separately elected recipient visibility. Native actual material and common editing authority remain held. [Exact PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b60d1c4a6f18f5b8af5f72a7dc556ef951e353e3/docs/correspondencing/conjoint-cr265-quilling-stitching-needle-own-line-placementing-conditioning-lanterning-elected-visibility-all-six-2026-12-25.md) · [Head A CR-264 H24](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8075264729)
