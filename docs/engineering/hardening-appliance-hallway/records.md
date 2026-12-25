@@ -1453,4 +1453,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-238
 
-- [Receiving](bill-xxii-janusite-atlas/cr238-xxv/receiving.md).
+- [Receiving](bill-xxii-janusite-atlas/cr238-xxv/receiving.md) · [B-first prepared TF Electioning and changed-candidate Return](bill-xxii-janusite-atlas/cr238-xxv/source-return.md).
