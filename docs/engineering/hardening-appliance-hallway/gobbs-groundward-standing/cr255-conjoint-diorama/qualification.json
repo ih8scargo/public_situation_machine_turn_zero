@@ -1,0 +1,753 @@
+{
+  "candidate": "0fa9da7a2f9bee78baea9adda894b6db300c8b2c",
+  "entry": "f8c9d8a778321a0ec22bb2eab2d4851f53964396",
+  "authority": {
+    "commit": "63127aaa8944f27d8f55f5db602027afb29c95a1",
+    "path": "docs/correspondencing/conjoint-cr255-human-appointed-at-rest-diorama-four-toe-stitchings-two-half-lines-all-six-2026-12-25.md",
+    "section": "NINE · DIFFERENTIATED RE-STANDING · ALL SIX",
+    "sha256": "81282b1928a687ab6ed0cccff0832a9e1918191f4569d9b2cbebc06ebfeb9f98"
+  },
+  "baseline": "9b0a73bae1ff787c63354f77950b4e8f8837f3eb",
+  "ordinary": {
+    "result": "passed",
+    "cases": [
+      {
+        "result": "passed",
+        "chart": "A",
+        "surfaces": [
+          {
+            "chart": "A",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          },
+          {
+            "chart": "B",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          }
+        ],
+        "conjointDiorama": true,
+        "sourceAbsent": true,
+        "singleFive": true,
+        "receivingReadVisible": true,
+        "fiveMounting": "Seat authenticated · material held",
+        "recipientTurn": 0,
+        "observationingFive": {
+          "targets": [
+            "center",
+            "lower-left",
+            "lower-right",
+            "upper-right",
+            "upper-left"
+          ],
+          "sameReceiptAndScreen": true,
+          "explicitTowardHere": true,
+          "exactOpticalReturn": true,
+          "inverse": 0,
+          "reciprocalInverse": 0,
+          "nearIncidence": "behind or at Groundward origin",
+          "furtherIncidence": "behind or at Groundward origin"
+        },
+        "ninthRoutes": {
+          "A": [
+            {
+              "address": 0,
+              "source": "grounded-HERE",
+              "corner": 1,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 1,
+              "source": "grounded-HERE",
+              "corner": 2,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 2,
+              "source": "grounded-HERE",
+              "corner": 3,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "beyond selected corner",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 3,
+              "source": "grounded-HERE",
+              "corner": 4,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "beyond selected corner",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 4,
+              "source": "constitutional:HERE",
+              "corner": 1,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "outside finite face or on its boundary",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 5,
+              "source": "constitutional:HERE",
+              "corner": 2,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 6,
+              "source": "constitutional:HERE",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 7,
+              "source": "constitutional:HERE",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 8,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 1,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 9,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 2,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 10,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 11,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 12,
+              "source": "field-side",
+              "corner": 1,
+              "approach": "beyond selected endpoint",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 13,
+              "source": "field-side",
+              "corner": 2,
+              "approach": "beyond selected endpoint",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 14,
+              "source": "field-side",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "behind or at Groundward origin",
+              "further": "finite prospective cut"
+            },
+            {
+              "address": 15,
+              "source": "field-side",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            }
+          ],
+          "B": [
+            {
+              "address": 0,
+              "source": "grounded-HERE",
+              "corner": 1,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 1,
+              "source": "grounded-HERE",
+              "corner": 2,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 2,
+              "source": "grounded-HERE",
+              "corner": 3,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "beyond selected corner",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 3,
+              "source": "grounded-HERE",
+              "corner": 4,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "beyond selected corner",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 4,
+              "source": "constitutional:HERE",
+              "corner": 1,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "outside finite face or on its boundary",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 5,
+              "source": "constitutional:HERE",
+              "corner": 2,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 6,
+              "source": "constitutional:HERE",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 7,
+              "source": "constitutional:HERE",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 8,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 1,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 9,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 2,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 10,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 11,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 12,
+              "source": "field-side",
+              "corner": 1,
+              "approach": "beyond selected endpoint",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 13,
+              "source": "field-side",
+              "corner": 2,
+              "approach": "beyond selected endpoint",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 14,
+              "source": "field-side",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "behind or at Groundward origin",
+              "further": "finite prospective cut"
+            },
+            {
+              "address": 15,
+              "source": "field-side",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            }
+          ]
+        },
+        "exactReturn": true,
+        "exactReload": true,
+        "wrongOccurrenceRefused": true
+      },
+      {
+        "result": "passed",
+        "chart": "B",
+        "surfaces": [
+          {
+            "chart": "A",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          },
+          {
+            "chart": "B",
+            "phase": {
+              "prepared": 0,
+              "office": "prepared",
+              "carried": null
+            },
+            "sameLocalFrame": true,
+            "sameRetainedScreen": true,
+            "signedBearing": 0,
+            "inverse": 0,
+            "finiteComparison": "finite geometric hit · PRETEND"
+          }
+        ],
+        "conjointDiorama": true,
+        "sourceAbsent": true,
+        "singleFive": true,
+        "receivingReadVisible": true,
+        "fiveMounting": "Seat authenticated · material held",
+        "recipientTurn": 0,
+        "observationingFive": {
+          "targets": [
+            "center",
+            "lower-left",
+            "lower-right",
+            "upper-right",
+            "upper-left"
+          ],
+          "sameReceiptAndScreen": true,
+          "explicitTowardHere": true,
+          "exactOpticalReturn": true,
+          "inverse": 0,
+          "reciprocalInverse": 0,
+          "nearIncidence": "behind or at Groundward origin",
+          "furtherIncidence": "behind or at Groundward origin"
+        },
+        "ninthRoutes": {
+          "A": [
+            {
+              "address": 0,
+              "source": "grounded-HERE",
+              "corner": 1,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 1,
+              "source": "grounded-HERE",
+              "corner": 2,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 2,
+              "source": "grounded-HERE",
+              "corner": 3,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "beyond selected corner",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 3,
+              "source": "grounded-HERE",
+              "corner": 4,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "beyond selected corner",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 4,
+              "source": "constitutional:HERE",
+              "corner": 1,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "outside finite face or on its boundary",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 5,
+              "source": "constitutional:HERE",
+              "corner": 2,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 6,
+              "source": "constitutional:HERE",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 7,
+              "source": "constitutional:HERE",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 8,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 1,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 9,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 2,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 10,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 11,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 12,
+              "source": "field-side",
+              "corner": 1,
+              "approach": "beyond selected endpoint",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 13,
+              "source": "field-side",
+              "corner": 2,
+              "approach": "beyond selected endpoint",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 14,
+              "source": "field-side",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "behind or at Groundward origin",
+              "further": "finite prospective cut"
+            },
+            {
+              "address": 15,
+              "source": "field-side",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            }
+          ],
+          "B": [
+            {
+              "address": 0,
+              "source": "grounded-HERE",
+              "corner": 1,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 1,
+              "source": "grounded-HERE",
+              "corner": 2,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 2,
+              "source": "grounded-HERE",
+              "corner": 3,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "beyond selected corner",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 3,
+              "source": "grounded-HERE",
+              "corner": 4,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "beyond selected corner",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 4,
+              "source": "constitutional:HERE",
+              "corner": 1,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "outside finite face or on its boundary",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 5,
+              "source": "constitutional:HERE",
+              "corner": 2,
+              "approach": "behind or at origin",
+              "reciprocal": "beyond selected endpoint",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 6,
+              "source": "constitutional:HERE",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 7,
+              "source": "constitutional:HERE",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "outside finite face or on its boundary",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 8,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 1,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 9,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 2,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 10,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 11,
+              "source": "monitor-FOUR-projected-HERE",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 12,
+              "source": "field-side",
+              "corner": 1,
+              "approach": "beyond selected endpoint",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "behind or at Groundward origin"
+            },
+            {
+              "address": 13,
+              "source": "field-side",
+              "corner": 2,
+              "approach": "beyond selected endpoint",
+              "reciprocal": "behind or at origin",
+              "near": "finite prospective cut",
+              "further": "beyond selected corner"
+            },
+            {
+              "address": 14,
+              "source": "field-side",
+              "corner": 3,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "behind or at Groundward origin",
+              "further": "finite prospective cut"
+            },
+            {
+              "address": 15,
+              "source": "field-side",
+              "corner": 4,
+              "approach": "outside finite face or on its boundary",
+              "reciprocal": "outside finite face or on its boundary",
+              "near": "behind or at Groundward origin",
+              "further": "beyond selected corner"
+            }
+          ]
+        },
+        "exactReturn": true,
+        "exactReload": true,
+        "wrongOccurrenceRefused": true
+      }
+    ],
+    "route": "/machine/at-rest",
+    "runner": "test/browser/cr224_staged_advance.mjs",
+    "mode": "PSM_CR253_SURFACING_ONLY=1; extended Playwright action timeout for Cloud fixture startup",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "initial_attempt": "An A-first attempt timed out during authentication. The same exact executable passed on retry after the B-first case.",
+    "account": "Both authenticated starts and both charts passed all sixteen Harbor corner selections, wrong occurrence and invalid address refusal, existing B58 and explicit optical choice, exact Return/reload, and conjoint receipt/Seat read, point selection and reciprocal owner privacy."
+  },
+  "local": {
+    "focused_exunit": 11,
+    "exunit_failures": 0,
+    "javascript": 343,
+    "javascript_failures": 0,
+    "atlas_interactive": 7,
+    "atlas_printable": 7,
+    "joined_rows_carried": 19,
+    "atlas_read_only": true,
+    "invariants_local": "passed",
+    "public_diorama": {
+      "route": "Dimensional Diorama",
+      "roles": 2,
+      "heldToes": 4,
+      "charts": 2,
+      "addresses": 16,
+      "returned": true,
+      "noPublicB58": true
+    }
+  },
+  "holds": {
+    "J1": "Both starts retain existing B58, own Screen and Seat reference. Actual particular point, ordered finite material face, signed mount and support are still unavailable.",
+    "J2": "Both owners have ordered Leading and Trailing offices. Retained cage reference is scoped. Per-owner supported native Toe records, common U13 and finite actual Return held.",
+    "J3": "Mounted common Square, actual opposite receiver, operative Crossing LOCK held.",
+    "J4": "Particular same-occurrence EIGHTH .12 admission or refusal held. Independent preceding viewing scope carries.",
+    "J5": "Changed independent replay still due.",
+    "J6": "Both acquired HALF records for each owner held pending ordered Road, PIN/TAIL and support. Prior zero-chord evidence does not create direction.",
+    "J7": "Common E and supported loaded FOLD held."
+  }
+}

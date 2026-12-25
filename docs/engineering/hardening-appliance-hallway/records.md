@@ -1457,3 +1457,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-255 · Gobbs FROM HERE · Human-appointed conjoint AT-REST Diorama
 
 [Receiving Return](gobbs-groundward-standing/cr255-conjoint-diorama/receiving.md) · [Hallway entry](entries/gobbs-cr255-conjoint-diorama.json). CR-254 carries. Native material FIVE/Seat support, supported Toe Stitchings/shared U13 and both acquired HALF Lines remain held at entry.
+
+[First Worked Return](gobbs-groundward-standing/cr255-conjoint-diorama/interim.md) · [Qualification](gobbs-groundward-standing/cr255-conjoint-diorama/qualification.json) · [Hallway Return](returns/gobbs-cr255-conjoint-diorama.json). Exact executable `0fa9da7a2f9bee78baea9adda894b6db300c8b2c`. Both authorized owner starts and charts passed the same-B58 conjoint read, optical address and Return. Independent replay of the changed executable remains due.
