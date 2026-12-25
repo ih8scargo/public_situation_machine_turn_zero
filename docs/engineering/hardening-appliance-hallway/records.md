@@ -1439,3 +1439,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-253 · AT-REST Closure and BOTH Purchasing Surfacings · Gobbs FROM HERE
 
 [Receiving Return](gobbs-groundward-standing/cr253-at-rest-closure/receiving.md) · [Hallway Entry](entries/gobbs-cr253-at-rest-closure.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr253-at-rest-closure/entry.json). [Worked Return](gobbs-groundward-standing/cr253-at-rest-closure/interim.md) · [Source map](gobbs-groundward-standing/cr253-at-rest-closure/source-map.md) · [Qualification](gobbs-groundward-standing/cr253-at-rest-closure/qualification.json) · [Hallway Return](returns/gobbs-cr253-at-rest-closure.json). Prepared FOUR and the existing receipt are readable in their own scope. Actual elected FIVE mounting and the linked joints remain held. AT REST YELLOW.
+
+### CR-253 corrective · Receipt-linked Observationing FIVE · Gobbs FROM HERE
+
+[Receiving Return](gobbs-groundward-standing/cr253-observationing-five/receiving.md) · [Hallway Entry](entries/gobbs-cr253-observationing-five.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr253-observationing-five/entry.json). The existing registered face and five addresses carry through the B58 stage. Material mounting and joined EIGHTH remain held.

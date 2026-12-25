@@ -1,7 +1,7 @@
 const measure = number => Number(number.toFixed(9)).toString()
 const point = vector => "(" + vector.map(measure).join(", ") + ")"
 
-export function renderZeroI(root, read, chart) {
+export function renderZeroI(root, read, chart, observationingFive) {
   root.replaceChildren()
   if (!read) {
     root.textContent = "The same-occurrence 0–I source is unavailable."
@@ -42,6 +42,7 @@ export function renderZeroI(root, read, chart) {
   const surface = signed.purchasing_surface
   const structural = signed.structural_five
   const source = read.purchasing_surface
+  const observationing = observationingFive?.surface
   const aperture = name => {
     const {phase, incidence} = signed.aperture_comparison[name]
     const detail = incidence ? " · t " + measure(incidence.parameter) + " · " + point(incidence.point) : ""
@@ -54,6 +55,17 @@ export function renderZeroI(root, read, chart) {
     occurrence.road ? "Road " + occurrence.road : null,
     occurrence.screen ? "Same elected Screen " + occurrence.screen : null,
     signed.endpoint_source ? "Ordered endpoint source " + signed.endpoint_source : null,
+    observationing ? [
+      observationing.office + " · signed chart " + observationingFive.chart,
+      observationing.source,
+      "Receipt " + observationingFive.receipt + " · Screen " + observationingFive.receiver,
+      "Registration " + observationingFive.registration + " · TERM " + observationingFive.term +
+        " · Pathway " + observationingFive.pathway,
+      ...observationingFive.targets.map(target => target.id + " " + point(target.point)),
+      "Basis " + observationing.basis.map(point).join(" / ") +
+        " · inverse " + observationing.inverse.toExponential(2),
+      "Use the Purchasing Point control to regard a particular point through CENTER."
+    ].join("\n") : null,
     structural ? "Structural FIVE · " + structural.source + " · ZERO " + point(structural.zero) +
       " · Table " + point(structural.table) + " · signed offset " + point(structural.offset) +
       " · point " + point(structural.point) : null,

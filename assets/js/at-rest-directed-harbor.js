@@ -370,15 +370,19 @@ export class DirectedHarbor {
       if (this.fiveRequest !== request || this.stagedCenter !== stagedCenter) return
       this.fiveRequest = null
       const five = reply.ordinary_five
+      const registeredFive = five?.purchase_section.observationing_five
+      const sameStage = registeredFive?.registration === stagedCenter.registration &&
+        registeredFive?.receiver === five?.screen && registeredFive?.receipt === five?.receipt
       part("five-surface").hidden = !five
       part("five-return").hidden = !five
-      part("center-clip").hidden = Boolean(five)
+      part("center-clip").hidden = Boolean(five) && !sameStage
       part("five-text").textContent = five?.source.particular ?? ""
       if (five) {
         part("five-elect").hidden = true
         part("five-read").hidden = false
         const {comparison, structural, first_missing, independent} = five.purchase_section
-        renderZeroI(part("five-zero-i-reading"), five.purchase_section.zero_i, five.chart)
+        renderZeroI(part("five-zero-i-reading"), five.purchase_section.zero_i, five.chart,
+          sameStage ? registeredFive : null)
         mountFiveComparison(part("five-comparison"), independent, (chart, admit) => {
           if (!["A","B"].includes(chart) || this.stagedCenter !== stagedCenter) return admit(false)
           host.appliance.sendPreference("at-rest-incoming-five", {

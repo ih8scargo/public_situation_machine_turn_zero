@@ -219,6 +219,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
   const rendered = await reading.textContent()
   assert.match(rendered, /Prepared owner-local FOUR Purchasing Surfacing · prepared/)
   assert.match(rendered, /FIVE mounting · unavailable.*Purchasing Point through CENTER/)
+  assert.match(rendered, /FIVE · Observationing Harbor Purchasing Surfacing/)
   const electedStage = await stage(chart)
   const electedRef = {chart, reference:electedStage.center_clip}
   const result = await five("read-five", electedRef)
@@ -227,6 +228,18 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.equal(elected.receipt, await panel.getAttribute("data-receipt"))
   assert.equal(elected.receiving_turn, 0)
   const purchase = elected.purchase_section
+  const observationing = purchase.observationing_five
+  assert.equal(observationing.receipt, elected.receipt)
+  assert.equal(observationing.receiver, elected.screen)
+  assert.equal(observationing.registration, electedStage.stage.registration)
+  assert.deepEqual(observationing.surface.center, elected.retained_four.point)
+  assert.deepEqual(observationing.surface.corners, elected.retained_four.corners)
+  assert.deepEqual(observationing.targets.map(target => target.id),
+    ["center", "lower-left", "lower-right", "upper-right", "upper-left"])
+  assert.deepEqual(observationing.targets.map(target => target.point),
+    [elected.retained_four.point, ...elected.retained_four.corners])
+  assert.ok(observationing.surface.inverse < 1e-9)
+  assert.equal(observationing.particular_point, null)
   assert.equal(purchase.elected_face, null)
   assert.equal(purchase.ordered_toes, null)
   assert.equal(purchase.zero_i.particular_refusal, null)
@@ -236,6 +249,19 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.equal(purchase.zero_i.purchasing_surface.five_mounting.phase, "unavailable")
   assert.equal(purchase.zero_i.purchasing_surface.five_mounting.first_missing, purchase.first_missing)
   assert.ok((await five("elect-five", electedRef)).refusal)
+  await pupil.part("ex-center-extent").selectOption("toward-here")
+  await pupil.press(pupil.part("ex-center-regard"))
+  await pupil.part("ex-center-status").getByText(/Clipped signed FIVE/).waitFor()
+  const selected = await pupil.part("ex-center-reading").textContent()
+  assert.ok(selected.includes("Receiver " + elected.screen))
+  assert.ok(Number(selected.match(/Signed extent ([\d.]+)/)?.[1]) > 0)
+  const nearIncidence = selected.match(/^Near incidence · ([^\n·]+)/m)?.[1]?.trim()
+  const furtherIncidence = selected.match(/^Further incidence · ([^\n·]+)/m)?.[1]?.trim()
+  assert.ok(nearIncidence && furtherIncidence)
+  assert.equal(await panel.getAttribute("data-receipt"), elected.receipt)
+  await pupil.press(pupil.part("ex-center-return"))
+  await pupil.part("ex-center-status").getByText(/Returned to the same accepted CENTER/).waitFor()
+  assert.equal(await panel.getAttribute("data-receipt"), elected.receipt)
   await pupil.press(pupil.part("ex-five-return"))
   await panel.waitFor({state:"hidden"})
   assert.deepEqual((await five("return-five", electedRef)).returned, elected.retained_four)
@@ -249,8 +275,17 @@ async function inspectSurfacing(pupil, teacher, pair) {
   const readback = await five("read-five", {chart:opposite, reference:restored.center_clip})
   assert.equal(readback.ordinary_five?.receipt, elected.receipt)
   assert.equal(readback.ordinary_five?.purchase_section.zero_i.purchasing_surface.screen, elected.screen)
+  const reciprocal = readback.ordinary_five.purchase_section.observationing_five
+  assert.equal(reciprocal.chart, opposite)
+  assert.equal(reciprocal.receiver, elected.screen)
+  assert.deepEqual(reciprocal.surface.center, readback.ordinary_five.retained_four.point)
+  assert.deepEqual(reciprocal.surface.corners, readback.ordinary_five.retained_four.corners)
+  assert.ok(reciprocal.surface.inverse < 1e-9)
   return {chart, surfaces, sourceAbsent:true, singleFive:true, receivingReadVisible:true,
     fiveMounting:purchase.zero_i.purchasing_surface.five_mounting.phase, recipientTurn:elected.receiving_turn,
+    observationingFive:{targets:observationing.targets.map(target => target.id),
+      sameReceiptAndScreen:true, explicitTowardHere:true, exactOpticalReturn:true, inverse:observationing.surface.inverse,
+      reciprocalInverse:reciprocal.surface.inverse, nearIncidence, furtherIncidence},
     exactReturn:true, exactReload:true, wrongOccurrenceRefused:true}
 }
 

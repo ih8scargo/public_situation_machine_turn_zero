@@ -24,6 +24,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
 
   def valid_target?(target), do: target in @targets
 
+  @doc "The five addressed Regard points of the registered four-corner Surfacing."
+  def five_targets(%{center: center, corners: corners}) do
+    Enum.zip_with(@targets, [center | corners], &%{id: &1, point: &2})
+  end
+
   def read(clip, cards, holding, stage, target) do
     %{chart: chart, grounded: groundward, surface: five, groundward_incidence: incidence} = clip
     gallery = incidence.gallery
@@ -33,16 +38,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     screen = bow.screen
 
     rows =
-      Enum.zip_with(
-        [@targets, [five.center | five.corners], [screen.center | screen.corners]],
-        fn [id, five_point, screen_point] ->
-          %{
-            id: id,
-            five: comparison(gallery.threshold, five_point, near, five, chart),
-            screen: comparison(gallery.threshold, screen_point, near, screen, chart)
-          }
-        end
-      )
+      Enum.zip_with(five_targets(five), [screen.center | screen.corners], fn target,
+                                                                             screen_point ->
+        %{
+          id: target.id,
+          five: comparison(gallery.threshold, target.point, near, five, chart),
+          screen: comparison(gallery.threshold, screen_point, near, screen, chart)
+        }
+      end)
 
     fixed = AtRestConjoint.reliable_six(AtRestBodilySection.read().seat)
     wall = Enum.find(Computatorium.registration().inscriptions, &(&1.id == "yt-to-xt"))

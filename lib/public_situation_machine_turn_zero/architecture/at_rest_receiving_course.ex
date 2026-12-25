@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCenterThrough,
+    AtRestEmbodiedCob,
     AtRestFootings,
     AtRestNeedlePurchases,
     AtRestOagRegarding,
@@ -248,6 +249,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       receiving_turn: stage.turn,
       purchase_section: %{
         zero_i: selected_surface(stage[:zero_i], record),
+        observationing_five: observationing_five(stage, record["id"]),
         structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
         comparison: profile,
         independent:
@@ -265,6 +267,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         first_missing: @five_mount_missing
       }
     }
+  end
+
+  defp observationing_five(
+         %{center: %{point: center, corners: corners, screen: screen}} = stage,
+         receipt
+       ) do
+    with %{receiver: ^screen, surface: %{center: ^center, corners: ^corners} = surface} = clip <-
+           AtRestEmbodiedCob.harbor_clip(stage, "center") do
+      clip
+      |> Map.take([:chart, :registration, :receiver, :term, :turn, :pathway, :surface])
+      |> Map.merge(%{
+        receipt: receipt,
+        targets: AtRestCenterThrough.five_targets(surface),
+        particular_point: nil
+      })
+    else
+      _ -> nil
+    end
   end
 
   defp selected_surface(%{purchasing_surface: %{} = surface} = reading, record) do
