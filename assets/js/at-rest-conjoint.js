@@ -519,6 +519,17 @@ export class AtRestConjoint {
       ["Looking-FOR-Findinging · IF–THEN", rule ? `IF ${rule.if} THEN ${rule.then} · ${rule.station} · ${rule.status}` : "Current authored condition unavailable. Regard the existing Table or Gallery Wall before advancing."],
       ["Forward RE-STEP", pending ? "PENDING UN-BUTTONING · existing signed Cross LOCK and elected ADVANCE" : "Held · PENDING UN-BUTTONING and signed Cross LOCK required"]
     ]
+    const aperture = course.tf_aperture
+    if (aperture) {
+      const sounding = aperture.sounding
+      const browser = sounding.browser_entry === "unavailable" ? " · ordinary browser entry unavailable" : ""
+      rows.push(
+        ["Horse Stanchion · TF Aperture", `HELD · ${aperture.first_missing}`],
+        ["Hailing", "Protected Hailing requires its own current grant and eligible source."],
+        ["Historical signed SOUNDING resources",
+          `${sounding.corresponding} of ${sounding.total} correspond${browser}. Quiet Regarding remains available within this course.`]
+      )
+    }
     if (eligibility) {
       const bounds = eligibility.height_domain
       const bound = bounds?.two_normalized_v.map(value => Number(value.toFixed(6)))

@@ -326,6 +326,26 @@ defmodule PublicSituationMachineTurnZero.Grounding.SteeringAccount do
     end)
   end
 
+  @doc "Read present resource correspondence for the historical Sounding consumer."
+  def sounding_resource_disposition do
+    {:ok, files} = sensory_files_for(@re_standing_consumers)
+    resources = sensory_availability("primary", files)
+    missing = Enum.count(resources, fn {_, _, _, available} -> not available end)
+
+    entry_available =
+      Enum.any?(resources, fn
+        {"assets/js/app.js", _, _, true} -> true
+        _ -> false
+      end)
+
+    %{
+      status: if(missing == 0, do: :corresponding, else: :unavailable),
+      corresponding: length(resources) - missing,
+      total: length(resources),
+      browser_entry: if(entry_available, do: :corresponding, else: :unavailable)
+    }
+  end
+
   defp sensory_resources(_, _, nil, _), do: []
 
   defp sensory_resources(bundle, identity, sensory, files) do

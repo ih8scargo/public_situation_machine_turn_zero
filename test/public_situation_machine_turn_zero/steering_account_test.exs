@@ -92,6 +92,30 @@ defmodule PublicSituationMachineTurnZero.SteeringAccountTest do
     assert docs["furnishments"] =~ "exact optional resource"
   end
 
+  test "the owner read reports the signed inventory disposition without exposing resource names" do
+    identity = %{
+      "audience" => "appointed",
+      "holding" => "personal",
+      "door" => "ROOMING/01",
+      "turn" => 0
+    }
+
+    reading = %{"sensory" => %{"table" => %{}, "jacket" => %{"acquired" => []}}}
+
+    assert {:ok, signed} = SteeringAccount.snapshot(Endpoint, identity, reading, "primary")
+
+    assert {:ok, %{"identity" => ^identity, "unavailableSensoryResources" => unavailable}} =
+             SteeringAccount.restore(Endpoint, identity, signed, "primary")
+
+    assert %{total: 11, corresponding: corresponding, browser_entry: entry} =
+             status = SteeringAccount.sounding_resource_disposition()
+
+    assert corresponding == 11 - length(unavailable)
+    assert status.status == if(unavailable == [], do: :corresponding, else: :unavailable)
+    assert entry == if("assets/js/app.js" in unavailable, do: :unavailable, else: :corresponding)
+    assert Map.keys(status) |> Enum.sort() == [:browser_entry, :corresponding, :status, :total]
+  end
+
   test "contemporary offices bind the exact version, audience, and all three files" do
     identity = %{"audience" => "appointed", "holding" => "personal", "turn" => 0}
     schema = SteeringAccount.contemporary_schema()

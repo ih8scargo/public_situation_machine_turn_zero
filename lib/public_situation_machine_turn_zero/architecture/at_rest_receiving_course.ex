@@ -32,6 +32,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     TransverseRegarding
   }
 
+  alias PublicSituationMachineTurnZero.Grounding.SteeringAccount
+
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
@@ -91,6 +93,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         section: signed(gauge.section, chart),
         road_comparison: SeamContacts.finite_course(gauge.section, road["path"], chart),
         realized_arrival: nil
+      },
+      tf_aperture: %{
+        standing: :held,
+        square: nil,
+        first_missing:
+          "Bind this TF Seat occasion to one existing directed finite Square at the Horse Stanchion.",
+        hailing: :requires_separate_current_grant,
+        sounding: SteeringAccount.sounding_resource_disposition()
       },
       aperture_disposition: wall.disposition,
       receipt: wall.receipt,
