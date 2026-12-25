@@ -291,7 +291,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
       assert.equal(row.ninth.target, read.ninth.id)
       assert.ok(row.inverse < 1e-9)
     }
-    assert.ok((await clip("regard", 16)).refusal)
+    assert.match((await clip("regard", 16)).refusal, /Choose a filed CENTER or corner/)
     assert.ok((await clip("regard", 0, "wrong occurrence")).refusal)
     assert.equal((await clip("return", 0)).registration, signedStage.stage.registration)
     routeRows[side] = read.choices.map(row => ({
@@ -332,8 +332,9 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.equal(attachment.receipt, elected.receipt)
   assert.equal(attachment.grant, elected.source.reference)
   assert.equal(attachment.recipient.screen, elected.screen)
-  assert.equal(attachment.recipient.term, elected.term)
-  assert.equal(attachment.recipient.road, elected.road)
+  const local = electedStage.stage.interim_standing.four.interim_strings
+  assert.equal(attachment.recipient.term, local.term)
+  assert.equal(attachment.recipient.road, local.road)
   assert.equal(attachment.recipient.turn, elected.receiving_turn)
   assert.ok(attachment.seat.occasion < attachment.seat.confirmation)
   for (const field of ["material_point", "ordered_vertices", "seat_transform", "support"]) {
