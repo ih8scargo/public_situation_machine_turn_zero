@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-253
+
+[CR-253 Independent Receiving](inspectioning-er-mobs-cr253-receiving.md) · ZEROETH · AT REST YELLOW. Exact Human PRINT received. Entering changed executable `2ba6b1af` / seal `3a531cdd` recovered for independent connected replay. CR-210 continues under applicable Invariants and specific holds, per the Human-approved continuity correction.
+
 ## Current RE-STANDING · CR-252
 
 [Successor Receiving Return](inspectioning-er-mobs-cr252-successor-receiving.md) · The Constitutioning Human appoints Independent Inspectioning-er MOBS FROM HERE. Outgoing RE-TREADING recovered. Gobbs’s changed seal is `2ba6b1af` / `3a531cdd`. Tail B’s B04 replay carries in its scope. Full independent changed replay and forthcoming Human commissioning await. All holds carry. AT REST YELLOW.
