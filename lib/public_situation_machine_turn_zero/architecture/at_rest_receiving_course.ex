@@ -119,7 +119,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         ordered_center_residual: residual,
         ordered_center_matches: residual < 1.0e-9,
         interim_strings: strings,
-        filed_reference: Map.take(course.file_framing, [:toward, :phase]),
+        filed_reference: Map.take(course[:file_framing] || %{}, [:toward, :phase]),
         five: %{phase: "prepared local comparison", ordinary_change: nil, receipt: nil}
       }
     else
