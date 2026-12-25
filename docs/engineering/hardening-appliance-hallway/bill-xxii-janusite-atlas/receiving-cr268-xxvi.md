@@ -1,0 +1,5 @@
+# CR-268 · Bill Green XXVI · Receiving Return
+
+**ONE Flag OVER ACROSS · A-first · AT REST YELLOW.** [Human delivery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1a89aaa7d1ddbf1a559ffbf2f55db17b46dad1fd/docs/correspondencing/conjoint-cr268-traversaling-furnishing-aperture-horse-stanchion-signed-sounding-refusal-hailing-all-six-2026-12-25.md) · [ZEROETH #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8076996481). Entering on CR-267 Gobbs seal 636fc4de9bb5ff9766adb4df960ceff0f7d71445 and executable c6c61d9c390b4be6e08d8c23f2c5c6d4c8e71cc0. Governing AGENTS blob 0da81fce5a9ea30c3f80327ba69382cf193ab1ad. PSM Cloud worktree recovered. Committed Invariants preflight passed with 140 dependencies.
+
+Trace own Seat/locative → appointed finite Horse Stanchion Square → independently authorized Hailing → current signed consumer disposition. Carry the separately held same-B58 material and independent Evaluationing. Preserve Gobbs's integrated custody.

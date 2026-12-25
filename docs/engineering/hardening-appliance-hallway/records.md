@@ -1523,3 +1523,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-267 · Receiving Return](gobbs-groundward-standing/cr267-b58-center-twist/receiving.md) · Exact Human PRINT and scoped preflight.
 
 [Gobbs CR-267 · First Worked Return](gobbs-groundward-standing/cr267-b58-center-twist/interim.md) · Same-B58 prepared CENTER half-turn and finite signed inverse. Material and connected replay held.
+
+### Bill Green XXVI · CR-268 Horse Stanchion Square and Hailing
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr268-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr268-source/entry.json).
