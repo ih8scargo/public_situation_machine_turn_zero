@@ -1,0 +1,87 @@
+{
+  "candidate": "9726a976ab8f7915feca862f2a388a629bce6859",
+  "appointment": "0256769cae16d2c3d0593e9f8c13a764a6056c96",
+  "baseline": "75bd4bf9da178d0ef414bcac54c532141e1b48f8",
+  "nativeRoute": "/workshop/diorama-at-rest?regard=dimension",
+  "ordinaryPrivateAppearsSeparate": true,
+  "browser": [
+    {
+      "input": "keyboard",
+      "views": 5,
+      "sourceGroups": 4,
+      "affineInverse": 0,
+      "previousRestored": true,
+      "conditioningReturned": true,
+      "storybookingRefused": true,
+      "sourceUnchanged": true
+    },
+    {
+      "input": "touch",
+      "views": 5,
+      "sourceGroups": 4,
+      "affineInverse": 0,
+      "previousRestored": true,
+      "conditioningReturned": true,
+      "storybookingRefused": true,
+      "sourceUnchanged": true
+    }
+  ],
+  "pointer": true,
+  "snapshot": {
+    "build": "9726a976ab8f7915feca862f2a388a629bce6859",
+    "section": true,
+    "chartReturn": true,
+    "conditionReturn": true
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "exunit": 15,
+  "javascript": 3,
+  "inheritedEngineeringDiorama": "passed",
+  "ordinaryWorkshopApertureAdverse": {
+    "result": "failed",
+    "expected": "cb:glass/face/0",
+    "observed": "cb:monitor/face/0"
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "15 focused ExUnit, 3 Diorama JS, exact native workshop dimensional browser in keyboard/touch and pointer, and independently served source snapshot. Engineering-quarry and seven Atlas families passed. Ordinary Workshop aperture retained a Glass-vs-Monitor adverse."
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Private AT REST retains its existing route restrictions. The dimensional comparison runs on the existing Workshop route. The full private B58 replay was not rerun."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent CR-243 candidate inspection remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Owner preview port unavailable. Browser proof uses the native local Workshop route and an independent HTTP read of the portable view."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Byte-identical public source, exact prior view Return, refused Storybooking write, and no synthesis of a mounted, acquired, or authorized physical state."
+    }
+  }
+}

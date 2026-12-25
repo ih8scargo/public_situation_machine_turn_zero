@@ -1369,3 +1369,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 [Receiving](gobbs-groundward-standing/cr242/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr242-incoming-selection/entry.json) · [Held Return](gobbs-groundward-standing/cr242/interim.md) · [Exact candidate and witnesses](gobbs-groundward-standing/cr242/qualification.json) · [Hallway seal](returns/gobbs-cr242-incoming-selection.json).
 
 One source-bound incoming Harbor election is available after signed local FOUR. The live grant governs the receiving FIVE and both COB accounts. Material authoring, wider CLIPPERING address coverage and the fitted operation remain under their separate conditions. AT REST YELLOW.
+
+## CR-243 · Gobbs dimensional Diorama
+
+[Receiving](gobbs-groundward-standing/cr243/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr243-dimensional-diorama/entry.json) · [Held Return](gobbs-groundward-standing/cr243/interim.md) · [Exact verification](gobbs-groundward-standing/cr243/qualification.json) · [Hallway seal](returns/gobbs-cr243-dimensional-diorama.json).
+
+The native Workshop dimensional view furnishes annular Table and pivot sectioning, signed source datums, independent Wall and Footing trial views, and a reversible prepared Conditioning comparison. Native light/Bell actuation, general CLIPPERING and physical joints remain held. AT REST YELLOW.
