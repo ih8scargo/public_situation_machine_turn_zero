@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-257 entering work
+
+[CR-257 entering source and B04 Return](inspectioning-er-mobs-cr257-entering-worked-return.md) · AT REST YELLOW. Fresh native Storybooking/Motor trace and signed 24–28 reversal on `65b34e5b` / `6acc8e9a`. The earlier `0fa9da7a` / `ec2b061b` B04 rerun independently completed both owner starts ZERO→ONE→TWO, exact Return/reload and adverse controls. Next Clothespin executable seal still due at filing. Material holds carry.
+
 ## Incoming Human Appointmenting · CR-257
 
 [CR-257 Independent Receiving](inspectioning-er-mobs-cr257-receiving.md) · ZEROETH · AT REST YELLOW. Actual Human hand-delivery at `7ef3b964`. Re-standing from independently worked `65b34e5b` / `6acc8e9a`; earlier entering B TWO retains its own open readback. Storybooking/Motor source relevance and the next exact sealed Clothespin and integrated candidate are under independent qualification. Material and consequence holds carry.
