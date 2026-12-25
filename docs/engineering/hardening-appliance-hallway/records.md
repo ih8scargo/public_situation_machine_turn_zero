@@ -2349,3 +2349,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-236 Worked Return](bill-xxii-janusite-atlas/cr236-worked-xxvi.md) · Whole-machine owner-local Readying-Menting, exact signed geometry and test-relevance source ledger.
 
 [XXVI CR-237 Receiving Return](bill-xxii-janusite-atlas/cr237-receiving-xxvi.md) · Owner-local Stanchion and Aperture, XT to YT signed line, common-axis TWIST and FOLD source ledger.
+
+[XXVI CR-237 Worked Return](bill-xxii-janusite-atlas/cr237-worked-xxvi.md) · Owner-local Stanchion and Aperture, XT to YT signed line, common-axis TWIST and FOLD source ledger.
