@@ -1,0 +1,562 @@
+DOCUMENTARY PRETEND SOURCE ONLY · CR-255 · December 25, 2026 · XXXVII
+Conjoint Human Discussioning study immediately preceding the Human appointment of the AT-REST Diorama. This is a literal illustrative HTML fragment, not PSM executable source, an installed geometry, an actual material receipt, a tested native mount, or a standalone site. Its schematic positions/controls are NOT material coordinates or appointed individual point fractions. Four actual Toe Stitchings and acquired HALF attachments are not yet depicted or qualified. Retain all HOLDS; Gobbs sole integrated writer. Do not load into the native application without independently recovering all source bindings.
+--- BEGIN PRETEND FRAGMENT ---
+<div id="both-tuple-ships-conjoint-crossing">
+  <style>
+    #both-tuple-ships-conjoint-crossing{display:grid;gap:calc(var(--font-size-base)*.75)}
+    #both-tuple-ships-conjoint-crossing .controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+    #both-tuple-ships-conjoint-crossing .field{display:grid;gap:4px;flex:1;min-width:145px}
+    #both-tuple-ships-conjoint-crossing .drawing{display:block;width:100%;height:420px}
+    #both-tuple-ships-conjoint-crossing .key{display:flex;flex-wrap:wrap;gap:12px}
+    #both-tuple-ships-conjoint-crossing .swatch{display:inline-block;width:16px;height:3px;vertical-align:middle;margin-right:5px}
+  </style>
+  <h2>BOTH Tuple Ships · own Seat / Stanchion / FIVE</h2>
+  <div class="controls">
+    <div class="field">
+      <label for="owner-a-point" class="form-label">A · particular Purchasing Point · <output id="owner-a-value">+0.35</output></label>
+      <input class="form-range" type="range" id="owner-a-point" min="-1" max="1" step="0.05" value="0.35">
+    </div>
+    <div class="field">
+      <label for="owner-b-point" class="form-label">B · particular Purchasing Point · <output id="owner-b-value">−0.35</output></label>
+      <input class="form-range" type="range" id="owner-b-point" min="-1" max="1" step="0.05" value="-0.35">
+    </div>
+  </div>
+  <div class="controls" role="group" aria-label="Directed owner comparison">
+    <button type="button" class="btn" data-owner-direction="ab" aria-pressed="true">A TOWARD B · OVER ACROSS</button>
+    <button type="button" class="btn" data-owner-direction="ba" aria-pressed="false">B TOWARD A · reciprocal</button>
+  </div>
+  <svg id="both-owner-five" style="display:block;width:100%;height:570px" role="img" aria-label="Two independently constituted Tuple Ships with separate Seats and Stanchions, separate finite FIVE faces and their own B58 receipt labels. Their two particular points can vary independently. A fixed schematic cube affords a reciprocal point-to-point comparison through or off its Center, with finite cut and miss reported. Dashed local Seat to Center references are not native material attachments.">
+    <defs><marker id="owner-pair-arrow" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--viz-series-4)"/></marker></defs>
+    <g data-owner-drawing></g>
+  </svg>
+  <p class="text-small" data-owner-status aria-live="polite"></p>
+  <div class="controls">
+    <div class="field">
+      <label for="fs-cube-corner" class="form-label">Regard through a Cornering</label>
+      <select id="fs-cube-corner" class="form-select">
+        <optgroup label="ONE · real-real HERE">
+          <option value="0">01 · lower-left</option><option value="1">02 · upper-left</option><option value="2">03 · upper-right</option><option value="3">04 · lower-right</option>
+        </optgroup>
+        <optgroup label="TWO · HERE OVER ACROSS">
+          <option value="4">05 · lower-left</option><option value="5">06 · upper-left</option><option value="6">07 · upper-right</option><option value="7">08 · lower-right</option>
+        </optgroup>
+        <optgroup label="THREE · approaching THERE">
+          <option value="8">09 · lower-left</option><option value="9">10 · upper-left</option><option value="10">11 · upper-right</option><option value="11">12 · lower-right</option>
+        </optgroup>
+        <optgroup label="FOUR · COB Placementing">
+          <option value="12" selected>13 · lower-left</option><option value="13">14 · upper-left</option><option value="14">15 · upper-right</option><option value="15">16 · lower-right</option>
+        </optgroup>
+      </select>
+    </div>
+    <div class="field">
+      <label for="fs-cube-fold" class="form-label">PRETEND Fold FROM WITHIN · <output id="fs-cube-angle">105°</output></label>
+      <input id="fs-cube-fold" class="form-range" type="range" min="0" max="180" step="5" value="105">
+    </div>
+  </div>
+  <div class="controls" role="group" aria-label="Reciprocal Regarding of the selected line">
+    <button type="button" class="btn" data-direction="forward" aria-pressed="true">FROM HERE TOWARD CENTER</button>
+    <button type="button" class="btn" data-direction="return" aria-pressed="false">FROM OVER ACROSS · Return</button>
+  </div>
+  <div class="field">
+    <label for="xt-rise" class="form-label">Raise the blue diagonal · UP <output id="xt-rise-value">2.0</output></label>
+    <input class="form-range" type="range" id="xt-rise" min="0" max="2" step="0.1" value="2">
+  </div>
+  <svg class="drawing" role="img" aria-label="A symmetric pretend suspended arrangement of four ordered four-by-four Squares with sixteen labeled corners. One two-by-two-by-two cube lies in their middle. The selected Cornering traverses the cube through its center with two equal chord halves. The single material source P folds under in the Fourth Square independently of the view.">
+    <defs>
+      <marker id="fs-cube-here" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--viz-series-1)"/></marker>
+      <marker id="fs-cube-over" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--viz-series-2)"/></marker>
+    </defs>
+    <g data-drawing></g>
+  </svg>
+  <div class="key text-small">
+    <span><span class="swatch" style="background:var(--viz-series-1)"></span>HALF HERE toward CENTER</span>
+    <span><span class="swatch" style="background:var(--viz-series-2)"></span>HALF OVER ACROSS from CENTER</span>
+    <span><span class="swatch" style="background:var(--viz-series-3)"></span>One folded material source P</span>
+  </div>
+  <p class="text-small" data-status aria-live="polite"></p>
+  <h2>FIVE · Observationing Purchasing Surfacing</h2>
+  <div class="field">
+    <label for="five-fraction" class="form-label">Particular Purchasing Point · <output id="five-value">+0.50</output> · PRETEND</label>
+    <input class="form-range" type="range" id="five-fraction" min="-1" max="1" step="0.05" value="0.50">
+  </div>
+  <svg id="five-purchasing-detail" style="display:block;width:100%;height:575px" role="img" aria-label="Owner-local illustrative FIVE surface with four ordered corners and fixed center. A signed point is selected along a pointer-derived axis. A separate line from grounded HERE to the selected point intersects the schematic two cube at finite near and further faces, and the reciprocal direction returns exactly. Center return along the face and the actual unbound U13 Return Line are distinct.">
+    <defs>
+      <marker id="five-forward" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--blue)"/></marker>
+      <marker id="five-return" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--viz-series-4)"/></marker>
+      <marker id="five-point-arrow" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--viz-series-3)"/></marker>
+    </defs>
+    <g data-five-drawing></g>
+  </svg>
+  <p class="text-small" data-five-status aria-live="polite"></p>
+  <div class="controls" role="group" aria-label="Valve Collar and Seat-back / Cup reciprocal phases">
+    <button class="btn" type="button" data-u-phase="before" aria-pressed="true">Before RE-STEP · Valve Collar</button>
+    <button class="btn" type="button" data-u-phase="after" aria-pressed="false">PRETEND after RE-STEP · Seat-back / Cup</button>
+  </div>
+  <svg id="middle-u-detail" style="display:block;width:100%;height:815px" role="img" aria-label="Middle U curved carrier through Table THREE and the straight within-U reference through FOUR in a distinct transverse plane. A face-on 180-degree comparison shows 135 degrees to the Return Line and a remaining 45 degree pretend opening. Separate schematic Valve Collar and Seat-back and Sounding Cup are compared before and after a pretend step, no physical joining or movement.">
+    <defs>
+      <marker id="u-return-arrow" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--viz-series-4)"/></marker>
+      <marker id="u-sequence-arrow" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--muted-foreground)"/></marker>
+    </defs>
+    <g data-u-drawing></g>
+  </svg>
+  <p class="text-small" data-u-status aria-live="polite"></p>
+  <svg id="xt-detail" style="display:block;width:100%;height:640px" role="img" aria-label="Enlargement of the selected Square, with four ordered XT YT perimeter legs, a separate transverse 135-degree Return and remaining 45-degree opening, and an ascending comparison diagonal lifted by two over its four-by-four plan. A stationary two cube is centered at the midpoint of the six-extent chord.">
+    <defs>
+      <marker id="xt-circuit-arrow" markerWidth="5.5" markerHeight="5.5" refX="5" refY="2.75" orient="auto"><path d="M0 0 L5.5 2.75 L0 5.5 Z" fill="var(--foreground)"/></marker>
+      <marker id="xt-blue-arrow" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="var(--blue)"/></marker>
+    </defs>
+    <g data-detail></g>
+  </svg>
+  <p class="text-small text-muted" data-detail-status></p>
+  <script>
+    (() => {
+      const root=document.getElementById('both-tuple-ships-conjoint-crossing'),svg=root.querySelector('svg'),g=root.querySelector('[data-drawing]'),select=root.querySelector('#fs-cube-corner'),fold=root.querySelector('#fs-cube-fold'),angleOut=root.querySelector('#fs-cube-angle'),status=root.querySelector('[data-status]'),buttons=root.querySelectorAll('[data-direction]');
+      const ns='http://www.w3.org/2000/svg',fg='var(--foreground)',muted='var(--muted-foreground)',border='var(--border)',bg='var(--background)',here='var(--viz-series-1)',over='var(--viz-series-2)',mat='var(--viz-series-3)';
+      const full=['ONE · real-real HERE','TWO · HERE OVER ACROSS','THREE · approaching THERE','FOUR · COB Placementing'];
+      const short=['ONE · HERE','TWO · projected HERE','THREE · THERE','FOUR · COB'];
+      const centers=[[-4.3,-4,.35],[4.3,-4,.35],[4.3,4,-.35],[-4.3,4,-.35]];
+      const local=[[-2,2],[-2,-2],[2,-2],[2,2]];
+      const corners=centers.map(c=>local.map(([x,y])=>[c[0]+x,c[1]+y,c[2]]));
+      let reverse=false;
+      function add(tag,attrs,t){const e=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,String(v));if(t!==undefined)e.textContent=t;g.appendChild(e);return e}
+      function line(a,b,attrs={}){return add('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],...attrs})}
+      function dot(p,r,attrs={}){return add('circle',{cx:p[0],cy:p[1],r,...attrs})}
+      function label(x,y,t,attrs={}){return add('text',{x,y,fill:fg,'font-size':12,'text-anchor':'middle',...attrs},t)}
+      function lerp(a,b,t){return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]}
+      function num(n){return String(n+1).padStart(2,'0')}
+      function draw(){
+        const w=Math.max(300,svg.clientWidth||340),s=Math.min(43,(w-56)/14.9),h=Math.ceil(10.0*s+109),ox=w/2,oy=h/2-3;
+        svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.style.height=h+'px';g.replaceChildren();
+        const p=([x,y,z])=>[ox+s*(x+.18*y),oy+s*(.65*y+.07*x-.90*z)];
+        const seg=(a,b,attrs)=>line(p(a),p(b),attrs);
+        const face=(pts,attrs)=>add('polygon',{points:pts.map(a=>p(a).join(',')).join(' '),...attrs});
+        const C=[0,0,0], selected=Number(select.value),sq=Math.floor(selected/4),k=selected%4,osq=(sq+2)%4,ok=(k+2)%4,opposite=osq*4+ok;
+        const R=corners[sq][k],O=corners[osq][ok],scale=Math.max(...R.map(Math.abs)),A=R.map(v=>v/scale),B=A.map(v=>-v),half=Math.hypot(...A);
+        // All four equal 4-by-4 local Square circuits remain visible in the exploded arrangement.
+        for(let i=0;i<4;i++){
+          const a=corners[i],c=centers[i],pc=p(c);
+          face(a,{fill:'var(--muted)','fill-opacity':.34,stroke:fg,'stroke-width':i===sq||i===osq?1.5:1.1});
+          seg(a[0],a[2],{stroke:border,'stroke-width':1});
+          seg(a[1],a[3],{stroke:border,'stroke-width':1});
+          // Retained local centers are distinct from the central Crossing center.
+          dot(pc,3,{fill:bg,stroke:muted,'stroke-width':1.2});
+          const top=Math.min(...a.map(t=>p(t)[1]));
+          label(pc[0],top-22,w>=500?full[i]:short[i],{'font-weight':500,'font-size':w>=500?12:11});
+        }
+        seg(corners[sq][0],corners[sq][2],{stroke:"var(--blue)","stroke-width":2.1,"stroke-dasharray":"3 3"});
+        // One folded material source in FOUR, separate from whichever corner is chosen.
+        const F=centers[3],angle=Number(fold.value)*Math.PI/180,L=1.65;
+        function source(t){if(angle===0)return[F[0]+L*t,F[1],F[2]];return[F[0]+L*Math.sin(angle*t)/angle,F[1],F[2]-L*(1-Math.cos(angle*t))/angle]}
+        const P=source(.86),ps=p(P);
+        const supportA=[F[0]-1.55,F[1],F[2]],supportB=[F[0]-.08,F[1],F[2]];
+        seg(supportA,supportB,{stroke:fg,'stroke-width':3,'stroke-linecap':'round'});
+        const sp=p([F[0]-.82,F[1],F[2]]),cw=Math.max(23,s*.72),ch=Math.max(18,s*.45);
+        add('rect',{x:sp[0]-cw/2,y:sp[1]-ch-2,width:cw,height:ch,rx:2,fill:'var(--card)',stroke:fg,'stroke-width':1.2});
+        label(sp[0],sp[1]-ch/2+1,'COB',{'font-size':11,'font-weight':500});
+        const sourcePoints=Array.from({length:65},(_,i)=>source(i/64));
+        add('polyline',{points:sourcePoints.map(v=>p(v).join(',')).join(' '),fill:'none',stroke:mat,'stroke-width':4.5,'stroke-linecap':'round','stroke-linejoin':'round'});
+        dot(ps,4,{fill:mat,stroke:bg,'stroke-width':1.1});
+        label(ps[0]+8,ps[1]+14,'P',{'text-anchor':'start','font-weight':500});
+        // The central 2×2×2 volume is invariant. Its 12 cube edges and central section remain distinct.
+        const axis=Math.abs(A[0])>=Math.abs(A[1])?0:1;
+        const chart=(u,v,z)=>axis===0?[u,v,z]:[v,u,z];
+        const sign=A[axis]<0?-1:1;
+        const halves=sign<0?[[-1,0,here],[0,1,over]]:[[-1,0,over],[0,1,here]];
+        for(const [a,b,col] of halves){
+          face([chart(a,-1,1),chart(b,-1,1),chart(b,1,1),chart(a,1,1)],{fill:col,'fill-opacity':.18,stroke:border,'stroke-width':.7});
+          face([chart(a,-1,-1),chart(b,-1,-1),chart(b,-1,1),chart(a,-1,1)],{fill:col,'fill-opacity':.10,stroke:border,'stroke-width':.7});
+        }
+        face([chart(0,-1,-1),chart(0,1,-1),chart(0,1,1),chart(0,-1,1)],{fill:bg,'fill-opacity':.15,stroke:muted,'stroke-width':1,'stroke-dasharray':'3 3'});
+        for(let j=0;j<3;j++)for(const a of [-1,1])for(const b of [-1,1]){
+          const v=[0,0,0],u=[0,0,0],o=[0,1,2].filter(n=>n!==j);
+          v[j]=-1;u[j]=1;v[o[0]]=u[o[0]]=a;v[o[1]]=u[o[1]]=b;
+          seg(v,u,{stroke:fg,'stroke-width':1.3,'stroke-opacity':.8});
+        }
+        // Only the selected geometrical Cornering and its symmetric opposite are highlighted.
+        // This line is not asserted to contain the separate material source P.
+        const ca=here,cb=over;
+        seg(R,A,{stroke:ca,'stroke-width':1.8,'stroke-dasharray':'5 4'});
+        seg(B,O,{stroke:cb,'stroke-width':1.8,'stroke-dasharray':'5 4'});
+        function halfLine(a,b,col,marker){
+          const x=p(a),y=p(b);
+          line(x,y,{stroke:col,'stroke-width':3.7,'stroke-linecap':'round'});
+          const start=reverse?y:x,end=reverse?x:y;
+          line(lerp(start,end,.1),lerp(start,end,.78),{stroke:col,'stroke-width':1.8,'marker-end':'url(#'+marker+')'});
+        }
+        halfLine(A,C,ca,'fs-cube-here');
+        halfLine(C,B,cb,'fs-cube-over');
+        dot(p(A),3.5,{fill:ca,stroke:bg,'stroke-width':1});
+        dot(p(B),3.5,{fill:cb,stroke:bg,'stroke-width':1});
+        dot(p(C),4.5,{fill:bg,stroke:fg,'stroke-width':1.6});
+        const cc=p(C);
+        label(cc[0],cc[1]-1.55*s-10,'2 × 2 × 2',{'font-weight':500});
+        label(cc[0],cc[1]+1.55*s+15,'Crossing CENTER',{'font-weight':500,'font-size':11});
+        // Label every ordered corner once; nonselected corner identities never disappear.
+        const offsets=[[-8,12],[-8,-7],[8,-7],[8,12]];
+        for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+          const pt=p(corners[i][j]),n=i*4+j,chosen=n===selected,dest=n===opposite;
+          const color=chosen?ca:dest?cb:bg;
+          dot(pt,chosen||dest?4.6:3,{fill:color,stroke:fg,'stroke-width':.9});
+          const [dx,dy]=offsets[j];
+          label(pt[0]+dx,pt[1]+dy,num(n),{'text-anchor':dx<0?'end':'start','font-size':11,'font-weight':chosen||dest?500:400});
+        }
+        label(w/2,h-27,'THROUGHBY NINTH',{'font-weight':500});
+        label(w/2,h-11,'16 Cornerings · one retained folded source',{'font-size':11,fill:muted});
+        angleOut.textContent=fold.value+'°';
+        status.textContent=(reverse?num(opposite)+' → CENTER → '+num(selected):num(selected)+' → CENTER → '+num(opposite))+' · '+half.toFixed(3)+' + '+half.toFixed(3)+' modeled EX-TENTS inside the cube · same material source P.';
+      }
+      const detail=root.querySelector('[data-detail]'),detailSVG=root.querySelector('#xt-detail'),rise=root.querySelector('#xt-rise'),riseOutput=root.querySelector('#xt-rise-value'),detailStatus=root.querySelector('[data-detail-status]');
+      function detailDraw(){
+        const w=Math.max(300,detailSVG.clientWidth||340),h=Number(rise.value),wide=w>=650;
+        const panelW=wide?w/2:w, panelH=320, totalH=wide?panelH:panelH*2;
+        detailSVG.setAttribute('viewBox','0 0 '+w+' '+totalH);detailSVG.style.height=totalH+'px';detail.replaceChildren();
+        const col='var(--blue)',arcCol='var(--viz-series-4)',opening='var(--yellow)';
+        const E=(tag,attrs,t)=>{const e=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,String(v));if(t!==undefined)e.textContent=t;detail.appendChild(e);return e};
+        const ln=(a,b,attrs={})=>E('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],...attrs});
+        const tx=(x,y,t,attrs={})=>E('text',{x,y,'text-anchor':'middle','font-size':12,fill:fg,...attrs},t);
+        const pt=(a,r,attrs={})=>E('circle',{cx:a[0],cy:a[1],r,...attrs});
+        const polygon=(points,attrs)=>E('polygon',{points:points.map(a=>a.join(',')).join(' '),...attrs});
+        const ar=(a,b,color)=>ln(a,b,{stroke:color,'stroke-width':1.8,'marker-end':'url(#xt-circuit-arrow)'});
+        const selected=Number(select.value),base=Math.floor(selected/4)*4;
+        // Face-on plan: LL→UL→UR→LR→LL; no fifth perimeter leg.
+        const mid=panelW/2,cy=155,S=Math.min(46,(panelW-100)/4),map=(x,y)=>[mid+x*S,cy-y*S];
+        const q=[map(-2,-2),map(-2,2),map(2,2),map(2,-2)];
+        tx(mid,17,'Selected Square · ordered FOUR × FOUR',{'font-weight':500});
+        polygon(q,{fill:'var(--muted)','fill-opacity':.30,stroke:fg,'stroke-width':1.3});
+        for(let i=0;i<4;i++){const a=q[i],b=q[(i+1)%4];ar(lerp(a,b,.23),lerp(a,b,.76),fg)}
+        const xL=q[0][0],xR=q[2][0],yT=q[1][1],yB=q[0][1];
+        tx(xL-20,cy,'XT TOWARD XT',{'transform':'rotate(-90 '+(xL-20)+' '+cy+')','font-size':11,'font-weight':500});
+        tx(mid,yT-14,'XT TOWARD YT',{'font-size':11,'font-weight':500});
+        tx(xR+20,cy,'YT TOWARD YT',{'transform':'rotate(90 '+(xR+20)+' '+cy+')','font-size':11,'font-weight':500});
+        tx(mid,yB+19,'YT TOWARD XT',{'font-size':11,'font-weight':500});
+        const off=[[-6,12],[-6,-5],[6,-5],[6,12]];
+        for(let i=0;i<4;i++){pt(q[i],3,{fill:bg,stroke:fg,'stroke-width':1});tx(q[i][0]+off[i][0],q[i][1]+off[i][1],num(base+i),{'font-size':11,'text-anchor':i<2?'end':'start'})}
+        ln(q[0],q[2],{stroke:col,'stroke-width':2.5,'stroke-dasharray':'5 3','marker-end':'url(#xt-blue-arrow)'});
+        ln(q[3],q[1],{stroke:arcCol,'stroke-width':2});
+        ln(map(-2,0),map(2,0),{stroke:muted,'stroke-width':1,'stroke-dasharray':'3 3'});
+        const C=map(0,0),radius=S*.72,arc=(theta,r=radius)=>[C[0]+r*Math.cos(theta*Math.PI/180),C[1]-r*Math.sin(theta*Math.PI/180)],a0=arc(0),a135=arc(135),a180=arc(180);
+        E('path',{d:'M '+C.join(' ')+' L '+a135.join(' ')+' A '+radius+' '+radius+' 0 0 0 '+a180.join(' ')+' Z',fill:opening,'fill-opacity':.2,stroke:'none'});
+        E('path',{d:'M '+a0.join(' ')+' A '+radius+' '+radius+' 0 0 0 '+a135.join(' '),fill:'none',stroke:arcCol,'stroke-width':2.5});
+        E('path',{d:'M '+a135.join(' ')+' A '+radius+' '+radius+' 0 0 0 '+a180.join(' '),fill:'none',stroke:opening,'stroke-width':2.5});
+        const arcLabel=arc(86,radius+13),openLabel=arc(158,radius+17);
+        tx(arcLabel[0],arcLabel[1],'135°',{'font-weight':500,'font-size':11});
+        tx(openLabel[0],openLabel[1],'45°',{'font-weight':500,'font-size':11});
+        pt(C,4,{fill:bg,stroke:fg,'stroke-width':1.5});
+        tx(mid+10,cy+17,'CENTER',{'text-anchor':'start','font-size':11,'font-weight':500});
+        tx(mid+S*.95,cy-S*.66,'45° plan',{'font-size':11,'font-weight':500});
+        tx(mid,286,'XT TOWARD YT · PINNING FROM HERE',{'font-weight':500,'font-size':11});
+        tx(mid,303,'135° Return reference · remaining 45° opening',{'font-size':11,fill:muted});
+        // Local section / axonometric comparison: independently fixed 2 cube, centered z=1.
+        const px=wide?panelW:0,py=wide?0:panelH,pMid=px+panelW/2,pcy=py+173,ss=Math.min(43,(panelW-70)/5.7),p=([x,y,z])=>[pMid+ss*(x+.32*y),pcy+ss*(.18*x-.30*y-z)];
+        const face=(points,attrs)=>polygon(points.map(p),attrs);
+        const seg=(a,b,attrs)=>ln(p(a),p(b),attrs);
+        const LL=[-2,-2,0],UL=[-2,2,0],UR=[2,2,0],LR=[2,-2,0],end=[2,2,h],center=[0,0,1],m=[0,0,h/2];
+        tx(pMid,py+17,'Local raised diagonal · fixed Crossing',{'font-weight':500});
+        face([LL,UL,UR,LR],{fill:'var(--muted)','fill-opacity':.38,stroke:fg,'stroke-width':1.4});
+        seg(LL,UR,{stroke:muted,'stroke-width':1.2,'stroke-dasharray':'4 4'});
+        face([[-1,-1,2],[1,-1,2],[1,1,2],[-1,1,2]],{fill:here,'fill-opacity':.12,stroke:border,'stroke-width':1});
+        face([[-1,-1,0],[1,-1,0],[1,-1,2],[-1,-1,2]],{fill:here,'fill-opacity':.08,stroke:border,'stroke-width':1});
+        face([[1,-1,0],[1,1,0],[1,1,2],[1,-1,2]],{fill:over,'fill-opacity':.10,stroke:border,'stroke-width':1});
+        for(let j=0;j<3;j++)for(const a of [-1,1])for(const b of [-1,1]){
+          const u=[0,0,1],v=[0,0,1],o=[0,1,2].filter(n=>n!==j);
+          u[j]+=-1;v[j]+=1;u[o[0]]+=a;v[o[0]]+=a;u[o[1]]+=b;v[o[1]]+=b;
+          seg(u,v,{stroke:fg,'stroke-width':1.1,'stroke-opacity':.75});
+        }
+        seg(LL,end,{stroke:col,'stroke-width':3.1,'marker-end':'url(#xt-blue-arrow)'});
+        if(h>0){seg(UR,end,{stroke:fg,'stroke-width':1.8,'stroke-dasharray':'4 3'});const a=p(UR),b=p(end);tx(a[0]-9,(a[1]+b[1])/2,'UP '+h.toFixed(1),{'text-anchor':'end','font-weight':500,'font-size':11})}
+        pt(p(center),4,{fill:bg,stroke:fg,'stroke-width':1.5});
+        if(h!==2){pt(p(m),3.5,{fill:col,stroke:bg,'stroke-width':1});seg(m,center,{stroke:muted,'stroke-width':1.2,'stroke-dasharray':'3 3'})}
+        const pc=p(center),lifted=p(end);
+        tx(pc[0]-8,pc[1]-8,'C',{'font-weight':500,'text-anchor':'end'});
+        tx(pMid,py+49,'2 × 2 × 2',{'font-weight':500});
+        tx(lifted[0]-6,lifted[1]-10,h===2?'SIX end':h===0?'Plan endpoint':'Raised end',{'font-size':11,'font-weight':500,'text-anchor':'end'});
+        const chord=Math.hypot(4,4,h),elevation=Math.atan2(h,Math.hypot(4,4))*180/Math.PI;
+        tx(pMid,py+261,'Chord '+chord.toFixed(3)+' · Plan 45°',{'font-weight':500});
+        tx(pMid,py+278,'Elevation '+elevation.toFixed(2)+'° · UP '+h.toFixed(1),{'font-weight':500});
+        tx(pMid,py+298,h===2?'Through C: 3 + 3 = SIX (inside cube: 1.5 + 1.5)':'Plan midpoint is '+(1-h/2).toFixed(2)+' below fixed C',{'font-size':11,fill:muted});
+        riseOutput.textContent=h.toFixed(1);
+        detailStatus.textContent='YT TO XT stands UPON XT TO XT · independent SIX EX-TENT Return reference. Diagram: local conditional chord only.';
+      }
+      const ownerSvg=root.querySelector('#both-owner-five'),ownerG=root.querySelector('[data-owner-drawing]'),aSlider=root.querySelector('#owner-a-point'),bSlider=root.querySelector('#owner-b-point'),aValue=root.querySelector('#owner-a-value'),bValue=root.querySelector('#owner-b-value'),ownerStatus=root.querySelector('[data-owner-status]'),ownerButtons=root.querySelectorAll('[data-owner-direction]');
+      let ownerReverse=false;
+      function drawOwners(){
+        const w=Math.max(300,ownerSvg.clientWidth||340),mainH=w>=500?365:335,h=mainH+235,s=Math.min(45,(w-38)/11.4),ox=w/2,oy=w>=500?177:157;
+        ownerSvg.style.height=h+'px';ownerSvg.setAttribute('viewBox','0 0 '+w+' '+h);ownerG.replaceChildren();
+        const aCol='var(--viz-series-1)',bCol='var(--viz-series-2)',reg='var(--viz-series-4)';
+        const fa=Number(aSlider.value),fb=Number(bSlider.value);
+        // Separate owner-local pointer axes; their relative poses are deliberately schematic.
+        const owners=[
+          {name:'A',color:aCol,c:[-2.8,0,0],seat:[-4.7,0,-.23],ground:[-4.7,0,-1.82],axis:[0,.8,.6],fraction:fa},
+          {name:'B',color:bCol,c:[2.8,0,0],seat:[4.7,.15,-.15],ground:[4.7,.15,-1.82],axis:[0,-.6,.8],fraction:fb}
+        ];
+        for(const o of owners){
+          o.limit=2/Math.max(Math.abs(o.axis[1]),Math.abs(o.axis[2]));
+          o.point=o.c.map((v,i)=>v+o.fraction*o.limit*o.axis[i]);
+          o.returned=o.point.map((v,i)=>v-o.fraction*o.limit*o.axis[i]);
+        }
+        const A=owners[0],B=owners[1],X=[0,0,0];
+        const at=x=>A.point.map((v,i)=>v+(B.point[i]-v)*(x-A.point[0])/(B.point[0]-A.point[0]));
+        const L=at(-1),R=at(1),M=at(0);
+        const classify=v=>{const k=Math.max(Math.abs(v[1]),Math.abs(v[2]));return Math.abs(k-1)<1e-9?'boundary':k<1?'finite cut':'miss'};
+        const leftCut=classify(L),rightCut=classify(R),centered=Math.hypot(M[1],M[2])<1e-9;
+        const e=(tag,attrs,t)=>{const node=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))node.setAttribute(k,String(v));if(t!==undefined)node.textContent=t;ownerG.appendChild(node);return node};
+        const l=(a,b,attrs={})=>e('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],...attrs});
+        const d=(p,r,attrs={})=>e('circle',{cx:p[0],cy:p[1],r,...attrs});
+        const t=(x,y,str,attrs={})=>e('text',{x,y,'font-size':12,'text-anchor':'middle',fill:fg,...attrs},str);
+        const poly=(pts,attrs={})=>e('polygon',{points:pts.map(p=>p.join(',')).join(' '),...attrs});
+        const p=([x,y,z])=>[ox+s*(x+.26*y),oy+s*(.06*x-.34*y-z)];
+        const seg=(a,b,attrs)=>l(p(a),p(b),attrs),face=(pts,attrs)=>poly(pts.map(p),attrs);
+        t(w/2,17,'BOTH Tuple Ships · one schematic Crossing',{'font-weight':500});
+        t(w*.19,37,'Owner A · own HERE',{'font-size':11,'font-weight':500});
+        t(w*.81,37,'Owner B · own HERE',{'font-size':11,'font-weight':500});
+        // Two owner-local ordered finite faces, two distinct local support-reference chains.
+        for(const o of owners){
+          const x=o.c[0],c=p(o.c),seat=p(o.seat),gr=p(o.ground),f=o.name==='A'?1:-1;
+          face([[x,-2,-2],[x,2,-2],[x,2,2],[x,-2,2]],{fill:o.color,'fill-opacity':.10,stroke:o.color,'stroke-width':1.5});
+          const plus=o.c.map((v,i)=>v+o.limit*o.axis[i]),minus=o.c.map((v,i)=>v-o.limit*o.axis[i]);
+          seg(minus,plus,{stroke:o.color,'stroke-width':1.6,'stroke-dasharray':'4 3'});
+          // A Seat and Stanchion reference for each recipient, not a certified mount.
+          seg(o.ground,o.seat,{stroke:fg,'stroke-width':3.2,'stroke-linecap':'round'});
+          l([gr[0]-10,gr[1]+2],[gr[0]+10,gr[1]+2],{stroke:fg,'stroke-width':2.4});
+          l([seat[0]-8,seat[1]],[seat[0]+f*15,seat[1]],{stroke:fg,'stroke-width':3,'stroke-linecap':'round'});
+          l([seat[0]-f*8,seat[1]],[seat[0]-f*8,seat[1]-19],{stroke:fg,'stroke-width':2.6,'stroke-linecap':'round'});
+          d(seat,3.4,{fill:bg,stroke:fg,'stroke-width':1.3});
+          // Dashed trace recalls the separately authenticated ancestry, not physical support across this gap.
+          l(seat,c,{stroke:muted,'stroke-width':1.3,'stroke-dasharray':'3 4'});
+          t(seat[0]-f*3,seat[1]-26,o.name+' Seat',{'font-size':11,'font-weight':500});
+          t(gr[0]-f*2,gr[1]+17,'Stanchion',{'font-size':11});
+          t(c[0],Math.min(...[[x,-2,2],[x,2,2]].map(q=>p(q)[1]))-9,o.name+' FIVE',{'font-size':11,'font-weight':500});
+          d(c,4,{fill:bg,stroke:o.color,'stroke-width':1.8});
+        }
+        // Fixed central 2 × 2 × 2 comparison and central point.
+        face([[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],{fill:'var(--muted)','fill-opacity':.6,stroke:border,'stroke-width':1});
+        face([[-1,-1,-1],[1,-1,-1],[1,-1,1],[-1,-1,1]],{fill:'var(--muted)','fill-opacity':.3,stroke:border,'stroke-width':1});
+        face([[1,-1,-1],[1,1,-1],[1,1,1],[1,-1,1]],{fill:'var(--muted)','fill-opacity':.3,stroke:border,'stroke-width':1});
+        for(let j=0;j<3;j++)for(const a of [-1,1])for(const b of [-1,1]){
+          const u=[0,0,0],v=[0,0,0],o=[0,1,2].filter(n=>n!==j);u[j]=-1;v[j]=1;u[o[0]]=v[o[0]]=a;u[o[1]]=v[o[1]]=b;seg(u,v,{stroke:fg,'stroke-width':1.15,'stroke-opacity':.8});
+        }
+        // A geometrical point-to-point comparison only; changing direction never changes either source.
+        seg(A.c,B.c,{stroke:muted,'stroke-width':1.1,'stroke-dasharray':'3 3'});
+        const ap=p(A.point),bp=p(B.point),start=ownerReverse?bp:ap,end=ownerReverse?ap:bp;
+        l(ap,bp,{stroke:reg,'stroke-width':2.7});
+        l(lerp(start,end,.19),lerp(start,end,.45),{stroke:reg,'stroke-width':2,'marker-end':'url(#owner-pair-arrow)'});
+        l(lerp(start,end,.55),lerp(start,end,.81),{stroke:reg,'stroke-width':2,'marker-end':'url(#owner-pair-arrow)'});
+        for(const o of owners){
+          const q=p(o.point),c=p(o.c),dx=o.name==='A'?-9:9;
+          if(Math.abs(o.fraction)>1e-9)d(q,5,{fill:o.color,stroke:bg,'stroke-width':1.1});
+          t(q[0]+dx,q[1]-9,Math.abs(o.fraction)<1e-9?'C'+o.name+'=P'+o.name:'P'+o.name,{'font-size':11,'font-weight':500,'text-anchor':o.name==='A'?'end':'start'});
+          if(Math.abs(o.fraction)>1e-9)t(c[0],c[1]+14,'C'+o.name,{'font-size':11,'font-weight':500});
+        }
+        const pc=p(X);d(pc,4,{fill:bg,stroke:fg,'stroke-width':1.5});t(pc[0],pc[1]+16,'C×',{'font-size':11,'font-weight':500});
+        function cut(q,st,name){
+          const pt=p(q);
+          if(st==='finite cut')d(pt,3.7,{fill:reg,stroke:bg,'stroke-width':1});
+          else{l([pt[0]-4,pt[1]-4],[pt[0]+4,pt[1]+4],{stroke:reg,'stroke-width':1.7});l([pt[0]-4,pt[1]+4],[pt[0]+4,pt[1]-4],{stroke:reg,'stroke-width':1.7})}
+          t(pt[0],pt[1]-8,name,{'font-size':11,'font-weight':500});
+        }
+        cut(L,leftCut,'L');cut(R,rightCut,'R');
+        t(ox,oy-s*1.45-12,'2 × 2 × 2',{'font-size':11,'font-weight':500});
+        t(ox,mainH-54,'Dashed Seat → CENTER: retained reference only',{'font-size':11});
+        t(ox,mainH-37,'Both material Seat/Stanchion attachments HELD',{'font-size':11,fill:muted});
+        t(ox,mainH-19,'A-side '+leftCut+' · B-side '+rightCut,{'font-size':11,'font-weight':500});
+        // Two face-on readbacks: different owner-local points, four ordered corners + center each.
+        for(let j=0;j<2;j++){
+          const o=owners[j],mid=w*(j===0?.25:.75),cy=mainH+103,ss=Math.min(34,(w/2-42)/4),m=(y,z)=>[mid+ss*y,cy-ss*z];
+          const q=[m(-2,-2),m(2,-2),m(2,2),m(-2,2)],c=m(0,0),tip=m(o.point[1],o.point[2]);
+          t(mid,mainH+17,'Owner '+o.name+' · own B58',{'font-size':11,'font-weight':500});
+          poly(q,{fill:o.color,'fill-opacity':.08,stroke:o.color,'stroke-width':1.4});
+          l(q[0],q[2],{stroke:border,'stroke-width':.9});l(q[1],q[3],{stroke:border,'stroke-width':.9});
+          const lo=m(-o.limit*o.axis[1],-o.limit*o.axis[2]),hi=m(o.limit*o.axis[1],o.limit*o.axis[2]);
+          l(lo,hi,{stroke:o.color,'stroke-width':1.4,'stroke-dasharray':'3 3'});
+          if(Math.abs(o.fraction)>1e-9){
+            l(c,tip,{stroke:o.color,'stroke-width':2.8});l(lerp(tip,c,.12),lerp(tip,c,.8),{stroke:reg,'stroke-width':1.4,'marker-end':'url(#owner-pair-arrow)'});
+            d(tip,4.5,{fill:o.color,stroke:bg,'stroke-width':1});t(tip[0],tip[1]-9,'P'+o.name,{'font-size':11,'font-weight':500});
+          }
+          d(c,4,{fill:bg,stroke:o.color,'stroke-width':1.5});t(c[0]+7,c[1]+13,Math.abs(o.fraction)<1e-9?'C'+o.name+'=P'+o.name:'C'+o.name,{'font-size':11,'text-anchor':'start','font-weight':500});
+          for(let k=0;k<4;k++){d(q[k],2.8,{fill:bg,stroke:o.color,'stroke-width':.9});t(q[k][0]+(k===0||k===3?-8:8),q[k][1]+(k<2?12:-6),['a','b','c','d'][k],{'font-size':11})}
+          t(mid,mainH+192,'Local point → same CENTER',{'font-size':11,'font-weight':500});
+          t(mid,mainH+208,'Four corners + own CENTER',{'font-size':11,fill:muted});
+        }
+        t(ox,h-8,'Two owners · distinct receipts · both signed charts each',{'font-size':11,'font-weight':500});
+        aValue.textContent=(fa>0?'+':'')+fa.toFixed(2);bValue.textContent=(fb>0?'+':'')+fb.toFixed(2);
+        ownerStatus.textContent=(ownerReverse?'PB → PA':'PA → PB')+' · '+(centered?'through C×':'off-center of C×')+' · '+(ownerReverse?'Near B: '+rightCut+'; further A: '+leftCut:'Near A: '+leftCut+'; further B: '+rightCut)+' · reciprocal comparison only, no joined mount or LOCK.';
+      }
+      ownerButtons.forEach(b=>b.addEventListener('click',()=>{ownerReverse=b.dataset.ownerDirection==='ba';ownerButtons.forEach(k=>k.setAttribute('aria-pressed',String(k===b)));drawOwners()}));
+      aSlider.addEventListener('input',drawOwners);bSlider.addEventListener('input',drawOwners);drawOwners();if(typeof ResizeObserver!=='undefined')new ResizeObserver(drawOwners).observe(ownerSvg);
+
+      const fiveSvg=root.querySelector('#five-purchasing-detail'),fgp=root.querySelector('[data-five-drawing]'),fiveSlider=root.querySelector('#five-fraction'),fiveOutput=root.querySelector('#five-value'),fiveStatus=root.querySelector('[data-five-status]');
+      function drawFive(){
+        const w=Math.max(300,fiveSvg.clientWidth||340),wide=w>=650,sceneW=wide?w*.56:w,faceW=wide?w-sceneW:w,sceneH=325,faceH=275,h=wide?sceneH:sceneH+faceH;
+        fiveSvg.style.height=h+'px';fiveSvg.setAttribute('viewBox','0 0 '+w+' '+h);fgp.replaceChildren();
+        const selected=Number(fiveSlider.value),axis=[0,.8,.6],limit=2.5,G=[-4,0,0],C=[4,0,0],X=[0,0,0],P=C.map((v,i)=>v+selected*limit*axis[i]),ret=P.map((v,i)=>v-selected*limit*axis[i]);
+        const sourceColor='var(--blue)',returnColor='var(--viz-series-4)',pointerColor='var(--viz-series-3)';
+        const e=(tag,attrs,t)=>{const node=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))node.setAttribute(k,String(v));if(t!==undefined)node.textContent=t;fgp.appendChild(node);return node};
+        const l=(a,b,attrs={})=>e('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],...attrs});
+        const d=(p,r,attrs={})=>e('circle',{cx:p[0],cy:p[1],r,...attrs});
+        const t=(x,y,str,attrs={})=>e('text',{x,y,fill:fg,'font-size':12,'text-anchor':'middle',...attrs},str);
+        const poly=(pts,attrs={})=>e('polygon',{points:pts.map(p=>p.join(',')).join(' '),...attrs});
+        const size=Math.min(36,(sceneW-54)/9.52),ox=sceneW*.49,oy=143;
+        const p=([x,y,z])=>[ox+size*(x+.38*y),oy+size*(.06*x-.40*y-z)];
+        const face=(pts,attrs)=>poly(pts.map(p),attrs),seg=(a,b,attrs)=>l(p(a),p(b),attrs);
+        const onLine=x=>G.map((v,i)=>v+(P[i]-v)*(x+4)/8),N=onLine(-1),F=onLine(1);
+        const finite=q=>Math.max(Math.abs(q[1]),Math.abs(q[2]));
+        const classify=q=>Math.abs(finite(q)-1)<1e-9?'boundary':finite(q)<1?'finite cut':'miss';
+        const near=classify(N),far=classify(F),centered=Math.abs(selected)<1e-12;
+        // Same cube reference, local section/exploded comparison, not a native mount.
+        t(sceneW/2,18,'FIVE through the Crossing · local comparison',{'font-weight':500});
+        t(10,39,'Grounded HERE',{'font-size':11,'text-anchor':'start'});
+        t(sceneW-10,39,'FIVE · 4 × 4',{'font-size':11,'text-anchor':'end','font-weight':500});
+        const square=[[4,-2,-2],[4,2,-2],[4,2,2],[4,-2,2]];
+        face(square,{fill:'var(--muted)','fill-opacity':.3,stroke:fg,'stroke-width':1.5});
+        face([[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],{fill:here,'fill-opacity':.12,stroke:border,'stroke-width':1});
+        face([[-1,-1,-1],[1,-1,-1],[1,-1,1],[-1,-1,1]],{fill:here,'fill-opacity':.08,stroke:border,'stroke-width':1});
+        face([[1,-1,-1],[1,1,-1],[1,1,1],[1,-1,1]],{fill:over,'fill-opacity':.11,stroke:border,'stroke-width':1});
+        for(let j=0;j<3;j++)for(const a of [-1,1])for(const b of [-1,1]){
+          const u=[0,0,0],v=[0,0,0],o=[0,1,2].filter(n=>n!==j);
+          u[j]=-1;v[j]=1;u[o[0]]=v[o[0]]=a;u[o[1]]=v[o[1]]=b;
+          seg(u,v,{stroke:fg,'stroke-width':1.15,'stroke-opacity':.78});
+        }
+        seg(G,C,{stroke:muted,'stroke-width':1.2,'stroke-dasharray':'4 4'});
+        const lo=C.map((v,i)=>v-limit*axis[i]),hi=C.map((v,i)=>v+limit*axis[i]);
+        seg(lo,hi,{stroke:pointerColor,'stroke-width':1.6,'stroke-dasharray':'4 3'});
+        // Exact directed comparison and reciprocal along one line, independent of native actual Return mounting.
+        const gp=p(G),pp=p(P),cp=p(C),xc=p(X);
+        l(gp,pp,{stroke:sourceColor,'stroke-width':2.8});
+        l(lerp(gp,pp,.10),lerp(gp,pp,.38),{stroke:sourceColor,'stroke-width':2,'marker-end':'url(#five-forward)'});
+        l(lerp(pp,gp,.12),lerp(pp,gp,.40),{stroke:returnColor,'stroke-width':2,'marker-end':'url(#five-return)'});
+        d(gp,4.3,{fill:fg,stroke:bg,'stroke-width':1});d(xc,3.6,{fill:bg,stroke:fg,'stroke-width':1.4});
+        d(cp,4,{fill:bg,stroke:fg,'stroke-width':1.5});
+        if(!centered)d(pp,5,{fill:pointerColor,stroke:bg,'stroke-width':1.4});
+        t(gp[0],gp[1]+17,'G',{'font-weight':500});
+        t(xc[0]-4,xc[1]+17,'C×',{'font-size':11,'font-weight':500});
+        t(cp[0]-8,cp[1]+16,centered?'C₅=P':'C₅',{'font-size':11,'text-anchor':'end','font-weight':500});
+        if(!centered)t(pp[0]-7,pp[1]-7,'P',{'font-weight':500,'text-anchor':'end'});
+        function mark(q,st,name){
+          const pt=p(q);
+          if(st==='finite cut')d(pt,3.8,{fill:returnColor,stroke:bg,'stroke-width':1.1});
+          else{l([pt[0]-4,pt[1]-4],[pt[0]+4,pt[1]+4],{stroke:returnColor,'stroke-width':1.8});l([pt[0]-4,pt[1]+4],[pt[0]+4,pt[1]-4],{stroke:returnColor,'stroke-width':1.8})}
+          t(pt[0],pt[1]-9,name,{'font-size':11,'font-weight':500});
+        }
+        mark(N,near,'N');mark(F,far,'F');
+        t(ox,oy-size*1.42-12,'2 × 2 × 2 Crossing',{'font-size':11,'font-weight':500});
+        t(sceneW/2,274,'G → P · purchasing Bearing · P → G · reciprocal',{'font-size':11,'font-weight':500});
+        t(sceneW/2,291,'Dashed · retained CENTER reference G → C₅',{'font-size':11,fill:muted});
+        t(sceneW/2,308,'Near: '+near+' · Further cube face: '+far,{'font-size':11,'font-weight':500});
+        // Face-on finite purchasing surface, same illustrative square, clearer point ordering.
+        const bx=wide?sceneW:0,by=wide?0:sceneH,mid=bx+faceW/2,cy=by+130,ss=Math.min(40,(faceW-84)/4);
+        const m=(y,z)=>[mid+ss*y,cy-ss*z];
+        const corners=[m(-2,-2),m(2,-2),m(2,2),m(-2,2)];
+        t(mid,by+18,'FIVE · four corners WITH reliable CENTER',{'font-weight':500,'font-size':faceW<340?11:12});
+        poly(corners,{fill:'var(--muted)','fill-opacity':.30,stroke:fg,'stroke-width':1.5});
+        l(corners[0],corners[2],{stroke:border,'stroke-width':1});l(corners[1],corners[3],{stroke:border,'stroke-width':1});
+        l(m(-2,-1.5),m(2,1.5),{stroke:pointerColor,'stroke-width':2,'stroke-dasharray':'4 3'});
+        const c=m(0,0),q=m(P[1],P[2]);
+        if(!centered){l(c,q,{stroke:pointerColor,'stroke-width':3,'marker-end':'url(#five-point-arrow)'});l(lerp(q,c,.18),lerp(q,c,.82),{stroke:returnColor,'stroke-width':1.6,'marker-end':'url(#five-return)'})}
+        d(c,4.5,{fill:bg,stroke:fg,'stroke-width':1.7});
+        if(!centered)d(q,5,{fill:pointerColor,stroke:bg,'stroke-width':1.2});
+        t(c[0]+8,c[1]+15,centered?'C₅=P':'C₅',{'text-anchor':'start','font-size':11,'font-weight':500});
+        if(!centered)t(q[0],q[1]-10,'P',{'font-weight':500});
+        corners.forEach((a,i)=>{d(a,3.5,{fill:bg,stroke:fg,'stroke-width':1});t(a[0]+(i===0||i===3?-10:10),a[1]+(i<2?12:-6),['a','b','c','d'][i],{'font-weight':500})});
+        t(mid,by+230,'OUT (−)  ·  AT CENTER  ·  TOWARD HERE (+)',{'font-size':11,'font-weight':500});
+        t(mid,by+247,'Signed offset '+(selected*limit).toFixed(3)+' modeled EX-TENTS',{'font-size':11});
+        t(mid,by+264,'P returned along its axis → same C₅',{'font-size':11,fill:muted});
+        fiveOutput.textContent=(selected>0?'+':'')+selected.toFixed(2);
+        fiveStatus.textContent='Same illustrative B58 lineage · '+(centered?'P = C₅; comparison through C×.':'P varies through C₅; G→P need not cross C×.')+' Near '+near+'; further cube face '+far+'. Material FIVE attachment and U13 actual Return HELD.';
+      }
+      fiveSlider.addEventListener('input',drawFive);drawFive();if(typeof ResizeObserver!=='undefined')new ResizeObserver(drawFive).observe(fiveSvg);
+
+      const uSvg=root.querySelector('#middle-u-detail'),ug=root.querySelector('[data-u-drawing]'),uStatus=root.querySelector('[data-u-status]'),uButtons=root.querySelectorAll('[data-u-phase]');
+      let afterStep=false;
+      function drawU(){
+        const w=Math.max(300,uSvg.clientWidth||340),wide=w>=650,panelW=wide?w/2:w,topH=280,upperH=wide?topH:topH*2,h=upperH+255;
+        uSvg.style.height=h+'px';uSvg.setAttribute('viewBox','0 0 '+w+' '+h);ug.replaceChildren();
+        const midColor='var(--viz-series-3)',returnColor='var(--viz-series-4)',opening='var(--yellow)',retained='var(--muted-foreground)';
+        function e(tag,attrs,t){const el=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))el.setAttribute(k,String(v));if(t!==undefined)el.textContent=t;ug.appendChild(el);return el}
+        const l=(a,b,attrs={})=>e('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],...attrs});
+        const t=(x,y,str,attrs={})=>e('text',{x,y,fill:fg,'font-size':12,'text-anchor':'middle',...attrs},str);
+        const d=(p,r,attrs={})=>e('circle',{cx:p[0],cy:p[1],r,...attrs});
+        const poly=(points,attrs={})=>e('polygon',{points:points.map(p=>p.join(',')).join(' '),...attrs});
+        const path=(points,attrs={})=>e('polyline',{points:points.map(p=>p.join(',')).join(' '),fill:'none',...attrs});
+        // The curved carrier and the straight within-U line are on different planes.
+        const x0=panelW/2,y0=131,s=Math.min(48,(panelW-76)/5.1);
+        const p=([a,f,n])=>[x0+s*(a+.33*f),y0+s*(-.48*f-n)];
+        const O=[0,0,0],F=[0,1,0];
+        t(x0,17,'Middle U · curved Regarding',{'font-weight':500});
+        poly([[-1.75,-1.45,0],[1.75,-1.45,0],[1.75,1.55,0],[-1.75,1.55,0]].map(p),{fill:'var(--muted)','fill-opacity':.35,stroke:border,'stroke-width':1});
+        const outer=[[-1.65,1.35,0],[-1.65,-1.40,0],[1.65,-1.40,0],[1.65,1.35,0]];
+        path(outer.map(p),{stroke:retained,'stroke-width':2.6,'stroke-linejoin':'round'});
+        const inner=Array.from({length:65},(_,i)=>{const a=Math.PI+i*Math.PI/64;return [1.18*Math.cos(a),1.18*Math.sin(a),0]});
+        path(inner.map(p),{stroke:midColor,'stroke-width':4,'stroke-linecap':'round','stroke-linejoin':'round'});
+        l(p(O),p(F),{stroke:retained,'stroke-width':1.4,'stroke-dasharray':'4 3'});
+        // The straight within-U reference lives on across × transverse plane at FOUR.
+        poly([[-1.32,1,-.90],[1.32,1,-.90],[1.32,1,.90],[-1.32,1,.90]].map(p),{fill:'var(--muted)','fill-opacity':.20,stroke:border,'stroke-width':1.1,'stroke-dasharray':'3 3'});
+        const from=[.60,1,-.60],to=[-.60,1,.60];
+        l(p(from),p(to),{stroke:returnColor,'stroke-width':3.5,'marker-end':'url(#u-return-arrow)'});
+        d(p(O),3.6,{fill:bg,stroke:fg,'stroke-width':1.4});d(p(F),3.6,{fill:bg,stroke:fg,'stroke-width':1.4});
+        const o=p(O),f=p(F);
+        t(o[0]-8,o[1]+14,'THREE',{'font-size':11,'text-anchor':'end','font-weight':500});
+        t(f[0]+7,f[1]-7,'FOUR',{'font-size':11,'text-anchor':'start','font-weight':500});
+        t(x0,218,'Outer U · supporting reference',{'font-size':11,fill:retained});
+        t(x0,234,'Middle U · curved across / forward plane',{'font-size':11,'font-weight':500});
+        t(x0,250,'Within-U · straight across / transverse plane',{'font-size':11,'font-weight':500});
+        t(x0,266,'Different registered planes · mount HELD',{'font-size':11,fill:retained});
+        // Face-on transverse half-turn comparison, separate from the curved U plane.
+        const x=wide?panelW*1.5:w/2,y=(wide?0:topH)+143,offY=wide?0:topH,r=Math.min(80,(panelW-82)/2);
+        const polar=(a,rr=r)=>[x+rr*Math.cos(a*Math.PI/180),y-rr*Math.sin(a*Math.PI/180)];
+        const c=[x,y],a0=polar(0),a135=polar(135),a180=polar(180),a315=polar(315,r*.72);
+        t(x,offY+17,'Transverse 180° · two differentiated portions',{'font-weight':500});
+        e('path',{d:'M '+c.join(' ')+' L '+a135.join(' ')+' A '+r+' '+r+' 0 0 0 '+a180.join(' ')+' Z',fill:opening,'fill-opacity':.24,stroke:'none'});
+        e('path',{d:'M '+a0.join(' ')+' A '+r+' '+r+' 0 0 0 '+a135.join(' '),fill:'none',stroke:returnColor,'stroke-width':3});
+        e('path',{d:'M '+a135.join(' ')+' A '+r+' '+r+' 0 0 0 '+a180.join(' '),fill:'none',stroke:opening,'stroke-width':3});
+        l(a180,a0,{stroke:fg,'stroke-width':1.4});
+        l(a315,a135,{stroke:returnColor,'stroke-width':3,'marker-end':'url(#u-return-arrow)'});
+        const p135=polar(72,r+14),p45=polar(158,r*.62);
+        t(p135[0],p135[1],'135°',{'font-weight':500});
+        t(p45[0]-2,p45[1]-1,'45°',{'font-weight':500});
+        t(x-r,y+17,'−across',{'font-size':11});t(x+r,y+17,'+across',{'font-size':11});
+        d(c,4,{fill:bg,stroke:fg,'stroke-width':1.4});t(x+8,y+18,'FOUR',{'font-size':11,'text-anchor':'start','font-weight':500});
+        t(x,offY+208,'Real Return Line · straight reference',{'font-weight':500});
+        t(x,offY+225,'135° from +across · 45° from −across',{'font-size':11});
+        t(x,offY+242,'45° PRETEND opening · not a second line',{'font-size':11,fill:retained});
+        t(x,offY+258,'Actual finite Return / operative LOCK HELD',{'font-size':11,fill:retained});
+        // Two differentiated offices, not a drawn physical linkage.
+        const left=w*.23,right=w*.77,yB=upperH+111,k=Math.min(38,w*.10);
+        t(w/2,upperH+17,w<420?'Valve Collar → RE-STEP → Seat-back / Cup':'FROM Valve Collar → RE-STEP → Seat-back / Sounding Cup',{'font-weight':500,'font-size':w<420?11:12});
+        t(left,upperH+37,'Before · Valve Collar',{'font-weight':afterStep?400:500});
+        t(right,upperH+37,'After · Seat-back / Cup',{'font-weight':afterStep?500:400});
+        const colL=afterStep?retained:returnColor,colR=afterStep?returnColor:retained;
+        // A ring is a schematic collar section, not a fitted native shape.
+        e('circle',{cx:left,cy:yB,r:k,fill:'var(--muted)','fill-opacity':.3,stroke:colL,'stroke-width':afterStep?1.4:3});
+        e('circle',{cx:left,cy:yB,r:k*.57,fill:bg,stroke:colL,'stroke-width':1.3});
+        l([left+k*.72,yB+k*.72],[left-k*.72,yB-k*.72],{stroke:colL,'stroke-width':2.6,'marker-end':'url(#u-return-arrow)'});
+        // Seat-back as a distinct surface, with cup and ordered purchase indicators alongside it.
+        e('rect',{x:right-k*.80,y:yB-k*.95,width:k*1.6,height:k*1.9,fill:'var(--muted)','fill-opacity':.25,stroke:fg,'stroke-width':1.3,rx:2});
+        e('path',{d:'M '+(right-k*.58)+' '+(yB-k*.16)+' Q '+right+' '+(yB+k*.97)+' '+(right+k*.58)+' '+(yB-k*.16),fill:'none',stroke:colR,'stroke-width':afterStep?3:1.7});
+        for(const [dx,dy] of [[-.35,-.38],[.35,-.38],[.35,.30],[-.35,.30]])d([right+k*dx,yB+k*dy],2.6,{fill:bg,stroke:colR,'stroke-width':1.2});
+        l([right+k*.72,yB+k*.72],[right-k*.72,yB-k*.72],{stroke:colR,'stroke-width':2.6,'marker-end':'url(#u-return-arrow)'});
+        // Human temporal correspondence and the independently witnessed opposite transform retain separate directions.
+        l([left+k+5,yB-12],[right-k-5,yB-12],{stroke:retained,'stroke-width':1.3,'stroke-dasharray':'4 3','marker-end':'url(#u-sequence-arrow)'});
+        l([right-k-5,yB+12],[left+k+5,yB+12],{stroke:retained,'stroke-width':1.3,'marker-end':'url(#u-sequence-arrow)'});
+        t(w/2,yB-21,'RE-STEP',{'font-size':11});
+        t(w/2,yB+29,'Cup → Collar',{'font-size':11});
+        t(left,yB+k+21,'135° correspondence',{'font-size':11});
+        t(right,yB+k+21,w<420?'Four Cup purchases':'Seat-back + four Cup purchases',{'font-size':11});
+        t(w/2,upperH+188,w<480?'Cup → Collar registered · direct U / Collar mate adverse':'Cup → Collar signed correspondence exists; direct U / Collar mate adverse',{'font-size':w<480?11:12});
+        t(w/2,upperH+204,'Gap 3.860836 · directed tangent separation 151.688535°',{'font-size':11,fill:retained});
+        t(w/2,upperH+224,'Same Regarding reference · new material mount not inferred',{'font-size':11,'font-weight':500});
+        t(w/2,upperH+241,'RE-STEP / operative LOCK / actual Return remain HELD',{'font-size':11,fill:retained});
+        uStatus.textContent=afterStep?'PRETEND after RE-STEP: regard the same 135° / 45° reference at Seat-back and Sounding Cup. No actual movement.':'Before RE-STEP: regard the 135° / 45° reference at the Valve Collar. The direct middle-U / Collar mate remains adverse.';
+      }
+      uButtons.forEach(b=>b.addEventListener('click',()=>{afterStep=b.dataset.uPhase==='after';uButtons.forEach(k=>k.setAttribute('aria-pressed',String(k===b)));drawU()}));
+      drawU();
+      if(typeof ResizeObserver!=='undefined')new ResizeObserver(drawU).observe(uSvg);
+
+      rise.addEventListener('input',()=>{draw();detailDraw()});
+
+      buttons.forEach(b=>b.addEventListener('click',()=>{reverse=b.dataset.direction==='return';buttons.forEach(k=>k.setAttribute('aria-pressed',String(k===b)));draw()}));
+      select.addEventListener('change',()=>{draw();detailDraw()});fold.addEventListener('input',draw);draw();detailDraw();
+      if(typeof ResizeObserver!=='undefined')new ResizeObserver(draw).observe(svg);
+      if(typeof ResizeObserver!=='undefined')new ResizeObserver(detailDraw).observe(detailSVG);
+    })();
+  </script>
+</div>
