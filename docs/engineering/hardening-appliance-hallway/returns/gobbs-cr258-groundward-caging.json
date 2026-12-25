@@ -3,7 +3,7 @@
     "commit": "facdc65ef368ab430f0d2afb4c2a5fdd80a3e9c1",
     "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr258-groundward-caging.json"
   },
-  "candidate": "1df410ad824e0347c47b0b97794d37fc75154579",
+  "candidate": "546d04e1a879346ca9592029cbd37edf66672ee1",
   "standing": "held",
   "fitments": [
     {
@@ -18,7 +18,7 @@
       "result": "passed",
       "account": "The source census ExUnit, JavaScript suite, local Invariants gate and round preflight passed. The native tests enumerate every directed address, sign, interior inverse and boundary.",
       "evidence": {
-        "commit": "546d04e1a879346ca9592029cbd37edf66672ee1",
+        "commit": "68e9a9741cd8d38023855398b5cda8e6aab90eb4",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr258-groundward-caging/qualification.json"
       }
     },
@@ -26,7 +26,7 @@
       "kind": "ordinary-connected",
       "route": "/machine/at-rest",
       "profile": "cr258-groundward-caging",
-      "served": "1df410ad824e0347c47b0b97794d37fc75154579",
+      "served": "546d04e1a879346ca9592029cbd37edf66672ee1",
       "check": "test/browser/cr258_cage_regarding.mjs",
       "covers": [
         "AC-20"
@@ -35,7 +35,7 @@
       "result": "passed",
       "account": "Exact executable served by the isolated ordinary NINTH fixture. Both synthetic Holding starts exercised both charts, exact directed face, reciprocal and boundary, same-face Groundward source, exact rendered camera and NINTH Return, and foreign-source refusal. The private NINTH has no Clothespin mount.",
       "evidence": {
-        "commit": "546d04e1a879346ca9592029cbd37edf66672ee1",
+        "commit": "68e9a9741cd8d38023855398b5cda8e6aab90eb4",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr258-groundward-caging/qualification.json"
       }
     }
