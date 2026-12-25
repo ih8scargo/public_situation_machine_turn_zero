@@ -78,6 +78,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-252 Independent Receiving](inspectioning-er-mobs-cr252-receiving.md) · ZEROETH · AT REST YELLOW. Exact 0–I corrective executable and seal recovered. The changed ordinary scene, authorized FOUR/FIVE and finite Bar guard are in independent replay. The actual Crossing, particular aperture refusal and ordered HALF Line holds carry.
 
 
+## Independent Worked Return · CR-252 corrective replay
+
+[CR-252 Independent Worked Return](inspectioning-er-mobs-cr252-worked-return.md) · AT REST YELLOW. Both owner directions and signed charts passed the corrective 0–I scene and authorized FOUR/FIVE on exact `bdd5815e`, with red markers independently checked in the retained source view, exact Return and one B58. The finite Bar guard passed two focused native tests and bounded controls. Actual Toe/U13 placement, Crossing receiver/LOCK, particular Near/Far refusal and ordered HALF sources remain held. CR-210 before Invariants preflight.
+
+
 ## Independent Worked Return · CR-251 and 0–I supplement
 
 [CR-251 independent Worked Return and 0–I correction](inspectioning-er-mobs-cr251-worked-return.md) · AT REST YELLOW. Both authenticated chart starts passed selected EIGHTH LOCK, independent Bearing/orbit, signed reciprocal, touch and exact Return on `20c496dc`. Separate changed CR-250 B04 prepared→elected→acquired Framing passed both owners. 0–I and the finite Bars recovered at their source scope. Opposite receiver, Crossing LOCK and the joined near/far aperture refusal remain held. CR-210 remains held before Invariants preflight.
