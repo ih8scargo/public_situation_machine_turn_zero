@@ -1399,3 +1399,9 @@ Authenticated NINTH and the existing receiving FIVE furnish the ordered filed pr
 [Receiving](gobbs-groundward-standing/cr248/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr248-restep-framing/entry.json) · [Worked Return](gobbs-groundward-standing/cr248/interim.md) · [Exact qualification](gobbs-groundward-standing/cr248/qualification.json) · [Held seal](returns/gobbs-cr248-restep-framing.json).
 
 Authenticated NINTH distinguishes the historical Storybook frames, the current owner receipt and the approaching frame. Both particular FIVE paths validate all four finite corners. The .20 FOLD remains an ordered appointment with both signed .10 attachments held. The exact changed candidate awaits independent replay. AT REST YELLOW.
+
+## CR-249 · PINCHING Workshop and B04 COB Framing
+
+[Receiving](gobbs-groundward-standing/cr249/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr249-pinching-workshop/entry.json) · [Worked Return](gobbs-groundward-standing/cr249/interim.md) · [Exact qualification](gobbs-groundward-standing/cr249/qualification.json) · [Held seal](returns/gobbs-cr249-pinching-workshop.json).
+
+Two filed Lines support the authenticated owner-local PRETEND Workshop and an emitted directed comparison. The B04-compatible disposable witness follows both owners independently through ZERO, ONE and TWO with exact native Framing. Historical B04 and the Harbor ONE/ZERO occurrence carry in their own scopes. Mounted attachment and consequential release remain held. AT REST YELLOW.

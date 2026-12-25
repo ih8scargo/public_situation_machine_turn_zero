@@ -1,0 +1,1095 @@
+{
+  "candidate": "49172ddbf87dcb690cc34522599d74127d510d1d",
+  "baseline": "eed6e7abd00374fbefa1fe3ee62bf6046cce8608",
+  "appointment": "b9c31f2cf9fc8c7cbfe87fe8e529dbdad078817b",
+  "supplement": "186ca599038c817e3835c469c7eac0dc85f9169e",
+  "workshop": {
+    "test": "test/browser/cr224_staged_advance.mjs",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "ordinary": [
+      {
+        "chart": "B",
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "independentPurchasing": {
+          "modes": true,
+          "h35": true,
+          "exactReturn": true,
+          "receivingScope": true
+        },
+        "recipientMaterialTurn": 0
+      },
+      {
+        "chart": "A",
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "independentPurchasing": {
+          "modes": true,
+          "h35": true,
+          "exactReturn": true,
+          "receivingScope": true
+        },
+        "recipientMaterialTurn": 0
+      }
+    ]
+  },
+  "b04": {
+    "historical": {
+      "bank": "46b0b80aa76c957d2caa5cd6ca4ff27cff3887a4",
+      "entering_build": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+      "earline_exact_evidence": "0a79e42005f6bb55a1c21251ba61a1f450cd17b6",
+      "same_heading_but_separate_witnesses": "The isolated 0→1 tickets differ from the saved ordinary sequel tickets. The published original CR-229 browser file ends at the missing-PINNING refusal. The banked second-sweep output remains filed; the exact extended browser runner was unlocated in the pinned sources.",
+      "continuous_method_precedent": "d603aee8f64995e8b24ffb43bba7abf61aaf7ab7"
+    },
+    "test": "test/browser/cr249_b04.mjs",
+    "fixture": "test/browser/cr249_b04_fixture.exs",
+    "replay": [
+      {
+        "chart": "A",
+        "observed": [
+          0,
+          1,
+          2
+        ],
+        "evidence": [
+          {
+            "file": "garden-notes",
+            "term": "bb0749e1c11fbda4e5be1f2a90755d40f85b54e63c29fa9d5dbcfcd7efc74c18",
+            "head": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "predecessor": null,
+            "plane": {
+              "basis": [
+                [
+                  -0.20274205695560443,
+                  0,
+                  -0.9792321779544473
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.9792321779544473,
+                  0,
+                  -0.20274205695560443
+                ]
+              ],
+              "basisFromPreceding": [
+                [
+                  -0.20274205695560443,
+                  0.9792321779544473,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  0.9792321779544473,
+                  0.20274205695560443,
+                  0
+                ]
+              ],
+              "bearing": 50.98675990920441,
+              "center": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "corners": [
+                [
+                  5.903845430046717,
+                  -0.3700000000000001,
+                  1.0025781600197652
+                ],
+                [
+                  5.092877202224299,
+                  -0.3700000000000001,
+                  -2.914350551798024
+                ],
+                [
+                  5.092877202224299,
+                  3.63,
+                  -2.914350551798024
+                ],
+                [
+                  5.903845430046717,
+                  3.63,
+                  1.0025781600197652
+                ]
+              ],
+              "extent": 4,
+              "from": [
+                3,
+                2.4,
+                -3
+              ],
+              "guide": {
+                "axis": [
+                  1,
+                  0,
+                  0
+                ],
+                "degrees": 0,
+                "origin": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "width": 0
+              },
+              "materialTowardHERE": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "pocket": {
+                "cross": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "crossing": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "cupBearing": [
+                  0,
+                  1,
+                  0
+                ],
+                "hereToPocketAxes": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    -0.773957299203321
+                  ],
+                  [
+                    0.6643357273170708,
+                    0.5130441023431512,
+                    -0.5435474132594216
+                  ],
+                  [
+                    0.39707422782169755,
+                    -0.8583622481510413,
+                    -0.324878913672298
+                  ]
+                ],
+                "hereToPocketOrigin": [
+                  0.7062360355230303,
+                  0.1200000000000001,
+                  2.6502056014100748
+                ],
+                "inHereBasis": [
+                  2.498361316135508,
+                  0.9097692766541807,
+                  0.6835712581073051
+                ],
+                "localView": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "nativeOrdinates": [
+                  0,
+                  0,
+                  0
+                ],
+                "pocketBasis": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    0.773957299203321
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    -0.773957299203321,
+                    0,
+                    -0.6332377902572627
+                  ]
+                ],
+                "pocketCenter": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "reciprocal": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "reciprocalReturn": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "recoveredPoint": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891298
+                ],
+                "road": "rooming:pretend/01/road/1",
+                "signedApproach": [
+                  0.773957299203321,
+                  0,
+                  0.6332377902572627
+                ],
+                "source": "rooming:pretend/01/pocketing/02",
+                "sourceAddress": [
+                  0,
+                  0
+                ],
+                "sourceTurn": 0
+              }
+            },
+            "material": "card-pretend/10",
+            "receipt": "05e3c47a7216d8fec04b453412068d09ef117af2732e48c84596f082c1b85cf5",
+            "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "remaining": 1,
+            "duplicate_refused": true,
+            "wrong_owner_refused": true,
+            "wrong_face_refused": true,
+            "stale_election_refused": true,
+            "signedChartInverse": 0,
+            "exactReturn": true,
+            "exactReload": true
+          },
+          {
+            "file": "garden-notes",
+            "term": "bad7623a7c2ac2e0bebbbe8a216cfeecc5d8fcd1ac21225af30c84093f6dac04",
+            "head": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "predecessor": "0f48b9c6a60907f2742820454743d0806e6bff0b9290cc42496229f93651e513",
+            "plane": {
+              "basis": [
+                [
+                  -0.20594499088573556,
+                  0,
+                  -0.9785635701011324
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.9785635701011324,
+                  0,
+                  -0.20594499088573556
+                ]
+              ],
+              "basisFromPreceding": [
+                [
+                  0.9999946470888887,
+                  0,
+                  -0.0032719708997242247
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.0032719708997242247,
+                  0,
+                  0.9999946470888887
+                ]
+              ],
+              "bearing": 51.174230366952585,
+              "center": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "corners": [
+                [
+                  5.910251297906979,
+                  -0.3700000000000001,
+                  1.0012409443131354
+                ],
+                [
+                  5.086471334364037,
+                  -0.3700000000000001,
+                  -2.913013336091394
+                ],
+                [
+                  5.086471334364037,
+                  3.63,
+                  -2.913013336091394
+                ],
+                [
+                  5.910251297906979,
+                  3.63,
+                  1.0012409443131354
+                ]
+              ],
+              "extent": 4,
+              "from": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "guide": {
+                "axis": [
+                  1,
+                  0,
+                  0
+                ],
+                "degrees": 0,
+                "origin": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "width": 0
+              },
+              "materialTowardHERE": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "pocket": {
+                "cross": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "crossing": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "cupBearing": [
+                  0,
+                  1,
+                  0
+                ],
+                "hereToPocketAxes": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    -0.773957299203321
+                  ],
+                  [
+                    0.6643357273170708,
+                    0.5130441023431512,
+                    -0.5435474132594216
+                  ],
+                  [
+                    0.39707422782169755,
+                    -0.8583622481510413,
+                    -0.324878913672298
+                  ]
+                ],
+                "hereToPocketOrigin": [
+                  0.7062360355230303,
+                  0.1200000000000001,
+                  2.6502056014100748
+                ],
+                "inHereBasis": [
+                  2.498361316135508,
+                  0.9097692766541807,
+                  0.6835712581073051
+                ],
+                "localView": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "nativeOrdinates": [
+                  0,
+                  0,
+                  0
+                ],
+                "pocketBasis": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    0.773957299203321
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    -0.773957299203321,
+                    0,
+                    -0.6332377902572627
+                  ]
+                ],
+                "pocketCenter": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "reciprocal": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "reciprocalReturn": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "recoveredPoint": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891298
+                ],
+                "road": "rooming:pretend/01/road/1",
+                "signedApproach": [
+                  0.773957299203321,
+                  0,
+                  0.6332377902572627
+                ],
+                "source": "rooming:pretend/01/pocketing/02",
+                "sourceAddress": [
+                  0,
+                  0
+                ],
+                "sourceTurn": 0
+              }
+            },
+            "material": "card-pretend/14",
+            "receipt": "afd81b9d089ac58b731d7d03f5af11287e82820bd171e5230b6bc42fb09db347",
+            "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+            "remaining": 0,
+            "duplicate_refused": true,
+            "wrong_owner_refused": true,
+            "wrong_face_refused": true,
+            "stale_election_refused": true,
+            "signedChartInverse": 0,
+            "exactReturn": true,
+            "exactReload": true
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "observed": [
+          0,
+          1,
+          2
+        ],
+        "evidence": [
+          {
+            "file": "garden-notes",
+            "term": "bb0749e1c11fbda4e5be1f2a90755d40f85b54e63c29fa9d5dbcfcd7efc74c18",
+            "head": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "predecessor": null,
+            "plane": {
+              "basis": [
+                [
+                  -0.20274205695560443,
+                  0,
+                  -0.9792321779544473
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.9792321779544473,
+                  0,
+                  -0.20274205695560443
+                ]
+              ],
+              "basisFromPreceding": [
+                [
+                  -0.20274205695560443,
+                  0.9792321779544473,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  0.9792321779544473,
+                  0.20274205695560443,
+                  0
+                ]
+              ],
+              "bearing": 50.98675990920441,
+              "center": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "corners": [
+                [
+                  5.903845430046717,
+                  -0.3700000000000001,
+                  1.0025781600197652
+                ],
+                [
+                  5.092877202224299,
+                  -0.3700000000000001,
+                  -2.914350551798024
+                ],
+                [
+                  5.092877202224299,
+                  3.63,
+                  -2.914350551798024
+                ],
+                [
+                  5.903845430046717,
+                  3.63,
+                  1.0025781600197652
+                ]
+              ],
+              "extent": 4,
+              "from": [
+                3,
+                2.4,
+                -3
+              ],
+              "guide": {
+                "axis": [
+                  1,
+                  0,
+                  0
+                ],
+                "degrees": 0,
+                "origin": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "width": 0
+              },
+              "materialTowardHERE": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "pocket": {
+                "cross": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "crossing": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "cupBearing": [
+                  0,
+                  1,
+                  0
+                ],
+                "hereToPocketAxes": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    -0.773957299203321
+                  ],
+                  [
+                    0.6643357273170708,
+                    0.5130441023431512,
+                    -0.5435474132594216
+                  ],
+                  [
+                    0.39707422782169755,
+                    -0.8583622481510413,
+                    -0.324878913672298
+                  ]
+                ],
+                "hereToPocketOrigin": [
+                  0.7062360355230303,
+                  0.1200000000000001,
+                  2.6502056014100748
+                ],
+                "inHereBasis": [
+                  2.498361316135508,
+                  0.9097692766541807,
+                  0.6835712581073051
+                ],
+                "localView": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "nativeOrdinates": [
+                  0,
+                  0,
+                  0
+                ],
+                "pocketBasis": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    0.773957299203321
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    -0.773957299203321,
+                    0,
+                    -0.6332377902572627
+                  ]
+                ],
+                "pocketCenter": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "reciprocal": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "reciprocalReturn": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "recoveredPoint": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891298
+                ],
+                "road": "rooming:pretend/01/road/1",
+                "signedApproach": [
+                  0.773957299203321,
+                  0,
+                  0.6332377902572627
+                ],
+                "source": "rooming:pretend/01/pocketing/02",
+                "sourceAddress": [
+                  0,
+                  0
+                ],
+                "sourceTurn": 0
+              }
+            },
+            "material": "card-pretend/10",
+            "receipt": "05e3c47a7216d8fec04b453412068d09ef117af2732e48c84596f082c1b85cf5",
+            "road": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "remaining": 1,
+            "duplicate_refused": true,
+            "wrong_owner_refused": true,
+            "wrong_face_refused": true,
+            "stale_election_refused": true,
+            "signedChartInverse": 8.881784197001252e-16,
+            "exactReturn": true,
+            "exactReload": true
+          },
+          {
+            "file": "garden-notes",
+            "term": "bad7623a7c2ac2e0bebbbe8a216cfeecc5d8fcd1ac21225af30c84093f6dac04",
+            "head": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "predecessor": "58c4e644c743ef76bdfca2e00f535f7cf67ab9668e134a2ff3ac7295b1abbc53",
+            "plane": {
+              "basis": [
+                [
+                  -0.20594499088573556,
+                  0,
+                  -0.9785635701011324
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.9785635701011324,
+                  0,
+                  -0.20594499088573556
+                ]
+              ],
+              "basisFromPreceding": [
+                [
+                  0.9999946470888887,
+                  0,
+                  -0.0032719708997242247
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.0032719708997242247,
+                  0,
+                  0.9999946470888887
+                ]
+              ],
+              "bearing": 51.174230366952585,
+              "center": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "corners": [
+                [
+                  5.910251297906979,
+                  -0.3700000000000001,
+                  1.0012409443131354
+                ],
+                [
+                  5.086471334364037,
+                  -0.3700000000000001,
+                  -2.913013336091394
+                ],
+                [
+                  5.086471334364037,
+                  3.63,
+                  -2.913013336091394
+                ],
+                [
+                  5.910251297906979,
+                  3.63,
+                  1.0012409443131354
+                ]
+              ],
+              "extent": 4,
+              "from": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "guide": {
+                "axis": [
+                  1,
+                  0,
+                  0
+                ],
+                "degrees": 0,
+                "origin": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "width": 0
+              },
+              "materialTowardHERE": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "pocket": {
+                "cross": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "crossing": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "cupBearing": [
+                  0,
+                  1,
+                  0
+                ],
+                "hereToPocketAxes": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    -0.773957299203321
+                  ],
+                  [
+                    0.6643357273170708,
+                    0.5130441023431512,
+                    -0.5435474132594216
+                  ],
+                  [
+                    0.39707422782169755,
+                    -0.8583622481510413,
+                    -0.324878913672298
+                  ]
+                ],
+                "hereToPocketOrigin": [
+                  0.7062360355230303,
+                  0.1200000000000001,
+                  2.6502056014100748
+                ],
+                "inHereBasis": [
+                  2.498361316135508,
+                  0.9097692766541807,
+                  0.6835712581073051
+                ],
+                "localView": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "nativeOrdinates": [
+                  0,
+                  0,
+                  0
+                ],
+                "pocketBasis": [
+                  [
+                    -0.6332377902572627,
+                    0,
+                    0.773957299203321
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    -0.773957299203321,
+                    0,
+                    -0.6332377902572627
+                  ]
+                ],
+                "pocketCenter": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "reciprocal": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "reciprocalReturn": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "recoveredPoint": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891298
+                ],
+                "road": "rooming:pretend/01/road/1",
+                "signedApproach": [
+                  0.773957299203321,
+                  0,
+                  0.6332377902572627
+                ],
+                "source": "rooming:pretend/01/pocketing/02",
+                "sourceAddress": [
+                  0,
+                  0
+                ],
+                "sourceTurn": 0
+              }
+            },
+            "material": "card-pretend/14",
+            "receipt": "afd81b9d089ac58b731d7d03f5af11287e82820bd171e5230b6bc42fb09db347",
+            "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+            "remaining": 0,
+            "duplicate_refused": true,
+            "wrong_owner_refused": true,
+            "wrong_face_refused": true,
+            "stale_election_refused": true,
+            "signedChartInverse": 8.881784197001252e-16,
+            "exactReturn": true,
+            "exactReload": true
+          }
+        ]
+      }
+    ]
+  },
+  "native": {
+    "focused": 22,
+    "failures": 0
+  },
+  "javascript": {
+    "tests": 340,
+    "failures": 0
+  },
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "holds": {
+    "first_missing": "Same-occurrence elected FIVE point and its mounted source attachment.",
+    "older_adverses": "CR-248 Monitor face 0 versus Glass face 0 and opaque sweep carry within their prior scope.",
+    "independent_exact_replay": "Due."
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "22 focused ExUnit, 340 JavaScript and all 7+7 Platings."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Workshop at existing NINTH and receiving FIVE across both owner directions and charts, retaining B58. Separate authenticated disposable B04-compatible replay through ZERO, ONE, TWO and exact reload and Return in both scopes."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Archived renderer and immutable terminology evidence are byte-identical. Earlier adverse results retain their filed scope."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Exact combined CR-249 independent replay remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No hosted executable or production acquisition. Hosted Invariants check is separate."
+    }
+  }
+}
