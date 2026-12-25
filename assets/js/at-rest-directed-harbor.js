@@ -201,6 +201,8 @@ export class DirectedHarbor {
     listen(this.part("issued"),"change",()=>this.clear())
     listen(this.part("center-regard"), "click", () => this.regardCenter("regard"))
     listen(this.part("center-return"), "click", () => this.regardCenter("return"))
+    for (const action of ["elect", "read", "return"])
+      listen(this.part("five-"+action), "click", () => this.incomingFive(action))
     listen(this.part("marble-chart"), "change", () => this.presentMarble())
     listen(this.part("recepting"), "toggle", () => this.presentRecepting())
     listen(this.part("recepting-chart"), "change", () => this.presentRecepting())
@@ -233,7 +235,12 @@ export class DirectedHarbor {
     this.part("choice").textContent = this.part("comparison").textContent = ""
     this.control("fashion").hidden = this.control("hail").hidden = this.part("answer").hidden = true
     this.control("stage-center").hidden = true
-    this.centerReceipt = this.stagedCenter = this.clipRequest = null
+    this.centerReceipt = this.stagedCenter = this.clipRequest = this.fiveRequest = null
+    this.part("incoming-five").hidden = true
+    this.part("five-surface").hidden = true
+    this.part("five-return").hidden = true
+    this.part("five-status").textContent = ""
+    this.part("five-text").textContent = this.part("five-cob").textContent = ""
     this.host.appliance.conjointRegard?.showHarborOag(null)
     this.part("center-clip").hidden = this.part("center-return").hidden = true
     this.part("center-extent").value = "center"
@@ -273,6 +280,39 @@ export class DirectedHarbor {
     this.discard(this.centerDrawing)
     this.centerDrawing = null
     this.host.appliance.invalidate()
+  }
+
+  incomingFive(action) {
+    const {host, part, stagedCenter} = this
+    if (!stagedCenter?.selection || !this.panel.open || !host.element("harbor").open || this.fiveRequest) return
+    const request = this.fiveRequest = Symbol()
+    host.appliance.sendPreference("at-rest-incoming-five", {
+      action: action+"-five", reference: stagedCenter.reference,
+      source: host.source, chart: stagedCenter.chart
+    }, reply => {
+      if (this.fiveRequest !== request || this.stagedCenter !== stagedCenter) return
+      this.fiveRequest = null
+      const five = reply.ordinary_five
+      part("five-surface").hidden = !five
+      part("five-return").hidden = !five
+      part("center-clip").hidden = Boolean(five)
+      part("five-text").textContent = five?.source.particular ?? ""
+      if (five) {
+        part("five-elect").hidden = true
+        part("five-read").hidden = false
+        part("five-cob").textContent = [five.cob.ft, five.cob.tf]
+          .map(cob => cob.role + " · TURN " + cob.turn + " · " + cob.phase).join(" / ")
+        part("five-status").textContent =
+          "Elected marks " + five.source.extent.join("–") + " · signed chart " + five.chart +
+          " · receiving TURN " + five.receiving_turn
+        part("five-surface").dataset.receipt = five.receipt
+      } else {
+        part("five-cob").textContent = ""
+        delete part("five-surface").dataset.receipt
+        part("five-status").textContent = reply.refusal ?? "Returned to the exact signed FOUR."
+        if (reply.returned) part("five-read").focus()
+      }
+    })
   }
 
   regardCenter(action) {
@@ -681,7 +721,15 @@ export class DirectedHarbor {
           }
         }
         this.centerReceipt = centerReceipt
-        this.stagedCenter = {reference:reply.center_clip, chart:stage.chart, registration:stage.registration}
+        const selection = stage.interim_standing.selection
+        this.stagedCenter = {reference:reply.center_clip, chart:stage.chart, registration:stage.registration, selection}
+        part("incoming-five").hidden = !selection || !reply.center_clip
+        part("five-elect").hidden = Boolean(selection?.elected)
+        part("five-read").hidden = !selection?.elected
+        part("five-status").textContent = ""
+        part("five-surface").hidden = part("five-return").hidden = true
+        part("five-text").textContent = part("five-cob").textContent = ""
+        delete part("five-surface").dataset.receipt
         part("center-clip").hidden = !reply.center_clip
         control("stage-center").hidden = false
       } else if (reply.receipt) {

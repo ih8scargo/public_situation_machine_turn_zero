@@ -1709,6 +1709,43 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-incoming-five", params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, owner: owner, holding: holding} = socket.assigns
+
+    with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"],
+         scope <-
+           {owner, holding, source, context.scope, context.geometry_revision,
+            context.receiver_revision},
+         {^scope, staged_packet, stage, reference} <- socket.assigns[:harbor_center],
+         true <- reference == params["reference"] and stage.chart == params["chart"],
+         action when action in ["elect-five", "read-five", "return-five"] <- params["action"],
+         native_action = if(action == "return-five", do: "read-five", else: action),
+         {:ok, %{ordinary_five: five}} <-
+           Grounding.harbor_center_read(
+             owner,
+             holding,
+             Enum.take(context.receiver_revision, 3),
+             staged_packet,
+             native_action
+           ) do
+      reply =
+        if action == "return-five",
+          do: %{returned: five.retained_four, receipt: five.receipt, chart: five.chart},
+          else: %{ordinary_five: five}
+
+      {:reply, reply, socket}
+    else
+      _ ->
+        {:reply,
+         %{refusal: "Recover this owner's current grant, retained Screen and signed local FOUR."},
+         socket}
+    end
+  end
+
   def handle_event("at-rest-center-clip", params, socket) do
     socket = refresh_context(socket)
     %{context: context, owner: owner, holding: holding} = socket.assigns

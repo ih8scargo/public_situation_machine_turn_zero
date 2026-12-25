@@ -590,9 +590,71 @@ try {
         orderedCenterMatches: standing.four.ordered_center_matches, fiveHeld: standing.ordinary_five === null})
     }
 
+    const enteringTeacher = await teacher.snapshot()
+    const enteringPupil = await pupil.snapshot()
+    const fiveAction = (side, action, fields = {}) => side.native("at-rest-incoming-five", {
+      action, chart: fields.chart, reference: fields.reference
+    })
+    const sourceStage = (side, chart) => side.send({
+      action: "stage-center", ...invitation, chart, registration: renewed.receipt.registration,
+      center: renewed.receipt.projected_hailing.charts[chart].own_two
+    })
+    const chartStage = await sourceStage(pupil, chart)
+    const stageRef = {reference: chartStage.center_clip, chart}
+    assert.ok(chartStage.stage.interim_standing.selection?.available)
+    assert.equal(chartStage.stage.interim_standing.selection.elected, undefined)
+    assertRefused(await fiveAction(pupil, "read-five", stageRef))
+    assertRefused(await fiveAction(foreign, "elect-five", stageRef))
+    assertRefused(await fiveAction(teacher, "elect-five", stageRef))
+    assertRefused(await fiveAction(pupil, "elect-five", {...stageRef, chart: chart === "A" ? "B" : "A"}))
+    assertRefused(await fiveAction(pupil, "elect-five", {...stageRef, reference:"old occurrence"}))
+
+    await pupil.part("harbor-chart").selectOption(chart)
+    await pupil.act("metadata", /Shared lesson.*repeated/)
+    await pupil.act("stage-center", /Shared lesson.*repeated/)
+    const fivePanel = pupil.part("ex-five-surface")
+    await pupil.press(pupil.part("ex-five-elect"))
+    await fivePanel.waitFor()
+    const electedId = await fivePanel.getAttribute("data-receipt")
+    assert.ok(electedId)
+    assert.equal(await pupil.part("ex-five-text").textContent(), shared.source.particular)
+    assert.match(await pupil.part("ex-five-cob").textContent(), /FT.*TURN 1.*TF.*TURN 0/)
+    await pupil.press(pupil.part("ex-five-return"))
+    await fivePanel.waitFor({state:"hidden"})
+    await pupil.part("ex-five-status").getByText("Returned to the exact signed FOUR.").waitFor()
+    assert.deepEqual(await pupil.snapshot(), enteringPupil)
+    assert.deepEqual(await teacher.snapshot(), enteringTeacher)
+
+    const currentStage = await sourceStage(pupil, chart)
+    const sameRef = {reference:currentStage.center_clip, chart}
+    const localRead = await fiveAction(pupil, "read-five", sameRef)
+    assert.equal(localRead.ordinary_five.receipt, electedId)
+    assert.deepEqual(localRead.ordinary_five.source.extent, shared.source.extent)
+    assert.equal(localRead.ordinary_five.receiving_turn, 0)
+    assert.deepEqual(localRead.ordinary_five.retained_four.corners, currentStage.stage.center.corners)
+    assertRefused(await fiveAction(pupil, "elect-five", sameRef))
+    const exactReturn = await fiveAction(pupil, "return-five", sameRef)
+    assert.deepEqual(exactReturn.returned, localRead.ordinary_five.retained_four)
+    const supplier = await teacher.send({action:"outcome", ...outgoing})
+    assert.equal(supplier.ordinary_five.receipt, electedId)
+    assert.equal(supplier.ordinary_five.turn, 1)
+    await pupil.page.reload()
+    await pupil.open()
+    const reciprocalChart = chart === "A" ? "B" : "A"
+    const opposite = await sourceStage(pupil, reciprocalChart)
+    assert.equal(opposite.stage.interim_standing.selection.elected, true)
+    const oppositeRef = {reference:opposite.center_clip, chart:reciprocalChart}
+    const oppositeRead = await fiveAction(pupil, "read-five", oppositeRef)
+    assert.equal(oppositeRead.ordinary_five.receipt, electedId)
+    assert.equal(oppositeRead.ordinary_five.source.particular, shared.source.particular)
+    assert.notDeepEqual(oppositeRead.ordinary_five.retained_four.corners, exactReturn.returned.corners)
+
     await teacher.act("revoke", /withdrawn/)
     assertRefused(await clipEvent(pupil, {action: "regard", ...restoredClip}))
     assertRefused(await clipEvent(pupil, {action: "return", ...restoredClip}))
+    assertRefused(await fiveAction(pupil, "read-five", oppositeRef))
+    assertRefused(await fiveAction(pupil, "elect-five", oppositeRef))
+    assertRefused(await fiveAction(pupil, "return-five", oppositeRef))
     const expired = await pupil.send({action: "metadata", ...invitation})
     assert.match(expired.refusal, /reference is unavailable/)
     const retired = await teacher.send({action: "outcome", ...outgoing})
@@ -603,6 +665,8 @@ try {
     evidence.push({chart, sharedSource: shared.source.extent, turn: shared.source.turn,
       wrongDirection: true, wrongRecipient: true, beforeStageHeld: true, wrongCenterHeld: true, fourWedge,
       glass: hairpin.glass_sides, interimStrings: through,
+      ordinaryFive: {bothCharts: true, priorReturn: true, exactReload: true,
+        unchangedMaterial: true, pairedAccounts: true, duplicateRefused:true, withdrawnRefused:true},
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
         wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true, stanchions: visibleStanchions,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,

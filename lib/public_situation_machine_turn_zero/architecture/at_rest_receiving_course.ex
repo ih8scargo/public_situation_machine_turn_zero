@@ -124,6 +124,53 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   def staged_four(_, _, _), do: nil
 
+  @doc "Bind one incoming Selectioning to the current grant, signed local FOUR and its retained Screen."
+  def incoming_selection(
+        %{
+          center: %{screen: screen},
+          path: %{term: term, road: road},
+          direction: direction,
+          paired_cob: %{ft: %{}, tf: %{}}
+        },
+        %{ordered_center_matches: true, interim_strings: %{term: term, road: road}},
+        %{reference: grant, extent: [first, last]},
+        %{"nonce" => nonce, "term" => term} = binding
+      )
+      when is_binary(screen) and is_binary(grant) and first > 0 and last >= first do
+    record = %{
+      "nonce" => nonce,
+      "binding" => binding,
+      "grant" => grant,
+      "screen" => screen,
+      "road" => road,
+      "extent" => [first, last]
+    }
+
+    Map.put(record, "id", DirectedHarbor.seal({record, direction}))
+  end
+
+  def incoming_selection(_, _, _, _), do: nil
+
+  def incoming_status(%{}, nil), do: %{available: true}
+  def incoming_status(%{} = election, election), do: %{available: true, elected: true}
+  def incoming_status(_, _), do: nil
+
+  # The selected marks are read again from the live grant. No text is copied into the receipt.
+  def incoming_read(record, stage, meta) do
+    %{
+      receipt: record["id"],
+      phase: "FIVE · Consoling Surfacing",
+      source: Map.take(meta, [:reference, :file, :extent, :particular, :turn]),
+      term: stage.path.term,
+      road: stage.path.road,
+      chart: stage.chart,
+      screen: stage.center.screen,
+      retained_four: Map.take(stage.center, [:point, :corners]),
+      cob: stage.paired_cob,
+      receiving_turn: stage.turn
+    }
+  end
+
   defp here_here(opening, wall, road, %{from: from, toward: toward} = comparison) do
     here = ProjectioningManifold.reliable()["here"]
     chart = opening.chart
