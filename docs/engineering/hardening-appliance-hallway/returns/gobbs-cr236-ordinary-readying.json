@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "aa2791ca6a7b30cb8d919c1acff6e23afeeb8b34",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr236-ordinary-readying.json"
+  },
+  "candidate": "13aa1147af18542801bb1713bd9ea612226fdc9d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Exact authorized CENTER clip and Return now use a read-only validated raw stage. Ordinary NINTH exposes owner-local TURN states. The retained Screen and physical supports remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "11 focused ExUnit, 336 JavaScript and applicable local Invariants.",
+      "evidence": {
+        "commit": "ab435e295eafacd14c11291cb1d3281463bd7d3a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr236/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr236-ordinary-readying",
+      "served": "13aa1147af18542801bb1713bd9ea612226fdc9d",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Before Hailing both owners read three TURN statuses. Both authenticated directions and both charts executed signed CENTER clip and Return, exact reload and stale, cross-owner, wrong-chart and revoked refusals. Material and ordinary selection stayed fixed.",
+      "evidence": {
+        "commit": "ab435e295eafacd14c11291cb1d3281463bd7d3a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr236/qualification.json"
+      }
+    }
+  ]
+}
