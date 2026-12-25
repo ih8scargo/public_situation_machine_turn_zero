@@ -251,7 +251,10 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.ok((await five("elect-five", electedRef)).refusal)
   await pupil.part("ex-center-extent").selectOption("toward-here")
   await pupil.press(pupil.part("ex-center-regard"))
-  await pupil.part("ex-center-status").getByText(/Clipped signed FIVE/).waitFor()
+  const centerStatus = pupil.part("ex-center-status")
+  await centerStatus.getByText(/Clipped signed FIVE/).waitFor().catch(async error => {
+    throw new Error("Elected FIVE clip: " + await centerStatus.textContent(), {cause:error})
+  })
   const selected = await pupil.part("ex-center-reading").textContent()
   assert.ok(selected.includes("Receiver " + elected.screen))
   assert.ok(Number(selected.match(/Signed extent ([\d.]+)/)?.[1]) > 0)

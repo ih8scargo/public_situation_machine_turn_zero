@@ -375,7 +375,7 @@ export class DirectedHarbor {
         registeredFive?.receiver === five?.screen && registeredFive?.receipt === five?.receipt
       part("five-surface").hidden = !five
       part("five-return").hidden = !five
-      part("center-clip").hidden = Boolean(five) && !sameStage
+      part("center-clip").hidden = Boolean(five) && !(sameStage && stagedCenter.selection.elected)
       part("five-text").textContent = five?.source.particular ?? ""
       if (five) {
         part("five-elect").hidden = true
@@ -414,6 +414,9 @@ export class DirectedHarbor {
           "Elected marks " + five.source.extent.join("–") + " · signed chart " + five.chart +
           " · receiving TURN " + five.receiving_turn
         part("five-surface").dataset.receipt = five.receipt
+        if (sameStage && !stagedCenter.selection.elected) {
+          this.recoverElectedCenter(stagedCenter, registeredFive)
+        }
       } else {
         part("five-cob").textContent = part("five-section").textContent = ""
         part("five-comparison").replaceChildren()
@@ -422,6 +425,20 @@ export class DirectedHarbor {
         part("five-status").textContent = reply.refusal ?? "Returned to the exact signed FOUR."
         if (reply.returned) part("five-read").focus()
       }
+    })
+  }
+
+  recoverElectedCenter(stagedCenter, five) {
+    const {host, part} = this
+    host.appliance.sendPreference("at-rest-harbor-exchange", stagedCenter.packet, reply => {
+      if (this.stagedCenter !== stagedCenter || part("five-surface").dataset.receipt !== five.receipt) return
+      const stage = reply.stage
+      if (!reply.center_clip || stage?.registration !== five.registration ||
+          stage.center.screen !== five.receiver || stage.chart !== five.chart ||
+          stage.interim_standing.selection?.elected !== true) return
+      stagedCenter.reference = reply.center_clip
+      stagedCenter.selection = stage.interim_standing.selection
+      part("center-clip").hidden = false
     })
   }
 
@@ -832,7 +849,8 @@ export class DirectedHarbor {
         }
         this.centerReceipt = centerReceipt
         const selection = stage.interim_standing.selection
-        this.stagedCenter = {reference:reply.center_clip, chart:stage.chart, registration:stage.registration, selection}
+        this.stagedCenter = {reference:reply.center_clip, chart:stage.chart, registration:stage.registration,
+          selection, packet}
         part("incoming-five").hidden = !selection || !reply.center_clip
         part("five-elect").hidden = Boolean(selection?.elected)
         part("five-read").hidden = !selection?.elected
