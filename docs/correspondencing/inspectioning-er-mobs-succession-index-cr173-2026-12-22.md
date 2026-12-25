@@ -6,6 +6,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 [CR-267 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df1826667997ccc0ac997fd3f66c9d19539a9a5c/docs/correspondencing/inspectioning-er-mobs-cr267-receiving.md) · Direct Human hand-delivery. CR-264 and CR-265 exact independent Returns carry. CR-267 changed replay awaits its exact served/held seal.
 
+## Independent Worked Return · CR-266 exact sealed MEDIUM Seat to Eye
+
+[CR-266 exact sealed ordinary Embodied COB replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/471463399a8582e6e19318955d417828e2b54d6d/docs/correspondencing/inspectioning-er-mobs-cr266-first-sealed-worked-return.md) · Both authenticated owner/chart orders and exact Return passed. Native signed MEDIUM model inverse verified. Inherited Sounding Return refusal reproduced. First-arrival entitlement bridge and physical calibration remain held.
+
 ## Independent Worked Return · CR-265 exact sealed own Line
 
 [CR-265 exact sealed own Line replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/316f3a54fb3ed05b197bc96990476a6c582f264f/docs/correspondencing/inspectioning-er-mobs-cr265-first-sealed-worked-return.md) · Both owner/chart orders, fresh authentication and exact Return passed. Own elected durable changes and passive row preservation verified. Recipient entitlement and material PINNING remain held.
