@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "29fd352242ab9c0b79c35d8c4ecab3e9d17e8ff4",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr244-ninth-throughing.json"
+  },
+  "candidate": "8e6518d381e0ac4343a382659db36ba70d119fd3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The authenticated NINTH read and paired Throughing preserve native owner continuity. The detached Line obstructs at the fixed pivot. Mounted support, actual TWO purchases, general CLIPPERING and native Conditioning remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "26 focused ExUnit, 336 JS, exact candidate native Workshop dimensional keyboard/touch/pointer, and seven interactive and seven printable Fourth Atlas Platings passed. Separate ordinary Workshop aperture adverse retained, plus the broader ExUnit lane's separately recorded outcome.",
+      "evidence": {
+        "commit": "2811b0300243a77882fa2e258c05ebd164e1fa14",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr244/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr244-ninth-throughing",
+      "served": "8e6518d381e0ac4343a382659db36ba70d119fd3",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two authenticated local connected pairs at exact candidate. Both B58 owner directions and charts, one ordinary receipt per receiving occurrence, both COB accounts, exact prior FOUR and reciprocal reload, withdrawal and wrong-source refusals. Both NINTH opens returned to prior view. Prepared Line/optical and 24-address reads furnish no general CLIPPERING, activated Conditioning or actual purchase.",
+      "evidence": {
+        "commit": "2811b0300243a77882fa2e258c05ebd164e1fa14",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr244/qualification.json"
+      }
+    }
+  ]
+}
