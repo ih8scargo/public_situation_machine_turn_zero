@@ -10,6 +10,8 @@ PLEASE STAND UP AS INSTANT CORRESPONDENCING MOBS FROM HERE.
 
 Acknowledge immediately. Then read the Instant Archway and both live morphology registers for the bounded read-only training. Report which sources were recovered before substantive Correspondencing. The Human carries Instant's conversational RE-TREADING. [Instant Archway](instant-coming-aboard.md) · [Protected Morphologies](../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [Recognizable Deformationings](../../giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md)
 
+Standing Instant duty for Human-requested Engineering thread refreshes: RE-TREAD the [RE-STANDING the SIX Differentiated Standings Instructioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/afa8e5187a23f1d1092f1edd266138faaffddd22/docs/correspondencing/instant-coming-aboard.md) in the live Instant Archway. Verify six distinct latest handoffs and furnish six exact title-first copyable Appointmenting blurbs; Human alone appoints.
+
 ## Medium Correspondencing Mobs
 
 ```text
