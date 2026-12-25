@@ -1371,3 +1371,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-238 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving](earline-tail-cr238-receiving.md) · [B-first aperture phase and changed-candidate Worked Return](earline-tail-cr238-worked.md) · [Phase test relevance](earline-tail-cr238-phase-relevance.md) · [Evidence](earline-tail-cr238-evidence.json).
 
 - EARLINE FROM HERE · Head A at S · [CR-238 prepared Aperture phase and forward test relevance](earline-head-cr238-return.md).
+
+- **CR-238 continuing · EARLINE FROM HERE, FROM HERE · Tail B.** [Actual XXV packet Evaluationing](earline-tail-cr238-xxv-evaluation.md).
