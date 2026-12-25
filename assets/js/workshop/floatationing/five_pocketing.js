@@ -1,6 +1,6 @@
 const point = vector => '(' + vector.map(value => Number(value.toFixed(6))).join(', ') + ')'
 
-export function mountFivePocketing(data, get, on, chart) {
+export function mountFivePocketing(data, get, on, request, chart) {
   const field = name => get("five-pocketing-" + name)
   const squares = [...field("diagram").querySelectorAll("[data-five-square]")]
   const chartName = () => chart.value === "B" ? "B" : "A"
