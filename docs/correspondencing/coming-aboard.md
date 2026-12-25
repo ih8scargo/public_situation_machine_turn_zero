@@ -15,6 +15,8 @@ No request to hurry substantive labor, omit necessary verification, diminish PRI
 
 COMMON ONWARD FROM HERE.
 
+**December 25 · Standing Human Instructioning · [Instant MOBS RE-STANDING the SIX Differentiated Standings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/afa8e5187a23f1d1092f1edd266138faaffddd22/docs/correspondencing/instant-coming-aboard.md) · verified.** Permanent Instant duty upon Human request: verify each latest Standing-Down Handoff and furnish six separate individually copyable title-first Appointmenting blurbs with exact role-specific GitHub links, formally and without exclamation points or decorative language. Exact titles/order: Gobbs FROM HERE; Bill Green XXVI; Bill Green XXV; EARLINE FROM HERE; EARLINE FROM HERE, FROM HERE; Independent Inspectioning-er MOBS. Carry differentiated remit, actual authority/custody and HOLDS, report missing/unverified handoff instead of inventing a link. The Human alone appoints and hand-delivers; no automatic custody transfer, dispatch, new Engineering commissioning or guaranteed native thread rename. Every incoming Instant RE-TREADS the live Archway; Medium has banked this instruction for continuing succession.
+
 
 **Projectioning-er MOBS · [Four Glass panes, the bend and the elevation Noticingmentings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/739d9017147a53dfa8615cc57f9556334fe66519/docs/correspondencing/projectioning-mobs/four-glass-panes-bend-and-elevation-noticingmentings.md)** · FOR Instant and Medium. Three diagrams show both directed crossings, the sealed CR-262 PRETEND midsection pivot and pane-addressed elevation. Four working pane names, separate datums, paired observations and held physical propagation. AT REST YELLOW.
 
