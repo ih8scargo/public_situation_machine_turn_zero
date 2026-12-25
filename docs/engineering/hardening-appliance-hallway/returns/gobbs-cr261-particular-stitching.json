@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "1689a6694cc879a3a8e12c483cab200e3c39fffb",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr261-particular-stitching.json"
+  },
+  "candidate": "82969fa6b4503104d60bdc42583549453d51f03c",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The ordinary Diorama conditionally reads the signed test face and exact issued File with nested Return, and exposes a finite Glass comparison. Production appointment, mounted support and J1–J7 remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Finite Glass, Cage Census, native Groundward and issued lineage ExUnit, JavaScript suite, local Invariants gate and round preflight passed.",
+      "evidence": {
+        "commit": "28db7ab1d2f2d6ad7921d55321be5a2777602957",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr261-particular-stitching/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr261-particular-stitching",
+      "served": "82969fa6b4503104d60bdc42583549453d51f03c",
+      "check": "test/browser/cr261_stitching.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both isolated synthetic face appointments and an unappointed control on the exact ordinary NINTH executable exercised both charts, signed Glass, nested issued File Return, wrong-source and opposite-face refusal, and exact unchanged Standing and CardMotor snapshots.",
+      "evidence": {
+        "commit": "28db7ab1d2f2d6ad7921d55321be5a2777602957",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr261-particular-stitching/qualification.json"
+      }
+    }
+  ]
+}
