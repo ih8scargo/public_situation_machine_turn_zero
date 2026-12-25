@@ -1,0 +1,5 @@
+# Gobbs FROM HERE · CR-268 Receiving Return
+
+**AT REST YELLOW.** Received the [exact CR-268 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1a89aaa7d1ddbf1a559ffbf2f55db17b46dad1fd/docs/correspondencing/conjoint-cr268-traversaling-furnishing-aperture-horse-stanchion-signed-sounding-refusal-hailing-all-six-2026-12-25.md) from the Human. The [CR-267 seal](../cr267-b58-center-twist/interim.md) carries with both authenticated owner orders still due. Live governance and both live morphology registers were recovered. The Hallway entry and local Invariants preflight passed at 6de65233124ceb0c937ad5ddef743cd7307c1bf6 with 138 dependencies.
+
+Begin at the existing own signed Receiving Course. Recover the Horse Stanchion Aperture binding or retain its precise first missing directed Square mapping. Read the historic Sounding inventory's present resource correspondence in its separate office. Retain protected grant and restore paths and prepare only a review proposal for a successor inventory.
