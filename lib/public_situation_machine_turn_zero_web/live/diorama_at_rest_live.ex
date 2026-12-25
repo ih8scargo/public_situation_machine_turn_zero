@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   }
 
   alias PublicSituationMachineTurnZero.Workshop.{GeometryExploration, Lanterning}
+  alias PublicSituationMachineTurnZeroWeb.ClothespinPanel
 
   @impl true
   def mount(%{"regard" => "dimension"}, %{"storybooking_id" => _}, socket) do
@@ -135,6 +136,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         </div>
         <strong>AT REST YELLOW</strong>
       </header>
+      <ClothespinPanel.toy_box :if={!@ninth} id="dimensional-clothespin" />
       <div class="dimensional-grid">
         <section class="dimensional-stage" aria-labelledby="dimensional-view-title">
           <div class="dimensional-bar">
@@ -412,6 +414,8 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           <a href="/workshop/diorama-at-rest?regard=dimension">Dimensional Regarding</a>
           <p>Standing FROM ZERO <span aria-hidden="true">·</span> Regarding only</p>
         </header>
+
+        <ClothespinPanel.toy_box id="workshop-clothespin" />
 
         <nav
           hidden={not @engineering?}

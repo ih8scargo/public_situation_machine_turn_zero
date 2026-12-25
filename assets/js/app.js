@@ -36,6 +36,7 @@ import {ToyBoxOpening} from "./workshop/toy-box-opening"
 import {EighteenthTheatre} from "./workshop/eighteenth-theatre"
 import {FourteenthMachine} from "./workshop/fourteenth_machine"
 import {MachineComposition, NinthConjoint} from "./workshop/machine_composition"
+import {ClothespinToyBox} from "./workshop/clothespin-toy-box"
 import {DioramaAtRest} from "./workshop/floatationing/diorama"
 import {LayeringZero} from "./workshop/layering_zero"
 import {CommonMaterial} from "./workshop/common_material"
@@ -60,7 +61,7 @@ import {SheetAugmentation} from "./workshop/sheet-augmentation"
 const liveSocket = new LiveSocket("/live", Socket, {
   longPollFallbackMs: 2500,
   params: {_csrf_token: csrfToken},
-  hooks: {...colocatedHooks, GroundwardReturn, FurnishingSurface, OrdinaryFurnishing, SheetAugmentation, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, ToyBoxOpening, DirectArrival, CivicGesture, SeventhBar, SeventhSounding, TablePlaneRegarding, ReciprocalRegarding, MachineComposition, NinthConjoint, DioramaAtRest, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
+  hooks: {...colocatedHooks, GroundwardReturn, FurnishingSurface, OrdinaryFurnishing, SheetAugmentation, FountainDisclosures, ApplianceFashion, HumanMachine, FourteenthMachine, EighteenthTheatre, ToyBoxOpening, DirectArrival, CivicGesture, SeventhBar, SeventhSounding, TablePlaneRegarding, ReciprocalRegarding, MachineComposition, NinthConjoint, DioramaAtRest, ClothespinToyBox, LayeringZero, ElementaryOpening, CrossingRehearsal, WorkshopRenderer, ApproachingRegarding, WedgingRoom, SnailBody, SnailWeave, GalleryRegistration, CommonMaterial, PullingRing, ComingAboardComposition, ComingAboardNativeReference},
 })
 
 // Show progress bar on live navigation and form submits
