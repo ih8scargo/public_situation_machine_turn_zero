@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "eb883cdc594f6f1faa6e9771321ad0873e334cfa",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr264-five-within-pocketing.json"
+  },
+  "candidate": "9fa7864976a7c71df810ea4545383a765085709b",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The ordinary Diorama registers the appointed two panes, four finite Squares, normalized FIVE and the source-bound planar Pocketing comparison with Return. Actual material, support, and J1–J7 remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Ten focused native checks cover two pane boundaries, four finite offices, both signed views, exact held operands, and the inherited FIVE/Gallery comparisons. JavaScript suite, local Invariants gate and round preflight passed.",
+      "evidence": {
+        "commit": "cb2541dd75c07cdc9ce1bcaa45e1232fae71571a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr264-five-within-pocketing/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr264-five-within-pocketing",
+      "served": "9fa7864976a7c71df810ea4545383a765085709b",
+      "check": "test/browser/cr264_five_pocketing.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two isolated authenticated first Pocketings exercised charts A and B, distinct source guards, normalized FIVE selection and independent lengths, a deliberate planar COB preview, foreign/stale/public and out-of-range refusal and exact canvas, focus and NINTH Return. Standing and CardMotor snapshots remained exact.",
+      "evidence": {
+        "commit": "cb2541dd75c07cdc9ce1bcaa45e1232fae71571a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr264-five-within-pocketing/qualification.json"
+      }
+    }
+  ]
+}
