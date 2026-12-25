@@ -1746,12 +1746,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
               )
             )
           end)
-          |> Map.put(
-            :five_comparison,
-            socket.assigns.cards
-            |> AtRestNeedlePurchases.profile("A")
-            |> AtRestPurchaseComparison.read("Current authenticated NINTH · filed Card")
-          )
+          |> then(fn dimension ->
+            current = dimension.restep_framing.current
+
+            comparison =
+              socket.assigns.cards
+              |> AtRestNeedlePurchases.profile("A")
+              |> AtRestPurchaseComparison.read("Current authenticated NINTH · filed Card", %{
+                role: "recognized NINTH",
+                reference: source,
+                file: current.receipt && current.receipt.file,
+                term: current.receipt && current.receipt.term,
+                turn: dimension.restep_framing.turn
+              })
+
+            Map.put(dimension, :five_comparison, comparison)
+          end)
 
       {:noreply, assign(socket, ninth_diorama: reading, ninth_diorama_refusal: nil)}
     else
@@ -1773,12 +1783,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              ninth_diorama: %{
                access: access,
                digest: revision,
-               five_comparison: %{face: face}
+               five_comparison: %{face: face, workshop: %{revision: comparison_revision}}
              }
            }
            when is_binary(holding) <- socket.assigns,
            true <- params["scope"] == access.scope && params["generation"] == access.generation,
            true <- params["source"] == access.source && params["revision"] == revision,
+           true <- params["comparison_revision"] == comparison_revision,
            true <- params["face"] == face && params["chart"] in ["A", "B"] do
         true
       else

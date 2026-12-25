@@ -1,17 +1,7 @@
-import {add, cross, dot, scale, subtract, unit} from "./workshop/floatationing/renderer.js"
+import {add, dot, subtract, unit} from "./workshop/floatationing/renderer.js"
+import {mountPinchingWorkshop, rotation} from "./pinching-workshop.js"
 
 const distance = (a, b) => Math.hypot(...subtract(a, b))
-
-// The origins and axes come from the filed profile. These are rigid comparison
-// transforms on reference points. No material bend or joint constraint is implied.
-function rotation(origin, axis, angle) {
-  const radians = angle * Math.PI / 180
-  const cosine = Math.cos(radians)
-  const sine = Math.sin(radians)
-  const vector = v => add(add(scale(v, cosine), scale(cross(axis, v), sine)),
-    scale(axis, dot(axis, v) * (1 - cosine)))
-  return {point: p => add(origin, vector(subtract(p, origin))), vector}
-}
 
 export function poseFive(source, central, knuckle, mode) {
   if (![central, knuckle].every(v => Number.isFinite(v) && Math.abs(v) <= 180)) {
@@ -121,7 +111,7 @@ export function mountFiveComparison(root, source, authorize = (_, reply) => repl
   panel.innerHTML = `
     <p>PRETEND · signed references on the current filed profile</p>
     <div class="diorama-controls">
-      <label>Central PITONING angle <input data-central type="number" min="-180" max="180" value="0" step="any"></label>
+      <label>Central PITTONING angle <input data-central type="number" min="-180" max="180" value="0" step="any"></label>
       <label>Relative Knuckle angle <input data-knuckle type="number" min="-180" max="180" value="0" step="any"></label>
       <label>Signed chart <select data-five-chart><option>A</option><option>B</option></select></label>
     </div>
@@ -196,6 +186,7 @@ export function mountFiveComparison(root, source, authorize = (_, reply) => repl
       else mountFiveComparison(root, {refusal:"This source is no longer available in the current owner scope."})
     })
   }
+  if (source.workshop) mountPinchingWorkshop(panel, source, authorize, signedFive)
   for (const button of panel.querySelectorAll("[data-pose]")) button.addEventListener("click", () => current(() => {
     const q1 = central.valueAsNumber, q2 = knuckle.valueAsNumber
     const pose = poseFive(source,q1,q2,button.dataset.pose)

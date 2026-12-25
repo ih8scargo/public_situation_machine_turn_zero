@@ -28,7 +28,8 @@ export function mountDimensional(host, request) {
   const datums = new Map(data.datums.map(datum => [datum.id, datum]))
   const through = data.throughing
   if (data.five_comparison) mountFiveComparison(get("five-comparison"), data.five_comparison, (chart, reply) => {
-    request({...data.access, action:"five-comparison", chart, face: data.five_comparison.face, revision: data.digest},
+    request({...data.access, action:"five-comparison", chart, face: data.five_comparison.face, revision: data.digest,
+      comparison_revision: data.five_comparison.workshop.revision},
       result => reply(result?.admitted === true))
   })
   const findTrial = id => through.trials.find(trial => trial.id === id)

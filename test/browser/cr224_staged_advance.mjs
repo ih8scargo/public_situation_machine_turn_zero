@@ -14,10 +14,10 @@ const browser = await chromium.launch({
 })
 const errors = []
 
-async function enter(profile, method) {
+async function enter(profile, method, hasTouch = method === "touch") {
   const ctx = await browser.newContext({
     viewport: method === "touch" ? {width: 390, height: 840} : {width: 1280, height: 920},
-    hasTouch: method === "touch", reducedMotion: "reduce"
+    hasTouch, reducedMotion: "reduce"
   })
   const page = await ctx.newPage()
   page.setDefaultTimeout(30000)
@@ -71,11 +71,53 @@ async function enter(profile, method) {
   return {ctx, page, part, control, act, snapshot, fill, press, open, send, result, native}
 }
 
+async function inspectPinching(root, press, chart) {
+  const workshop = root.locator("[data-pinching]")
+  const field = key => workshop.locator("[data-pinching-" + key + "]")
+  const button = order => workshop.locator('[data-pinching-action="' + order + '"]')
+  const emitted = async () => (await field("reading").textContent()).match(/^Emitted FROM .*$/m)?.[0]
+  await press(workshop.locator("summary"))
+  await field("reading").getByText(/Fixed reliable CENTER/).waitFor()
+  const initial = await field("reading").textContent()
+  assert.match(initial, /Constructed finite hit/)
+  assert.match(initial, /Appointed FIVE point · held/)
+  const firstEmitted = await emitted()
+  await field("first").fill(".25")
+  await field("second").fill(".75")
+  await field("central").fill("35")
+  await field("knuckle").fill("-20")
+  await press(button("ordered"))
+  await field("reading").getByText(/Central PITTONING 35°/).waitFor()
+  const ordered = await emitted()
+  assert.notEqual(ordered, firstEmitted)
+  await field("second").fill(".6")
+  await press(button("ordered"))
+  await field("reading").getByText(/parameter 0.6 in/).waitFor()
+  const changed = await emitted()
+  assert.equal(changed.split(" TOWARD ")[0], ordered.split(" TOWARD ")[0])
+  assert.notEqual(changed, ordered)
+  await field("first").fill("1.1")
+  await press(button("ordered"))
+  await field("status").getByText(/from 0 to 1/).waitFor()
+  assert.equal(await emitted(), changed)
+  await press(button("decline"))
+  await field("status").getByText(/Prior regard retained/).waitFor()
+  assert.equal(await field("first").inputValue(), "0.25")
+  await press(button("reverse"))
+  await workshop.locator('[data-pinching-reading][data-order="reverse"]').waitFor()
+  assert.notEqual(await emitted(), changed)
+  await field("chart").selectOption(chart === "A" ? "B" : "A")
+  await workshop.locator('[data-pinching-reading][data-chart="' + (chart === "A" ? "B" : "A") + '"]').waitFor()
+  await press(button("return"))
+  await field("status").getByText(/Initial Workshop regard restored/).waitFor()
+  assert.equal(await field("reading").textContent(), initial)
+}
+
 try {
   const evidence = []
   for (const pair of fixture) {
     const chart = pair.chart
-    const teacher = await enter(pair.teacher, "pointer")
+    const teacher = await enter(pair.teacher, "pointer", true)
     const pupil = await enter(pair.pupil, "keyboard")
     const foreign = await enter(pair.foreign, "pointer")
     const outgoing = {outgoing: pair.outgoing}
@@ -88,9 +130,12 @@ try {
     await pupil.press(openDiorama)
     await diorama.waitFor()
     const dimension = JSON.parse(await diorama.getAttribute("data-dimensional"))
-    const comparisonPacket = {...dimension.access, action:"five-comparison", chart, face:dimension.five_comparison.face, revision:dimension.digest}
+    const comparisonPacket = {...dimension.access, action:"five-comparison", chart, face:dimension.five_comparison.face,
+      revision:dimension.digest, comparison_revision:dimension.five_comparison.workshop.revision}
+    assert.equal((await pupil.native("ninth-pivot-reference", comparisonPacket)).admitted,true)
     assert.equal((await pupil.native("ninth-pivot-reference", {...comparisonPacket, face:"unregistered"})).admitted,false)
     assert.equal((await pupil.native("ninth-pivot-reference", {...comparisonPacket, revision:"old"})).admitted,false)
+    assert.equal((await pupil.native("ninth-pivot-reference", {...comparisonPacket, comparison_revision:"old"})).admitted,false)
     assert.equal((await foreign.native("ninth-pivot-reference",comparisonPacket)).admitted,false)
     const section = dimension.throughing
     const framing = diorama.locator("[data-restep-framing]")
@@ -119,6 +164,7 @@ try {
     assert.ok(ownFrame.current.receipt.material)
     assert.equal(ownFrame.approaching.after_turn,1)
     assert.equal(ownFrame.approaching.receipt,null)
+    await inspectPinching(ownDiorama.locator("[data-five-comparison]"), node => node.tap(), "A")
     await teacher.press(teacher.page.locator("#return-ninth-diorama"))
     await ownDiorama.waitFor({state:"detached"})
     assert.deepEqual(await teacher.snapshot(),teacherPrior)
@@ -756,6 +802,8 @@ try {
     await receivingJoints.locator("[data-knuckle]").fill("12")
     await pupil.press(receivingJoints.locator("[data-pose=knuckle]"))
     await receivingReading.getByText(/Relative q2 12°/).waitFor()
+    await inspectPinching(receivingJoints, pupil.press, chart)
+    assert.equal(await fivePanel.getAttribute("data-receipt"), electedId)
     assert.ok(electedId)
     assert.equal(await pupil.part("ex-five-text").textContent(), shared.source.particular)
     assert.match(await pupil.part("ex-five-cob").textContent(), /FT.*TURN 1.*TF.*TURN 0/)
@@ -774,6 +822,9 @@ try {
     assert.equal(purchase.elected_face, null)
     assert.equal(purchase.ordered_toes, null)
     assert.equal(purchase.comparison.actual_purchases, null)
+    assert.equal(purchase.independent.workshop.occurrence.reference, electedId)
+    assert.equal(purchase.independent.workshop.occurrence.turn, 0)
+    assert.equal(purchase.independent.workshop.appointed_point, null)
     assert.equal(purchase.comparison.faces.length, 2)
     assert.ok(Math.abs(purchase.comparison.separation - .02) < 1e-9)
     assert.ok(Math.abs(purchase.structural.magnitude - .005411961001) < 1e-9)
@@ -816,6 +867,8 @@ try {
       ordinaryFive: {bothCharts: true, priorReturn: true, exactReload: true,
         unchangedMaterial: true, pairedAccounts: true, duplicateRefused:true, withdrawnRefused:true},
       independentPurchasing: {modes:true, h35:true, exactReturn:true, receivingScope:true},
+      pinchingWorkshop: {touchNinth:true, keyboardFive:true, bothCharts:true, priorReceipt:true,
+        changedLine:true, independentPoint:true, invalidParameterRefused:true, reverse:true, exactReturn:true},
       restepFraming: {entering:dimension.restep_framing.turn, acquired:ownFrame.turn,
         approaching:ownFrame.approaching.phase, exactChartReturn:true, foldChord:dimension.restep_framing.fold.chord},
       ninthDiorama: {stationings:section.stationings.length, chartRoundTrip:section.point.inverse,

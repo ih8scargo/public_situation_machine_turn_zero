@@ -1,16 +1,21 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparison do
   @moduledoc "Native operands for a prepared FIVE comparison with two independently positioned references."
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, ProjectioningManifold}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    DirectedHarbor,
+    ProjectioningManifold
+  }
+
   alias PublicSituationMachineTurnZero.Workshop.Lanterning
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [norm: 1, sub: 2]
+    only: [norm: 1, sub: 2, unit: 1]
 
   @epsilon 1.0e-9
   @half_source "docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr009/circuits.md"
 
-  def read(profile, scope) do
+  def read(profile, scope, occurrence \\ nil) do
     case operands(profile) do
       {:ok, basis, face, points} ->
         %{
@@ -24,6 +29,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparison d
           selected_face_center: face.native_center,
           points: points,
           basis: basis,
+          workshop: workshop(profile, occurrence),
           affine: Map.take(CardRelationings.source()["chart"], ~w(native table basis)),
           inherited_half: %{
             source: @half_source,
@@ -38,13 +44,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchaseComparison d
           },
           acquired: nil,
           refusal:
-            "First physical refusal · the selected FIVE and the native PITONING/Knuckle attachment, occupied envelope and allowable motion remain unbound."
+            "First physical refusal · the selected FIVE and the native PITTONING/Knuckle attachment, occupied envelope and allowable motion remain unbound."
         }
 
       {:error, reason} ->
         %{phase: "HELD", refusal: reason}
     end
   end
+
+  defp workshop(profile, %{role: _, reference: _, turn: _} = occurrence) do
+    [parent, child] = Enum.sort_by(profile.faces, & &1.id)
+    parent_basis = ProjectioningManifold.finite_basis(parent.native_corners)
+
+    lines =
+      Enum.map([parent, child], fn face ->
+        [from, toward | _] = face.native_corners
+
+        %{
+          id: face.id <> " · ordered edge 0→1",
+          face: face.id,
+          from: from,
+          toward: toward,
+          direction: unit(sub(toward, from)),
+          parameter: [0, 1]
+        }
+      end)
+
+    [first, _] = lines
+
+    %{
+      phase: "PRETEND · filed Card edges",
+      occurrence: occurrence,
+      revision: DirectedHarbor.seal({occurrence, profile.source, lines}),
+      lines: lines,
+      central_axis: parent_basis.normal,
+      relative_axis: first.direction,
+      relative_pivot: first.from,
+      relation:
+        "PRETEND parent/child comparison. Central uses the parent face normal at fixed CENTER. Relative uses the parent's first directed edge and its FROM point.",
+      appointed_point: nil,
+      first_missing: "The same-occurrence appointed FIVE point and its native mounted attachment."
+    }
+  end
+
+  defp workshop(_, _), do: nil
 
   defp operands(%{
          chart: chart,

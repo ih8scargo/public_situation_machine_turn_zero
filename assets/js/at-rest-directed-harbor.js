@@ -383,8 +383,9 @@ export class DirectedHarbor {
             action: "read-five", reference: stagedCenter.reference, source: host.source, chart: stagedCenter.chart
           }, readback => {
             const current = readback.ordinary_five
+            const comparison = current?.purchase_section.independent
             const eligible = this.stagedCenter === stagedCenter && current?.receipt === five.receipt &&
-              current.purchase_section.independent.face === independent.face
+              comparison?.face === independent.face && comparison.workshop?.revision === independent.workshop?.revision
             admit(eligible)
             if (!eligible && this.stagedCenter === stagedCenter) this.incomingFive("read")
           })

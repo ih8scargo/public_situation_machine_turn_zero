@@ -183,7 +183,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
         comparison: profile,
         independent:
-          AtRestPurchaseComparison.read(profile, "Current receiving FIVE · existing grant"),
+          AtRestPurchaseComparison.read(profile, "Current receiving FIVE · existing grant", %{
+            role: "receiving FIVE",
+            reference: record["id"],
+            file: meta[:file],
+            term: stage.path.term,
+            turn: stage.turn
+          }),
         elected_face: nil,
         ordered_toes: nil,
         fold: nil,
