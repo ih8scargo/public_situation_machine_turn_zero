@@ -1,0 +1,1424 @@
+{
+  "humanWorkshop": "b9c31f2cf9fc8c7cbfe87fe8e529dbdad078817b",
+  "humanB04Supplement": "186ca599038c817e3835c469c7eac0dc85f9169e",
+  "actualReceiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060638817",
+  "actualSupplementReceiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060741393",
+  "exactWitnessCandidate": "85ea81a766ec372c40eb7aa65b50fa0c7f48f4be",
+  "builderCR248Seal": "eed6e7abd00374fbefa1fe3ee62bf6046cce8608",
+  "frontier": {
+    "exactTip": "f23b3d665069d4ce8aeb0a6522dda3bea9722f6b",
+    "scope": "Receiving and declarations; no changed CR-249 executable"
+  },
+  "b04Handoff": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8060784013",
+  "finiteCorrectionHandoff": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8060721714",
+  "morphology": {
+    "protectedCurrent": "PITTONING",
+    "oneTMisspellingStillPresentInCR248Executable": true
+  },
+  "finiteNativeComparison": [
+    {
+      "profiles": [
+        {
+          "first": {
+            "parameter": 0.49063074551691066,
+            "point": [
+              3.185673946382238,
+              1.2664513782154603,
+              -3.037951294687799
+            ],
+            "face": "eighteenth:configuration/here/0"
+          },
+          "second": {
+            "parameter": 0.5093692544830891,
+            "point": [
+              3.1947192759186347,
+              1.2776944835951674,
+              -3.000817887066032
+            ],
+            "face": "eighteenth:configuration/across/0"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 0,
+          "selectedCardCenter": [
+            3.1901966111504363,
+            1.265365447997906,
+            -3.011967740261807
+          ],
+          "reliableCenter": [
+            3.1901966111504363,
+            1.2720729309053138,
+            -3.0193845908769155
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4906307455169109,
+            "point": [
+              3.5660671686831096,
+              1.6105972400260877,
+              -2.7267204764416304
+            ],
+            "face": "eighteenth:configuration/here/1"
+          },
+          "second": {
+            "parameter": 0.5093692544830893,
+            "point": [
+              3.5751124982195064,
+              1.6218403454057948,
+              -2.6895870688198635
+            ],
+            "face": "eighteenth:configuration/across/1"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 1,
+          "selectedCardCenter": [
+            3.570589833451308,
+            1.6095113098085334,
+            -2.700736922015638
+          ],
+          "reliableCenter": [
+            3.570589833451308,
+            1.6162187927159413,
+            -2.708153772630747
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.490630745516911,
+            "point": [
+              3.946460390983982,
+              1.9547431018367156,
+              -2.4154896581954617
+            ],
+            "face": "eighteenth:configuration/here/2"
+          },
+          "second": {
+            "parameter": 0.5093692544830895,
+            "point": [
+              3.955505720520378,
+              1.9659862072164227,
+              -2.3783562505736944
+            ],
+            "face": "eighteenth:configuration/across/2"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 2,
+          "selectedCardCenter": [
+            3.9509830557521806,
+            1.9536571716191613,
+            -2.3895061037694694
+          ],
+          "reliableCenter": [
+            3.9509830557521806,
+            1.9603646545265692,
+            -2.3969229543845785
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4906307455169105,
+            "point": [
+              4.326853613284855,
+              2.298888963647343,
+              -2.104258839949294
+            ],
+            "face": "eighteenth:configuration/here/3"
+          },
+          "second": {
+            "parameter": 0.5093692544830891,
+            "point": [
+              4.3358989428212515,
+              2.31013206902705,
+              -2.0671254323275265
+            ],
+            "face": "eighteenth:configuration/across/3"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 3,
+          "selectedCardCenter": [
+            4.331376278053053,
+            2.2978030334297888,
+            -2.078275285523301
+          ],
+          "reliableCenter": [
+            4.331376278053053,
+            2.3045105163371966,
+            -2.0856921361384098
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4906307455169107,
+            "point": [
+              4.707246835585726,
+              2.6430348254579705,
+              -1.7930280217031251
+            ],
+            "face": "eighteenth:configuration/here/4"
+          },
+          "second": {
+            "parameter": 0.5093692544830896,
+            "point": [
+              4.716292165122123,
+              2.654277930837678,
+              -1.7558946140813578
+            ],
+            "face": "eighteenth:configuration/across/4"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 4,
+          "selectedCardCenter": [
+            4.711769500353925,
+            2.641948895240416,
+            -1.7670444672771326
+          ],
+          "reliableCenter": [
+            4.711769500353925,
+            2.648656378147824,
+            -1.7744613178922415
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4906307455169108,
+            "point": [
+              5.087640057886599,
+              2.9871806872685984,
+              -1.4817972034569564
+            ],
+            "face": "eighteenth:configuration/here/5"
+          },
+          "second": {
+            "parameter": 0.5093692544830893,
+            "point": [
+              5.096685387422996,
+              2.9984237926483055,
+              -1.4446637958351891
+            ],
+            "face": "eighteenth:configuration/across/5"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 5,
+          "selectedCardCenter": [
+            5.092162722654797,
+            2.986094757051044,
+            -1.4558136490309639
+          ],
+          "reliableCenter": [
+            5.092162722654798,
+            2.992802239958452,
+            -1.4632304996460732
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4906307455169107,
+            "point": [
+              5.468033280187472,
+              3.3313265490792263,
+              -1.1705663852107877
+            ],
+            "face": "eighteenth:configuration/here/6"
+          },
+          "second": {
+            "parameter": 0.5093692544830891,
+            "point": [
+              5.477078609723868,
+              3.3425696544589334,
+              -1.1334329775890213
+            ],
+            "face": "eighteenth:configuration/across/6"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 6,
+          "selectedCardCenter": [
+            5.47255594495567,
+            3.330240618861672,
+            -1.1445828307847954
+          ],
+          "reliableCenter": [
+            5.472555944955669,
+            3.33694810176908,
+            -1.1519996813999045
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4906307455169107,
+            "point": [
+              5.848426502488344,
+              3.6754724108898538,
+              -0.859335566964619
+            ],
+            "face": "eighteenth:configuration/here/7"
+          },
+          "second": {
+            "parameter": 0.5093692544830892,
+            "point": [
+              5.857471832024739,
+              3.686715516269561,
+              -0.8222021593428526
+            ],
+            "face": "eighteenth:configuration/across/7"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 7,
+          "selectedCardCenter": [
+            5.852949167256542,
+            3.6743864806722994,
+            -0.8333520125386271
+          ],
+          "reliableCenter": [
+            5.852949167256542,
+            3.6810939635797073,
+            -0.8407688631537358
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4906307455169107,
+            "point": [
+              6.228819724789217,
+              4.019618272700481,
+              -0.5481047487184512
+            ],
+            "face": "eighteenth:configuration/here/8"
+          },
+          "second": {
+            "parameter": 0.5093692544830896,
+            "point": [
+              6.237865054325612,
+              4.030861378080189,
+              -0.5109713410966839
+            ],
+            "face": "eighteenth:configuration/across/8"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 8,
+          "selectedCardCenter": [
+            6.233342389557414,
+            4.018532342482927,
+            -0.5221211942924586
+          ],
+          "reliableCenter": [
+            6.233342389557414,
+            4.025239825390335,
+            -0.529538044907568
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4906307455169104,
+            "point": [
+              6.6092129470900876,
+              4.363764134511109,
+              -0.23687393047228245
+            ],
+            "face": "eighteenth:configuration/here/9"
+          },
+          "second": {
+            "parameter": 0.5093692544830892,
+            "point": [
+              6.618258276626484,
+              4.375007239890817,
+              -0.19974052285051513
+            ],
+            "face": "eighteenth:configuration/across/9"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 9,
+          "selectedCardCenter": [
+            6.613735611858286,
+            4.362678204293554,
+            -0.21089037604628993
+          ],
+          "reliableCenter": [
+            6.613735611858285,
+            4.369385687200962,
+            -0.21830722666139835
+          ]
+        }
+      ],
+      "chart": "B",
+      "cases": {
+        "rectangle_in": {
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "rectangle_edge": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            0.5,
+            0.0
+          ]
+        },
+        "rectangle_in_near_edge": {
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.5,
+            1.000000000139778e-06
+          ]
+        },
+        "rectangle_out_near_edge": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            0.5,
+            -1.000000000139778e-06
+          ]
+        },
+        "skew_original_exterior": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            -0.29999999999999993,
+            0.8
+          ]
+        },
+        "skew_strict_interior": {
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.2499999999999999,
+            0.8
+          ]
+        },
+        "skew_boundary": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            -1.1102230246251565e-16,
+            0.8
+          ]
+        },
+        "trapezoid_outside_slant": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            -0.05999999999999994,
+            0.8999999999999999
+          ]
+        },
+        "trapezoid_inside": {
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.16500000000000015,
+            0.8999999999999999
+          ]
+        },
+        "crossed": null,
+        "collapsed": null,
+        "warped": null
+      }
+    },
+    {
+      "profiles": [
+        {
+          "first": {
+            "parameter": 0.4946587437421943,
+            "point": [
+              3.1876183151356683,
+              1.2752776846599971,
+              -3.0299691601290046
+            ],
+            "face": "eighteenth:configuration/here/0"
+          },
+          "second": {
+            "parameter": 0.5053412562578056,
+            "point": [
+              3.1927749071652043,
+              1.2688681771506305,
+              -3.0088000216248263
+            ],
+            "face": "eighteenth:configuration/across/0"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 0,
+          "selectedCardCenter": [
+            3.1901966111504363,
+            1.2787804138127215,
+            -3.026801441492024
+          ],
+          "reliableCenter": [
+            3.1901966111504363,
+            1.2720729309053138,
+            -3.0193845908769155
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4946587437421944,
+            "point": [
+              3.56801153743654,
+              1.6194235464706246,
+              -2.7187383418828364
+            ],
+            "face": "eighteenth:configuration/here/1"
+          },
+          "second": {
+            "parameter": 0.5053412562578057,
+            "point": [
+              3.573168129466076,
+              1.613014038961258,
+              -2.697569203378658
+            ],
+            "face": "eighteenth:configuration/across/1"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 1,
+          "selectedCardCenter": [
+            3.570589833451308,
+            1.6229262756233491,
+            -2.715570623245856
+          ],
+          "reliableCenter": [
+            3.570589833451308,
+            1.6162187927159413,
+            -2.708153772630747
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.49465874374219443,
+            "point": [
+              3.9484047597374126,
+              1.9635694082812525,
+              -2.4075075236366676
+            ],
+            "face": "eighteenth:configuration/here/2"
+          },
+          "second": {
+            "parameter": 0.5053412562578057,
+            "point": [
+              3.953561351766948,
+              1.9571599007718856,
+              -2.3863383851324893
+            ],
+            "face": "eighteenth:configuration/across/2"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 2,
+          "selectedCardCenter": [
+            3.9509830557521806,
+            1.967072137433977,
+            -2.4043398049996876
+          ],
+          "reliableCenter": [
+            3.9509830557521806,
+            1.9603646545265692,
+            -2.3969229543845785
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4946587437421942,
+            "point": [
+              4.328797982038285,
+              2.30771527009188,
+              -2.0962767053904994
+            ],
+            "face": "eighteenth:configuration/here/3"
+          },
+          "second": {
+            "parameter": 0.5053412562578055,
+            "point": [
+              4.333954574067821,
+              2.3013057625825133,
+              -2.075107566886321
+            ],
+            "face": "eighteenth:configuration/across/3"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 3,
+          "selectedCardCenter": [
+            4.331376278053053,
+            2.3112179992446045,
+            -2.093108986753519
+          ],
+          "reliableCenter": [
+            4.331376278053053,
+            2.3045105163371966,
+            -2.0856921361384098
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4946587437421944,
+            "point": [
+              4.709191204339157,
+              2.6518611319025074,
+              -1.7850458871443307
+            ],
+            "face": "eighteenth:configuration/here/4"
+          },
+          "second": {
+            "parameter": 0.5053412562578057,
+            "point": [
+              4.714347796368693,
+              2.6454516243931407,
+              -1.7638767486401523
+            ],
+            "face": "eighteenth:configuration/across/4"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 4,
+          "selectedCardCenter": [
+            4.711769500353925,
+            2.655363861055232,
+            -1.7818781685073504
+          ],
+          "reliableCenter": [
+            4.711769500353925,
+            2.648656378147824,
+            -1.7744613178922415
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4946587437421943,
+            "point": [
+              5.089584426640029,
+              2.9960069937131353,
+              -1.473815068898162
+            ],
+            "face": "eighteenth:configuration/here/5"
+          },
+          "second": {
+            "parameter": 0.5053412562578056,
+            "point": [
+              5.094741018669565,
+              2.9895974862037686,
+              -1.4526459303939838
+            ],
+            "face": "eighteenth:configuration/across/5"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 5,
+          "selectedCardCenter": [
+            5.092162722654797,
+            2.99950972286586,
+            -1.4706473502611819
+          ],
+          "reliableCenter": [
+            5.092162722654797,
+            2.992802239958452,
+            -1.4632304996460728
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4946587437421943,
+            "point": [
+              5.469977648940902,
+              3.340152855523763,
+              -1.1625842506519937
+            ],
+            "face": "eighteenth:configuration/here/6"
+          },
+          "second": {
+            "parameter": 0.5053412562578056,
+            "point": [
+              5.475134240970438,
+              3.3337433480143965,
+              -1.1414151121478153
+            ],
+            "face": "eighteenth:configuration/across/6"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 6,
+          "selectedCardCenter": [
+            5.47255594495567,
+            3.3436555846764877,
+            -1.1594165320150132
+          ],
+          "reliableCenter": [
+            5.47255594495567,
+            3.33694810176908,
+            -1.1519996813999043
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4946587437421944,
+            "point": [
+              5.850370871241774,
+              3.6842987173343906,
+              -0.8513534324058252
+            ],
+            "face": "eighteenth:configuration/here/7"
+          },
+          "second": {
+            "parameter": 0.5053412562578056,
+            "point": [
+              5.85552746327131,
+              3.677889209825024,
+              -0.830184293901647
+            ],
+            "face": "eighteenth:configuration/across/7"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 7,
+          "selectedCardCenter": [
+            5.852949167256542,
+            3.687801446487115,
+            -0.8481857137688449
+          ],
+          "reliableCenter": [
+            5.852949167256542,
+            3.6810939635797073,
+            -0.840768863153736
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4946587437421944,
+            "point": [
+              6.230764093542646,
+              4.0284445791450185,
+              -0.5401226141596567
+            ],
+            "face": "eighteenth:configuration/here/8"
+          },
+          "second": {
+            "parameter": 0.5053412562578056,
+            "point": [
+              6.235920685572182,
+              4.022035071635651,
+              -0.5189534756554786
+            ],
+            "face": "eighteenth:configuration/across/8"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 8,
+          "selectedCardCenter": [
+            6.233342389557414,
+            4.031947308297743,
+            -0.5369548955226764
+          ],
+          "reliableCenter": [
+            6.233342389557414,
+            4.025239825390335,
+            -0.5295380449075675
+          ]
+        },
+        {
+          "first": {
+            "parameter": 0.4946587437421944,
+            "point": [
+              6.611157315843518,
+              4.372590440955646,
+              -0.22889179591348796
+            ],
+            "face": "eighteenth:configuration/here/9"
+          },
+          "second": {
+            "parameter": 0.5053412562578056,
+            "point": [
+              6.616313907873054,
+              4.3661809334462784,
+              -0.20772265740930984
+            ],
+            "face": "eighteenth:configuration/across/9"
+          },
+          "source": "priv/grounding/eighteenth/configurationings.json",
+          "ordinal": 9,
+          "selectedCardCenter": [
+            6.613735611858286,
+            4.37609317010837,
+            -0.22572407727650765
+          ],
+          "reliableCenter": [
+            6.613735611858286,
+            4.369385687200962,
+            -0.2183072266613988
+          ]
+        }
+      ],
+      "chart": "A",
+      "cases": {
+        "rectangle_in": {
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "rectangle_edge": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            0.5,
+            0.0
+          ]
+        },
+        "rectangle_in_near_edge": {
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.5,
+            1e-06
+          ]
+        },
+        "rectangle_out_near_edge": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            0.5,
+            -1e-06
+          ]
+        },
+        "skew_original_exterior": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            -0.30000000000000004,
+            0.8
+          ]
+        },
+        "skew_strict_interior": {
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.25,
+            0.8
+          ]
+        },
+        "skew_boundary": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            0.0,
+            0.8
+          ]
+        },
+        "trapezoid_outside_slant": {
+          "parameter": 1.0,
+          "inside": false,
+          "uv": [
+            -0.06000000000000001,
+            0.9
+          ]
+        },
+        "trapezoid_inside": {
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.16499999999999998,
+            0.9
+          ]
+        },
+        "crossed": null,
+        "collapsed": null,
+        "warped": null
+      }
+    }
+  ],
+  "selectedFaceCenterToConstructedHit": {
+    "B": 0.017227270290193268,
+    "A": 0.005380628515349021
+  },
+  "connectedCR248": [
+    {
+      "chart": "B",
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "restepFraming": {
+        "entering": 0,
+        "acquired": 1,
+        "approaching": "unavailable",
+        "exactChartReturn": true,
+        "foldChord": null
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0,
+      "independentPurchasing": {
+        "modes": true,
+        "h35": true,
+        "exactReturn": true,
+        "receivingScope": true
+      }
+    },
+    {
+      "chart": "A",
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "ninthDiorama": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      },
+      "restepFraming": {
+        "entering": 0,
+        "acquired": 1,
+        "approaching": "unavailable",
+        "exactChartReturn": true,
+        "foldChord": null
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "recipientMaterialTurn": 0,
+      "independentPurchasing": {
+        "modes": true,
+        "h35": true,
+        "exactReturn": true,
+        "receivingScope": true
+      }
+    }
+  ],
+  "nativeChecks": {
+    "pass": 13,
+    "fail": 0
+  },
+  "javascriptChecks": {
+    "pass": 2,
+    "fail": 0
+  },
+  "independentPreparedLineEmission": {
+    "scope": "Independent PRETEND reference comparison using native prepared ordinal-zero Card edges. No integrated UI or attachment claim.",
+    "sourceSideB": {
+      "selectedSourceSide": "B",
+      "X": {
+        "id": "eighteenth:configuration/across/0",
+        "corners": [
+          0,
+          1
+        ],
+        "endpoints": [
+          [
+            2.9535994615949814,
+            1.1215057141406455,
+            -3.142068339018123
+          ],
+          [
+            3.3339926838958536,
+            1.4656515759512732,
+            -2.8308375207719543
+          ]
+        ]
+      },
+      "Y": {
+        "id": "eighteenth:configuration/here/0",
+        "corners": [
+          1,
+          2
+        ],
+        "endpoints": [
+          [
+            3.3339926838958536,
+            1.4790665417660889,
+            -2.845671222002172
+          ],
+          [
+            3.4267937607058907,
+            1.422640147669982,
+            -2.896700842735708
+          ]
+        ]
+      },
+      "selectedNative": [
+        [
+          3.0486977671701996,
+          1.2075421795933023,
+          -3.0642606344565806
+        ],
+        [
+          3.3896733299818758,
+          1.4452107053084247,
+          -2.8762889944422936
+        ]
+      ],
+      "reliableCenter": [
+        3.1901966111504363,
+        1.2720729309053138,
+        -3.0193845908769155
+      ],
+      "selectedCardFaceCenter": [
+        3.1901966111504363,
+        1.265365447997906,
+        -3.011967740261807
+      ],
+      "constructedReferenceHit": [
+        3.185673946382238,
+        1.2664513782154603,
+        -3.037951294687799
+      ],
+      "settings": {
+        "s": 0.25,
+        "t": 0.6,
+        "central": 35,
+        "relative": -20
+      },
+      "emitted": {
+        "A": {
+          "from": [
+            3.029570364067638,
+            1.2781948577292646,
+            -3.0003653700711594
+          ],
+          "toward": [
+            3.4822252617658367,
+            1.3293281078674093,
+            -2.978801582325881
+          ],
+          "displacement": [
+            0.4526548976981988,
+            0.05113325013814474,
+            0.02156378774527834
+          ],
+          "extent": 0.4560439261976639,
+          "direction": [
+            0.992568635816024,
+            0.11212351968915811,
+            0.04728445333121685
+          ],
+          "state": "PRETEND"
+        },
+        "B": {
+          "from": [
+            6.029570364067638,
+            2.01963462992884,
+            -0.8781948577292645
+          ],
+          "toward": [
+            6.482225261765837,
+            2.0411984176741185,
+            -0.9293281078674093
+          ],
+          "displacement": [
+            0.4526548976981992,
+            0.02156378774527834,
+            -0.05113325013814474
+          ],
+          "extent": 0.4560439261976643,
+          "direction": [
+            0.992568635816024,
+            0.0472844533312168,
+            -0.112123519689158
+          ],
+          "state": "PRETEND"
+        }
+      },
+      "untransformedExtent": 0.4561622518359008,
+      "centralOnlyExtent": 0.45616225183590076,
+      "swappedChildExtent": 0.450213354530702,
+      "childOrderGap": 0.05901627238258135,
+      "parallelOriginalExtent": 0.2109502310972899,
+      "parallelOrderedExtent": 0.21438116588056366,
+      "skewTriple": 0.020000000000001152,
+      "coincident": {
+        "from": [
+          3.3339926838958536,
+          1.4656515759512732,
+          -2.8308375207719543
+        ],
+        "toward": [
+          3.3339926838958536,
+          1.4656515759512732,
+          -2.8308375207719543
+        ],
+        "displacement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extent": 0.0,
+        "direction": null,
+        "state": "HELD"
+      },
+      "reciprocalResidual": 4.440892098500626e-16,
+      "independentInputsVerified": true,
+      "actualPurchases": null
+    },
+    "sourceSideA": {
+      "selectedSourceSide": "A",
+      "X": {
+        "id": "eighteenth:configuration/here/0",
+        "corners": [
+          0,
+          1
+        ],
+        "endpoints": [
+          [
+            2.9535994615949814,
+            1.1349206799554612,
+            -3.1569020402483408
+          ],
+          [
+            3.3339926838958536,
+            1.4790665417660889,
+            -2.845671222002172
+          ]
+        ]
+      },
+      "Y": {
+        "id": "eighteenth:configuration/across/0",
+        "corners": [
+          1,
+          2
+        ],
+        "endpoints": [
+          [
+            3.3339926838958536,
+            1.4656515759512732,
+            -2.8308375207719543
+          ],
+          [
+            3.4267937607058907,
+            1.4092251818551662,
+            -2.88186714150549
+          ]
+        ]
+      },
+      "selectedNative": [
+        [
+          3.0486977671701996,
+          1.220957145408118,
+          -3.079094335686799
+        ],
+        [
+          3.3896733299818758,
+          1.431795739493609,
+          -2.861455293212076
+        ]
+      ],
+      "reliableCenter": [
+        3.1901966111504363,
+        1.2720729309053138,
+        -3.0193845908769155
+      ],
+      "selectedCardFaceCenter": [
+        3.1901966111504363,
+        1.2787804138127215,
+        -3.026801441492024
+      ],
+      "constructedReferenceHit": [
+        3.1876183151356683,
+        1.2752776846599971,
+        -3.0299691601290046
+      ],
+      "settings": {
+        "s": 0.25,
+        "t": 0.6,
+        "central": 35,
+        "relative": -20
+      },
+      "emitted": {
+        "A": {
+          "from": [
+            3.029570364067638,
+            1.2916098235440803,
+            -3.0151990713013777
+          ],
+          "toward": [
+            3.4802811114011476,
+            1.3204817033182716,
+            -2.958676743530612
+          ],
+          "displacement": [
+            0.4507107473335097,
+            0.028871879774191367,
+            0.05652232777076582
+          ],
+          "extent": 0.4551577053508509,
+          "direction": [
+            0.9902298522796327,
+            0.06343269472266969,
+            0.12418185412723379
+          ],
+          "state": "PRETEND"
+        },
+        "B": {
+          "from": [
+            6.029570364067638,
+            2.004800928698622,
+            -0.8916098235440802
+          ],
+          "toward": [
+            6.480281111401148,
+            2.0613232564693877,
+            -0.9204817033182716
+          ],
+          "displacement": [
+            0.4507107473335097,
+            0.05652232777076582,
+            -0.028871879774191367
+          ],
+          "extent": 0.4551577053508509,
+          "direction": [
+            0.9902298522796327,
+            0.12418185412723379,
+            -0.06343269472266969
+          ],
+          "state": "PRETEND"
+        }
+      },
+      "untransformedExtent": 0.45616225183590103,
+      "centralOnlyExtent": 0.45616225183590126,
+      "swappedChildExtent": 0.45083185362042927,
+      "childOrderGap": 0.05941342587007081,
+      "parallelOriginalExtent": 0.21095023109729014,
+      "parallelOrderedExtent": 0.21003399387638838,
+      "skewTriple": 0.020000000000001104,
+      "coincident": {
+        "from": [
+          3.3339926838958536,
+          1.4790665417660889,
+          -2.845671222002172
+        ],
+        "toward": [
+          3.3339926838958536,
+          1.4790665417660889,
+          -2.845671222002172
+        ],
+        "displacement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extent": 0.0,
+        "direction": null,
+        "state": "HELD"
+      },
+      "reciprocalResidual": 2.220446049250313e-16,
+      "independentInputsVerified": true,
+      "actualPurchases": null
+    },
+    "scratchRefusals": {
+      "outOfRangeParameter": "Outside the finite source parameter range",
+      "nonfiniteParameter": "Outside the finite source parameter range",
+      "collapsedLine": "Degenerate source Line",
+      "zeroAxis": "Degenerate axis",
+      "nonfiniteAngle": "Outside the prepared angle setting",
+      "wrongChart": "Unsupported signed chart"
+    }
+  },
+  "B04WitnessRecovery": {
+    "sourceCommit": "0a79e42005f6bb55a1c21251ba61a1f450cd17b6",
+    "originalBuild": "3234c7f8ad6012915c246bba82ed4807001d9bc2",
+    "originalSeal": "e32c96be632d159d311bfaf251d8aeb4250f02dd",
+    "scope": "Recovery and independent evidence cross-read; no newly executed B04 sweep.",
+    "separateNativeFirstSweep": [
+      {
+        "turns": [
+          0,
+          1
+        ],
+        "exactTicket": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "authoredRevision": "a343fd00afe753cf54df6b2fa6b179ebe24b456cc3e661f7eaad1082c1ae75f3",
+          "election": "3d602c5256bc4f26ab5f40832a343bca876d27670c689bc9c1dac487ada4c5a7",
+          "frame": "d0626d3a2a041e07ddb6994221a1c349adb7954bbbb8be2f5e8d6d4011dd855b",
+          "head": "0376cc2327c64422c2f66fcc979e6fa72cc858a6b1c8e1db5821eaace45f277f",
+          "pending": "31ee46538fe3fa531acd257ff8825c6ef62ac8215cca470ba17e5d5968703cfe",
+          "pin": "7d0685e9ce2815e7f38bfff6f65e3e9cf863d763812ba6c6700277aa23557239",
+          "predecessor": {
+            "material": null,
+            "revision": null,
+            "turn": 0
+          },
+          "receiver": "rooming:pretend/01/pocketing/02"
+        },
+        "duplicatePreservedReceipt": true
+      },
+      {
+        "turns": [
+          0,
+          1
+        ],
+        "exactTicket": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "authoredRevision": "a343fd00afe753cf54df6b2fa6b179ebe24b456cc3e661f7eaad1082c1ae75f3",
+          "election": "d778b0bc5ffdc6e98593c70b0bc03cec8fb8afbce71909edd9d0eef52b86e9da",
+          "frame": "5a795efa7a849c07eebc22e72620e37ea089b29c6791be6ba98d51fda5832c2c",
+          "head": "05e1cc181f6894d24b1b329ee959bdee4343365b10315bcd6db98300ee94769d",
+          "pending": "d1ef27b28db94a11d8f3c293da11c95974d7579139e922b8c4fcf8c323ca8695",
+          "pin": "7d0685e9ce2815e7f38bfff6f65e3e9cf863d763812ba6c6700277aa23557239",
+          "predecessor": {
+            "material": null,
+            "revision": null,
+            "turn": 0
+          },
+          "receiver": "rooming:pretend/01/pocketing/02"
+        },
+        "duplicatePreservedReceipt": true
+      }
+    ],
+    "browserSeederStartsFromOwnZero": true,
+    "browserOrdinaryContinuation": [
+      {
+        "charts": [
+          "B",
+          "A"
+        ],
+        "sweepChart": "A",
+        "before": 1,
+        "after": 2,
+        "orderedCorners": true,
+        "duplicateRefused": true,
+        "receiptedFields": [
+          "address",
+          "authoredRevision",
+          "election",
+          "frame",
+          "head",
+          "holding",
+          "pending",
+          "pin",
+          "predecessor",
+          "receiver"
+        ],
+        "authenticatedReloadExact": true,
+        "activeTokenAfter": null
+      },
+      {
+        "charts": [
+          "A",
+          "B"
+        ],
+        "sweepChart": "A",
+        "before": 1,
+        "after": 2,
+        "orderedCorners": true,
+        "duplicateRefused": true,
+        "receiptedFields": [
+          "address",
+          "authoredRevision",
+          "election",
+          "frame",
+          "head",
+          "holding",
+          "pending",
+          "pin",
+          "predecessor",
+          "receiver"
+        ],
+        "authenticatedReloadExact": true,
+        "activeTokenAfter": null
+      }
+    ],
+    "preparatorySignedControls": [
+      {
+        "limb": "head",
+        "extent": 2.597687108819509,
+        "chartOrder": [
+          "B",
+          "A",
+          "B"
+        ],
+        "scope": "prepared only",
+        "priorExact": true
+      },
+      {
+        "limb": "tail",
+        "extent": 0.1200000000000001,
+        "chartOrder": [
+          "B",
+          "A",
+          "B"
+        ],
+        "scope": "prepared only",
+        "priorExact": true
+      },
+      {
+        "limb": "head",
+        "extent": 2.597687108819509,
+        "chartOrder": [
+          "A",
+          "B",
+          "A"
+        ],
+        "scope": "prepared only",
+        "priorExact": true
+      },
+      {
+        "limb": "tail",
+        "extent": 0.1200000000000001,
+        "chartOrder": [
+          "A",
+          "B",
+          "A"
+        ],
+        "scope": "prepared only",
+        "priorExact": true
+      }
+    ],
+    "runnerSha256": {
+      "ticket.exs": "3aedb7b0a4404994943b85cd877024e7035f62dc240ef40db1c13fd4f60dbb16",
+      "ticket-browser-server.sh": "1bb53d7449d1d5158786cade937ce4943e2a204cea626c388e6e4119e08e1128",
+      "ticket-browser.mjs": "344272d48dcd4ef02d79476a383eaa6e877da678c407b210eefde72b82821b14",
+      "reload-ticket.mjs": "c7f0ef3053b7e946559e5baf40f2235fd5d33a76b3a1f82378b613d05796415c"
+    },
+    "currentB04Requalified": null
+  },
+  "separateXXVWorkshopEvaluation": {
+    "packet": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8060665750",
+    "direction": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060668673",
+    "sha256": "207c958ce4ae9795a9e39667a2a70d0626494f170ec1cd4bce12fb3341d58e32",
+    "actualReceipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060695343"
+  },
+  "separateXXVB04Evaluation": {
+    "packet": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8060779649",
+    "direction": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060782597",
+    "sha256": "ec8d55ab7624a765a20dbee31d5ed3c84e042667e322bd4f37e5f1feb0a34147",
+    "actualReceipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060789294"
+  },
+  "unexecuted": [
+    "native CR-249 Workshop parameter/angle/source authorization and contextual Return",
+    "current exact eligible B04 ZERO→ONE→TWO replay and six-cell acquired COB native binding",
+    "actual same-occurrence mounted OUT/UP and finite swept support"
+  ]
+}
