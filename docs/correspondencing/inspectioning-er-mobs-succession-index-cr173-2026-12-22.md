@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-257 sealed Clothespin PRETEND
+
+[CR-257 sealed Clothespin Worked Return](inspectioning-er-mobs-cr257-clothespin-worked-return.md) · AT REST YELLOW. Exact `f8efca68` / `c050e392`. Both Workshop routes passed manual and synthetic-camera replays. Independent keyboard, touch, decline, visibility cleanup and zero outgoing writes passed. Targeted and stock Harbor and B04 verified both owner starts, both charts, exact Return/reload and adverse guards. 346 JS, 12 focused ExUnit, 7+7 Platings and full local Invariants passed. Actual phone, mounted contact, material FOLD and release remain held.
+
 ## Independent Worked Return · CR-257 entering work
 
 [CR-257 entering source and B04 Return](inspectioning-er-mobs-cr257-entering-worked-return.md) · AT REST YELLOW. Fresh native Storybooking/Motor trace and signed 24–28 reversal on `65b34e5b` / `6acc8e9a`. The earlier `0fa9da7a` / `ec2b061b` B04 rerun independently completed both owner starts ZERO→ONE→TWO, exact Return/reload and adverse controls. Next Clothespin executable seal still due at filing. Material holds carry.
