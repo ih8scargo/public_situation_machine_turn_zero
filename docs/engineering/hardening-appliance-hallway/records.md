@@ -1429,3 +1429,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE, FROM HERE · Tail B · [CR-251 Receiving](earline-tail-cr251-receiving.md) · [aperture lineage, Open/Section and changed native Regard](earline-tail-cr251-worked.md) · [XXV H24 Evaluationing](earline-tail-cr251-xxv-evaluation.md).
 
 - **CR-251 Correctioning Supplement** · [0–I and finite Bar source read](earline-tail-cr251-storybooking.md) · [Separate XXV H24 Evaluationing](earline-tail-cr251-diorama-evaluation.md).
+
+- EARLINE FROM HERE, FROM HERE · Tail B · [CR-252 Receiving](earline-tail-cr252-receiving.md) · [independent corrective 0–I Worked Return](earline-tail-cr252-worked.md) · [separate XXV H24 Evaluationing](earline-tail-cr252-xxv-evaluation.md).

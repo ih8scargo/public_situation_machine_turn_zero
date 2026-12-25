@@ -1,0 +1,2518 @@
+{
+  "authority": "29521d7c2608c911e112df2eb40a80264a9feff2",
+  "actualReceiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8062010114",
+  "executable": "bdd5815eda3a55a8360782f9206d3065b4f54c7a",
+  "builderSeal": "fe3afda56a8e0a6d4e96f4d51f11709d0d61ab54",
+  "ordinary": {
+    "runner": "test/browser/cr224_staged_advance.mjs",
+    "fixture": "test/browser/cr222_staged_harbor_fixture.exs",
+    "owners": [
+      {
+        "chart": "B",
+        "beforeStageHeld": true,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "wrongCenterHeld": true,
+        "turn": 1,
+        "recipientMaterialTurn": 0,
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "zeroI": {
+          "scope": "receiving owner \u00b7 signed FOUR and existing FIVE",
+          "bothCharts": true,
+          "fourthAndFifth": true,
+          "nearFar": 0.12,
+          "held": "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          "exactReturn": true
+        },
+        "ninthDiorama": {
+          "stationings": 24,
+          "chartRoundTrip": 9.930136612989092e-16,
+          "source": "cb:pivot-three",
+          "signedClearance": -0.019615705608065095,
+          "isolatedBoreMargin": 0.09362413427358118,
+          "exactPriorNinth": true,
+          "physicalMaximum": null
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "nativeAffordmentings": {
+          "sceneFraming": true,
+          "eighthOpaque": true,
+          "facets": 32,
+          "facet": "cb:yt-pipe/outer/28-29/2-3",
+          "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+          "pivot": 26,
+          "reciprocal": -26,
+          "exactReturn": true,
+          "pivotRead": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (6.619088, 1.265639, -1.169038) \u00b7 apparent approach 3\nOrbit 26\u00b0 \u00b7 reciprocal -26\u00b0 \u00b7 inverse residual 6.28e-16\nFixed-Eye Bearing (-0.47585, 0.579825, -0.661339) \u2192 (-0.615515, 0.455442, -0.643206) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 2.54e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        },
+        "eighthLock": {
+          "currentSource": true,
+          "fixedEye": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (5.922857, 2.113999, -0.383383) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.297039, -0.923224) \u2192 (-0.399164, 0.15865, -0.903049) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 1.14e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held.",
+          "detachedOrbit": true,
+          "nearFar": true,
+          "sectionOpen": true,
+          "touch": true,
+          "cancel": "Return",
+          "unchangedStanding": true,
+          "opening": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (5.922857, 2.113999, -0.383383) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.297039, -0.923224) \u2192 (-0.243773, 0.297039, -0.923224) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        }
+      },
+      {
+        "chart": "A",
+        "beforeStageHeld": true,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "wrongCenterHeld": true,
+        "turn": 1,
+        "recipientMaterialTurn": 0,
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "zeroI": {
+          "scope": "receiving owner \u00b7 signed FOUR and existing FIVE",
+          "bothCharts": true,
+          "fourthAndFifth": true,
+          "nearFar": 0.12,
+          "held": "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          "exactReturn": true
+        },
+        "ninthDiorama": {
+          "stationings": 24,
+          "chartRoundTrip": 9.930136612989092e-16,
+          "source": "cb:pivot-three",
+          "signedClearance": -0.019615705608065095,
+          "isolatedBoreMargin": 0.09362413427358118,
+          "exactPriorNinth": true,
+          "physicalMaximum": null
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "nativeAffordmentings": {
+          "sceneFraming": true,
+          "eighthOpaque": true,
+          "facets": 32,
+          "facet": "cb:yt-pipe/outer/28-29/2-3",
+          "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+          "pivot": 26,
+          "reciprocal": -26,
+          "exactReturn": true,
+          "pivotRead": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (3.619088, 1.569038, -3.754361) \u00b7 apparent approach 3\nOrbit 26\u00b0 \u00b7 reciprocal -26\u00b0 \u00b7 inverse residual 6.28e-16\nFixed-Eye Bearing (-0.47585, 0.661339, 0.579825) \u2192 (-0.615515, 0.643206, 0.455442) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 2.54e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        },
+        "eighthLock": {
+          "currentSource": true,
+          "fixedEye": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (2.922857, 0.783383, -2.906001) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.923224, 0.297039) \u2192 (-0.399164, 0.903049, 0.15865) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 1.14e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held.",
+          "detachedOrbit": true,
+          "nearFar": true,
+          "sectionOpen": true,
+          "touch": true,
+          "cancel": "Escape",
+          "unchangedStanding": true,
+          "opening": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (2.922857, 0.783383, -2.906001) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.923224, 0.297039) \u2192 (-0.243773, 0.923224, 0.297039) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        }
+      }
+    ]
+  },
+  "guard": {
+    "nativeExUnitPassed": 2,
+    "supplementarySignedSourceControls": {
+      "bar_probes": {
+        "A": {
+          "coincident": {
+            "registered": {
+              "head": {
+                "parameter": 0.49999999999999994,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  3.0,
+                  2.4,
+                  -1.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.49999999999999994,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  3.0,
+                  2.4,
+                  -1.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  1.8,
+                  2.4,
+                  -1
+                ],
+                [
+                  4.2,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": 0.49999999999999994,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  3.0,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.49999999999999994,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  3.0,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              1.3,
+              0.0
+            ],
+            "midpoint_distance": 1.3
+          },
+          "exterior": {
+            "registered": {
+              "head": {
+                "parameter": -0.25,
+                "within_extent": false,
+                "residual": 1.4317821063276353,
+                "closest": [
+                  1.8,
+                  2.4,
+                  -1
+                ]
+              },
+              "tail": {
+                "parameter": 1.2499999999999998,
+                "within_extent": false,
+                "residual": 1.431782106327635,
+                "closest": [
+                  4.2,
+                  2.4,
+                  -1
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  1.8,
+                  2.4,
+                  -1
+                ],
+                [
+                  4.2,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": -0.25,
+                "within_extent": false,
+                "residual": 0.6000000000000001,
+                "closest": [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              "tail": {
+                "parameter": 1.2499999999999998,
+                "within_extent": false,
+                "residual": 0.5999999999999996,
+                "closest": [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              1.3,
+              0.0
+            ],
+            "midpoint_distance": 1.3
+          },
+          "interior": {
+            "registered": {
+              "head": {
+                "parameter": 0.24999999999999992,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  2.4,
+                  2.4,
+                  -1.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.75,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  3.6000000000000005,
+                  2.4,
+                  -1.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  1.8,
+                  2.4,
+                  -1
+                ],
+                [
+                  4.2,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": 0.24999999999999992,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  2.4,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.75,
+                "within_extent": true,
+                "residual": 4.965068306494546e-16,
+                "closest": [
+                  3.6000000000000005,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              1.3,
+              0.0
+            ],
+            "midpoint_distance": 1.3
+          },
+          "reversed": {
+            "registered": {
+              "head": {
+                "parameter": 0.75,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  3.6000000000000005,
+                  2.4,
+                  -1.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.24999999999999992,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  2.4,
+                  2.4,
+                  -1.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  1.8,
+                  2.4,
+                  -1
+                ],
+                [
+                  4.2,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": 0.75,
+                "within_extent": true,
+                "residual": 4.965068306494546e-16,
+                "closest": [
+                  3.6000000000000005,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.24999999999999992,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  2.4,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              1.3,
+              0.0
+            ],
+            "midpoint_distance": 1.3
+          },
+          "unequal_depth": {
+            "registered": {
+              "head": {
+                "parameter": 0.49999999999999994,
+                "within_extent": true,
+                "residual": 1.3006152390311285,
+                "closest": [
+                  3.0,
+                  2.4,
+                  -1.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.49999999999999994,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  3.0,
+                  2.4,
+                  -1.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  1.8,
+                  2.4,
+                  -1
+                ],
+                [
+                  4.2,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": 0.49999999999999994,
+                "within_extent": true,
+                "residual": 0.040000000000000036,
+                "closest": [
+                  3.0,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.49999999999999994,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  3.0,
+                  1.0999999999999999,
+                  -1.0
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              1.3,
+              0.0
+            ],
+            "midpoint_distance": 1.3
+          }
+        },
+        "B": {
+          "coincident": {
+            "registered": {
+              "head": {
+                "parameter": 0.5,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.5,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -2.0
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": 0.5,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  6.0,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "tail": {
+                "parameter": 0.5,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  6.0,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -0.7
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -0.7
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              0.0,
+              -1.3
+            ],
+            "midpoint_distance": 1.3
+          },
+          "exterior": {
+            "registered": {
+              "head": {
+                "parameter": -0.2499999999999998,
+                "within_extent": false,
+                "residual": 1.431782106327635,
+                "closest": [
+                  4.8,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "tail": {
+                "parameter": 1.2499999999999998,
+                "within_extent": false,
+                "residual": 1.431782106327635,
+                "closest": [
+                  7.2,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -2.0
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": -0.2499999999999998,
+                "within_extent": false,
+                "residual": 0.5999999999999996,
+                "closest": [
+                  4.8,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "tail": {
+                "parameter": 1.2499999999999998,
+                "within_extent": false,
+                "residual": 0.5999999999999996,
+                "closest": [
+                  7.2,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -0.7
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -0.7
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              0.0,
+              -1.3
+            ],
+            "midpoint_distance": 1.3
+          },
+          "interior": {
+            "registered": {
+              "head": {
+                "parameter": 0.25000000000000017,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  5.4,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.7499999999999999,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  6.6,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -2.0
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": 0.25000000000000017,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  5.4,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "tail": {
+                "parameter": 0.7499999999999999,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  6.6,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -0.7
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -0.7
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              0.0,
+              -1.3
+            ],
+            "midpoint_distance": 1.3
+          },
+          "reversed": {
+            "registered": {
+              "head": {
+                "parameter": 0.7499999999999999,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  6.6,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.25000000000000017,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  5.4,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -2.0
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": 0.7499999999999999,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  6.6,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "tail": {
+                "parameter": 0.25000000000000017,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  5.4,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -0.7
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -0.7
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              0.0,
+              -1.3
+            ],
+            "midpoint_distance": 1.3
+          },
+          "unequal_depth": {
+            "registered": {
+              "head": {
+                "parameter": 0.5,
+                "within_extent": true,
+                "residual": 1.3006152390311285,
+                "closest": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "tail": {
+                "parameter": 0.5,
+                "within_extent": true,
+                "residual": 1.2999999999999998,
+                "closest": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              },
+              "source": {
+                "entry": "seam",
+                "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              },
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -2.0
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "working": {
+              "head": {
+                "parameter": 0.5,
+                "within_extent": true,
+                "residual": 0.040000000000000036,
+                "closest": [
+                  6.0,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "tail": {
+                "parameter": 0.5,
+                "within_extent": true,
+                "residual": 2.220446049250313e-16,
+                "closest": [
+                  6.0,
+                  4.02,
+                  -0.7
+                ]
+              },
+              "source": "Computatorium.reference/0 \u00b7 FurnishingSurface.geometry/1",
+              "endpoints": [
+                [
+                  4.8,
+                  4.02,
+                  -0.7
+                ],
+                [
+                  7.2,
+                  4.02,
+                  -0.7
+                ]
+              ]
+            },
+            "opposite_receiver": null,
+            "lock_receipt": null,
+            "midpoint_delta": [
+              0.0,
+              0.0,
+              -1.3
+            ],
+            "midpoint_distance": 1.3
+          }
+        }
+      },
+      "absent": {
+        "phase": "current endpoint pair unavailable",
+        "receiver": null,
+        "lock_receipt": null,
+        "charts": {
+          "A": {
+            "endpoints": null,
+            "inverse_residual": 0.0,
+            "crossing": null,
+            "endpoint_displacement": null,
+            "endpoint_separation": null,
+            "endpoint_source": null,
+            "far": [
+              [
+                2.94,
+                3.54,
+                -0.88
+              ],
+              [
+                4.64,
+                3.54,
+                -0.88
+              ],
+              [
+                4.64,
+                4.28,
+                -0.88
+              ],
+              [
+                2.94,
+                4.28,
+                -0.88
+              ]
+            ],
+            "far_frame": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "tangent": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "transverse": [
+                0.0,
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            "near": [
+              [
+                2.94,
+                3.54,
+                -1
+              ],
+              [
+                4.64,
+                3.54,
+                -1
+              ],
+              [
+                4.64,
+                4.28,
+                -1
+              ],
+              [
+                2.94,
+                4.28,
+                -1
+              ]
+            ],
+            "near_frame": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "tangent": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "transverse": [
+                0.0,
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            "reciprocal": null
+          },
+          "B": {
+            "endpoints": null,
+            "inverse_residual": 4.577566798522237e-16,
+            "crossing": null,
+            "endpoint_displacement": null,
+            "endpoint_separation": null,
+            "endpoint_source": null,
+            "far": [
+              [
+                5.9399999999999995,
+                4.14,
+                -3.14
+              ],
+              [
+                7.64,
+                4.14,
+                -3.14
+              ],
+              [
+                7.64,
+                4.14,
+                -3.8800000000000003
+              ],
+              [
+                5.9399999999999995,
+                4.14,
+                -3.8800000000000003
+              ]
+            ],
+            "far_frame": {
+              "normal": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "tangent": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "transverse": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            },
+            "near": [
+              [
+                5.9399999999999995,
+                4.02,
+                -3.14
+              ],
+              [
+                7.64,
+                4.02,
+                -3.14
+              ],
+              [
+                7.64,
+                4.02,
+                -3.8800000000000003
+              ],
+              [
+                5.9399999999999995,
+                4.02,
+                -3.8800000000000003
+              ]
+            ],
+            "near_frame": {
+              "normal": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "tangent": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "transverse": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            },
+            "reciprocal": null
+          }
+        },
+        "particular_refusal": null,
+        "aperture_separation": 0.12,
+        "aperture_hold": "The known Near and Far apertures stand. Their same-occurrence 0\u2013I passage correspondence and particular refusal remain held.",
+        "aperture_source": "NinthPerch.read/0 \u00b7 ordered finite Near and Far apertures",
+        "first_missing": "An authorized same-occurrence Head and ordered Road Tail pair.",
+        "inscription": {
+          "centering": [
+            "THEPUBLICSIT",
+            "U",
+            "ATIONMACHINE"
+          ],
+          "geometry": null,
+          "letters": 25,
+          "source": "twenty-sixth-seven-re-referencing.md",
+          "spaces": 3,
+          "text": "THE PUBLIC SITUATION MACHINE",
+          "wordAddresses": [
+            {
+              "letters": [
+                1,
+                3
+              ],
+              "ordinal": 1,
+              "word": "THE"
+            },
+            {
+              "letters": [
+                4,
+                9
+              ],
+              "ordinal": 2,
+              "word": "PUBLIC"
+            },
+            {
+              "letters": [
+                10,
+                18
+              ],
+              "ordinal": 3,
+              "word": "SITUATION"
+            },
+            {
+              "letters": [
+                19,
+                25
+              ],
+              "ordinal": 4,
+              "word": "MACHINE"
+            }
+          ],
+          "wordCounts": [
+            3,
+            6,
+            9,
+            7
+          ]
+        },
+        "lexical": {
+          "i11": {
+            "interval": [
+              0.4,
+              0.44
+            ],
+            "center": 0.42
+          },
+          "i16": {
+            "interval": [
+              0.6,
+              0.64
+            ],
+            "center": 0.62
+          },
+          "boundary_midpoint": 0.5,
+          "center_midpoint": 0.52,
+          "normalized_difference": 0.02,
+          "u13": {
+            "interval": [
+              0.48,
+              0.52
+            ],
+            "center": 0.5
+          }
+        },
+        "occurrence": {
+          "phase": "read-only absent control"
+        },
+        "offices": [
+          {
+            "letter": "I11",
+            "eye": "I26",
+            "office": "INTERIM HEAD OF STRING \u00b7 standing UP",
+            "glyph": "0"
+          },
+          {
+            "letter": "I16",
+            "eye": "I27",
+            "office": "INTERIM INTERIM TAIL OF STRING \u00b7 toward PINNING DOWN",
+            "glyph": "I"
+          }
+        ],
+        "toes": {
+          "ordered": null,
+          "toe_to_toe": null,
+          "toe_to_u": null
+        }
+      },
+      "other_refusals": [
+        "degenerate_bar",
+        "malformed_operand",
+        "malformed_bar",
+        "invalid_chart",
+        "missing_inputs"
+      ]
+    }
+  },
+  "legacy": {
+    "workshop": {
+      "legacyPointer": "cb:monitor/face/0",
+      "retainedSource": "cb:glass/face/0",
+      "cab": {
+        "signedAngle": -0.2617993877991494,
+        "samples": 6,
+        "developed": 0.41693459445918846,
+        "reverse": true,
+        "mouse": true,
+        "touch": true,
+        "keyboard": true,
+        "exactCancel": true,
+        "exactReturn": true
+      },
+      "glass": {
+        "approach": 0.25,
+        "results": [
+          {
+            "section": "open",
+            "requested": 1.5707963267948966,
+            "angle": 1.5707963267948966,
+            "samples": 36,
+            "source": "cb:glass/face/0",
+            "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+            "obstruction": null,
+            "eye": [
+              1.2667827328037926,
+              1.7211712636108447,
+              -1.034
+            ],
+            "target": [
+              3,
+              2.4,
+              -1.034
+            ],
+            "authority": "Regarding only"
+          },
+          {
+            "section": "slice",
+            "requested": 1.5707963267948966,
+            "angle": 1.5707963267948966,
+            "samples": 36,
+            "source": "cb:glass/face/0",
+            "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+            "obstruction": null,
+            "eye": [
+              1.2667827328037926,
+              1.7211712636108447,
+              -1.034
+            ],
+            "target": [
+              3,
+              2.4,
+              -1.034
+            ],
+            "authority": "Regarding only"
+          },
+          {
+            "section": "open",
+            "requested": -1.5707963267948966,
+            "angle": -1.5707963267948966,
+            "samples": 36,
+            "source": "cb:glass/face/0",
+            "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+            "obstruction": null,
+            "eye": [
+              4.733217267196207,
+              1.7211712636108447,
+              -1.034
+            ],
+            "target": [
+              3,
+              2.4,
+              -1.034
+            ],
+            "authority": "Regarding only"
+          },
+          {
+            "section": "slice",
+            "requested": -1.5707963267948966,
+            "angle": -1.5707963267948966,
+            "samples": 36,
+            "source": "cb:glass/face/0",
+            "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+            "obstruction": null,
+            "eye": [
+              4.733217267196207,
+              1.7211712636108447,
+              -1.034
+            ],
+            "target": [
+              3,
+              2.4,
+              -1.034
+            ],
+            "authority": "Regarding only"
+          }
+        ],
+        "equalOpenAndSection": true,
+        "exactReturn": true,
+        "immutableWorld": true
+      }
+    },
+    "registeredStock": {
+      "scope": "Numerical replay of exact current stock with the connected Glass departure and an independent declared radius 1 finite positive stock control",
+      "eye": [
+        3,
+        1.7211712636108447,
+        -2.7672172671962074
+      ],
+      "face0": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          1.8,
+          3.3,
+          -1.01
+        ],
+        [
+          4.2,
+          3.3,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -1.01
+        ]
+      ],
+      "actualSweepSamples": 36,
+      "infinitePlaneOutsideFiniteFace": [
+        {
+          "sample": 36,
+          "infinitePlaneHit": [
+            1.266259050940861,
+            1.7211712636108447,
+            -1.01
+          ],
+          "finiteX": [
+            1.8,
+            4.2
+          ],
+          "finiteY": [
+            1.5,
+            3.3
+          ],
+          "inside": false
+        }
+      ],
+      "positiveOpaqueRay": {
+        "id": "cb:monitor/face/0",
+        "point": [
+          3,
+          2.4,
+          -1.01
+        ],
+        "distance": 0.9999999999999998,
+        "transparent": false,
+        "frame": {
+          "origin": [
+            1.8,
+            1.5,
+            -1.01
+          ],
+          "u": [
+            0,
+            1,
+            0
+          ],
+          "v": [
+            1,
+            0,
+            0
+          ],
+          "normal": [
+            0,
+            0,
+            -1
+          ]
+        }
+      },
+      "positiveStockControl": {
+        "start": [
+          3,
+          2.4,
+          -2.034
+        ],
+        "target": [
+          3,
+          2.4,
+          -1.034
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "result": {
+          "eye": [
+            2.0009517784181425,
+            2.4,
+            -1.0776193873653361
+          ],
+          "angle": 1.5271630954950384,
+          "samples": 35,
+          "obstruction": {
+            "id": "cb:monitor/face/0",
+            "point": [
+              1.9994763181370683,
+              2.4,
+              -1.01
+            ],
+            "distance": 0.06763548277867473,
+            "transparent": false,
+            "frame": {
+              "origin": [
+                1.8,
+                1.5,
+                -1.01
+              ],
+              "u": [
+                0,
+                1,
+                0
+              ],
+              "v": [
+                1,
+                0,
+                0
+              ],
+              "normal": [
+                0,
+                0,
+                -1
+              ]
+            }
+          },
+          "attempted": 1.5707963267948966
+        },
+        "equalUnsectionedSweepAcrossRenderMasks": true
+      }
+    },
+    "actualSecondPointerPositive": {
+      "legacyPointer": "cb:monitor/face/0",
+      "actualSecondPointer": "cb:glass/face/0",
+      "retainedSource": "cb:glass/face/0",
+      "cab": {
+        "signedAngle": -0.2617993877991494,
+        "samples": 6,
+        "developed": 0.41693459445918846,
+        "reverse": true,
+        "mouse": true,
+        "touch": true,
+        "keyboard": true,
+        "exactCancel": true,
+        "exactReturn": true
+      },
+      "glass": {
+        "approach": 0.25,
+        "pivot": [
+          3.6856442690083333,
+          1.9528525272094779,
+          -1.0340000000000003
+        ],
+        "results": [
+          {
+            "section": "open",
+            "requested": 1.5707963267948966,
+            "angle": 1.2217304763960306,
+            "samples": 28,
+            "source": "cb:glass/face/0",
+            "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+            "obstruction": {
+              "id": "cb:monitor/face/0",
+              "point": [
+                1.8511351187323049,
+                1.6683069236018775,
+                -1.01
+              ],
+              "attempted": 1.2653637076958888
+            },
+            "eye": [
+              1.850729626715044,
+              1.6683069236018775,
+              -1.0587806492631304
+            ],
+            "target": [
+              3.6856442690083333,
+              1.9528525272094779,
+              -1.0340000000000003
+            ],
+            "authority": "Regarding only"
+          },
+          {
+            "section": "slice",
+            "requested": 1.5707963267948966,
+            "angle": 1.2217304763960306,
+            "samples": 28,
+            "source": "cb:glass/face/0",
+            "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+            "obstruction": {
+              "id": "cb:monitor/face/0",
+              "point": [
+                1.8511351187323049,
+                1.6683069236018775,
+                -1.01
+              ],
+              "attempted": 1.2653637076958888
+            },
+            "eye": [
+              1.850729626715044,
+              1.6683069236018775,
+              -1.0587806492631304
+            ],
+            "target": [
+              3.6856442690083333,
+              1.9528525272094779,
+              -1.0340000000000003
+            ],
+            "authority": "Regarding only"
+          },
+          {
+            "section": "open",
+            "requested": -1.5707963267948966,
+            "angle": -1.5707963267948966,
+            "samples": 36,
+            "source": "cb:glass/face/0",
+            "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+            "obstruction": null,
+            "eye": [
+              5.418375499356031,
+              1.6683069236018775,
+              -1.6382915756966723
+            ],
+            "target": [
+              3.6856442690083333,
+              1.9528525272094779,
+              -1.0340000000000003
+            ],
+            "authority": "Regarding only"
+          },
+          {
+            "section": "slice",
+            "requested": -1.5707963267948966,
+            "angle": -1.5707963267948966,
+            "samples": 36,
+            "source": "cb:glass/face/0",
+            "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161",
+            "obstruction": null,
+            "eye": [
+              5.418375499356031,
+              1.6683069236018775,
+              -1.6382915756966723
+            ],
+            "target": [
+              3.6856442690083333,
+              1.9528525272094779,
+              -1.0340000000000003
+            ],
+            "authority": "Regarding only"
+          }
+        ],
+        "equalOpenAndSection": true,
+        "exactReturn": true,
+        "immutableWorld": true
+      }
+    },
+    "localPointerSampling": {
+      "legacyPointer": "cb:monitor/face/0",
+      "nearbyGlass": {
+        "here": {
+          "x": 403.50000000000006,
+          "y": 320.90625
+        },
+        "fromHistoricalPixel": 0,
+        "actual": "cb:glass/face/0"
+      },
+      "sampledGlassPixels": 190
+    }
+  },
+  "continuity": {
+    "orderedHalfAttachments": null,
+    "currentCompactSummaryPlane": "carried precedingPlane departure field",
+    "bankedFraming": "earline-tail-cr251-worked.md"
+  },
+  "h24": {
+    "packet": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8062095571",
+    "receipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8062110816",
+    "packetSha256": "8f6396a3bc56e3f20ac129814339356ec91ba44231229a88eca56cdd3db17e65",
+    "evaluation": "earline-tail-cr252-xxv-evaluation.md"
+  },
+  "changedCandidate": {
+    "executable": "710d3d9beec50dec441898570f6275c49bd92d20",
+    "filedComparison": {
+      "receiver": null,
+      "particular_refusal": null,
+      "charts": {
+        "A": {
+          "filed_toes": {
+            "ordered": [
+              {
+                "address": 0.4,
+                "source": "civic-registration.json#/registration/inscription/letters",
+                "letter": "inscription-letter-11",
+                "point": [
+                  1.1,
+                  0.02430759518046717,
+                  1.8778370842670886
+                ],
+                "office": "Leading",
+                "basis": [
+                  [
+                    0.0,
+                    0.18438021954266287,
+                    0.9828549916653012
+                  ],
+                  [
+                    0.0,
+                    0.9828549916653013,
+                    -0.1843802195426629
+                  ],
+                  [
+                    -1.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "address": 0.44,
+                "source": "civic-registration.json#/registration/inscription/letters",
+                "letter": "inscription-letter-11",
+                "point": [
+                  1.1,
+                  0.09649180674254652,
+                  2.14723222932107
+                ],
+                "office": "Trailing",
+                "basis": [
+                  [
+                    0.0,
+                    0.33174954175335264,
+                    0.943367500789825
+                  ],
+                  [
+                    0.0,
+                    0.943367500789825,
+                    -0.3317495417533527
+                  ],
+                  [
+                    -1.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "address": 0.6,
+                "source": "civic-registration.json#/registration/inscription/letters",
+                "letter": "inscription-letter-16",
+                "point": [
+                  1.1,
+                  0.7999999999999998,
+                  2.985640646055102
+                ],
+                "office": "Leading",
+                "basis": [
+                  [
+                    0.0,
+                    0.8714279253502614,
+                    0.49052356815930803
+                  ],
+                  [
+                    0.0,
+                    0.49052356815930803,
+                    -0.8714279253502611
+                  ],
+                  [
+                    -1.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "address": 0.64,
+                "source": "civic-registration.json#/registration/inscription/letters",
+                "letter": "inscription-letter-16",
+                "point": [
+                  1.1,
+                  1.0527677706789298,
+                  3.1035081932574538
+                ],
+                "office": "Trailing",
+                "basis": [
+                  [
+                    0.0,
+                    0.9359059267573223,
+                    0.35225004792124237
+                  ],
+                  [
+                    0.0,
+                    0.3522500479212424,
+                    -0.9359059267573224
+                  ],
+                  [
+                    -1.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            ],
+            "phase": "Filed inscription cage comparison \u00b7 PRETEND",
+            "inverse_residual": 0.0,
+            "u": {
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-13",
+              "point": [
+                1.1,
+                0.2893567291376131,
+                2.517722298161674
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.5735764363510456,
+                  0.819152044288992
+                ],
+                [
+                  0.0,
+                  0.8191520442889921,
+                  -0.5735764363510457
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "residuals": {
+              "l2_t1": {
+                "vector": [
+                  0.0,
+                  0.7035081932574533,
+                  0.838408416734032
+                ],
+                "distance": 1.09446445864214
+              },
+              "l2_u13": {
+                "vector": [
+                  0.0,
+                  0.5106432708623867,
+                  0.4679183478934279
+                ],
+                "distance": 0.6926067646019289
+              },
+              "t1_u13": {
+                "vector": [
+                  0.0,
+                  -0.19286492239506658,
+                  -0.3704900688406041
+                ],
+                "distance": 0.4176838151041654
+              }
+            }
+          },
+          "aperture_comparison": {
+            "near": {
+              "phase": "ordered segment unavailable",
+              "incidence": null
+            },
+            "far": {
+              "phase": "ordered segment unavailable",
+              "incidence": null
+            }
+          },
+          "near": [
+            [
+              2.94,
+              3.54,
+              -1
+            ],
+            [
+              4.64,
+              3.54,
+              -1
+            ],
+            [
+              4.64,
+              4.28,
+              -1
+            ],
+            [
+              2.94,
+              4.28,
+              -1
+            ]
+          ],
+          "far": [
+            [
+              2.94,
+              3.54,
+              -0.88
+            ],
+            [
+              4.64,
+              3.54,
+              -0.88
+            ],
+            [
+              4.64,
+              4.28,
+              -0.88
+            ],
+            [
+              2.94,
+              4.28,
+              -0.88
+            ]
+          ],
+          "near_frame": {
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "transverse": [
+              0.0,
+              0.9999999999999999,
+              0.0
+            ]
+          },
+          "far_frame": {
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "transverse": [
+              0.0,
+              0.9999999999999999,
+              0.0
+            ]
+          }
+        },
+        "B": {
+          "filed_toes": {
+            "ordered": [
+              {
+                "address": 0.4,
+                "source": "civic-registration.json#/registration/inscription/letters",
+                "letter": "inscription-letter-11",
+                "point": [
+                  4.1,
+                  6.897837084267088,
+                  0.3756924048195329
+                ],
+                "office": "Leading",
+                "basis": [
+                  [
+                    0.0,
+                    0.9828549916653007,
+                    -0.1843802195426627
+                  ],
+                  [
+                    0.0,
+                    -0.18438021954266315,
+                    -0.9828549916653013
+                  ],
+                  [
+                    -1.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "address": 0.44,
+                "source": "civic-registration.json#/registration/inscription/letters",
+                "letter": "inscription-letter-11",
+                "point": [
+                  4.1,
+                  7.167232229321069,
+                  0.3035081932574535
+                ],
+                "office": "Trailing",
+                "basis": [
+                  [
+                    0.0,
+                    0.943367500789825,
+                    -0.3317495417533527
+                  ],
+                  [
+                    0.0,
+                    -0.3317495417533527,
+                    -0.943367500789825
+                  ],
+                  [
+                    -1.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "address": 0.6,
+                "source": "civic-registration.json#/registration/inscription/letters",
+                "letter": "inscription-letter-16",
+                "point": [
+                  4.1,
+                  8.005640646055102,
+                  -0.3999999999999999
+                ],
+                "office": "Leading",
+                "basis": [
+                  [
+                    0.0,
+                    0.49052356815930764,
+                    -0.8714279253502615
+                  ],
+                  [
+                    0.0,
+                    -0.871427925350261,
+                    -0.4905235681593081
+                  ],
+                  [
+                    -1.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              {
+                "address": 0.64,
+                "source": "civic-registration.json#/registration/inscription/letters",
+                "letter": "inscription-letter-16",
+                "point": [
+                  4.1,
+                  8.123508193257454,
+                  -0.6527677706789299
+                ],
+                "office": "Trailing",
+                "basis": [
+                  [
+                    0.0,
+                    0.3522500479212418,
+                    -0.9359059267573224
+                  ],
+                  [
+                    0.0,
+                    -0.9359059267573224,
+                    -0.35225004792124226
+                  ],
+                  [
+                    -1.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            ],
+            "phase": "Filed inscription cage comparison \u00b7 PRETEND",
+            "inverse_residual": 9.930136612989092e-16,
+            "u": {
+              "source": "civic-registration.json#/registration/inscription/letters",
+              "letter": "inscription-letter-13",
+              "point": [
+                4.1,
+                7.537722298161674,
+                0.11064327086238679
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.8191520442889919,
+                  -0.5735764363510456
+                ],
+                [
+                  0.0,
+                  -0.573576436351046,
+                  -0.8191520442889921
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ]
+            },
+            "residuals": {
+              "l2_t1": {
+                "vector": [
+                  0.0,
+                  0.8384084167340333,
+                  -0.7035081932574534
+                ],
+                "distance": 1.094464458642141
+              },
+              "l2_u13": {
+                "vector": [
+                  0.0,
+                  0.4679183478934288,
+                  -0.5106432708623867
+                ],
+                "distance": 0.6926067646019296
+              },
+              "t1_u13": {
+                "vector": [
+                  0.0,
+                  -0.37049006884060454,
+                  0.1928649223950667
+                ],
+                "distance": 0.41768381510416586
+              }
+            }
+          },
+          "aperture_comparison": {
+            "near": {
+              "phase": "ordered segment unavailable",
+              "incidence": null
+            },
+            "far": {
+              "phase": "ordered segment unavailable",
+              "incidence": null
+            }
+          },
+          "near": [
+            [
+              5.9399999999999995,
+              4.02,
+              -3.14
+            ],
+            [
+              7.64,
+              4.02,
+              -3.14
+            ],
+            [
+              7.64,
+              4.02,
+              -3.8800000000000003
+            ],
+            [
+              5.9399999999999995,
+              4.02,
+              -3.8800000000000003
+            ]
+          ],
+          "far": [
+            [
+              5.9399999999999995,
+              4.14,
+              -3.14
+            ],
+            [
+              7.64,
+              4.14,
+              -3.14
+            ],
+            [
+              7.64,
+              4.14,
+              -3.8800000000000003
+            ],
+            [
+              5.9399999999999995,
+              4.14,
+              -3.8800000000000003
+            ]
+          ],
+          "near_frame": {
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "transverse": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          },
+          "far_frame": {
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "transverse": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      "filed_lines": [
+        {
+          "id": "half-here",
+          "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+          "points": [
+            [
+              3,
+              1,
+              -3
+            ],
+            [
+              3.0,
+              1.0,
+              -3.5
+            ]
+          ],
+          "office": "HALF FOR HERE"
+        },
+        {
+          "id": "half-across",
+          "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+          "points": [
+            [
+              3.0,
+              1.0,
+              -3.5
+            ],
+            [
+              3.5,
+              1.0,
+              -3.5
+            ]
+          ],
+          "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+        }
+      ],
+      "held": "An authorized same-occurrence Head and ordered Road Tail pair.",
+      "same_occurrence": {
+        "ordered": null,
+        "toe_to_toe": null,
+        "toe_to_u": null
+      },
+      "crossing_lock": null
+    },
+    "focusedExUnitPassed": 3,
+    "focusedJsPassed": 3,
+    "jsStock": "exact rendered legacy stock and commissioning registration captured from corrective; byte-identical legacy source on latest",
+    "historicalExactFixture": {
+      "admittedDegrees": 70,
+      "attemptedDegrees": 72.5,
+      "contact": [
+        1.8058132852065611,
+        1.7629952006744611,
+        -1.01
+      ],
+      "source": "cb:monitor/face/0",
+      "equalOpenSection": true,
+      "exactInverse": true
+    },
+    "ordinary": [
+      {
+        "chart": "B",
+        "beforeStageHeld": true,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "wrongCenterHeld": true,
+        "turn": 1,
+        "recipientMaterialTurn": 0,
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "zeroI": {
+          "scope": "receiving owner \u00b7 signed FOUR and existing FIVE",
+          "bothCharts": true,
+          "fourthAndFifth": true,
+          "nearFar": 0.12,
+          "held": "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          "exactReturn": true
+        },
+        "ninthDiorama": {
+          "stationings": 24,
+          "chartRoundTrip": 9.930136612989092e-16,
+          "source": "cb:pivot-three",
+          "signedClearance": -0.019615705608065095,
+          "isolatedBoreMargin": 0.09362413427358118,
+          "exactPriorNinth": true,
+          "physicalMaximum": null
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "nativeAffordmentings": {
+          "sceneFraming": true,
+          "eighthOpaque": true,
+          "facets": 32,
+          "facet": "cb:yt-pipe/outer/28-29/2-3",
+          "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+          "pivot": 26,
+          "reciprocal": -26,
+          "exactReturn": true,
+          "pivotRead": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (6.619088, 1.265639, -1.169038) \u00b7 apparent approach 3\nOrbit 26\u00b0 \u00b7 reciprocal -26\u00b0 \u00b7 inverse residual 6.28e-16\nFixed-Eye Bearing (-0.47585, 0.579825, -0.661339) \u2192 (-0.615515, 0.455442, -0.643206) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 2.54e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        },
+        "eighthLock": {
+          "currentSource": true,
+          "fixedEye": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (5.922857, 2.113999, -0.383383) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.297039, -0.923224) \u2192 (-0.399164, 0.15865, -0.903049) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 1.14e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held.",
+          "detachedOrbit": true,
+          "nearFar": true,
+          "sectionOpen": true,
+          "touch": true,
+          "cancel": "Return",
+          "unchangedStanding": true,
+          "opening": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart B\nOrdered boundary (5.080761, 2.939239, -3.145) \u2192 (5.108261, 2.911739, -3.161109) \u2192 (5.299365, 3.068574, -3.161109) \u2192 (5.277759, 3.10091, -3.145)\nLOCKED origin (5.191537, 3.005116, -3.153055) \u00b7 orbit axis (0.77301, 0.634393, 0) \u00b7 outward (0.243773, -0.297039, 0.923224)\nOriginal Eye (5.922857, 2.113999, -0.383383) \u00b7 detached orbit Eye (5.922857, 2.113999, -0.383383) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.297039, -0.923224) \u2192 (-0.243773, 0.297039, -0.923224) \u00b7 axis (-0.585687, 0.713662, 0.384262)\nBearing turn 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nOpen \u00b7 opaque stock retained.\nFixed Seat (6, 2.02, -0.6)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        }
+      },
+      {
+        "chart": "A",
+        "beforeStageHeld": true,
+        "wrongDirection": true,
+        "wrongRecipient": true,
+        "wrongCenterHeld": true,
+        "turn": 1,
+        "recipientMaterialTurn": 0,
+        "restepFraming": {
+          "entering": 0,
+          "acquired": 1,
+          "approaching": "unavailable",
+          "exactChartReturn": true,
+          "foldChord": null
+        },
+        "sameAfterReload": true,
+        "revokeRefused": true,
+        "zeroI": {
+          "scope": "receiving owner \u00b7 signed FOUR and existing FIVE",
+          "bothCharts": true,
+          "fourthAndFifth": true,
+          "nearFar": 0.12,
+          "held": "The ordered four Toe placements and common U13 frame, then the same-occurrence Bar receiver, LOCK and Aperture refusal.",
+          "exactReturn": true
+        },
+        "ninthDiorama": {
+          "stationings": 24,
+          "chartRoundTrip": 9.930136612989092e-16,
+          "source": "cb:pivot-three",
+          "signedClearance": -0.019615705608065095,
+          "isolatedBoreMargin": 0.09362413427358118,
+          "exactPriorNinth": true,
+          "physicalMaximum": null
+        },
+        "ordinaryFive": {
+          "bothCharts": true,
+          "priorReturn": true,
+          "exactReload": true,
+          "unchangedMaterial": true,
+          "pairedAccounts": true,
+          "duplicateRefused": true,
+          "withdrawnRefused": true
+        },
+        "pinchingWorkshop": {
+          "touchNinth": true,
+          "keyboardFive": true,
+          "bothCharts": true,
+          "priorReceipt": true,
+          "changedLine": true,
+          "independentPoint": true,
+          "invalidParameterRefused": true,
+          "reverse": true,
+          "exactReturn": true
+        },
+        "nativeAffordmentings": {
+          "sceneFraming": true,
+          "eighthOpaque": true,
+          "facets": 32,
+          "facet": "cb:yt-pipe/outer/28-29/2-3",
+          "revision": "812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2",
+          "pivot": 26,
+          "reciprocal": -26,
+          "exactReturn": true,
+          "pivotRead": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (3.619088, 1.569038, -3.754361) \u00b7 apparent approach 3\nOrbit 26\u00b0 \u00b7 reciprocal -26\u00b0 \u00b7 inverse residual 6.28e-16\nFixed-Eye Bearing (-0.47585, 0.661339, 0.579825) \u2192 (-0.615515, 0.643206, 0.455442) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 2.54e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        },
+        "eighthLock": {
+          "currentSource": true,
+          "fixedEye": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (2.922857, 0.783383, -2.906001) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.923224, 0.297039) \u2192 (-0.399164, 0.903049, 0.15865) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 12\u00b0 \u00b7 reciprocal -12\u00b0 \u00b7 inverse residual 1.14e-16\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held.",
+          "detachedOrbit": true,
+          "nearFar": true,
+          "sectionOpen": true,
+          "touch": true,
+          "cancel": "Escape",
+          "unchangedStanding": true,
+          "opening": "cb:yt-pipe/outer/28-29/2-3 \u00b7 cb:yt-pipe \u00b7 revision 812ccc21aaedc5135f6e907e0bf2aa8b220ad5745f1daae09d26db1e3f921af2\n32 outer facets \u00b7 stations 28 \u2192 29 \u00b7 sectors 2 \u2192 3 \u00b7 chart A\nOrdered boundary (2.080761, 3.545, -2.080761) \u2192 (2.108261, 3.561109, -2.108261) \u2192 (2.299365, 3.561109, -1.951426) \u2192 (2.277759, 3.545, -1.91909)\nLOCKED origin (2.191537, 3.553055, -2.014884) \u00b7 orbit axis (0.77301, 0, 0.634393) \u00b7 outward (0.243773, -0.923224, -0.297039)\nOriginal Eye (2.922857, 0.783383, -2.906001) \u00b7 detached orbit Eye (2.922857, 0.783383, -2.906001) \u00b7 apparent approach 3\nOrbit 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nFixed-Eye Bearing (-0.243773, 0.923224, 0.297039) \u2192 (-0.243773, 0.923224, 0.297039) \u00b7 axis (-0.585687, -0.384262, 0.713662)\nBearing turn 0\u00b0 \u00b7 reciprocal 0\u00b0 \u00b7 inverse residual 0.00e+0\nOpen \u00b7 opaque stock retained.\nFixed Seat (3, 1, -3)\n0\u2013I \u00b7 first missing operand is the signed same-occurrence Bar-to-Aperture correspondence with its particular EIGHTH refusal. Authorized EIGHTH Regarding stands. Passage remains held."
+        }
+      }
+    ],
+    "firstFramingDivergence": {
+      "on": "710d3d9beec50dec441898570f6275c49bd92d20",
+      "firstOwner": "A",
+      "at": "acquired TWO",
+      "actual": null,
+      "expected": "exact retained ONE A/B corners",
+      "termAndTurnAssertionsPassed": true,
+      "handoff": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8062258311"
+    }
+  },
+  "retainedPriorFrameRepair": {
+    "executable": "2ba6b1afbd9b00d44b28b44cf0c33828b8e7c8b8",
+    "bothOwners": [
+      {
+        "chart": "A",
+        "observed": [
+          0,
+          1,
+          2
+        ],
+        "evidence": [
+          {
+            "signedChartInverse": 0,
+            "exactReturn": true,
+            "exactReload": true,
+            "wrong_owner_refused": true,
+            "duplicate_refused": true,
+            "wrong_face_refused": true,
+            "stale_election_refused": true
+          },
+          {
+            "signedChartInverse": 0,
+            "exactReturn": true,
+            "exactReload": true,
+            "wrong_owner_refused": true,
+            "duplicate_refused": true,
+            "wrong_face_refused": true,
+            "stale_election_refused": true
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "observed": [
+          0,
+          1,
+          2
+        ],
+        "evidence": [
+          {
+            "signedChartInverse": 8.881784197001252e-16,
+            "exactReturn": true,
+            "exactReload": true,
+            "wrong_owner_refused": true,
+            "duplicate_refused": true,
+            "wrong_face_refused": true,
+            "stale_election_refused": true
+          },
+          {
+            "signedChartInverse": 8.881784197001252e-16,
+            "exactReturn": true,
+            "exactReload": true,
+            "wrong_owner_refused": true,
+            "duplicate_refused": true,
+            "wrong_face_refused": true,
+            "stale_election_refused": true
+          }
+        ]
+      }
+    ]
+  }
+}
