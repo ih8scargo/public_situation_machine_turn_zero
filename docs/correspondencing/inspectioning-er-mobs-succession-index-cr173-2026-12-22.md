@@ -58,6 +58,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [Independent CR-247 Receiving and source Return](inspectioning-er-mobs-receiving-cr247.md) · ZEROETH · AT REST YELLOW. CR-246 separately received. Bendingable HALF, central PITONING and relative Knuckle await the same-source finite two-point native packet. All holds carry.
 
 
+## Incoming Human Appointmenting · CR-248
+
+[Independent CR-248 Receiving and Source Return](inspectioning-er-mobs-receiving-cr248.md) · AT REST YELLOW. Exact CR-247 candidate holds nonplanar and collapsed faces in its prepared consumer, with a new convex finite-hit adverse. CR-248 native Framing and .10 OUT/.10 UP operands await a source-qualified candidate. All consequential holds carry.
+
+
 ## Independent Worked Return · CR-242
 
 [Independent dimensional Retreading and exact successor Worked Return](inspectioning-er-mobs-cr242-dimensions-incoming-five-worked-return.md) · Medium hand-delivery ef08b747 and continuing exact CR-242 successor 94a90fe4 under seal 75bd4bf9. Dimensional readings remain for Discussioning. AT REST YELLOW. All holds carry.
