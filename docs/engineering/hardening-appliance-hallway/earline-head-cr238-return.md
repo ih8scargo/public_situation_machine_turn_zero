@@ -1,0 +1,37 @@
+# CR-238 · Head A Worked Return
+
+EARLINE FROM HERE · Head A at S · ZEROETH · AT REST YELLOW. [Exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39c4cbfa8e4a625baac0fe3500f4a3114422ef72/docs/correspondencing/conjoint-cr238-prepared-aperture-angular-relationing-tf-electioning-toward-ft-rest-standing-2026-12-24.md) · [Actual Stationing receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8052240956). Invariants preflight passed with 138 dependencies. Exact appliance and Atlas `de9e3286b9b2bab0b360feca0f0dab5fc7b0997e`, live held seal `6c2bb6d42d91b5977e54a38e9e29cb8906a84e73`.
+
+## Prepared CENTER and TF Electioning TOWARD
+
+The common prepared CENTER (5.498361316136, 1.63, −.955886195889) is banked from XXV in both authenticated directions and both charts. Its center-to-center vector is zero. An FT-normal ray touching TF at its origin is a coincident point witness, not an oriented center-to-center line or fitted aperture. On the exact successor the prepared pair still reports signed dot +.6294999596038312 in both directed fixtures. Their separately observed local aperture reports are parallel, each in its own source scope. The local reports and conjoint prepared normals measure different relationships.
+
+I independently recomputed the signed series from the filed dot, transverse condition and sign of the scalar triple product. With FT alone rotated, signed dots are +.629499959604 before, −.777000515353 at +90°, +.777000515353 at −90°, and −.629499959604 at 180°. The conditional post-TWIST angle is 129.013240090796°, leaving 50.986759909204° to opposition. Equal rotation of both normals preserves the dot. These comparisons preserve the prepared angular difference through Regard. The operations rotate vectors about the filed UP axis. The actual elected TF path additionally needs the owner-local pivot and finite points. In particular, a half-turn about a parallel axis offset transversely from CENTER moves the center by twice that offset. The mounted axis cannot be inferred from the dot or coincident centers.
+
+| Phase | Scope and first missing evidence |
+| --- | --- |
+| AT REST / prepared | Preserve both own HEREs and fixed Stanchions, common CENTER and different prepared normals, exact owner and File phase. Current role comparators disclose supplier ONE, receiving ZERO with prepared ONE, and unavailable TWO. |
+| FT furnished / TF approaching | The signed TWIST series and aperture references are conditional. An actual FT signed intermediate, mounted own axis and one supported handoff remain open. The TF approach needs its own retained Seat and signed line to the furnished Traversaling. |
+| TF elected | First missing joined operand is the same authorized occurrence binding TF's elected Door and ordered receiving YT to FT's issuing XT, with each own Seat/Stanchion, fixed anchors, signed relative orientation, and finite local incidence. No angle is prescribed by the comparison. |
+| LOCKING / RE-CLASPING | Need the ordered 27→28 corner, supporting finite SIX+SIX, positive support and ordered PINNINGS at the selected, locked phase. A later fitted opposition requirement still applies. |
+| RE-STANDING / Return | Need actual source-bound elected transition and reciprocal readback, with separate authority for any consequence. The read-only phase does not acquire or advance. |
+
+## Ordinary readback and test relevance
+
+Twelve focused ExUnit passed on the exact successor. Four readiness checks passed with seed 833876, then eight Responsive Approach and AT REST RE-STEP checks passed with seed 765894. The latter distinguish selection from lock, preserve finite edges and test signed Return without a material TURN. The exact Atlas Chromium verifier passed all seven interactive and printable families, six comparative cells, exact prior Regard after reload, keyboard and native focus, 390px layout, 65 same-origin GETs and zero page errors. The verified Atlas serves the existing comparative layer. This replay does not establish a new phase-resolved C exhibit or actual election.
+
+Bank the demonstrated authorized CENTER clip, exact visual Return/reload and stale, chart, owner and withdrawal refusals on the qualified successor path. The earlier raw/display mismatch remains a historical adverse. Head A did not re-execute the authenticated ordinary browser fixture. The current initial ordinary change still needs the retained PENDING UN-BUTTONING Screen identity through consumed TWO, the current acquired ordered grant, one ordinary election, attributable changed own receiving FIVE and both COBs, followed by exact ordinary prior-surface Return. This leaves all nineteen joined rows intact.
+
+- **CURRENT / applicable.** `test/browser/cr224_staged_advance.mjs:515` records the prepared signed dot. It does not require prepared opposition. Retain the measured positive dot, and add a labelled same-source prepared/elected/locked comparison with owner/role, Door and phase, mounted axis, ordered finite points and inverse when the native path exists. A measured diagnostic should not become a universal prepared dot threshold.
+- **CURRENT / applicable.** `test/browser/gobbs_seated_yaw.mjs:321` expects both same-facing Lily dot +1 and an opposed control −1. These are contrasting controls. Preserve both, and distinguish local comparison from conjoint fitted acceptance.
+- **CURRENT / applicable.** `test/browser/cr223_folding_regarding.mjs:170` records the prepared dot alongside FOLD scope. Keep the two .01 and support adverses separate. Native selected FOLD, occupied incidence and actual signed intermediate are unavailable in this evidence.
+- **CURRENT / applicable.** The exact readiness ExUnit exercises owner, Folder, File and path continuity for preparatory readback. The Fourth Atlas browser contract exercises both owner-role rows, both chart views, signed reference layers, exact prior Regard after reload, and no mutation through GET-only navigation. Neither qualifies the actual elected phase.
+- **OPEN / insufficient evidence.** No reviewed executable assertion required opposition as a precondition of PREPARED. Do not retire a finite/opposition criterion for the fitted phase. When exact new candidate exists, test same CENTER with distinct normals, same hit with mirrored corner order, common rotation without relative change, wrong Door/owner/phase, stale/withdrawn scope, extension and support loss. Preserve existing tests until equivalent coverage and review exist.
+
+I received and evaluated [XXVI's separately directed CR-237 packet](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3109ee139f7e0ec96bc263ae1c33b0fd3c298ff1/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr237-worked-xxvi.md). Its shared apparatus, own source requirements and conditional signed-axis scope carry. The CR-238 worked packet and Tail B independent test-relevance review require separate actual readback. The current work does not claim actual mounted geometry, ordinary changed FIVE or material eligibility.
+
+[Scoped evidence](earline-head-cr238-evidence.json)
+
+ONE Rod last evidenced Head A at S. ONE Flag XXVI OVER ACROSS. Gobbs retains integrated executable, Atlas and test writing. Material TURN/debit, physical Fitmenting and support, actual consequential RE-STEP, formal RE-SOUNDING, unauthorized access/disclosure, release, deployment and Human acceptance stay held.
+
+COMMON ONWARD FROM HERE, FROM HERE ON.

@@ -1,0 +1,72 @@
+{
+  "appliance": "de9e3286b9b2bab0b360feca0f0dab5fc7b0997e",
+  "atlas": "de9e3286b9b2bab0b360feca0f0dab5fc7b0997e",
+  "seal": "6c2bb6d42d91b5977e54a38e9e29cb8906a84e73",
+  "prepared": {
+    "center": [
+      5.498361316136,
+      1.63,
+      -0.955886195889
+    ],
+    "center_vector": [
+      0,
+      0,
+      0
+    ],
+    "center_source": "XXV CR-237, both directed pairs and both charts",
+    "successor_prepared_dot": 0.6294999596038312,
+    "local_stanchion_aperture_read": "parallel in each owner and chart, separately scoped"
+  },
+  "conditional": {
+    "axis_source": "filed signed UP",
+    "transverse": true,
+    "angles": [
+      0,
+      90,
+      -90,
+      180
+    ],
+    "dots": [
+      0.6294999596038312,
+      -0.777000515352966,
+      0.777000515352966,
+      -0.6294999596038312
+    ],
+    "unsigned_normal_angles": [
+      50.98675990920438,
+      140.98675990920438,
+      39.01324009079563,
+      129.01324009079562
+    ],
+    "post_half_turn_shortfall": 50.98675990920438,
+    "actual_elected_motion": null
+  },
+  "native": [
+    {
+      "test": "at_rest_readiness",
+      "passed": 4,
+      "seed": 833876
+    },
+    {
+      "test": [
+        "responsive_approach",
+        "at_rest_restep"
+      ],
+      "passed": 8,
+      "seed": 765894
+    }
+  ],
+  "atlas_replay": {
+    "interactive": 7,
+    "printable": 7,
+    "cells": 6,
+    "prior_after_reload": true,
+    "keyboard_focus": true,
+    "native_focus": true,
+    "mobile_width": 390,
+    "requests": 65,
+    "read_only": true,
+    "page_errors": 0
+  },
+  "authenticated_ordinary": "banked exact authorized prepared clip; not replayed by Head A; ordinary actual changed FIVE still open"
+}
