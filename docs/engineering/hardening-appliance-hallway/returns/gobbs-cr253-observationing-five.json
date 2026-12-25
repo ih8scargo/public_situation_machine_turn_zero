@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "cb310910fad3cdddc85ea8f2a32a8e607bdda810",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr253-observationing-five.json"
+  },
+  "candidate": "61b3af1cabfe24b9447c7356c749e1d043e43fee",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Recover the existing registered Observationing FIVE through the exact stage and receipt, withholding claims of material mounting or a particular operative Crossing."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "The current producer and source binding were read back, and four focused ExUnit cases, changed JavaScript syntax and scoped local Invariants passed.",
+      "evidence": {
+        "commit": "cf86ce6db2f0cc9428d0f0d7d84d5facccfbdec7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr253-observationing-five/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr253-observationing-five",
+      "served": "61b3af1cabfe24b9447c7356c749e1d043e43fee",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both authenticated owner starts preserved the existing receipt and signed four corners plus CENTER. Explicit TOWARD HERE and indexed optical incidence, exact optical and FOUR Returns and reciprocal reload passed.",
+      "evidence": {
+        "commit": "cf86ce6db2f0cc9428d0f0d7d84d5facccfbdec7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr253-observationing-five/qualification.json"
+      }
+    }
+  ]
+}
