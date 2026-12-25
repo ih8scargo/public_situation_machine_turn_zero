@@ -229,6 +229,85 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFivePocketing do
     end
   end
 
+  @doc "Compare a half-turn on the prepared FOUR after the current own B58 has been reread."
+  def twist(
+        %{
+          status: :preview,
+          binding: binding,
+          comparison: %{choice: "center"},
+          seat: %{point: seat, occasion: occasion},
+          b58: %{
+            receipt: receipt,
+            center: center,
+            corners: [a, b, c, d] = corners,
+            seat: seat,
+            seat_occasion: occasion
+          }
+        } = preview,
+        chart
+      )
+      when chart in ~w(A B) and is_binary(receipt) and not is_nil(occasion) do
+    first = Vector.sub(b, a)
+    side = Vector.sub(d, a)
+    tolerance = 1.0e-9
+
+    with true <- Vector.norm(first) > tolerance and Vector.norm(side) > tolerance,
+         true <- abs(Vector.dot(Vector.unit(first), Vector.unit(side))) < tolerance,
+         true <- Vector.norm(Vector.sub(Vector.add(a, c), Vector.add(b, d))) < tolerance,
+         true <- Vector.norm(Vector.sub(center, Vector.scale(Vector.add(a, c), 0.5))) < tolerance do
+      axis = Vector.unit(first)
+      normal = Vector.unit(Vector.cross(first, side))
+
+      rotate = fn vector ->
+        Vector.sub(Vector.scale(axis, 2 * Vector.dot(axis, vector)), vector)
+      end
+
+      turn = fn point -> Vector.add(center, rotate.(Vector.sub(point, center))) end
+      opposed = Enum.map(corners, turn)
+      returned = Enum.map(opposed, turn)
+
+      inverse_error =
+        Enum.zip_with(corners, returned, fn original, recovered ->
+          Vector.norm(Vector.sub(original, recovered))
+        end)
+        |> Enum.max()
+
+      if inverse_error <= tolerance do
+        Map.put(preview, :twist, %{
+          status: :pretend,
+          source_revision: DirectedHarbor.seal({binding, receipt, chart, corners, center, seat}),
+          center: center,
+          axis: axis,
+          degrees: 180,
+          determinant: 1,
+          ordered_four: corners,
+          opposed_four: opposed,
+          normals: [normal, rotate.(normal)],
+          seat: seat,
+          seat_to_center: Vector.sub(center, seat),
+          returned_four: returned,
+          inverse_error: inverse_error,
+          material_attachment: nil
+        })
+      else
+        twist_held(preview)
+      end
+    else
+      _ -> twist_held(preview)
+    end
+  end
+
+  def twist(%{status: :preview} = preview, _), do: twist_held(preview)
+  def twist(read, _), do: read
+
+  defp twist_held(preview) do
+    Map.put(preview, :twist, %{
+      status: :held,
+      reason:
+        "Elect CENTER on the current own B58 with a finite ordered prepared FOUR and authenticated Seat."
+    })
+  end
+
   defp footprint(source, [u, v] = address, chart) do
     span = CardThreshold.source()["address"]["addressHalf"]
 
@@ -269,6 +348,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFivePocketing do
         :corners,
         :center,
         :seat,
+        :seat_occasion,
         :first_missing,
         :material_point,
         :ordered_vertices,

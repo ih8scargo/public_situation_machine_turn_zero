@@ -1829,7 +1829,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           {"regard", _} ->
             read
 
-          {"preview", %{binding: binding}} ->
+          {election, %{binding: binding}} when election in ~w(preview twist) ->
             with ^binding <- params["binding"],
                  %{} = comparison <-
                    AtRestFivePocketing.comparison(
@@ -1838,7 +1838,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                      params["here"],
                      params["across"]
                    ) do
-              AtRestFivePocketing.place(read, comparison, chart)
+              preview = AtRestFivePocketing.place(read, comparison, chart)
+              if election == "twist", do: AtRestFivePocketing.twist(preview, chart), else: preview
             else
               _ -> %{status: :source_held}
             end

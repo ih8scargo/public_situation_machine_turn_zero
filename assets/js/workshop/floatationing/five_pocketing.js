@@ -9,6 +9,8 @@ export function mountFivePocketing(data, get, on, request, chart) {
   const candidate = field("point")
   const lengths = () => arms.map(input => Number(input.value))
   const owner = field("owner")
+  const twist = field("twist")
+  const twistReading = field("twist-reading")
   let lock = null
   let own = null
   let generation = 0
@@ -40,6 +42,7 @@ export function mountFivePocketing(data, get, on, request, chart) {
   }
 
   function updateComparison() {
+    generation++
     candidate.disabled = Boolean(lock)
     field("lock").disabled = Boolean(lock)
     for (const arm of arms) arm.disabled = !lock
@@ -50,6 +53,8 @@ export function mountFivePocketing(data, get, on, request, chart) {
       "Ready for an election. CENTER " + point(model().region.center)
     if (own) renderOwner(own, false)
     if (field("preview")) field("preview").disabled = !own || !lock
+    if (twist) twist.disabled = !own || lock !== "center"
+    if (twistReading) twistReading.textContent = ""
   }
 
   function renderOwner(read, preview) {
@@ -78,7 +83,8 @@ export function mountFivePocketing(data, get, on, request, chart) {
   }
 
   function ask(election) {
-    if (election === "preview" && (!lock || !own)) return
+    if (election !== "regard" && (!lock || !own)) return
+    if (twistReading) twistReading.textContent = ""
     const current = ++generation
     const [here, across] = lengths()
     const binding = own?.binding
@@ -89,7 +95,17 @@ export function mountFivePocketing(data, get, on, request, chart) {
       if (current !== generation || !reply) return
       own = reply.status === "ready" || reply.status === "preview" ? reply : null
       field("preview").disabled = !own || !lock
+      if (twist) twist.disabled = !own || lock !== "center"
       renderOwner(reply, reply.status === "preview")
+      if (twistReading && reply.twist) {
+        const read = reply.twist
+        twistReading.textContent = read.status === "pretend" ?
+          "PRETEND 180° · CENTER " + point(read.center) + " · axis " + point(read.axis) +
+          " · ordered opposed FOUR " + read.opposed_four.map(point).join(" → ") +
+          " · Seat → CENTER " + point(read.seat_to_center) + " modeled EX-TENTS" +
+          " · inverse residual " + read.inverse_error.toExponential(3) +
+          " · source " + read.source_revision + " · material attachment held." : read.reason
+      }
     })
   }
 
@@ -117,6 +133,7 @@ export function mountFivePocketing(data, get, on, request, chart) {
   if (data.access && owner) {
     on(field("regard"), "click", () => ask("regard"))
     on(field("preview"), "click", () => ask("preview"))
+    if (twist) on(twist, "click", () => ask("twist"))
   }
 
   renderGeometry()

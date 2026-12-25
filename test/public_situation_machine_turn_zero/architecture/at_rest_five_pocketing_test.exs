@@ -66,6 +66,59 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFivePocketingTest do
              )
   end
 
+  test "the prepared CENTER half-turn preserves ordered FOUR and returns every vertex in A and B" do
+    native = [[0, 0, 0], [2, 0, 0], [2, 2, 0], [0, 2, 0]]
+
+    for chart <- ~w(A B) do
+      sign = &CardRelationings.point(&1, chart)
+      corners = Enum.map(native, sign)
+
+      preview = %{
+        status: :preview,
+        binding: "current-owner-chart",
+        comparison: %{choice: "center"},
+        seat: %{point: sign.([1, 0, -1]), occasion: 1},
+        b58: %{
+          receipt: "B58",
+          center: sign.([1, 1, 0]),
+          corners: corners,
+          seat: sign.([1, 0, -1]),
+          seat_occasion: 1
+        }
+      }
+
+      assert %{twist: twist} = AtRestFivePocketing.twist(preview, chart)
+      assert twist.status == :pretend
+      assert twist.center == preview.b58.center
+      assert twist.seat == preview.seat.point
+      assert twist.determinant == 1
+      assert twist.material_attachment == nil
+      assert twist.ordered_four == corners
+      assert twist.opposed_four == Enum.map([[0, 2, 0], [2, 2, 0], [2, 0, 0], [0, 0, 0]], sign)
+      assert twist.returned_four == corners
+      assert twist.inverse_error < 1.0e-9
+      assert [normal, opposed] = twist.normals
+      assert Vector.dot(normal, opposed) == -1.0
+
+      assert %{twist: %{status: :held}} =
+               preview |> Map.put(:b58, nil) |> AtRestFivePocketing.twist(chart)
+
+      assert %{twist: %{status: :held}} =
+               preview |> put_in([:b58, :seat_occasion], 2) |> AtRestFivePocketing.twist(chart)
+
+      assert %{twist: %{status: :held}} =
+               preview
+               |> put_in([:comparison, :choice], "fieldward_pair")
+               |> AtRestFivePocketing.twist(chart)
+
+      assert %{twist: %{status: :held}} =
+               preview
+               |> put_in([:b58, :corners], Enum.reverse(tl(corners)) ++ [hd(corners)])
+               |> put_in([:b58, :center], sign.([1, 1, 1]))
+               |> AtRestFivePocketing.twist(chart)
+    end
+  end
+
   defp inverse(signed) do
     signed
     |> Vector.add(CardRelationings.point([0, 0, 0], "B"))

@@ -416,7 +416,11 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               >
                 <button type="button" data-five-pocketing-regard>Read my first Pocketing</button>
                 <button type="button" data-five-pocketing-preview disabled>Elect own WITHIN preview</button>
+                <button type="button" data-five-pocketing-twist disabled>
+                  Elect B58 CENTER half-turn PRETEND
+                </button>
                 <p data-five-pocketing-owner role="status"></p>
+                <p data-five-pocketing-twist-reading role="status"></p>
               </section>
             </details>
             <details data-glass-bend-panel>
