@@ -82,7 +82,7 @@ async function enter(profile, method, hasTouch = method === "touch") {
   }, {event, fields})
   const send = fields => native("at-rest-harbor-exchange", {purpose: "harbor-regard", ...fields})
   const result = async () => JSON.parse(await part("ex-result").textContent())
-  return {ctx, page, part, control, act, snapshot, fill, press, open, send, result, native}
+  return {ctx, page, part, control, act, snapshot, fill, press, open, reveal, send, result, native}
 }
 
 async function inspectPinching(root, press, chart) {
@@ -197,14 +197,14 @@ async function inspectSurfacing(pupil, teacher, pair) {
     assert.ok(reading.stage, reading.refusal)
     surfaces.push({chart:side, ...checkPurchasingSurface(reading.stage, side)})
   }
-  const beforePupil = await pupil.snapshot()
-  const beforeTeacher = await teacher.snapshot()
   const current = await stage(chart)
   const reference = {chart, reference:current.center_clip}
   const five = (action, address = reference) => pupil.native("at-rest-incoming-five", {action, ...address})
   assert.ok((await five("read-five")).refusal)
   assert.ok((await five("elect-five", {...reference, reference:"old occurrence"})).refusal)
   await pupil.open()
+  const beforePupil = await pupil.snapshot()
+  const beforeTeacher = await teacher.snapshot()
   await pupil.part("harbor-chart").selectOption(chart)
   await pupil.fill(invitation)
   await pupil.act("metadata", /Shared lesson.*repeated/)
@@ -213,10 +213,11 @@ async function inspectSurfacing(pupil, teacher, pair) {
   await pupil.press(pupil.part("ex-five-elect"))
   await panel.waitFor()
   const visible = panel.locator("[data-en-ex-five-zero-i]")
-  await pupil.press(visible.locator(":scope > summary"))
-  const reading = visible.locator("[data-en-ex-five-zero-i-reading]")
-  await reading.getByText(/Prepared owner-local FOUR Purchasing Surfacing · prepared/).waitFor()
-  await reading.getByText(/FIVE mounting · unavailable.*Purchasing Point through CENTER/).waitFor()
+  const reading = visible.locator("[data-en-ex-five-zero-i-reading] pre")
+  await pupil.reveal(visible, reading)
+  const rendered = await reading.textContent()
+  assert.match(rendered, /Prepared owner-local FOUR Purchasing Surfacing · prepared/)
+  assert.match(rendered, /FIVE mounting · unavailable.*Purchasing Point through CENTER/)
   const electedStage = await stage(chart)
   const electedRef = {chart, reference:electedStage.center_clip}
   const result = await five("read-five", electedRef)
