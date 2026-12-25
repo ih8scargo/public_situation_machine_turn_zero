@@ -1481,3 +1481,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-259 · Gobbs FROM HERE · Eight surveyed Bearings and native THROUGH-ALONG
 
 [Receiving Return](gobbs-groundward-standing/cr259-surveyed-bearings/receiving.md) · [Hallway entry](entries/gobbs-cr259-surveyed-bearings.json).
+
+[Worked Return and CR-260 addendum](gobbs-groundward-standing/cr259-surveyed-bearings/interim.md) · [Qualification](gobbs-groundward-standing/cr259-surveyed-bearings/qualification.json) · [Hallway seal](returns/gobbs-cr259-surveyed-bearings.json). Exact executable . Eight surveyed ROOMING Bearings and a reversible illuminated native course now stand in the existing Diorama. Source-qualified TURN ZERO issued ancestry stands in both synthetic Holdings. The particular signed face-to-File assignment and all acquisition and release holds carry.
