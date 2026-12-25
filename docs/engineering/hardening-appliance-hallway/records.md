@@ -1448,4 +1448,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-237
 
-- [Receiving](bill-xxii-janusite-atlas/cr237-xxv/receiving.md).
+- [Receiving](bill-xxii-janusite-atlas/cr237-xxv/receiving.md) · [B-first same Stanchion, XT TOWARD YT and Aperture source Return](bill-xxii-janusite-atlas/cr237-xxv/source-return.md).
