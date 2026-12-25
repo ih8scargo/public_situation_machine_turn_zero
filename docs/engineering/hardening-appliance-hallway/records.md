@@ -1440,4 +1440,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 ### Bill Green XXV · CR-235 Conjoined Addendum
 
-- [Receiving](bill-xxii-janusite-atlas/cr235-addendum-xxv/receiving.md).
+- [Receiving](bill-xxii-janusite-atlas/cr235-addendum-xxv/receiving.md) · [B-first two Needle Purchasings and Grounding/E source Return](bill-xxii-janusite-atlas/cr235-addendum-xxv/source-return.md).
