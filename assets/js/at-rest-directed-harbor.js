@@ -858,6 +858,12 @@ export class DirectedHarbor {
         if (reply.hailingReceived) status.textContent += " Receipt of this Hailing recorded separately."
         if (reply.withdrawn || reply.response) part("invitation").value = ""
       }
+      if (reply.outgoing && reply.ordinary_five) {
+        const five = reply.ordinary_five
+        status.textContent += " · Receiving FIVE confirmed for these marks · " + five.office +
+          " · furnishing TURN " + five.turn
+      }
+
       if (reply.shared_study) {
         const study = reply.shared_study
         status.textContent += " Shared lesson · marks " + study.source.extent.join("–") +

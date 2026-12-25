@@ -36,6 +36,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestScore,
     AtRestRecursive,
     AtRestReadiness,
+    AtRestReceivingCourse,
     AtRestRestep,
     SeatedWedging,
     AtRestStorybooking,
