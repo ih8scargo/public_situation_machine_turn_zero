@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "a96b3426cc9cb63c51cc16a7429ed4367e2fa508",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr253-at-rest-closure.json"
+  },
+  "candidate": "7ff95171a23c69dbbede4a8c5f926a0c146dca3d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The authorized owner-local FOUR and same existing FIVE receipt carry source-bound readback. Hold the particular mounted FIVE, same-occurrence Toe/U13, operative Crossing, linked EIGHTH refusal and acquired HALF attachments."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Four focused ExUnit checks, three detached Glass/Monitor controls, and the current source and authority read passed in their exercised scopes.",
+      "evidence": {
+        "commit": "884852d32793f01c8faec29e90dc52c0f639330d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr253-at-rest-closure/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr253-at-rest-closure",
+      "served": "7ff95171a23c69dbbede4a8c5f926a0c146dca3d",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Both owner directions and A/B charts passed authenticated ordinary NINTH, prepared FOUR, visible existing FIVE, first unavailable mounting, exact Return and reload.",
+      "evidence": {
+        "commit": "884852d32793f01c8faec29e90dc52c0f639330d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr253-at-rest-closure/qualification.json"
+      }
+    }
+  ]
+}
