@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-262
+
+[CR-262 Independent Receiving](inspectioning-er-mobs-cr262-receiving.md) · AT REST YELLOW. Human hand-delivery at `2ee7af71`. Recovered the banked CR-261 exact replays. Ready for the changed signed FIVE and two in-Glass HALFs, two CUBICAL ledgers, O/0 at U13, +/I aperture and deliberate Human TURN, both reciprocal owner/chart orders and exact Return. Awaiting the integrated CR-262 seal.
+
 ## Independent Worked Return · CR-261 particular Stitching and EYE BAR
 
 Focused exact independent replay of Gobbs’s first and corrected seals. Both inscriptions and the separate finite Glass comparison, both synthetic signed-face File Returns, and four authenticated prepared CENTER chart readbacks passed. The additive Bend and OAG and same-occurrence material scope remain held. [Independent Worked Return](inspectioning-er-mobs-cr261-particular-stitching-eye-bar-worked-return.md)
