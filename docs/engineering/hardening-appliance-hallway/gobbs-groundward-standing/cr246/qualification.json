@@ -446,18 +446,66 @@
       "test retained base keeps Doorway presentation exact and follows signed base inputs (PublicSituationMachineTurnZero.RoomFromHereTest)"
     ]
   },
-  "fullExUnitFinalFollowup": "unexecuted",
+  "fullExUnitFinalFollowup": {
+    "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+    "commands": "MIX_TEST_PARTITION=1…4 mix test --no-compile --max-cases 1 --partitions 4 --seed 173990",
+    "fixture": "Four isolated migrated test databases. Original ExUnit timeout.",
+    "partitions": [
+      {
+        "partition": 1,
+        "tests": 189,
+        "failures": 0,
+        "skipped": 0,
+        "excluded": 0,
+        "cases": [],
+        "timeouts": 0
+      },
+      {
+        "partition": 2,
+        "tests": 220,
+        "failures": 0,
+        "skipped": 1,
+        "excluded": 0,
+        "cases": [],
+        "timeouts": 0
+      },
+      {
+        "partition": 3,
+        "tests": 207,
+        "failures": 0,
+        "skipped": 0,
+        "excluded": 0,
+        "cases": [],
+        "timeouts": 0
+      },
+      {
+        "partition": 4,
+        "tests": 215,
+        "failures": 0,
+        "skipped": 0,
+        "excluded": 0,
+        "cases": [],
+        "timeouts": 0
+      }
+    ],
+    "tests": 831,
+    "failures": 0,
+    "skipped": 1,
+    "excluded": 0,
+    "timeouts": 0
+  },
   "liveHandoffReadback": "542092500430f7db4d4d95106a5fdeafbe75b6f1",
   "isolatedRoomRun": {
     "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
-    "completedAtReadback": false,
-    "tests": null,
-    "failures": null,
+    "tests": 11,
+    "failures": 1,
     "skipped": 0,
-    "observedFailures": [
+    "excluded": 9,
+    "cases": [
       "test retained base keeps Doorway presentation exact and follows signed base inputs (PublicSituationMachineTurnZero.RoomFromHereTest)"
     ],
-    "account": "Opening compact reservation passed. ROOM retained base still exceeded the original timeout."
+    "timeouts": 1,
+    "account": "Opening compact reservation passed. ROOM retained base exceeded the original timeout."
   },
   "isolatedOpeningTimeoutRetread": {
     "candidate": "db018a4ab1259ef2d24d96806e548d6afb8e1d71",
@@ -525,5 +573,14 @@
       "result": "passed",
       "account": "The historical renderer SHA-256 958accf7c9915bc5b77f6d77b485eb58f3076b8f5908da6f904a1743ab83af24 was restored at its allow-listed path. The unchanged inventory and actual signed Steering and SeventhReference snapshots passed."
     }
+  },
+  "localPreviewLife": {
+    "candidate": "af432e5c91091fc168b1e595bee640f4f3a9f178",
+    "localPublicPreview": true,
+    "framesAdvanced": true,
+    "pauseStopped": true,
+    "chartB": true,
+    "exactPausedFrameReturn": true,
+    "errors": 0
   }
 }

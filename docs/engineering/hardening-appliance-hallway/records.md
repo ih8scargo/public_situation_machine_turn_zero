@@ -1386,4 +1386,4 @@ The detached Line has positive isolated Table-bore clearance and signed interfer
 
 [Receiving](gobbs-groundward-standing/cr246/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr246-pivot-contacts/entry.json) · [Worked Return](gobbs-groundward-standing/cr246/interim.md) · [Exact qualification and frame manifest](gobbs-groundward-standing/cr246/qualification.json) · [Held seal](returns/gobbs-cr246-pivot-contacts.json).
 
-One B68 point retains both charts. Two independent detached trials end at their respective pivot cap seams. Local silent Projectioning and the authenticated native frame Return carry the physical refusal. Mounted support, the distinct aperture adverses, full ExUnit coverage and all consequential acceptance remain held. AT REST YELLOW.
+One B68 point retains both charts. Two independent detached trials end at their respective pivot cap seams. Local silent Projectioning and the authenticated native frame Return carry the physical refusal. Full ExUnit passed on the exact candidate. Mounted support, the distinct aperture adverses and consequential acceptance remain held. AT REST YELLOW.
