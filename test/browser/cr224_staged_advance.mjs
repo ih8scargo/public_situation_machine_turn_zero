@@ -589,6 +589,7 @@ try {
         orderedCenterMatches: standing.four.ordered_center_matches, fiveHeld: standing.ordinary_five === null})
     }
 
+    await pupil.open()
     const enteringTeacher = await teacher.snapshot()
     const enteringPupil = await pupil.snapshot()
     const fiveAction = (side, action, fields = {}) => side.native("at-rest-incoming-five", {
