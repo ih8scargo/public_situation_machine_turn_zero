@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Independent Addendum Worked Return · CR-235
+
+[Inspectioning-er Mobs · CR-235 Two Needle Purchasings Worked Return](inspectioning-er-mobs-cr235-two-needle-worked-return.md) · Ten exact paired profiles, both signed charts, line direction and finite negatives verified at detached scope. Structural FIVE and native E glyph reads remain separate. The same-occurrence ordered purchase, Pointer and directed E binding awaits an issued candidate.
+
+
 ## Incoming Human Addendum · CR-235
 
 [Inspectioning-er Mobs · CR-235 Two Needle Purchasings Receiving Return](inspectioning-er-mobs-receiving-cr235-two-needle.md) · Exact same-round Human addendum received. Native profile pair, finite direction and E/Folder source join are in scope. Independent Fourth Atlas verification remains banked.
