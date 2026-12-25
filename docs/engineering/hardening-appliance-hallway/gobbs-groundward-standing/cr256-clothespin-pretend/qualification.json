@@ -1,0 +1,64 @@
+{
+  "entry": "9f267298df79809dc8b433cf2b21ddf870d8bd05",
+  "candidate": "f8efca688a4dc0b2efcd18d7d6fffaeee6b27fc3",
+  "baseline": "6acc8e9a970a45dba6fbf4f7e977d36c377f807e",
+  "patch": {
+    "source": "Recovered from the original source-writing commands and subsequent edits in the Projectioning-er task record.",
+    "original_baseline": "0fa9da7a2f9bee78baea9adda894b6db300c8b2c",
+    "sha256": "2a900b5a77b62699c1116a8fc97b9b2e9b605890ff4d5c91216f1c243d659bf1",
+    "files": 6,
+    "original_published_executable": null
+  },
+  "local": {
+    "invariants": "passed",
+    "application_source_commit": "8adc75aabc0e8c7db0770fd664516d008d20ee22",
+    "js": {
+      "passed": 346,
+      "failed": 0,
+      "focused": 6
+    },
+    "exunit": {
+      "passed": 15,
+      "failed": 0
+    },
+    "atlas": {
+      "interactive": 7,
+      "printable": 7,
+      "joined_rows_carried": 19,
+      "page_errors": 0
+    }
+  },
+  "workshop_browser": {
+    "runner": "test/browser/clothespin_toy_box.mjs",
+    "port": 4001,
+    "viewport_width": 390,
+    "camera": "synthetic frames",
+    "result": "passed",
+    "routes": [
+      "/workshop/diorama-at-rest",
+      "/workshop/diorama-at-rest?regard=dimension"
+    ],
+    "checks": [
+      "voluntary camera",
+      "manual grip and travel",
+      "common PRETEND Monitor intersection",
+      "calibration",
+      "off-ring acquisition refusal",
+      "camera pull",
+      "tracking loss holds position",
+      "fresh open-jaw reacquisition",
+      "camera stop",
+      "pending permission cancellation"
+    ],
+    "retry": "The browser assertion was corrected to read the grip state when the Toy Box was already fully open."
+  },
+  "holds": [
+    "physical phone camera and clothespin",
+    "mounted FIVE/contact",
+    "B58 and Crossing LOCK",
+    "EIGHTH and loaded FOLD",
+    "material TURN",
+    "independent replay",
+    "release and Human acceptance"
+  ]
+}
