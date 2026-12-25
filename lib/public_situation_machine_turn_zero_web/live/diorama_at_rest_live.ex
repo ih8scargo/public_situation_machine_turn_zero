@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   use PublicSituationMachineTurnZeroWeb, :live_view
 
   alias PublicSituationMachineTurnZero.Floatationing.{
+    CageRegarding,
     Commissioning90544,
     Diorama,
     DimensionalRegarding,
@@ -56,6 +57,18 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
   end
 
   @impl true
+  def handle_event(
+        "ninth-pivot-reference",
+        %{"action" => "cage-regard"} = params,
+        %{assigns: %{dimensional: %{caging: caging}}} = socket
+      ) do
+    {:reply, %{cage: CageRegarding.read(params, caging)}, socket}
+  end
+
+  def handle_event("ninth-pivot-reference", %{"action" => "cage-regard"}, socket) do
+    {:reply, %{cage: %{status: :unavailable}}, socket}
+  end
+
   def handle_event("storybooking", _, %{assigns: %{dimensional: _}} = socket) do
     {:reply, %{status: :held, reason: "Dimensional Regarding · no Storybooking operation."},
      socket}
@@ -173,7 +186,47 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               <button type="button" data-layer="wall" aria-pressed="false">Wall stock</button>
               <button type="button" data-layer="footings" aria-pressed="false">Footing trials</button>
               <button type="button" data-layer="throughing" aria-pressed="false">Paired Throughing section</button>
+              <button type="button" data-layer="cage" aria-pressed="false">EIGHT · Cage Regard</button>
             </div>
+          </section>
+          <section data-cage-panel hidden>
+            <h2>EIGHT · directed face</h2>
+            <p data-cage-census></p>
+            <div class="dimensional-fields">
+              <label>Native cage <select data-cage-address></select></label>
+              <label>
+                Directed face
+                <select data-cage-face>
+                  <option :for={suffix <- ~w(X/-1 X/1 Y/-1 Y/1 Z/-1 Z/1)} value={suffix}>
+                    {suffix}
+                  </option>
+                </select>
+              </label>
+              <label>
+                Signed chart
+                <select data-cage-chart><option>A</option><option>B</option></select>
+              </label>
+            </div>
+            <div class="diorama-controls">
+              <button type="button" data-cage-reciprocal>Regard reciprocal face</button>
+              <button type="button" data-cage-groundward>Groundward · FROM DOWN UNDER</button>
+              <button type="button" data-cage-leave>Return to prior Regard</button>
+            </div>
+            <p data-cage-status role="status"></p>
+            <p data-cage-seat></p>
+            <details data-cage-detail hidden>
+              <summary>Groundward source and registration</summary>
+              <p data-cage-source></p>
+              <p data-cage-signed></p>
+              <p data-cage-post></p>
+              <p data-cage-held></p>
+              <ul>
+                <li :for={row <- @dimensional.caging.summary["officeAppointments"]}>
+                  {row["office"]} · {row["source"]}
+                </li>
+              </ul>
+              <button type="button" data-cage-return>Return to selected face</button>
+            </details>
           </section>
           <details data-quadrangling>
             <summary>Conjoint AT-REST Diorama · Quadrangling and NINTH</summary>

@@ -1,4 +1,6 @@
-import {add, projection, scale, sectionDistance, subtract} from "./renderer.js"
+import {add, dot, far, near, projection, scale, sectionDistance, subtract, unit} from "./renderer.js"
+
+import {surfaceHits} from "./inspection.js"
 
 const outline = points => [...points, points[0]]
 
@@ -41,7 +43,7 @@ export function dimensionalRenderer(canvas) {
       canvas.width = Math.round(width * density)
       canvas.height = Math.round(height * density)
       ctx.setTransform(density, 0, 0, density, 0, 0)
-      const {layer, section, reference, marker, framing, eighth, eighthSection, zeroI} = state.dimension
+      const {layer, section, reference, marker, framing, eighth, eighthSection, zeroI, cage} = state.dimension
       const project = point => projection(point, camera, width, height)
       const trace = (points, color, fill = false) => {
         if (points.length < 2 || points.some(point => point.depth <= 0)) return
@@ -82,7 +84,36 @@ export function dimensionalRenderer(canvas) {
         return {points, depth, fill: surface.fill}
       })
       for (const face of drawn.sort((a, b) => b.depth - a.depth)) trace(face.points, face.fill, true)
-      if (layer === "wall") line(outline(world.wall.face), "#f2bf82")
+      let cageVisibility
+      if (layer === "cage") {
+        for (const edge of world.caging.enclosure.edges) line(edge, "#6b9398")
+        line(world.caging.post, "#a2c282")
+        const seat = world.datums.find(datum => datum.id === "seat").point
+        if (cage) line([seat, cage.face.origin], "#a8a99b")
+        if (cage) {
+          const {origin, basis, corners} = cage.face
+          const projected = project(origin)
+          const ray = subtract(origin, camera.eye)
+          const occluder = surfaceHits(geometry, camera.eye, unit(ray), section).find(hit =>
+            !hit.transparent && hit.distance < Math.hypot(...ray) - 1e-7)
+          const facing = dot(unit(ray), basis[2])
+          if (projected.depth <= near || projected.depth > far ||
+              projected.x < 0 || projected.x > width || projected.y < 0 || projected.y > height) {
+            cageVisibility = "Face center is outside the current finite view."
+          } else if (occluder) {
+            cageVisibility = "Opaque stock occludes the face center · " + occluder.id + "."
+          } else {
+            cageVisibility = Math.abs(facing) < 1e-7 ? "Face center is edge-on in this view."
+              : facing > 0 ? "Face center is visible from the reverse side." : "Face center is visible on its directed side."
+          }
+          ctx.setLineDash([3, 4])
+          for (const cellFace of cage.cell_faces) line(outline(cellFace), "#7ab5bb")
+          ctx.setLineDash(occluder ? [5, 5] : [])
+          line(outline(corners), "#ffce87")
+          line([origin, add(origin, scale(basis[2], .4))], "#ffce87")
+          ctx.setLineDash([])
+        }
+      } else if (layer === "wall") line(outline(world.wall.face), "#f2bf82")
       else if (layer === "footings") {
         for (const [index, footing] of world.footings.entries()) line(footing.points, index ? "#d1e68d" : "#8edace")
       } else if (eighth) {
@@ -137,7 +168,7 @@ export function dimensionalRenderer(canvas) {
           ctx.fill()
         }
       }
-      return {camera, geometry, width, height}
+      return {camera, geometry, width, height, cageVisibility}
     },
     destroy() { ctx.clearRect(0, 0, canvas.width, canvas.height) }
   }

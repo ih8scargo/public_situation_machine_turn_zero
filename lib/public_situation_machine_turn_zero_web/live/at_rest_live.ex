@@ -86,7 +86,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   embed_templates "at_rest_live*.html"
 
-  alias PublicSituationMachineTurnZero.Floatationing.{DimensionalRegarding, Diorama}
+  alias PublicSituationMachineTurnZero.Floatationing.{
+    CageRegarding,
+    DimensionalRegarding,
+    Diorama
+  }
 
   @impl true
   def render(%{shell: shell} = assigns) when is_binary(shell), do: at_rest_live_shell(assigns)
@@ -1787,6 +1791,35 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            ninth_diorama_refusal: "Recover the current recognized NINTH and Holding."
          )}
     end
+  end
+
+  def handle_event("ninth-pivot-reference", %{"action" => "cage-regard"} = params, socket) do
+    socket = refresh_context(socket)
+
+    reading =
+      with %{
+             identity: :recognized,
+             holding: holding,
+             context: %{
+               selected: %{id: "ninth-perch", source: source},
+               scope: scope,
+               generation: gen
+             },
+             ninth_diorama: %{
+               access: %{source: source, scope: scope, generation: gen},
+               digest: digest,
+               caging: caging
+             }
+           }
+           when is_binary(holding) <- socket.assigns,
+           true <- params["scope"] == scope && params["generation"] == gen,
+           true <- params["source"] == source && params["revision"] == digest do
+        CageRegarding.read(params, caging)
+      else
+        _ -> %{status: :unavailable}
+      end
+
+    {:reply, %{cage: reading}, socket}
   end
 
   def handle_event("ninth-pivot-reference", %{"action" => "five-comparison"} = params, socket) do

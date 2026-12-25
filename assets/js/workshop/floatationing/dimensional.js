@@ -1,3 +1,4 @@
+import {mountCageRegarding} from "./cage_regarding.js"
 import {renderRestepFraming} from "../../restep-framing.js"
 import {mountFiveComparison} from "../../five-purchase-comparison.js"
 import {add, dot, look, scale, subtract} from "./renderer.js"
@@ -64,6 +65,23 @@ export function mountDimensional(host, request) {
   const tableCenter = data.table.structural
   const inputs = {from: get("from"), toward: get("toward"), chart: get("chart")}
 
+  let beforeCage = null
+  const cage = mountCageRegarding(data, get, on, request, {
+    paint,
+    view: () => view,
+    change(nextView) {
+      view = nextView
+      paint()
+    },
+    leave() {
+      if (!beforeCage) return
+      ;({layer, view} = beforeCage)
+      beforeCage = null
+      paint()
+      host.querySelector(`button[data-layer="${layer}"]`)?.focus()
+    }
+  })
+
   for (const node of [inputs.from, inputs.toward]) {
     for (const datum of data.datums) node.add(new Option(datum.label, datum.id))
   }
@@ -93,6 +111,7 @@ export function mountDimensional(host, request) {
     wall: {title:"RE-STEPPING Wall stock", note:"Local recovery frame · FOUR Wall stock 1.6 × 2.0 × .10 EX-TENTS. Wall → PITON → FIVE Purchase Surface → FIVE Regarding Stand → SIX return reference remains a held sequence."},
     throughing: {title:"Paired Throughing section", note:"Detached material inlet and finite optical diagonal are separate readings. The pivot obstruction stays visible. No mounted receiver or lawful material extent is established."},
     footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."},
+    cage: {title:"EIGHT · Native Cage Regard", note:"Native enclosure and fixed Post. The highlighted face is a geometric reference. Regard and Return preserve the source and acquire no TURN."},
     framing: {title:"Owner-local RE-STEPPING Framing", note:"The selected native frame stands at its filed position, with fixed Seat, HERE and Table."},
     eighth: {title:"EIGHTH · signed camera PIVOTING", note:"The addressed stock stays opaque. The highlighted facet is an authorized EIGHTH reference."},
     "zero-i": {title:"0–I through the WHAT FOR UPON WHAT FOR Bar",
@@ -106,13 +125,17 @@ export function mountDimensional(host, request) {
     const pairedView = layer === "throughing"
     const stationPath = layer === "route" ? stationReading?.charts.A.forward : null
     const offsets = {overview: [5, 4, 8], above: [0, 8, 0], across: [4, 1, 4], section: [6, 3, 4], under: [4, -3.5, 5]}
-    const centers = {table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
+    const bounds = data.caging.enclosure.bounds
+    const enclosureCenter = scale(add(...bounds), .5)
+    const centers = {cage: cage.reading?.face.origin ?? enclosureCenter, table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
       wall: data.wall.origin, footings: data.footings[0].entrance,
       throughing: optical ? data.aperture.monitor.center : tableCenter,
       framing: sceneFrame?.frame.A.origin, eighth: eighth?.frame.origin, "zero-i":data.aperture.monitor.center}
     const target = centers[layer]
     const lens = Math.min(view === "overview" ? 1.9 : 2.2, canvas.clientWidth / canvas.clientHeight * 2.25)
-    const baseEye = layer === "eighth" ? add(target, scale(eighth.frame.normal,pivot.distance))
+    const cageUnderside = layer === "cage" && view === "under"
+    const baseEye = cageUnderside ? [target[0] + 4, bounds[0][1] - 2, target[2] + 5]
+      : layer === "eighth" ? add(target, scale(eighth.frame.normal,pivot.distance))
       : add(target, offsets[view])
     const eye = layer === "eighth"
       ? turnAbout(baseEye, target, eighth.frame.u, pivot.angle * Math.PI / 180)
@@ -142,6 +165,7 @@ export function mountDimensional(host, request) {
       marker = path?.[1] ?? through.point.native
     }
     const detail = {layer, section, reference: path, marker}
+    if (layer === "cage") detail.cage = cage.reading
     if (layer === "framing") {
       const current = data.restep_framing.current
       detail.framing = {
@@ -161,7 +185,11 @@ export function mountDimensional(host, request) {
     renderedState = {camera, dimension: detail}
     if (drawing) rendered = drawing.draw(data, renderedState)
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))
-    for (const button of buttons("view")) button.setAttribute("aria-pressed", String(view === button.dataset.view))
+    for (const button of buttons("view")) {
+      button.setAttribute("aria-pressed", String(view === button.dataset.view))
+      button.disabled = layer === "cage" && cage.ground
+    }
+    cage.render(layer === "cage", drawing ? rendered?.cageVisibility : "")
     host.querySelector("#dimensional-view-title").textContent = groups[layer].title
     canvas.dataset.scene = layer
     canvas.dataset.framingTurn = layer === "framing" ? sceneFrame.turn : ""
@@ -293,8 +321,12 @@ export function mountDimensional(host, request) {
       contactRequest++
       stopPreview()
     }
-    layer = button.dataset.layer
+    const next = button.dataset.layer
+    if (layer === "cage" && next === "cage") return
+    beforeCage = next === "cage" ? {layer, view} : null
+    layer = next
     view = layer === "throughing" ? "section" : "overview"
+    if (layer === "cage") cage.enter()
     paint()
   })
   for (const button of buttons("view")) on(button, "click", () => {

@@ -430,6 +430,9 @@ body:has(.diorama) {
   .dimensional-heading { align-items: flex-start; }
 }
 
+[data-cage-detail] { margin-top: .65rem; overflow-wrap: anywhere; }
+[data-cage-detail] p, [data-cage-detail] ul { margin: .65rem 0; font-size: .82rem; line-height: 1.45; }
+[data-cage-detail] ul { padding-inline-start: 1.2rem; }
 .dimensional-controls [data-throughing] { font-size: .75rem; }
 .dimensional-below [data-station] { display: block; max-width: 100%; margin-top: .5rem; }
 .at-rest .dimensional { width: 100%; }
