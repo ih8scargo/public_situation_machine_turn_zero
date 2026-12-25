@@ -1463,3 +1463,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-256 · Gobbs FROM HERE · COB Pointing and same-B58 material FIVE
 
 [Receiving Return](gobbs-groundward-standing/cr256-cob-pointing/receiving.md) · [Hallway entry](entries/gobbs-cr256-cob-pointing.json). Entered from the first sealed CR-255 Diorama. Native material FIVE and supporting contact, ordered Stitchings, acquired HALF Lines and loaded FOLD remain held.
+
+[First Worked Return](gobbs-groundward-standing/cr256-cob-pointing/interim.md) · [Qualification](gobbs-groundward-standing/cr256-cob-pointing/qualification.json) · [Hallway Return](returns/gobbs-cr256-cob-pointing.json). Exact executable `65b34e5b69c87bb0f55763df89e45246f2034efa`. Both authenticated owner directions passed the receipt-local material contract and optical Pointing read. Loaded material remains held. Independent replay of this executable is due.
