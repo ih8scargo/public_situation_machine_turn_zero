@@ -22,6 +22,7 @@ async function verify(page, chart) {
   const selected = await field("cage-seat").textContent()
   await field("survey-from-cage").click()
   await field("survey-course-panel").waitFor()
+  assert.equal(await field("survey-segment").evaluate(el => document.activeElement === el), true)
   await field("survey-chart").selectOption(chart)
   const segment = field("survey-segment")
   const ids = await segment.locator("option").evaluateAll(options => options.map(option => option.value))

@@ -95,7 +95,7 @@ export function mountSurveyRegarding(data, get, on, camera) {
         chosen.address + " · " + points(reversed ? signedEndpoints.toReversed() : signedEndpoints) +
         " · " + num(chosen.extent) + " EX-TENTS · " + entry + " → " + exit +
         " · " + (optical?.segments?.[selected] ?? "Optical view unavailable.") +
-        " · occupancy unassessed · Purchase and passage held."
+        " · occupancy unassessed · qualified opening, Purchase and passage held."
       field("ledger").replaceChildren(...course.map((row, index) => {
         const item = document.createElement("li")
         item.textContent = row.address + " · " + num(row.extent) + " EX-TENTS · " +

@@ -104,7 +104,7 @@ export function mountDimensional(host, request) {
       view = "overview"
       survey.enter(course)
     }
-    get("survey-bearing").focus()
+    get(course ? "survey-segment" : "survey-bearing").focus()
   }
   on(get("survey-from-cage"), "click", event => enterSurvey(event.currentTarget, true))
 
