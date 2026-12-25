@@ -1397,3 +1397,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE · Head A at S · [CR-241 three U, Gallery and scoped extent survey](earline-head-cr241-return.md).
 
 - EARLINE FROM HERE, FROM HERE · Tail B · [CR-242 reciprocal Clippering, affine and OUT-Reading Return](earline-tail-cr242-worked.md).
+
+- EARLINE FROM HERE · Head A at S · [CR-242 Clippering, affine and OUT-Reading evaluation](earline-head-cr242-return.md).
