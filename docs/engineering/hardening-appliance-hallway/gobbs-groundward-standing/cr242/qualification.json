@@ -1,0 +1,2904 @@
+{
+  "examinedCandidate": "94a90fe446839c681f3d86631d4a4fdb8f9d9e82",
+  "source": "33861e5c23555f6aebe0ab3aec6f48f2cf38ef0c",
+  "inheritedCandidate": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+  "connected": [
+    {
+      "chart": "B",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "turn": 1,
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "affine": {
+        "deterministic": true,
+        "priorFour": true,
+        "unregisteredRefused": true,
+        "inverse": 0,
+        "physicalFeetUncalibrated": true
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "fourWedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      }
+    },
+    {
+      "chart": "A",
+      "sharedSource": [
+        3,
+        10
+      ],
+      "turn": 1,
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "affine": {
+        "deterministic": true,
+        "priorFour": true,
+        "unregisteredRefused": true,
+        "inverse": 0,
+        "physicalFeetUncalibrated": true
+      },
+      "clipReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "fourWedge": {
+        "before": false,
+        "wrongOrderChartFileAndTokenRefused": true,
+        "oldTokenRefused": true,
+        "charts": [
+          "A",
+          "B"
+        ],
+        "turn": 0,
+        "ownerFileSame": true,
+        "wallFacing": true,
+        "receivingCourse": true,
+        "chartWidth": 4,
+        "inverse": 0
+      }
+    }
+  ],
+  "atlas": {
+    "plates": 7,
+    "staticPlates": 7,
+    "signedElevation": true,
+    "allFamilyManifold": true,
+    "framingStations": 5,
+    "readinessCells": 6,
+    "needleProfiles": true,
+    "sameScaleMatchedViews": true,
+    "exactReload": true,
+    "linkedReturn": true,
+    "priorAfterReload": true,
+    "keyboardFocus": true,
+    "nativeFocus": true,
+    "mobileWidth": 390,
+    "requests": 65,
+    "readOnly": true,
+    "sameApparatusAndAxis": true,
+    "preparedAngularPhases": true,
+    "pageErrors": 0
+  },
+  "atlasSourceRead": {
+    "charts": 2,
+    "gates": 5,
+    "zeroAndNonzero": true,
+    "requests": 10,
+    "errors": 0
+  },
+  "syntaxCensus": {
+    "tokens": {
+      "and": 1641,
+      "or": 174,
+      "with": 669,
+      "case": 675,
+      "if": 1889,
+      "->": 4369,
+      "when": 1033,
+      "||": 673,
+      "unless": 4,
+      "cond": 139,
+      "&&": 1057
+    },
+    "fileCount": 430,
+    "byFile": {
+      "lib/public_situation_machine_turn_zero/architecture.ex": {
+        "and": 3,
+        "or": 1,
+        "case": 3,
+        "if": 22,
+        "->": 24,
+        "when": 8,
+        "cond": 1,
+        "&&": 18
+      },
+      "lib/public_situation_machine_turn_zero/architecture/closing_framing.ex": {
+        "if": 1,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/instrumentation.ex": {
+        "case": 1,
+        "if": 3,
+        "->": 5,
+        "when": 2,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_regarding.ex": {
+        "and": 7,
+        "if": 3,
+        "->": 5,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_score.ex": {
+        "and": 14,
+        "or": 2,
+        "with": 3,
+        "case": 3,
+        "if": 7,
+        "->": 10,
+        "when": 2,
+        "||": 3,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero_web/components/coming_aboard_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/legacy_geometry.ex": {
+        "case": 1,
+        "if": 3,
+        "->": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_bodily_section.ex": {
+        "and": 3,
+        "if": 2,
+        "->": 2,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/storybooking_course.ex": {
+        "and": 2,
+        "with": 3,
+        "case": 1,
+        "if": 7,
+        "->": 15,
+        "when": 3
+      },
+      "lib/public_situation_machine_turn_zero_web/live/diorama_at_rest_live.ex": {
+        "case": 1,
+        "->": 6
+      },
+      "lib/public_situation_machine_turn_zero/architecture/extent.ex": {
+        "if": 2,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/controllers/error_json.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/janusite_inheritance.ex": {
+        "and": 2,
+        "case": 1,
+        "if": 6,
+        "->": 10,
+        "when": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/authored_mark_addresses.ex": {
+        "case": 2,
+        "if": 1,
+        "->": 5,
+        "||": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex": {
+        "and": 12,
+        "with": 3,
+        "case": 3,
+        "if": 9,
+        "->": 12,
+        "when": 7,
+        "||": 5,
+        "&&": 20
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex": {
+        "and": 2,
+        "case": 1,
+        "->": 4,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/workshop/shared_face_study.ex": {
+        "and": 4,
+        "case": 1,
+        "->": 9
+      },
+      "lib/public_situation_machine_turn_zero/workshop/wedging_geometry.ex": {
+        "and": 9,
+        "or": 3,
+        "case": 3,
+        "if": 10,
+        "->": 36,
+        "when": 1,
+        "cond": 2,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/workshop/letter_transform_inspection.ex": {
+        "and": 13,
+        "or": 1,
+        "if": 2,
+        "->": 7,
+        "when": 2,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_theatre.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/tuple_excursion_inheritance.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_seam_regarding.ex": {
+        "->": 8
+      },
+      "lib/public_situation_machine_turn_zero/architecture/inaugural_inspectioning.ex": {
+        "and": 4,
+        "or": 5,
+        "with": 2,
+        "case": 5,
+        "if": 7,
+        "->": 24,
+        "when": 3,
+        "cond": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_purchasing_references.ex": {
+        "if": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/common_pittoning.ex": {
+        "and": 11,
+        "with": 5,
+        "if": 3,
+        "->": 5
+      },
+      "lib/public_situation_machine_turn_zero/grounding/sixteenth_approach.ex": {
+        "and": 1,
+        "with": 1,
+        "if": 2,
+        "->": 1,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/grounding/pocketing.ex": {
+        "and": 9,
+        "with": 2,
+        "case": 2,
+        "if": 4,
+        "->": 11,
+        "when": 2,
+        "||": 4,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/tunneling_reference.ex": {
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/crossing_rehearsal.ex": {
+        "and": 5,
+        "with": 3,
+        "if": 4,
+        "->": 1,
+        "when": 4,
+        "||": 4,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/grounding/program.ex": {
+        "and": 2,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex": {
+        "->": 3,
+        "||": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex": {
+        "and": 2,
+        "with": 1,
+        "case": 2,
+        "if": 4,
+        "->": 15,
+        "when": 4,
+        "||": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/components/arrival_extent.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex": {
+        "and": 2,
+        "with": 1,
+        "case": 3,
+        "if": 3,
+        "->": 11,
+        "when": 3,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero_web/components/responsive_approach_view.ex": {
+        "if": 4,
+        "->": 1,
+        "||": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/controllers/error_html.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/co_building.ex": {
+        "and": 27,
+        "or": 20,
+        "case": 3,
+        "if": 21,
+        "->": 41,
+        "when": 16,
+        "cond": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_cornering.ex": {
+        "and": 2,
+        "with": 1,
+        "if": 8,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex": {
+        "with": 1,
+        "if": 6,
+        "->": 13,
+        "when": 2,
+        "||": 4,
+        "cond": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/mailer.ex": {},
+      "lib/public_situation_machine_turn_zero_web/live/motor_live.ex": {
+        "case": 6,
+        "if": 2,
+        "->": 19
+      },
+      "lib/public_situation_machine_turn_zero/architecture/civic_instrument.ex": {
+        "case": 2,
+        "->": 15,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex": {
+        "||": 3,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_axle_section.ex": {},
+      "lib/public_situation_machine_turn_zero_web/live/eighteenth_inspectioning_live.ex": {
+        "and": 6,
+        "case": 3,
+        "if": 5,
+        "->": 6,
+        "when": 2,
+        "||": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/components/here_wedging_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/caging_passage.ex": {
+        "with": 1,
+        "->": 5,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/calibration.ex": {
+        "and": 11,
+        "case": 4,
+        "if": 12,
+        "->": 20,
+        "when": 4,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/appointmenting.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex": {
+        "case": 1,
+        "if": 1,
+        "->": 9,
+        "when": 3,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/live/wedging_geometry_live.ex": {
+        "and": 3,
+        "with": 5,
+        "case": 11,
+        "if": 13,
+        "->": 45,
+        "when": 10,
+        "||": 18,
+        "&&": 14
+      },
+      "lib/public_situation_machine_turn_zero/architecture/re_seating_through_six.ex": {
+        "and": 2,
+        "with": 2,
+        "case": 2,
+        "if": 6,
+        "->": 7,
+        "when": 4,
+        "||": 3,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/grounding/co_stewarding_profile.ex": {
+        "and": 7,
+        "with": 5,
+        "case": 3,
+        "if": 6,
+        "->": 17,
+        "when": 3,
+        "||": 1,
+        "unless": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/seventeenth_b_regarding.ex": {
+        "and": 1,
+        "or": 1,
+        "with": 3,
+        "case": 2,
+        "if": 2,
+        "->": 8,
+        "when": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex": {
+        "and": 24,
+        "with": 7,
+        "case": 5,
+        "if": 9,
+        "->": 28,
+        "when": 10,
+        "||": 5,
+        "cond": 1,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/workshop/layering_zero.ex": {
+        "and": 1,
+        "->": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/primitive_registration.ex": {
+        "and": 3,
+        "with": 2,
+        "case": 6,
+        "if": 3,
+        "->": 14,
+        "when": 9,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/zeroeth_issuing.ex": {
+        "and": 6,
+        "with": 4,
+        "->": 5,
+        "when": 1,
+        "||": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/components/fountain_panel.ex": {
+        "case": 3,
+        "if": 4,
+        "->": 6,
+        "when": 3,
+        "||": 9,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/sheet_augmentation.ex": {
+        "and": 3,
+        "with": 4,
+        "case": 5,
+        "if": 3,
+        "->": 19,
+        "when": 8,
+        "||": 3,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_transverse_regarding.ex": {
+        "if": 1,
+        "->": 4
+      },
+      "lib/public_situation_machine_turn_zero_web/components/alongside_staging_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/diorama.ex": {
+        "and": 5,
+        "case": 1,
+        "if": 3,
+        "->": 3,
+        "when": 2,
+        "||": 1,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_furnishing.ex": {
+        "if": 1,
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/theatre_standing_view.ex": {
+        "if": 1,
+        "->": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/application.ex": {
+        "case": 1,
+        "if": 1,
+        "->": 2,
+        "when": 1,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/snail_near_monitor.ex": {
+        "and": 1,
+        "if": 1,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_stanchion.ex": {
+        "with": 3,
+        "if": 3,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/floatationing/storybooking.ex": {
+        "and": 12,
+        "with": 1,
+        "case": 1,
+        "if": 3,
+        "->": 5,
+        "when": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex": {
+        "and": 5,
+        "with": 12,
+        "case": 6,
+        "if": 18,
+        "->": 41,
+        "when": 6,
+        "||": 4,
+        "cond": 1,
+        "&&": 21
+      },
+      "lib/public_situation_machine_turn_zero_web/controllers/co_stewarding_profile_controller.ex": {},
+      "lib/public_situation_machine_turn_zero/xt_yt_interrelationing.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/horn_tunneling.ex": {
+        "with": 1,
+        "case": 3,
+        "if": 4,
+        "->": 19,
+        "when": 2,
+        "||": 1,
+        "&&": 12
+      },
+      "lib/public_situation_machine_turn_zero_web/components/civic_instrument_view.ex": {
+        "if": 30,
+        "->": 7,
+        "||": 13,
+        "cond": 2,
+        "&&": 53
+      },
+      "lib/public_situation_machine_turn_zero_web/components/co_building_panel.ex": {
+        "if": 1,
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/upstanding_view.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/tenth_material/directional.ex": {
+        "or": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/bow_string_regard.ex": {
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_stage_plate.ex": {
+        "and": 3,
+        "with": 3,
+        "case": 1,
+        "if": 1,
+        "->": 10,
+        "when": 1,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/opening_slice_projection.ex": {
+        "and": 20,
+        "or": 2,
+        "if": 16,
+        "->": 24,
+        "when": 1,
+        "cond": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/semantical_course.ex": {
+        "if": 4,
+        "->": 10,
+        "&&": 12
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_cage_ray.ex": {
+        "and": 2,
+        "if": 3,
+        "->": 2,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/workshop/projection.ex": {
+        "and": 3,
+        "->": 2,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/components/one_cubical_doorway_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/opening.ex": {
+        "and": 10,
+        "with": 1,
+        "if": 3,
+        "->": 2,
+        "when": 2,
+        "||": 1,
+        "&&": 10
+      },
+      "lib/public_situation_machine_turn_zero/architecture/tenth_material.ex": {
+        "and": 1,
+        "or": 1,
+        "with": 13,
+        "case": 7,
+        "if": 7,
+        "->": 28,
+        "when": 12,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/repo.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex": {
+        "and": 53,
+        "or": 5,
+        "with": 19,
+        "case": 14,
+        "if": 45,
+        "->": 101,
+        "when": 23,
+        "||": 15,
+        "cond": 3,
+        "&&": 20
+      },
+      "lib/public_situation_machine_turn_zero_web/components/cubical_construction_panel.ex": {
+        "and": 2,
+        "or": 1,
+        "->": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/operative_at_rest.ex": {
+        "and": 1,
+        "case": 2,
+        "->": 5,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/paired_motor.ex": {
+        "and": 2,
+        "case": 2,
+        "->": 12,
+        "when": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/harbor_gauge.ex": {
+        "if": 1,
+        "->": 2,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/bar_lettering.ex": {
+        "and": 1,
+        "with": 1,
+        "case": 2,
+        "if": 4,
+        "->": 13,
+        "when": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/coming_aboard_machine_panel.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/room_toy_box_panel.ex": {
+        "if": 1,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex": {
+        "and": 18,
+        "or": 2,
+        "with": 6,
+        "case": 30,
+        "if": 64,
+        "->": 83,
+        "when": 49,
+        "||": 17,
+        "cond": 3,
+        "&&": 39
+      },
+      "lib/public_situation_machine_turn_zero_web/components/ordinary_surfacing_view.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/human_appliance_gallery.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_readiness.ex": {
+        "and": 4,
+        "case": 2,
+        "if": 3,
+        "->": 12,
+        "when": 3,
+        "||": 2,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/directed_harbor.ex": {
+        "and": 10,
+        "or": 3,
+        "with": 6,
+        "case": 1,
+        "if": 10,
+        "->": 11,
+        "when": 2,
+        "||": 6,
+        "&&": 7
+      },
+      "lib/public_situation_machine_turn_zero_web/components/roundabout_gallery.ex": {
+        "if": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_curved_leaves.ex": {
+        "and": 1,
+        "with": 1,
+        "if": 1,
+        "->": 13
+      },
+      "lib/public_situation_machine_turn_zero/architecture/conjoint_regard.ex": {
+        "and": 25,
+        "or": 3,
+        "with": 6,
+        "case": 1,
+        "if": 7,
+        "->": 20,
+        "when": 3,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex": {
+        "and": 4,
+        "or": 1,
+        "with": 3,
+        "case": 2,
+        "if": 4,
+        "->": 22,
+        "when": 5,
+        "&&": 12
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex": {
+        "and": 9,
+        "or": 1,
+        "case": 2,
+        "if": 13,
+        "->": 40,
+        "when": 2,
+        "||": 5,
+        "cond": 2,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero_web/live/refolding_live.ex": {
+        "and": 1,
+        "case": 1,
+        "if": 1,
+        "->": 2,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex": {
+        "with": 1,
+        "case": 1,
+        "if": 4,
+        "->": 7,
+        "when": 1,
+        "||": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/endpoint.ex": {
+        "and": 2,
+        "or": 1,
+        "if": 5,
+        "->": 11,
+        "when": 5,
+        "||": 2,
+        "cond": 2,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_material_regard.ex": {
+        "and": 1,
+        "with": 2,
+        "if": 2,
+        "->": 3,
+        "||": 2
+      },
+      "lib/public_situation_machine_turn_zero/workshop/snail_furnishing_constraints.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/letter_transform_panel.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/appliance_shell_css.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/snail_weave_geometry.ex": {
+        "or": 3,
+        "if": 16,
+        "->": 8,
+        "||": 1,
+        "&&": 14
+      },
+      "lib/public_situation_machine_turn_zero/architecture/eighth_turn_comparison.ex": {
+        "if": 1,
+        "->": 7,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_finite_registration.ex": {
+        "and": 8,
+        "with": 1,
+        "if": 4,
+        "->": 2,
+        "when": 2,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/tenth_material/seventeenth_turn.ex": {
+        "and": 1,
+        "with": 4,
+        "case": 1,
+        "if": 1,
+        "->": 9,
+        "when": 4,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/controllers/historical_gallery.ex": {
+        "case": 1,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/telemetry.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex": {
+        "and": 8,
+        "if": 6,
+        "->": 15,
+        "when": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex": {
+        "->": 1,
+        "||": 5,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_groundward_incidence.ex": {
+        "and": 2,
+        "with": 2,
+        "case": 1,
+        "->": 9,
+        "when": 1,
+        "||": 1,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ordinary_surfacing.ex": {
+        "if": 4,
+        "||": 3,
+        "&&": 9
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_recepting_square.ex": {
+        "case": 1,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_reseating_purchase.ex": {
+        "with": 1,
+        "case": 2,
+        "->": 6,
+        "when": 1,
+        "||": 5,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/correspondencingment.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/composition.ex": {
+        "and": 2,
+        "case": 2,
+        "if": 1,
+        "->": 4,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ribbon_orientation.ex": {
+        "if": 2,
+        "->": 2,
+        "when": 1,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/live/canonical_tuple_live.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex": {
+        "and": 5,
+        "with": 1,
+        "if": 5,
+        "->": 9,
+        "when": 10,
+        "||": 3,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_hairpin.ex": {
+        "and": 6,
+        "with": 3,
+        "case": 1,
+        "if": 2,
+        "->": 8,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex": {
+        "with": 2,
+        "if": 5,
+        "->": 7,
+        "&&": 12
+      },
+      "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex": {
+        "if": 6,
+        "->": 8,
+        "when": 1,
+        "||": 12,
+        "cond": 1,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex": {
+        "case": 1,
+        "if": 1,
+        "->": 3,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_successor.ex": {
+        "with": 1,
+        "case": 1,
+        "if": 3,
+        "->": 6,
+        "||": 2,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/workshop/snail_emergence.ex": {
+        "case": 1,
+        "if": 15,
+        "->": 13,
+        "||": 4,
+        "&&": 12
+      },
+      "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex": {
+        "and": 12,
+        "with": 6,
+        "if": 5,
+        "->": 8,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/workshop/room_ribbon.ex": {
+        "or": 1,
+        "case": 1,
+        "if": 2,
+        "->": 6
+      },
+      "lib/public_situation_machine_turn_zero/grounding/four_a_return.ex": {
+        "and": 6,
+        "with": 1,
+        "if": 1,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/workshop/wedging_rehearsal.ex": {
+        "and": 7,
+        "or": 6,
+        "with": 1,
+        "case": 4,
+        "if": 8,
+        "->": 46,
+        "when": 13,
+        "||": 1,
+        "cond": 6,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/live/constitutioning_foundations_live.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/record.ex": {},
+      "lib/public_situation_machine_turn_zero/grounding/continuity.ex": {
+        "and": 1,
+        "case": 1,
+        "if": 9,
+        "->": 3,
+        "when": 4,
+        "||": 9,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/instrumentation/record.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/at_rest_css.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/en_furnishing.ex": {
+        "case": 1,
+        "->": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex": {
+        "and": 7,
+        "with": 2,
+        "case": 1,
+        "if": 4,
+        "->": 6,
+        "when": 5,
+        "||": 4,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/rugging.ex": {
+        "if": 2,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/grounding/authored_origin.ex": {
+        "and": 1,
+        "with": 2,
+        "case": 5,
+        "->": 15,
+        "when": 4,
+        "||": 4,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_seam_accounts.ex": {
+        "and": 2,
+        "with": 2,
+        "case": 2,
+        "if": 1,
+        "->": 7,
+        "when": 4,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_toe_curvature.ex": {
+        "with": 1,
+        "case": 1,
+        "if": 2,
+        "->": 6
+      },
+      "lib/public_situation_machine_turn_zero/workshop/co_building_geometry.ex": {
+        "and": 8,
+        "or": 1,
+        "if": 11,
+        "->": 20,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/layering_zero_opening.ex": {
+        "and": 1,
+        "if": 1,
+        "->": 5,
+        "||": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_bilateral_purchasing.ex": {
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/traversal_course.ex": {
+        "with": 1,
+        "if": 6,
+        "->": 7,
+        "||": 1,
+        "cond": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex": {
+        "and": 3,
+        "with": 2,
+        "case": 4,
+        "if": 10,
+        "->": 35,
+        "when": 12,
+        "||": 9,
+        "cond": 1,
+        "&&": 6
+      },
+      "lib/public_situation_machine_turn_zero/workshop/legacy_v2.ex": {
+        "and": 39,
+        "or": 2,
+        "with": 4,
+        "case": 5,
+        "if": 10,
+        "->": 24,
+        "when": 10,
+        "||": 1,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/cubical_face_registration.ex": {
+        "with": 1,
+        "if": 2,
+        "->": 4,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ninth_dependencies.ex": {
+        "and": 1,
+        "case": 2,
+        "if": 2,
+        "->": 11
+      },
+      "lib/public_situation_machine_turn_zero/architecture/bearingings.ex": {
+        "if": 2,
+        "->": 1,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/reciprocal_wedging.ex": {
+        "and": 1,
+        "with": 1,
+        "if": 1,
+        "->": 3,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13_mount.ex": {
+        "->": 3,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/workshop/gallery_course.ex": {
+        "if": 1,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex": {
+        "and": 2,
+        "with": 2,
+        "case": 2,
+        "if": 15,
+        "->": 9,
+        "when": 3,
+        "||": 1,
+        "&&": 10
+      },
+      "lib/public_situation_machine_turn_zero/architecture/visiting_tuple_ship.ex": {
+        "with": 1,
+        "if": 3,
+        "->": 5,
+        "when": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/floatationing/storybooking_staging.ex": {
+        "case": 2,
+        "if": 1,
+        "->": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/reciprocal_bearings.ex": {
+        "and": 1,
+        "->": 4,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex": {
+        "case": 1,
+        "if": 10,
+        "->": 15,
+        "||": 2,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/workshop/coming_aboard_machine.ex": {
+        "and": 1,
+        "or": 1,
+        "case": 1,
+        "if": 6,
+        "->": 9
+      },
+      "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex": {
+        "and": 8,
+        "with": 2,
+        "case": 3,
+        "if": 5,
+        "->": 13,
+        "when": 3,
+        "||": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/same_material_course.ex": {
+        "and": 13,
+        "with": 7,
+        "if": 6,
+        "->": 8,
+        "when": 1,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/bounded_stage_one.ex": {
+        "and": 1,
+        "with": 1,
+        "if": 1,
+        "->": 11,
+        "when": 3,
+        "||": 1,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_wall_facing.ex": {
+        "and": 6,
+        "with": 1,
+        "if": 1,
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_netting_sweep.ex": {
+        "and": 10,
+        "with": 1,
+        "if": 2,
+        "->": 4,
+        "when": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/tenth_material/authorship.ex": {
+        "and": 10,
+        "with": 2,
+        "case": 3,
+        "if": 4,
+        "->": 23,
+        "when": 7,
+        "cond": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/three_four_study.ex": {
+        "if": 2,
+        "->": 3
+      },
+      "lib/public_situation_machine_turn_zero/workshop/rail_recovery.ex": {
+        "and": 3,
+        "if": 5,
+        "->": 9,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex": {
+        "and": 10,
+        "with": 3,
+        "case": 5,
+        "if": 33,
+        "->": 39,
+        "when": 18,
+        "||": 27,
+        "cond": 4,
+        "&&": 67
+      },
+      "lib/public_situation_machine_turn_zero/refolding/apparatus.ex": {},
+      "lib/public_situation_machine_turn_zero_web/live/engineering_quarry_live.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/traversaling_purchase_view.ex": {
+        "case": 1,
+        "if": 7,
+        "->": 7,
+        "||": 5,
+        "cond": 1,
+        "&&": 9
+      },
+      "lib/public_situation_machine_turn_zero_web/components/conjoint_diorama_view.ex": {
+        "if": 2,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ninth_conjoint.ex": {
+        "and": 57,
+        "or": 1,
+        "with": 5,
+        "case": 5,
+        "if": 2,
+        "->": 23,
+        "when": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ordinary_context.ex": {
+        "case": 10,
+        "if": 6,
+        "->": 20,
+        "when": 1,
+        "||": 4,
+        "&&": 9
+      },
+      "lib/public_situation_machine_turn_zero/workshop/head_regard.ex": {
+        "and": 1,
+        "case": 1,
+        "if": 2,
+        "->": 4,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/j06_reference_incidence.ex": {
+        "and": 2,
+        "if": 2,
+        "->": 9
+      },
+      "lib/public_situation_machine_turn_zero/architecture/conjoint_reference_bar.ex": {
+        "if": 2,
+        "->": 1,
+        "||": 1,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex": {
+        "and": 2,
+        "or": 2,
+        "case": 1,
+        "if": 4,
+        "->": 6,
+        "when": 5,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_akimbo.ex": {
+        "and": 2,
+        "if": 3,
+        "->": 5,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/router.ex": {
+        "and": 7,
+        "or": 2,
+        "with": 1,
+        "case": 1,
+        "if": 3,
+        "->": 8,
+        "when": 3,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/situationing_name.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/common_material_registration.ex": {
+        "if": 5,
+        "->": 5,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/primitive_geometry.ex": {
+        "and": 5,
+        "case": 1,
+        "if": 1,
+        "->": 11
+      },
+      "lib/public_situation_machine_turn_zero_web/components/card_threshold_view.ex": {
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/surfacing.ex": {
+        "and": 1,
+        "with": 1,
+        "case": 4,
+        "if": 4,
+        "->": 18,
+        "when": 9,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex": {
+        "and": 1,
+        "if": 1,
+        "->": 1,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex": {
+        "and": 3,
+        "or": 3,
+        "case": 4,
+        "if": 20,
+        "->": 25,
+        "when": 2,
+        "||": 19,
+        "cond": 3,
+        "&&": 27
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex": {
+        "and": 28,
+        "with": 11,
+        "case": 5,
+        "if": 4,
+        "->": 24,
+        "when": 8,
+        "&&": 6
+      },
+      "lib/public_situation_machine_turn_zero/architecture/directed_sleeve.ex": {
+        "and": 5,
+        "with": 1,
+        "if": 4,
+        "->": 6,
+        "cond": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/live/rail_recovery_live.ex": {
+        "and": 2,
+        "or": 3,
+        "if": 11,
+        "->": 34,
+        "cond": 4
+      },
+      "lib/public_situation_machine_turn_zero/refolding/standing.ex": {},
+      "lib/public_situation_machine_turn_zero/motor.ex": {
+        "and": 4,
+        "case": 2,
+        "if": 13,
+        "->": 11,
+        "when": 3,
+        "||": 2,
+        "cond": 1,
+        "&&": 12
+      },
+      "lib/public_situation_machine_turn_zero/workshop/snail_body.ex": {
+        "and": 13,
+        "with": 1,
+        "case": 5,
+        "if": 9,
+        "->": 31,
+        "when": 13
+      },
+      "lib/public_situation_machine_turn_zero/grounding/resources.ex": {
+        "with": 1,
+        "case": 4,
+        "if": 5,
+        "->": 10,
+        "when": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_groundward_gallery.ex": {
+        "and": 2,
+        "case": 1,
+        "if": 4,
+        "->": 7,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/seam_contacts.ex": {
+        "if": 5,
+        "->": 5
+      },
+      "lib/public_situation_machine_turn_zero_web/components/encompassing_cards_css.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex": {
+        "with": 1,
+        "case": 1,
+        "if": 5,
+        "->": 5,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/components/clasped_passage_view.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/rehearsal.ex": {
+        "and": 22,
+        "with": 2,
+        "case": 3,
+        "if": 3,
+        "->": 19,
+        "when": 9,
+        "cond": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex": {
+        "and": 75,
+        "or": 9,
+        "with": 84,
+        "case": 71,
+        "if": 105,
+        "->": 312,
+        "when": 75,
+        "||": 16,
+        "cond": 8,
+        "&&": 76
+      },
+      "lib/public_situation_machine_turn_zero_web/gettext.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/room_from_here_controls.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/furnishing_surface_view.ex": {
+        "if": 1,
+        "->": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/tenth_material/passage.ex": {
+        "and": 14,
+        "with": 1,
+        "if": 3,
+        "->": 2,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/components/groundward_return_view.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/material_ribbon.ex": {
+        "and": 6,
+        "case": 2,
+        "if": 6,
+        "->": 17,
+        "when": 7,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex": {
+        "and": 14,
+        "with": 3,
+        "case": 1,
+        "if": 5,
+        "->": 9,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/lanterning.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/held_purchase.ex": {
+        "and": 5,
+        "with": 4,
+        "case": 2,
+        "if": 6,
+        "->": 14,
+        "when": 2,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_needle_purchases.ex": {
+        "and": 3,
+        "with": 2,
+        "if": 1,
+        "->": 5,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_sensory.ex": {
+        "case": 1,
+        "if": 1,
+        "->": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex": {
+        "and": 2,
+        "with": 10,
+        "case": 4,
+        "if": 10,
+        "->": 25,
+        "when": 3,
+        "||": 8,
+        "cond": 1,
+        "&&": 19
+      },
+      "lib/public_situation_machine_turn_zero_web.ex": {
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex": {
+        "and": 5,
+        "with": 3,
+        "case": 1,
+        "if": 3,
+        "->": 17,
+        "when": 1,
+        "cond": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex": {
+        "and": 5,
+        "or": 1,
+        "with": 2,
+        "case": 8,
+        "if": 14,
+        "->": 22,
+        "when": 7,
+        "||": 12,
+        "cond": 1,
+        "&&": 9
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_four_points.ex": {
+        "case": 2,
+        "if": 8,
+        "->": 15,
+        "||": 1,
+        "cond": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/floatationing/cab.ex": {
+        "and": 1,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/grounding/cabinet.ex": {
+        "or": 1,
+        "with": 16,
+        "case": 4,
+        "if": 7,
+        "->": 26,
+        "when": 5,
+        "||": 9,
+        "&&": 7
+      },
+      "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex": {
+        "case": 2,
+        "->": 6,
+        "when": 5
+      },
+      "lib/public_situation_machine_turn_zero/parkinging_stand_registry.ex": {
+        "with": 2,
+        "case": 3,
+        "if": 1,
+        "->": 14,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/steeling.ex": {
+        "and": 3,
+        "if": 1,
+        "->": 10,
+        "when": 1,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex": {
+        "case": 2,
+        "if": 12,
+        "->": 13,
+        "||": 9,
+        "&&": 10
+      },
+      "lib/public_situation_machine_turn_zero/architecture/sixth_references.ex": {
+        "with": 2,
+        "if": 3,
+        "->": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex": {
+        "if": 8,
+        "->": 7,
+        "||": 5,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/workshop/snail_weave.ex": {
+        "and": 9,
+        "or": 8,
+        "with": 6,
+        "case": 6,
+        "if": 18,
+        "->": 55,
+        "when": 14,
+        "cond": 4,
+        "&&": 8
+      },
+      "lib/public_situation_machine_turn_zero/workshop/here_wedging.ex": {
+        "and": 1,
+        "if": 1,
+        "->": 3
+      },
+      "lib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex": {
+        "if": 1,
+        "when": 1,
+        "||": 1,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/same_material_geometry.ex": {
+        "and": 4,
+        "with": 1,
+        "if": 2,
+        "->": 2,
+        "when": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/live/coming_aboard_reconstruction_live.ex": {
+        "and": 2,
+        "or": 2,
+        "if": 1,
+        "when": 3
+      },
+      "lib/public_situation_machine_turn_zero_web/components/seventh_reference_view.ex": {
+        "if": 1,
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_coming_aboard.ex": {
+        "with": 3,
+        "case": 1,
+        "if": 3,
+        "->": 3,
+        "when": 2,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_wedging_needle.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex": {
+        "with": 1,
+        "case": 2,
+        "if": 13,
+        "->": 16,
+        "when": 2,
+        "||": 13
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_letter_closure.ex": {
+        "and": 2,
+        "with": 1,
+        "case": 1,
+        "if": 5,
+        "->": 7,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/shackling.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/appliance_cutaway.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/common_material_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/stringing_standing.ex": {
+        "->": 1,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/room_toy_box.ex": {
+        "and": 13,
+        "or": 3,
+        "case": 2,
+        "if": 10,
+        "->": 36,
+        "when": 7,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex": {
+        "and": 2,
+        "if": 5,
+        "->": 8,
+        "when": 4,
+        "||": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/seated_section.ex": {
+        "or": 2,
+        "if": 4,
+        "->": 10,
+        "||": 2,
+        "cond": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/rail_continuity.ex": {
+        "if": 2,
+        "->": 1,
+        "||": 3,
+        "&&": 6
+      },
+      "lib/public_situation_machine_turn_zero.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/continuity_view.ex": {
+        "->": 1,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_cubical_regarding.ex": {
+        "if": 3,
+        "->": 4,
+        "||": 1,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/refolding/memory_store.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing.ex": {
+        "and": 9,
+        "case": 1,
+        "if": 14,
+        "->": 23,
+        "when": 4,
+        "cond": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/one_cubical_doorway.ex": {
+        "and": 15,
+        "or": 4,
+        "case": 1,
+        "if": 12,
+        "->": 44,
+        "when": 4,
+        "||": 1,
+        "cond": 3
+      },
+      "lib/public_situation_machine_turn_zero/workshop.ex": {
+        "and": 62,
+        "or": 7,
+        "with": 4,
+        "case": 8,
+        "if": 18,
+        "->": 37,
+        "when": 13,
+        "||": 4,
+        "cond": 1,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero_web/live/workshop_live.ex": {
+        "and": 1,
+        "with": 10,
+        "case": 13,
+        "if": 30,
+        "->": 65,
+        "when": 17,
+        "||": 32,
+        "&&": 6
+      },
+      "lib/public_situation_machine_turn_zero_web/live/machine_composition_live.ex": {
+        "case": 4,
+        "if": 6,
+        "->": 8,
+        "when": 2,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_tupleship.ex": {
+        "if": 3,
+        "->": 6,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex": {
+        "and": 16,
+        "with": 8,
+        "case": 4,
+        "if": 3,
+        "->": 17,
+        "when": 12,
+        "||": 1,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/motor/record.ex": {},
+      "lib/public_situation_machine_turn_zero_web/live/instrumentation_live.ex": {
+        "case": 5,
+        "if": 10,
+        "->": 25,
+        "||": 2,
+        "cond": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_field_side.ex": {
+        "and": 1,
+        "case": 1,
+        "if": 1,
+        "->": 4,
+        "when": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/historical_gallery.ex": {
+        "with": 4,
+        "case": 4,
+        "if": 5,
+        "->": 18,
+        "when": 5
+      },
+      "lib/public_situation_machine_turn_zero/refolding/store.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/projection_body.ex": {
+        "if": 4,
+        "->": 4,
+        "||": 5
+      },
+      "lib/public_situation_machine_turn_zero/grounding/operation.ex": {
+        "and": 11,
+        "with": 7,
+        "case": 6,
+        "if": 16,
+        "->": 27,
+        "when": 10,
+        "||": 2,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/layering_zero_securing.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/continuity_production.ex": {
+        "and": 31,
+        "or": 3,
+        "with": 6,
+        "case": 1,
+        "if": 10,
+        "->": 18,
+        "when": 7,
+        "||": 1,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/geometry.ex": {
+        "case": 1,
+        "if": 3,
+        "->": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex": {
+        "and": 2,
+        "case": 1,
+        "if": 4,
+        "->": 13,
+        "when": 2,
+        "||": 3,
+        "cond": 1,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/standing_landinging.ex": {
+        "case": 1,
+        "if": 28,
+        "->": 19,
+        "||": 8,
+        "cond": 1,
+        "&&": 14
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex": {
+        "and": 10,
+        "or": 1,
+        "with": 1,
+        "if": 5,
+        "->": 8,
+        "when": 7,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex": {
+        "with": 1,
+        "->": 3,
+        "when": 2,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/workshop/room_from_here.ex": {
+        "and": 24,
+        "or": 7,
+        "with": 1,
+        "case": 10,
+        "if": 37,
+        "->": 45,
+        "when": 13,
+        "||": 1,
+        "cond": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_gallery_handle.ex": {
+        "->": 3
+      },
+      "lib/public_situation_machine_turn_zero/motor/store.ex": {
+        "with": 1,
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/road_relationings.ex": {
+        "if": 3,
+        "->": 2,
+        "||": 1,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/two_arrows.ex": {
+        "and": 2,
+        "or": 3,
+        "case": 1,
+        "if": 11,
+        "->": 14,
+        "when": 1,
+        "||": 4,
+        "unless": 2,
+        "cond": 2,
+        "&&": 8
+      },
+      "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex": {
+        "and": 11,
+        "if": 4,
+        "when": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/roundabout_gallery.ex": {
+        "and": 2,
+        "or": 2,
+        "case": 3,
+        "if": 6,
+        "->": 16,
+        "||": 12
+      },
+      "lib/public_situation_machine_turn_zero/architecture/undertaking.ex": {
+        "and": 3,
+        "with": 1,
+        "case": 1,
+        "if": 5,
+        "->": 5,
+        "when": 1,
+        "||": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_involuming.ex": {
+        "with": 2,
+        "if": 1,
+        "->": 3,
+        "when": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_extent.ex": {
+        "and": 3,
+        "with": 2,
+        "case": 2,
+        "if": 4,
+        "->": 9,
+        "when": 3,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/bearing_registration_panel.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/snail_gallery_panel.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/reciprocal_registration_view.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/conjoint_diorama.ex": {
+        "and": 3,
+        "with": 3,
+        "case": 7,
+        "if": 13,
+        "->": 35,
+        "when": 4,
+        "||": 13,
+        "cond": 3,
+        "&&": 8
+      },
+      "lib/public_situation_machine_turn_zero_web/live/string_ribbon_live.ex": {
+        "with": 7,
+        "case": 11,
+        "if": 1,
+        "->": 64,
+        "||": 13
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_ninth_crossing.ex": {
+        "with": 1,
+        "if": 1,
+        "->": 1,
+        "when": 1,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/originating_standing.ex": {
+        "if": 3,
+        "->": 4,
+        "||": 4,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex": {
+        "and": 9,
+        "case": 4,
+        "if": 3,
+        "->": 18,
+        "when": 8
+      },
+      "lib/public_situation_machine_turn_zero/workshop/bearing_registration_study.ex": {
+        "and": 6,
+        "case": 1,
+        "if": 2,
+        "->": 14,
+        "cond": 2,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/live/tenth_inspectioning_live.ex": {
+        "case": 3,
+        "->": 9,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex": {
+        "and": 3,
+        "with": 8,
+        "case": 2,
+        "if": 8,
+        "->": 20,
+        "when": 7,
+        "||": 1,
+        "cond": 1,
+        "&&": 11
+      },
+      "lib/public_situation_machine_turn_zero/tuple_projectioning.ex": {
+        "if": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/snail_body_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/legacy_v1.ex": {
+        "and": 25,
+        "or": 2,
+        "with": 3,
+        "case": 4,
+        "if": 5,
+        "->": 19,
+        "when": 10,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/inscriptioning.ex": {
+        "case": 1,
+        "if": 1,
+        "->": 4,
+        "||": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/inaugural.ex": {
+        "with": 1,
+        "if": 1,
+        "->": 2,
+        "when": 1,
+        "||": 1,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex": {
+        "and": 7,
+        "or": 1,
+        "with": 6,
+        "case": 3,
+        "if": 8,
+        "->": 16,
+        "when": 3,
+        "||": 4,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/workshop/draw_out.ex": {
+        "case": 1,
+        "if": 2,
+        "->": 7
+      },
+      "lib/public_situation_machine_turn_zero_web/components/material_ribbon_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_center_regarding.ex": {
+        "and": 1,
+        "if": 1,
+        "->": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex": {
+        "and": 3,
+        "or": 3,
+        "if": 11,
+        "->": 24,
+        "when": 3,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/instrumentation/store.ex": {
+        "with": 1,
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/parkinging_stand.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_planes.ex": {
+        "and": 1,
+        "if": 3,
+        "->": 5,
+        "||": 1,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_inherited_offices.ex": {
+        "case": 1,
+        "if": 1,
+        "->": 2,
+        "when": 1,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/live/correspondencingments_live.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/ninth_inscription.ex": {
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/projectioning_law_u13.ex": {
+        "and": 7,
+        "with": 3,
+        "case": 1,
+        "->": 7,
+        "when": 3,
+        "&&": 10
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex": {
+        "and": 9,
+        "with": 4,
+        "case": 3,
+        "if": 15,
+        "->": 19,
+        "when": 5,
+        "||": 4,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_ninth_resolution.ex": {
+        "if": 6,
+        "->": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/grounding.ex": {
+        "and": 81,
+        "or": 14,
+        "with": 103,
+        "case": 38,
+        "if": 65,
+        "->": 214,
+        "when": 54,
+        "||": 32,
+        "unless": 1,
+        "cond": 4,
+        "&&": 23
+      },
+      "lib/public_situation_machine_turn_zero/refolding/proof.ex": {
+        "and": 12,
+        "case": 1,
+        "if": 5,
+        "->": 12,
+        "||": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/floatationing/commissioning_90544.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex": {
+        "and": 6,
+        "or": 2,
+        "with": 6,
+        "if": 3,
+        "->": 4,
+        "when": 4,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex": {
+        "and": 7,
+        "with": 4,
+        "case": 2,
+        "if": 9,
+        "->": 17,
+        "when": 6,
+        "||": 1,
+        "&&": 7
+      },
+      "lib/public_situation_machine_turn_zero_web/controllers/page_html.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_embodied_cob.ex": {
+        "and": 8,
+        "with": 3,
+        "if": 5,
+        "->": 8,
+        "when": 3
+      },
+      "lib/public_situation_machine_turn_zero_web/live/coming_aboard_live.ex": {
+        "and": 1,
+        "if": 3,
+        "when": 3
+      },
+      "lib/public_situation_machine_turn_zero_web/components/tenth_material_panel.ex": {
+        "case": 4,
+        "if": 4,
+        "->": 12,
+        "when": 4,
+        "||": 9,
+        "&&": 7
+      },
+      "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex": {
+        "and": 1,
+        "case": 1,
+        "if": 3,
+        "->": 15,
+        "||": 2,
+        "cond": 1,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero_web/live/tuple_ship_field_live.ex": {
+        "and": 1,
+        "case": 15,
+        "if": 25,
+        "->": 35,
+        "when": 11,
+        "||": 10,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex": {
+        "->": 3,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/first_xt_lineage.ex": {
+        "and": 5,
+        "with": 5,
+        "case": 1,
+        "if": 1,
+        "->": 9,
+        "when": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex": {
+        "and": 21,
+        "or": 3,
+        "with": 9,
+        "if": 3,
+        "->": 10,
+        "when": 2,
+        "||": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/reciprocal_optics.ex": {
+        "and": 9,
+        "if": 4,
+        "->": 3,
+        "when": 1,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/placed_inscriptions.ex": {
+        "with": 5,
+        "case": 1,
+        "if": 7,
+        "->": 12,
+        "when": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex": {
+        "and": 4,
+        "if": 1,
+        "->": 5,
+        "when": 3,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex": {
+        "and": 7,
+        "case": 1,
+        "if": 1,
+        "->": 7,
+        "when": 6
+      },
+      "lib/public_situation_machine_turn_zero_web/components/sounding_view.ex": {
+        "if": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/finite_ribbon_closure.ex": {
+        "and": 1,
+        "case": 1,
+        "if": 7,
+        "->": 17,
+        "when": 1,
+        "||": 3,
+        "cond": 3,
+        "&&": 14
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_relation_register.ex": {
+        "if": 1,
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/instrumented_surfacing.ex": {
+        "if": 3,
+        "->": 5,
+        "||": 3
+      },
+      "lib/public_situation_machine_turn_zero/release.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex": {
+        "->": 4,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/layouts.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/conjoint_turn_regard.ex": {
+        "and": 1,
+        "with": 4,
+        "if": 1,
+        "->": 9,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_prepared_crossing.ex": {
+        "and": 1,
+        "with": 1,
+        "if": 1,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/live/historical_appliance_live.ex": {
+        "and": 3,
+        "with": 1,
+        "case": 4,
+        "if": 8,
+        "->": 9,
+        "when": 5,
+        "||": 2,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/conditional_correspondencing.ex": {
+        "and": 11,
+        "or": 1,
+        "with": 4,
+        "case": 3,
+        "if": 2,
+        "->": 14,
+        "when": 4,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/there_here_regard.ex": {
+        "with": 1,
+        "->": 3
+      },
+      "lib/public_situation_machine_turn_zero/dets_registry_importer.ex": {
+        "case": 1,
+        "->": 6,
+        "when": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_encompassing.ex": {
+        "case": 1,
+        "->": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/footing_passage.ex": {
+        "and": 3,
+        "case": 2,
+        "if": 5,
+        "->": 10,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/grounding/continuing.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/eighteenth_theatre.ex": {
+        "if": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/coming_aboard_appliance.ex": {
+        "and": 4,
+        "or": 2,
+        "case": 5,
+        "if": 7,
+        "->": 12,
+        "when": 11
+      },
+      "lib/public_situation_machine_turn_zero_web/components/layering_zero_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/workshop/geometry_exploration.ex": {
+        "and": 13,
+        "or": 2,
+        "case": 4,
+        "if": 12,
+        "->": 23,
+        "when": 10,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/opening_slice_panel.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_wall.ex": {
+        "with": 1,
+        "if": 1,
+        "->": 14,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_center_through.ex": {
+        "and": 3,
+        "with": 2,
+        "case": 3,
+        "if": 3,
+        "->": 22,
+        "cond": 3,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/constitutional_alignment.ex": {
+        "case": 1,
+        "if": 6,
+        "->": 10,
+        "when": 2,
+        "||": 9,
+        "&&": 18
+      },
+      "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex": {
+        "and": 12,
+        "with": 5,
+        "case": 2,
+        "if": 2,
+        "->": 18,
+        "when": 5,
+        "||": 5,
+        "cond": 1,
+        "&&": 10
+      },
+      "lib/public_situation_machine_turn_zero/workshop/double_passage_study.ex": {
+        "and": 4,
+        "if": 2,
+        "->": 10,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_oag_regarding.ex": {
+        "and": 4,
+        "with": 1,
+        "case": 1,
+        "if": 4,
+        "->": 11,
+        "cond": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/string_ribbon.ex": {
+        "and": 8,
+        "with": 4,
+        "case": 2,
+        "if": 1,
+        "->": 7,
+        "when": 4
+      },
+      "lib/public_situation_machine_turn_zero/workshop/alongside_staging.ex": {
+        "or": 1,
+        "case": 1,
+        "if": 6,
+        "->": 10,
+        "when": 3,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_fitment.ex": {
+        "and": 2,
+        "with": 1,
+        "if": 2,
+        "->": 6,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/cage_census.ex": {
+        "and": 2,
+        "case": 1,
+        "if": 1,
+        "->": 5,
+        "when": 1,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/workshop/inspection.ex": {
+        "and": 32,
+        "or": 1,
+        "case": 4,
+        "if": 11,
+        "->": 23,
+        "when": 6,
+        "||": 1,
+        "cond": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex": {
+        "and": 36,
+        "or": 1,
+        "with": 6,
+        "case": 3,
+        "if": 18,
+        "->": 24,
+        "when": 4,
+        "||": 6,
+        "cond": 2,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/live/landinging_live.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex": {
+        "->": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/eighteenth_filing.ex": {
+        "and": 6,
+        "with": 3,
+        "case": 4,
+        "if": 2,
+        "->": 20,
+        "when": 8,
+        "||": 1,
+        "cond": 1,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/seventh_staging.ex": {
+        "and": 8,
+        "with": 6,
+        "case": 4,
+        "if": 4,
+        "->": 16,
+        "when": 6,
+        "||": 3,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex": {
+        "and": 1,
+        "with": 1,
+        "case": 1,
+        "if": 3,
+        "->": 14,
+        "when": 3,
+        "||": 6,
+        "cond": 2,
+        "&&": 8
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_embodying.ex": {
+        "if": 3,
+        "->": 1,
+        "||": 1,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero_web/controllers/private_machine.ex": {
+        "case": 2,
+        "->": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_airiness_doll.ex": {
+        "and": 1,
+        "->": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex": {
+        "and": 11,
+        "or": 2,
+        "with": 6,
+        "case": 6,
+        "if": 12,
+        "->": 18,
+        "when": 3,
+        "||": 2,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_axle_regarding.ex": {
+        "and": 2,
+        "if": 1,
+        "->": 6,
+        "when": 1,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/workshop/snail_gallery_registration.ex": {
+        "and": 9,
+        "or": 1,
+        "with": 1,
+        "if": 2,
+        "->": 32,
+        "when": 1,
+        "||": 4,
+        "cond": 1,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_staged_advance.ex": {
+        "with": 1,
+        "if": 1,
+        "->": 2,
+        "when": 1,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/grounding/developed_course.ex": {
+        "and": 4,
+        "with": 1,
+        "case": 1,
+        "->": 4
+      },
+      "lib/public_situation_machine_turn_zero/floatationing/diorama.ex": {
+        "and": 3,
+        "if": 2,
+        "->": 3,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/cubical_construction.ex": {
+        "and": 2,
+        "case": 1,
+        "if": 12,
+        "->": 10,
+        "when": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_purchasing_surfacing.ex": {
+        "with": 1,
+        "case": 2,
+        "if": 1,
+        "->": 13,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/pull_witness.ex": {
+        "and": 2,
+        "if": 3,
+        "when": 2,
+        "||": 1,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_observationary_netting.ex": {
+        "and": 4,
+        "with": 2,
+        "case": 1,
+        "if": 3,
+        "->": 10,
+        "when": 4,
+        "||": 1,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/controllers/page_controller.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/paired_motor_panel.ex": {
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex": {
+        "and": 11,
+        "or": 1,
+        "case": 5,
+        "if": 17,
+        "->": 25,
+        "when": 20,
+        "cond": 1,
+        "&&": 7
+      },
+      "lib/public_situation_machine_turn_zero_web/components/janusite_inheritance_panel.ex": {
+        "if": 2,
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/sheet_augmentation_view.ex": {
+        "->": 2,
+        "||": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/diorama_course_view.ex": {
+        "->": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/store.ex": {
+        "with": 1,
+        "if": 1,
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_fifth_regarding.ex": {
+        "and": 1,
+        "with": 1,
+        "->": 2,
+        "||": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_reciprocal_gallery.ex": {
+        "if": 1,
+        "->": 8
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_incidence_plate.ex": {
+        "->": 5,
+        "when": 1,
+        "cond": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_plane_register.ex": {
+        "and": 4,
+        "or": 1,
+        "case": 1,
+        "if": 16,
+        "->": 20,
+        "when": 2,
+        "||": 6,
+        "&&": 9
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_arrangement.ex": {
+        "and": 4,
+        "with": 3,
+        "if": 1,
+        "->": 2,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex": {
+        "and": 6,
+        "with": 2,
+        "case": 1,
+        "if": 6,
+        "->": 11,
+        "when": 2,
+        "cond": 1,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/workshop/groundside.ex": {
+        "case": 1,
+        "if": 7,
+        "->": 15,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex": {
+        "and": 20,
+        "or": 1,
+        "with": 1,
+        "case": 1,
+        "if": 1,
+        "->": 5,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/workshop/string_ribbon_geometry.ex": {
+        "and": 1,
+        "case": 2,
+        "if": 5,
+        "->": 13
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_hailing_marble.ex": {
+        "case": 1,
+        "if": 1,
+        "->": 4,
+        "when": 2,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/shellhouse_view.ex": {
+        "if": 8,
+        "->": 4,
+        "||": 5,
+        "&&": 11
+      },
+      "lib/public_situation_machine_turn_zero_web/live/appliance_live.ex": {},
+      "lib/public_situation_machine_turn_zero/grounding/standing.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/finite_closure_view.ex": {
+        "if": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/live/turn_zero_live.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/live/architecture_live.ex": {
+        "and": 1,
+        "or": 1,
+        "with": 5,
+        "case": 16,
+        "if": 10,
+        "->": 66,
+        "when": 10,
+        "||": 4,
+        "&&": 3
+      },
+      "lib/public_situation_machine_turn_zero/architecture/fifteenth_contraption.ex": {
+        "and": 13,
+        "with": 2,
+        "if": 2,
+        "when": 2,
+        "||": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex": {
+        "and": 1,
+        "if": 5,
+        "||": 4,
+        "&&": 1
+      },
+      "lib/public_situation_machine_turn_zero/grounding/steering_account.ex": {
+        "and": 1,
+        "with": 5,
+        "case": 9,
+        "if": 22,
+        "->": 52,
+        "when": 1,
+        "||": 16,
+        "&&": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex": {
+        "and": 6,
+        "with": 1,
+        "case": 3,
+        "if": 6,
+        "->": 6,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_macaroni.ex": {
+        "and": 2,
+        "case": 1,
+        "if": 1,
+        "->": 10,
+        "when": 1,
+        "||": 3,
+        "cond": 1,
+        "&&": 11
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex": {
+        "with": 1,
+        "case": 3,
+        "if": 3,
+        "->": 10,
+        "when": 2,
+        "||": 3,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex": {
+        "and": 1,
+        "if": 6,
+        "->": 6,
+        "when": 1,
+        "&&": 14
+      },
+      "lib/public_situation_machine_turn_zero_web/components/snail_weave_panel.ex": {
+        "if": 1
+      },
+      "lib/public_situation_machine_turn_zero_web/components/geometry_exploration_panel.ex": {
+        "if": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_ribbon.ex": {
+        "and": 2,
+        "with": 2,
+        "case": 1,
+        "if": 1,
+        "->": 4,
+        "when": 1
+      },
+      "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex": {
+        "and": 3,
+        "if": 4,
+        "->": 5,
+        "||": 2,
+        "&&": 8
+      },
+      "lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex": {
+        "and": 1,
+        "with": 1,
+        "->": 1,
+        "||": 7,
+        "&&": 5
+      },
+      "lib/public_situation_machine_turn_zero/architecture/reciprocal_registration.ex": {
+        "and": 4,
+        "case": 2,
+        "if": 6,
+        "->": 11,
+        "when": 7
+      },
+      "lib/public_situation_machine_turn_zero/architecture/clasped_passage.ex": {
+        "or": 1,
+        "with": 3,
+        "case": 3,
+        "if": 6,
+        "->": 18,
+        "||": 4,
+        "cond": 2,
+        "&&": 6
+      },
+      "lib/public_situation_machine_turn_zero/tuple_ship.ex": {},
+      "lib/public_situation_machine_turn_zero_web/components/core_components.ex": {
+        "with": 1,
+        "if": 4,
+        "->": 6,
+        "when": 1,
+        "||": 4
+      },
+      "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex": {
+        "and": 12,
+        "or": 1,
+        "with": 3,
+        "if": 1,
+        "->": 4,
+        "when": 2
+      },
+      "lib/public_situation_machine_turn_zero/architecture/roundabout_plan.ex": {
+        "->": 1
+      },
+      "lib/public_situation_machine_turn_zero/grounding/seventeenth_reference.ex": {
+        "and": 6,
+        "with": 2,
+        "case": 1,
+        "if": 3,
+        "->": 6,
+        "when": 4,
+        "&&": 2
+      },
+      "lib/public_situation_machine_turn_zero/correspondencingments.ex": {},
+      "lib/public_situation_machine_turn_zero/architecture/computatorium.ex": {
+        "if": 2,
+        "->": 2,
+        "&&": 1
+      }
+    },
+    "syntacticOccurrences": 12323,
+    "scope": "Syntax census of selected native lib/**/*.ex AST forms. Site counts overlap and include match clauses. Generated code, HEEx, browser logic and semantics are outside this inventory.",
+    "semanticGateGroupsRegistered": 5,
+    "remainingOperativeBranchCount": null
+  },
+  "local": {
+    "focusedExUnit": 13,
+    "migratedHarborAndPathwayExUnit": 18,
+    "fullExUnitAtSeal": {
+      "completed": false,
+      "observedFailures": [
+        "OpeningSliceProjection 60-second timeout",
+        "Two CoStewardingProfile tests using a database without grounding_stands"
+      ],
+      "custodyRetryMigrated": "2 tests, 0 failures",
+      "openingRetry": "4 tests, 0 failures, 3 excluded"
+    },
+    "javascript": 334
+  },
+  "verification": {
+    "local": {
+      "result": "passed",
+      "account": "13 focused ExUnit, 18 migrated Harbor and Pathway ExUnit, 334 JavaScript checks under repository workflow selection. Source-read and seven-family Atlas passed."
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact authenticated NINTH through staged FOUR to one receiving FIVE in both pairing directions and charts, retained supplier receipt, reciprocal Return, reload and negative owner/chart/duplicate/withdrawal."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Inspectioning-er replay of the CR-242 successor remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted executable qualification is separate from native and connected local fixture qualification."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The existing local authoring Tongue guard, signed chart and original material conditions carry. The exact ordinary witness retains the pre-election supplier and receiver material standing."
+    }
+  }
+}

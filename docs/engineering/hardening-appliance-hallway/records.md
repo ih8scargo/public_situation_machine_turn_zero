@@ -1363,3 +1363,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - CR-228 · Gobbs FROM HERE · [Receiving Return](gobbs-groundward-standing/cr228/receiving.md) · [Worked Interim Return](gobbs-groundward-standing/cr228/interim.md) · [Exact qualification](gobbs-groundward-standing/cr228/qualification.json). Two distinct owner-local prepared Netting receipts reached ordinary NINTH Purchasing in both signed charts. Ordered FOUR, CENTER and prepared diagonals keep the exact issued Road and Return. Acquired ordered Lines, occupied support and actual consequences retain their holds.
 
 - CR-229 · Gobbs FROM HERE · [Receiving Return](gobbs-groundward-standing/cr229/receiving.md) · [Worked Interim Return](gobbs-groundward-standing/cr229/interim.md) · [Exact qualification](gobbs-groundward-standing/cr229/qualification.json). Two authenticated owners elected the native Tongue from ordinary signed Bar in both charts. Both exact prepared Tongue receipts reached Cross LOCK. Missing saved ROOMING receiver/PINNING refused the sweep with exact token retained until cancellation. Actual RE-STEP and new material TURN remain held.
+
+## CR-242 · Gobbs incoming Selectioning and signed RE-Referencing
+
+[Receiving](gobbs-groundward-standing/cr242/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-cr242-incoming-selection/entry.json) · [Held Return](gobbs-groundward-standing/cr242/interim.md) · [Exact candidate and witnesses](gobbs-groundward-standing/cr242/qualification.json) · [Hallway seal](returns/gobbs-cr242-incoming-selection.json).
+
+One source-bound incoming Harbor election is available after signed local FOUR. The live grant governs the receiving FIVE and both COB accounts. Material authoring, wider CLIPPERING address coverage and the fitted operation remain under their separate conditions. AT REST YELLOW.
