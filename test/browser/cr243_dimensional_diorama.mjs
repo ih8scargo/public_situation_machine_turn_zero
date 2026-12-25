@@ -20,7 +20,8 @@ try {
     const signed = root.locator("[data-signed]")
     await signed.getByText(/inverse/).waitFor()
     await root.locator("[data-render-error]").waitFor({state:"hidden"})
-    const geometry = JSON.parse(await root.getAttribute("data-dimensional"))
+    const source = await root.getAttribute("data-dimensional")
+    const geometry = JSON.parse(source)
     assert.deepEqual(geometry.table.stock.height, [2.98,3.02])
     assert.equal(geometry.table.stock.outer_radius,1.5)
     assert.equal(geometry.table.stock.inner_radius,.32)
@@ -69,7 +70,7 @@ try {
       return new Promise(resolve => hook.pushEvent("storybooking", {action:"seal", text:"adverse"}, resolve))
     })
     assert.equal(refusal.status,"held")
-    assert.equal(await root.getAttribute("data-dimensional"),JSON.stringify(geometry))
+    assert.equal(await root.getAttribute("data-dimensional"),source)
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
     if (touch && process.env.CAPTURE_DIR) await page.screenshot({path:process.env.CAPTURE_DIR+"/dimensional-mobile.png"})
     results.push({input:touch?"touch":"keyboard", views:5, sourceGroups:4, affineInverse:0,
