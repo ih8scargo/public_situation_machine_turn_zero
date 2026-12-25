@@ -1,0 +1,14 @@
+# Gobbs FROM HERE · CR-267 first Worked Return
+
+**AT REST YELLOW.** Candidate c6c61d9c390b4be6e08d8c23f2c5c6d4c8e71cc0. The ordinary Diorama's own first-Pocketing panel now offers an explicit B58 CENTER half-turn PRETEND alongside its existing Regard, WITHIN preview and Return. The existing live event re-reads the authorized receiving source, original selection and current owner registration before checking the first Pocketing and the server-issued binding. The comparison requires the same authenticated Seat point and occasion on both the B58 and the live own read.
+
+| Relation | Disposition and evidence |
+| --- | --- |
+| Prepared B58 FOUR → opposed FOUR | The original ordered vertices stand in the selected signed chart. The elected CENTER is checked against both diagonal midpoints by testing the parallelogram closure and one diagonal midpoint. Directed axis is the unit first edge from vertex 1 toward vertex 2. On a displacement v from CENTER the exact half-turn is 2a(a·v)−v, with two negative transverse eigenvalues and determinant +1. The control retains vertex order, reverses the directed normal, displays the opposed FOUR and carries the retained Seat-to-CENTER vector separately in modeled EX-TENTS. |
+| Inverse and refusal | Apply the same operation twice and compare each vertex to its original signed position at 1e−9 modeled EX-TENTS. The focused A/B fixture returned all four exactly and preserved the Seat. Missing B58, different Seat occasion, off-CENTER choice and invalid geometry refuse. The native reference calculation is exercised with a prepared fixture. Ordinary browser playback with two independently authenticated, elected B58s remains due. |
+| Material standing | The selected prepared CENTER is distinct from the Human-authored particular material point. That point through the authorized CENTER remains the first missing actual operand. Then require the ordered actual material face, signed Seat/Stanchion mount, supported contact, supported Toes, acquired HALF endpoints and loaded FOLD. This read changes no material, receipt, TERM, TURN or authorization. |
+| Continuing work | CR-266 signed Seat→Eye, CR-265 Needle/local elections and CR-264 normalized FIVE retain their filed scopes. The wider NINTH/SEVENTH/Harbor course, Rainbow FORE/ONWARD, Cubical Letter Caging, Projectioning Law, helical coiling, Cup/SEAM, and two-session Invitationing still require their own native joins and witnesses. The joined first-arrival read awaits the exact source grant and authorized session bridge. |
+
+Seven focused native tests and 346 JavaScript checks passed. The prior Sounding source-digest mismatch and formatting drift remain separately recorded in the CR-266 Worked Return. Independent replay and release remain held.
+
+The existing local Invariants gate passed on the candidate.
