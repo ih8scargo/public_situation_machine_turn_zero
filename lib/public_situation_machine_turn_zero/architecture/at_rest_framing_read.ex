@@ -2,16 +2,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
   @moduledoc "Read-only NINTH framing and ordered FOLD comparison in the current authenticated Holding."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     CardRelationings,
     Computatorium,
     FurnishingSurface,
+    HeadTailRegistration,
+    OperativeStringing,
+    OrdinaryFraming,
     ProjectioningManifold,
     SameMaterialSource,
     TheatreStanding,
     TraversalingPurchase
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2, unit: 1]
 
   @story "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
   @story_path Path.expand("../../../" <> @story, __DIR__)
@@ -35,6 +39,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
       turn: index,
       current: current,
       approaching: approaching,
+      cells: cells(cards, holding, current, approaching),
       scope: "This owner's current Holding · one COB · read-only",
       next_rule: "Only the authorized same-occurrence successor receipt can change TURN.",
       story: %{
@@ -102,6 +107,117 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
         pinching:
           "PINCHING · FOR Human Discussioning. Actual mechanism, contact and force remain unqualified."
       }
+    }
+  end
+
+  defp cells(cards, holding, current, approaching) do
+    turns =
+      case TraversalingPurchase.course(cards) do
+        %{"ship" => ^holding, "turns" => turns} -> turns
+        _ -> []
+      end
+
+    origin = current(nil, nil, nil, nil)
+    phase = if current.turn == 0, do: origin.phase, else: "originating reference"
+
+    [Map.take(%{origin | phase: phase}, [:turn, :phase, :source, :frame])] ++
+      Enum.map(1..2, fn index ->
+        filed = Enum.find(turns, &(&1["index"] == index))
+
+        cond do
+          index == current.turn and current.phase == "acquired" ->
+            registration(cards, holding, filed, "acquired · current")
+
+          index != current.turn and not is_nil(filed) ->
+            registration(cards, holding, filed, "retained historical")
+
+          index == current.turn + 1 and approaching.frame ->
+            approaching
+            |> Map.take([:phase, :source, :term, :frame, :road, :budget])
+            |> Map.put(:turn, index)
+
+          true ->
+            missing_cell(index)
+        end
+      end)
+  end
+
+  defp registration(
+         cards,
+         holding,
+         %{
+           "ship" => holding,
+           "index" => index,
+           "plane" => plane,
+           "reciprocalSuccession" => %{"tailLink" => %{} = link} = receipt
+         } = turn,
+         phase
+       ) do
+    with true <- AcquiredTail.filed?(cards, turn),
+         %{} = native <- frame(plane, plane["center"], plane["corners"]),
+         %{} = section <- HeadTailRegistration.acquired(turn, "A"),
+         %{"registration" => road_id, "path" => path} = road <-
+           FurnishingSurface.acquired_road(turn),
+         %{
+           "authoredOrigin" => %{"holding" => ^holding, "descriptor" => file} = origin,
+           "headTail" => %{"predecessor" => predecessor} = head_tail
+         } <- receipt do
+      saved = receipt["savedRooming"] || %{}
+
+      %{
+        turn: index,
+        phase: phase,
+        source: "Owner-local retained Card TURN and linked ordinary receipt",
+        frame: native,
+        holding: holding,
+        term: receipt["revision"],
+        material: receipt["material"],
+        file: Map.take(file, ~w(id revision source)),
+        folder: origin["folderPath"],
+        address: turn["address"],
+        pocket: turn["aperture"],
+        receipt: link["current"],
+        predecessor: predecessor,
+        predecessor_link: link["prior"],
+        event: OrdinaryFraming.restep_event(cards, turn),
+        election: Map.take(saved, ~w(frame election pending pin receiver)),
+        road: %{registration: road_id, interval: road["interval"], developed: road["developed"]},
+        course: course(path),
+        marks:
+          Enum.map(
+            get_in(receipt, ~w(authoredMarks marks)) || [],
+            &Map.take(&1, ~w(identity address))
+          ),
+        geometry:
+          Map.new(~w(A B), fn chart ->
+            sign = &point(&1, chart)
+
+            {chart,
+             %{
+               head: signed_point(get_in(head_tail, ~w(head projected toward)), chart),
+               tail: signed_point(get_in(head_tail, ~w(tail point)), chart),
+               section: Enum.map(section.native.paths, &Enum.map(&1, sign)),
+               seat: signed_point(turn["seat"], chart),
+               return: signed_point(turn["return"], chart)
+             }}
+          end),
+        budget: OperativeStringing.budget(receipt["stringingCustody"], road, :filed),
+        isolated_budget: Map.take(receipt["isolatedExtent"] || %{}, ~w(issued remaining))
+      }
+    else
+      _ -> missing_cell(index)
+    end
+  end
+
+  defp registration(_, _, %{"index" => index}, _), do: missing_cell(index)
+
+  defp missing_cell(index) do
+    %{
+      turn: index,
+      phase: "unavailable",
+      source:
+        "First missing operand · an intact same-Holding ordinary TURN receipt or matching authorized preparation.",
+      frame: nil
     }
   end
 
@@ -193,6 +309,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
         pocket: prep.pocket,
         address: prep.address,
         frame: native,
+        road: prep[:reservation],
+        budget: prep[:budget],
         receipt: nil
       }
     else
@@ -231,14 +349,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFramingRead do
 
   defp course([first | _] = path) do
     last = List.last(path)
+    offset = sub(last, first)
+    length = norm(offset)
 
     Map.new(~w(A B), fn chart ->
-      {chart, %{from: point(first, chart), toward: point(last, chart)}}
+      {chart,
+       %{
+         from: point(first, chart),
+         toward: point(last, chart),
+         displacement: direction(offset, chart),
+         direction: if(length > 1.0e-9, do: direction(unit(offset), chart)),
+         chord: length,
+         ordered_road: Enum.map(path, &point(&1, chart))
+       }}
     end)
   end
 
   defp course(_), do: nil
   defp conditional_chord(cosine), do: 0.10 * :math.sqrt(2 + 2 * cosine)
+  defp signed_point([_, _, _] = value, chart), do: point(value, chart)
+  defp signed_point(_, _), do: nil
   defp point(value, chart), do: CardRelationings.point(value, chart)
   defp direction(v, chart), do: sub(point(v, chart), point([0, 0, 0], chart))
 end

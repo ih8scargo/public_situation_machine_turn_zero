@@ -9,6 +9,49 @@ function faceRead(frame) {
   ]
 }
 
+function renderCells(root, data, chart) {
+  for (const cell of data.cells) {
+    const node = root.querySelector('[data-framing-cell="' + cell.turn + '"]')
+    node.dataset.phase = cell.phase
+    node.dataset.chart = chart
+    node.querySelector("summary").textContent = "TURN " + cell.turn + " · " + cell.phase
+    const frame = cell.frame?.[chart]
+    const course = cell.course?.[chart]
+    const geometry = cell.geometry?.[chart]
+    const budget = cell.isolated_budget
+    node.querySelector("pre").textContent = [
+      cell.source,
+      ...(frame ? faceRead(frame) : []),
+      ...(cell.holding ? ["Holding " + cell.holding] : []),
+      ...(cell.term ? ["TERM " + cell.term + " · File " + (cell.file?.id ?? "held") +
+        " · File revision " + (cell.file?.revision ?? "held") + " · folder " + (cell.folder ?? "held")] : []),
+      ...(cell.receipt ? ["Receipt " + cell.receipt + " · " + cell.material + " · " + cell.pocket + " / " + cell.address,
+        "Predecessor " + (cell.predecessor?.turn ?? 0) + " · " + (cell.predecessor?.revision ?? "originating") +
+        " · " + (cell.predecessor_link ?? "originating"),
+        "Ordinary occurrence " + (cell.event?.occasion ?? "unavailable") +
+        " · election " + (cell.election?.election ?? "unavailable") +
+        " · frame " + (cell.election?.frame ?? "unavailable")] : []),
+      ...(course ? ["COB FROM " + point(course.from) + " TOWARD " + point(course.toward),
+        "Signed difference " + point(course.displacement) + " · chord " + number(course.chord),
+        "Directed unit basis " + (course.direction ? point(course.direction) : "held at zero extent"),
+        "Ordered Road " + ordered(course.ordered_road.map(point))] : []),
+      ...(cell.road ? ["Road " + cell.road.registration + " · interval " + cell.road.interval +
+        " · developed " + cell.road.developed] : []),
+      ...(geometry ? [
+        "Head " + (geometry.head ? point(geometry.head) : "unavailable") +
+          " · Tail " + (geometry.tail ? point(geometry.tail) : "unavailable"),
+        "Filed Seat " + (geometry.seat ? point(geometry.seat) : "unavailable") +
+          " · filed Return " + (geometry.return ? point(geometry.return) : "unavailable"),
+        "Ordered section " + geometry.section.map(path => ordered(path.map(point))).join(" / "),
+        "Ordered marks " + cell.marks.map(mark => mark.address + " · " + mark.identity).join(" / ")
+      ] : []),
+      ...(Number.isInteger(budget?.remaining) ? ["Isolated computational budget " +
+        (budget.remaining + budget.issued) + " → " + budget.remaining] : []),
+      ...(cell.budget ? ["Physical Stringing and Chaining · " + (cell.budget.holds?.stringing ?? "held")] : [])
+    ].join("\n")
+  }
+}
+
 function draw(canvas, from, toward) {
   const ink = canvas.getContext("2d")
   if (!ink) return
@@ -79,6 +122,7 @@ export function renderRestepFraming(root, data, chart) {
     "One B68 sample " + point(reference.sample) + " · structural offset " + point(reference.sample_offset) +
       " · chart inverse residual " + reference.inverse.toExponential(2)
   ].join("\n")
+  renderCells(root, data, chart)
   root.querySelector("[data-framing-fold]").textContent = [
     fold.phase + " · " + fold.source,
     ...fold.legs.map(leg => leg.extent.toFixed(2) + " " + leg.office + " · signed endpoints and direction held"),

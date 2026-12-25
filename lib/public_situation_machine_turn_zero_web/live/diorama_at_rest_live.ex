@@ -245,6 +245,13 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
         <summary>RE-STEPPING Framing and discrete TURN</summary>
         <p>Use Signed RE-Referencing to change chart and Return.</p>
         <pre data-framing-current style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+        <div data-framing-turns>
+          <h3>Owner-local COB TURN registrations</h3>
+          <details :for={turn <- 0..2} data-framing-cell={turn}>
+            <summary></summary>
+            <pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
+          </details>
+        </div>
         <pre data-framing-fold style="white-space:pre-wrap;overflow-wrap:anywhere"></pre>
         <h3>Archived Storybook Framing</h3>
         <canvas

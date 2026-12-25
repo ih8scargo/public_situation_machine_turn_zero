@@ -795,7 +795,7 @@ try {
     await fivePanel.waitFor()
     const electedId = await fivePanel.getAttribute("data-receipt")
     const receivingJoints = fivePanel.locator("[data-en-ex-five-comparison]")
-    await fivePanel.locator("details > summary").click()
+    await fivePanel.getByText("TWO .01 Purchasings · source section", {exact:true}).click()
     const receivingReading = receivingJoints.locator("[data-five-reading]")
     await receivingReading.getByText(/Current receiving FIVE/).waitFor()
     assert.equal(await receivingReading.getAttribute("data-chart"),chart)
