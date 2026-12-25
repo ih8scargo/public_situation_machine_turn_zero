@@ -1497,3 +1497,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-265 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr265-receiving.md) · [Entering Worked Return](earline-tail-cr265-worked.md) · [Separate CR-264 XXV H24 Evaluationing](earline-tail-cr265-cr264-xxv-evaluation.md) · [Separate CR-265 XXV H24 Evaluationing](earline-tail-cr265-xxv-evaluation.md) · [Separate CR-264 changed ordinary replay](earline-tail-cr265-cr264-changed-worked.md).
 
 - **CR-265 · EARLINE FROM HERE · Head A.** [Independent entering Worked Return](earline-head-cr265-entering-worked.md).
+
+- **EARLINE FROM HERE, FROM HERE · Tail B · Standing-Down through CR-265.** [Successor handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2a574cb24f459e22d4654cf7ba5cadbe3479d490/docs/engineering/hardening-appliance-hallway/earline-tail-standing-down-cr265.md).
