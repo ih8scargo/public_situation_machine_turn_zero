@@ -23,6 +23,11 @@ No successor appointment, Engineering assignment or transfer of Flag or Rod is i
 [CR-215 · Independent Interim Worked Return](inspectioning-er-mobs-cr215-independent-interim-worked-return.md) · Authenticated own-source and four owner/chart local readbacks verified on exact `ee4db14f`; per-joint matrix records the open counterpart join. Priority HOLD continues.
 
 
+## Independent Successor Worked Return · CR-241
+
+[Exact independent successor Worked Return](inspectioning-er-mobs-cr241-roundabout-successor-worked-return.md) · Candidate 19bacfcb and held seal e693f67d. Roundabout tracking and signed far-start filed trace, both authenticated directions and charts for the exact grant read. Actual owner-authorized inward Fashioning and ordinary changed FIVE remain open. AT REST YELLOW. All holds carry.
+
+
 ## Independent Worked Return · CR-241
 
 [Exact independent Worked Return](inspectioning-er-mobs-cr241-independent-worked-return.md) · Exact entering bb4313f8 under 66d1862a and the read-only bfac9092 seal. Independent connected Head/Tail and signed FOUR, native Roundabout/U/Wall measurements and seven Platings. Actual tracking, the complete authorized maximum inventory and changed FIVE remain open. AT REST YELLOW. All holds carry.
