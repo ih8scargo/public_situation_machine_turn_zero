@@ -74,12 +74,23 @@ async function enter(profile, method, hasTouch = method === "touch") {
   })
   const fill = token => part("ex-invitation").fill(token)
   await open()
-  const native = (event, fields) => page.locator("#at-rest-hook").evaluate((node, {event, fields}) => {
-    const app = window.liveSocket.owner(node).getHook(node).appliance
-    return new Promise(resolve => app.sendPreference(event, {
-      source: app.context.selected.source, ...fields
-    }, resolve))
-  }, {event, fields})
+  const native = async (event, fields) => {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      await page.waitForFunction(() => {
+        const node = document.querySelector("#at-rest-hook")
+        return node && Boolean(window.liveSocket?.owner(node)?.getHook(node)?.appliance?.context?.selected)
+      })
+      const reply = await page.locator("#at-rest-hook").evaluate((node, {event, fields}) => {
+        const app = window.liveSocket?.owner(node)?.getHook(node)?.appliance
+        if (!app?.context?.selected) return null
+        return new Promise(resolve => app.sendPreference(event, {
+          source: app.context.selected.source, ...fields
+        }, resolve))
+      }, {event, fields})
+      if (reply !== null) return reply
+    }
+    throw new Error("The ordinary NINTH hook was replaced before the request could be sent.")
+  }
   const send = fields => native("at-rest-harbor-exchange", {purpose: "harbor-regard", ...fields})
   const result = async () => JSON.parse(await part("ex-result").textContent())
   return {ctx, page, part, control, act, snapshot, fill, press, open, reveal, send, result, native}
