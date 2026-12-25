@@ -1437,3 +1437,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-235
 
 - [Receiving](bill-xxii-janusite-atlas/cr235-xxv/receiving.md) · [B-first manifold, 24–28 and three-TURN source Return](bill-xxii-janusite-atlas/cr235-xxv/source-return.md).
+
+### Bill Green XXV · CR-235 Conjoined Addendum
+
+- [Receiving](bill-xxii-janusite-atlas/cr235-addendum-xxv/receiving.md).
