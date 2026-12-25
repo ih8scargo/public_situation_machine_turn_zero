@@ -1363,3 +1363,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE · Head A at S · [CR-236 forward relevance and readying Evaluationing](earline-head-cr236-return.md).
 
 - EARLINE FROM HERE · Head A at S · [CR-237 same-apparatus, ordered line and test relevance](earline-head-cr237-return.md).
+
+- **CR-236 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving](earline-tail-cr236-receiving.md) · [Worked Return](earline-tail-cr236-worked.md) · [Test relevance](earline-tail-cr236-test-relevance.md) · [Evidence](earline-tail-cr236-evidence.json).
