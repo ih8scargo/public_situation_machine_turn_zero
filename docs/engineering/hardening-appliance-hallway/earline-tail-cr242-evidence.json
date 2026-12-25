@@ -1,0 +1,477 @@
+{
+  "chair": "EARLINE FROM HERE, FROM HERE · Tail B",
+  "authority": "33861e5c23555f6aebe0ab3aec6f48f2cf38ef0c",
+  "exactCandidate": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+  "gobbsSeal": "e693f67d8864be2e2f4323db0dd9211ada198848",
+  "nativeSuite": {
+    "passed": 35,
+    "failed": 0
+  },
+  "tracking": {
+    "stock": {
+      "build": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+      "results": [
+        {
+          "input": "pointer and keyboard",
+          "owner": 1,
+          "charts": [
+            "A",
+            "B"
+          ],
+          "surveyedDoors": 8,
+          "recordUnchanged": true
+        },
+        {
+          "input": "touch and keyboard",
+          "owner": 2,
+          "charts": [
+            "A",
+            "B"
+          ],
+          "surveyedDoors": 8,
+          "recordUnchanged": true
+        }
+      ]
+    },
+    "reciprocalComplement": {
+      "build": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+      "results": [
+        {
+          "input": "pointer and keyboard",
+          "owner": 1,
+          "charts": [
+            "A",
+            "B"
+          ],
+          "surveyedDoors": 8,
+          "recordUnchanged": true
+        },
+        {
+          "input": "touch and keyboard",
+          "owner": 2,
+          "charts": [
+            "A",
+            "B"
+          ],
+          "surveyedDoors": 8,
+          "recordUnchanged": true
+        }
+      ]
+    },
+    "sampledIndependentRoleContexts": 4,
+    "chartsPerContext": 2,
+    "syntheticOnly": true
+  },
+  "atlas": {
+    "browser": {
+      "plates": 7,
+      "staticPlates": 7,
+      "signedElevation": true,
+      "allFamilyManifold": true,
+      "framingStations": 5,
+      "readinessCells": 6,
+      "needleProfiles": true,
+      "sameScaleMatchedViews": true,
+      "exactReload": true,
+      "linkedReturn": true,
+      "priorAfterReload": true,
+      "keyboardFocus": true,
+      "nativeFocus": true,
+      "mobileWidth": 390,
+      "requests": 65,
+      "readOnly": true,
+      "sameApparatusAndAxis": true,
+      "preparedAngularPhases": true,
+      "pageErrors": 0
+    },
+    "regeneratedByteIdentical": true,
+    "coverage": {
+      "compositionObjects": 166,
+      "registeredDoors": 8,
+      "registeredPocketings": 2,
+      "localityRecords": 228,
+      "filedPathComponents": 463,
+      "rowsWithMeasurements": 192,
+      "occurrenceQualifiedMaxima": 0,
+      "missingNativeInventoryCount": null
+    },
+    "noMeasurementRows": 36,
+    "acquiredFarEndClaim": false
+  },
+  "affine": {
+    "anchors": [
+      {
+        "label": "chest landmark",
+        "b": [
+          6.0,
+          2.0599999999999996,
+          -1.03
+        ],
+        "a": [
+          3,
+          1.43,
+          -2.96
+        ],
+        "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json#/landmarks/chest",
+        "inverseResidual": 2.220446049250313e-16
+      },
+      {
+        "label": "Table reference",
+        "b": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "a": [
+          6,
+          3.02,
+          -2
+        ],
+        "source": "AtRestTableGauge.table/0#finished_table",
+        "inverseResidual": 0.0
+      },
+      {
+        "label": "reliable Monitor",
+        "b": [
+          6.0,
+          4.02,
+          0.0
+        ],
+        "a": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        "source": "ProjectioningManifold.reliable/0#/monitor/center",
+        "inverseResidual": 1.1102230246251565e-16
+      },
+      {
+        "label": "NINTH flat",
+        "b": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "a": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "source": "NinthPerch.origin/0",
+        "inverseResidual": 2.220446049250313e-16
+      },
+      {
+        "label": "Cage center",
+        "b": [
+          7.27512825676143,
+          2.0729565250927093,
+          -0.09555216603213146
+        ],
+        "a": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "source": "CardThreshold.source/0#/paths/c-cage/0",
+        "inverseResidual": 1.1102230246251565e-16
+      },
+      {
+        "label": "historical issued Monitor",
+        "b": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "a": [
+          3,
+          2.4,
+          -1
+        ],
+        "source": "VolumetricStanding.registration/0#/crossing/localA",
+        "inverseResidual": 0.0
+      },
+      {
+        "label": "RoomToyBox.origin/0",
+        "b": [
+          4.5,
+          -0.4800000000000004,
+          0.3999999999999999
+        ],
+        "a": [
+          1.5,
+          0,
+          -5.5
+        ],
+        "inverseResidual": 1.1102230246251565e-16
+      },
+      {
+        "label": "Glass ZERO",
+        "b": [
+          6.0,
+          3.9949999999999997,
+          -2.0
+        ],
+        "a": [
+          3.0,
+          2.4,
+          -1.025
+        ],
+        "inverseResidual": 0.0
+      },
+      {
+        "label": "ProjectioningManifold.reliable/0#/seam/0",
+        "b": [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        "a": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "inverseResidual": 0.0
+      },
+      {
+        "label": "ProjectioningManifold.reliable/0#/seam/1",
+        "b": [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        "a": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "inverseResidual": 0.0
+      }
+    ],
+    "frameTranslation": [
+      3,
+      5.02,
+      0.4
+    ],
+    "basisColumns": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "orientationDeterminant": 1,
+    "optical": [
+      {
+        "chart": "B",
+        "separation": 1.0630145812734648,
+        "projection_residual": 0.0,
+        "inverse_residual": 4.440892098500626e-16
+      },
+      {
+        "chart": "A",
+        "separation": 1.0630145812734648,
+        "projection_residual": 0.0,
+        "inverse_residual": 0.0
+      }
+    ],
+    "glassStockDepth": 0.009000000000000119,
+    "units": {
+      "native": "EX-TENT",
+      "physicalChairMeasurement": null,
+      "feetPerExtent": null,
+      "illustrative": "3/k if calibrated"
+    },
+    "currentInstalledGlassMount": false,
+    "historicalMount": false,
+    "humanIssueBasis": false
+  },
+  "nativeBranches": {
+    "rooms": [
+      "ROOMING/01",
+      "ROOMING/02",
+      "ROOMING/03",
+      "ROOMING/04",
+      "ROOMING/05",
+      "ROOMING/06",
+      "ROOMING/07",
+      "ROOMING/08"
+    ],
+    "preparedSeamHalfSections": 5,
+    "preparedSeventhFraming": [
+      {
+        "source": "cb:EIGHT-region-7",
+        "chart": "B",
+        "return_order": [
+          28,
+          27,
+          26,
+          25,
+          24
+        ],
+        "allocation": {
+          "binding": null,
+          "interpolationing": 3,
+          "projectioning": 1
+        },
+        "inverse_residual": 2.220446049250313e-16,
+        "chord": 0.9949769241492338,
+        "chord_sum": 1.0193782594274308
+      },
+      {
+        "source": "cb:EIGHT-region-7",
+        "chart": "A",
+        "return_order": [
+          28,
+          27,
+          26,
+          25,
+          24
+        ],
+        "allocation": {
+          "binding": null,
+          "interpolationing": 3,
+          "projectioning": 1
+        },
+        "inverse_residual": 0.0,
+        "chord": 0.9949769241492338,
+        "chord_sum": 1.0193782594274308
+      }
+    ],
+    "knownCleanViewReturnKeys": [
+      "yaw",
+      "distance",
+      "seated_plane"
+    ],
+    "nullIncomingElectionOnExistingBar": true,
+    "gateScope": "static action availability only"
+  },
+  "outReadingMentings": {
+    "auditedFamilies": 13,
+    "entireComputatoriumRemainder": null,
+    "publicKeysOnly": true,
+    "branches": [
+      {
+        "id": "tracking-pointer",
+        "source": "assets/js/at-rest-tracking-plan.mjs:38",
+        "fulfilledOrOffered": "Primary input in filed pad; continuous COB regarding.",
+        "adverseOrHeld": "Pointer leaves or search point out of bounds: cancel and return; no election.",
+        "basis": "Four authenticated synthetic owner contexts."
+      },
+      {
+        "id": "tracking-keyboard",
+        "source": "assets/js/at-rest-tracking-plan.mjs:57",
+        "fulfilledOrOffered": "Arrows and fine movement; Escape returns.",
+        "adverseOrHeld": "No confirmation from dwell, Escape or cancellation.",
+        "basis": "Four authenticated synthetic owner contexts."
+      },
+      {
+        "id": "registered-view",
+        "source": "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex:181",
+        "fulfilledOrOffered": "Known Door and clean origin: one direct surveyed ROOMING view.",
+        "adverseOrHeld": "Unknown Door and repeated arrival leave local view unchanged.",
+        "basis": "Eight native addresses and both charts’ tracking selectors."
+      },
+      {
+        "id": "view-lock",
+        "source": "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex:193",
+        "fulfilledOrOffered": "Selected registered Door supplied to lock and then advance.",
+        "adverseOrHeld": "Advance without matching lock or lock before selection leaves view unchanged.",
+        "basis": "Eight native comparisons."
+      },
+      {
+        "id": "view-return",
+        "source": "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex:218",
+        "fulfilledOrOffered": "Saved clean prior yaw, distance and seated plane round-trip.",
+        "adverseOrHeld": "Without remembered yaw/distance the handler uses initial view coordinates; arbitrary prior transient state is outside this comparison.",
+        "basis": "Eight native Returns and serialization restoration."
+      },
+      {
+        "id": "roundabout-current-source",
+        "source": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex:548",
+        "fulfilledOrOffered": "Current exact source, packet, revision, chart and basis enable scoped Regarding.",
+        "adverseOrHeld": "Stale basis refused in B52. A new baseline or source does not inherit the reading.",
+        "basis": "Exact source read and banked B52; no repeated station-24 run."
+      },
+      {
+        "id": "ordinary-case",
+        "source": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex:823",
+        "fulfilledOrOffered": "Current owner, face, station and generation allow Bar Regarding.",
+        "adverseOrHeld": "Ordinary selection is offered under its incumbent local Piece/source conditions. Missing receiver grant binding remains.",
+        "basis": "Current source only; ordinary FOUR read banked."
+      },
+      {
+        "id": "ordinary-selection",
+        "source": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex:861",
+        "fulfilledOrOffered": "Recognized operator, matching election, station, face, generation, sequence and registration.",
+        "adverseOrHeld": "No eligible grant-bound input for the appointed incoming path. Existing local authoring gates retain their scoped role.",
+        "basis": "Current source only; changed FIVE and two COB receipts pending."
+      },
+      {
+        "id": "local-action",
+        "source": "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex:52",
+        "fulfilledOrOffered": "Prepared local A Piece can offer local select.",
+        "adverseOrHeld": "No select with no Piece or a B presentation alone.",
+        "basis": "Native initial-state and supplied map availability comparisons; no material control executed."
+      },
+      {
+        "id": "origin-chart",
+        "source": "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex:121",
+        "fulfilledOrOffered": "A and B render signed native origins.",
+        "adverseOrHeld": "Unknown signed chart or office returns native refusal.",
+        "basis": "Native negative plus deterministic independently computed affine points."
+      },
+      {
+        "id": "seam-half",
+        "source": "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex:346",
+        "fulfilledOrOffered": "Adjacent registered half-section count stays in source range.",
+        "adverseOrHeld": "Occurrences outside filed sub-step interval cannot furnish another section.",
+        "basis": "Source plus five banked geometric half-sections; no mounted relation."
+      },
+      {
+        "id": "finite-terminal",
+        "source": "lib/public_situation_machine_turn_zero/architecture/at_rest_hairpin.ex",
+        "fulfilledOrOffered": "Correct signed exact final ROAD terminal on prepared receiver.",
+        "adverseOrHeld": "Earlier contact, reverse order, strict interior vs terminal, edge and exterior are separately tested.",
+        "basis": "Focused ExUnit in both signed charts."
+      },
+      {
+        "id": "grant-consumption",
+        "source": "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex:87",
+        "fulfilledOrOffered": "Authoritative retained Screen, accepted admission and ordered acquired grant are banked.",
+        "adverseOrHeld": "Change, foreign read or withdrawal requires its applicable native consent and current grant checks. No new recipient operation exercised.",
+        "basis": "B53 and CR-240 exact carry; a new authorization predicate is open."
+      }
+    ]
+  },
+  "ordinary": {
+    "sourceChain": "banked",
+    "firstMissing": "one voluntary receiver Tongue bound to current furnishing Screen and grant at exact local FOUR",
+    "receiverMaterialPieceRequiredByAppointment": false,
+    "changedFIVE": null,
+    "pairedCobAccounts": null,
+    "priorSurfaceReturnFromFIVE": null,
+    "freshWithdrawalAndForeignIncomingJoin": null
+  },
+  "banked": {
+    "priorTail": "51bd105a143ff71a1220517cd7eba70f8c7396c8",
+    "station": 24,
+    "placedRailSamples": 145,
+    "filedRailSamples": 169,
+    "grantMarks": [
+      3,
+      10
+    ],
+    "grantChord": 8,
+    "separateGaugeRoadDeveloped": 3.592112571
+  }
+}
