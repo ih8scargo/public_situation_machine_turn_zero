@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-259 sealed Bearing Regard and CR-260 addendum
+
+[CR-259 Bearing Regard and CR-260 issued ancestry](inspectioning-er-mobs-cr259-sealed-bearing-worked-return.md) · AT REST YELLOW. Exact `b428ab81` / `8f5b00c6`. Eight surveyed bearings, eight ROOMING/01 segments and seven interfaces, both synthetic NINTH starts, public Workshop and exact Return. Two synthetic owners’ issued TURN ZERO source passed. Actual directed-face assignment and nested issued-File Return remain held. Five ExUnit plus supplemental fixture, 346 JS, 7+7 and full local Invariants passed.
+
 ## Independent Worked Return · CR-259 with CR-260 addendum
 
 [CR-259 sealed Cage Regard and CR-260 issued ancestry](inspectioning-er-mobs-cr259-sealed-cage-regard-worked-return.md) · AT REST YELLOW. Exact `546d04e1` / `72cb022c` verified every native directed face in A/B and both authenticated NINTH starts with exact camera and state Return, guard refusals and zero HTTP writes. Both synthetic owners’ issued TURN ZERO ancestry verified separately. Actual signed face-to-File assignment and connected nested Return remain held. 12 focused plus one supplemental ExUnit, 346 JS, 7+7, and full local Invariants passed.
