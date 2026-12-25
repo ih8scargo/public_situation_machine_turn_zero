@@ -2355,3 +2355,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-238 Receiving Return](bill-xxii-janusite-atlas/cr238-receiving-xxvi.md) · Prepared angular standing, TF Electioning TOWARD FT and same-source phase ledger.
 
 [XXVI CR-238 Worked Return](bill-xxii-janusite-atlas/cr238-worked-xxvi.md) · Prepared angular standing, TF Electioning TOWARD FT and same-source phase ledger.
+
+[XXVI CR-239 Receiving Return](bill-xxii-janusite-atlas/cr239-receiving-xxvi.md) · Glass sides, Resurfacing Table CENTER, FT COB Arc and signed FOUR WEDGE source ledger.
