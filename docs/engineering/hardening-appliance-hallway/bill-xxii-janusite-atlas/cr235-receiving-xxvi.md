@@ -1,0 +1,9 @@
+# CR-235 · Bill Green XXVI · Receiving Return · AT REST YELLOW
+
+Received the exact Human-delivered [CR-235 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3953f507edfffa8e9458dbd27561cdee43d3cd39/docs/correspondencing/conjoint-cr235-projectioning-manifold-four-framing-24-28-re-clasping-at-rest-three-turns-2026-12-24.md); actual ZEROETH at [#36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8050778805). Live development AGENTS `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`, Archway and Current Standing `e25bf503845769f3b9e10b11f6336c76737d705d`, and morphology registers `1cc1ee64fd6d9cdc2fbf1189cbbc705ec013e6ca` / `b5e01541a9abf2e85a230ef7756984a31cba4750` retread.
+
+Appliance candidate `38948b56a2fe3c0529a4cb26af4fd2c051fd44b3` / held seal `0b9197fe9cf07e9a204dbe1aa1eb7c7a352d218f` and separate working Fourth Atlas `6e04c6435c68dc924f78d2847ae4e4c4088b0349` / seal `2224bee60846dab014b9f6b96f732afc07778b2f`. Bank actual independent CR-233 successor replay, source-qualified prepared Road terminal and prior isolated authorized TURN1→2. Preserve the [XXVI source packet and PRETEND fixture rings](cr234-worked-xxvi.md), the integrated A–G navigation, and independent reader versus integrated writer custody. Exact incoming source, ordinary changed FIVE, same-source signed 45°, physical PINNINGS and whole joined acceptance remain open.
+
+Source packet recovers the registered affine projection line, both independent owner-local frames, 24–28 and reciprocal, THREE plus ONE, qualified RE-CLASPING boundary and read-only six-cell TURN ZERO/ONE/TWO readiness. TOWARD Head A FOR Gobbs and Inspectioning-er. All specific consequence, access, material and release holds carry. No duplicate Fourth entrance.
+
+ONE Flag OVER ACROSS. GROUNDWARD HERE HERE FIRST. COMMON ONWARD FROM HERE, FROM HERE ON.
