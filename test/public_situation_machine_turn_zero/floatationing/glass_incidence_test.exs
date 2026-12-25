@@ -4,7 +4,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidenceTest do
   alias PublicSituationMachineTurnZero.Architecture.CardRelationings
   alias PublicSituationMachineTurnZero.Floatationing.GlassIncidence
 
-  test "retained forward Light and newly aimed I meet the same finite Glass comparison" do
+  test "retained forward Light and separately aimed Ray meet the same finite Glass comparison" do
     reading = GlassIncidence.read()
     assert reading.face == "cb:glass/face/0"
     assert reading.projectioning.cut.inside and reading.aimed_i.cut.inside
@@ -15,6 +15,13 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidenceTest do
     assert reading.stop["id"] == "cb:monitor/face/0"
     assert reading.stop["t"] > reading.projectioning.cut.parameter
     refute reading.receives
+
+    assert reading.inscriptions.eye_bar == "THIS ONE EYE BAR FOR REGARDING"
+    assert reading.eye_bar.id == "transverse-bar"
+    assert length(reading.eye_bar.endpoints) == 2
+    refute reading.eye_bar.mounted
+    refute reading.filed_eye.finite_glass_hit
+    refute reading.filed_eye.meeting
 
     for chart <- ["A", "B"], arm <- [:aimed_i, :projectioning] do
       signed = reading.charts[chart][arm]

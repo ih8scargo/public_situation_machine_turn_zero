@@ -1,7 +1,9 @@
 defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
-  @moduledoc "Retained 90544 Projectioning and a separately aimed I comparison at finite Glass."
+  @moduledoc "Retained 90544 Projectioning, the EYE BAR FOR REGARDING, and a separately aimed Ray comparison at finite Glass."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestOnOn,
+    AtRestScene,
     CardRelationings,
     CivicInstrument,
     Computatorium,
@@ -10,7 +12,8 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
 
   alias PublicSituationMachineTurnZero.Floatationing.Commissioning90544
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2, scale: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, norm: 1, sub: 2, scale: 2]
 
   def read do
     beam =
@@ -27,6 +30,10 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
     projection = arm(ray["origin"], ray["target"], face)
     eye = CivicInstrument.source()["registration"]["eye"]
     trial = arm(eye, projection.cut.point, face)
+    instrument = AtRestScene.read().things |> Map.new(&{&1.id, &1}) |> AtRestOnOn.instrument()
+    filed_eye = instrument.eye
+    eye_cut = ProjectioningManifold.incidence(face, filed_eye.origin, filed_eye.direction)
+    bar = Map.take(instrument.bar, [:id, :source, :endpoints])
 
     %{
       source: beam["id"] <> " · ray 0 · commissioning-90544.json",
@@ -34,6 +41,17 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
       revision: stock["revision"],
       outline: face,
       projectioning: projection,
+      inscriptions: %{
+        projectioning: "THIS ONE EX-TENTION-ING LINE FOR PROJECTIONING",
+        eye_bar: "THIS ONE EYE BAR FOR REGARDING"
+      },
+      eye_bar: Map.put(bar, :mounted, false),
+      filed_eye: %{
+        source: filed_eye.source,
+        glass_cut: eye_cut,
+        finite_glass_hit: match?(%{inside: true, parameter: t} when t > 0, eye_cut),
+        meeting: false
+      },
       aimed_i: trial,
       parallel_miss: ProjectioningManifold.incidence(face, eye, [1, 0, 0]) == nil,
       filed_residual: norm(sub(projection.cut.point, ray["Glass"]["point"])),
@@ -57,6 +75,12 @@ defmodule PublicSituationMachineTurnZero.Floatationing.GlassIncidence do
                  sub(sign.(Enum.zip_with(hd(face), axis, &Kernel.+/2)), signed_origin)
                end),
              projectioning: signed_arm(projection, sign),
+             eye_bar: Enum.map(bar.endpoints, sign),
+             filed_eye: %{
+               origin: sign.(filed_eye.origin),
+               direction:
+                 sub(sign.(add(filed_eye.origin, filed_eye.direction)), sign.(filed_eye.origin))
+             },
              aimed_i: signed_arm(trial, sign),
              return: sign.(projection.cut.point)
            }}

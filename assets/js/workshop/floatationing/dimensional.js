@@ -188,8 +188,8 @@ export function mountDimensional(host, request) {
     glassField("reading").textContent =
       glass.face + " · chart " + glassChart.value + " · " + glass.source +
       " · G (" + point(side.return) + ") · " +
-      (glassTrial ? "New aimed I reaches the same finite comparison point · PRETEND."
-        : "Aimed I awaiting election.") + " Opaque Monitor stops the retained Light · no receiving patch."
+      (glassTrial ? "The separately aimed PRETEND Ray FOR Regarding reaches the finite comparison point."
+        : "The separately aimed PRETEND Ray FOR Regarding awaits election.") + " Opaque Monitor stops the retained Light · no receiving patch."
     const reading = arm => point(glassReverse ? arm.reverse : arm.direction)
     glassField("evidence").textContent =
       "Ordered Glass corners " + side.face.map(point).join(" → ") + " · signed basis " +
@@ -197,7 +197,13 @@ export function mountDimensional(host, request) {
       " · direction " + reading(side.projectioning) + " · t " + format(glass.projectioning.cut.parameter) +
       " · UV (" + point(glass.projectioning.cut.uv) + ") · " + format(glass.projectioning.extent) +
       " EX-TENTS · stop " + glass.stop.id + " at t " + format(glass.stop.t) +
-      (glassTrial ? " · New I origin " + point(side.aimed_i.origin) + " · direction " + reading(side.aimed_i) +
+      " · EYE BAR source " + glass.eye_bar.source + " · signed endpoints " +
+      (glassReverse ? side.eye_bar.toReversed() : side.eye_bar).map(point).join(" → ") +
+      " · mounted Bar held · filed Ray FOR Regarding " + glass.filed_eye.source +
+      " · origin " + point(side.filed_eye.origin) + " · direction " + point(side.filed_eye.direction) +
+      (glass.filed_eye.finite_glass_hit ? " · finite Glass hit" : " · finite Glass miss") +
+      " · native meeting held" +
+      (glassTrial ? " · Separately aimed PRETEND Ray origin " + point(side.aimed_i.origin) + " · direction " + reading(side.aimed_i) +
        " · t " + format(glass.aimed_i.cut.parameter) + " · " + format(glass.aimed_i.extent) +
        " EX-TENTS · parallel control misses · shared point residual " + format(glass.trial_residual) : "")
     const rows = glassReverse ? glass.cells.toReversed() : glass.cells
@@ -239,7 +245,7 @@ export function mountDimensional(host, request) {
     wall: {title:"RE-STEPPING Wall stock", note:"Local recovery frame · FOUR Wall stock 1.6 × 2.0 × .10 EX-TENTS. Wall → PITON → FIVE Purchase Surface → FIVE Regarding Stand → SIX return reference remains a held sequence."},
     throughing: {title:"Paired Throughing section", note:"Detached material inlet and finite optical diagonal are separate readings. The pivot obstruction stays visible. No mounted receiver or lawful material extent is established."},
     footings: {title:"Little ROUNDING Footing trials", note:"Shared source frame · two existing bounded trial placements through the Aperture. The newer fold is nearer the floor. Occupied clearance and transfer remain held."},
-    glass: {title:"Glass incidence", note:"Retained Projectioning and an elected I comparison share the finite Glass reference. The mounted common incidence remains held."},
+    glass: {title:"Glass incidence", note:"The amber Projectioning line and cyan EYE BAR FOR REGARDING have distinct sources. The separately aimed PRETEND Ray is a Glass comparison."},
     survey: {title:"Surveyed ROOMING Regard", note:"The surveyed Eye, finite Door and illuminated native course share the existing Diorama. Virtual Regard retains the fixed Seat and acquires zero TURN."},
     cage: {title:"EIGHT · Native Cage Regard", note:"Native enclosure and fixed Post. The highlighted face is a geometric reference. Regard and Return preserve the source and acquire no TURN."},
     framing: {title:"Owner-local RE-STEPPING Framing", note:"The selected native frame stands at its filed position, with fixed Seat, HERE and Table."},

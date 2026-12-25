@@ -89,8 +89,35 @@ export function dimensionalRenderer(canvas) {
         const {reading, trial, reverse} = glass
         const directed = points => reverse ? points.toReversed() : points
         line(outline(reading.outline), "#82b3bd")
-        line(directed([reading.projectioning.origin, reading.projectioning.cut.point, reading.stop.point]), "#ffc781")
-        if (trial) line(directed([reading.aimed_i.origin, reading.aimed_i.cut.point]), "#a7d5bd")
+        const amber = "#ffc781", cyan = "#72e5f2"
+        const inscription = (from, toward, text, color, offset) => {
+          const at = project(scale(add(from, toward), 0.5))
+          if (at.depth <= near || at.x < 0 || at.x > width || at.y < 0 || at.y > height) return
+          const fontSize = width < 500 ? 9 : 12
+          ctx.font = "600 " + fontSize + "px system-ui"
+          const span = Math.min(ctx.measureText(text).width, width - 16)
+          const x = Math.max(8 + span / 2, Math.min(width - 8 - span / 2, at.x))
+          const y = Math.max(fontSize + 5, Math.min(height - 5, at.y + offset))
+          ctx.textAlign = "center"
+          ctx.strokeStyle = "#071318"
+          ctx.lineWidth = 3
+          ctx.strokeText(text, x, y, width - 16)
+          ctx.fillStyle = color
+          ctx.fillText(text, x, y, width - 16)
+          ctx.lineWidth = 1
+          ctx.textAlign = "start"
+        }
+        const {origin, cut} = reading.projectioning
+        const [barFrom, barToward] = reading.eye_bar.endpoints
+        line(directed([origin, cut.point, reading.stop.point]), amber)
+        line(directed([barFrom, barToward]), cyan)
+        if (trial) {
+          ctx.setLineDash([4, 4])
+          line(directed([reading.aimed_i.origin, reading.aimed_i.cut.point]), "#b5c9d2")
+          ctx.setLineDash([])
+        }
+        inscription(origin, cut.point, reading.inscriptions.projectioning, amber, -12)
+        inscription(barFrom, barToward, reading.inscriptions.eye_bar, cyan, 15)
         const p = project(reading.projectioning.cut.point)
         if (p.depth > near) {
           ctx.fillStyle = "#f9daa4"

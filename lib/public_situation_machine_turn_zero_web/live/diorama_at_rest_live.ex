@@ -251,11 +251,15 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               <select data-glass-chart><option>A</option><option>B</option></select></label>
             </div>
             <div class="diorama-controls">
-              <button type="button" data-glass-trial aria-pressed="false">Elect aimed I comparison</button>
+              <button type="button" data-glass-trial aria-pressed="false">Elect separately aimed PRETEND Ray FOR Regarding</button>
               <button type="button" data-glass-reverse aria-pressed="false">Reciprocal Regard</button>
               <button type="button" data-glass-leave>Return to prior Regard</button>
             </div>
             <p data-glass-reading role="status"></p>
+            <p>
+              Amber · {@dimensional.glass_incidence.inscriptions.projectioning}<br />
+              Cyan · {@dimensional.glass_incidence.inscriptions.eye_bar}
+            </p>
             <details>
               <summary>Signed Glass source and THROUGH-ALONG</summary>
               <p data-glass-evidence></p>

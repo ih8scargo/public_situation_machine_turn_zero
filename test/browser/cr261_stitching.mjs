@@ -20,7 +20,12 @@ async function verify(page, owner) {
   await field('layer="glass"').click()
   await field("glass-trial").click()
   await field("glass-chart").selectOption("B")
-  assert.match(await field("glass-reading").textContent(), /chart B.*New aimed I.*opaque Monitor/i)
+  assert.match(await field("glass-reading").textContent(), /chart B.*separately aimed PRETEND Ray FOR Regarding.*opaque Monitor/i)
+  assert.match(await field("glass-panel").textContent(), /Amber · THIS ONE EX-TENTION-ING LINE FOR PROJECTIONING/)
+  assert.match(await field("glass-panel").textContent(), /Cyan · THIS ONE EYE BAR FOR REGARDING/)
+  assert.match(await field("glass-evidence").textContent(), /mounted Bar held.*finite Glass miss.*native meeting held/)
+  assert.equal(await page.evaluate(() => window.glassInscriptions.get("THIS ONE EX-TENTION-ING LINE FOR PROJECTIONING")), "#ffc781")
+  assert.equal(await page.evaluate(() => window.glassInscriptions.get("THIS ONE EYE BAR FOR REGARDING")), "#72e5f2")
   await field("glass-reverse").click()
   assert.equal(await field("glass-reverse").getAttribute("aria-pressed"), "true")
   assert.equal(await field("glass-cells").locator("li").count(), 6)
@@ -98,6 +103,16 @@ try {
   for (const owner of owners) {
     const context = await browser.newContext({viewport: {width: 1280, height: 920}})
     const page = await context.newPage()
+    await page.addInitScript(() => {
+      window.glassInscriptions = new Map()
+      const fillText = CanvasRenderingContext2D.prototype.fillText
+      CanvasRenderingContext2D.prototype.fillText = function (text, ...args) {
+        if (this.canvas.closest("#diorama-dimensional") && text.startsWith("THIS ONE ")) {
+          window.glassInscriptions.set(text, this.fillStyle)
+        }
+        return fillText.call(this, text, ...args)
+      }
+    })
     page.setDefaultTimeout(90000)
     const errors = []
     page.on("pageerror", error => errors.push(error.message))
@@ -119,7 +134,7 @@ try {
     assert.deepEqual(errors, [])
     console.log(ordinary
       ? `NINTH · ${owner.face ?? "unappointed control"} · both charts and exact nested Return passed`
-      : "Workshop · finite Glass, aimed I, reverse and exact prior canvas passed")
+      : "Workshop · EYE BAR and separately aimed Ray, finite Glass, inverse and exact prior canvas passed")
     await context.close()
   }
   if (ordinary) {
