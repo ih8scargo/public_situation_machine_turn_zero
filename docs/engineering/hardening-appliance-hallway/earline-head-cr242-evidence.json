@@ -1,0 +1,228 @@
+{
+  "offset": [
+    3.0,
+    5.02,
+    0.3999999999999999
+  ],
+  "rows": [
+    {
+      "a": [
+        6,
+        3.02,
+        -2
+      ],
+      "b": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "inverse": 0.0,
+      "office": "table",
+      "delta_from_table_a": [
+        0,
+        0.0,
+        0
+      ],
+      "delta_from_table_b": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ],
+      "b": [
+        6.0,
+        4.02,
+        0.0
+      ],
+      "inverse": 0.0,
+      "office": "monitor",
+      "delta_from_table_a": [
+        -3.0,
+        -2.62,
+        1.0
+      ],
+      "delta_from_table_b": [
+        -3.0,
+        1.0,
+        2.62
+      ]
+    },
+    {
+      "a": [
+        3.0,
+        2.4,
+        -1.025
+      ],
+      "b": [
+        6.0,
+        3.9949999999999997,
+        -2.0
+      ],
+      "inverse": 0.0,
+      "office": "glass",
+      "delta_from_table_a": [
+        -3.0,
+        -0.6200000000000001,
+        0.9750000000000001
+      ],
+      "delta_from_table_b": [
+        -3.0,
+        0.9750000000000001,
+        0.6200000000000001
+      ]
+    },
+    {
+      "a": [
+        3,
+        2.4,
+        -1
+      ],
+      "b": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "inverse": 0.0,
+      "office": "seam",
+      "delta_from_table_a": [
+        -3,
+        -0.6200000000000001,
+        1
+      ],
+      "delta_from_table_b": [
+        -3.0,
+        1.0,
+        0.6200000000000001
+      ]
+    }
+  ],
+  "projection": {
+    "first": [
+      6,
+      3.02,
+      -2
+    ],
+    "second": [
+      5.8,
+      2.72,
+      -1.0
+    ],
+    "native_separation": 1.0630145812734648,
+    "pixel_residual": 0.0
+  },
+  "axis_columns": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "determinant": 1.0,
+  "workshop": [
+    {
+      "offset": [
+        0,
+        6,
+        0
+      ],
+      "domain": "five filed provisional slots",
+      "office": "vertical",
+      "inverse_residual": 0.0
+    },
+    {
+      "offset": [
+        1.0,
+        6,
+        1.5
+      ],
+      "domain": "five filed provisional slots",
+      "office": "oblique",
+      "inverse_residual": 0.0
+    }
+  ],
+  "actual_feet_per_ex_tent": null,
+  "candidate": "19bacfcba3a5f980629639bbc273bc1fdce6daee",
+  "seal": "e693f67d8864be2e2f4323db0dd9211ada198848",
+  "exunit": [
+    {
+      "seed": 584799,
+      "passed": 6
+    },
+    {
+      "seed": 621643,
+      "passed": 4
+    }
+  ],
+  "js_passed": 6,
+  "guards": [
+    {
+      "branch": "ResponsiveApproach.command advance",
+      "condition": "native locally selected Door and matching lock",
+      "when_fulfilled": "model view re-seats",
+      "when_unfulfilled": "unchanged view if unlocked or unmatched",
+      "scope": "tested, no material effect"
+    },
+    {
+      "branch": "AtRestLive at-rest-roundabout-read",
+      "condition": "exact build/source, eligible current address, receiver-bound A basis and signed chart",
+      "when_fulfilled": "prepared view read",
+      "when_unfulfilled": "recover current signed native basis and View A",
+      "scope": "reviewed source, no fresh authenticated replay"
+    },
+    {
+      "branch": "AtRestLive at-rest-center-clip",
+      "condition": "recognized current receiver, exact chart/reference and stable raw authorized CENTER",
+      "when_fulfilled": "read-only clip or Return",
+      "when_unfulfilled": "recover current signed Harbor CENTER, accepted Hailing and chart",
+      "scope": "prior exact banked authenticated witness"
+    },
+    {
+      "branch": "AtRestLive at-rest-select-tongue",
+      "condition": "local eligible Bar, same origin/face/station, fresh generation and sequence, current Holding",
+      "when_fulfilled": "existing signed select operation",
+      "when_unfulfilled": "recover current signed Bar before electing",
+      "scope": "reviewed source; appointed incoming grant path still missing"
+    },
+    {
+      "branch": "Projection.valid?",
+      "condition": "exact parameter keys and numeric bounded offsets",
+      "when_fulfilled": "workshop affine reference available",
+      "when_unfulfilled": "wrong type and bound rejected",
+      "scope": "standalone native probe"
+    },
+    {
+      "branch": "ProjectioningManifold finite incidence",
+      "condition": "bounded ordered reference and present signed intersecting direction",
+      "when_fulfilled": "source-coordinate contact within applicable bounds",
+      "when_unfulfilled": "parallel, behind and outside maintain distinct refusals",
+      "scope": "focused finite Monitor tests"
+    }
+  ],
+  "complete_native_conditional_inventory": null,
+  "owner_bound_affine_table": null,
+  "actual_one_jump": null,
+  "browser": {
+    "stock": "focus-scale assertion failed at line 111",
+    "synchronized": "same expected predicate and original assertion after waiting",
+    "interactive": 7,
+    "printable": 7,
+    "requests": 65,
+    "page_errors": 0
+  }
+}
