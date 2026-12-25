@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "54dcf113103d3c3be38e02f7b774cebe4552ad7a",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr251-zero-i.json"
+  },
+  "candidate": "bdd5815eda3a55a8360782f9206d3065b4f54c7a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "Native corrected 0–I through signed FOUR and the existing FIVE receipt, finite working/registered Bars and separate Near/Far Apertures. Same-occurrence binding and passage remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "24 focused ExUnit, 340 JavaScript, all 7+7 Platings.",
+      "evidence": {
+        "commit": "555405706e08fc6d0eaefaba96402798b005a10c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr251-zero-i/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr251-zero-i",
+      "served": "bdd5815eda3a55a8360782f9206d3065b4f54c7a",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Corrected 0–I and finite Bars authorized through existing FOUR/FIVE, same Scope, receipt and TURN. Signed NINTH scene, explicit separate openings, unchanged EIGHTH view LOCK and exact Return in both signed charts and owner directions.",
+      "evidence": {
+        "commit": "555405706e08fc6d0eaefaba96402798b005a10c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr251-zero-i/qualification.json"
+      }
+    }
+  ]
+}
