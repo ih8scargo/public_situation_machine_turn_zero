@@ -16,6 +16,11 @@ assert.deepEqual(native.stages.map(stage => stage.referenceHeight), [2.63, 2.76,
 assert.deepEqual(native.locations.map(stage => [stage.address, stage.fourLetter]), [[24, "O"], [25, "N"], [26, "E"]]);
 assert.ok(native.optical.cuts.projected.incidence.inside);
 assert.ok(["reliable", "near", "far"].every(key => !native.optical.cuts[key].incidence.inside));
+for (const chart of ["A", "B"]) {
+  assert.deepEqual(native.framing[chart].points.map(point => point.address), [24, 25, 26, 27, 28]);
+  assert.equal(native.manifold[chart].length, 10);
+  assert.ok(native.manifold[chart].every(line => line.projection_residual < 1e-9 && line.separation > 1));
+}
 const byId = new Map(archive.things.map(item => [item.id, item]));
 const shapes = Object.fromEntries([...new Set(plates.flatMap(plate => plate.paths))].map(id => {
   const {paths, source} = byId.get(id);
@@ -49,10 +54,13 @@ for (const plate of plates) {
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${plate.id.toUpperCase()} · ${escape(plate.title)} · Fourth Machine Atlas</title><link rel="stylesheet" href="../atlas.css"></head>
 <body class="article"><main><header><a href="../index.html#plate=${plate.id}">← Fourth Machine Atlas</a>
-<p class="eyebrow">PLATING ${plate.id.toUpperCase()} / CR-234</p><h1>${escape(plate.title)}</h1><p>${escape(plate.deck)}</p>
+<p class="eyebrow">PLATING ${plate.id.toUpperCase()} / CR-235</p><h1>${escape(plate.title)}</h1><p>${escape(plate.deck)}</p>
 <small>Reference build ${build.slice(0, 8)} · ${escape(plate.frame)}</small></header>
 <figure class="static-source"><canvas width="1020" height="480" role="img" aria-label="Default signed source diagram for Plating ${plate.id.toUpperCase()}" data-static-plate="${plate.id}"></canvas><figcaption>Public source projection · Chart A · inherited reference</figcaption></figure>
-${b}${joints}<p><a href="${globalThis.AtlasRegister.evidence.geometry}">Pinned geometry source</a> · <a href="${plate.detached}">XXVI detached Plating</a></p></main>
+${b}
+<article><h2>CR-235 comparative layers</h2><p>The 24–28 source has five points and four intervals. The endpoint chord is ${native.framing.A.chord.toFixed(12)} EX-TENT, with zero native UP rise. THREE plus ONE is an appointed allocation. The 28 RE-CLASPING witness remains unqualified.</p>
+<p><a href="../index.html#plate=${plate.id}&amp;layer=manifold">Projectioning Manifold</a> · <a href="../index.html#plate=${plate.id}&amp;layer=framing">24–28 framing</a> · <a href="../index.html#plate=${plate.id}&amp;layer=turns">Three-TURN readiness</a></p></article>
+${joints}<p><a href="${globalThis.AtlasRegister.evidence.geometry}">Pinned geometry source</a> · <a href="${plate.detached}">XXVI detached Plating</a></p></main>
 <script src="../register.js" defer></script><script src="../geometry.js" defer></script><script src="../atlas.js" defer></script>
 </body></html>\n`);
 }

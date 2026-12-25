@@ -7,8 +7,9 @@
   const source = (ref, path) => `${repo}/blob/${ref}/${path}`;
   const engineering = source(seal, "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr233/interim.md");
   const appointment = source("7e2c3430f04be2e80c3f2b7d09aa76bb1e416aea", "docs/correspondencing/conjoint-cr234-fourth-machine-atlas-navigable-platings-yellow-joints-three-point-thirteen-up-down-2026-12-24.md");
+  const continuation = source("3953f507edfffa8e9458dbd27561cdee43d3cd39", "docs/correspondencing/conjoint-cr235-projectioning-manifold-four-framing-24-28-re-clasping-at-rest-three-turns-2026-12-24.md");
   const evidence = {
-    engineering, appointment,
+    engineering, appointment, continuation,
     bank: source("ce1f4e2f66a98ecb9c176dfa7a93ba6e45d12a8a", "docs/correspondencing/medium-banked-registrationings-register.md"),
     independent: source("ce1f4e2f66a98ecb9c176dfa7a93ba6e45d12a8a", "docs/correspondencing/inspectioning-er-mobs-cr234-independent-worked-return.md"),
     independentB: source("ce1f4e2f66a98ecb9c176dfa7a93ba6e45d12a8a", "docs/correspondencing/inspectioning-er-mobs-cr234-plating-b.md"),

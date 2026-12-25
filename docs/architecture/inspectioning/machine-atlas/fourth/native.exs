@@ -1,5 +1,7 @@
 alias PublicSituationMachineTurnZero.Architecture.{
   AtRestBodilySection,
+  AtRestReadiness,
+  CardMotor,
   CardRelationings,
   Computatorium,
   ProjectioningManifold,
@@ -54,6 +56,27 @@ cuts =
 IO.puts(
   Jason.encode!(%{
     chart: CardRelationings.source()["chart"],
+    manifold:
+      for(
+        chart <- ~w(A B),
+        into: %{},
+        do: {
+          chart,
+          for(
+            ordinal <- 0..9,
+            do:
+              AtRestReadiness.projection_line(
+                %{CardMotor.initial() | "ordinal" => ordinal},
+                chart
+              )
+          )
+        }
+      ),
+    framing: for(chart <- ~w(A B), into: %{}, do: {chart, AtRestReadiness.framing(chart)}),
+    readiness: %{
+      furnishing: AtRestReadiness.turn_states(1, nil),
+      receiving: AtRestReadiness.turn_states(0, 1)
+    },
     stages: stages,
     tail: pinning.there,
     bodyUp: up,

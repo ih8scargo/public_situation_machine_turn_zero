@@ -16,6 +16,12 @@ The viewer encodes Plate, joint, owner scope, chart, native address and relevant
 
 The .13 register distinguishes O24/N25/E26 in the FOUR inscription from 24/25/26 as addresses of the Human’s ordered advances. Native PRETEND heights 2.63→2.76→2.89→3.02 give .39 EX-TENT. The signed axis and the unchanged Tail come from the current native reader. The diagnostic Eye ray enters projected FOUR at t=4/9. It misses the reliable Monitor and both real near/far bounded faces. The .126583509747 EX-TENT leg difference leaves .003416490253 EX-TENT to .13. The diagnostic angle, the linear difference and current elected 45° have separate sources. Current same-occurrence actual-to-PRETEND elevation binding, physical support and the appointed finite 45° remain YELLOW. [Ordered native advance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/38948b56a2fe3c0529a4cb26af4fd2c051fd44b3/lib/public_situation_machine_turn_zero/architecture/at_rest_staged_advance.ex#L56) · [Actual/PRETEND reader](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/38948b56a2fe3c0529a4cb26af4fd2c051fd44b3/lib/public_situation_machine_turn_zero/architecture/at_rest_center_through.ex#L228)
 
+## CR-235 layers
+
+- **Projectioning Manifold.** All twenty native Card faces are selectable by chart and ordinal. Each read shows the registered source point, a constructed second native depth, their common projection, signed UP/OUT and exact reciprocal vector. The finite Monitor comparison is separate from a physical Line or Eye ray.
+- **24–28 framing.** The inherited ring supplies five ordered reference points and four segments. Its zero native rise, chord measures and reciprocal order remain separate from the three .13 PRETEND rises. THREE for Interpolationing and ONE for Projectioning are appointed roles. Station 28 stays reference-only until its ordered local interface and guard qualify.
+- **Three-TURN readiness.** The six cells present the publicly bounded directed fixture from either role direction. The supplying fixture shows current TURN 1; the receiving fixture shows current TURN 0 and prepared TURN 1. Unavailable prior and next states remain explicit. These comparisons do not change either owner's state.
+
 ## Reproduce
 
 From the repository root, with the project’s Elixir runtime available:

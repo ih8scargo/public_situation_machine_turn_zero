@@ -64,6 +64,33 @@ try {
   assert.ok(page.url().includes("focus=gallery-door"));
   assert.ok(Number(await page.locator("#diagram").getAttribute("data-scale")) > overviewScale);
 
+  await page.goto(base + "#plate=a&layer=manifold&card=9&chart=b")
+  await includes("#layer-scope", /across\/9.*chart B/)
+  await includes("#layer-values", /Projected residual/)
+  await page.getByRole("link", {name: /Hairpin & Tail/}).click()
+  await includes("#layer-scope", /across\/9/)
+  await page.locator("#layer").selectOption("framing")
+  await page.waitForFunction(() => location.hash.includes("layer=framing"))
+  await includes("#layer-values", /24.*25.*26.*27.*28/s)
+  await select("direction", "reverse")
+  await includes("#layer-values", /28.*27.*26.*25.*24/s)
+  await includes("#layer-values", /THREE · appointed.*ONE reserve · appointed/s)
+  await page.locator("#layer").selectOption("turns")
+  await page.waitForFunction(() => location.hash.includes("layer=turns"))
+  assert.equal(await page.locator(".turn-cell").count(), 6)
+  await includes(".turn-row:first-child", /Owner A · furnishing/)
+  await select("roles", "ba")
+  await includes(".turn-row:first-child", /Owner A · receiving/)
+  await page.locator(".turn-row").first().getByRole("link", {name: /TURN 1.*prepared/i}).click()
+  await includes("#layer-values", /No acquired TURN 1 is implied/)
+  const readiness = page.url()
+  await page.reload()
+  assert.equal(page.url(), readiness)
+  await includes("#layer-values", /Owner A · receiving · TURN 1/)
+  if (process.env.PSM_ATLAS_READINESS_SCREENSHOT) {
+    await page.screenshot({path: process.env.PSM_ATLAS_READINESS_SCREENSHOT, fullPage: true});
+  }
+
   for (const id of "abcdefg") {
     const legacy = base.replace(/index\.html$/, `plates/${id}.html`);
     const result = await page.goto(legacy);
@@ -80,7 +107,7 @@ try {
   assert.deepEqual(errors, []);
   assert.ok(network.every(item => item.method === "GET" && item.url.startsWith(new URL(base).origin)));
   if (process.env.PSM_ATLAS_SCREENSHOT) await access(process.env.PSM_ATLAS_SCREENSHOT);
-  console.log(JSON.stringify({plates: 7, staticPlates: 7, signedElevation: true, sameScaleMatchedViews: true,
+  console.log(JSON.stringify({plates: 7, staticPlates: 7, signedElevation: true, allFamilyManifold: true, framingStations: 5, readinessCells: 6, sameScaleMatchedViews: true,
     exactReload: true, linkedReturn: true, nativeFocus: true, mobileWidth: 390, requests: network.length,
     readOnly: true, pageErrors: errors.length}));
 } finally {

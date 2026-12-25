@@ -3,10 +3,13 @@
   const {native, shapes} = globalThis.AtlasGeometry;
   const $ = id => document.getElementById(id);
   const defaults = {plate: "a", owner: "a", chart: "a", mode: "pretend", up: "up",
-    direction: "forward", view: "front", stage: "24", record: "current"};
+    direction: "forward", view: "front", stage: "24", record: "current",
+    layer: "sources", card: "0", roles: "ab", turn: "a0"};
   const allowed = {
     owner: ["a", "b"], chart: ["a", "b"], mode: ["pretend", "real"], up: ["up", "down"],
-    direction: ["forward", "reverse"], record: ["current", "prior"], view: ["front", "across", "overhead"], stage: ["24", "25", "26"]
+    direction: ["forward", "reverse"], record: ["current", "prior"], view: ["front", "across", "overhead"], stage: ["24", "25", "26"],
+    layer: ["sources", "manifold", "framing", "turns"], card: Array.from({length: 10}, (_, i) => String(i)),
+    roles: ["ab", "ba"], turn: ["a0", "a1", "a2", "b0", "b1", "b2"]
   };
   const colors = {teal: "#83d7c4", amber: "#f3cd80", rose: "#f6a19e", grey: "#6a9186"};
   const statusClass = value => ({
@@ -47,7 +50,27 @@
     let frame = base;
     let labels = [];
     let markers = [];
-    if (plate.id === "b") {
+    if (state.layer === "manifold") {
+      const line = native.manifold[state.chart.toUpperCase()][Number(state.card)];
+      const [from, toward] = state.direction === "forward" ? line.native_points : [...line.native_points].reverse();
+      active = [path([from, toward]), path([line.native_points[0], line.native_points[1]], "amber", [8, 5], .75)];
+      frame = [...active, path([line.native_points[0], line.native_points[0].map((coordinate, i) => coordinate + (i === 1 ? 1 : 0))])];
+      markers = [{point: from, color: "teal"}, {point: toward, color: "amber"}];
+      labels = [
+        {point: from, text: state.direction === "forward" ? "Source depth" : "Comparative depth", color: "teal"},
+        {point: toward, text: state.direction === "forward" ? "Comparative depth" : "Source depth", color: "amber", offset: 21}
+      ];
+    } else if (state.layer === "framing") {
+      const framing = native.framing[state.chart.toUpperCase()];
+      const points = framing.points.map(point => point.native);
+      active = [path(points.slice(0, 4)), path(points.slice(3), "amber", [7, 5])];
+      frame = active;
+      markers = framing.points.map(point => ({point: point.native, color: point.address === 28 ? "amber" : "teal"}));
+      labels = framing.points.map((point, i) => ({
+        point: point.native, text: String(point.address), color: point.address === 28 ? "amber" : "teal",
+        offset: i % 2 ? 20 : -15
+      }));
+    } else if (plate.id === "b") {
       const optical = native.optical;
       const [previous, next] = native.stages.slice(Number(state.stage) - 24, Number(state.stage) - 22);
       const ray = path([optical.origin, optical.target], "teal", [], .85);
@@ -95,7 +118,7 @@
       }));
     }
 
-    if (state.focus) frame = shapes[state.focus].paths.map(points => path(points));
+    if (state.focus && state.layer === "sources") frame = shapes[state.focus].paths.map(points => path(points));
     const reference = frame.flatMap(item => item.points.map(p => drawingPoint(p, state)));
     const xs = reference.map(p => p[0]), ys = reference.map(p => p[1]);
     const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
@@ -104,7 +127,7 @@
       return Math.min((width - 230) / Math.max(Math.max(...x) - Math.min(...x), 1),
         (height - 126) / Math.max(Math.max(...y) - Math.min(...y), 1));
     };
-    const scale = plate.id === "c" ? Math.min(...allowed.view.flatMap(view =>
+    const scale = plate.id === "c" && state.layer === "sources" ? Math.min(...allowed.view.flatMap(view =>
       allowed.chart.map(chart => fit(frame.flatMap(item =>
         item.points.map(p => drawingPoint(p, {...state, view, chart}))))))) : fit(reference);
     const pixel = point => {
@@ -148,14 +171,24 @@
       g.fillStyle = colors[label.color];
       g.fillText(label.text, Math.max(34, Math.min(x + 10, width - g.measureText(label.text).width - 36)), y + (label.offset ?? -8));
     }
-    const caption = `${plate.id.toUpperCase()} / CHART ${state.chart.toUpperCase()} · ${state.plate === "b" ? state.mode.toUpperCase() : "PUBLIC REFERENCE"}`;
+    const label = {manifold: "NATIVE DEPTH LINE", framing: "24–28 · NATIVE RING", turns: "THREE-TURN REFERENCE"}[state.layer]
+      || (state.plate === "b" ? state.mode.toUpperCase() : "PUBLIC REFERENCE");
+    const caption = `${plate.id.toUpperCase()} / CHART ${state.chart.toUpperCase()} · ${label}`;
     g.fillStyle = "#b1c2bb";
     g.fillText(caption, 34, 42);
     g.strokeStyle = "#9eb5ac";
     g.lineWidth = 1;
     g.strokeRect(36, height - 47, scale, 2);
     g.fillText("1 EX-TENT", 42 + scale, height - 41);
-    if (plate.id === "c") {
+    if (state.layer === "manifold") {
+      const [x, y] = native.manifold[state.chart.toUpperCase()][Number(state.card)].projected[0];
+      g.strokeStyle = "#36514a";
+      g.strokeRect(width - 280, 65, 240, 76);
+      g.fillStyle = colors.teal;
+      g.fillText("COMMON PROJECTED POINT", width - 261, 88);
+      g.fillText(`(${decimal(x)}, ${decimal(y)}) px`, width - 261, 115);
+    }
+    if (plate.id === "c" && state.layer === "sources") {
       const theta = Math.acos(0.6294999596038312);
       const shift = {front: 0, across: -theta, overhead: -theta / 2}[state.view];
       const x = width - 146, y = height - 104, radius = 42;
@@ -183,7 +216,8 @@
   }
   if (!$("diagram")) return;
 
-  const controls = Object.keys(allowed).filter(key => key !== "stage");
+  const controls = Object.keys(allowed).filter(key => key !== "stage" && key !== "turn");
+  for (const card of allowed.card) $("card").append(new Option(card.padStart(2, "0"), card));
   let currentUrl;
   let previousUrl;
   function read() {
@@ -241,6 +275,90 @@
       "Historical Eye ray and inherited PRETEND heights. Current elected UPPOINTING, fitted PINNING and actual .13 travel remain YELLOW."));
   }
 
+
+  function drawLayerValues(state) {
+    const output = $("layer-values");
+    const scope = $("layer-scope");
+    output.hidden = scope.hidden = state.layer === "sources";
+    output.replaceChildren();
+    if (scope.hidden) return;
+    const chart = state.chart.toUpperCase();
+
+    if (state.layer === "manifold") {
+      const line = native.manifold[chart][Number(state.card)];
+      const reversed = state.direction === "reverse";
+      scope.textContent = `Motor Card ${state.card.padStart(2, "0")} · ${line.source} · Native ordered depth comparison, chart ${chart}.`;
+      const values = [
+        ["Native source", line.native_points[0].map(value => decimal(value, 6)).join(", ")],
+        ["Constructed depth", line.native_points[1].map(value => decimal(value, 6)).join(", ")],
+        ["Separation", `${decimal(line.separation, 6)} EX-TENT`],
+        ["Signed UP / OUT", `${decimal(reversed ? line.return_up : line.up, 6)} / ${decimal(reversed ? line.return_out : line.out, 6)}`],
+        ["Projected residual", `${line.projection_residual.toExponential(2)} px`],
+        ["Inverse residual", `${line.inverse_residual.toExponential(2)} EX-TENT`],
+        ["Finite Monitor", line.monitor_comparison?.segment_interior ? "Prepared segment interior" : "No finite segment-interior hit"]
+      ];
+      output.append(valueList(values), make("p", "The second point is a constructed source-depth comparison in the same affine Card view. Actual COB matched source, fitted projection and physical elevation remain YELLOW."));
+    } else if (state.layer === "framing") {
+      const framing = native.framing[chart];
+      const points = state.direction === "reverse" ? [...framing.points].reverse() : framing.points;
+      scope.textContent = `Native 24–28 framing · ${framing.source} · chart ${chart} · owner scope ${state.owner.toUpperCase()}.`;
+      const list = make("ol", "", "frame-stations");
+      for (const point of points) {
+        const item = make("li");
+        item.append(make("strong", String(point.address)), make("span", point.office),
+          make("small", point.point.map(value => decimal(value, 6)).join(", ")));
+        list.append(item);
+      }
+      output.append(list, valueList([
+        ["Interpolationing", "THREE · appointed"], ["Projectioning", "ONE reserve · appointed"],
+        ["Endpoint chord", `${decimal(framing.chord, 9)} EX-TENT`],
+        ["Sum of four chords", `${decimal(framing.chord_sum, 9)} EX-TENT`],
+        ["Native UP rise", `${decimal(framing.up_rise, 2)} EX-TENT`]
+      ]), make("p", "Four native ring intervals are distinct from the three .13 PRETEND rises. Station 28 is the Crossing and RE-CLASPING reference. Exact owner-local ordered corner, allocation binding and lawful RE-CLASPING remain held."));
+    } else {
+      scope.textContent = "Three-TURN readiness · public directed PRETEND fixture · independent owner scopes.";
+      const grid = make("div", "", "turn-grid");
+      let chosen;
+      for (const owner of ["a", "b"]) {
+        const role = owner === state.roles[0] ? "furnishing" : "receiving";
+        const row = make("div", "", "turn-row");
+        row.append(make("h3", `Owner ${owner.toUpperCase()} · ${role}`));
+        for (const turn of native.readiness[role]) {
+          const id = owner + turn.index;
+          const cell = link("", url({...state, turn: id}), "turn-cell");
+          cell.append(make("strong", `TURN ${turn.index}`), make("span", turn.standing));
+          if (state.turn === id) {
+            cell.setAttribute("aria-current", "true");
+            chosen = {owner, role, ...turn};
+          }
+          row.append(cell);
+        }
+        grid.append(row);
+      }
+      const text = {
+        "current": "Current TURN in the scoped authenticated fixture. The disclosed TURN index carries here.",
+        "prepared": "Prepared next receiving course in the authorized CENTER study. No acquired TURN 1 is implied.",
+        "unavailable": "No applicable TURN source is available in this public fixture read. An actual retained, prepared or subsequent course needs its own source and phase."
+      };
+      output.append(grid, make("p", `Owner ${chosen.owner.toUpperCase()} · ${chosen.role} · TURN ${chosen.index}. ${text[chosen.standing]}`));
+      const related = make("nav", "", "shape-list");
+      related.setAttribute("aria-label", "Platings by readiness");
+      for (const plate of plates) related.append(link(plate.id.toUpperCase() + " · " + plate.short,
+        url({...state, plate: plate.id, joint: plate.joints[0].id}), "shape-link"));
+      output.append(related);
+    }
+  }
+
+  function valueList(values) {
+    const list = make("dl", "", "measurements");
+    for (const [label, value] of values) {
+      const item = make("div");
+      item.append(make("dt", label), make("dd", value));
+      list.append(item);
+    }
+    return list;
+  }
+
   function render() {
     const {state, plate, joint} = read();
     const next = url(state);
@@ -248,6 +366,7 @@
     currentUrl = next;
     $("prior-regard").href = previousUrl || "#plate=a";
     $("prior-regard").textContent = previousUrl ? "Return to prior Regard" : "Return to orienting A";
+    drawLayerValues(state);
     $("plate-index").textContent = `PLATING ${plate.id.toUpperCase()} / ${joint.id.toUpperCase()}`;
     $("plate-title").textContent = plate.title;
     $("plate-deck").textContent = plate.deck;
@@ -288,9 +407,9 @@
       record, make("p", joint.scope), make("p", joint.witness), make("h4", "Next witness"), make("p", joint.next),
       make("p", `CR-233 rows ${joint.rows} · reference ${build.slice(0, 8)}`), make("h4", "Native figure addresses"),
       shapeIds, make("h4", "Sources and Returns"), sources);
-    $("plate-b").hidden = plate.id !== "b";
+    $("plate-b").hidden = plate.id !== "b" || state.layer !== "sources";
     const scope = $("plate-scope");
-    scope.hidden = !["a", "e"].includes(plate.id);
+    scope.hidden = !["a", "e"].includes(plate.id) || state.layer !== "sources";
     scope.replaceChildren();
     const scopes = plate.id === "a" ? [
       ["Tuple Ship A", "Own HERE, Horse Stanchion, Seat, Door and COB. HALF FOR HERE / HALF FOR OVER ACROSS FROM HERE."],
@@ -307,8 +426,11 @@
         scope.append(region);
       }
     }
-    $("view-wrap").hidden = plate.id !== "c";
-    for (const key of ["mode", "up", "direction"]) $(`${key}-wrap`).hidden = plate.id !== "b";
+    $("view-wrap").hidden = plate.id !== "c" || state.layer !== "sources";
+    $("mode-wrap").hidden = $("up-wrap").hidden = plate.id !== "b" || state.layer !== "sources";
+    $("direction-wrap").hidden = (plate.id !== "b" || state.layer !== "sources") && !["manifold", "framing"].includes(state.layer);
+    $("card-wrap").hidden = state.layer !== "manifold";
+    $("roles-wrap").hidden = state.layer !== "turns";
     for (const key of controls) $(key).value = state[key];
     if (plate.id === "b") {
       const order = state.direction === "reverse" ? [...native.locations].reverse() : native.locations;
@@ -325,7 +447,8 @@
     }
     const canvas = $("diagram");
     canvas.setAttribute("aria-label", `${plate.title}. ${plate.frame}. Owner ${state.owner.toUpperCase()} reference, chart ${state.chart.toUpperCase()}.`);
-    const figureState = plate.id === "c" ? state : {...state, view: "front"};
+    const figureState = state.layer === "framing" ? {...state, view: "overhead"} :
+      plate.id === "c" && state.layer === "sources" ? state : {...state, view: "front"};
     draw(canvas, plate, figureState);
     $("diagram-caption").textContent =
       `${plate.frame} · Owner ${state.owner.toUpperCase()} scope · chart ${state.chart.toUpperCase()} · ${state.focus ? "Magnified source " + state.focus : "inherited public geometry"}. Owner scope carries no additional surveyed placement.`;
@@ -341,7 +464,7 @@
   document.addEventListener("click", event => {
     const target = event.target.closest("a");
     if (!target || !target.hash || target.pathname !== location.pathname || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    const region = target.closest("#plates, #joint-list, #stages, .shape-list");
+    const region = target.closest("#plates, #joint-list, #stages, #layer-values, .shape-list");
     if (!region) return;
     const selector = region.id ? `#${region.id}` : ".shape-list";
     const returnFocus = () => document.querySelector(`${selector} [aria-current], ${selector} a`)?.focus();
@@ -349,7 +472,7 @@
     else window.addEventListener("hashchange", returnFocus, {once: true});
   });
   $("bank-link").href = evidence.bank;
-  $("appointment-link").href = evidence.appointment;
+  $("appointment-link").href = evidence.continuation;
   $("motor-evidence").href = evidence.engineering;
   window.addEventListener("hashchange", render);
   render();

@@ -10,7 +10,7 @@
   <a class="skip" href="#inspection">Skip to inspection</a>
   <header class="topline">
     <a class="wordmark" href="https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/38948b56a2fe3c0529a4cb26af4fd2c051fd44b3/docs/architecture/inspectioning/machine-atlas/README.md">THE MACHINE ATLAS</a>
-    <span class="round">FOURTH INSPECTIONING <span aria-hidden="true">/</span> CR-234</span>
+    <span class="round">FOURTH INSPECTIONING <span aria-hidden="true">/</span> CR-235</span>
     <strong class="holding">AT REST YELLOW</strong>
   </header>
   <main class="workspace">
@@ -26,6 +26,14 @@
       </header>
       <section class="sheet" aria-label="Source drawing">
         <div class="sheet-bar">
+          <label>Layer <select id="layer">
+            <option value="sources">Plate sources</option>
+            <option value="manifold">Projectioning Manifold</option>
+            <option value="framing">24–28 framing</option>
+            <option value="turns">Three-TURN readiness</option>
+          </select></label>
+          <label id="card-wrap" hidden>Motor Card <select id="card"></select></label>
+          <label id="roles-wrap" hidden>Fixture direction <select id="roles"><option value="ab">A toward B</option><option value="ba">B toward A</option></select></label>
           <label>Owner <select id="owner"><option value="a">A</option><option value="b">B</option></select></label>
           <label>Chart <select id="chart"><option value="a">A · native</option><option value="b">B · reciprocal</option></select></label>
           <label id="mode-wrap">Evidence <select id="mode"><option value="pretend">PRETEND</option><option value="real">REAL / filed</option></select></label>
@@ -34,10 +42,12 @@
           <label>Record <select id="record"><option value="current">Current qualification</option><option value="prior">Prior evidence</option></select></label>
           <label id="view-wrap">View <select id="view"><option value="front">A-facing reference</option><option value="across">B-facing reference</option><option value="overhead">Overhead</option></select></label>
         </div>
+        <div class="layer-scope" id="layer-scope" hidden></div>
         <figure class="drawing">
           <canvas id="diagram" width="1020" height="470" role="img" aria-label="Inherited World projection"></canvas>
           <figcaption id="diagram-caption"></figcaption>
         </figure>
+        <div id="layer-values" class="layer-values" hidden></div>
         <div id="plate-scope" class="plate-scope" hidden></div>
         <div id="plate-b" class="plate-b" hidden>
           <div id="stages" class="stages" aria-label="Ordered address advances"></div>
