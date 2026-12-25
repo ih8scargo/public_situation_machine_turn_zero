@@ -52,7 +52,9 @@ try {
       await gallery.click()
       await field("chart").selectOption(side)
       for (let step = 0; step < 3; step++) await field("inward").click()
-      await field("durable").locator(":scope > summary").click()
+      if (await field("durable").getAttribute("open") === null) {
+        await field("durable").locator(":scope > summary").click()
+      }
       await durable("read").click()
       await durable("controls").waitFor()
     }
@@ -104,7 +106,6 @@ try {
     await field("leave").click()
     assert.equal(await pixels(), before)
     assert.equal(await gallery.evaluate(button => document.activeElement === button), true)
-    if (await field("durable").getAttribute("open") !== null) await field("durable").locator(":scope > summary").click()
     await open(chart === "A" ? "B" : "A")
     await durable("placement").filter({hasText: text}).waitFor()
     await durable("state").filter({hasText: /Own Conditioning revision 1.*Own Lanterning retained/}).waitFor()
