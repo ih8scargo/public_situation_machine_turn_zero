@@ -1515,3 +1515,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### Bill Green XXVI · CR-266 body-model offsets and Hospitality of Approach
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr266-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr266-source/entry.json).
+
+[Worked Return and directed H24 packet](bill-xxii-janusite-atlas/cr266-body-offset-xxvi.md) · [Runnable signed source counterpart](bill-xxii-janusite-atlas/cr266-body-offset-xxvi.py) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr266-source/return.json).
