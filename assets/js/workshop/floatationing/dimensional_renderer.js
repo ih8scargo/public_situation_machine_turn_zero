@@ -1,0 +1,100 @@
+import {add, projection, scale, sectionDistance, subtract} from "./renderer.js"
+
+const outline = points => [...points, points[0]]
+
+function clip(points, plane, closed = true) {
+  if (!plane || points.length < 2) return points
+  const retained = []
+  const count = closed ? points.length : points.length - 1
+  for (let index = 0; index < count; index++) {
+    const a = points[index], b = points[(index + 1) % points.length]
+    const da = sectionDistance(a, plane), db = sectionDistance(b, plane)
+    if (da <= 0) retained.push(a)
+    if ((da > 0) !== (db > 0)) retained.push(add(a, scale(subtract(b, a), da / (da - db))))
+  }
+  if (!closed && sectionDistance(points.at(-1), plane) <= 0) retained.push(points.at(-1))
+  return retained
+}
+
+function boxFaces([[x,y,z],[X,Y,Z]]) {
+  const v = [[x,y,z],[X,y,z],[X,Y,z],[x,Y,z],[x,y,Z],[X,y,Z],[X,Y,Z],[x,Y,Z]]
+  return [[0,1,2,3],[4,5,6,7],[0,1,5,4],[3,2,6,7],[0,3,7,4],[1,2,6,5]]
+    .map(face => face.map(index => v[index]))
+}
+
+const stockFill = {
+  "cb:table": "#9d6746",
+  "cb:pivot-three": "#548e86",
+  "cb:glass": "#558a9955"
+}
+
+export function dimensionalRenderer(canvas) {
+  const ctx = canvas.getContext("2d")
+  if (!ctx) throw new Error("Dimensional canvas unavailable")
+  return {
+    draw(world, state) {
+      const width = canvas.clientWidth, height = canvas.clientHeight
+      const camera = {...state.camera, aspect: width / height}
+      const geometry = {surfaces: [], paths: []}
+      if (!width || !height) return {camera, geometry, width, height}
+      const density = window.devicePixelRatio || 1
+      canvas.width = Math.round(width * density)
+      canvas.height = Math.round(height * density)
+      ctx.setTransform(density, 0, 0, density, 0, 0)
+      const {layer, section, reference, marker} = state.dimension
+      const project = point => projection(point, camera, width, height)
+      const trace = (points, color, fill = false) => {
+        if (points.length < 2 || points.some(point => point.depth <= 0)) return
+        ctx.beginPath()
+        ctx.moveTo(points[0].x, points[0].y)
+        for (const point of points.slice(1)) ctx.lineTo(point.x, point.y)
+        if (fill) {
+          ctx.closePath()
+          ctx.fillStyle = color
+          ctx.fill()
+          ctx.strokeStyle = "#bdd8db34"
+        } else ctx.strokeStyle = color
+        ctx.stroke()
+      }
+      const line = (points, color) => trace(points.map(project), color)
+      const stock = layer === "footings" ? [] : layer === "wall" ? [
+        {id: world.wall.id, label: "FOUR Wall stock", faces: boxFaces(world.wall.bounds)}
+      ] : world.stock
+      for (const piece of stock) for (const [index, original] of piece.faces.entries()) {
+        const face = clip(original, section)
+        if (face.length >= 3) geometry.surfaces.push({
+          id: piece.id + "/face/" + index, label: piece.label, face,
+          fill: stockFill[piece.id] ?? "#4b6370", transparent: piece.transparent
+        })
+      }
+      const drawn = geometry.surfaces.map(surface => {
+        const points = surface.face.map(project)
+        const depth = points.reduce((sum, point) => sum + point.depth, 0) / points.length
+        return {points, depth, fill: surface.fill}
+      })
+      for (const face of drawn.sort((a, b) => b.depth - a.depth)) trace(face.points, face.fill, true)
+      if (layer === "wall") line(outline(world.wall.face), "#f2bf82")
+      else if (layer === "footings") {
+        for (const [index, footing] of world.footings.entries()) line(footing.points, index ? "#d1e68d" : "#8edace")
+      } else {
+        if (!section) for (const edge of world.six) line(edge, "#47657070")
+        for (const path of [world.rim, world.floor, world.aperture.seam, outline(world.aperture.monitor.corners)]) {
+          for (let index = 1; index < path.length; index++) {
+            line(clip(path.slice(index - 1, index + 1), section, false), "#82b3bd")
+          }
+        }
+        if (layer === "route") line(world.coil.points, "#a2c282")
+        if (reference) line(clip(reference, section, false), "#f4d294")
+        if (marker) {
+          const p = project(marker)
+          ctx.beginPath()
+          ctx.arc(p.x, p.y, 5, 0, Math.PI * 2)
+          ctx.fillStyle = "#ffd193"
+          ctx.fill()
+        }
+      }
+      return {camera, geometry, width, height}
+    },
+    destroy() { ctx.clearRect(0, 0, canvas.width, canvas.height) }
+  }
+}

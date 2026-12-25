@@ -12,13 +12,17 @@ defmodule PublicSituationMachineTurnZero.Floatationing.ThroughingSection do
   alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: M
 
   @source "Inspectioning-er B68 · 3c8825a1173ac2afa5bf0fafc8cf756c89cc512e"
-  @line [[6.20, 3.0, -2.0], [9.20, 3.02, -2.60]]
+  @sample [6.20, 3.0, -2.0]
+  @sample_b [9.20, 3.02, -2.60]
+  @lower_source "dbcc3c5eb8bd8433cb06aab47e651ff2e8a9d29f"
+  @upper_source "3a83bdd22c5d1c8c3e12137a46e65b7612d0ee7b"
+  @epsilon 1.0e-7
   @half_width 0.06
   @half_thickness 0.01
 
   def read(world, table, pivot) do
     center = Computatorium.registration().optics.structural_table
-    [entry, _] = @line
+    entry = @sample
     aperture = ProjectioningManifold.reliable()
     bore = ring(table, center, table.inner_radius)
     inner = ring(pivot, center, pivot.inner_radius)
@@ -57,7 +61,23 @@ defmodule PublicSituationMachineTurnZero.Floatationing.ThroughingSection do
         forty_five: centered,
         shifted: centered - 0.02
       },
-      line: @line,
+      point: %{
+        native: @sample,
+        charts: %{"A" => @sample, "B" => CardRelationings.point(@sample, "B")},
+        inverse: M.norm(M.sub(@sample, CardRelationings.native_point(@sample_b, "B"))),
+        legacy: %{
+          candidate: "8e6518d381e0ac4343a382659db36ba70d119fd3",
+          rejected: "Same point in A and B. No material segment or direction."
+        }
+      },
+      trials: [
+        contact(pivot, "lower", [6.20, 2.80, -2.0], bottom, [0, -1, 0], @lower_source),
+        contact(pivot, "upper", [6.20, 3.08, -2.0], top, [0, 1, 0], @upper_source)
+      ],
+      tail_b_lower: %{
+        point: [6.20, 2.94, -1.994],
+        source: "2e424a3605d790b87c9203a65f29146a23ccbcd0"
+      },
       obstruction: obstruction,
       supported_inlet: nil,
       receiving_face: nil,
@@ -70,10 +90,57 @@ defmodule PublicSituationMachineTurnZero.Floatationing.ThroughingSection do
         charts: paired([c1, c3]),
         standing: "Finite square diagonal · actual XT/YT collar lock and curved handoff held"
       },
-      charts: paired(@line),
       bounds: %{eight: world.eight.bounds, six: world.six.bounds},
       stationings: stationings()
     }
+  end
+
+  @doc "Admit two distinct native endpoints under the same provenance before applying a chart."
+  def detached_segment(
+        %{chart: "A", source: source, point: [_, _, _] = origin},
+        %{chart: "A", source: source, point: [_, _, _] = contact}
+      ) do
+    if M.norm(M.sub(contact, origin)) > @epsilon,
+      do: {:ok, paired([origin, contact])},
+      else: {:error, :coincident_endpoints}
+  end
+
+  def detached_segment(_, _), do: {:error, :mixed_source_or_chart}
+
+  defp contact(pivot, id, [x, _, z] = origin, y, normal, source) do
+    point = [x, y, z]
+    face = Enum.find_index(pivot.faces, &contact_face?(&1, point))
+    a = %{chart: "A", source: source, point: origin}
+    b = %{a | point: point}
+    {:ok, charts} = detached_segment(a, b)
+
+    %{
+      id: id,
+      source: source,
+      face: if(face, do: "#{pivot.id}/face/#{face}"),
+      stock_hash: pivot.hash,
+      normal: %{"A" => normal, "B" => signed_direction(normal, "B")},
+      direction: %{"A" => M.scale(normal, -1), "B" => M.scale(signed_direction(normal, "B"), -1)},
+      extent: M.norm(M.sub(point, origin)),
+      charts: charts,
+      standing: if(face, do: "Detached PRETEND first contact", else: "Native face unavailable")
+    }
+  end
+
+  defp signed_direction(vector, chart),
+    do: M.sub(CardRelationings.point(vector, chart), CardRelationings.point([0, 0, 0], chart))
+
+  defp contact_face?(face, [px, y, pz]) do
+    Enum.all?(face, fn [_, fy, _] -> abs(y - fy) < @epsilon end) &&
+      contains_section_point?(face, px, pz)
+  end
+
+  defp contains_section_point?([first | _] = face, px, pz) do
+    sides =
+      for [[x, _, z], [xx, _, zz]] <- Enum.chunk_every(face ++ [first], 2, 1, :discard),
+          do: (xx - x) * (pz - z) - (zz - z) * (px - x)
+
+    Enum.all?(sides, &(&1 >= -@epsilon)) || Enum.all?(sides, &(&1 <= @epsilon))
   end
 
   defp paired([a, b] = endpoints) do

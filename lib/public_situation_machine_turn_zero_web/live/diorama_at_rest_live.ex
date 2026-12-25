@@ -176,15 +176,17 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           <section data-throughing-panel hidden>
             <h2>Paired Throughing section</h2>
             <div class="dimensional-fields">
-              <label>Reading
-              <select data-through-direction>
-                <option value="forward">Detached forward</option>
-                <option value="reverse">Exact reciprocal</option>
-              </select></label>
               <label>Subject
               <select data-through-subject>
-                <option value="line">Detached material Line</option>
+                <option value="point">Interior point</option>
+                <option value="lower">Lower contact · XXVI</option>
+                <option value="upper">Upper contact · XXV</option>
                 <option value="optical">Finite optical diagonal</option>
+              </select></label>
+              <label>Optical direction
+              <select data-through-direction>
+                <option value="forward">Forward</option>
+                <option value="reverse">Reciprocal</option>
               </select></label>
             </div>
             <output data-throughing aria-live="polite"></output>
@@ -221,6 +223,24 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
           </section>
         </aside>
       </div>
+      <section class="dimensional-contact-proof" data-contact-proof hidden>
+        <h2>Paired contact frames</h2>
+        <canvas
+          data-contacts
+          width="1200"
+          height="675"
+          role="img"
+          aria-label="Same-scale sections of the lower and upper pivot contact"
+        ></canvas>
+        <div class="diorama-controls" aria-label="Contact frames">
+          <button type="button" data-contact-frame="lower">Regard lower contact</button>
+          <button type="button" data-contact-frame="upper">Regard upper contact</button>
+          <button type="button" data-contact-play>Play silent paired preview</button>
+          <button type="button" data-contact-stop disabled>Pause preview</button>
+          <button type="button" data-contact-return disabled>Return from contact</button>
+        </div>
+        <output data-contact-status role="status"></output>
+      </section>
       <div class="dimensional-below">
         <section>
           <h2>Three .04 Platform offices</h2>

@@ -1,4 +1,6 @@
-import {add, dot, look, renderer, subtract} from "./renderer.js"
+import {add, dot, look, subtract} from "./renderer.js"
+import {dimensionalRenderer} from "./dimensional_renderer.js"
+import {contactTimeline, drawContacts} from "./pivot_contacts.js"
 import {pick} from "./inspection.js"
 
 const format = value => Number(value.toFixed(6)).toString()
@@ -14,7 +16,7 @@ function affine(frame, chart, source) {
   return {signed, residual: Math.hypot(...subtract(source, add(frame.native, coordinates)))}
 }
 
-export function mountDimensional(host) {
+export function mountDimensional(host, request) {
   const data = JSON.parse(host.dataset.dimensional)
   const get = name => host.querySelector("[data-" + name + "]")
   const buttons = key => [...host.querySelectorAll("button[data-" + key + "]")]
@@ -23,6 +25,15 @@ export function mountDimensional(host) {
   const on = (node, name, callback) => node.addEventListener(name, callback, {signal: controller.signal})
   const datums = new Map(data.datums.map(datum => [datum.id, datum]))
   const through = data.throughing
+  const findTrial = id => through.trials.find(trial => trial.id === id)
+  const contactCanvas = get("contacts")
+  const contactReturn = get("contact-return")
+  const contactStatus = get("contact-status")
+  let priorContact = null
+  let selectedContact = null
+  let animation = null
+  let previewFrame = null
+  let contactRequest = 0
   const station = get("station")
   for (const row of through.stationings) station.add(new Option(row.id, row.id))
   const signedPath = (row, direction) => direction === "reverse" ? row.reverse : row.forward
@@ -67,7 +78,9 @@ export function mountDimensional(host) {
   }
 
   function paint() {
-    const optical = get("through-subject").value === "optical"
+    const subject = get("through-subject").value
+    const optical = subject === "optical"
+    const trial = findTrial(subject)
     const pairedView = layer === "throughing"
     const stationPath = layer === "route" ? stationReading?.charts.A.forward : null
     const offsets = {overview: [5, 4, 8], above: [0, 8, 0], across: [4, 1, 4], section: [6, 3, 4], under: [4, -3.5, 5]}
@@ -83,12 +96,13 @@ export function mountDimensional(host) {
     const from = datums.get(reference.from)
     const toward = datums.get(reference.toward)
     let path = stationPath ?? [from.point, toward.point]
+    let marker = path[1]
     if (pairedView) {
-      // The shared renderer marks the second endpoint. Use that marker at the physical refusal.
       path = optical ? signedPath(through.optical.charts.A, get("through-direction").value)
-        : through.obstruction ? [through.line[1], through.obstruction.point] : through.line
+        : trial?.charts.A.forward ?? null
+      marker = path?.[1] ?? through.point.native
     }
-    const detail = {layer, section, reference: path}
+    const detail = {layer, section, reference: path, marker}
     renderedState = {camera, dimension: detail}
     if (drawing) rendered = drawing.draw(data, renderedState)
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))
@@ -101,25 +115,41 @@ export function mountDimensional(host) {
   }
 
   function showPaired() {
-    const optical = get("through-subject").value === "optical"
-    const row = optical ? through.optical.charts[reference.chart] : through.charts[reference.chart]
-    const reverse = get("through-direction").value === "reverse"
+    const subject = get("through-subject").value
+    const optical = subject === "optical"
+    const trial = findTrial(subject)
+    const row = (optical ? through.optical : trial)?.charts[reference.chart]
+    const reverse = optical && get("through-direction").value === "reverse"
     const output = get("throughing")
     get("throughing-panel").hidden = layer !== "throughing"
-    const points = signedPath(row, reverse ? "reverse" : "forward")
+    get("contact-proof").hidden = layer !== "throughing"
+    get("through-direction").disabled = !optical
+    const points = row && signedPath(row, reverse ? "reverse" : "forward")
     const block = through.obstruction
-    output.textContent = [
+    const subjectReading = row ? [
       reference.chart + " · (" + point(points[0]) + ") → (" + point(points[1]) + ")",
       "Signed vector (" + point(reverse ? row.reciprocal_delta : row.delta) + ") · inverse " + row.inverse.toExponential(2),
-      ...(optical ? [through.optical.source, through.optical.standing] :
-        [through.source, "Isolated Table margin ≥ " + format(through.table_bore_margin) + " EX-TENT",
-          "Pivot inner apothem " + format(through.pivot_bore_apothem) + " EX-TENT",
-          ...(block ? ["First sampled obstruction " + block.source + " · signed point clearance " +
-            format(block.signed_clearance) + " EX-TENT · at the detached forward inlet"] : []),
-          "Square trial · aligned " + format(through.axle_coupon.aligned) + " · centered 45° " +
-            format(through.axle_coupon.forty_five) + " · .020 shifted " + format(through.axle_coupon.shifted),
-          through.first_missing, "Mounted maximum unbound. The requested reverse endpoints do not establish a second supported inlet."])
+      ...(optical ? [through.optical.source, through.optical.standing] : [
+        trial.standing + " · " + (trial.face ?? "native face unavailable"),
+        "Direction (" + point(trial.direction[reference.chart]) + ") · normal (" +
+          point(trial.normal[reference.chart]) + ") · " + format(trial.extent) + " EX-TENT",
+        "Source " + trial.source + " · stock " + trial.stock_hash,
+        "Next receiving face PRETEND / HELD."
+      ])
+    ] : [
+      "One interior point · chart " + reference.chart + " (" + point(through.point.charts[reference.chart]) + ")",
+      "A/B inverse " + through.point.inverse.toExponential(2) + " · " + through.point.legacy.rejected
+    ]
+    output.textContent = [...subjectReading,
+      "Isolated Table margin ≥ " + format(through.table_bore_margin) + " EX-TENT",
+      ...(block ? ["Parameter-zero occupancy " + block.source + " · signed point clearance " +
+        format(block.signed_clearance) + " EX-TENT"] : []),
+      "Square trial · aligned " + format(through.axle_coupon.aligned) + " · centered 45° " +
+        format(through.axle_coupon.forty_five) + " · .020 shifted " + format(through.axle_coupon.shifted),
+      through.first_missing, "Mounted maximum unbound."
     ].join("\n")
+    if (layer === "throughing") drawContacts(contactCanvas, data,
+      {chart: reference.chart, frame: previewFrame, selected: selectedContact?.id})
 
     const chosen = through.stationings.find(entry => entry.id === station.value)
     const stationChart = chosen.charts[reference.chart]
@@ -166,6 +196,7 @@ export function mountDimensional(host) {
   }
 
   for (const button of buttons("layer")) on(button, "click", () => {
+    if (button.dataset.layer !== "throughing") stopPreview()
     layer = button.dataset.layer
     view = layer === "throughing" ? "section" : "overview"
     paint()
@@ -204,6 +235,96 @@ export function mountDimensional(host) {
     }
   })
 
+  function allowContact(trial, action, admitted, refused = () => {}) {
+    const serial = ++contactRequest
+    const report = result => {
+      if (controller.signal.aborted || serial !== contactRequest) return
+      if (result?.admitted) admitted()
+      else {
+        stopPreview()
+        refused()
+        contactStatus.textContent = "Contact reference unavailable in the current source scope."
+      }
+    }
+    if (!trial?.face || layer !== "throughing") return report(null)
+    if (!data.access) return report({admitted: true})
+    request({...data.access, action, revision: data.digest, chart: reference.chart, trial: trial.id, face: trial.face}, report)
+  }
+
+  function stopPreview() {
+    if (animation !== null) cancelAnimationFrame(animation)
+    animation = null
+    get("contact-stop").disabled = true
+    get("contact-play").disabled = false
+  }
+
+  for (const button of buttons("contact-frame")) on(button, "click", () => {
+    const trial = findTrial(button.dataset.contactFrame)
+    allowContact(trial, "regard", () => {
+      const priorFrame = previewFrame
+      stopPreview()
+      priorContact ??= {reference, previous, layer, view, condition, stationReading, station: station.value,
+        subject: get("through-subject").value, direction: get("through-direction").value, frame: priorFrame,
+        focus: button}
+      previewFrame = null
+      selectedContact = trial
+      get("through-subject").value = trial.id
+      view = "section"
+      contactReturn.disabled = false
+      contactStatus.textContent = trial.face + " · signed source reference · PRETEND first contact."
+      paint()
+    })
+  })
+  on(contactReturn, "click", () => {
+    if (!priorContact) return
+    allowContact(selectedContact, "return", () => {
+      stopPreview()
+      const saved = priorContact
+      ;({reference, previous, layer, view, condition, stationReading} = saved)
+      station.value = saved.station
+      get("through-subject").value = saved.subject
+      get("through-direction").value = saved.direction
+      previewFrame = saved.frame
+      priorContact = null
+      selectedContact = null
+      contactReturn.disabled = true
+      contactStatus.textContent = "Exact prior view restored."
+      showCondition()
+      show()
+      saved.focus.focus()
+    }, () => {
+      priorContact = null
+      selectedContact = null
+      previewFrame = null
+      contactReturn.disabled = true
+      paint()
+    })
+  })
+  on(get("contact-play"), "click", () => {
+    const trial = findTrial("lower")
+    allowContact(trial, "preview", () => {
+      stopPreview()
+      get("contact-play").disabled = true
+      get("contact-stop").disabled = false
+      contactStatus.textContent = "Playing silent PRETEND preview."
+      const start = performance.now()
+      const tick = now => {
+        previewFrame = Math.min(contactTimeline.frames - 1, Math.floor((now - start) / 1000 * contactTimeline.fps))
+        drawContacts(contactCanvas, data, {chart: reference.chart, frame: previewFrame})
+        if (previewFrame < contactTimeline.frames - 1) animation = requestAnimationFrame(tick)
+        else {
+          stopPreview()
+          contactStatus.textContent = "Preview ended at first contact. No passage was drawn."
+        }
+      }
+      animation = requestAnimationFrame(tick)
+    })
+  })
+  on(get("contact-stop"), "click", () => {
+    stopPreview()
+    contactStatus.textContent = "Preview paused. Choose a contact frame to re-reference it."
+  })
+
   function showCondition() {
     const lights = host.querySelector(".dimensional-lights")
     lights.dataset.phase = condition
@@ -220,7 +341,7 @@ export function mountDimensional(host) {
     showCondition()
   })
 
-  try { drawing = renderer(canvas) }
+  try { drawing = dimensionalRenderer(canvas) }
   catch { get("render-error").hidden = false }
   const resize = new ResizeObserver(paint)
   resize.observe(canvas)
@@ -228,6 +349,7 @@ export function mountDimensional(host) {
   show()
   return {destroy() {
     controller.abort()
+    stopPreview()
     resize.disconnect()
     drawing?.destroy()
     if (host.querySelector("#return-ninth-diorama")) {

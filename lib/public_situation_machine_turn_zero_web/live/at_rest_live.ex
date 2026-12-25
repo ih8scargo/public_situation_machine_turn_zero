@@ -181,6 +181,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         address: nil,
         context: nil,
         ninth_diorama: nil,
+        ninth_contact: nil,
         ninth_diorama_refusal: nil,
         rehearsal: AtRestComingAboard.initial(),
         native_iii: AtRestNativeIII.initial(),
@@ -1722,7 +1723,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          %{id: "ninth-perch", source: source} <- context.selected,
          true <- params["source"] == source,
          true <- params["generation"] == to_string(context.generation) do
-      reading = socket.assigns.ninth_diorama || DimensionalRegarding.read(Diorama.build())
+      reading =
+        socket.assigns.ninth_diorama ||
+          Map.put(DimensionalRegarding.read(Diorama.build()), :access, %{
+            scope: context.scope,
+            generation: context.generation,
+            source: source
+          })
+
       {:noreply, assign(socket, ninth_diorama: reading, ninth_diorama_refusal: nil)}
     else
       _ ->
@@ -1733,8 +1741,40 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("ninth-pivot-reference", params, socket) do
+    socket = refresh_context(socket)
+    %{ninth_diorama: reading, identity: identity, holding: holding} = socket.assigns
+
+    with true <- identity == :recognized && is_binary(holding),
+         %{access: access, digest: revision, throughing: %{trials: trials}} <- reading,
+         true <- params["scope"] == access.scope && params["generation"] == access.generation,
+         true <- params["source"] == access.source && params["revision"] == revision,
+         true <- params["chart"] in ["A", "B"],
+         true <- params["action"] in ["regard", "preview", "return"],
+         %{face: face} when is_binary(face) <- Enum.find(trials, &(&1.id == params["trial"])),
+         true <- params["face"] == face do
+      prior = socket.assigns.ninth_contact
+
+      case params["action"] do
+        "regard" when prior != face ->
+          {:reply, %{admitted: true}, assign(socket, :ninth_contact, face)}
+
+        "preview" ->
+          {:reply, %{admitted: true}, socket}
+
+        "return" when prior == face ->
+          {:reply, %{admitted: true}, assign(socket, :ninth_contact, nil)}
+
+        _ ->
+          {:reply, %{admitted: false}, socket}
+      end
+    else
+      _ -> {:reply, %{admitted: false}, socket}
+    end
+  end
+
   def handle_event("return-ninth-diorama", _, socket) do
-    {:noreply, assign(socket, ninth_diorama: nil, ninth_diorama_refusal: nil)}
+    {:noreply, assign(socket, ninth_diorama: nil, ninth_contact: nil, ninth_diorama_refusal: nil)}
   end
 
   def handle_event("at-rest-incoming-five", params, socket) do
@@ -4156,6 +4196,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         conjoint_regard: if(previous == context, do: socket.assigns.conjoint_regard),
         harbor_center: if(previous == context, do: socket.assigns[:harbor_center]),
         ninth_diorama: if(previous == context, do: socket.assigns.ninth_diorama),
+        ninth_contact: if(previous == context, do: socket.assigns.ninth_contact),
         groundward_reading: groundward_reading,
         draft_source: draft_source,
         holding: get_in(standing, ["folder", "id"])

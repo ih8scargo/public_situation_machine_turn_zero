@@ -79,7 +79,7 @@ function transition(current, command) {
 export const DioramaAtRest = {
   mounted() {
     this.workshop = this.el.dataset.dimensional
-      ? mountDimensional(this.el)
+      ? mountDimensional(this.el, (request, reply) => this.pushEvent("ninth-pivot-reference", request, reply))
       : mount(this.el, (request, reply) => this.pushEvent("storybooking", request, reply))
   },
   updated() {
@@ -392,6 +392,17 @@ function mount(host, sendStory) {
       notice = opaque ? `No admitted purchase here. First opaque stock · ${opaque.id}` : "Select inside the marked finite chart."
       update()
       return
+    }
+    // CAB glazing is a source reference. The independent sweep still uses the full opaque stock.
+    if (isCab(state.view)) {
+      const {camera, geometry, width, height} = rendered
+      const ray = screenRay(camera, x, y, width, height)
+      const hits = surfaceHits(geometry, camera.eye, ray, sectionPlane(state.view))
+      const first = hits[0]
+      if (first?.id === "cb:monitor/face/0") {
+        const glass = hits.find(hit => hit.id === "cb:glass/face/0" && hit.transparent)
+        if (glass) return takeHit(glass, activation)
+      }
     }
     choices = pick(rendered, state.view, x, y)
     if (choices.length === 1) return takeHit(choices[0], activation)
@@ -790,7 +801,7 @@ function mount(host, sendStory) {
   }
 
   function readback(v) {
-    const key = JSON.stringify([v, story.revision])
+    const key = JSON.stringify([v, story.revision, presentation()])
     if (lastReadback === key) return
     lastReadback = key
     const selected = v.selected

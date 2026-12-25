@@ -60,7 +60,6 @@ export function project(point, camera, width, height) {
 }
 
 export function sectionPlane(state) {
-  if (state.dimension?.section) return state.dimension.section
   if (state.section === "td") return [-1, 0, 0, -4.50]
   if (state.section === "slice") return [0, 0, 1, -1.65]
   return [0, 0, 0, 1]
@@ -464,50 +463,11 @@ function base(world, state, parts, selection) {
   }
 }
 
-function dimensional(world, state, geometry) {
-  const {solid, glass, lines, paths} = geometry
-  const {layer, section, reference} = state.dimension
-  const trace = (id, points, tint, clip = false) => {
-    polyline(lines, points, tint, clip)
-    paths.push({id, path: points, clip})
-  }
-  if (layer === "wall") {
-    addStock(solid, {id: world.wall.id, faces: rects(world.wall.bounds), label: "FOUR Wall stock"}, colors.native, false)
-    trace(world.wall.id, outline(world.wall.face), colors.cut)
-    return
-  }
-  if (layer === "footings") {
-    for (const [index, footing] of world.footings.entries()) {
-      trace(footing.id, footing.points, index ? colors.selected : colors.trial)
-    }
-    return
-  }
-  if (!section) edges(lines, world.six, [.21, .32, .37, .7])
-  for (const piece of world.stock) {
-    const tint = piece.id === "cb:table" ? [.78, .50, .28, 1]
-      : piece.id === "cb:pivot-three" ? [.53, .77, .70, 1]
-      : piece.transparent ? colors.glass : [.38, .51, .55, 1]
-    addStock(piece.transparent ? glass : solid, piece, tint, true)
-    if (section) for (const [index, face] of piece.faces.entries()) {
-      const boundary = planeEdge(face, section)
-      if (boundary.length >= 2) trace(piece.id + "/cut/" + index, boundary, colors.cut)
-    }
-  }
-  trace("roundabout-gallery", world.rim, colors.trial, true)
-  trace("gallery-floor", world.floor, colors.trial, true)
-  trace("seam", world.aperture.seam, colors.cut, true)
-  trace("monitor-aperture", outline(world.aperture.monitor.corners), colors.trial, true)
-  if (layer === "route") trace("helical-reference", world.coil.points, colors.coil)
-  trace("elected-reference", reference, colors.selected, true)
-  marker(lines, reference[1], .07, colors.selected, true)
-}
-
 export function scene(world, state, selection = {}) {
   const geometry = {solid: [], lines: [], glass: [], paths: []}
   geometry.solid.surfaces = []
   geometry.glass.surfaces = []
-  if (state.dimension) dimensional(world, state, geometry)
-  else base(world, state, geometry, selection)
+  base(world, state, geometry, selection)
   for (const path of state.overlayPaths ?? []) polyline(geometry.lines, path, colors.trial, true)
   return {...geometry, surfaces: [...geometry.solid.surfaces, ...geometry.glass.surfaces]}
 }

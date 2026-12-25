@@ -435,3 +435,13 @@ body:has(.diorama) {
 .at-rest .dimensional { width: 100%; }
 
 [data-en-ex-five-profile] { display: block; max-width: 100%; height: auto; background: #15242b; border-radius: .4rem; }
+
+.dimensional-contact-proof {
+  margin-block: 1rem;
+  background: #101c25;
+  border: 1px solid #415c69;
+  border-radius: .65rem;
+  padding: .85rem;
+}
+.dimensional-contact-proof canvas { display: block; inline-size: 100%; block-size: auto; }
+.dimensional-contact-proof output { display: block; margin-block-start: .5rem; }

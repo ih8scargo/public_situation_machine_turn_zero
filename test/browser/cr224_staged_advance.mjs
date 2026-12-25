@@ -95,27 +95,46 @@ try {
     assert.ok(section.obstruction.signed_clearance < 0)
     assert.ok(Math.abs(section.table_bore_margin - .093624) < .000002)
     assert.equal(section.mounted_maximum, null)
-    assert.ok(section.charts.B.inverse < 1e-12)
-    assert.deepEqual(section.charts.B.forward, [...section.charts.B.reverse].reverse())
+    assert.ok(section.point.inverse < 1e-12)
+    assert.equal(section.line, undefined)
+    assert.deepEqual(section.trials.map(trial => trial.face), ["cb:pivot-three/face/4", "cb:pivot-three/face/3"])
+    const frameReading = diorama.locator("[data-throughing]")
+    const frameStatus = diorama.locator("[data-contact-status]")
     await pupil.press(diorama.getByRole("button", {name:"Paired Throughing section"}))
-    await diorama.locator("[data-throughing]").getByText(/First sampled obstruction cb:pivot-three/).waitFor()
-    await diorama.locator("[data-through-direction]").selectOption("reverse")
+    await frameReading.getByText(/Parameter-zero occupancy cb:pivot-three/).waitFor()
     await diorama.locator("select[data-chart]").selectOption(chart)
     await pupil.press(diorama.getByRole("button", {name:"Regard this relation"}))
-    await diorama.locator("[data-throughing]").getByText(/Mounted maximum unbound/).waitFor()
+    const lower = section.trials[0]
+    const request = {...dimension.access, action:"regard", revision:dimension.digest, chart, trial:lower.id, face:lower.face}
+    const call = (side, change) => side.native("ninth-pivot-reference", {...request, ...change})
+    for (const change of [{chart:"both"}, {face:"cb:glass/face/0"}, {revision:"old"}, {action:"return"}]) {
+      assert.equal((await call(pupil,change)).admitted,false)
+    }
+    assert.equal((await call(foreign,{})).admitted,false)
+    const beforeContact = await frameReading.textContent()
+    for (const trial of section.trials) {
+      await pupil.press(diorama.locator('[data-contact-frame="' + trial.id + '"]'))
+      await frameStatus.getByText(new RegExp(trial.face)).waitFor()
+      await frameReading.getByText(new RegExp(trial.face)).waitFor()
+      assert.equal((await call(pupil,{trial:trial.id,face:trial.face})).admitted,false)
+      await pupil.press(diorama.locator("button[data-contact-return]"))
+      await frameStatus.getByText("Exact prior view restored.").waitFor()
+      assert.equal(await frameReading.textContent(),beforeContact)
+    }
     await diorama.locator("[data-through-subject]").selectOption("optical")
-    await diorama.locator("[data-throughing]").getByText(/ordered Monitor square/).waitFor()
+    await diorama.locator("[data-through-direction]").selectOption("reverse")
+    await frameReading.getByText(/ordered Monitor square/).waitFor()
     await diorama.locator("[data-station]").selectOption(section.stationings[23].id)
     await diorama.locator("[data-station-reading]").getByText(/native address comparison/).waitFor()
-    if (process.env.CR244_CAPTURE && chart === "B") {
+    if (process.env.CR246_CAPTURE && chart === "B") {
       await pupil.press(diorama.getByRole("button", {name:"Paired Throughing section"}))
-      await diorama.locator("[data-through-subject]").selectOption("line")
-      await diorama.screenshot({path:process.env.CR244_CAPTURE})
+      await diorama.locator("[data-contacts]").screenshot({path:process.env.CR246_CAPTURE})
     }
     await pupil.press(pupil.page.locator("#return-ninth-diorama"))
     await diorama.waitFor({state:"detached"})
     await openDiorama.waitFor()
     assert.deepEqual(await pupil.snapshot(),prior)
+    assert.equal((await call(pupil,{action:"return"})).admitted,false)
 
     const readOwn = async (side, chart) => {
       const {reading} = await side.native("at-rest-en-furnishing", {chart})
@@ -727,7 +746,7 @@ try {
       glass: hairpin.glass_sides, interimStrings: through,
       ordinaryFive: {bothCharts: true, priorReturn: true, exactReload: true,
         unchangedMaterial: true, pairedAccounts: true, duplicateRefused:true, withdrawnRefused:true},
-      ninthDiorama: {stationings:section.stationings.length, chartRoundTrip:section.charts.B.inverse,
+      ninthDiorama: {stationings:section.stationings.length, chartRoundTrip:section.point.inverse,
         source:section.obstruction.source, signedClearance:section.obstruction.signed_clearance,
         isolatedBoreMargin:section.table_bore_margin, exactPriorNinth:true, physicalMaximum:null},
       purchaseSection: {faces:purchase.comparison.faces.length, separation:purchase.comparison.separation,
