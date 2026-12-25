@@ -269,9 +269,15 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
       <details :if={@ninth} class="dimensional-contact-proof" data-eighth-panel>
         <summary>PIVOTING · EIGHTH</summary>
         <div class="diorama-controls">
-          <label>Signed pivot angle
+          <button type="button" data-eighth-lock>LOCK the selected EIGHTH facet</button>
+          <label>Detached orbit angle
           <input type="number" min="-90" max="90" step="any" value="0" data-eighth-angle /></label>
-          <button type="button" data-eighth-regard>Regard the EIGHTH facet</button>
+          <label>Fixed-Eye Bearing angle
+          <input type="number" min="-90" max="90" step="any" value="0" data-eighth-aim /></label>
+          <button type="button" data-eighth-regard>Apply signed Regarding</button>
+          <button type="button" data-eighth-near>Nearer</button>
+          <button type="button" data-eighth-far>Farther</button>
+          <button type="button" data-eighth-section aria-pressed="false">Section</button>
           <button type="button" data-eighth-reciprocal>Regard reciprocal Bearing</button>
           <button type="button" data-eighth-return>Return from PIVOTING</button>
         </div>

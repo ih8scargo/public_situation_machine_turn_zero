@@ -168,7 +168,8 @@ try {
     const facet = dimension.eighth.facets.find(candidate => candidate.id === dimension.eighth.reference)
     assert.equal(facet.face.length,4)
     const pivotPacket = {...dimension.access, action:"eighth-regard", chart, face:facet.id,
-      facet_revision:facet.revision, revision:dimension.digest, angle:26}
+      facet_revision:facet.revision, revision:dimension.digest, angle:26, bearing:0, distance:3, section:false}
+    assert.equal((await pupil.native("ninth-pivot-reference",pivotPacket)).admitted,false)
     assert.equal((await pupil.native("ninth-pivot-reference",{...pivotPacket,face:"O2"})).admitted,false)
     assert.equal((await pupil.native("ninth-pivot-reference",{...pivotPacket,facet_revision:"old"})).admitted,false)
     assert.equal((await foreign.native("ninth-pivot-reference",pivotPacket)).admitted,false)
@@ -176,16 +177,41 @@ try {
     await pupil.press(diorama.locator("button[data-reference]"))
     const eighth = diorama.locator("[data-eighth-panel]")
     await pupil.press(eighth.locator(":scope > summary"))
+    assert.equal(await eighth.locator("[data-eighth-regard]").isDisabled(),true)
+    await pupil.press(eighth.locator("[data-eighth-lock]"))
+    await scene.and(diorama.locator('[data-scene="eighth"][data-bearing="0"][data-aim="0"]')).waitFor()
+    const readEighth = () => eighth.locator("[data-eighth-reading]").textContent()
+    const eyeFor = reading => reading.match(/detached orbit Eye (\([^)]*\))/)?.[1]
+    const opening = await readEighth()
+    await eighth.locator("[data-eighth-aim]").fill("12")
+    await pupil.press(eighth.locator("[data-eighth-regard]"))
+    await scene.and(diorama.locator('[data-bearing="0"][data-aim="12"]')).waitFor()
+    const fixedEye = await readEighth()
+    assert.equal(eyeFor(fixedEye),eyeFor(opening))
+    assert.notEqual(fixedEye,opening)
     await eighth.locator("[data-eighth-angle]").fill("26")
     await pupil.press(eighth.locator("[data-eighth-regard]"))
-    await scene.and(diorama.locator('[data-scene="eighth"][data-bearing="26"]')).waitFor()
-    const pivotRead = await eighth.locator("[data-eighth-reading]").textContent()
+    await scene.and(diorama.locator('[data-scene="eighth"][data-bearing="26"][data-aim="12"]')).waitFor()
+    const pivotRead = await readEighth()
+    assert.notEqual(eyeFor(pivotRead),eyeFor(fixedEye))
     assert.match(pivotRead,/first missing operand is the signed same-occurrence O2\/O3-to-facet correspondence/)
     assert.ok(pivotRead.includes("chart " + chart))
+    assert.equal((await pupil.native("ninth-pivot-reference",{...pivotPacket,bearing:100})).admitted,false)
+    await pupil.press(eighth.locator("[data-eighth-near]"))
+    await eighth.locator("[data-eighth-reading]").getByText(/apparent approach 2.75/).waitFor()
+    await pupil.press(eighth.locator("[data-eighth-far]"))
+    await eighth.locator("[data-eighth-reading]").getByText(/apparent approach 3/).waitFor()
+    await pupil.press(eighth.locator("[data-eighth-section]"))
+    await scene.and(diorama.locator('[data-section="true"]')).waitFor()
+    assert.match(await readEighth(),/visual cut; stock and authority retained/)
+    await pupil.press(eighth.locator("[data-eighth-section]"))
+    await scene.and(diorama.locator('[data-section="false"]')).waitFor()
     await pupil.press(eighth.locator("[data-eighth-reciprocal]"))
-    await scene.and(diorama.locator('[data-scene="eighth"][data-bearing="-26"]')).waitFor()
-    await pupil.press(eighth.locator("[data-eighth-return]"))
+    await scene.and(diorama.locator('[data-scene="eighth"][data-bearing="-26"][data-aim="-12"]')).waitFor()
+    if (chart === "A") await eighth.locator("[data-eighth-aim]").press("Escape")
+    else await pupil.press(eighth.locator("[data-eighth-return]"))
     await scene.and(diorama.locator('[data-scene="' + priorLayer + '"]')).waitFor()
+    assert.equal((await pupil.native("ninth-pivot-reference",pivotPacket)).admitted,false)
 
     await teacher.press(teacher.page.locator("#regard-ninth-diorama"))
     const ownDiorama = teacher.page.locator("#diorama-dimensional")
@@ -904,6 +930,8 @@ try {
         changedLine:true, independentPoint:true, invalidParameterRefused:true, reverse:true, exactReturn:true},
       nativeAffordmentings: {sceneFraming:true, eighthOpaque:true, facets:dimension.eighth.facets.length,
         facet:facet.id, revision:facet.revision, pivot:26, reciprocal:-26, exactReturn:true, pivotRead},
+      eighthLock: {currentSource:true, fixedEye:true, detachedOrbit:true, nearFar:true, sectionOpen:true,
+        cancel:chart === "A" ? "Escape" : "Return", unchangedStanding:true, opening, fixedEye},
       restepFraming: {entering:dimension.restep_framing.turn, acquired:ownFrame.turn,
         approaching:ownFrame.approaching.phase, exactChartReturn:true, foldChord:dimension.restep_framing.fold.chord},
       ninthDiorama: {stationings:section.stationings.length, chartRoundTrip:section.point.inverse,

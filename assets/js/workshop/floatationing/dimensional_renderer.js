@@ -41,7 +41,7 @@ export function dimensionalRenderer(canvas) {
       canvas.width = Math.round(width * density)
       canvas.height = Math.round(height * density)
       ctx.setTransform(density, 0, 0, density, 0, 0)
-      const {layer, section, reference, marker, framing, eighth} = state.dimension
+      const {layer, section, reference, marker, framing, eighth, eighthSection} = state.dimension
       const project = point => projection(point, camera, width, height)
       const trace = (points, color, fill = false) => {
         if (points.length < 2 || points.some(point => point.depth <= 0)) return
@@ -68,10 +68,13 @@ export function dimensionalRenderer(canvas) {
         })
       }
       if (eighth) {
-        for (const facet of world.eighth.facets) geometry.surfaces.push({
-          id:facet.id, label:facet.material, face:facet.face,
-          fill:facet.id === eighth.id ? "#867259" : "#465a64", transparent:false
-        })
+        for (const facet of world.eighth.facets) {
+          const face = clip(facet.face,eighthSection)
+          if (face.length >= 3) geometry.surfaces.push({
+            id:facet.id, label:facet.material, face,
+            fill:facet.id === eighth.id ? "#867259" : "#465a64", transparent:false
+          })
+        }
       }
       const drawn = geometry.surfaces.map(surface => {
         const points = surface.face.map(project)

@@ -1,6 +1,6 @@
 import {renderRestepFraming} from "../../restep-framing.js"
 import {mountFiveComparison} from "../../five-purchase-comparison.js"
-import {add, dot, look, subtract} from "./renderer.js"
+import {add, dot, look, scale, subtract} from "./renderer.js"
 import {dimensionalRenderer} from "./dimensional_renderer.js"
 import {contactTimeline, drawContacts} from "./pivot_contacts.js"
 import {pick} from "./inspection.js"
@@ -51,10 +51,12 @@ export function mountDimensional(host, request) {
   let layer = "table", view = "overview", condition = "before"
   let drawing, rendered, renderedState
   let stationReading = null
-  let sceneReturn = null
+  const sceneReturns = new Map()
   let sceneFrame = null
   let compareFrame = false
-  let pivotAngle = 0
+  const openingPivot = {angle:0, bearing:0, distance:3, section:false}
+  let pivot = openingPivot
+  let facetLocked = false
   let pivotRequest = 0
   const eighth = data.eighth?.facets.find(facet => facet.id === data.eighth.reference)
   const tableCenter = data.table.structural
@@ -106,12 +108,23 @@ export function mountDimensional(host, request) {
       framing: sceneFrame?.frame.A.origin, eighth: eighth?.frame.origin}
     const target = centers[layer]
     const lens = Math.min(view === "overview" ? 1.9 : 2.2, canvas.clientWidth / canvas.clientHeight * 2.25)
-    const baseEye = layer === "eighth" ? add(target, eighth.frame.normal.map(value => value * 3))
+    const baseEye = layer === "eighth" ? add(target, scale(eighth.frame.normal,pivot.distance))
       : add(target, offsets[view])
     const eye = layer === "eighth"
-      ? turnAbout(baseEye, target, eighth.frame.u, pivotAngle * Math.PI / 180)
+      ? turnAbout(baseEye, target, eighth.frame.u, pivot.angle * Math.PI / 180)
       : baseEye
-    const camera = look(eye, target, lens)
+    const initialCamera = look(baseEye, target, lens)
+    const rotate = (vector, axis, degrees) => turnAbout(vector, [0,0,0], axis, degrees * Math.PI / 180)
+    const orient = (camera,axis,degrees) => ({
+      ...camera,
+      forward:rotate(camera.forward,axis,degrees),
+      right:rotate(camera.right,axis,degrees),
+      up:rotate(camera.up,axis,degrees)
+    })
+    const orbitCamera = layer === "eighth"
+      ? {...orient(initialCamera,eighth.frame.u,pivot.angle),eye}
+      : initialCamera
+    const camera = layer === "eighth" ? orient(orbitCamera,eighth.frame.v,pivot.bearing) : orbitCamera
     const section = layer === "table" && view === "section" ? [1, 0, 0, tableCenter[0]] :
       pairedView && !optical && view === "section"
         ? [0, 0, 1, tableCenter[2]] : null
@@ -134,7 +147,10 @@ export function mountDimensional(host, request) {
         road:sceneFrame.course?.A.ordered_road
       }
     }
-    if (layer === "eighth") detail.eighth = eighth
+    if (layer === "eighth") {
+      detail.eighth = eighth
+      if (pivot.section) detail.eighthSection = [...eighth.frame.u, dot(eighth.frame.origin,eighth.frame.u)]
+    }
     renderedState = {camera, dimension: detail}
     if (drawing) rendered = drawing.draw(data, renderedState)
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))
@@ -142,31 +158,40 @@ export function mountDimensional(host, request) {
     host.querySelector("#dimensional-view-title").textContent = groups[layer].title
     canvas.dataset.scene = layer
     canvas.dataset.framingTurn = layer === "framing" ? sceneFrame.turn : ""
-    canvas.dataset.bearing = layer === "eighth" ? String(pivotAngle) : ""
-    if (layer === "eighth") showEighth(baseEye, eye)
+    canvas.dataset.bearing = layer === "eighth" ? String(pivot.angle) : ""
+    canvas.dataset.aim = layer === "eighth" ? String(pivot.bearing) : ""
+    canvas.dataset.section = String(layer === "eighth" && pivot.section)
+    if (layer === "eighth") showEighth(baseEye, eye, orbitCamera.forward, camera.forward)
     get("view-note").textContent = groups[layer].note +
       (section ? " " + (section[0] ? "X" : "Z") + " = " + format(section[3]) +
         " cut shows retained half and the Table/pivot interfaces." : "")
     showPaired()
   }
 
-  function showEighth(original, elected) {
+  function showEighth(original, elected, orbitalAim, directedAim) {
     const origin = eighth.frame.origin
     const chart = reference.chart
     const signed = p => "(" + point(affine(data.chart,chart,p).signed) + ")"
     const vector = v => "(" + point(subtract(affine(data.chart,chart,add(origin,v)).signed,
       affine(data.chart,chart,origin).signed)) + ")"
-    const restored = turnAbout(elected, origin, eighth.frame.u, -pivotAngle * Math.PI / 180)
+    const restored = turnAbout(elected, origin, eighth.frame.u, -pivot.angle * Math.PI / 180)
+    const restoredAim = turnAbout(directedAim, [0,0,0], eighth.frame.v, -pivot.bearing * Math.PI / 180)
     get("eighth-reading").textContent = [
       eighth.id + " · " + eighth.material + " · revision " + eighth.revision,
       data.eighth.facets.length + " outer facets · stations " + eighth.stations.join(" → ") +
         " · sectors " + eighth.sectors.join(" → ") + " · chart " + chart,
       "Ordered boundary " + eighth.face.map(signed).join(" → "),
-      "Signed origin " + signed(origin) + " · pivot axis " + vector(eighth.frame.u) +
+      "LOCKED origin " + signed(origin) + " · orbit axis " + vector(eighth.frame.u) +
         " · outward " + vector(eighth.frame.normal),
-      "Original Bearing " + vector(subtract(origin,original)) + " · elected Bearing " + vector(subtract(origin,elected)),
-      "Angle " + format(pivotAngle) + "° · reciprocal " + format(-pivotAngle) +
+      "Original Eye " + signed(original) + " · detached orbit Eye " + signed(elected) +
+        " · apparent approach " + format(pivot.distance),
+      "Orbit " + format(pivot.angle) + "° · reciprocal " + format(-pivot.angle) +
         "° · inverse residual " + Math.hypot(...subtract(original,restored)).toExponential(2),
+      "Fixed-Eye Bearing " + vector(orbitalAim) + " → " + vector(directedAim) +
+        " · axis " + vector(eighth.frame.v),
+      "Bearing turn " + format(pivot.bearing) + "° · reciprocal " + format(-pivot.bearing) +
+        "° · inverse residual " + Math.hypot(...subtract(orbitalAim,restoredAim)).toExponential(2),
+      pivot.section ? "Section · visual cut; stock and authority retained." : "Open · opaque stock retained.",
       "Fixed Seat " + signed(datums.get("seat").point),
       data.eighth.refusal
     ].join("\n")
@@ -286,20 +311,23 @@ export function mountDimensional(host, request) {
     get("reference").focus()
   })
   if (data.restep_framing) {
-    const remember = () => {
-      sceneReturn ??= {reference, previous, layer, view}
+    const remember = scene => {
+      if (!sceneReturns.has(scene)) sceneReturns.set(scene,{reference, previous, layer, view})
     }
-    const leave = () => {
-      if (!sceneReturn) return
-      ;({reference, previous, layer, view} = sceneReturn)
-      sceneReturn = null
-      compareFrame = false
+    const leave = scene => {
+      const saved = sceneReturns.get(scene)
+      if (!saved) return
+      reference = saved.reference
+      previous = saved.previous
+      layer = saved.layer
+      view = saved.view
+      sceneReturns.delete(scene)
       show()
     }
     for (const button of buttons("framing-regard")) on(button, "click", () => {
       const selected = data.restep_framing.cells[Number(button.dataset.framingRegard)]
       if (!selected?.frame) return
-      remember()
+      remember("framing")
       sceneFrame = selected
       layer = "framing"
       view = "overview"
@@ -311,45 +339,86 @@ export function mountDimensional(host, request) {
       get("framing-compare").setAttribute("aria-pressed", String(compareFrame))
       paint()
     })
-    on(get("framing-return"), "click", () => { if (layer === "framing") leave() })
+    on(get("framing-return"), "click", () => {
+      if (layer !== "framing") return
+      compareFrame = false
+      get("framing-compare").setAttribute("aria-pressed","false")
+      leave("framing")
+    })
     if (eighth) {
       const angle = get("eighth-angle")
+      const bearing = get("eighth-aim")
+      const section = get("eighth-section")
       const output = get("eighth-reading")
       output.textContent = data.eighth.refusal
-      const authorizePivot = (action, value, admitted) => {
-        if (!Number.isFinite(value) || Math.abs(value) > 90) {
+      const setControls = () => {
+        for (const key of ["regard","near","far","section","reciprocal","return","angle","aim"]) {
+          get("eighth-" + key).disabled = !facetLocked
+        }
+        get("eighth-lock").disabled = facetLocked
+      }
+      const clear = () => {
+        if (layer === "eighth") leave("eighth")
+        else sceneReturns.delete("eighth")
+        pivot = openingPivot
+        facetLocked = false
+        angle.value = bearing.value = "0"
+        section.setAttribute("aria-pressed","false")
+        section.textContent = "Section"
+        setControls()
+      }
+      const authorizePivot = (action, settings, admitted) => {
+        if (![settings.angle,settings.bearing].every(value => Number.isFinite(value) && Math.abs(value) <= 90)) {
           output.textContent = "Enter a signed view angle between −90° and 90°. " + data.eighth.refusal
           return
         }
         const serial = ++pivotRequest
         request({...data.access, action, chart:reference.chart, revision:data.digest, face:eighth.id,
-          facet_revision:eighth.revision, angle:value}, result => {
+          facet_revision:eighth.revision, ...settings}, result => {
           if (serial !== pivotRequest || controller.signal.aborted) return
           if (result?.admitted) admitted()
           else {
-            if (layer === "eighth") leave()
+            clear()
             output.textContent = "EIGHTH reference unavailable in the current owner scope."
           }
         })
       }
-      const regard = value => authorizePivot("eighth-regard", value, () => {
-        remember()
-        pivotAngle = value
-        angle.value = String(value)
+      const showPivot = settings => {
+        remember("eighth")
+        pivot = settings
+        angle.value = String(pivot.angle)
+        bearing.value = String(pivot.bearing)
+        section.setAttribute("aria-pressed",String(pivot.section))
+        section.textContent = pivot.section ? "Open" : "Section"
         layer = "eighth"
         view = "overview"
         paint()
-      })
-      on(get("eighth-regard"), "click", () => regard(angle.valueAsNumber))
-      on(get("eighth-reciprocal"), "click", () => regard(-pivotAngle))
-      on(get("eighth-return"), "click", () => {
-        if (layer === "eighth") authorizePivot("eighth-return", pivotAngle, () => {
-          leave()
-          angle.value = "0"
-          pivotAngle = 0
+      }
+      const regard = settings => authorizePivot("eighth-regard",settings,() => showPivot(settings))
+      on(get("eighth-lock"), "click", () => authorizePivot("eighth-lock",openingPivot,() => {
+        facetLocked = true
+        setControls()
+        showPivot(openingPivot)
+      }))
+      on(get("eighth-regard"), "click", () => regard({...pivot,angle:angle.valueAsNumber,bearing:bearing.valueAsNumber}))
+      on(get("eighth-near"), "click", () => regard({...pivot,distance:Math.max(2,pivot.distance-.25)}))
+      on(get("eighth-far"), "click", () => regard({...pivot,distance:Math.min(4,pivot.distance+.25)}))
+      on(section, "click", () => regard({...pivot,section:!pivot.section}))
+      on(get("eighth-reciprocal"), "click", () => regard({...pivot,angle:-pivot.angle,bearing:-pivot.bearing}))
+      const returnPivot = () => {
+        if (facetLocked) authorizePivot("eighth-return",pivot,() => {
+          clear()
           output.textContent = data.eighth.refusal
         })
+      }
+      on(get("eighth-return"), "click", returnPivot)
+      on(get("eighth-panel"), "keydown", event => {
+        if (event.key !== "Escape" || !facetLocked) return
+        event.preventDefault()
+        event.stopPropagation()
+        returnPivot()
       })
+      setControls()
     }
   }
   on(canvas, "click", event => {

@@ -185,6 +185,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         context: nil,
         ninth_diorama: nil,
         ninth_contact: nil,
+        eighth_view_lock: nil,
         ninth_diorama_refusal: nil,
         rehearsal: AtRestComingAboard.initial(),
         native_iii: AtRestNativeIII.initial(),
@@ -1804,10 +1805,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         %{"action" => action} = params,
         socket
       )
-      when action in ["eighth-regard", "eighth-return"] do
+      when action in ["eighth-lock", "eighth-regard", "eighth-return"] do
     socket = refresh_context(socket)
 
-    admitted =
+    binding =
       with %{identity: :recognized, holding: holding, ninth_diorama: reading}
            when is_binary(holding) <- socket.assigns,
            %{access: access, digest: digest, eighth: eighth} <- reading,
@@ -1816,13 +1817,30 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            true <- params["chart"] in ["A", "B"] && params["face"] == eighth.reference,
            %{revision: revision} <- Enum.find(eighth.facets, &(&1.id == eighth.reference)),
            true <- params["facet_revision"] == revision,
-           angle when is_number(angle) and angle >= -90 and angle <= 90 <- params["angle"] do
-        true
+           angle when is_number(angle) and angle >= -90 and angle <= 90 <- params["angle"],
+           bearing when is_number(bearing) and bearing >= -90 and bearing <= 90 <-
+             params["bearing"],
+           distance when is_number(distance) and distance >= 2 and distance <= 4 <-
+             params["distance"],
+           true <- is_boolean(params["section"]) do
+        {access, eighth.reference, revision}
       else
-        _ -> false
+        _ -> nil
       end
 
-    {:reply, %{admitted: admitted}, socket}
+    case {action, binding, socket.assigns.eighth_view_lock} do
+      {"eighth-lock", binding, _} when not is_nil(binding) ->
+        {:reply, %{admitted: true}, assign(socket, :eighth_view_lock, binding)}
+
+      {"eighth-regard", binding, binding} when not is_nil(binding) ->
+        {:reply, %{admitted: true}, socket}
+
+      {"eighth-return", binding, binding} when not is_nil(binding) ->
+        {:reply, %{admitted: true}, assign(socket, :eighth_view_lock, nil)}
+
+      _ ->
+        {:reply, %{admitted: false}, socket}
+    end
   end
 
   def handle_event("ninth-pivot-reference", params, socket) do
@@ -1858,7 +1876,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("return-ninth-diorama", _, socket) do
-    {:noreply, assign(socket, ninth_diorama: nil, ninth_contact: nil, ninth_diorama_refusal: nil)}
+    {:noreply,
+     assign(socket,
+       ninth_diorama: nil,
+       ninth_contact: nil,
+       eighth_view_lock: nil,
+       ninth_diorama_refusal: nil
+     )}
   end
 
   def handle_event("at-rest-incoming-five", params, socket) do
@@ -4281,6 +4305,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         harbor_center: if(previous == context, do: socket.assigns[:harbor_center]),
         ninth_diorama: if(previous == context, do: socket.assigns.ninth_diorama),
         ninth_contact: if(previous == context, do: socket.assigns.ninth_contact),
+        eighth_view_lock: if(previous == context, do: socket.assigns.eighth_view_lock),
         groundward_reading: groundward_reading,
         draft_source: draft_source,
         holding: get_in(standing, ["folder", "id"])
