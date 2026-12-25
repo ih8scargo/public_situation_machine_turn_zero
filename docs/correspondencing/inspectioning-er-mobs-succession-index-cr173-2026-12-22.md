@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-259 with CR-260 addendum
+
+[CR-259 sealed Cage Regard and CR-260 issued ancestry](inspectioning-er-mobs-cr259-sealed-cage-regard-worked-return.md) · AT REST YELLOW. Exact `546d04e1` / `72cb022c` verified every native directed face in A/B and both authenticated NINTH starts with exact camera and state Return, guard refusals and zero HTTP writes. Both synthetic owners’ issued TURN ZERO ancestry verified separately. Actual signed face-to-File assignment and connected nested Return remain held. 12 focused plus one supplemental ExUnit, 346 JS, 7+7, and full local Invariants passed.
+
 ## Human addendum · CR-260 continues CR-259
 
 [CR-260 addendum received](inspectioning-er-mobs-cr260-addendum-receiving.md) · ZEROETH · Revised Human hand-delivery at `ac9d3987`. Added issued TURN ZERO and signed face-to-owner-local source scope to the active CR-259 witness.
