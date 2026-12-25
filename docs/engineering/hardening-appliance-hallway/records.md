@@ -2377,3 +2377,5 @@ B-first exact native read returned both owners’ literal graphemes, exact rows 
 [XXVI CR-243 Worked Return](bill-xxii-janusite-atlas/cr243-worked-xxvi.md) · Forward dimensional Diorama signed source operands and view handoff.
 
 [XXVI CR-244 Receiving Return](bill-xxii-janusite-atlas/cr244-receiving-xxvi.md) · A-first 24 Stationings, paired throughing and ordered Toe source handoff.
+
+[XXVI CR-244 Worked Return](bill-xxii-janusite-atlas/cr244-worked-xxvi.md) · A-first 24 Stationings, paired throughing and ordered Toe source handoff.

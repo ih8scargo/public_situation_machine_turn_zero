@@ -1,0 +1,6850 @@
+{
+  "scope": "CR-244 XXVI A-first, source-only and offline geometry. B-first eligibility remains independent.",
+  "candidate": "9726a976ab8f7915feca862f2a388a629bce6859",
+  "seal": "df1fac4de05b605068ae41be2f14cf32448ecc6e",
+  "chart": {
+    "linear": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "translation": [
+      3.0,
+      5.02,
+      0.3999999999999999
+    ],
+    "inverseLinear": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "inverseTranslation": [
+      -3.0,
+      0.3999999999999999,
+      -5.02
+    ],
+    "maxSampleInverseResidual": 9.930136612989092e-16
+  },
+  "addresses": {
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9726a976ab8f7915feca862f2a388a629bce6859/lib/public_situation_machine_turn_zero/floatationing/diorama.ex#L24-L114",
+    "cellCount": 512,
+    "validIndices": "integer 0 through 7 in each axis",
+    "centerRule": "EIGHT lower bound + indices + (0.5,0.5,0.5). B transforms those same centers.",
+    "eightBounds": {
+      "A": [
+        [
+          0.5,
+          0,
+          -6.5
+        ],
+        [
+          8.5,
+          8,
+          1.5
+        ]
+      ],
+      "B": [
+        [
+          3.5,
+          -1.4800000000000004,
+          0.3999999999999999
+        ],
+        [
+          11.5,
+          6.52,
+          -7.6
+        ]
+      ]
+    },
+    "sixBounds": {
+      "A": [
+        [
+          1.5,
+          0,
+          -5.5
+        ],
+        [
+          7.5,
+          6,
+          0.5
+        ]
+      ],
+      "B": [
+        [
+          4.5,
+          -0.4800000000000004,
+          0.3999999999999999
+        ],
+        [
+          10.5,
+          5.52,
+          -5.6
+        ]
+      ]
+    },
+    "lowMargins": [
+      1.0,
+      0,
+      1.0
+    ],
+    "highMargins": [
+      1.0,
+      2,
+      1.0
+    ],
+    "cornerFaceCount": 24,
+    "status": "source-registered geometric incidence schedule; installed native Stationing/cut IDs unverified",
+    "schedule": [
+      {
+        "order": 1,
+        "cornerBitsXYZ": [
+          0,
+          0,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/-X",
+        "nativeCellID": "EIGHT/0/0/0",
+        "nativeCellIndices": [
+          0,
+          0,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "B": [
+            3.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            0.5,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            3.5,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "outward": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/1/0/0",
+        "nextInwardCenter": {
+          "A": [
+            2.0,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            5.0,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 2,
+        "cornerBitsXYZ": [
+          0,
+          0,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/-Y",
+        "nativeCellID": "EIGHT/0/0/0",
+        "nativeCellIndices": [
+          0,
+          0,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "B": [
+            3.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            1.0,
+            0.0,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            0.3999999999999999
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "nextInwardCellID": "EIGHT/0/1/0",
+        "nextInwardCenter": {
+          "A": [
+            1.0,
+            1.5,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -1.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 3,
+        "cornerBitsXYZ": [
+          0,
+          0,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/-Z",
+        "nativeCellID": "EIGHT/0/0/0",
+        "nativeCellIndices": [
+          0,
+          0,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            0,
+            -6.5
+          ],
+          "B": [
+            3.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            1.0,
+            0.5,
+            -6.5
+          ],
+          "B": [
+            4.0,
+            -1.4800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/0/0/1",
+        "nextInwardCenter": {
+          "A": [
+            1.0,
+            0.5,
+            -5.0
+          ],
+          "B": [
+            4.0,
+            0.019999999999999574,
+            -0.10000000000000009
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 4,
+        "cornerBitsXYZ": [
+          0,
+          0,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/-X",
+        "nativeCellID": "EIGHT/0/0/7",
+        "nativeCellIndices": [
+          0,
+          0,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            0,
+            1.5
+          ],
+          "B": [
+            3.5,
+            6.52,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "B": [
+            3.5,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "outward": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/1/0/7",
+        "nextInwardCenter": {
+          "A": [
+            2.0,
+            0.5,
+            1.0
+          ],
+          "B": [
+            5.0,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 5,
+        "cornerBitsXYZ": [
+          0,
+          0,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/-Y",
+        "nativeCellID": "EIGHT/0/0/7",
+        "nativeCellIndices": [
+          0,
+          0,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            0,
+            1.5
+          ],
+          "B": [
+            3.5,
+            6.52,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            0.3999999999999999
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "nextInwardCellID": "EIGHT/0/1/7",
+        "nextInwardCenter": {
+          "A": [
+            1.0,
+            1.5,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -1.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 6,
+        "cornerBitsXYZ": [
+          0,
+          0,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/+Z",
+        "nativeCellID": "EIGHT/0/0/7",
+        "nativeCellIndices": [
+          0,
+          0,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            0,
+            1.5
+          ],
+          "B": [
+            3.5,
+            6.52,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            0.5,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            1.0,
+            0.5,
+            1.5
+          ],
+          "B": [
+            4.0,
+            6.52,
+            -0.10000000000000009
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/0/0/6",
+        "nextInwardCenter": {
+          "A": [
+            1.0,
+            0.5,
+            0.0
+          ],
+          "B": [
+            4.0,
+            5.02,
+            -0.10000000000000009
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 7,
+        "cornerBitsXYZ": [
+          0,
+          1,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/-X",
+        "nativeCellID": "EIGHT/0/7/0",
+        "nativeCellIndices": [
+          0,
+          7,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "B": [
+            3.5,
+            -1.4800000000000004,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            0.5,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            3.5,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "outward": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/1/7/0",
+        "nextInwardCenter": {
+          "A": [
+            2.0,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            5.0,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 8,
+        "cornerBitsXYZ": [
+          0,
+          1,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/+Y",
+        "nativeCellID": "EIGHT/0/7/0",
+        "nativeCellIndices": [
+          0,
+          7,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "B": [
+            3.5,
+            -1.4800000000000004,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            1.0,
+            8.0,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -7.6
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "nextInwardCellID": "EIGHT/0/6/0",
+        "nextInwardCenter": {
+          "A": [
+            1.0,
+            6.5,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -6.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 9,
+        "cornerBitsXYZ": [
+          0,
+          1,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/-Z",
+        "nativeCellID": "EIGHT/0/7/0",
+        "nativeCellIndices": [
+          0,
+          7,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            8,
+            -6.5
+          ],
+          "B": [
+            3.5,
+            -1.4800000000000004,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            4.0,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            1.0,
+            7.5,
+            -6.5
+          ],
+          "B": [
+            4.0,
+            -1.4800000000000004,
+            -7.1
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/0/7/1",
+        "nextInwardCenter": {
+          "A": [
+            1.0,
+            7.5,
+            -5.0
+          ],
+          "B": [
+            4.0,
+            0.019999999999999574,
+            -7.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 10,
+        "cornerBitsXYZ": [
+          0,
+          1,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/-X",
+        "nativeCellID": "EIGHT/0/7/7",
+        "nativeCellIndices": [
+          0,
+          7,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            8,
+            1.5
+          ],
+          "B": [
+            3.5,
+            6.52,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            0.5,
+            7.5,
+            1.0
+          ],
+          "B": [
+            3.5,
+            6.02,
+            -7.1
+          ]
+        },
+        "outward": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/1/7/7",
+        "nextInwardCenter": {
+          "A": [
+            2.0,
+            7.5,
+            1.0
+          ],
+          "B": [
+            5.0,
+            6.02,
+            -7.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 11,
+        "cornerBitsXYZ": [
+          0,
+          1,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/+Y",
+        "nativeCellID": "EIGHT/0/7/7",
+        "nativeCellIndices": [
+          0,
+          7,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            8,
+            1.5
+          ],
+          "B": [
+            3.5,
+            6.52,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            1.0,
+            8.0,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -7.6
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "nextInwardCellID": "EIGHT/0/6/7",
+        "nextInwardCenter": {
+          "A": [
+            1.0,
+            6.5,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -6.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 12,
+        "cornerBitsXYZ": [
+          0,
+          1,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/+Z",
+        "nativeCellID": "EIGHT/0/7/7",
+        "nativeCellIndices": [
+          0,
+          7,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            0.5,
+            8,
+            1.5
+          ],
+          "B": [
+            3.5,
+            6.52,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            1.0,
+            7.5,
+            1.0
+          ],
+          "B": [
+            4.0,
+            6.02,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            1.0,
+            7.5,
+            1.5
+          ],
+          "B": [
+            4.0,
+            6.52,
+            -7.1
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/0/7/6",
+        "nextInwardCenter": {
+          "A": [
+            1.0,
+            7.5,
+            0.0
+          ],
+          "B": [
+            4.0,
+            5.02,
+            -7.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 13,
+        "cornerBitsXYZ": [
+          1,
+          0,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/+X",
+        "nativeCellID": "EIGHT/7/0/0",
+        "nativeCellIndices": [
+          7,
+          0,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "B": [
+            11.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.5,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            11.5,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "outward": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/6/0/0",
+        "nextInwardCenter": {
+          "A": [
+            7.0,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            10.0,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 14,
+        "cornerBitsXYZ": [
+          1,
+          0,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/-Y",
+        "nativeCellID": "EIGHT/7/0/0",
+        "nativeCellIndices": [
+          7,
+          0,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "B": [
+            11.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.0,
+            0.0,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            0.3999999999999999
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "nextInwardCellID": "EIGHT/7/1/0",
+        "nextInwardCenter": {
+          "A": [
+            8.0,
+            1.5,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -1.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 15,
+        "cornerBitsXYZ": [
+          1,
+          0,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/-Z",
+        "nativeCellID": "EIGHT/7/0/0",
+        "nativeCellIndices": [
+          7,
+          0,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            0,
+            -6.5
+          ],
+          "B": [
+            11.5,
+            -1.4800000000000004,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            0.5,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.0,
+            0.5,
+            -6.5
+          ],
+          "B": [
+            11.0,
+            -1.4800000000000004,
+            -0.10000000000000009
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/7/0/1",
+        "nextInwardCenter": {
+          "A": [
+            8.0,
+            0.5,
+            -5.0
+          ],
+          "B": [
+            11.0,
+            0.019999999999999574,
+            -0.10000000000000009
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 16,
+        "cornerBitsXYZ": [
+          1,
+          0,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/+X",
+        "nativeCellID": "EIGHT/7/0/7",
+        "nativeCellIndices": [
+          7,
+          0,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            0,
+            1.5
+          ],
+          "B": [
+            11.5,
+            6.52,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.5,
+            0.5,
+            1.0
+          ],
+          "B": [
+            11.5,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "outward": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/6/0/7",
+        "nextInwardCenter": {
+          "A": [
+            7.0,
+            0.5,
+            1.0
+          ],
+          "B": [
+            10.0,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 17,
+        "cornerBitsXYZ": [
+          1,
+          0,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/-Y",
+        "nativeCellID": "EIGHT/7/0/7",
+        "nativeCellIndices": [
+          7,
+          0,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            0,
+            1.5
+          ],
+          "B": [
+            11.5,
+            6.52,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.0,
+            0.0,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            0.3999999999999999
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "nextInwardCellID": "EIGHT/7/1/7",
+        "nextInwardCenter": {
+          "A": [
+            8.0,
+            1.5,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -1.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 18,
+        "cornerBitsXYZ": [
+          1,
+          0,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/+Z",
+        "nativeCellID": "EIGHT/7/0/7",
+        "nativeCellIndices": [
+          7,
+          0,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            0,
+            1.5
+          ],
+          "B": [
+            11.5,
+            6.52,
+            0.3999999999999999
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            0.5,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -0.10000000000000009
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.0,
+            0.5,
+            1.5
+          ],
+          "B": [
+            11.0,
+            6.52,
+            -0.10000000000000009
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/7/0/6",
+        "nextInwardCenter": {
+          "A": [
+            8.0,
+            0.5,
+            0.0
+          ],
+          "B": [
+            11.0,
+            5.02,
+            -0.10000000000000009
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 19,
+        "cornerBitsXYZ": [
+          1,
+          1,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/+X",
+        "nativeCellID": "EIGHT/7/7/0",
+        "nativeCellIndices": [
+          7,
+          7,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "B": [
+            11.5,
+            -1.4800000000000004,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.5,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            11.5,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "outward": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/6/7/0",
+        "nextInwardCenter": {
+          "A": [
+            7.0,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            10.0,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 20,
+        "cornerBitsXYZ": [
+          1,
+          1,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/+Y",
+        "nativeCellID": "EIGHT/7/7/0",
+        "nativeCellIndices": [
+          7,
+          7,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "B": [
+            11.5,
+            -1.4800000000000004,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.0,
+            8.0,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -7.6
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "nextInwardCellID": "EIGHT/7/6/0",
+        "nextInwardCenter": {
+          "A": [
+            8.0,
+            6.5,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -6.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 21,
+        "cornerBitsXYZ": [
+          1,
+          1,
+          0
+        ],
+        "faceOffice": "atlas:EIGHT/face/-Z",
+        "nativeCellID": "EIGHT/7/7/0",
+        "nativeCellIndices": [
+          7,
+          7,
+          0
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            8,
+            -6.5
+          ],
+          "B": [
+            11.5,
+            -1.4800000000000004,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            7.5,
+            -6.0
+          ],
+          "B": [
+            11.0,
+            -0.9800000000000004,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.0,
+            7.5,
+            -6.5
+          ],
+          "B": [
+            11.0,
+            -1.4800000000000004,
+            -7.1
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/7/7/1",
+        "nextInwardCenter": {
+          "A": [
+            8.0,
+            7.5,
+            -5.0
+          ],
+          "B": [
+            11.0,
+            0.019999999999999574,
+            -7.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 22,
+        "cornerBitsXYZ": [
+          1,
+          1,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/+X",
+        "nativeCellID": "EIGHT/7/7/7",
+        "nativeCellIndices": [
+          7,
+          7,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            8,
+            1.5
+          ],
+          "B": [
+            11.5,
+            6.52,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.5,
+            7.5,
+            1.0
+          ],
+          "B": [
+            11.5,
+            6.02,
+            -7.1
+          ]
+        },
+        "outward": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            -1,
+            0,
+            0
+          ],
+          "B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/6/7/7",
+        "nextInwardCenter": {
+          "A": [
+            7.0,
+            7.5,
+            1.0
+          ],
+          "B": [
+            10.0,
+            6.02,
+            -7.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 23,
+        "cornerBitsXYZ": [
+          1,
+          1,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/+Y",
+        "nativeCellID": "EIGHT/7/7/7",
+        "nativeCellIndices": [
+          7,
+          7,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            8,
+            1.5
+          ],
+          "B": [
+            11.5,
+            6.52,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.0,
+            8.0,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -7.6
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            -1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            1
+          ]
+        },
+        "nextInwardCellID": "EIGHT/7/6/7",
+        "nextInwardCenter": {
+          "A": [
+            8.0,
+            6.5,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -6.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            1,
+            0
+          ],
+          "B": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      },
+      {
+        "order": 24,
+        "cornerBitsXYZ": [
+          1,
+          1,
+          1
+        ],
+        "faceOffice": "atlas:EIGHT/face/+Z",
+        "nativeCellID": "EIGHT/7/7/7",
+        "nativeCellIndices": [
+          7,
+          7,
+          7
+        ],
+        "cornerVertex": {
+          "A": [
+            8.5,
+            8,
+            1.5
+          ],
+          "B": [
+            11.5,
+            6.52,
+            -7.6
+          ]
+        },
+        "cornerCellCenter": {
+          "A": [
+            8.0,
+            7.5,
+            1.0
+          ],
+          "B": [
+            11.0,
+            6.02,
+            -7.1
+          ]
+        },
+        "incidentFaceCenterAtCornerCell": {
+          "A": [
+            8.0,
+            7.5,
+            1.5
+          ],
+          "B": [
+            11.0,
+            6.52,
+            -7.1
+          ]
+        },
+        "outward": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "inward": {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "nextInwardCellID": "EIGHT/7/7/6",
+        "nextInwardCenter": {
+          "A": [
+            8.0,
+            7.5,
+            0.0
+          ],
+          "B": [
+            11.0,
+            5.02,
+            -7.1
+          ]
+        },
+        "signedReturn": {
+          "A": [
+            0,
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1,
+            0
+          ]
+        },
+        "installedStationID": null,
+        "installedCut": null
+      }
+    ]
+  },
+  "crossing": {
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9726a976ab8f7915feca862f2a388a629bce6859/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L145-L253",
+    "center": {
+      "A": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "B": [
+        6.0,
+        2.9324999999999997,
+        -1.35
+      ]
+    },
+    "localBasis": [
+      {
+        "A": [
+          1,
+          0,
+          0
+        ],
+        "B": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "A": [
+          0,
+          0.5130441023431512,
+          0.8583622481510413
+        ],
+        "B": [
+          0.0,
+          0.8583622481510413,
+          -0.5130441023431512
+        ]
+      },
+      {
+        "A": [
+          0,
+          -0.8583622481510413,
+          0.5130441023431512
+        ],
+        "B": [
+          0.0,
+          0.5130441023431512,
+          0.8583622481510413
+        ]
+      }
+    ],
+    "entrances": [
+      {
+        "corner": "lower-left",
+        "point": {
+          "A": [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          "B": [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ]
+        },
+        "towardCenter": {
+          "A": [
+            2,
+            1.0260882046863025,
+            1.7167244963020827
+          ],
+          "B": [
+            2.0,
+            1.7167244963020827,
+            -1.0260882046863025
+          ]
+        },
+        "extent": 2.82842712474619
+      },
+      {
+        "corner": "upper-left",
+        "point": {
+          "A": [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          "B": [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ]
+        },
+        "towardCenter": {
+          "A": [
+            2,
+            -1.0260882046863022,
+            -1.7167244963020827
+          ],
+          "B": [
+            2.0,
+            -1.7167244963020827,
+            1.0260882046863022
+          ]
+        },
+        "extent": 2.82842712474619
+      },
+      {
+        "corner": "upper-right",
+        "point": {
+          "A": [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          "B": [
+            8.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ]
+        },
+        "towardCenter": {
+          "A": [
+            -2,
+            -1.0260882046863022,
+            -1.7167244963020827
+          ],
+          "B": [
+            -2.0,
+            -1.7167244963020827,
+            1.0260882046863022
+          ]
+        },
+        "extent": 2.82842712474619
+      },
+      {
+        "corner": "lower-right",
+        "point": {
+          "A": [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          "B": [
+            8.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ]
+        },
+        "towardCenter": {
+          "A": [
+            -2,
+            1.0260882046863025,
+            1.7167244963020827
+          ],
+          "B": [
+            -2.0,
+            1.7167244963020827,
+            -1.0260882046863025
+          ]
+        },
+        "extent": 2.82842712474619
+      }
+    ],
+    "orderedLegs": [
+      {
+        "order": 1,
+        "label": "XT TOWARD XT",
+        "from": "lower-left",
+        "toward": "upper-left",
+        "ends": {
+          "A": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "B": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ]
+        },
+        "delta": {
+          "A": [
+            0,
+            2.0521764093726045,
+            3.4334489926041654
+          ],
+          "B": [
+            0.0,
+            3.4334489926041654,
+            -2.0521764093726045
+          ]
+        },
+        "extent": 3.999999999999999,
+        "returnDelta": {
+          "A": [
+            0,
+            -2.0521764093726045,
+            -3.4334489926041654
+          ],
+          "B": [
+            0.0,
+            -3.4334489926041654,
+            2.0521764093726045
+          ]
+        }
+      },
+      {
+        "order": 2,
+        "label": "XT TOWARD YT",
+        "from": "upper-left",
+        "toward": "upper-right",
+        "ends": {
+          "A": [
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "B": [
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ]
+        },
+        "delta": {
+          "A": [
+            4,
+            0.0,
+            0.0
+          ],
+          "B": [
+            4.0,
+            0.0,
+            0.0
+          ]
+        },
+        "extent": 4.0,
+        "returnDelta": {
+          "A": [
+            -4,
+            0.0,
+            0.0
+          ],
+          "B": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "order": 3,
+        "label": "YT TOWARD YT",
+        "from": "upper-right",
+        "toward": "lower-right",
+        "ends": {
+          "A": [
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ]
+          ],
+          "B": [
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ]
+          ]
+        },
+        "delta": {
+          "A": [
+            0,
+            -2.0521764093726045,
+            -3.4334489926041654
+          ],
+          "B": [
+            0.0,
+            -3.4334489926041654,
+            2.0521764093726045
+          ]
+        },
+        "extent": 3.999999999999999,
+        "returnDelta": {
+          "A": [
+            0,
+            2.0521764093726045,
+            3.4334489926041654
+          ],
+          "B": [
+            0.0,
+            3.4334489926041654,
+            -2.0521764093726045
+          ]
+        }
+      },
+      {
+        "order": 4,
+        "label": "YT TOWARD XT",
+        "from": "lower-right",
+        "toward": "lower-left",
+        "ends": {
+          "A": [
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ]
+          ],
+          "B": [
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ]
+          ]
+        },
+        "delta": {
+          "A": [
+            -4,
+            0.0,
+            0.0
+          ],
+          "B": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        },
+        "extent": 4.0,
+        "returnDelta": {
+          "A": [
+            4,
+            0.0,
+            0.0
+          ],
+          "B": [
+            4.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "referenceRailWedges": [
+      {
+        "id": "aperture:wedge/1",
+        "label": "XT FROM HERE",
+        "interval": [
+          0,
+          10
+        ],
+        "from": "flick-to-approach-v2/000",
+        "toward": "flick-to-approach-v2/010",
+        "points": {
+          "A": [
+            [
+              3.0,
+              1.63,
+              -2.62
+            ],
+            [
+              3.4733796296296298,
+              1.573504050925926,
+              -2.7263368055555555
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              2.3999999999999995,
+              -1.23
+            ],
+            [
+              6.47337962962963,
+              2.293663194444444,
+              -1.173504050925926
+            ]
+          ]
+        },
+        "signedEntryTangent": {
+          "A": [
+            1,
+            0,
+            0
+          ],
+          "B": [
+            1,
+            0,
+            0
+          ]
+        },
+        "installed": null
+      },
+      {
+        "id": "aperture:wedge/2",
+        "label": "YT THROUGH",
+        "interval": [
+          10,
+          20
+        ],
+        "from": "flick-to-approach-v2/010",
+        "toward": "flick-to-approach-v2/020",
+        "points": {
+          "A": [
+            [
+              3.4733796296296298,
+              1.573504050925926,
+              -2.7263368055555555
+            ],
+            [
+              3.8425925925925926,
+              1.4662268518518518,
+              -2.741527777777778
+            ]
+          ],
+          "B": [
+            [
+              6.47337962962963,
+              2.293663194444444,
+              -1.173504050925926
+            ],
+            [
+              6.842592592592593,
+              2.278472222222222,
+              -1.0662268518518518
+            ]
+          ]
+        },
+        "signedEntryTangent": {
+          "A": [
+            0.9193710938630424,
+            -0.2283172683321383,
+            -0.320356078060684
+          ],
+          "B": [
+            0.9193710938630424,
+            -0.320356078060684,
+            0.2283172683321383
+          ]
+        },
+        "installed": null
+      },
+      {
+        "id": "aperture:wedge/3",
+        "label": "XT AROUND ABOUT",
+        "interval": [
+          20,
+          30
+        ],
+        "from": "flick-to-approach-v2/020",
+        "toward": "flick-to-approach-v2/030",
+        "points": {
+          "A": [
+            [
+              3.8425925925925926,
+              1.4662268518518518,
+              -2.741527777777778
+            ],
+            [
+              4.2359375,
+              1.391953125,
+              -2.18640625
+            ]
+          ],
+          "B": [
+            [
+              6.842592592592593,
+              2.278472222222222,
+              -1.0662268518518518
+            ],
+            [
+              7.2359375,
+              2.8335937499999995,
+              -0.991953125
+            ]
+          ]
+        },
+        "signedEntryTangent": {
+          "A": [
+            0.8738192260237536,
+            -0.2366593737147666,
+            0.4247732348726583
+          ],
+          "B": [
+            0.8738192260237536,
+            0.4247732348726583,
+            0.2366593737147666
+          ]
+        },
+        "installed": null
+      },
+      {
+        "id": "aperture:wedge/4",
+        "label": "YT INHERITANCE",
+        "interval": [
+          30,
+          40
+        ],
+        "from": "flick-to-approach-v2/030",
+        "toward": "flick-to-approach-v2/040",
+        "points": {
+          "A": [
+            [
+              4.2359375,
+              1.391953125,
+              -2.18640625
+            ],
+            [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ]
+          ],
+          "B": [
+            [
+              7.2359375,
+              2.8335937499999995,
+              -0.991953125
+            ],
+            [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ]
+          ]
+        },
+        "signedEntryTangent": {
+          "A": [
+            0.3691208804217029,
+            -0.05256790469453903,
+            0.9278935235428324
+          ],
+          "B": [
+            0.3691208804217029,
+            0.9278935235428324,
+            0.05256790469453903
+          ]
+        },
+        "installed": null
+      }
+    ],
+    "halfLines": [
+      {
+        "office": "HALF FOR HERE",
+        "path": {
+          "A": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              3,
+              1.75,
+              -2.0875
+            ]
+          ],
+          "B": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ]
+          ]
+        }
+      },
+      {
+        "office": "HALF FOR OVER ACROSS",
+        "path": {
+          "A": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ]
+        }
+      }
+    ],
+    "installed": null,
+    "scope": "Historical native FOUR Crossing; no current elected FIVE face substitution."
+  },
+  "pairedSection": {
+    "sourceB68": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3c8825a1173ac2afa5bf0fafc8cf756c89cc512e/docs/correspondencing/inspectioning-er-mobs-square-axle-bore-source-return.md",
+    "equivalentFrames": {
+      "anchors": {
+        "T": {
+          "A": [
+            6,
+            3,
+            -2
+          ],
+          "B": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ]
+        },
+        "C": {
+          "A": [
+            6,
+            4,
+            -2
+          ],
+          "B": [
+            9.0,
+            3.0199999999999996,
+            -3.6
+          ]
+        },
+        "P": {
+          "A": [
+            3,
+            0,
+            -3
+          ],
+          "B": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "S": {
+          "A": [
+            3,
+            1,
+            -3
+          ],
+          "B": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        }
+      },
+      "storybookingTranslation": {
+        "A": [
+          -3,
+          -3,
+          -1
+        ],
+        "B": [
+          -3,
+          -1,
+          3
+        ]
+      },
+      "halfTurnControlKey": {
+        "A": [
+          0.16,
+          0,
+          0
+        ],
+        "B": [
+          0.16,
+          0.0,
+          0.0
+        ]
+      },
+      "halfTurnControlReflectedKey": {
+        "A": [
+          -0.16,
+          0,
+          0
+        ],
+        "B": [
+          -0.16,
+          0.0,
+          0.0
+        ]
+      },
+      "difference": {
+        "A": [
+          -0.32,
+          0,
+          0
+        ],
+        "B": [
+          -0.32,
+          0.0,
+          0.0
+        ]
+      },
+      "physicalKeyOrMountedTransform": null
+    },
+    "squareGauge": {
+      "shaft": 0.12,
+      "shaftHeight": 0.94,
+      "hole": 0.2,
+      "alignedMargin": 0.04,
+      "centered45": 0.015147186257614298,
+      "shifted020At45": -0.0048528137423857025,
+      "quarterTurnMarginAligned": [
+        {
+          "degrees": 0,
+          "clearance": 0.04000000000000001
+        },
+        {
+          "degrees": 90,
+          "clearance": 0.04000000000000001
+        },
+        {
+          "degrees": 180,
+          "clearance": 0.039999999999999994
+        },
+        {
+          "degrees": 270,
+          "clearance": 0.039999999999999994
+        }
+      ],
+      "scope": "historical square section only; actual load and inter-TURN movement unqualified"
+    },
+    "annulus": {
+      "tableRadiiAndHeight": [
+        0.32,
+        1.5,
+        2.98,
+        3.02
+      ],
+      "pivotRadiiAndHeight": [
+        0.18,
+        0.32,
+        2.94,
+        3.06
+      ],
+      "tableIsolatedMarginAtLeast": 0.09362413427358135,
+      "pivotBoreApothem": 0.17654135047258146,
+      "sides": 16
+    },
+    "sameDetachedLine": {
+      "profile": [
+        0.12,
+        0.02
+      ],
+      "offsetU": 0.16,
+      "nominalEntranceDatum": {
+        "A": [
+          6.16,
+          2.8,
+          -2
+        ],
+        "B": [
+          9.16,
+          3.0199999999999996,
+          -2.4
+        ]
+      },
+      "profileAtFirstPivotY": {
+        "A": [
+          [
+            6.1,
+            2.94,
+            -2.01
+          ],
+          [
+            6.22,
+            2.94,
+            -2.01
+          ],
+          [
+            6.22,
+            2.94,
+            -1.99
+          ],
+          [
+            6.1,
+            2.94,
+            -1.99
+          ]
+        ],
+        "B": [
+          [
+            9.1,
+            3.01,
+            -2.54
+          ],
+          [
+            9.219999999999999,
+            3.01,
+            -2.54
+          ],
+          [
+            9.219999999999999,
+            3.0299999999999994,
+            -2.54
+          ],
+          [
+            9.1,
+            3.0299999999999994,
+            -2.54
+          ]
+        ]
+      },
+      "forward": {
+        "A": [
+          0,
+          1,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "reverse": {
+        "A": [
+          0,
+          -1,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          1
+        ]
+      },
+      "firstObstruction": "cb: pivot-three source stock, lower face y=2.94 on the detached upward sweep",
+      "obstructionWitnessAtLowerFace": {
+        "A": [
+          6.2,
+          2.94,
+          -2
+        ],
+        "B": [
+          9.2,
+          3.0199999999999996,
+          -2.54
+        ]
+      },
+      "B68ObstructionWitnessAtStructuralY": {
+        "A": [
+          6.2,
+          3,
+          -2
+        ],
+        "B": [
+          9.2,
+          3.0199999999999996,
+          -2.6
+        ]
+      },
+      "availableDistanceBeforePivotBoundaryInDetachedStartComparison": 0.14000000000000012,
+      "endpointExcluded": true,
+      "outerEdgeRadialBoreExceedanceAtLeast": 0.04000000000000001,
+      "historicalPositiveSquareWallExceedance": 0.12,
+      "actualSupportedInlet": null,
+      "namedPhysicalReceivingFace": null,
+      "installedMinimumAfterAllowances": null,
+      "fabricationAlignmentDeflectionAllowances": null,
+      "lawfulOperatingExtent": null,
+      "return": "Restore prior signed presented source / entry condition at refusal. Actual physical Return unqualified."
+    }
+  },
+  "toeProfileComparison": {
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9726a976ab8f7915feca862f2a388a629bce6859/lib/public_situation_machine_turn_zero/architecture/at_rest_needle_purchases.ex#L45-L143",
+    "projectionTIP": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d2c17f8414d02e1fa2b7ce5e9890777173ad163d/docs/correspondencing/projectioning-mobs/cr243-two-01-purchasings-through-five-exchange-tip-2026-12-24.md",
+    "count": 20,
+    "profileOnly": true,
+    "fixedYawDegrees": 25,
+    "filedProfiles": [
+      {
+        "ordinal": 0,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/0",
+        "line": {
+          "A": [
+            [
+              2.9488399068170668,
+              1.5720729309053139,
+              -4.010216030261705
+            ],
+            [
+              3.431553315483806,
+              0.9720729309053138,
+              -2.0285531514921256
+            ]
+          ],
+          "B": [
+            [
+              5.948839906817067,
+              1.0097839697382947,
+              -1.172072930905314
+            ],
+            [
+              6.431553315483805,
+              2.991446848507874,
+              -0.5720729309053139
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            3.1901966111504363,
+            1.2720729309053138,
+            -3.0193845908769155
+          ],
+          "B": [
+            6.190196611150436,
+            2.000615409123084,
+            -0.8720729309053139
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407647,
+            -0.7416850615108428
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108428,
+            -0.6707482907407647
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.02000000000000063,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/0",
+            "forward": {
+              "t": 0.4946587437421943,
+              "point": {
+                "A": [
+                  3.1876183151356683,
+                  1.2752776846599971,
+                  -3.0299691601290046
+                ],
+                "B": [
+                  6.187618315135668,
+                  1.990030839870995,
+                  -0.8752776846599972
+                ]
+              },
+              "uv": [
+                0.4911885896238399,
+                0.5083350840078943
+              ],
+              "signedDirectionDotNormal": -1.8722187285784402,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578057,
+              "point": {
+                "A": [
+                  3.1876183151356683,
+                  1.2752776846599971,
+                  -3.0299691601290046
+                ],
+                "B": [
+                  6.187618315135668,
+                  1.990030839870995,
+                  -0.8752776846599972
+                ]
+              },
+              "uv": [
+                0.4911885896238399,
+                0.5083350840078943
+              ],
+              "signedDirectionDotNormal": 1.8722187285784402,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/0",
+            "forward": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  3.1927749071652043,
+                  1.2688681771506305,
+                  -3.0088000216248263
+                ],
+                "B": [
+                  6.192774907165204,
+                  2.0111999783751733,
+                  -0.8688681771506306
+                ]
+              },
+              "uv": [
+                0.5088114103761604,
+                0.49166491599210027
+              ],
+              "signedDirectionDotNormal": -1.8722187285784402,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  3.1927749071652043,
+                  1.2688681771506305,
+                  -3.0088000216248263
+                ],
+                "B": [
+                  6.192774907165204,
+                  2.0111999783751733,
+                  -0.8688681771506306
+                ]
+              },
+              "uv": [
+                0.5088114103761604,
+                0.49166491599210027
+              ],
+              "signedDirectionDotNormal": 1.8722187285784402,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/0",
+          "eighteenth:configuration/here/0"
+        ],
+        "travel": 0.022711333137462177,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 0,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/0",
+        "line": {
+          "A": [
+            [
+              2.9488399068170668,
+              0.9720729309053138,
+              -4.010216030261705
+            ],
+            [
+              3.431553315483806,
+              1.5720729309053139,
+              -2.0285531514921256
+            ]
+          ],
+          "B": [
+            [
+              5.948839906817067,
+              1.0097839697382947,
+              -0.5720729309053139
+            ],
+            [
+              6.431553315483805,
+              2.991446848507874,
+              -1.172072930905314
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            3.1901966111504363,
+            1.2720729309053138,
+            -3.0193845908769155
+          ],
+          "B": [
+            6.190196611150436,
+            2.000615409123084,
+            -0.8720729309053139
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407647,
+            0.7416850615108428
+          ],
+          "B": [
+            0.0,
+            0.7416850615108428,
+            0.6707482907407647
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.02000000000000063,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/0",
+            "forward": {
+              "t": 0.49063074551691055,
+              "point": {
+                "A": [
+                  3.185673946382238,
+                  1.2664513782154603,
+                  -3.037951294687799
+                ],
+                "B": [
+                  6.185673946382238,
+                  1.9820487053122005,
+                  -0.8664513782154604
+                ]
+              },
+              "uv": [
+                0.47379567905855385,
+                0.5586769194938415
+              ],
+              "signedDirectionDotNormal": -1.0673207796895343,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830893,
+              "point": {
+                "A": [
+                  3.185673946382238,
+                  1.2664513782154603,
+                  -3.037951294687799
+                ],
+                "B": [
+                  6.185673946382238,
+                  1.9820487053122005,
+                  -0.8664513782154604
+                ]
+              },
+              "uv": [
+                0.47379567905855385,
+                0.5586769194938415
+              ],
+              "signedDirectionDotNormal": 1.0673207796895343,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/0",
+            "forward": {
+              "t": 0.509369254483089,
+              "point": {
+                "A": [
+                  3.1947192759186342,
+                  1.2776944835951674,
+                  -3.0008178870660323
+                ],
+                "B": [
+                  6.194719275918635,
+                  2.0191821129339673,
+                  -0.8776944835951674
+                ]
+              },
+              "uv": [
+                0.5262043209414456,
+                0.4413230805061517
+              ],
+              "signedDirectionDotNormal": -1.0673207796895343,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  3.1947192759186342,
+                  1.2776944835951674,
+                  -3.000817887066032
+                ],
+                "B": [
+                  6.194719275918635,
+                  2.0191821129339678,
+                  -0.8776944835951674
+                ]
+              },
+              "uv": [
+                0.5262043209414461,
+                0.44132308050615016
+              ],
+              "signedDirectionDotNormal": 1.0673207796895343,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/0",
+          "eighteenth:configuration/here/0"
+        ],
+        "travel": 0.039838616524742625,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 1,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/1",
+        "line": {
+          "A": [
+            [
+              3.3292331291179385,
+              1.9162187927159413,
+              -3.698985212015537
+            ],
+            [
+              3.8119465377846775,
+              1.3162187927159412,
+              -1.7173223332459573
+            ]
+          ],
+          "B": [
+            [
+              6.329233129117938,
+              1.3210147879844625,
+              -1.5162187927159414
+            ],
+            [
+              6.811946537784678,
+              3.3026776667540423,
+              -0.9162187927159413
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            3.570589833451308,
+            1.6162187927159413,
+            -2.708153772630747
+          ],
+          "B": [
+            6.570589833451308,
+            2.3118462273692524,
+            -1.2162187927159414
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407537,
+            -0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108528,
+            -0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/1",
+            "forward": {
+              "t": 0.49465874374219443,
+              "point": {
+                "A": [
+                  3.56801153743654,
+                  1.6194235464706246,
+                  -2.7187383418828364
+                ],
+                "B": [
+                  6.56801153743654,
+                  2.301261658117163,
+                  -1.2194235464706247
+                ]
+              },
+              "uv": [
+                0.49118858962383916,
+                0.5083350840078938
+              ],
+              "signedDirectionDotNormal": -1.8722187285784408,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  3.56801153743654,
+                  1.6194235464706246,
+                  -2.718738341882836
+                ],
+                "B": [
+                  6.56801153743654,
+                  2.3012616581171637,
+                  -1.2194235464706247
+                ]
+              },
+              "uv": [
+                0.49118858962383954,
+                0.5083350840078923
+              ],
+              "signedDirectionDotNormal": 1.8722187285784408,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/1",
+            "forward": {
+              "t": 0.5053412562578057,
+              "point": {
+                "A": [
+                  3.573168129466076,
+                  1.613014038961258,
+                  -2.697569203378658
+                ],
+                "B": [
+                  6.573168129466076,
+                  2.3224307966213416,
+                  -1.213014038961258
+                ]
+              },
+              "uv": [
+                0.5088114103761597,
+                0.4916649159920999
+              ],
+              "signedDirectionDotNormal": -1.8722187285784408,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421943,
+              "point": {
+                "A": [
+                  3.573168129466076,
+                  1.613014038961258,
+                  -2.697569203378658
+                ],
+                "B": [
+                  6.573168129466076,
+                  2.3224307966213416,
+                  -1.213014038961258
+                ]
+              },
+              "uv": [
+                0.5088114103761597,
+                0.4916649159920999
+              ],
+              "signedDirectionDotNormal": 1.8722187285784408,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/1",
+          "eighteenth:configuration/here/1"
+        ],
+        "travel": 0.022711333137462177,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 1,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/1",
+        "line": {
+          "A": [
+            [
+              3.3292331291179385,
+              1.3162187927159412,
+              -3.698985212015537
+            ],
+            [
+              3.8119465377846775,
+              1.9162187927159413,
+              -1.7173223332459573
+            ]
+          ],
+          "B": [
+            [
+              6.329233129117938,
+              1.3210147879844625,
+              -0.9162187927159413
+            ],
+            [
+              6.811946537784678,
+              3.3026776667540423,
+              -1.5162187927159414
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            3.570589833451308,
+            1.6162187927159413,
+            -2.708153772630747
+          ],
+          "B": [
+            6.570589833451308,
+            2.3118462273692524,
+            -1.2162187927159414
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407537,
+            0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            0.7416850615108528,
+            0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/1",
+            "forward": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  3.56606716868311,
+                  1.6105972400260877,
+                  -2.7267204764416304
+                ],
+                "B": [
+                  6.5660671686831105,
+                  2.293279523558369,
+                  -1.2105972400260878
+                ]
+              },
+              "uv": [
+                0.47379567905855396,
+                0.5586769194938425
+              ],
+              "signedDirectionDotNormal": -1.0673207796895352,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830891,
+              "point": {
+                "A": [
+                  3.56606716868311,
+                  1.6105972400260877,
+                  -2.7267204764416304
+                ],
+                "B": [
+                  6.5660671686831105,
+                  2.293279523558369,
+                  -1.2105972400260878
+                ]
+              },
+              "uv": [
+                0.47379567905855396,
+                0.5586769194938425
+              ],
+              "signedDirectionDotNormal": 1.0673207796895352,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/1",
+            "forward": {
+              "t": 0.5093692544830893,
+              "point": {
+                "A": [
+                  3.5751124982195064,
+                  1.6218403454057948,
+                  -2.6895870688198635
+                ],
+                "B": [
+                  6.575112498219506,
+                  2.330412931180136,
+                  -1.221840345405795
+                ]
+              },
+              "uv": [
+                0.5262043209414459,
+                0.4413230805061526
+              ],
+              "signedDirectionDotNormal": -1.0673207796895352,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.49063074551691066,
+              "point": {
+                "A": [
+                  3.5751124982195064,
+                  1.6218403454057948,
+                  -2.6895870688198635
+                ],
+                "B": [
+                  6.575112498219506,
+                  2.330412931180136,
+                  -1.221840345405795
+                ]
+              },
+              "uv": [
+                0.5262043209414459,
+                0.4413230805061526
+              ],
+              "signedDirectionDotNormal": 1.0673207796895352,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/1",
+          "eighteenth:configuration/here/1"
+        ],
+        "travel": 0.039838616524742625,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 2,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/2",
+        "line": {
+          "A": [
+            [
+              3.709626351418811,
+              2.260364654526569,
+              -3.3877543937693684
+            ],
+            [
+              4.19233976008555,
+              1.660364654526569,
+              -1.4060915149997886
+            ]
+          ],
+          "B": [
+            [
+              6.709626351418811,
+              1.6322456062306312,
+              -1.860364654526569
+            ],
+            [
+              7.19233976008555,
+              3.613908485000211,
+              -1.260364654526569
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            3.9509830557521806,
+            1.960364654526569,
+            -2.3969229543845785
+          ],
+          "B": [
+            6.950983055752181,
+            2.623077045615421,
+            -1.560364654526569
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407426,
+            -0.7416850615108628
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108628,
+            -0.6707482907407426
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000001288,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/2",
+            "forward": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  3.9484047597374126,
+                  1.9635694082812523,
+                  -2.4075075236366676
+                ],
+                "B": [
+                  6.948404759737413,
+                  2.612492476363332,
+                  -1.5635694082812523
+                ]
+              },
+              "uv": [
+                0.49118858962383954,
+                0.5083350840078943
+              ],
+              "signedDirectionDotNormal": -1.8722187285784406,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  3.9484047597374126,
+                  1.9635694082812523,
+                  -2.407507523636667
+                ],
+                "B": [
+                  6.948404759737413,
+                  2.6124924763633324,
+                  -1.5635694082812523
+                ]
+              },
+              "uv": [
+                0.49118858962384004,
+                0.5083350840078927
+              ],
+              "signedDirectionDotNormal": 1.8722187285784406,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/2",
+            "forward": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  3.953561351766948,
+                  1.9571599007718856,
+                  -2.3863383851324897
+                ],
+                "B": [
+                  6.953561351766949,
+                  2.63366161486751,
+                  -1.5571599007718857
+                ]
+              },
+              "uv": [
+                0.5088114103761594,
+                0.49166491599209894
+              ],
+              "signedDirectionDotNormal": -1.8722187285784406,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421943,
+              "point": {
+                "A": [
+                  3.953561351766948,
+                  1.9571599007718854,
+                  -2.3863383851324893
+                ],
+                "B": [
+                  6.953561351766949,
+                  2.6336616148675103,
+                  -1.5571599007718855
+                ]
+              },
+              "uv": [
+                0.5088114103761595,
+                0.49166491599209833
+              ],
+              "signedDirectionDotNormal": 1.8722187285784406,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/2",
+          "eighteenth:configuration/here/2"
+        ],
+        "travel": 0.022711333137461664,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 2,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/2",
+        "line": {
+          "A": [
+            [
+              3.709626351418811,
+              1.660364654526569,
+              -3.3877543937693684
+            ],
+            [
+              4.19233976008555,
+              2.260364654526569,
+              -1.4060915149997886
+            ]
+          ],
+          "B": [
+            [
+              6.709626351418811,
+              1.6322456062306312,
+              -1.260364654526569
+            ],
+            [
+              7.19233976008555,
+              3.613908485000211,
+              -1.860364654526569
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            3.9509830557521806,
+            1.960364654526569,
+            -2.3969229543845785
+          ],
+          "B": [
+            6.950983055752181,
+            2.623077045615421,
+            -1.560364654526569
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407426,
+            0.7416850615108628
+          ],
+          "B": [
+            0.0,
+            0.7416850615108628,
+            0.6707482907407426
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000001288,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/2",
+            "forward": {
+              "t": 0.4906307455169109,
+              "point": {
+                "A": [
+                  3.946460390983982,
+                  1.9547431018367154,
+                  -2.4154896581954617
+                ],
+                "B": [
+                  6.946460390983982,
+                  2.604510341804538,
+                  -1.5547431018367155
+                ]
+              },
+              "uv": [
+                0.47379567905855396,
+                0.55867691949384
+              ],
+              "signedDirectionDotNormal": -1.0673207796895348,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830893,
+              "point": {
+                "A": [
+                  3.946460390983982,
+                  1.9547431018367154,
+                  -2.415489658195462
+                ],
+                "B": [
+                  6.946460390983982,
+                  2.6045103418045374,
+                  -1.5547431018367155
+                ]
+              },
+              "uv": [
+                0.4737956790585536,
+                0.5586769194938415
+              ],
+              "signedDirectionDotNormal": 1.0673207796895348,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/2",
+            "forward": {
+              "t": 0.5093692544830893,
+              "point": {
+                "A": [
+                  3.9555057205203785,
+                  1.9659862072164225,
+                  -2.378356250573695
+                ],
+                "B": [
+                  6.955505720520378,
+                  2.6416437494263048,
+                  -1.5659862072164226
+                ]
+              },
+              "uv": [
+                0.5262043209414458,
+                0.44132308050615016
+              ],
+              "signedDirectionDotNormal": -1.0673207796895348,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  3.9555057205203785,
+                  1.9659862072164225,
+                  -2.3783562505736953
+                ],
+                "B": [
+                  6.955505720520378,
+                  2.6416437494263043,
+                  -1.5659862072164226
+                ]
+              },
+              "uv": [
+                0.5262043209414454,
+                0.4413230805061517
+              ],
+              "signedDirectionDotNormal": 1.0673207796895348,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/2",
+          "eighteenth:configuration/here/2"
+        ],
+        "travel": 0.039838616524742625,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 3,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/3",
+        "line": {
+          "A": [
+            [
+              4.090019573719684,
+              2.6045105163371964,
+              -3.0765235755231997
+            ],
+            [
+              4.572732982386422,
+              2.004510516337197,
+              -1.0948606967536199
+            ]
+          ],
+          "B": [
+            [
+              7.090019573719684,
+              1.9434764244768,
+              -2.2045105163371965
+            ],
+            [
+              7.572732982386422,
+              3.9251393032463797,
+              -1.6045105163371969
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            4.331376278053053,
+            2.3045105163371966,
+            -2.0856921361384098
+          ],
+          "B": [
+            7.331376278053053,
+            2.93430786386159,
+            -1.9045105163371967
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407537,
+            -0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108528,
+            -0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/3",
+            "forward": {
+              "t": 0.49465874374219426,
+              "point": {
+                "A": [
+                  4.328797982038285,
+                  2.30771527009188,
+                  -2.0962767053904994
+                ],
+                "B": [
+                  7.328797982038285,
+                  2.9237232946095,
+                  -1.90771527009188
+                ]
+              },
+              "uv": [
+                0.49118858962383993,
+                0.5083350840078967
+              ],
+              "signedDirectionDotNormal": -1.8722187285784404,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578058,
+              "point": {
+                "A": [
+                  4.328797982038285,
+                  2.30771527009188,
+                  -2.0962767053904994
+                ],
+                "B": [
+                  7.328797982038285,
+                  2.9237232946095,
+                  -1.90771527009188
+                ]
+              },
+              "uv": [
+                0.49118858962383993,
+                0.5083350840078967
+              ],
+              "signedDirectionDotNormal": 1.8722187285784404,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/3",
+            "forward": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  4.333954574067821,
+                  2.3013057625825133,
+                  -2.075107566886321
+                ],
+                "B": [
+                  7.333954574067821,
+                  2.9448924331136785,
+                  -1.9013057625825134
+                ]
+              },
+              "uv": [
+                0.5088114103761605,
+                0.4916649159921028
+              ],
+              "signedDirectionDotNormal": -1.8722187285784404,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421946,
+              "point": {
+                "A": [
+                  4.333954574067821,
+                  2.3013057625825133,
+                  -2.075107566886321
+                ],
+                "B": [
+                  7.333954574067821,
+                  2.9448924331136785,
+                  -1.9013057625825134
+                ]
+              },
+              "uv": [
+                0.5088114103761605,
+                0.4916649159921028
+              ],
+              "signedDirectionDotNormal": 1.8722187285784404,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/3",
+          "eighteenth:configuration/here/3"
+        ],
+        "travel": 0.022711333137462177,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 3,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/3",
+        "line": {
+          "A": [
+            [
+              4.090019573719684,
+              2.004510516337197,
+              -3.0765235755231997
+            ],
+            [
+              4.572732982386422,
+              2.6045105163371964,
+              -1.0948606967536199
+            ]
+          ],
+          "B": [
+            [
+              7.090019573719684,
+              1.9434764244768,
+              -1.6045105163371969
+            ],
+            [
+              7.572732982386422,
+              3.9251393032463797,
+              -2.2045105163371965
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            4.331376278053053,
+            2.3045105163371966,
+            -2.0856921361384098
+          ],
+          "B": [
+            7.331376278053053,
+            2.93430786386159,
+            -1.9045105163371967
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407537,
+            0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            0.7416850615108528,
+            0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/3",
+            "forward": {
+              "t": 0.4906307455169105,
+              "point": {
+                "A": [
+                  4.326853613284855,
+                  2.298888963647343,
+                  -2.104258839949294
+                ],
+                "B": [
+                  7.326853613284855,
+                  2.9157411600507057,
+                  -1.8988889636473432
+                ]
+              },
+              "uv": [
+                0.47379567905855385,
+                0.5586769194938439
+              ],
+              "signedDirectionDotNormal": -1.0673207796895356,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830895,
+              "point": {
+                "A": [
+                  4.326853613284855,
+                  2.298888963647343,
+                  -2.104258839949294
+                ],
+                "B": [
+                  7.326853613284855,
+                  2.9157411600507057,
+                  -1.8988889636473432
+                ]
+              },
+              "uv": [
+                0.47379567905855385,
+                0.5586769194938439
+              ],
+              "signedDirectionDotNormal": 1.0673207796895356,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/3",
+            "forward": {
+              "t": 0.509369254483089,
+              "point": {
+                "A": [
+                  4.3358989428212515,
+                  2.31013206902705,
+                  -2.0671254323275265
+                ],
+                "B": [
+                  7.3358989428212515,
+                  2.952874567672473,
+                  -1.9101320690270502
+                ]
+              },
+              "uv": [
+                0.5262043209414466,
+                0.4413230805061555
+              ],
+              "signedDirectionDotNormal": -1.0673207796895356,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.490630745516911,
+              "point": {
+                "A": [
+                  4.3358989428212515,
+                  2.31013206902705,
+                  -2.0671254323275265
+                ],
+                "B": [
+                  7.3358989428212515,
+                  2.952874567672473,
+                  -1.9101320690270502
+                ]
+              },
+              "uv": [
+                0.5262043209414466,
+                0.4413230805061555
+              ],
+              "signedDirectionDotNormal": 1.0673207796895356,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/3",
+          "eighteenth:configuration/here/3"
+        ],
+        "travel": 0.03983861652474314,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 4,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/4",
+        "line": {
+          "A": [
+            [
+              4.470412796020556,
+              2.948656378147824,
+              -2.7652927572770314
+            ],
+            [
+              4.953126204687294,
+              2.3486563781478242,
+              -0.7836298785074517
+            ]
+          ],
+          "B": [
+            [
+              7.470412796020556,
+              2.254707242722968,
+              -2.548656378147824
+            ],
+            [
+              7.953126204687294,
+              4.2363701214925475,
+              -1.9486563781478243
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            4.711769500353925,
+            2.648656378147824,
+            -1.7744613178922415
+          ],
+          "B": [
+            7.711769500353925,
+            3.245538682107758,
+            -2.248656378147824
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407537,
+            -0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108528,
+            -0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/4",
+            "forward": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  4.709191204339157,
+                  2.6518611319025074,
+                  -1.7850458871443307
+                ],
+                "B": [
+                  7.709191204339157,
+                  3.234954112855669,
+                  -2.2518611319025075
+                ]
+              },
+              "uv": [
+                0.49118858962383977,
+                0.5083350840078998
+              ],
+              "signedDirectionDotNormal": -1.8722187285784402,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  4.709191204339157,
+                  2.6518611319025074,
+                  -1.7850458871443307
+                ],
+                "B": [
+                  7.709191204339157,
+                  3.234954112855669,
+                  -2.2518611319025075
+                ]
+              },
+              "uv": [
+                0.49118858962383977,
+                0.5083350840078998
+              ],
+              "signedDirectionDotNormal": 1.8722187285784402,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/4",
+            "forward": {
+              "t": 0.5053412562578057,
+              "point": {
+                "A": [
+                  4.714347796368693,
+                  2.6454516243931407,
+                  -1.7638767486401523
+                ],
+                "B": [
+                  7.714347796368693,
+                  3.2561232513598473,
+                  -2.245451624393141
+                ]
+              },
+              "uv": [
+                0.5088114103761604,
+                0.4916649159921061
+              ],
+              "signedDirectionDotNormal": -1.8722187285784402,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421943,
+              "point": {
+                "A": [
+                  4.714347796368693,
+                  2.6454516243931407,
+                  -1.7638767486401523
+                ],
+                "B": [
+                  7.714347796368693,
+                  3.2561232513598473,
+                  -2.245451624393141
+                ]
+              },
+              "uv": [
+                0.5088114103761604,
+                0.4916649159921061
+              ],
+              "signedDirectionDotNormal": 1.8722187285784402,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/4",
+          "eighteenth:configuration/here/4"
+        ],
+        "travel": 0.022711333137462177,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 4,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/4",
+        "line": {
+          "A": [
+            [
+              4.470412796020556,
+              2.3486563781478242,
+              -2.7652927572770314
+            ],
+            [
+              4.953126204687294,
+              2.948656378147824,
+              -0.7836298785074517
+            ]
+          ],
+          "B": [
+            [
+              7.470412796020556,
+              2.254707242722968,
+              -1.9486563781478243
+            ],
+            [
+              7.953126204687294,
+              4.2363701214925475,
+              -2.548656378147824
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            4.711769500353925,
+            2.648656378147824,
+            -1.7744613178922415
+          ],
+          "B": [
+            7.711769500353925,
+            3.245538682107758,
+            -2.248656378147824
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407537,
+            0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            0.7416850615108528,
+            0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/4",
+            "forward": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  4.707246835585726,
+                  2.6430348254579705,
+                  -1.793028021703125
+                ],
+                "B": [
+                  7.707246835585726,
+                  3.2269719782968744,
+                  -2.2430348254579706
+                ]
+              },
+              "uv": [
+                0.47379567905855396,
+                0.5586769194938462
+              ],
+              "signedDirectionDotNormal": -1.0673207796895363,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830891,
+              "point": {
+                "A": [
+                  4.707246835585726,
+                  2.6430348254579705,
+                  -1.7930280217031247
+                ],
+                "B": [
+                  7.707246835585726,
+                  3.226971978296875,
+                  -2.2430348254579706
+                ]
+              },
+              "uv": [
+                0.47379567905855413,
+                0.5586769194938453
+              ],
+              "signedDirectionDotNormal": 1.0673207796895363,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/4",
+            "forward": {
+              "t": 0.5093692544830893,
+              "point": {
+                "A": [
+                  4.716292165122123,
+                  2.6542779308376776,
+                  -1.7558946140813578
+                ],
+                "B": [
+                  7.716292165122123,
+                  3.2641053859186417,
+                  -2.2542779308376777
+                ]
+              },
+              "uv": [
+                0.5262043209414464,
+                0.4413230805061588
+              ],
+              "signedDirectionDotNormal": -1.0673207796895363,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4906307455169106,
+              "point": {
+                "A": [
+                  4.716292165122123,
+                  2.6542779308376776,
+                  -1.7558946140813578
+                ],
+                "B": [
+                  7.716292165122123,
+                  3.2641053859186417,
+                  -2.2542779308376777
+                ]
+              },
+              "uv": [
+                0.5262043209414464,
+                0.4413230805061588
+              ],
+              "signedDirectionDotNormal": 1.0673207796895363,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/4",
+          "eighteenth:configuration/here/4"
+        ],
+        "travel": 0.03983861652474294,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 5,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/5",
+        "line": {
+          "A": [
+            [
+              4.850806018321428,
+              3.292802239958452,
+              -2.4540619390308627
+            ],
+            [
+              5.3335194269881665,
+              2.692802239958452,
+              -0.4723990602612832
+            ]
+          ],
+          "B": [
+            [
+              7.850806018321428,
+              2.565938060969137,
+              -2.892802239958452
+            ],
+            [
+              8.333519426988167,
+              4.547600939738716,
+              -2.2928022399584522
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            5.092162722654797,
+            2.992802239958452,
+            -1.463230499646073
+          ],
+          "B": [
+            8.092162722654798,
+            3.5567695003539264,
+            -2.592802239958452
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407537,
+            -0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108528,
+            -0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/5",
+            "forward": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  5.089584426640029,
+                  2.9960069937131353,
+                  -1.4738150688981622
+                ],
+                "B": [
+                  8.08958442664003,
+                  3.5461849311018376,
+                  -2.5960069937131354
+                ]
+              },
+              "uv": [
+                0.49118858962383954,
+                0.5083350840078988
+              ],
+              "signedDirectionDotNormal": -1.8722187285784413,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578057,
+              "point": {
+                "A": [
+                  5.089584426640029,
+                  2.9960069937131353,
+                  -1.473815068898162
+                ],
+                "B": [
+                  8.08958442664003,
+                  3.5461849311018376,
+                  -2.5960069937131354
+                ]
+              },
+              "uv": [
+                0.4911885896238398,
+                0.5083350840078981
+              ],
+              "signedDirectionDotNormal": 1.8722187285784413,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/5",
+            "forward": {
+              "t": 0.5053412562578057,
+              "point": {
+                "A": [
+                  5.094741018669565,
+                  2.9895974862037686,
+                  -1.4526459303939838
+                ],
+                "B": [
+                  8.094741018669566,
+                  3.567354069606016,
+                  -2.5895974862037687
+                ]
+              },
+              "uv": [
+                0.5088114103761602,
+                0.49166491599210504
+              ],
+              "signedDirectionDotNormal": -1.8722187285784413,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  5.094741018669565,
+                  2.9895974862037686,
+                  -1.4526459303939836
+                ],
+                "B": [
+                  8.094741018669566,
+                  3.567354069606016,
+                  -2.5895974862037687
+                ]
+              },
+              "uv": [
+                0.5088114103761604,
+                0.49166491599210427
+              ],
+              "signedDirectionDotNormal": 1.8722187285784413,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/5",
+          "eighteenth:configuration/here/5"
+        ],
+        "travel": 0.022711333137462177,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 5,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/5",
+        "line": {
+          "A": [
+            [
+              4.850806018321428,
+              2.692802239958452,
+              -2.4540619390308627
+            ],
+            [
+              5.3335194269881665,
+              3.292802239958452,
+              -0.4723990602612832
+            ]
+          ],
+          "B": [
+            [
+              7.850806018321428,
+              2.565938060969137,
+              -2.2928022399584522
+            ],
+            [
+              8.333519426988167,
+              4.547600939738716,
+              -2.892802239958452
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            5.092162722654797,
+            2.992802239958452,
+            -1.463230499646073
+          ],
+          "B": [
+            8.092162722654798,
+            3.5567695003539264,
+            -2.592802239958452
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407537,
+            0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            0.7416850615108528,
+            0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/5",
+            "forward": {
+              "t": 0.4906307455169108,
+              "point": {
+                "A": [
+                  5.087640057886599,
+                  2.9871806872685984,
+                  -1.4817972034569564
+                ],
+                "B": [
+                  8.087640057886599,
+                  3.538202796543043,
+                  -2.5871806872685985
+                ]
+              },
+              "uv": [
+                0.47379567905855374,
+                0.5586769194938452
+              ],
+              "signedDirectionDotNormal": -1.0673207796895383,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830893,
+              "point": {
+                "A": [
+                  5.087640057886599,
+                  2.9871806872685984,
+                  -1.4817972034569564
+                ],
+                "B": [
+                  8.087640057886599,
+                  3.538202796543043,
+                  -2.5871806872685985
+                ]
+              },
+              "uv": [
+                0.47379567905855374,
+                0.5586769194938452
+              ],
+              "signedDirectionDotNormal": 1.0673207796895383,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/5",
+            "forward": {
+              "t": 0.5093692544830893,
+              "point": {
+                "A": [
+                  5.096685387422996,
+                  2.9984237926483055,
+                  -1.4446637958351893
+                ],
+                "B": [
+                  8.096685387422996,
+                  3.5753362041648105,
+                  -2.5984237926483056
+                ]
+              },
+              "uv": [
+                0.5262043209414462,
+                0.4413230805061579
+              ],
+              "signedDirectionDotNormal": -1.0673207796895383,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4906307455169108,
+              "point": {
+                "A": [
+                  5.096685387422996,
+                  2.9984237926483055,
+                  -1.4446637958351896
+                ],
+                "B": [
+                  8.096685387422996,
+                  3.57533620416481,
+                  -2.5984237926483056
+                ]
+              },
+              "uv": [
+                0.526204320941446,
+                0.4413230805061587
+              ],
+              "signedDirectionDotNormal": 1.0673207796895383,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/5",
+          "eighteenth:configuration/here/5"
+        ],
+        "travel": 0.03983861652474294,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 6,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/6",
+        "line": {
+          "A": [
+            [
+              5.231199240622301,
+              3.6369481017690797,
+              -2.142831120784694
+            ],
+            [
+              5.713912649289039,
+              3.03694810176908,
+              -0.16116824201511448
+            ]
+          ],
+          "B": [
+            [
+              8.231199240622301,
+              2.8771688792153056,
+              -3.2369481017690798
+            ],
+            [
+              8.713912649289039,
+              4.858831757984885,
+              -2.63694810176908
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            5.47255594495567,
+            3.33694810176908,
+            -1.1519996813999043
+          ],
+          "B": [
+            8.472555944955669,
+            3.868000318600095,
+            -2.93694810176908
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407537,
+            -0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108528,
+            -0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/6",
+            "forward": {
+              "t": 0.4946587437421943,
+              "point": {
+                "A": [
+                  5.469977648940902,
+                  3.340152855523763,
+                  -1.1625842506519937
+                ],
+                "B": [
+                  8.469977648940901,
+                  3.857415749348006,
+                  -2.9401528555237633
+                ]
+              },
+              "uv": [
+                0.49118858962383966,
+                0.5083350840079006
+              ],
+              "signedDirectionDotNormal": -1.87221872857844,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578057,
+              "point": {
+                "A": [
+                  5.469977648940902,
+                  3.340152855523763,
+                  -1.1625842506519932
+                ],
+                "B": [
+                  8.469977648940901,
+                  3.8574157493480064,
+                  -2.9401528555237633
+                ]
+              },
+              "uv": [
+                0.49118858962384004,
+                0.5083350840078991
+              ],
+              "signedDirectionDotNormal": 1.87221872857844,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/6",
+            "forward": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  5.475134240970438,
+                  3.3337433480143965,
+                  -1.1414151121478153
+                ],
+                "B": [
+                  8.475134240970437,
+                  3.8785848878521842,
+                  -2.9337433480143966
+                ]
+              },
+              "uv": [
+                0.5088114103761602,
+                0.4916649159921069
+              ],
+              "signedDirectionDotNormal": -1.87221872857844,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  5.475134240970438,
+                  3.3337433480143965,
+                  -1.1414151121478149
+                ],
+                "B": [
+                  8.475134240970437,
+                  3.8785848878521847,
+                  -2.9337433480143966
+                ]
+              },
+              "uv": [
+                0.5088114103761606,
+                0.4916649159921053
+              ],
+              "signedDirectionDotNormal": 1.87221872857844,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/6",
+          "eighteenth:configuration/here/6"
+        ],
+        "travel": 0.022711333137462177,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 6,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/6",
+        "line": {
+          "A": [
+            [
+              5.231199240622301,
+              3.03694810176908,
+              -2.142831120784694
+            ],
+            [
+              5.713912649289039,
+              3.6369481017690797,
+              -0.16116824201511448
+            ]
+          ],
+          "B": [
+            [
+              8.231199240622301,
+              2.8771688792153056,
+              -2.63694810176908
+            ],
+            [
+              8.713912649289039,
+              4.858831757984885,
+              -3.2369481017690798
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            5.47255594495567,
+            3.33694810176908,
+            -1.1519996813999043
+          ],
+          "B": [
+            8.472555944955669,
+            3.868000318600095,
+            -2.93694810176908
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407537,
+            0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            0.7416850615108528,
+            0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/6",
+            "forward": {
+              "t": 0.4906307455169107,
+              "point": {
+                "A": [
+                  5.468033280187472,
+                  3.3313265490792263,
+                  -1.1705663852107877
+                ],
+                "B": [
+                  8.468033280187472,
+                  3.849433614789212,
+                  -2.9313265490792264
+                ]
+              },
+              "uv": [
+                0.473795679058554,
+                0.5586769194938462
+              ],
+              "signedDirectionDotNormal": -1.067320779689536,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830893,
+              "point": {
+                "A": [
+                  5.468033280187472,
+                  3.3313265490792263,
+                  -1.1705663852107877
+                ],
+                "B": [
+                  8.468033280187472,
+                  3.849433614789212,
+                  -2.9313265490792264
+                ]
+              },
+              "uv": [
+                0.473795679058554,
+                0.5586769194938462
+              ],
+              "signedDirectionDotNormal": 1.067320779689536,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/6",
+            "forward": {
+              "t": 0.5093692544830892,
+              "point": {
+                "A": [
+                  5.477078609723868,
+                  3.3425696544589334,
+                  -1.1334329775890208
+                ],
+                "B": [
+                  8.477078609723868,
+                  3.8865670224109787,
+                  -2.9425696544589335
+                ]
+              },
+              "uv": [
+                0.5262043209414463,
+                0.4413230805061596
+              ],
+              "signedDirectionDotNormal": -1.067320779689536,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  5.477078609723868,
+                  3.3425696544589334,
+                  -1.1334329775890208
+                ],
+                "B": [
+                  8.477078609723868,
+                  3.8865670224109787,
+                  -2.9425696544589335
+                ]
+              },
+              "uv": [
+                0.5262043209414463,
+                0.4413230805061596
+              ],
+              "signedDirectionDotNormal": 1.067320779689536,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/6",
+          "eighteenth:configuration/here/6"
+        ],
+        "travel": 0.03983861652474273,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 7,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/7",
+        "line": {
+          "A": [
+            [
+              5.611592462923173,
+              3.981093963579707,
+              -1.8316003025385257
+            ],
+            [
+              6.094305871589911,
+              3.3810939635797075,
+              0.1500625762310538
+            ]
+          ],
+          "B": [
+            [
+              8.611592462923173,
+              3.188399697461474,
+              -3.581093963579707
+            ],
+            [
+              9.09430587158991,
+              5.170062576231054,
+              -2.9810939635797076
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            5.852949167256542,
+            3.6810939635797073,
+            -0.840768863153736
+          ],
+          "B": [
+            8.852949167256542,
+            4.179231136846264,
+            -3.2810939635797074
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407537,
+            -0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108528,
+            -0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/7",
+            "forward": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  5.850370871241774,
+                  3.6842987173343906,
+                  -0.8513534324058252
+                ],
+                "B": [
+                  8.850370871241774,
+                  4.168646567594174,
+                  -3.2842987173343907
+                ]
+              },
+              "uv": [
+                0.49118858962383916,
+                0.5083350840078938
+              ],
+              "signedDirectionDotNormal": -1.8722187285784402,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  5.850370871241774,
+                  3.6842987173343906,
+                  -0.8513534324058248
+                ],
+                "B": [
+                  8.850370871241774,
+                  4.168646567594175,
+                  -3.2842987173343907
+                ]
+              },
+              "uv": [
+                0.4911885896238394,
+                0.5083350840078927
+              ],
+              "signedDirectionDotNormal": 1.8722187285784402,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/7",
+            "forward": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  5.85552746327131,
+                  3.677889209825024,
+                  -0.830184293901647
+                ],
+                "B": [
+                  8.85552746327131,
+                  4.1898157060983525,
+                  -3.277889209825024
+                ]
+              },
+              "uv": [
+                0.5088114103761595,
+                0.49166491599210077
+              ],
+              "signedDirectionDotNormal": -1.8722187285784402,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  5.85552746327131,
+                  3.677889209825024,
+                  -0.8301842939016467
+                ],
+                "B": [
+                  8.85552746327131,
+                  4.1898157060983525,
+                  -3.277889209825024
+                ]
+              },
+              "uv": [
+                0.5088114103761598,
+                0.49166491599209966
+              ],
+              "signedDirectionDotNormal": 1.8722187285784402,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/7",
+          "eighteenth:configuration/here/7"
+        ],
+        "travel": 0.022711333137461973,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 7,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/7",
+        "line": {
+          "A": [
+            [
+              5.611592462923173,
+              3.3810939635797075,
+              -1.8316003025385257
+            ],
+            [
+              6.094305871589911,
+              3.981093963579707,
+              0.1500625762310538
+            ]
+          ],
+          "B": [
+            [
+              8.611592462923173,
+              3.188399697461474,
+              -2.9810939635797076
+            ],
+            [
+              9.09430587158991,
+              5.170062576231054,
+              -3.581093963579707
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            5.852949167256542,
+            3.6810939635797073,
+            -0.840768863153736
+          ],
+          "B": [
+            8.852949167256542,
+            4.179231136846264,
+            -3.2810939635797074
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407537,
+            0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            0.7416850615108528,
+            0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/7",
+            "forward": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  5.848426502488343,
+                  3.6754724108898538,
+                  -0.8593355669646194
+                ],
+                "B": [
+                  8.848426502488344,
+                  4.160664433035381,
+                  -3.275472410889854
+                ]
+              },
+              "uv": [
+                0.47379567905855324,
+                0.5586769194938405
+              ],
+              "signedDirectionDotNormal": -1.0673207796895363,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830892,
+              "point": {
+                "A": [
+                  5.848426502488343,
+                  3.6754724108898538,
+                  -0.8593355669646193
+                ],
+                "B": [
+                  8.848426502488344,
+                  4.160664433035381,
+                  -3.275472410889854
+                ]
+              },
+              "uv": [
+                0.47379567905855335,
+                0.5586769194938401
+              ],
+              "signedDirectionDotNormal": 1.0673207796895363,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/7",
+            "forward": {
+              "t": 0.5093692544830892,
+              "point": {
+                "A": [
+                  5.85747183202474,
+                  3.686715516269561,
+                  -0.8222021593428526
+                ],
+                "B": [
+                  8.85747183202474,
+                  4.197797840657147,
+                  -3.286715516269561
+                ]
+              },
+              "uv": [
+                0.5262043209414456,
+                0.44132308050615354
+              ],
+              "signedDirectionDotNormal": -1.0673207796895363,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  5.85747183202474,
+                  3.686715516269561,
+                  -0.8222021593428525
+                ],
+                "B": [
+                  8.85747183202474,
+                  4.197797840657147,
+                  -3.286715516269561
+                ]
+              },
+              "uv": [
+                0.5262043209414458,
+                0.44132308050615315
+              ],
+              "signedDirectionDotNormal": 1.0673207796895363,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/7",
+          "eighteenth:configuration/here/7"
+        ],
+        "travel": 0.03983861652474273,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 8,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/8",
+        "line": {
+          "A": [
+            [
+              5.991985685224045,
+              4.325239825390335,
+              -1.5203694842923574
+            ],
+            [
+              6.474699093890783,
+              3.725239825390335,
+              0.4612933944772223
+            ]
+          ],
+          "B": [
+            [
+              8.991985685224044,
+              3.499630515707642,
+              -3.9252398253903347
+            ],
+            [
+              9.474699093890784,
+              5.4812933944772215,
+              -3.325239825390335
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            6.233342389557414,
+            4.025239825390335,
+            -0.5295380449075675
+          ],
+          "B": [
+            9.233342389557414,
+            4.490461955092432,
+            -3.625239825390335
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407537,
+            -0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108528,
+            -0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/8",
+            "forward": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  6.230764093542646,
+                  4.0284445791450185,
+                  -0.5401226141596567
+                ],
+                "B": [
+                  9.230764093542646,
+                  4.479877385840343,
+                  -3.6284445791450186
+                ]
+              },
+              "uv": [
+                0.4911885896238401,
+                0.5083350840078956
+              ],
+              "signedDirectionDotNormal": -1.87221872857844,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  6.230764093542646,
+                  4.0284445791450185,
+                  -0.5401226141596566
+                ],
+                "B": [
+                  9.230764093542646,
+                  4.479877385840343,
+                  -3.6284445791450186
+                ]
+              },
+              "uv": [
+                0.49118858962384027,
+                0.5083350840078953
+              ],
+              "signedDirectionDotNormal": 1.87221872857844,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/8",
+            "forward": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  6.235920685572182,
+                  4.022035071635651,
+                  -0.5189534756554786
+                ],
+                "B": [
+                  9.235920685572182,
+                  4.501046524344521,
+                  -3.622035071635651
+                ]
+              },
+              "uv": [
+                0.5088114103761597,
+                0.49166491599210604
+              ],
+              "signedDirectionDotNormal": -1.87221872857844,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  6.235920685572182,
+                  4.022035071635651,
+                  -0.5189534756554784
+                ],
+                "B": [
+                  9.235920685572182,
+                  4.501046524344521,
+                  -3.622035071635651
+                ]
+              },
+              "uv": [
+                0.5088114103761598,
+                0.49166491599210566
+              ],
+              "signedDirectionDotNormal": 1.87221872857844,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/8",
+          "eighteenth:configuration/here/8"
+        ],
+        "travel": 0.022711333137462222,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 8,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/8",
+        "line": {
+          "A": [
+            [
+              5.991985685224045,
+              3.725239825390335,
+              -1.5203694842923574
+            ],
+            [
+              6.474699093890783,
+              4.325239825390335,
+              0.4612933944772223
+            ]
+          ],
+          "B": [
+            [
+              8.991985685224044,
+              3.499630515707642,
+              -3.325239825390335
+            ],
+            [
+              9.474699093890784,
+              5.4812933944772215,
+              -3.9252398253903347
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            6.233342389557414,
+            4.025239825390335,
+            -0.5295380449075675
+          ],
+          "B": [
+            9.233342389557414,
+            4.490461955092432,
+            -3.625239825390335
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407537,
+            0.7416850615108528
+          ],
+          "B": [
+            0.0,
+            0.7416850615108528,
+            0.6707482907407537
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000958,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/8",
+            "forward": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  6.228819724789216,
+                  4.019618272700481,
+                  -0.5481047487184509
+                ],
+                "B": [
+                  9.228819724789215,
+                  4.471895251281548,
+                  -3.6196182727004813
+                ]
+              },
+              "uv": [
+                0.47379567905855385,
+                0.5586769194938438
+              ],
+              "signedDirectionDotNormal": -1.0673207796895352,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830891,
+              "point": {
+                "A": [
+                  6.228819724789216,
+                  4.019618272700481,
+                  -0.5481047487184508
+                ],
+                "B": [
+                  9.228819724789215,
+                  4.471895251281548,
+                  -3.6196182727004813
+                ]
+              },
+              "uv": [
+                0.47379567905855396,
+                0.5586769194938435
+              ],
+              "signedDirectionDotNormal": 1.0673207796895352,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/8",
+            "forward": {
+              "t": 0.5093692544830892,
+              "point": {
+                "A": [
+                  6.237865054325613,
+                  4.030861378080188,
+                  -0.5109713410966841
+                ],
+                "B": [
+                  9.237865054325614,
+                  4.509028658903316,
+                  -3.6308613780801884
+                ]
+              },
+              "uv": [
+                0.5262043209414462,
+                0.44132308050615704
+              ],
+              "signedDirectionDotNormal": -1.0673207796895354,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  6.237865054325613,
+                  4.030861378080188,
+                  -0.5109713410966842
+                ],
+                "B": [
+                  9.237865054325614,
+                  4.509028658903316,
+                  -3.6308613780801884
+                ]
+              },
+              "uv": [
+                0.5262043209414461,
+                0.4413230805061575
+              ],
+              "signedDirectionDotNormal": 1.0673207796895354,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/8",
+          "eighteenth:configuration/here/8"
+        ],
+        "travel": 0.03983861652474273,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 9,
+        "projectionConvention": "A",
+        "selectedProfile": "eighteenth:configuration/here/9",
+        "line": {
+          "A": [
+            [
+              6.372378907524918,
+              4.669385687200962,
+              -1.2091386660461887
+            ],
+            [
+              6.855092316191656,
+              4.069385687200962,
+              0.772524212723391
+            ]
+          ],
+          "B": [
+            [
+              9.372378907524919,
+              3.810861333953811,
+              -4.269385687200963
+            ],
+            [
+              9.855092316191655,
+              5.79252421272339,
+              -3.6693856872009625
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            6.613735611858287,
+            4.369385687200962,
+            -0.2183072266613988
+          ],
+          "B": [
+            9.613735611858287,
+            4.801692773338601,
+            -3.9693856872009623
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            0.6707482907407544,
+            -0.7416850615108521
+          ],
+          "B": [
+            0.0,
+            -0.7416850615108521,
+            -0.6707482907407544
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000937,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/9",
+            "forward": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  6.611157315843519,
+                  4.372590440955646,
+                  -0.22889179591348796
+                ],
+                "B": [
+                  9.611157315843519,
+                  4.791108204086512,
+                  -3.972590440955646
+                ]
+              },
+              "uv": [
+                0.4911885896238405,
+                0.5083350840078964
+              ],
+              "signedDirectionDotNormal": -1.87221872857844,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  6.611157315843519,
+                  4.372590440955646,
+                  -0.22889179591348785
+                ],
+                "B": [
+                  9.611157315843519,
+                  4.791108204086512,
+                  -3.972590440955646
+                ]
+              },
+              "uv": [
+                0.49118858962384054,
+                0.5083350840078961
+              ],
+              "signedDirectionDotNormal": 1.87221872857844,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/9",
+            "forward": {
+              "t": 0.5053412562578056,
+              "point": {
+                "A": [
+                  6.616313907873055,
+                  4.3661809334462784,
+                  -0.20772265740930984
+                ],
+                "B": [
+                  9.616313907873055,
+                  4.81227734259069,
+                  -3.9661809334462785
+                ]
+              },
+              "uv": [
+                0.5088114103761601,
+                0.49166491599210665
+              ],
+              "signedDirectionDotNormal": -1.87221872857844,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.4946587437421944,
+              "point": {
+                "A": [
+                  6.616313907873055,
+                  4.3661809334462784,
+                  -0.20772265740930973
+                ],
+                "B": [
+                  9.616313907873055,
+                  4.81227734259069,
+                  -3.9661809334462785
+                ]
+              },
+              "uv": [
+                0.5088114103761602,
+                0.4916649159921062
+              ],
+              "signedDirectionDotNormal": 1.87221872857844,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/9",
+          "eighteenth:configuration/here/9"
+        ],
+        "travel": 0.022711333137462222,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      },
+      {
+        "ordinal": 9,
+        "projectionConvention": "B",
+        "selectedProfile": "eighteenth:configuration/across/9",
+        "line": {
+          "A": [
+            [
+              6.372378907524918,
+              4.069385687200962,
+              -1.2091386660461887
+            ],
+            [
+              6.855092316191656,
+              4.669385687200962,
+              0.772524212723391
+            ]
+          ],
+          "B": [
+            [
+              9.372378907524919,
+              3.810861333953811,
+              -3.6693856872009625
+            ],
+            [
+              9.855092316191655,
+              5.79252421272339,
+              -4.269385687200963
+            ]
+          ]
+        },
+        "center": {
+          "A": [
+            6.613735611858287,
+            4.369385687200962,
+            -0.2183072266613988
+          ],
+          "B": [
+            9.613735611858287,
+            4.801692773338601,
+            -3.9693856872009623
+          ]
+        },
+        "profilesNormal": {
+          "A": [
+            0.0,
+            -0.6707482907407544,
+            0.7416850615108521
+          ],
+          "B": [
+            0.0,
+            0.7416850615108521,
+            0.6707482907407544
+          ]
+        },
+        "offsets": [
+          0.01,
+          -0.01
+        ],
+        "separation": 0.020000000000000937,
+        "orderedContacts": [
+          {
+            "card": "eighteenth:configuration/here/9",
+            "forward": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  6.609212947090088,
+                  4.363764134511109,
+                  -0.23687393047228222
+                ],
+                "B": [
+                  9.60921294709009,
+                  4.783126069527717,
+                  -3.9637641345111088
+                ]
+              },
+              "uv": [
+                0.47379567905855413,
+                0.5586769194938446
+              ],
+              "signedDirectionDotNormal": -1.0673207796895354,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.5093692544830891,
+              "point": {
+                "A": [
+                  6.609212947090088,
+                  4.363764134511109,
+                  -0.2368739304722821
+                ],
+                "B": [
+                  9.60921294709009,
+                  4.783126069527717,
+                  -3.9637641345111088
+                ]
+              },
+              "uv": [
+                0.4737956790585542,
+                0.5586769194938442
+              ],
+              "signedDirectionDotNormal": 1.0673207796895354,
+              "finiteInterior": true
+            }
+          },
+          {
+            "card": "eighteenth:configuration/across/9",
+            "forward": {
+              "t": 0.5093692544830892,
+              "point": {
+                "A": [
+                  6.618258276626485,
+                  4.375007239890816,
+                  -0.19974052285051536
+                ],
+                "B": [
+                  9.618258276626484,
+                  4.820259477149484,
+                  -3.975007239890816
+                ]
+              },
+              "uv": [
+                0.5262043209414465,
+                0.44132308050615765
+              ],
+              "signedDirectionDotNormal": -1.0673207796895354,
+              "finiteInterior": true
+            },
+            "reverse": {
+              "t": 0.49063074551691077,
+              "point": {
+                "A": [
+                  6.618258276626485,
+                  4.375007239890816,
+                  -0.19974052285051547
+                ],
+                "B": [
+                  9.618258276626484,
+                  4.820259477149484,
+                  -3.975007239890816
+                ]
+              },
+              "uv": [
+                0.5262043209414465,
+                0.44132308050615804
+              ],
+              "signedDirectionDotNormal": 1.0673207796895354,
+              "finiteInterior": true
+            }
+          }
+        ],
+        "reversedIDs": [
+          "eighteenth:configuration/across/9",
+          "eighteenth:configuration/here/9"
+        ],
+        "travel": 0.03983861652474273,
+        "actualLeadingToe": null,
+        "actualTrailingToe": null
+      }
+    ],
+    "literalFIVEToUltimateTip": 0.01,
+    "structuralTipRotationGap": 0.005411961001,
+    "actualElectedFIVEFaceCorners": null,
+    "actualPurchasingCenter": null,
+    "actualFOLD": null,
+    "directedE": null,
+    "actualOrderedAcquiredMarksInToeReceipt": null
+  },
+  "opticalDiscriminator": {
+    "candidate": "9726a976ab8f7915feca862f2a388a629bce6859",
+    "adverseReport": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df1fac4de05b605068ae41be2f14cf32448ecc6e/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr243/qualification.json",
+    "expectedSelection": "cb:glass/face/0",
+    "observedSelection": "cb:monitor/face/0",
+    "opaqueRetainedSweepExpectedStop": "cb:monitor/face/0",
+    "sourceCABRay": {
+      "ends": {
+        "A": [
+          [
+            3,
+            1.63,
+            -3
+          ],
+          [
+            3.0,
+            3.0015012722646306,
+            0.5
+          ]
+        ],
+        "B": [
+          [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          [
+            6.0,
+            5.52,
+            -2.6015012722646307
+          ]
+        ]
+      },
+      "allStockIntersections": [
+        {
+          "stock": "cb:glass",
+          "planeZ": -1.034,
+          "t": 0.5617142857142857,
+          "point": {
+            "A": [
+              3.0,
+              2.400391857506361,
+              -1.034
+            ],
+            "B": [
+              6.0,
+              3.9859999999999998,
+              -2.000391857506361
+            ]
+          },
+          "transparentInCAB": true
+        },
+        {
+          "stock": "cb:glass",
+          "planeZ": -1.025,
+          "t": 0.5642857142857143,
+          "point": {
+            "A": [
+              3.0,
+              2.4039185750636127,
+              -1.025
+            ],
+            "B": [
+              6.0,
+              3.9949999999999997,
+              -2.003918575063613
+            ]
+          },
+          "transparentInCAB": true
+        },
+        {
+          "stock": "cb:monitor",
+          "planeZ": -1.01,
+          "t": 0.5685714285714286,
+          "point": {
+            "A": [
+              3.0,
+              2.4097964376590326,
+              -1.0099999999999998
+            ],
+            "B": [
+              6.0,
+              4.01,
+              -2.0097964376590327
+            ]
+          },
+          "transparentInCAB": false
+        },
+        {
+          "stock": "cb:monitor",
+          "planeZ": -0.99,
+          "t": 0.5742857142857142,
+          "point": {
+            "A": [
+              3.0,
+              2.417633587786259,
+              -0.9900000000000002
+            ],
+            "B": [
+              6.0,
+              4.029999999999999,
+              -2.0176335877862592
+            ]
+          },
+          "transparentInCAB": false
+        }
+      ],
+      "opaqueObstructionHit": "cb:monitor/face/0",
+      "opaqueDirectionDotNearNormal": -0.9310679007483234
+    },
+    "exactBrowserPointerRay": null,
+    "hold": "Capture pre-click pose, viewport, section, ray and depth-ordered selection candidates. Keep transparent eligible selection distinct from opaque camera obstruction. Existing refusal and exact Return must persist."
+  },
+  "AFirstBinding": {
+    "nativeReceipt": "B58 prior candidate accepted incoming Harbor elect-five/read-five",
+    "orderedMarks": [
+      3,
+      10
+    ],
+    "priorOffice": "signed FOUR",
+    "receivingMaterialTURN": 0,
+    "newOn9726A976": null,
+    "separateSupplyingMaterialFileTERM": "Recover from live grant and acquired furnishing source",
+    "separateReceivingRoadTERM": "Recover from receiver’s authenticated existing stage",
+    "grantRevalidateOnReturn": true,
+    "newPhysicalLineOrPurchase": null,
+    "nativeCurvedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9726a976ab8f7915feca862f2a388a629bce6859/lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex#L36-L79",
+    "CollarTracks": [
+      "xtToXt",
+      "xtTowardYt",
+      "ytTowardYt",
+      "ytToXt"
+    ],
+    "actualEndpointLOCK": "No fitted Line witness. Retain exact native held source and re-read authorized scope.",
+    "exactPriorReturn": "Require byte-equivalent or source-equivalent supported prior FOUR/Regard/LOCK in its native office. Changed private candidate replay remains outstanding."
+  },
+  "NINTH": {
+    "above": [
+      "FOUR",
+      "FIVE"
+    ],
+    "below": [
+      "SIX",
+      "THREE"
+    ],
+    "sums": [
+      9,
+      9
+    ],
+    "extraPairing": null,
+    "physicalIndependence": null,
+    "specificControl": "Preserve elected LOCK and test only other authorized PRETEND motions with finite clearance and exact inverse."
+  }
+}
