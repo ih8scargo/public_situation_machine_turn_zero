@@ -466,7 +466,7 @@ function base(world, state, parts, selection) {
 
 function dimensional(world, state, geometry) {
   const {solid, glass, lines, paths} = geometry
-  const {layer, section, reference, comparison, station} = state.dimension
+  const {layer, section, reference} = state.dimension
   const trace = (id, points, tint, clip = false) => {
     polyline(lines, points, tint, clip)
     paths.push({id, path: points, clip})
@@ -498,18 +498,6 @@ function dimensional(world, state, geometry) {
   trace("seam", world.aperture.seam, colors.cut, true)
   trace("monitor-aperture", outline(world.aperture.monitor.corners), colors.trial, true)
   if (layer === "route") trace("helical-reference", world.coil.points, colors.coil)
-  if (station && layer === "route") {
-    trace("station-address", station, colors.selected)
-    marker(lines, station[0], .10, colors.selected)
-  }
-  if (layer === "throughing") {
-    if (comparison === "optical") {
-      trace("finite-monitor-diagonal", world.throughing.optical.charts.A.forward, colors.selected)
-    } else {
-      trace("detached-requested-line", world.throughing.line, colors.trial)
-      if (world.throughing.obstruction) marker(lines, world.throughing.obstruction.point, .10, colors.block)
-    }
-  }
   trace("elected-reference", reference, colors.selected, true)
   marker(lines, reference[1], .07, colors.selected, true)
 }

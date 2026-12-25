@@ -67,21 +67,28 @@ export function mountDimensional(host) {
   }
 
   function paint() {
+    const optical = get("through-subject").value === "optical"
+    const pairedView = layer === "throughing"
+    const stationPath = layer === "route" ? stationReading?.charts.A.forward : null
     const offsets = {overview: [5, 4, 8], above: [0, 8, 0], across: [4, 1, 4], section: [6, 3, 4], under: [4, -3.5, 5]}
-    const centers = {table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: [4.2, 1.6, -2.5],
+    const centers = {table: view === "overview" ? [4.6, 2.5, -2.4] : tableCenter, route: stationPath?.[0] ?? [4.2, 1.6, -2.5],
       wall: data.wall.origin, footings: data.footings[0].entrance,
-      throughing: get("through-subject").value === "optical" ? data.aperture.monitor.center : tableCenter}
+      throughing: optical ? data.aperture.monitor.center : tableCenter}
     const target = centers[layer]
     const lens = Math.min(view === "overview" ? 1.9 : 2.2, canvas.clientWidth / canvas.clientHeight * 2.25)
     const camera = look(add(target, offsets[view]), target, lens)
     const section = layer === "table" && view === "section" ? [1, 0, 0, tableCenter[0]] :
-      layer === "throughing" && get("through-subject").value === "line" && view === "section"
+      pairedView && !optical && view === "section"
         ? [0, 0, 1, tableCenter[2]] : null
     const from = datums.get(reference.from)
     const toward = datums.get(reference.toward)
-    const detail = {layer, section, reference: [from.point, toward.point],
-      comparison: get("through-subject").value,
-      station: stationReading ? stationReading.charts.A.forward : null}
+    let path = stationPath ?? [from.point, toward.point]
+    if (pairedView) {
+      // The shared renderer marks the second endpoint. Use that marker at the physical refusal.
+      path = optical ? signedPath(through.optical.charts.A, get("through-direction").value)
+        : through.obstruction ? [through.line[1], through.obstruction.point] : through.line
+    }
+    const detail = {layer, section, reference: path}
     renderedState = {camera, dimension: detail}
     if (drawing) rendered = drawing.draw(data, renderedState)
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))
