@@ -113,8 +113,17 @@
   ],
   "fitments": [
     {
-      "id": "body-offset",
-      "scope": "Native MEDIUM Seat to Eye signed read in both charts"
+      "id": "AC-47",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_embodied_cob.ex",
+        "assets/js/at-rest-embodied-cob.js"
+      ],
+      "affordmenting": "Read the native seated MEDIUM body through the existing signed Embodied COB regarding without changing custody or material state.",
+      "plan": "carry"
     }
   ]
 }
