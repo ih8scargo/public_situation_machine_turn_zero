@@ -22,14 +22,16 @@ async function enter(profile, method, hasTouch = method === "touch") {
   const page = await ctx.newPage()
   page.setDefaultTimeout(30000)
   page.on("pageerror", error => errors.push(error.message))
-  const press = el => method === "keyboard" ? el.press("Enter") : method === "touch" ? el.tap() : el.click()
-  const details = async el => {
-    if (await el.getAttribute("open") === null) await press(el.locator(":scope > summary"))
+  const press = (el, options) => method === "keyboard" ? el.press("Enter", options) :
+    method === "touch" ? el.tap(options) : el.click(options)
+  const details = async (el, options) => {
+    if (await el.getAttribute("open", options) === null) await press(el.locator(":scope > summary"), options)
   }
   const reveal = async (el, target) => {
     for (let attempt = 0; attempt < 5; attempt++) {
-      await details(el)
       try {
+        if (await target.isVisible()) return
+        await details(el, {timeout: 4000})
         await target.waitFor({state: "visible", timeout: 2000})
         return
       } catch (error) {
@@ -162,9 +164,8 @@ async function inspectSurfacing(pupil, teacher, pair) {
   const own = JSON.parse(await diorama.getAttribute("data-dimensional")).zero_i
   assert.equal(own.purchasing_surface, null)
   assert.equal(own.charts.A.structural_five.source, "FurnishingSurface.fifth_projection/0")
-  await pupil.press(diorama.locator("button[data-return]"))
+  await pupil.press(pupil.page.locator("#return-ninth-diorama"))
   await diorama.waitFor({state:"detached"})
-  await pupil.open()
   await pupil.part("harbor-chart").selectOption(chart)
   await pupil.fill(invitation)
   await pupil.act("metadata", /Private Regard/)
