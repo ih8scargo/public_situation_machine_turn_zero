@@ -1463,3 +1463,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-240
 
 - [Receiving](bill-xxii-janusite-atlas/cr240-xxv/receiving.md) · [B-first Interim Head and Interim Interim Tail through FOUR and FIVE](bill-xxii-janusite-atlas/cr240-xxv/source-return.md).
+
+### Bill Green XXV · CR-241
+
+- [Receiving](bill-xxii-janusite-atlas/cr241-xxv/receiving.md).
