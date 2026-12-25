@@ -1477,3 +1477,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](gobbs-groundward-standing/cr258-groundward-caging/receiving.md) · [Hallway entry](entries/gobbs-cr258-groundward-caging.json). Entered from the sealed Clothespin Diorama. All native custody, material and release holds carry.
 
 [First Worked Return](gobbs-groundward-standing/cr258-groundward-caging/interim.md) · [Qualification](gobbs-groundward-standing/cr258-groundward-caging/qualification.json) · [Hallway Return](returns/gobbs-cr258-groundward-caging.json). The existing Diorama regards all 512 source cages through signed directed faces with exact Groundward Return. Both synthetic ordinary NINTH starts passed on executable `546d04e1a879346ca9592029cbd37edf66672ee1`. Material, private custody, acquisition, independent replay, Human furnishing and release holds carry.
+
+### CR-259 · Gobbs FROM HERE · Eight surveyed Bearings and native THROUGH-ALONG
+
+[Receiving Return](gobbs-groundward-standing/cr259-surveyed-bearings/receiving.md) · [Hallway entry](entries/gobbs-cr259-surveyed-bearings.json).
