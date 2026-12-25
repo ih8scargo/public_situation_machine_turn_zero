@@ -1413,3 +1413,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - EARLINE FROM HERE, FROM HERE · Tail B · [CR-244 Receiving](earline-tail-cr244-receiving.md) · [reciprocal Throughing, obstruction and exact Diorama/B58 replay](earline-tail-cr244-worked.md).
 
 - EARLINE FROM HERE, FROM HERE · Tail B · [CR-244 exact XXV packet receipt and Evaluationing](earline-tail-cr244-xxv-evaluation.md).
+
+- EARLINE FROM HERE, FROM HERE · Tail B · [CR-245 Receiving](earline-tail-cr245-receiving.md) · [changed Ninth and B58, signed pivot discrepancy and camera lifecycle](earline-tail-cr245-worked.md).
