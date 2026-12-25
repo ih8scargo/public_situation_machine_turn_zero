@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-261 entering reciprocal Furnishing and Glass
+
+[CR-261 reciprocal Furnishing and finite Glass Return](inspectioning-er-mobs-cr261-entering-glass-worked-return.md) · AT REST YELLOW. Exact `b428ab81` / `8f5b00c6`. Both separately elected synthetic Harbor directions passed same-source, authorized TWO, exact reload and adverse controls. 20 focused ExUnit and three Glass checks passed. Filed Light hit and opaque Monitor stop reproduced; separately aimed registered Eye trial and finite miss read back. Candidate face appointment card filed. Actual signed face-to-issued-File Stitching, nested Return and mounted V remain held.
+
 ## Incoming Human Appointmenting · CR-261
 
 [CR-261 Independent Receiving](inspectioning-er-mobs-cr261-receiving.md) · ZEROETH · AT REST YELLOW. Actual Human hand-delivery at `16f9a3ea`. Exact prior `b428ab81` / `8f5b00c6` qualified. FOUR Squares, independently retained HEREs, finite Glass arms, actual selected-face source and any new seal are under independent Inspectioning.
