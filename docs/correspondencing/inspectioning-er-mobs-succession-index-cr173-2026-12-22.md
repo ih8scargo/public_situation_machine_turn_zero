@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Standing-Down Handoff · through CR-265
+
+[Final Independent Inspectioning-er Handoff](inspectioning-er-mobs-standing-down-cr265-2026-12-25.md) · AT REST YELLOW. Human-directed cessation. CR-263 is the last independently replayed changed seal. CR-264 `9fa78649` / `5fcfaa346` and CR-265 `fc565d2a` / `757eef79` are now sealed builder results awaiting independent replay. CR-266 was published for Human hand-delivery. Successor custody awaits Human appointment.
+
 ## Incoming Human Appointmenting · CR-265
 
 [CR-265 Independent Receiving](inspectioning-er-mobs-cr265-receiving.md) · AT REST YELLOW. Human hand-delivery at `b60d1c4a`. CR-263 changed replay and detached source study carry at their own scopes. Ready for both-owner native Needle/Pocketing, own Conditioning, separate Lanterning/recipient visibility and exact signed Return. CR-264 and CR-265 integrated seals awaited.
