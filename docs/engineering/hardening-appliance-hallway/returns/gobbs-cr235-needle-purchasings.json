@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "8ec68ec874726ad89c112544475178e640a6811b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr235-needle-purchasings.json"
+  },
+  "candidate": "f43917af5246f6e8883afcda5fe94f1d6f087f02",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The authorized CENTER now compares both filed selected Card faces and conditioned Grounding scope. Actual Pointer-derived purchase, Toe ordering and E receipt remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "12 exact native, paired ordered profiles, finite directions and inverse, staged readiness, terminal regression and local Invariants.",
+      "evidence": {
+        "commit": "7f00f1f03394a99f26f75b1e1aa54569324355d2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/needle-purchasings/qualification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "cr235-needle-purchasings",
+      "served": "f43917af5246f6e8883afcda5fe94f1d6f087f02",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false,
+      "result": "passed",
+      "account": "Two authenticated directed pairs, both signed charts, authorized PRETEND Needle profile pair and Grounding status, exact reload, reciprocal and authority adverse. Atlas and extracted package read-only checks pass. No actual Pointer/Toe purchase or directed E.",
+      "evidence": {
+        "commit": "7f00f1f03394a99f26f75b1e1aa54569324355d2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr235/needle-purchasings/qualification.json"
+      }
+    }
+  ]
+}
