@@ -174,6 +174,27 @@ async function inspectSurfacing(pupil, teacher, pair) {
   await diorama.waitFor()
   const own = JSON.parse(await diorama.getAttribute("data-dimensional")).zero_i
   assert.equal(own.purchasing_surface, null)
+  const quadrangling = diorama.locator("[data-quadrangling]")
+  await pupil.press(quadrangling.locator("summary"))
+  const regardCorner = quadrangling.locator("[data-quadrangling-corner]")
+  const regardChart = quadrangling.locator("[data-quadrangling-chart]")
+  const regardView = quadrangling.locator("[data-quadrangling-view]")
+  const regardRead = quadrangling.locator("[data-quadrangling-read]")
+  assert.equal(await regardCorner.locator("option").count(), 17)
+  for (const side of ["A", "B"]) {
+    await regardChart.selectOption(side)
+    await regardView.selectOption("raised")
+    for (let address = 0; address < 16; address++) {
+      await regardCorner.selectOption(String(address))
+      assert.match(await regardRead.textContent(), new RegExp(`Address ${address} ·.+NINTH · ninth-flat`, "s"))
+    }
+    await regardView.selectOption("cube")
+    assert.match(await regardRead.textContent(), /TWO cube · 2 × 2 × 2/)
+    await pupil.press(quadrangling.locator("[data-quadrangling-return]"))
+    assert.equal(await regardCorner.inputValue(), "")
+    assert.equal(await regardView.inputValue(), "raised")
+    assert.equal(await regardChart.inputValue(), side)
+  }
   assert.equal(own.charts.A.structural_five.source, "FurnishingSurface.fifth_projection/0")
   await pupil.press(pupil.page.locator("#return-ninth-diorama"))
   await diorama.waitFor({state:"detached"})
@@ -229,7 +250,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
   await pupil.reveal(visible, reading)
   const rendered = await reading.textContent()
   assert.match(rendered, /Prepared owner-local FOUR Purchasing Surfacing · prepared/)
-  assert.match(rendered, /FIVE mounting · unavailable.*Purchasing Point through CENTER/)
+  assert.match(rendered, /FIVE mounting · Seat authenticated · material held.*Purchasing Point through CENTER/)
   assert.match(rendered, /FIVE · Observationing Harbor Purchasing Surfacing/)
   const shownReceipt = await panel.getAttribute("data-receipt")
   await pupil.part("ex-center-extent").selectOption("toward-here")
@@ -250,7 +271,36 @@ async function inspectSurfacing(pupil, teacher, pair) {
   await pupil.press(pupil.part("ex-five-return"))
   await panel.waitFor({state:"hidden"})
   const electedStage = await stage(chart)
-  const electedRef = {chart, reference:electedStage.center_clip}
+  const routeRows = {}
+  for (const side of ["A", "B"]) {
+    const signedStage = await stage(side)
+    const clip = (action, corner, reference = signedStage.center_clip) => pupil.native(
+      "at-rest-center-clip", {action, chart:side, reference, choice:"toward-here", corner}
+    )
+    const first = await clip("regard", 0)
+    assert.ok(first.clip, first.refusal)
+    const read = first.clip.groundward_incidence
+    assert.equal(read.ninth.id, "ninth-flat")
+    assert.deepEqual(read.choices.map(row => row.address), Array.from({length:16}, (_, i) => i))
+    assert.equal(read.sq_binding, null)
+    for (const row of read.choices) {
+      const chosen = await clip("regard", row.address)
+      assert.ok(chosen.clip, chosen.refusal)
+      assert.deepEqual(chosen.clip.groundward_incidence.selected, row)
+      assert.equal(row.ninth.target, read.ninth.id)
+      assert.ok(row.inverse < 1e-9)
+    }
+    assert.ok((await clip("regard", 16)).refusal)
+    assert.ok((await clip("regard", 0, "wrong occurrence")).refusal)
+    assert.equal((await clip("return", 0)).registration, signedStage.stage.registration)
+    routeRows[side] = read.choices.map(row => ({
+      address:row.address, source:row.source, corner:row.corner,
+      approach:row.ninth.approach.status, reciprocal:row.ninth.reciprocal.status,
+      near:row.near.status, further:row.far.status
+    }))
+  }
+  assert.deepEqual(routeRows.A, routeRows.B)
+  const electedRef = {chart, reference:(await stage(chart)).center_clip}
   const result = await five("read-five", electedRef)
   const elected = result.ordinary_five
   assert.ok(elected, result.refusal)
@@ -276,7 +326,21 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.equal(purchase.zero_i.purchasing_surface.receipt, elected.receipt)
   assert.equal(purchase.zero_i.purchasing_surface.grant, elected.source.reference)
   assert.equal(purchase.zero_i.purchasing_surface.screen, elected.screen)
-  assert.equal(purchase.zero_i.purchasing_surface.five_mounting.phase, "unavailable")
+  const attachment = purchase.zero_i.purchasing_surface.five_mounting
+  assert.equal(attachment.phase, "Seat authenticated · material held")
+  assert.equal(attachment.receipt, elected.receipt)
+  assert.equal(attachment.grant, elected.source.reference)
+  assert.equal(attachment.recipient.screen, elected.screen)
+  assert.equal(attachment.recipient.term, elected.term)
+  assert.equal(attachment.recipient.road, elected.road)
+  assert.equal(attachment.recipient.turn, elected.receiving_turn)
+  assert.ok(attachment.seat.occasion < attachment.seat.confirmation)
+  for (const field of ["material_point", "ordered_vertices", "seat_transform", "support"]) {
+    assert.equal(attachment[field], null)
+  }
+  for (const [axis, delta] of attachment.seat.to_observationing_center.entries()) {
+    assert.ok(Math.abs(delta - (observationing.surface.center[axis] - attachment.seat.signed[axis])) < 1e-9)
+  }
   assert.equal(purchase.zero_i.purchasing_surface.five_mounting.first_missing, purchase.first_missing)
   assert.ok((await five("elect-five", electedRef)).refusal)
   assert.deepEqual((await five("return-five", electedRef)).returned, elected.retained_four)
@@ -291,6 +355,12 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.equal(readback.ordinary_five?.receipt, elected.receipt)
   assert.equal(readback.ordinary_five?.purchase_section.zero_i.purchasing_surface.screen, elected.screen)
   const reciprocal = readback.ordinary_five.purchase_section.observationing_five
+  const reciprocalAttachment = readback.ordinary_five.purchase_section.zero_i.purchasing_surface.five_mounting
+  assert.deepEqual(reciprocalAttachment.recipient, attachment.recipient)
+  assert.equal(reciprocalAttachment.receipt, attachment.receipt)
+  assert.equal(reciprocalAttachment.seat.occasion, attachment.seat.occasion)
+  assert.deepEqual(reciprocalAttachment.seat.native, attachment.seat.native)
+  assert.notDeepEqual(reciprocalAttachment.seat.signed, attachment.seat.signed)
   assert.equal(reciprocal.chart, opposite)
   assert.equal(reciprocal.receiver, elected.screen)
   assert.deepEqual(reciprocal.surface.center, readback.ordinary_five.retained_four.point)
@@ -301,7 +371,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
     observationingFive:{targets:observationing.targets.map(target => target.id),
       sameReceiptAndScreen:true, explicitTowardHere:true, exactOpticalReturn:true, inverse:observationing.surface.inverse,
       reciprocalInverse:reciprocal.surface.inverse, nearIncidence, furtherIncidence},
-    exactReturn:true, exactReload:true, wrongOccurrenceRefused:true}
+    ninthRoutes:routeRows, exactReturn:true, exactReload:true, wrongOccurrenceRefused:true}
 }
 
 try {

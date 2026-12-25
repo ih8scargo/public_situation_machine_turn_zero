@@ -248,7 +248,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       cob: stage.paired_cob,
       receiving_turn: stage.turn,
       purchase_section: %{
-        zero_i: selected_surface(stage[:zero_i], record),
+        zero_i: selected_surface(stage[:zero_i], record, stage, cards),
         observationing_five: observationing_five(stage, record["id"]),
         structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
         comparison: profile,
@@ -287,7 +287,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     end
   end
 
-  defp selected_surface(%{purchasing_surface: %{} = surface} = reading, record) do
+  defp selected_surface(%{purchasing_surface: %{} = surface} = reading, record, stage, cards) do
     %{
       reading
       | purchasing_surface:
@@ -295,12 +295,67 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
             grant: record["grant"],
             receipt: record["id"],
             extent: record["extent"],
-            five_mounting: %{phase: "unavailable", first_missing: @five_mount_missing}
+            five_mounting: five_attachment(surface, record, stage, cards)
           })
     }
   end
 
-  defp selected_surface(reading, _), do: reading
+  defp selected_surface(reading, _, _, _), do: reading
+
+  defp five_attachment(surface, record, stage, cards) do
+    seat =
+      with %{
+             "seatOccasion" => occasion,
+             "confirmation" => confirmation,
+             "seat" => [_, _, _] = native
+           } <-
+             FirstXtLineage.issuing_origin(cards, surface.holding) do
+        signed = CardRelationings.point(native, stage.chart)
+
+        %{
+          source: "FirstXtLineage.issuing_origin/2",
+          occasion: occasion,
+          confirmation: confirmation,
+          native: native,
+          signed: signed,
+          to_observationing_center: sub(stage.center.point, signed)
+        }
+      else
+        _ -> nil
+      end
+
+    %{
+      phase: if(seat, do: "Seat authenticated · material held", else: "unavailable"),
+      first_missing:
+        if(seat,
+          do: @five_mount_missing,
+          else: "Authenticated inaugural Seat event for this Holding."
+        ),
+      receipt: record["id"],
+      grant: record["grant"],
+      extent: record["extent"],
+      recipient:
+        Map.take(surface, [
+          :holding,
+          :file,
+          :file_revision,
+          :saved_revision,
+          :course,
+          :frame,
+          :term,
+          :turn,
+          :road,
+          :screen,
+          :registration
+        ]),
+      chart: stage.chart,
+      seat: seat,
+      material_point: nil,
+      ordered_vertices: nil,
+      seat_transform: nil,
+      support: nil
+    }
+  end
 
   @doc "Read a registered 3D datum in the already revalidated Harbor stage."
   def signed_reference(%{chart: chart, center: center, receiving_here: here, path: path}, target) do

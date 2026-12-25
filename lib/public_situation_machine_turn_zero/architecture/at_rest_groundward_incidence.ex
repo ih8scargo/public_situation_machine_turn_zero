@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
   @moduledoc "Read-only Groundward-first corner, surveyed ROOMING and E comparison on an accepted Harbor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestQuadrangling,
     CardRelationings,
     CardThreshold,
     ConjointZero,
@@ -24,7 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
          true <- place in ~w(desk compact) and mode in ~w(spatial face-on),
          %{registration: %{"corners" => near_native}, source: source} <- crossing,
          %{} = room <- ResponsiveApproach.rooming(rooming),
-         %{native_squares: squares} = manifold <-
+         %{} = manifold <-
            ProjectioningManifold.crossing_regard(crossing, chart) do
       sign = &CardRelationings.point(&1, chart)
       native = &CardRelationings.native_point(&1, chart)
@@ -40,20 +41,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
           inverse
         )
 
+      %{target: ninth, choices: routes} = AtRestQuadrangling.regarding(manifold, ground.center)
+
       choices =
-        for {square, face} <- Enum.with_index(squares),
-            {corner, slot} <- Enum.with_index(square.corners) do
-          %{
-            address: face * 4 + slot,
-            source: square.id,
-            office: square.office,
-            corner: slot + 1,
-            point: corner,
-            near: incidence(ground.center, corner, near),
-            far: incidence(ground.center, corner, far.corners),
-            inverse: inverse.(corner)
-          }
-        end
+        Enum.map(routes, fn row ->
+          Map.merge(row, %{
+            near: incidence(ground.center, row.point, near),
+            far: incidence(ground.center, row.point, far.corners)
+          })
+        end)
 
       %{
         registration: clip.registration,
@@ -62,6 +58,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
         far: surface(far.source, far.corners, inverse),
         selected: Enum.at(choices, index),
         choices: choices,
+        ninth: ninth,
+        quadrangling: AtRestQuadrangling.comparison(chart),
         diagonals: manifold.diagonals,
         resolution: ConjointZero.signed_resolution(),
         six_base: sign.(stock["landinging"]["base"]),

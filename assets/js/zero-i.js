@@ -77,6 +77,9 @@ export function renderZeroI(root, read, chart, observationingFive) {
       source.receipt ? "Existing FIVE receipt " + source.receipt + " · grant " + source.grant : null,
       source.five_mounting ? "FIVE mounting · " + source.five_mounting.phase +
         " · " + source.five_mounting.first_missing : null,
+      source.five_mounting?.seat ? "Authenticated Seat occurrence " + source.five_mounting.seat.occasion +
+        " · " + point(source.five_mounting.seat.signed) +
+        " · Seat to Observationing CENTER " + point(source.five_mounting.seat.to_observationing_center) : null,
       "Own HERE " + point(surface.here) + " · CENTER " + point(surface.center),
       "Ordered corners " + surface.corners.map(point).join(" → "),
       "FROM " + surface.from_edge.map(point).join(" → ") + " · TOWARD " + surface.toward_edge.map(point).join(" → "),

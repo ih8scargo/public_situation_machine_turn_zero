@@ -44,14 +44,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
     direction = sub(toward, from)
     threshold = CardThreshold.source()
     [cage | _] = threshold["paths"]["c-cage"]
-    four = threshold["here"]
-
-    crossing =
-      ProjectioningManifold.square(
-        four["center"],
-        four["basis"],
-        Computatorium.measures().contiguous_square
-      )
+    crossing = projectioning_crossing()
 
     [rail_from, rail_toward] = native["fixed"]["post"]
 
@@ -118,15 +111,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
           civic["cross"]["point"],
           lines(civic["cross"]["paths"])
         ),
-        thing(
-          "projectioning-crossing",
-          "FOUR Projectioning Crossing",
-          "CardThreshold.source/0 · historical HERE frame",
-          "Signed framing comparison · mounted binding open",
-          crossing["center"],
-          [face(crossing["corners"])],
-          Map.take(crossing, ~w(basis extent corners))
-        ),
+        crossing,
         thing(
           "table",
           survey["table"]["name"],
@@ -580,6 +565,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
         Map.take(door, ~w(threshold bearing width height))
       )
     end)
+  end
+
+  @doc "The historically registered FOUR Projectioning Crossing."
+  def projectioning_crossing do
+    four = CardThreshold.source()["here"]
+
+    square =
+      ProjectioningManifold.square(
+        four["center"],
+        four["basis"],
+        Computatorium.measures().contiguous_square
+      )
+
+    thing(
+      "projectioning-crossing",
+      "FOUR Projectioning Crossing",
+      "CardThreshold.source/0 · historical HERE frame",
+      "Signed framing comparison · mounted binding open",
+      square["center"],
+      [face(square["corners"])],
+      Map.take(square, ~w(basis extent corners))
+    )
   end
 
   defp thing(id, label, source, standing, origin, shapes, registration \\ %{}) do

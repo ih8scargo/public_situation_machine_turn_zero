@@ -173,6 +173,39 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               <button type="button" data-layer="throughing" aria-pressed="false">Paired Throughing section</button>
             </div>
           </section>
+          <details data-quadrangling>
+            <summary>Lawful Quadrangling and NINTH</summary>
+            <div class="dimensional-fields">
+              <label>
+                Comparison
+                <select data-quadrangling-view>
+                  <option value="flat">Flat FOUR</option>
+                  <option value="raised">UP TWO · straight ascending B</option>
+                  <option value="cube">TWO cube</option>
+                </select>
+              </label>
+              <label>
+                Signed chart
+                <select data-quadrangling-chart><option>A</option><option>B</option></select>
+              </label>
+              <label>
+                Native Square corner
+                <select data-quadrangling-corner>
+                  <option value="">Choose a corner</option>
+                </select>
+              </label>
+              <button data-quadrangling-return type="button" disabled>Return from NINTH</button>
+            </div>
+            <canvas
+              data-quadrangling-diagram
+              width="256"
+              height="144"
+              class="max-w-full"
+              aria-label="Registered FOUR plan, optional UP TWO comparison and TWO cube"
+              role="img"
+            ></canvas>
+            <output data-quadrangling-read aria-live="polite" class="block whitespace-pre-line"></output>
+          </details>
           <section data-throughing-panel hidden>
             <h2>Paired Throughing section</h2>
             <div class="dimensional-fields">

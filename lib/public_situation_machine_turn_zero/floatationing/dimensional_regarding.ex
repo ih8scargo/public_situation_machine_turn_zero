@@ -3,6 +3,8 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestHarbor,
+    AtRestQuadrangling,
+    AtRestScene,
     CardRelationings,
     Computatorium,
     HelicalNext,
@@ -86,6 +88,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
 
     %{
       digest: world.digest,
+      quadrangling: quadrangling(),
       throughing: ThroughingSection.read(world, table, pivot),
       stock: stock,
       datums: world_datums,
@@ -122,6 +125,23 @@ defmodule PublicSituationMachineTurnZero.Floatationing.DimensionalRegarding do
       chart: Map.take(chart, ~w(basis native table source)),
       lanterning: %{presence: Lanterning.footing_lights(), appointment: Lanterning.appointment(2)}
     }
+  end
+
+  defp quadrangling do
+    crossing = AtRestScene.projectioning_crossing()
+    ground = Enum.find(CardRelationings.source()["squares"], &(&1["id"] == "grounded-HERE"))
+
+    Map.new(~w(A B), fn chart ->
+      manifold = ProjectioningManifold.crossing_regard(crossing, chart)
+      origin = CardRelationings.point(ground["center"], chart)
+
+      {chart,
+       %{
+         geometry: AtRestQuadrangling.comparison(chart),
+         regard: AtRestQuadrangling.regarding(manifold, origin),
+         ground: "lawful-relationings.json#/squares/grounded-HERE"
+       }}
+    end)
   end
 
   defp bounds(points), do: [Enum.map(points, &Enum.min/1), Enum.map(points, &Enum.max/1)]

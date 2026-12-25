@@ -27,6 +27,7 @@ export function mountDimensional(host, request) {
   const canvas = get("world")
   const controller = new AbortController()
   const on = (node, name, callback) => node.addEventListener(name, callback, {signal: controller.signal})
+  if (data.quadrangling) mountQuadrangling(data.quadrangling, get, on)
   const datums = new Map(data.datums.map(datum => [datum.id, datum]))
   const through = data.throughing
   if (data.five_comparison) mountFiveComparison(get("five-comparison"), data.five_comparison, (chart, reply) => {
@@ -573,4 +574,100 @@ export function mountDimensional(host, request) {
       requestAnimationFrame(() => document.getElementById("regard-ninth-diorama")?.focus())
     }
   }}
+}
+
+function mountQuadrangling(data, get, on) {
+  const view = get("quadrangling-view")
+  const chart = get("quadrangling-chart")
+  const corner = get("quadrangling-corner")
+  const back = get("quadrangling-return")
+  const output = get("quadrangling-read")
+  const ctx = get("quadrangling-diagram").getContext("2d")
+  let prior = null
+
+  for (const row of data.A.regard.choices) {
+    corner.add(new Option(`${row.address} · ${row.source} · corner ${row.corner}`, row.address))
+  }
+
+  function draw(geometry) {
+    if (!ctx) return
+    const [origin, right, , upper] = geometry.flat
+    const u = scale(subtract(right, origin), 0.25)
+    const v = scale(subtract(upper, origin), 0.25)
+    const up = scale(subtract(geometry.two_cube[4], origin), 0.5)
+    const project = p => {
+      const local = subtract(p, origin)
+      return [
+        24 + 36 * dot(local, u) + 13 * dot(local, v),
+        123 - 16 * dot(local, v) - 26 * dot(local, up)
+      ]
+    }
+    const line = (points, color, width) => {
+      ctx.strokeStyle = color
+      ctx.lineWidth = width
+      ctx.beginPath()
+      ctx.moveTo(...project(points[0]))
+      for (const p of points.slice(1)) ctx.lineTo(...project(p))
+      ctx.stroke()
+    }
+    ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height)
+    line(geometry.circuit, "#607480", 2)
+    if (view.value === "cube") {
+      const [a, b, c, d, e, f, g, h] = geometry.two_cube
+      for (const path of [[a,b,c,d,a], [e,f,g,h,e], [a,e], [b,f], [c,g], [d,h]]) {
+        line(path, "#287754", 2)
+      }
+    } else {
+      const [first, second] = geometry.ascending_b
+      const [other, rest] = geometry.descending_a
+      line([other.from, other.toward, rest.toward], "#826095", 2)
+      line([first.from, first.toward, second.toward], "#237092", 2)
+      if (view.value === "raised") line(geometry.raised_b.endpoints, "#b84c29", 3)
+    }
+  }
+
+  function read() {
+    const {geometry, regard, ground} = data[chart.value]
+    const choice = corner.value === "" ? null : regard.choices[Number(corner.value)]
+    const raised = geometry.raised_b
+    const measure = cut => cut.point
+      ? `${cut.status} · t=${format(cut.parameter)} · (${point(cut.point)}) · margins ${point(cut.margins)}`
+      : cut.status
+    const half = h => `${h.office} · (${point(h.from)}) → (${point(h.toward)})`
+    const lines = [
+      `${geometry.founding} · ${geometry.straight_sixth.office} · SIX EX-TENTS`,
+      `FOUR plan · ${geometry.legs.join(" → ")} · PINNING origin ${geometry.pinning_origin}`,
+      `Human ascending B · ${geometry.ascending_b.map(half).join(" / ")}`,
+      `Human descending A · ${geometry.descending_a.map(half).join(" / ")}`,
+      "Axis halves 2 + 2 · flat diagonal halves 2√2 · acquired HALF lines held",
+      view.value === "raised" && `Straight comparison · run ${format(raised.plan_extent)} · rise ${format(raised.rise)} · chord ${format(raised.chord)} · plan ${format(raised.plan_degrees)}° · elevation ${format(raised.elevation_degrees)}° · a developed SIX bounds the rise to TWO`,
+      view.value === "cube" && "TWO cube · 2 × 2 × 2 · FOUR Seam and FOUR Regarding Aperture are distinct",
+      choice && `Address ${choice.address} · ${choice.source_path} · ${choice.source} · ordered corner ${choice.corner}`,
+      choice && `Own HERE (${point(choice.origin)}) → corner (${point(choice.point)}) · ${ground} · inverse ${choice.inverse.toExponential(2)}`,
+      choice && `NINTH · ${regard.target.id} · ${regard.target.source} · CENTER (${point(regard.target.center)}) · normal (${point(regard.target.normal)})`,
+      choice && `Approach · ${measure(choice.ninth.approach)}`,
+      choice && `Reciprocal · ${measure(choice.ninth.reciprocal)}`
+    ]
+    output.textContent = lines.filter(Boolean).join("\n")
+    back.disabled = !prior
+    draw(geometry)
+  }
+
+  on(corner, "change", () => {
+    if (corner.value !== "" && !prior) prior = {chart: chart.value, view: view.value}
+    if (corner.value === "" && prior) restore()
+    else read()
+  })
+  on(chart, "change", read)
+  on(view, "change", read)
+  function restore() {
+    chart.value = prior.chart
+    view.value = prior.view
+    prior = null
+    corner.value = ""
+    read()
+    corner.focus()
+  }
+  on(back, "click", restore)
+  read()
 }
