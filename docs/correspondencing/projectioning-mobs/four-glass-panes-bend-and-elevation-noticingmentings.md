@@ -24,9 +24,9 @@ incoming ──────► │ entry face ── .0045 ── ● ── .00
 
 LOOKING ALONG THE REGISTERED NORMAL · in the modeled middle section
 
-        incoming along +V
-                 ↑
-                 ● ↗ outgoing, turned 45° toward +U
+                   ↗ outgoing, turned 45° toward +U
+                 ●
+                 ↑ incoming along +V
 ```
 
 In the sealed CR-262 comparison, the aimed PRETEND approach reaches the finite entry face. The two in-Glass HALFs meet at the elected midsection pivot at CENTER or separately selected G. The prescribed right turn is negative about the registered normal, from local +V toward +U. The longitudinal section shows the depth of the pivot. The normal view shows the bearing change. The .009 EX-TENT stock and turn belong to that comparison. The four-pane drawing leaves the location of any additional pivot HELD until its source is appointed. Actual optical refraction, where present, happens at a material interface. The native TOWARD YT and actual physical propagation remain HELD. [Sealed Glass comparison and separate ledgers](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/62a8b19145830d8157453e4641151c88af120477/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr262-five-bend/interim.md)
@@ -41,7 +41,7 @@ G datum ──────────                    F datum ────�
        chart G        ── crossing ──►        chart F
 ```
 
-For this drawing, **PRETEND actual elevation** is the signed height read at the particular pane hit in its stated reference, qualified as measured or modeled. **PRETEND Elevationing** is the signed height furnished in the destination chart for this PRETEND crossing. Those are working labels for Discussioning. Record the applicable datum, positive UP direction, units and revision for each. Record any angle of the ray as its own bearing measurement with its reference. If a claimed height concerns FIVE, identify the actual electronic or material source and its standing. The optical pivot and the mounted material FIVE have independent evidence.
+For this drawing, **PRETEND actual elevation** is the signed height read at the particular pane hit in its stated reference, qualified as measured or modeled. **PRETEND Elevationing** is the signed height furnished in the destination chart for this PRETEND crossing. Those are working labels for Discussioning. Record the applicable datum, positive UP direction, units and revision for each. Record any angle of the ray as its own bearing measurement with its reference. If a claimed height concerns FIVE, identify the optical or material source and its standing. The optical pivot and the mounted material FIVE have independent evidence.
 
 Furnish one addressed Noticingmenting per pane occurrence:
 
