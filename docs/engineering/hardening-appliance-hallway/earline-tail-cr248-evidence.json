@@ -1,0 +1,738 @@
+{
+  "profiles": [
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 0,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 1,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 2,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 3,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 4,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 5,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 6,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 7,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 8,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "A",
+      "ordinal": 9,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 0,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 1,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 2,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 3,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 4,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 5,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 6,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 7,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 8,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    },
+    {
+      "positive": true,
+      "chart": "B",
+      "ordinal": 9,
+      "malformedRefused": [
+        "warped fourth",
+        "collapsed basis",
+        "crossed corners"
+      ],
+      "sourceRefused": [
+        "duplicated contacts",
+        "swapped source order",
+        "foreign face",
+        "wrong signed point"
+      ]
+    }
+  ],
+  "datums": {
+    "B": {
+      "finished": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "point": [
+        9.2,
+        3.0199999999999996,
+        -2.6
+      ],
+      "structural": [
+        9.0,
+        3.0199999999999996,
+        -2.6
+      ]
+    },
+    "A": {
+      "finished": [
+        6,
+        3.02,
+        -2
+      ],
+      "point": [
+        6.2,
+        3.0,
+        -2.0
+      ],
+      "structural": [
+        6,
+        3,
+        -2
+      ]
+    },
+    "signedVectorBasis": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "determinant": 1.0,
+    "obstruction": {
+      "source": "cb:pivot-three",
+      "parameter": 0,
+      "point": [
+        6.2,
+        3.0,
+        -2.0
+      ],
+      "signed_clearance": -0.019615705608065095
+    },
+    "mountedMaximum": null
+  },
+  "skewFaceAdverse": [
+    {
+      "chart": "A",
+      "nativeContacts": [
+        [
+          0.2,
+          0.8,
+          0.0
+        ],
+        [
+          0.2,
+          0.8,
+          1.0
+        ]
+      ],
+      "physicallyOutsideSlantedEdge": true,
+      "acceptedByPreparedHelper": true
+    },
+    {
+      "chart": "B",
+      "nativeContacts": [
+        [
+          0.20000000000000018,
+          0.8,
+          0.0
+        ],
+        [
+          0.20000000000000018,
+          0.8,
+          1.0
+        ]
+      ],
+      "physicallyOutsideSlantedEdge": true,
+      "acceptedByPreparedHelper": true
+    }
+  ],
+  "humanPrint": "8c9c2424f6d15fd2cb3510d092ee0bba399c1866",
+  "actualReceiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060296929",
+  "exactExecutable": "8d2470fcebe18288f39255d794f5f2996ab977da",
+  "exactCR247BuilderSeal": "eb1ded73f4b6115ac4f2ed371b32ffe705de9a65",
+  "builderReadback": {
+    "tip": "7168ce090c4204d3ad1914376328469ce7a87f25",
+    "changes": "CR-248 Receiving and declarations only"
+  },
+  "finiteBoundsHandoff": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8060345406",
+  "preparedPoseAndFold": {
+    "scope": "PRETEND Native filed profile, A operands; B signed chart readback",
+    "modes": {
+      "original": {
+        "q1": 0,
+        "q2": 0,
+        "orderedGap": 0,
+        "reciprocalResidual": 0,
+        "center": [
+          3.1901966111504363,
+          1.2720729309053138,
+          -3.0193845908769155
+        ],
+        "relativePivot": [
+          3.1876183151356683,
+          1.2752776846599971,
+          -3.0299691601290046
+        ],
+        "relativeAxis": [
+          0.6339887038347868,
+          0.573576436351046,
+          0.5187180304102812
+        ],
+        "comparisonChord": 0.02271133313746218
+      },
+      "central": {
+        "q1": 35,
+        "q2": 0,
+        "orderedGap": 0,
+        "reciprocalResidual": 4.440892098500626e-16,
+        "center": [
+          3.1901966111504363,
+          1.2720729309053138,
+          -3.0193845908769155
+        ],
+        "relativePivot": [
+          3.1853757860562673,
+          1.277007986901229,
+          -3.028404348686791
+        ],
+        "relativeAxis": [
+          0.9629040671877327,
+          0.2001392267114162,
+          0.18099736828108454
+        ],
+        "comparisonChord": 0.022711333137462483
+      },
+      "knuckle": {
+        "q1": 0,
+        "q2": -20,
+        "orderedGap": 0,
+        "reciprocalResidual": 2.220446049250313e-16,
+        "center": [
+          3.1901966111504363,
+          1.2720729309053138,
+          -3.0193845908769155
+        ],
+        "relativePivot": [
+          3.1876183151356683,
+          1.2752776846599971,
+          -3.0299691601290046
+        ],
+        "relativeAxis": [
+          0.6339887038347868,
+          0.573576436351046,
+          0.5187180304102812
+        ],
+        "comparisonChord": 0.022711333137462365
+      },
+      "ordered": {
+        "q1": 35,
+        "q2": -20,
+        "orderedGap": 0.004248391873146325,
+        "reciprocalResidual": 4.965068306494546e-16,
+        "center": [
+          3.1901966111504363,
+          1.2720729309053138,
+          -3.0193845908769155
+        ],
+        "relativePivot": [
+          3.1853757860562673,
+          1.277007986901229,
+          -3.028404348686791
+        ],
+        "relativeAxis": [
+          0.9629040671877327,
+          0.2001392267114162,
+          0.18099736828108454
+        ],
+        "comparisonChord": 0.022711333137462368
+      },
+      "reverse": {
+        "q1": 35,
+        "q2": -20,
+        "orderedGap": 0.004248391873146325,
+        "reciprocalResidual": 6.280369834735101e-16,
+        "center": [
+          3.1901966111504363,
+          1.2720729309053138,
+          -3.0193845908769155
+        ],
+        "relativePivot": [
+          3.1876183151356683,
+          1.2752776846599971,
+          -3.0299691601290046
+        ],
+        "relativeAxis": [
+          0.6339887038347868,
+          0.573576436351046,
+          0.5187180304102812
+        ],
+        "comparisonChord": 0.02271133313746234
+      }
+    },
+    "knownRangeAndUnknownOrderRefused": true,
+    "foldConditional": {
+      "developed": 0.2,
+      "perpendicularChord": 0.14142135623730953,
+      "sameWayChord": 0.2,
+      "opposedChord": 0,
+      "nativeEndpoints": null,
+      "actualFold": false
+    }
+  },
+  "nativeChecks": {
+    "tests": 18,
+    "failures": 0,
+    "protectedReferenceIncluded": true
+  },
+  "javascriptChecks": {
+    "tests": 2,
+    "failures": 0
+  },
+  "storyProtocol": {
+    "picks": 120,
+    "signedFrameTransitions": true,
+    "physicalReceipt": null,
+    "sixthStockRefusal": true
+  },
+  "connectedSetupFirstAttempt": "Timed out waiting for authenticated teacher. Unmodified retry passed.",
+  "connected": [
+    {
+      "chart": "B",
+      "ownerLocalBeforeHailing": true,
+      "states": {
+        "receiving": [
+          {
+            "index": 0,
+            "standing": "current",
+            "acquired_by_view": false
+          },
+          {
+            "index": 1,
+            "standing": "prepared",
+            "acquired_by_view": false
+          },
+          {
+            "index": 2,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          }
+        ],
+        "furnishing": [
+          {
+            "index": 0,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          },
+          {
+            "index": 1,
+            "standing": "current",
+            "acquired_by_view": false
+          },
+          {
+            "index": 2,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          }
+        ]
+      },
+      "furnishingTurn": 1,
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "independentPurchasing": {
+        "modes": true,
+        "h35": true,
+        "exactReturn": true,
+        "receivingScope": true
+      },
+      "contactReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "ninth": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      }
+    },
+    {
+      "chart": "A",
+      "ownerLocalBeforeHailing": true,
+      "states": {
+        "receiving": [
+          {
+            "index": 0,
+            "standing": "current",
+            "acquired_by_view": false
+          },
+          {
+            "index": 1,
+            "standing": "prepared",
+            "acquired_by_view": false
+          },
+          {
+            "index": 2,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          }
+        ],
+        "furnishing": [
+          {
+            "index": 0,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          },
+          {
+            "index": 1,
+            "standing": "current",
+            "acquired_by_view": false
+          },
+          {
+            "index": 2,
+            "standing": "unavailable",
+            "acquired_by_view": false
+          }
+        ]
+      },
+      "furnishingTurn": 1,
+      "recipientMaterialTurn": 0,
+      "ordinaryFive": {
+        "bothCharts": true,
+        "priorReturn": true,
+        "exactReload": true,
+        "unchangedMaterial": true,
+        "pairedAccounts": true,
+        "duplicateRefused": true,
+        "withdrawnRefused": true
+      },
+      "independentPurchasing": {
+        "modes": true,
+        "h35": true,
+        "exactReturn": true,
+        "receivingScope": true
+      },
+      "contactReturn": {
+        "bothCharts": true,
+        "priorReferenceRefused": true,
+        "wrongRecipientRefused": true,
+        "wrongChartRefused": true,
+        "exactReload": true,
+        "withdrawnRefused": true
+      },
+      "ninth": {
+        "stationings": 24,
+        "chartRoundTrip": 9.930136612989092e-16,
+        "source": "cb:pivot-three",
+        "signedClearance": -0.019615705608065095,
+        "isolatedBoreMargin": 0.09362413427358118,
+        "exactPriorNinth": true,
+        "physicalMaximum": null
+      }
+    }
+  ],
+  "xxv": {
+    "exactPacket": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8060326735",
+    "packetReadbackSha256": "f35564092679c8eeb926484f26716ac0a180bf5f35cc7a71d199913a6e752231",
+    "directed": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060330410",
+    "actualReceipt": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8060340318",
+    "evaluation": "Supported in separately verified signed source, PRETEND order and refusal scopes; mounted fold unexecuted."
+  },
+  "unexecuted": [
+    "CR-248 new exact integrated Framing candidate",
+    "Actual same-occurrence signed .10 OUT and .10 UP",
+    "Mounted source attachment and finite sweep",
+    "Physical inverse FOLD, PINCHING or common E",
+    "New opaque sweep and ROOM replay"
+  ]
+}
