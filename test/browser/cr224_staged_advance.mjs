@@ -208,7 +208,6 @@ try {
     assertRefused(await clipEvent(pupil, {action: "regard", ...firstClip}))
     assertRefused(await clipEvent(pupil, {action: "regard", ...currentClip, chart: chart === "A" ? "B" : "A"}))
     assertRefused(await clipEvent(foreign, {action: "regard", ...currentClip}))
-    await foreign.ctx.close()
 
     const shared = staged.shared_study
     assert.equal(staged.chart, chart)
@@ -622,6 +621,7 @@ try {
     assert.equal(chartStage.stage.interim_standing.selection.elected, undefined)
     fiveRefused(await fiveAction(pupil, "read-five", stageRef))
     fiveRefused(await fiveAction(foreign, "elect-five", stageRef))
+    await foreign.ctx.close()
     fiveRefused(await fiveAction(teacher, "elect-five", stageRef))
     fiveRefused(await fiveAction(pupil, "elect-five", {...stageRef, chart: chart === "A" ? "B" : "A"}))
     fiveRefused(await fiveAction(pupil, "elect-five", {...stageRef, reference:"old occurrence"}))
