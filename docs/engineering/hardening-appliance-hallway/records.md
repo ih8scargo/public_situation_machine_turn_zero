@@ -1487,3 +1487,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-261 · Gobbs FROM HERE · Particular Stitching and finite Glass
 
 [Receiving Return](gobbs-groundward-standing/cr261-particular-stitching/receiving.md) · [Hallway entry](entries/gobbs-cr261-particular-stitching.json).
+
+[First Worked Return](gobbs-groundward-standing/cr261-particular-stitching/interim.md) · [Qualification](gobbs-groundward-standing/cr261-particular-stitching/qualification.json) · [Hallway seal](returns/gobbs-cr261-particular-stitching.json). Exact executable `82969fa6b4503104d60bdc42583549453d51f03c`. Both isolated directed appointments, exact issued File Return and finite Glass comparison passed. Production Stitching, material and release HOLDS carry.
