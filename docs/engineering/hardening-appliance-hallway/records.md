@@ -1552,3 +1552,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-270
 
 - [Receiving Return](bill-xxii-janusite-atlas/cr270-xxv/receiving.md).
+- [B-first entering Worked Return](bill-xxii-janusite-atlas/cr270-xxv/entering-worked.md) and [runnable witness](bill-xxii-janusite-atlas/cr270-xxv/food_relationing.py).
+- [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr270-xxv/tail-b-h24.md).
