@@ -1,0 +1,113 @@
+{
+  "appliance": "f43917af5246f6e8883afcda5fe94f1d6f087f02",
+  "atlas": "f43917af5246f6e8883afcda5fe94f1d6f087f02",
+  "builder_seal": "fa0099bea5a2310a2bbe4776cd67313501d0291a",
+  "inventory": {
+    "exunit": 225,
+    "js_named_tests": 76,
+    "browser_mjs_including_helpers": 204
+  },
+  "tests": {
+    "focused_exunit": {
+      "passed": 6,
+      "seed": 662078
+    },
+    "historical_timeouts": {
+      "passed": 2,
+      "seed": 213439,
+      "elapsed_seconds": 25.0
+    },
+    "js_passed": 7
+  },
+  "atlas_run": {
+    "families": 7,
+    "prints": 7,
+    "cells": 6,
+    "requests": 65,
+    "method": "GET",
+    "same_origin": true,
+    "page_errors": 0,
+    "exact_prior_after_reload": true,
+    "viewport_widths": [
+      1440,
+      390
+    ]
+  },
+  "test_relevance": [
+    {
+      "test": "test/public_situation_machine_turn_zero/opening_slice_projection_test.exs:29 \u2014 one compact reservation passes where a resolved unit cannot, then resolves with no acquisition",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Opening compact vs resolved finite negative and zero acquisition. Historic Cloud run timed out at 60 s; exact named isolated retry passed. Exact entering selected test passed with default timeout and max_cases 1.",
+      "current_office_and_action": "Opening Slice still serves the geometry and acquisition guard. Retain the assertion. Keep timing provenance and separate resource budget evidence."
+    },
+    {
+      "test": "test/public_situation_machine_turn_zero_web/live/one_cubical_doorway_live_test.exs:6 \u2014 Human can furnish four ordered unit-letter passage rehearsals with zero acquired standing",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Original LiveView four ordered rehearsals and zero acquisition; historical 60 s timeout, then named isolated retry passed. Exact entering selected test passed with default timeout and max_cases 1.",
+      "current_office_and_action": "The Four Cubical Doorway office is distinct from ordinary AT REST. Keep ordered rehearsal and adverse acquisition checks. The timings do not support retirement."
+    },
+    {
+      "test": "test/browser/diorama_at_rest.mjs:78,122 \u2014 aperture and quarry renderer readiness",
+      "disposition": "OPEN / insufficient evidence",
+      "requirement_and_witness": "Historical Chromium waits timed out at data-ready including quarry reload with timeOrigin change. No current connected reproduction.",
+      "current_office_and_action": "assets/js/workshop/floatationing/diorama.js:1160 still produces data-ready. Keep browser test and instrument served SHA/assets, fetch, first render and reload before changing harness or timeout."
+    },
+    {
+      "test": "test/public_situation_machine_turn_zero_web/live/tuple_ship_field_live_test.exs:990 \u2014 places little naming stitches on their originating shelves and the FOR across the seam",
+      "disposition": "OPEN / insufficient evidence",
+      "requirement_and_witness": "Historic skip introduced at e198856d0b8da30b90ecd60ff3f726ba949899e1. The test expects originating seam order, independent naming and forbidden early affordances. Existing skip stayed in place.",
+      "current_office_and_action": "Compare each assertion with current /this-tuple-ship-field and split surviving seam/authority contracts from historical shelf layout before proposing a replacement. No equivalence established."
+    },
+    {
+      "test": "test/public_situation_machine_turn_zero/architecture/at_rest_hairpin_test.exs:23,44,56 \u2014 terminal, finite cut and adverse controls",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Prior banked exact terminal AT, scoped positive historical cut and edge/endpoint/parallel negatives. Not rerun on unchanged test scope.",
+      "current_office_and_action": "AtRestHairpin and NINTH court require face-interior terminal with segment endpoint and a different strict finite-cut test. The prepared U13 ZERO cut is reported independently from the historic positive ray."
+    },
+    {
+      "test": "test/public_situation_machine_turn_zero/architecture/at_rest_ninth_resolution_test.exs:8,28 \u2014 signed 45 and projected versus full angle",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Prior signed mathematical comparator passed. Actual elected finite signed 45 not evidenced. Unchanged exact scope carried.",
+      "current_office_and_action": "AtRestNinthResolution retains mounted and appointed-angle absence. Keep full-angle adverse and require current own Seat/SIXTH and finite Road before actual qualification."
+    },
+    {
+      "test": "test/public_situation_machine_turn_zero/architecture/at_rest_readiness_test.exs:8,28,42 \u2014 same-point depth, 24\u201328 and phase slots",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Scoped line, signed inverse, framing and explicit current/retained/prepared/unavailable comparisons. Exact entering focused ExUnit passed, seed 662078.",
+      "current_office_and_action": "AtRestReadiness.read/2 compares native prepared CENTER. Keep no-acquisition-by-view and add ordinary source-matched connected coverage across both owners and charts with unchanged TURN and owner state."
+    },
+    {
+      "test": "test/public_situation_machine_turn_zero/architecture/at_rest_needle_purchases_test.exs:7,26,52 \u2014 ordered profiles, reciprocal contacts and finite adverse",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Selected and opposite faces, conditional pair and refusal. Exact entering focused ExUnit passed, seed 662078.",
+      "current_office_and_action": "AtRestNeedlePurchases reads source comparison. Keep .02 normal separation distinct from actual Pointer travel and held physical fit."
+    },
+    {
+      "test": "test/browser/cr224_staged_advance.mjs:199\u2013235,308\u2013325,358 \u2014 staged readiness and Needle profile",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Gobbs and Tail B banked authenticated prepared replay in both directions/charts, same-after-reload and revoked scope refusal at exact candidate. No new Head A connected run.",
+      "current_office_and_action": "Exercises the presented Hailing CENTER payload. Preserve source/phase/no-action assertions and add the existing ordinary clip guard path with current raw match, exact Return and stale/wrong/withdrawn adverse. Its prepared-stage pass cannot cover ordinary clip or changed FIVE."
+    },
+    {
+      "test": "test/browser/cr234_fourth_atlas.mjs:44\u201358,88\u2013126 \u2014 Fourth Atlas prior Regard and current exact reload",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Head A exact Chromium passed seven families/prints, signed Needle and Manifold layers, six cells, prior Return after reload, native and keyboard focus, 390px, 65 same-origin GETs and zero page errors.",
+      "current_office_and_action": "Preserve historical 6e04c643 independent fallback as HISTORICAL scoped witness retained. New exact connected navigation assertion strengthens existing current-Regard test and retains both witnesses."
+    },
+    {
+      "test": "test/js/at-rest-scoop.test.mjs; test/js/at_rest_wall_test.mjs; test/js/diorama_test.mjs \u2014 geometric client behavior",
+      "disposition": "CURRENT / applicable",
+      "requirement_and_witness": "Exact entering seven assertions passed. Finite forward/edge/away/parallel/zero, signed origin/inverse and bounded 90/180 progress.",
+      "current_office_and_action": "Client geometry does not bind actual support. Keep negatives and avoid using these tests as authenticated authority or material evidence."
+    },
+    {
+      "test": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex:1650\u20131713 \u2014 ordinary authorized center clip and Return (coverage gap)",
+      "disposition": "TRUE regression / keep failing",
+      "requirement_and_witness": "Tail B and XXV reproduced enriched versus raw mismatch on the prior exact path. Static entering read shows both presenter additions and exact raw pattern; no fresh live failure claimed here.",
+      "current_office_and_action": "Keep exact raw authentication, chart, reference, scope, revision, grant and phase guards. Gobbs owns change. Use exact raw stage for revalidation and fresh presentation after authorized read; exercise actual positive clip/Return and stale/wrong/withdrawn and before/after no mutation."
+    }
+  ],
+  "cross_review": "Tail B CR-236 outstanding",
+  "ordinary_live_clip": "unexecuted by Head A, exact source mismatch read",
+  "joined_operative_rows": "19 retained"
+}

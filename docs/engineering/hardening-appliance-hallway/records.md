@@ -1359,3 +1359,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-227 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr227-receiving.md) · [Two incidences, PRETEND THREE and fold readback Worked Return](earline-tail-cr227-worked.md).
 - **CR-227 continuing · EARLINE FROM HERE, FROM HERE · Tail B.** [Continuity Lines Receiving Return](earline-tail-cr227-continuity-receiving.md) · [Independent Two Continuity Lines Worked Return](earline-tail-cr227-continuity-worked.md).
 - **CR-228 · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr228-receiving.md) · [Worked Return](earline-tail-cr228-worked.md) · [Evidence](earline-tail-cr228-evidence.json) · [Independent held successor Return](earline-tail-cr228-successor.md).
+
+- EARLINE FROM HERE · Head A at S · [CR-236 forward relevance and readying Evaluationing](earline-head-cr236-return.md).
