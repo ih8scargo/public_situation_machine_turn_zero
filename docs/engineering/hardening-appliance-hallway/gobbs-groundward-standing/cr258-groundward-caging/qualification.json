@@ -1,7 +1,7 @@
 {
   "round": "CR-258",
   "entry": "facdc65ef368ab430f0d2afb4c2a5fdd80a3e9c1",
-  "candidate": "1df410ad824e0347c47b0b97794d37fc75154579",
+  "candidate": "546d04e1a879346ca9592029cbd37edf66672ee1",
   "local": {
     "native_exunit": "passed",
     "addresses": 512,
@@ -16,15 +16,22 @@
   "workshop": {
     "route": "/workshop/diorama-at-rest?regard=dimension",
     "result": "passed",
-    "account": "Cloud development listener. Both charts, reciprocal face, boundary, Groundward source and exact rendered camera Return. The public PRETEND panel remains present."
+    "account": "Cloud development listener. Both charts, reciprocal face, boundary, Groundward source and exact rendered camera Return. The public PRETEND panel remains present.",
+    "clothespin_regression": "passed in both public Workspace modes with synthetic video and manual input; physical device remains unexecuted"
   },
   "ordinary": {
     "result": "passed",
     "account": "Exact executable served by the isolated ordinary NINTH fixture. Both synthetic Holding starts exercised both charts, exact directed face, reciprocal and boundary, same-face Groundward source, exact rendered camera and NINTH Return, and foreign-source refusal. The private NINTH has no Clothespin mount.",
     "route": "/machine/at-rest",
     "cases": [
-      {"start": "A", "result": "passed"},
-      {"start": "B", "result": "passed"}
+      {
+        "start": "A",
+        "result": "passed"
+      },
+      {
+        "start": "B",
+        "result": "passed"
+      }
     ]
   },
   "independent": "due",
