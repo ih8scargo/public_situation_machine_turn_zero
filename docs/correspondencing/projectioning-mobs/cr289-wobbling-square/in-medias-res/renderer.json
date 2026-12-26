@@ -1,0 +1,166 @@
+{
+  "scope": "Detached JS. Actual renderBar and changed drawWobblingSquare. Public sample, simulated native chart read, element, scene and canvas spies. No authenticated replay.",
+  "11121fd44cf8a1e9ef7e929b11cb108fb1b89812": [
+    {
+      "phase": "locked",
+      "chart": "B",
+      "a": [
+        0.125,
+        -0.1
+      ],
+      "text": "Bar LOCK · your appointment · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart B (7.13719, 2.99888, -1.21). Cross LOCK references (7.13719, 2.99888, -1.21). Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [
+        [
+          4.137189531670334,
+          1.6099999999999999,
+          -2.021119915893981
+        ]
+      ],
+      "diskRadii": []
+    },
+    {
+      "phase": "returned",
+      "chart": "B",
+      "a": [
+        0.125,
+        -0.1
+      ],
+      "text": "BACK HERE · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart B (7.160936, 2.969857, -1.23). Cross LOCK references (7.13719, 2.99888, -1.21). Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [],
+      "diskRadii": []
+    },
+    {
+      "phase": "preview",
+      "chart": "A",
+      "a": [
+        0.125,
+        -0.1
+      ],
+      "text": "PRETEND · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart A (4.13719, 1.61, -2.02112). Cross LOCK references (7.13719, 2.99888, -1.21). Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [
+        [
+          4.137189531670334,
+          1.6099999999999999,
+          -2.021119915893981
+        ]
+      ],
+      "diskRadii": []
+    },
+    {
+      "phase": "preview",
+      "chart": "A",
+      "a": [
+        0.25,
+        -0.125
+      ],
+      "text": "PRETEND · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart A (4.113443, 1.605, -1.992097). Cross LOCK references (7.13719, 2.99888, -1.21). Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [
+        [
+          4.113443114535687,
+          1.605,
+          -1.9920965171738567
+        ]
+      ],
+      "diskRadii": []
+    },
+    {
+      "phase": "returned",
+      "chart": "A",
+      "a": [
+        0.25,
+        -0.125
+      ],
+      "text": "BACK HERE · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart A (4.160936, 1.63, -2.050143). Cross LOCK references (7.13719, 2.99888, -1.21). Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [],
+      "diskRadii": []
+    }
+  ],
+  "e8001ebc3f457bc4f0a5a172154413ba1530285d": [
+    {
+      "phase": "locked",
+      "chart": "B",
+      "a": [
+        0.125,
+        -0.1
+      ],
+      "text": "Bar LOCK · your appointment · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart B (7.13719, 2.99888, -1.21). Cross LOCK references (7.13719, 2.99888, -1.21) in Chart B. Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [
+        [
+          4.137189531670334,
+          1.6099999999999999,
+          -2.021119915893981
+        ]
+      ],
+      "diskRadii": [
+        3,
+        5
+      ]
+    },
+    {
+      "phase": "returned",
+      "chart": "B",
+      "a": [
+        0.125,
+        -0.1
+      ],
+      "text": "BACK HERE · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart B (7.160936, 2.969857, -1.23). Cross LOCK references (7.13719, 2.99888, -1.21) in Chart B. Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [],
+      "diskRadii": [
+        3
+      ]
+    },
+    {
+      "phase": "preview",
+      "chart": "A",
+      "a": [
+        0.125,
+        -0.1
+      ],
+      "text": "PRETEND · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart A (4.13719, 1.61, -2.02112). Cross LOCK references (4.13719, 1.61, -2.02112) in Chart A. Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [
+        [
+          4.137189531670334,
+          1.6099999999999999,
+          -2.021119915893981
+        ]
+      ],
+      "diskRadii": [
+        3,
+        5
+      ]
+    },
+    {
+      "phase": "preview",
+      "chart": "A",
+      "a": [
+        0.25,
+        -0.125
+      ],
+      "text": "PRETEND · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart A (4.113443, 1.605, -1.992097). Cross LOCK references (4.13719, 1.61, -2.02112) in Chart A. Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [
+        [
+          4.113443114535687,
+          1.605,
+          -1.9920965171738567
+        ]
+      ],
+      "diskRadii": [
+        3,
+        5
+      ]
+    },
+    {
+      "phase": "returned",
+      "chart": "A",
+      "a": [
+        0.25,
+        -0.125
+      ],
+      "text": "BACK HERE · ROOMING/01 · rooming:pretend/01/pocketing/01 · Chart A (4.160936, 1.63, -2.050143). Cross LOCK references (4.13719, 1.61, -2.02112) in Chart A. Detent, mounted receiver and material RE-STEP held. TURN 0.",
+      "barMarker": [],
+      "diskRadii": [
+        3
+      ]
+    }
+  ]
+}
