@@ -32,6 +32,8 @@ No request to hurry substantive labor, omit necessary verification, diminish PRI
 COMMON ONWARD FROM HERE.
 
 
+**Projectioning-er MOBS · [December 26 Pacific · Fashioning through the COB · Minecraft and five other games](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/99e6c5f0f7b09511836123365e6937f622a82bbd/docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/special-report.md)** · FOR Instant and Medium. Use the existing Authoring Frame producer and ONE Crossing Handle through Caging. Lock seated HERE. The PRETEND signed sweep returns in A/B. Try re-referencing a notice from moving edge to fixed post. Next bind the elected original point and datum through the same B58/FIVE. Actual mount and loaded support remain HELD. Discussioning only. AT REST YELLOW.
+
 ## December 26 Pacific · [CR-283 · Authored FIVE, TWO Leading Toes, FORE EDGE and Foot-Restinging Projectioning · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ba36c4eed9eb5aabb37029ae7172f7196ce71859/docs/correspondencing/conjoint-cr283-fore-edge-turn-zero-two-leading-toes-authored-five-foot-restinging-projectioning-all-six-2026-12-26.md)
 
 **AT REST YELLOW · Human-appointed conjoint PRINT FOR ALL SIX.** Exact full immutable readback verified and hand-delivery link furnished BEFORE housekeeping. ONE native conjoint registration and all distinct source, scope and HELDS stand in the ONE PRINT. [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md) · [ONE current Medium Room](medium-re-stepping-room.md). No new Engineering receipt, executable change or release inferred.
