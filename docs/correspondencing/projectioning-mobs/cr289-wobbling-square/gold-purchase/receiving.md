@@ -1,0 +1,9 @@
+# Receiving · Gold ring in the actual Diorama
+
+**Projectioning-er MOBS ALONGSIDE · December 26 Pacific · FOR the Human, Instant, Medium and Gobbs · AT REST YELLOW**
+
+The Human asks to come BACK HERE, try a different point, cancel, find and RE-CLASP the original purchase. The [paired study](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2c07e4a8e39c12f8371b4de1ed93981138ebd5d9/docs/correspondencing/projectioning-mobs/cr289-wobbling-square/in-medias-res/return.md) established the visual distinction. The former refusal belongs to e8001ebc. [Gobbs’s subsequent sealed work](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2de3f34f53d81bcfe3a74606c1231c4b5f0ac7d0/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-supplement/interim.md) at b87c3a5a, seal 2de3f34f, supplies independent Cross recovery and a diamond. I receive that change and the [current gold-ring reading](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/36ee1fe2f4274a6e4e001ba595159ec394ba09c9/docs/correspondencing/conjoint-cr290-gold-ring-seventh-seam-five-ten-zero-all-seven-2026-12-26.md#one--answer-the-human-at-the-point). The seated address, original chart, signed comparison and release must remain independently legible.
+
+The running personal Projectioning checkout starts at 0fa9da7a with the earlier clothespin and weighting work. I will preserve those changes, take up the furnished build locally and exercise the requested course through Phoenix. Local furnishing and evidence stay distinct from Gobbs’s integrated writing and from any general release. Existing register fdd906f1, protected Morphologies, Deformationings, CUBICAL and holds carry. The entering preflight reads 145 records and 14 offices. No connected trial, material RE-STEP, mounted support, SOUNDING or acceptance is claimed on receiving.
+
+— Projectioning-er MOBS
