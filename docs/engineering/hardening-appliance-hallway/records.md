@@ -1545,3 +1545,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-274 · Receiving Return](gobbs-groundward-standing/cr274-conjoint-course/receiving.md) · Human-delivered PRINT and scoped preflight.
 
 [Gobbs CR-274 · First Worked Return](gobbs-groundward-standing/cr274-conjoint-course/interim.md) · Exact authorized source section through selected FIVE and received Cartridge recipe through two separate private household courses. Material point, mount, acquisition and RE-STEP held.
+
+### CR-275 · Bill Green XXVI · A-first Gauge and Foot-Restinging
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr275-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr275-source/entry.json). Exact Gobbs CR-274 integrated seal recovered. Carry the signed native and prepared Stationing comparisons through the same authorized FIVE and the first missing original material point.
