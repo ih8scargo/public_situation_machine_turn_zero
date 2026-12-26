@@ -180,7 +180,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       reference =
         bar
         |> Map.take([:door, :pocket, :address, :chart, :point, :occasion])
-        |> Map.merge(%{datum: bar.datum.reference, native_point: bar.native_inverse})
+        |> Map.merge(%{datum: bar.datum.reference, native_point: bar.native_point})
 
       {:ok, put_in(locked, [:lock, :bar_appointment], reference)}
     else

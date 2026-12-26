@@ -4391,7 +4391,7 @@ class Aperture {
       "bar-return": ["preview", "locked", "regarded"].includes(native.bar?.phase),
       "bar-regard": native.bar?.phase === "returned" && native.bar.appointed,
       "bar-chart": Boolean(native.bar),
-      "bar-fold": native.bar?.wobbling?.same_line && native.bar.phase !== "returned",
+      "bar-fold": Boolean(native.bar?.wobbling) && native.bar.phase !== "returned",
       return: native.phase !== "rest"}
     const restep = this.context?.restep
     visible["material-lock"] = Boolean(restep?.prepared && !restep.token)
@@ -4564,7 +4564,7 @@ class Aperture {
         regarded: "Regard held point"}
       const viewed = bar.phase === "returned" ? bar.exact_return : bar.point
       reading.textContent = `${phase[bar.phase]} · ${bar.door} · ${bar.pocket} · Chart ${bar.chart} ${point(viewed)}. ` +
-        (this.native.bar_cross ? `Cross LOCK references ${point(this.native.bar_cross.point)}. ` :
+        (this.native.bar_cross ? `Cross LOCK references ${point(this.native.bar_cross.point)} in Chart ${this.native.bar_cross.chart}. ` :
           "Cross LOCK is a separate election. ") +
         `Detent, mounted receiver and material RE-STEP held. TURN ${bar.turn}.`
       const {courses, return_course: path} = bar.comparison
@@ -4631,7 +4631,7 @@ class Aperture {
     const cut = netting.pocketing.cut
     panel.dataset.barPhase = bar.phase
     panel.dataset.fold = String(Math.sign(square.angle_degrees))
-    this.element("wobbling-point").textContent = w.refusal ||
+    this.element("wobbling-point").textContent =
       `Reliable CENTER ${point(five.reference)} · ${held ? "held" : "particular"} FIVE ${point(five.point)} · ` +
       `OFFSET ${point(displace)} EX-TENT · ${cut?.finite ? "finite Pocketing incidence" : "finite Pocketing miss"}. ` +
       `${square.angle_degrees ? "Pinch " + square.angle_degrees.toFixed(6) + "°." : "Flat reference."} ` +
@@ -4641,6 +4641,8 @@ class Aperture {
       return `Glass ${glass}; opaque stop ${course.opaque_stop ?? "none"}; misses ${course.misses.join(", ") || "none"}`
     }
 
+    const fromOne = netting.offset_from_one
+    const leadingGlass = fromOne.extension.hits.find(row => row.face === "near")
     this.element("wobbling-values").textContent = [
       `Door ONE Line ${line(five.line)} · datum ${bar.datum.source}.`,
       `Own ordered FOUR ${line(bar.datum.four)} · Return to ${point(five.return)}.`,
@@ -4649,21 +4651,26 @@ class Aperture {
       `ONE Eye Bar ${line(netting.stationary_aim)} · ONE Projectioning Line ${line(netting.light_line)}.`,
       `Eye forward · ${opacity(netting.eye_courses.forward)}. Reverse · ${opacity(netting.eye_courses.reverse)}.`,
       `Light forward · ${opacity(netting.light_courses.forward)}. Reverse · ${opacity(netting.light_courses.reverse)}.`,
-      `Equal-depth lateral trial · ${opacity(netting.lateral_miss)}.`,
+      `Level seated Eye · ${opacity(netting.level_eye)}. Equal-depth lateral trial · ${opacity(netting.lateral_miss)}.`,
+      `Prepared √2 from ONE ${point(fromOne.from)} → ${point(fromOne.toward)} · OFFSET ${point(fromOne.vector)}.`,
+      leadingGlass && `Front Glass on the extended Line at ${point(leadingGlass.cut.point)}, t=${leadingGlass.cut.parameter.toFixed(6)}.`,
       `Pinch ends and joint ${line(square.pinch.ordered)} · .010 each · ` +
         `lever ${square.pinch.lever.toFixed(6)} · signed angular ends ${square.pinch.angles_degrees.map(n => n.toFixed(6)).join("°, ")}°.`,
       `Diagonal B hinge ${line(square.diagonal_b)} · Invariant Six Return along Diagonal A ${line(square.diagonal_a_reverse)}.`,
-      `Prepared √2 from ONE ${point(square.offset_from_one.vector)} · Fold inverse ${point(square.inverse)}.`,
+      `Fold inverse ${point(square.inverse)} · stock FIVE .010 tips ${line([square.structural_tips.unrotated, square.structural_tips.from, square.structural_tips.rotated])}.`,
+      `Stock tip separation ${square.structural_tips.magnitude.toFixed(9)} EX-TENT · distinct PRETEND opposed span ${square.pinch.span.extent.toFixed(3)}.`,
       `Seated Hip–Sacral THREE ${line(body.ordered)} · W ${line(body.w_seam)} · W inverse ${line(body.reverse_w_seam)}. ${body.w_m_refusal}`,
       `World rise ${body.hip.neutral_up.toFixed(6)} · inclined V ${body.hip.inclined_v.toFixed(6)}. ${body.first_missing}`,
       `Cup and Collar axis ${line(cup.collar_axis)} · four Sailcloth purchases ${line(cup.sailcloth)} · ` +
         `Valve clearance ${cup.order.separation.toFixed(6)} EX-TENT · ${cup.first_missing}`,
       `135° Projectioning and 180° RE-SOUNDING · ${line(cup.mixing)} · prepared separate orientations.`,
       `SEVENTH ${seventh.bridge.points.map(row => row.address).join(" → ")} · inverse ${seventh.bridge.return_order.join(" → ")}.`,
-      ...seventh.groundward_feet.map(row => `Station ${row.station} · Groundward foot ${point(row.from)} → ${point(row.up)} · rise ${row.height.toFixed(6)}.`),
+      ...seventh.groundward_feet.map(row => `Station ${row.station} · Water Table foot ${point(row.from)} → ${point(row.up)} · ` +
+        `rise ${row.height.toFixed(6)} · rim margin ${row.rim_margin.toFixed(9)}.`),
       `Table references ${line(seventh.table_references)}. ${seventh.first_missing}`,
       `Table order ${seventh.prepared_orders.furnishing.join(" → ")} · reciprocal ${seventh.prepared_orders.traversaling.join(" → ")}.`,
-      `27 → 28 needs the directed mounted receiver and same-occurrence support.`,
+      `Station 28 projected rim margin ${seventh.bridge_landing.rim_margin.toFixed(9)}. ` +
+        "27 → 28 needs the directed mounted receiver and same-occurrence support.",
       `Helix ${seventh.helix.stations.length} points / ${seventh.helix.interval_count} intervals · ` +
         `pitch ${point(seventh.helix.pitch)} · radius ${seventh.helix.radius.toFixed(6)}. ${seventh.helix.first_missing}`
     ].filter(Boolean).join("\n")

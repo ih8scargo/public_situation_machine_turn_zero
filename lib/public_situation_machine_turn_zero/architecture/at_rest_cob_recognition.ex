@@ -134,7 +134,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
       })
       when sense in [-1, 0, 1] do
     case bar(cards, owner, selected, held) do
-      %{phase: phase, ticket: ^ticket, wobbling: %{same_line: true}}
+      %{phase: phase, ticket: ^ticket, wobbling: %{five: %{point: [_ | _]}}}
       when phase in [:preview, :locked, :regarded] ->
         {:ok, with_wobbling(%{held | sense: sense}, cards)}
 
@@ -177,11 +177,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
     direction = &sub(sign.(&1), sign.([0, 0, 0]))
     turn = TheatreStanding.current_turn(cards)
     [pocket | _] = InauguralComingAboard.pockets(prospect["door"])
-    [half, _] = pocket["halfSpans"]
-    [along | _] = reference["pocketBasis"]
     basis = Enum.map(reference["pocketBasis"], direction)
     four = Enum.map(pocket["footprint"], sign)
-    line = Enum.map([-half, half], &sign.(add(origin, scale(along, &1))))
+    line = purchase_line(origin, reference["nativeOrdinates"], pocket, sign)
 
     %{
       office: "WHAT FOR UPON WHAT FOR Bar · prepared locative appointment",
@@ -197,6 +195,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
       point: sign.(point),
       exact_return: sign.(origin),
       native_return: origin,
+      native_point: point,
       native_inverse: CardRelationings.native_point(sign.(point), chart),
       basis: basis,
       datum: %{
@@ -219,6 +218,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
       mounted_bar: nil,
       restep_inheritance: nil
     }
+  end
+
+  defp purchase_line(origin, [u, v, 0], pocket, sign) do
+    [x, y] = if(u == 0 and v == 0, do: [1, 0], else: [u, v])
+    [along, across, _normal] = pocket["basis"]
+    [half_u, half_v] = pocket["halfSpans"]
+    bound = max(abs(x) / half_u, abs(y) / half_v)
+    extent = add(scale(along, x / bound), scale(across, y / bound))
+
+    Enum.map([-1, 1], &sign.(add(origin, scale(extent, &1))))
   end
 
   def through_alongs(chart) when chart in ["A", "B"] do
@@ -258,6 +267,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
         %{id: "YT-first", from: start, to: joint, office: :toward_elevation},
         %{id: "YT-second", from: joint, to: finish, office: :pretending_elevation}
       ],
+      filed_centerline: %{
+        source: section.monitor.source,
+        origin: start,
+        normal: unit(sub(joint, start)),
+        points: [start, joint, finish],
+        inverse: [finish, joint, start],
+        distinct_lateral_faces: nil
+      },
       displacement: section.pretend.offset,
       monitor_stock: section.monitor.extent,
       glass_stock: section.glass.extent,

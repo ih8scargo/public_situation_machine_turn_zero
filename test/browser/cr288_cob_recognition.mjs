@@ -6,7 +6,7 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -239,6 +239,8 @@ async function checkOwn(profile) {
     await page.locator("#at-rest-bar-reading").getByText(/BACK HERE/).waitFor()
     assert.deepEqual((await human.snapshot()).native.bar.exact_return, trial.bar.origin)
     assert.equal(await action("bar-regard").count(), 0)
+    await page.locator("#at-rest-bar-u").fill("0.125")
+    await page.locator("#at-rest-bar-v").fill("-0.1")
     await human.press(action("bar-preview"))
     await page.locator("#at-rest-bar-reading").getByText(/PRETEND/).waitFor()
   }
@@ -315,6 +317,9 @@ async function checkOwn(profile) {
     assert.deepEqual(signedA.bar.native_inverse, crossed.bar.native_inverse)
     assert.deepEqual(signedA.bar.point, signedA.bar_cross.point)
     assert.equal(signedA.bar_cross.datum, signedA.bar.datum.reference)
+    await page.locator("#at-rest-bar-reading").getByText(/Cross LOCK references .* in Chart A/).waitFor()
+    assert.ok(signedA.bar.wobbling.seventh.groundward_feet.every(foot => foot.rim_margin < 0))
+    assert.deepEqual(signedA.bar.wobbling.netting.offset_from_one.segment_hits, [])
     await page.locator("#at-rest-bar-chart").selectOption("B")
     await human.press(action("bar-chart"))
     await page.locator("#at-rest-bar-reading").getByText(/Chart B/).waitFor()

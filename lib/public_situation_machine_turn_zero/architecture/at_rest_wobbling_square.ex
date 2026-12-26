@@ -7,7 +7,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     AtRestObservationaryNetting,
     AtRestPurchasingSurfacing,
     AtRestReadiness,
-    AtRestStationRegistration,
     AtRestWedgingNeedle,
     CardRelationings,
     CardThreshold,
@@ -23,7 +22,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @angle :math.pi() / 8
   @pinch 0.01
@@ -37,12 +36,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     0
   ]
   @bend :math.asin(@pinch / (@edge * :math.cos(@angle)))
-  @line_epsilon 1.0e-9
 
   def read(bar, touch, sense) when sense in [-1, 0, 1] do
     %{chart: chart, datum: datum, point: point, origin: origin, comparison: comparison} = bar
     [along, across, _] = datum.ordinates
-    on_line = abs(across) < @line_epsilon
     scope = Map.take(bar, [:occasion, :door, :door_source, :pocket, :address, :turn])
     square = square(along, across, chart, sense, comparison.return_course)
     prepared = AtRestBendingableOne.references(chart)
@@ -51,12 +48,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
       scope: scope,
       authority: :current_owner_prepared,
       station: 24,
-      same_line: on_line,
-      refusal: if(!on_line, do: "Choose Across ZERO to take purchase on this Line."),
       halves: halves(touch, chart),
-      five: AtRestPurchasingSurfacing.door_one(bar, on_line),
-      square: square,
-      netting: AtRestObservationaryNetting.door_one(bar, square.delta, on_line),
+      five: AtRestPurchasingSurfacing.door_one(bar),
+      square: Map.put(square, :structural_tips, prepared.sections.tip.first),
+      netting: AtRestObservationaryNetting.door_one(bar, square.delta),
       body: body(chart, prepared.hips, scope),
       cup: cup(chart, prepared.valve_order),
       seventh: seventh(chart),
@@ -114,13 +109,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     [tip_before, plus, minus] =
       Enum.map([@upper_right, fold(@upper_right, @bend), fold(@upper_right, -@bend)], sign)
 
-    # The developed diagonal of one filed unit cell supplies this prepared
-    # normal comparison. The installed incidence-to-ONE transform is still held.
-    one_diagonal = [1, 1, 0]
-
-    offset_from_one =
-      sign.(add(@center, scale([0, 0, 1], :math.sqrt(dot(one_diagonal, one_diagonal)))))
-
     %{
       source: filed["id"],
       units: "EX-TENT",
@@ -136,13 +124,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
       diagonal_a_reverse: Enum.reverse(diagonal_a),
       diagonal_b: diagonal_b,
       inverse: sign.(fold(same_point, -angle)),
-      offset_from_one: AtRestStationRegistration.offset(chart, sign.(@center), offset_from_one),
-      offset_qualification: :unit_face_diagonal_along_filed_normal_prepared,
       pinch: %{
         ordered: [minus, tip_before, plus],
         depth_each: @pinch,
         lever: @edge * :math.cos(@angle),
-        span: AtRestStationRegistration.offset(chart, minus, plus),
+        span: %{from: minus, toward: plus, extent: norm(sub(plus, minus))},
         angles_degrees: [-@bend * 180 / :math.pi(), @bend * 180 / :math.pi()],
         center_to_tip: [sign.(@center), tip_before],
         hinge: diagonal_b,
@@ -202,13 +188,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     frame = AtRestReadiness.framing(chart)
     helix = HelicalNext.regarding(HelicalNext.reference(), chart)
     ordered = Enum.map(helix.stations, &Map.take(&1, [:index, :sample, :degrees, :point, :basis]))
-    ground = AtRestBendingableOne.filed_square("grounded-HERE")
-    normal = ground["normal"]
+    table = ClaspedSections.table("A")
+    table_center = List.replace_at(table.center, 1, table.top)
 
     feet =
-      for %{address: index, native: point} <- frame.points, index in 25..27 do
-        height = dot(sub(point, ground["center"]), normal)
-        foot = sub(point, scale(normal, height))
+      for %{address: index, native: point} <- frame.points, index in 25..28 do
+        foot = List.replace_at(point, 1, table.top)
+        height = Enum.at(point, 1) - table.top
+        radius = norm(sub(foot, table_center))
 
         %{
           station: index,
@@ -216,15 +203,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
           up: sign.(point),
           height: height,
           reverse: [sign.(point), sign.(foot)],
+          rim_margin: table.radius - radius,
+          bore_margin: radius - table.bore,
           table_detent: nil,
           support: nil
         }
       end
 
+    {intermediate, [landing]} = Enum.split(feet, 3)
+
     %{
       bridge: frame,
-      groundward_feet: feet,
-      table_source: "Computatorium.table_support_marks/0",
+      groundward_feet: intermediate,
+      bridge_landing: landing,
+      table: %{center: sign.(table_center), radius: table.radius, bore: table.bore},
+      table_source: "ClaspedSections.table/1 and Computatorium.table_support_marks/0",
       calibration: GroundwardUpstanding.calibration(),
       prepared_orders: %{
         furnishing: ~w(LARGE MEDIUM LITTLE),

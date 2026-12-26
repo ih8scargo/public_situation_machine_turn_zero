@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     AtRestOnOn,
     AtRestPlaneRegister,
     AtRestStagePlate,
+    AtRestStationRegistration,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -70,7 +71,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
   def reference(_, _), do: nil
 
   @doc "Read the appointed Door ONE point and a reversible prepared Monitor comparison."
-  def door_one(%{chart: chart, datum: datum, point: point}, fold_delta, on_line) do
+  def door_one(%{chart: chart, datum: datum, point: point}, fold_delta) do
     monitor = AtRestStagePlate.first_touch_monitor()
     light = TraversalingPurchase.medium()["projectioning"]
     sign = &CardRelationings.point(&1, chart)
@@ -102,13 +103,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     eye = apparatus.rays.eye.origin
     lamp = apparatus.rays.light.origin
     equal_depth_miss = add(monitor.center, scale(across, hd(monitor.dimensions)))
-    {from, toward} = List.to_tuple([sign.(monitor.eye), point])
+    [from, toward] = [sign.(monitor.eye), point]
+    seat = TraversalingPurchase.medium()["seat"]
+    level = unit(sub(monitor.centerward, scale(up, dot(up, monitor.centerward))))
+    up_and_out = add(up, level)
+    offset = AtRestStationRegistration.offset(chart, sign.(seat), sign.(add(seat, up_and_out)))
+    extension = optical_course(apparatus.faces, offset.from, offset.vector)
 
     %{
       office: :prepared_observationary_netting,
       source: source,
       point: point,
-      same_door_line: on_line,
       pocketing: %{
         ray: [from, toward],
         cut: finite_cut(datum.four, from, sub(toward, from), &Function.identity/1),
@@ -120,6 +125,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
       flat_comparison: sign.(flat),
       projectioning: sign.(projected),
       stationary_aim: [eye, sign.(monitor.center)],
+      level_eye: optical_course(apparatus.faces, eye, sub(sign.(add(monitor.eye, level)), eye)),
+      offset_from_one:
+        Map.merge(offset, %{
+          source: "TraversalingPurchase.medium/0 · prepared one UP and one level OUT",
+          extension: extension,
+          segment_hits: Enum.filter(extension.hits, &(&1.cut.parameter <= 1))
+        }),
       light_line: [lamp, sign.(projected)],
       faces:
         Map.new(apparatus.faces, fn {id, face} -> {id, Map.take(face, [:source, :corners])} end),

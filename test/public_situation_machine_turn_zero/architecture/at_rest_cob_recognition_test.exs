@@ -98,6 +98,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert w.halves.extent == 1
     assert length(w.seventh.bridge.points) == 5
     assert length(w.seventh.bridge.segments) == 4
+
+    for {foot, expected} <-
+          Enum.zip(w.seventh.groundward_feet, [-2.839687817, -2.730990833, -2.590352108]) do
+      assert_in_delta foot.height, 0.58, 1.0e-9
+      assert_in_delta foot.rim_margin, expected, 1.0e-9
+      assert foot.support == nil
+    end
+
+    assert_in_delta w.seventh.bridge_landing.rim_margin, -2.420070824, 1.0e-9
+    assert_in_delta w.netting.offset_from_one.extent, :math.sqrt(2), 1.0e-9
+    assert w.netting.offset_from_one.segment_hits == []
+    assert Enum.any?(w.netting.offset_from_one.extension.hits, &(&1.face == :near))
+    assert :near in w.netting.level_eye.misses
     assert length(w.seventh.helix.stations) == 17
     assert w.seventh.helix.interval_count == 16
 
@@ -140,12 +153,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert {:ok, away} = act.(reciprocal, "unlock", %{})
     assert %{bar: %{phase: :regarded}, bar_cross: nil, token: nil, receipt: nil} = read.(away)
 
-    assert {:ok, off_line} = act.(away, "bar-preview", %{proposal | "address" => [0, 0.4]})
-    off_line_bar = read.(off_line).bar
-    assert off_line_bar.wobbling.five.point == nil
-
-    assert {:error, _} =
-             act.(off_line, "bar-fold", %{"ticket" => off_line_bar.ticket, "sense" => 1})
+    assert {:ok, oblique} = act.(away, "bar-preview", %{proposal | "address" => [0.125, -0.1]})
+    oblique_bar = read.(oblique).bar
+    assert oblique_bar.wobbling.five.point == oblique_bar.point
+    assert oblique_bar.datum.line != original.datum.line
+    assert oblique_bar.wobbling.netting.pocketing.cut.finite
+    assert {:ok, _} = act.(oblique, "bar-fold", %{"ticket" => oblique_bar.ticket, "sense" => 1})
   end
 
   test "signed .02 courses and the prepared E kink stay distinct from strict last-point passage" do
