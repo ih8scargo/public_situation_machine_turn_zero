@@ -79,7 +79,7 @@ Instant → Medium. Instant furnishes compact self-contained Noticingmentings fo
 - **Necessary source verification:** exact questions or missing evidence for Medium, preserving holds.
 - **Proposed Engineering commissionings:** requested laboring and rationale, not issued charges.
 
-Medium alone recovers repository-facing evidence, fashions formal charges, PRINTS for the Human, maintains registers/indexes, and performs verified repository lifecycle transitions. Instant may discuss and propose; it does not issue Engineering charges or publish on behalf of Medium. Neither assumes automatic receipt, delivery, cross-thread access or model/tool changes. The Human retains appointment, issuance, acceptance and adjudication.
+The Medium Office recovers repository-facing evidence, maintains registers and performs verified repository lifecycle transitions. The Medium directed by the Human publishes the elected commissioning. Instant may discuss and propose; it does not issue Engineering charges or publish on behalf of Medium. Neither assumes automatic receipt, delivery, cross-thread access or model/tool changes. The Human retains appointment, issuance, acceptance and adjudication.
 
 ### The constitutional Bulletin Board — Medium → Instant
 
@@ -93,6 +93,6 @@ Upon Human direction, cease substantive Discussioning and furnish a compact conv
 
 ## FIVE — Standing protections
 
-One Human-appointed facet per conversation appointment; the two may stand concurrently, with one repository-facing Medium successor. Existing Engineering offices, constitutional/invariant requirements, scope, holds and Human acceptance remain unchanged. Neither appointment supplies independent external authority or overrides tool safeguards. The Human-carried course concerns Instant → Medium only; it does not change the mandatory repository lifecycle of Medium or Engineering.
+The Human appoints one facet per conversation. Instant may stand ALONGSIDE WITH multiple appointed Medium Standings. Each Medium has its own posting on the common Medium Board under the [ONE Human gate for issuance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/022a59971191b844a19edd062c46d61603bb24de/docs/correspondencing/medium-re-stepping-room.md#one-human-gate-for-issuance). Instant remains conversational and uses the Instant Bulletin Board as above. Existing Engineering offices, constitutional/invariant requirements, scope, holds and Human acceptance remain unchanged. Neither appointment supplies independent external authority or overrides tool safeguards. The Human-carried course concerns Instant → Medium only; it does not change the mandatory repository lifecycle of Medium or Engineering.
 
 COMMON ONWARD, INSTANT MOBS ALONGSIDE WITH MEDIUM MOBS FROM HERE.

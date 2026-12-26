@@ -1,5 +1,7 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+**December 26 Pacific · Standing instructioning under CR-288 · [ONE Human gate for issuance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/022a59971191b844a19edd062c46d61603bb24de/docs/correspondencing/medium-re-stepping-room.md#one-human-gate-for-issuance) · [Common Medium Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/medium-correspondencing-board.md).** Use the originating CR and section with the actual executable and witness for each finding. No new number issued.
+
 **December 26 Pacific · [Standing practice alongside CR-288 · Detent worked example](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** §§ ONE–TWO link issued number and actual executable. §§ THREE–FOUR carry EARLINE and the differentiated readings. The Human alone elects a new number. This entry continues CR-288.
 
 ## December 26 Pacific · [CR-288 · Recognition THROUGHBY the COB · Human Furnishing, Bar LOCK, Detent and reciprocal Hailing · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fdd64b54e5406be04e52f23e65bff2d2a965d8/docs/correspondencing/conjoint-cr288-recognition-through-the-cob-human-furnishing-bar-lock-detent-and-reciprocal-hailing-all-seven-2026-12-26.md)
