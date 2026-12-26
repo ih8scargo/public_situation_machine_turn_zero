@@ -17,6 +17,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
   let depth = 0, sequence = 0, authorized = null, answer = ""
   let grocery = null, groceryRequest = 0
   let groceryDraft = null, groceryBusy = false, cartridges = []
+  let geographical = null, geoRequest = 0, geoBusy = false, geoStatus = ""
   const durableField = name => field("durable-" + name)
   const durableText = durableField("text")
   const durableRefusal = {
@@ -40,6 +41,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     authorized = null
     answer = ""
     clearGrocery()
+    clearGeography()
     if (text) text.value = ""
     clearDurable()
   }
@@ -337,6 +339,78 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     })
   }
 
+  function clearGeography() {
+    geoRequest++
+    geographical = null
+    geoBusy = false
+    geoStatus = ""
+    if (field("geo-region")) field("geo-region").value = ""
+  }
+
+  function renderGeography() {
+    const panel = field("geo")
+    if (!panel) return
+    panel.hidden = !authorized
+    field("geo-controls").hidden = !geographical
+    field("geo-read").disabled = geoBusy
+    field("geo-appoint-region").disabled = geoBusy || !field("geo-region").value
+    field("geo-withdraw-region").disabled = geoBusy || !geographical?.permissions.own_material
+    field("geo-regard").disabled = geoBusy || Boolean(geographical?.permissions.regard)
+    field("geo-withdraw-regard").disabled = geoBusy || !geographical?.permissions.regard
+    field("geo-status").textContent = geoBusy ? "Reading your current appointments…" : geoStatus
+  }
+
+  function requestGeography(action, fields = {}) {
+    if (!authorized || geoBusy) return
+    const ticket = ++geoRequest
+    geoBusy = true
+    camera.paint()
+    request({...data.access, action: "gallery-flooring", revision: data.digest,
+      level: Number(level.value), room: gallery.rooms[Number(room.value)].id,
+      chart: chart.value, kind: field("kind").value, visibility: "own", election: "geo-" + action,
+      ...(action === "read" ? {} : {binding: geographical?.binding, expected: geographical?.revision}),
+      ...fields
+    }, ({geographical_bearinging: reading} = {}) => {
+      if (ticket !== geoRequest) return
+      geoBusy = false
+      if (reading?.status === "ok") {
+        geographical = reading
+        const {permissions, result} = reading
+        field("geo-region").value = permissions.own_material ?? ""
+        const relation = {same_region: "same demonstration region",
+          different_region: "different demonstration region", unknown: "region relation unknown"}
+        geoStatus = [
+          "Own appointments · revision " + reading.revision,
+          permissions.own_material ? "Own PRETEND region appointed" : "Own region unappointed",
+          result ? result.destination.label + " · " + relation[result.relation] : "Garden Regard unelected",
+          "Availability and recipient furnishing held"
+        ].join(" · ")
+      } else {
+        geographical = null
+        geoStatus = reading?.status === "geographical_revision_held" ?
+          "Read your current revision before electing again." : "Geographical appointment held."
+      }
+      camera.paint()
+    })
+  }
+
+  if (field("geo")) {
+    on(field("geo-read"), "click", () => requestGeography("read"))
+    on(field("geo-region"), "change", () => renderGeography())
+    on(field("geo-appoint-region"), "click", () => requestGeography("region", {region: field("geo-region").value}))
+    on(field("geo-withdraw-region"), "click", () => requestGeography("withdraw-region"))
+    on(field("geo-regard"), "click", () => requestGeography("regard", {
+      purpose: "visit-public-garden", destination: "synthetic-public-garden"
+    }))
+    on(field("geo-withdraw-regard"), "click", () => requestGeography("withdraw-regard"))
+    on(field("geo-return"), "click", () => {
+      clearGeography()
+      field("geo").open = false
+      field("geo").querySelector("summary").focus()
+      camera.paint()
+    })
+  }
+
   if (text) {
     on(field("kind"), "change", revise)
     on(field("authorize"), "click", () => own("read"))
@@ -397,6 +471,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
         field("question").textContent = authorized?.question ?? ""
         renderDurable(floor.level === 0 && Boolean(station))
         renderGrocery()
+        renderGeography()
         field("placement").textContent = authorized?.placement
           ? "Own HERE · PRETEND placement revision " + authorized.placement.revision + " · " + authorized.placement.text
           : ""

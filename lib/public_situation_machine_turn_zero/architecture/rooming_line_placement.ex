@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
     DirectedHarbor,
     FirstXtLineage,
     FurnishingSurface,
+    GeographicalBearinging,
     ResponsiveApproach
   }
 
@@ -15,6 +16,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
     SnailBody,
     Surfacing
   }
+
+  require GeographicalBearinging
 
   @doc "Retain a new custody revision when the authenticated prepared File selection changes."
   def track_file_selection(lane, before_cards, after_cards) do
@@ -99,6 +102,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
       {:ok, next, Map.put(reading, :cartridges, cartridge_options(source, receipts))}
     end
   end
+
+  def apply(source, saved, %{"election" => election} = params)
+      when GeographicalBearinging.is_action(election),
+      do: GeographicalBearinging.apply(source, saved, params)
 
   def apply(%{binding: binding} = source, saved, %{"binding" => binding} = params) do
     current = records(source, saved)

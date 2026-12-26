@@ -97,6 +97,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
           }
         }
       },
+      seventh_bridge: %{
+        chart: "A",
+        gauge: "exact-gauge-reading",
+        source: %{
+          registration: "current-hailing",
+          screen: "receiving-screen",
+          term: "supplying-term",
+          road: "supplying-road",
+          extent: [2, 4]
+        }
+      },
       center: %{screen: "receiving-screen"},
       path: %{
         term: "supplying-term",
@@ -113,13 +124,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
       extent: [2, 4],
       recipient: %{screen: "receiving-screen", registration: "current-hailing"},
       material_contract: %{first_missing: "material_point"},
-      seat: %{occasion: 1}
+      chart: "A",
+      seat: %{occasion: 1, signed: [3, 1, -3]}
     }
 
     assert %{
              section: ^section,
              content_receipt: "content-only",
              gauge_stationing: "exact-gauge-reading",
+             seventh_bridge: %{receiving_seat: %{occasion: 1, point: [3, 1, -3]}},
              first_missing: "material_point",
              material_point: nil,
              mounted_e: nil,
@@ -129,8 +142,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
 
     foreign_gauge = put_in(stage.oag_station.stationing.current.extent, [1, 4])
 
-    assert %{gauge_stationing: nil, restep: :held} =
+    assert %{gauge_stationing: nil, seventh_bridge: nil, restep: :held} =
              AtRestFiveAttachment.course(record, foreign_gauge, attachment)
+
+    for foreign <- [
+          put_in(stage.seventh_bridge.source.term, "another-source"),
+          put_in(stage.seventh_bridge.chart, "B"),
+          put_in(stage.seventh_bridge.gauge, "different-gauge")
+        ] do
+      assert %{seventh_bridge: nil, restep: :held} =
+               AtRestFiveAttachment.course(record, foreign, attachment)
+    end
 
     for changed <- [
           put_in(stage.path.selected_section.authored_extent, [3, 4]),

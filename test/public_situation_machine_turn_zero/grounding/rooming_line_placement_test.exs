@@ -304,6 +304,87 @@ defmodule PublicSituationMachineTurnZero.Grounding.RoomingLinePlacementTest do
     refute b_same_text.authored.reference == initial_b.authored.reference
   end
 
+  test "manual geography retains independent own and regard elections with no person discovery" do
+    a = CR058HarborFixture.profile()
+    b = CR058HarborFixture.profile()
+    open(a.token, "garden-log")
+    open(b.token, "garden-log")
+    assert {:ok, initial} = run(a.token, "A", "geo-read")
+    assert initial.revision == 0 and is_nil(initial.result)
+
+    assert initial.permissions == %{
+             own_material: nil,
+             regard: nil,
+             availability: :held,
+             furnishing: :held
+           }
+
+    visit = %{"purpose" => "visit-public-garden", "destination" => "synthetic-public-garden"}
+    assert {:ok, unknown} = geo(a, initial, "geo-regard", visit)
+    assert unknown.result.relation == :unknown
+    assert unknown.permissions.own_material == nil
+
+    assert {:ok, coastal} = geo(a, unknown, "geo-region", %{"region" => "synthetic-coast"})
+    assert coastal.result.relation == :same_region
+    assert coastal.result.effect == :regard_only
+    assert coastal.result.destination == unknown.result.destination
+    assert {:ok, ^coastal} = run(a.token, "B", "geo-read")
+
+    assert {:ok, other} = run(b.token, "B", "geo-read")
+    assert other.binding != coastal.binding
+    assert {:ok, inland} = geo(b, other, "geo-region", %{"region" => "synthetic-inland"})
+    assert is_nil(inland.result)
+    assert {:ok, different} = geo(b, inland, "geo-regard", visit)
+    assert different.result.relation == :different_region
+    assert different.result.destination == coastal.result.destination
+    assert {:error, :geographical_scope_held} = geo(b, coastal, "geo-regard", visit)
+    assert {:error, :geographical_revision_held} = geo(a, unknown, "geo-withdraw-region", %{})
+
+    originals = Enum.map([a, b], &Repo.get!(Standing, &1.owner))
+
+    for {office, request} <- [
+          {"geo-regard", Map.put(visit, "radius", 5)},
+          {"geo-regard", Map.put(visit, "radius", 50)},
+          {"geo-regard", Map.put(visit, "purpose", "find-people")},
+          {"geo-regard", Map.put(visit, "destination", b.name)},
+          {"geo-regard", Map.merge(visit, %{"age" => 12, "audience" => b.name})},
+          {"geo-availability", %{"audience" => b.name, "expires_at" => "2027-01-01"}},
+          {"geo-furnish", %{"recipient" => b.name}},
+          {"geo-region", %{"region" => "synthetic-coast", "latitude" => 0}},
+          {"geo-region", %{"region" => "current-device"}}
+        ] do
+      assert {:error, :geographical_scope_held} = geo(a, coastal, office, request)
+    end
+
+    assert {:error, :line_source_held} =
+             run(a.token, "A", "geo-read", %{"visibility" => "public"})
+
+    assert Enum.map([a, b], &Repo.get!(Standing, &1.owner)) == originals
+    assert {:ok, withdrawn} = geo(a, coastal, "geo-withdraw-region", %{})
+    assert withdrawn.result.relation == :unknown
+    assert {:ok, quiet} = geo(a, withdrawn, "geo-withdraw-regard", %{})
+    assert quiet.permissions == initial.permissions and is_nil(quiet.result)
+    assert {:ok, ^quiet} = run(a.token, "B", "geo-read")
+    assert {:ok, ^different} = run(b.token, "A", "geo-read")
+
+    open(a.token, "garden-notes")
+    assert {:error, :geographical_scope_held} = geo(a, quiet, "geo-regard", visit)
+    assert {:ok, new_source} = run(a.token, "B", "geo-read")
+    assert new_source.binding != quiet.binding and is_nil(new_source.result)
+  end
+
+  defp geo(actor, read, election, fields) do
+    run(
+      actor.token,
+      "A",
+      election,
+      Map.merge(fields, %{
+        "binding" => read.binding,
+        "expected" => read.revision
+      })
+    )
+  end
+
   defp row_for(read, ingredient), do: Enum.find(read.rows, &(&1.ingredient == ingredient))
 
   defp provision(ingredient, amount),

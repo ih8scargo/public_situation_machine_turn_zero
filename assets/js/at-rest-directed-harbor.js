@@ -382,11 +382,22 @@ export class DirectedHarbor {
         part("five-read").hidden = false
         const {comparison, structural, first_missing, independent, engaging_menting: engaging} = five.purchase_section
         const sourceSection = engaging?.section
+        const bridge = engaging?.seventh_bridge
         const materialCourse = sourceSection ? [
           "THERE–HERE ENGAGING-MENTING · acquired source marks " + sourceSection.authored_extent.join("–"),
           "Prepared reciprocal frame inverse " + sourceSection.inverse_residual.toExponential(3),
           engaging.content_receipt ? "Exact content-only Cartridge retained" : "No matching content-only Cartridge retained",
           ...(engaging.gauge_stationing ? ["Same authorized Gauge Stationing read · " + engaging.gauge_stationing.slice(0, 12)] : []),
+          ...(bridge ? [
+            "Hip–Sacral THREE · XT → sacral → YT · signed chart " + bridge.chart,
+            "Filed SEVENTH · TURN " + bridge.seventh.turn + " · developed remainder " +
+              bridge.seventh.variance.remaining.toFixed(6) + " · inverse " +
+              bridge.seventh.inverse_residual.toExponential(3),
+            "Cushioning / Valve / Pan · comparative quanta " + bridge.cushioning.comparison_quanta.join(" : ") +
+              " · Caging marks " + bridge.caging.selected_addresses.at(0) + "–" + bridge.caging.selected_addresses.at(-1) +
+              " · prepared helix stations " + bridge.helix.stations.map(station => station.index).join(", "),
+            "Common W/M mount and SEVENTH S-E-A-M held"
+          ] : []),
           "First missing " + engaging.first_missing.replaceAll("_", " ") + " · acquisition and RE-STEP held"
         ] : []
         renderZeroI(part("five-zero-i-reading"), five.purchase_section.zero_i, five.chart,

@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
     AcquiredTail,
     AtRestGaugeStationing,
     AtRestIncidencePlate,
+    AtRestSeventhBridge,
     AtRestTableGauge,
     AtRestStorybooking,
     CardMotor,
@@ -156,6 +157,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
            stationing: stationing,
            pretend_three: AtRestTableGauge.pretend_three(gauge, chart)
          },
+         seventh_bridge: AtRestSeventhBridge.read(turn, stationing),
          incidence_plate: AtRestIncidencePlate.read(cards, chart),
          succession: prospective_succession(cards, chart, sign),
          turn: local_turn,

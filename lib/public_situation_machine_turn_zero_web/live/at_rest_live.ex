@@ -60,6 +60,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     CardThreshold,
     SituatedCamera,
     FurnishingSurface,
+    GeographicalBearinging,
     HelicalNext,
     InauguralComingAboard,
     SeventhStaging,
@@ -1863,10 +1864,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     durable? =
       params["election"] in ~w(durable-read durable-place durable-condition durable-lantern durable-propose durable-inquire)
 
+    geographical? = GeographicalBearinging.action?(params["election"])
+
     lane =
       cond do
         grocery? -> :grocery_line
         durable? -> :durable_line
+        geographical? -> :geographical_bearinging
         true -> :gallery
       end
 
@@ -1887,7 +1891,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- params["scope"] == scope and params["generation"] == generation,
          true <- params["source"] == source and params["revision"] == digest,
          true <- params["visibility"] == "own" do
-      if durable? or grocery? do
+      if durable? or grocery? or geographical? do
         reply =
           case Grounding.rooming_line_placement(
                  socket.assigns.owner,

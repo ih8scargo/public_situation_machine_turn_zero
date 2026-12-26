@@ -359,6 +359,26 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 <p data-gallery-grocery-status role="status"></p>
                 <ul data-gallery-grocery-rows></ul>
               </details>
+              <details data-gallery-geo hidden>
+                <summary>Geographical Bearinging 0.1 · PRETEND</summary>
+                <button type="button" data-gallery-geo-read>Read my geographical appointments</button>
+                <div data-gallery-geo-controls hidden>
+                  <label>
+                    Manual PRETEND region for my COB
+                    <select data-gallery-geo-region>
+                      <option value="">Choose a region</option>
+                      <option value="synthetic-coast">Demonstration coast</option>
+                      <option value="synthetic-inland">Demonstration inland</option>
+                    </select>
+                  </label>
+                  <button type="button" data-gallery-geo-appoint-region>Appoint my region</button>
+                  <button type="button" data-gallery-geo-withdraw-region>Withdraw my region</button>
+                  <button type="button" data-gallery-geo-regard>Regard visiting the public demonstration garden</button>
+                  <button type="button" data-gallery-geo-withdraw-regard>Withdraw garden Regard</button>
+                  <button type="button" data-gallery-geo-return>Return from geographical Regard</button>
+                </div>
+                <p data-gallery-geo-status role="status"></p>
+              </details>
               <details data-gallery-durable>
                 <summary>Quilling Stitching Needle · own Pocketing</summary>
                 <button type="button" data-gallery-durable-read>Read my retained Line</button>

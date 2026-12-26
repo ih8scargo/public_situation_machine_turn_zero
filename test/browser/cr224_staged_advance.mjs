@@ -1250,6 +1250,27 @@ try {
     const joined = purchase.engaging_menting
     assert.equal(joined.five.receipt, electedId)
     assert.equal(joined.gauge_stationing, currentStage.stage.oag_station.stationing.reference)
+    const bridge = joined.seventh_bridge
+    assert.equal(bridge.chart, chart)
+    assert.equal(bridge.gauge, joined.gauge_stationing)
+    assert.deepEqual(bridge.source, currentStage.stage.oag_station.stationing.current)
+    assert.deepEqual(bridge.caging.selected_addresses,
+      Array.from({length: shared.source.extent[1] - shared.source.extent[0] + 1},
+        (_, i) => shared.source.extent[0] + i))
+    assert.equal(bridge.seventh.ordered_four.length, 4)
+    assert.ok(bridge.seventh.inverse_residual < 1e-9)
+    assert.ok(bridge.seventh.variance.reciprocalResidual < 1e-9)
+    assert.deepEqual(bridge.hip.order, ["XT", "sacral", "YT"])
+    assert.deepEqual(bridge.hip.signed_up, chart === "A" ? [0, 1, 0] : [0, 0, -1])
+    assert.ok(Math.abs(bridge.hip.neutral_up_difference) < 1e-9)
+    assert.ok(Math.abs(bridge.hip.constitutional_v_difference - .052168564059) < 1e-9)
+    assert.ok(bridge.hip.inverse_residual < 1e-9)
+    assert.deepEqual(bridge.cushioning.comparison_quanta, [3, 2, 3])
+    assert.deepEqual(bridge.cushioning.proportional_24, [9, 6, 9])
+    assert.deepEqual(bridge.helix.stations.map(station => station.index), [0, 2, 4, 8])
+    assert.equal(bridge.common_seam, null)
+    assert.equal(bridge.hip.mounted_w_m, null)
+    assert.equal(bridge.caging.mounted_toes, null)
     assert.deepEqual(joined.section.authored_extent, shared.source.extent)
     assert.ok(joined.section.inverse_residual < 1e-9)
     assert.equal(joined.first_missing, "material_point")
@@ -1290,6 +1311,14 @@ try {
     const oppositeRead = await fiveAction(pupil, "read-five", oppositeRef)
     assert.equal(oppositeRead.ordinary_five.receipt, electedId)
     assert.equal(oppositeRead.ordinary_five.purchase_section.engaging_menting.reference, joined.reference)
+    const reciprocalBridge = oppositeRead.ordinary_five.purchase_section.engaging_menting.seventh_bridge
+    assert.equal(reciprocalBridge.chart, reciprocalChart)
+    assert.deepEqual(reciprocalBridge.source, bridge.source)
+    assert.deepEqual(reciprocalBridge.seventh.variance, bridge.seventh.variance)
+    assert.deepEqual(reciprocalBridge.caging, bridge.caging)
+    assert.notDeepEqual(reciprocalBridge.seventh.ordered_four, bridge.seventh.ordered_four)
+    assert.equal(reciprocalBridge.seventh.fraction, bridge.seventh.fraction)
+    assert.equal(reciprocalBridge.receiving_seat.occasion, bridge.receiving_seat.occasion)
     assert.equal(oppositeRead.ordinary_five.source.particular, shared.source.particular)
     assert.notDeepEqual(oppositeRead.ordinary_five.retained_four.corners, exactReturn.returned.corners)
 

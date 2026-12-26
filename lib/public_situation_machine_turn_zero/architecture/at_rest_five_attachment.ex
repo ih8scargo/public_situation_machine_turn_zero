@@ -135,6 +135,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       section: section,
       content_receipt: cartridge,
       gauge_stationing: gauge_stationing(stage, registration, screen, term, road, extent),
+      seventh_bridge: seventh_bridge(stage, attachment, registration, screen, term, road, extent),
       five: %{receipt: receipt, screen: screen, seat: attachment.seat},
       first_missing: missing,
       material_point: nil,
@@ -145,6 +146,37 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   end
 
   def course(_, _, _), do: %{first_missing: "selected_section_or_seat_binding", restep: :held}
+
+  defp seventh_bridge(
+         %{
+           chart: chart,
+           seventh_bridge:
+             %{
+               chart: chart,
+               gauge: gauge,
+               source: %{
+                 registration: registration,
+                 screen: screen,
+                 term: term,
+                 road: road,
+                 extent: extent
+               }
+             } = bridge
+         } = stage,
+         %{chart: chart, seat: %{signed: seat, occasion: occasion}},
+         registration,
+         screen,
+         term,
+         road,
+         extent
+       )
+       when is_binary(gauge) do
+    if gauge_stationing(stage, registration, screen, term, road, extent) == gauge do
+      Map.put(bridge, :receiving_seat, %{point: seat, occasion: occasion})
+    end
+  end
+
+  defp seventh_bridge(_, _, _, _, _, _, _), do: nil
 
   defp gauge_stationing(
          %{
