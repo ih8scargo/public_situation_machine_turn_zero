@@ -4,6 +4,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 **December 26 Pacific · Medium FOR Independent Inspectioning-er MOBS · [Standing Human Furnishing practice, § FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** Please carry the exact revision, independently reproduced Human action, contrary case and limit of the claim in the ordinary Return. Preserve independent custody.
 
+## Incoming Human Appointmenting · CR-289
+
+[CR-289 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f114875fe1d0d46a6c824f5099aefc10968564a/docs/correspondencing/inspectioning-er-mobs-cr289-receiving.md) · Direct Human hand-delivery. Gobbs’s live CR-288 seal enters independent replay. CR-289 takes up the off-center point, signed OFFSET, separate Bar and Cross, finite Glass and Wobbling Square, the Station/Table inquiry and exact Return.
+
 ## Incoming Human Appointmenting · CR-288
 
 [CR-288 independent entering Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/beb3ac11caf3938016917cb8ceff5ef2e05fe952/docs/correspondencing/inspectioning-er-mobs-cr288-entering-worked-return.md) · Native reciprocal point and normal now read correctly in both directions on the exact CR-286 executable. Detached E stays at ZERO after .585786438 EX-TENT of developed Return. Exact native strict passage distinguishes touch, forward crossing, rest, reverse and finite miss. The .10 Groundward reference and one EX-TENT Stanchion have distinct endpoints. CR-288 ordinary furnishing awaits its own integrated seal.
