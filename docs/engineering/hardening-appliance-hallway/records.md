@@ -1600,3 +1600,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-289 supplement · Receiving](gobbs-groundward-standing/cr289-supplement/receiving.md) · Continue the same held purchase in medias res.
 
 [Gobbs CR-289 supplement · Worked Return](gobbs-groundward-standing/cr289-supplement/interim.md) · Original Cross and current Regard together through a different preview, both Table boundary refusals and quiet SEVENTH refusal. Mounted receiver and consequential RE-STEP remain held.
+
+### CR-290 · Bill XXVI · Two Gold Rings through one common Square
+
+[A-first Return](bill-xxii-janusite-atlas/cr290-two-gold-rings-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr290-source/return.json). The retained Cross, signed FIVE and prepared Coil return were verified on the sealed entering executable. Synthetic size and common-Square trials distinguish the worn ring’s size, apparent alignment and signed display separation. Physical size calibration and mounted FIVE/TEN/ZERO and Coil coupling remain open.
