@@ -1576,3 +1576,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-283 · Bill Green XXVI · A-first FORE EDGE and authored FIVE
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr283-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr283-source/entry.json). Changed CR-282 is the exact entry. Recover the original signed FORE EDGE, independent Toe carriers and exact same-author CENTER/FIVE request, with occupied material and consequential receipt gates.
+
+[Worked Return](bill-xxii-janusite-atlas/cr283-fore-edge-and-five-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr283-fore-edge-and-five-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr283-source/return.json). Ordered Fore Edge and strict interior, conditional raising and occupied refusal, both N18 carriers, exact U13 CENTER→TWO→FIVE and N18→M19 sample addresses. Authored point and datum, mounted support and acquisition remain held.
