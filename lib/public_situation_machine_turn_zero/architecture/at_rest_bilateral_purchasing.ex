@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBilateralPurchasing 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNettingSweep,
     AtRestOutreading,
+    AtRestStationRegistration,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
@@ -14,9 +15,112 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBilateralPurchasing 
     RibbonSection
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, norm: 1, sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
   @epsilon 1.0e-9
+
+  @doc "Regard the two original Voice and Cage sides through the accepted prepared Surfacing."
+  def centered(center, targets, scope, chart) when chart in ~w(A B) do
+    paths = CardThreshold.source()["paths"]
+    [[mouth | _]] = paths["c-voice"]
+    [cage] = paths["c-cage"]
+    [slate] = paths["c-slate"]
+    aperture = Enum.take(cage, 4)
+    point = &CardRelationings.point(&1, chart)
+    cage_origin = scale(Enum.reduce(aperture, &add/2), 0.25)
+
+    sides = [
+      side(:within_voice, "c-voice/0/0", mouth, "c-slate/0", Enum.take(slate, 4), chart),
+      side(:across_cage, "c-cage/0/center", cage_origin, "c-cage/0", aperture, chart)
+    ]
+
+    %{eye: eye, aimed_light: light} = NinthPerch.read().optics
+
+    originals = %{
+      regarding: ray(eye, "NinthPerch.read/0 · original I FOR Regarding", point),
+      projectioning: ray(light, "NinthPerch.read/0 · original independent Projectioning", point)
+    }
+
+    %{
+      center: center,
+      sides:
+        Enum.map(sides, fn side ->
+          Map.merge(side, %{
+            arms: Enum.map(targets, &arm(side, &1, scope, chart)),
+            original_through_alongs:
+              Map.new(originals, fn {office, ray} ->
+                {office,
+                 Map.merge(ray, %{
+                   forward: bounded_cut(side.face.corners, ray.from, ray.toward),
+                   reciprocal: bounded_cut(side.face.corners, ray.toward, ray.from)
+                 })}
+              end)
+          })
+        end),
+      source: "twentieth-c-relationings.json#/paths · CR-220 Voice/Slate and Cage",
+      side_separation: norm(sub(point.(mouth), point.(cage_origin))),
+      mounting: nil,
+      actual_tunneling: nil
+    }
+  end
+
+  defp side(id, point_source, point, face_source, corners, chart) do
+    boundary = Enum.map(corners, &CardRelationings.point(&1, chart))
+    %{u: u, v: v, normal: n} = ProjectioningManifold.finite_basis(boundary)
+    center = scale(Enum.reduce(boundary, &add/2), 0.25)
+
+    %{
+      id: id,
+      point_source: "twentieth-c-relationings.json#/paths/" <> point_source,
+      from: CardRelationings.point(point, chart),
+      face: %{
+        source: "twentieth-c-relationings.json#/paths/" <> face_source,
+        center: center,
+        corners: boundary,
+        basis: [u, v, n]
+      }
+    }
+  end
+
+  defp arm(side, %{id: id, point: point}, scope, chart) do
+    scope = Map.merge(scope, %{side: side.id, target: id, side_face: side.face.source})
+
+    %{
+      target: id,
+      forward: bounded_cut(side.face.corners, side.from, point),
+      reciprocal: bounded_cut(side.face.corners, point, side.from),
+      return: point,
+      out_reading:
+        AtRestStationRegistration.out_read(scope, chart, :side_regard, [point], [side.from])
+    }
+  end
+
+  @doc "Classify a directed face intersection on the finite prepared segment."
+  def bounded_cut(corners, from, toward) do
+    case ProjectioningManifold.finite_incidence(corners, from, sub(toward, from)) do
+      nil ->
+        status =
+          if ProjectioningManifold.finite_basis(corners),
+            do: :parallel_or_coplanar,
+            else: :invalid_face
+
+        %{status: status, qualification: :prepared, actual: nil}
+
+      %{parameter: t, inside: inside} = hit ->
+        status =
+          cond do
+            t < -@epsilon -> :behind_origin
+            not inside -> :outside_face
+            t > 1 + @epsilon -> :outside_segment
+            t <= @epsilon -> :at_origin
+            t >= 1 - @epsilon -> :at_target
+            true -> :finite_prepared_cut
+          end
+
+        Map.merge(hit, %{status: status, qualification: :prepared, actual: nil})
+    end
+  end
 
   def read(prepared, target, chart) do
     point = &CardRelationings.point(&1, chart)

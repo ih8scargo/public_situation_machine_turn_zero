@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     Bearingings,
     CardMotor,
     AtRestCenterThrough,
+    AtRestCenteredCourse,
     AtRestMaterialRegard,
     CardRelationings,
     ClaspedSections,
@@ -579,6 +580,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       law_status: get_in(incidence, [:closure, :law]),
       material_regard: AtRestMaterialRegard.read(cards, context, clip, stage),
       center_through: center_through,
+      centered_course: AtRestCenteredCourse.read(clip, stage, target, center_through),
       staged_advance: advance,
       bobbining_read:
         if(advance,

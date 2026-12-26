@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestBoundedFurnishing,
     AtRestComingAboard,
     AtRestCenterThrough,
+    AtRestCenteredCourse,
     AtRestConjoint,
     AtRestConjointDiorama,
     AtRestFivePocketing,
@@ -2165,9 +2166,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           end
 
         "return" ->
-          {:reply,
-           %{returned: true, registration: raw_stage.registration, chart: raw_stage.chart},
-           socket}
+          reply = %{returned: true, registration: raw_stage.registration, chart: raw_stage.chart}
+
+          case socket.assigns[:harbor_regard] do
+            {{^scope, ^reference}, _} ->
+              reply =
+                if params["track_regard"] == true,
+                  do: Map.put(reply, :exact_four, raw_stage.center.corners),
+                  else: reply
+
+              {:reply, reply, assign(socket, :harbor_regard, nil)}
+
+            _ ->
+              {:reply, reply, socket}
+          end
 
         "regard" ->
           case AtRestEmbodiedCob.harbor_clip(
@@ -2181,9 +2193,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
               read = harbor_groundward_incidence(socket, clip, crossing, params)
 
               target = Map.get(params, "center_target", "center")
+              hip_pitch = Map.get(params, "hip_pitch", 0)
 
-              if read && AtRestCenterThrough.valid_target?(target) do
-                clip = Map.put(clip, :groundward_incidence, read)
+              if read && AtRestCenterThrough.valid_target?(target) && hip_pitch in [-45, 0, 45] do
+                clip = Map.merge(clip, %{groundward_incidence: read, hip_pitch: hip_pitch})
                 source_context = Map.take(socket.assigns, [:owner, :holding, :context])
 
                 oag =
@@ -2195,12 +2208,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                     target
                   )
 
+                {oag, socket} =
+                  if params["track_regard"] == true && oag.centered_course,
+                    do: harbor_regard(oag, clip.surface, {scope, reference}, socket),
+                    else: {oag, socket}
+
                 {:reply, %{clip: Map.put(clip, :oag, oag)}, socket}
               else
                 {:reply,
                  %{
                    refusal:
-                     "Choose a filed CENTER or corner, Gallery ROOMING, current TERM and supported E or Purchasing wedge."
+                     "Choose a filed CENTER or corner, Gallery ROOMING, current TERM, supported E or Purchasing wedge and a filed hip pitch."
                  }, socket}
               end
 
@@ -2756,6 +2774,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   defp harbor_reference_phase(reading, _reference, _params), do: %{reference_read: reading}
+
+  defp harbor_regard(%{centered_course: course} = oag, surface, key, socket) do
+    current = course.selected
+
+    prior =
+      case socket.assigns[:harbor_regard] do
+        {^key, saved} -> saved
+        _ -> %{target: hd(AtRestCenterThrough.five_targets(surface)), pivot: nil}
+      end
+
+    pivot =
+      if prior.target.id == current.id,
+        do: prior.pivot,
+        else: AtRestCenteredCourse.pivot(course, prior.target, current, surface.basis)
+
+    {put_in(oag, [:centered_course, :regard_pivot], pivot),
+     assign(socket, :harbor_regard, {key, %{target: current, pivot: pivot}})}
+  end
 
   defp refresh_after_notification(socket) do
     previous = socket.assigns.context

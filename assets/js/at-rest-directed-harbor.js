@@ -301,6 +301,7 @@ export class DirectedHarbor {
     this.part("center-clip").hidden = this.part("center-return").hidden = true
     this.part("center-extent").value = "center"
     this.part("center-wrist").value = "straight"
+    this.part("center-hip-pitch").value = "0"
     this.part("center-status").textContent = this.part("center-reading").textContent = ""
     this.part("groundward-face").hidden = true
     this.part("groundward-wedge").value = "0"
@@ -504,6 +505,9 @@ export class DirectedHarbor {
             "Registered ordered FOUR and separate CENTER · " +
               registration.out_readings.staged_advances.map(read =>
                 read.scope.station.slice(1).join("→")).join(" / ") + " prepared",
+            ...(registration.head_first?.comparison.status === "pretend" ? [
+              "Receiving Head toward Hailing · 180° prepared · original Seat and FOUR Return retained · own actual Tail PINNING held"
+            ] : []),
             "27→28 Landinging refused · " + registration.out_readings.landinging.reason
           ] : []),
           first_missing
@@ -565,8 +569,9 @@ export class DirectedHarbor {
     const rooming = part("groundward-room").value
     const eSource = part("groundward-e").value
     host.appliance.sendPreference("at-rest-center-clip", {
-      action, source:host.source, reference:stagedCenter.reference, chart:stagedCenter.chart,
+      action, source:host.source, reference:stagedCenter.reference, chart:stagedCenter.chart, track_regard:true,
       choice:part("center-extent").value, wrist_pose:part("center-wrist").value,
+      hip_pitch:Number(part("center-hip-pitch").value),
       corner:Number(part("groundward-corner").value), center_target:part("groundward-target").value,
       place:part("groundward-place").value,
       e_view:part("groundward-e-view").value,
@@ -587,6 +592,7 @@ export class DirectedHarbor {
       if (reply.returned && reply.registration === stagedCenter.registration) {
         status.textContent = "Returned to the same accepted CENTER."
         part("center-wrist").value = "straight"
+        part("center-hip-pitch").value = "0"
         part("groundward-wedge").value = "0"
         for (const key of ["corner", "room", "target", "place", "e", "e-view"]) part("groundward-" + key).selectedIndex = 0
         part("center-regard").focus()
@@ -607,6 +613,7 @@ export class DirectedHarbor {
       ]
       const groundwardRead = this.groundwardRead(incidence, point)
       const oagRead = host.appliance.conjointRegard?.showHarborOag(oag) ?? []
+      const course = oag?.centered_course
       status.textContent = "Clipped signed FIVE through own visual COB."
       part("center-return").hidden = false
       reading.textContent = [
@@ -622,6 +629,7 @@ export class DirectedHarbor {
         `OVER ACROSS ${point(grounded.delta)} · Return ${point(grounded.return_delta)} · ${grounded.span.toFixed(9)} EX-TENTS · inverse ${grounded.inverse.toExponential(3)}`,
         `Fixed Camera ${point(grounded.camera)}`,
         ...oagRead,
+        ...this.centeredCourseRead(course, point),
         ...(oag?.bobbining_read?.comparison ? [
           `BOBBINING elevation · recorded ${oag.bobbining_read.comparison.actual_elevation?.toFixed(6) ?? "held"}° · PRETEND ${oag.bobbining_read.comparison.pretend_elevation?.toFixed(6) ?? "held"}° · interpolation held`
         ] : []),
@@ -677,6 +685,17 @@ export class DirectedHarbor {
           drawing.add(this.stroke(bow.full_screen.corners, 0xedbb7d, {closed:true}))
           drawing.add(this.stroke(bow.appointed_return.endpoints, 0xc2a4e5))
         }
+        if (course) {
+          for (const [index, side] of course.sides.sides.entries()) {
+            const color = [0xf9c985, 0x78d9ce][index]
+            drawing.add(this.stroke(side.face.corners, color, {closed:true}))
+            const arm = side.arms.find(row => row.target === course.selected.id)
+            if (["finite_prepared_cut", "at_origin", "at_target"].includes(arm.forward.status))
+              drawing.add(this.stroke([side.from, arm.forward.point], color))
+          }
+          drawing.add(this.stroke(course.table.around_about, 0xb5a8de, {closed:true}))
+          drawing.add(this.stroke(course.fold.path, 0xd8b3f8))
+        }
         if (oag?.terminal?.from) {
           drawing.add(this.stroke(oag.terminal.from.endpoints, 0xe7b659))
           drawing.add(this.stroke(oag.terminal.turning.endpoints, 0x88d0ab))
@@ -685,6 +704,30 @@ export class DirectedHarbor {
         host.appliance.invalidate()
       }
     })
+  }
+
+  centeredCourseRead(course, point) {
+    if (!course) return []
+    const selected = course.selected
+    const lift = office => course.elevation.offices[office]
+    return [
+      `Two UN-VANISHING side references · ${selected.id} · exact signed FOUR Return`,
+      ...course.sides.sides.map(side => {
+        const arm = side.arms.find(row => row.target === selected.id)
+        return `${side.id.replaceAll("_", " ")} ${point(side.from)} · ${side.face.source} · ${arm.forward.status.replaceAll("_", " ")} / inverse ${arm.reciprocal.status.replaceAll("_", " ")}`
+      }),
+      `Re-Surfacing Table · CENTER ${point(course.table.center)} · four around-about points`,
+      `Prepared fold · ${course.fold.developed.toFixed(2)} developed · ${course.fold.direct.toFixed(9)} direct EX-TENTS · structural .01 and paired Needle read held`,
+      `Historical quarters · sampled ${course.remainder.sampled_rounded.toFixed(2)} · analytic ${course.remainder.analytic_rounded.toFixed(2)} EX-TENTS · current common Table occurrence held`,
+      `Elevation · Monitor Near PRETEND ${lift("near_prepared").elevation?.toFixed(6) ?? "held"}° · Monitor Near and two Groundward actual endpoints held`,
+      ...(course.elevation.hip_trial ? [
+        `Prepared hip pitch ${course.elevation.hip_trial.pitch}° · YT−XT signed UP ${course.elevation.hip_trial.relative_height.toFixed(9)} EX-TENT · held sacrum`
+      ] : []),
+      ...course.down_under.map(row => `DOWN UNDER toward ${row.office.replaceAll("_", " ")} · ${point(row.direction.from)} → ${point(row.direction.toward)} · prepared reference`),
+      ...(course.regard_pivot ? [
+        `Regard pivot · ${course.regard_pivot.prior.id} → ${course.regard_pivot.current.id} · retained FOUR · read only`
+      ] : [])
+    ]
   }
 
   groundwardRead(read, point) {

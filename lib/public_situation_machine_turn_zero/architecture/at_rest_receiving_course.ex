@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCenterThrough,
+    AtRestCenteredCourse,
     AtRestConjoint,
     AtRestFiveAttachment,
     AtRestEmbodiedCob,
@@ -424,7 +425,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
            seat: %{occasion: seat},
            receipt: receipt,
            extent: extent
-         }
+         } = attachment
        ) do
     read
     |> Map.take([
@@ -442,6 +443,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       :actual_datum
     ])
     |> Map.put(:receipt, receipt)
+    |> Map.put(:head_first, AtRestCenteredCourse.head_first(read, attachment, read.chart))
   end
 
   defp station_at_five(_, _), do: nil

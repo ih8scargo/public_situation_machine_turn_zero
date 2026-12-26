@@ -530,11 +530,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
          seat,
          chart
        ) do
+    [xt, _, yt] = hip.points
+    relation = up_over(hip, chart)
+    ground_up = ClaspedSections.vector([0, 1, 0], chart)
+
+    here =
+      Enum.find(ReciprocalRegistration.source()["planes"], &(&1["id"] == "constitutional:HERE"))
+
+    here_normal = ClaspedSections.vector(here["normal"], chart)
+
+    sections =
+      for {office, point} <- [xt: xt, yt: yt] do
+        signed = offset(chart, seat, point)
+
+        %{
+          office: office,
+          from_own_seat: signed,
+          groundward_up: dot(signed.vector, ground_up),
+          along_here: dot(signed.vector, relation.axis),
+          normal_to_here: dot(signed.vector, here_normal),
+          signed_return: signed.reciprocal
+        }
+      end
+
     %{
       hip:
         Map.merge(hip, %{
           from_own_seat: Enum.map(hip.points, &offset(chart, seat, &1)),
-          up_over: up_over(hip, chart)
+          up_over: relation,
+          sections: sections
         }),
       cushioning_table: cushioning,
       helix: helix,
