@@ -1,0 +1,503 @@
+{
+  "entry": {
+    "commit": "71491ae85969a81b64803cf0b6de890c2a1e49f6",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr281-source/entry.json"
+  },
+  "candidate": "0929a2535a8f3bdf94300d6620fcf7703631db89",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr281-source/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr281-bilateral-table-xxvi.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr281-bilateral-table-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr281-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "1ab4945936915dc7738bb5e6eee1de720ede0245",
+    "profile": "Pinned Gobbs changed CR-280 ordinary HALF, reliable reference, signed geometry, prepared optics and guarded receiving"
+  },
+  "register": {
+    "commit": "0929a2535a8f3bdf94300d6620fcf7703631db89",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE. Original sources and lawful scope carry. The candidate adds scoped evidence for qualified reads, prepared comparisons, exact Return and refusals."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "75 focused ExUnit checks and all 346 JavaScript checks passed. The inherited HEEx reformat stopped precommit at the scope gate. The incidental formatting was cleared and standalone local Invariants passed. Full suite outcome and inherited SOUNDING disposition are recorded in the Worked Return.",
+      "evidence": {
+        "commit": "0929a2535a8f3bdf94300d6620fcf7703631db89",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr281-bilateral-table-xxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The two independent fixture owner pairs reauthenticated in each chart. Signed named Table, Monitor, Near and Far Glass and 24 kept exact scoped Preview, Hold, Regard and FOUR Return with wrong owner, cross-target, stale and withdrawn controls. Same prepared Seat and Head/Tail source retained. No actual Tail acquisition, PINNING, three unsupported elevation incidences, or consequential RE-STEP established.",
+      "evidence": {
+        "commit": "0929a2535a8f3bdf94300d6620fcf7703631db89",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr281-bilateral-table-xxvi.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Tail B filed the independent exact changed CR-280 replay at #37 issuecomment-8086480628, covering the same pinned executable and ordinary browser scope with inherited refusal retained. Head A filed independently at #37 issuecomment-8086505253 for CR-281 entering scope. No changed CR-281 integration or evaluation and no XXVI H24 were furnished at this Return.",
+      "evidence": {
+        "commit": "0929a2535a8f3bdf94300d6620fcf7703631db89",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr281-bilateral-table-xxvi.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Immutable GitHub readback and notices are recorded separately. No hosted candidate test qualification was performed."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed preflight with 141 dependencies and scoped standalone local Invariants passed. Source-protection and scoped registration carry.",
+      "evidence": {
+        "commit": "0929a2535a8f3bdf94300d6620fcf7703631db89",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr281-bilateral-table-xxvi.md"
+      }
+    }
+  },
+  "holds": [
+    "CR-215 priority, independent authorization and Gate, physical material point/vertices/Seat transform/support, mounted E, loaded Needle and Tail and consequential RE-STEP.",
+    "Content-only Cartridge, private Grocery and authorized existing own material remain separate. Recipient visibility, prospective first arrival, broader Furnishing qualification and actual child-facing or external contact remain held where authorization is unavailable.",
+    "Signed SOUNDING resource refusal. Human acceptance, release, production and integrated writing remain separately governed.",
+    "Actual developed 1.50 between the YT TO XT terminal and occupied Axle; identified bend, same-occasion Bellows section/Gauge receiver and LOCK, finite Monitor entry and mounted support remain held wherever source equality is absent.",
+    "Original Hip–Sacral transport and common supported SEVENTH/Cage–helix source, actual NINTH support and repeated-pitch refusal. No automatic anatomical or material change.",
+    "Companionship recipient consent and independent geographical use, Regard, availability and disclosure. No live location, ranking, public personal coordinates or child-facing eligibility.",
+    "Actual own mounted Stationing 24, common W/M strokes, same authorized Head/Tail PINNING and supported 27→28 Landinging, plus ordinary event-linked coverage where no qualified source, receiver or consumer carries. No authorization or global station equality inferred.",
+    "Known authorized CENTER/local FOUR, own Seat–ring 24 offsets and advised REFUSED Landinging do not admit original authored point, mounted same-Stanchion support, confirmed PINNING, consequential release, acquisition or TURN. Known read-only source reuse needs exact continuing authorization.",
+    "Both actual supported U13 purchases, exact matched actual Down-Under endpoint binding and physical incidence, second same-own-pin material Confirmationing and supported two-HALF handover require their distinct sources and safeguards.",
+    "The original matched horizontal Monitor-to-body/COB run or other appointed pairing remains a separate source-evidence question. Installed Projectioning Law, qualified same-author Letter–Card–Cage–helix/Toe relation, measured device calibration and new instrument-independent act remain gated at their own sources.",
+    "Actual bilateral installed bore and same owning material CENTER, same-datum Table/cage/helix and THREE/FOUR join, occupied .20/.10 and both .01 purchases, the three actual elevation incidence endpoints, actual Head-first consent and finite mount plus two directed actual DOWN UNDER destinations and any subsequent qualified material RE-ZIPPERING retain their own gates."
+  ]
+}
