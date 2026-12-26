@@ -15,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
-  @bar_actions ~w(bar-preview bar-lock bar-return bar-cross bar-regard bar-chart bar-fold)
+  @bar_actions ~w(bar-preview bar-lock bar-return bar-cross bar-regard bar-chart bar-fold bar-find-cross bar-reclasp)
 
   def bar_action?(action), do: action in @bar_actions
 

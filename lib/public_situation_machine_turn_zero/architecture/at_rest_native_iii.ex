@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCobRecognition,
+    AtRestGoldRing,
     CardRelationings,
     Computatorium,
     DirectedHarbor,
@@ -83,14 +84,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       offset = sub(point, center)
 
       appointment
-      |> Map.drop([:owner, :native_center])
+      |> Map.drop([:owner, :native_center, :native_four, :native_line])
       |> Map.merge(%{
         held: Map.take(appointment, [:chart, :point]),
         chart: chart,
         point: point,
         center: center,
         offset: offset,
-        extent: norm(offset)
+        extent: norm(offset),
+        locality: AtRestGoldRing.locality(appointment, chart, bar)
       })
     end
   end
@@ -210,6 +212,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
           datum: bar.datum.reference,
           native_point: bar.native_point,
           native_center: bar.native_return,
+          native_four: Enum.map(bar.datum.four, &CardRelationings.native_point(&1, bar.chart)),
+          native_line: Enum.map(bar.datum.line, &CardRelationings.native_point(&1, bar.chart)),
           native_basis: prepared.prospect["reference"]["pocketBasis"]
         })
 
@@ -217,6 +221,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     else
       {:error, reason} -> {:error, reason}
       _ -> {:error, "Recover the exact own Bar LOCK and a free native Projectioning Cross."}
+    end
+  end
+
+  def operate(owner, cards, local, %{"action" => action, "ticket" => token}, selected)
+      when action in ~w(bar-find-cross bar-reclasp) do
+    with %{token: ^token} <- local.lock,
+         %{door: ^selected} <- bar_cross(local, cards, owner, nil) do
+      {:ok, local}
+    else
+      _ -> {:error, "Recover the current own Cross LOCK before finding its point."}
     end
   end
 

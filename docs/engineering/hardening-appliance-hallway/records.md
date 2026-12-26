@@ -1604,3 +1604,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-290 · Bill XXVI · Two Gold Rings through one common Square
 
 [A-first Return](bill-xxii-janusite-atlas/cr290-two-gold-rings-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr290-source/return.json). The retained Cross, signed FIVE and prepared Coil return were verified on the sealed entering executable. Synthetic size and common-Square trials distinguish the worn ring’s size, apparent alignment and signed display separation. Physical size calibration and mounted FIVE/TEN/ZERO and Coil coupling remain open.
+
+[Gobbs CR-290 · Receiving](gobbs-groundward-standing/cr290-common-square/receiving.md) · Two gold rings through ONE common Square at Station #35.
+
+[Gobbs CR-290 · Worked Return](gobbs-groundward-standing/cr290-common-square/interim.md) · Open held ring and Find Cross, signed FIVE and separate TEN/ZERO, a locally calibrated Monitor target and bounded synthetic comparison. Mounted receiver and consequential RE-STEP remain held.
