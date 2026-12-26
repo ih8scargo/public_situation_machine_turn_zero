@@ -21,6 +21,8 @@ async function enter(profile, method, openHarbor = true) {
     hasTouch, reducedMotion: "reduce"
   })
   const page = await ctx.newPage()
+  await page.route("**/phoenix/live_reload/**", route => route.abort())
+  await page.routeWebSocket(/\/phoenix\/live_reload\//, socket => socket.close())
   page.setDefaultTimeout(90000)
   page.on("pageerror", error => {
     errors.push(error.message)
@@ -222,8 +224,14 @@ async function checkHailing(pair) {
   await pupil.part("harbor-chart").selectOption(side)
   await pupil.fill(pair.invitation)
   await pupil.act("metadata", /Private Regard/)
-  await pupil.act("receive-hailing", /Receipt of Hailing/)
   const invite = {invitation:pair.invitation}
+  const before = await pupil.send({action:"metadata", ...invite})
+  assert.equal(before.receipt,null)
+  const preview = before.review.projected_hailing
+  assert.ok((await pupil.send({action:"stage-center", ...invite, chart:side,
+    registration:preview.registration, center:preview.charts[side].own_two})).refusal)
+  await pupil.act("metadata", /Private Regard/)
+  await pupil.act("receive-hailing", /Receipt of Hailing/)
   const {receipt} = await pupil.send({action:"metadata", ...invite})
   assert.equal(receipt.cob_recognition.registration, receipt.registration)
   assert.equal(receipt.cob_recognition.numeral_zero_confirmation, null)
@@ -232,6 +240,7 @@ async function checkHailing(pair) {
     const read = receipt.cob_recognition.charts[chart]
     assert.deepEqual(read.screen, read.return)
     assert.deepEqual(read.own, receipt.projected_hailing.charts[chart].own_two)
+    assert.deepEqual(read.screen,preview.charts[chart].receiving_screen)
   }
 
   const stage = chart => pupil.send({action:"stage-center", ...invite, chart,
