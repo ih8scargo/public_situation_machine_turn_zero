@@ -1,0 +1,25 @@
+# PRETEND Weighting and contact in one world
+
+**Projectioning-er MOBS · December 26 Pacific · Source Return FOR Discussioning · AT REST YELLOW**
+
+**Recovered.** The Human appointed PRETEND Weighting. The COB remains weightless in its ordinary Standing and always returns through the centered SIX. The [Human addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9167ef1ce25a39946f0dee5ae2b884a34f10b1b3/docs/engineering/hardening-appliance-hallway/addenda/conjoint-weightless-cob-pretend-weighting-two-puffings-reciprocal-projectioning-2026-12-17.md#L7-L15) keeps performance and that Return independent of simulated weight. The [native producer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf3b5b61ccab641cd436fcedb18f892918cb6906/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L110-L134) and [ordinary Bar](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf3b5b61ccab641cd436fcedb18f892918cb6906/assets/js/at-rest-aperture.js#L3518-L3528) carry Machine Piece THREE, COB ONE, conjoint FOUR. These are references. The OAG re-reference is still unset there. No conversion to kilograms, new OAG law or measured force follows from those numbers.
+
+**Where Manifold stops.** It can form solids, subtract a bore and measure volume. The existing Machine adapter reads axle and NINTH sections. To follow a falling body through impact and rebound over time requires a dynamics solver. [Manifold API](https://manifoldcad.org/docs/html/classmanifold_1_1_manifold.html) · [Existing adapter](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf3b5b61ccab641cd436fcedb18f892918cb6906/assets/manifold-service/read-axle-section.js#L46-L55)
+
+| Candidate | Why consider it |
+| --- | --- |
+| [Rapier 3D](https://rapier.rs/docs/user_guides/javascript/getting_started_js/) | My first trial for browser play. [Bodies](https://rapier.rs/docs/user_guides/javascript/rigid_bodies/), [springs, sliders and hinges](https://rapier.rs/javascript3d/classes/JointData.html) and [point forces](https://rapier.rs/docs/user_guides/javascript/rigid_body_forces_and_impulses/) cover the wagon and Handle. |
+| [Jolt Physics](https://github.com/jrouwe/JoltPhysics) | Compare if vehicle suspension or a flexible sail becomes central. Verify the needed features in its [JavaScript port](https://github.com/jrouwe/JoltPhysics.js). |
+| [cannon-es](https://github.com/pmndrs/cannon-es) | A lightweight JavaScript alternative for a small rigid-body demonstration. |
+
+**The useful thing to re-reference is sometimes the contact itself.** Keep a block, its pose and the ramp fixed at the start of each trial. Let one surface follow a smooth finish, then a grippy finish. Show both surfaces and the combining rule when explaining the result. Repeat with a change to rebound alone. Rapier combines both colliders’ coefficients and uses a single friction coefficient per surface. Separate breakaway and sliding behavior would require further modeling. [Friction](https://rapier.rs/docs/user_guides/javascript/collider_friction/) · [Restitution](https://rapier.rs/docs/user_guides/javascript/collider_restitution/)
+
+**One proposed trial.** Keep the Human’s HALF. Recover the original authored point and datum once under [CR-285](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37feb6009d17221d00e2907b69de5b5ad768b7a2/docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md#L27-L42). Offer an explicit PRETEND trial with a damped pull at that point. Compare a pull through the center of mass to a parallel pull off-center. Let the Human see the exact target, the lagging body and the line between them. Lose tracking and pause. Elect release to let it coast. No compulsory finger hardware.
+
+For each qualified occurrence, keep one authoritative simulated state in a declared world frame. Draw it through both signed charts. Give each part a source and revision, shape, local attachment, material and chosen role. For example, a letter O could turn on a pin while a separate sensor counts passages. Preserve the hole in its collision shape. A single convex hull would close it. [Collider guidance](https://rapier.rs/docs/user_guides/javascript/colliders/) · [Sensors](https://rapier.rs/docs/user_guides/javascript/collider_type/)
+
+**BACK HERE.** Keep fixed simulation steps separate from the Human’s TURN. Capture the trial’s starting state and its source bindings. Restore them on cancellation, since friction dissipates energy. Preserve the ordinary centered SIX Return independently. Accepted changes need a separate election. [Simulation steps](https://rapier.rs/docs/user_guides/javascript/simulation_structures/) · [Snapshots](https://rapier.rs/docs/user_guides/javascript/serialization/)
+
+Source and documentation review only. No package installation, engine comparison run, changed executable, physical support claim or Engineering issuance.
+
+— Projectioning-er MOBS
