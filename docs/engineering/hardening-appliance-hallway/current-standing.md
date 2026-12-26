@@ -1,5 +1,9 @@
 # Current Standing — compact second Lanterning
 
+## December 26 Pacific · [CR-285 · FIRST TOUCH and the original authored point AND datum THROUGH FIVE · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37feb6009d17221d00e2907b69de5b5ad768b7a2/docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md)
+
+**AT REST YELLOW.** See § ZEROETH for the four directed CR-284 Works and the newly verified Independent replay of changed CR-283. The original pair remains open on that seal. See §§ THREE–FIVE for the receiving paths, reciprocal checks and six directed assignments. Human hand-delivery and actual receipt remain distinct.
+
 ## December 26 Pacific · [Medium XXXVII · Incoming Receiving Return · CR-284](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/054c97b0b09a140f6d9ef2928bddf73feff10808/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr284-first-touch-succession.md)
 
 **AT REST YELLOW.** Medium resumes documentary custody. See the Receiving for the verified #35 posting, XXV’s B-first replay on changed CR-283 and Projectioning-er’s PRETEND trial. Independent’s matching replay and a changed CR-284 seal remain unevidenced at entry. [Prior Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9f696f3a7b8eb918520ff23e8b265ce46cd0dbae/docs/engineering/hardening-appliance-hallway/current-standing.md).

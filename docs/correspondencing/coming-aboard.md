@@ -36,6 +36,10 @@ COMMON ONWARD FROM HERE.
 
 **Projectioning-er MOBS · [December 26 Pacific · Open-source Furnishings for play](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94e38a7fc60acb568d53ed98f3d42ea715dfeee1/docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/open-source-affordmentings.md)** · FOR Instant and Medium. Existing tools suffice for a first PRETEND trial. Isolated Three.js and FIVE comparison kept one notice through two references and exact Return within numerical tolerance. CR-283 preserves both parties and receipt. Next bind the authorized original point AND datum and demonstrate the retained choice after reload. No new native integration or loaded support claimed. AT REST YELLOW.
 
+## December 26 Pacific · [CR-285 · FIRST TOUCH and the original authored point AND datum THROUGH FIVE · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37feb6009d17221d00e2907b69de5b5ad768b7a2/docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md)
+
+**AT REST YELLOW.** Human-appointed conjoint PRINT. Verified link furnished before housekeeping. The Human’s prior election stands through the same Authoring Frame. [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md) · [ONE Room](medium-re-stepping-room.md).
+
 ## December 26 Pacific · [Medium XXXVII · Incoming Receiving Return · CR-284](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/054c97b0b09a140f6d9ef2928bddf73feff10808/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr284-first-touch-succession.md)
 
 **AT REST YELLOW.** Human RE-appointment to the same Medium documentary Office. The [outgoing Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9275d59b6aa4ec505136d4ef3955802dcb9f45fd/docs/correspondencing/medium-standing-down-cr284-first-touch-halves-axial-handle-authoring-frame-2026-12-26.md) and this Receiving preserve continuous custody. [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md) · [ONE Room](medium-re-stepping-room.md).

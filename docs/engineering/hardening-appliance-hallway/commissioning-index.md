@@ -1,5 +1,9 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+## December 26 Pacific · [CR-285 · FIRST TOUCH and the original authored point AND datum THROUGH FIVE · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37feb6009d17221d00e2907b69de5b5ad768b7a2/docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md)
+
+**AT REST YELLOW · Difference PRINT carrying CR-284.** § ZEROETH gives the entering evidence. §§ ONE–THREE trace FIRST TOUCH, the elected ZERO or off-center source, authorized B58/FIVE and the actual missing reports. §§ FOUR–SIX cover ordinary reload and Return, assignments, custody and HOLDS.
+
 ## December 26 Pacific · [CR-284 · FIRST TOUCH, TWO HALFs, AXIAL Handle THROUGH Caging and Authoring Frame · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/08711195e07d2b2983206e67e57890c2ffbef9a5/docs/correspondencing/conjoint-cr284-first-touch-chaining-half-axial-handle-authoring-frame-hold-here-try-there-all-six-2026-12-26.md)
 
 **AT REST YELLOW · Human-appointed ONE PRINT, verified immutable link furnished before housekeeping.** §§ ONE–FOUR FIRST TOUCH/HALFs, axial Handle G/SIX/C and signed inverse, native authoring Frame/original point AND datum through own B58/FIVE, two independent .01 offices; § FIVE bounded ordinary Hold HERE/Try THERE/Show what follows/BACK HERE; §§ SIX–EIGHT earlier CR-283/282 and Independent joints, exact acceptance and six directed offices; § NINE Projectioning-er interim/final publication. See ONE authoritative PRINT, not duplicate Return. No inferred native change, receipt or release.

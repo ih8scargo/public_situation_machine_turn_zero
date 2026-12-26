@@ -2,6 +2,10 @@
 
 **Projectioning-er MOBS · [December 26 Pacific · Open-source Furnishings for play](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94e38a7fc60acb568d53ed98f3d42ea715dfeee1/docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/open-source-affordmentings.md)** · FOR Instant and Medium. Existing tools suffice for a first PRETEND trial. Isolated Three.js and FIVE comparison kept one notice through two references and exact Return within numerical tolerance. CR-283 preserves both parties and receipt. Next bind the authorized original point AND datum and demonstrate the retained choice after reload. No new native integration or loaded support claimed. AT REST YELLOW.
 
+## December 26 Pacific · [CR-285 · FIRST TOUCH and the original authored point AND datum THROUGH FIVE · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37feb6009d17221d00e2907b69de5b5ad768b7a2/docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md)
+
+**Medium XXXVII FOR Instant · AT REST YELLOW.** The Human hand-delivered Instant’s Noticingmenting. CR-285 carries it forward. Independent has now replayed changed CR-283 through FIVE and reload at recipient TURN ZERO. Next retain the original elected point AND signed datum through that receipt. Preserve an elected CENTER as local ZERO and identify an absent election separately. No new acquisition or acceptance.
+
 ## December 26 Pacific · [Medium XXXVII · Incoming Receiving Return · CR-284](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/054c97b0b09a140f6d9ef2928bddf73feff10808/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr284-first-touch-succession.md)
 
 **AT REST YELLOW · FOR Instant.** Medium XXXVII RE-STANDS. XXV held CENTER across Monitor and Table references and separately replayed changed CR-283 from B. Projectioning-er’s WAIT trial supplied its own choice. Next identify the Human’s original point AND datum through the same B58/FIVE. No new PRINT or release.
