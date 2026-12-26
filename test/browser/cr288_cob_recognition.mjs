@@ -116,6 +116,42 @@ async function checkOwn(profile) {
     await human.press(action("touch"))
   }
   await human.reveal(controls, action("approach-roundabout"))
+  const waist = page.locator("#at-rest-choice-waistband")
+  await human.reveal(page.locator("#at-rest-things"), waist)
+  await human.press(waist)
+  await page.locator('#at-rest-aperture[data-selected="waistband"][data-renderer="three"]').waitFor()
+  await page.locator("#at-rest-center").press("Enter")
+  await page.locator("#at-rest-isolate").press("Enter")
+  await page.locator('#at-rest-isolate[aria-pressed="true"]').waitFor()
+  await page.locator("#at-rest-canvas").evaluate(node => node.scrollIntoView({block:"center"}))
+  const waistTarget = () => page.locator("#at-rest-hook").evaluate(node => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    const canvas = app.canvas
+    const bounds = canvas.getBoundingClientRect()
+    const label = app.aperture.querySelector('.at-rest-labels [data-thing="waistband"]')
+    if (label) {
+      const rect = label.getBoundingClientRect()
+      const x = rect.left + rect.width / 2, y = rect.top + rect.height / 2
+      if (document.elementFromPoint(x,y)?.closest('[data-thing="waistband"]')) return {x,y}
+    }
+    for (let y = Math.max(bounds.top + 2,2); y < Math.min(bounds.bottom - 2,innerHeight - 2); y += 7)
+      for (let x = Math.max(bounds.left + 2,2); x < Math.min(bounds.right - 2,innerWidth - 2); x += 7)
+        if (document.elementFromPoint(x,y) === canvas &&
+            app.hitIds({clientX:x,clientY:y})[0] === "waistband") return {x,y}
+    return null
+  })
+  const roundabout = page.locator("#at-rest-roundabout")
+  const short = await waistTarget()
+  assert.ok(short,"No reachable signed Waistband target.")
+  await page.mouse.click(short.x,short.y)
+  assert.equal(await roundabout.getAttribute("open"),null)
+  const held = await waistTarget()
+  assert.ok(held,"Recover the Waistband target after short touch.")
+  await page.mouse.move(held.x,held.y)
+  await page.mouse.down()
+  await page.locator("#at-rest-roundabout[open]").waitFor()
+  await page.mouse.up()
+  await roundabout.locator(":scope > summary").click()
   await human.press(action("approach-roundabout"))
   await page.locator("#at-rest-roundabout[open]").waitFor()
   const seated = await human.snapshot()
@@ -215,7 +251,8 @@ async function checkOwn(profile) {
   assert.equal(reopened.native.bar, null)
   assert.deepEqual(reopened.native.first_touch, seated.native.first_touch)
   await human.ctx.close()
-  return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true, reentry:true, galleryPressControls:true}
+  return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
+    reentry:true, galleryPressControls:true, waistbandPress:true}
 }
 
 async function checkHailing(pair) {

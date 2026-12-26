@@ -2022,11 +2022,15 @@ class Aperture {
   pointer(event) {
     if (event.type === "pointerdown") this.roundabout?.release()
     if (this.doorGesture(event) || this.restepGesture(event) || this.purchaseOnOn(event)) return
+    const label = event.target.closest(".at-rest-labels [data-thing]")
+    const waistband = event.type === "pointerdown" && event.button === 0 && !this.architecture &&
+      this.native.phase === "seated" && this.roundabout && !this.reciprocalNinth &&
+      (label ? label.dataset.thing === "waistband" :
+        event.target === this.canvas && this.hitIds(event)[0] === "waistband")
     const purchased = !this.architecture && (this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event))
-    if (purchased || this.rehearseGesture(event)) return
+    if (purchased || (!waistband && this.rehearseGesture(event))) return
     const {pointerId: id, clientX: x, clientY: y} = event
     if (event.type === "pointerdown") {
-      const label = event.target.closest(".at-rest-labels [data-thing]")
       if (event.button !== 0 || (event.target !== this.canvas && !label)) return
       const firstTouch = !label && event.isPrimary ? this.firstTouchPurchase(event) : null
       this.contacts.set(id, {x, y, originX: x, originY: y, moved: false, thing: label?.dataset.thing, firstTouch})
@@ -2035,9 +2039,7 @@ class Aperture {
           contact.moved = true
           clearTimeout(contact.disclosure)
         }
-      } else if (!this.architecture && this.native.phase === "seated" && this.roundabout &&
-          !this.reciprocalNinth &&
-          (label ? label.dataset.thing === "waistband" : this.hitIds(event)[0] === "waistband")) {
+      } else if (waistband) {
         const contact = this.contacts.get(id)
         contact.pressSource = "waistband"
         contact.disclosure = setTimeout(() => {
