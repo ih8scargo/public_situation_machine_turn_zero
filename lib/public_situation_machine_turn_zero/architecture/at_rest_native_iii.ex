@@ -220,6 +220,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     end
   end
 
+  def operate(
+        owner,
+        cards,
+        local,
+        %{"action" => "bar-preview", "cross_token" => token, "chart" => chart},
+        selected
+      ) do
+    with %{token: ^token} <- local.lock,
+         %{door: ^selected, address: address} <- bar_cross(local, cards, owner, nil) do
+      operate(
+        owner,
+        cards,
+        local,
+        %{"action" => "bar-preview", "door" => selected, "address" => address, "chart" => chart},
+        selected
+      )
+    else
+      _ -> {:error, "Recover the current own Cross LOCK before regarding its point."}
+    end
+  end
+
+  def operate(owner, cards, local, %{"action" => "unlock", "cross_token" => token}, selected) do
+    with %{token: ^token} <- local.lock,
+         %{door: ^selected} <- bar_cross(local, cards, owner, nil) do
+      operate(owner, cards, local, %{"action" => "unlock"}, selected)
+    else
+      _ -> {:error, "Recover the current own Cross LOCK before release."}
+    end
+  end
+
   def operate(owner, cards, local, %{"action" => action} = params, selected)
       when action in ~w(bar-preview bar-lock bar-return bar-regard bar-chart bar-fold) do
     with {:ok, bar} <- AtRestCobRecognition.operate(cards, owner, selected, local[:bar], params) do

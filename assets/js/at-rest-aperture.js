@@ -4173,12 +4173,12 @@ class Aperture {
   }
 
   nativeAction(action, data = {}, purchase = null) {
-    if (action === "bar-release-cross") return this.nativeAction("unlock")
+    if (action === "bar-release-cross") return this.nativeAction("unlock", {cross_token:this.native.token})
     if (action === "bar-resume-cross") {
       const held = this.native.bar_cross
       if (!held || held.door !== this.selected || this.native.bar?.phase === "locked") return
       for (const [i, input] of ["bar-u", "bar-v"].entries()) this.element(input).value = held.address[i]
-      return this.nativeAction("bar-preview")
+      return this.nativeAction("bar-preview", {cross_token:this.native.token})
     }
     if (action === "touch" && (!this.context || this.inauguralTouch)) return
     if (action === "approach-roundabout") {
@@ -4298,7 +4298,7 @@ class Aperture {
         showDetent(this.element("detent"),claspReceipt(entering,params,reply,this.context))
         this.doorRegard?.render()
       }
-      if (action.startsWith("bar-")) this.element("bar-refusal").textContent = reply.refusal ?? ""
+      if (action.startsWith("bar-") || data.cross_token) this.element("bar-refusal").textContent = reply.refusal ?? ""
       else if (reply.refusal) {
         const target =
           action.startsWith("material-") || action === "restep-sweep" ? "restep-status" : "native-status"

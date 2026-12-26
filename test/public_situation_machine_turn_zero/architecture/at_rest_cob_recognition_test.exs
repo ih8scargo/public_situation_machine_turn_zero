@@ -185,6 +185,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert {:error, _} =
              act.(different, "bar-preview", %{proposal | "address" => [10, 0]})
 
+    assert {:error, _} =
+             act.(different, "bar-preview", %{"chart" => "B", "cross_token" => "stale"})
+
+    assert {:error, _} = act.(different, "unlock", %{"cross_token" => "stale"})
+
+    assert {:ok, resumed} =
+             act.(different, "bar-preview", %{"chart" => "B", "cross_token" => during.token})
+
+    assert read.(resumed).bar.point == b.bar_cross.point
+    assert read.(resumed).token == during.token
+
     assert {:ok, away} = act.(reciprocal, "unlock", %{})
     assert %{bar: %{phase: :regarded}, bar_cross: nil, token: nil, receipt: nil} = read.(away)
 
