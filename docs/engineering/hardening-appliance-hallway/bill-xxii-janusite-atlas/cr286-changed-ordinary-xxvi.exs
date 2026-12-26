@@ -158,6 +158,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.BillXXVICR286OrdinaryTest 
           assert five(view, packet, "return-five") ==
                    %{receipt: read.receipt, returned: read.retained_four, chart: signed}
 
+          assert %{ordinary_five: ^read} = five(view, packet, "read-five")
           assert Grounding.diorama_standing(reentry).cards == before
           assert Grounding.diorama_standing(supplier).cards == supplier_before
         end
