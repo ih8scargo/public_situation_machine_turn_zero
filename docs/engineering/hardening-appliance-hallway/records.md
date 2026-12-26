@@ -1600,3 +1600,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-289 supplement · Receiving](gobbs-groundward-standing/cr289-supplement/receiving.md) · Continue the same held purchase in medias res.
 
 [Gobbs CR-289 supplement · Worked Return](gobbs-groundward-standing/cr289-supplement/interim.md) · Original Cross and current Regard together through a different preview, both Table boundary refusals and quiet SEVENTH refusal. Mounted receiver and consequential RE-STEP remain held.
+
+[Gobbs CR-290 · Receiving](gobbs-groundward-standing/cr290-common-square/receiving.md) · Two gold rings through ONE common Square at Station #35.
