@@ -31,3 +31,58 @@ Prepared civic N18 and the four-subdivision NINTH transported N18 have the same 
 ## Verification
 
 The XXV scoped replay ran **8 ExUnit checks in 15.0 seconds**, with **29** versioned focused native and **13** JavaScript checks also passing. Ordinary coverage is production LiveView in-process, with two signed starts for a reauthenticated B recipient, a separately seeded supplier and isolated disposable storage. Gobbs’s changed seal carries the separate two-owner Chromium result and the full 894-test suite with one inherited signed SOUNDING failure and one skip. [Main Invariants Return](../../../../architecture/constitutional-invariants/rounds/bill-xxv-cr283-b-first-fore-edge/return.json)
+
+## Caging Addendum · U13 → sample 72 → TWO → FIVE
+
+The Human hand-delivered the Caging Addendum during the same CR-283 round. Exact supplemental preflight **c1114e92cace99c3f5698f59582fd2c0370d0e7a** passed with 138 dependencies. The paired source tests recover current source-known rows and the connected FIVE re-read, with the ordinary crosswalk furnished to Gobbs for integration. [Exact Addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f5630ea72ee9b69eb4087adf9c80ea5b7200fce1/docs/correspondencing/cr283-addendum-bunting-cubical-letter-caging-helical-coiling-u13-two-2026-12-26.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-8099415168) · [Signed Addendum witness](addendum_witness.exs) · [Supplemental Invariants Return](../../../../architecture/constitutional-invariants/rounds/bill-xxv-cr283-bunting-addendum/return.json)
+
+| Original prepared address | Signed result and exact Return |
+| --- | --- |
+| U13 civic, purchase **12.5/25=.50** | Original civic centerline A **(1.6,.289356729,2.517722298)**. The interval **[.48,.52]** and its center follow the ordered catalogue with 12 letters on each side. This is the normalized purchase office. |
+| U13 on placed chord course, center **.50** | Existing 145 dense points, 144 chords and developed placed length **14.214012619927 EX-TENTS**. Both four- and eight-subdivision transport agree at dense **72**, A **(3,−.75,−4.5)**, B **(6,.52,1.15)**. Native recurrence **96−12×ordinal** plus level pitch yields the same position at prepared **TWO**, ordinal 2 and level 0. B inversion restores the original sample. Prepared station 13, dense sample 13 and the rim/Glyph point are distinct adverse inputs. |
+| TWO in the elected own FIVE | The authenticated ordinary SEVENTH/FIVE read carries **[0,2,4,8]**, same source and receipt, with TWO **sample 72** and native **90° station bearing**. Both chart starts recover the signed point and exact prior FOUR. `common_caging_point`, authored point, datum and mounted Toes remain nil. |
+| N18, transported **.68→.72** | The leading center lies on **97→98** at **t=.92**, with A offset from ZERO/sample 96 **(−.012063021,−.02,+.187974521)**. Terminal lies on **103→104** at **t=.68**, A **(4.313844828,−1.08,−2.277701429)** and B **(7.313844828,2.742298571,1.48)**. Each inverse locates the same finite segment point at **1−t**. |
+| M19, transported start **.72** | The prepared transported centerline point equals the preceding N18 exact terminal. Original civic abutment and the eight-subdivision historical Bunting evidence carry their separate identities. The centerline equality leaves both signed finite stock opening faces, forward sweep, receiving half-turn ASSENT and physical mount held. |
+
+Both N18 carriers place the Toe at `c + .5n`. The ribbon normal `n` is the unit cross product of the ordered tangent and across directions. In B, the civic leading rim CENTER is **(4.6,8.195692405,−.922162916)** and its signed ribbon normal is **(−1,0,0)**. The transported rim CENTER is **(7.487936979,2.207974521,1.42)** and its ribbon normal is **(−.353908571,−.162409672,+.921071019)**. Each .5 movement follows its own ribbon normal, perpendicular to the plane normal of the leading rim face. The chart changes vectors without origin translation and returns each original independently. This prepared geometry still requires separately authored, received and supported Leading Toes for both owners. [Held coil source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7bd48922ac93611d636b09615a7510672d066179/docs/architecture/inspectioning/one-working-machine/operating-witness.json) · [Historical signed Bunting evidence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7bd48922ac93611d636b09615a7510672d066179/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/center-bunting-cr158-a-b.json) · [Ordinary SEVENTH/FIVE stations](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7bd48922ac93611d636b09615a7510672d066179/lib/public_situation_machine_turn_zero/architecture/at_rest_seventh_bridge.ex#L151-L160)
+
+**Additional fitment FOR Gobbs and Tail.** Re-reference the existing U13 address and carried TWO in the current authorized FIVE. Preserve the native civic, four-subdivision NINTH and eight-subdivision Bunting carrier identities with each ordered address and original Return. Use N18 fractional starts/ends and the M19 centerline equality for the computational read. Bind actual same-occurrence receiving only when both original author operands, carried face and signed receiver, stock clearance and ASSENT, own Toe/Guide and mount qualify. The current versioned consumer and full Bunting tests retain native string/semantic and absolute physical conditions. This fitment leaves prior Tail H24 at its exact evaluated cut.
+
+### Reproduction for the single Return
+
+Set `XXV_REPORT` to this Worked Return’s directory in the review checkout. Use a disposable exact native checkout and database `psm_thirtieth_restep_cr281_xxv_cr283`. Copy the prior authenticated fixture and the two new witness files into that checkout.
+
+```sh
+cp "$XXV_REPORT/../cr281-xxv/source_witness.exs" test/cr281_xxv_carried_test.exs
+cp "$XXV_REPORT/source_witness.exs" test/cr283_xxv_source_witness_test.exs
+cp "$XXV_REPORT/addendum_witness.exs" test/cr283_xxv_addendum_witness_test.exs
+python3 - <<'PY'
+from pathlib import Path
+p = Path('test/cr281_xxv_carried_test.exs')
+s = p.read_text()
+checks = [
+    ('    request = Map.merge(context, %{chart: stage.chart, reference: ref})',
+     'BillXXVCR283Witness.check_reference(view, request, stage)'),
+    ('        assert optical.selected.id == target',
+     'BillXXVCR283Witness.check_centered(clip, stage)'),
+    ('        assert five.receipt == elected.receipt and five.screen == elected.screen',
+     'BillXXVCR283Witness.check_five(five, stage)'),
+]
+for marker, call in checks:
+    assert s.count(marker) == 1, marker
+    indent = ' ' * (len(marker) - len(marker.lstrip()))
+    s = s.replace(marker, marker + '\n' + indent + call)
+marker = 'clip: %{groundward_incidence: %{physical_place: nil}, oag: %{center_through: optical}}'
+assert s.count(marker) == 1, marker
+p.write_text(s.replace(marker, marker + ' = clip'))
+PY
+sed -i '/BillXXVCR283Witness.check_five(five, stage)/a\        BillXXVCR283AddendumWitness.check_five(five, stage)' test/cr281_xxv_carried_test.exs
+mix test test/cr283_xxv_addendum_witness_test.exs test/cr283_xxv_source_witness_test.exs test/cr281_xxv_carried_test.exs --seed 283
+
+mix test test/public_situation_machine_turn_zero/architecture/{at_rest_ribbon_registration,at_rest_centered_course,at_rest_five_attachment,at_rest_toe_curvature,at_rest_station_registration,at_rest_incidence_plate,at_rest_restep,clasped_passage,groundward_upstanding}_test.exs --seed 283
+mix test test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_test.exs:667 --seed 283
+mix test test/public_situation_machine_turn_zero/architecture/{helical_next,inscription_resolution,projectioning_law}_test.exs --seed 283
+node --test test/js/cr252_aperture_test.mjs test/js/registered_section_test.mjs test/js/inscription_placement_test.mjs test/js/pinching_workshop_test.mjs
+```
+
+The combined suite passed **11 XXV checks** in 14.2 seconds, including the carried authenticated replay. The **29** native Fore Edge/Ribbon checks, **1** scoped ordinary Bunting case, **22** native Helical/Inscription/Projectioning Law checks and **13** JavaScript checks passed. The receipt returned the same owned FOUR with recipient TURN ZERO. Independent actual contact, acquired receipt, installed support, signed SOUNDING and release remain held at their earlier exact scopes.
