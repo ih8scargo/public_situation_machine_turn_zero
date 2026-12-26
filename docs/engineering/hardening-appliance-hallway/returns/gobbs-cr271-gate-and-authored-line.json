@@ -1,0 +1,48 @@
+{
+  "entry": {
+    "commit": "ae00e0c39ee6711d23ee2ac57222e571fdc5a6b0",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr271-gate-and-authored-line.json"
+  },
+  "candidate": "e4ae6272a99e0c33a756e48d80719fda6675e3c1",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The current authorized File draft and finite authored extent feed authorized own grocery preparation and provision elections through the Gallery's private RoomingFashion record."
+    },
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The fixed Seat and signed Tongue reference stand. The same-occurrence directed Stanchion Square election, finite Gate fit and actual Tunnel sweep remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Fifteen focused native tests, 346 JavaScript checks and local Invariants passed. Full ExUnit reported two failures and one skip. The retained-Doorway timeout passed separately, and the inherited signed SOUNDING resource refusal was preserved.",
+      "evidence": {
+        "commit": "7cacb900d184de4103451e09ded461ce2812f158",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr271-gate-and-authored-line/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact two-owner connected Grocery contract, reciprocal charts, preview and decline, durable re-election, exact Return and fresh authentication passed at the ordinary Succession entrance. Includes control Standing and material/CardMotor readback.",
+      "evidence": {
+        "commit": "7cacb900d184de4103451e09ded461ce2812f158",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr271-gate-and-authored-line/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr271-gate-and-authored-line",
+      "served": "e4ae6272a99e0c33a756e48d80719fda6675e3c1",
+      "check": "test/browser/cr271_authored_grocery.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false
+    }
+  ]
+}
