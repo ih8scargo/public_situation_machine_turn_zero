@@ -3,13 +3,13 @@
     "commit": "65c84978bbf89073054522d07602638804723d37",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr288-cob-recognition/entry.json"
   },
-  "candidate": "2be2cc179a76a53968fb92fbbfae7f49aa1b516d",
+  "candidate": "acce0d80b3198512101e19779a75477e889f270a",
   "executable": {
-    "commit": "a229aeaf9cc2fa953aa0768308047b65e9199c4e",
+    "commit": "11121fd44cf8a1e9ef7e929b11cb108fb1b89812",
     "profile": "cr288-cob-recognition"
   },
   "register": {
-    "commit": "2be2cc179a76a53968fb92fbbfae7f49aa1b516d",
+    "commit": "acce0d80b3198512101e19779a75477e889f270a",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -18,10 +18,12 @@
     "assets/js/at-rest-directed-harbor.js",
     "assets/js/at-rest-gallery.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-cr288-cob-recognition/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr288-cob-recognition/return.json",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr288-cob-recognition.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/interim.md",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/receiving.md",
     "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr288-cob-recognition.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_cob_recognition.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
     "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
@@ -525,17 +527,17 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "32 focused native tests, 346 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The exact full native run continues. The inherited signed SOUNDING adverse and one skip remain recorded on the verified CR-286 Return.",
+      "account": "32 focused native checks, 7 supplementary native checks and 346 JavaScript checks passed on the changed scope. Full native run with identical native source recorded 908 tests, 1 failure, 1 skipped. The Worked Return describes the adverse and skip.",
       "evidence": {
-        "commit": "2be2cc179a76a53968fb92fbbfae7f49aa1b516d",
+        "commit": "acce0d80b3198512101e19779a75477e889f270a",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/interim.md"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "The ordinary authenticated path exercised keyboard FIRST TOUCH, interrupted and deliberate Gallery survey, signed Door ONE Bar appointment, independently elected Cross at its exact point and BACK HERE at TURN ZERO. Hailing preview and explicit receipt carried the same Screen. Both offering directions returned exact signed FOUR through reciprocal chart changes, reentry and grant withdrawal.",
+      "account": "Exact connected Chromium passed the short and held Waistband entrance, interrupted Gallery survey, signed own Bar and its separately elected Cross, both Hailing directions and the current grant refusals. The verification retains the supplementary Pocketing replay on the entering executable.",
       "evidence": {
-        "commit": "2be2cc179a76a53968fb92fbbfae7f49aa1b516d",
+        "commit": "acce0d80b3198512101e19779a75477e889f270a",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/interim.md"
       }
     },
@@ -544,8 +546,12 @@
       "account": "Exact changed executable and bounded witnessed scope furnished for separately appointed independent replay."
     },
     "hosted": {
-      "result": "unexecuted",
-      "account": "Hosted Invariants and public readback follow the local seal."
+      "result": "passed",
+      "account": "The first exact CR-288 seal passed the mandatory hosted Invariants gate in run 52009196221.",
+      "evidence": {
+        "commit": "acce0d80b3198512101e19779a75477e889f270a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/interim.md"
+      }
     },
     "protected-archive": {
       "result": "passed",
