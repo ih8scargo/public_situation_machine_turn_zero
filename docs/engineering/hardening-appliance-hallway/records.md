@@ -1603,3 +1603,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - December 26 Pacific · CR-283 XXV · Bunting/Caging Addendum carried within the [same B-first Worked Return](bill-xxii-janusite-atlas/cr283-xxv/entering-worked.md#caging-addendum--u13--sample-72--two--five) · Exact prepared U13/TWO/FIVE and N18/M19.
 
 - December 26 Pacific · Bill Green XXV · CR-284 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr284-xxv/receiving.md) · Exact changed CR-282 seal and scoped Invariants preflight.
+- December 26 Pacific · Bill Green XXV · CR-284 · [B-first Worked Return and source fitment](bill-xxii-janusite-atlas/cr284-xxv/entering-worked.md).
