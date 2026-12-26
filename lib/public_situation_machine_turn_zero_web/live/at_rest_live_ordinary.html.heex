@@ -215,6 +215,16 @@
             role="status"
             data-monitor={Jason.encode!(PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.first_touch_monitor())}
           ></p>
+          <details id="at-rest-first-holding-release" hidden>
+            <summary>Relinquish continuing FIRST TOUCH purchase</summary>
+            <p>The original FIRST TOUCH and its Human HALF stay on your record.</p>
+            <button type="button" data-native-iii="relinquish-holding" hidden>
+              Confirm relinquishing
+            </button>
+          </details>
+          <p id="at-rest-first-holding-receipt" role="status" hidden>
+            Continuing FIRST TOUCH purchase relinquished by its owner.
+          </p>
           <button type="button" data-native-iii="approach-roundabout" hidden>Regard ROUNDABOUT from the Seat</button>
           <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
             <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>

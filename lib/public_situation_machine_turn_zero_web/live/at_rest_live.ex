@@ -1135,11 +1135,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       %{owner: owner, cards: cards, native_iii: local, address: selected} = socket.assigns
 
       result =
-        if params["action"] == "door-sweep" &&
-             params["source"] != get_in(socket.assigns.context, [:selected, :source]) do
-          {:error, "Recover the signed native Door source."}
-        else
-          AtRestNativeIII.operate(owner, cards, local, params, selected)
+        cond do
+          params["action"] == "relinquish-holding" && socket.assigns.identity != :recognized ->
+            {:error, "Return as the owner of this FIRST TOUCH purchase."}
+
+          params["action"] == "door-sweep" &&
+              params["source"] != get_in(socket.assigns.context, [:selected, :source]) ->
+            {:error, "Recover the signed native Door source."}
+
+          true ->
+            AtRestNativeIII.operate(owner, cards, local, params, selected)
         end
 
       case result do
@@ -4684,7 +4689,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       receiver_revision: receiver_revision,
       frame: socket.assigns.scene.frame,
       selected: elected,
-      native_iii: AtRestNativeIII.read(cards, socket.assigns.native_iii),
+      native_iii:
+        AtRestNativeIII.read(
+          cards,
+          socket.assigns.native_iii,
+          if(socket.assigns.identity == :recognized, do: socket.assigns.owner)
+        ),
       restep: restep,
       mixing: %{
         floor: sources["gallery-floor"].source,

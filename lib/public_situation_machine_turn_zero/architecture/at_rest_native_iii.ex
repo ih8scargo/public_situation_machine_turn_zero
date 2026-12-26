@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     Computatorium,
+    DirectedHarbor,
     FurnishingSurface,
     InauguralComingAboard,
     ResponsiveApproach,
@@ -13,7 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   def initial, do: %{prospect: nil, lock: nil}
 
-  def read(cards, local) do
+  def read(cards, local, owner \\ nil) do
     phase = InauguralComingAboard.phase(cards)
     room = InauguralComingAboard.elected_rooming(cards)
     approach = InauguralComingAboard.approach(cards)
@@ -25,6 +26,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     %{
       phase: if(phase == "within" && room, do: "rooming", else: phase),
       first_touch: get_in(cards, ["inaugural_coming_aboard", "firstTouch"]),
+      holding_release: get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
+      holding_release_challenge: holding_release_challenge(cards, owner),
       preparation: preparation(phase),
       approach: approach,
       independent_pointer: %{
@@ -90,6 +93,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   defp preparation(_), do: nil
 
+  defp holding_release_challenge(cards, owner) when is_binary(owner) do
+    with %{"holding" => holding, "occasion" => occasion} when is_binary(holding) <-
+           get_in(cards, ~w(inaugural_coming_aboard firstTouch)),
+         nil <- get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)) do
+      DirectedHarbor.seal({:first_touch_relinquish, owner, holding, occasion, cards["sequence"]})
+    else
+      _ -> nil
+    end
+  end
+
+  defp holding_release_challenge(_, _), do: nil
+
   def operate(owner, cards, _local, %{"action" => "touch"} = params, _selected) do
     with "rest" <- InauguralComingAboard.phase(cards),
          {:ok, %{"id" => holding}} <- Grounding.open_personal(owner, :ft),
@@ -99,6 +114,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     else
       {:error, reason} when is_binary(reason) -> {:error, reason}
       _ -> {:error, "TOUCH requires AT REST and an available signed introductory Holding."}
+    end
+  end
+
+  def operate(
+        owner,
+        cards,
+        local,
+        %{
+          "action" => "relinquish-holding",
+          "challenge" => challenge,
+          "intent" => "relinquish-first-touch"
+        } = params,
+        _
+      )
+      when is_binary(challenge) do
+    with ^challenge <- holding_release_challenge(cards, owner),
+         %{"holding" => holding, "occasion" => occasion} <-
+           get_in(cards, ~w(inaugural_coming_aboard firstTouch)),
+         data = %{"first_touch_occasion" => occasion, "intent" => params["intent"]},
+         {:ok, _} <- command(owner, cards, holding, "inaugural_relinquish_holding", data) do
+      {:ok, local}
+    else
+      _ -> {:error, "Recover and confirm your current FIRST TOUCH purchase."}
     end
   end
 

@@ -573,6 +573,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         operation == "inaugural_successor" and role == :ft and side == "A" ->
           InauguralComingAboard.confirm_successor(state, data)
 
+        operation == "inaugural_relinquish_holding" and role == :ft and side == "A" ->
+          InauguralComingAboard.relinquish_holding(state, data)
+
         operation == "ordinary_aboard" and side == "A" and is_binary(data["holding"]) ->
           ordinary_aboard(state)
 

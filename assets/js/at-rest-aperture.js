@@ -4218,6 +4218,9 @@ class Aperture {
       return
     }
     const params = {action, ...data}
+    if (action === "relinquish-holding") Object.assign(params, {
+      challenge: this.native.holding_release_challenge, intent: "relinquish-first-touch"
+    })
     if (action === "touch" && !this.nativeView)
       this.nativeView = {...this.model.view, center: this.model.view.center.clone()}
     if (action === "touch") {
@@ -4354,6 +4357,7 @@ class Aperture {
       lock: (rooming || native.successor_pending) && Boolean(native.prospect) && !native.token,
       "default-lock": rooming && this.selected === native.door?.id && !native.prospect && !native.token,
       unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
+      "relinquish-holding": Boolean(native.holding_release_challenge),
       return: native.phase !== "rest"}
     const restep = this.context?.restep
     visible["material-lock"] = Boolean(restep?.prepared && !restep.token)
@@ -4363,6 +4367,10 @@ class Aperture {
     if (regarding) {
       for (const office of Object.keys(visible)) visible[office] = false
     }
+    const release = this.element("first-holding-release")
+    release.hidden = !visible["relinquish-holding"]
+    if (release.hidden) release.open = false
+    this.element("first-holding-receipt").hidden = !native.holding_release
     this.element("successor-address").hidden = !visible.successor
     visible["regard-rooming"] = selectedDoor && !regarding
     visible["back-gallery"] = Boolean(regarding)

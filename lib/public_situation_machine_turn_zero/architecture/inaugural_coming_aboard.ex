@@ -73,6 +73,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     within(cards, direction, nil)
   end
 
+  def relinquish_holding(cards, %{
+        "holding" => holding,
+        "first_touch_occasion" => occasion,
+        "intent" => "relinquish-first-touch"
+      })
+      when is_binary(holding) and is_integer(occasion) do
+    with %{"holding" => ^holding, "occasion" => ^occasion} <-
+           get_in(cards, ~w(inaugural_coming_aboard firstTouch)),
+         nil <- get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)) do
+      turn = TheatreStanding.current_turn(cards)
+
+      receipt = %{
+        "holding" => holding,
+        "firstTouchOccasion" => occasion,
+        "occasion" => cards["sequence"] + 1,
+        "turn" => if(turn, do: turn["index"], else: 0),
+        "materialEffect" => "none"
+      }
+
+      next = put_in(cards, ~w(inaugural_coming_aboard firstTouchRelease), receipt)
+      {:ok, next, "Owner relinquished the continuing FIRST TOUCH purchase", receipt}
+    else
+      _ -> {:error, "Recover your unrelinquished FIRST TOUCH occasion."}
+    end
+  end
+
+  def relinquish_holding(_, _), do: {:error, "Confirm the current FIRST TOUCH relinquishing."}
+
   def within_swirl(cards, samples) do
     origin = StandingLandinging.aperture_origin()
     signed = signed_swirl(samples, origin)
@@ -513,7 +541,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   defp record(cards, phase, office, evidence) do
     state =
       (cards["inaugural_coming_aboard"] || %{})
-      |> Map.take(["approach", "firstTouch"])
+      |> Map.take(["approach", "firstTouch", "firstTouchRelease"])
       |> Map.merge(Map.take(evidence, ["approach"]))
       |> Map.merge(%{"phase" => phase, "evidence" => evidence})
 

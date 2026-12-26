@@ -20,7 +20,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
     ledger = FurnishingSurface.read(cards)["authoredMarks"]
     proposal = FurnishingSurface.ordinary_proposal(cards)
 
-    with %{"revision" => term, "region" => region, "source" => source, "marks" => marks} <-
+    with nil <- get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
+         %{"revision" => term, "region" => region, "source" => source, "marks" => marks} <-
            ledger,
          %{"draftDigest" => ^term, "authoringFrame" => %{"region" => ^region} = frame} <-
            proposal,

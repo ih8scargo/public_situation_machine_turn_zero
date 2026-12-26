@@ -5,7 +5,7 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const fixture = JSON.parse(await readFile(process.env.PSM_CR286_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:4394\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:4396\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -22,7 +22,10 @@ async function enter(profile, method, openHarbor = true) {
   })
   const page = await ctx.newPage()
   page.setDefaultTimeout(90000)
-  page.on("pageerror", error => errors.push(error.message))
+  page.on("pageerror", error => {
+    errors.push(error.message)
+    console.error(error.message)
+  })
   const press = (el, options) => method === "keyboard" ? el.press("Enter", options) :
     method === "touch" ? el.tap(options) : el.click(options)
   const details = async (el, options) => {
@@ -54,9 +57,9 @@ async function enter(profile, method, openHarbor = true) {
     await reveal(page.locator("#at-rest-things"), ninth)
     await press(ninth)
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
-    await details(page.locator("#at-rest-understage"))
-    await details(part("harbor"))
-    await details(part("exchange"))
+    await reveal(page.locator("#at-rest-understage"), part("harbor").locator(":scope > summary"))
+    await reveal(part("harbor"), part("exchange").locator(":scope > summary"))
+    await reveal(part("exchange"), part("ex-invitation"))
   }
   const panel = page.locator("[data-docent-furnishing]")
   const part = key => panel.locator(`[data-en-${key}]`)
@@ -70,7 +73,7 @@ async function enter(profile, method, openHarbor = true) {
   }
   const snapshot = () => page.locator("#at-rest-hook").evaluate(node => {
     const app = window.liveSocket.owner(node).getHook(node).appliance
-    return {standing: app.context.standing, restep: app.context.restep,
+    return {standing: app.context.standing, restep: app.context.restep, native: app.context.native_iii,
       selected: app.context.selected, view: app.aperture.dataset.view}
   })
   const fill = token => part("ex-invitation").fill(token)
@@ -285,9 +288,36 @@ async function checkPair(pair) {
   assert.ok((await five("read-five", lastStage.stage.chart, reentry.center_clip)).refusal)
   assert.ok((await trial(reentry, "reopen")).refusal)
   assert.deepEqual((await original()).placement.accepted, before.placement.accepted)
+  const touch = (await pupil.snapshot()).native
+  assert.ok(touch.first_touch)
+  assert.equal(touch.first_touch.halves[0].extent, 0.5)
+  const challenge = touch.holding_release_challenge
+  assert.ok(challenge)
+  assert.ok((await teacher.native("at-rest-native-iii", {
+    action:"relinquish-holding", challenge, intent:"relinquish-first-touch"
+  })).refusal)
+  assert.equal((await teacher.snapshot()).native.holding_release, null)
+  const release = pupil.page.locator("#at-rest-first-holding-release")
+  await pupil.reveal(pupil.page.locator("#at-rest-native-iii"), release.locator(":scope > summary"))
+  const confirm = release.locator('[data-native-iii="relinquish-holding"]')
+  await pupil.reveal(release, confirm)
+  assert.equal((await pupil.snapshot()).native.holding_release, null)
+  await pupil.press(confirm)
+  await pupil.page.locator("#at-rest-first-holding-receipt").waitFor({state:"visible"})
+  const released = (await pupil.snapshot()).native
+  assert.deepEqual(released.first_touch, touch.first_touch)
+  assert.equal(released.holding_release.turn, 0)
+  assert.equal(released.holding_release.materialEffect, "none")
+  assert.equal(released.holding_release_challenge, null)
+  await pupil.page.reload()
+  await pupil.open()
+  const restored = (await pupil.snapshot()).native
+  assert.deepEqual(restored.holding_release, released.holding_release)
+  assert.deepEqual(restored.first_touch, touch.first_touch)
   await teacher.ctx.close()
   await pupil.ctx.close()
-  return {supplier:pair.supplier, local:pair.original.local, bothSignedStarts:results, reload:true, savedChoice:true, pocketingDatum:true, withdrawal:true}
+  return {supplier:pair.supplier, local:pair.original.local, bothSignedStarts:results, reload:true,
+    savedChoice:true, pocketingDatum:true, withdrawal:true, ownerRelinquished:true}
 }
 
 try {
