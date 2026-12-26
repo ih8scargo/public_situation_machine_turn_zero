@@ -1,0 +1,414 @@
+{
+  "entry": {
+    "commit": "df721537912c1d689d789feabb314b0bc002d8cd",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr274-source/entry.json"
+  },
+  "candidate": "98a652195558d2d4717c0b1d5572aef1a3c3e9f8",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr274-source/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr274-native-course-xxvi.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr274-native-course-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr274-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "e4ae6272a99e0c33a756e48d80719fda6675e3c1",
+    "profile": "Exact integrated ordinary AT REST course and first nonoperative refusal, with disposable synthetic accounts and native source readback"
+  },
+  "register": {
+    "commit": "98a652195558d2d4717c0b1d5572aef1a3c3e9f8",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "holds": [
+    "CR-215 priority, independent authorization and Gate, physical material point/vertices/Seat transform/support, mounted E, loaded Needle and Tail and consequential RE-STEP.",
+    "Content-only Cartridge, private Grocery and authorized existing own material remain separate. Recipient visibility, prospective first arrival, broader Furnishing qualification and actual child-facing or external contact remain held where authorization is unavailable.",
+    "Signed SOUNDING resource refusal. Human acceptance, release, production and integrated writing remain separately governed."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "All 24 targeted ExUnit cases passed. The mix precommit wrapper stopped on inherited ordinary HEEx formatting outside the review declaration. That formatter-only edit was cleared, and the scoped Invariants local check passed separately.",
+      "evidence": {
+        "commit": "98a652195558d2d4717c0b1d5572aef1a3c3e9f8",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr274-native-course-xxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Connected ordinary LiveView and SQL-sandbox witness in both independent owner orders and chart orders. Exact content receipt, fresh read, independent third refusal and unchanged CardMotor through passive Return. Acquired-source, elected Gate and /02 signed pointerInterval refusals retained. No new browser or positive material authority.",
+      "evidence": {
+        "commit": "98a652195558d2d4717c0b1d5572aef1a3c3e9f8",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr274-native-course-xxvi.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Exact CR-274 H24 prepared for Head A. Independent evaluation is open."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No hosted workflow acceptance claimed for this review."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed preflight and scoped Invariants local check passed with the inherited assurance preserved.",
+      "evidence": {
+        "commit": "98a652195558d2d4717c0b1d5572aef1a3c3e9f8",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr274-native-course-xxvi.md"
+      }
+    }
+  },
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Current inherited register and integrated executable retained. Connected content-only behavior and native refusals remain at their precise scopes. No actual physical or consequential gate released."
+    }
+  }
+}
