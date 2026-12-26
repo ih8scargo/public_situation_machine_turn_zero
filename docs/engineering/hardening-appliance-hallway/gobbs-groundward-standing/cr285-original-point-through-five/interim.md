@@ -18,7 +18,7 @@ An authorized owner can save the selected private PRETEND choice. Reopening rech
 
 ## Exact validation
 
-The disposable supplier prerequisites used the existing isolated synthetic acquisition allowance. The fixture invoked the actual native authoring election at the authenticated working Table before each supplier’s qualified TURN 1 and Hearing grant. A separately staged A supplier used local `[0, 0, 0]`. The separately staged B supplier used `[0.125, -0.1, 0]`. Each chose occurrence 7, the second uppercase `A` on its own Line. Out-of-bounds selection and switching to the equal glyph at occurrence 1 refused. The exact supplier point and datum survived acquisition and reentry. The ordinary server ran with the synthetic acquisition switch disabled.
+The disposable supplier prerequisites used the existing isolated synthetic acquisition allowance. The fixture invoked the actual native authoring election at the authenticated working Table before each supplier’s qualified TURN 1 and Hailing grant. A separately staged A supplier used local `[0, 0, 0]`. The separately staged B supplier used `[0.125, -0.1, 0]`. Each chose occurrence 7, the second uppercase `A` on its own Line. Out-of-bounds selection and switching to the equal glyph at occurrence 1 refused. The exact supplier point and datum survived acquisition and reentry. The ordinary server ran with the synthetic acquisition switch disabled.
 
 The connected `/machine/at-rest` Chromium replay used both separately authenticated suppliers and recipients. The UI and existing LiveView course covered all four signed reads:
 
@@ -29,6 +29,10 @@ The connected `/machine/at-rest` Chromium replay used both separately authentica
 
 Both courses reloaded under the proper owner and recovered the original. The recipient’s private PRETEND choice reopened on the qualified source, the free edge changed as predicted and the fixed post retained its coordinate. Exact BACK HERE restored the held occurrence and FOUR. Withdrawal refused the affected FIVE read and saved-choice reopen. The native Station and Ribbon views reported the narrower first missing stages while the recipient could not read the supplier’s private frame. Focused pure source checks also verified absent election, changed frame, mismatched grant, strict finite-boundary refusal and archived receipt compatibility.
 
-17 focused ExUnit checks, 346 JavaScript checks, warnings-as-errors compilation, scoped formatting and asset build passed. The exact full native run was still running at this file’s first verification. The CR-284 full count and signed SOUNDING adverse belong to their own cut. The native and Chromium reads establish source-known and bounded PRETEND work. Physical contact, mounting and any consequent use require independent evidence.
+17 focused ExUnit checks, 346 JavaScript checks, warnings-as-errors compilation, scoped formatting and asset build passed. The exact full native run finished with **902 tests, 1 failure, 1 skipped**. The inherited signed SOUNDING assertion reported `assets/js/app.js` as an unavailable sensory resource. The command was `mix test --no-compile --timeout 180000 --max-cases 4` on the exact compiled source.
+
+On the same exact executable, a focused ordinary Chromium replay held the same CENTER while selecting the Table and reliable Monitor in both owner directions and both signed charts. Their individual Preview and Hold stamps qualified. Exchanging the two stamps refused in both directions. Restoring signed FOUR kept the same origin and material TURN ZERO.
+
+The existing centered and isolated seated-landmark view admitted a real Chromium pointer click. The forward Monitor incidence read UV (0.161719, 0.683244) and the authenticated FIRST TOUCH retained both .50 offices exactly through reload at material TURN ZERO. The pointer measures this presentation. The bodily Eye and physical contact retain their separate scopes.
 
 Signed SOUNDING, installed Law, /02, actual mounted Handle, 27→28, loaded support, physical passage, consequential RE-STEP, Human Furnishing and release retain their holds. Independent replay and Human acceptance remain separate. The Human keeps their HALF.
