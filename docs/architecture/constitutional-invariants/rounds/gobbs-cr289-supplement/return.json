@@ -3,23 +3,25 @@
     "commit": "61ace088bed423b52a9ad63966a13d35d8f4fd84",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr289-supplement/entry.json"
   },
-  "candidate": "3080a1214a7e65d553cc2cbba15358bcf95995e5",
+  "candidate": "367f12ecec0ee8f82c05c917c99e61b7b71e9a67",
   "executable": {
     "commit": "b87c3a5a0f1c9ae6cb52c3c5fd679916b6f7ee4e",
     "profile": "cr289-supplement"
   },
   "register": {
-    "commit": "3080a1214a7e65d553cc2cbba15358bcf95995e5",
+    "commit": "367f12ecec0ee8f82c05c917c99e61b7b71e9a67",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "assets/js/at-rest-aperture.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-cr289-supplement/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr289-supplement/return.json",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr289-supplement.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-supplement/interim.md",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-supplement/receiving.md",
     "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr289-supplement.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_wobbling_square.ex",
     "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
@@ -519,9 +521,9 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "30 focused native tests, 346 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. Full exact native suite is in progress. The entering signed SOUNDING adverse is separately carried.",
+      "account": "30 focused native tests, 346 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native suite reported 909 tests, 1 failure, 1 skipped. The sole failure is the inherited signed SOUNDING browser-consumer check. Signed restoration returned `assets/js/app.js` as unavailable. That signed resource remains HELD. The full run used a 240-second per-test timeout and four concurrent cases.",
       "evidence": {
-        "commit": "3080a1214a7e65d553cc2cbba15358bcf95995e5",
+        "commit": "367f12ecec0ee8f82c05c917c99e61b7b71e9a67",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-supplement/interim.md"
       }
     },
@@ -529,7 +531,7 @@
       "result": "passed",
       "account": "Exact ordinary connected Chromium verified the held B Cross beside a different A preview, a failed out-of-face trial, BACK HERE, same-point Regard through the current Cross, independent release and the reciprocal A-first retention read in B. Its visible dot and diamond, labels, stale ticket, separate election and fresh state after authenticated reload passed with both HALFs and TURN ZERO. Both offering directions still recovered the same authorized B58, original datum, Screen and prior ordered FOUR across chart change or reentry. Current grant withdrawal refused, with acquisition seeded only for the suppliers.",
       "evidence": {
-        "commit": "3080a1214a7e65d553cc2cbba15358bcf95995e5",
+        "commit": "367f12ecec0ee8f82c05c917c99e61b7b71e9a67",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-supplement/interim.md"
       }
     },
@@ -538,8 +540,12 @@
       "account": "Exact changed executable and bounded witnessed scope furnished for separately appointed independent replay."
     },
     "hosted": {
-      "result": "unexecuted",
-      "account": "Hosted Invariants and public readback follow the local seal."
+      "result": "passed",
+      "account": "The first CR-289 supplement seal passed the mandatory hosted Invariants readback in run 52020291230.",
+      "evidence": {
+        "commit": "367f12ecec0ee8f82c05c917c99e61b7b71e9a67",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-supplement/interim.md"
+      }
     },
     "protected-archive": {
       "result": "passed",
