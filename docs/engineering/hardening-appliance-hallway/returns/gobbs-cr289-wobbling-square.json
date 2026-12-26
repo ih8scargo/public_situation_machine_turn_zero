@@ -21,9 +21,9 @@
     {
       "kind": "native",
       "result": "passed",
-      "account": "30 focused native tests, 346 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. Full exact native suite is in progress. The entering signed SOUNDING adverse is separately carried.",
+      "account": "30 focused native tests, 346 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native suite reported 909 tests, 1 failure, 1 skipped. The sole failure is the inherited signed SOUNDING browser-consumer check. The signed restoration returned `assets/js/app.js` as unavailable. That signed resource remains HELD. The full run used a 240-second per-test timeout and four concurrent cases.",
       "evidence": {
-        "commit": "1af655dc741b68ac64b581079a5d5cda4a7e429e",
+        "commit": "a119dde42158b8eeed0589ceac214e85d156e455",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-wobbling-square/interim.md"
       }
     },
@@ -32,7 +32,7 @@
       "result": "passed",
       "account": "Exact ordinary authenticated Chromium exercised deliberate Gallery and Door ONE entry, CENTER and two off-center choices, finite refusal, pointer lift before and after election, both pinch senses, exact release, separate Bar and Cross LOCK, BACK HERE, same point with fresh challenge, A/B/A inverse and Cross release. FIRST TOUCH and TURN ZERO survived reload. Both reciprocal Hailing directions recovered the same B58, original datum, Screen and ordered prior FOUR at TURN ZERO after chart change or reentry, and refused the withdrawn grant. Supplier acquisition was seeded in a separate fixture launch. The two native SEVENTH receipts, occupied mounting and physical endpoints remain held.",
       "evidence": {
-        "commit": "1af655dc741b68ac64b581079a5d5cda4a7e429e",
+        "commit": "a119dde42158b8eeed0589ceac214e85d156e455",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-wobbling-square/interim.md"
       },
       "route": "/machine/at-rest",

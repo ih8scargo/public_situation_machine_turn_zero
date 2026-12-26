@@ -3,23 +3,25 @@
     "commit": "cc40f928c0c6549df980795d92dda6e4d283c923",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr289-wobbling-square/entry.json"
   },
-  "candidate": "1af655dc741b68ac64b581079a5d5cda4a7e429e",
+  "candidate": "a119dde42158b8eeed0589ceac214e85d156e455",
   "executable": {
     "commit": "e8001ebc3f457bc4f0a5a172154413ba1530285d",
     "profile": "cr289-wobbling-square"
   },
   "register": {
-    "commit": "1af655dc741b68ac64b581079a5d5cda4a7e429e",
+    "commit": "a119dde42158b8eeed0589ceac214e85d156e455",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "assets/js/at-rest-aperture.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-cr289-wobbling-square/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr289-wobbling-square/return.json",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr289-wobbling-square.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-wobbling-square/interim.md",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-wobbling-square/receiving.md",
     "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr289-wobbling-square.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_cob_recognition.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_observationary_netting.ex",
@@ -524,9 +526,9 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "30 focused native tests, 346 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. Full exact native suite is in progress. The entering signed SOUNDING adverse is separately carried.",
+      "account": "30 focused native tests, 346 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native suite reported 909 tests, 1 failure, 1 skipped. The sole failure is the inherited signed SOUNDING browser-consumer check. The signed restoration returned `assets/js/app.js` as unavailable. That signed resource remains HELD. The full run used a 240-second per-test timeout and four concurrent cases.",
       "evidence": {
-        "commit": "1af655dc741b68ac64b581079a5d5cda4a7e429e",
+        "commit": "a119dde42158b8eeed0589ceac214e85d156e455",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-wobbling-square/interim.md"
       }
     },
@@ -534,7 +536,7 @@
       "result": "passed",
       "account": "Exact ordinary authenticated Chromium exercised deliberate Gallery and Door ONE entry, CENTER and two off-center choices, finite refusal, pointer lift before and after election, both pinch senses, exact release, separate Bar and Cross LOCK, BACK HERE, same point with fresh challenge, A/B/A inverse and Cross release. FIRST TOUCH and TURN ZERO survived reload. Both reciprocal Hailing directions recovered the same B58, original datum, Screen and ordered prior FOUR at TURN ZERO after chart change or reentry, and refused the withdrawn grant. Supplier acquisition was seeded in a separate fixture launch. The two native SEVENTH receipts, occupied mounting and physical endpoints remain held.",
       "evidence": {
-        "commit": "1af655dc741b68ac64b581079a5d5cda4a7e429e",
+        "commit": "a119dde42158b8eeed0589ceac214e85d156e455",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-wobbling-square/interim.md"
       }
     },
@@ -543,8 +545,12 @@
       "account": "Exact changed executable and bounded witnessed scope furnished for separately appointed independent replay."
     },
     "hosted": {
-      "result": "unexecuted",
-      "account": "Hosted Invariants and public readback follow the local seal."
+      "result": "passed",
+      "account": "The first CR-289 seal passed the mandatory hosted Invariants readback in run 52017282759.",
+      "evidence": {
+        "commit": "a119dde42158b8eeed0589ceac214e85d156e455",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-wobbling-square/interim.md"
+      }
     },
     "protected-archive": {
       "result": "passed",
