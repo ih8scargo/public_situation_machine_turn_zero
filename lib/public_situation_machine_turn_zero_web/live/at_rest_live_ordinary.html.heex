@@ -375,7 +375,10 @@
             <button type="button" data-native-iii="bar-return" hidden>BACK HERE · Bar</button>
             <button type="button" data-native-iii="bar-regard" hidden>Regard the held point</button>
             <button type="button" data-native-iii="bar-chart" hidden>Read this point in the selected chart</button>
-            <button type="button" data-native-iii="bar-resume-cross" hidden>Regard the Cross point</button>
+            <button type="button" data-native-iii="bar-find-cross" hidden>Find Cross</button>
+            <button type="button" data-native-iii="bar-return-find" hidden>Return to prior Regard</button>
+            <button type="button" data-native-iii="bar-reclasp" hidden>RE-CLASP in PRETEND</button>
+            <button type="button" data-native-iii="bar-resume-cross" hidden>Try the Cross point</button>
             <button type="button" data-native-iii="bar-release-cross" hidden>Release the Cross LOCK</button>
             <output id="at-rest-bar-reading" aria-live="polite"></output>
             <p id="at-rest-bar-cross-reading" role="status"></p>
@@ -386,9 +389,52 @@
               height="142"
               class="max-w-full"
               role="img"
-              aria-label="Pocketing ONE. A dot marks current Regard. A diamond marks the Cross LOCK."
+              aria-label="Magnified Pocketing ONE. A disk marks current Regard. An open gold ring marks the held Cross."
               hidden
             ></canvas>
+            <p id="at-rest-cross-find-status" role="status"></p>
+            <details id="at-rest-ring-locality" hidden>
+              <summary>Signed Square, FIVE, TEN and ZERO</summary>
+              <pre id="at-rest-ring-locality-values" class="whitespace-pre-wrap"></pre>
+            </details>
+            <details id="at-rest-ring-calibration">
+              <summary>Measure a Monitor ring</summary>
+              <p>Measure the outer edge in millimetres. Use two perpendicular diameters and state the method's uncertainty. Recheck after a monitor, zoom, scale or orientation change.</p>
+              <fieldset>
+                <legend>Worn ring and tolerance (mm)</legend>
+                <label>Diameter 1 <input name="ring-worn-x" type="number" min="0" step="any" /></label>
+                <label>Diameter 2 <input name="ring-worn-y" type="number" min="0" step="any" /></label>
+                <label>Measurement method <input name="ring-method" type="text" maxlength="120" /></label>
+                <label>Uncertainty <input name="ring-worn-u" type="number" min="0" step="any" /></label>
+                <label>Match tolerance <input name="ring-tolerance" type="number" min="0" step="any" /></label>
+              </fieldset>
+              <fieldset>
+                <legend>Measure these display references with a ruler (mm)</legend>
+                <div class="flex items-start gap-4 my-2" aria-hidden="true">
+                  <span data-ring-horizontal-ref class="inline-block bg-current" style="width: 96px; height: 2px"></span>
+                  <span data-ring-vertical-ref class="inline-block bg-current" style="width: 2px; height: 96px"></span>
+                </div>
+                <label>Horizontal reference <input name="ring-ref-x" type="number" min="0" step="any" /></label>
+                <label>Vertical reference <input name="ring-ref-y" type="number" min="0" step="any" /></label>
+                <label>Uncertainty <input name="ring-ref-u" type="number" min="0" step="any" /></label>
+                <button type="button" data-ring-draw>Draw the measured target</button>
+              </fieldset>
+              <div data-ring-area style="height: 168px; position: relative;" aria-label="Finite display test area">
+                <div data-ring-target hidden role="img" aria-label="Open gold target ring, measure its outer edge"
+                  style="position: absolute; top: 50%; left: 50%; translate: -50% -50%; box-sizing: border-box; border: 2px solid #ca8a04; border-radius: 50%;"></div>
+              </div>
+              <fieldset data-ring-observations hidden>
+                <legend>Independent displayed outer spans (mm)</legend>
+                <label>Horizontal 1 <input name="ring-display-x1" type="number" min="0" step="any" /></label>
+                <label>Horizontal 2 <input name="ring-display-x2" type="number" min="0" step="any" /></label>
+                <label>Vertical 1 <input name="ring-display-y1" type="number" min="0" step="any" /></label>
+                <label>Vertical 2 <input name="ring-display-y2" type="number" min="0" step="any" /></label>
+                <label>Uncertainty <input name="ring-display-u" type="number" min="0" step="any" /></label>
+                <button type="button" data-ring-verify>Compare the measured rings</button>
+              </fieldset>
+              <button type="button" data-ring-clear>Clear Monitor measurements</button>
+              <output data-ring-status aria-live="polite">No physical sizes measured.</output>
+            </details>
             <section id="at-rest-wobbling-square" hidden aria-labelledby="at-rest-wobbling-heading">
               <h3 id="at-rest-wobbling-heading">Wobbling Square · Station 24</h3>
               <p id="at-rest-wobbling-point" role="status"></p>

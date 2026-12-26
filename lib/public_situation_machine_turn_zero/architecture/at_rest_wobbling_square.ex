@@ -3,6 +3,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBendingableOne,
+    AtRestCenterRegarding,
+    AtRestGoldRing,
     AtRestCenteredCourse,
     AtRestObservationaryNetting,
     AtRestPurchasingSurfacing,
@@ -53,6 +55,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
       square: Map.put(square, :structural_tips, prepared.sections.tip.first),
       netting: AtRestObservationaryNetting.door_one(bar, square.delta),
       body: body(chart, prepared.hips, scope),
+      body_from_one: AtRestGoldRing.body(chart),
+      scissoring: AtRestGoldRing.scissoring(),
       cup: cup(chart, prepared.valve_order),
       seventh: seventh(chart),
       exact_return: %{
@@ -186,7 +190,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
   defp seventh(chart) do
     sign = &CardRelationings.point(&1, chart)
     frame = AtRestReadiness.framing(chart)
-    helix = HelicalNext.regarding(HelicalNext.reference(), chart)
+    reference = HelicalNext.reference()
+    helix = HelicalNext.regarding(reference, chart)
+    caging = AtRestCenterRegarding.caging_return(reference, chart)
     ordered = Enum.map(helix.stations, &Map.take(&1, [:index, :sample, :degrees, :point, :basis]))
     table = ClaspedSections.table("A")
     table_center = List.replace_at(table.center, 1, table.top)
@@ -250,6 +256,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
         source: helix.source,
         stations: ordered,
         interval_count: length(ordered) - 1,
+        placed_sample_count: caging.dense_points,
+        u13:
+          Map.take(caging.u13, [:id, :point, :prepared_next, :centerline_residual, :native_return]),
+        seam: Map.take(caging.n18, [:id, :trailing, :m19, :centerline_seam_residual]),
+        ground_to_seat_turn: %{
+          from: Enum.at(ordered, 8).point,
+          toward: Enum.at(ordered, 16).point,
+          reverse: [Enum.at(ordered, 16).point, Enum.at(ordered, 8).point]
+        },
         reverse: Enum.reverse(ordered),
         pitch: helix.next_pitch,
         radius: helix.radius,

@@ -6,7 +6,7 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -202,6 +202,7 @@ async function checkOwn(profile) {
   const bar = page.locator("#at-rest-bar-appointment")
   const crossReading = page.locator("#at-rest-bar-cross-reading")
   const positions = page.locator("#at-rest-bar-points")
+  const findStatus = page.locator("#at-rest-cross-find-status")
   await bar.waitFor()
   assert.equal((await human.snapshot()).native.bar, null)
   const bad = await human.native("at-rest-native-iii", {
@@ -223,6 +224,17 @@ async function checkOwn(profile) {
     await human.press(action("bar-return"))
     await page.locator("#at-rest-bar-reading").getByText(/BACK HERE/).waitFor()
     assert.equal(await action("bar-regard").count(), 0)
+    assert.equal(await action("bar-find-cross").count(), 0)
+    await human.press(action("bar-preview"))
+    await human.press(action("bar-lock"))
+    await human.press(action("bar-cross"))
+    await page.locator('#at-rest-bar-points[data-cross-address="0,0"]').waitFor()
+    const zero = await human.snapshot()
+    assert.equal(zero.native.bar_cross.extent, 0)
+    assert.deepEqual(zero.markers, [true, true])
+    await human.press(action("bar-return"))
+    await human.press(action("bar-release-cross"))
+    await crossReading.getByText(/Cross LOCK open/).waitFor()
     await page.locator("#at-rest-bar-u").fill("0.4")
     await human.press(action("bar-preview"))
     await page.locator("#at-rest-wobbling-point").getByText(/particular FIVE/).waitFor()
@@ -281,7 +293,9 @@ async function checkOwn(profile) {
     const moved = (await human.snapshot()).native
     assert.notDeepEqual(moved.bar.wobbling.netting.projectioning, crossed.bar.wobbling.netting.projectioning)
     assert.deepEqual(moved.bar.wobbling.netting.stationary_aim, crossed.bar.wobbling.netting.stationary_aim)
-    assert.deepEqual(moved.bar_cross, crossed.bar_cross)
+    assert.deepEqual(moved.bar_cross.held, crossed.bar_cross.held)
+    assert.equal(moved.bar_cross.datum, crossed.bar_cross.datum)
+    assert.notDeepEqual(moved.bar_cross.locality.fold.image, crossed.bar_cross.locality.fold.image)
     const diagram = page.locator("#at-rest-wobbling-diagram")
     await diagram.scrollIntoViewIfNeeded()
     const area = await diagram.boundingBox()
@@ -351,6 +365,18 @@ async function checkOwn(profile) {
     assert.equal(await positions.getAttribute("data-regard-address"), "0.25,-0.125")
     await human.press(action("bar-return"))
     await page.locator('#at-rest-bar-points[data-regard-address="0,0"][data-cross-address="0.125,-0.1"]').waitFor()
+    const beforeFind = (await human.snapshot()).native
+    await human.press(action("bar-find-cross"))
+    await findStatus.getByText(/Cross centered.*Bar stays/).waitFor()
+    const found = (await human.snapshot()).native
+    assert.deepEqual(found.bar, beforeFind.bar)
+    assert.deepEqual(found.bar_cross, beforeFind.bar_cross)
+    assert.equal(found.token, crossed.token)
+    assert.equal(await positions.getAttribute("data-regard-address"), "0,0")
+    await human.press(action("bar-return-find"))
+    await human.press(action("bar-reclasp"))
+    await findStatus.getByText(/PRETEND RE-CLASP/).waitFor()
+    assert.deepEqual((await human.snapshot()).native.bar_cross, beforeFind.bar_cross)
     await human.press(action("bar-resume-cross"))
     await page.locator('#at-rest-bar-points[data-regard-address="0.125,-0.1"][data-cross-address="0.125,-0.1"]').waitFor()
     const recovered = await human.snapshot()
@@ -380,6 +406,32 @@ async function checkOwn(profile) {
     await page.locator("#at-rest-wobbling-reststanding").getByText(/no qualified RE-STANDING/).waitFor()
     // Keep this Cross through reload to witness exactly what reopens.
   } else await human.press(action("unlock"))
+  if (wobbling) {
+    const calibration = page.locator("#at-rest-ring-calibration")
+    await human.press(calibration.locator(":scope > summary"))
+    for (const [name, value] of Object.entries({
+      "ring-worn-x":"20", "ring-worn-y":"20.02", "ring-method":"Synthetic ruler inputs",
+      "ring-worn-u":"0.02", "ring-ref-x":"24", "ring-ref-y":"25", "ring-ref-u":"0.03", "ring-tolerance":"0.2"
+    })) await calibration.locator(`[name="${name}"]`).fill(value)
+    await human.press(calibration.locator("[data-ring-draw]"))
+    const target = calibration.locator("[data-ring-target]")
+    await target.waitFor()
+    const bounds = await target.boundingBox()
+    assert.ok(Math.abs(bounds.width - 80.04) < 0.05)
+    assert.ok(Math.abs(bounds.height - 76.8384) < 0.05)
+    for (const [name, value] of Object.entries({
+      "ring-display-x1":"20", "ring-display-x2":"20.03", "ring-display-y1":"20",
+      "ring-display-y2":"20.02", "ring-display-u":"0.04"
+    })) await calibration.locator(`[name="${name}"]`).fill(value)
+    await human.press(calibration.locator("[data-ring-verify]"))
+    await calibration.locator("[data-ring-status]").getByText(/Match within.*Synthetic ruler inputs/).waitFor()
+    await page.setViewportSize({width:390, height:840})
+    await target.waitFor({state:"hidden"})
+    await calibration.locator("[data-ring-status]").getByText(/Measure the two display references again/).waitFor()
+    await positions.scrollIntoViewIfNeeded()
+    assert.ok((await positions.boundingBox()).width <= 390)
+    assert.deepEqual((await human.snapshot()).markers, [true, true])
+  }
   await page.reload()
   await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
   const reopened = await human.snapshot()
@@ -396,7 +448,7 @@ async function checkOwn(profile) {
   }
   await human.ctx.close()
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling}
 }
 
 async function checkHailing(pair) {

@@ -32,6 +32,7 @@ import {AtRestTablePlane} from "./at-rest-table-plane"
 import {AtRestUndulation} from "./at-rest-undulation"
 import {AtRestSounding} from "./at-rest-sounding"
 import {bindLocalRegard} from "./at-rest-local-regard"
+import {bindGoldRingCalibration} from "./at-rest-gold-ring"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
 const vector = values => new THREE.Vector3(...values)
@@ -297,6 +298,7 @@ class Aperture {
     }, {signal: this.abort.signal})
     const localRegard = this.element("local-regard")
     if (localRegard) bindLocalRegard(localRegard, this.abort.signal)
+    bindGoldRingCalibration(this.element("ring-calibration"), this.abort.signal)
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
@@ -945,6 +947,7 @@ class Aperture {
       if (label.textContent!==status) label.textContent=status
     }
     this.renderer.render(this.scene, this.camera)
+    this.renderCrossBearing()
     this.readStoryScreen?.()
     this.placeLabels()
     this.aperture.dataset.renderer = "three"
@@ -4173,6 +4176,10 @@ class Aperture {
   }
 
   nativeAction(action, data = {}, purchase = null) {
+    if (action === "bar-return-find") {
+      this.returnFromCross()
+      return
+    }
     if (action === "bar-release-cross") return this.nativeAction("unlock", {cross_token:this.native.token})
     if (action === "bar-resume-cross") {
       const held = this.native.bar_cross
@@ -4252,6 +4259,7 @@ class Aperture {
     }
     if (action.startsWith("bar-") && action !== "bar-preview") params.ticket = this.native.bar?.ticket
     if (action === "bar-chart") params.chart = this.element("bar-chart").value
+    if (action === "bar-find-cross" || action === "bar-reclasp") params.ticket = this.native.token
     if (action === "relinquish-holding") Object.assign(params, {
       challenge: this.native.holding_release_challenge, intent: "relinquish-first-touch"
     })
@@ -4292,6 +4300,13 @@ class Aperture {
       const current=this.context
       if (action === "touch") this.inauguralTouch = false
       if (reply.context) this.acceptReply({context:reply.context})
+      if (!reply.refusal && current === entering && this.native.token === params.ticket) {
+        if (action === "bar-find-cross" && this.native.bar_cross) this.findCross(this.native.bar_cross)
+        if (action === "bar-reclasp" && this.native.bar_cross) {
+          this.reclaspCrossToken = params.ticket
+          this.renderCrossBearing()
+        }
+      }
       if (action === "touch" && current === entering && !reply.refusal && reply.context &&
           this.native.phase === "seated") this.renderFirstTouch(purchase)
       if (action==="restep-sweep" && (current===entering || current===this.context)) {
@@ -4399,6 +4414,9 @@ class Aperture {
       "bar-return": ["preview", "locked", "regarded"].includes(native.bar?.phase),
       "bar-regard": native.bar?.phase === "returned" && native.bar.appointed,
       "bar-chart": Boolean(native.bar),
+      "bar-find-cross": native.bar_available && Boolean(native.bar_cross),
+      "bar-return-find": native.bar_available && Boolean(native.bar_cross) && this.foundCross?.token === native.token,
+      "bar-reclasp": native.bar_available && Boolean(native.bar_cross),
       "bar-resume-cross": native.bar_available && Boolean(native.bar_cross) && native.bar?.phase !== "locked",
       "bar-release-cross": native.bar_available && Boolean(native.bar_cross),
       "bar-fold": Boolean(native.bar?.wobbling) && native.bar.phase !== "returned",
@@ -4591,15 +4609,21 @@ class Aperture {
       ].join("\n")
     } else {
       reading.textContent = available ?
-        "Current Regard · no Bar election. FIRST TOUCH keeps both HALFs. Try a point to elect a fresh Bar and Cross." : ""
+        "Current Regard · no Bar election. FIRST TOUCH keeps both HALFs. Try a point before electing each LOCK." : ""
     }
     crossReading.textContent = cross ?
-      `Cross LOCK · ${cross.door} · ${cross.pocket} · address ${address(cross.address)}. ` +
+      `Gold ring · Cross LOCK · ${cross.door} · ${cross.pocket} · address ${address(cross.address)}. ` +
       `Elected in Chart ${cross.held.chart} at ${point(cross.held.point)}. ` +
       `Chart ${cross.chart} comparison ${point(cross.point)} from CENTER ${point(cross.center)}. ` +
       `OFFSET ${point(cross.offset)} · ${Number(cross.extent.toFixed(12))} EX-TENT.` :
       (available ? "Cross LOCK open. The Cross needs its own election." : "")
 
+    if (this.foundCross && this.foundCross.token !== this.native.token) {
+      if (this.selected === this.foundCross.door) this.model.view = this.foundCross.view
+      this.foundCross = null
+    }
+    this.renderRingLocality(cross, point)
+    this.renderCrossBearing()
     this.renderWobblingSquare(bar, point)
     this.drawBarPoints(bar, cross)
     const markerKey = bar ? `${bar.ticket}/${bar.phase}` : null
@@ -4622,14 +4646,81 @@ class Aperture {
     if (cross && this.scene) {
       const [along, across] = cross.native_basis.map(vector)
       const center = vector(cross.native_point)
-      const corners = [[along, 1], [across, 1], [along, -1], [across, -1]].map(
-        ([axis, sense]) => center.clone().addScaledVector(axis, sense * .024).toArray()
-      )
-      this.barCrossMarker = stroke(corners, 0xffc782, {closed: true})
+      const ring = Array.from({length:48}, (_, index) => {
+        const turn = index * Math.PI / 24
+        return center.clone().addScaledVector(along, .024 * Math.cos(turn))
+          .addScaledVector(across, .024 * Math.sin(turn)).toArray()
+      })
+      this.barCrossMarker = stroke(ring, 0xffc782, {closed: true})
       this.barCrossMarker.name = "door-one-held-cross"
       this.scene.add(this.barCrossMarker)
     }
     this.invalidate()
+  }
+
+  findCross(cross) {
+    if (!this.camera || this.camera.position.distanceToSquared(vector(cross.native_point)) < 1e-12) return
+    const view = this.viewFrom(this.camera.position.toArray(), cross.native_point)
+    if (this.foundCross?.token !== this.native.token) {
+      this.foundCross = {view, door:cross.door, token:this.native.token}
+    }
+    this.renderNative()
+    this.element("native-iii").querySelector('[data-native-iii="bar-return-find"]').focus({preventScroll:true})
+    this.invalidate()
+  }
+
+  returnFromCross() {
+    if (!this.foundCross || this.foundCross.token !== this.native.token) return
+    this.model.view = this.foundCross.view
+    this.foundCross = null
+    this.renderNative()
+    this.element("native-iii").querySelector('[data-native-iii="bar-find-cross"]').focus({preventScroll:true})
+    this.invalidate()
+  }
+
+  renderCrossBearing() {
+    const status = this.element("cross-find-status")
+    const cross = this.native?.bar_available && !this.roomingRegard ? this.native.bar_cross : null
+    let next = ""
+    if (cross && this.camera) {
+      const target = vector(cross.native_point)
+      const clip = target.clone().project(this.camera)
+      const outside = Math.max(Math.abs(clip.x), Math.abs(clip.y), Math.abs(clip.z)) > 1
+      const bearing = target.sub(this.camera.position).normalize().toArray().map(n => Number(n.toFixed(4)))
+      const scope = this.reclaspCrossToken === this.native.token ? "PRETEND RE-CLASP. The Cross still holds. " : ""
+      if (outside) next = `${scope}Ring outside this view. Viewer bearing in A (${bearing.join(", ")}). Find Cross to turn the view.`
+      else if (this.foundCross?.token === this.native.token && Math.hypot(clip.x, clip.y) < 0.02) {
+        next = `${scope}Cross centered in this view. The Bar stays where it was. Return to prior Regard is available.`
+      } else next = scope
+    }
+    if (status && status.textContent !== next) status.textContent = next
+  }
+
+  renderRingLocality(cross, point) {
+    const panel = this.element("ring-locality")
+    panel.hidden = !cross
+    if (!cross) return
+    const {five, face, ten, zero, prepared_ray: ray, fold, synthetic} = cross.locality
+    const chain = points => points.map(point).join(" → ")
+    const n = value => Number(value.toFixed(6))
+    this.element("ring-locality-values").textContent = [
+      `FIVE · ${five.source}. Point ${point(five.point)}. OFFSET ${point(five.offset)} EX-TENT.`,
+      `Ordered Line ${chain(five.line)}. Inverse A ${point(five.inverse)}. Residual ${five.residual.toExponential(2)} EX-TENT.`,
+      `Pocketing face origin ${point(face.origin)} · ordered FOUR ${chain(face.corners)} · sides ${face.sides.map(n).join(" × ")} EX-TENT.`,
+      `Along, Across, directed normal ${chain(face.basis)} · inverse goes back to A.`,
+      `Seated Eye ${point(ray.origin)} · directed approach ${point(ray.direction)} · signed gap to the Pocketing face ${n(ray.signed_gap)} EX-TENT.`,
+      ray.incidence && `Finite local coordinates ${point(ray.incidence.uv)} · registered point ${point(ray.incidence.point)}.`,
+      `TEN · ${ten.source}. Filed reference ${point(ten.reference)}. ${ten.first_missing}`,
+      `ZERO · reliable Door CENTER ${point(zero.appointed_center)} · filed Machine ZERO ${point(zero.machine_reference)}. ${zero.first_missing}`,
+      fold && `Held point's PRETEND image ${point(fold.image)} · Netting comparison ${point(fold.projected)} · inverse ${point(fold.inverse)}.`,
+      "Synthetic optics · mm. One ordered test Square in each plane. Physical fingertip pose remains unmeasured.",
+      ...synthetic.map(trial => trial.projected ?
+        `${trial.id}: ${trial.ring_diameter} mm ring · gap ${trial.signed_gap} mm · projected marked diameters ${trial.projected.map(n).join(" × ")} mm · ` +
+          `finite position ${point(trial.point)} · nearest edge ${n(trial.nearest_edge)} mm · inverse residual ${trial.inverse_residual.toExponential(2)} mm.` :
+        `${trial.id}: ${trial.result.replaceAll("_", " ")}. ` +
+          (trial.miss ? `Local UV ${point(trial.miss.uv)}. Edge clearance ${n(trial.miss.edge)} mm.` :
+            "Finite image position held."))
+    ].filter(Boolean).join("\n")
   }
 
   drawBarPoints(bar, cross) {
@@ -4663,11 +4754,7 @@ class Aperture {
     if (cross) {
       const [x, y] = locate(cross.address)
       ink.beginPath()
-      ink.moveTo(x, y - 8)
-      ink.lineTo(x + 8, y)
-      ink.lineTo(x, y + 8)
-      ink.lineTo(x - 8, y)
-      ink.closePath()
+      ink.arc(x, y, 8, 0, Math.PI * 2)
       ink.strokeStyle = "#ffd18e"
       ink.lineWidth = 2
       ink.stroke()
@@ -4675,7 +4762,7 @@ class Aperture {
     }
     ink.font = "13px system-ui"
     ink.fillStyle = "#fff4e2"
-    ink.fillText("● Current Regard     ◇ Cross LOCK", 26, 130)
+    ink.fillText("● Current Regard     ○ Cross LOCK", 26, 130)
   }
 
   bindWobblingContact() {
@@ -4742,10 +4829,15 @@ class Aperture {
       `Pinch ends and joint ${line(square.pinch.ordered)} · .010 each · ` +
         `lever ${square.pinch.lever.toFixed(6)} · signed angular ends ${square.pinch.angles_degrees.map(n => n.toFixed(6)).join("°, ")}°.`,
       `Diagonal B hinge ${line(square.diagonal_b)} · Invariant Six Return along Diagonal A ${line(square.diagonal_a_reverse)}.`,
+      `Globular A04 prepared ${w.scissoring.samples.map(row => `${row.address} at ${row.degrees}°`).join(" · ")}. ${w.scissoring.first_missing}`,
       `Fold inverse ${point(square.inverse)} · stock FIVE .010 tips ${line([square.structural_tips.unrotated, square.structural_tips.from, square.structural_tips.rotated])}.`,
       `Stock tip separation ${square.structural_tips.magnitude.toFixed(9)} EX-TENT · distinct PRETEND opposed span ${square.pinch.span.extent.toFixed(3)}.`,
       `Seated Hip–Sacral THREE ${line(body.ordered)} · W ${line(body.w_seam)} · W inverse ${line(body.reverse_w_seam)}. ${body.w_m_refusal}`,
       `World rise ${body.hip.neutral_up.toFixed(6)} · inclined V ${body.hip.inclined_v.toFixed(6)}. ${body.first_missing}`,
+      `ONE from ground to Seat ${line([w.body_from_one.ground, w.body_from_one.seat])} · Seat to Eye ${point(w.body_from_one.eye_from_seat)} · Light ${point(w.body_from_one.light)}.`,
+      `Archived hip minus current sacral pivot ${point(w.body_from_one.archived_hip_from_sacral)}.`,
+      ...w.body_from_one.landmarks.map(row => `${row.id} from Seat ${point(row.offset)} · inverse ${point(row.inverse)}.`),
+      ...w.body_from_one.holds,
       `Cup and Collar axis ${line(cup.collar_axis)} · four Sailcloth purchases ${line(cup.sailcloth)} · ` +
         `Valve clearance ${cup.order.separation.toFixed(6)} EX-TENT · ${cup.first_missing}`,
       `135° Projectioning and 180° RE-SOUNDING · ${line(cup.mixing)} · prepared separate orientations.`,
@@ -4760,7 +4852,9 @@ class Aperture {
         "27 → 28 needs the directed mounted receiver and same-occurrence support.",
       `Helix ${seventh.helix.stations.length} points / ${seventh.helix.interval_count} intervals · ` +
         `pitch ${point(seventh.helix.pitch)} · radius ${seventh.helix.radius.toFixed(6)}. ${seventh.helix.first_missing}`,
-      `Helix return ${seventh.helix.reverse.map(row => row.index).join(" → ")}.`
+      `Helix return ${seventh.helix.reverse.map(row => row.index).join(" → ")}.`,
+      `Placed coil ${seventh.helix.placed_sample_count} samples · stations 8 and 16 ${line([seventh.helix.ground_to_seat_turn.from.regarded, seventh.helix.ground_to_seat_turn.toward.regarded])}.`,
+      `U13 .50, prepared TWO at sample ${seventh.helix.u13.prepared_next.dense_sample} · same registered source at FIVE.`
     ].filter(Boolean).join("\n")
 
     this.drawWobblingSquare(square, netting, held)

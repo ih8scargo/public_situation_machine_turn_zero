@@ -1,0 +1,248 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
+  @moduledoc "Read the held Door ONE point and compare it with explicitly prepared ring geometry."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBodilySection,
+    AtRestPurchasingSurfacing,
+    AtRestStagePlate,
+    CardRelationings,
+    CardThreshold,
+    Computatorium,
+    ProjectioningManifold,
+    TraversalingPurchase
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @monitor [[-120, -120, 0], [120, -120, 0], [120, 120, 0], [-120, 120, 0]]
+  @eye [0, 0, 600]
+  @epsilon 1.0e-8
+  @gauge_source "docs/architecture/constitutional-invariants/ninth-geometry-witness.json"
+  @gauge_file Path.expand("../../../" <> @gauge_source, __DIR__)
+  @external_resource @gauge_file
+  @gauge @gauge_file |> File.read!() |> Jason.decode!() |> Map.fetch!("gauge")
+
+  def locality(appointment, chart, bar) do
+    sign = &CardRelationings.point(&1, chart)
+    point = sign.(appointment.native_point)
+    [origin | _] = corners = Enum.map(appointment.native_four, sign)
+    %{u: u, v: v, normal: normal} = ProjectioningManifold.finite_basis(corners)
+    basis = [u, v, normal]
+    local = CardThreshold.chart(point, origin, basis)
+    restored = CardThreshold.resolve(local, origin, basis)
+    [zero | _] = Computatorium.native_world()["fixed"]["zero_one"]
+    center = sign.(appointment.native_center)
+    line = Enum.map(appointment.native_line, sign)
+
+    five =
+      AtRestPurchasingSurfacing.door_one(%{
+        chart: chart,
+        origin: center,
+        point: point,
+        datum: %{source: appointment.pocket, line: line}
+      })
+
+    registered_eye = AtRestStagePlate.first_touch_monitor().eye |> sign.()
+    forward = unit(sub(point, registered_eye))
+    cut = ProjectioningManifold.finite_incidence(corners, registered_eye, forward)
+
+    %{
+      office: "SEVENTH S-E-A-M · held purchase for Regarding",
+      five:
+        Map.merge(five, %{
+          local: local,
+          inverse: CardRelationings.native_point(restored, chart),
+          residual:
+            norm(sub(appointment.native_point, CardRelationings.native_point(restored, chart)))
+        }),
+      prepared_ray: %{
+        origin: registered_eye,
+        direction: forward,
+        incidence: cut,
+        signed_gap: dot(sub(registered_eye, origin), normal)
+      },
+      face: %{
+        source: appointment.pocket,
+        origin: origin,
+        corners: corners,
+        basis: basis,
+        units: "EX-TENT",
+        sides: [norm(sub(Enum.at(corners, 1), origin)), norm(sub(List.last(corners), origin))]
+      },
+      ten: %{
+        source: "OperativeStringing.read/4#/machineDatum",
+        reference: sign.(zero),
+        first_missing:
+          "The directed, same-occurrence map from this Door FIVE Line to the ordered TEN seam."
+      },
+      zero: %{
+        appointed_center: center,
+        machine_reference: sign.(zero),
+        first_missing:
+          "The receiving registration from this marked Line to the separately filed ZERO."
+      },
+      fold: held_image(bar, appointment.native_point),
+      synthetic: synthetic(),
+      authority: :retained_owner_locative,
+      material_receipt: nil
+    }
+  end
+
+  defp held_image(%{native_point: native, wobbling: %{square: square, netting: netting}}, native) do
+    %{
+      fixed: square.before,
+      bent: square.after,
+      image: square.particular,
+      inverse: square.inverse,
+      incidence: netting.pocketing.cut,
+      projected: netting.projectioning
+    }
+  end
+
+  defp held_image(_, _), do: nil
+
+  def body(chart) do
+    sign = &CardRelationings.point(&1, chart)
+    medium = TraversalingPurchase.medium()
+    [ground | _] = Computatorium.native_world()["fixed"]["post"]
+    seat = sign.(medium["seat"])
+    archived = AtRestBodilySection.resurfacing(chart)
+    hip = Enum.find(archived.rows, &(&1.id == "hip"))
+    sacral = sign.(medium["sacral"])
+    eye = sign.(medium["eye"])
+    light = sign.(medium["projectioning"])
+
+    %{
+      source: archived.source,
+      ground: sign.(ground),
+      seat: seat,
+      ground_to_seat: sub(seat, sign.(ground)),
+      eye: eye,
+      eye_from_seat: sub(eye, seat),
+      light: light,
+      light_from_seat: sub(light, seat),
+      archived_hip_from_sacral: sub(hip.point, sacral),
+      landmarks:
+        Enum.map(archived.rows, fn row ->
+          offset = sub(row.point, seat)
+          %{id: row.id, point: row.point, offset: offset, inverse: add(seat, offset)}
+        end),
+      holds: [
+        "Seat and Stanchion need the same-occurrence load-bearing attachment.",
+        "W/M needs the directed receiving mate. The anatomical wrist needs a loaded Seat-to-Wrist transform.",
+        "The fingertip Square needs articulated endpoints, and the worn ring needs its own measured attachment and pose."
+      ]
+    }
+  end
+
+  def scissoring do
+    addresses = get_in(@gauge, ~w(reading addresses))
+    step = 90 / List.last(addresses)
+    center = @gauge["referenceBearing"]
+
+    %{
+      source: @gauge_source <> "#/gauge",
+      samples:
+        Enum.map(
+          [div(center, 2), center, center + div(center, 2)],
+          &%{address: &1, degrees: &1 * step}
+        ),
+      first_missing:
+        "A directed common datum, axes, pivot, phase and physical lever with a signed inverse."
+    }
+  end
+
+  def synthetic do
+    [
+      {"same-size-near", [0, 0, 200], 20, 0, @eye, false},
+      {"same-size-far", [0, 0, 0], 20, 0, @eye, false},
+      {"unequal-same-image", [0, 0, 0], 30, 0, @eye, false},
+      {"tilted", [0, 0, 200], 20, 35, @eye, false},
+      {"oblique", [48, -12, 200], 20, 0, @eye, false},
+      {"changed-eye", [48, -12, 200], 20, 0, [96, 0, 600], false},
+      {"outside", [110, 0, 200], 20, 0, @eye, false},
+      {"parallel", [48, 0, 600], 20, 0, @eye, false},
+      {"backward", [0, 0, 650], 20, 0, @eye, false},
+      {"interpenetration", [0, 0, 2], 20, 50, @eye, false},
+      {"covered-corner", [0, 0, 200], 20, 0, @eye, true}
+    ]
+    |> Enum.map(fn {id, center, diameter, tilt, eye, covered} ->
+      radians = tilt * :math.pi() / 180
+      along = [:math.cos(radians), 0, -:math.sin(radians)]
+      across = [0, 1, 0]
+      radius = diameter / 2
+
+      worn =
+        for {a, b} <- [{-1, -1}, {1, -1}, {1, 1}, {-1, 1}] do
+          center |> add(scale(along, a * radius)) |> add(scale(across, b * radius))
+        end
+
+      ray = unit(sub(center, eye))
+      hit = ProjectioningManifold.finite_incidence(@monitor, eye, ray)
+      [_, _, gap] = center
+      depth_radius = abs(List.last(along)) * radius
+      crossed_face = gap - depth_radius < -@epsilon and gap + depth_radius > @epsilon
+      result = synthetic_result(hit, covered, crossed_face)
+      miss = if result == :outside, do: %{uv: hit.uv, edge: nearest_edge(hit.uv)}
+      projected = if result == :forward, do: synthetic_spans(eye, center, along, across, radius)
+
+      inverse =
+        if result == :forward,
+          do: ProjectioningManifold.incidence(worn, hit.point, scale(ray, -1))
+
+      %{
+        id: id,
+        units: "synthetic mm",
+        eye: eye,
+        ring_center: center,
+        worn_square: %{
+          corners: worn,
+          basis: ProjectioningManifold.finite_basis(worn),
+          side: diameter
+        },
+        monitor_square: %{
+          corners: @monitor,
+          basis: ProjectioningManifold.finite_basis(@monitor),
+          side: 240
+        },
+        ring_diameter: diameter,
+        tilt: tilt,
+        ray: ray,
+        signed_gap: dot(sub(center, hd(@monitor)), [0, 0, 1]),
+        result: result,
+        projected: projected,
+        point: if(result == :forward, do: hit.point),
+        uv: if(result == :forward, do: hit.uv),
+        nearest_edge: if(result == :forward, do: nearest_edge(hit.uv)),
+        miss: miss,
+        inverse: if(inverse, do: inverse.point),
+        inverse_residual: if(inverse, do: norm(sub(inverse.point, center)))
+      }
+    end)
+  end
+
+  defp nearest_edge(uv), do: Enum.min(uv ++ Enum.map(uv, &(1 - &1))) * 240
+
+  defp synthetic_result(_, true, _), do: :covered_corner
+  defp synthetic_result(%{inside: true}, false, true), do: :interpenetration
+  defp synthetic_result(nil, _, _), do: :parallel
+
+  defp synthetic_result(%{parameter: parameter}, _, _) when parameter <= @epsilon,
+    do: :backward
+
+  defp synthetic_result(%{inside: false}, _, _), do: :outside
+  defp synthetic_result(_, _, _), do: :forward
+
+  defp synthetic_spans(eye, center, along, across, radius) do
+    Enum.map([along, across], fn axis ->
+      [a, b] =
+        for sense <- [-1, 1] do
+          end_point = add(center, scale(axis, sense * radius))
+          ProjectioningManifold.incidence(@monitor, eye, sub(end_point, eye)).point
+        end
+
+      norm(sub(b, a))
+    end)
+  end
+end

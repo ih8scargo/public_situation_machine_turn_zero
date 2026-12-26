@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCobRecognition,
+    AtRestGoldRing,
     AtRestNativeIII,
     AtRestNettingSweep,
     CardRelationings,
@@ -205,6 +206,77 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert oblique_bar.datum.line != original.datum.line
     assert oblique_bar.wobbling.netting.pocketing.cut.finite
     assert {:ok, _} = act.(oblique, "bar-fold", %{"ticket" => oblique_bar.ticket, "sense" => 1})
+  end
+
+  test "Find and PRETEND RE-CLASP read the retained ring without changing either election" do
+    cards = standing()
+    act = fn local, fields -> AtRestNativeIII.operate("owner", cards, local, fields, @door) end
+    read = &AtRestNativeIII.read(cards, &1, "owner", @door)
+
+    assert {:ok, preview} =
+             act.(AtRestNativeIII.initial(), %{
+               "action" => "bar-preview",
+               "door" => @door,
+               "chart" => "B",
+               "address" => [0.125, -0.1]
+             })
+
+    ticket = read.(preview).bar.ticket
+    assert {:ok, bar} = act.(preview, %{"action" => "bar-lock", "ticket" => ticket})
+    assert {:ok, held} = act.(bar, %{"action" => "bar-cross", "ticket" => ticket})
+    assert {:ok, back} = act.(held, %{"action" => "bar-return", "ticket" => ticket})
+
+    assert {:ok, alternate} =
+             act.(back, %{
+               "action" => "bar-preview",
+               "door" => @door,
+               "chart" => "A",
+               "address" => [0.25, -0.125]
+             })
+
+    %{bar: current, bar_cross: cross, token: cross_token, receipt: nil} = read.(alternate)
+    assert cross.locality.five.point == cross.point
+    assert cross.locality.five.point != current.point
+    assert cross.locality.five.residual < 1.0e-9
+    assert cross.locality.prepared_ray.incidence.inside
+    assert length(cross.locality.face.corners) == 4
+    refute Map.has_key?(cross.locality.ten, :point)
+    assert cross.locality.material_receipt == nil
+    assert length(current.wobbling.body_from_one.landmarks) == 29
+    assert current.wobbling.seventh.helix.placed_sample_count == 145
+    assert Enum.map(current.wobbling.scissoring.samples, & &1.degrees) == [11.25, 22.5, 33.75]
+
+    for action <- ~w(bar-find-cross bar-reclasp) do
+      assert {:ok, ^alternate} = act.(alternate, %{"action" => action, "ticket" => cross_token})
+      assert {:error, _} = act.(alternate, %{"action" => action, "ticket" => "stale"})
+    end
+  end
+
+  test "synthetic ring incidence distinguishes size, projection, occlusion and solid overlap" do
+    trials = Map.new(AtRestGoldRing.synthetic(), &{&1.id, &1})
+    near = trials["same-size-near"]
+    far = trials["same-size-far"]
+    unequal = trials["unequal-same-image"]
+
+    assert near.ring_diameter == far.ring_diameter
+    assert hd(near.projected) > hd(far.projected)
+    assert near.ring_diameter != unequal.ring_diameter
+    assert_in_delta hd(near.projected), hd(unequal.projected), 1.0e-9
+    assert_in_delta near.inverse_residual, 0, 1.0e-9
+    assert [horizontal, vertical] = trials["tilted"].projected
+    assert horizontal < vertical
+    assert trials["oblique"].ring_center == trials["changed-eye"].ring_center
+    refute trials["oblique"].point == trials["changed-eye"].point
+    assert trials["outside"].miss.edge < 0
+
+    for {id, expected} <- %{
+          "parallel" => :parallel,
+          "backward" => :backward,
+          "interpenetration" => :interpenetration,
+          "covered-corner" => :covered_corner
+        } do
+      assert %{result: ^expected, point: nil} = trials[id]
+    end
   end
 
   test "signed .02 courses and the prepared E kink stay distinct from strict last-point passage" do
