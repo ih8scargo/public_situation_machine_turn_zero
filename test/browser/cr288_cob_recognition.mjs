@@ -108,9 +108,12 @@ async function checkOwn(profile) {
   const human = await enter(profile, "keyboard", false)
   const {page} = human
   const controls = page.locator("#at-rest-native-iii")
-  const action = name => controls.locator(`[data-native-iii="${name}"]:enabled`)
-  await human.reveal(controls, action("touch"))
-  await human.press(action("touch"))
+  const action = name => controls.locator(`[data-native-iii="${name}"]:visible:enabled`)
+  if ((await human.snapshot()).native.phase === "rest") {
+    await human.reveal(controls, action("touch"))
+    await human.press(action("touch"))
+  }
+  await human.reveal(controls, action("approach-roundabout"))
   await human.press(action("approach-roundabout"))
   await page.locator("#at-rest-roundabout[open]").waitFor()
   const seated = await human.snapshot()
@@ -119,13 +122,38 @@ async function checkOwn(profile) {
   assert.equal(seated.native.token, null)
   assert.deepEqual(seated.native.first_touch.halves.map(half => half.extent), [0.5,0.5])
   assert.equal(seated.native.first_touch.presentation.finitePoint, null)
+  const plan = page.locator("#at-rest-gallery-plan")
+  const one = plan.locator('[data-plan-door="1"]')
+  await one.scrollIntoViewIfNeeded()
+  const target = await one.boundingBox()
+  assert.ok(target)
+  const x = target.x + target.width / 2, y = target.y + target.height / 2
+  const range = plan.locator('input[type="range"]')
+  await page.mouse.move(x,y)
+  await page.mouse.down()
+  await page.mouse.move(x + 20,y)
+  await page.waitForTimeout(625)
+  await page.mouse.up()
+  assert.equal(await range.inputValue(), "0")
+  await page.mouse.move(x,y)
+  await page.mouse.down()
+  await one.dispatchEvent("pointerdown", {pointerId:91, pointerType:"touch", isPrimary:false, bubbles:true})
+  await page.waitForTimeout(625)
+  await page.mouse.up()
+  assert.equal(await range.inputValue(), "0")
+  await page.mouse.move(x,y)
+  await page.mouse.down()
+  await page.waitForFunction(() => document.querySelector("#at-rest-gallery-plan input[type=range]").value === "100")
+  await page.mouse.up()
+  assert.equal((await human.snapshot()).native.bar, null)
+  await human.press(plan.locator("[data-regular]:visible:enabled"))
   const samples = Array.from({length:9}, (_, index) => {
     const angle = index * Math.PI / 5
     return [275 + 90 * Math.cos(angle), 272 + 90 * Math.sin(angle)]
   })
   const swirl = await human.native("at-rest-native-iii", {action:"swirl", samples})
   assert.equal(swirl.context?.native_iii?.phase, "within", swirl.refusal)
-  const door = page.locator("#at-rest-choice-ROOMING\\/01")
+  const door = page.locator('[id="at-rest-choice-ROOMING/01"]')
   await human.reveal(page.locator("#at-rest-things"), door)
   await human.press(door)
   await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
@@ -155,6 +183,9 @@ async function checkOwn(profile) {
   assert.ok((await human.native("at-rest-native-iii", {
     action:"bar-lock", ticket:first.ticket
   })).refusal)
+  assert.ok((await human.native("at-rest-native-iii", {
+    action:"bar-preview", chart:"B", door:"ROOMING/01", source:"unregistered-door", address:[0,0]
+  })).refusal)
   await human.press(action("bar-lock"))
   await page.locator("#at-rest-bar-reading").getByText(/your appointment/).waitFor()
   const locked = (await human.snapshot()).native
@@ -182,7 +213,7 @@ async function checkOwn(profile) {
   assert.equal(reopened.native.bar, null)
   assert.deepEqual(reopened.native.first_touch, seated.native.first_touch)
   await human.ctx.close()
-  return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true, reentry:true}
+  return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true, reentry:true, galleryPressControls:true}
 }
 
 async function checkHailing(pair) {
@@ -235,8 +266,18 @@ async function checkHailing(pair) {
     assert.equal(placement.authored_occurrence.identity,pair.original.mark.identity)
     assert.deepEqual((await five("return-five",chart,signed.center_clip)).returned, course.retained_four)
   }
+  const other = side === "A" ? "B" : "A"
+  await pupil.page.reload()
+  await pupil.open()
+  const restored = await stage(other)
+  assert.equal((await five("read-five",other,restored.center_clip)).ordinary_five?.receipt, selected)
+  const teacher = await enter(pair.teacher,"pointer")
+  assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
+  assert.ok((await five("read-five",other,restored.center_clip)).refusal)
+  assert.ok((await stage(other)).refusal)
+  await teacher.ctx.close()
   await pupil.ctx.close()
-  return {supplier:pair.supplier, charts, turn:0, sameReceipt:true}
+  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true}
 }
 
 try {

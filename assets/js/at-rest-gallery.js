@@ -36,21 +36,40 @@ export class GalleryPlan {
         this.index = index
         this.draw()
       }
-      app.listen(button,"click",choose)
+      app.listen(button, "click", event => {
+        if (event.detail && this.canceledButton === button) {
+          this.canceledButton = null
+          return
+        }
+        choose()
+      })
       app.listen(button,"contextmenu",event => event.preventDefault())
       app.listen(button,"pointerdown",event => {
         if (!event.isPrimary || event.button !== 0) return
         this.cancelPress()
+        this.canceledButton = null
+        const {pointerId, clientX, clientY} = event
+        this.press = {pointerId, clientX, clientY, button}
         button.setPointerCapture(event.pointerId)
         this.timer = setTimeout(() => {
           choose()
           this.move(100)
         }, longPressMs)
       })
-      for (const type of ["pointerup","pointercancel","lostpointercapture","blur"])
-        app.listen(button,type,() => this.cancelPress())
+      app.listen(button, "pointermove", event => {
+        const press = this.press
+        if (press?.pointerId === event.pointerId &&
+            Math.hypot(event.clientX - press.clientX, event.clientY - press.clientY) > 5)
+          this.cancelPress(true)
+      })
+      app.listen(button, "pointerup", () => this.cancelPress())
+      for (const type of ["pointercancel", "lostpointercapture", "blur"])
+        app.listen(button, type, () => this.cancelPress(true))
       return line
     })
+    app.listen(window, "pointerdown", event => {
+      if (this.press && this.press.pointerId !== event.pointerId) this.cancelPress(true)
+    }, {capture: true})
     app.listen(this.range,"input",() => {
       cancelAnimationFrame(this.frame)
       this.draw()
@@ -64,7 +83,11 @@ export class GalleryPlan {
     app.abort.signal.addEventListener("abort",() => this.stop())
   }
 
-  cancelPress() { clearTimeout(this.timer) }
+  cancelPress(suppressClick = false) {
+    clearTimeout(this.timer)
+    if (suppressClick && this.press) this.canceledButton = this.press.button
+    this.press = null
+  }
 
   stop() {
     this.cancelPress()

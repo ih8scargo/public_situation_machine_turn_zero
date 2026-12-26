@@ -1143,6 +1143,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           bar? && socket.assigns.identity != :recognized ->
             {:error, "Return as the owner of this Bar appointment."}
 
+          bar? && params["source"] != get_in(socket.assigns.context, [:selected, :source]) ->
+            {:error, "Recover the current signed Door source for this Bar."}
+
           params["action"] == "relinquish-holding" && socket.assigns.identity != :recognized ->
             {:error, "Return as the owner of this FIRST TOUCH purchase."}
 

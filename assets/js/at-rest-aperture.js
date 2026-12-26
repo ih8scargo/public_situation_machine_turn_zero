@@ -4229,6 +4229,7 @@ class Aperture {
       return
     }
     const params = {action, ...data}
+    if (action.startsWith("bar-")) params.source = this.context.selected?.source
     if (action === "bar-preview") {
       const address = ["bar-u", "bar-v"].map(id => this.element(id).valueAsNumber)
       if (!address.every(Number.isFinite)) {
