@@ -1568,3 +1568,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-281 · Receiving Return](gobbs-groundward-standing/cr281-centered-course/receiving.md) · Human-delivered PRINT, exact CR-280 seal and original bilateral and Table sources recovered. Scoped preflight passed.
 
 [Gobbs CR-281 · First Worked Return](gobbs-groundward-standing/cr281-centered-course/interim.md) · Two prepared side sources and centered Table, sampled 3.21, signed fold and Hip controls, elected own B58 Head comparator, two DOWN UNDER references and exact prior FOUR. Actual mounting, material receipt and consequential RE-STEPPING remain held.
+
+### CR-282 · Bill Green XXVI · A-first EIGHT floor and exact material joints
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr282-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr282-source/entry.json). Changed CR-281 is the exact entry. Recover the encompassing EIGHT, two Table sides, same-author Cage–Helix–Toe request and five installed Projectioning obligations.
