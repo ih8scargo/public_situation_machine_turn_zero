@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "d740ce00ed0c09006c2b97fe41f3da17355f19a3",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr277-station-face.json"
+  },
+  "candidate": "fdb08108e64b4bc19625f0a270276da151adb3e5",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Ordinary CENTER and FIVE read the same authenticated Seat, authorized Screen and exact receipt. First missing is an authored material point and its native Seat/Stanchion attachment on that exact Line and Placementing."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Native 20–32 and prepared faces, reciprocal W/M and Collar/Valve, Gauge, exact signed advances and unsupported 27–28 Landinging retain the distinct computational bindings. Finite occupied support, arrival, material receipt and consequential RE-STEP stay held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "33 focused ExUnit tests, 346 JavaScript checks, scoped formatting, warnings-as-errors compilation, asset build and local Invariants passed. The separate full ExUnit disposition is in the Worked Return.",
+      "evidence": {
+        "commit": "5944c117c45d19bcc434129615b6a6a39f5a559f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr277-station-face/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Chromium checks in both independent authenticated owner directions and both signed chart orders exercised exact Stationing, face and datum addresses, own Seat and B58/FIVE, inherited source, signed offsets, separate W/M and receiving Collar/Valve, exact Return, reload and current wrong-namespace and prior authority refusals.",
+      "evidence": {
+        "commit": "5944c117c45d19bcc434129615b6a6a39f5a559f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr277-station-face/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr277-station-face",
+      "served": "fdb08108e64b4bc19625f0a270276da151adb3e5",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
