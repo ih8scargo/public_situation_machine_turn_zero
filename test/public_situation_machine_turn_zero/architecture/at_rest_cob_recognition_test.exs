@@ -91,6 +91,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert_in_delta y, 1.234633135, 1.0e-9
     assert_in_delta course.halfway |> List.last(), 0.002071068, 1.0e-9
     assert_in_delta course.developed_to_e, 0.585786438, 1.0e-9
+    assert_in_delta course.lifted_chord_to_e, 0.585801082, 1.0e-9
+    assert_in_delta a.upright_axle.extent, 0.10, 1.0e-9
+    assert Enum.map(course.signed, &CardRelationings.point(&1, "B")) == b.return_course.signed
+    assert course.signed_inverse == Enum.reverse(course.signed)
     assert course.incoming_tangent != course.outgoing_tangent
     assert course.inverse == [course.to, course.e, course.from]
     assert course.detent == nil and course.predecessor_pin == nil and course.succeeding_xt == nil

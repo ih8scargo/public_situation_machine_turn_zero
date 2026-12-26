@@ -4554,8 +4554,10 @@ class Aperture {
       const {courses, return_course: path} = bar.comparison
       this.element("bar-course-values").textContent = [
         ...courses.map(row => `${row.id} · ${point(row.from)} → ${point(row.to)} · ${row.office.replaceAll("_", " ")}`),
-        `PRETEND E ${point(path.e)} · ${path.developed_to_e.toFixed(6)} EX-TENT from YT.`,
+        `Prepared E ${point(path.e)} in the filed local FOUR · chart ${bar.chart} ${point(path.signed[1])}.`,
+        `YT to E · plane station ${path.developed_to_e.toFixed(6)} · lifted chord ${path.lifted_chord_to_e.toFixed(6)} EX-TENT.`,
         `Incoming tangent ${point(path.incoming_tangent)} · outgoing tangent ${point(path.outgoing_tangent)}.`,
+        `Filed upright axle · ${bar.comparison.upright_axle.endpoints.map(point).join(" → ")} · ${bar.comparison.upright_axle.extent.toFixed(2)} EX-TENT.`,
         "E is a prepared crease. Detent, inherited pin and succeeding XT require separate evidence."
       ].join("\n")
     } else reading.textContent = available ? "Try a signed point in this Door’s first Pocketing." : ""

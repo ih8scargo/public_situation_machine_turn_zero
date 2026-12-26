@@ -169,7 +169,7 @@ async function checkOwn(profile) {
 
   await page.locator("#at-rest-bar-u").fill("10")
   await human.press(action("bar-preview"))
-  await page.locator("#at-rest-bar-reading").getByText(/inside the inherited TWO/).waitFor()
+  await page.locator("#at-rest-bar-reading").getByText(/inside its finite TWO footprint/).waitFor()
   await page.locator("#at-rest-bar-u").fill("0")
   await human.press(action("bar-preview"))
   await page.locator("#at-rest-bar-reading").getByText(/PRETEND/).waitFor()

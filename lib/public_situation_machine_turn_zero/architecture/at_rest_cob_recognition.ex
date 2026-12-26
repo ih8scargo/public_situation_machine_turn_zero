@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBendingableOne,
     CardRelationings,
+    CardThreshold,
     InauguralComingAboard,
     ResponsiveApproach,
     TheatreStanding
@@ -100,6 +101,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
     point = reference["point"]
     origin = reference["pocketCenter"]
     sign = &CardRelationings.point(&1, chart)
+    direction = &sub(sign.(&1), sign.([0, 0, 0]))
     turn = TheatreStanding.current_turn(cards)
 
     %{
@@ -117,8 +119,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
       exact_return: sign.(origin),
       native_return: origin,
       native_inverse: CardRelationings.native_point(sign.(point), chart),
-      basis: Enum.map(reference["pocketBasis"], &sub(sign.(&1), sign.([0, 0, 0]))),
-      approach: reference["signedApproach"],
+      basis: Enum.map(reference["pocketBasis"], direction),
+      approach: direction.(reference["signedApproach"]),
       turn: if(turn, do: turn["index"], else: 0),
       comparison: through_alongs(chart),
       material_effect: :none,
@@ -142,6 +144,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
     [u, v] = yt
     [x, y] = e
     [a, b] = xt
+    from = [u, v, depth]
+    joint_address = [x, y, 0]
+    to = [a, b, 0]
+    course = [from, joint_address, to]
+    filed = AtRestBendingableOne.filed_square("constitutional:HERE")
+    center = hd(filed["boundary"])
+    basis = [filed["u"], filed["v"], filed["normal"]]
+
+    signed =
+      Enum.map(course, &CardRelationings.point(CardThreshold.resolve(&1, center, basis), chart))
+
+    [axle_from, axle_to] = get_in(CardThreshold.source(), ~w(tongue axle))
 
     %{
       chart: chart,
@@ -155,18 +169,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
       displacement: section.pretend.offset,
       monitor_stock: section.monitor.extent,
       glass_stock: section.glass.extent,
+      upright_axle: %{
+        source: "CardThreshold.source/0 · tongue/axle",
+        endpoints: Enum.map([axle_from, axle_to], &CardRelationings.point(&1, chart)),
+        extent: norm(sub(axle_to, axle_from)),
+        seat_to_glass_transform: nil
+      },
       return_course: %{
         frame: "constitutional:HERE · centered TWO at 22½°",
-        from: [u, v, depth],
-        halfway: add([u, v, depth], scale(sub([x, y, 0], [u, v, depth]), 0.5)),
-        e: [x, y, 0],
-        to: [a, b, 0],
+        from: from,
+        halfway: add(from, scale(sub(joint_address, from), 0.5)),
+        e: joint_address,
+        to: to,
         developed_to_e: length,
+        lifted_chord_to_e: norm(sub(joint_address, from)),
         remaining_at_zero: edge,
         moving_fraction: length / 2,
-        incoming_tangent: unit(sub([x, y, 0], [u, v, depth])),
-        outgoing_tangent: unit(sub([a, b, 0], [x, y, 0])),
-        inverse: [[a, b, 0], [x, y, 0], [u, v, depth]],
+        incoming_tangent: unit(sub(joint_address, from)),
+        outgoing_tangent: unit(sub(to, joint_address)),
+        inverse: Enum.reverse(course),
+        signed: signed,
+        signed_inverse: Enum.reverse(signed),
         detent: nil,
         predecessor_pin: nil,
         succeeding_xt: nil
