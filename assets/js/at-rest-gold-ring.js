@@ -95,15 +95,23 @@ export function bindGoldRingCalibration(panel, signal) {
       referenceU:read("ring-ref-u"),
       px:[span("horizontal-ref", "width"), span("vertical-ref", "height")],
       tolerance:read("ring-tolerance")
-    }, dimensions().map(value => value - 4))
+    }, dimensions().map((value, axis) =>
+      Math.min(value, axis === 0 ? window.innerWidth : window.innerHeight) - 4))
     if (result.refusal) return clear(result.refusal)
     calibration = {...result, method}
     setting = signature()
     target.style.width = `${result.sizes[0]}px`
     target.style.height = `${result.sizes[1]}px`
     target.hidden = observe.hidden = false
-    status.textContent = `Target ${result.target.toFixed(3)} mm at the outer edge. Worn-axis difference ${result.roundness.toFixed(3)} mm. ` +
+    const scale = result.scale.map(({mmPerPixel, uncertainty}, axis) =>
+      `${axis === 0 ? "Horizontal" : "Vertical"} ${mmPerPixel.toFixed(5)} ± ${uncertainty.toFixed(5)} mm per CSS pixel.`
+    )
+    status.textContent = [
+      `Target ${result.target.toFixed(3)} mm at the outer edge. Worn-axis difference ${result.roundness.toFixed(3)} mm.`,
+      ...scale,
       "Measure the displayed horizontal and vertical spans independently."
+    ].join(" ")
+    target.scrollIntoView({block:"nearest"})
   }, {signal})
   find("verify").addEventListener("click", () => {
     recheck()

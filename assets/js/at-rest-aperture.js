@@ -4854,7 +4854,7 @@ class Aperture {
         `pitch ${point(seventh.helix.pitch)} · radius ${seventh.helix.radius.toFixed(6)}. ${seventh.helix.first_missing}`,
       `Helix return ${seventh.helix.reverse.map(row => row.index).join(" → ")}.`,
       `Placed coil ${seventh.helix.placed_sample_count} samples · stations 8 and 16 ${line([seventh.helix.ground_to_seat_turn.from.regarded, seventh.helix.ground_to_seat_turn.toward.regarded])}.`,
-      `U13 .50, prepared TWO at sample ${seventh.helix.u13.prepared_next.dense_sample} · same registered source at FIVE.`
+      `U13 .50, prepared TWO at sample ${seventh.helix.u13.prepared_next.dense_sample} · prepared comparison alongside FIVE.`
     ].filter(Boolean).join("\n")
 
     this.drawWobblingSquare(square, netting, held)
