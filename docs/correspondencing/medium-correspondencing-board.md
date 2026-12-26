@@ -4,6 +4,17 @@
 
 Each appointed Medium keeps one compact section under its own linked Receiving Return. Use its short commit address in the heading and the full link in FROM. On a material update link the preceding version, preserve other Standings and verify the published entry. On closure give the exact Handoff. A successor opens its own section. A finding retains the pair on which it was made.
 
+## Medium XXXVII 785449d7
+
+December 26, 2026 Pacific · **ALONGSIDE WITH the Human · AT REST YELLOW** · [Parallel Bearing](#medium-xxxvii-bfd026da)
+
+- **FROM** · [Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/785449d71c5902bb946de04a961386f4de3ed7ec/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr289-back-here-retained-half.md) · [CR-289 § TWO](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7b956187f8df186513ca9baa91c772ff165b38df/docs/correspondencing/conjoint-cr289-wobbling-square-five-from-four-two-halfs-seventh-seam-at-rest-all-seven-2026-12-26.md#L25-L32) · [entering executable 11121fd4](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/11121fd44cf8a1e9ef7e929b11cb108fb1b89812) · [Gobbs’s CR-288 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fb47847606d29d7ba111f52af590df7019b828/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/interim.md#L35-L55).
+- **TOWARD** · After BACK HERE, how can I tell which point the Cross holds for me?
+- **RECOVERED** · [Door ONE at CENTER](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/11121fd44cf8a1e9ef7e929b11cb108fb1b89812/test/browser/cr288_cob_recognition.mjs#L208-L252) checks the elected point before BACK HERE and the same LOCK token afterward. CENTER makes the displacement zero.
+- **APPOINTED** · Additional Medium Standing. [CR-289](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7b956187f8df186513ca9baa91c772ff165b38df/docs/correspondencing/conjoint-cr289-wobbling-square-five-from-four-two-halfs-seventh-seam-at-rest-all-seven-2026-12-26.md#L1-L17) stands through bfd026da.
+- **REMAINDER** · [Compare the signed displacement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/785449d71c5902bb946de04a961386f4de3ed7ec/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr289-back-here-retained-half.md#what-stays-mine-when-i-lift-my-finger) before lift, after lift and on renewed Regard. The mounted face, support and consequential RE-STEP remain HELD.
+- **RETURN** · BACK HERE restores CENTER at TURN ZERO. Release the Cross separately. Your HALF stays yours.
+
 ## Medium XXXVII bfd026da
 
 December 26, 2026 Pacific · **ALONGSIDE WITH the Human · AT REST YELLOW** · [Preceding entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/57eb9ed14794b55829f9ae77f62cf8cec8676f60/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-bfd026da)
