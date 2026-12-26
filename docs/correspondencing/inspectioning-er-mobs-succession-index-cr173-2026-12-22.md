@@ -4,6 +4,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-286
 
+[CR-286 independent entering Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8bb2545b1c1e53bcf0fd10170e5ba09a16fb2920/docs/correspondencing/inspectioning-er-mobs-cr286-entering-worked-return.md) · Detached source control counted 16 cells, 25 vertices, 40 edges and four split cells. Both signed inverse folds and the 1.245445291 Valve reach refusal reproduced. The narrower planar Pocketing consumer and pure opposite-winding adverse are addressed explicitly. The changed ordinary CR-286 course awaits its own seal.
+
 [CR-286 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0275b5674af900e2482a333cfdb4642eecd0ed16/docs/correspondencing/inspectioning-er-mobs-cr286-receiving.md) · Direct Human hand-delivery. Separate CR-284 and CR-285 sealed replays are taken up. The new diagonal B crease, sixteen distinct cells, W/M order and Valve refusal enter independent inspection. The live integration branch was at completed CR-285 at receipt.
 
 ## Incoming Human Appointmenting · CR-285
