@@ -1,6 +1,6 @@
 alias PublicSituationMachineTurnZero.{Grounding, Repo}
 
-true = Repo.config()[:database] == "psm_thirtieth_restep_cr288"
+true = Repo.config()[:database] in ~w(psm_thirtieth_restep_cr288 psm_thirtieth_restep_cr289)
 Code.require_file("cr285_original_point_fixture.exs", __DIR__)
 
 owner = Ecto.UUID.generate()

@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCobRecognition,
+    CardRelationings,
     Computatorium,
     DirectedHarbor,
     FurnishingSurface,
@@ -22,6 +23,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
     successor = InauguralComingAboard.successor_candidate(cards)
     receipts = locative_receipts(cards)
+    bar = AtRestCobRecognition.bar(cards, owner, selected, local[:bar])
     successor_pending = match?(%{"predecessor" => _}, local.prospect)
 
     %{
@@ -30,11 +32,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       holding_release: get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
       holding_release_challenge: holding_release_challenge(cards, owner),
       bar_available: AtRestCobRecognition.available?(cards, owner, selected),
-      bar: AtRestCobRecognition.bar(cards, owner, selected, local[:bar]),
-      bar_cross:
-        if(local.lock && local.lock.sequence == cards["sequence"],
-          do: local.lock[:bar_appointment]
-        ),
+      bar: bar,
+      bar_cross: bar_cross(local, cards, bar),
       preparation: preparation(phase),
       approach: approach,
       independent_pointer: %{
@@ -67,6 +66,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       successor_boundary: receipts.successor && InauguralComingAboard.successor_boundary(cards)
     }
   end
+
+  defp bar_cross(
+         %{lock: %{sequence: sequence, bar_appointment: appointment}},
+         %{"sequence" => sequence},
+         %{chart: chart}
+       ) do
+    appointment
+    |> Map.put(:point, CardRelationings.point(appointment.native_point, chart))
+    |> Map.put(:chart, chart)
+    |> Map.delete(:native_point)
+  end
+
+  defp bar_cross(
+         %{lock: %{sequence: sequence, bar_appointment: appointment}},
+         %{"sequence" => sequence},
+         _
+       ),
+       do: Map.delete(appointment, :native_point)
+
+  defp bar_cross(_, _, _), do: nil
 
   defp gallery do
     id = InauguralComingAboard.prepared()
@@ -158,7 +177,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
          {:ok, prepared} <-
            operate(owner, cards, local, %{"action" => "pocket", "address" => address}, selected),
          {:ok, locked} <- operate(owner, cards, prepared, %{"action" => "lock"}, selected) do
-      reference = Map.take(bar, [:door, :pocket, :address, :chart, :point, :occasion])
+      reference =
+        bar
+        |> Map.take([:door, :pocket, :address, :chart, :point, :occasion])
+        |> Map.merge(%{datum: bar.datum.reference, native_point: bar.native_inverse})
+
       {:ok, put_in(locked, [:lock, :bar_appointment], reference)}
     else
       {:error, reason} -> {:error, reason}
@@ -167,7 +190,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   end
 
   def operate(owner, cards, local, %{"action" => action} = params, selected)
-      when action in ["bar-preview", "bar-lock", "bar-return"] do
+      when action in ~w(bar-preview bar-lock bar-return bar-regard bar-chart bar-fold) do
     with {:ok, bar} <- AtRestCobRecognition.operate(cards, owner, selected, local[:bar], params) do
       {:ok, Map.put(local, :bar, bar)}
     end

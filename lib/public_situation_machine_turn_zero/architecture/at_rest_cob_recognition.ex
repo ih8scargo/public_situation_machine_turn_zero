@@ -3,8 +3,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBendingableOne,
+    AtRestWobblingSquare,
     CardRelationings,
     CardThreshold,
+    DirectedHarbor,
     InauguralComingAboard,
     ResponsiveApproach,
     TheatreStanding
@@ -13,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
-  @bar_actions ~w(bar-preview bar-lock bar-return bar-cross)
+  @bar_actions ~w(bar-preview bar-lock bar-return bar-cross bar-regard bar-chart bar-fold)
 
   def bar_action?(action), do: action in @bar_actions
 
@@ -35,7 +37,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
     with true <- available?(cards, owner, selected),
          %{point: point, binding: binding, phase: phase, ticket: ticket} <- held,
          ^binding <- binding(cards, owner, selected) do
-      Map.merge(point, %{phase: phase, ticket: ticket})
+      Map.merge(point, %{
+        phase: phase,
+        ticket: ticket,
+        wobbling: held[:wobbling],
+        appointed: held[:appointed] == true
+      })
     else
       _ -> nil
     end
@@ -61,10 +68,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
           {:ok,
            %{
              binding: binding(cards, owner, selected),
-             point: particular(cards, prospect, chart),
+             prospect: prospect,
              phase: :preview,
+             appointed: false,
+             sense: 0,
              ticket: Ecto.UUID.generate()
-           }}
+           }
+           |> with_wobbling(cards, point_chart: chart)}
       end
     else
       {:error, reason} -> {:error, reason}
@@ -74,22 +84,85 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
 
   def operate(cards, owner, selected, held, %{"action" => "bar-lock", "ticket" => ticket}) do
     case bar(cards, owner, selected, held) do
-      %{phase: :preview, ticket: ^ticket} -> {:ok, %{held | phase: :locked}}
-      _ -> {:error, "Recover the current own Bar point before confirming its LOCK."}
+      %{phase: phase, ticket: ^ticket} when phase in [:preview, :regarded] ->
+        {:ok, %{held | phase: :locked, appointed: true}}
+
+      _ ->
+        {:error, "Recover the current own Bar point before confirming its LOCK."}
     end
   end
 
   def operate(cards, owner, selected, held, %{"action" => "bar-return", "ticket" => ticket}) do
     case bar(cards, owner, selected, held) do
-      %{phase: phase, ticket: ^ticket} when phase in [:preview, :locked] ->
-        {:ok, %{held | phase: :returned}}
+      %{phase: phase, ticket: ^ticket} when phase in [:preview, :locked, :regarded] ->
+        {:ok, with_wobbling(%{held | phase: :returned, sense: 0}, cards)}
 
       _ ->
         {:error, "Recover the current own Bar point before BACK HERE."}
     end
   end
 
+  def operate(cards, owner, selected, held, %{"action" => "bar-regard", "ticket" => ticket}) do
+    case bar(cards, owner, selected, held) do
+      %{phase: :returned, ticket: ^ticket, appointed: true} ->
+        {:ok, %{held | phase: :regarded, ticket: Ecto.UUID.generate()}}
+
+      _ ->
+        {:error, "Return the Bar before regarding its held point again."}
+    end
+  end
+
+  def operate(cards, owner, selected, held, %{
+        "action" => "bar-chart",
+        "ticket" => ticket,
+        "chart" => chart
+      })
+      when chart in ~w(A B) do
+    case bar(cards, owner, selected, held) do
+      %{ticket: ^ticket} ->
+        {:ok, with_wobbling(held, cards, point_chart: chart)}
+
+      _ ->
+        {:error, "Recover the same Bar occurrence before changing chart."}
+    end
+  end
+
+  def operate(cards, owner, selected, held, %{
+        "action" => "bar-fold",
+        "ticket" => ticket,
+        "sense" => sense
+      })
+      when sense in [-1, 0, 1] do
+    case bar(cards, owner, selected, held) do
+      %{phase: phase, ticket: ^ticket, wobbling: %{same_line: true}}
+      when phase in [:preview, :locked, :regarded] ->
+        {:ok, with_wobbling(%{held | sense: sense}, cards)}
+
+      _ ->
+        {:error, "Recover the point on this Line before taking the PRETEND pinch."}
+    end
+  end
+
   def operate(_, _, _, _, _), do: {:error, "Use the current Bar election."}
+
+  defp with_wobbling(held, cards, options \\ []) do
+    point =
+      case Keyword.fetch(options, :point_chart) do
+        {:ok, chart} -> particular(cards, held.prospect, chart)
+        :error -> held.point
+      end
+
+    wobbling =
+      if point.door == "ROOMING/01" do
+        AtRestWobblingSquare.read(
+          point,
+          get_in(cards, ~w(inaugural_coming_aboard firstTouch)),
+          held.sense
+        )
+      end
+
+    Map.merge(held, %{point: point, wobbling: wobbling})
+  end
 
   defp binding(cards, owner, door) do
     touch = get_in(cards, ~w(inaugural_coming_aboard firstTouch))
@@ -103,6 +176,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
     sign = &CardRelationings.point(&1, chart)
     direction = &sub(sign.(&1), sign.([0, 0, 0]))
     turn = TheatreStanding.current_turn(cards)
+    [pocket | _] = InauguralComingAboard.pockets(prospect["door"])
+    [half, _] = pocket["halfSpans"]
+    [along | _] = reference["pocketBasis"]
+    basis = Enum.map(reference["pocketBasis"], direction)
+    four = Enum.map(pocket["footprint"], sign)
+    line = Enum.map([-half, half], &sign.(add(origin, scale(along, &1))))
 
     %{
       office: "WHAT FOR UPON WHAT FOR Bar · prepared locative appointment",
@@ -119,7 +198,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
       exact_return: sign.(origin),
       native_return: origin,
       native_inverse: CardRelationings.native_point(sign.(point), chart),
-      basis: Enum.map(reference["pocketBasis"], direction),
+      basis: basis,
+      datum: %{
+        source: reference["source"],
+        road: reference["road"],
+        turn: reference["sourceTurn"],
+        reference:
+          DirectedHarbor.seal({prospect["doorSource"], pocket, reference["sourceAddress"]}),
+        origin: sign.(origin),
+        basis: basis,
+        four: four,
+        line: line,
+        ordinates: reference["nativeOrdinates"],
+        units: "EX-TENT"
+      },
       approach: direction.(reference["signedApproach"]),
       turn: if(turn, do: turn["index"], else: 0),
       comparison: through_alongs(chart),

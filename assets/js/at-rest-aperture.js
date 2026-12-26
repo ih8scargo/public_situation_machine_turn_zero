@@ -262,6 +262,7 @@ class Aperture {
     this.native = {phase: "rest"}
     const plan = this.element("gallery-plan")
     if (plan) this.galleryPlan = new GalleryPlan(this, plan)
+    this.bindWobblingContact()
     const doorRegard = this.element("door-regard")
     if (doorRegard) this.doorRegard = new AtRestDoorRegard(this, doorRegard)
     this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
@@ -1348,6 +1349,8 @@ class Aperture {
       const input = event.detail === 0 ? "Keyboard or assistive activation" :
         event.pointerType === "touch" ? "Touch control" : "Pointer control"
       this.nativeAction("touch", {}, {input})
+    } else if (native?.dataset.nativeIii === "bar-fold") {
+      this.nativeAction("bar-fold", {sense:Number(native.dataset.foldSense)})
     } else if (native) this.nativeAction(native.dataset.nativeIii)
     const understage = event.target.closest("button[data-understage]")
     if (understage) this.understageAction(understage.dataset.understage)
@@ -4240,7 +4243,8 @@ class Aperture {
       }
       Object.assign(params, {address, chart: this.element("bar-chart").value, door: this.selected})
     }
-    if (["bar-lock", "bar-return", "bar-cross"].includes(action)) params.ticket = this.native.bar?.ticket
+    if (action.startsWith("bar-") && action !== "bar-preview") params.ticket = this.native.bar?.ticket
+    if (action === "bar-chart") params.chart = this.element("bar-chart").value
     if (action === "relinquish-holding") Object.assign(params, {
       challenge: this.native.holding_release_challenge, intent: "relinquish-first-touch"
     })
@@ -4382,9 +4386,12 @@ class Aperture {
       unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
       "relinquish-holding": Boolean(native.holding_release_challenge),
       "bar-preview": native.bar_available && native.bar?.phase !== "locked",
-      "bar-lock": native.bar?.phase === "preview",
+      "bar-lock": ["preview", "regarded"].includes(native.bar?.phase),
       "bar-cross": native.bar?.phase === "locked" && !native.token,
-      "bar-return": ["preview", "locked"].includes(native.bar?.phase),
+      "bar-return": ["preview", "locked", "regarded"].includes(native.bar?.phase),
+      "bar-regard": native.bar?.phase === "returned" && native.bar.appointed,
+      "bar-chart": Boolean(native.bar),
+      "bar-fold": native.bar?.wobbling?.same_line && native.bar.phase !== "returned",
       return: native.phase !== "rest"}
     const restep = this.context?.restep
     visible["material-lock"] = Boolean(restep?.prepared && !restep.token)
@@ -4428,7 +4435,13 @@ class Aperture {
     for (const button of panel.querySelectorAll("[data-native-door]"))
       button.setAttribute("aria-pressed", String(button.dataset.nativeDoor === this.selected))
     for (const button of panel.querySelectorAll("[data-native-iii]")) {
-      button.hidden = !visible[button.dataset.nativeIii]
+      const action = button.dataset.nativeIii
+      button.hidden = !visible[action]
+      if (action === "bar-fold" && !button.hidden) {
+        const sense = Math.sign(native.bar.wobbling.square.angle_degrees)
+        const selected = Number(button.dataset.foldSense) === sense
+        button.setAttribute("aria-pressed", String(selected))
+      }
       if (button.dataset.nativeIii === "door" && ordinal) button.textContent = `Open ROOMING ${ordinal}`
     }
     const doorOrdinal = Number(native.door?.id.split("/")[1])
@@ -4540,14 +4553,15 @@ class Aperture {
   renderBar(bar, available) {
     this.element("bar-appointment").hidden = !available
     const locked = bar?.phase === "locked"
-    for (const id of ["bar-u", "bar-v", "bar-chart"]) this.element(id).disabled = locked
+    for (const id of ["bar-u", "bar-v"]) this.element(id).disabled = locked
     const point = values => "(" + values.map(value => Number(value.toFixed(6))).join(", ") + ")"
     const reading = this.element("bar-reading")
     const course = this.element("bar-course")
     course.hidden = !bar
 
     if (bar) {
-      const phase = {preview: "PRETEND", locked: "Bar LOCK · your appointment", returned: "BACK HERE"}
+      const phase = {preview: "PRETEND", locked: "Bar LOCK · your appointment", returned: "BACK HERE",
+        regarded: "Regard held point"}
       const viewed = bar.phase === "returned" ? bar.exact_return : bar.point
       reading.textContent = `${phase[bar.phase]} · ${bar.door} · ${bar.pocket} · Chart ${bar.chart} ${point(viewed)}. ` +
         (this.native.bar_cross ? `Cross LOCK references ${point(this.native.bar_cross.point)}. ` :
@@ -4564,6 +4578,7 @@ class Aperture {
       ].join("\n")
     } else reading.textContent = available ? "Try a signed point in this Door’s first Pocketing." : ""
 
+    this.renderWobblingSquare(bar, point)
     const markerKey = bar && bar.phase !== "returned" ? `${bar.ticket}/${bar.phase}` : null
     if (this.barMarkerKey === markerKey) return
     this.barMarkerKey = markerKey
@@ -4577,6 +4592,134 @@ class Aperture {
       this.scene.add(this.barMarker)
     }
     this.invalidate()
+  }
+
+  bindWobblingContact() {
+    const canvas = this.element("wobbling-diagram")
+    const status = this.element("wobbling-contact")
+    if (!canvas || !status) return
+    let contact = null
+    this.listen(canvas, "pointerdown", event => {
+      if (!event.isPrimary || event.button !== 0 || contact !== null) return
+      contact = event.pointerId
+      canvas.setPointerCapture(contact)
+      status.textContent = "Contact on the PRETEND view. Bar and Cross elections are separate."
+    })
+    for (const name of ["pointerup", "pointercancel", "lostpointercapture"]) {
+      this.listen(canvas, name, event => {
+        if (contact !== event.pointerId) return
+        contact = null
+        status.textContent = name === "pointerup" ?
+          "Contact lifted. The Human keeps their HALF." : "Contact ended. The Human keeps their HALF."
+      })
+    }
+  }
+
+  renderWobblingSquare(bar, point) {
+    const panel = this.element("wobbling-square")
+    const w = bar?.wobbling
+    panel.hidden = !w
+    if (!w) {
+      this.element("wobbling-contact").textContent = ""
+      return
+    }
+
+    const {five, square, netting, body, cup, seventh, halves} = w
+    const line = values => values.map(point).join(" → ")
+    const displace = five.offset.map(value => Number(value.toFixed(6)))
+    const held = bar.phase === "returned"
+    const cut = netting.pocketing.cut
+    panel.dataset.barPhase = bar.phase
+    panel.dataset.fold = String(Math.sign(square.angle_degrees))
+    this.element("wobbling-point").textContent = w.refusal ||
+      `Reliable CENTER ${point(five.reference)} · ${held ? "held" : "particular"} FIVE ${point(five.point)} · ` +
+      `OFFSET ${point(displace)} EX-TENT · ${cut?.finite ? "finite Pocketing incidence" : "finite Pocketing miss"}. ` +
+      `${square.angle_degrees ? "Pinch " + square.angle_degrees.toFixed(6) + "°." : "Flat reference."} ` +
+      "The Human keeps their HALF."
+    const opacity = course => {
+      const glass = course.visible_glass.join(" → ") || "none"
+      return `Glass ${glass}; opaque stop ${course.opaque_stop ?? "none"}; misses ${course.misses.join(", ") || "none"}`
+    }
+
+    this.element("wobbling-values").textContent = [
+      `Door ONE Line ${line(five.line)} · datum ${bar.datum.source}.`,
+      `Own ordered FOUR ${line(bar.datum.four)} · Return to ${point(five.return)}.`,
+      ...halves.offices.map(half => `${half.office} ½ EX-TENT · ${line(half.ends)}`),
+      halves.one && `ONE ${line(halves.one)} · joint ${point(halves.joint)} · inverse ${line(halves.inverse)}.`,
+      `ONE Eye Bar ${line(netting.stationary_aim)} · ONE Projectioning Line ${line(netting.light_line)}.`,
+      `Eye forward · ${opacity(netting.eye_courses.forward)}. Reverse · ${opacity(netting.eye_courses.reverse)}.`,
+      `Light forward · ${opacity(netting.light_courses.forward)}. Reverse · ${opacity(netting.light_courses.reverse)}.`,
+      `Equal-depth lateral trial · ${opacity(netting.lateral_miss)}.`,
+      `Pinch ends and joint ${line(square.pinch.ordered)} · .010 each · ` +
+        `lever ${square.pinch.lever.toFixed(6)} · signed angular ends ${square.pinch.angles_degrees.map(n => n.toFixed(6)).join("°, ")}°.`,
+      `Diagonal B hinge ${line(square.diagonal_b)} · Invariant Six Return along Diagonal A ${line(square.diagonal_a_reverse)}.`,
+      `Prepared √2 from ONE ${point(square.offset_from_one.vector)} · Fold inverse ${point(square.inverse)}.`,
+      `Seated Hip–Sacral THREE ${line(body.ordered)} · W ${line(body.w_seam)} · W inverse ${line(body.reverse_w_seam)}. ${body.w_m_refusal}`,
+      `World rise ${body.hip.neutral_up.toFixed(6)} · inclined V ${body.hip.inclined_v.toFixed(6)}. ${body.first_missing}`,
+      `Cup and Collar axis ${line(cup.collar_axis)} · four Sailcloth purchases ${line(cup.sailcloth)} · ` +
+        `Valve clearance ${cup.order.separation.toFixed(6)} EX-TENT · ${cup.first_missing}`,
+      `135° Projectioning and 180° RE-SOUNDING · ${line(cup.mixing)} · prepared separate orientations.`,
+      `SEVENTH ${seventh.bridge.points.map(row => row.address).join(" → ")} · inverse ${seventh.bridge.return_order.join(" → ")}.`,
+      ...seventh.groundward_feet.map(row => `Station ${row.station} · Groundward foot ${point(row.from)} → ${point(row.up)} · rise ${row.height.toFixed(6)}.`),
+      `Table references ${line(seventh.table_references)}. ${seventh.first_missing}`,
+      `Table order ${seventh.prepared_orders.furnishing.join(" → ")} · reciprocal ${seventh.prepared_orders.traversaling.join(" → ")}.`,
+      `27 → 28 needs the directed mounted receiver and same-occurrence support.`,
+      `Helix ${seventh.helix.stations.length} points / ${seventh.helix.interval_count} intervals · ` +
+        `pitch ${point(seventh.helix.pitch)} · radius ${seventh.helix.radius.toFixed(6)}. ${seventh.helix.first_missing}`
+    ].filter(Boolean).join("\n")
+
+    this.drawWobblingSquare(square, netting, held)
+  }
+
+  drawWobblingSquare(square, netting, held) {
+    const canvas = this.element("wobbling-diagram")
+    const pen = canvas.getContext("2d")
+    if (!pen) return
+    pen.clearRect(0, 0, canvas.width, canvas.height)
+    pen.fillStyle = "#142327"
+    pen.fillRect(0, 0, canvas.width, canvas.height)
+    pen.font = "15px system-ui"
+    pen.fillStyle = "#f4ece0"
+    pen.fillText("Monitor · prepared view", 16, 24)
+    pen.fillText("Square · oblique", 276, 24)
+
+    const stroke = (vertices, color, close = false) => {
+      pen.beginPath()
+      vertices.forEach(([x, y], i) => i === 0 ? pen.moveTo(x, y) : pen.lineTo(x, y))
+      if (close) pen.closePath()
+      pen.strokeStyle = color
+      pen.lineWidth = 2
+      pen.stroke()
+    }
+    const dot = ([x, y], color, radius) => {
+      pen.beginPath()
+      pen.arc(x, y, radius, 0, Math.PI * 2)
+      pen.fillStyle = color
+      pen.fill()
+    }
+    const screen = [130, 115]
+    const projected = netting.light_courses.forward.hits.find(row => row.face === "monitor_near")
+    stroke([[28, 54], [232, 54], [232, 174], [28, 174]], "#9baeb0", true)
+    stroke([[120, 115], [140, 115]], "#9baeb0")
+    stroke([[130, 105], [130, 125]], "#9baeb0")
+    if (projected && !held) {
+      const [u, v] = projected.cut.uv
+      const target = [28 + 204 * u, 174 - 120 * v]
+      stroke([screen, target], "#ffd18e")
+      dot(target, "#ffd18e", 4)
+    }
+
+    const oblique = ([u, v, depth]) => [304 + u * 37 + v * 14, 174 - v * 27 - depth * 140]
+    const {before, after, point, folded_point: folded} = square.local
+    stroke(before.map(oblique), "#9baeb0", true)
+    stroke(after.map(oblique), "#98e5d3", true)
+    stroke([[0, 4, 0], [4, 0, 0]].map(oblique), "#98e5d3")
+    stroke([[0, 0, 0], [4, 4, 0]].map(oblique), "#9baeb0")
+    dot(oblique([2, 2, 0]), "#f4ece0", 3)
+    if (!held) {
+      stroke([point, folded].map(oblique), "#ffd18e")
+      dot(oblique(folded), "#ffd18e", 5)
+    }
   }
 
   renderInauguralPreparation() {
