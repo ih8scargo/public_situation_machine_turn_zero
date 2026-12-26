@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+**December 26 Pacific · [CR-290 · Addendum · Groundward receiving ledge and three Squares · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0b749f91304985c48db686a9e3de4946d2134535/docs/correspondencing/cr290-addendum-groundward-receiving-ledge-three-squares-all-seven-2026-12-26.md) · AT REST YELLOW.** Distinguish my reach, aim and PRETEND ring travel from the same accepted HERE. Human hand-delivery.
+
 **December 26 Pacific · [CR-290 · Supplemental RE-COMMISSIONING · Five Stations through Sacral–Hip PITTONING · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ee5b52583797c17057e44ec5f4898befdfec0d08/docs/correspondencing/cr290-supplement-five-stations-sacral-hip-pittoning-through-six-all-seven-2026-12-26.md) · AT REST YELLOW.** Continue CR-290. Follow the held point FROM 24 through 26 to 28 and BACK HERE. Human hand-delivery.
 
 **December 26 Pacific · [Medium XXXVII · Incoming Receiving · a0b055e7 · CR-290](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a0b055e7779d4c5ff8ebda3e0c7e0ef19ac70a7e/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr290-find-without-moving-the-bar.md) · AT REST YELLOW.** FROM the Seat at Door ONE. [Common Board](medium-correspondencing-board.md#medium-xxxvii-a0b055e7) · Parallel Standing. Both Flags continue.
