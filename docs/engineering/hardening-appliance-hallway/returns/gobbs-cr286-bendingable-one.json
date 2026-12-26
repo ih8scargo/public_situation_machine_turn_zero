@@ -21,9 +21,9 @@
     {
       "kind": "native",
       "result": "passed",
-      "account": "27 focused ExUnit tests, 346 JavaScript tests, warnings-as-errors compilation, asset build, signed geometry matrix and local Invariants passed. Full native verification of this executable is continuing. The inherited signed SOUNDING adverse and one skip remain separately recorded at CR-285.",
+      "account": "27 focused ExUnit tests, 346 JavaScript tests, warnings-as-errors compilation, asset build, signed geometry matrix and local Invariants passed. Exact full native verification recorded 906 tests, 1 failure, 1 skipped. Adverse results and omitted scopes are filed in the Worked Return.",
       "evidence": {
-        "commit": "4894340394f23ec1c1439ed9c8aa5a2a41e04ff0",
+        "commit": "22ab3b321985ec3e80b967efff246db2fb8d5bce",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr286-bendingable-one/interim.md"
       }
     },
