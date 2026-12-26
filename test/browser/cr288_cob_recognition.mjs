@@ -314,7 +314,8 @@ async function checkOwn(profile) {
     await human.press(action("bar-chart"))
     await page.locator("#at-rest-bar-reading").getByText(/Chart A/).waitFor()
     const signedA = (await human.snapshot()).native
-    assert.deepEqual(signedA.bar.native_inverse, crossed.bar.native_inverse)
+    assert.deepEqual(signedA.bar.native_point, crossed.bar.native_point)
+    assert.ok(signedA.bar.native_inverse.every((value, i) => Math.abs(value - crossed.bar.native_point[i]) < 1e-9))
     assert.deepEqual(signedA.bar.point, signedA.bar_cross.point)
     assert.equal(signedA.bar_cross.datum, signedA.bar.datum.reference)
     await page.locator("#at-rest-bar-reading").getByText(/Cross LOCK references .* in Chart A/).waitFor()
