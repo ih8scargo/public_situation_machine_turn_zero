@@ -1,5 +1,9 @@
 # Current Standing — compact second Lanterning
 
+## December 26 Pacific · [CR-286 · The BENDINGABLE ONE · Diagonal B S-E-A-M · SIXTEEN Squares · Groundward W/M · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/76dc5c75735d71d1e500390cfbd2f32987486706/docs/correspondencing/conjoint-cr286-bendingable-one-diagonal-b-seam-sixteen-squares-groundward-w-m-all-seven-2026-12-26.md)
+
+**AT REST YELLOW.** § ZEROETH carries the CR-284 and CR-285 integrated Returns. The authorized original pair stands at the qualified FIVE read. Next recover ordered material vertices and the directed finite face. §§ NINE–TWELVE give the common checks, six Standings, special Projectioning-er remit and publication course. Gobbs retains sole integration.
+
 ## December 26 Pacific · [CR-285 · FIRST TOUCH and the original authored point AND datum THROUGH FIVE · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37feb6009d17221d00e2907b69de5b5ad768b7a2/docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md)
 
 **AT REST YELLOW.** See § ZEROETH for the four directed CR-284 Works and the newly verified Independent replay of changed CR-283. The original pair remains open on that seal. See §§ THREE–FIVE for the receiving paths, reciprocal checks and six directed assignments. Human hand-delivery and actual receipt remain distinct.

@@ -1,5 +1,9 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+## December 26 Pacific · [CR-286 · The BENDINGABLE ONE · Diagonal B S-E-A-M · SIXTEEN Squares · Groundward W/M · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/76dc5c75735d71d1e500390cfbd2f32987486706/docs/correspondencing/conjoint-cr286-bendingable-one-diagonal-b-seam-sixteen-squares-groundward-w-m-all-seven-2026-12-26.md)
+
+**AT REST YELLOW · Conjoint PRINT carrying CR-284 and CR-285.** §§ ONE–FOUR cover continuing purchase, paired courses and fold. §§ FIVE–EIGHT cover Gauge, W/M, Valve and THROUGH-ALONG. §§ NINE–TWELVE cover Return, assignments and HOLDS.
+
 ## December 26 Pacific · [CR-285 · FIRST TOUCH and the original authored point AND datum THROUGH FIVE · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37feb6009d17221d00e2907b69de5b5ad768b7a2/docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md)
 
 **AT REST YELLOW · Difference PRINT carrying CR-284.** § ZEROETH gives the entering evidence. §§ ONE–THREE trace FIRST TOUCH, the elected ZERO or off-center source, authorized B58/FIVE and the actual missing reports. §§ FOUR–SIX cover ordinary reload and Return, assignments, custody and HOLDS.
