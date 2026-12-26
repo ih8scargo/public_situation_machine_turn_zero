@@ -1,0 +1,500 @@
+{
+  "entry": {
+    "commit": "6d2f05bf5345ca4731b1614f0f64faff812ab823",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr279-cr278-changed/entry.json"
+  },
+  "candidate": "25764c29e74e6dffece801512e911ab653bde87d",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr279-cr278-changed/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "eb0238fac0900a19111c92adc2eb149bad652105",
+    "profile": "Exact newly sealed CR-278 signed 200 boundary faces, prepared Seat–Stanchion–24, ancillary sources, and same ordinary COB and material guards"
+  },
+  "register": {
+    "commit": "25764c29e74e6dffece801512e911ab653bde87d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE. Exact appointment and existing native safeguards carry in the source and read/refusal witness. Every held consequence retains its current authority and support gates."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "38 focused ExUnit checks, five JavaScript controls, scoped Invariants and runnable witness format passed. The full precommit scope gate caught formatting of an inherited HEEx template and the incidental edit was cleared.",
+      "evidence": {
+        "commit": "25764c29e74e6dffece801512e911ab653bde87d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Authenticated LiveView in-process for both directions and starts, all 213 authorized pipe targets and all carried ancillary rows at the signed consumer, representative boundary and ancillary hooks, all five optics, exact FOUR Return, held material and no TURN. Builder Chromium carries at its exact separate scope.",
+      "evidence": {
+        "commit": "25764c29e74e6dffece801512e911ab653bde87d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Head A independently replayed this exact integrated executable with 47 focused checks and a 40-hit constructed native probe. The new directed XXVI packet requires its separate Evaluationing.",
+      "evidence": {
+        "commit": "25764c29e74e6dffece801512e911ab653bde87d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "XXVI performed no hosted Qualificationing in this read-only source witness."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed preflight with 141 dependencies and scoped local inherited assurance passed. Prior exact source census and protections were preserved.",
+      "evidence": {
+        "commit": "25764c29e74e6dffece801512e911ab653bde87d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.md"
+      }
+    }
+  },
+  "holds": [
+    "CR-215 priority, independent authorization and Gate, physical material point/vertices/Seat transform/support, mounted E, loaded Needle and Tail and consequential RE-STEP.",
+    "Content-only Cartridge, private Grocery and authorized existing own material remain separate. Recipient visibility, prospective first arrival, broader Furnishing qualification and actual child-facing or external contact remain held where authorization is unavailable.",
+    "Signed SOUNDING resource refusal. Human acceptance, release, production and integrated writing remain separately governed.",
+    "Actual developed 1.50 between the YT TO XT terminal and occupied Axle; identified bend, same-occasion Bellows section/Gauge receiver and LOCK, finite Monitor entry and mounted support remain held wherever source equality is absent.",
+    "Original Hip–Sacral transport and common supported SEVENTH/Cage–helix source, actual NINTH support and repeated-pitch refusal. No automatic anatomical or material change.",
+    "Companionship recipient consent and independent geographical use, Regard, availability and disclosure. No live location, ranking, public personal coordinates or child-facing eligibility.",
+    "Actual own mounted Stationing 24, common W/M strokes, same authorized Head/Tail PINNING and supported 27→28 Landinging, plus ordinary event-linked coverage where no qualified source, receiver or consumer carries. No authorization or global station equality inferred.",
+    "Known authorized CENTER/local FOUR, own Seat–ring 24 offsets and advised REFUSED Landinging do not admit original authored point, mounted same-Stanchion support, confirmed PINNING, consequential release, acquisition or TURN. Known read-only source reuse needs exact continuing authorization.",
+    "Both actual supported U13 purchases, exact matched actual Down-Under endpoint binding and physical incidence, second same-own-pin material Confirmationing and supported two-HALF handover require their distinct sources and safeguards."
+  ]
+}
