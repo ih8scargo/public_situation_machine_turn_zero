@@ -1610,3 +1610,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - December 26 Pacific · Bill Green XXV · CR-285 · [B-first Worked Return and original-source fitment](bill-xxii-janusite-atlas/cr285-xxv/entering-worked.md).
 
 - December 26 Pacific · Bill Green XXV · CR-286 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr286-xxv/receiving.md) · Exact integrated CR-285 verification seal and CR-286 scoped preflight.
+- December 26 Pacific · Bill Green XXV · CR-286 · [B-first Worked Return and source fitment](bill-xxii-janusite-atlas/cr286-xxv/entering-worked.md) · Exact original FIVE pair, signed seam and four Groundward rows, Valve order refusal.
