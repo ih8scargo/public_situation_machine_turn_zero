@@ -44,6 +44,10 @@ The 138-dependency preflight, local Invariants, warnings-as-errors native compil
 
 Connected Chromium exercised the exact ordinary route at Station 24, Door ONE and TURN ZERO. It distinguished empty and elected CENTER, held the off-center gold ring in both chart orders, and verified that Find and Return preserved the different Bar trial and original Cross token. It exercised separate Try and release, independent local ruler measurements with synthetic inputs, invalidation on a 390 CSS-pixel viewport change, and authenticated reopening. Both signed Hailing directions recovered the same receipt and exact prior FOUR. Withdrawal refused. Only the suppliers used seeded acquisition. The standard Phoenix listener on port 4001 answered HTTP 200.
 
-The full exact native suite is in progress. The entering full suite recorded one inherited signed SOUNDING adverse concerning `assets/js/app.js` and one skip.
+A separate exact Chromium case turned the renderer away while the different Bar preview was active. The on-screen cue gave a viewer bearing. Keyboard Find centered the held ring and preserved the full Bar, Cross and token. Return restored the same camera state and out-of-view cue.
+
+The full exact native suite reported **911 tests, 1 failure, 1 skipped**. The sole failure is the inherited signed SOUNDING browser-consumer check. Restore returned `assets/js/app.js` in the signed result's unavailable-resource list. The same check failed on the entering executable. The signed resource remains HELD. The full suite used a 240-second per-test timeout and four concurrent cases.
 
 [Calibration and independent span consumer](../../../../../assets/js/at-rest-gold-ring.js) · [Native signed locality and synthetic geometry](../../../../../lib/public_situation_machine_turn_zero/architecture/at_rest_gold_ring.ex) · [Native Cross authority](../../../../../lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex) · [Connected Chromium witness](../../../../../test/browser/cr288_cob_recognition.mjs).
+
+The mandatory hosted Invariants readback passed for the first CR-290 seal. [Hosted run](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/52023810316)
