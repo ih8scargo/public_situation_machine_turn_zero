@@ -6,6 +6,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 [CR-275 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f854dc3cc7ffb3744598361c01e814fcec2bc14d/docs/correspondencing/inspectioning-er-mobs-cr275-receiving.md) · Direct Human hand-delivery. The CR-274 changed seal is recovered for independent replay. Preserve the distinct axial and developed extents, Stationing and Bellows sources. The changed CR-275 native Gauge/Wall/Ribbon witness awaits its own seal.
 
+## Independent Worked Return · CR-274 exact sealed conjoint course
+
+[CR-274 independent Hailing/FIVE and Cartridge replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2ce26927f5b7181066bf3b6d814bdbf865970dbb/docs/correspondencing/inspectioning-er-mobs-cr274-first-sealed-worked-return.md) · Both authenticated Hailing directions, both charts, eight ordered source endpoints, held material point and exact FOUR Return independently verified. The same authored Cartridge recipe furnished distinct private household elections, exact Return and foreign refusal. The CR-275 Gauge/Stationing witness awaits its own changed seal.
+
 ## Incoming Human Appointmenting · CR-274
 
 [CR-274 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e38bd7a1373e619e8bf3e9d8033346bfbc62bf84/docs/correspondencing/inspectioning-er-mobs-cr274-receiving.md) · Direct Human hand-delivery. The CR-271 exact independent replay carries. At the entering seal, the authenticated Seat-to-Line-to-particular FIVE point joint remains held. Changed integrated seal and ordinary independent replay await.
