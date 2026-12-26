@@ -4,6 +4,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-288
 
+[CR-288 independent entering Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/beb3ac11caf3938016917cb8ceff5ef2e05fe952/docs/correspondencing/inspectioning-er-mobs-cr288-entering-worked-return.md) · Native reciprocal point and normal now read correctly in both directions on the exact CR-286 executable. Detached E stays at ZERO after .585786438 EX-TENT of developed Return. Exact native strict passage distinguishes touch, forward crossing, rest, reverse and finite miss. The .10 Groundward reference and one EX-TENT Stanchion have distinct endpoints. CR-288 ordinary furnishing awaits its own integrated seal.
+
 [CR-288 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c5f5c69fa13ea55302dc236bc7df740706fb7c6/docs/correspondencing/inspectioning-er-mobs-cr288-receiving.md) · Direct Human hand-delivery. Gobbs’s exact changed CR-286 seal enters independent replay. CR-288 takes up the scoped recognition and Human controls, E versus Detent, finite Glass, and reciprocal Hailing/Head/Tail evidence.
 
 ## Incoming Human Appointmenting · CR-287
