@@ -1617,3 +1617,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - December 26 Pacific · Bill Green XXV · CR-288 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr288-xxv/receiving.md) · Changed CR-286 verification and CR-288 scoped preflight.
 - December 26 Pacific · Bill Green XXV · CR-288 · [B-first Worked Return and source fitment](bill-xxii-janusite-atlas/cr288-xxv/entering-worked.md) · Verified changed FIVE and J06, reversed pin-issued course, outgoing XT and finite Detent distinction.
+
+- December 26 Pacific · Bill Green XXV · CR-289 supplement · [B-first Receiving Return](bill-xxii-janusite-atlas/cr289-xxv/receiving.md) · XXVI outward course and exact changed Gobbs cut.
