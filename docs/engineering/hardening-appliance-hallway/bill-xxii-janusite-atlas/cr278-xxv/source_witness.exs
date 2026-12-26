@@ -15,6 +15,8 @@ defmodule BillXXVCR278SourceWitness do
     CageCensus,
     CardRelationings,
     ClaspedSections,
+    FurnishingSurface,
+    HeadTailRegistration,
     InauguralComingAboard,
     TheatreStanding
   }
@@ -143,6 +145,7 @@ defmodule BillXXVCR278SourceWitness do
       assert a.bridge.seventh.fraction == b.bridge.seventh.fraction
       assert a.bridge.receiving_seat.occasion == b.bridge.receiving_seat.occasion
       verify_reciprocal_registration(a.registered, b.registered)
+      verify_own_head_tail(cards(renewed), b.registered)
       assert_inverse(b.bridge.receiving_seat.point, a.bridge.receiving_seat.point)
       assert_inverse(b.center, a.center)
       assert_vector_inverse(b.seat_offset, a.seat_offset)
@@ -294,6 +297,30 @@ defmodule BillXXVCR278SourceWitness do
     a = returned.charts["A"].out_reading
     b = returned.charts["B"].out_reading
     assert_vector_inverse(Enum.at(b.offsets, 1).vector, Enum.at(a.offsets, 1).vector)
+  end
+
+  defp verify_own_head_tail(cards, r) do
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    road = FurnishingSurface.road_registration(proposal)
+    head_tail = HeadTailRegistration.read(proposal, road, nil)
+    assert head_tail["head"]["draftRevision"] == r.scope.local_term
+    assert head_tail["road"]["registration"] == r.head_tail.tf_prepared.road
+    native = head_tail["tail"]["charts"]["A"]
+    signed = head_tail["tail"]["charts"]["B"]
+    assert_inverse(signed["from"], native["from"])
+    assert_inverse(signed["point"], native["point"])
+    assert_vector_inverse(signed["axis"], native["axis"])
+    assert_vector_inverse(signed["direction"], native["direction"])
+    purchases = head_tail["receiving"]["signedTailPurchase"]
+    assert_in_delta purchases["A"], purchases["B"], @tolerance
+    assert head_tail["head"]["source"] == r.head_tail.tf_prepared.interim_head.source
+    assert head_tail["acquisition"] == "prospective"
+    assert r.head_tail.tf_acquired_tail == nil
+
+    IO.inspect(
+      %{signed_tail_degrees: purchases, head_axis_a: hd(head_tail["head"]["frame"]["basis"])},
+      label: "Known originating Head frame and signed Tail purchase"
+    )
   end
 
   defp verify_stage(stage, five, own_file, content, hailing) do
