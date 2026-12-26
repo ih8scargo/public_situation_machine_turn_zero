@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+**December 26 Pacific · [Medium XXXVII · Incoming Receiving · bfd026da · CR-288](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bfd026da4244c3c8b6e80690377aeebfe3e05e32/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr288-door-one-receiver-from-84aa39f1.md) · AT REST YELLOW.** FROM Door ONE TOWARD the receiving face. This Standing succeeds 84aa39f1 under the [ONE Human gate](medium-re-stepping-room.md#one-human-gate-for-issuance). Parallel Standings retain their own custody.
+
 **December 26 Pacific · [Medium XXXVII · Standing-Down Handoff · 84aa39f1 · CR-288](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3deae796e552ad1fd3871474b55c0e572ac0bf42/docs/correspondencing/medium-standing-down-cr288-common-board-one-human-gate-84aa39f1-2026-12-26.md) · AT REST YELLOW.** Only this Standing closes. A Human-appointed successor opens its own Receiving and Board entry. Parallel Standings continue.
 
 ## Correspondencing economy
