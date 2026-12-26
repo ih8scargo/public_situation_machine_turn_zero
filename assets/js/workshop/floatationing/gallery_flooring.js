@@ -16,6 +16,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
   const text = field("text")
   let depth = 0, sequence = 0, authorized = null, answer = ""
   let grocery = null, groceryRequest = 0
+  let groceryDraft = null, groceryBusy = false
   const durableField = name => field("durable-" + name)
   const durableText = durableField("text")
   const durableRefusal = {
@@ -38,8 +39,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     sequence++
     authorized = null
     answer = ""
-    groceryRequest++
-    grocery = null
+    clearGrocery()
     if (text) text.value = ""
     clearDurable()
   }
@@ -91,8 +91,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
         if (election === "place") text.value = ""
       } else {
         authorized = null
-        groceryRequest++
-        grocery = null
+        clearGrocery()
         answer = statuses[response?.status] ?? statuses.source_held
       }
       camera.paint()
@@ -172,15 +171,80 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     })
   }
 
+  function clearGrocery() {
+    groceryRequest++
+    grocery = null
+    groceryDraft = null
+    groceryBusy = false
+    if (field("grocery-amount")) field("grocery-amount").value = ""
+  }
+
+  function groceryOptions(control, choices) {
+    if (Array.from(control.options, option => option.value).join() === choices.join()) return
+    const previous = control.value
+    control.replaceChildren(...choices.map(choice => new Option(choice, choice)))
+    if (choices.includes(previous)) control.value = previous
+  }
+
   function renderGrocery() {
     const panel = field("grocery")
     if (!panel) return
     panel.hidden = !authorized
     const ready = grocery?.status === "ok"
-    field("grocery-status").textContent = ready ?
-      `Own HERE · prepared PRETEND · revision ${grocery.view_revision} · ${grocery.first_missing}` :
-      grocery ? "Current prepared inputs held." : ""
-    const trace = input => `${input.amount ?? "unknown"} ${input.unit ?? ""} · ${input.source.id}/${input.source.line} @ ${input.source.revision}${input.observed_as_of ? " · as of " + input.observed_as_of : ""}`
+    const authored = ready && grocery.scope === "own_authored"
+    const controls = field("grocery-own-controls")
+    controls.hidden = !authored
+    const draft = field("grocery-draft")
+    draft.hidden = !groceryDraft
+    field("grocery-own-read").disabled = groceryBusy
+
+    if (authored) {
+      groceryOptions(field("grocery-recipe"), grocery.recipes)
+      groceryOptions(field("grocery-ingredient"), grocery.ingredients)
+      for (const action of ["prepare", "preview", "elect", "decline"]) {
+        field("grocery-" + action).disabled = groceryBusy
+      }
+    }
+
+    if (groceryDraft) {
+      const amount = item => item ? item.amount + " " + item.unit : "no prior observation"
+      const row = groceryDraft.rows[0]
+      const effect = row?.status === "resolved" ? " · proposed unmet " + row.unmet / 1000 + " g" : ""
+      field("grocery-change").textContent =
+        groceryDraft.proposed.ingredient + " · " + amount(groceryDraft.prior) + " → " +
+        amount(groceryDraft.proposed) + effect
+    }
+
+    const dispositions = {
+      authored_line_held: "Open an authorized authored recipe File with lines in the form: recipe-name ingredient 300 g.",
+      grocery_preview_held: "Read the current Line and preview a changed amount in mg, g or kg.",
+      grocery_preparation_held: "Recover the current authored recipe or the remaining preparation capacity.",
+      line_revision_held: "Read the current revision before electing again.",
+      line_source_held: "Recover your current authorized File and signed Gallery Line."
+    }
+
+    let status = ""
+    if (authored) {
+      status = "Own HERE · authored File revision " + grocery.authored.file_revision +
+        " · selection occurrence " + grocery.authored.selection_occurrence +
+        " · local revision " + grocery.revision +
+        (grocery.demand === "none" ? " · no appointed demand" : "") +
+        (grocery.election_receipt ? " · own election retained" : "")
+    } else if (ready) {
+      status = `Own HERE · prepared PRETEND · revision ${grocery.view_revision} · ${grocery.first_missing}`
+    } else if (grocery) {
+      status = dispositions[grocery.status] ?? "Current grocery inputs held."
+    }
+    field("grocery-status").textContent = groceryBusy ? "Reading your current appointments…" : status
+
+    const trace = input => {
+      const extent = input.source.extent?.join("–")
+      return `${input.amount ?? "unknown"} ${input.unit ?? ""} · ${input.source.id}/${input.source.line} @ ${input.source.revision}` +
+        (extent ? " · text " + extent : "") +
+        (input.intent ? " · preparation " + input.intent : "") +
+        (input.observed_as_of ? " · as of " + input.observed_as_of : "") +
+        (input.supersedes ? " · supersedes " + input.supersedes : "")
+    }
     field("grocery-rows").replaceChildren(...(ready ? grocery.rows : []).map(row => {
       const item = document.createElement("li")
       const amounts = row.status === "resolved" ?
@@ -191,28 +255,59 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     }))
   }
 
-  if (field("grocery")) {
-    on(field("grocery-read"), "click", () => {
-      if (!authorized) return
-      const ticket = ++groceryRequest
-      request({...data.access, action: "gallery-flooring", revision: data.digest,
-        level: Number(level.value), room: gallery.rooms[Number(room.value)].id, chart: chart.value,
-        kind: field("kind").value, visibility: "own", binding: authorized.binding,
-        election: "grocery-regard", grocery_configuration: field("grocery-configuration").value},
-      ({gallery: response} = {}) => {
-        if (ticket !== groceryRequest) return
-        grocery = response?.grocery ?? {status: "source_held"}
-        camera.paint()
-      })
+  function requestGrocery(election, fields = {}) {
+    if (!authorized || groceryBusy) return
+    const prepared = election === "grocery-regard"
+    const ticket = ++groceryRequest
+    groceryBusy = true
+    camera.paint()
+    request({...data.access, action: "gallery-flooring", revision: data.digest,
+      level: Number(level.value), room: gallery.rooms[Number(room.value)].id, chart: chart.value,
+      kind: field("kind").value, visibility: "own",
+      binding: prepared ? authorized.binding : grocery?.binding, expected: grocery?.revision,
+      election, ...fields},
+    response => {
+      if (ticket !== groceryRequest) return
+      groceryBusy = false
+      grocery = (prepared ? response?.gallery?.grocery : response?.grocery_line) ?? {status: "source_held"}
+      groceryDraft = grocery.preview ?? null
+      camera.paint()
+      if (groceryDraft) field("grocery-elect").focus()
     })
+  }
+
+  if (field("grocery")) {
+    const draftInputs = () => ({
+      ingredient: field("grocery-ingredient").value,
+      amount: field("grocery-amount").valueAsNumber,
+      unit: field("grocery-unit").value
+    })
+    const clearDraft = () => {
+      groceryDraft = null
+      camera.paint()
+    }
+    on(field("grocery-own-read"), "click", () => requestGrocery("grocery-own-read"))
+    on(field("grocery-prepare"), "click", () =>
+      requestGrocery("grocery-prepare", {recipe: field("grocery-recipe").value}))
+    on(field("grocery-preview"), "click", () => requestGrocery("grocery-preview", draftInputs()))
+    on(field("grocery-elect"), "click", () => {
+      if (groceryDraft) requestGrocery("grocery-elect", {...groceryDraft.proposed, preview: groceryDraft.reference})
+    })
+    on(field("grocery-decline"), "click", () => {
+      clearDraft()
+      field("grocery-amount").focus()
+    })
+    for (const key of ["ingredient", "amount", "unit"]) {
+      on(field("grocery-" + key), "input", clearDraft)
+    }
+    on(field("grocery-read"), "click", () =>
+      requestGrocery("grocery-regard", {grocery_configuration: field("grocery-configuration").value}))
     on(field("grocery-configuration"), "change", () => {
-      groceryRequest++
-      grocery = null
+      clearGrocery()
       camera.paint()
     })
     on(field("grocery-return"), "click", () => {
-      groceryRequest++
-      grocery = null
+      clearGrocery()
       field("grocery").open = false
       field("grocery").querySelector("summary").focus()
       camera.paint()

@@ -476,7 +476,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          %CoStewardingProfile{owner_id: id} <- CoStewardingProfile.active(entrance) do
       Repo.transaction(fn ->
         row =
-          if params["election"] == "durable-read" or params["election"] == "durable-inquire",
+          if params["election"] in ~w(durable-read durable-inquire grocery-own-read grocery-preview),
             do: Repo.get(Standing, id, log: false),
             else: locked(id)
 
@@ -513,7 +513,11 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   defp rooming_line_file(root, lane, cards, id) do
     if root.turn == 0 do
       draft = FurnishingSurface.read(cards)
-      registered_file(root, lane, draft["draftSource"], "authored PRETEND", id)
+
+      case registered_file(root, lane, draft["draftSource"], "authored PRETEND", id) do
+        %{status: "registered"} = file -> Map.put(file, :own_authored_text, draft["text"])
+        held -> held
+      end
     else
       registered_acquired_file(root, lane, AuthoredOrigin.read(cards)["record"], id)
     end

@@ -112,6 +112,8 @@ defmodule PublicSituationMachineTurnZero.Workshop.GroceryFurnishing do
     end
   end
 
+  def valid_mass?(amount, unit), do: not is_nil(mass(%{amount: amount, unit: unit}))
+
   defp mass(%{amount: amount, unit: unit})
        when is_integer(amount) and amount in 0..1_000_000 and is_map_key(@mass, unit),
        do: amount * Map.fetch!(@mass, unit)

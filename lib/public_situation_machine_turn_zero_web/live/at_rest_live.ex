@@ -1857,8 +1857,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   def handle_event("ninth-pivot-reference", %{"action" => "gallery-flooring"} = params, socket) do
     socket = refresh_context(socket)
 
+    grocery? =
+      params["election"] in ~w(grocery-own-read grocery-prepare grocery-preview grocery-elect)
+
     durable? =
       params["election"] in ~w(durable-read durable-place durable-condition durable-lantern durable-propose durable-inquire)
+
+    lane =
+      cond do
+        grocery? -> :grocery_line
+        durable? -> :durable_line
+        true -> :gallery
+      end
 
     with %{
            identity: :recognized,
@@ -1877,7 +1887,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- params["scope"] == scope and params["generation"] == generation,
          true <- params["source"] == source and params["revision"] == digest,
          true <- params["visibility"] == "own" do
-      if durable? do
+      if durable? or grocery? do
         reply =
           case Grounding.rooming_line_placement(
                  socket.assigns.owner,
@@ -1889,7 +1899,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             {:error, reason} -> %{status: reason}
           end
 
-        {:reply, %{durable_line: reply}, socket}
+        {:reply, %{lane => reply}, socket}
       else
         read = GalleryFlooring.own(params, socket.assigns)
 
@@ -1900,7 +1910,6 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
     else
       _ ->
-        lane = if durable?, do: :durable_line, else: :gallery
         {:reply, %{lane => %{status: :source_held}}, socket}
     end
   end

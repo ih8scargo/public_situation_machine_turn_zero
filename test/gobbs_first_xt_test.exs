@@ -95,6 +95,40 @@ defmodule PublicSituationMachineTurnZero.GobbsFirstXtTest do
     end
   end
 
+  test "the exact TURN ZERO Seat does not supply a TF Stanchion Square election", %{ready: cards} do
+    %{first: first} = AtRestNativeIII.locative_receipts(cards)
+    wall = %{holding: first.holding, turn: 0, wedge: %{from_occasion: first.sequence}}
+    a = AtRestReceivingCourse.tf_aperture(cards, wall, "A")
+    b = AtRestReceivingCourse.tf_aperture(cards, wall, "B")
+
+    assert a.missing_operand == :own_directed_square_election
+    assert a.square == nil and a.gate.standing == :held
+    assert a.seat_binding.address == first.address
+    assert a.seat_binding.pocket == first.pocket
+    assert a.seat_binding.locative_occasion == first.sequence
+    assert a.seat_binding.source_revision == b.seat_binding.source_revision
+
+    mapped_offset =
+      Enum.zip_with(
+        CardRelationings.point(a.seat_binding.sacral, "B"),
+        CardRelationings.point(a.seat_binding.seat, "B"),
+        &Kernel.-/2
+      )
+
+    assert mapped_offset == b.seat_binding.seat_to_sacral
+
+    assert a.closure.tunnel_swing == nil and a.closure.tongue.engagement == nil
+
+    for invalid <- [
+          %{wall | holding: "other"},
+          put_in(wall.wedge.from_occasion, first.sequence + 1)
+        ] do
+      actual = AtRestReceivingCourse.tf_aperture(cards, invalid, "B")
+      assert actual.missing_operand == :same_inaugural_seat_and_locative_receipt
+      assert actual.seat_binding == nil and actual.square == nil
+    end
+  end
+
   test "forged FIRST XT, wrong inaugural Holding, and changed receiver or custody cannot qualify",
        s do
     for mutation <- [

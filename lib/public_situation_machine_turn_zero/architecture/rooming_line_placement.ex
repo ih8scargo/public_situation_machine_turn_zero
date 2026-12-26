@@ -9,7 +9,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
     ResponsiveApproach
   }
 
-  alias PublicSituationMachineTurnZero.Workshop.{ComingAboardAppliance, SnailBody, Surfacing}
+  alias PublicSituationMachineTurnZero.Workshop.{
+    ComingAboardAppliance,
+    GroceryLine,
+    SnailBody,
+    Surfacing
+  }
 
   @doc "Retain a new custody revision when the authenticated prepared File selection changes."
   def track_file_selection(lane, before_cards, after_cards) do
@@ -64,13 +69,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
         "turn" => registration.turn
       }
 
-      {:ok,
-       %{
-         binding: DirectedHarbor.seal({:rooming_line_placement, line, provenance}),
-         line: line,
-         author: provenance,
-         chart: chart
-       }}
+      source = %{
+        binding: DirectedHarbor.seal({:rooming_line_placement, line, provenance}),
+        line: line,
+        author: provenance,
+        chart: chart
+      }
+
+      if params["election"] in ~w(grocery-own-read grocery-prepare grocery-preview grocery-elect) do
+        {:ok, Map.put(source, :text_source, GroceryLine.source(source, file[:own_authored_text]))}
+      else
+        {:ok, source}
+      end
     else
       _ -> {:error, :line_source_held}
     end
@@ -80,12 +90,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
     {:ok, saved, read(source, records(source, saved))}
   end
 
+  def apply(source, saved, %{"election" => "grocery-own-read"}) do
+    current = records(source, saved)
+    {:ok, saved, grocery_read(source, current)}
+  end
+
   def apply(%{binding: binding} = source, saved, %{"binding" => binding} = params) do
     current = records(source, saved)
 
     case params["election"] do
-      "durable-inquire" -> inquire(source, saved, current, params)
-      _ -> elect(source, saved, current, params)
+      "durable-inquire" ->
+        inquire(source, saved, current, params)
+
+      "grocery-preview" ->
+        with {:ok, draft} <- GroceryLine.preview(source, current, params) do
+          {:ok, saved, Map.put(grocery_read(source, current), :preview, draft)}
+        end
+
+      _ ->
+        elect(source, saved, current, params)
     end
   end
 
@@ -126,16 +149,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
     }
   end
 
+  defp grocery_read(source, state) do
+    Map.merge(GroceryLine.read(source, state), %{
+      binding: source.binding,
+      revision: state["revision"],
+      gallery_line: Map.take(source.line, ["address", "revision"])
+    })
+  end
+
+  defp election_read(source, state, %{"election" => election})
+       when election in ~w(grocery-prepare grocery-elect),
+       do: grocery_read(source, state)
+
+  defp election_read(source, state, _), do: read(source, state)
+
   defp elect(source, saved, current, params) do
     request =
-      Map.take(params, ~w(election expected text antecedent placement setting condition_revision))
+      Map.take(
+        params,
+        ~w(election expected text antecedent placement setting condition_revision recipe ingredient amount unit preview)
+      )
 
     key = DirectedHarbor.seal({source.binding, request})
 
     cond do
       receipt = current["receipts"][key] ->
         {:ok, saved,
-         Map.merge(read(source, current), %{election_receipt: receipt, replayed: true})}
+         Map.merge(election_read(source, current, request), %{
+           election_receipt: receipt,
+           replayed: true
+         })}
 
       request["expected"] != current["revision"] ->
         {:error, :line_revision_held}
@@ -157,7 +200,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
           line_records = Map.put(saved["ownLinePlacement"] || %{}, source.binding, next)
 
           {:ok, Map.put(saved, "ownLinePlacement", line_records),
-           Map.put(read(source, next), :election_receipt, receipt)}
+           Map.put(election_read(source, next, request), :election_receipt, receipt)}
         end
     end
   end
@@ -262,6 +305,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
       _ -> {:error, :line_placement_held}
     end
   end
+
+  defp change(source, state, %{"election" => election} = request, revision)
+       when election in ~w(grocery-prepare grocery-elect),
+       do: GroceryLine.elect(source, state, request, revision)
 
   defp change(_, _, _, _), do: {:error, :line_placement_held}
 

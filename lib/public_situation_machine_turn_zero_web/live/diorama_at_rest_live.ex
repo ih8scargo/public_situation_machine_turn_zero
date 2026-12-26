@@ -308,9 +308,40 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
                 <p data-gallery-placement></p>
               </div>
               <details data-gallery-grocery hidden>
-                <summary>Food and Grocery Furnishing 0.1 · prepared PRETEND</summary>
+                <summary>Food and Grocery Furnishing 0.1</summary>
+                <button type="button" data-gallery-grocery-own-read>Read my authored grocery Line</button>
+                <div data-gallery-grocery-own-controls hidden>
+                  <label>Authored recipe <select data-gallery-grocery-recipe></select></label>
+                  <button type="button" data-gallery-grocery-prepare>Elect one preparation</button>
+                  <label>Provision ingredient <select data-gallery-grocery-ingredient></select></label>
+                  <label>
+                    Own observed amount
+                    <input
+                      data-gallery-grocery-amount
+                      type="number"
+                      inputmode="numeric"
+                      min="0"
+                      max="1000000"
+                      step="1"
+                    />
+                  </label>
+                  <label>
+                    Unit
+                    <select data-gallery-grocery-unit>
+                      <option value="g">g</option>
+                      <option value="mg">mg</option>
+                      <option value="kg">kg</option>
+                    </select>
+                  </label>
+                  <button type="button" data-gallery-grocery-preview>Preview own provision</button>
+                  <div data-gallery-grocery-draft hidden>
+                    <p data-gallery-grocery-change role="status"></p>
+                    <button type="button" data-gallery-grocery-elect>Quill and elect own provision</button>
+                    <button type="button" data-gallery-grocery-decline>Decline provision</button>
+                  </div>
+                </div>
                 <label>
-                  Prepared appointments
+                  Prepared PRETEND appointments
                   <select data-gallery-grocery-configuration>
                     <option value="initial">A · initial provisions</option>
                     <option value="revised">A · revised tomato provision</option>

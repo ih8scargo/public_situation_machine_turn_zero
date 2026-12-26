@@ -176,13 +176,171 @@ defmodule PublicSituationMachineTurnZero.Grounding.RoomingLinePlacementTest do
     assert same_text_new_occurrence.placement == nil
   end
 
-  defp open(token, file) do
+  test "authored grocery elections retain exact ranges and owner-local provision supersession" do
+    a = CR058HarborFixture.profile()
+    b = CR058HarborFixture.profile()
+
+    recipe_a =
+      "notes 🌱\r\none tomatoes 300 g\r\none spinach 100 g\r\ntwo tomatoes 200 g\r\ntwo spinach 150 g"
+
+    recipe_b = "one tomatoes 300 g"
+    file_a = open(a.token, "garden-log", recipe_a)
+    file_b = open(b.token, "garden-log", recipe_b)
+    before_a = Repo.get!(Standing, a.owner)
+    before_b = Repo.get!(Standing, b.owner)
+
+    assert {:ok, initial_a} = run(a.token, "A", "grocery-own-read")
+    assert {:ok, initial_b} = run(b.token, "B", "grocery-own-read")
+    assert initial_a.demand == :none and initial_a.rows == []
+    assert initial_a.authored.file_revision == file_a["revision"]
+    refute initial_a.authored.reference == initial_b.authored.reference
+
+    assert {:ok, one} = grocery(a.token, "A", initial_a, "grocery-prepare", %{"recipe" => "one"})
+
+    assert {:ok, replay} =
+             grocery(a.token, "B", initial_a, "grocery-prepare", %{"recipe" => "one"})
+
+    assert replay.replayed and replay.election_receipt == one.election_receipt
+    assert {:ok, two} = grocery(a.token, "B", one, "grocery-prepare", %{"recipe" => "two"})
+    assert row_for(two, "tomatoes").status == :unresolved
+
+    for row <- two.rows, input <- row.preparations do
+      [first, last] = input.source.extent
+      authored = String.slice(recipe_a, first - 1, last - first + 1)
+
+      assert authored in [
+               "one #{row.ingredient} #{input.amount} #{input.unit}",
+               "two #{row.ingredient} #{input.amount} #{input.unit}"
+             ]
+
+      assert input.source.revision == file_a["revision"]
+    end
+
+    [one_preparation, second_preparation] = row_for(two, "tomatoes").preparations
+    refute one_preparation.intent == second_preparation.intent
+
+    a200 = observe(a.token, "B", two, "tomatoes", 200)
+    a50 = observe(a.token, "A", a200, "spinach", 50)
+    assert row_for(a50, "tomatoes").unmet == 300_000
+    assert row_for(a50, "spinach").unmet == 200_000
+
+    draft = provision("tomatoes", 350)
+    a_before_preview = Repo.get!(Standing, a.owner)
+    assert {:ok, preview} = grocery(a.token, "B", a50, "grocery-preview", draft)
+    assert preview.preview.prior["amount"] == 200
+    assert preview.preview.proposed["amount"] == 350
+    assert [%{unmet: 150_000}] = preview.preview.rows
+    refute preview.preview.operation_performed
+    assert row_for(preview, "tomatoes").unmet == 300_000
+    assert Repo.get!(Standing, a.owner) == a_before_preview
+
+    assert {:error, :grocery_preview_held} =
+             grocery(a.token, "A", a50, "grocery-preview", %{draft | "unit" => "litre"})
+
+    assert {:error, :line_source_held} =
+             grocery(
+               b.token,
+               "B",
+               a50,
+               "grocery-elect",
+               Map.put(draft, "preview", preview.preview.reference)
+             )
+
+    assert {:error, :line_source_held} =
+             run(a.token, "A", "grocery-own-read", %{"visibility" => "public"})
+
+    assert {:ok, still} = run(a.token, "A", "grocery-own-read")
+    assert still == Map.delete(preview, :preview)
+    assert Repo.get!(Standing, b.owner) == before_b
+
+    election = Map.put(draft, "preview", preview.preview.reference)
+    assert {:ok, changed} = grocery(a.token, "A", a50, "grocery-elect", election)
+    assert changed.history |> List.last() |> get_in(["needle", "returned"])
+    assert row_for(changed, "tomatoes").unmet == 150_000
+    assert row_for(changed, "spinach").unmet == 200_000
+    assert [current_provision] = row_for(changed, "tomatoes").provisions
+    assert current_provision.supersedes == preview.preview.prior["id"]
+    assert {:ok, again} = grocery(a.token, "B", a50, "grocery-elect", election)
+    assert again.replayed and again.election_receipt == changed.election_receipt
+
+    assert {:error, :line_revision_held} =
+             grocery(a.token, "A", a50, "grocery-elect", %{election | "amount" => 349})
+
+    assert {:ok, renewed_a} =
+             CoStewardingProfile.authenticate(a.name, @password, preserve_standing: true)
+
+    assert {:ok, returned} = run(renewed_a, "B", "grocery-own-read")
+    assert returned.rows == changed.rows and returned.history == changed.history
+    assert stripped(Repo.get!(Standing, a.owner)) == stripped(before_a)
+
+    assert {:ok, b1} = grocery(b.token, "B", initial_b, "grocery-prepare", %{"recipe" => "one"})
+    b400 = observe(b.token, "A", b1, "tomatoes", 400)
+    assert row_for(b400, "tomatoes").unmet == 0
+    assert {:ok, b_two} = grocery(b.token, "B", b400, "grocery-prepare", %{"recipe" => "one"})
+    assert row_for(b_two, "tomatoes").unmet == 200_000
+
+    # Use a separate File selection occurrence for B's single-preparation 125 g course.
+    open(b.token, "garden-notes", recipe_b)
+    assert {:ok, b_new} = run(b.token, "B", "grocery-own-read")
+    assert b_new.demand == :none
+    assert {:ok, b_single} = grocery(b.token, "B", b_new, "grocery-prepare", %{"recipe" => "one"})
+    b_again = observe(b.token, "A", b_single, "tomatoes", 400)
+    b125 = observe(b.token, "B", b_again, "tomatoes", 125)
+    assert row_for(b125, "tomatoes").unmet == 175_000
+    assert {:ok, ^returned} = run(renewed_a, "A", "grocery-own-read")
+
+    assert {:ok, _, ^file_b} =
+             Grounding.ordinary_resources(
+               b.token,
+               "personal",
+               ["garden", "plans"],
+               "garden-log",
+               0
+             )
+
+    open(b.token, "garden-log", recipe_b)
+    assert {:ok, b_same_text} = run(b.token, "A", "grocery-own-read")
+    assert b_same_text.demand == :none
+    refute b_same_text.authored.reference == initial_b.authored.reference
+  end
+
+  defp row_for(read, ingredient), do: Enum.find(read.rows, &(&1.ingredient == ingredient))
+
+  defp provision(ingredient, amount),
+    do: %{"ingredient" => ingredient, "amount" => amount, "unit" => "g"}
+
+  defp grocery(token, chart, read, election, fields) do
+    run(
+      token,
+      chart,
+      election,
+      Map.merge(fields, %{"binding" => read.binding, "expected" => read.revision})
+    )
+  end
+
+  defp observe(token, chart, read, ingredient, amount) do
+    details = provision(ingredient, amount)
+    assert {:ok, preview} = grocery(token, chart, read, "grocery-preview", details)
+
+    assert {:ok, elected} =
+             grocery(
+               token,
+               chart,
+               read,
+               "grocery-elect",
+               Map.put(details, "preview", preview.preview.reference)
+             )
+
+    elected
+  end
+
+  defp open(token, file, text \\ "Same synthetic preparation") do
     path = if file == "garden-notes", do: ["garden"], else: ["garden", "plans"]
     assert {:ok, _, descriptor} = Grounding.ordinary_resources(token, "personal", path, file, 0)
 
     assert {:ok, _} =
              CR058HarborFixture.event(token, "ordinary_text", %{
-               "text" => "Same synthetic preparation",
+               "text" => text,
                "turn" => "0",
                "draft_source" => %{"path" => path, "descriptor" => descriptor}
              })

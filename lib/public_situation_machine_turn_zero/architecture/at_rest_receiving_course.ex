@@ -97,16 +97,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         road_comparison: SeamContacts.finite_course(gauge.section, road["path"], chart),
         realized_arrival: nil
       },
-      tf_aperture: %{
-        standing: :held,
-        square: nil,
-        first_missing:
-          "Bind this TF Seat occasion to one existing directed finite Square at the Horse Stanchion.",
-        gate: %{standing: :held, direction: "TOWARD HERE FROM OVER ACROSS THERE"},
-        closure: turn_zero_closure(cards, wall, chart),
-        hailing: :requires_separate_current_grant,
-        sounding: SteeringAccount.sounding_resource_disposition()
-      },
+      tf_aperture: tf_aperture(cards, wall, chart),
       aperture_disposition: wall.disposition,
       receipt: wall.receipt,
       new_occupancy: wall.new_occupancy
@@ -114,6 +105,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def read(_, _, _, _), do: nil
+
+  @doc "Return the owner-local TURN ZERO source and the unmet finite Square election."
+  def tf_aperture(cards, wall, chart) do
+    closure = turn_zero_closure(cards, wall, chart)
+
+    {missing_operand, first_missing, seat_binding} =
+      case closure do
+        %{status: :reference} ->
+          {:own_directed_square_election,
+           "Elect one existing directed finite Horse Stanchion Square for this TF Seat occasion.",
+           Map.take(closure, [
+             :holding,
+             :seat_occasion,
+             :locative_occasion,
+             :address,
+             :pocket,
+             :source_revision,
+             :seat,
+             :sacral,
+             :seat_to_sacral,
+             :signed_chart
+           ])}
+
+        _ ->
+          {:same_inaugural_seat_and_locative_receipt,
+           "Recover the original TURN ZERO Seat and its matching first locative receipt.", nil}
+      end
+
+    %{
+      standing: :held,
+      seat_binding: seat_binding,
+      square: nil,
+      first_missing: first_missing,
+      missing_operand: missing_operand,
+      required_election: [
+        :seat_binding,
+        :square_source_revision,
+        :ordered_corners,
+        :directed_face
+      ],
+      gate: %{standing: :held, direction: "TOWARD HERE FROM OVER ACROSS THERE"},
+      closure: closure,
+      hailing: :requires_separate_current_grant,
+      sounding: SteeringAccount.sounding_resource_disposition()
+    }
+  end
 
   @doc "Read the retained own TURN ZERO Seat and the non-operative Tongue reference."
   def turn_zero_closure(
@@ -146,11 +183,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       %{
         status: :reference,
         seat: taken,
+        holding: holding,
+        address: address,
         seat_occasion: occasion,
         locative_occasion: confirmation,
         pocket: pocket,
         signed_chart: chart,
-        source_revision: DirectedHarbor.seal({source, occasion, confirmation, seat, sacral}),
+        source_revision:
+          DirectedHarbor.seal(
+            {holding, source, address, pocket, occasion, confirmation, seat, sacral}
+          ),
         sacral: pivot,
         seat_to_sacral: sub(pivot, taken),
         tongue: tongue_reference(seat, chart),
