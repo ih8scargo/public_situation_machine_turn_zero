@@ -1572,3 +1572,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-282 · Bill Green XXVI · A-first EIGHT floor and exact material joints
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr282-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr282-source/entry.json). Changed CR-281 is the exact entry. Recover the encompassing EIGHT, two Table sides, same-author Cage–Helix–Toe request and five installed Projectioning obligations.
+
+[Worked Return](bill-xxii-janusite-atlas/cr282-eight-joints-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr282-eight-joints-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr282-source/return.json). A-first full EIGHT and two geometric HALFs, signed Table, oblique fold and scoped SEVENTH. Verified prepared N18, independent EIGHT face and Helix/Toe sources. Same-owning material/datum and all five installed Projectioning obligations remain held.
