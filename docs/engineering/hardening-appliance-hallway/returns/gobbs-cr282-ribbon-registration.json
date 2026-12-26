@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "0ea229ab48e3f3e9b6f02054d0ce5d3827f65c51",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr282-ribbon-registration.json"
+  },
+  "candidate": "7bd48922ac93611d636b09615a7510672d066179",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "CENTER and elected own B58/FIVE retain signed FOUR, ordered prepared Ribbon, own TERMINAL and stable semantic receipt. Actual original Head/Tail, signed free-foot receiving face, original authored point and datum, and consequential pin remain held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The filed EIGHT plan and eight lower layer reciprocal seam faces, independent paired side and Table readings, 17 native helix stations and named civic/EIGHT faces carry their signed scopes. Actual mount, seam custody, Letter/Card–Cage–Helix–Toe, installed Law, same-owner elevation endpoints and consequential RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "42 focused ExUnit tests, 346 JavaScript tests, warnings-as-errors compilation, asset build, scoped active morphology audit and local Invariants passed. The full native disposition is named in the Worked Return.",
+      "evidence": {
+        "commit": "a309258fc09d3685dc50fc4d9aa6e091cbadacea",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr282-ribbon-registration/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Chromium exercised both authenticated owner directions and signed chart views. It read the full EIGHT plan, both directed halves, eight reciprocal bottom-layer pairs, stable O/ZERO and I/ONE references, exact Ribbon bend and Return, dark PLUS and the held civic/EIGHT/Helix joint. Both recipient material TURNs remained zero.",
+      "evidence": {
+        "commit": "a309258fc09d3685dc50fc4d9aa6e091cbadacea",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr282-ribbon-registration/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr282-ribbon-registration",
+      "served": "7bd48922ac93611d636b09615a7510672d066179",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
