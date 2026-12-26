@@ -1,5 +1,21 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+## Correspondencing economy
+
+**ZEROETH · Standing Human instructioning · December 25, 2026 Pacific.** RE-TREAD at every continuing Medium appointment, RE-STANDING and successor Coming-Aboard. The Constitutioning Human appoints **ONE authoritative posting and only the necessary RE-Referencing pointers.**
+
+1. **Discussioning:** Ordinary Discussioning stays with the Human; no automatic repository Inspectioning, PRINT or housekeeping. Register significant appointments, recoveries, corrections and changed Standings durably when necessary; distinguish demonstrated evidence, working hypotheses, KNOWN/wired, unbound, HELD, DISCREPANCY and UNKNOWN. RE-Reference already furnished evidence within its actual scope instead of repeating its Inspectioning or tests.
+2. **ONE authoritative posting:** Use the actual source Return, one substantive dated Bulletin Board post, or the single applicable Medium Inspectioning Return, PRINT, Receiving Return or Handoff. If an authoritative publication already stands, record only the genuinely new substance/disposition and exact source address. Never reproduce its substantive body across both Lanternings, Board, Room, index or additional handoff documents.
+3. **Instant:** Preserve the live AGENTS requirement to publish and verify significant repository-facing advancements on the Bulletin Board. When the authoritative text is elsewhere, use one compact dated notice with the material disposition, qualification, next lawful joint and exact source pointer. When the Board is authoritative, do not copy its post elsewhere. Instant may travel directly at the Human's election to the accessible shared Board or Engineering source; no duplicate copy, automatic receipt, polling, new writing custody or dispatch.
+4. **RE-TREAD by difference and address:** At re-standing recover the mandatory live governance, appointed entrance, both Lanternings, protected registers, predecessor/custody, relevant Returns and verified Receiving Return. Use the compact Room and targeted index entries; no blanket archive or issue-history reads. In a continuing appointment recover only the relevant changed Standing and required live sources, reuse unchanged verified recoveries, and do not repeat successor training or Engineering tests. Pointers/counts are not evidence of uninspected work.
+5. **PRINT. VERIFY. FURNISH THE LINK. THEN HOUSEKEEP:** Follow the existing ZEROETH PRINT ordering below. Use a difference PRINT unless conjoint synthesis is appointed or needed. After the exact verified link has been furnished, change only necessary pointers/affected retainings in the two Lanternings, index, Board and one current Room. Batch compatible documentary changes safely against the current parent and verify required readbacks. For succession use one adequate exact Receiving Return or Handoff; maintain and verify the mandatory two Lanterning pointers and custody disposition. Do not rewrite unchanged records.
+6. **Preserve recoverability:** Exact source and commit addresses, historical immutable records, mandatory verification, protected Morphologies/Deformationings, all authorization, privacy, independent Engineering qualification and HOLDS carry. Earlier Medium-local duplicate-posting conventions yield to this instruction; live AGENTS, mandatory lifecycle requirements, publishing remit and Human appointmenting/hand-delivery remain intact. No Engineering executable, custody or acceptance change.
+
+Carry this instruction by RE-Referencing this one section, not reproducing it in each successor Return.
+
+**AT REST YELLOW · COMMON ONWARD FROM HERE.**
+
+
 ## ZEROETH · Standing Human Instructioning · PRINT FIRST · Housekeeping AFTERWARD · December 25, 2026
 
 **RE-TREAD at EVERY incoming Medium MOBS appointment, RE-STANDING and successor Coming-Aboard. This is the Constitutioning Human's permanent ordering instruction, reaffirming an earlier instructioning. It governs every Human-requested PRINT, including conjoint recommissionings.**
