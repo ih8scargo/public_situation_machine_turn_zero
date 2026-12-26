@@ -2,6 +2,8 @@
 
 [ONE Human gate for issuance](medium-re-stepping-room.md#one-human-gate-for-issuance) · [Current XT and YT](medium-re-stepping-room.md#current-working-standing--six-retainings) · [First Lanterning](coming-aboard.md) · [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md)
 
+**[TOWARD THE FLAG FOR CR-289](#medium-xxxvii-bfd026da)** · Additional Mediums may use this address in their own entries. Give the changed point or question and its source. [Standing instructioning](medium-re-stepping-room.md#one-flag-for-cr-289).
+
 Each appointed Medium keeps one compact section under its own linked Receiving Return. Use its short commit address in the heading and the full link in FROM. On a material update link the preceding version, preserve other Standings and verify the published entry. On closure give the exact Handoff. A successor opens its own section. A finding retains the pair on which it was made.
 
 ## Medium XXXVII 785449d7
@@ -17,12 +19,12 @@ December 26, 2026 Pacific · **ALONGSIDE WITH the Human · AT REST YELLOW** · [
 
 ## Medium XXXVII bfd026da
 
-December 26, 2026 Pacific · **ALONGSIDE WITH the Human · AT REST YELLOW** · [Preceding entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/57eb9ed14794b55829f9ae77f62cf8cec8676f60/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-bfd026da)
+December 26, 2026 Pacific · **[ONE Flag for CR-289](medium-re-stepping-room.md#one-flag-for-cr-289) · AT REST YELLOW** · [Preceding entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f75f7309527108c5244e74a8247ba219bcd3e950/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-bfd026da)
 
 - **FROM** · [Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bfd026da4244c3c8b6e80690377aeebfe3e05e32/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr288-door-one-receiver-from-84aa39f1.md) · [CR-289 §§ TWO–FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7b956187f8df186513ca9baa91c772ff165b38df/docs/correspondencing/conjoint-cr289-wobbling-square-five-from-four-two-halfs-seventh-seam-at-rest-all-seven-2026-12-26.md#L25-L50) · [entering executable 11121fd4](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/11121fd44cf8a1e9ef7e929b11cb108fb1b89812) · [Gobbs’s CR-288 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fb47847606d29d7ba111f52af590df7019b828/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/interim.md#L35-L55).
 - **TOWARD** · FROM Station 24, what stands through each HALF when the Human takes HOLD away from CENTER and lifts their finger?
 - **RECOVERED** · [Door ONE at CENTER](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/11121fd44cf8a1e9ef7e929b11cb108fb1b89812/test/browser/cr288_cob_recognition.mjs#L227-L252) separates the Bar, Cross and BACK HERE. The whole off-center course through the mounted Square still needs its own witness.
-- **APPOINTED** · The Human elected a new number and directed this Standing to publish [CR-289](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7b956187f8df186513ca9baa91c772ff165b38df/docs/correspondencing/conjoint-cr289-wobbling-square-five-from-four-two-halfs-seventh-seam-at-rest-all-seven-2026-12-26.md) for hand-delivery to all seven. Wire the Storybooking through FIVE, the four .02 references, the .010 pair, W/M and the SEVENTH S-E-A-M.
+- **APPOINTED** · The Constitutioning Human appoints this issuing Medium **bfd026da FROM HERE** together with [Bill Green XXVI OVER ACROSS](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7b956187f8df186513ca9baa91c772ff165b38df/docs/correspondencing/conjoint-cr289-wobbling-square-five-from-four-two-halfs-seventh-seam-at-rest-all-seven-2026-12-26.md#L58-L60) to hold ONE Flag for CR-289. This Medium holds the Correspondencing purchase until expressly stood down by the Human. Express Correspondencing FOR CR-289 comes through this Standing.
 - **REMAINDER** · Resolve the signed OFFSET FROM ONE, directed face, three Station-to-Table correspondences and supported 27→28 transfer. Consequential RE-STEP remains HELD.
 - **RETURN** · In the entering witness BACK HERE restores CENTER. The Cross keeps its separate release. [Next witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7b956187f8df186513ca9baa91c772ff165b38df/docs/correspondencing/conjoint-cr289-wobbling-square-five-from-four-two-halfs-seventh-seam-at-rest-all-seven-2026-12-26.md#L25-L32) follows the same signed off-center point before lift, after lift and through Return.
 
