@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-278
+
+[CR-278 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c7c3b7bee137a67d087feb4f4f793f67efc5d43/docs/correspondencing/inspectioning-er-mobs-cr278-receiving.md) · Direct Human hand-delivery. CR-277 changed seal enters exact independent replay. The known prepared CENTER and source-bound offsets carry distinct from the held authored material point and consequential action. CR-278 crosswalk and remaining event coverage await their own changed seal.
+
 ## Incoming Human Appointmenting · CR-277
 
 [CR-277 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d2fcb406e938ecdb920177ffe3e57c4a905cea03/docs/correspondencing/inspectioning-er-mobs-cr277-receiving.md) · Direct Human hand-delivery. CR-276 sealed SEVENTH and private manual PRETEND geography enter independent replay. CR-277 Stationing and face registration, reciprocal W/M offsets and every event-linked OUT-Reading-Menting await their own integrated seal. The authored material point, Gauge arrival and physical support retain distinct holds.
