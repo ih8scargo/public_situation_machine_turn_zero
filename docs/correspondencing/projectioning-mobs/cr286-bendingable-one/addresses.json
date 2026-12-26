@@ -1,0 +1,398 @@
+[
+  {
+    "name": "CR-284",
+    "ref": "08711195e07d2b2983206e67e57890c2ffbef9a5",
+    "path": "docs/correspondencing/conjoint-cr284-first-touch-chaining-half-axial-handle-authoring-frame-hold-here-try-there-all-six-2026-12-26.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/08711195e07d2b2983206e67e57890c2ffbef9a5/docs/correspondencing/conjoint-cr284-first-touch-chaining-half-axial-handle-authoring-frame-hold-here-try-there-all-six-2026-12-26.md"
+  },
+  {
+    "name": "CR-285",
+    "ref": "37feb6009d17221d00e2907b69de5b5ad768b7a2",
+    "path": "docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37feb6009d17221d00e2907b69de5b5ad768b7a2/docs/correspondencing/conjoint-cr285-first-touch-original-authored-point-and-datum-through-five-reciprocal-return-all-six-2026-12-26.md"
+  },
+  {
+    "name": "Gobbs CR-284",
+    "ref": "704659f93e0f59f9c7b73bb89bd0e83f705548aa",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr284-hold-here/interim.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/704659f93e0f59f9c7b73bb89bd0e83f705548aa/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr284-hold-here/interim.md"
+  },
+  {
+    "name": "Gobbs CR-285",
+    "ref": "8b8561c82de55dd75e56a23423401017ef49507b",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr285-original-point-through-five/interim.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b8561c82de55dd75e56a23423401017ef49507b/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr285-original-point-through-five/interim.md"
+  },
+  {
+    "name": "Invariants",
+    "ref": "8b8561c82de55dd75e56a23423401017ef49507b",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr285-original-point-through-five/return.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b8561c82de55dd75e56a23423401017ef49507b/docs/architecture/constitutional-invariants/rounds/gobbs-cr285-original-point-through-five/return.json"
+  },
+  {
+    "name": "completed verification",
+    "ref": "4a5a9848e5adb10f2d2cfcae503e1cf91e3ee2bd",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr285-original-point-through-five/interim.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4a5a9848e5adb10f2d2cfcae503e1cf91e3ee2bd/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr285-original-point-through-five/interim.md"
+  },
+  {
+    "name": "XXVI",
+    "ref": "fb6f2b8728f8a6a04eb1560bc7a5b077fa83a6c6",
+    "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr285-authored-five-return-xxvi.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb6f2b8728f8a6a04eb1560bc7a5b077fa83a6c6/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr285-authored-five-return-xxvi.md"
+  },
+  {
+    "name": "XXV",
+    "ref": "f20abaff4f77cc45742caa5dc89f14a964307bb1",
+    "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr285-xxv/entering-worked.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f20abaff4f77cc45742caa5dc89f14a964307bb1/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr285-xxv/entering-worked.md"
+  },
+  {
+    "name": "Head A",
+    "ref": "406805dbb9e4e9f4cd7084f3db134225e3316312",
+    "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr285-entering-worked.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/406805dbb9e4e9f4cd7084f3db134225e3316312/docs/engineering/hardening-appliance-hallway/earline-head-cr285-entering-worked.md"
+  },
+  {
+    "name": "Tail B",
+    "ref": "6b2634d1ba2332ce6a3242f90c5980522a2890e4",
+    "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr285-entering.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6b2634d1ba2332ce6a3242f90c5980522a2890e4/docs/engineering/hardening-appliance-hallway/earline-tail-cr285-entering.md"
+  },
+  {
+    "name": "Independent Receiving",
+    "ref": "14a46d9cc92fbe8e823feceedecf4dc1dc34814b",
+    "path": "docs/correspondencing/inspectioning-er-mobs-cr285-receiving.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/14a46d9cc92fbe8e823feceedecf4dc1dc34814b/docs/correspondencing/inspectioning-er-mobs-cr285-receiving.md"
+  },
+  {
+    "name": "review index",
+    "ref": "d9cfcc26a4799d495e536d1f263d768c03c921dc",
+    "path": "docs/correspondencing/inspectioning-er-mobs-succession-index-cr173-2026-12-22.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d9cfcc26a4799d495e536d1f263d768c03c921dc/docs/correspondencing/inspectioning-er-mobs-succession-index-cr173-2026-12-22.md"
+  },
+  {
+    "name": "Projectioning-er’s Special Report",
+    "ref": "99e6c5f0f7b09511836123365e6937f622a82bbd",
+    "path": "docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/special-report.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/99e6c5f0f7b09511836123365e6937f622a82bbd/docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/special-report.md"
+  },
+  {
+    "name": "Rapier Worked Return",
+    "ref": "7daac442a395f075e3090d8b0458d43b417aba85",
+    "path": "docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/rapier-cob-diorama.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7daac442a395f075e3090d8b0458d43b417aba85/docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/rapier-cob-diorama.md"
+  },
+  {
+    "name": "Conjoint Diorama",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint_diorama.ex#L118-L152"
+  },
+  {
+    "name": "FIVE Pocketing",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_five_pocketing.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_five_pocketing.ex#L339-L365"
+  },
+  {
+    "name": "FIVE Attachment",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_five_attachment.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_five_attachment.ex#L60-L122"
+  },
+  {
+    "name": "ONE private Authoring Frame",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex#L22-L45"
+  },
+  {
+    "name": "Inaugural receipt",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_first_touch.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_first_touch.ex#L19-L80"
+  },
+  {
+    "name": "Held Purchase",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/held_purchase.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/held_purchase.ex#L148-L177"
+  },
+  {
+    "name": "THIS ONE QUILLING STITCHING NEEDLE",
+    "ref": "b60d1c4a6f18f5b8af5f72a7dc556ef951e353e3",
+    "path": "docs/correspondencing/conjoint-cr265-quilling-stitching-needle-own-line-placementing-conditioning-lanterning-elected-visibility-all-six-2026-12-25.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b60d1c4a6f18f5b8af5f72a7dc556ef951e353e3/docs/correspondencing/conjoint-cr265-quilling-stitching-needle-own-line-placementing-conditioning-lanterning-elected-visibility-all-six-2026-12-25.md"
+  },
+  {
+    "name": "filed stock",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/docs/architecture/inspectioning/machine-atlas/source-world.json#L23-L67"
+  },
+  {
+    "name": "their finite incidences",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L24-L86"
+  },
+  {
+    "name": "two pane courses",
+    "ref": "d6cf45014d16e12008f59420eeef49c948fb849e",
+    "path": "docs/correspondencing/conjoint-cr264-four-squares-two-glass-panes-cushioning-purchasing-surfacing-five-cob-within-pocketing-all-six-2026-12-25.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d6cf45014d16e12008f59420eeef49c948fb849e/docs/correspondencing/conjoint-cr264-four-squares-two-glass-panes-cushioning-purchasing-surfacing-five-cob-within-pocketing-all-six-2026-12-25.md"
+  },
+  {
+    "name": "Cubicle purchases",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex#L384-L411"
+  },
+  {
+    "name": "FIVE at 45°",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L1187-L1228"
+  },
+  {
+    "name": "endpoint comparison",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_center_through.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_center_through.ex#L319-L337"
+  },
+  {
+    "name": "Pinching Workshop",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "assets/js/pinching-workshop.js",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/assets/js/pinching-workshop.js#L9-L76"
+  },
+  {
+    "name": "directed Manifold endpoints",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L168-L239"
+  },
+  {
+    "name": "Older Quadrangling",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_quadrangling.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_quadrangling.ex#L100-L139"
+  },
+  {
+    "name": "reliable, staging and historical inclined frames",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L101-L128"
+  },
+  {
+    "name": "sixteen corner choices on four registered Squares",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_quadrangling.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_quadrangling.ex#L13-L55"
+  },
+  {
+    "name": "filed constitutional:HERE",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "priv/grounding/twentieth/lawful-relationings.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/priv/grounding/twentieth/lawful-relationings.json"
+  },
+  {
+    "name": "signed U, V and normal",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "priv/grounding/twentieth/twentieth-c-relationings.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/priv/grounding/twentieth/twentieth-c-relationings.json"
+  },
+  {
+    "name": "A → B → A",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63-L93"
+  },
+  {
+    "name": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+    "ref": "47bef5f8f9dcc3a7605354691b269341211405a1",
+    "path": "docs/correspondencing/conjoint-cr275-oscillationing-airiness-gauge-foot-restinging-yt-to-xt-stationing-bellows-camera-all-six-2026-12-25.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/47bef5f8f9dcc3a7605354691b269341211405a1/docs/correspondencing/conjoint-cr275-oscillationing-airiness-gauge-foot-restinging-yt-to-xt-stationing-bellows-camera-all-six-2026-12-25.md"
+  },
+  {
+    "name": "Table and Gauge",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L410-L437"
+  },
+  {
+    "name": "Windbag",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/computatorium.ex#L166-L182"
+  },
+  {
+    "name": "SEVENTH sections",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex#L140-L168"
+  },
+  {
+    "name": "Hip Readyingmenting",
+    "ref": "1139e230a2440b6f50e020ed32de76dbc744eefe",
+    "path": "docs/correspondencing/conjoint-cr276-seventh-bridge-w-m-hip-readyingmenting-cushion-table-deterministic-cob-furnishings-geographical-bearinging-all-six-2026-12-25.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1139e230a2440b6f50e020ed32de76dbc744eefe/docs/correspondencing/conjoint-cr276-seventh-bridge-w-m-hip-readyingmenting-cushion-table-deterministic-cob-furnishings-geographical-bearinging-all-six-2026-12-25.md"
+  },
+  {
+    "name": "Seat, Sacral and Hip sources",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex#L42-L68"
+  },
+  {
+    "name": "Hip registration",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "priv/grounding/eighteenth/civic-registration.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/priv/grounding/eighteenth/civic-registration.json"
+  },
+  {
+    "name": "Station Registrationing",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_station_registration.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_station_registration.ex#L512-L536"
+  },
+  {
+    "name": "Table path starts",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/docs/architecture/inspectioning/one-working-machine/composition.json#L15613-L15654"
+  },
+  {
+    "name": "grounded-HERE boundary",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "priv/grounding/twentieth/lawful-relationings.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/priv/grounding/twentieth/lawful-relationings.json"
+  },
+  {
+    "name": "REAL PRETEND",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/docs/architecture/inspectioning/one-working-machine/composition.json#L3556-L6518"
+  },
+  {
+    "name": "PRETEND PRETEND",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/docs/architecture/inspectioning/one-working-machine/composition.json#L6524-L6841"
+  },
+  {
+    "name": "four original Sail Cloth purchases with Cup-to-Collar transport",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/collar_registration.ex#L137-L179"
+  },
+  {
+    "name": "Collar-origin ray",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex#L332-L376"
+  },
+  {
+    "name": "ordered SEVENTH encounter",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/seventh_staging.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/seventh_staging.ex#L276-L305"
+  },
+  {
+    "name": "Valve section",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/docs/architecture/inspectioning/one-working-machine/operating-witness.json#L5733-L5798"
+  },
+  {
+    "name": "Valve exit comparison",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/collar_registration.ex#L257-L307"
+  },
+  {
+    "name": "native route",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/collar_registration.ex#L239-L253"
+  },
+  {
+    "name": "FIVE/SEVEN",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_five_seven.ex#L21-L103"
+  },
+  {
+    "name": "reciprocal variance",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex#L166-L202"
+  },
+  {
+    "name": "RE-STEP",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex#L423-L441"
+  },
+  {
+    "name": "finite aperture",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex#L106-L132"
+  },
+  {
+    "name": "purchasing angle",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex#L321-L348"
+  },
+  {
+    "name": "retained tunnel",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex#L368-L398"
+  },
+  {
+    "name": "outstanding joints",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex#L499-L543"
+  },
+  {
+    "name": "RE-SOUNDING Cup",
+    "ref": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "path": "lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d1792574e6f1b92dbde1c5b0dee2c713b4da48/lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex#L103-L166"
+  },
+  {
+    "name": "CR-284 remit",
+    "ref": "08711195e07d2b2983206e67e57890c2ffbef9a5",
+    "path": "docs/correspondencing/conjoint-cr284-first-touch-chaining-half-axial-handle-authoring-frame-hold-here-try-there-all-six-2026-12-26.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/08711195e07d2b2983206e67e57890c2ffbef9a5/docs/correspondencing/conjoint-cr284-first-touch-chaining-half-axial-handle-authoring-frame-hold-here-try-there-all-six-2026-12-26.md#L107-L111"
+  },
+  {
+    "name": "Receiving",
+    "ref": "a9166b3a0c47537565a222a43f27e3239b6d8eaa",
+    "path": "docs/correspondencing/projectioning-mobs/receiving-re-standing-cr282.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a9166b3a0c47537565a222a43f27e3239b6d8eaa/docs/correspondencing/projectioning-mobs/receiving-re-standing-cr282.md"
+  },
+  {
+    "name": "publication course",
+    "ref": "704674a12bb4ffa1b354ff0c7997e1875e5e7d0d",
+    "path": "docs/correspondencing/projectioning-mobs/clothespin-toy-box-diorama-return.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/704674a12bb4ffa1b354ff0c7997e1875e5e7d0d/docs/correspondencing/projectioning-mobs/clothespin-toy-box-diorama-return.md"
+  },
+  {
+    "name": "PRETEND Weighting",
+    "ref": "472c6a8e62cd63f605986ee25128db2b6426d67d",
+    "path": "docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/pretend-weighting-and-contact.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/472c6a8e62cd63f605986ee25128db2b6426d67d/docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/pretend-weighting-and-contact.md"
+  },
+  {
+    "name": "local Rapier trial",
+    "ref": "7daac442a395f075e3090d8b0458d43b417aba85",
+    "path": "docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/rapier-cob-diorama.md",
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7daac442a395f075e3090d8b0458d43b417aba85/docs/correspondencing/projectioning-mobs/fashioning-through-the-cob/rapier-cob-diorama.md"
+  }
+]
