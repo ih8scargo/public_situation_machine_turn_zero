@@ -389,6 +389,10 @@ export class DirectedHarbor {
         "Signed offset " + point(row.vector) + " · " + row.units,
         "Native UP " + row.native_up.toFixed(6) + " · chord " + row.chord.toFixed(6),
         "Inverse residual " + row.inverse.toExponential(3) + " · physical feet uncalibrated",
+        ...(scope.re_reference ? [
+          "Source office " + scope.re_reference + (scope.passage ? " · finite Ribbon Passageway" : ""),
+          "Same held FOUR · " + point(row.out_reading.return[0])
+        ] : []),
         ...(scope.from_monitor_to_own_sacral ? [
           "Monitor face → own sacrum " + point(scope.from_monitor_to_own_sacral.vector) + " EX-TENT",
           "The matching original Monitor-to-COB horizontal run remains unbound."
@@ -413,7 +417,8 @@ export class DirectedHarbor {
       ["Prepared outer faces", ring.faces.map(row => [row.address,
         row.stations.join("–") + " · sector " + row.sectors.join("→")])],
       ["Other emitted pipe faces", ring.additional_face_addresses.map(id => [id, id.split("/cell/")[1]])],
-      ["Stanchion, Wall, helix and Card faces", registration.ancillary.map(row => [row.id, row.id])]
+      ["Stanchion, Wall, helix and Card faces", registration.ancillary.map(row => [row.id, row.id])],
+      ["Ribbon, floor and Crossing", (registration.ribbon_registration?.datums ?? []).map(row => [row.id, row.label])]
     ]) {
       const group = document.createElement("optgroup")
       group.label = label
@@ -718,6 +723,8 @@ export class DirectedHarbor {
       }),
       `Re-Surfacing Table · CENTER ${point(course.table.center)} · four around-about points`,
       `Prepared fold · ${course.fold.developed.toFixed(2)} developed · ${course.fold.direct.toFixed(9)} direct EX-TENTS · structural .01 and paired Needle read held`,
+      `Dimensionless signed fold ${course.fold.dimensionless_fold.value.toFixed(9)} · measured Handle held`,
+      ...this.ribbonRegistrationRead(course.ribbon_registration, point),
       `Historical quarters · sampled ${course.remainder.sampled_rounded.toFixed(2)} · analytic ${course.remainder.analytic_rounded.toFixed(2)} EX-TENTS · current common Table occurrence held`,
       `Elevation · Monitor Near PRETEND ${lift("near_prepared").elevation?.toFixed(6) ?? "held"}° · Monitor Near and two Groundward actual endpoints held`,
       ...(course.elevation.hip_trial ? [
@@ -727,6 +734,30 @@ export class DirectedHarbor {
       ...(course.regard_pivot ? [
         `Regard pivot · ${course.regard_pivot.prior.id} → ${course.regard_pivot.current.id} · retained FOUR · read only`
       ] : [])
+    ]
+  }
+
+  ribbonRegistrationRead(read, point) {
+    if (!read) return []
+    const {floor, passage, crossing, diagonal, helix, joint} = read
+    const line = points => points.map(point).join(" → ")
+    return [
+      "EIGHT × EIGHT × EIGHT · full EIGHT × EIGHT floor · two 8 × 4 halves · local FOUR retained",
+      `Native Cage comparison · HALF HERE ${line(floor.half_here.toward_other)} · HALF OVER ACROSS ${line(floor.half_over_across.toward_other)} · mounted seam held`,
+      "OVER ACROSS approach · 180° PRETEND · B chart and B58 Head turn retain their own frames",
+      ...read.offices.map(row => `${row.glyph} ${row.codepoint} · ${row.office}`),
+      "Optical I FOR Regarding and Doll head retain separate sources",
+      `PLUS ${crossing.illumination} · ${crossing.first_missing}`,
+      passage.forward
+        ? `${passage.label} · ${passage.forward.length} ordered Road points · ${passage.scope.road}`
+        : passage.first_missing,
+      ...(passage.bend ? [
+        `Road Tail bend ${passage.bend.degrees.toFixed(6)}° · ${line(passage.bend.ordered)} · actual free-foot receiver held`
+      ] : []),
+      `DIAGONAL A ${line(diagonal.a.forward)} · inverse A ${line(diagonal.a.reciprocal)}`,
+      `Helix stations ${helix.ordinals[0]}–${helix.ordinals.at(-1)} · ${helix.step.degrees}° per station · signed UP ${point(helix.step.up)}`,
+      `Civic ${joint.civic.face.id} · EIGHT ${joint.cage.selected.id} ⇄ ${joint.cage.reciprocal.id} · exterior Return held`,
+      joint.first_missing
     ]
   }
 

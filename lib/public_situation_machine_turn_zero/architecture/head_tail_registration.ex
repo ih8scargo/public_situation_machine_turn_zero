@@ -362,6 +362,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
     |> Enum.max()
   end
 
+  @doc "The last three distinct ordered Road points and their directed terminal bend."
+  def ordered_terminal_bend(path) do
+    with [a, b, c] = ordered <- path |> Enum.dedup() |> Enum.take(-3),
+         incoming <- sub(b, a),
+         outgoing <- sub(c, b),
+         true <- norm(incoming) > @epsilon and norm(outgoing) > @epsilon do
+      before = unit(incoming)
+      toward = unit(outgoing)
+      degrees = bend(ordered, toward)
+
+      %{
+        ordered: ordered,
+        incoming: [a, b],
+        outgoing: [b, c],
+        incoming_direction: before,
+        outgoing_direction: toward,
+        degrees: degrees,
+        reciprocal: [c, b, a]
+      }
+    else
+      _ -> nil
+    end
+  end
+
   defp bend(path, direction) do
     case Enum.take(path, -3) do
       [a, b, _] ->

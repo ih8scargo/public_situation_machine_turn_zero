@@ -543,6 +543,18 @@ try {
     await pupil.press(zeroI.locator(":scope > summary"))
     await zeroI.getByText(/Filed inscription cage comparison/).waitFor()
     await zeroI.getByText(/Same-occurrence Bar receiver and Crossing LOCK held/).waitFor()
+    const stringOffices = ["string-head", "zero-for-head", "string-tail", "one-for-tail", "projectioning-crossing"]
+    const stringSymbols = ["O", "0", "I", "1", "+"]
+    for (const font of ["serif", "monospace"]) {
+      const displayed = await zeroI.locator("[data-string-office]").evaluateAll((rows, font) => rows.map(row => {
+        row.style.fontFamily = font
+        return [row.dataset.stringOffice, row.querySelector("strong").textContent,
+          row.querySelector("strong").getAttribute("aria-label")]
+      }), font)
+      assert.deepEqual(displayed.map(([id]) => id), stringOffices)
+      assert.deepEqual(displayed.map(([, glyph]) => glyph), stringSymbols)
+      assert.ok(displayed.every(([, , label]) => label))
+    }
     const zeroRead = dimension.zero_i.charts[chart]
     assert.equal(zeroRead.filed_toes.ordered.length,4)
     assert.equal(zeroRead.filed_toes.u.letter,"inscription-letter-13")
@@ -807,6 +819,39 @@ try {
       assert.notDeepEqual(course.down_under[0].receiver, course.down_under[1].receiver)
       assert.notDeepEqual(course.down_under[0].direction.vector, course.down_under[1].direction.vector)
       assert.equal(course.prepared_head.actual_applied, null)
+      const read = course.ribbon_registration
+      assert.equal(read.scope.receiving_holding, stage.station_registration.scope.receiving_holding)
+      assert.deepEqual(read.floor.appointment.volume, [8, 8, 8])
+      assert.deepEqual(read.floor.appointment.plan, [8, 8])
+      assert.deepEqual(read.floor.appointment.each_half, [8, 4])
+      assert.notDeepEqual(read.floor.own_working_four.corners, read.floor.ordered_four)
+      assert.deepEqual(read.floor.seam.reciprocal, [...read.floor.seam.forward].reverse())
+      assert.equal(read.floor.appointment.installed_seam, null)
+      assert.equal(read.floor.seam.bottom_layer_pairs.length, 8)
+      assert.ok(read.floor.seam.bottom_layer_pairs.every(pair =>
+        pair.same_interface && pair.center_residual < 1e-9 && pair.normal_residual < 1e-9))
+      assert.equal(read.floor.alternate_partition.disposition, "separate_comparison")
+      assert.equal(read.floor.approach.material_effect, "none")
+      assert.deepEqual(read.offices.map(row => row.id), stringOffices)
+      assert.deepEqual(read.offices.map(row => row.codepoint), ["U+004F", "U+0030", "U+0049", "U+0031", "U+002B"])
+      assert.equal(read.crossing.illumination, "dark")
+      assert.equal(read.crossing.receipt, null)
+      assert.deepEqual(read.passage.forward, stage.hairpin.traversaling.forward.path)
+      assert.deepEqual(read.passage.reciprocal, [...read.passage.forward].reverse())
+      assert.deepEqual(read.passage.out_reading.return, read.passage.forward)
+      assert.deepEqual(read.passage.bend.ordered, read.passage.forward.slice(-3))
+      assert.equal(read.passage.pin.next_pin, null)
+      assert.equal(read.passage.original_point, null)
+      assert.equal(read.passage.original_datum, null)
+      assert.deepEqual(read.diagonal.a.reciprocal, [...read.diagonal.a.forward].reverse())
+      assert.equal(read.diagonal.a.name, "a")
+      assert.equal(read.helix.ordinals.length, 17)
+      assert.deepEqual(read.helix.datum_stations.map(row => row.index), [0, 8, 16])
+      assert.equal(read.joint.civic.eligible_as_eight_face, false)
+      assert.equal(read.joint.cage.selected.opposite, read.joint.cage.reciprocal.id)
+      assert.equal(read.joint.cage.exterior.neighbor, null)
+      assert.equal(read.joint.out_reading.after, null)
+      assert.ok(Math.abs(course.fold.dimensionless_fold.value - .458803899853803) < 1e-9)
       assert.deepEqual(await clipEvent(pupil, {action: "regard", ...packet}), {clip})
       assert.deepEqual(await clipEvent(pupil, {action: "return", ...packet}), {
         returned: true, registration: stage.registration, chart: stage.chart
@@ -1229,7 +1274,7 @@ try {
       const zeroI = standing.zero_i
       assert.equal(zeroI.occurrence.term,standing.four.interim_strings.term)
       assert.equal(zeroI.occurrence.turn,section.stage.turn)
-      assert.deepEqual(zeroI.offices.map(item=>item.glyph),["0","I"])
+      assert.deepEqual(zeroI.offices.map(item => item.glyph), stringSymbols)
       assert.equal(zeroI.lexical.normalized_difference,.02)
       assert.equal(zeroI.toes.ordered,null)
       assert.equal(zeroI.particular_refusal,null)
@@ -1338,6 +1383,24 @@ try {
     const replayDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"finished-table"})
     assert.deepEqual(replayDatum, signed)
     const datum = request => clipEvent(pupil, {action: "reference", ...stageRef, ...request})
+    const one = await datum({target: "one-for-tail", phase: "preview"})
+    assert.equal(one.reference_phase, "preview")
+    assert.equal(one.reference_read.out_reading.scope.re_reference, "string-tail")
+    assert.equal(one.reference_read.out_reading.scope.passage, "ribbon-passageway")
+    assert.equal(one.reference_read.out_reading.scope.ribbon_occurrence.road, registered.ribbon_registration.passage.scope.road)
+    const wrongOffice = await datum({target: "string-tail", phase: "hold", reference_stamp: one.reference_stamp})
+    assert.equal(wrongOffice.out_reading.after, null)
+    for (const target of ["1", "I", "0", "O", "+"]) {
+      const glyph = await datum({target, phase: "preview"})
+      assert.equal(glyph.out_reading.after, null)
+    }
+    const refusedOwner = await clipEvent(foreign, {action: "reference", ...stageRef, target: "one-for-tail", phase: "preview"})
+    assertRefused(refusedOwner)
+    const heldOne = await datum({target: "one-for-tail", phase: "hold", reference_stamp: one.reference_stamp})
+    assert.equal(heldOne.reference_phase, "held")
+    const regardedOne = await datum({target: "one-for-tail", phase: "regard", reference_stamp: heldOne.reference_stamp})
+    assert.equal(regardedOne.reference_read.out_reading.effect, "none")
+    assert.deepEqual(regardedOne.reference_read.out_reading.return, [chartStage.stage.center.point])
     const preview = await datum({target: "monitor-reliable", phase: "preview"})
     assert.equal(preview.reference_phase, "preview")
     assert.deepEqual(preview.reference_read.toward, monitor.point)
@@ -1597,6 +1660,11 @@ try {
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
         wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true, stanchions: visibleStanchions,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
+      cr282: {floor: clipped.oag.centered_course.ribbon_registration.floor.appointment.plan,
+        glyphs: stringSymbols, oneOwnerBound: true, exactRibbonReturn: true,
+        plus: clipped.oag.centered_course.ribbon_registration.crossing.illumination,
+        bend: clipped.oag.centered_course.ribbon_registration.passage.bend.degrees,
+        jointHeld: clipped.oag.centered_course.ribbon_registration.joint.out_reading.status === "refused"},
       readiness: {lineResidual: ready.line.projection_residual, lineSeparation: ready.line.separation,
         inverse: ready.line.inverse_residual, framingChord: ready.framing.chord,
         turns: ready.turns, reClasping: ready.re_clasping,

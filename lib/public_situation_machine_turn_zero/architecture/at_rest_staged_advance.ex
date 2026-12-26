@@ -143,6 +143,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagedAdvance do
       seat: signed.fixed_seat,
       eye: signed.fixed_eye,
       pitch: signed.next_pitch,
+      radius: signed.radius,
       step: signed.station_step,
       stations: Enum.map(signed.stations, &Map.take(&1, [:index, :point, :degrees, :basis])),
       inverse_residual:

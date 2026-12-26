@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
     AtRestCenterThrough,
     AtRestOutreading,
     AtRestPipeFaces,
+    AtRestRibbonRegistration,
     AtRestStanchion,
     AtRestWedgingNeedle,
     CardRelationings,
@@ -100,6 +101,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
         affine: frame,
         station_24: own_24,
         ring: ring(chart),
+        ribbon_registration:
+          AtRestRibbonRegistration.read(chart, scope, stage, face, own_24.own_groundward, advance),
         ancillary: ancillary(own_24, gauge, advance, chart),
         local_four:
           Map.merge(face, %{
@@ -362,8 +365,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
 
   @doc "Resolve only a namespaced Stationing or face already registered on this accepted read."
   def datum(%{ring: ring, chart: chart, scope: %{reference: reference}} = current, id) do
+    ribbon_datums = get_in(current, [:ribbon_registration, :datums]) || []
+
     found =
-      Enum.find(ring.stations, &(&1.id == id)) ||
+      Enum.find(ribbon_datums, &(&1.id == id)) ||
+        Enum.find(ring.stations, &(&1.id == id)) ||
         Enum.find(ring.faces, &(&1.address == id)) ||
         Enum.find(Map.get(current, :ancillary, []), &(&1.id == id))
 
@@ -372,7 +378,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
     case found do
       %{point: point, source: source} = ancillary ->
         {CardRelationings.native_point(point, chart), source,
-         Map.merge(scope, Map.take(ancillary, [:basis, :corners]))}
+         Map.merge(
+           scope,
+           Map.take(ancillary, [:basis, :corners, :re_reference, :passage, :ribbon_occurrence])
+         )}
 
       %{point: point} ->
         {CardRelationings.native_point(point, chart), id,

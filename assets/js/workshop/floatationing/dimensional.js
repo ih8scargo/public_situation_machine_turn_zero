@@ -277,8 +277,8 @@ export function mountDimensional(host, request) {
     cage: {title:"EIGHT · Native Cage Regard", note:"Native enclosure and fixed Post. The highlighted face is a geometric reference. Regard and Return preserve the source and acquire no TURN."},
     framing: {title:"Owner-local RE-STEPPING Framing", note:"The selected native frame stands at its filed position, with fixed Seat, HERE and Table."},
     eighth: {title:"EIGHTH · signed camera PIVOTING", note:"The addressed stock stays opaque. The highlighted facet is an authorized EIGHTH reference."},
-    "zero-i": {title:"0–I through the WHAT FOR UPON WHAT FOR Bar",
-      note:"Temporary red references, finite Bar and separate Near/Far bounds. The same-occurrence passage and refusal link are held."}
+    "zero-i": {title:"O and I through the WHAT FOR UPON WHAT FOR Bar",
+      note:"Letter O and Letter I endpoints, finite Bar and separate Near/Far bounds. The same-occurrence passage and refusal link are held."}
   }
 
   function paint() {
@@ -349,7 +349,9 @@ export function mountDimensional(host, request) {
       detail.eighth = eighth
       if (pivot.section) detail.eighthSection = [...eighth.frame.u, dot(eighth.frame.origin,eighth.frame.u)]
     }
-    if (layer === "zero-i") detail.zeroI = data.zero_i.charts.A
+    if (layer === "zero-i") {
+      detail.zeroI = {...data.zero_i.charts.A, offices: data.zero_i.offices}
+    }
     renderedState = {camera, dimension: detail}
     if (drawing) rendered = drawing.draw(data, renderedState)
     for (const button of buttons("layer")) button.setAttribute("aria-pressed", String(layer === button.dataset.layer))

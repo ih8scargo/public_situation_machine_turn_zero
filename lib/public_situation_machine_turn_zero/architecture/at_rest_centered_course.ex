@@ -49,6 +49,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenteredCourse do
         finite_optics: optics(stage.incidence_plate.origins.rays, chart),
         actual_occupied_passage: nil
       },
+      ribbon_registration: station.ribbon_registration,
       table: table(chart, scope),
       fold: fold(chart, scope, selected.point, stage),
       remainder: remainder(station),
@@ -248,6 +249,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenteredCourse do
       developed: norm(sub(elbow, origin)) + norm(sub(tip, elbow)),
       direct: norm(sub(tip, origin)),
       signed_axis_dot: dot(out, up),
+      dimensionless_fold: %{
+        value: 1 - norm(sub(out, up)) / :math.sqrt(2),
+        source: "CR-282 · signed .10 axes and CR-161 SIX Handle comparison",
+        actual_handle: nil
+      },
       perpendicular_reference_direct: :math.sqrt(2) * 0.1,
       handover: AtRestFoldSupport.read(),
       out_reading:

@@ -35,7 +35,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegardingTest do
     }
 
     reading = AtRestOagRegarding.zero_i(CardMotor.initial(), strings, context)
-    assert Enum.map(reading.offices, & &1.glyph) == ["0", "I"]
+
+    assert Enum.map(reading.offices, &{&1.id, &1.glyph, &1.codepoint}) == [
+             {"string-head", "O", "U+004F"},
+             {"zero-for-head", "0", "U+0030"},
+             {"string-tail", "I", "U+0049"},
+             {"one-for-tail", "1", "U+0031"},
+             {"projectioning-crossing", "+", "U+002B"}
+           ]
+
+    assert reading.charts["A"].registered_plus.illumination == :dark
+    assert reading.charts["B"].registered_plus.receipt == nil
     assert reading.charts["A"].endpoints == [[3, 2, -1], [3, 2, -2]]
     assert reading.charts["A"].reciprocal == Enum.reverse(reading.charts["A"].endpoints)
     refute reading.charts["B"].endpoints |> Enum.uniq() |> length() == 1

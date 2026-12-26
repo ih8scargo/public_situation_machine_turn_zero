@@ -51,6 +51,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
       seat: seat,
       eye: eye,
       light: light,
+      radius: radius_scale * abs(hd(hd(native.samples).point)),
       station_step: %{degrees: 45, up: scale(pitch, 1 / @stations_per_winding)},
       courses: courses(native, placed, pitch),
       roundabout: RoundaboutRegarding.register(placed, native, seat),
@@ -77,6 +78,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
       :seam,
       :ground_to_seam,
       :opening,
+      :radius,
       :courses,
       :mounted_wheel,
       :gauge_station_binding

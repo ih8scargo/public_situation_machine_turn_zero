@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
     AtRestCenterThrough,
     AtRestCenteredCourse,
     AtRestMaterialRegard,
+    AtRestRibbonRegistration,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -80,15 +81,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
       occurrence: occurrence,
       purchasing_surface: if(surface, do: Map.delete(surface, :native)),
       inscription: SeventhReference.inscription_ancestry(),
-      offices: [
-        %{glyph: "0", office: "INTERIM HEAD OF STRING · standing UP", letter: "I11", eye: "I26"},
-        %{
-          glyph: "I",
-          office: "INTERIM INTERIM TAIL OF STRING · toward PINNING DOWN",
-          letter: "I16",
-          eye: "I27"
-        }
-      ],
+      offices: AtRestRibbonRegistration.offices(),
       lexical: %{
         i11: %{interval: [0.40, 0.44], center: 0.42},
         u13: %{interval: [0.48, 0.52], center: 0.50},
@@ -125,6 +118,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOagRegarding do
              endpoint_source: if(endpoints, do: strings.road),
              purchasing_surface: signed_surface(surface, chart, signed),
              structural_five: FurnishingSurface.fifth_projection(chart),
+             registered_plus: AtRestRibbonRegistration.crossing(chart),
              crossing:
                if(signed,
                  do: crossing_preview(cards, Enum.map(signed, &%{reference: &1}), chart)

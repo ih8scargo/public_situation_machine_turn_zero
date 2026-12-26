@@ -238,12 +238,18 @@ export function dimensionalRenderer(canvas) {
           line(zeroI.crossing.working.endpoints, "#7cb3dc")
           line(zeroI.crossing.registered.endpoints, "#e5c79c")
         }
-        for (const [index, endpoint] of (zeroI.endpoints ?? []).entries()) {
+        for (const office of zeroI.offices) {
+          const endpoint = office.endpoint !== undefined
+            ? zeroI.endpoints?.[office.endpoint]
+            : office.id === zeroI.registered_plus.id ? zeroI.registered_plus.point : null
+          if (!endpoint) continue
           const p = project(endpoint)
           if (p.depth <= 0) continue
-          ctx.fillStyle = "#ff645c"
+          ctx.fillStyle = office.id === zeroI.registered_plus.id
+            ? (zeroI.registered_plus.illumination === "dark" ? "#aaa49a" : "#fbd778")
+            : "#ff645c"
           ctx.font = "bold 17px system-ui"
-          ctx.fillText(index ? "I" : "0", p.x, p.y)
+          ctx.fillText(office.glyph, p.x, p.y)
         }
       } else if (framing) {
         if (framing.current) line(outline(framing.current.corners), "#648b96")

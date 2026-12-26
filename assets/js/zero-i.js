@@ -4,7 +4,7 @@ const point = vector => "(" + vector.map(measure).join(", ") + ")"
 export function renderZeroI(root, read, chart, observationingFive) {
   root.replaceChildren()
   if (!read) {
-    root.textContent = "The same-occurrence 0–I source is unavailable."
+    root.textContent = "The same-occurrence Head and Tail source is unavailable."
     return
   }
   const {occurrence, offices, lexical} = read
@@ -12,13 +12,20 @@ export function renderZeroI(root, read, chart, observationingFive) {
   root.dataset.chart = chart
   root.dataset.phase = read.phase
   const names = document.createElement("ul")
-  for (const [index,row] of offices.entries()) {
+  for (const row of offices) {
     const item = document.createElement("li")
+    item.dataset.stringOffice = row.id
     const mark = document.createElement("strong")
-    mark.style.color = "#ff645c"
     mark.textContent = row.glyph
-    item.append(mark, " · " + row.office + " · " + row.letter + " · Eye reference " + row.eye +
-      (signed.endpoints ? " · " + point(signed.endpoints[index]) : " · signed point held"))
+    mark.setAttribute("aria-label", row.office)
+    const endpoint = row.endpoint === undefined ? null : signed.endpoints?.[row.endpoint]
+    const detail = row.id === "projectioning-crossing"
+      ? " · " + signed.registered_plus.illumination + " · " + signed.registered_plus.first_missing
+      : row.reference
+        ? " · source office " + row.reference + (row.passage ? " · finite Ribbon Passageway" : "")
+        : " · " + row.letter + " · Eye reference " + row.eye +
+          (endpoint ? " · " + point(endpoint) : " · signed point held")
+    item.append(mark, " · " + row.codepoint + " · " + row.office + detail)
     names.append(item)
   }
 
