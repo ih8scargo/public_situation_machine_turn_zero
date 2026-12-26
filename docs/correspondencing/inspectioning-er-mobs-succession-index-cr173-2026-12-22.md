@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-275
+
+[CR-275 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f854dc3cc7ffb3744598361c01e814fcec2bc14d/docs/correspondencing/inspectioning-er-mobs-cr275-receiving.md) · Direct Human hand-delivery. The CR-274 changed seal is recovered for independent replay. Preserve the distinct axial and developed extents, Stationing and Bellows sources. The changed CR-275 native Gauge/Wall/Ribbon witness awaits its own seal.
+
 ## Incoming Human Appointmenting · CR-274
 
 [CR-274 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e38bd7a1373e619e8bf3e9d8033346bfbc62bf84/docs/correspondencing/inspectioning-er-mobs-cr274-receiving.md) · Direct Human hand-delivery. The CR-271 exact independent replay carries. At the entering seal, the authenticated Seat-to-Line-to-particular FIVE point joint remains held. Changed integrated seal and ordinary independent replay await.
