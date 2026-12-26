@@ -1,0 +1,7547 @@
+{
+ "scope": "Detached CR-288. Public mock selection only. No integrated, material or grant action.",
+ "cut": "a286e0b785b0314a3f070fafb31b90fcb81c0b76",
+ "starts": [
+  {
+   "owner": "A",
+   "ch": "A",
+   "pair": {
+    "owner": "A",
+    "recipient": "B",
+    "source": "Atlas A · same File",
+    "file": "public example",
+    "revision": 1,
+    "door": 1,
+    "pocket": 1,
+    "line": "L1",
+    "mark": 7,
+    "election": [
+     0,
+     0,
+     0
+    ],
+    "datum": "illustrative-plane-A",
+    "receipt": "demo B58/A",
+    "grant": "example/A",
+    "stamp": "Screen",
+    "chart": "A",
+    "point": [
+     3,
+     2.4,
+     -1.01
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ],
+    "inverse": [
+     3,
+     2.4,
+     -1.01
+    ],
+    "residual": 0
+   },
+   "dest": {
+    "owner": "A",
+    "recipient": "B",
+    "source": "Atlas A · same File",
+    "file": "public example",
+    "revision": 1,
+    "door": 1,
+    "pocket": 1,
+    "line": "L1",
+    "mark": 7,
+    "election": [
+     0,
+     0,
+     0
+    ],
+    "datum": "illustrative-plane-A",
+    "receipt": "demo B58/A",
+    "grant": "example/A",
+    "stamp": "Screen",
+    "chart": "B",
+    "point": [
+     6,
+     4.01,
+     -2
+    ],
+    "normal": [
+     0,
+     1,
+     0
+    ],
+    "inverse": [
+     3,
+     2.4,
+     -1.0099999999999998
+    ],
+    "residual": 2.220446049250313e-16
+   },
+   "rejects": {
+    "election": "election",
+    "owner": "owner",
+    "recipient": "recipient",
+    "source": "source",
+    "revision": "revision",
+    "datum": "datum",
+    "door": "door",
+    "pocket": "pocket",
+    "line": "line",
+    "grant": "grant",
+    "mark": "mark",
+    "stamp": "stamp",
+    "receipt": "receipt"
+   },
+   "reload": {
+    "owner": "A",
+    "chart": "B",
+    "entry": "A",
+    "view": 1,
+    "held": true,
+    "menu": true,
+    "door": 1,
+    "preview": true,
+    "elected": true,
+    "bar": true,
+    "lock": true,
+    "locative": false,
+    "repeatPass": false,
+    "trial": "touch",
+    "depth": 10,
+    "hail": "before",
+    "staged": false,
+    "revoked": false,
+    "az": 25,
+    "slate": 0,
+    "tilt": 0,
+    "confirm": false,
+    "focus": "",
+    "turn": 0
+   },
+   "history": [
+    [
+     "bar",
+     "Deliberately select the Line CENTER first."
+    ],
+    [
+     "lock",
+     "The selected point has no Bar request yet."
+    ],
+    [
+     "select",
+     "Open the Gallery and enter PRETEND first."
+    ],
+    [
+     "manual",
+     "Gallery open. No point selected."
+    ],
+    [
+     "preview",
+     "PRETEND only. No new appointment."
+    ],
+    [
+     "select",
+     "You appointed this Line CENTER. Bar attachment still needs its own request."
+    ],
+    [
+     "door",
+     "Release this point with BACK HERE before changing Door."
+    ],
+    [
+     "bar",
+     "Bar held at this CENTER in the drawing. The actual receiving mount remains HELD."
+    ],
+    [
+     "lock",
+     "Same point, separate trial Crossing LOCK. No signed lock was issued."
+    ],
+    [
+     "chart",
+     "Same course. Points and directions are read in B."
+    ],
+    [
+     "chart",
+     "Same course. Points and directions are read in A."
+    ],
+    [
+     "sweep",
+     "Touch only. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Already beyond contact. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Reverse travel. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Outside finite edge. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Current elected LOCK required. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "First locative PRETEND receipt. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "First receipt already recorded. No Detent or material TURN."
+    ],
+    [
+     "step",
+     "RE-STEP held. No qualified next landing, signed command, elected receiver, release or support. Tail stays."
+    ],
+    [
+     "stage",
+     "Answer this Hailing first."
+    ],
+    [
+     "hail",
+     "Notice only. The offered Head has not been staged."
+    ],
+    [
+     "answer",
+     "First Buttoning in PRETEND. Your Head now faces the offer. Your Tail stays. No material acceptance."
+    ],
+    [
+     "stage",
+     "Display staged from the bounded example. No travel."
+    ],
+    [
+     "zero",
+     "0 over O is a reference. No confirming event or Head receipt."
+    ],
+    [
+     "return",
+     "Your own Head and Tail are restored. H remains."
+    ],
+    [
+     "back",
+     "Prior ordered FOUR, H and entry chart restored. TURN ZERO."
+    ],
+    [
+     "release",
+     "Only the holding Human can end this trial."
+    ],
+    [
+     "end",
+     "Only the confirmed holding owner may relinquish H."
+    ],
+    [
+     "end",
+     "Owner ended the mock purchase."
+    ],
+    [
+     "fresh",
+     "Fresh public example. No grant imported."
+    ],
+    [
+     "hail",
+     "Notice only. The offered Head has not been staged."
+    ],
+    [
+     "answer",
+     "First Buttoning in PRETEND. Your Head now faces the offer. Your Tail stays. No material acceptance."
+    ],
+    [
+     "stage",
+     "Display staged from the bounded example. No travel."
+    ],
+    [
+     "withdraw",
+     "Withdrawal persists. Incoming detail cleared. H remains."
+    ],
+    [
+     "back",
+     "Prior ordered FOUR, H and entry chart restored. TURN ZERO. Withdrawal still applies."
+    ],
+    [
+     "hail",
+     "Withdrawn. No reopening."
+    ],
+    [
+     "stage",
+     "Answer this Hailing first."
+    ]
+   ],
+   "afterWithdrawal": {
+    "owner": "A",
+    "chart": "A",
+    "entry": "A",
+    "view": 0,
+    "held": true,
+    "menu": false,
+    "door": 1,
+    "preview": false,
+    "elected": false,
+    "bar": false,
+    "lock": false,
+    "locative": false,
+    "repeatPass": false,
+    "trial": "touch",
+    "depth": 10,
+    "hail": "withdrawn",
+    "staged": false,
+    "revoked": true,
+    "az": 25,
+    "slate": 0,
+    "tilt": 0,
+    "confirm": false,
+    "focus": "",
+    "turn": 0
+   }
+  },
+  {
+   "owner": "A",
+   "ch": "B",
+   "pair": {
+    "owner": "A",
+    "recipient": "B",
+    "source": "Atlas A · same File",
+    "file": "public example",
+    "revision": 1,
+    "door": 1,
+    "pocket": 1,
+    "line": "L1",
+    "mark": 7,
+    "election": [
+     0,
+     0,
+     0
+    ],
+    "datum": "illustrative-plane-A",
+    "receipt": "demo B58/A",
+    "grant": "example/A",
+    "stamp": "Screen",
+    "chart": "B",
+    "point": [
+     6,
+     4.01,
+     -2
+    ],
+    "normal": [
+     0,
+     1,
+     0
+    ],
+    "inverse": [
+     3,
+     2.4,
+     -1.0099999999999998
+    ],
+    "residual": 2.220446049250313e-16
+   },
+   "dest": {
+    "owner": "A",
+    "recipient": "B",
+    "source": "Atlas A · same File",
+    "file": "public example",
+    "revision": 1,
+    "door": 1,
+    "pocket": 1,
+    "line": "L1",
+    "mark": 7,
+    "election": [
+     0,
+     0,
+     0
+    ],
+    "datum": "illustrative-plane-A",
+    "receipt": "demo B58/A",
+    "grant": "example/A",
+    "stamp": "Screen",
+    "chart": "A",
+    "point": [
+     3,
+     2.4,
+     -1.01
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ],
+    "inverse": [
+     3,
+     2.4,
+     -1.01
+    ],
+    "residual": 0
+   },
+   "rejects": {
+    "election": "election",
+    "owner": "owner",
+    "recipient": "recipient",
+    "source": "source",
+    "revision": "revision",
+    "datum": "datum",
+    "door": "door",
+    "pocket": "pocket",
+    "line": "line",
+    "grant": "grant",
+    "mark": "mark",
+    "stamp": "stamp",
+    "receipt": "receipt"
+   },
+   "reload": {
+    "owner": "A",
+    "chart": "A",
+    "entry": "B",
+    "view": 1,
+    "held": true,
+    "menu": true,
+    "door": 1,
+    "preview": true,
+    "elected": true,
+    "bar": true,
+    "lock": true,
+    "locative": false,
+    "repeatPass": false,
+    "trial": "touch",
+    "depth": 10,
+    "hail": "before",
+    "staged": false,
+    "revoked": false,
+    "az": 25,
+    "slate": 0,
+    "tilt": 0,
+    "confirm": false,
+    "focus": "",
+    "turn": 0
+   },
+   "history": [
+    [
+     "bar",
+     "Deliberately select the Line CENTER first."
+    ],
+    [
+     "lock",
+     "The selected point has no Bar request yet."
+    ],
+    [
+     "select",
+     "Open the Gallery and enter PRETEND first."
+    ],
+    [
+     "manual",
+     "Gallery open. No point selected."
+    ],
+    [
+     "preview",
+     "PRETEND only. No new appointment."
+    ],
+    [
+     "select",
+     "You appointed this Line CENTER. Bar attachment still needs its own request."
+    ],
+    [
+     "door",
+     "Release this point with BACK HERE before changing Door."
+    ],
+    [
+     "bar",
+     "Bar held at this CENTER in the drawing. The actual receiving mount remains HELD."
+    ],
+    [
+     "lock",
+     "Same point, separate trial Crossing LOCK. No signed lock was issued."
+    ],
+    [
+     "chart",
+     "Same course. Points and directions are read in A."
+    ],
+    [
+     "chart",
+     "Same course. Points and directions are read in B."
+    ],
+    [
+     "sweep",
+     "Touch only. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Already beyond contact. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Reverse travel. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Outside finite edge. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Current elected LOCK required. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "First locative PRETEND receipt. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "First receipt already recorded. No Detent or material TURN."
+    ],
+    [
+     "step",
+     "RE-STEP held. No qualified next landing, signed command, elected receiver, release or support. Tail stays."
+    ],
+    [
+     "stage",
+     "Answer this Hailing first."
+    ],
+    [
+     "hail",
+     "Notice only. The offered Head has not been staged."
+    ],
+    [
+     "answer",
+     "First Buttoning in PRETEND. Your Head now faces the offer. Your Tail stays. No material acceptance."
+    ],
+    [
+     "stage",
+     "Display staged from the bounded example. No travel."
+    ],
+    [
+     "zero",
+     "0 over O is a reference. No confirming event or Head receipt."
+    ],
+    [
+     "return",
+     "Your own Head and Tail are restored. H remains."
+    ],
+    [
+     "back",
+     "Prior ordered FOUR, H and entry chart restored. TURN ZERO."
+    ],
+    [
+     "release",
+     "Only the holding Human can end this trial."
+    ],
+    [
+     "end",
+     "Only the confirmed holding owner may relinquish H."
+    ],
+    [
+     "end",
+     "Owner ended the mock purchase."
+    ],
+    [
+     "fresh",
+     "Fresh public example. No grant imported."
+    ],
+    [
+     "hail",
+     "Notice only. The offered Head has not been staged."
+    ],
+    [
+     "answer",
+     "First Buttoning in PRETEND. Your Head now faces the offer. Your Tail stays. No material acceptance."
+    ],
+    [
+     "stage",
+     "Display staged from the bounded example. No travel."
+    ],
+    [
+     "withdraw",
+     "Withdrawal persists. Incoming detail cleared. H remains."
+    ],
+    [
+     "back",
+     "Prior ordered FOUR, H and entry chart restored. TURN ZERO. Withdrawal still applies."
+    ],
+    [
+     "hail",
+     "Withdrawn. No reopening."
+    ],
+    [
+     "stage",
+     "Answer this Hailing first."
+    ]
+   ],
+   "afterWithdrawal": {
+    "owner": "A",
+    "chart": "B",
+    "entry": "B",
+    "view": 0,
+    "held": true,
+    "menu": false,
+    "door": 1,
+    "preview": false,
+    "elected": false,
+    "bar": false,
+    "lock": false,
+    "locative": false,
+    "repeatPass": false,
+    "trial": "touch",
+    "depth": 10,
+    "hail": "withdrawn",
+    "staged": false,
+    "revoked": true,
+    "az": 25,
+    "slate": 0,
+    "tilt": 0,
+    "confirm": false,
+    "focus": "",
+    "turn": 0
+   }
+  },
+  {
+   "owner": "B",
+   "ch": "A",
+   "pair": {
+    "owner": "B",
+    "recipient": "A",
+    "source": "Atlas A · same File",
+    "file": "public example",
+    "revision": 1,
+    "door": 1,
+    "pocket": 1,
+    "line": "L1",
+    "mark": 7,
+    "election": [
+     0.125,
+     -0.1,
+     0
+    ],
+    "datum": "illustrative-plane-B",
+    "receipt": "demo B58/B",
+    "grant": "example/B",
+    "stamp": "Screen",
+    "chart": "A",
+    "point": [
+     3.125,
+     2.3,
+     -1.01
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ],
+    "inverse": [
+     3.125,
+     2.3,
+     -1.01
+    ],
+    "residual": 0
+   },
+   "dest": {
+    "owner": "B",
+    "recipient": "A",
+    "source": "Atlas A · same File",
+    "file": "public example",
+    "revision": 1,
+    "door": 1,
+    "pocket": 1,
+    "line": "L1",
+    "mark": 7,
+    "election": [
+     0.125,
+     -0.1,
+     0
+    ],
+    "datum": "illustrative-plane-B",
+    "receipt": "demo B58/B",
+    "grant": "example/B",
+    "stamp": "Screen",
+    "chart": "B",
+    "point": [
+     6.125,
+     4.01,
+     -1.9
+    ],
+    "normal": [
+     0,
+     1,
+     0
+    ],
+    "inverse": [
+     3.125,
+     2.3,
+     -1.0099999999999998
+    ],
+    "residual": 2.220446049250313e-16
+   },
+   "rejects": {
+    "election": "election",
+    "owner": "owner",
+    "recipient": "recipient",
+    "source": "source",
+    "revision": "revision",
+    "datum": "datum",
+    "door": "door",
+    "pocket": "pocket",
+    "line": "line",
+    "grant": "grant",
+    "mark": "mark",
+    "stamp": "stamp",
+    "receipt": "receipt"
+   },
+   "reload": {
+    "owner": "B",
+    "chart": "B",
+    "entry": "A",
+    "view": 1,
+    "held": true,
+    "menu": true,
+    "door": 1,
+    "preview": true,
+    "elected": true,
+    "bar": true,
+    "lock": true,
+    "locative": false,
+    "repeatPass": false,
+    "trial": "touch",
+    "depth": 10,
+    "hail": "before",
+    "staged": false,
+    "revoked": false,
+    "az": 25,
+    "slate": 0,
+    "tilt": 0,
+    "confirm": false,
+    "focus": "",
+    "turn": 0
+   },
+   "history": [
+    [
+     "bar",
+     "Deliberately select the Line CENTER first."
+    ],
+    [
+     "lock",
+     "The selected point has no Bar request yet."
+    ],
+    [
+     "select",
+     "Open the Gallery and enter PRETEND first."
+    ],
+    [
+     "manual",
+     "Gallery open. No point selected."
+    ],
+    [
+     "preview",
+     "PRETEND only. No new appointment."
+    ],
+    [
+     "select",
+     "You appointed this Line CENTER. Bar attachment still needs its own request."
+    ],
+    [
+     "door",
+     "Release this point with BACK HERE before changing Door."
+    ],
+    [
+     "bar",
+     "Bar held at this CENTER in the drawing. The actual receiving mount remains HELD."
+    ],
+    [
+     "lock",
+     "Same point, separate trial Crossing LOCK. No signed lock was issued."
+    ],
+    [
+     "chart",
+     "Same course. Points and directions are read in B."
+    ],
+    [
+     "chart",
+     "Same course. Points and directions are read in A."
+    ],
+    [
+     "sweep",
+     "Touch only. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Already beyond contact. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Reverse travel. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Outside finite edge. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Current elected LOCK required. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "First locative PRETEND receipt. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "First receipt already recorded. No Detent or material TURN."
+    ],
+    [
+     "step",
+     "RE-STEP held. No qualified next landing, signed command, elected receiver, release or support. Tail stays."
+    ],
+    [
+     "stage",
+     "Answer this Hailing first."
+    ],
+    [
+     "hail",
+     "Notice only. The offered Head has not been staged."
+    ],
+    [
+     "answer",
+     "First Buttoning in PRETEND. Your Head now faces the offer. Your Tail stays. No material acceptance."
+    ],
+    [
+     "stage",
+     "Display staged from the bounded example. No travel."
+    ],
+    [
+     "zero",
+     "0 over O is a reference. No confirming event or Head receipt."
+    ],
+    [
+     "return",
+     "Your own Head and Tail are restored. H remains."
+    ],
+    [
+     "back",
+     "Prior ordered FOUR, H and entry chart restored. TURN ZERO."
+    ],
+    [
+     "release",
+     "Only the holding Human can end this trial."
+    ],
+    [
+     "end",
+     "Only the confirmed holding owner may relinquish H."
+    ],
+    [
+     "end",
+     "Owner ended the mock purchase."
+    ],
+    [
+     "fresh",
+     "Fresh public example. No grant imported."
+    ],
+    [
+     "hail",
+     "Notice only. The offered Head has not been staged."
+    ],
+    [
+     "answer",
+     "First Buttoning in PRETEND. Your Head now faces the offer. Your Tail stays. No material acceptance."
+    ],
+    [
+     "stage",
+     "Display staged from the bounded example. No travel."
+    ],
+    [
+     "withdraw",
+     "Withdrawal persists. Incoming detail cleared. H remains."
+    ],
+    [
+     "back",
+     "Prior ordered FOUR, H and entry chart restored. TURN ZERO. Withdrawal still applies."
+    ],
+    [
+     "hail",
+     "Withdrawn. No reopening."
+    ],
+    [
+     "stage",
+     "Answer this Hailing first."
+    ]
+   ],
+   "afterWithdrawal": {
+    "owner": "B",
+    "chart": "A",
+    "entry": "A",
+    "view": 0,
+    "held": true,
+    "menu": false,
+    "door": 1,
+    "preview": false,
+    "elected": false,
+    "bar": false,
+    "lock": false,
+    "locative": false,
+    "repeatPass": false,
+    "trial": "touch",
+    "depth": 10,
+    "hail": "withdrawn",
+    "staged": false,
+    "revoked": true,
+    "az": 25,
+    "slate": 0,
+    "tilt": 0,
+    "confirm": false,
+    "focus": "",
+    "turn": 0
+   }
+  },
+  {
+   "owner": "B",
+   "ch": "B",
+   "pair": {
+    "owner": "B",
+    "recipient": "A",
+    "source": "Atlas A · same File",
+    "file": "public example",
+    "revision": 1,
+    "door": 1,
+    "pocket": 1,
+    "line": "L1",
+    "mark": 7,
+    "election": [
+     0.125,
+     -0.1,
+     0
+    ],
+    "datum": "illustrative-plane-B",
+    "receipt": "demo B58/B",
+    "grant": "example/B",
+    "stamp": "Screen",
+    "chart": "B",
+    "point": [
+     6.125,
+     4.01,
+     -1.9
+    ],
+    "normal": [
+     0,
+     1,
+     0
+    ],
+    "inverse": [
+     3.125,
+     2.3,
+     -1.0099999999999998
+    ],
+    "residual": 2.220446049250313e-16
+   },
+   "dest": {
+    "owner": "B",
+    "recipient": "A",
+    "source": "Atlas A · same File",
+    "file": "public example",
+    "revision": 1,
+    "door": 1,
+    "pocket": 1,
+    "line": "L1",
+    "mark": 7,
+    "election": [
+     0.125,
+     -0.1,
+     0
+    ],
+    "datum": "illustrative-plane-B",
+    "receipt": "demo B58/B",
+    "grant": "example/B",
+    "stamp": "Screen",
+    "chart": "A",
+    "point": [
+     3.125,
+     2.3,
+     -1.01
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ],
+    "inverse": [
+     3.125,
+     2.3,
+     -1.01
+    ],
+    "residual": 0
+   },
+   "rejects": {
+    "election": "election",
+    "owner": "owner",
+    "recipient": "recipient",
+    "source": "source",
+    "revision": "revision",
+    "datum": "datum",
+    "door": "door",
+    "pocket": "pocket",
+    "line": "line",
+    "grant": "grant",
+    "mark": "mark",
+    "stamp": "stamp",
+    "receipt": "receipt"
+   },
+   "reload": {
+    "owner": "B",
+    "chart": "A",
+    "entry": "B",
+    "view": 1,
+    "held": true,
+    "menu": true,
+    "door": 1,
+    "preview": true,
+    "elected": true,
+    "bar": true,
+    "lock": true,
+    "locative": false,
+    "repeatPass": false,
+    "trial": "touch",
+    "depth": 10,
+    "hail": "before",
+    "staged": false,
+    "revoked": false,
+    "az": 25,
+    "slate": 0,
+    "tilt": 0,
+    "confirm": false,
+    "focus": "",
+    "turn": 0
+   },
+   "history": [
+    [
+     "bar",
+     "Deliberately select the Line CENTER first."
+    ],
+    [
+     "lock",
+     "The selected point has no Bar request yet."
+    ],
+    [
+     "select",
+     "Open the Gallery and enter PRETEND first."
+    ],
+    [
+     "manual",
+     "Gallery open. No point selected."
+    ],
+    [
+     "preview",
+     "PRETEND only. No new appointment."
+    ],
+    [
+     "select",
+     "You appointed this Line CENTER. Bar attachment still needs its own request."
+    ],
+    [
+     "door",
+     "Release this point with BACK HERE before changing Door."
+    ],
+    [
+     "bar",
+     "Bar held at this CENTER in the drawing. The actual receiving mount remains HELD."
+    ],
+    [
+     "lock",
+     "Same point, separate trial Crossing LOCK. No signed lock was issued."
+    ],
+    [
+     "chart",
+     "Same course. Points and directions are read in A."
+    ],
+    [
+     "chart",
+     "Same course. Points and directions are read in B."
+    ],
+    [
+     "sweep",
+     "Touch only. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Already beyond contact. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Reverse travel. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Outside finite edge. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "Current elected LOCK required. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "First locative PRETEND receipt. No Detent or material TURN."
+    ],
+    [
+     "sweep",
+     "First receipt already recorded. No Detent or material TURN."
+    ],
+    [
+     "step",
+     "RE-STEP held. No qualified next landing, signed command, elected receiver, release or support. Tail stays."
+    ],
+    [
+     "stage",
+     "Answer this Hailing first."
+    ],
+    [
+     "hail",
+     "Notice only. The offered Head has not been staged."
+    ],
+    [
+     "answer",
+     "First Buttoning in PRETEND. Your Head now faces the offer. Your Tail stays. No material acceptance."
+    ],
+    [
+     "stage",
+     "Display staged from the bounded example. No travel."
+    ],
+    [
+     "zero",
+     "0 over O is a reference. No confirming event or Head receipt."
+    ],
+    [
+     "return",
+     "Your own Head and Tail are restored. H remains."
+    ],
+    [
+     "back",
+     "Prior ordered FOUR, H and entry chart restored. TURN ZERO."
+    ],
+    [
+     "release",
+     "Only the holding Human can end this trial."
+    ],
+    [
+     "end",
+     "Only the confirmed holding owner may relinquish H."
+    ],
+    [
+     "end",
+     "Owner ended the mock purchase."
+    ],
+    [
+     "fresh",
+     "Fresh public example. No grant imported."
+    ],
+    [
+     "hail",
+     "Notice only. The offered Head has not been staged."
+    ],
+    [
+     "answer",
+     "First Buttoning in PRETEND. Your Head now faces the offer. Your Tail stays. No material acceptance."
+    ],
+    [
+     "stage",
+     "Display staged from the bounded example. No travel."
+    ],
+    [
+     "withdraw",
+     "Withdrawal persists. Incoming detail cleared. H remains."
+    ],
+    [
+     "back",
+     "Prior ordered FOUR, H and entry chart restored. TURN ZERO. Withdrawal still applies."
+    ],
+    [
+     "hail",
+     "Withdrawn. No reopening."
+    ],
+    [
+     "stage",
+     "Answer this Hailing first."
+    ]
+   ],
+   "afterWithdrawal": {
+    "owner": "B",
+    "chart": "B",
+    "entry": "B",
+    "view": 0,
+    "held": true,
+    "menu": false,
+    "door": 1,
+    "preview": false,
+    "elected": false,
+    "bar": false,
+    "lock": false,
+    "locative": false,
+    "repeatPass": false,
+    "trial": "touch",
+    "depth": 10,
+    "hail": "withdrawn",
+    "staged": false,
+    "revoked": true,
+    "az": 25,
+    "slate": 0,
+    "tilt": 0,
+    "confirm": false,
+    "focus": "",
+    "turn": 0
+   }
+  }
+ ],
+ "charts": {
+  "A": {
+   "tangents": [
+    {
+     "depth": -0.01,
+     "incoming": [
+      -0.9238603980594469,
+      -0.20239319888549678,
+      -0.32483681740581094
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.19633347803934353,
+      -0.3284810113350556
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.19633347803934353,
+       0.3284810113350556
+      ],
+      [
+       0.9238603980594469,
+       0.20239319888549678,
+       0.32483681740581094
+      ]
+     ]
+    },
+    {
+     "depth": -0.005,
+     "incoming": [
+      -0.9238747489508689,
+      -0.1993657926937933,
+      -0.32666302048830786
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.19633347803934353,
+      -0.3284810113350556
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.19633347803934353,
+       0.3284810113350556
+      ],
+      [
+       0.9238747489508689,
+       0.1993657926937933,
+       0.32666302048830786
+      ]
+     ]
+    },
+    {
+     "depth": 0,
+     "incoming": [
+      -0.9238795325112868,
+      -0.19633347803934342,
+      -0.3284810113350556
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.19633347803934353,
+      -0.3284810113350556
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.19633347803934353,
+       0.3284810113350556
+      ],
+      [
+       0.9238795325112868,
+       0.19633347803934342,
+       0.3284810113350556
+      ]
+     ]
+    },
+    {
+     "depth": 0.005,
+     "incoming": [
+      -0.9238747489508689,
+      -0.19329625502997194,
+      -0.3302907901264538
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.19633347803934353,
+      -0.3284810113350556
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.19633347803934353,
+       0.3284810113350556
+      ],
+      [
+       0.9238747489508689,
+       0.19329625502997194,
+       0.3302907901264538
+      ]
+     ]
+    },
+    {
+     "depth": 0.01,
+     "incoming": [
+      -0.9238603980594469,
+      -0.1902541235578541,
+      -0.3320923566821028
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.19633347803934353,
+      -0.3284810113350556
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.19633347803934353,
+       0.3284810113350556
+      ],
+      [
+       0.9238603980594469,
+       0.1902541235578541,
+       0.3320923566821028
+      ]
+     ]
+    }
+   ],
+   "center": [
+    3,
+    1.75,
+    -2.0875
+   ],
+   "edge": [
+    [
+     2,
+     1.75,
+     -2.0875
+    ],
+    [
+     4,
+     1.75,
+     -2.0875
+    ]
+   ],
+   "doors": [
+    {
+     "id": "ROOMING/01",
+     "eye": [
+      3,
+      1.63,
+      -3
+     ],
+     "first": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+     ],
+     "threshold": [
+      5.321871897609963,
+      1.63,
+      -1.1002866292282119
+     ],
+     "bearing": [
+      0.773957299203321,
+      0,
+      0.6332377902572627
+     ],
+     "face": [
+      [
+       6.294243704427226,
+       0,
+       0.23795590084880286
+      ],
+      [
+       6.826163448243326,
+       0,
+       -0.41216823048198653
+      ],
+      [
+       6.826163448243326,
+       2.05,
+       -0.41216823048198653
+      ],
+      [
+       6.294243704427226,
+       2.05,
+       0.23795590084880286
+      ]
+     ],
+     "relative": 0,
+     "stanchion": [
+      [
+       3,
+       0,
+       -3
+      ],
+      [
+       3,
+       1,
+       -3
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      5.321871897609963,
+      1.63,
+      -1.1002866292282119
+     ]
+    },
+    {
+     "id": "ROOMING/02",
+     "eye": [
+      3,
+      1.63,
+      -3
+     ],
+     "first": [
+      3.474341649025257,
+      1.63,
+      -1.5769750529242295
+     ],
+     "threshold": [
+      3.948683298050514,
+      1.63,
+      -0.15395010584845892
+     ],
+     "bearing": [
+      0.31622776601683794,
+      0,
+      0.9486832980505138
+     ],
+     "face": [
+      [
+       4.056200738496239,
+       0,
+       1.4967588327594352
+      ],
+      [
+       4.85309470885867,
+       0,
+       1.2311275093052914
+      ],
+      [
+       4.85309470885867,
+       2.05,
+       1.2311275093052914
+      ],
+      [
+       4.056200738496239,
+       2.05,
+       1.4967588327594352
+      ]
+     ],
+     "relative": -32.27564431457763,
+     "stanchion": [
+      [
+       3,
+       0,
+       -3
+      ],
+      [
+       3,
+       1,
+       -3
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      3.948683298050514,
+      1.63,
+      -0.15395010584845892
+     ]
+    },
+    {
+     "id": "ROOMING/03",
+     "eye": [
+      3,
+      1.63,
+      -3
+     ],
+     "first": [
+      2.271535603232052,
+      1.63,
+      -1.6887640858176933
+     ],
+     "threshold": [
+      1.543071206464104,
+      1.63,
+      -0.37752817163538666
+     ],
+     "bearing": [
+      -0.48564293117863205,
+      0,
+      0.8741572761215377
+     ],
+     "face": [
+      [
+       0.39889646060724687,
+       0,
+       0.8171534390640474
+      ],
+      [
+       1.1331885725493385,
+       0,
+       1.2250935012540982
+      ],
+      [
+       1.1331885725493385,
+       2.05,
+       1.2250935012540982
+      ],
+      [
+       0.39889646060724687,
+       2.05,
+       0.8171534390640474
+      ]
+     ],
+     "relative": -79.7651972365768,
+     "stanchion": [
+      [
+       3,
+       0,
+       -3
+      ],
+      [
+       3,
+       1,
+       -3
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      1.543071206464104,
+      1.63,
+      -0.37752817163538666
+     ]
+    },
+    {
+     "id": "ROOMING/04",
+     "eye": [
+      3,
+      1.63,
+      -3
+     ],
+     "first": [
+      1.5291289864636197,
+      1.63,
+      -2.7058257972927238
+     ],
+     "threshold": [
+      0.05825797292723944,
+      1.63,
+      -2.411651594585448
+     ],
+     "bearing": [
+      -0.9805806756909202,
+      0,
+      0.19611613513818404
+     ],
+     "face": [
+      [
+       -1.5930398849362701,
+       0,
+       -2.50970966215454
+      ],
+      [
+       -1.4283023314201957,
+       0,
+       -1.6860218945741672
+      ],
+      [
+       -1.4283023314201957,
+       2.05,
+       -1.6860218945741672
+      ],
+      [
+       -1.5930398849362701,
+       2.05,
+       -2.50970966215454
+      ]
+     ],
+     "relative": -129.40066066347944,
+     "stanchion": [
+      [
+       3,
+       0,
+       -3
+      ],
+      [
+       3,
+       1,
+       -3
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      0.05825797292723944,
+      1.63,
+      -2.411651594585448
+     ]
+    },
+    {
+     "id": "ROOMING/05",
+     "eye": [
+      3,
+      1.63,
+      -3
+     ],
+     "first": [
+      2.1281427094213554,
+      1.63,
+      -4.2206002068101025
+     ],
+     "threshold": [
+      1.2562854188427106,
+      1.63,
+      -5.441200413620205
+     ],
+     "bearing": [
+      -0.5812381937190965,
+      0,
+      -0.813733471206735
+     ],
+     "face": [
+      [
+       0.6680723667989854,
+       0,
+       -6.9872940089130005
+      ],
+      [
+       -0.015463749014672012,
+       0,
+       -6.49905392618896
+      ],
+      [
+       -0.015463749014672012,
+       2.05,
+       -6.49905392618896
+      ],
+      [
+       0.6680723667989854,
+       2.05,
+       -6.9872940089130005
+      ]
+     ],
+     "relative": 164.82708465447476,
+     "stanchion": [
+      [
+       3,
+       0,
+       -3
+      ],
+      [
+       3,
+       1,
+       -3
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      1.2562854188427106,
+      1.63,
+      -5.441200413620205
+     ]
+    },
+    {
+     "id": "ROOMING/06",
+     "eye": [
+      3,
+      1.63,
+      -3
+     ],
+     "first": [
+      3.5908789478687515,
+      1.63,
+      -4.3787175450270865
+     ],
+     "threshold": [
+      4.181757895737503,
+      1.63,
+      -5.757435090054173
+     ],
+     "bearing": [
+      0.39391929857916763,
+      0,
+      -0.9191450300180578
+     ],
+     "face": [
+      [
+       5.198069686071755,
+       0,
+       -7.0626210326798144
+      ],
+      [
+       4.425987860856586,
+       0,
+       -7.393513243486316
+      ],
+      [
+       4.425987860856586,
+       2.05,
+       -7.393513243486316
+      ],
+      [
+       5.198069686071755,
+       2.05,
+       -7.0626210326798144
+      ]
+     ],
+     "relative": 106.09081634885219,
+     "stanchion": [
+      [
+       3,
+       0,
+       -3
+      ],
+      [
+       3,
+       1,
+       -3
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      4.181757895737503,
+      1.63,
+      -5.757435090054173
+     ]
+    },
+    {
+     "id": "ROOMING/07",
+     "eye": [
+      3,
+      1.63,
+      -3
+     ],
+     "first": [
+      4.265492231598161,
+      1.63,
+      -3.805313238289739
+     ],
+     "threshold": [
+      5.530984463196322,
+      1.63,
+      -4.610626476579478
+     ],
+     "bearing": [
+      0.8436614877321074,
+      0,
+      -0.5368754921931592
+     ],
+     "face": [
+      [
+       7.1063305502888205,
+       0,
+       -5.115289439241047
+      ],
+      [
+       6.655355136846566,
+       0,
+       -5.823965088936018
+      ],
+      [
+       6.655355136846566,
+       2.05,
+       -5.823965088936018
+      ],
+      [
+       7.1063305502888205,
+       2.05,
+       -5.115289439241047
+      ]
+     ],
+     "relative": 71.76059915334885,
+     "stanchion": [
+      [
+       3,
+       0,
+       -3
+      ],
+      [
+       3,
+       1,
+       -3
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      5.530984463196322,
+      1.63,
+      -4.610626476579478
+     ]
+    },
+    {
+     "id": "ROOMING/08",
+     "eye": [
+      3,
+      1.63,
+      -3
+     ],
+     "first": [
+      4.493839809701556,
+      1.63,
+      -2.8641963809362223
+     ],
+     "threshold": [
+      5.987679619403112,
+      1.63,
+      -2.7283927618724446
+     ],
+     "bearing": [
+      0.9958932064677039,
+      0,
+      0.09053574604251853
+     ],
+     "face": [
+      [
+       7.543083736413579,
+       0,
+       -2.1652604214879787
+      ],
+      [
+       7.6191337630892955,
+       0,
+       -3.0018107149208504
+      ],
+      [
+       7.6191337630892955,
+       2.05,
+       -3.0018107149208504
+      ],
+      [
+       7.543083736413579,
+       2.05,
+       -2.1652604214879787
+      ]
+     ],
+     "relative": 34.09497795476556,
+     "stanchion": [
+      [
+       3,
+       0,
+       -3
+      ],
+      [
+       3,
+       1,
+       -3
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      5.987679619403112,
+      1.63,
+      -2.7283927618724446
+     ]
+    }
+   ],
+   "samples": [
+    {
+     "name": "touch",
+     "edge": [
+      [
+       1,
+       0,
+       -1
+      ],
+      [
+       5,
+       0,
+       -1
+      ]
+     ],
+     "frame": [
+      [
+       1,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       4.4,
+       -1
+      ],
+      [
+       1,
+       4.4,
+       -1
+      ],
+      [
+       2,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       3.4000000000000004,
+       -1
+      ],
+      [
+       2,
+       3.4000000000000004,
+       -1
+      ]
+     ],
+     "down": [
+      0,
+      -1,
+      0
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.32,
+     "next": 4.4,
+     "full": false,
+     "clearance": 0,
+     "strict": false,
+     "reason": "Touch only",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "beyond",
+     "edge": [
+      [
+       1,
+       0,
+       -1
+      ],
+      [
+       5,
+       0,
+       -1
+      ]
+     ],
+     "frame": [
+      [
+       1,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       4.4,
+       -1
+      ],
+      [
+       1,
+       4.4,
+       -1
+      ],
+      [
+       2,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       3.4000000000000004,
+       -1
+      ],
+      [
+       2,
+       3.4000000000000004,
+       -1
+      ]
+     ],
+     "down": [
+      0,
+      -1,
+      0
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.41,
+     "next": 4.42,
+     "full": true,
+     "clearance": 0.019999999999999574,
+     "strict": false,
+     "reason": "Already beyond contact",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "reverse",
+     "edge": [
+      [
+       1,
+       0,
+       -1
+      ],
+      [
+       5,
+       0,
+       -1
+      ]
+     ],
+     "frame": [
+      [
+       1,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       4.4,
+       -1
+      ],
+      [
+       1,
+       4.4,
+       -1
+      ],
+      [
+       2,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       3.4000000000000004,
+       -1
+      ],
+      [
+       2,
+       3.4000000000000004,
+       -1
+      ]
+     ],
+     "down": [
+      0,
+      -1,
+      0
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.45,
+     "next": 4.3,
+     "full": false,
+     "clearance": -0.10000000000000053,
+     "strict": false,
+     "reason": "Reverse travel",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "miss",
+     "edge": [
+      [
+       1,
+       0,
+       -1
+      ],
+      [
+       5,
+       0,
+       -1
+      ]
+     ],
+     "frame": [
+      [
+       1,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       4.4,
+       -1
+      ],
+      [
+       1,
+       4.4,
+       -1
+      ],
+      [
+       4,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       6,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       6,
+       3.4000000000000004,
+       -1
+      ],
+      [
+       4,
+       3.4000000000000004,
+       -1
+      ]
+     ],
+     "down": [
+      0,
+      -1,
+      0
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      3,
+      5,
+      5,
+      3
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": false,
+     "prev": 4.3,
+     "next": 4.45,
+     "full": true,
+     "clearance": 0.04999999999999982,
+     "strict": false,
+     "reason": "Outside finite edge",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "stale",
+     "edge": [
+      [
+       1,
+       0,
+       -1
+      ],
+      [
+       5,
+       0,
+       -1
+      ]
+     ],
+     "frame": [
+      [
+       1,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       4.4,
+       -1
+      ],
+      [
+       1,
+       4.4,
+       -1
+      ],
+      [
+       2,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       3.4000000000000004,
+       -1
+      ],
+      [
+       2,
+       3.4000000000000004,
+       -1
+      ]
+     ],
+     "down": [
+      0,
+      -1,
+      0
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.3,
+     "next": 4.45,
+     "full": true,
+     "clearance": 0.04999999999999982,
+     "strict": true,
+     "reason": "Current elected LOCK required",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "pass",
+     "edge": [
+      [
+       1,
+       0,
+       -1
+      ],
+      [
+       5,
+       0,
+       -1
+      ]
+     ],
+     "frame": [
+      [
+       1,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       4.4,
+       -1
+      ],
+      [
+       1,
+       4.4,
+       -1
+      ],
+      [
+       2,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       3.4000000000000004,
+       -1
+      ],
+      [
+       2,
+       3.4000000000000004,
+       -1
+      ]
+     ],
+     "down": [
+      0,
+      -1,
+      0
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.3,
+     "next": 4.45,
+     "full": true,
+     "clearance": 0.04999999999999982,
+     "strict": true,
+     "reason": "First locative PRETEND receipt",
+     "grant": true,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "repeat",
+     "edge": [
+      [
+       1,
+       0,
+       -1
+      ],
+      [
+       5,
+       0,
+       -1
+      ]
+     ],
+     "frame": [
+      [
+       1,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       0.3999999999999999,
+       -1
+      ],
+      [
+       5,
+       4.4,
+       -1
+      ],
+      [
+       1,
+       4.4,
+       -1
+      ],
+      [
+       2,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       1.4000000000000001,
+       -1
+      ],
+      [
+       4,
+       3.4000000000000004,
+       -1
+      ],
+      [
+       2,
+       3.4000000000000004,
+       -1
+      ]
+     ],
+     "down": [
+      0,
+      -1,
+      0
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.3,
+     "next": 4.45,
+     "full": true,
+     "clearance": 0.04999999999999982,
+     "strict": true,
+     "reason": "First receipt already recorded",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    }
+   ],
+   "frames": [
+    {
+     "points": {
+      "seat": [
+       3,
+       1,
+       -3
+      ],
+      "contact": [
+       3.0000000000000004,
+       1.0999999999999999,
+       -3.0900000000000003
+      ],
+      "bodyHip": [
+       3,
+       1.18,
+       -3.09
+      ],
+      "chest": [
+       3,
+       1.43,
+       -2.96
+      ],
+      "voice": [
+       3,
+       1.568,
+       -2.9570000000000003
+      ],
+      "ground": [
+       3,
+       0,
+       -3
+      ],
+      "civicCOB": [
+       3,
+       6.13,
+       1.5
+      ],
+      "glass": [
+       3,
+       2.4,
+       -1.0295
+      ],
+      "reliableMonitor": [
+       3,
+       0.3999999999999999,
+       -1
+      ],
+      "comparisonPin": [
+       3,
+       2.4,
+       -3
+      ],
+      "preparedTerminal": [
+       5.498361316136,
+       1.63,
+       -0.955886195889
+      ],
+      "joint": [
+       3,
+       2.4,
+       -0.99
+      ],
+      "Ecomparison": [
+       3.7653668647301792,
+       1.357333043921313,
+       -2.7444620226701106
+      ]
+     },
+     "separation": 2.614550251495605,
+     "up": [
+      0,
+      0.09999999999999987,
+      -0.17499999999999982
+     ],
+     "pinCourse": [
+      [
+       3,
+       2.4,
+       -3
+      ],
+      [
+       3,
+       8.4,
+       -3
+      ]
+     ],
+     "terminalCourse": [
+      [
+       5.498361316136,
+       1.63,
+       -0.955886195889
+      ],
+      [
+       5.498361316136,
+       7.63,
+       -0.955886195889
+      ]
+     ],
+     "measurements": [
+      {
+       "reference": "chest",
+       "toGlass": 2.160493057151538,
+       "normalGap": 1.9304999999999999,
+       "toReliable": 2.2141589825484527
+      },
+      {
+       "reference": "bodyHip",
+       "toGlass": 2.3945897874166255,
+       "normalGap": 2.0604999999999998,
+       "toReliable": 2.2308070288574937
+      },
+      {
+       "reference": "voice",
+       "toGlass": 2.0993999738020386,
+       "normalGap": 1.9275000000000002,
+       "toReliable": 2.2790508989489466
+      }
+     ],
+     "glass": {
+      "origin": [
+       3,
+       2.4,
+       -1.025
+      ],
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "angle": 0,
+      "slate": [
+       [
+        2.1,
+        1.65,
+        -1.035
+       ],
+       [
+        3.9,
+        1.65,
+        -1.035
+       ],
+       [
+        3.9,
+        3.15,
+        -1.035
+       ],
+       [
+        2.1,
+        3.15,
+        -1.035
+       ]
+      ],
+      "back": [
+       [
+        2.1,
+        1.65,
+        -1.035
+       ],
+       [
+        3.9,
+        1.65,
+        -1.035
+       ],
+       [
+        3.9,
+        3.15,
+        -1.035
+       ],
+       [
+        2.1,
+        3.15,
+        -1.035
+       ]
+      ],
+      "error": 0
+     }
+    },
+    {
+     "points": {
+      "seat": [
+       3,
+       1,
+       -3
+      ],
+      "contact": [
+       3.0000000000000004,
+       1.0999999999999999,
+       -3.0900000000000003
+      ],
+      "bodyHip": [
+       3,
+       1.18,
+       -3.09
+      ],
+      "chest": [
+       3,
+       1.43,
+       -2.96
+      ],
+      "voice": [
+       3,
+       1.568,
+       -2.9570000000000003
+      ],
+      "ground": [
+       3,
+       0,
+       -3
+      ],
+      "civicCOB": [
+       3,
+       6.13,
+       1.5
+      ],
+      "glass": [
+       3,
+       2.4,
+       -1.0295
+      ],
+      "reliableMonitor": [
+       3,
+       0.3999999999999999,
+       -1
+      ],
+      "comparisonPin": [
+       3,
+       2.4,
+       -3
+      ],
+      "preparedTerminal": [
+       5.498361316136,
+       1.63,
+       -0.955886195889
+      ],
+      "joint": [
+       3,
+       2.4,
+       -0.99
+      ],
+      "Ecomparison": [
+       3.7653668647301792,
+       1.357333043921313,
+       -2.7444620226701106
+      ]
+     },
+     "separation": 2.614550251495605,
+     "up": [
+      0,
+      0.09999999999999987,
+      -0.17499999999999982
+     ],
+     "pinCourse": [
+      [
+       3,
+       2.4,
+       -3
+      ],
+      [
+       3,
+       8.4,
+       -3
+      ]
+     ],
+     "terminalCourse": [
+      [
+       5.498361316136,
+       1.63,
+       -0.955886195889
+      ],
+      [
+       5.498361316136,
+       7.63,
+       -0.955886195889
+      ]
+     ],
+     "measurements": [
+      {
+       "reference": "chest",
+       "toGlass": 2.160493057151538,
+       "normalGap": 1.9304999999999999,
+       "toReliable": 2.2141589825484527
+      },
+      {
+       "reference": "bodyHip",
+       "toGlass": 2.3945897874166255,
+       "normalGap": 2.0604999999999998,
+       "toReliable": 2.2308070288574937
+      },
+      {
+       "reference": "voice",
+       "toGlass": 2.0993999738020386,
+       "normalGap": 1.9275000000000002,
+       "toReliable": 2.2790508989489466
+      }
+     ],
+     "glass": {
+      "origin": [
+       3,
+       2.4,
+       -1.025
+      ],
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "angle": 45,
+      "slate": [
+       [
+        2.1,
+        1.8767409819219547,
+        -1.5624011537017761
+       ],
+       [
+        3.9,
+        1.8767409819219547,
+        -1.5624011537017761
+       ],
+       [
+        3.9,
+        2.937401153701776,
+        -0.5017409819219548
+       ],
+       [
+        2.1,
+        2.937401153701776,
+        -0.5017409819219548
+       ]
+      ],
+      "back": [
+       [
+        2.1,
+        1.65,
+        -1.0350000000000001
+       ],
+       [
+        3.9,
+        1.65,
+        -1.0350000000000001
+       ],
+       [
+        3.9,
+        3.15,
+        -1.035
+       ],
+       [
+        2.1,
+        3.15,
+        -1.035
+       ]
+      ],
+      "error": 2.220446049250313e-16
+     }
+    },
+    {
+     "points": {
+      "seat": [
+       3,
+       1,
+       -3
+      ],
+      "contact": [
+       3.0000000000000004,
+       1.0999999999999999,
+       -3.0900000000000003
+      ],
+      "bodyHip": [
+       3,
+       1.18,
+       -3.09
+      ],
+      "chest": [
+       3,
+       1.43,
+       -2.96
+      ],
+      "voice": [
+       3,
+       1.568,
+       -2.9570000000000003
+      ],
+      "ground": [
+       3,
+       0,
+       -3
+      ],
+      "civicCOB": [
+       3,
+       6.13,
+       1.5
+      ],
+      "glass": [
+       3,
+       2.4,
+       -1.0295
+      ],
+      "reliableMonitor": [
+       3,
+       0.3999999999999999,
+       -1
+      ],
+      "comparisonPin": [
+       3,
+       2.4,
+       -3
+      ],
+      "preparedTerminal": [
+       5.498361316136,
+       1.63,
+       -0.955886195889
+      ],
+      "joint": [
+       3,
+       2.4,
+       -0.99
+      ],
+      "Ecomparison": [
+       3.7653668647301792,
+       1.357333043921313,
+       -2.7444620226701106
+      ]
+     },
+     "separation": 2.614550251495605,
+     "up": [
+      0,
+      0.09999999999999987,
+      -0.17499999999999982
+     ],
+     "pinCourse": [
+      [
+       3,
+       2.4,
+       -3
+      ],
+      [
+       3,
+       8.4,
+       -3
+      ]
+     ],
+     "terminalCourse": [
+      [
+       5.498361316136,
+       1.63,
+       -0.955886195889
+      ],
+      [
+       5.498361316136,
+       7.63,
+       -0.955886195889
+      ]
+     ],
+     "measurements": [
+      {
+       "reference": "chest",
+       "toGlass": 2.160493057151538,
+       "normalGap": 1.9304999999999999,
+       "toReliable": 2.2141589825484527
+      },
+      {
+       "reference": "bodyHip",
+       "toGlass": 2.3945897874166255,
+       "normalGap": 2.0604999999999998,
+       "toReliable": 2.2308070288574937
+      },
+      {
+       "reference": "voice",
+       "toGlass": 2.0993999738020386,
+       "normalGap": 1.9275000000000002,
+       "toReliable": 2.2790508989489466
+      }
+     ],
+     "glass": {
+      "origin": [
+       3,
+       2.4,
+       -1.025
+      ],
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "angle": 90,
+      "slate": [
+       [
+        2.1,
+        2.4099999999999997,
+        -1.775
+       ],
+       [
+        3.9,
+        2.4099999999999997,
+        -1.775
+       ],
+       [
+        3.9,
+        2.41,
+        -0.2749999999999999
+       ],
+       [
+        2.1,
+        2.41,
+        -0.2749999999999999
+       ]
+      ],
+      "back": [
+       [
+        2.1,
+        1.65,
+        -1.0349999999999997
+       ],
+       [
+        3.9,
+        1.65,
+        -1.0349999999999997
+       ],
+       [
+        3.9,
+        3.15,
+        -1.0350000000000001
+       ],
+       [
+        2.1,
+        3.15,
+        -1.0350000000000001
+       ]
+      ],
+      "error": 2.220446049250313e-16
+     }
+    }
+   ],
+   "intervals": [
+    {
+     "course": "XT",
+     "part": 1,
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "from": -1.01,
+     "toward": -0.99,
+     "offset": 0,
+     "remainder": 0.02,
+     "lateral": null,
+     "mount": null
+    },
+    {
+     "course": "XT",
+     "part": 2,
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "from": -0.99,
+     "toward": -0.97,
+     "offset": 0.02,
+     "remainder": 0,
+     "lateral": null,
+     "mount": null
+    },
+    {
+     "course": "YT",
+     "part": 1,
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "from": -1.01,
+     "toward": -0.99,
+     "offset": 0,
+     "remainder": 0.02,
+     "lateral": null,
+     "mount": null
+    },
+    {
+     "course": "YT",
+     "part": 2,
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "from": -0.99,
+     "toward": -0.97,
+     "offset": 0.02,
+     "remainder": 0,
+     "lateral": null,
+     "mount": null
+    }
+   ],
+   "optics": [
+    {
+     "id": "Eye",
+     "from": [
+      3,
+      1.63,
+      -3
+     ],
+     "to": [
+      3,
+      2.4,
+      -0.92
+     ],
+     "front": [
+      {
+       "at": [
+        3,
+        2.3577980769230766,
+        -1.034
+       ],
+       "t": 0.9451923076923077,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6077980769230766
+       ],
+       "state": "hit",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        3,
+        2.3611298076923077,
+        -1.025
+       ],
+       "t": 0.9495192307692307,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6111298076923077
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        3,
+        2.366682692307692,
+        -1.01
+       ],
+       "t": 0.9567307692307692,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.866682692307692
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        3,
+        2.374086538461538,
+        -0.9900000000000002
+       ],
+       "t": 0.9663461538461537,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8740865384615382
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        3,
+        2.3740865384615386,
+        -0.99
+       ],
+       "t": 0.03365384615384613,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8740865384615386
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        3,
+        2.366682692307692,
+        -1.01
+       ],
+       "t": 0.043269230769230754,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.866682692307692
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        3,
+        2.3611298076923077,
+        -1.025
+       ],
+       "t": 0.05048076923076917,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6111298076923077
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        3,
+        2.3577980769230766,
+        -1.034
+       ],
+       "t": 0.0548076923076923,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6077980769230766
+       ],
+       "state": "hit",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Light",
+     "from": [
+      3,
+      3.63,
+      -1
+     ],
+     "to": [
+      4.5,
+      6.5,
+      1.5
+     ],
+     "front": [
+      {
+       "at": [
+        2.9796,
+        3.5909679999999997,
+        -1.034
+       ],
+       "t": -0.013600000000000011,
+       "sign": 1,
+       "margins": [
+        0.7795999999999998,
+        -0.5409679999999999
+       ],
+       "state": "behind",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        2.985,
+        3.6013,
+        -1.025
+       ],
+       "t": -0.009999999999999964,
+       "sign": 1,
+       "margins": [
+        0.7849999999999997,
+        -0.5513000000000003
+       ],
+       "state": "behind",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        2.9939999999999998,
+        3.6185199999999997,
+        -1.01
+       ],
+       "t": -0.0040000000000000036,
+       "sign": 1,
+       "margins": [
+        1.1939999999999997,
+        -0.3185199999999999
+       ],
+       "state": "behind",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        3.0060000000000002,
+        3.64148,
+        -0.99
+       ],
+       "t": 0.0040000000000000036,
+       "sign": 1,
+       "margins": [
+        1.194,
+        -0.34148000000000023
+       ],
+       "state": "miss",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        3.006,
+        3.6414799999999996,
+        -0.9900000000000002
+       ],
+       "t": 0.9960000000000001,
+       "sign": -1,
+       "margins": [
+        1.1940000000000004,
+        -0.3414799999999998
+       ],
+       "state": "miss",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        2.9939999999999998,
+        3.6185199999999997,
+        -1.0099999999999998
+       ],
+       "t": 1.004,
+       "sign": -1,
+       "margins": [
+        1.1939999999999997,
+        -0.3185199999999999
+       ],
+       "state": "beyond",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        2.985,
+        3.6012999999999997,
+        -1.025
+       ],
+       "t": 1.01,
+       "sign": -1,
+       "margins": [
+        0.7849999999999997,
+        -0.5512999999999999
+       ],
+       "state": "beyond",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        2.9796000000000005,
+        3.590968,
+        -1.0339999999999998
+       ],
+       "t": 1.0135999999999998,
+       "sign": -1,
+       "margins": [
+        0.7796000000000003,
+        -0.5409680000000003
+       ],
+       "state": "beyond",
+       "id": "glass0"
+      }
+     ],
+     "stop": null,
+     "reverseStop": null
+    },
+    {
+     "id": "Finger probe",
+     "from": [
+      2.825,
+      1.35,
+      -2.5180000000000002
+     ],
+     "to": [
+      3,
+      2.4,
+      -0.92
+     ],
+     "front": [
+      {
+       "at": [
+        2.9875156445556947,
+        2.3250938673341675,
+        -1.034
+       ],
+       "t": 0.9286608260325406,
+       "sign": 1,
+       "margins": [
+        0.7875156445556946,
+        0.5750938673341675
+       ],
+       "state": "hit",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        2.988501251564456,
+        2.3310075093867333,
+        -1.025
+       ],
+       "t": 0.9342928660826033,
+       "sign": 1,
+       "margins": [
+        0.7885012515644556,
+        0.5810075093867333
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        2.9901439299123904,
+        2.340863579474343,
+        -1.01
+       ],
+       "t": 0.9436795994993742,
+       "sign": 1,
+       "margins": [
+        1.1901439299123904,
+        0.8408635794743429
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        2.992334167709637,
+        2.354005006257822,
+        -0.99
+       ],
+       "t": 0.9561952440550688,
+       "sign": 1,
+       "margins": [
+        1.1923341677096368,
+        0.8540050062578222
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        2.992334167709637,
+        2.354005006257822,
+        -0.99
+       ],
+       "t": 0.04380475594493113,
+       "sign": -1,
+       "margins": [
+        1.1923341677096368,
+        0.8540050062578222
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        2.9901439299123904,
+        2.340863579474343,
+        -1.01
+       ],
+       "t": 0.05632040050062575,
+       "sign": -1,
+       "margins": [
+        1.1901439299123904,
+        0.8408635794743429
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        2.988501251564456,
+        2.3310075093867333,
+        -1.025
+       ],
+       "t": 0.06570713391739666,
+       "sign": -1,
+       "margins": [
+        0.7885012515644556,
+        0.5810075093867333
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        2.9875156445556947,
+        2.3250938673341675,
+        -1.034
+       ],
+       "t": 0.0713391739674593,
+       "sign": -1,
+       "margins": [
+        0.7875156445556946,
+        0.5750938673341675
+       ],
+       "state": "hit",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Slate corner",
+     "from": [
+      2.1,
+      1.65,
+      -1.035
+     ],
+     "to": [
+      2.1,
+      1.65,
+      -0.9149999999999999
+     ],
+     "front": [
+      {
+       "at": [
+        2.1,
+        1.65,
+        -1.034
+       ],
+       "t": 0.008333333333332416,
+       "sign": 1,
+       "margins": [
+        -0.10000000000000009,
+        -0.10000000000000009
+       ],
+       "state": "miss",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        2.1,
+        1.65,
+        -1.025
+       ],
+       "t": 0.08333333333333341,
+       "sign": 1,
+       "margins": [
+        -0.10000000000000009,
+        -0.10000000000000009
+       ],
+       "state": "miss",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        2.1,
+        1.65,
+        -1.01
+       ],
+       "t": 0.2083333333333326,
+       "sign": 1,
+       "margins": [
+        0.30000000000000004,
+        0.1499999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        2.1,
+        1.65,
+        -0.99
+       ],
+       "t": 0.37499999999999944,
+       "sign": 1,
+       "margins": [
+        0.30000000000000004,
+        0.1499999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        2.1,
+        1.65,
+        -0.99
+       ],
+       "t": 0.6250000000000006,
+       "sign": -1,
+       "margins": [
+        0.30000000000000004,
+        0.1499999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        2.1,
+        1.65,
+        -1.01
+       ],
+       "t": 0.7916666666666674,
+       "sign": -1,
+       "margins": [
+        0.30000000000000004,
+        0.1499999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        2.1,
+        1.65,
+        -1.025
+       ],
+       "t": 0.9166666666666666,
+       "sign": -1,
+       "margins": [
+        -0.10000000000000009,
+        -0.10000000000000009
+       ],
+       "state": "miss",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        2.1,
+        1.65,
+        -1.034
+       ],
+       "t": 0.9916666666666676,
+       "sign": -1,
+       "margins": [
+        -0.10000000000000009,
+        -0.10000000000000009
+       ],
+       "state": "miss",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Slate center",
+     "from": [
+      3,
+      2.4,
+      -1.035
+     ],
+     "to": [
+      3,
+      2.4,
+      -0.92
+     ],
+     "front": [
+      {
+       "at": [
+        3,
+        2.4,
+        -1.034
+       ],
+       "t": 0.008695652173912095,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.025
+       ],
+       "t": 0.0869565217391306,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.01
+       ],
+       "t": 0.21739130434782555,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -0.99
+       ],
+       "t": 0.39130434782608675,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        3,
+        2.4,
+        -0.99
+       ],
+       "t": 0.6086956521739133,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.01
+       ],
+       "t": 0.7826086956521745,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.025
+       ],
+       "t": 0.9130434782608694,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.034
+       ],
+       "t": 0.9913043478260879,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Centered control",
+     "from": [
+      3,
+      2.4,
+      -2
+     ],
+     "to": [
+      3,
+      2.4,
+      -0.9
+     ],
+     "front": [
+      {
+       "at": [
+        3,
+        2.4,
+        -1.034
+       ],
+       "t": 0.8781818181818181,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.025
+       ],
+       "t": 0.8863636363636364,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.01
+       ],
+       "t": 0.8999999999999999,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -0.99
+       ],
+       "t": 0.9181818181818181,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        3,
+        2.4,
+        -0.99
+       ],
+       "t": 0.08181818181818179,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.01
+       ],
+       "t": 0.09999999999999998,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.025
+       ],
+       "t": 0.11363636363636352,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        3,
+        2.4,
+        -1.034
+       ],
+       "t": 0.12181818181818181,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Lateral control",
+     "from": [
+      4.1,
+      2.4,
+      -2
+     ],
+     "to": [
+      4.1,
+      2.4,
+      -0.9
+     ],
+     "front": [
+      {
+       "at": [
+        4.1,
+        2.4,
+        -1.034
+       ],
+       "t": 0.8781818181818181,
+       "sign": 1,
+       "margins": [
+        -0.2999999999999998,
+        0.6499999999999999
+       ],
+       "state": "miss",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        4.1,
+        2.4,
+        -1.025
+       ],
+       "t": 0.8863636363636364,
+       "sign": 1,
+       "margins": [
+        -0.2999999999999998,
+        0.6499999999999999
+       ],
+       "state": "miss",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        4.1,
+        2.4,
+        -1.01
+       ],
+       "t": 0.8999999999999999,
+       "sign": 1,
+       "margins": [
+        0.10000000000000053,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        4.1,
+        2.4,
+        -0.99
+       ],
+       "t": 0.9181818181818181,
+       "sign": 1,
+       "margins": [
+        0.10000000000000053,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        4.1,
+        2.4,
+        -0.99
+       ],
+       "t": 0.08181818181818179,
+       "sign": -1,
+       "margins": [
+        0.10000000000000053,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        4.1,
+        2.4,
+        -1.01
+       ],
+       "t": 0.09999999999999998,
+       "sign": -1,
+       "margins": [
+        0.10000000000000053,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        4.1,
+        2.4,
+        -1.025
+       ],
+       "t": 0.11363636363636352,
+       "sign": -1,
+       "margins": [
+        -0.2999999999999998,
+        0.6499999999999999
+       ],
+       "state": "miss",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        4.1,
+        2.4,
+        -1.034
+       ],
+       "t": 0.12181818181818181,
+       "sign": -1,
+       "margins": [
+        -0.2999999999999998,
+        0.6499999999999999
+       ],
+       "state": "miss",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    }
+   ],
+   "priorFour": [
+    [
+     1,
+     0.7239117953136975,
+     -3.8042244963020826
+    ],
+    [
+     5,
+     0.7239117953136975,
+     -3.8042244963020826
+    ],
+    [
+     5,
+     2.7760882046863022,
+     -0.37077550369791723
+    ],
+    [
+     1,
+     2.7760882046863022,
+     -0.37077550369791723
+    ]
+   ],
+   "tipComponent": [
+    0,
+    -0.00414213562373095,
+    0.01
+   ]
+  },
+  "B": {
+   "tangents": [
+    {
+     "depth": -0.01,
+     "incoming": [
+      -0.9238603980594469,
+      -0.32483681740581094,
+      0.20239319888549678
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.3284810113350556,
+      0.19633347803934353
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.3284810113350556,
+       -0.19633347803934353
+      ],
+      [
+       0.9238603980594469,
+       0.32483681740581094,
+       -0.20239319888549678
+      ]
+     ]
+    },
+    {
+     "depth": -0.005,
+     "incoming": [
+      -0.9238747489508689,
+      -0.32666302048830786,
+      0.1993657926937933
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.3284810113350556,
+      0.19633347803934353
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.3284810113350556,
+       -0.19633347803934353
+      ],
+      [
+       0.9238747489508689,
+       0.32666302048830786,
+       -0.1993657926937933
+      ]
+     ]
+    },
+    {
+     "depth": 0,
+     "incoming": [
+      -0.9238795325112868,
+      -0.3284810113350556,
+      0.19633347803934342
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.3284810113350556,
+      0.19633347803934353
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.3284810113350556,
+       -0.19633347803934353
+      ],
+      [
+       0.9238795325112868,
+       0.3284810113350556,
+       -0.19633347803934342
+      ]
+     ]
+    },
+    {
+     "depth": 0.005,
+     "incoming": [
+      -0.9238747489508689,
+      -0.3302907901264538,
+      0.19329625502997194
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.3284810113350556,
+      0.19633347803934353
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.3284810113350556,
+       -0.19633347803934353
+      ],
+      [
+       0.9238747489508689,
+       0.3302907901264538,
+       -0.19329625502997194
+      ]
+     ]
+    },
+    {
+     "depth": 0.01,
+     "incoming": [
+      -0.9238603980594469,
+      -0.3320923566821028,
+      0.1902541235578541
+     ],
+     "outgoing": [
+      -0.9238795325112867,
+      -0.3284810113350556,
+      0.19633347803934353
+     ],
+     "reverse": [
+      [
+       0.9238795325112867,
+       0.3284810113350556,
+       -0.19633347803934353
+      ],
+      [
+       0.9238603980594469,
+       0.3320923566821028,
+       -0.1902541235578541
+      ]
+     ]
+    }
+   ],
+   "center": [
+    6,
+    2.9324999999999997,
+    -1.35
+   ],
+   "edge": [
+    [
+     5,
+     2.9324999999999997,
+     -1.35
+    ],
+    [
+     7,
+     2.9324999999999997,
+     -1.35
+    ]
+   ],
+   "doors": [
+    {
+     "id": "ROOMING/01",
+     "eye": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "first": [
+      7.1609359488049815,
+      2.969856685385894,
+      -1.23
+     ],
+     "threshold": [
+      8.321871897609963,
+      3.9197133707717877,
+      -1.23
+     ],
+     "bearing": [
+      0.773957299203321,
+      0.6332377902572627,
+      0
+     ],
+     "face": [
+      [
+       9.294243704427226,
+       5.257955900848803,
+       0.3999999999999999
+      ],
+      [
+       9.826163448243326,
+       4.607831769518013,
+       0.3999999999999999
+      ],
+      [
+       9.826163448243326,
+       4.607831769518013,
+       -1.65
+      ],
+      [
+       9.294243704427226,
+       5.257955900848803,
+       -1.65
+      ]
+     ],
+     "relative": 0,
+     "stanchion": [
+      [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      5.321871897609963,
+      1.63,
+      -1.1002866292282119
+     ]
+    },
+    {
+     "id": "ROOMING/02",
+     "eye": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "first": [
+      6.474341649025257,
+      3.44302494707577,
+      -1.23
+     ],
+     "threshold": [
+      6.948683298050514,
+      4.866049894151541,
+      -1.23
+     ],
+     "bearing": [
+      0.31622776601683794,
+      0.9486832980505138,
+      0
+     ],
+     "face": [
+      [
+       7.056200738496239,
+       6.516758832759435,
+       0.3999999999999999
+      ],
+      [
+       7.85309470885867,
+       6.251127509305291,
+       0.3999999999999999
+      ],
+      [
+       7.85309470885867,
+       6.251127509305291,
+       -1.65
+      ],
+      [
+       7.056200738496239,
+       6.516758832759435,
+       -1.65
+      ]
+     ],
+     "relative": -32.27564431457763,
+     "stanchion": [
+      [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      3.948683298050514,
+      1.63,
+      -0.15395010584845892
+     ]
+    },
+    {
+     "id": "ROOMING/03",
+     "eye": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "first": [
+      5.271535603232052,
+      3.3312359141823062,
+      -1.23
+     ],
+     "threshold": [
+      4.543071206464104,
+      4.642471828364613,
+      -1.23
+     ],
+     "bearing": [
+      -0.48564293117863205,
+      0.8741572761215377,
+      0
+     ],
+     "face": [
+      [
+       3.3988964606072467,
+       5.837153439064047,
+       0.3999999999999999
+      ],
+      [
+       4.133188572549338,
+       6.245093501254098,
+       0.3999999999999999
+      ],
+      [
+       4.133188572549338,
+       6.245093501254098,
+       -1.65
+      ],
+      [
+       3.3988964606072467,
+       5.837153439064047,
+       -1.65
+      ]
+     ],
+     "relative": -79.7651972365768,
+     "stanchion": [
+      [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      1.543071206464104,
+      1.63,
+      -0.37752817163538666
+     ]
+    },
+    {
+     "id": "ROOMING/04",
+     "eye": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "first": [
+      4.52912898646362,
+      2.314174202707276,
+      -1.23
+     ],
+     "threshold": [
+      3.0582579729272394,
+      2.6083484054145516,
+      -1.23
+     ],
+     "bearing": [
+      -0.9805806756909202,
+      0.19611613513818404,
+      0
+     ],
+     "face": [
+      [
+       1.4069601150637299,
+       2.5102903378454595,
+       0.3999999999999999
+      ],
+      [
+       1.5716976685798043,
+       3.3339781054258326,
+       0.3999999999999999
+      ],
+      [
+       1.5716976685798043,
+       3.3339781054258326,
+       -1.65
+      ],
+      [
+       1.4069601150637299,
+       2.5102903378454595,
+       -1.65
+      ]
+     ],
+     "relative": -129.40066066347944,
+     "stanchion": [
+      [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      0.05825797292723944,
+      1.63,
+      -2.411651594585448
+     ]
+    },
+    {
+     "id": "ROOMING/05",
+     "eye": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "first": [
+      5.128142709421356,
+      0.7993997931898971,
+      -1.23
+     ],
+     "threshold": [
+      4.256285418842711,
+      -0.42120041362020544,
+      -1.23
+     ],
+     "bearing": [
+      -0.5812381937190965,
+      -0.813733471206735,
+      0
+     ],
+     "face": [
+      [
+       3.6680723667989854,
+       -1.9672940089130009,
+       0.3999999999999999
+      ],
+      [
+       2.984536250985328,
+       -1.4790539261889606,
+       0.3999999999999999
+      ],
+      [
+       2.984536250985328,
+       -1.4790539261889606,
+       -1.65
+      ],
+      [
+       3.6680723667989854,
+       -1.9672940089130009,
+       -1.65
+      ]
+     ],
+     "relative": 164.82708465447476,
+     "stanchion": [
+      [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      1.2562854188427108,
+      1.63,
+      -5.441200413620205
+     ]
+    },
+    {
+     "id": "ROOMING/06",
+     "eye": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "first": [
+      6.5908789478687515,
+      0.641282454972913,
+      -1.23
+     ],
+     "threshold": [
+      7.181757895737503,
+      -0.7374350900541735,
+      -1.23
+     ],
+     "bearing": [
+      0.39391929857916763,
+      -0.9191450300180578,
+      0
+     ],
+     "face": [
+      [
+       8.198069686071754,
+       -2.042621032679815,
+       0.3999999999999999
+      ],
+      [
+       7.425987860856586,
+       -2.3735132434863164,
+       0.3999999999999999
+      ],
+      [
+       7.425987860856586,
+       -2.3735132434863164,
+       -1.65
+      ],
+      [
+       8.198069686071754,
+       -2.042621032679815,
+       -1.65
+      ]
+     ],
+     "relative": 106.09081634885219,
+     "stanchion": [
+      [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      4.181757895737503,
+      1.63,
+      -5.757435090054173
+     ]
+    },
+    {
+     "id": "ROOMING/07",
+     "eye": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "first": [
+      7.265492231598161,
+      1.2146867617102606,
+      -1.23
+     ],
+     "threshold": [
+      8.530984463196322,
+      0.4093735234205216,
+      -1.23
+     ],
+     "bearing": [
+      0.8436614877321074,
+      -0.5368754921931592,
+      0
+     ],
+     "face": [
+      [
+       10.10633055028882,
+       -0.09528943924104727,
+       0.3999999999999999
+      ],
+      [
+       9.655355136846566,
+       -0.8039650889360184,
+       0.3999999999999999
+      ],
+      [
+       9.655355136846566,
+       -0.8039650889360184,
+       -1.65
+      ],
+      [
+       10.10633055028882,
+       -0.09528943924104727,
+       -1.65
+      ]
+     ],
+     "relative": 71.76059915334885,
+     "stanchion": [
+      [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      5.530984463196322,
+      1.63,
+      -4.610626476579478
+     ]
+    },
+    {
+     "id": "ROOMING/08",
+     "eye": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "first": [
+      7.493839809701556,
+      2.1558036190637773,
+      -1.23
+     ],
+     "threshold": [
+      8.987679619403112,
+      2.291607238127555,
+      -1.23
+     ],
+     "bearing": [
+      0.9958932064677039,
+      0.09053574604251853,
+      0
+     ],
+     "face": [
+      [
+       10.543083736413578,
+       2.854739578512021,
+       0.3999999999999999
+      ],
+      [
+       10.619133763089295,
+       2.018189285079149,
+       0.3999999999999999
+      ],
+      [
+       10.619133763089295,
+       2.018189285079149,
+       -1.65
+      ],
+      [
+       10.543083736413578,
+       2.854739578512021,
+       -1.65
+      ]
+     ],
+     "relative": 34.09497795476556,
+     "stanchion": [
+      [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ]
+     ],
+     "mounted": null,
+     "headAngle": null,
+     "tailPin": null,
+     "back": [
+      5.987679619403112,
+      1.63,
+      -2.7283927618724446
+     ]
+    }
+   ],
+   "samples": [
+    {
+     "name": "touch",
+     "edge": [
+      [
+       4,
+       4.02,
+       0.3999999999999999
+      ],
+      [
+       8,
+       4.02,
+       0.3999999999999999
+      ]
+     ],
+     "frame": [
+      [
+       4,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       -4
+      ],
+      [
+       4,
+       4.02,
+       -4
+      ],
+      [
+       5,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -3.0000000000000004
+      ],
+      [
+       5,
+       4.02,
+       -3.0000000000000004
+      ]
+     ],
+     "down": [
+      0,
+      0,
+      1
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.32,
+     "next": 4.4,
+     "full": false,
+     "clearance": 0,
+     "strict": false,
+     "reason": "Touch only",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "beyond",
+     "edge": [
+      [
+       4,
+       4.02,
+       0.3999999999999999
+      ],
+      [
+       8,
+       4.02,
+       0.3999999999999999
+      ]
+     ],
+     "frame": [
+      [
+       4,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       -4
+      ],
+      [
+       4,
+       4.02,
+       -4
+      ],
+      [
+       5,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -3.0000000000000004
+      ],
+      [
+       5,
+       4.02,
+       -3.0000000000000004
+      ]
+     ],
+     "down": [
+      0,
+      0,
+      1
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.41,
+     "next": 4.42,
+     "full": true,
+     "clearance": 0.019999999999999574,
+     "strict": false,
+     "reason": "Already beyond contact",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "reverse",
+     "edge": [
+      [
+       4,
+       4.02,
+       0.3999999999999999
+      ],
+      [
+       8,
+       4.02,
+       0.3999999999999999
+      ]
+     ],
+     "frame": [
+      [
+       4,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       -4
+      ],
+      [
+       4,
+       4.02,
+       -4
+      ],
+      [
+       5,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -3.0000000000000004
+      ],
+      [
+       5,
+       4.02,
+       -3.0000000000000004
+      ]
+     ],
+     "down": [
+      0,
+      0,
+      1
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.45,
+     "next": 4.3,
+     "full": false,
+     "clearance": -0.10000000000000053,
+     "strict": false,
+     "reason": "Reverse travel",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "miss",
+     "edge": [
+      [
+       4,
+       4.02,
+       0.3999999999999999
+      ],
+      [
+       8,
+       4.02,
+       0.3999999999999999
+      ]
+     ],
+     "frame": [
+      [
+       4,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       -4
+      ],
+      [
+       4,
+       4.02,
+       -4
+      ],
+      [
+       7,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       9,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       9,
+       4.02,
+       -3.0000000000000004
+      ],
+      [
+       7,
+       4.02,
+       -3.0000000000000004
+      ]
+     ],
+     "down": [
+      0,
+      0,
+      1
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      3,
+      5,
+      5,
+      3
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": false,
+     "prev": 4.3,
+     "next": 4.45,
+     "full": true,
+     "clearance": 0.04999999999999982,
+     "strict": false,
+     "reason": "Outside finite edge",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "stale",
+     "edge": [
+      [
+       4,
+       4.02,
+       0.3999999999999999
+      ],
+      [
+       8,
+       4.02,
+       0.3999999999999999
+      ]
+     ],
+     "frame": [
+      [
+       4,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       -4
+      ],
+      [
+       4,
+       4.02,
+       -4
+      ],
+      [
+       5,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -3.0000000000000004
+      ],
+      [
+       5,
+       4.02,
+       -3.0000000000000004
+      ]
+     ],
+     "down": [
+      0,
+      0,
+      1
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.3,
+     "next": 4.45,
+     "full": true,
+     "clearance": 0.04999999999999982,
+     "strict": true,
+     "reason": "Current elected LOCK required",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "pass",
+     "edge": [
+      [
+       4,
+       4.02,
+       0.3999999999999999
+      ],
+      [
+       8,
+       4.02,
+       0.3999999999999999
+      ]
+     ],
+     "frame": [
+      [
+       4,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       -4
+      ],
+      [
+       4,
+       4.02,
+       -4
+      ],
+      [
+       5,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -3.0000000000000004
+      ],
+      [
+       5,
+       4.02,
+       -3.0000000000000004
+      ]
+     ],
+     "down": [
+      0,
+      0,
+      1
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.3,
+     "next": 4.45,
+     "full": true,
+     "clearance": 0.04999999999999982,
+     "strict": true,
+     "reason": "First locative PRETEND receipt",
+     "grant": true,
+     "detent": null,
+     "turn": 0
+    },
+    {
+     "name": "repeat",
+     "edge": [
+      [
+       4,
+       4.02,
+       0.3999999999999999
+      ],
+      [
+       8,
+       4.02,
+       0.3999999999999999
+      ]
+     ],
+     "frame": [
+      [
+       4,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       0
+      ],
+      [
+       8,
+       4.02,
+       -4
+      ],
+      [
+       4,
+       4.02,
+       -4
+      ],
+      [
+       5,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -1.0000000000000002
+      ],
+      [
+       7,
+       4.02,
+       -3.0000000000000004
+      ],
+      [
+       5,
+       4.02,
+       -3.0000000000000004
+      ]
+     ],
+     "down": [
+      0,
+      0,
+      1
+     ],
+     "scores": [
+      -0.3999999999999999,
+      -0.3999999999999999,
+      -4.4,
+      -4.4,
+      -1.4000000000000001,
+      -1.4000000000000001,
+      -3.4000000000000004,
+      -3.4000000000000004
+     ],
+     "along": [
+      0,
+      4,
+      4,
+      0,
+      1,
+      3,
+      3,
+      1
+     ],
+     "last": 4.4,
+     "travel": 8.4,
+     "finite": true,
+     "prev": 4.3,
+     "next": 4.45,
+     "full": true,
+     "clearance": 0.04999999999999982,
+     "strict": true,
+     "reason": "First receipt already recorded",
+     "grant": false,
+     "detent": null,
+     "turn": 0
+    }
+   ],
+   "frames": [
+    {
+     "points": {
+      "seat": [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ],
+      "contact": [
+       6,
+       1.9299999999999993,
+       -0.7
+      ],
+      "bodyHip": [
+       6,
+       1.9299999999999997,
+       -0.78
+      ],
+      "chest": [
+       6,
+       2.0599999999999996,
+       -1.03
+      ],
+      "voice": [
+       6,
+       2.0629999999999993,
+       -1.1680000000000001
+      ],
+      "ground": [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      "civicCOB": [
+       6,
+       6.52,
+       -5.73
+      ],
+      "glass": [
+       6,
+       3.9904999999999995,
+       -2
+      ],
+      "reliableMonitor": [
+       6,
+       4.02,
+       0
+      ],
+      "comparisonPin": [
+       6,
+       2.0199999999999996,
+       -2
+      ],
+      "preparedTerminal": [
+       8.498361316136,
+       4.064113804111,
+       -1.23
+      ],
+      "joint": [
+       6,
+       4.029999999999999,
+       -2
+      ],
+      "Ecomparison": [
+       6.765366864730179,
+       2.275537977329889,
+       -0.957333043921313
+      ]
+     },
+     "separation": 2.614550251495605,
+     "up": [
+      0,
+      0.09999999999999987,
+      -0.17499999999999982
+     ],
+     "pinCourse": [
+      [
+       6,
+       2.0199999999999996,
+       -2
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -8
+      ]
+     ],
+     "terminalCourse": [
+      [
+       8.498361316136,
+       4.064113804111,
+       -1.23
+      ],
+      [
+       8.498361316136,
+       4.064113804111,
+       -7.23
+      ]
+     ],
+     "measurements": [
+      {
+       "reference": "chest",
+       "toGlass": 2.160493057151538,
+       "normalGap": 1.9304999999999999,
+       "toReliable": 2.2141589825484527
+      },
+      {
+       "reference": "bodyHip",
+       "toGlass": 2.3945897874166255,
+       "normalGap": 2.0604999999999998,
+       "toReliable": 2.2308070288574937
+      },
+      {
+       "reference": "voice",
+       "toGlass": 2.0993999738020386,
+       "normalGap": 1.9275000000000002,
+       "toReliable": 2.2790508989489466
+      }
+     ],
+     "glass": {
+      "origin": [
+       6,
+       3.9949999999999997,
+       -2
+      ],
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "angle": 0,
+      "slate": [
+       [
+        5.1,
+        3.9849999999999994,
+        -1.25
+       ],
+       [
+        6.9,
+        3.9849999999999994,
+        -1.25
+       ],
+       [
+        6.9,
+        3.9849999999999994,
+        -2.75
+       ],
+       [
+        5.1,
+        3.9849999999999994,
+        -2.75
+       ]
+      ],
+      "back": [
+       [
+        5.1,
+        3.9849999999999994,
+        -1.25
+       ],
+       [
+        6.9,
+        3.9849999999999994,
+        -1.25
+       ],
+       [
+        6.9,
+        3.9849999999999994,
+        -2.75
+       ],
+       [
+        5.1,
+        3.9849999999999994,
+        -2.75
+       ]
+      ],
+      "error": 0
+     }
+    },
+    {
+     "points": {
+      "seat": [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ],
+      "contact": [
+       6,
+       1.9299999999999993,
+       -0.7
+      ],
+      "bodyHip": [
+       6,
+       1.9299999999999997,
+       -0.78
+      ],
+      "chest": [
+       6,
+       2.0599999999999996,
+       -1.03
+      ],
+      "voice": [
+       6,
+       2.0629999999999993,
+       -1.1680000000000001
+      ],
+      "ground": [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      "civicCOB": [
+       6,
+       6.52,
+       -5.73
+      ],
+      "glass": [
+       6,
+       3.9904999999999995,
+       -2
+      ],
+      "reliableMonitor": [
+       6,
+       4.02,
+       0
+      ],
+      "comparisonPin": [
+       6,
+       2.0199999999999996,
+       -2
+      ],
+      "preparedTerminal": [
+       8.498361316136,
+       4.064113804111,
+       -1.23
+      ],
+      "joint": [
+       6,
+       4.029999999999999,
+       -2
+      ],
+      "Ecomparison": [
+       6.765366864730179,
+       2.275537977329889,
+       -0.957333043921313
+      ]
+     },
+     "separation": 2.614550251495605,
+     "up": [
+      0,
+      0.09999999999999987,
+      -0.17499999999999982
+     ],
+     "pinCourse": [
+      [
+       6,
+       2.0199999999999996,
+       -2
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -8
+      ]
+     ],
+     "terminalCourse": [
+      [
+       8.498361316136,
+       4.064113804111,
+       -1.23
+      ],
+      [
+       8.498361316136,
+       4.064113804111,
+       -7.23
+      ]
+     ],
+     "measurements": [
+      {
+       "reference": "chest",
+       "toGlass": 2.160493057151538,
+       "normalGap": 1.9304999999999999,
+       "toReliable": 2.2141589825484527
+      },
+      {
+       "reference": "bodyHip",
+       "toGlass": 2.3945897874166255,
+       "normalGap": 2.0604999999999998,
+       "toReliable": 2.2308070288574937
+      },
+      {
+       "reference": "voice",
+       "toGlass": 2.0993999738020386,
+       "normalGap": 1.9275000000000002,
+       "toReliable": 2.2790508989489466
+      }
+     ],
+     "glass": {
+      "origin": [
+       6,
+       3.9949999999999997,
+       -2
+      ],
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "angle": 45,
+      "slate": [
+       [
+        5.1,
+        3.4575988462982234,
+        -1.4767409819219548
+       ],
+       [
+        6.9,
+        3.4575988462982234,
+        -1.4767409819219548
+       ],
+       [
+        6.9,
+        4.518259018078044,
+        -2.537401153701776
+       ],
+       [
+        5.1,
+        4.518259018078044,
+        -2.537401153701776
+       ]
+      ],
+      "back": [
+       [
+        5.1,
+        3.9849999999999994,
+        -1.25
+       ],
+       [
+        6.9,
+        3.9849999999999994,
+        -1.25
+       ],
+       [
+        6.9,
+        3.9849999999999994,
+        -2.75
+       ],
+       [
+        5.1,
+        3.9849999999999994,
+        -2.75
+       ]
+      ],
+      "error": 2.220446049250313e-16
+     }
+    },
+    {
+     "points": {
+      "seat": [
+       6,
+       2.0199999999999996,
+       -0.6000000000000001
+      ],
+      "contact": [
+       6,
+       1.9299999999999993,
+       -0.7
+      ],
+      "bodyHip": [
+       6,
+       1.9299999999999997,
+       -0.78
+      ],
+      "chest": [
+       6,
+       2.0599999999999996,
+       -1.03
+      ],
+      "voice": [
+       6,
+       2.0629999999999993,
+       -1.1680000000000001
+      ],
+      "ground": [
+       6,
+       2.0199999999999996,
+       0.3999999999999999
+      ],
+      "civicCOB": [
+       6,
+       6.52,
+       -5.73
+      ],
+      "glass": [
+       6,
+       3.9904999999999995,
+       -2
+      ],
+      "reliableMonitor": [
+       6,
+       4.02,
+       0
+      ],
+      "comparisonPin": [
+       6,
+       2.0199999999999996,
+       -2
+      ],
+      "preparedTerminal": [
+       8.498361316136,
+       4.064113804111,
+       -1.23
+      ],
+      "joint": [
+       6,
+       4.029999999999999,
+       -2
+      ],
+      "Ecomparison": [
+       6.765366864730179,
+       2.275537977329889,
+       -0.957333043921313
+      ]
+     },
+     "separation": 2.614550251495605,
+     "up": [
+      0,
+      0.09999999999999987,
+      -0.17499999999999982
+     ],
+     "pinCourse": [
+      [
+       6,
+       2.0199999999999996,
+       -2
+      ],
+      [
+       6,
+       2.0199999999999996,
+       -8
+      ]
+     ],
+     "terminalCourse": [
+      [
+       8.498361316136,
+       4.064113804111,
+       -1.23
+      ],
+      [
+       8.498361316136,
+       4.064113804111,
+       -7.23
+      ]
+     ],
+     "measurements": [
+      {
+       "reference": "chest",
+       "toGlass": 2.160493057151538,
+       "normalGap": 1.9304999999999999,
+       "toReliable": 2.2141589825484527
+      },
+      {
+       "reference": "bodyHip",
+       "toGlass": 2.3945897874166255,
+       "normalGap": 2.0604999999999998,
+       "toReliable": 2.2308070288574937
+      },
+      {
+       "reference": "voice",
+       "toGlass": 2.0993999738020386,
+       "normalGap": 1.9275000000000002,
+       "toReliable": 2.2790508989489466
+      }
+     ],
+     "glass": {
+      "origin": [
+       6,
+       3.9949999999999997,
+       -2
+      ],
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "angle": 90,
+      "slate": [
+       [
+        5.1,
+        3.2449999999999997,
+        -2.01
+       ],
+       [
+        6.9,
+        3.2449999999999997,
+        -2.01
+       ],
+       [
+        6.9,
+        4.744999999999999,
+        -2.0100000000000002
+       ],
+       [
+        5.1,
+        4.744999999999999,
+        -2.0100000000000002
+       ]
+      ],
+      "back": [
+       [
+        5.1,
+        3.985,
+        -1.25
+       ],
+       [
+        6.9,
+        3.985,
+        -1.25
+       ],
+       [
+        6.9,
+        3.9849999999999994,
+        -2.75
+       ],
+       [
+        5.1,
+        3.9849999999999994,
+        -2.75
+       ]
+      ],
+      "error": 2.220446049250313e-16
+     }
+    }
+   ],
+   "intervals": [
+    {
+     "course": "XT",
+     "part": 1,
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "from": 4.01,
+     "toward": 4.029999999999999,
+     "offset": 0,
+     "remainder": 0.02,
+     "lateral": null,
+     "mount": null
+    },
+    {
+     "course": "XT",
+     "part": 2,
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "from": 4.029999999999999,
+     "toward": 4.05,
+     "offset": 0.02,
+     "remainder": 0,
+     "lateral": null,
+     "mount": null
+    },
+    {
+     "course": "YT",
+     "part": 1,
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "from": 4.01,
+     "toward": 4.029999999999999,
+     "offset": 0,
+     "remainder": 0.02,
+     "lateral": null,
+     "mount": null
+    },
+    {
+     "course": "YT",
+     "part": 2,
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "from": 4.029999999999999,
+     "toward": 4.05,
+     "offset": 0.02,
+     "remainder": 0,
+     "lateral": null,
+     "mount": null
+    }
+   ],
+   "optics": [
+    {
+     "id": "Eye",
+     "from": [
+      6,
+      2.0199999999999996,
+      -1.23
+     ],
+     "to": [
+      6,
+      4.1,
+      -2
+     ],
+     "front": [
+      {
+       "at": [
+        6,
+        3.9859999999999998,
+        -1.9577980769230767
+       ],
+       "t": 0.9451923076923077,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6077980769230766
+       ],
+       "state": "hit",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        6,
+        3.9949999999999997,
+        -1.9611298076923078
+       ],
+       "t": 0.9495192307692307,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6111298076923077
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        6,
+        4.01,
+        -1.966682692307692
+       ],
+       "t": 0.9567307692307692,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.866682692307692
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        6,
+        4.029999999999999,
+        -1.9740865384615383
+       ],
+       "t": 0.9663461538461537,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8740865384615382
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        6,
+        4.029999999999999,
+        -1.9740865384615387
+       ],
+       "t": 0.03365384615384613,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8740865384615386
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        6,
+        4.01,
+        -1.966682692307692
+       ],
+       "t": 0.043269230769230754,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.866682692307692
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        6,
+        3.9949999999999997,
+        -1.9611298076923078
+       ],
+       "t": 0.05048076923076917,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6111298076923077
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        6,
+        3.9859999999999998,
+        -1.9577980769230767
+       ],
+       "t": 0.0548076923076923,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6077980769230766
+       ],
+       "state": "hit",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Light",
+     "from": [
+      6,
+      4.02,
+      -3.23
+     ],
+     "to": [
+      7.5,
+      6.52,
+      -6.1
+     ],
+     "front": [
+      {
+       "at": [
+        5.9796,
+        3.9859999999999998,
+        -3.190968
+       ],
+       "t": -0.013600000000000011,
+       "sign": 1,
+       "margins": [
+        0.7795999999999998,
+        -0.5409679999999999
+       ],
+       "state": "behind",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        5.984999999999999,
+        3.9949999999999997,
+        -3.2013000000000003
+       ],
+       "t": -0.009999999999999964,
+       "sign": 1,
+       "margins": [
+        0.7849999999999997,
+        -0.5513000000000003
+       ],
+       "state": "behind",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        5.994,
+        4.01,
+        -3.21852
+       ],
+       "t": -0.0040000000000000036,
+       "sign": 1,
+       "margins": [
+        1.1939999999999997,
+        -0.3185199999999999
+       ],
+       "state": "behind",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        6.006,
+        4.029999999999999,
+        -3.24148
+       ],
+       "t": 0.0040000000000000036,
+       "sign": 1,
+       "margins": [
+        1.194,
+        -0.34148000000000023
+       ],
+       "state": "miss",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        6.006,
+        4.029999999999999,
+        -3.2414799999999997
+       ],
+       "t": 0.9960000000000001,
+       "sign": -1,
+       "margins": [
+        1.1940000000000004,
+        -0.3414799999999998
+       ],
+       "state": "miss",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        5.994,
+        4.01,
+        -3.21852
+       ],
+       "t": 1.004,
+       "sign": -1,
+       "margins": [
+        1.1939999999999997,
+        -0.3185199999999999
+       ],
+       "state": "beyond",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        5.984999999999999,
+        3.9949999999999997,
+        -3.2013
+       ],
+       "t": 1.01,
+       "sign": -1,
+       "margins": [
+        0.7849999999999997,
+        -0.5512999999999999
+       ],
+       "state": "beyond",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        5.9796000000000005,
+        3.9859999999999998,
+        -3.1909680000000002
+       ],
+       "t": 1.0135999999999998,
+       "sign": -1,
+       "margins": [
+        0.7796000000000003,
+        -0.5409680000000003
+       ],
+       "state": "beyond",
+       "id": "glass0"
+      }
+     ],
+     "stop": null,
+     "reverseStop": null
+    },
+    {
+     "id": "Finger probe",
+     "from": [
+      5.825,
+      2.5019999999999993,
+      -0.9500000000000002
+     ],
+     "to": [
+      6,
+      4.1,
+      -2
+     ],
+     "front": [
+      {
+       "at": [
+        5.987515644555694,
+        3.9859999999999998,
+        -1.9250938673341675
+       ],
+       "t": 0.9286608260325406,
+       "sign": 1,
+       "margins": [
+        0.7875156445556946,
+        0.5750938673341675
+       ],
+       "state": "hit",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        5.988501251564456,
+        3.9949999999999997,
+        -1.9310075093867334
+       ],
+       "t": 0.9342928660826033,
+       "sign": 1,
+       "margins": [
+        0.7885012515644556,
+        0.5810075093867333
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        5.99014392991239,
+        4.01,
+        -1.940863579474343
+       ],
+       "t": 0.9436795994993742,
+       "sign": 1,
+       "margins": [
+        1.1901439299123904,
+        0.8408635794743429
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        5.992334167709637,
+        4.029999999999999,
+        -1.9540050062578223
+       ],
+       "t": 0.9561952440550688,
+       "sign": 1,
+       "margins": [
+        1.1923341677096368,
+        0.8540050062578222
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        5.992334167709637,
+        4.029999999999999,
+        -1.9540050062578223
+       ],
+       "t": 0.04380475594493113,
+       "sign": -1,
+       "margins": [
+        1.1923341677096368,
+        0.8540050062578222
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        5.99014392991239,
+        4.01,
+        -1.940863579474343
+       ],
+       "t": 0.05632040050062575,
+       "sign": -1,
+       "margins": [
+        1.1901439299123904,
+        0.8408635794743429
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        5.988501251564456,
+        3.9949999999999997,
+        -1.9310075093867334
+       ],
+       "t": 0.06570713391739666,
+       "sign": -1,
+       "margins": [
+        0.7885012515644556,
+        0.5810075093867333
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        5.987515644555694,
+        3.9859999999999998,
+        -1.9250938673341675
+       ],
+       "t": 0.0713391739674593,
+       "sign": -1,
+       "margins": [
+        0.7875156445556946,
+        0.5750938673341675
+       ],
+       "state": "hit",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Slate corner",
+     "from": [
+      5.1,
+      3.9849999999999994,
+      -1.25
+     ],
+     "to": [
+      5.1,
+      4.1049999999999995,
+      -1.25
+     ],
+     "front": [
+      {
+       "at": [
+        5.1,
+        3.9859999999999998,
+        -1.25
+       ],
+       "t": 0.008333333333332416,
+       "sign": 1,
+       "margins": [
+        -0.10000000000000009,
+        -0.10000000000000009
+       ],
+       "state": "miss",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        5.1,
+        3.9949999999999997,
+        -1.25
+       ],
+       "t": 0.08333333333333341,
+       "sign": 1,
+       "margins": [
+        -0.10000000000000009,
+        -0.10000000000000009
+       ],
+       "state": "miss",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        5.1,
+        4.01,
+        -1.25
+       ],
+       "t": 0.2083333333333326,
+       "sign": 1,
+       "margins": [
+        0.30000000000000004,
+        0.1499999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        5.1,
+        4.029999999999999,
+        -1.25
+       ],
+       "t": 0.37499999999999944,
+       "sign": 1,
+       "margins": [
+        0.30000000000000004,
+        0.1499999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        5.1,
+        4.029999999999999,
+        -1.25
+       ],
+       "t": 0.6250000000000006,
+       "sign": -1,
+       "margins": [
+        0.30000000000000004,
+        0.1499999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        5.1,
+        4.01,
+        -1.25
+       ],
+       "t": 0.7916666666666674,
+       "sign": -1,
+       "margins": [
+        0.30000000000000004,
+        0.1499999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        5.1,
+        3.9949999999999997,
+        -1.25
+       ],
+       "t": 0.9166666666666666,
+       "sign": -1,
+       "margins": [
+        -0.10000000000000009,
+        -0.10000000000000009
+       ],
+       "state": "miss",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        5.1,
+        3.9859999999999998,
+        -1.25
+       ],
+       "t": 0.9916666666666676,
+       "sign": -1,
+       "margins": [
+        -0.10000000000000009,
+        -0.10000000000000009
+       ],
+       "state": "miss",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Slate center",
+     "from": [
+      6,
+      3.9849999999999994,
+      -2
+     ],
+     "to": [
+      6,
+      4.1,
+      -2
+     ],
+     "front": [
+      {
+       "at": [
+        6,
+        3.9859999999999998,
+        -2
+       ],
+       "t": 0.008695652173912095,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        6,
+        3.9949999999999997,
+        -2
+       ],
+       "t": 0.0869565217391306,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        6,
+        4.01,
+        -2
+       ],
+       "t": 0.21739130434782555,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        6,
+        4.029999999999999,
+        -2
+       ],
+       "t": 0.39130434782608675,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        6,
+        4.029999999999999,
+        -2
+       ],
+       "t": 0.6086956521739133,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        6,
+        4.01,
+        -2
+       ],
+       "t": 0.7826086956521745,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        6,
+        3.9949999999999997,
+        -2
+       ],
+       "t": 0.9130434782608694,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        6,
+        3.9859999999999998,
+        -2
+       ],
+       "t": 0.9913043478260879,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Centered control",
+     "from": [
+      6,
+      3.0199999999999996,
+      -2
+     ],
+     "to": [
+      6,
+      4.119999999999999,
+      -2
+     ],
+     "front": [
+      {
+       "at": [
+        6,
+        3.9859999999999998,
+        -2
+       ],
+       "t": 0.8781818181818181,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        6,
+        3.9949999999999997,
+        -2
+       ],
+       "t": 0.8863636363636364,
+       "sign": 1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        6,
+        4.01,
+        -2
+       ],
+       "t": 0.8999999999999999,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        6,
+        4.029999999999999,
+        -2
+       ],
+       "t": 0.9181818181818181,
+       "sign": 1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        6,
+        4.029999999999999,
+        -2
+       ],
+       "t": 0.08181818181818179,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        6,
+        4.01,
+        -2
+       ],
+       "t": 0.09999999999999998,
+       "sign": -1,
+       "margins": [
+        1.2,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        6,
+        3.9949999999999997,
+        -2
+       ],
+       "t": 0.11363636363636352,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        6,
+        3.9859999999999998,
+        -2
+       ],
+       "t": 0.12181818181818181,
+       "sign": -1,
+       "margins": [
+        0.7999999999999998,
+        0.6499999999999999
+       ],
+       "state": "hit",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    },
+    {
+     "id": "Lateral control",
+     "from": [
+      7.1,
+      3.0199999999999996,
+      -2
+     ],
+     "to": [
+      7.1,
+      4.119999999999999,
+      -2
+     ],
+     "front": [
+      {
+       "at": [
+        7.1,
+        3.9859999999999998,
+        -2
+       ],
+       "t": 0.8781818181818181,
+       "sign": 1,
+       "margins": [
+        -0.2999999999999998,
+        0.6499999999999999
+       ],
+       "state": "miss",
+       "id": "glass0"
+      },
+      {
+       "at": [
+        7.1,
+        3.9949999999999997,
+        -2
+       ],
+       "t": 0.8863636363636364,
+       "sign": 1,
+       "margins": [
+        -0.2999999999999998,
+        0.6499999999999999
+       ],
+       "state": "miss",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        7.1,
+        4.01,
+        -2
+       ],
+       "t": 0.8999999999999999,
+       "sign": 1,
+       "margins": [
+        0.10000000000000053,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        7.1,
+        4.029999999999999,
+        -2
+       ],
+       "t": 0.9181818181818181,
+       "sign": 1,
+       "margins": [
+        0.10000000000000053,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      }
+     ],
+     "back": [
+      {
+       "at": [
+        7.1,
+        4.029999999999999,
+        -2
+       ],
+       "t": 0.08181818181818179,
+       "sign": -1,
+       "margins": [
+        0.10000000000000053,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor1"
+      },
+      {
+       "at": [
+        7.1,
+        4.01,
+        -2
+       ],
+       "t": 0.09999999999999998,
+       "sign": -1,
+       "margins": [
+        0.10000000000000053,
+        0.8999999999999999
+       ],
+       "state": "hit",
+       "id": "monitor0"
+      },
+      {
+       "at": [
+        7.1,
+        3.9949999999999997,
+        -2
+       ],
+       "t": 0.11363636363636352,
+       "sign": -1,
+       "margins": [
+        -0.2999999999999998,
+        0.6499999999999999
+       ],
+       "state": "miss",
+       "id": "glass1"
+      },
+      {
+       "at": [
+        7.1,
+        3.9859999999999998,
+        -2
+       ],
+       "t": 0.12181818181818181,
+       "sign": -1,
+       "margins": [
+        -0.2999999999999998,
+        0.6499999999999999
+       ],
+       "state": "miss",
+       "id": "glass0"
+      }
+     ],
+     "stop": "monitor0",
+     "reverseStop": "monitor1"
+    }
+   ],
+   "priorFour": [
+    [
+     4,
+     1.215775503697917,
+     -0.3239117953136976
+    ],
+    [
+     8,
+     1.215775503697917,
+     -0.3239117953136976
+    ],
+    [
+     8,
+     4.649224496302082,
+     -2.3760882046863023
+    ],
+    [
+     4,
+     4.649224496302082,
+     -2.3760882046863023
+    ]
+   ],
+   "tipComponent": [
+    0,
+    0.01,
+    0.00414213562373095
+   ]
+  }
+ },
+ "folds": [
+  {
+   "depth": -0.01,
+   "angle": -0.4385271927410902,
+   "E": [
+    2.7653668647301792,
+    1.2346331352698205,
+    0
+   ],
+   "yt": [
+    3.3065629648763766,
+    1.458803899853803,
+    0
+   ],
+   "xt": [
+    1.458803899853803,
+    0.6934370351236234,
+    0
+   ],
+   "ur": [
+    2.541196100146197,
+    3.3065629648763766,
+    0
+   ],
+   "ul": [
+    0.6934370351236234,
+    2.541196100146197,
+    0
+   ],
+   "rotated": [
+    [
+     1.458803899853803,
+     0.6934370351236234,
+     0
+    ],
+    [
+     3.3065517561739974,
+     1.458792691151424,
+     -0.004142135623730951
+    ],
+    [
+     2.5411690399448963,
+     3.306535904675076,
+     -0.009999999999999998
+    ],
+    [
+     0.6934370351236234,
+     2.541196100146197,
+     0
+    ]
+   ],
+   "moving": 0.5857864376269051,
+   "fraction": 0.29289321881345254,
+   "remaining": 1.414213562373095,
+   "halfway": [
+    3.035959310452088,
+    1.346712913210622,
+    -0.002071067811865474
+   ],
+   "incoming": [
+    -0.9238603980594469,
+    -0.38266429791324974,
+    0.007071067811865471
+   ],
+   "outgoing": [
+    -0.9238795325112867,
+    -0.38268343236508995,
+    0
+   ],
+   "normalFixed": [
+    0,
+    0,
+    1
+   ],
+   "normalMoving": [
+    0.005411961001461969,
+    0.005411961001461969,
+    0.9999707102491739
+   ],
+   "inverse": [
+    3.3065629648763766,
+    1.4588038998538033,
+    0
+   ],
+   "Eillustration": [
+    3.7653668647301792,
+    1.357333043921313,
+    -2.7444620226701106
+   ]
+  },
+  {
+   "depth": -0.005,
+   "angle": -0.2192619908128034,
+   "E": [
+    2.7653668647301792,
+    1.2346331352698205,
+    0
+   ],
+   "yt": [
+    3.3065629648763766,
+    1.458803899853803,
+    0
+   ],
+   "xt": [
+    1.458803899853803,
+    0.6934370351236234,
+    0
+   ],
+   "ur": [
+    2.541196100146197,
+    3.3065629648763766,
+    0
+   ],
+   "ul": [
+    0.6934370351236234,
+    2.541196100146197,
+    0
+   ],
+   "rotated": [
+    [
+     1.458803899853803,
+     0.6934370351236234,
+     0
+    ],
+    [
+     3.30656016273156,
+     1.4588010977089865,
+     -0.0020710678118654757
+    ],
+    [
+     2.541189335170177,
+     3.3065561999003568,
+     -0.004999999999999999
+    ],
+    [
+     0.6934370351236234,
+     2.541196100146197,
+     0
+    ]
+   ],
+   "moving": 0.5857864376269051,
+   "fraction": 0.29289321881345254,
+   "remaining": 1.414213562373095,
+   "halfway": [
+    3.0359635137308696,
+    1.3467171164894034,
+    -0.001035533905932737
+   ],
+   "incoming": [
+    -0.9238747489508689,
+    -0.38267864880467134,
+    0.0035355339059327377
+   ],
+   "outgoing": [
+    -0.9238795325112867,
+    -0.38268343236508995,
+    0
+   ],
+   "normalFixed": [
+    0,
+    0,
+    1
+   ],
+   "normalMoving": [
+    0.0027059805007309846,
+    0.0027059805007309846,
+    0.9999926776427212
+   ],
+   "inverse": [
+    3.3065629648763766,
+    1.4588038998538029,
+    -4.336808689942018e-19
+   ],
+   "Eillustration": [
+    3.7653668647301792,
+    1.357333043921313,
+    -2.7444620226701106
+   ]
+  },
+  {
+   "depth": 0,
+   "angle": 0,
+   "E": [
+    2.7653668647301792,
+    1.2346331352698205,
+    0
+   ],
+   "yt": [
+    3.3065629648763766,
+    1.458803899853803,
+    0
+   ],
+   "xt": [
+    1.458803899853803,
+    0.6934370351236234,
+    0
+   ],
+   "ur": [
+    2.541196100146197,
+    3.3065629648763766,
+    0
+   ],
+   "ul": [
+    0.6934370351236234,
+    2.541196100146197,
+    0
+   ],
+   "rotated": [
+    [
+     1.458803899853803,
+     0.6934370351236234,
+     0
+    ],
+    [
+     3.3065629648763766,
+     1.458803899853803,
+     0
+    ],
+    [
+     2.541196100146197,
+     3.3065629648763766,
+     0
+    ],
+    [
+     0.6934370351236234,
+     2.541196100146197,
+     0
+    ]
+   ],
+   "moving": 0.5857864376269051,
+   "fraction": 0.29289321881345254,
+   "remaining": 1.414213562373095,
+   "halfway": [
+    3.035964914803278,
+    1.3467185175618117,
+    0
+   ],
+   "incoming": [
+    -0.9238795325112868,
+    -0.38268343236508956,
+    0
+   ],
+   "outgoing": [
+    -0.9238795325112867,
+    -0.38268343236508995,
+    0
+   ],
+   "normalFixed": [
+    0,
+    0,
+    1
+   ],
+   "normalMoving": [
+    0,
+    0,
+    1
+   ],
+   "inverse": [
+    3.3065629648763766,
+    1.458803899853803,
+    0
+   ],
+   "Eillustration": [
+    3.7653668647301792,
+    1.357333043921313,
+    -2.7444620226701106
+   ]
+  },
+  {
+   "depth": 0.005,
+   "angle": 0.2192619908128034,
+   "E": [
+    2.7653668647301792,
+    1.2346331352698205,
+    0
+   ],
+   "yt": [
+    3.3065629648763766,
+    1.458803899853803,
+    0
+   ],
+   "xt": [
+    1.458803899853803,
+    0.6934370351236234,
+    0
+   ],
+   "ur": [
+    2.541196100146197,
+    3.3065629648763766,
+    0
+   ],
+   "ul": [
+    0.6934370351236234,
+    2.541196100146197,
+    0
+   ],
+   "rotated": [
+    [
+     1.458803899853803,
+     0.6934370351236234,
+     0
+    ],
+    [
+     3.30656016273156,
+     1.4588010977089865,
+     0.0020710678118654757
+    ],
+    [
+     2.541189335170177,
+     3.3065561999003568,
+     0.004999999999999999
+    ],
+    [
+     0.6934370351236234,
+     2.541196100146197,
+     0
+    ]
+   ],
+   "moving": 0.5857864376269051,
+   "fraction": 0.29289321881345254,
+   "remaining": 1.414213562373095,
+   "halfway": [
+    3.0359635137308696,
+    1.3467171164894034,
+    0.001035533905932737
+   ],
+   "incoming": [
+    -0.9238747489508689,
+    -0.38267864880467134,
+    -0.0035355339059327377
+   ],
+   "outgoing": [
+    -0.9238795325112867,
+    -0.38268343236508995,
+    0
+   ],
+   "normalFixed": [
+    0,
+    0,
+    1
+   ],
+   "normalMoving": [
+    -0.0027059805007309846,
+    -0.0027059805007309846,
+    0.9999926776427212
+   ],
+   "inverse": [
+    3.3065629648763766,
+    1.4588038998538029,
+    4.336808689942018e-19
+   ],
+   "Eillustration": [
+    3.7653668647301792,
+    1.357333043921313,
+    -2.7444620226701106
+   ]
+  },
+  {
+   "depth": 0.01,
+   "angle": 0.4385271927410902,
+   "E": [
+    2.7653668647301792,
+    1.2346331352698205,
+    0
+   ],
+   "yt": [
+    3.3065629648763766,
+    1.458803899853803,
+    0
+   ],
+   "xt": [
+    1.458803899853803,
+    0.6934370351236234,
+    0
+   ],
+   "ur": [
+    2.541196100146197,
+    3.3065629648763766,
+    0
+   ],
+   "ul": [
+    0.6934370351236234,
+    2.541196100146197,
+    0
+   ],
+   "rotated": [
+    [
+     1.458803899853803,
+     0.6934370351236234,
+     0
+    ],
+    [
+     3.3065517561739974,
+     1.458792691151424,
+     0.004142135623730951
+    ],
+    [
+     2.5411690399448963,
+     3.306535904675076,
+     0.009999999999999998
+    ],
+    [
+     0.6934370351236234,
+     2.541196100146197,
+     0
+    ]
+   ],
+   "moving": 0.5857864376269051,
+   "fraction": 0.29289321881345254,
+   "remaining": 1.414213562373095,
+   "halfway": [
+    3.035959310452088,
+    1.346712913210622,
+    0.002071067811865474
+   ],
+   "incoming": [
+    -0.9238603980594469,
+    -0.38266429791324974,
+    -0.007071067811865471
+   ],
+   "outgoing": [
+    -0.9238795325112867,
+    -0.38268343236508995,
+    0
+   ],
+   "normalFixed": [
+    0,
+    0,
+    1
+   ],
+   "normalMoving": [
+    -0.005411961001461969,
+    -0.005411961001461969,
+    0.9999707102491739
+   ],
+   "inverse": [
+    3.3065629648763766,
+    1.4588038998538033,
+    0
+   ],
+   "Eillustration": [
+    3.7653668647301792,
+    1.357333043921313,
+    -2.7444620226701106
+   ]
+  }
+ ],
+ "bearing": [
+  {
+   "chart": "A",
+   "scope": "illustrative only. No prior terminal selected.",
+   "old": [
+    1,
+    0,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "next": [
+    0.8660254037844387,
+    0,
+    -0.49999999999999994
+   ],
+   "degrees": 29.999999999999993,
+   "inverse": -29.999999999999993,
+   "succeedingXT": null
+  },
+  {
+   "chart": "B",
+   "scope": "illustrative only. No prior terminal selected.",
+   "old": [
+    1,
+    0,
+    0
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "next": [
+    0.8660254037844387,
+    -0.49999999999999994,
+    0
+   ],
+   "degrees": 29.999999999999993,
+   "inverse": -29.999999999999993,
+   "succeedingXT": null
+  }
+ ]
+}
