@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-284
+
+[CR-284 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/457460c608df774caacd82392644e71abe09fa4e/docs/correspondencing/inspectioning-er-mobs-cr284-receiving.md) · Direct Human hand-delivery. Exact changed CR-282 replay carries. The first TOUCH and both retained HALFs, separate later POOFING LOCK, ONE axial Handle, exact Authoring Frame and bounded HOLD HERE / TRY THERE / BACK HERE enter the independent scope. Actual changed CR-283/Addendum and CR-284 replay await their matching integrated seals.
+
 ## Incoming Human Appointmenting · CR-283
 
 [Independent CR-282 changed-seal Worked Return for CR-283 and its Addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/77db2f8b38d95e3d4b34f02b187501b2c7f1f36e/docs/correspondencing/inspectioning-er-mobs-cr282-first-sealed-worked-return.md) · Exact `7bd48922` ordinary two-owner replay. EIGHT floor, eight reciprocal seam entries, source-bound 0/O and 1/I, prepared Ribbon and exact FOUR Return passed in both chart starts at recipient TURN ZERO. The source controls distinguish the two N18 rim carriers, Fore Edge PRETEND and occupied restraint, and confirm the Addendum’s U13 .50 → sample 72 → prepared TWO. Actual original point/datum, mounted receiver and CR-283 changed connected replay remain due. 894 native with one inherited SOUNDING failure and one skip. [Independent Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/77db2f8b38d95e3d4b34f02b187501b2c7f1f36e/docs/architecture/constitutional-invariants/rounds/independent-cr282-ribbon-registration/return.json)
