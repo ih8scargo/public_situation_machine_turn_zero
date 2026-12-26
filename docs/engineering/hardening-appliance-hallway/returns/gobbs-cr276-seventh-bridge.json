@@ -1,0 +1,71 @@
+{
+  "entry": {
+    "commit": "f57f1b57269833ff812e8cf6f65d9fde34692311",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr276-seventh-bridge.json"
+  },
+  "candidate": "1ce832779574720709c4da32e72e73d0639ae3c3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The exact elected FIVE retains the current authorized filed SEVENTH and prepared source. The exact same-occurrence Human-authored point and material joint still need their native evidence."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The same Gauge selection carries signed Hip–Sacral THREE, axial comparison and source-addressed helical reference. Common physical seams, supported bend and mounted Gauge arrival/LOCK remain held."
+    },
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The same native Gallery retains private grocery reappointments and separate manual region and public-venue Regard. Availability, recipient furnishing and participant discovery still require qualified authority and safeguards."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "21 focused ExUnit tests, 346 JavaScript checks, scoped formatting, warnings-as-errors compilation and local Invariants passed. Full ExUnit scope and its separate result are recorded in the Worked Return.",
+      "evidence": {
+        "commit": "c84f6eb7e2371e1484e9bdf1acfbdb3fb0471a21",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr276-seventh-bridge/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Chromium exercised both authorized directions and charts through the same CENTER/FIVE and authenticated recipient Seat, with exact signed retained SEVENTH, Gauge and author range, unchanged material/recipient TURN and exact Return.",
+      "evidence": {
+        "commit": "c84f6eb7e2371e1484e9bdf1acfbdb3fb0471a21",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr276-seventh-bridge/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr276-seventh-bridge",
+      "served": "1ce832779574720709c4da32e72e73d0639ae3c3",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Chromium exercised two independent households from the same Cartridge and public PRETEND garden, both chart orders, private changed provisions, current revisions and exact reentry, separate withdrawal, and foreign/probe refusals.",
+      "evidence": {
+        "commit": "c84f6eb7e2371e1484e9bdf1acfbdb3fb0471a21",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr276-seventh-bridge/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr276-seventh-bridge",
+      "served": "1ce832779574720709c4da32e72e73d0639ae3c3",
+      "check": "test/browser/cr274_cartridge_grocery.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false
+    }
+  ]
+}
