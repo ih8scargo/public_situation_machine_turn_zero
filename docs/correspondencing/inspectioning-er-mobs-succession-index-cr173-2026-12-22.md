@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-281
+
+[CR-281 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c10ed02ba9b41d9bb9554585ba4f65337a22a746/docs/correspondencing/inspectioning-er-mobs-cr281-receiving.md) · Direct Human hand-delivery. The actual changed CR-280 executable enters independent replay. CR-281 carries the corrected 3.21 source inquiry, bilateral references, centered Table, oriented Hip and elevation offices, Head-first Hailing, exact continuing Tail and lawful retained transition. Subsequent CR-281 connected replay awaits its own seal.
+
 ## Incoming Human Appointmenting · CR-280
 
 [CR-280 Independent Source Crosswalk](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0cc2df2f3aaad6943ddcc622767d524a974932f0/docs/correspondencing/inspectioning-er-mobs-cr280-source-crosswalk.md) · Native HALF succession, sixth-HALF refusal and exact Return on THREE, FIVE and NINTH in both charts. The explicit remaining read is unbound. The existing prepared Monitor→Seat normal offset is +2 EX-TENT. The remembered .321–.322 still needs its own source endpoints. The inherited prepared authored Letter/Cage association and precise missing acquired helix/Toe receiver carry. Actual CR-279/280 changed replay awaits a Gobbs seal.
