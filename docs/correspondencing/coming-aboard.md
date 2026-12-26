@@ -1,5 +1,7 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
+**December 26 Pacific · [Medium XXXVII · Incoming Receiving · a0b055e7 · CR-290](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a0b055e7779d4c5ff8ebda3e0c7e0ef19ac70a7e/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr290-find-without-moving-the-bar.md) · AT REST YELLOW.** FROM the Seat at Door ONE. [Common Board](medium-correspondencing-board.md#medium-xxxvii-a0b055e7) · Parallel Standing. Both Flags continue.
+
 **December 26 Pacific · [CR-290 · Supplemental RE-COMMISSIONING · Two gold rings through ONE common Square · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6d7ee50615e3c806e1e902015d6342f0fdc32546/docs/correspondencing/cr290-supplement-two-gold-rings-one-common-square-all-seven-2026-12-26.md) · AT REST YELLOW.** The Human continues CR-290. Measure the worn ring and Monitor ring through THE LAWFUL QUADRANGLING MENTING.
 
 **December 26 Pacific · [CR-290 · Where have I appointed my point? · Gold ring at the SEVENTH S-E-A-M through FIVE, TEN and ZERO · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/36ee1fe2f4274a6e4e001ba595159ec394ba09c9/docs/correspondencing/conjoint-cr290-gold-ring-seventh-seam-five-ten-zero-all-seven-2026-12-26.md) · AT REST YELLOW.** [Flag](medium-re-stepping-room.md#one-flag-for-cr-290) · Issuing Medium 785449d7 and Bill Green XXVI. Human hand-delivery.
