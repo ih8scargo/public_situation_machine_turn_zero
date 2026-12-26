@@ -1708,3 +1708,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-290 five-station supplement · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-five-stations-receiving.md).
 
 - **CR-290 five-station supplement · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal Worked Return](earline-tail-cr290-five-stations.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr290-five-stations/return.json).
+
+- **CR-290 Groundward ledge addendum · EARLINE FROM HERE, FROM HERE · Tail B.** [Receiving Return](earline-tail-cr290-ledge-receiving.md).
