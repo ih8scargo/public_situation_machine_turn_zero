@@ -33,3 +33,69 @@ This ordinary demonstration reaches two distinct independently selected known re
 Local tests ran on the entering exact executable using production LiveView in-process, a reauthenticated B receiver, both signed chart starts, a separately seeded supplier and isolated storage. Independent’s completed changed CR-282 remains the exact two-owner device/browser evidence. No browser was required for the in-process comparison. [Invariants Return](../../../../architecture/constitutional-invariants/rounds/bill-xxv-cr284-first-touch-axial-handle/return.json)
 
 **7 XXV ExUnit checks passed** in 29.4 seconds, including the production-connected First Touch and held FRAME/LIVE reference read. **42** versioned focused ExUnit checks passed in 3.1 seconds, and **8** JavaScript checks passed in 0.14 seconds.
+
+## Subsequent actual changed CR-283 seal
+
+Gobbs published **bf3b5b61ccab641cd436fcedb18f892918cb6906**, seal **3c1ed2a4800e16e2e3d970ec69d4e897fe9600a4**, during this round. Supplemental preflight **aa03a0d35a2f35b1a3386ba633a6db95e8e8a9a8** passed with 138 dependencies. The changed native read exposes Fore Edge and the authored pair, both N18 carriers, and prepared U13 at TWO. CR-284’s First Touch/Handle and guarded reference findings retain their actual source. [Gobbs changed seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3c1ed2a4800e16e2e3d970ec69d4e897fe9600a4/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr283-fore-edge/interim.md) · [Changed replay witness](changed_witness.exs) · [Supplemental Invariants Return](../../../../architecture/constitutional-invariants/rounds/bill-xxv-cr284-changed-cr283-replay/return.json)
+
+On the new executable, the same eligible B and both signed starts retained exact own FOUR and unchanged material TURN ZERO. The changed read explicitly distinguishes the author and recipient under the same elected FIVE receipt. Both `material_point` and `material_datum` remain its first missing operands. Fore Edge’s eligible PRETEND +90° returned on the sent receipt. Substituting −90° on that directed datum refused and returned the same CENTER. XT TO XT read the native boundary and YT TO XT retained zero crossings. The new U13→sample72→TWO datum reads at the original carried point, whereas an attempted dense/ordinal 13 substitution refused. Same-label different-carrier N18 remains separate. Neither actual LEFT, owner-local material point/datum, mounted Helix/Toe, supported physical receiver, actual Handle bearing nor consequential advance was acquired by the replay.
+
+Gobbs’s exact changed Chromium replay covered both owners in each signed chart. Its scoped 12 native and 346 JS passed. The full 896-test ExUnit result carries the inherited signed SOUNDING failure and the Doorway presentation timeout, with one skip. The Doorway case passed when isolated, as did the separately selected Collar case that timed out in the broader focused pass. The separate earlier Independent changed CR-282 run remains qualified at its own source. The two native cuts and proof scopes retain their separate exact Invariants receipts.
+
+### Reproduction
+
+Set `XXV_REPORT` to this Worked Return’s directory in its review checkout. Use a disposable native checkout at the stated exact executable and a database whose name starts with `psm_thirtieth_restep_cr281_xxv_`. Use the project’s standard test prerequisites.
+
+```sh
+cp "$XXV_REPORT/../cr281-xxv/source_witness.exs" test/cr281_xxv_carried_test.exs
+cp "$XXV_REPORT/source_witness.exs" test/cr284_xxv_source_witness_test.exs
+python3 - <<'PY'
+from pathlib import Path
+p = Path('test/cr281_xxv_carried_test.exs')
+s = p.read_text()
+changes = [
+    ('    b_file = prepare(b, "Own B reciprocal signed B58")',
+     '    BillXXVCR284Witness.check_first_touch(conn)\n    b_file = prepare(b, "NN own B reciprocal signed B58")'),
+    ('        assert five.receipt == elected.receipt and five.screen == elected.screen',
+     '        assert five.receipt == elected.receipt and five.screen == elected.screen\n        BillXXVCR284Witness.check_source(cards(b), five, stage)'),
+    ('    request = Map.merge(context, %{chart: stage.chart, reference: ref})',
+     '    request = Map.merge(context, %{chart: stage.chart, reference: ref})\n    BillXXVCR284Witness.check_here(view, request, stage)'),
+]
+for original, replacement in changes:
+    assert s.count(original) == 1, original
+    s = s.replace(original, replacement)
+p.write_text(s)
+PY
+# Entering executable
+mix test test/cr284_xxv_source_witness_test.exs test/cr281_xxv_carried_test.exs --seed 284
+mix test test/public_situation_machine_turn_zero/architecture/{cr214_prepared_arrival,twenty_sixth_aligning,at_rest_stage_plate,at_rest_needle_purchases,at_rest_fold_support,at_rest_ribbon_registration,at_rest_centered_course,at_rest_station_registration}_test.exs --seed 284
+node --test test/js/inaugural_test.mjs test/js/cr252_aperture_test.mjs test/js/pinching_workshop_test.mjs test/js/registered_section_test.mjs
+```
+
+For the changed executable, apply the same fixture preparation and the supplemental observations before running its exact test set.
+
+```sh
+cp "$XXV_REPORT/changed_witness.exs" test/cr284_xxv_changed_witness_test.exs
+python3 - <<'PY'
+from pathlib import Path
+p = Path('test/cr281_xxv_carried_test.exs')
+s = p.read_text()
+changes = [
+    ('        BillXXVCR284Witness.check_source(cards(b), five, stage)',
+     '        BillXXVCR284ChangedWitness.check_five(five, stage)'),
+    ('    BillXXVCR284Witness.check_here(view, request, stage)',
+     '    BillXXVCR284ChangedWitness.check_new_refs(view, request, stage)'),
+    ('        assert optical.selected.id == target',
+     '        BillXXVCR284ChangedWitness.check_center(clip, stage)')
+]
+for marker, call in changes:
+    assert s.count(marker) == 1, marker
+    s = s.replace(marker, marker + '\n' + call)
+marker = 'clip: %{groundward_incidence: %{physical_place: nil}, oag: %{center_through: optical}}'
+assert s.count(marker) == 1, marker
+p.write_text(s.replace(marker, marker + ' = clip'))
+PY
+mix test test/cr284_xxv_source_witness_test.exs test/cr284_xxv_changed_witness_test.exs test/cr281_xxv_carried_test.exs test/public_situation_machine_turn_zero/architecture/{at_rest_fore_edge,at_rest_five_attachment,at_rest_ribbon_registration}_test.exs --seed 284
+```
+
+**14 ExUnit checks passed on the changed CR-283 executable** in 20.9 seconds, including the repeated B-first connected witness and the changed versioned native suites.
