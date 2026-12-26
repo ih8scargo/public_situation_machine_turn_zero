@@ -10,6 +10,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 [CR-272 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7623141be646aeb4e97cfb360ab181c0a74072a0/docs/correspondencing/inspectioning-er-mobs-cr272-receiving.md) · Direct Human hand-delivery. PITTONING through Placementing UPON THE LINE ITSELF at the particular Purchasing Point through FIVE received. Exact reciprocal authored Line/point witness remains open. CR-267 CENTER half-turn banked.
 
+## Independent Worked Return · CR-271 exact sealed authored Grocery Line
+
+[CR-271 independent authored Grocery replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cd4b3e73bbd8c1295567acae6f37c4c35f53af00/docs/correspondencing/inspectioning-er-mobs-cr271-first-sealed-worked-return.md) · Both fresh authenticated owner/chart orders, own provision supersession, exact Return, control Standing and excluded public/foreign scope verified. The directed Stanchion Square, recipient authority, first arrival and CR-272 Line-to-point stay held at their exact sources.
+
 ## Incoming Human Appointmenting · CR-271
 
 [CR-271 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf2473b6d51f9a37bb8c12b7f1a86adf1328b4a2/docs/correspondencing/inspectioning-er-mobs-cr271-receiving.md) · Direct Human hand-delivery. Same-occurrence Gate THROUGH the elected Square and separate authored Line to durable own grocery election received. CR-267 through CR-270 independent changed scopes carry. CR-271 exact changed witness remains open.
@@ -36,7 +40,7 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Independent Worked Return · CR-267 exact sealed B58 CENTER half-turn
 
-[CR-267 exact ordinary B58 CENTER half-turn](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/15d878ea7e6d42ba2cc8895a94d5c7d8afee91d0/docs/correspondencing/inspectioning-er-mobs-cr267-first-sealed-worked-return.md) · Both authenticated owner/chart orders, ordinary reentry and exact Return passed on the sealed executable. Maximum double-inverse residual 2.220446049250313e-15 modeled EX-TENTS. Keep the authored material point, mounting, support and first-arrival bridge held.
+[CR-267 exact ordinary B58 CENTER half-turn](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/df45dfa1e3641f7e4b5f489034f9b1ce425b9493/docs/correspondencing/inspectioning-er-mobs-cr267-first-sealed-worked-return.md) · Both authenticated owner/chart orders, ordinary reentry and exact Return passed on the sealed executable. Maximum double-inverse residual 2.220446049250313e-15 modeled EX-TENTS. Keep the authored material point, mounting, support and first-arrival bridge held.
 
 ## Independent Worked Return · CR-266 exact sealed MEDIUM Seat to Eye
 
