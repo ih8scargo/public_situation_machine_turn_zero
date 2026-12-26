@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "bfc23e595986c0f10610289510dbf7a5dd74a156",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr284-hold-here.json"
+  },
+  "candidate": "f05010a8504af55c1af11bc9b3a87f7b436c87d0",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Own signed FOUR, accepted Harbor and private Authoring Frame preserve an elected occurrence with a reversible prepared Handle reference. Original author material point and datum and ordered mounted joints remain held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "FIRST TOUCH keeps distinct HALF offices and source provenance. The G-axis finite Handle and independent Needle adverse are furnished. Actual original joints, mounting, installed Law, support and consequential RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "18 focused ExUnit tests, 346 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. The full native and entering browser dispositions are named in the Worked Return.",
+      "evidence": {
+        "commit": "ed86ceb973b443381e18411fb3bc78cbdc6c0989",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr284-hold-here/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact served Chromium at ordinary /machine/at-rest verified accessible First Touch, both retained HALFs and exact reload, and both distinct authenticated owner starts A and B in both chart views. The visible Hold, Try and Back controls used one private original occurrence and signed moving and fixed references with exact prior FOUR and recipient TURN ZERO. Foreign owner, wrong chart, wrong occurrence and carrier refused. A separate signed prepared Needle comparison kept the first hit and refused the second.",
+      "evidence": {
+        "commit": "ed86ceb973b443381e18411fb3bc78cbdc6c0989",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr284-hold-here/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr284-hold-here",
+      "served": "f05010a8504af55c1af11bc9b3a87f7b436c87d0",
+      "check": "test/browser/cr284_hold_here.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
