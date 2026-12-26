@@ -1568,3 +1568,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-280 · Bill Green XXVI · A-first Monitor offset and Remainders
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr280-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr280-source/entry.json). Exact inherited cross-registration and CR-279 changed-scope H24 carry into the ordinary Remainder, reliable Monitor reference and signed W/M inquiry.
+
+[A-first Worked Return](bill-xxii-janusite-atlas/cr280-monitor-remainders-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr280-monitor-remainders-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr280-source/return.json). Source-specific Monitor offsets, current authenticated HALF and SEVENTH readbacks, signed P/W/N and W/M, and the same-author 9→10 bridge with mounted face/Toe correspondence still open.
