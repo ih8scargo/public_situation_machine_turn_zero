@@ -1,0 +1,492 @@
+{
+  "entry": {
+    "commit": "02732a0ac58490192bd0aa86b251545173a20e9a",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr277-source/entry.json"
+  },
+  "candidate": "a60c0a1dc27d8266d4ecc3c4c309aaec723a41b7",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr277-source/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr277-station-face-xxvi.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr277-station-face-xxvi.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr277-station-face-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr277-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "1ce832779574720709c4da32e72e73d0639ae3c3",
+    "profile": "Pinned integrated CR-276 geometry, Stationing and finite face producers, signed offsets, authorized CENTER/FIVE and existing ordinary outcomes"
+  },
+  "register": {
+    "commit": "a60c0a1dc27d8266d4ecc3c4c309aaec723a41b7",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Inherited executable, exact source, authorized reception, reciprocal geometry and consequential guards retained. The witness registers source-bound computational comparisons and accounts for the unresolved original authored point, physical join and event-linked ordinary coverage."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "67 focused ExUnit tests and five JavaScript controls, filed packet reproduction, changed witness format and scoped Invariants local check passed. The inherited template formatting edit from full precommit was cleared after the wrapper stopped at the scope gate.",
+      "evidence": {
+        "commit": "a60c0a1dc27d8266d4ecc3c4c309aaec723a41b7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr277-station-face-xxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Exact independent changed CR-276 connected Chromium, Head A carried native/ordinary LiveView and reciprocal XXV CR-277 witnesses carry at their published scopes. This review exercises no new full ordinary CR-277 acceptance."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Prior directed CR-276 and current entering controls carry separately. This CR-277 directed Head A evaluation awaits the exact source packet."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No hosted workflow qualification was exercised for the read-only source review."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed preflight and scoped local inherited assurance passed.",
+      "evidence": {
+        "commit": "a60c0a1dc27d8266d4ecc3c4c309aaec723a41b7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr277-station-face-xxvi.md"
+      }
+    }
+  },
+  "holds": [
+    "CR-215 priority, independent authorization and Gate, physical material point/vertices/Seat transform/support, mounted E, loaded Needle and Tail and consequential RE-STEP.",
+    "Content-only Cartridge, private Grocery and authorized existing own material remain separate. Recipient visibility, prospective first arrival, broader Furnishing qualification and actual child-facing or external contact remain held where authorization is unavailable.",
+    "Signed SOUNDING resource refusal. Human acceptance, release, production and integrated writing remain separately governed.",
+    "Actual developed 1.50 between the YT TO XT terminal and occupied Axle; identified bend, same-occasion Bellows section/Gauge receiver and LOCK, finite Monitor entry and mounted support remain held wherever source equality is absent.",
+    "Original Hip–Sacral transport and common supported SEVENTH/Cage–helix source, actual NINTH support and repeated-pitch refusal. No automatic anatomical or material change.",
+    "Companionship recipient consent and independent geographical use, Regard, availability and disclosure. No live location, ranking, public personal coordinates or child-facing eligibility.",
+    "Actual own mounted Stationing 24, common W/M strokes, same authorized Head/Tail PINNING and supported 27→28 Landinging, plus ordinary event-linked coverage where no qualified source, receiver or consumer carries. No authorization or global station equality inferred."
+  ]
+}
