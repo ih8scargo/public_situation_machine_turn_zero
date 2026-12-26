@@ -1568,3 +1568,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-281 · Receiving Return](gobbs-groundward-standing/cr281-centered-course/receiving.md) · Human-delivered PRINT, exact CR-280 seal and original bilateral and Table sources recovered. Scoped preflight passed.
 
 [Gobbs CR-281 · First Worked Return](gobbs-groundward-standing/cr281-centered-course/interim.md) · Two prepared side sources and centered Table, sampled 3.21, signed fold and Hip controls, elected own B58 Head comparator, two DOWN UNDER references and exact prior FOUR. Actual mounting, material receipt and consequential RE-STEPPING remain held.
+
+[Gobbs CR-282 · Receiving Return](gobbs-groundward-standing/cr282-ribbon-registration/receiving.md) · Exact Human appointment, CR-281 antecedent and complementary Standing recovered. Committed Invariants preflight passed.
