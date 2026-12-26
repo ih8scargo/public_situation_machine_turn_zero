@@ -72,10 +72,39 @@ export function course(data, type) {
   }));
 }
 
+export function compareArcStations(reference, trial, bounds, direction = 1) {
+  const refusal = "The two arc courses need one verified sample at each Station 24–28 in the chosen order.";
+  const validBounds = bounds?.length === 2 && bounds[0] === 24 && bounds[1] === 28;
+  if (!validBounds || ![1, -1].includes(direction)) return {rows: [], maximum: null, refusal};
+  const stations = Array.from({length: 5}, (_, i) => direction === 1 ? bounds[0] + i : bounds[1] - i);
+  const ordered = samples => samples?.length === stations.length && stations.every((station, i) => {
+    const item = samples[i];
+    return item?.station === station && item.point?.length === 3 && item.point.every(Number.isFinite);
+  });
+  if (!ordered(reference) || !ordered(trial)) return {rows: [], maximum: null, refusal};
+  const byStation = new Map(trial.map(sample => [sample.station, sample.point]));
+  const rows = reference.map(({station, point}) => {
+    const particular = byStation.get(station);
+    const displacement = sub(particular, point);
+    return {station, reference: point, particular, displacement, magnitude: Math.hypot(...displacement),
+      signedUp: displacement[1]};
+  });
+  const maximum = rows.reduce((largest, item) => item.magnitude > largest.magnitude ? item : largest);
+  return {rows, maximum, refusal: null};
+}
+
 export function arcPair(data, register) {
   const { id, points, stations } = data.world.seventh[0];
-  const trial = points.map((p, i) => add(p, [0, register.deformationTrial[i], 0]));
-  return { id, stations, points, trial, delta: length(trial) - length(points) };
+  const rises = register.deformationTrial;
+  const reference = points.map((point, i) => ({station: stations[0] + i, point}));
+  const trialSamples = rises.map((rise, i) => ({
+    station: stations[0] + i,
+    point: points[i] && add(points[i], [0, rise, 0])
+  }));
+  const comparison = compareArcStations(reference, trialSamples, stations);
+  const trial = comparison.rows.map(row => row.particular);
+  return {id, stations, points, trial, delta: comparison.refusal ? null : length(trial) - length(points),
+    ...comparison};
 }
 
 export function planes(data) {
