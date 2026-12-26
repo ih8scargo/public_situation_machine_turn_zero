@@ -1561,3 +1561,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Receiving Return](bill-xxii-janusite-atlas/cr271-xxv/receiving.md).
 - [B-first entering Worked Return](bill-xxii-janusite-atlas/cr271-xxv/entering-worked.md) and [runnable witness](bill-xxii-janusite-atlas/cr271-xxv/source_witness.exs). Signed Seat and bounded face Return, native typed arithmetic and authenticated no-write controls. Exact Gate election, durable grocery provision and recipient eligibility remain held at the entering executable.
 - [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr271-xxv/tail-b-h24.md).
+
+### Bill Green XXV · CR-272
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr272-xxv/receiving.md).
