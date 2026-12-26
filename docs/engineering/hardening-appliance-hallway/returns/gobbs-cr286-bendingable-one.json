@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "5f0b0c74f839298d45748e6bed207c5239127254",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr286-bendingable-one.json"
+  },
+  "candidate": "a286e0b785b0314a3f070fafb31b90fcb81c0b76",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Elected B58/FIVE and own NINTH Pocketing carry the original point and signed datum. The selected finite J06 source faces have ordered receiving-local vertices. A mounted receiver face on the same occurrence remains the next missing joint, ahead of fit and support."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The prepared sixteen-cell lattice folds about its split Diagonal B and returns exactly. The original purchase has a distinct owner-confirmed relinquishing path. W/M, the Ribbon and the refused fixed-origin Valve order retain their separate states. The matching carrier, mounted joint, support and consequential RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "27 focused ExUnit tests, 346 JavaScript tests, warnings-as-errors compilation, asset build, signed geometry matrix and local Invariants passed. Full native verification of this executable is continuing. The inherited signed SOUNDING adverse and one skip remain separately recorded at CR-285.",
+      "evidence": {
+        "commit": "4894340394f23ec1c1439ed9c8aa5a2a41e04ff0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr286-bendingable-one/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Both independently authored directions and both signed starts recovered the exact B58 point, datum, directed source faces and prior FOUR at TURN ZERO. Connected Chromium verified rigid and signed folds, Pocketing, reload, withdrawal, crossed Table/Monitor stamps and explicit owner-only relinquishing with durable original FIRST TOUCH.",
+      "evidence": {
+        "commit": "4894340394f23ec1c1439ed9c8aa5a2a41e04ff0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr286-bendingable-one/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr286-bendingable-one",
+      "served": "a286e0b785b0314a3f070fafb31b90fcb81c0b76",
+      "check": "test/browser/cr286_bendingable_one.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
