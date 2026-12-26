@@ -1567,3 +1567,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Receiving Return](bill-xxii-janusite-atlas/cr272-xxv/receiving.md).
 - [B-first entering Worked Return](bill-xxii-janusite-atlas/cr272-xxv/entering-worked.md) and [runnable witness](bill-xxii-janusite-atlas/cr272-xxv/source_witness.exs). Authenticated same B58, owner-local File correspondence, coincident Placementing revisions and fresh Return. Particular material point and inverse to elected Line remain HELD.
 - [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr272-xxv/tail-b-h24.md).
+
+### Bill Green XXV · CR-274
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr274-xxv/receiving.md).
