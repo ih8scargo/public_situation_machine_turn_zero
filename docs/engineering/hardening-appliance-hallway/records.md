@@ -1556,3 +1556,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-277 · Receiving Return](gobbs-groundward-standing/cr277-station-face/receiving.md) · Human-delivered PRINT and scoped preflight.
 
 [Gobbs CR-277 · First Worked Return](gobbs-groundward-standing/cr277-station-face/interim.md) · Authorized Stationings 20–32, 96 prepared faces, reciprocal W/M and signed Collar/Valve, ordinary CENTER/FIVE and exact Return. Material point, actual mounted Stationing and supported Landinging remain held.
+
+### CR-278 · Bill Green XXVI · A-first registration and held consequence
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr278-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr278-source/entry.json). Changed CR-277 registered CENTER and its signed offsets carry. Reconcile the existing source and ordinary address families, and retain the first missing actual source and each independent hold.
