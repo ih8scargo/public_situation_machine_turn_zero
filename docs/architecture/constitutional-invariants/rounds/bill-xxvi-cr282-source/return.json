@@ -1,0 +1,524 @@
+{
+  "entry": {
+    "commit": "78a8e56c43a7b03c1e66b29945f7d551f5719383",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr282-source/entry.json"
+  },
+  "candidate": "e1d6420cfca7754255066aa4f24dbbf572b18f8c",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr282-source/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr282-eight-joints-xxvi.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr282-eight-joints-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr282-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "bc8eca3a9ab10dc5ce94627cb7c680beac3197db",
+    "profile": "Pinned Gobbs changed CR-281 ordinary centered course, two owner/read directions, exact finite refusals and guarded native fitment"
+  },
+  "register": {
+    "commit": "e1d6420cfca7754255066aa4f24dbbf572b18f8c",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE. The source-bound evidence carries applicable native geometry, exact view Return and existing lawful prerequisites."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "74 focused ExUnit and 346 JS checks passed. Scoped format and compile with warnings as errors passed. The separately recorded complete-suite result retains inherited SOUNDING standing.",
+      "evidence": {
+        "commit": "e1d6420cfca7754255066aa4f24dbbf572b18f8c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr282-eight-joints-xxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Both independently authorized fixture owner pairs and chart starts read the entered centered course on original Hailing and B58/FIVE. Two finite sides, named Table, signed .20 oblique fold, scoped SEVENTH and first-edge Head preparation kept exact prior FOUR, view-only pivot, same Tail and material TURN ZERO. Wrong source, owner and withdrawal refused. Ordinary authorization remains independent from the synthetic supplying antecedent.",
+      "evidence": {
+        "commit": "e1d6420cfca7754255066aa4f24dbbf572b18f8c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr282-eight-joints-xxvi.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Tail B independently replayed the exact changed CR-281 seal and ordinary Chromium scope at #37 issuecomment-8087806013. The separately appointed Inspectioning-er entry and earlier independent changed CR-280 results have distinct scope. No changed CR-282 executable or XXVI H24 claimed.",
+      "evidence": {
+        "commit": "e1d6420cfca7754255066aa4f24dbbf572b18f8c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr282-eight-joints-xxvi.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verified immutable GitHub Office artifacts and notices. No hosted candidate test qualification was performed."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed preflight with 141 dependencies and scoped standalone local Invariants passed. The read-only candidate preserves the exact executable, inherited authored sources and archive.",
+      "evidence": {
+        "commit": "e1d6420cfca7754255066aa4f24dbbf572b18f8c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr282-eight-joints-xxvi.md"
+      }
+    }
+  },
+  "holds": [
+    "CR-215 priority, independent authorization and Gate, physical material point/vertices/Seat transform/support, mounted E, loaded Needle and Tail and consequential RE-STEP.",
+    "Content-only Cartridge, private Grocery and authorized existing own material remain separate. Recipient visibility, prospective first arrival, broader Furnishing qualification and actual child-facing or external contact remain held where authorization is unavailable.",
+    "Signed SOUNDING resource refusal. Human acceptance, release, production and integrated writing remain separately governed.",
+    "Actual developed 1.50 between the YT TO XT terminal and occupied Axle; identified bend, same-occasion Bellows section/Gauge receiver and LOCK, finite Monitor entry and mounted support remain held wherever source equality is absent.",
+    "Original Hip–Sacral transport and common supported SEVENTH/Cage–helix source, actual NINTH support and repeated-pitch refusal. No automatic anatomical or material change.",
+    "Companionship recipient consent and independent geographical use, Regard, availability and disclosure. No live location, ranking, public personal coordinates or child-facing eligibility.",
+    "Actual own mounted Stationing 24, common W/M strokes, same authorized Head/Tail PINNING and supported 27→28 Landinging, plus ordinary event-linked coverage where no qualified source, receiver or consumer carries. No authorization or global station equality inferred.",
+    "Known authorized CENTER/local FOUR, own Seat–ring 24 offsets and advised REFUSED Landinging do not admit original authored point, mounted same-Stanchion support, confirmed PINNING, consequential release, acquisition or TURN. Known read-only source reuse needs exact continuing authorization.",
+    "Both actual supported U13 purchases, exact matched actual Down-Under endpoint binding and physical incidence, second same-own-pin material Confirmationing and supported two-HALF handover require their distinct sources and safeguards.",
+    "The original matched horizontal Monitor-to-body/COB run or other appointed pairing remains a separate source-evidence question. Installed Projectioning Law, qualified same-author Letter–Card–Cage–helix/Toe relation, measured device calibration and new instrument-independent act remain gated at their own sources.",
+    "Actual bilateral installed bore and same owning material CENTER, same-datum Table/cage/helix and THREE/FOUR join, occupied .20/.10 and both .01 purchases, the three actual elevation incidence endpoints, actual Head-first consent and finite mount plus two directed actual DOWN UNDER destinations and any subsequent qualified material RE-ZIPPERING retain their own gates.",
+    "The established EIGHT bounds and FOUR+FOUR geometric split do not supply the actual common two-owner seam custody or the floor-to-EIGHT-Letter-Cage registration. The actual authorized material_point and datum, signed Cage face, chosen Helix station and actual Toe require one lawful receipt. All five installed Projectioning obligations retain their own prerequisites. No new directed XXVI H24 or physical custody handoff."
+  ]
+}
