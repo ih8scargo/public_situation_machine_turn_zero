@@ -1588,3 +1588,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-287 · Bill Green XXVI · A-first BOBBINING THROUGH CENTER
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr287-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr287-source/entry.json). Recover the same-receipt chart discrepancy, four .02 readings, signed tips, free Regard, issued YT Line, false chord CENTER and material lift.
+
+[Worked Return](bill-xxii-janusite-atlas/cr287-bobbining-return-xxvi.md) · [Directed registrations](bill-xxii-janusite-atlas/cr287-directed-registrations-xxvi.json). Four same-receipt chart sequences distinguish the signed native pair from the carried opposite-display point. Four paired .02 profiles, native 22½°, the signed lift and chord CENTER refusal retain their own Returns.
