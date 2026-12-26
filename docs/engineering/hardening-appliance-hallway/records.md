@@ -1598,3 +1598,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-289 · Worked Return](gobbs-groundward-standing/cr289-wobbling-square/interim.md) · Off-center Door ONE, signed FIVE and finite Netting, PRETEND Fold, separate Cross, reversible Regard and the adverse Table verticals. Mounted receiver and consequential RE-STEP remain held.
 
 [Gobbs CR-289 supplement · Receiving](gobbs-groundward-standing/cr289-supplement/receiving.md) · Continue the same held purchase in medias res.
+
+[Gobbs CR-289 supplement · Worked Return](gobbs-groundward-standing/cr289-supplement/interim.md) · Original Cross and current Regard together through a different preview, both Table boundary refusals and quiet SEVENTH refusal. Mounted receiver and consequential RE-STEP remain held.
