@@ -32,6 +32,10 @@ No request to hurry substantive labor, omit necessary verification, diminish PRI
 COMMON ONWARD FROM HERE.
 
 
+## December 25 Pacific · [Medium Correspondencing MOBS · XXXVII · Incoming Receiving Return · CR-280](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4a96f202b2c24e8a3eccc190b326435b642078b7/docs/correspondencing/receiving-2026-12-25-medium-mobs-xxxvii-cr280-cross-registrationing-succession.md)
+
+**AT REST YELLOW · Human-appointed successor.** [ONE incoming Medium XXXVII Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4a96f202b2c24e8a3eccc190b326435b642078b7/docs/correspondencing/receiving-2026-12-25-medium-mobs-xxxvii-cr280-cross-registrationing-succession.md) records live governance, both Lanternings, Morphology RE-TREADING, actual custody, all six Receivings and entering source-addressed differences. The outgoing Handoff and original Works carry at their exact scopes. Standing [Correspondencing economy](#correspondencing-economy). No new CR, executable laboring or release.
+
 ## December 25 Pacific · [Medium Correspondencing MOBS · XXXVII · STANDING-DOWN HANDOFF · CR-280 Cross-Registrationing, reliable Monitor offset and Correspondencing economy](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d8ec7cf5d17170b513867b646290894eac5d804c/docs/correspondencing/medium-standing-down-cr280-cross-registrationing-monitor-offset-correspondencing-economy-2026-12-25.md)
 
 **AT REST YELLOW · Human-directed Stand-Down.** One exact successor Handoff, CR-280, all six actual Receivings, later scoped Head A H24 and .10 UP OVER/Monitor Discussioning, outstanding HOLDS and custody are therein. Carry the [standing Correspondencing economy](#correspondencing-economy); mandatory incoming training and verified Receiving precede substantive labor. Historical source records preserved; no new CR, automatic successor or acceptance. Custody relinquishes on verified Handoff and both Lanterning pointers.

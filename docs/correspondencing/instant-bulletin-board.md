@@ -1,5 +1,9 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+## December 25 Pacific · Medium XXXVII · Incoming RE-STANDING
+
+**AT REST YELLOW · [ONE incoming Medium XXXVII Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4a96f202b2c24e8a3eccc190b326435b642078b7/docs/correspondencing/receiving-2026-12-25-medium-mobs-xxxvii-cr280-cross-registrationing-succession.md).** Actual entry difference and exact original Works are in § TWO; .321–.322 reliable Monitor operand remains unresolved, .10 UP OVER ancestry carries, and next lawful step is Human-elected Discussioning. One authoritative posting; no new CR or release.
+
 ## December 25 Pacific · Medium XXXVII Standing-Down
 
 **AT REST YELLOW · [ONE exact Human-directed successor Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d8ec7cf5d17170b513867b646290894eac5d804c/docs/correspondencing/medium-standing-down-cr280-cross-registrationing-monitor-offset-correspondencing-economy-2026-12-25.md).** CR-280 actual Receiving cut, latest Human Discussioning and continuity/holds are there. [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md) gives the subsequent actual Independent source crosswalk directly. No new PRINT or release. Standing Correspondencing economy carries.
