@@ -1580,3 +1580,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-285 · Bill Green XXVI · A-first authored point and signed datum through FIVE
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr285-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr285-source/entry.json). Enter on exact changed CR-283 and its matching independent replay. Trace FIRST TOUCH and originating election through the bounded source, own B58/FIVE and reciprocal Return.
+
+[Worked Return](bill-xxii-janusite-atlas/cr285-authored-five-return-xxvi.md) · [Source seal](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr285-source/return.json). Four authenticated ordinary starts retained their own B58/FIVE and exact prior FOUR at recipient material TURN ZERO. The particular author election and signed datum are unbound at source and held at the receiving joint. A-first signed ZERO and off-center comparisons keep distinct occurrence identities and exact inverse.
