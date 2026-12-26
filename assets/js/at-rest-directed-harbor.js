@@ -1228,7 +1228,13 @@ export class DirectedHarbor {
           (reply.outcome ? "Private answer "+reply.outcome+"." : "No answer sent. Read again to return the Hailing separately.") +
           " No String received or TURN taken."
         part("comparison").hidden=false
-        part("comparison").textContent=receiptLines(r)
+        const read = r.cob_recognition?.charts[host.element("harbor-chart").value]
+        const coordinates = point => "(" + point.map(value => Number(value.toFixed(6))).join(", ") + ")"
+        part("comparison").textContent = receiptLines(r) + (read ?
+          `\nCOB · own Screen CENTER ${coordinates(read.own)} TOWARD offered Head reference ` +
+          `${coordinates(read.toward_offering)}. Own Head axis ${coordinates(read.own_head_reference)} · ` +
+          `offering axis ${coordinates(read.offered_head_reference)}. ` +
+          `Own Tail ${read.tail.own ? "retained" : "unbound"} · offered Tail ${read.tail.offering ? "authorized reference" : "unbound"}.` : "")
         part("result").textContent=JSON.stringify(r,null,2)
         part("answer").hidden = !reply.ticket
         control("declined").hidden = true
@@ -1237,6 +1243,11 @@ export class DirectedHarbor {
           if (r.issuing.incidence) group.add(this.stroke(r.issuing.incidence.ends,0xf8f5d3))
           group.add(this.stroke(r.issuing.section,0xeaaf75,{closed:true}))
           group.add(this.stroke(r.receiving_native,0x76d7cd,{closed:true}))
+          const nativeHead = r.cob_recognition?.charts.A
+          if (nativeHead?.direction) {
+            const aimed = nativeHead.own.map((value, axis) => value + nativeHead.direction[axis] * .5)
+            group.add(this.stroke([nativeHead.own, aimed], 0xf8b370))
+          }
           for(const t of r.issuing.traces) group.add(this.stroke([t.from,t.toward],0x90b7ff))
           host.appliance.scene.add(group)
           host.appliance.invalidate()

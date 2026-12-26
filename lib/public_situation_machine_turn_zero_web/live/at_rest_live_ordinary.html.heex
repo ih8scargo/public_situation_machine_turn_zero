@@ -225,7 +225,7 @@
           <p id="at-rest-first-holding-receipt" role="status" hidden>
             Continuing FIRST TOUCH purchase relinquished by its owner.
           </p>
-          <button type="button" data-native-iii="approach-roundabout" hidden>Regard ROUNDABOUT from the Seat</button>
+          <button type="button" data-native-iii="approach-roundabout" hidden>Waistband · Open ROUNDABOUT Gallery</button>
           <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
             <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
               <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
@@ -359,6 +359,26 @@
           <button type="button" data-native-iii="back-gallery" hidden>Back to Gallery</button>
           <button type="button" data-native-iii="door" hidden>Open ROOMING</button>
           <button type="button" data-native-iii="pocket" hidden>Prepare Pocketing 1</button>
+          <fieldset id="at-rest-bar-appointment" hidden>
+            <legend>WHAT FOR UPON WHAT FOR Bar</legend>
+            <label>Along <input id="at-rest-bar-u" type="number" step="any" value="0" /></label>
+            <label>Across <input id="at-rest-bar-v" type="number" step="any" value="0" /></label>
+            <label>Chart
+              <select id="at-rest-bar-chart">
+                <option value="A">A</option>
+                <option value="B">B</option>
+              </select>
+            </label>
+            <button type="button" data-native-iii="bar-preview" hidden>Try this point</button>
+            <button type="button" data-native-iii="bar-lock" hidden>LOCK the Bar at this point</button>
+            <button type="button" data-native-iii="bar-cross" hidden>LOCK the Cross at the appointed point</button>
+            <button type="button" data-native-iii="bar-return" hidden>BACK HERE · Bar</button>
+            <output id="at-rest-bar-reading" aria-live="polite"></output>
+            <details id="at-rest-bar-course" hidden>
+              <summary>Four THROUGH-ALONGs and E</summary>
+              <pre id="at-rest-bar-course-values" class="whitespace-pre-wrap"></pre>
+            </details>
+          </fieldset>
           <fieldset id="at-rest-successor-address" hidden>
             <legend>Next Pocketing address</legend>
             <label>u

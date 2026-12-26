@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
     ReciprocalOptics,
+    AtRestCobRecognition,
     AtRestRegarding,
     AtRestRestep,
     AtRestSeamAccounts,
@@ -516,6 +517,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         recepting_square: r[:recepting_square],
         rainbow_comparison: rainbow_comparison(r, a, b),
         projected_hailing: projected_hailing(r),
+        cob_recognition:
+          AtRestCobRecognition.hailing(r, %{
+            issuance: %{
+              "center" => transport(a.plane["center"], a.plane, b.plane),
+              "basis" => a.plane["basis"]
+            },
+            recipient: b.plane
+          }),
         prepared_screen: prepared_readback(r, b),
         particular: r.particular,
         bounds: a.section.bounds,

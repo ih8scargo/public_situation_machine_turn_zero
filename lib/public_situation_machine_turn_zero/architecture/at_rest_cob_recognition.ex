@@ -1,0 +1,213 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
+  @moduledoc "Named, source-bound readings for an own Bar and an authorized reciprocal Hailing."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBendingableOne,
+    CardRelationings,
+    InauguralComingAboard,
+    ResponsiveApproach,
+    TheatreStanding
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @bar_actions ~w(bar-preview bar-lock bar-return bar-cross)
+
+  def bar_action?(action), do: action in @bar_actions
+
+  def available?(cards, owner, door) when is_binary(owner) and is_binary(door) do
+    with "within" <- InauguralComingAboard.phase(cards),
+         %{"id" => ^door} <- InauguralComingAboard.elected_rooming(cards),
+         [%{} | _] <- InauguralComingAboard.pockets(door),
+         %{"firstTouch" => %{"holding" => holding, "occasion" => occasion}} = standing <-
+           cards["inaugural_coming_aboard"] do
+      is_binary(holding) and is_integer(occasion) and is_nil(standing["firstTouchRelease"])
+    else
+      _ -> false
+    end
+  end
+
+  def available?(_, _, _), do: false
+
+  def bar(cards, owner, selected, held) do
+    with true <- available?(cards, owner, selected),
+         %{point: point, binding: binding, phase: phase, ticket: ticket} <- held,
+         ^binding <- binding(cards, owner, selected) do
+      Map.merge(point, %{phase: phase, ticket: ticket})
+    else
+      _ -> nil
+    end
+  end
+
+  def operate(cards, owner, selected, held, %{"action" => "bar-preview"} = params) do
+    with true <- available?(cards, owner, selected),
+         true <- params["door"] == selected,
+         chart when chart in ["A", "B"] <- params["chart"],
+         [%{"key" => pocket} | _] <- InauguralComingAboard.pockets(selected),
+         {:ok, prospect} <-
+           InauguralComingAboard.prospect(
+             selected,
+             pocket,
+             params["address"],
+             ResponsiveApproach.initial()
+           ) do
+      case bar(cards, owner, selected, held) do
+        %{phase: :locked} ->
+          {:error, "Return the appointed Bar before choosing a different point."}
+
+        _ ->
+          {:ok,
+           %{
+             binding: binding(cards, owner, selected),
+             point: particular(cards, prospect, chart),
+             phase: :preview,
+             ticket: Ecto.UUID.generate()
+           }}
+      end
+    else
+      {:error, reason} -> {:error, reason}
+      _ -> {:error, "Choose the current signed Door and its finite first Pocketing."}
+    end
+  end
+
+  def operate(cards, owner, selected, held, %{"action" => "bar-lock", "ticket" => ticket}) do
+    case bar(cards, owner, selected, held) do
+      %{phase: :preview, ticket: ^ticket} -> {:ok, %{held | phase: :locked}}
+      _ -> {:error, "Recover the current own Bar point before confirming its LOCK."}
+    end
+  end
+
+  def operate(cards, owner, selected, held, %{"action" => "bar-return", "ticket" => ticket}) do
+    case bar(cards, owner, selected, held) do
+      %{phase: phase, ticket: ^ticket} when phase in [:preview, :locked] ->
+        {:ok, %{held | phase: :returned}}
+
+      _ ->
+        {:error, "Recover the current own Bar point before BACK HERE."}
+    end
+  end
+
+  def operate(_, _, _, _, _), do: {:error, "Use the current Bar election."}
+
+  defp binding(cards, owner, door) do
+    touch = get_in(cards, ~w(inaugural_coming_aboard firstTouch))
+    {owner, touch["holding"], touch["occasion"], cards["sequence"], door}
+  end
+
+  defp particular(cards, prospect, chart) do
+    reference = prospect["reference"]
+    point = reference["point"]
+    origin = reference["pocketCenter"]
+    sign = &CardRelationings.point(&1, chart)
+    turn = TheatreStanding.current_turn(cards)
+
+    %{
+      office: "WHAT FOR UPON WHAT FOR Bar · prepared locative appointment",
+      source: "InauguralComingAboard.prospect/4 · CardThreshold.pocket_reference/3",
+      appointed_by: :current_human,
+      occasion: get_in(cards, ~w(inaugural_coming_aboard firstTouch occasion)),
+      door: prospect["door"],
+      door_source: prospect["doorSource"],
+      pocket: prospect["pocket"],
+      address: prospect["address"],
+      chart: chart,
+      origin: sign.(origin),
+      point: sign.(point),
+      exact_return: sign.(origin),
+      native_return: origin,
+      native_inverse: CardRelationings.native_point(sign.(point), chart),
+      basis: Enum.map(reference["pocketBasis"], &sub(sign.(&1), sign.([0, 0, 0]))),
+      approach: reference["signedApproach"],
+      turn: if(turn, do: turn["index"], else: 0),
+      comparison: through_alongs(chart),
+      material_effect: :none,
+      mounted_bar: nil,
+      restep_inheritance: nil
+    }
+  end
+
+  def through_alongs(chart) when chart in ["A", "B"] do
+    section = AtRestBendingableOne.references(chart).sections
+    [start, _, joint, _, finish] = section.pretend.after
+    start_angle = :math.pi() / 8
+    cosine = :math.cos(start_angle)
+    sine = :math.sin(start_angle)
+    edge = :math.sqrt(2)
+    length = 2 - edge
+    depth = 0.01 * (edge - 1)
+    yt = [2 + cosine + sine, 2 + sine - cosine]
+    e = [2 + 2 * sine, 2 - 2 * sine]
+    xt = add(e, scale([-cosine, -sine], edge))
+    [u, v] = yt
+    [x, y] = e
+    [a, b] = xt
+
+    %{
+      chart: chart,
+      scope: :prepared_comparison,
+      courses: [
+        %{id: "XT-first", from: start, to: joint, office: :reliable_joint},
+        %{id: "XT-second", from: joint, to: finish, office: :re_referenced_elevation},
+        %{id: "YT-first", from: start, to: joint, office: :toward_elevation},
+        %{id: "YT-second", from: joint, to: finish, office: :pretending_elevation}
+      ],
+      displacement: section.pretend.offset,
+      monitor_stock: section.monitor.extent,
+      glass_stock: section.glass.extent,
+      return_course: %{
+        frame: "constitutional:HERE · centered TWO at 22½°",
+        from: [u, v, depth],
+        halfway: add([u, v, depth], scale(sub([x, y, 0], [u, v, depth]), 0.5)),
+        e: [x, y, 0],
+        to: [a, b, 0],
+        developed_to_e: length,
+        remaining_at_zero: edge,
+        moving_fraction: length / 2,
+        incoming_tangent: unit(sub([x, y, 0], [u, v, depth])),
+        outgoing_tangent: unit(sub([a, b, 0], [x, y, 0])),
+        inverse: [[a, b, 0], [x, y, 0], [u, v, depth]],
+        detent: nil,
+        predecessor_pin: nil,
+        succeeding_xt: nil
+      }
+    }
+  end
+
+  def hailing(
+        %{id: registration, issuing: offering, receiving: recipient},
+        %{issuance: incoming, recipient: own}
+      ) do
+    %{
+      office: "Receipt of Hailing · reciprocal Head comparison",
+      producer: "ReceivedHailing.read/2 · registered Screen transport",
+      receiving_office: :own_two,
+      offering_office: :from_over_across,
+      registration: registration,
+      charts:
+        Map.new(~w(A B), fn chart ->
+          sign = &CardRelationings.point(&1, chart)
+          from = sign.(own["center"])
+          toward = sign.(incoming["center"])
+          delta = sub(toward, from)
+          vector = &sub(sign.(&1), sign.([0, 0, 0]))
+
+          {chart,
+           %{
+             own: from,
+             toward_offering: toward,
+             direction: if(norm(delta) > 1.0e-9, do: unit(delta)),
+             own_head_reference: vector.(List.last(own["basis"])),
+             offered_head_reference: vector.(List.last(incoming["basis"])),
+             screen: Enum.map(own["corners"], sign),
+             return: Enum.map(own["corners"], sign),
+             tail: %{own: not is_nil(recipient[:tail]), offering: not is_nil(offering[:tail])}
+           }}
+        end),
+      head_appointment: nil,
+      numeral_zero_confirmation: nil,
+      numeral_one_confirmation: nil,
+      material_effect: :none
+    }
+  end
+end

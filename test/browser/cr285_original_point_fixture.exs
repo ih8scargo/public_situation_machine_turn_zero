@@ -11,7 +11,7 @@ alias PublicSituationMachineTurnZero.Architecture.{
 }
 
 database = Repo.config()[:database]
-true = database in ~w(psm_thirtieth_restep_cr285 psm_thirtieth_restep_cr286)
+true = database in ~w(psm_thirtieth_restep_cr285 psm_thirtieth_restep_cr286 psm_thirtieth_restep_cr288)
 ^database = System.fetch_env!("PSM_DEV_DATABASE")
 true = AtRestRestep.synthetic?()
 System.put_env("PSM_COMPOSITION_FIXTURE_DB", database)

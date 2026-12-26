@@ -1,0 +1,252 @@
+import assert from "node:assert/strict"
+import {readFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:4398\/machine\/at-rest$/)
+assert.match(build, /^[a-f0-9]{40}$/)
+
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+const errors = []
+
+async function enter(profile, method, openHarbor = true) {
+  const hasTouch = method === "touch"
+  const ctx = await browser.newContext({
+    viewport: method === "touch" ? {width: 390, height: 840} : {width: 1280, height: 920},
+    hasTouch, reducedMotion: "reduce"
+  })
+  const page = await ctx.newPage()
+  page.setDefaultTimeout(90000)
+  page.on("pageerror", error => {
+    errors.push(error.message)
+    console.error(error.message)
+  })
+  const press = (el, options) => method === "keyboard" ? el.press("Enter", options) :
+    method === "touch" ? el.tap(options) : el.click(options)
+  const details = async (el, options) => {
+    if (await el.getAttribute("open", options) === null) await press(el.locator(":scope > summary"), options)
+  }
+  const reveal = async (el, target) => {
+    for (let attempt = 0; attempt < 5; attempt++) {
+      try {
+        if (await target.isVisible()) return
+        await details(el, {timeout: 4000})
+        await target.waitFor({state: "visible", timeout: 2000})
+        return
+      } catch (error) {
+        if (error.name !== "TimeoutError" || attempt === 4) throw error
+      }
+    }
+  }
+  assert.equal((await page.goto(entrance)).status(), 200)
+  const form = page.locator("#steward-credentials")
+  await reveal(page.locator(".phx-connected #steward-profile"), form.locator("#profile_name"))
+  await form.locator("#profile_name").fill(profile)
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
+  await form.locator('[name="profile[action]"][value="return"]').click({noWaitAfter:true})
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+  assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
+  const open = async () => {
+    await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+    const ninth = page.locator("#at-rest-choice-ninth-perch")
+    await reveal(page.locator("#at-rest-things"), ninth)
+    await press(ninth)
+    await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+    await reveal(page.locator("#at-rest-understage"), part("harbor").locator(":scope > summary"))
+    await reveal(part("harbor"), part("exchange").locator(":scope > summary"))
+    await reveal(part("exchange"), part("ex-invitation"))
+  }
+  const panel = page.locator("[data-docent-furnishing]")
+  const part = key => panel.locator(`[data-en-${key}]`)
+  const control = key => panel.locator(`[data-docent="furnishing-${key}"]`)
+  const act = async (key, pattern) => {
+    await press(control(`ex-${key}`))
+    const status = part("ex-status")
+    await status.getByText(pattern).waitFor().catch(async error => {
+      throw new Error(`${key}: ${await status.textContent()}`, {cause: error})
+    })
+  }
+  const snapshot = () => page.locator("#at-rest-hook").evaluate(node => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    return {standing: app.context.standing, restep: app.context.restep, native: app.context.native_iii,
+      selected: app.context.selected, view: app.aperture.dataset.view}
+  })
+  const fill = token => part("ex-invitation").fill(token)
+  if (openHarbor) await open()
+  const native = async (event, fields) => {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      await page.waitForFunction(() => {
+        const node = document.querySelector("#at-rest-hook")
+        return node && Boolean(window.liveSocket?.owner(node)?.getHook(node)?.appliance?.context?.selected)
+      })
+      const reply = await page.locator("#at-rest-hook").evaluate((node, {event, fields}) => {
+        const app = window.liveSocket?.owner(node)?.getHook(node)?.appliance
+        if (!app?.context?.selected) return null
+        return new Promise(resolve => {
+          const limit = setTimeout(() => resolve({missingReply:event, action:fields.action}), 30000)
+          app.sendPreference(event, {source:app.context.selected.source, ...fields}, answer => {
+            clearTimeout(limit)
+            resolve(answer)
+          })
+        })
+      }, {event, fields})
+      if (reply?.missingReply) throw new Error(`No reply for ${reply.missingReply} ${reply.action}`)
+      if (reply !== null) return reply
+    }
+    throw new Error("The ordinary NINTH hook was replaced before the request could be sent.")
+  }
+  const send = fields => native("at-rest-harbor-exchange", {purpose: "harbor-regard", ...fields})
+  return {ctx, page, part, control, act, snapshot, fill, press, open, reveal, send, native}
+}
+
+async function checkOwn(profile) {
+  const human = await enter(profile, "keyboard", false)
+  const {page} = human
+  const controls = page.locator("#at-rest-native-iii")
+  const action = name => controls.locator(`[data-native-iii="${name}"]:enabled`)
+  await human.reveal(controls, action("touch"))
+  await human.press(action("touch"))
+  await human.press(action("approach-roundabout"))
+  await page.locator("#at-rest-roundabout[open]").waitFor()
+  const seated = await human.snapshot()
+  assert.equal(seated.native.phase, "seated")
+  assert.equal(seated.native.bar, null)
+  assert.equal(seated.native.token, null)
+  assert.deepEqual(seated.native.first_touch.halves.map(half => half.extent), [0.5,0.5])
+  assert.equal(seated.native.first_touch.presentation.finitePoint, null)
+  const samples = Array.from({length:9}, (_, index) => {
+    const angle = index * Math.PI / 5
+    return [275 + 90 * Math.cos(angle), 272 + 90 * Math.sin(angle)]
+  })
+  const swirl = await human.native("at-rest-native-iii", {action:"swirl", samples})
+  assert.equal(swirl.context?.native_iii?.phase, "within", swirl.refusal)
+  const door = page.locator("#at-rest-choice-ROOMING\\/01")
+  await human.reveal(page.locator("#at-rest-things"), door)
+  await human.press(door)
+  await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
+  await human.reveal(controls, action("door"))
+  await human.press(action("door"))
+  const bar = page.locator("#at-rest-bar-appointment")
+  await bar.waitFor()
+  assert.equal((await human.snapshot()).native.bar, null)
+  const bad = await human.native("at-rest-native-iii", {
+    action:"bar-preview", chart:"A", door:"ROOMING/02", address:[0,0]
+  })
+  assert.ok(bad.refusal)
+
+  await page.locator("#at-rest-bar-u").fill("10")
+  await human.press(action("bar-preview"))
+  await page.locator("#at-rest-bar-reading").getByText(/inside the inherited TWO/).waitFor()
+  await page.locator("#at-rest-bar-u").fill("0")
+  await human.press(action("bar-preview"))
+  await page.locator("#at-rest-bar-reading").getByText(/PRETEND/).waitFor()
+  const first = (await human.snapshot()).native.bar
+  assert.equal(first.phase,"preview")
+  await page.locator("#at-rest-bar-chart").selectOption("B")
+  await human.press(action("bar-preview"))
+  await page.locator("#at-rest-bar-reading").getByText(/Chart B/).waitFor()
+  const reciprocal = (await human.snapshot()).native.bar
+  assert.deepEqual(reciprocal.native_inverse, first.point)
+  assert.ok((await human.native("at-rest-native-iii", {
+    action:"bar-lock", ticket:first.ticket
+  })).refusal)
+  await human.press(action("bar-lock"))
+  await page.locator("#at-rest-bar-reading").getByText(/your appointment/).waitFor()
+  const locked = (await human.snapshot()).native
+  assert.equal(locked.bar.phase, "locked")
+  assert.equal(locked.token, null)
+  assert.equal(locked.bar.restep_inheritance, null)
+  assert.equal(locked.bar.comparison.return_course.detent, null)
+  await human.press(action("bar-cross"))
+  await page.locator("#at-rest-bar-reading").getByText(/Cross LOCK references/).waitFor()
+  const crossed = (await human.snapshot()).native
+  assert.ok(crossed.token)
+  assert.deepEqual(crossed.bar_cross.point, reciprocal.point)
+  assert.equal(crossed.receipt, null)
+  await human.press(action("bar-return"))
+  await page.locator("#at-rest-bar-reading").getByText(/BACK HERE/).waitFor()
+  const returned = await human.snapshot()
+  assert.equal(returned.native.bar.phase, "returned")
+  assert.deepEqual(returned.native.bar.exact_return, reciprocal.origin)
+  assert.equal(returned.native.token, crossed.token)
+  await human.press(action("unlock"))
+  assert.equal(returned.standing.turn, 0)
+  await page.reload()
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+  const reopened = await human.snapshot()
+  assert.equal(reopened.native.bar, null)
+  assert.deepEqual(reopened.native.first_touch, seated.native.first_touch)
+  await human.ctx.close()
+  return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true, reentry:true}
+}
+
+async function checkHailing(pair) {
+  const side = pair.chart
+  const pupil = await enter(pair.pupil, side === "B" ? "touch" : "keyboard")
+  await pupil.part("harbor-chart").selectOption(side)
+  await pupil.fill(pair.invitation)
+  await pupil.act("metadata", /Private Regard/)
+  await pupil.act("receive-hailing", /Receipt of Hailing/)
+  const invite = {invitation:pair.invitation}
+  const {receipt} = await pupil.send({action:"metadata", ...invite})
+  assert.equal(receipt.cob_recognition.registration, receipt.registration)
+  assert.equal(receipt.cob_recognition.numeral_zero_confirmation, null)
+  assert.equal(receipt.cob_recognition.numeral_one_confirmation, null)
+  for (const chart of ["A","B"]) {
+    const read = receipt.cob_recognition.charts[chart]
+    assert.deepEqual(read.screen, read.return)
+    assert.deepEqual(read.own, receipt.projected_hailing.charts[chart].own_two)
+  }
+
+  const stage = chart => pupil.send({action:"stage-center", ...invite, chart,
+    registration:receipt.registration, center:receipt.projected_hailing.charts[chart].own_two})
+  assert.ok((await stage(side)).stage)
+  const conjoint = pupil.page.locator("#at-rest-conjoint")
+  const wall = conjoint.locator("[data-seated-wall]")
+  if (await conjoint.getAttribute("open") === null) await pupil.press(conjoint.locator(":scope > summary"))
+  await pupil.page.waitForFunction(() => {
+    const node = document.querySelector("#at-rest-hook")
+    return Boolean(node && window.liveSocket.owner(node).getHook(node).appliance.conjointRegard.measurement?.local_opening)
+  })
+  if (await wall.getAttribute("open") === null) await pupil.press(wall.locator(":scope > summary"))
+  await pupil.press(wall.locator("[data-wall-elect]"))
+  await pupil.page.locator("#at-rest-conjoint:not([open])").waitFor()
+
+  const five = (action, chart, reference) => pupil.native("at-rest-incoming-five", {action,chart,reference})
+  const charts = [side, side === "A" ? "B" : "A", side]
+  let selected
+  for (const chart of charts) {
+    const signed = await stage(chart)
+    assert.ok(signed.center_clip,signed.refusal)
+    const reply = await five(selected ? "read-five" : "elect-five",chart,signed.center_clip)
+    assert.ok(reply.ordinary_five,reply.refusal)
+    const course = reply.ordinary_five
+    selected ??= course.receipt
+    assert.equal(course.receipt, selected)
+    assert.equal(course.receiving_turn, 0)
+    const placement = course.purchase_section.engaging_menting.authored_placement
+    assert.equal(placement.material_datum.chart,chart)
+    assert.equal(placement.material_datum.reference,pair.original.datum)
+    assert.equal(placement.authored_occurrence.identity,pair.original.mark.identity)
+    assert.deepEqual((await five("return-five",chart,signed.center_clip)).returned, course.retained_four)
+  }
+  await pupil.ctx.close()
+  return {supplier:pair.supplier, charts, turn:0, sameReceipt:true}
+}
+
+try {
+  const own = await checkOwn(JSON.parse(await readFile(process.env.PSM_CR288_OWN_FILE,"utf8")))
+  console.log(JSON.stringify({build,own}))
+  for (const pair of fixture) {
+    const hailing = await checkHailing(pair)
+    console.log(JSON.stringify({build,hailing}))
+  }
+  assert.deepEqual(errors, [])
+} finally {
+  await browser.close()
+}

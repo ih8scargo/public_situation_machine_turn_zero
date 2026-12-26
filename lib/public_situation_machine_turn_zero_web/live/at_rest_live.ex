@@ -33,6 +33,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     ConjointRegard,
     ContinuityProduction,
     AtRestDocenting,
+    AtRestCobRecognition,
     AtRestHarbor,
     AtRestHailingMarble,
     AtRestInheritedOffices,
@@ -1131,11 +1132,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-native-iii", params, socket) when is_map(params) do
+    bar? = AtRestCobRecognition.bar_action?(params["action"])
+    socket = if bar?, do: refresh_context(socket), else: socket
+
     if current_packet?(socket, params) do
       %{owner: owner, cards: cards, native_iii: local, address: selected} = socket.assigns
 
       result =
         cond do
+          bar? && socket.assigns.identity != :recognized ->
+            {:error, "Return as the owner of this Bar appointment."}
+
           params["action"] == "relinquish-holding" && socket.assigns.identity != :recognized ->
             {:error, "Return as the owner of this FIRST TOUCH purchase."}
 
@@ -4719,7 +4726,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         AtRestNativeIII.read(
           cards,
           socket.assigns.native_iii,
-          if(identity == :recognized, do: owner)
+          if(identity == :recognized, do: owner),
+          address
         ),
       restep: restep,
       mixing: %{

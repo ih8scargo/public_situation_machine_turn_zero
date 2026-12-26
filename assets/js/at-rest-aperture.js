@@ -2035,6 +2035,17 @@ class Aperture {
           contact.moved = true
           clearTimeout(contact.disclosure)
         }
+      } else if (!this.architecture && this.native.phase === "seated" && this.roundabout &&
+          !this.reciprocalNinth &&
+          (label ? label.dataset.thing === "waistband" : this.hitIds(event)[0] === "waistband")) {
+        const contact = this.contacts.get(id)
+        contact.pressSource = "waistband"
+        contact.disclosure = setTimeout(() => {
+          if (this.contacts.get(id) !== contact || contact.moved || this.native.phase !== "seated") return
+          contact.disclosed = true
+          this.element("native-iii").open = true
+          this.regardInauguralRoundabout()
+        }, 650)
       } else if (!this.architecture && this.element("understage") &&
           (label ? ["projectioning-cross", "projectioning-crossing", "cob"].includes(label.dataset.thing) :
             this.hitIds(event).some(id => ["projectioning-cross", "projectioning-crossing", "cob"].includes(id)))) {
@@ -4218,6 +4229,15 @@ class Aperture {
       return
     }
     const params = {action, ...data}
+    if (action === "bar-preview") {
+      const address = ["bar-u", "bar-v"].map(id => this.element(id).valueAsNumber)
+      if (!address.every(Number.isFinite)) {
+        this.element("bar-reading").textContent = "Enter both signed coordinates."
+        return
+      }
+      Object.assign(params, {address, chart: this.element("bar-chart").value, door: this.selected})
+    }
+    if (["bar-lock", "bar-return", "bar-cross"].includes(action)) params.ticket = this.native.bar?.ticket
     if (action === "relinquish-holding") Object.assign(params, {
       challenge: this.native.holding_release_challenge, intent: "relinquish-first-touch"
     })
@@ -4265,8 +4285,8 @@ class Aperture {
         this.doorRegard?.render()
       }
       if (reply.refusal) {
-        const target = action.startsWith("material-") || action === "restep-sweep" ?
-          "restep-status" : "native-status"
+        const target = action.startsWith("bar-") ? "bar-reading" :
+          action.startsWith("material-") || action === "restep-sweep" ? "restep-status" : "native-status"
         this.element(target).textContent = reply.refusal
       }
     })
@@ -4358,6 +4378,10 @@ class Aperture {
       "default-lock": rooming && this.selected === native.door?.id && !native.prospect && !native.token,
       unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
       "relinquish-holding": Boolean(native.holding_release_challenge),
+      "bar-preview": native.bar_available && native.bar?.phase !== "locked",
+      "bar-lock": native.bar?.phase === "preview",
+      "bar-cross": native.bar?.phase === "locked" && !native.token,
+      "bar-return": ["preview", "locked"].includes(native.bar?.phase),
       return: native.phase !== "rest"}
     const restep = this.context?.restep
     visible["material-lock"] = Boolean(restep?.prepared && !restep.token)
@@ -4371,6 +4395,7 @@ class Aperture {
     release.hidden = !visible["relinquish-holding"]
     if (release.hidden) release.open = false
     this.element("first-holding-receipt").hidden = !native.holding_release
+    this.renderBar(regarding ? null : native.bar, native.bar_available && !regarding)
     this.element("successor-address").hidden = !visible.successor
     visible["regard-rooming"] = selectedDoor && !regarding
     visible["back-gallery"] = Boolean(regarding)
@@ -4507,6 +4532,46 @@ class Aperture {
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))
     this.renderNativeCross(native.table, Boolean(native.prospect || native.receipt))
+  }
+
+  renderBar(bar, available) {
+    this.element("bar-appointment").hidden = !available
+    const locked = bar?.phase === "locked"
+    for (const id of ["bar-u", "bar-v", "bar-chart"]) this.element(id).disabled = locked
+    const point = values => "(" + values.map(value => Number(value.toFixed(6))).join(", ") + ")"
+    const reading = this.element("bar-reading")
+    const course = this.element("bar-course")
+    course.hidden = !bar
+
+    if (bar) {
+      const phase = {preview: "PRETEND", locked: "Bar LOCK · your appointment", returned: "BACK HERE"}
+      const viewed = bar.phase === "returned" ? bar.exact_return : bar.point
+      reading.textContent = `${phase[bar.phase]} · ${bar.door} · ${bar.pocket} · Chart ${bar.chart} ${point(viewed)}. ` +
+        (this.native.bar_cross ? `Cross LOCK references ${point(this.native.bar_cross.point)}. ` :
+          "Cross LOCK is a separate election. ") +
+        `Detent, mounted receiver and material RE-STEP held. TURN ${bar.turn}.`
+      const {courses, return_course: path} = bar.comparison
+      this.element("bar-course-values").textContent = [
+        ...courses.map(row => `${row.id} · ${point(row.from)} → ${point(row.to)} · ${row.office.replaceAll("_", " ")}`),
+        `PRETEND E ${point(path.e)} · ${path.developed_to_e.toFixed(6)} EX-TENT from YT.`,
+        `Incoming tangent ${point(path.incoming_tangent)} · outgoing tangent ${point(path.outgoing_tangent)}.`,
+        "E is a prepared crease. Detent, inherited pin and succeeding XT require separate evidence."
+      ].join("\n")
+    } else reading.textContent = available ? "Try a signed point in this Door’s first Pocketing." : ""
+
+    const markerKey = bar && bar.phase !== "returned" ? `${bar.ticket}/${bar.phase}` : null
+    if (this.barMarkerKey === markerKey) return
+    this.barMarkerKey = markerKey
+    if (this.barMarker) {
+      this.barMarker.removeFromParent()
+      discard(this.barMarker)
+      this.barMarker = null
+    }
+    if (markerKey && this.scene) {
+      this.barMarker = marker(bar.native_inverse, locked ? 0xffc782 : 0x86bab5, .045)
+      this.scene.add(this.barMarker)
+    }
+    this.invalidate()
   }
 
   renderInauguralPreparation() {

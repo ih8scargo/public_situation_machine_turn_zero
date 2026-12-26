@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   @moduledoc "Ordinary inaugural Holding, directed ROOMING and signed Confirmationing."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestCobRecognition,
     Computatorium,
     DirectedHarbor,
     FurnishingSurface,
@@ -14,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   def initial, do: %{prospect: nil, lock: nil}
 
-  def read(cards, local, owner \\ nil) do
+  def read(cards, local, owner \\ nil, selected \\ nil) do
     phase = InauguralComingAboard.phase(cards)
     room = InauguralComingAboard.elected_rooming(cards)
     approach = InauguralComingAboard.approach(cards)
@@ -28,6 +29,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       first_touch: get_in(cards, ["inaugural_coming_aboard", "firstTouch"]),
       holding_release: get_in(cards, ~w(inaugural_coming_aboard firstTouchRelease)),
       holding_release_challenge: holding_release_challenge(cards, owner),
+      bar_available: AtRestCobRecognition.available?(cards, owner, selected),
+      bar: AtRestCobRecognition.bar(cards, owner, selected, local[:bar]),
+      bar_cross:
+        if(local.lock && local.lock.sequence == cards["sequence"],
+          do: local.lock[:bar_appointment]
+        ),
       preparation: preparation(phase),
       approach: approach,
       independent_pointer: %{
@@ -142,6 +149,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   def operate(owner, cards, _local, %{"action" => "swirl", "samples" => samples}, _selected) do
     advance(owner, cards, "inaugural_within", %{"samples" => samples})
+  end
+
+  def operate(owner, cards, local, %{"action" => "bar-cross", "ticket" => ticket}, selected) do
+    with nil <- local.lock,
+         %{phase: :locked, ticket: ^ticket, address: address} = bar <-
+           AtRestCobRecognition.bar(cards, owner, selected, local[:bar]),
+         {:ok, prepared} <-
+           operate(owner, cards, local, %{"action" => "pocket", "address" => address}, selected),
+         {:ok, locked} <- operate(owner, cards, prepared, %{"action" => "lock"}, selected) do
+      reference = Map.take(bar, [:door, :pocket, :address, :chart, :point, :occasion])
+      {:ok, put_in(locked, [:lock, :bar_appointment], reference)}
+    else
+      {:error, reason} -> {:error, reason}
+      _ -> {:error, "Recover the exact own Bar LOCK and a free native Projectioning Cross."}
+    end
+  end
+
+  def operate(owner, cards, local, %{"action" => action} = params, selected)
+      when action in ["bar-preview", "bar-lock", "bar-return"] do
+    with {:ok, bar} <- AtRestCobRecognition.operate(cards, owner, selected, local[:bar], params) do
+      {:ok, Map.put(local, :bar, bar)}
+    end
   end
 
   def operate(owner, cards, local, %{"action" => "door-sweep"} = params, selected) do
