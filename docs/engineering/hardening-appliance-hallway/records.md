@@ -1588,3 +1588,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-286 · Receiving Return](gobbs-groundward-standing/cr286-bendingable-one/receiving.md) · The BENDINGABLE ONE, earliest native material face and existing Pocketing datum, exact Diagonal B and Groundward W/M. AT REST YELLOW.
 
 [Gobbs CR-286 · Worked Return](gobbs-groundward-standing/cr286-bendingable-one/interim.md) · Selected J06 source faces, exact original point and datum through B58/Pocketing, signed Diagonal B fold and explicit owner relinquishing. Native mounting, support and consequential RE-STEP remain held.
+
+### CR-288 · Human-furnished RE-SOUNDING for all Engineering Standings
+
+[Human-furnished sequence and current wording](bill-xxii-janusite-atlas/cr288-human-resounding-xxvi.md) · [Bill XXVI Receiving](bill-xxii-janusite-atlas/receiving-cr288-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr288-source/entry.json). **UP BY ONE, THROUGH BY, OUT BY ONE FROM HERE.** Preserve the authorized first Buttoning in B, the two COBs ALONGSIDE WITH in the Head office, and the separate later Tail action only upon a qualified next landing.
