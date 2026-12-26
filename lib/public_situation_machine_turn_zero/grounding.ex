@@ -22,10 +22,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestRestep,
     AtRestOpening,
     AtRestReceivingCourse,
+    AuthoredPlacement,
     AtRestStationRegistration,
     AtRestPlaneRegister,
     AtRestPurchasingReferences,
     AtRestHairpin,
+    AtRestHandleTrial,
     AtRestStagedAdvance,
     AtRestReceptingSquare,
     ConditionalCorrespondencing,
@@ -826,7 +828,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         %{"purpose" => "harbor-regard"} = request,
         action
       )
-      when action in ["read-center", "elect-five", "read-five"] do
+      when action in ["read-center", "elect-five", "read-five", "save-handle-choice"] do
     with true <- enabled?() and Cabinet.enabled?(),
          %CoStewardingProfile{owner_id: caller} <- CoStewardingProfile.active(entrance) do
       consult_harbor(entrance, caller, holding, expected, action, request)
@@ -966,6 +968,23 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               "kind" => source.kind,
               "reference" => if(source.kind == "filed", do: request["reference"])
             }
+
+            grant =
+              if section do
+                case AuthoredPlacement.selected(source, selection, cards) do
+                  %{} = original ->
+                    Map.put(
+                      grant,
+                      "authoredPlacement",
+                      AuthoredPlacement.original_reference(original)
+                    )
+
+                  nil ->
+                    grant
+                end
+              else
+                grant
+              end
 
             {grant, origin.updated_at, receiver.updated_at}
           else
@@ -1146,7 +1165,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              }}
 
           incoming
-          when incoming in ~w(metadata respond stage-center read-center elect-five read-five) ->
+          when incoming in ~w(metadata respond stage-center read-center elect-five read-five save-handle-choice) ->
             with true <-
                    is_nil(stored["response"]) or
                      (incoming in ["metadata", "stage-center"] and is_binary(stored["acceptance"])),
@@ -1172,7 +1191,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               receipt = hailing_seam_disposition(receipt, stored["response"])
 
               cond do
-                incoming in ~w(stage-center read-center elect-five read-five) ->
+                incoming in ~w(stage-center read-center elect-five read-five save-handle-choice) ->
                   with {:ok, stage} <-
                          ReSeatingThroughSix.stage(
                            receipt,
@@ -1270,54 +1289,100 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                         AtRestStationRegistration.read(stage, relation, advances, visitor)
                       )
 
-                    if incoming in ~w(elect-five read-five) do
-                      finish_incoming_selection(
-                        incoming,
-                        election,
-                        stage,
-                        meta,
-                        receiver,
-                        receiving
-                      )
-                    else
-                      current_study =
-                        if is_nil(stored["response"]) do
-                          if incoming == "stage-center" and toward_saved["harborStudy"] != binding do
+                    cond do
+                      incoming == "save-handle-choice" ->
+                        with %{} = choice <-
+                               AtRestHandleTrial.appointed_choice(
+                                 visitor,
+                                 stage,
+                                 request["handle_choice"]
+                               ) do
+                          record = %{"binding" => binding, "choice" => choice}
+
+                          if toward_saved["harborHandleChoice"] != record do
                             store_pathway_room(
                               receiver,
                               toward_scope,
                               toward_lane,
                               toward,
-                              Map.put(toward_saved, "harborStudy", binding)
+                              Map.put(toward_saved, "harborHandleChoice", record)
                             )
                           end
 
-                          DirectedHarbor.shared_study(source, meta, receipt)
+                          {:ok, %{saved: true}}
+                        else
+                          _ -> {:error, :unauthorized_pathway}
                         end
 
-                      {:ok,
-                       %{
-                         stage:
-                           stage
-                           |> Map.put(:groundward_registration, relation)
-                           |> Map.put(:interim_standing, %{
-                             prospective: interim,
-                             four: four,
-                             zero_i: stage[:zero_i],
-                             ordinary_five: nil,
-                             selection:
-                               AtRestReceivingCourse.incoming_status(
-                                 election,
-                                 get_in(toward_saved, ["harborSelections", binding["nonce"]])
-                               )
-                           })
-                           |> Map.put(:staged_advance, advances)
-                           |> Map.put(
-                             :prepared_purchasing,
-                             AtRestPurchasingReferences.staged(visitor, stage)
-                           ),
-                         shared_study: current_study
-                       }}
+                      incoming in ~w(elect-five read-five) ->
+                        original =
+                          source
+                          |> AuthoredPlacement.selected(selection, cards)
+                          |> AuthoredPlacement.reference(grant["authoredPlacement"], stage.chart)
+
+                        # This derivative enters only the elected FIVE reply. The stage,
+                        # Cartridge, observation target and public source remain independent.
+                        stage = Map.put(stage, :authorized_original_placement, original)
+
+                        finish_incoming_selection(
+                          incoming,
+                          election,
+                          stage,
+                          meta,
+                          receiver,
+                          receiving
+                        )
+
+                      true ->
+                        saved_choice =
+                          case {incoming, toward_saved["harborHandleChoice"]} do
+                            {"read-center", %{"binding" => ^binding, "choice" => choice}} ->
+                              AtRestHandleTrial.appointed_choice(visitor, stage, choice)
+
+                            _ ->
+                              nil
+                          end
+
+                        current_study =
+                          if is_nil(stored["response"]) do
+                            if incoming == "stage-center" and
+                                 toward_saved["harborStudy"] != binding do
+                              store_pathway_room(
+                                receiver,
+                                toward_scope,
+                                toward_lane,
+                                toward,
+                                Map.put(toward_saved, "harborStudy", binding)
+                              )
+                            end
+
+                            DirectedHarbor.shared_study(source, meta, receipt)
+                          end
+
+                        {:ok,
+                         %{
+                           stage:
+                             stage
+                             |> Map.put(:groundward_registration, relation)
+                             |> Map.put(:interim_standing, %{
+                               prospective: interim,
+                               four: four,
+                               zero_i: stage[:zero_i],
+                               ordinary_five: nil,
+                               selection:
+                                 AtRestReceivingCourse.incoming_status(
+                                   election,
+                                   get_in(toward_saved, ["harborSelections", binding["nonce"]])
+                                 )
+                             })
+                             |> Map.put(:staged_advance, advances)
+                             |> Map.put(
+                               :prepared_purchasing,
+                               AtRestPurchasingReferences.staged(visitor, stage)
+                             ),
+                           shared_study: current_study,
+                           saved_choice: saved_choice
+                         }}
                     end
                   else
                     _ -> {:error, :unauthorized_pathway}

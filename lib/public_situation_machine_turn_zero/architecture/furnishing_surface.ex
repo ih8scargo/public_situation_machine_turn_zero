@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   alias PublicSituationMachineTurnZero.Architecture.{
     AnchoredProjectioning,
     AuthoredMarkAddresses,
+    AuthoredPlacement,
     Bearingings,
     CardRelationings,
     CardThreshold,
@@ -285,6 +286,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
   end
 
   def ordinary_regarding(_, _), do: {:error, "Select the current Regarding occasion."}
+
+  defp regard(cards, surface, proposal, "authored_point", data) do
+    with {:ok, original} <- AuthoredPlacement.elect(cards, proposal, data) do
+      {:ok, store(cards, Map.put(surface, "originalPlacement", original))}
+    end
+  end
 
   defp regard(cards, surface, proposal, "point", %{"along" => along, "pivot" => degrees} = data)
        when along in [-1, 0, 1] and is_number(degrees) and degrees >= 0 and degrees <= 90 do

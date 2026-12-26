@@ -719,6 +719,8 @@
                       </select>
                     </label>
                     <button type="button" data-en-ex-handle-try disabled>TRY THERE</button>
+                    <button type="button" data-en-ex-handle-save disabled>Save this PRETEND choice</button>
+                    <button type="button" data-en-ex-handle-reopen disabled>Reopen saved choice</button>
                     <button type="button" data-en-ex-handle-back disabled>BACK HERE</button>
                     <pre data-en-ex-handle-values style="white-space:pre-wrap" aria-live="polite"></pre>
                   </details>
@@ -3883,6 +3885,17 @@
             </button>
             <p id="at-rest-native-string-source" hidden></p>
             <button type="button" data-architecture="stringing-save" disabled>Save signed draft</button>
+            <details id="at-rest-authored-point">
+              <summary>Original authored point</summary>
+              <button type="button" data-architecture="authored-point-read">Read my original point</button>
+              <fieldset data-authored-point-election hidden>
+                <label>Authored occurrence <select data-authored-point-mark></select></label>
+                <label>Local across <input data-authored-point-u type="number" step="any" value="0" /></label>
+                <label>Local up <input data-authored-point-v type="number" step="any" value="0" /></label>
+                <button type="button" data-architecture="authored-point-elect">Elect original point</button>
+              </fieldset>
+              <output data-authored-point-result aria-live="polite"></output>
+            </details>
             <button type="button" data-architecture="stringing-stop" data-value="contact">Working S-E-A-M</button>
             <button type="button" data-architecture="stringing-stop" data-value="miss">Later finite miss</button>
             <button type="button" data-architecture="stringing-snapshot">Elect source Snapshot</button>

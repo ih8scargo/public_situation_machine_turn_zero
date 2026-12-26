@@ -405,7 +405,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         ordered_toes: nil,
         fold: nil,
         directed_e: nil,
-        first_missing: @five_mount_missing
+        first_missing: if(mounting, do: mounting.first_missing, else: @five_mount_missing)
       }
     }
   end
@@ -442,7 +442,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       :actual_material,
       :actual_datum
     ])
-    |> Map.put(:receipt, receipt)
+    |> Map.merge(%{
+      receipt: receipt,
+      material_point: attachment.material_point,
+      material_datum: attachment.material_datum,
+      first_missing: attachment.material_contract.first_missing,
+      actual_material: attachment.material_contract.disposition,
+      actual_datum: attachment.material_contract.datum_disposition
+    })
     |> Map.put(:head_first, AtRestCenteredCourse.head_first(read, attachment, read.chart))
   end
 

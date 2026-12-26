@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestStationRegistration,
+    AtRestRibbonRegistration,
     CardRelationings,
     DirectedHarbor,
     FirstXtLineage
@@ -53,17 +54,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
           center: %{point: center, screen: screen},
           registration: registration,
           turn: turn
-        },
+        } = stage,
         cards,
         first_missing
       )
       when is_binary(holding) and is_binary(receipt) and chart in ~w(A B) do
     seat = seat(cards, holding, center, chart)
+    original = if seat, do: stage[:authorized_original_placement]
+    point = original && original.point
+    datum = original && original.datum
+
+    missing =
+      Enum.reject([{"material_point", point}, {"material_datum", datum}], &elem(&1, 1))
+      |> Enum.map(&elem(&1, 0))
+
+    next = if seat, do: List.first(missing) || "ordered_vertices", else: "authenticated_seat"
+    point_status = operand("material_point", point)
+    datum_status = operand("material_datum", datum)
 
     %{
       phase: if(seat, do: "Seat authenticated · material held", else: "unavailable"),
       first_missing:
-        if(seat, do: first_missing, else: "Authenticated inaugural Seat event for this Holding."),
+        case next do
+          "authenticated_seat" -> "Authenticated inaugural Seat event for this Holding."
+          "ordered_vertices" -> "Ordered native material vertices and the directed finite face."
+          _ -> first_missing
+        end,
       receipt: receipt,
       grant: grant,
       extent: extent,
@@ -91,15 +107,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       },
       material_contract: %{
         status: "held",
-        disposition: AtRestStationRegistration.unknown_operand("material_point", :held),
+        disposition: point_status,
+        datum_disposition: datum_status,
         requirements: @requirements,
-        first_missing: if(seat, do: "material_point", else: "authenticated_seat"),
+        first_missing: next,
+        original_missing: missing,
         original_required: ["material_point", "material_datum"],
         pointing: nil,
         toe_stitchings: nil
       },
-      material_point: nil,
-      material_datum: nil,
+      material_point: point,
+      material_datum: datum,
+      authored_occurrence: original && original.occurrence,
       ordered_vertices: nil,
       seat_transform: nil,
       support: nil
@@ -148,6 +167,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       source: %{file: file, term: term, road: road, grant: grant, extent: extent},
       authored_placement: authored_placement(stage, attachment, section),
       bunting_reference: bunting_reference(stage, attachment),
+      ribbon_joint:
+        AtRestRibbonRegistration.selected_joint(
+          get_in(stage, [:station_registration, :ribbon_registration]),
+          attachment
+        ),
       section: section,
       content_receipt: cartridge,
       gauge_stationing: gauge_stationing(stage, registration, screen, term, road, extent),
@@ -155,9 +179,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       five: %{receipt: receipt, screen: screen, seat: attachment.seat},
       first_missing: missing,
       prepared_center: attachment[:prepared_center],
-      actual_material: AtRestStationRegistration.unknown_operand("material_point", :held),
-      material_point: nil,
-      material_datum: nil,
+      actual_material: operand("material_point", attachment[:material_point]),
+      actual_datum: operand("material_datum", attachment[:material_datum]),
+      material_point: attachment[:material_point],
+      material_datum: attachment[:material_datum],
       mounted_e: nil,
       acquisition: nil,
       restep: :held
@@ -193,24 +218,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
     %{
       scope: scope,
       prepared_center: point,
-      material_point: nil,
-      material_datum: nil,
+      material_point: attachment[:material_point],
+      material_datum: attachment[:material_datum],
+      authored_occurrence: attachment[:authored_occurrence],
       author_toe_pair: nil,
       recipient_toe_pair: nil,
       mounted_guide: nil,
-      first_missing: ["material_point", "material_datum"],
-      out_reading:
-        AtRestStationRegistration.held_read(
-          scope,
-          chart,
-          :authored_placement_through_five,
-          corners,
-          "Recover the same authorized original author's material point and signed placement datum."
-        )
+      first_missing:
+        case attachment.material_contract[:original_missing] do
+          nil -> ["material_point", "material_datum"]
+          [] -> [attachment.material_contract.first_missing]
+          missing -> missing
+        end,
+      out_reading: placement_read(scope, chart, corners, attachment)
     }
   end
 
   defp authored_placement(_, _, _), do: nil
+
+  defp operand(name, nil), do: AtRestStationRegistration.unknown_operand(name, :held)
+
+  defp operand(_name, _),
+    do: AtRestStationRegistration.known(:authorized_original_election, :held)
+
+  defp placement_read(scope, chart, corners, attachment) do
+    if attachment[:material_point] && attachment[:material_datum] do
+      AtRestStationRegistration.out_read(
+        scope,
+        chart,
+        :authored_placement_through_five,
+        corners,
+        corners
+      )
+    else
+      AtRestStationRegistration.held_read(
+        scope,
+        chart,
+        :authored_placement_through_five,
+        corners,
+        "Recover the same authorized original author's material point and signed placement datum."
+      )
+    end
+  end
 
   defp bunting_reference(stage, attachment) do
     with %{u13: u13, five_reference: %{stations: stations} = prepared} <-

@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
     AuthoredMarkAddresses,
+    AuthoredPlacement,
     AnchoredProjectioning,
     AtRestPlaneRegister,
     AtRestRestep,
@@ -581,6 +582,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         operation == "ordinary_square" and side == "A" ->
           FurnishingSurface.ordinary_square(state, data["index"], data["bearing"])
 
+        operation == "ordinary_regarding" and role == :ft and side == "A" and
+            data["action"] == "authored_point" ->
+          with {:ok, next} <- FurnishingSurface.ordinary_regarding(state, data) do
+            placement = FurnishingSurface.read(next)["originalPlacement"]
+            changed(next, "Ordinary authored point", Map.take(placement, ~w(stamp mark datum)))
+          end
+
         operation == "ordinary_regarding" and role == :ft and side == "A" ->
           with {:ok, next} <- FurnishingSurface.ordinary_regarding(state, data) do
             changed(next, "Ordinary Regarding · " <> data["action"])
@@ -1011,6 +1019,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           |> TwoArrows.receipt(turn, piece["id"], proposal["draftDigest"]),
         "conJointing" => Map.take(con_jointing, ~w(weave continuity occupied))
       })
+
+    witness =
+      case AuthoredPlacement.acquired(previous, proposal, turn, piece["id"]) do
+        %{} = placement -> Map.put(witness, "authoredPlacement", placement)
+        nil -> witness
+      end
 
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->
       witness =

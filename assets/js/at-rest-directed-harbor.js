@@ -250,7 +250,7 @@ export class DirectedHarbor {
     listen(this.part("center-return"), "click", () => this.regardCenter("return"))
     for (const action of ["elect", "read", "return"])
       listen(this.part("five-"+action), "click", () => this.incomingFive(action))
-    for (const action of ["read", "hold", "try", "back"])
+    for (const action of ["read", "hold", "try", "back", "save", "reopen"])
       listen(this.part("handle-"+action), "click", () => this.handleTrial(action))
     listen(this.part("reference-read"), "click", () => this.referenceDatum("preview"))
     for (const phase of ["hold", "regard", "return"])
@@ -424,7 +424,7 @@ export class DirectedHarbor {
     this.handleTrialRequest = this.handleTrialState = null
     const {part} = this
     part("handle-mark").replaceChildren()
-    for (const control of ["mark", "hold", "try", "back"]) part("handle-"+control).disabled = true
+    for (const control of ["mark", "hold", "try", "back", "save", "reopen"]) part("handle-"+control).disabled = true
     part("handle-values").textContent = ""
   }
 
@@ -452,6 +452,7 @@ export class DirectedHarbor {
         mark.replaceChildren(...trial.marks.map(row => new Option(`Mark ${row.address} · ${row.mark}`, row.identity)))
         this.handleTrialState = trial
         mark.disabled = part("handle-hold").disabled = !trial.marks.length
+        part("handle-reopen").disabled = !reply.saved_choice
         output.textContent = trial.marks.length ? "Choose your authored occurrence to hold HERE." :
           "No authored mark is available in your current source."
         return
@@ -464,14 +465,19 @@ export class DirectedHarbor {
       this.handleTrialState = trial
       mark.disabled = part("handle-hold").disabled = true
       part("handle-try").disabled = part("handle-back").disabled = false
+      part("handle-reopen").disabled = true
+      part("handle-save").disabled = !trial.preview
       output.textContent = [
         `HOLD HERE · mark ${trial.mark.address} · ${trial.mark.mark} · same original source · TURN ${trial.turn}`,
-        "Original material point and datum held.",
+        trial.original.actual_material_point && trial.original.actual_material_datum ?
+          `Original signed point ${point(trial.original.actual_material_point)} · original datum ${trial.original.actual_material_datum.slice(0, 12)}` :
+          "Original material point and datum held.",
         ...(trial.preview ? [
           `TRY THERE · notice follows ${trial.follows.replaceAll("-", " ")} · ${trial.sweep.degrees}° PRETEND`,
           `Reference ${point(trial.preview.before)} → ${point(trial.preview.point)} · fixed Groundward origin ${point(trial.sweep.origin)}`,
           "Ordered face and inverse retained · physical support held.",
-          "Separate PRETEND Needle: two finite hits at +.45 · first hit and second-face miss at +.48."
+          "Separate PRETEND Needle: two finite hits at +.45 · first hit and second-face miss at +.48.",
+          ...(reply.saved ? ["Saved this private PRETEND choice for this authorized source."] : [])
         ] : [])
       ].join("\n")
     })
@@ -545,7 +551,8 @@ export class DirectedHarbor {
               " · prepared helix stations " + bridge.helix.stations.map(station => station.index).join(", "),
             "Common W/M mount and SEVENTH S-E-A-M held"
           ] : []),
-          ...(engaging.authored_placement ? [
+          ...(engaging.authored_placement ? [engaging.material_point && engaging.material_datum ?
+            `Original authored mark ${engaging.authored_placement.authored_occurrence.address} · signed point (${engaging.material_point.map(value => value.toFixed(6)).join(", ")}) · datum ${engaging.material_datum.reference.slice(0, 12)} · prior ordered FOUR retained` :
             "Original authored material point AND signed placement datum held · prior ordered FOUR retained"
           ] : []),
           ...(engaging.bunting_reference ? [

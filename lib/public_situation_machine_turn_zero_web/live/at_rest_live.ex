@@ -1355,6 +1355,48 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-authored-point", %{"action" => action} = params, socket)
+      when action in ["read", "elect"] do
+    socket = refresh_context(socket)
+
+    %{cards: cards, owner: owner, holding: holding, context: context, identity: identity} =
+      socket.assigns
+
+    if identity == :recognized and current_packet?(socket, params) do
+      result =
+        case action do
+          "read" ->
+            {:ok, cards}
+
+          "elect" ->
+            AtRestStringing.elect_original_point(
+              owner,
+              cards,
+              holding,
+              Enum.take(context.receiver_revision, 3),
+              params
+            )
+        end
+
+      case result do
+        {:ok, next} ->
+          socket = if next == cards, do: socket, else: refresh_context(socket)
+
+          {:reply,
+           %{
+             placement: AtRestStringing.original_point(next, holding),
+             context: socket.assigns.context
+           }, socket}
+
+        {:error, reason} ->
+          {:reply, %{refusal: reason}, socket}
+      end
+    else
+      {:reply, %{refusal: "Recover the current authorized owner and signed working source."},
+       socket}
+    end
+  end
+
   def handle_event("at-rest-fashion-string", params, socket) when is_map(params) do
     socket = refresh_context(socket)
 
@@ -2147,7 +2189,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          {^scope, staged_packet, raw_stage, reference} <- socket.assigns[:harbor_center],
          true <- reference == params["reference"] and raw_stage.chart == params["chart"],
          action when action in ["regard", "return", "reference", "trial"] <- params["action"],
-         {:ok, %{stage: ^raw_stage}} <-
+         {:ok, %{stage: ^raw_stage} = validated} <-
            Grounding.harbor_center_read(
              owner,
              holding,
@@ -2156,16 +2198,57 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            ) do
       case action do
         "trial" ->
-          {reply, held} =
-            AtRestHandleTrial.operate(
-              socket.assigns.cards,
-              raw_stage,
-              {scope, reference},
-              params,
-              socket.assigns[:harbor_handle_trial]
-            )
+          params = Map.put(params, "saved_choice", validated[:saved_choice])
+          held = socket.assigns[:harbor_handle_trial]
 
-          {:reply, reply, assign(socket, :harbor_handle_trial, held)}
+          if params["trial_action"] == "save" do
+            case AtRestHandleTrial.operate(
+                   socket.assigns.cards,
+                   raw_stage,
+                   {scope, reference},
+                   Map.put(params, "trial_action", "read"),
+                   held
+                 ) do
+              {_, %{phase: :preview, mark: mark, follows: follows, sweep: sweep} = exact} ->
+                choice = %{
+                  "mark" => mark["identity"],
+                  "follows" => follows,
+                  "angle" => sweep.degrees
+                }
+
+                case Grounding.harbor_center_read(
+                       owner,
+                       holding,
+                       Enum.take(context.receiver_revision, 3),
+                       Map.put(staged_packet, "handle_choice", choice),
+                       "save-handle-choice"
+                     ) do
+                  {:ok, %{saved: true}} ->
+                    {:reply, %{trial: exact, saved_choice: true, saved: true}, socket}
+
+                  _ ->
+                    {:reply,
+                     %{refusal: "Recover your exact authorized Handle choice before saving."},
+                     socket}
+                end
+
+              _ ->
+                {:reply,
+                 %{refusal: "Hold an occurrence and try one prepared reference before saving."},
+                 socket}
+            end
+          else
+            {reply, held} =
+              AtRestHandleTrial.operate(
+                socket.assigns.cards,
+                raw_stage,
+                {scope, reference},
+                params,
+                held
+              )
+
+            {:reply, reply, assign(socket, :harbor_handle_trial, held)}
+          end
 
         "reference" ->
           case AtRestReceivingCourse.signed_reference(raw_stage, params["target"]) do

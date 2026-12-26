@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     AcquiredTail,
     AnchoredProjectioning,
     AtRestNativeIII,
+    AuthoredPlacement,
     CardMotor,
     CardRelationings,
     CardThreshold,
@@ -67,6 +68,59 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
         mounted: false
       }
     }
+  end
+
+  def original_point(cards, holding) do
+    if authorized?(cards, holding) do
+      proposal = FurnishingSurface.ordinary_proposal(cards)
+
+      accepted =
+        get_in(TheatreStanding.current_turn(cards), ["reciprocalSuccession", "authoredPlacement"])
+
+      case AuthoredPlacement.draft(cards, proposal) do
+        %{stamp: stamp, marks: marks, original: original, stale: stale} ->
+          %{
+            stamp: stamp,
+            marks: Enum.map(marks, &Map.take(&1, ~w(identity mark address))),
+            original: original,
+            stale: stale,
+            accepted: accepted,
+            occasion: FurnishingSurface.ordinary_occasion(cards)
+          }
+
+        nil ->
+          if accepted, do: %{accepted: accepted}
+      end
+    end
+  end
+
+  def elect_original_point(owner, cards, holding, expected, params) do
+    with true <- authorized?(cards, holding),
+         true <- params["occasion"] == FurnishingSurface.ordinary_occasion(cards),
+         {:ok, original} <-
+           AuthoredPlacement.elect(cards, FurnishingSurface.ordinary_proposal(cards), params) do
+      if FurnishingSurface.read(cards)["originalPlacement"] == original do
+        {:ok, cards}
+      else
+        data = Map.take(params, ~w(occasion mark placement_stamp local))
+
+        Grounding.card_event(
+          owner,
+          :ft,
+          "ordinary_regarding",
+          Map.merge(data, %{
+            "action" => "authored_point",
+            "expected_standing" => expected,
+            "expected_sequence" => cards["sequence"],
+            "expected_holding" => holding
+          }),
+          cards
+        )
+      end
+    else
+      {:error, _} = error -> error
+      _ -> {:error, "Recover the same current signed authored source and Holding."}
+    end
   end
 
   def save(owner, cards, %{"text" => text, "occasion" => occasion} = params)

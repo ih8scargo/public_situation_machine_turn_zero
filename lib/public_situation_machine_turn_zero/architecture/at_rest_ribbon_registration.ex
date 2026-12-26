@@ -117,6 +117,37 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
     }
   end
 
+  @doc "The elected FIVE's original source before any carrier or material joint is admitted."
+  def selected_joint(
+        %{scope: %{screen: screen, extent: extent}, joint: joint},
+        %{
+          recipient: %{screen: screen},
+          receipt: receipt,
+          extent: extent,
+          material_point: point,
+          material_datum: datum,
+          authored_occurrence: occurrence
+        }
+      ) do
+    %{
+      receipt: receipt,
+      occurrence: occurrence,
+      original_material_point: point,
+      original_material_datum: datum,
+      carrier_keys: [joint.civic.key, joint.transported.key, joint.bunting_cage.key],
+      selected_carrier: nil,
+      authorized_mount: nil,
+      first_missing:
+        cond do
+          is_nil(point) -> "material_point"
+          is_nil(datum) -> "material_datum"
+          true -> "same_occurrence_ordered_carrier_and_face"
+        end
+    }
+  end
+
+  def selected_joint(_, _), do: nil
+
   defp ribbon(
          %{
            interim_strings:

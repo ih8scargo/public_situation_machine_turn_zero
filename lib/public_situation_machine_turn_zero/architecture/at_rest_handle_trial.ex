@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
     AtRestGalleryHandle,
     AtRestNeedlePurchases,
     AtRestStationRegistration,
+    AuthoredPlacement,
     CardRelationings,
     DirectedHarbor,
     FurnishingSurface
@@ -27,10 +28,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
         |> Enum.reject(&(String.trim(&1["mark"]) == ""))
         |> Enum.map(&Map.take(&1, ~w(identity mark address)))
 
+      original = get_in(AuthoredPlacement.draft(cards, proposal), [:original])
+
       binding =
         DirectedHarbor.seal(
           {receiver, stage.registration, stage.chart, stage.turn, term, region, source, frame,
-           Enum.map(marks, & &1["identity"])}
+           Enum.map(marks, & &1["identity"]), AuthoredPlacement.original_reference(original)}
         )
 
       %{
@@ -42,14 +45,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
         marks: marks,
         source: %{revision: term, region: region, identity: source},
         authoring_frame: frame,
-        original_material_point: nil,
-        original_material_datum: nil,
+        original_election: original,
         phase: :ready
       }
     else
       _ -> nil
     end
   end
+
+  def appointed_choice(
+        cards,
+        stage,
+        %{"mark" => id, "follows" => follows, "angle" => angle} = choice
+      )
+      when follows in @references and is_number(angle) and angle >= -90 and angle <= 90 do
+    with %{stamp: stamp, marks: marks} <- read(cards, %{stage | chart: "A"}, :remembered),
+         true <- choice["stamp"] in [nil, stamp],
+         true <- Enum.any?(marks, &(&1["identity"] == id)) do
+      %{"mark" => id, "follows" => follows, "angle" => angle, "stamp" => stamp}
+    end
+  end
+
+  def appointed_choice(_, _, _), do: nil
 
   def operate(cards, stage, receiver, params, held) do
     with %{} = current <- read(cards, stage, receiver) do
@@ -63,9 +80,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
     end
   end
 
-  defp step(current, _, %{"trial_action" => "read"}, held) do
+  defp step(current, stage, %{"trial_action" => "reopen", "saved_choice" => choice}, nil)
+       when is_map(choice) do
+    selection = %{
+      "trial_action" => "hold",
+      "trial_stamp" => current.stamp,
+      "mark" => choice["mark"]
+    }
+
+    case step(current, stage, selection, nil) do
+      {%{trial: _}, held} ->
+        step(
+          current,
+          stage,
+          Map.merge(choice, %{"trial_action" => "try", "trial_stamp" => current.stamp}),
+          held
+        )
+
+      refused ->
+        refused
+    end
+  end
+
+  defp step(current, _, %{"trial_action" => "read"} = params, held) do
     held = if matches?(held, current), do: held
-    {%{trial: Map.take(current, [:stamp, :chart, :turn, :marks, :phase]), current: held}, held}
+
+    {%{
+       trial: Map.take(current, [:stamp, :chart, :turn, :marks, :phase]),
+       current: held,
+       saved_choice: is_map(params["saved_choice"])
+     }, held}
   end
 
   defp step(current, _, %{"trial_action" => "hold", "trial_stamp" => stamp, "mark" => id}, held)
@@ -78,14 +122,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
         refuse(current, held, "Come BACK HERE before holding another occurrence.")
 
       mark = Enum.find(current.marks, &(&1["identity"] == id)) ->
+        election =
+          case current.original_election do
+            %{"mark" => %{"identity" => ^id}} = original -> original
+            _ -> nil
+          end
+
         original = %{
           source: current.source,
           frame: current.authoring_frame,
           mark: mark,
           authoring_frame_center:
             CardRelationings.point(current.authoring_frame["plane"]["center"], current.chart),
-          actual_material_point: nil,
-          actual_material_datum: nil
+          actual_material_point:
+            if(election, do: CardRelationings.point(election["point"], current.chart)),
+          actual_material_datum: election && election["datum"],
+          original_local: election && election["local"]
         }
 
         next =

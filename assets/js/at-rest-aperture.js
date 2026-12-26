@@ -2768,6 +2768,44 @@ class Aperture {
       if (action === "side" && (this.architecture.onOn || this.onOnRequest)) return
       if (action === "framing-panel" && value !== "on-on") this.resetOnOn()
     }
+    if (action === "authored-point-read" || action === "authored-point-elect") {
+      const panel = this.element("authored-point")
+      const select = panel.querySelector("[data-authored-point-mark]")
+      const output = panel.querySelector("[data-authored-point-result]")
+      const election = panel.querySelector("[data-authored-point-election]")
+      const isRead = action === "authored-point-read"
+      const placement = this.originalAuthoringPoint
+      const values = ["u", "v"].map(axis => panel.querySelector(`[data-authored-point-${axis}]`).valueAsNumber)
+      if (!isRead && (!placement || values.some(value => !Number.isFinite(value)))) {
+        output.textContent = "Enter a finite local point on the current authored face."
+        return
+      }
+      const params = isRead ? {action:"read"} : {
+        action:"elect", placement_stamp:placement.stamp, occasion:placement.occasion,
+        mark:select.value, local:[...values, 0]
+      }
+      election.disabled = true
+      this.sendPreference("at-rest-authored-point", params, reply => {
+        election.disabled = false
+        if (reply.refusal) {
+          output.textContent = reply.refusal
+          return
+        }
+        if (reply.context) this.acceptReply({context:reply.context})
+        this.originalAuthoringPoint = reply.placement
+        const original = reply.placement?.original ?? reply.placement?.accepted
+        election.hidden = !reply.placement?.marks?.length || Boolean(reply.placement?.original || reply.placement?.stale)
+        if (!election.hidden) {
+          select.replaceChildren(...reply.placement.marks.map(row =>
+            new Option(`${row.address} · ${row.mark}`, row.identity)))
+        }
+        output.textContent = original ?
+          `Original mark ${original.mark.address} · ${original.local.join(", ")} locally · signed datum ${original.datum.slice(0, 12)}` :
+          (reply.placement?.stale ? "Recover the earlier signed frame for this original election." :
+            reply.placement ? "Choose the authored occurrence and its local point." : "Recover a current signed authored Line.")
+      })
+      return
+    }
     if (action === "stringing-save") {
       const reading = this.architecture.read()
       if (!reading.material?.eligible) return
