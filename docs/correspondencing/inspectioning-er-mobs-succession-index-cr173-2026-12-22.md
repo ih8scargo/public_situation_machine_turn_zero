@@ -4,6 +4,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Special Commissioning · Workshops through the Machine and Return
 
+[Independent Special Cross-Registrationing Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/053bd192a97c5f36b716b004d33801daab5fce05/docs/correspondencing/inspectioning-er-mobs-special-cross-registrationing-return-2026-12-25.md) · Seven Workshop families, all ten motor offices and exact native 512-address coverage. Both authenticated owners exercised all twenty Card facings and exact Return. The source-addressed annex and CR-278 changed replay retain the registered/held boundaries.
+
 [Independent Special Cross-Registrationing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e8f95c8aeb241c36eebebbfa9856b722c46cc2ff/docs/correspondencing/inspectioning-er-mobs-special-cross-registrationing-receiving-2026-12-25.md) · Human hand-delivery by direction to recover the exact PRINT and begin. The seven-family bidirectional crosswalk begins at independently verified CR-277. Exact CR-278 is now sealed and stands in the separately scoped changed replay.
 
 ## Incoming Human Appointmenting · CR-279
@@ -11,6 +13,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 [CR-279 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c65ca5a5aae00953707fbfa0a9f03f5ad50bc764/docs/correspondencing/inspectioning-er-mobs-cr279-receiving.md) · Direct Human hand-delivery. Independent CR-277 replay carries at its exact scope. Known Head/Tail purchasing references, two same-pin phases, both finite U13 depths and four elevation offices per owner enter the changed-candidate acceptance course. CR-278 and CR-279 changed replays await their actual integrated seals. Actual author evidence, fitted support and consequential RE-STEPPING remain held.
 
 ## Incoming Human Appointmenting · CR-278
+
+[CR-278 independent sealed known and held Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa42364954d91e81a7a12f43f53d56911528b883/docs/correspondencing/inspectioning-er-mobs-cr278-first-sealed-worked-return.md) · Both authenticated directions verified 104 new boundary and 70 ancillary datums per start, reciprocal Cage and exterior refusal, prepared ON-ON and exact Return at TURN ZERO. Same-author material evidence and consequential operation remain held. [Independent Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa42364954d91e81a7a12f43f53d56911528b883/docs/architecture/constitutional-invariants/rounds/independent-cr278-known-held/return.json).
 
 [CR-278 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c7c3b7bee137a67d087feb4f4f793f67efc5d43/docs/correspondencing/inspectioning-er-mobs-cr278-receiving.md) · Direct Human hand-delivery. CR-277 changed seal enters exact independent replay. The known prepared CENTER and source-bound offsets carry distinct from the held authored material point and consequential action. CR-278 crosswalk and remaining event coverage await their own changed seal.
 
