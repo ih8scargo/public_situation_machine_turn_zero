@@ -1549,3 +1549,6 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-275 · Receiving Return](gobbs-groundward-standing/cr275-gauge-stationing/receiving.md) · Human-delivered PRINT and scoped preflight.
 
 [Gobbs CR-275 · First Worked Return](gobbs-groundward-standing/cr275-gauge-stationing/interim.md) · Signed Foot-Restinging, native axial gap, Operating Ribbon Stationings and Bellows slices through the authorized Gauge and FIVE. Material point, bend, mounted arrival, acquisition and RE-STEP held.
+[Gobbs CR-276 · Receiving Return](gobbs-groundward-standing/cr276-seventh-bridge/receiving.md) · Human-delivered PRINT and scoped preflight.
+
+[Gobbs CR-276 · First Worked Return](gobbs-groundward-standing/cr276-seventh-bridge/interim.md) · Filed SEVENTH, signed Hip–Sacral THREE and prepared Cushioning/Table references through authorized CENTER/FIVE. Private manual geographical elections and public PRETEND venue Regard through the existing Gallery. Actual material point, mounted common seam and receipt, participant geographical finding and recipient furnishing remain held.
