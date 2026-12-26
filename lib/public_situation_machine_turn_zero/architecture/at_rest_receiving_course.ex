@@ -433,9 +433,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       :local_four,
       :station_24,
       :w_m,
+      :monitor_reference,
+      :quarter_comparison,
+      :cross_registration,
       :out_readings,
       :first_missing,
-      :actual_material
+      :actual_material,
+      :actual_datum
     ])
     |> Map.put(:receipt, receipt)
   end
@@ -517,7 +521,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     addressed =
       case references[target] do
         {native, source} -> {native, source, %{}}
-        nil -> AtRestStationRegistration.datum(stage[:station_registration], target)
+        nil -> registered_reference(stage[:station_registration], target, chart)
       end
 
     with {native, source, address} <- addressed do
@@ -525,8 +529,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       offset = sub(point, center.point)
       affine = AtRestStationRegistration.chart_frame(chart)
 
+      current_scope = get_in(stage, [:station_registration, :scope]) || %{}
+
       scope =
-        Map.merge(address, %{
+        current_scope
+        |> Map.merge(address)
+        |> Map.merge(%{
           registration: stage.registration,
           screen: center.screen,
           term: path.term,
@@ -555,6 +563,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       }
     end
   end
+
+  defp registered_reference(%{monitor_reference: monitor}, "monitor-reliable", chart) do
+    {CardRelationings.native_point(monitor.point, chart), monitor.source,
+     %{
+       face: monitor.address,
+       face_normal: monitor.normal,
+       face_basis: monitor.basis,
+       ordered_corners: monitor.corners,
+       from_monitor_to_own_sacral: monitor.from_monitor_to_own_sacral,
+       first_missing: monitor.comparison_run
+     }}
+  end
+
+  defp registered_reference(%{cross_registration: cross}, "seam-perch", chart) do
+    {CardRelationings.native_point(cross.perch.point, chart), cross.perch.source,
+     %{revision: cross.quarter_revision, related_w: cross.reliable_w, relation: cross.disposition}}
+  end
+
+  defp registered_reference(registration, target, _chart),
+    do: AtRestStationRegistration.datum(registration, target)
 
   defp here_here(opening, wall, road, %{from: from, toward: toward} = comparison) do
     here = ProjectioningManifold.reliable()["here"]

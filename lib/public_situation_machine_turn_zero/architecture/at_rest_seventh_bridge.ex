@@ -66,6 +66,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeventhBridge do
           original_four: Enum.map(original, sign),
           ordered_four: Enum.map(carried, sign),
           variance: AnchoredProjectioning.variance(developed, chord, fraction),
+          fraction_reference:
+            AnchoredProjectioning.variance_reference(developed, chord, fraction),
+          named_comparisons:
+            Enum.map([nil, 0, 0.125, 1], fn compare ->
+              AnchoredProjectioning.variance_reference(developed, chord, compare)
+            end),
           inverse_residual: residual
         },
         cushioning: cushioning(landing, sign),

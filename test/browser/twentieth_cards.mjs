@@ -209,11 +209,32 @@ try {
       await a.locator("#card-tongue-sample-1").click();
       await a.locator('#card-tongue-chart[data-parameter="0.5"]').waitFor();
       assert.match(await a.locator("#card-tongue-chart").textContent(),/0.990/);
-      await a.locator("#card-seam-half").click();
-      await a.locator('#card-seam-reading[data-halves="1"]').waitFor();
-      await a.locator('[data-card-geometrical-office="c-half-course"] polyline').waitFor();
-      await a.locator("#card-seam-back").click();
-      await a.locator('#card-seam-reading[data-halves="0"]').waitFor();
+      for (const [sheet, chart] of [[a,"A"],[b,"B"]]) {
+        await sheet.locator("#card-elect-5").click();
+        const ledger = sheet.locator("#card-seam-reading");
+        await sheet.locator(`#card-seam-reading[data-chart="${chart}"][data-halves="0"]`).waitFor();
+        const revision = await ledger.getAttribute("data-revision");
+        const original = Number(await ledger.getAttribute("data-remaining"));
+        const material = await sheet.locator("#card-material").textContent();
+        for (let half=1; half<=5; half++) {
+          if (touch) await sheet.locator("#card-seam-half").tap();
+          else await sheet.locator("#card-seam-half").press("Enter");
+          await sheet.locator(`#card-seam-reading[data-halves="${half}"]`).waitFor();
+          assert.equal(await ledger.getAttribute("data-revision"),revision);
+          assert.equal(Number(await ledger.getAttribute("data-consumed")),half*.5);
+          assert.ok(Math.abs(Number(await ledger.getAttribute("data-remaining"))-(original-half*.5)) < 1e-12);
+        }
+        assert.equal(await ledger.getAttribute("data-terminal"),"true");
+        assert.ok(await sheet.locator("#card-seam-half").isDisabled());
+        assert.match(await ledger.textContent(),/0\.314167404 EX-TENT remaining/);
+        await sheet.locator('[data-card-geometrical-office="c-half-course"] polyline').first().waitFor();
+        for (let half=4; half>=0; half--) {
+          await sheet.locator("#card-seam-back").click();
+          await sheet.locator(`#card-seam-reading[data-halves="${half}"]`).waitFor();
+        }
+        assert.equal(Number(await ledger.getAttribute("data-remaining")),original);
+        assert.equal(await sheet.locator("#card-material").textContent(),material);
+      }
       await a.locator("#card-return").click();
       await a.waitForFunction(()=>document.querySelector("#card-motor-geometry")?.dataset.bearing==="25");
       await a.locator("#card-toy-box").click();

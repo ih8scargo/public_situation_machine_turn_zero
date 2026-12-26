@@ -79,7 +79,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
         selected_comparison:
           line(five.center, clip.clip.tip, "Accepted FIVE · " <> clip.clip.choice, chart)
       },
-      cob: cob_read(retained, five, groundward, chart)
+      cob: cob_read(retained, five, groundward, gallery, chart)
     }
   end
 
@@ -242,15 +242,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     end
   end
 
-  defp cob_read(retained, prepared, groundward, chart) do
+  defp cob_read(retained, prepared, groundward, gallery, chart) do
+    up = unit(ClaspedSections.vector(Computatorium.axes().up, chart))
+
     %{
       office: "Human COB · BOBBINING STRINGING · OAG Regarding",
+      elevation_offices: %{
+        near_prepared: %{
+          reference: line(gallery.threshold, prepared.center, gallery.threshold_source, chart),
+          target_source: prepared.source,
+          elevation: elevation(sub(prepared.center, gallery.threshold), up),
+          qualification: :prepared
+        },
+        near_actual: %{
+          origin: gallery.threshold,
+          origin_source: gallery.threshold_source,
+          required: "same-owner actual Near approach and finite aperture incidence",
+          actual: nil
+        },
+        down_under_originating_actual: %{
+          origin: groundward.center,
+          origin_source: groundward.source,
+          required: "same-owner actual Down-Under origin-to-face elevation and incidence",
+          actual: nil
+        },
+        down_under_upstanding_actual: %{
+          prepared_origin:
+            ProjectioningManifold.reliable()["here"]["center"] |> CardRelationings.point(chart),
+          prepared_origin_source: "ProjectioningManifold.reliable/0#/here",
+          required: "same-owner mounted UPSTANDING reference and measured finite incidence",
+          actual: nil
+        }
+      },
       comparison:
         if(retained) do
           actual = retained.screen
           delta = sub(prepared.center, actual.center)
           axes = Computatorium.axes()
-          up = unit(ClaspedSections.vector(axes.up, chart))
           out = unit(ClaspedSections.vector(axes.out, chart))
 
           %{

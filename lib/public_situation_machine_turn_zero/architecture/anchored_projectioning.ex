@@ -179,6 +179,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AnchoredProjectioning do
     }
   end
 
+  @doc "Read the actual or unelected SEVENTH office on the same selected Road."
+  def variance_reference(developed, chord, fraction) do
+    office =
+      case fraction do
+        nil -> :available_unelected
+        zero when zero == 0 -> :constitutioning_human_regarding
+        0.125 -> :toward_little_rounding_footing_scooping
+        one when one == 1 -> :prepared_through_station_27
+        _ -> :other_filed_fraction
+      end
+
+    %{
+      developed: developed,
+      chord: chord,
+      units: "EX-TENT",
+      office: office,
+      arithmetic: variance(developed, chord, fraction),
+      effect: :none
+    }
+  end
+
   @doc "Resolves the elected SEVEN projection along the material addresses of the native Road."
   def lettering_chart(path, fraction) do
     from = hd(path)

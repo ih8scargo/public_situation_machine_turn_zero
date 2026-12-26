@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
     AtRestWedgingNeedle,
     CardRelationings,
     CardThreshold,
+    CivicInstrument,
     ClaspedSections,
     CollarRegistration,
     Computatorium,
@@ -18,13 +19,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
     FirstXtLineage,
     FurnishingSurface,
     ProjectioningManifold,
+    ReciprocalRegistration,
     ResponsiveApproach,
     RoundaboutPlan,
     TheatreStanding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @pipe_revision AtRestPipeFaces.revision()
   @stations AtRestPipeFaces.points()
@@ -89,6 +91,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
       signed_sacral = CardRelationings.point(sacral, chart)
       locative = Map.take(origin, ~w(pocket address pocketSource))
       own_24 = station_crosswalk(receiving, face, locative, seat, signed_sacral, chart)
+      quarters = CardThreshold.quarter_comparison(chart)
+      monitor = reliable_monitor(scope, chart, seat, signed_sacral, center)
 
       %{
         scope: scope,
@@ -104,6 +108,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
           }),
         w_m: reciprocal_frames(regarding, signed_sacral, chart),
         bodies: body_references(stage[:seventh_bridge], gauge, seat, chart),
+        monitor_reference: monitor,
+        quarter_comparison: quarters,
+        cross_registration: seam_perch(scope, quarters, chart),
         collar_sail: collar_sail(cards, advance.current.term, chart),
         head_tail: %{
           ft_disclosed_tail: offering_tail,
@@ -126,6 +133,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
         },
         material_point: nil,
         actual_material: unknown_operand("material_point", :held),
+        actual_datum:
+          unknown_operand("original_author_material_datum_through_this_placementing", :held),
         first_missing: "material_point"
       }
     else
@@ -146,6 +155,69 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
         disposition: known(:authorized_prepared_geometry, :held)
       },
       first_missing: first_missing
+    }
+  end
+
+  defp reliable_monitor(scope, chart, own_seat, own_sacral, center) do
+    %{"monitor" => civic, "seat" => seat, "eye" => eye} = CivicInstrument.source()["registration"]
+    reliable = ProjectioningManifold.reliable()["monitor"]
+    source = "ProjectioningManifold.reliable/0#/monitor"
+    sign = &CardRelationings.point(&1, chart)
+    origin = sign.(reliable["center"])
+    basis = Enum.map(reliable["basis"], &ClaspedSections.vector(&1, chart))
+    normal = List.last(basis)
+    corners = Enum.map(reliable["corners"], sign)
+    civic_origin = sign.(civic["origin"])
+    from_sacral = offset(chart, origin, own_sacral)
+
+    %{
+      source: source,
+      address: "monitor/reliable-four",
+      point: origin,
+      basis: basis,
+      normal: normal,
+      corners: corners,
+      filed_seat_to_eye: offset(chart, sign.(seat), sign.(eye)),
+      civic_monitor: %{
+        source: "civic-registration.json#/registration/monitor",
+        address: civic["id"],
+        point: civic_origin,
+        finite_stock: civic["stock"],
+        filed_monitor_to_eye: offset(chart, civic_origin, sign.(eye)),
+        filed_seat_normal_offset: civic["seatOffset"]
+      },
+      from_monitor_to_own_seat: offset(chart, origin, own_seat),
+      from_monitor_to_own_sacral: from_sacral,
+      monitor_normal_component_to_own_sacral: dot(from_sacral.vector, normal),
+      out_reading:
+        out_read(
+          Map.merge(scope, %{source: source, face: "monitor/reliable-four", corners: corners}),
+          chart,
+          :reliable_monitor_reference,
+          [origin, origin, origin],
+          [own_seat, own_sacral, center]
+        ),
+      comparison_run: unknown_operand("same_original_monitor_to_cob_horizontal_run", :held)
+    }
+  end
+
+  defp seam_perch(scope, quarters, chart) do
+    perch = CardRelationings.point(CardThreshold.source()["seam"]["perch"], chart)
+    [a, b] = Enum.map(AtRestWedgingNeedle.wedge().seam, &CardRelationings.point(&1, chart))
+    w = scale(add(a, b), 0.5)
+    residual = norm(sub(w, perch))
+
+    %{
+      perch: %{source: "twentieth-c-relationings.json#/seam/perch", point: perch},
+      reliable_w: %{source: "AtRestWedgingNeedle.wedge/0 · seam midpoint", point: w},
+      current_road: Map.take(scope, [:term, :road, :extent, :receiving_occurrence, :turn]),
+      quarter_revision: quarters.revision,
+      residual: residual,
+      disposition: if(residual < @epsilon, do: :known_prepared_reference, else: :discrepancy),
+      out_reading:
+        out_read(Map.put(scope, :source, quarters.source), chart, :card_perch_to_w, [perch], [w]),
+      authored_cage_helix_toe:
+        unknown_operand("authored_letter_card_directed_cage_face_to_current_helix_toe", :held)
     }
   end
 
@@ -459,7 +531,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
          chart
        ) do
     %{
-      hip: Map.put(hip, :from_own_seat, Enum.map(hip.points, &offset(chart, seat, &1))),
+      hip:
+        Map.merge(hip, %{
+          from_own_seat: Enum.map(hip.points, &offset(chart, seat, &1)),
+          up_over: up_over(hip, chart)
+        }),
       cushioning_table: cushioning,
       helix: helix,
       caging: caging,
@@ -472,6 +548,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
   end
 
   defp body_references(_, _, _, _), do: nil
+
+  defp up_over(%{points: [xt, sacral, yt], reliable_w_seam: [a, b]}, chart) do
+    here =
+      Enum.find(ReciprocalRegistration.source()["planes"], &(&1["id"] == "constitutional:HERE"))
+
+    w = scale(add(a, b), 0.5)
+    from_p = offset(chart, sacral, w)
+    axis = unit(from_p.vector)
+    delta = offset(chart, xt, yt)
+    filed_v = ClaspedSections.vector(here["v"], chart)
+
+    %{
+      source: "Hip–Sacral THREE and reliable W · constitutional:HERE.v",
+      axis: axis,
+      filed_axis_residual: norm(sub(axis, filed_v)),
+      from_sacral_to_w: from_p,
+      xt_to_yt: delta,
+      along_reliable_v: dot(delta.vector, axis),
+      reciprocal_along_reliable_v: dot(delta.reciprocal, axis),
+      along_inclined_normal: dot(delta.vector, ClaspedSections.vector(here["normal"], chart)),
+      groundward_up: dot(delta.vector, ClaspedSections.vector([0, 1, 0], chart)),
+      mounted_hinge: nil
+    }
+  end
 
   defp collar_sail(cards, term, chart) when is_binary(term) do
     with %{"draftDigest" => ^term} = proposal <- FurnishingSurface.ordinary_proposal(cards),
@@ -570,7 +670,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
 
   defp seventh_read(%{seventh: seventh}, scope, chart) do
     provenance =
-      Map.take(seventh, [:source, :preceding, :turn, :fraction, :variance, :inverse_residual])
+      Map.take(seventh, [
+        :source,
+        :preceding,
+        :turn,
+        :fraction,
+        :variance,
+        :inverse_residual,
+        :fraction_reference,
+        :named_comparisons
+      ])
 
     out_read(
       Map.put(scope, :filed_seventh, provenance),

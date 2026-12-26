@@ -2,11 +2,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistrationT
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     AtRestClosure,
     AtRestPipeFaces,
     AtRestStationRegistration,
     CardRelationings
   }
+
+  test "the named SEVENTH offices distinguish unelected, ZERO, one eighth and ONE on the same Road" do
+    for {fraction, office, used, remaining} <- [
+          {nil, :available_unelected, nil, 0.39},
+          {0, :constitutioning_human_regarding, 0.0, 0.39},
+          {0.125, :toward_little_rounding_footing_scooping, 0.04875, 0.34125},
+          {1, :prepared_through_station_27, 0.39, 0.0}
+        ] do
+      read = AnchoredProjectioning.variance_reference(3.02, 2.63, fraction)
+      assert read.office == office and read.effect == :none
+      assert read.arithmetic["humanFraction"] == fraction
+      assert_in_delta read.arithmetic["remaining"], remaining, 1.0e-12
+
+      if used do
+        assert_in_delta read.arithmetic["particular"], used, 1.0e-12
+      else
+        assert is_nil(read.arithmetic["particular"])
+      end
+
+      assert read.arithmetic["reciprocalResidual"] < 1.0e-12
+    end
+  end
 
   alias PublicSituationMachineTurnZero.Floatationing.{CageRegarding, Diorama}
 

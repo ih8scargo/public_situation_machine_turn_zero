@@ -212,7 +212,21 @@ defmodule PublicSituationMachineTurnZeroWeb.CardThresholdView do
             phx-value-delta="1"
             disabled={@active.seam_half == length(@source["seam"]["halfSections"])}
           >Regard one HALF through the SEAM</button>
-          <span id="card-seam-reading" data-halves={@active.seam_half}>{@active.seam_half * 0.5} extent · PRETEND</span>
+          <output
+            id="card-seam-reading"
+            data-halves={@active.seam_half}
+            data-chart={@active.seam.scope.chart}
+            data-revision={@active.seam.scope.revision}
+            data-consumed={@active.seam.consumed}
+            data-remaining={@active.seam.remaining}
+            data-terminal={to_string(@active.seam.terminal)}
+            aria-live="polite"
+          >
+            {@active.seam.consumed} of {Float.round(@active.seam.total, 9)} EX-TENT regarded · {Float.round(
+              @active.seam.remaining,
+              9
+            )} EX-TENT remaining · PRETEND
+          </output>
         </div>
         <button
           id="card-ready-threshold"

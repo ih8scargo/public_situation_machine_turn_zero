@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThresholdTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
+    CardRelationings,
     CardThreshold,
     InauguralComingAboard,
     ResponsiveApproach
@@ -148,5 +149,56 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThresholdTest do
     assert Map.new(CardMotor.geometry(CardMotor.view(opened, "A")))["c-half-course"] != nil
     assert CardMotor.view(opened, "B").threshold_c.seam_half == 0
     assert CardThreshold.source()["seam"]["tenthCorner"] == nil
+  end
+
+  test "both HALF directions retain the selected seam, sampled remainder and exact Return" do
+    {:ok, card} = CardMotor.command(CardMotor.initial(), :ft, "card", %{"ordinal" => 3})
+    seam = CardThreshold.source()["seam"]
+
+    for chart <- ~w(A B) do
+      {terminal, positions} =
+        Enum.reduce(1..5, {card, []}, fn index, {prior, positions} ->
+          before = CardMotor.view(prior, chart).threshold_c.seam
+
+          {:ok, advanced, _, read} =
+            CardThreshold.change(prior, chart, "seam_half", %{"delta" => 1})
+
+          current = CardMotor.view(advanced, chart).threshold_c.seam
+          assert read["before"] == before and read["return"] == before
+          assert read["after"] == current
+          assert read["out_reading"].return == [before.point]
+          assert read["out_reading"].effect == :none
+          assert current.index == index and current.consumed == index * seam["half"]
+          assert current.remaining == seam["totalSampleLength"] - current.consumed
+          {advanced, [before | positions]}
+        end)
+
+      current = CardMotor.view(terminal, chart).threshold_c.seam
+      assert current.terminal and is_nil(current.tenth_corner)
+      assert_in_delta current.remaining, 0.31416740417640465, 1.0e-12
+      assert {:error, _} = CardThreshold.change(terminal, chart, "seam_half", %{"delta" => 1})
+      assert CardMotor.view(terminal, chart).threshold_c.seam == current
+
+      restored =
+        Enum.reduce(positions, terminal, fn position, prior ->
+          {:ok, restored, _, read} =
+            CardThreshold.change(prior, chart, "seam_half", %{"delta" => -1})
+
+          assert CardMotor.view(restored, chart).threshold_c.seam == position
+          assert read["out_reading"].after == [position.point]
+          restored
+        end)
+
+      assert CardMotor.view(restored, chart).threshold_c.seam ==
+               CardMotor.view(card, chart).threshold_c.seam
+    end
+
+    a = CardThreshold.quarter_comparison("A")
+    b = CardThreshold.quarter_comparison("B")
+    assert Enum.map(a.toward, &CardRelationings.point(&1, "B")) == b.toward
+    assert b.reciprocal == Enum.reverse(b.toward) and b.return == b.toward
+    assert_in_delta a.analytic_developed, 3.2151666176302363, 1.0e-12
+    assert_in_delta a.sum_local_excess, 0.32049965261407887, 1.0e-12
+    assert_in_delta a.historical_half.remaining, 0.31416740417640465, 1.0e-12
   end
 end

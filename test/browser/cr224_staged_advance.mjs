@@ -416,7 +416,7 @@ try {
   for (const pair of fixture) {
     const chart = pair.chart
     const teacher = await enter(pair.teacher, "pointer", true)
-    const pupil = await enter(pair.pupil, "keyboard")
+    const pupil = await enter(pair.pupil, "keyboard", chart === "B")
     if (process.env.PSM_CR253_SURFACING_ONLY === "1") {
       evidence.push(await inspectSurfacing(pupil, teacher, pair))
       await pupil.ctx.close()
@@ -1218,6 +1218,22 @@ try {
     assert.equal(registered.station_24.mounted_stanchion, null)
     assert.equal(registered.station_24.horse_stanchion.disposition.knowledge, "known")
     assert.equal(registered.station_24.mount.knowledge, "unknown")
+    const monitor = registered.monitor_reference
+    assert.equal(monitor.out_reading.scope.registration, renewed.receipt.registration)
+    assert.equal(monitor.out_reading.return.length, 3)
+    assert.equal(monitor.corners.length, 4)
+    assert.equal(monitor.comparison_run.first_missing, "same_original_monitor_to_cob_horizontal_run")
+    assert.equal(monitor.comparison_run.consequence, "held")
+    assert.notDeepEqual(monitor.point, monitor.civic_monitor.point)
+    const remainder = registered.quarter_comparison
+    assert.ok(Math.abs(remainder.sum_local_excess - .32049965261407887) < 1e-12)
+    assert.ok(Math.abs(remainder.historical_half.remaining - .31416740417640465) < 1e-12)
+    assert.deepEqual(remainder.return, remainder.toward)
+    assert.equal(registered.cross_registration.disposition, "known_prepared_reference")
+    assert.equal(registered.cross_registration.authored_cage_helix_toe.consequence, "held")
+    const upOver = registered.bodies.hip.up_over
+    assert.ok(Math.abs(upOver.along_reliable_v - .052168564059330916) < 1e-9)
+    assert.equal(upOver.groundward_up, 0)
     const crosswalk = registered.station_24
     assert.ok(Math.hypot(...crosswalk.seat_to_center.vector.map((n, i) =>
       n - crosswalk.from_seat_to_ring.vector[i] - crosswalk.horse_stanchion.from_ring_to_center.vector[i])) < 1e-9)
@@ -1244,6 +1260,8 @@ try {
     }
     assert.equal(outReads.filed_seventh.scope.filed_seventh.turn, 1)
     assert.deepEqual(outReads.filed_seventh.return, outReads.filed_seventh.before)
+    assert.deepEqual(outReads.filed_seventh.scope.filed_seventh.named_comparisons.map(test =>
+      test.arithmetic.humanFraction), [null, 0, .125, 1])
     assert.deepEqual(outReads.landinging.scope, registered.scope)
     assert.deepEqual(outReads.landinging.return, registered.local_four.corners)
     assert.equal(outReads.landinging.status, "refused")
@@ -1257,6 +1275,24 @@ try {
     assert.deepEqual(signed.reference_read.out_reading.return, [signed.reference_read.from])
     const replayDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"finished-table"})
     assert.deepEqual(replayDatum, signed)
+    const datum = request => clipEvent(pupil, {action: "reference", ...stageRef, ...request})
+    const preview = await datum({target: "monitor-reliable", phase: "preview"})
+    assert.equal(preview.reference_phase, "preview")
+    assert.deepEqual(preview.reference_read.toward, monitor.point)
+    const wrongTarget = await datum({target: "monitor", phase: "hold", reference_stamp: preview.reference_stamp})
+    assert.match(wrongTarget.refusal, /this exact signed datum/)
+    assert.equal(wrongTarget.out_reading.after, null)
+    assert.deepEqual(wrongTarget.out_reading.return, [chartStage.stage.center.point])
+    assert.match((await datum({target: {u: .25, v: .75}, phase: "preview"})).refusal, /registered datum/)
+    const held = await datum({target: "monitor-reliable", phase: "hold", reference_stamp: preview.reference_stamp})
+    assert.equal(held.reference_phase, "held")
+    const regard = {target: "monitor-reliable", phase: "regard", reference_stamp: held.reference_stamp}
+    const regarded = await datum(regard)
+    assert.equal(regarded.reference_phase, "regarded")
+    assert.deepEqual(regarded.reference_read, preview.reference_read)
+    assert.deepEqual(await datum(regard), regarded)
+    const perchDatum = await datum({target: "seam-perch", phase: "preview"})
+    assert.equal(perchDatum.reference_read.out_reading.scope.relation, "known_prepared_reference")
     assert.match((await clipEvent(pupil, {action:"reference", ...stageRef, target:"unregistered"})).refusal,
       /Choose a registered datum/)
     const ringPoint = await clipEvent(pupil, {action:"reference", ...stageRef, target:"cb:yt-pipe/station/24"})
@@ -1305,6 +1341,27 @@ try {
     await pupil.fill(pair.invitation)
     await pupil.act("metadata", /Shared lesson.*repeated/)
     await pupil.act("stage-center", /Shared lesson.*repeated/)
+    const referenceTarget = pupil.part("ex-reference-target")
+    await pupil.press(referenceTarget.locator("xpath=ancestor::details[1]").locator("summary"))
+    await referenceTarget.selectOption("monitor-reliable")
+    const gesture = async (action, phase) => {
+      const button = pupil.part("ex-reference-" + action)
+      if (chart === "B") await button.tap()
+      else if (action === "hold") await button.click()
+      else await button.press("Enter")
+      await pupil.page.waitForFunction(phase =>
+        document.querySelector("[data-en-ex-reference-values]").dataset.phase === phase, phase)
+    }
+    await gesture("read", "preview")
+    await gesture("hold", "held")
+    await gesture("regard", "regarded")
+    await gesture("return", "returned")
+    assert.match(await pupil.part("ex-reference-values").textContent(), /Exact signed FOUR Return/)
+    await referenceTarget.selectOption("seam-perch")
+    await gesture("read", "preview")
+    await pupil.press(pupil.part("ex-reference-cancel"))
+    assert.match(await pupil.part("ex-reference-values").textContent(), /Cancelled/)
+    assert.ok(await pupil.part("ex-reference-hold").isDisabled())
     const fivePanel = pupil.part("ex-five-surface")
     await pupil.press(pupil.part("ex-five-elect"))
     await fivePanel.waitFor()
@@ -1346,6 +1403,9 @@ try {
     assert.equal(faceAtFive.local_four.disposition.knowledge, "known")
     assert.equal(faceAtFive.actual_material.knowledge, "unknown")
     assert.equal(faceAtFive.actual_material.consequence, "held")
+    assert.equal(faceAtFive.actual_datum.first_missing, "original_author_material_datum_through_this_placementing")
+    assert.deepEqual(faceAtFive.monitor_reference, registered.monitor_reference)
+    assert.deepEqual(faceAtFive.cross_registration, registered.cross_registration)
     const joined = purchase.engaging_menting
     assert.equal(joined.five.receipt, electedId)
     assert.equal(joined.gauge_stationing, currentStage.stage.oag_station.stationing.reference)
@@ -1426,6 +1486,7 @@ try {
     assert.notDeepEqual(oppositeRead.ordinary_five.retained_four.corners, exactReturn.returned.corners)
 
     await teacher.act("revoke", /withdrawn/)
+    assert.match((await datum(regard)).refusal, /current signed Harbor CENTER/)
     assertRefused(await clipEvent(pupil, {action: "regard", ...restoredClip}))
     assertRefused(await clipEvent(pupil, {action: "return", ...restoredClip}))
     fiveRefused(await fiveAction(pupil, "read-five", oppositeRef))
@@ -1461,6 +1522,8 @@ try {
         structuralGap:purchase.structural.magnitude, electedFace:purchase.elected_face, orderedToes:purchase.ordered_toes},
       affine: {deterministic:true, priorFour:true, unregisteredRefused:true,
         inverse:signed.reference_read.inverse, physicalFeetUncalibrated:true},
+      cr280: {knownMonitorReference:true, namedInput:chart === "B" ? "touch" : "keyboard and mouse",
+        verifiedTokenScope:true, exactReturn:true, cancel:true, withdrawn:true},
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
         wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true, stanchions: visibleStanchions,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,

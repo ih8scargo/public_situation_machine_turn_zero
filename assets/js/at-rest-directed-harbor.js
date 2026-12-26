@@ -250,11 +250,11 @@ export class DirectedHarbor {
     listen(this.part("center-return"), "click", () => this.regardCenter("return"))
     for (const action of ["elect", "read", "return"])
       listen(this.part("five-"+action), "click", () => this.incomingFive(action))
-    listen(this.part("reference-read"), "click", () => this.referenceDatum())
-    listen(this.part("reference-return"), "click", () => {
-      this.part("reference-target").value = "four"
-      this.referenceDatum()
-    })
+    listen(this.part("reference-read"), "click", () => this.referenceDatum("preview"))
+    for (const phase of ["hold", "regard", "return"])
+      listen(this.part("reference-"+phase), "click", () => this.referenceDatum(phase))
+    listen(this.part("reference-target"), "change", () => this.clearReference())
+    listen(this.part("reference-cancel"), "click", () => this.clearReference("Cancelled · signed FOUR retained."))
     listen(this.part("marble-chart"), "change", () => this.presentMarble())
     listen(this.part("recepting"), "toggle", () => this.presentRecepting())
     listen(this.part("recepting-chart"), "change", () => this.presentRecepting())
@@ -288,7 +288,7 @@ export class DirectedHarbor {
     this.control("fashion").hidden = this.control("hail").hidden = this.part("answer").hidden = true
     this.control("stage-center").hidden = true
     this.centerReceipt = this.stagedCenter = this.clipRequest = this.fiveRequest = this.referenceRequest = null
-    this.part("reference-values").textContent = ""
+    this.clearReference()
     this.referenceStations(null)
     this.part("reference-target").value = "four"
     this.part("incoming-five").hidden = true
@@ -338,24 +338,63 @@ export class DirectedHarbor {
     this.host.appliance.invalidate()
   }
 
-  referenceDatum() {
+  clearReference(message = "") {
+    this.referenceSelection = this.referenceRequest = null
+    const output = this.part("reference-values")
+    output.textContent = message
+    delete output.dataset.phase
+    this.referenceControls()
+  }
+
+  referenceControls() {
+    const phase = this.referenceSelection?.phase
+    this.part("reference-hold").disabled = phase !== "preview" || Boolean(this.referenceRequest)
+    this.part("reference-regard").disabled = !["held", "regarded"].includes(phase) || Boolean(this.referenceRequest)
+    this.part("reference-cancel").disabled = !phase && !this.referenceRequest
+  }
+
+  referenceDatum(phase) {
     const {host, part, stagedCenter} = this
-    if (!stagedCenter || this.referenceRequest) return
+    if (!stagedCenter) return
+    if (phase === "return") {
+      this.clearReference()
+      part("reference-target").value = "four"
+    }
+    if (this.referenceRequest) return
+    const target = part("reference-target").value
+    const selection = this.referenceSelection
+    if (["hold", "regard"].includes(phase) && selection?.target !== target) return
     const request = this.referenceRequest = Symbol()
+    this.referenceControls()
     host.appliance.sendPreference("at-rest-center-clip", {
-      action: "reference", target: part("reference-target").value,
+      action: "reference", phase, target, reference_stamp: selection?.stamp,
       source: host.source, reference: stagedCenter.reference, chart: stagedCenter.chart
     }, reply => {
       if (this.referenceRequest !== request || this.stagedCenter !== stagedCenter) return
       this.referenceRequest = null
       const row = reply.reference_read
+      const output = part("reference-values")
+      const next = reply.reference_phase
+      this.referenceSelection = reply.reference_stamp ? {target, phase: next, stamp: reply.reference_stamp} : null
+      this.referenceControls()
       const point = p => p.map(n => n.toFixed(6)).join(", ")
-      part("reference-values").textContent = row ? [
+      output.dataset.phase = next ?? "refused"
+      const status = {preview: "Preview", held: "Held signed datum", regarded: "Regarded held datum", returned: "Exact signed FOUR Return"}
+      const scope = row?.out_reading.scope
+      output.textContent = row ? [
+        status[next],
         row.source + " · " + row.chart,
         point(row.from) + " → " + point(row.toward),
         "Signed offset " + point(row.vector) + " · " + row.units,
         "Native UP " + row.native_up.toFixed(6) + " · chord " + row.chord.toFixed(6),
-        "Inverse residual " + row.inverse.toExponential(3) + " · physical feet uncalibrated"
+        "Inverse residual " + row.inverse.toExponential(3) + " · physical feet uncalibrated",
+        ...(scope.from_monitor_to_own_sacral ? [
+          "Monitor face → own sacrum " + point(scope.from_monitor_to_own_sacral.vector) + " EX-TENT",
+          "The matching original Monitor-to-COB horizontal run remains unbound."
+        ] : []),
+        ...(scope.related_w ? [
+          "Card SEAM Perch → reliable W [" + point(scope.related_w.point) + "] · " + scope.relation.replaceAll("_", " ")
+        ] : [])
       ].join("\n") : [
         reply.disposition?.reason ?? reply.refusal,
         ...(reply.out_reading ? ["Unchanged CENTER Return " + point(reply.out_reading.return[0])] : [])
@@ -882,6 +921,13 @@ export class DirectedHarbor {
           const {stations, faces} = registration.ring
           status.textContent += ` · Registered native ring ${stations[0].address[1]}–${stations.at(-1).address[1]} · ${faces.length} prepared faces · own Seat ${registration.scope.seat_occasion}.`
         }
+        const fraction = registration?.out_readings.filed_seventh?.scope.filed_seventh.fraction_reference
+        if (fraction) {
+          const {available, particular, remaining} = fraction.arithmetic
+          status.textContent += ` · Filed SEVENTH ${fraction.office.replaceAll("_", " ")} · ` +
+            `${available.toFixed(6)} available · ${particular == null ? "unelected" : particular.toFixed(6) + " used"} · ` +
+            `${remaining.toFixed(6)} EX-TENT remaining on the filed Road.`
+        }
         if (advances) {
           const course = advances.stages.map(row => row.reference_height.toFixed(2)).join(" → ")
           status.textContent += ` · Three .13 PRETEND advances · ${course} · Tail held.`
@@ -940,7 +986,7 @@ export class DirectedHarbor {
         part("incoming-five").hidden = !selection || !reply.center_clip
         part("five-elect").hidden = Boolean(selection?.elected)
         part("five-read").hidden = !selection?.elected
-        part("reference-values").textContent = ""
+        this.clearReference()
         this.referenceStations(registration)
         part("reference-target").value = "four"
         this.referenceRequest = null

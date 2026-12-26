@@ -51,6 +51,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestScene,
     AtRestSensory,
     AtRestStagePlate,
+    AtRestStationRegistration,
     AtRestStringing,
     AtRestTableGauge,
     NativeNeedleLoading,
@@ -58,6 +59,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     BarLettering,
     CardRelationings,
     CardThreshold,
+    DirectedHarbor,
     SituatedCamera,
     FurnishingSurface,
     GeographicalBearinging,
@@ -2154,7 +2156,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         "reference" ->
           case AtRestReceivingCourse.signed_reference(raw_stage, params["target"]) do
             %{} = reading ->
-              {:reply, %{reference_read: reading}, socket}
+              {:reply, harbor_reference_phase(reading, reference, params), socket}
 
             _ ->
               {:reply,
@@ -2712,6 +2714,48 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   def handle_info(change, socket) when change in [:grounding_changed, :card_motor_changed] do
     refresh_after_notification(socket)
   end
+
+  defp harbor_reference_phase(reading, reference, %{"phase" => phase} = params) do
+    prior = reading.out_reading.return
+
+    address =
+      {reference, reading.chart, reading.target, reading.out_reading.scope, prior, reading.toward}
+
+    preview = DirectedHarbor.seal({address, :preview})
+    held = DirectedHarbor.seal({address, :held})
+    token = params["reference_stamp"]
+
+    case phase do
+      "preview" ->
+        %{reference_read: reading, reference_phase: :preview, reference_stamp: preview}
+
+      "hold" when token == preview ->
+        %{reference_read: reading, reference_phase: :held, reference_stamp: held}
+
+      "regard" when token == held ->
+        %{reference_read: reading, reference_phase: :regarded, reference_stamp: held}
+
+      "return" when reading.target == "four" ->
+        %{reference_read: reading, reference_phase: :returned}
+
+      _ ->
+        reason = "Preview and Hold this exact signed datum on the current CENTER first."
+
+        %{
+          refusal: reason,
+          out_reading:
+            AtRestStationRegistration.held_read(
+              reading.out_reading.scope,
+              reading.chart,
+              :reference_regard,
+              prior,
+              reason
+            )
+        }
+    end
+  end
+
+  defp harbor_reference_phase(reading, _reference, _params), do: %{reference_read: reading}
 
   defp refresh_after_notification(socket) do
     previous = socket.assigns.context

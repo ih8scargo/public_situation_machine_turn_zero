@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   @moduledoc "Signed Twentieth C Regarding and PRETEND references through the existing Cards."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestStationRegistration,
     Bearingings,
     CardRelationings,
     Computatorium,
@@ -15,6 +16,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   @file Path.expand("../../../priv/grounding/twentieth/twentieth-c-relationings.json", __DIR__)
   @external_resource @file
   @source @file |> File.read!() |> Jason.decode!()
+  @seam @source["seam"]
+  @seam_revision :sha256 |> :crypto.hash(File.read!(@file)) |> Base.encode16(case: :lower)
   @common ~w(interpolate regard_pocket seam_half ready_threshold tongue_sample preview_aperture)
   @personal ~w(originate_rooming elect_pocket particularize)
 
@@ -22,6 +25,61 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   def questions, do: @source["questions"]
   def operations("A"), do: @common ++ @personal
   def operations(_), do: @common
+
+  @doc "Compare the two inherited quarter paths while keeping the HALF ledger distinct."
+  def quarter_comparison(chart) when chart in ~w(A B) do
+    [toward_p, toward_n, _glass_to_perch] = @source["paths"]["c-seam-quarter"]
+    p = List.last(toward_p)
+    w = hd(toward_p)
+    n = List.last(toward_n)
+    signed = Enum.map([p, w, n], &CardRelationings.point(&1, chart))
+    medium = quarter_row(Enum.reverse(toward_p), :medium_toward_here, chart)
+    little = quarter_row(toward_n, :little_over_across, chart)
+    direct = MaterialRibbon.norm(MaterialRibbon.sub(n, p))
+    developed = medium.analytic + little.analytic
+    half = seam_position(length(@seam["halfSections"]), chart)
+
+    %{
+      source: "twentieth-c-relationings.json#/paths/c-seam-quarter",
+      revision: @seam_revision,
+      chart: chart,
+      units: "EX-TENT",
+      order: [:p, :w, :n],
+      toward: signed,
+      reciprocal: Enum.reverse(signed),
+      return: signed,
+      quarters: [medium, little],
+      analytic_developed: developed,
+      sum_local_excess: medium.excess + little.excess,
+      direct_chord: direct,
+      developed_minus_direct_chord: developed - direct,
+      historical_half: half,
+      comparison_only: true,
+      effect: :none
+    }
+  end
+
+  defp quarter_row(path, office, chart) do
+    from = hd(path)
+    toward = List.last(path)
+    chord = MaterialRibbon.norm(MaterialRibbon.sub(toward, from))
+    analytic = :math.pi() * chord / (2 * :math.sqrt(2))
+
+    sampled =
+      path
+      |> Enum.chunk_every(2, 1, :discard)
+      |> Enum.sum_by(fn [a, b] -> MaterialRibbon.norm(MaterialRibbon.sub(b, a)) end)
+
+    %{
+      office: office,
+      endpoints: Enum.map([from, toward], &CardRelationings.point(&1, chart)),
+      chord: chord,
+      appointed_tangent_degrees: 45,
+      analytic: analytic,
+      sampled: sampled,
+      excess: analytic - chord
+    }
+  end
 
   @doc "Compare the prepared Gallery plane with the elected Door around the invariant Seat."
   def gallery_rotation(id) do
@@ -234,6 +292,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     pocket = state["pocket"]
     reference = state["pocket_reference"]
     fraction = optics["interpolation"]
+    half = optics["seam_half"] || 0
 
     %{
       rooming: state["rooming"],
@@ -244,7 +303,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
       reference: if(reference, do: pocket_reference(pocket, reference["address"], side)),
       interpolation:
         if(fraction != nil, do: Enum.find(@source["material"], &(&1["fraction"] == fraction))),
-      seam_half: optics["seam_half"] || 0,
+      seam_half: half,
+      seam: seam_position(half, side),
       ready: optics["ready_threshold"] != nil && optics["ready_threshold"] == reference
     }
   end
@@ -347,13 +407,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     previous = get_in(state, ["views", side, "seam_half"]) || 0
     next = previous + delta
 
-    if next in 0..length(@source["seam"]["halfSections"]) do
+    if next in 0..length(@seam["halfSections"]) do
+      before = seam_position(previous, side)
+      after_read = seam_position(next, side)
+      scope = Map.merge(before.scope, %{from_index: previous, toward_index: next})
+
       reading = %{
-        "from" => previous * 0.5,
-        "toward" => next * 0.5,
-        "extent" => 0.5,
-        "far" => @source["seam"]["far"],
-        "office" => "PRETEND · first or succeeding half extent along the inherited quarter trace"
+        "from" => before.consumed,
+        "toward" => after_read.consumed,
+        "extent" => @seam["half"],
+        "far" => @seam["far"],
+        "office" => "PRETEND · inherited quarter trace",
+        "out_reading" =>
+          AtRestStationRegistration.out_read(scope, side, :seam_half, [before.point], [
+            after_read.point
+          ]),
+        "before" => before,
+        "after" => after_read,
+        "return" => before
       }
 
       {:ok, put_optic(state, side, "seam_half", next), "THREE SEAM · half extent", reading}
@@ -467,6 +538,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     paths = paths ++ pocket_paths(active, side) ++ material_paths(active, side) ++ optical
     halves = Enum.take(@source["seam"]["halfSections"], active.seam_half)
     paths ++ if(halves == [], do: [], else: [{"c-half-course", Enum.map(halves, & &1["path"])}])
+  end
+
+  defp seam_position(index, side) do
+    sections = @seam["halfSections"]
+
+    point =
+      if index == 0,
+        do: @seam["perch"],
+        else: List.last(Enum.at(sections, index - 1)["path"])
+
+    consumed = index * @seam["half"]
+    total = @seam["totalSampleLength"]
+
+    %{
+      scope: %{
+        source: "twentieth-c-relationings.json#/seam",
+        revision: @seam_revision,
+        chart: side
+      },
+      index: index,
+      point: CardRelationings.point(point, side),
+      step: @seam["half"],
+      units: "EX-TENT",
+      total: total,
+      consumed: consumed,
+      remaining: total - consumed,
+      terminal: index == length(sections),
+      tenth_corner: @seam["tenthCorner"],
+      effect: :none
+    }
   end
 
   defp pocket_paths(%{pocket: nil}, _side), do: []
