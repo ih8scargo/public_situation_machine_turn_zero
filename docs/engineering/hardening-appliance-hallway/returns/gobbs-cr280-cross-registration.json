@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "a9869770ac4faf61815c207d1ea06d991e834db8",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr280-cross-registration.json"
+  },
+  "candidate": "1ab4945936915dc7738bb5e6eee1de720ede0245",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The ordinary CENTER and elected B58/FIVE carry the same source, authored extent, authenticated Seat and exact Return. The original Human-authored actual point and datum at that Line and Placementing remain missing. The owner-local native mounting remains held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Known ordinary HALF and SEVENTH remainders, Monitor and W/M references and held datum Regard retain their signed native scope. Exact same-occurrence mounted Cage/Toe, installed Law, Monitor run, physical support, actual Landinging and consequential RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "Focused native tests, 346 JavaScript checks, scoped formatting, warnings-as-errors compilation, asset build and local Invariants passed. Exact counts and the full native disposition are in the Worked Return.",
+      "evidence": {
+        "commit": "a13f52d2e6517ded752c0c3f17377a096e38a8a7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr280-cross-registration/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Chromium exercised both authenticated owner directions and signed charts through exact Hailing, prepared CENTER and elected B58/FIVE. It checked the new signed Monitor and SEAM/Perch, the filed SEVENTH fraction, authorized target Preview/Hold/Regard, Cancel, wrong addressed source and exact Return. Both recipient material TURNs remained zero.",
+      "evidence": {
+        "commit": "a13f52d2e6517ded752c0c3f17377a096e38a8a7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr280-cross-registration/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr280-cross-registration",
+      "served": "1ab4945936915dc7738bb5e6eee1de720ede0245",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
