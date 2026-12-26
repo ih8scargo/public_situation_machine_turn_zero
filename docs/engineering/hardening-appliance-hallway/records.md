@@ -1537,3 +1537,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr270-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr270-source/entry.json).
 
 [Worked Return and directed H24](bill-xxii-janusite-atlas/cr270-grocery-xxvi.md) · [Runnable study](bill-xxii-janusite-atlas/cr270-grocery-xxvi.py) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr270-source/return.json).
+
+### Bill Green XXVI · Successor Receiving Return through CR-270
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-xxvi-continuing-after-cr270.md) · ONE Flag OVER ACROSS · A-first · AT REST YELLOW. CR-265 changed witnesses and sealed CR-270 Standing recovered. CR-271 awaits Human hand-delivery.
