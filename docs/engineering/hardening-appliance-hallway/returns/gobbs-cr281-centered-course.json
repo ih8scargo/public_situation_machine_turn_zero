@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "4580c087e2a13dfd38095e83915aeae4c9dbe8ae",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr281-centered-course.json"
+  },
+  "candidate": "bc8eca3a9ab10dc5ce94627cb7c680beac3197db",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "CENTER and elected own B58/FIVE retain signed FOUR, receipt and exact view Return. Prepared Head-first 180° and recorded pivot carry through the existing authority guard. The actual same-owner Head response before staging, authored point and datum, same live pin and consequential action are held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Both prepared side sources, four Table reference points, fold, sampled and analytic quarter comparisons, signed Hip and Horse Stanchion and two DOWN UNDER targets carry their respective native scope. Actual common installed passage, three same-owner elevation endpoints, supported arrival, installed Law and consequential RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "83 focused ExUnit tests, 346 JavaScript checks, scoped formatting, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native disposition is in the Worked Return.",
+      "evidence": {
+        "commit": "6963a23f32754cd48c399e3dcdf5069016ae4d4b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr281-centered-course/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Chromium exercised both authenticated owner directions and signed charts through exact Hailing and prepared CENTER, the distinct Voice/Slate and Cage side and ray reads, Table markers and source-bound folds, separate historical 3.21 arithmetic and current SEVENTH, four elevation offices, two DOWN UNDER targets, prepared Head-first B58 and a recorded Regard pivot with reversible Hip trials. Both recipient material TURNs remained zero.",
+      "evidence": {
+        "commit": "6963a23f32754cd48c399e3dcdf5069016ae4d4b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr281-centered-course/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr281-centered-course",
+      "served": "bc8eca3a9ab10dc5ce94627cb7c680beac3197db",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
