@@ -1555,3 +1555,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [B-first entering Worked Return](bill-xxii-janusite-atlas/cr270-xxv/entering-worked.md) and [runnable witness](bill-xxii-janusite-atlas/cr270-xxv/food_relationing.py).
 - [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr270-xxv/tail-b-h24.md).
 - [RE-STANDING Receiving Return TOWARD HERE](bill-xxii-janusite-atlas/cr270-xxv/restanding-receiving.md). Recovers the exact CR-265 handoff, later XXV replay and current CR-270 seal, including Tail B's distinct connected and directed evidence. The later CR-271 hand-delivery is recorded separately at Station #36.
+
+### Bill Green XXV · CR-271
+
+- [Receiving Return](bill-xxii-janusite-atlas/cr271-xxv/receiving.md).
