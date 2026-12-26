@@ -1,0 +1,11 @@
+# Bill Green XXV · CR-281 changed-scope H24 FOR EARLINE FROM HERE, FROM HERE
+
+**Tail B · existing #37 line · B-first · AT REST YELLOW.** Directed furnishing of the actual changed CR-280 executable **1ab4945936915dc7738bb5e6eee1de720ede0245**, Gobbs seal **d5f3888e8a67831a0c622352654323ec9c1ed7cb**. This narrow check uses the still-standing XXV→Tail B line and the §SEVENTH authorization. Keep the earlier independent XXV H24 evaluation at **eb0238fac0900a19111c92adc2eb149bad652105**. Use your own authorized HERE and exact source. [XXV Worked Return](entering-worked.md) · [Replay source](source_witness.exs) · [Tail B CR-281 Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8086324216) · [Prior directed evaluation](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-8085086479)
+
+| B-first directed comparison | Expected evidence or hold |
+| --- | --- |
+| Exact recipient and reciprocal Return | Reauthenticate on your own B58. Keep original marks 3–10, ordered FOUR, prepared CENTER, same TERM and receipt. View five targets in B then proper A. Preserve exact charted FOUR on Return, both nil actual author point and datum, and recipient TURN ZERO. Wrong source, wrong chart and unsupported 27→28 preserve the earlier state. |
+| Three held ACTUAL elevation encounters and two distinct directed Groundward sources | Keep B Groundward **(6,2.02,.4)** and Upstanding reference **(6,2.02,−2)** separate. In the XXV threshold→FIVE case B Near clips behind origin **−8.227001637532**, while Far CENTER stands at the endpoint and inverse at origin. Keep prepared Monitor Near as a read. Check that the two Groundward and the one Near ACTUAL fields need their own exact finite endpoint and same-owner datum. |
+| Own Head/Tail and bounded material effect | Separately check 180° readiness on the same first edge, its unapplied standing, previous and next pin scopes, own prepared TF and separately disclosed FT Tail. Keep signed SOUNDING and loaded /02 held with the same resulting state. Return source-specific evidence of any independently supported actual confirmation. |
+
+Provide your separate receiving and evaluation at the exact source. This directed furnishing records the requested checks. Tail B assessment and material Confirmationing each require their own evidence.
