@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "352292b947023cb89f510a360e1898f3c6ee6e35",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr275-gauge-stationing.json"
+  },
+  "candidate": "a62487d96b7189d283e12c1b99e4fba5a76c5f55",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "FIVE carries the Gauge reference only under the exact authorized selection and Screen. Human-authored material point, fitted face and support, mounted E and actual acquisition and RE-STEP remain held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Signed Footing and axial partition, both filed Operating Ribbon Stationings and independent Bellows working slices use the existing prepared Gauge. Fitted Gauge arrival requires the current authorized common Frame, finite receiver, Road tangent and elected LOCK."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "34 focused ExUnit checks, 346 JavaScript checks and local Invariants passed. Native checks cover exact distinct signed Stationings, axle partition, straight stock intrusion and finite Gauge refusal.",
+      "evidence": {
+        "commit": "d3e28862c8ae48c1c5ca75c56846ace9380c0734",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr275-gauge-stationing/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact connected authenticated Harbor in both directed owner orders and both signed charts. Same selection, Gauge source reference, ordinary FIVE and exact Return/reload while the material point and signed arrival stay held.",
+      "evidence": {
+        "commit": "d3e28862c8ae48c1c5ca75c56846ace9380c0734",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr275-gauge-stationing/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr275-gauge-stationing",
+      "served": "a62487d96b7189d283e12c1b99e4fba5a76c5f55",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
