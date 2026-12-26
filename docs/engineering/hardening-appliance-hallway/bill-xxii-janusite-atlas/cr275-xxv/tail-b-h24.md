@@ -1,0 +1,9 @@
+# CR-275 · Bill Green XXV directed H24 FOR EARLINE FROM HERE, FROM HERE
+
+**AT REST YELLOW · independent of CR-274 H24.** Exact entering executable 46f37c9eca8c603432020ead180b84fcc4dbbd45 under seal f0f1e4a5ba1c6c2e92a770e8ffa7cb85ee5cf4be. Use B's same authored source, Cartridge, acquired Hailing, ordered endpoints and B58. Reverse the chart with the same owner, File and Seat. [Exact Worked Return](entering-worked.md) · [Runnable witness](source_witness.exs)
+
+- Recover the exact B58 CENTER and compare the finite Gauge parameter, nearest point and inverse independently. Verify the held same-owner finite receiver, Road tangent and LOCK, the earlier missing material point and distinct TF Gate. Compare before/after Standing and exact receipt after fresh login, with third-owner and wrong TERM controls.
+- Rebuild the YT TO XT chord, occupied axle and .04 incursion from a straight 1.50 extension. Check .06/.04/.06, the separate rail parameters, signed .10 Footing/Tongue mapping, and the occupied Pan refusal. Distinguish both Eye/Light legs, .005 Glass-depth gap and .020 opaque Monitor overlap on the comparison cube.
+- Keep .27/.28 travel distinct from actual operating /27 and /28. Independently compare ordered finite faces and normals, the workshop /28 gate margins and Bellows assembly slices 27/28. Verify the opposite signed return and lineage before any station alias. Any changed actual receiver must satisfy B's current authored occurrence and LOCK, finite E, loaded support and Tail PINNING before a consequential receipt.
+
+Use a separate migrated test database named psm_thirtieth_restep_cr275_xxv_test or beginning psm_thirtieth_restep_cr275_xxv_. From the exact executable checkout with MIX_ENV=test, run **mix run -r test/test_helper.exs /absolute/path/to/source_witness.exs**. Keep this directed Evaluationing separate from changed ordinary browser or physical qualification.

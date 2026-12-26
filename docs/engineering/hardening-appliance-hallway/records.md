@@ -1577,3 +1577,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-275
 
 - [Receiving Return](bill-xxii-janusite-atlas/cr275-xxv/receiving.md).
+- [B-first entering Worked Return](bill-xxii-janusite-atlas/cr275-xxv/entering-worked.md) and [runnable witness](bill-xxii-janusite-atlas/cr275-xxv/source_witness.exs). Same B58 CENTER at the finite Gauge refusal, signed Footing and axial interval, distinct Stationings and Bellows working slices. Material point, actual Gauge station/LOCK and fitted Gate/E/Tail remain HELD.
+- [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr275-xxv/tail-b-h24.md).
