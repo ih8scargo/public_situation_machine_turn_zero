@@ -1564,3 +1564,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-280 · Receiving Return](gobbs-groundward-standing/cr280-cross-registration/receiving.md) · Exact Human PRINT, prior integrated seal and independent crosswalk recovered. Scoped preflight passed.
 
 [Gobbs CR-280 · First Worked Return](gobbs-groundward-standing/cr280-cross-registration/interim.md) · Ordinary HALF remainder, filed SEVENTH offices, signed reliable Monitor and W/SEAM Perch, and authorized named datum Preview/Hold/Regard/Return. Original Monitor run, authored material point and datum, installed support and consequential RE-STEPPING remain held.
+
+### CR-281 · Bill Green XXVI · A-first bilateral Table, Elevationings and Head/Tail
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr281-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr281-source/entry.json). Changed CR-280 is the exact entry. Recover the directed bilateral, finite, folded and signed source-local readings while preserving the same original material/receipt gates.
