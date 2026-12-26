@@ -2,6 +2,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
   @moduledoc "Read-only CR-282 office, ordered Ribbon and full-plan references on the accepted Harbor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestCenterRegarding,
+    AtRestInscriptioning,
     AtRestOagRegarding,
     AtRestScene,
     AtRestStationRegistration,
@@ -11,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
     Computatorium,
     CubicalFaceRegistration,
     HeadTailRegistration,
+    HelicalNext,
     InscriptionResolution,
     NinthPerch
   }
@@ -68,8 +71,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
     crossing = crossing(chart)
     floor = floor_plan(chart)
     helix = advance.helix
-    joint = joint(chart, scope)
-    rows = datums(passage, crossing, floor, joint)
+    reference = HelicalNext.reference()
+    joint = joint(chart, scope, reference)
+    caging = AtRestCenterRegarding.caging_return(reference, chart)
+    five = get_in(stage, [:seventh_bridge, :helix])
+    rows = datums(passage, crossing, floor, joint) ++ caging_datums(caging)
 
     %{
       chart: chart,
@@ -100,6 +106,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
         inverse_residual: helix.inverse_residual
       },
       joint: joint,
+      bunting:
+        Map.put(
+          caging,
+          :five_reference,
+          five && Map.take(five, [:source, :stations, :common_caging_point])
+        ),
       datums: rows,
       effect: :none
     }
@@ -286,10 +298,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
     end
   end
 
-  defp joint(chart, scope) do
+  defp joint(chart, scope, reference) do
     original = "inscription-letter-18"
     civic = original |> InscriptionResolution.curved_cage() |> CubicalFaceRegistration.read(chart)
     leading = civic.toes.leading
+    transported = AtRestInscriptioning.transported_cage(reference.roundabout, chart, original)
+    transported_faces = transported.face_registration
+    transported_toe = transported_faces.toes.leading
     inside = cage_face("EIGHT/0/0/0", "X/1", chart)
     other = cage_face(inside.neighbor, "X/-1", chart)
     outside = cage_face("EIGHT/0/0/0", "X/-1", chart)
@@ -297,8 +312,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
     %{
       civic: %{
         source: civic.source,
+        carrier: :curved_civic,
+        revision: "5da5984a43350802814d26c028a3c80aaa719daa",
+        key: [:curved_civic, civic.source, leading.face],
+        ordered_toes: [civic.toes.leading, civic.toes.trailing],
         face: Enum.find(civic.faces, &(&1.id == leading.face)),
         toe: leading,
+        eligible_as_eight_face: false
+      },
+      transported: %{
+        source: transported.source,
+        carrier: transported.carrier,
+        revision: "1196d15d06b3f5737da3b34137fed6743d51021d",
+        subdivisions: 4,
+        key: [:transported_coil, transported.carrier, transported_toe.face],
+        interval: transported["interval"],
+        face: Enum.find(transported_faces.faces, &(&1.id == transported_toe.face)),
+        ordered_toes: [transported_faces.toes.leading, transported_faces.toes.trailing],
         eligible_as_eight_face: false
       },
       cage: Map.put(cage_return(inside, other), :exterior, outside),
@@ -394,10 +424,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
         point: civic.toe.point,
         source: civic.source
       },
+      %{
+        id: "transported-coil/inscription-letter-18/leading-rim",
+        label: "Transported coil N18 · leading rim/Toe",
+        point: hd(joint.transported.ordered_toes).point,
+        source: joint.transported.carrier
+      },
       Map.merge(pair.selected, %{label: "EIGHT · interior face"}),
       Map.merge(pair.reciprocal, %{label: "EIGHT · reciprocal face"}),
       Map.merge(pair.exterior, %{label: "EIGHT · exterior face"})
     ] ++ office_datums(passage)
+  end
+
+  defp caging_datums(caging) do
+    [
+      %{
+        id: "bunting/u13/helical-two",
+        label: "Bunting U13 CENTER → prepared Helical TWO",
+        point: caging.u13.point,
+        source: caging.source
+      },
+      %{
+        id: "bunting/n18-m19/seam",
+        label: "Bunting N18 → M19 centerline seam",
+        point: caging.n18.trailing.point,
+        source: caging.source
+      }
+    ]
   end
 
   defp office_datums(%{head: head, tail: tail, source: source, id: passage, scope: scope}) do

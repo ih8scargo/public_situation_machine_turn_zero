@@ -389,6 +389,16 @@ export class DirectedHarbor {
         "Signed offset " + point(row.vector) + " · " + row.units,
         "Native UP " + row.native_up.toFixed(6) + " · chord " + row.chord.toFixed(6),
         "Inverse residual " + row.inverse.toExponential(3) + " · physical feet uncalibrated",
+        ...(scope.variation?.raised ? [
+          "FORE EDGE FROM TURN ZERO · signed +90° PRETEND",
+          "Before " + scope.variation.original.map(point).join(" → "),
+          "Raised " + scope.variation.raised.map(point).join(" → "),
+          "Exact Return " + scope.variation.return.map(point).join(" → ")
+        ] : []),
+        ...(scope.variation?.signed_screen_left ? [
+          "Prepared Screen LEFT offset " + point(scope.variation.signed_offset),
+          "Original authored point and datum held"
+        ] : []),
         ...(scope.re_reference ? [
           "Source office " + scope.re_reference + (scope.passage ? " · finite Ribbon Passageway" : ""),
           "Same held FOUR · " + point(row.out_reading.return[0])
@@ -418,7 +428,8 @@ export class DirectedHarbor {
         row.stations.join("–") + " · sector " + row.sectors.join("→")])],
       ["Other emitted pipe faces", ring.additional_face_addresses.map(id => [id, id.split("/cell/")[1]])],
       ["Stanchion, Wall, helix and Card faces", registration.ancillary.map(row => [row.id, row.id])],
-      ["Ribbon, floor and Crossing", (registration.ribbon_registration?.datums ?? []).map(row => [row.id, row.label])]
+      ["Ribbon, floor, Crossing and Bunting", (registration.ribbon_registration?.datums ?? []).map(row => [row.id, row.label])],
+      ["FOOT-RESTINGING THING and Screen", (registration.fore_edge?.datums ?? []).map(row => [row.id, row.label])]
     ]) {
       const group = document.createElement("optgroup")
       group.label = label
@@ -473,6 +484,12 @@ export class DirectedHarbor {
               " · Caging marks " + bridge.caging.selected_addresses.at(0) + "–" + bridge.caging.selected_addresses.at(-1) +
               " · prepared helix stations " + bridge.helix.stations.map(station => station.index).join(", "),
             "Common W/M mount and SEVENTH S-E-A-M held"
+          ] : []),
+          ...(engaging.authored_placement ? [
+            "Original authored material point AND signed placement datum held · prior ordered FOUR retained"
+          ] : []),
+          ...(engaging.bunting_reference ? [
+            "U13 CENTER at .50 · dense sample 72 → prepared Helical TWO through FIVE · mount held"
           ] : []),
           "First missing " + engaging.first_missing.replaceAll("_", " ") + " · acquisition and RE-STEP held"
         ] : []
@@ -725,6 +742,7 @@ export class DirectedHarbor {
       `Prepared fold · ${course.fold.developed.toFixed(2)} developed · ${course.fold.direct.toFixed(9)} direct EX-TENTS · structural .01 and paired Needle read held`,
       `Dimensionless signed fold ${course.fold.dimensionless_fold.value.toFixed(9)} · measured Handle held`,
       ...this.ribbonRegistrationRead(course.ribbon_registration, point),
+      ...this.foreEdgeRead(course.fore_edge, point),
       `Historical quarters · sampled ${course.remainder.sampled_rounded.toFixed(2)} · analytic ${course.remainder.analytic_rounded.toFixed(2)} EX-TENTS · current common Table occurrence held`,
       `Elevation · Monitor Near PRETEND ${lift("near_prepared").elevation?.toFixed(6) ?? "held"}° · Monitor Near and two Groundward actual endpoints held`,
       ...(course.elevation.hip_trial ? [
@@ -739,7 +757,7 @@ export class DirectedHarbor {
 
   ribbonRegistrationRead(read, point) {
     if (!read) return []
-    const {floor, passage, crossing, diagonal, helix, joint} = read
+    const {floor, passage, crossing, diagonal, helix, joint, bunting} = read
     const line = points => points.map(point).join(" → ")
     return [
       "EIGHT × EIGHT × EIGHT · full EIGHT × EIGHT floor · two 8 × 4 halves · local FOUR retained",
@@ -757,7 +775,24 @@ export class DirectedHarbor {
       `DIAGONAL A ${line(diagonal.a.forward)} · inverse A ${line(diagonal.a.reciprocal)}`,
       `Helix stations ${helix.ordinals[0]}–${helix.ordinals.at(-1)} · ${helix.step.degrees}° per station · signed UP ${point(helix.step.up)}`,
       `Civic ${joint.civic.face.id} · EIGHT ${joint.cage.selected.id} ⇄ ${joint.cage.reciprocal.id} · exterior Return held`,
+      ...(bunting ? [
+        `Bunting U13 CENTER · .50 · dense sample ${bunting.u13.prepared_next.dense_sample} → Helical TWO · ${point(bunting.u13.point)}`,
+        `N18 .68 → .72 · M19 shares the prepared centerline seam · civic and transported Toes retain their own frames`
+      ] : []),
       joint.first_missing
+    ]
+  }
+
+  foreEdgeRead(read, point) {
+    if (!read) return []
+    const {stock, historical_r58: route, projection, screen} = read
+    const line = points => points.map(point).join(" → ")
+    return [
+      `FOOT-RESTINGING THING · FORE EDGE FROM TURN ZERO · ${line(stock.fore_edge.forward)}`,
+      `Occupied axle ${stock.dimensions[1].toFixed(2)} UP · historical R58 transverse ${route.transverse_comparison.gap.toFixed(2)} EX-TENT · Pan refusal ${route.pan.nativeStation24.margin.toFixed(2)}`,
+      `XT TO XT at t=${stock.xt_to_xt.finite_face.incidence.parameter.toFixed(2)} · boundary contact · strict interior refused`,
+      `+90° PRETEND FOR Projectioning · ONE extent · return ${line(projection.return)}`,
+      `Screen LEFT · prepared unit remainder ${screen.unit_remainder.toFixed(9)} EX-TENT · actual authored offset held`
     ]
   }
 

@@ -2,8 +2,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterRegarding do
   @moduledoc "The held seated and grounded origins, reciprocal OAG and ordered Bunting comparison."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AnchoredProjectioning,
     CardRelationings,
     ClaspedSections,
+    HelicalNext,
     InscriptionResolution,
     ProjectioningManifold
   }
@@ -135,13 +137,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterRegarding do
         safe_through_passage: nil,
         underfold_control: @underfold
       },
-      bunting: bunting(a_points, placed_length, chart, frame),
+      bunting: bunting(a_points, placed_length, chart, frame, paired.stations),
       bound_door: tuple.elevator.paired_door,
       motor_advanced: false
     }
   end
 
-  defp bunting(points, length, chart, %{seated: frame}) do
+  defp bunting(points, length, chart, %{seated: frame}, stations) do
     original = @bunting["letters"]
     transported = InscriptionResolution.transport(points, length, 8)
 
@@ -172,8 +174,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterRegarding do
     [n, m] = Enum.slice(letters, 17, 2)
     n_end = List.last(n.samples)
     m_start = hd(m.samples)
+    two = Enum.find(stations, &(&1.index == 2))
 
     %{
+      cross_registration:
+        crosswalk(
+          points,
+          length,
+          transported,
+          %{point: two.ray_target, sample: two.native_sample},
+          chart
+        ),
       historical_source: @bunting["version"],
       placed_source: "InscriptionResolution.transport/3 · held operating-witness coil",
       frame: frame.id,
@@ -186,6 +197,117 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterRegarding do
       authored_file_binding: nil,
       world_mount: nil,
       actual_twist: nil
+    }
+  end
+
+  @doc "Share Bunting's placed-chord reference with the revalidated ordinary FIVE."
+  def caging_return(reference, chart) when chart in ~w(A B) do
+    points = Enum.map(reference.roundabout.spatial, & &1.a)
+    length = length_along(points)
+    transported = InscriptionResolution.transport(points, length, 8)
+    %{station: two} = HelicalNext.regarding_station(reference, chart, 2)
+
+    crosswalk(
+      points,
+      length,
+      transported,
+      %{point: two.point.regarded, sample: two.sample},
+      chart
+    )
+  end
+
+  defp crosswalk(points, length, letters, two, chart) do
+    [_, _] = interval = Enum.at(letters, 12)["interval"]
+    letter = Enum.at(letters, 12)
+    u = Enum.find(letter["samples"], &(&1["address"] == 0.50))
+    civic = InscriptionResolution.curved_cage(letter["id"])
+    civic_path = civic["native"]["centerline"]
+    civic_center = Enum.at(civic_path, div(length(civic_path), 2))
+    historical = Enum.at(@bunting["letters"], 12)["samples"]
+    historical_center = Enum.at(historical, div(length(historical), 2))["point"]
+    [n, m] = Enum.slice(letters, 17, 2)
+    before = hd(n["samples"])
+    finish = List.last(n["samples"])
+    after_seam = hd(m["samples"])
+    zero = Enum.at(points, 96)
+    sign = &CardRelationings.point(&1, chart)
+    u13 = chord_address(points, length, u, chart)
+
+    %{
+      source: "operating-witness.json#/assembly/coil · InscriptionResolution.transport/3",
+      carrier: :bunting_placed_chord,
+      revision: "1196d15d06b3f5737da3b34137fed6743d51021d",
+      subdivisions: 8,
+      dense_points: length(points),
+      developed: length,
+      u13:
+        Map.merge(u13, %{
+          id: letter["id"],
+          original_civic: %{source: civic["source"], point: sign.(civic_center)},
+          historical_trial: %{source: @bunting["version"], point: sign.(historical_center)},
+          interval: interval,
+          letters_before: 12,
+          letters_after: 12,
+          prepared_next: %{index: 2, dense_sample: two.sample, point: two.point, degrees: 90},
+          centerline_residual: norm(sub(u13.point, two.point)),
+          mounted: nil
+        }),
+      n18: %{
+        id: n["id"],
+        interval: n["interval"],
+        leading: chord_address(points, length, before, chart),
+        trailing: chord_address(points, length, finish, chart),
+        from_prepared_zero: sub(sign.(before["point"]), sign.(zero)),
+        m19: chord_address(points, length, after_seam, chart),
+        centerline_seam_residual: norm(sub(finish["point"], after_seam["point"])),
+        actual_finite_opening: nil
+      },
+      compression_at_u13: Enum.map([0, 1], &compression(points, u, &1, chart)),
+      material_effect: :none
+    }
+  end
+
+  defp chord_address(points, length, sample, chart) do
+    normalized = sample["address"]
+    native = sample["point"]
+    prefix = SnailBody.prefix(points, normalized * length)
+    end_index = length(prefix) - 1
+    first = Enum.at(points, end_index - 1)
+    last = Enum.at(points, end_index)
+
+    %{
+      purchase: normalized,
+      developed_address: normalized * length,
+      dense_segment: [end_index - 1, end_index],
+      segment_parameter: norm(sub(native, first)) / norm(sub(last, first)),
+      native: native,
+      point: CardRelationings.point(native, chart),
+      native_return:
+        native |> CardRelationings.point(chart) |> CardRelationings.native_point(chart)
+    }
+  end
+
+  defp compression(points, sample, fraction, chart) do
+    reference = AnchoredProjectioning.lettering_chart(points, fraction)
+    sign = &CardRelationings.point(&1, chart)
+    original = sign.(sample["point"])
+
+    current =
+      sign.(AnchoredProjectioning.lettering_point(sample["point"], sample["address"], reference))
+
+    %{
+      source: "AnchoredProjectioning.lettering_chart/2",
+      fraction: fraction,
+      weight: reference["weight"],
+      purchase: sample["address"],
+      original: original,
+      current: current,
+      signed_delta: sub(current, original),
+      return: original,
+      original_source_required_for_inverse: reference["weight"] == 0.0,
+      developed: reference["seven"]["three"],
+      presented: reference["presented"],
+      effect: :none
     }
   end
 

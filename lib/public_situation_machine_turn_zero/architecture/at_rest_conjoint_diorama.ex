@@ -143,6 +143,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDiorama do
       seat_occasion: attachment.seat && attachment.seat.occasion,
       inverse: surface.inverse,
       material_point: attachment.material_point,
+      material_datum: attachment[:material_datum],
       ordered_vertices: attachment.ordered_vertices,
       seat_transform: attachment.seat_transform,
       support: attachment.support,

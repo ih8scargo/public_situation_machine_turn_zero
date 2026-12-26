@@ -36,7 +36,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
     assert read.material_contract.first_missing == "authenticated_seat"
 
     assert Enum.map(read.material_contract.requirements, & &1.id) ==
-             ~w(material_point ordered_vertices seat_transform support)
+             ~w(material_point material_datum ordered_vertices seat_transform support)
 
     assert Enum.all?(
              [read.material_point, read.ordered_vertices, read.seat_transform, read.support],
@@ -108,7 +108,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
           extent: [2, 4]
         }
       },
-      center: %{screen: "receiving-screen"},
+      direction: %{from: "original-author", toward: "receiving-owner"},
+      turn: 0,
+      center: %{
+        screen: "receiving-screen",
+        point: [1, 1, 0],
+        corners: [[0, 0, 0], [2, 0, 0], [2, 2, 0], [0, 2, 0]]
+      },
       path: %{
         term: "supplying-term",
         road: "supplying-road",
@@ -135,6 +141,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
              seventh_bridge: %{receiving_seat: %{occasion: 1, point: [3, 1, -3]}},
              first_missing: "material_point",
              material_point: nil,
+             material_datum: nil,
+             authored_placement: %{
+               scope: %{author: "original-author", recipient: "receiving-owner"},
+               first_missing: ["material_point", "material_datum"],
+               out_reading: %{effect: :none, after: nil, return: [_, _, _, _]}
+             },
              mounted_e: nil,
              acquisition: nil,
              restep: :held

@@ -37,11 +37,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
     [_, lower, _] = refs["Tongue return"]
     [_, upper, _] = refs["Pan axle underside"]
 
-    [onward, valve, upstanding] =
-      Enum.filter(
-        @route["ribbon"],
-        &(&1["id"] in ["Mixing · ONWARD", "Groundward Selectioning Valve", "Mixing · UPSTANDING"])
-      )
+    [onward, valve, upstanding] = valve_sections()
 
     %{
       references: refs,
@@ -96,6 +92,49 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
       pan_interval: [parameter.(valve.upper), parameter.(pan_top)],
       mounted: nil
     }
+  end
+
+  @doc "Read the exact R58 section ONWARD through Valve, beside the original occupied stock."
+  def r58_along_axle(chart) do
+    valve = valve()
+    [onward, _, _] = stations = valve_sections()
+    [_, [axle_side, cap, _]] = @route["stock"]["cb:square-axle"]["bounds"]
+    partition = valve_partition(valve, [cap - valve.lower, 0, valve.interval])
+    sign = &CardRelationings.point(&1, chart)
+
+    %{
+      source: "operating-witness.json#/route/ribbon",
+      from_to: Enum.map(partition.endpoints, sign),
+      return: partition.endpoints |> Enum.reverse() |> Enum.map(sign),
+      ordered_sections:
+        Enum.zip_with(stations, valve.route.addresses, fn row, address ->
+          %{
+            id: row["id"],
+            address: address,
+            center: sign.(row["point"]),
+            ordered_four: Enum.map(row["vertices"], sign),
+            width_axis: vector(row["width"], chart),
+            thickness_axis: vector(row["up"], chart),
+            normal: vector(row["normal"], chart)
+          }
+        end),
+      axial_cuts: Enum.map(partition.cuts, &Map.update!(&1, :point, sign)),
+      transverse_comparison: %{
+        source: "R58 /15 minimum +X edge against cb:square-axle +X face",
+        gap: Enum.min_by(onward["vertices"], &hd/1) |> hd() |> Kernel.-(axle_side),
+        axis: vector([1, 0, 0], chart)
+      },
+      pan: seat_pan(valve.references["Station 24"], chart, valve),
+      actual_course_authorized: false,
+      actual_receipt: nil
+    }
+  end
+
+  defp valve_sections do
+    Enum.filter(
+      @route["ribbon"],
+      &(&1["id"] in ["Mixing · ONWARD", "Groundward Selectioning Valve", "Mixing · UPSTANDING"])
+    )
   end
 
   @doc "Read the three appointed sections and the distinct projected and occupied conditions."

@@ -337,7 +337,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
   assert.equal(attachment.recipient.road, local.road)
   assert.equal(attachment.recipient.turn, elected.receiving_turn)
   assert.ok(attachment.seat.occasion < attachment.seat.confirmation)
-  for (const field of ["material_point", "ordered_vertices", "seat_transform", "support"]) {
+  for (const field of ["material_point", "material_datum", "ordered_vertices", "seat_transform", "support"]) {
     assert.equal(attachment[field], null)
   }
   for (const [axis, delta] of attachment.seat.to_observationing_center.entries()) {
@@ -382,7 +382,7 @@ async function inspectSurfacing(pupil, teacher, pair) {
     assert.equal(mounted.provenance.term, local.term)
     assert.equal(mounted.material_contract.status, "held")
     assert.equal(mounted.material_contract.first_missing, "material_point")
-    assert.equal(mounted.material_contract.requirements.length, 4)
+    assert.equal(mounted.material_contract.requirements.length, 5)
     assert.equal(mounted.material_contract.pointing, null)
     assert.equal(mounted.material_point, null)
     assert.equal(mounted.support, null)
@@ -851,6 +851,34 @@ try {
       assert.equal(read.joint.cage.selected.opposite, read.joint.cage.reciprocal.id)
       assert.equal(read.joint.cage.exterior.neighbor, null)
       assert.equal(read.joint.out_reading.after, null)
+      const fore = course.fore_edge
+      assert.equal(fore.stock.fore_edge.turn, 0)
+      assert.equal(fore.stock.fore_edge.id, "square-axle/fore-edge")
+      assert.deepEqual(fore.stock.fore_edge.reciprocal, [...fore.stock.fore_edge.forward].reverse())
+      assert.ok(Math.abs(fore.stock.xt_to_xt.hits[0].parameter - .94) < 1e-9)
+      assert.equal(fore.stock.xt_to_xt.finite_face.disposition, "boundary_not_interior")
+      assert.equal(fore.stock.xt_to_xt.finite_face.incidence.inside, false)
+      assert.equal(fore.stock.actual_receiver, null)
+      assert.equal(fore.stock.yt_to_xt.axle_intersections.length, 0)
+      assert.ok(Math.abs(fore.historical_r58.transverse_comparison.gap - .06) < 1e-9)
+      assert.ok(Math.abs(fore.historical_r58.axial_cuts[1].forward - 8/27) < 1e-9)
+      assert.ok(Math.abs(fore.historical_r58.pan.nativeStation24.margin - (-.15)) < 1e-9)
+      assert.equal(fore.projection.actual_occupied_passage, null)
+      assert.equal(fore.projection.degrees, 90)
+      assert.deepEqual(fore.projection.out_reading.return, fore.projection.original)
+      assert.ok(fore.projection.inverse_residual < 1e-9)
+      assert.ok(Math.abs(fore.screen.unit_remainder - (1 - Math.SQRT1_2)) < 1e-9)
+      assert.equal(fore.screen.actual_left_offset, null)
+      assert.equal(read.bunting.u13.purchase, .50)
+      assert.equal(read.bunting.u13.prepared_next.dense_sample, 72)
+      assert.ok(read.bunting.u13.centerline_residual < 1e-12)
+      assert.deepEqual(read.bunting.n18.leading.dense_segment, [97, 98])
+      assert.deepEqual(read.bunting.n18.trailing.point, read.bunting.n18.m19.point)
+      assert.deepEqual(read.bunting.compression_at_u13[0].return, read.bunting.compression_at_u13[0].original)
+      assert.notDeepEqual(read.joint.civic.key, read.joint.transported.key)
+      assert.notDeepEqual(read.joint.civic.toe.point, read.joint.transported.ordered_toes[0].point)
+      assert.ok(Math.abs(read.joint.civic.toe.extent - .5) < 1e-9)
+      assert.ok(Math.abs(read.joint.transported.ordered_toes[0].extent - .5) < 1e-9)
       assert.ok(Math.abs(course.fold.dimensionless_fold.value - .458803899853803) < 1e-9)
       assert.deepEqual(await clipEvent(pupil, {action: "regard", ...packet}), {clip})
       assert.deepEqual(await clipEvent(pupil, {action: "return", ...packet}), {
@@ -1383,6 +1411,21 @@ try {
     const replayDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"finished-table"})
     assert.deepEqual(replayDatum, signed)
     const datum = request => clipEvent(pupil, {action: "reference", ...stageRef, ...request})
+    const fore = await datum({target: "fore-edge-raising", phase: "preview"})
+    assert.equal(fore.reference_phase, "preview")
+    assert.equal(fore.reference_read.out_reading.scope.variation.degrees, 90)
+    const wrongFore = await datum({target: "fore-edge-raising/-90", phase: "hold", reference_stamp: fore.reference_stamp})
+    assert.equal(wrongFore.out_reading.after, null)
+    const heldFore = await datum({target: "fore-edge-raising", phase: "hold", reference_stamp: fore.reference_stamp})
+    assert.equal(heldFore.reference_phase, "held")
+    const returnedFore = await datum({target: "four", phase: "return"})
+    assert.equal(returnedFore.reference_phase, "returned")
+    assert.deepEqual(returnedFore.reference_read.out_reading.return, [chartStage.stage.center.point])
+    const two = await datum({target: "bunting/u13/helical-two", phase: "preview"})
+    assert.equal(two.reference_phase, "preview")
+    assert.deepEqual(two.reference_read.toward, registered.ribbon_registration.bunting.u13.point)
+    const wrongDense = await datum({target: "bunting/u13/13", phase: "preview"})
+    assert.equal(wrongDense.out_reading.after, null)
     const one = await datum({target: "one-for-tail", phase: "preview"})
     assert.equal(one.reference_phase, "preview")
     assert.equal(one.reference_read.out_reading.scope.re_reference, "string-tail")
@@ -1567,6 +1610,13 @@ try {
     assert.ok(joined.section.inverse_residual < 1e-9)
     assert.equal(joined.first_missing, "material_point")
     assert.equal(joined.material_point, null)
+    assert.equal(joined.material_datum, null)
+    assert.equal(joined.authored_placement.scope.five_receipt, electedId)
+    assert.deepEqual(joined.authored_placement.first_missing, ["material_point", "material_datum"])
+    assert.notEqual(joined.authored_placement.scope.author, joined.authored_placement.scope.recipient)
+    assert.equal(joined.authored_placement.out_reading.after, null)
+    assert.equal(joined.authored_placement.out_reading.return.length, 4)
+    assert.equal(joined.bunting_reference.u13.prepared_next.dense_sample, 72)
     assert.equal(joined.mounted_e, null)
     assert.equal(joined.acquisition, null)
     assert.equal(joined.restep, "held")
@@ -1660,6 +1710,7 @@ try {
       clipReturn: {bothCharts: true, priorReferenceRefused: true, wrongRecipientRefused: true,
         wrongChartRefused: true, exactReload: true, withdrawnRefused: true}, ownerLocalBeforeHailing: true, stanchions: visibleStanchions,
       sameAfterReload: true, revokeRefused: true, recipientMaterialTurn: returned.standing.turn,
+      cr283: {foreEdge: true, nativePanRefused: true, buntingSample: 72, sameAuthoredDatumHeld: true},
       cr282: {floor: clipped.oag.centered_course.ribbon_registration.floor.appointment.plan,
         glyphs: stringSymbols, oneOwnerBound: true, exactRibbonReturn: true,
         plus: clipped.oag.centered_course.ribbon_registration.crossing.illumination,

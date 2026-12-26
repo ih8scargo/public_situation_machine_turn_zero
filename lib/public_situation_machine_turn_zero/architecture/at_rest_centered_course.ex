@@ -50,6 +50,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenteredCourse do
         actual_occupied_passage: nil
       },
       ribbon_registration: station.ribbon_registration,
+      fore_edge: station[:fore_edge],
       table: table(chart, scope),
       fold: fold(chart, scope, selected.point, stage),
       remainder: remainder(station),

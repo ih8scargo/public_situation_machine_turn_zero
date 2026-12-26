@@ -16,6 +16,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       evidence: "Human-authored particular material point through the authorized CENTER"
     },
     %{
+      id: "material_datum",
+      evidence: "Same authored Line's signed original placement origin and basis"
+    },
+    %{
       id: "ordered_vertices",
       evidence: "Four ordered native material vertices and directed finite face basis"
     },
@@ -90,10 +94,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
         disposition: AtRestStationRegistration.unknown_operand("material_point", :held),
         requirements: @requirements,
         first_missing: if(seat, do: "material_point", else: "authenticated_seat"),
+        original_required: ["material_point", "material_datum"],
         pointing: nil,
         toe_stitchings: nil
       },
       material_point: nil,
+      material_datum: nil,
       ordered_vertices: nil,
       seat_transform: nil,
       support: nil
@@ -140,6 +146,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       reference: DirectedHarbor.seal({receipt, grant, registration, extent, term, road, order}),
       scope: :prepared_frame_correspondence,
       source: %{file: file, term: term, road: road, grant: grant, extent: extent},
+      authored_placement: authored_placement(stage, attachment, section),
+      bunting_reference: bunting_reference(stage, attachment),
       section: section,
       content_receipt: cartridge,
       gauge_stationing: gauge_stationing(stage, registration, screen, term, road, extent),
@@ -149,6 +157,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       prepared_center: attachment[:prepared_center],
       actual_material: AtRestStationRegistration.unknown_operand("material_point", :held),
       material_point: nil,
+      material_datum: nil,
       mounted_e: nil,
       acquisition: nil,
       restep: :held
@@ -156,6 +165,69 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   end
 
   def course(_, _, _), do: %{first_missing: "selected_section_or_seat_binding", restep: :held}
+
+  defp authored_placement(
+         %{
+           chart: chart,
+           center: %{point: point, corners: corners} = center,
+           path: path,
+           direction: direction,
+           turn: turn
+         } = stage,
+         attachment,
+         section
+       ) do
+    scope = %{
+      author: direction.from,
+      recipient: direction.toward,
+      source: Map.take(path, [:file, :term, :road, :receipt, :bearing]),
+      extent: section.authored_extent,
+      order: section.source_order,
+      screen: center.screen,
+      registration: stage.registration,
+      five_receipt: attachment.receipt,
+      grant: attachment.grant,
+      receiving_turn: turn
+    }
+
+    %{
+      scope: scope,
+      prepared_center: point,
+      material_point: nil,
+      material_datum: nil,
+      author_toe_pair: nil,
+      recipient_toe_pair: nil,
+      mounted_guide: nil,
+      first_missing: ["material_point", "material_datum"],
+      out_reading:
+        AtRestStationRegistration.held_read(
+          scope,
+          chart,
+          :authored_placement_through_five,
+          corners,
+          "Recover the same authorized original author's material point and signed placement datum."
+        )
+    }
+  end
+
+  defp authored_placement(_, _, _), do: nil
+
+  defp bunting_reference(stage, attachment) do
+    with %{u13: u13, five_reference: %{stations: stations} = prepared} <-
+           get_in(stage, [:station_registration, :ribbon_registration, :bunting]),
+         %{index: 2, sample: sample} <- Enum.find(stations, &(&1.index == 2)),
+         true <- u13.prepared_next.dense_sample == sample do
+      %{
+        selected_five: attachment.receipt,
+        prepared_five_reference: Map.take(prepared, [:source, :common_caging_point]),
+        u13: u13,
+        actual_original_attachment: nil,
+        material_effect: :none
+      }
+    else
+      _ -> nil
+    end
+  end
 
   defp seventh_bridge(
          %{

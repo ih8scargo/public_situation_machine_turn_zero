@@ -270,6 +270,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
     |> Enum.map(&cage(&1, chart))
   end
 
+  @doc "Read the NINTH specimen through its own transported carrier and exact face registry."
+  def transported_cage(roundabout, chart, id) when chart in ~w(A B) and id in @glyphs do
+    roundabout
+    |> cages(chart)
+    |> Enum.find(&(&1["id"] == id))
+  end
+
   defp cage(cage, chart) do
     layout = cage["native"]
     %{"point" => anchor, "basis" => [tangent, across, normal]} = layout["glyph"]

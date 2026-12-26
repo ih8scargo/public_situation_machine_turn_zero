@@ -587,6 +587,79 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAxleRegarding do
     })
   end
 
+  @doc "Register the native occupied stock and its ordered Groundward edge from TURN ZERO."
+  def foot_restinging(chart) when chart in ~w(A B) do
+    world = Computatorium.native_world()
+    stock = stock(world, "cb:square-axle", chart)
+    [[x, y, z], [xx, yy, zz]] = bounds = stock.a_bounds
+    [zero, foot, seat] = world["fixed"]["zero_one"]
+    [from, toward] = edge = Enum.take(stock.upper, 2)
+    to_xt = return_contact([zero, foot], bounds, chart)
+    [signed_zero, signed_foot] = xt_path = points([zero, foot], chart)
+
+    face_cut =
+      ProjectioningManifold.finite_incidence(
+        stock.upper,
+        signed_zero,
+        sub(signed_foot, signed_zero)
+      )
+
+    faces = %{
+      foot: %{
+        corners: stock.foot |> Enum.take(4) |> Enum.reverse(),
+        normal: vector([0, -1, 0], chart)
+      },
+      lower: %{corners: Enum.reverse(stock.lower), normal: vector([0, 0, -1], chart)},
+      upper: %{corners: stock.upper, normal: vector([0, 0, 1], chart)},
+      axial_top: %{
+        corners: points([[x, yy, z], [x, yy, zz], [xx, yy, zz], [xx, yy, z]], chart),
+        normal: vector([0, 1, 0], chart)
+      },
+      adjacent_positive_x: %{
+        corners: points([[xx, y, zz], [xx, y, z], [xx, yy, z], [xx, yy, zz]], chart),
+        normal: vector([1, 0, 0], chart)
+      }
+    }
+
+    %{
+      source: stock.source,
+      revision: stock.revision,
+      bounds_a: bounds,
+      signed_bounds: points(bounds, chart),
+      dimensions: stock.dimensions,
+      faces: faces,
+      fore_edge: %{
+        id: "square-axle/fore-edge",
+        source: stock.source,
+        turn: 0,
+        face: :upper,
+        order: [1, 2],
+        forward: edge,
+        reciprocal: [toward, from],
+        axis: unit(sub(toward, from)),
+        normal: faces.upper.normal,
+        native_return: Enum.map(edge, &CardRelationings.native_point(&1, chart))
+      },
+      foot_to_seat: points([foot, seat], chart),
+      occupied_axis: points([foot, [Enum.at(foot, 0), yy, Enum.at(foot, 2)]], chart),
+      fixed_six_post: points(world["fixed"]["post"], chart),
+      xt_to_xt: %{
+        source: @world <> "#/fixed/zero_one/0–1",
+        path: xt_path,
+        hits: to_xt,
+        finite_face: %{
+          incidence: face_cut,
+          disposition: if(face_cut.inside, do: :interior, else: :boundary_not_interior),
+          actual_pin: nil
+        },
+        return: points([foot, zero], chart)
+      },
+      yt_to_xt: yt_to_xt(chart),
+      actual_receiver: nil,
+      actual_pin: nil
+    }
+  end
+
   defp yt_to_xt(chart, [_, [_, top, _]] = bounds) do
     inscription = Enum.find(Computatorium.registration().inscriptions, &(&1.id == "yt-to-xt"))
     [_, terminal] = inscription.points

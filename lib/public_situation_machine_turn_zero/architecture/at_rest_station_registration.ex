@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
     AtRestCenterThrough,
+    AtRestForeEdge,
     AtRestOutreading,
     AtRestPipeFaces,
     AtRestRibbonRegistration,
@@ -101,6 +102,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
         affine: frame,
         station_24: own_24,
         ring: ring(chart),
+        fore_edge: AtRestForeEdge.read(chart, scope, face),
         ribbon_registration:
           AtRestRibbonRegistration.read(chart, scope, stage, face, own_24.own_groundward, advance),
         ancillary: ancillary(own_24, gauge, advance, chart),
@@ -367,8 +369,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
   def datum(%{ring: ring, chart: chart, scope: %{reference: reference}} = current, id) do
     ribbon_datums = get_in(current, [:ribbon_registration, :datums]) || []
 
+    fore_edge_datums = get_in(current, [:fore_edge, :datums]) || []
+
     found =
-      Enum.find(ribbon_datums, &(&1.id == id)) ||
+      Enum.find(fore_edge_datums, &(&1.id == id)) ||
+        Enum.find(ribbon_datums, &(&1.id == id)) ||
         Enum.find(ring.stations, &(&1.id == id)) ||
         Enum.find(ring.faces, &(&1.address == id)) ||
         Enum.find(Map.get(current, :ancillary, []), &(&1.id == id))
@@ -380,7 +385,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
         {CardRelationings.native_point(point, chart), source,
          Map.merge(
            scope,
-           Map.take(ancillary, [:basis, :corners, :re_reference, :passage, :ribbon_occurrence])
+           Map.take(ancillary, [
+             :basis,
+             :corners,
+             :revision,
+             :re_reference,
+             :passage,
+             :ribbon_occurrence,
+             :variation
+           ])
          )}
 
       %{point: point} ->

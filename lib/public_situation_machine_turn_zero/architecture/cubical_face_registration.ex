@@ -1,7 +1,11 @@
 defmodule PublicSituationMachineTurnZero.Architecture.CubicalFaceRegistration do
   @moduledoc "Signed finite face and Toe references from the ordered public civic cage."
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, CardThreshold}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    CardThreshold,
+    ClaspedSections
+  }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
@@ -30,10 +34,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.CubicalFaceRegistration do
       preceding: if(index > 1, do: "inscription-letter-#{index - 1}"),
       following: if(index < 25, do: "inscription-letter-#{index + 1}"),
       toes: %{
-        leading: %{face: id <> "/leading-rim", point: signed(cage["leadingToe"], chart)},
-        trailing: %{face: id <> "/trailing-rim", point: signed(cage["trailingToe"], chart)}
+        leading: toe(id <> "/leading-rim", cage["leadingToe"], cage["from"], leading, chart),
+        trailing: toe(id <> "/trailing-rim", cage["trailingToe"], cage["toward"], trailing, chart)
       },
       faces: Enum.map(faces, fn {corners, face} -> face(id <> "/" <> face, corners, chart) end)
+    }
+  end
+
+  defp toe(id, native, frame, corners, chart) do
+    point = signed(native, chart)
+    center = signed(frame["origin"], chart)
+    [_, _, normal] = basis = Enum.map(frame["basis"], &ClaspedSections.vector(&1, chart))
+    [_, _, edge_from, edge_toward] = Enum.map(corners, &signed(&1, chart))
+
+    %{
+      face: id,
+      point: point,
+      rim_center: center,
+      material_address: frame["address"],
+      rim_frame: basis,
+      ribbon_normal: normal,
+      signed_offset: sub(point, center),
+      extent: norm(sub(point, center)),
+      ordered_rim_edge: [edge_from, edge_toward],
+      native_return: CardRelationings.native_point(point, chart)
     }
   end
 
