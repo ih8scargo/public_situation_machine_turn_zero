@@ -258,7 +258,7 @@ async function checkPair(pair) {
   await handle("mark").selectOption(localMark.identity)
   await pupil.press(handle("hold"))
   await handle("angle").selectOption("30")
-  await pupil.press(handle("fold"))
+  await pupil.press(pupil.page.locator("[data-en-ex-handle-fold]:enabled"))
   await pupil.part("ex-hinge-view").waitFor({state:"visible"})
   assert.match(await handle("values").textContent(), /16 Squares · 25 vertices · 40 unit edges/)
   await pupil.press(handle("back"))
