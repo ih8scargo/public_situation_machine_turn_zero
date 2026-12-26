@@ -284,8 +284,12 @@
       }
     },
     "independent": {
-      "result": "unexecuted",
-      "account": "Tail B separately recovered XXV's prior H24 furnishing in the CR-282 Receiving Return, explicitly on changed CR-280 executable 1ab4945936915dc7738bb5e6eee1de720ede0245. Its independent exact evaluation is separate. CR-282 appoints no new H24 in this scope."
+      "result": "passed",
+      "account": "The linked Tail B directed CR-281 XXV H24 Evaluationing passed four scoped checks and the first-edge fixture at 1ab4945936915dc7738bb5e6eee1de720ede0245. Independent separate Tail B changed-CR-281 replay passed at bc8eca3a9ab10dc5ce94627cb7c680beac3197db, including both authenticated recipient directions and signed starts, preserving TURN ZERO. No new CR-282 integrated executable or directed H24 is represented.",
+      "evidence": {
+        "commit": "30f724e1fd897e89dbade5ac5364b67ccd7a117c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr282-xxv/entering-worked.md"
+      }
     },
     "hosted": {
       "result": "inapplicable",
