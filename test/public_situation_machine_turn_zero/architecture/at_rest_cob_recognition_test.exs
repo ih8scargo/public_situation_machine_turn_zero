@@ -11,6 +11,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     InauguralComingAboard
   }
 
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
   @door "ROOMING/01"
 
   defp standing do
@@ -245,6 +247,74 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert length(current.wobbling.body_from_one.landmarks) == 29
     assert current.wobbling.seventh.helix.placed_sample_count == 145
     assert Enum.map(current.wobbling.scissoring.samples, & &1.degrees) == [11.25, 22.5, 33.75]
+
+    stations = current.wobbling.five_stations
+    assert stations.maximum == 26
+    assert Enum.map(stations.rows, & &1.station) == Enum.to_list(24..28)
+    assert stations.return_order == Enum.to_list(28..24//-1)
+    assert length(stations.intervals) == 4
+
+    assert Enum.map(stations.rows, &Float.round(&1.signed_up, 4)) == [
+             0.0,
+             0.0375,
+             0.05,
+             0.0375,
+             0.0
+           ]
+
+    assert Enum.all?(stations.rows, fn row ->
+             norm(sub(row.from_left.inverse, row.reference)) < 1.0e-9 and
+               norm(sub(row.from_right.inverse, row.reference)) < 1.0e-9
+           end)
+
+    assert stations.four == current.datum.four
+    assert is_nil(stations.mounted_strokes)
+    assert Enum.map(stations.hip_pitches, & &1.pitch) == [0, 45, -45]
+    gauge = current.wobbling.seventh.gauge
+    assert Enum.map(gauge.comparisons, & &1.address) == [3, 6, 9]
+    assert Enum.all?(gauge.comparisons, &(abs(&1.radial_gap - 0.2) < 1.0e-9))
+    assert Enum.all?(gauge.comparisons, &(&1.bearing_residual < 1.0e-9))
+    assert gauge.sample_42.bearing_residual < 1.0e-9
+    assert gauge.u13.dense_sample == 72
+    assert length(gauge.tines) == 2
+    assert abs(cross.locality.line_comparison.bisector - 23.253718) < 1.0e-6
+    assert norm(sub(cross.locality.conditional_six.inverse, cross.point)) < 1.0e-9
+    assert Enum.map(cross.locality.ledge.poses, & &1.travel) == [-2, 0, 2]
+    assert Enum.all?(cross.locality.ledge.poses, & &1.inside)
+    [away, zero, toward] = cross.locality.ledge.poses
+    assert away.gap > zero.gap and zero.gap > toward.gap
+    assert away.return_face == zero.face and toward.return_face == zero.face
+
+    fold_ticket = %{"action" => "bar-fold", "ticket" => current.ticket}
+    assert {:ok, up} = act.(alternate, Map.put(fold_ticket, "sense", 1))
+    assert {:ok, down} = act.(up, Map.put(fold_ticket, "sense", -1))
+    assert {:ok, flat} = act.(down, Map.put(fold_ticket, "sense", 0))
+    %{bar: up_bar, bar_cross: up_cross, token: ^cross_token} = read.(up)
+    %{bar_cross: down_cross, token: ^cross_token} = read.(down)
+    %{bar_cross: flat_cross, token: ^cross_token} = read.(flat)
+    assert up_cross.held == cross.held and down_cross.held == cross.held
+    assert up_cross.locality.fold.image != up_bar.wobbling.square.particular
+    assert up_cross.locality.fold.image != down_cross.locality.fold.image
+    assert flat_cross.locality.fold == cross.locality.fold
+    assert norm(sub(up_cross.locality.fold.inverse, cross.locality.fold.inverse)) < 1.0e-9
+    assert is_nil(up_bar.wobbling.square.normals.elected)
+
+    assert {:ok, reciprocal} =
+             act.(alternate, %{
+               "action" => "bar-chart",
+               "ticket" => current.ticket,
+               "chart" => "B"
+             })
+
+    %{bar: %{wobbling: %{five_stations: signed}}, bar_cross: reciprocal_cross} = read.(reciprocal)
+    assert signed.chart == "B"
+    assert {signed.maximum, signed.return_order} == {stations.maximum, stations.return_order}
+    assert reciprocal_cross.held == cross.held
+
+    for {a, b} <- Enum.zip(stations.rows, signed.rows) do
+      assert norm(sub(a.reference, b.native_inverse)) < 1.0e-9
+      assert norm(sub(b.delta, [0, 0, -a.signed_up])) < 1.0e-9
+    end
 
     for action <- ~w(bar-find-cross bar-reclasp) do
       assert {:ok, ^alternate} = act.(alternate, %{"action" => action, "ticket" => cross_token})

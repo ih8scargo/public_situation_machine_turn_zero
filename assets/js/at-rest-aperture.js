@@ -1346,6 +1346,17 @@ class Aperture {
     const architecture = event.target.closest("button[data-architecture]")
     if (architecture)
       this.architectureAction(architecture.dataset.architecture, architecture.dataset.value, undefined, event)
+    const station = event.target.closest("button[data-station-regard]")
+    if (station) {
+      const value = Number(station.dataset.stationRegard)
+      this.fiveStation = Math.abs(value) === 1 ? (this.fiveStation ?? 24) + value : value
+      this.renderFiveStations(this.native.bar?.wobbling?.five_stations, this.native.bar_cross)
+    }
+    const ledge = event.target.closest("button[data-ring-ledge]")
+    if (ledge && this.native.bar_cross) {
+      this.ringLedge = Number(ledge.dataset.ringLedge)
+      this.renderRingLedge(this.native.bar_cross.locality.ledge)
+    }
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
     if (native?.dataset.nativeIii === "touch") {
@@ -4299,6 +4310,7 @@ class Aperture {
     this.sendPreference("at-rest-native-iii", params, reply => {
       const current=this.context
       if (action === "touch") this.inauguralTouch = false
+      if (!reply.refusal && action === "bar-return" && current === entering) this.fiveStation = 24
       if (reply.context) this.acceptReply({context:reply.context})
       if (!reply.refusal && current === entering && this.native.token === params.ticket) {
         if (action === "bar-find-cross" && this.native.bar_cross) this.findCross(this.native.bar_cross)
@@ -4600,7 +4612,7 @@ class Aperture {
         `Chart ${bar.chart} ${point(viewed)} at ${address(returned ? [0, 0] : bar.address)}. TURN ${bar.turn}.`
       const {courses, return_course: path} = bar.comparison
       this.element("bar-course-values").textContent = [
-        ...courses.map(row => `${row.id} · ${point(row.from)} → ${point(row.to)} · ${row.office.replaceAll("_", " ")}`),
+        ...courses.map(row => `${row.id} · ${point(row.from)} → ${point(row.to)} · ${row.office.replaceAll("_", " ")} · ${row.stock.toFixed(3)} EX-TENT. Distinct lateral origin, adjoining face and normal held.`),
         `Prepared E ${point(path.e)} in the filed local FOUR · chart ${bar.chart} ${point(path.signed[1])}.`,
         `YT to E · plane station ${path.developed_to_e.toFixed(6)} · lifted chord ${path.lifted_chord_to_e.toFixed(6)} EX-TENT.`,
         `Incoming tangent ${point(path.incoming_tangent)} · outgoing tangent ${point(path.outgoing_tangent)}.`,
@@ -4696,11 +4708,33 @@ class Aperture {
     if (status && status.textContent !== next) status.textContent = next
   }
 
+  renderRingLedge(trial) {
+    const pose = trial.poses.find(row => row.travel === this.ringLedge) ?? trial.poses[1]
+    const status = this.element("ring-ledge-status")
+    const point = p => `(${p.map(x => Number(x.toFixed(6))).join(", ")})`
+    const signed = pose.travel > 0 ? `+${pose.travel}` : pose.travel
+    const reading = `Ledge ${signed} mm in PRETEND. Signed gap ${pose.gap.toFixed(3)} mm. Your point is still held.`
+    if (status.textContent !== reading) status.textContent = reading
+    this.element("ring-ledge-values").textContent = [
+      `Ordered fingertip FOUR ${trial.fingertip.map(point).join(" → ")}.`,
+      `Ordered ledge FOUR ${pose.face.map(point).join(" → ")}.`,
+      `Worn center ${point(trial.worn_center)} · signed grip offset ${point(trial.grip)}.`,
+      `Approach ray ${point(pose.ray)} · finite hit ${point(pose.hit)} · face UV ${point(pose.uv)}.`,
+      `Inverse ledge ${pose.return_face.map(point).join(" → ")} · worn center ${point(pose.return_center)}.`,
+      "Physical pose, scale, occlusion and contact retain their own measurements."
+    ].join("\n")
+  }
+
   renderRingLocality(cross, point) {
     const panel = this.element("ring-locality")
     panel.hidden = !cross
     if (!cross) return
-    const {five, face, ten, zero, prepared_ray: ray, fold, synthetic} = cross.locality
+    const {five, face, ten, zero, prepared_ray: ray, fold, synthetic, conditional_six: six, line_comparison: lines} = cross.locality
+    if (this.ledgeToken !== this.native.token) {
+      this.ringLedge = 0
+      this.ledgeToken = this.native.token
+    }
+    this.renderRingLedge(cross.locality.ledge)
     const chain = points => points.map(point).join(" → ")
     const n = value => Number(value.toFixed(6))
     this.element("ring-locality-values").textContent = [
@@ -4713,6 +4747,9 @@ class Aperture {
       `TEN · ${ten.source}. Filed reference ${point(ten.reference)}. ${ten.first_missing}`,
       `ZERO · reliable Door CENTER ${point(zero.appointed_center)} · filed Machine ZERO ${point(zero.machine_reference)}. ${zero.first_missing}`,
       fold && `Held point's PRETEND image ${point(fold.image)} · Netting comparison ${point(fold.projected)} · inverse ${point(fold.inverse)}.`,
+      lines && `Prepared lines to +${n(lines.edge)} Along: held Across ${n(lines.held)}, preview Across ${n(lines.preview)}. Signed bearings ${n(lines.held_bearing)}° and ${n(lines.preview_bearing)}°. Bisector ${n(lines.bisector)}°, from 22.5° by ${n(lines.bisector_from_two)}°. The common angular datum is still needed.`,
+      lines && `Signed difference from CENTER ${n(lines.angle_from_center)}° · change of direction through the held mark ${n(lines.angle_through_held)}°.`,
+      `Conditional XT TOWARD YT through SIX ${point(six.from)} → ${point(six.toward)} · inverse ${point(six.inverse)}. ${six.first_missing}`,
       "Synthetic optics · mm. One ordered test Square in each plane. Physical fingertip pose remains unmeasured.",
       ...synthetic.map(trial => trial.projected ?
         `${trial.id}: ${trial.ring_diameter} mm ring · gap ${trial.signed_gap} mm · projected marked diameters ${trial.projected.map(n).join(" × ")} mm · ` +
@@ -4786,15 +4823,77 @@ class Aperture {
     }
   }
 
+  renderFiveStations(witness, cross) {
+    const panel = this.element("five-stations")
+    const status = this.element("five-stations-status")
+    const table = this.element("five-stations-rows")
+    const values = this.element("five-stations-values")
+    const buttons = [...panel.querySelectorAll("button[data-station-regard]")]
+    if (!witness?.rows) {
+      status.textContent = witness?.refusal ?? ""
+      table.replaceChildren()
+      values.textContent = ""
+      for (const button of buttons) button.disabled = true
+      return
+    }
+    const {rows, maximum, chart, body, first_missing} = witness
+    const row = rows.find(item => item.station === this.fiveStation) ?? rows[0]
+    const [start, end] = [rows[0].station, rows.at(-1).station]
+    this.fiveStation = row.station
+    const signedHeight = n => `${n < 0 ? "" : "+"}${n.toFixed(4)}`
+    const point = coordinates => `(${coordinates.map(n => Number(n.toFixed(9))).join(", ")})`
+    const next = [
+      `Station ${row.station}.`,
+      cross ? "Your point is still held." : "The Cross is open.",
+      `Chart ${chart}. Prepared trial ${signedHeight(row.signed_up)} EX-TENT UP.`,
+      row.station === maximum ? "Greatest departure." : "",
+      row.station === end ? first_missing : ""
+    ].filter(Boolean).join(" ")
+    if (status.textContent !== next) status.textContent = next
+    for (const button of buttons) {
+      const key = Number(button.dataset.stationRegard)
+      button.disabled = (key === -1 && row.station === start) || (key === 1 && row.station === end)
+    }
+    table.replaceChildren(...rows.map(item => {
+      const tr = document.createElement("tr")
+      if (item.station === row.station) tr.setAttribute("aria-current", "true")
+      for (const [index, word] of [`Station ${item.station}`, point(item.reference), signedHeight(item.signed_up)].entries()) {
+        const cell = document.createElement(index === 0 ? "th" : "td")
+        if (index === 0) cell.scope = "row"
+        cell.className = "pr-3"
+        cell.textContent = word
+        tr.append(cell)
+      }
+      return tr
+    }))
+    values.textContent = [
+      `${row.id} · ${witness.region} · source revision ${witness.source_revision}.`,
+      `Fixed reference ${point(row.reference)} · trial ${point(row.trial)} · signed delta ${point(row.delta)}.`,
+      `Seat ${point(body.seat)} · offset ${point(row.from_seat)}.`,
+      `Sacral ${point(body.sacral)} · offset ${point(row.from_sacral)}.`,
+      `Left XT ${point(body.left_xt)} · offset ${point(row.from_left.offset)} · inverse ${point(row.from_left.inverse)}.`,
+      `Right YT ${point(body.right_yt)} · offset ${point(row.from_right.offset)} · inverse ${point(row.from_right.inverse)}.`,
+      `Return to source A ${point(row.native_inverse)} · ${witness.intervals.length} intervals · return order ${witness.return_order.join(" → ")}.`,
+      `A04 relative address ${row.a04_address} at ${row.relative_degrees}° · installed Gauge transfer held.`,
+      ...witness.hip_pitches.map(({pitch, axis, returned, out_reading: read}) =>
+        `Hip pitch ${pitch}° about ${point(axis)} · hips and S ${read.after.map(point).join(" → ")} · inverse ${returned.map(point).join(" → ")}. Station reference stays fixed.`),
+      cross ? `Held Cross ${point(cross.point)} · original datum ${cross.datum}.` : "",
+      `W/M held. ${witness.w_m_first_missing}`
+    ].filter(Boolean).join("\n")
+  }
+
   renderWobblingSquare(bar, point) {
     const panel = this.element("wobbling-square")
     const w = bar?.wobbling
     panel.hidden = !w
     if (!w) {
+      if (!bar) this.fiveStation = 24
       this.element("wobbling-contact").textContent = ""
       return
     }
 
+    const cross = this.native.bar_cross
+    this.renderFiveStations(w.five_stations, cross)
     const {five, square, netting, body, cup, seventh, halves} = w
     this.element("wobbling-reststanding").textContent = seventh.re_standing.refusal
     const line = values => values.map(point).join(" → ")
@@ -4854,13 +4953,24 @@ class Aperture {
         `pitch ${point(seventh.helix.pitch)} · radius ${seventh.helix.radius.toFixed(6)}. ${seventh.helix.first_missing}`,
       `Helix return ${seventh.helix.reverse.map(row => row.index).join(" → ")}.`,
       `Placed coil ${seventh.helix.placed_sample_count} samples · stations 8 and 16 ${line([seventh.helix.ground_to_seat_turn.from.regarded, seventh.helix.ground_to_seat_turn.toward.regarded])}.`,
-      `U13 .50, prepared TWO at sample ${seventh.helix.u13.prepared_next.dense_sample} · prepared comparison alongside FIVE.`
+      `U13 .50, prepared TWO at sample ${seventh.helix.u13.prepared_next.dense_sample} · prepared comparison alongside FIVE.`,
+      `OAG at the registered Table center ${point(seventh.gauge.center)} · pivot ${seventh.gauge.pivot_degrees}° about ${point(seventh.gauge.axis)} · reciprocal ${seventh.gauge.reciprocal_degrees}°.`,
+      ...seventh.gauge.comparisons.map(row => `Station ${row.station} · A04 ${row.address} · raised arc ${point(row.raised_traversal)} · raised Gauge ${point(row.raised_gauge)} · inverse ${point(row.inverse)} · radial gap ${row.radial_gap.toFixed(3)} EX-TENT.`),
+      `Station 26 and coil sample 42 · aligned bearing residual ${seventh.gauge.sample_42.bearing_residual.toExponential(2)}. U13 and prepared TWO retain sample ${seventh.gauge.u13.dense_sample}. ${seventh.gauge.first_missing}`,
+      ...seventh.gauge.tines.map(tine => `${tine.office} · ${line(tine.endpoints)} · inverse ${line([...tine.endpoints].reverse())}.`),
+      `ZEROETH Bearing ${line(seventh.gauge.zeroeth.line)} · return ${line([...seventh.gauge.zeroeth.line].reverse())}.`
     ].filter(Boolean).join("\n")
 
-    this.drawWobblingSquare(square, netting, held)
+    this.element("wobbling-values").textContent += "\n" + [
+      `Preview Fold on the ${square.face} · image ${point(square.particular)} · inverse ${point(square.inverse)}.`,
+      cross && `Held Fold on the ${cross.locality.fold.face} · image ${point(cross.locality.fold.image)} · inverse ${point(cross.locality.fold.inverse)}.`,
+      `Fixed normal ${point(square.normals.fixed)} · moving normal ${point(square.normals.moving)}. The crease keeps both faces available.`,
+      ...square.reference_marks.map(mark => `${mark.office.replaceAll("_", " ")} ${point(mark.original)} → ${point(mark.image)} · inverse ${point(mark.inverse)}.`)
+    ].filter(Boolean).join("\n")
+    this.drawWobblingSquare(square, netting, held, cross?.locality.fold)
   }
 
-  drawWobblingSquare(square, netting, held) {
+  drawWobblingSquare(square, netting, held, crossFold) {
     const canvas = this.element("wobbling-diagram")
     const pen = canvas.getContext("2d")
     if (!pen) return
@@ -4906,8 +5016,16 @@ class Aperture {
     stroke([[0, 0, 0], [4, 4, 0]].map(oblique), "#9baeb0")
     dot(oblique([2, 2, 0]), "#f4ece0", 3)
     if (!held) {
-      stroke([point, folded].map(oblique), "#ffd18e")
-      dot(oblique(folded), "#ffd18e", 5)
+      stroke([point, folded].map(oblique), "#98e5d3")
+      dot(oblique(folded), "#98e5d3", 4)
+    }
+    if (crossFold) {
+      const [x, y] = oblique(crossFold.local.folded_point)
+      pen.beginPath()
+      pen.arc(x, y, 8, 0, 2 * Math.PI)
+      pen.strokeStyle = "#ffd18e"
+      pen.lineWidth = 2
+      pen.stroke()
     }
   }
 

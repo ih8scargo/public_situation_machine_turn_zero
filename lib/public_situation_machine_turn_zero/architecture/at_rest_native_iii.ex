@@ -211,6 +211,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
           owner: owner,
           datum: bar.datum.reference,
           native_point: bar.native_point,
+          native_ordinates: bar.datum.ordinates,
           native_center: bar.native_return,
           native_four: Enum.map(bar.datum.four, &CardRelationings.native_point(&1, bar.chart)),
           native_line: Enum.map(bar.datum.line, &CardRelationings.native_point(&1, bar.chart)),

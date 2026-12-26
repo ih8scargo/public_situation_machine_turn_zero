@@ -262,10 +262,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognition do
       chart: chart,
       scope: :prepared_comparison,
       courses: [
-        %{id: "XT-first", from: start, to: joint, office: :reliable_joint},
-        %{id: "XT-second", from: joint, to: finish, office: :re_referenced_elevation},
-        %{id: "YT-first", from: start, to: joint, office: :toward_elevation},
-        %{id: "YT-second", from: joint, to: finish, office: :pretending_elevation}
+        %{
+          id: "XT-first",
+          from: start,
+          to: joint,
+          office: :reliable_joint,
+          stock: 0.020,
+          lateral_origin: nil,
+          adjoining_face: nil,
+          face_normal: nil
+        },
+        %{
+          id: "XT-second",
+          from: joint,
+          to: finish,
+          office: :re_referenced_elevation,
+          stock: 0.020,
+          lateral_origin: nil,
+          adjoining_face: nil,
+          face_normal: nil
+        },
+        %{
+          id: "YT-first",
+          from: start,
+          to: joint,
+          office: :toward_elevation,
+          stock: 0.020,
+          lateral_origin: nil,
+          adjoining_face: nil,
+          face_normal: nil
+        },
+        %{
+          id: "YT-second",
+          from: joint,
+          to: finish,
+          office: :pretending_elevation,
+          stock: 0.020,
+          lateral_origin: nil,
+          adjoining_face: nil,
+          face_normal: nil
+        }
       ],
       filed_centerline: %{
         source: section.monitor.source,

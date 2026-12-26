@@ -79,7 +79,7 @@ export function compareArcStations(reference, trial, bounds, direction = 1) {
   const stations = Array.from({length: 5}, (_, i) => direction === 1 ? bounds[0] + i : bounds[1] - i);
   const ordered = samples => samples?.length === stations.length && stations.every((station, i) => {
     const item = samples[i];
-    return item?.station === station && item.point?.length === 3 && item.point.every(Number.isFinite);
+    return item?.station === station && Array.isArray(item.point) && item.point.length === 3 && item.point.every(Number.isFinite);
   });
   if (!ordered(reference) || !ordered(trial)) return {rows: [], maximum: null, refusal};
   const byStation = new Map(trial.map(sample => [sample.station, sample.point]));
@@ -94,8 +94,8 @@ export function compareArcStations(reference, trial, bounds, direction = 1) {
 }
 
 export function arcPair(data, register) {
-  const { id, points, stations } = data.world.seventh[0];
-  const rises = register.deformationTrial;
+  const { id, points = [], stations = [] } = data.world.seventh[0];
+  const rises = register.deformationTrial ?? [];
   const reference = points.map((point, i) => ({station: stations[0] + i, point}));
   const trialSamples = rises.map((rise, i) => ({
     station: stations[0] + i,
