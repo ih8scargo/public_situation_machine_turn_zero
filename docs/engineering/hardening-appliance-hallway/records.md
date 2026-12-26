@@ -1576,3 +1576,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-284 · Bill Green XXVI · A-first FIRST TOUCH, axial Handle and authored Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr284-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr284-source/entry.json). Enter on the exact changed CR-282 seal. Recover two retained HALFs, the finite Groundward-axis comparison, original authoring Frame and authorized preview or Return.
+
+[Worked Return](bill-xxii-janusite-atlas/cr284-first-touch-handle-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr284-first-touch-handle-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr284-source/return.json). The recognized First Touch, both prepared HALFs, exact G-axis Handle and signed C sweep, original Authoring Frame and two independent signed reference trials carry with exact FOUR Return. Original author point and datum, physical coupling and actual consequential receipt remain held.
