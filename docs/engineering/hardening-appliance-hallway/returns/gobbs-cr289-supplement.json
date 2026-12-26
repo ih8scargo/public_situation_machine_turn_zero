@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "61ace088bed423b52a9ad63966a13d35d8f4fd84",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr289-supplement.json"
+  },
+  "candidate": "b87c3a5a0f1c9ae6cb52c3c5fd679916b6f7ee4e",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The explicit receipt identifies the signed own and offered Screen references. Existing B58 and Pocketing retain original point and datum through exact prior FOUR. Same-occurrence mounted receiving vertices, Seat/Stanchion fit and supported contact remain unresolved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Separate named markers expose retained Cross and current Regard. The Structural Table edge and the Water Table rim give different negative results at the same signed foot. BACK HERE and chart change are reversible. The Cross remains separate. E, actual Detent, mounted receiver support and consequential RE-STEP retain independent predicates."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "30 focused native tests, 346 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. Full exact native suite is in progress. The entering signed SOUNDING adverse is separately carried.",
+      "evidence": {
+        "commit": "3080a1214a7e65d553cc2cbba15358bcf95995e5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-supplement/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact ordinary connected Chromium verified the held B Cross beside a different A preview, a failed out-of-face trial, BACK HERE, same-point Regard through the current Cross, independent release and the reciprocal A-first retention read in B. Its visible dot and diamond, labels, stale ticket, separate election and fresh state after authenticated reload passed with both HALFs and TURN ZERO. Both offering directions still recovered the same authorized B58, original datum, Screen and prior ordered FOUR across chart change or reentry. Current grant withdrawal refused, with acquisition seeded only for the suppliers.",
+      "evidence": {
+        "commit": "3080a1214a7e65d553cc2cbba15358bcf95995e5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr289-supplement/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr289-supplement",
+      "served": "b87c3a5a0f1c9ae6cb52c3c5fd679916b6f7ee4e",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
