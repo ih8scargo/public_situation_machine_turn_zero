@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
     AcquiredTail,
     AtRestBodilySection,
     AtRestConjoint,
+    AtRestStationRegistration,
     Bearingings,
     BowStringRegard,
     CardRelationings,
@@ -49,6 +50,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
 
     fixed = AtRestConjoint.reliable_six(AtRestBodilySection.read().seat)
     wall = Enum.find(Computatorium.registration().inscriptions, &(&1.id == "yt-to-xt"))
+    selected = Enum.find(rows, &(&1.id == target))
 
     %{
       office: "CENTER THROUGH CENTER · signed optical Regard",
@@ -65,7 +67,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
         screen_edge_midpoint: bow.triangle.edge_midpoint
       },
       rows: rows,
-      selected: Enum.find(rows, &(&1.id == target)),
+      selected: selected,
+      out_reading: point_regard(clip, five, selected, chart),
       bow: bow_read(bow, retained, near, five, chart),
       reference_six: course(fixed["path"], fixed["office"], chart),
       yt_to_xt: course(wall.points, wall.source, chart),
@@ -79,6 +82,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCenterThrough do
       cob: cob_read(retained, five, groundward, chart)
     }
   end
+
+  defp point_regard(clip, five, %{id: id, five: %{ray: %{endpoints: [_, toward]}}}, chart) do
+    scope =
+      clip
+      |> Map.take([:registration, :receiver, :pathway, :term, :turn])
+      |> Map.merge(%{face: five.source, target: id})
+
+    AtRestStationRegistration.out_read(scope, chart, :particular_regard, [five.center], [toward])
+  end
+
+  defp point_regard(_, _, _, _), do: nil
 
   defp comparison(from, toward, near, face, chart) do
     %{

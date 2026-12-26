@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     AtRestGlass,
     AtRestHarbor,
     AtRestNativeIII,
+    AtRestStationRegistration,
     CardMotor,
     CardRelationings,
     CardThreshold,
@@ -42,6 +43,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   def paired_line(pair, prepared) do
     ordinary = get_in(prepared, [:plane, "corners"])
 
+    source =
+      prepared &&
+        prepared
+        |> Map.take([:pocket, :address, :preceding, :draft_revision, :documented_source])
+        |> Map.put(:road, get_in(prepared, [:reservation, "registration"]))
+
     comparison =
       case ordinary do
         [_, _, _, _] ->
@@ -56,22 +63,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       phase: "PRETEND",
       ordered_stations: Enum.map(pair.contacts, &(pair.station + &1.delta)),
       ordinary: ordinary,
-      source:
-        prepared &&
-          prepared
-          |> Map.take([:pocket, :address, :preceding, :draft_revision, :documented_source])
-          |> Map.put(:road, get_in(prepared, [:reservation, "registration"])),
+      source: source,
       comparison: comparison,
       charts:
         Map.new(~w(A B), fn chart ->
           points = &Enum.map(&1, fn point -> CardRelationings.point(point, chart) end)
+          before = points.(pair.prior)
+          candidate = points.(pair.corners)
+
+          scope = %{
+            source: source,
+            station: pair.station,
+            office: "paired Bar LOCK preview"
+          }
 
           {chart,
            %{
-             reliable: points.(pair.prior),
-             candidate: points.(pair.corners),
+             reliable: before,
+             candidate: candidate,
              ordinary: ordinary && points.(ordinary),
-             return: points.(pair.prior)
+             return: before,
+             out_reading:
+               AtRestStationRegistration.out_read(
+                 scope,
+                 chart,
+                 :prepared_bar_regard,
+                 before,
+                 candidate
+               )
            }}
         end),
       elected: nil,

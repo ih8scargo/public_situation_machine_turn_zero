@@ -289,6 +289,7 @@ export class DirectedHarbor {
     this.control("stage-center").hidden = true
     this.centerReceipt = this.stagedCenter = this.clipRequest = this.fiveRequest = this.referenceRequest = null
     this.part("reference-values").textContent = ""
+    this.referenceStations(null)
     this.part("reference-target").value = "four"
     this.part("incoming-five").hidden = true
     this.part("five-surface").hidden = true
@@ -359,9 +360,32 @@ export class DirectedHarbor {
     })
   }
 
+  referenceStations(ring) {
+    const select = this.part("reference-target")
+    select.querySelectorAll("[data-registered-ring]").forEach(group => group.remove())
+    if (!ring) return
+    for (const [label, rows] of [
+      ["Outer ring Stationings", ring.stations.map(row => [row.id, "Ring " + row.address[1]])],
+      ["Prepared outer faces", ring.faces.map(row => [row.address,
+        row.stations.join("–") + " · sector " + row.sectors.join("→")])]
+    ]) {
+      const group = document.createElement("optgroup")
+      group.label = label
+      group.dataset.registeredRing = ""
+      group.append(...rows.map(([value, text]) => new Option(text, value)))
+      select.append(group)
+    }
+  }
+
   incomingFive(action) {
     const {host, part, stagedCenter} = this
     if (!stagedCenter?.selection || !this.panel.open || !host.element("harbor").open || this.fiveRequest) return
+    if (stagedCenter.recovery) {
+      stagedCenter.recovery.then(current => {
+        if (current && this.stagedCenter === stagedCenter) this.incomingFive(action)
+      })
+      return
+    }
     const request = this.fiveRequest = Symbol()
     host.appliance.sendPreference("at-rest-incoming-five", {
       action: action+"-five", reference: stagedCenter.reference,
@@ -383,6 +407,7 @@ export class DirectedHarbor {
         const {comparison, structural, first_missing, independent, engaging_menting: engaging} = five.purchase_section
         const sourceSection = engaging?.section
         const bridge = engaging?.seventh_bridge
+        const registration = five.purchase_section.station_registration
         const materialCourse = sourceSection ? [
           "THERE–HERE ENGAGING-MENTING · acquired source marks " + sourceSection.authored_extent.join("–"),
           "Prepared reciprocal frame inverse " + sourceSection.inverse_residual.toExponential(3),
@@ -402,8 +427,10 @@ export class DirectedHarbor {
         ] : []
         renderZeroI(part("five-zero-i-reading"), five.purchase_section.zero_i, five.chart,
           sameStage ? registeredFive : null)
-        mountFiveComparison(part("five-comparison"), independent, (chart, admit) => {
-          if (!["A","B"].includes(chart) || this.stagedCenter !== stagedCenter) return admit(false)
+        mountFiveComparison(part("five-comparison"), independent, async (chart, admit) => {
+          if (!["A","B"].includes(chart)) return admit(false)
+          const recovery = stagedCenter.recovery
+          if ((recovery && !await recovery) || this.stagedCenter !== stagedCenter) return admit(false)
           host.appliance.sendPreference("at-rest-incoming-five", {
             action: "read-five", reference: stagedCenter.reference, source: host.source, chart: stagedCenter.chart
           }, readback => {
@@ -426,6 +453,13 @@ export class DirectedHarbor {
           ...contacts.map(contact => contact.face + " · " + point(contact.forward.point)),
           "Separate structural comparison · gap " + structural.magnitude.toFixed(12) + " EX-TENT",
           ...materialCourse,
+          ...(registration ? [
+            "Own Seat occasion " + registration.scope.seat_occasion + " · Stationing 24 mount held",
+            "Registered ordered FOUR and separate CENTER · " +
+              registration.out_readings.staged_advances.map(read =>
+                read.scope.station.slice(1).join("→")).join(" / ") + " prepared",
+            "27→28 Landinging refused · " + registration.out_readings.landinging.reason
+          ] : []),
           first_missing
         ].join("\n")
         part("five-cob").textContent = [five.cob.ft, five.cob.tf]
@@ -435,7 +469,11 @@ export class DirectedHarbor {
           " · receiving TURN " + five.receiving_turn
         part("five-surface").dataset.receipt = five.receipt
         if (sameStage && !stagedCenter.selection.elected) {
-          this.recoverElectedCenter(stagedCenter, registeredFive)
+          const recovery = this.recoverElectedCenter(stagedCenter, registeredFive)
+          stagedCenter.recovery = recovery
+          recovery.then(() => {
+            if (stagedCenter.recovery === recovery) stagedCenter.recovery = null
+          })
         }
       } else {
         part("five-cob").textContent = part("five-section").textContent = ""
@@ -450,15 +488,24 @@ export class DirectedHarbor {
 
   recoverElectedCenter(stagedCenter, five) {
     const {host, part} = this
-    host.appliance.sendPreference("at-rest-harbor-exchange", stagedCenter.packet, reply => {
-      if (this.stagedCenter !== stagedCenter || part("five-surface").dataset.receipt !== five.receipt) return
-      const stage = reply.stage
-      if (!reply.center_clip || stage?.registration !== five.registration ||
-          stage.center.screen !== five.receiver || stage.chart !== five.chart ||
-          stage.interim_standing.selection?.elected !== true) return
-      stagedCenter.reference = reply.center_clip
-      stagedCenter.selection = stage.interim_standing.selection
-      part("center-clip").hidden = false
+    return new Promise(resolve => {
+      host.appliance.sendPreference("at-rest-harbor-exchange", stagedCenter.packet, reply => {
+        if (this.stagedCenter !== stagedCenter || part("five-surface").dataset.receipt !== five.receipt) {
+          resolve(false)
+          return
+        }
+        const stage = reply.stage
+        if (!reply.center_clip || stage?.registration !== five.registration ||
+            stage.center.screen !== five.receiver || stage.chart !== five.chart ||
+            stage.interim_standing.selection?.elected !== true) {
+          resolve(false)
+          return
+        }
+        stagedCenter.reference = reply.center_clip
+        stagedCenter.selection = stage.interim_standing.selection
+        part("center-clip").hidden = false
+        resolve(true)
+      })
     })
   }
 
@@ -823,6 +870,11 @@ export class DirectedHarbor {
           status.textContent += " · PRETEND THREE · ONE TWO THREE RE-STEPPING."
         }
         const advances = stage.staged_advance
+        const registration = stage.station_registration
+        if (registration?.ring) {
+          const {stations, faces} = registration.ring
+          status.textContent += ` · Registered native ring ${stations[0].address[1]}–${stations.at(-1).address[1]} · ${faces.length} prepared faces · own Seat ${registration.scope.seat_occasion}.`
+        }
         if (advances) {
           const course = advances.stages.map(row => row.reference_height.toFixed(2)).join(" → ")
           status.textContent += ` · Three .13 PRETEND advances · ${course} · Tail held.`
@@ -882,6 +934,7 @@ export class DirectedHarbor {
         part("five-elect").hidden = Boolean(selection?.elected)
         part("five-read").hidden = !selection?.elected
         part("reference-values").textContent = ""
+        this.referenceStations(registration?.ring)
         part("reference-target").value = "four"
         this.referenceRequest = null
         part("five-status").textContent = ""

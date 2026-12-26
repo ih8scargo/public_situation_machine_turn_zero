@@ -72,6 +72,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagedAdvance do
 
         %{
           index: index,
+          comparative_station: index + 24,
           extent: offset,
           reference_height: Float.round(base_height + offset, 10),
           corners: corners,

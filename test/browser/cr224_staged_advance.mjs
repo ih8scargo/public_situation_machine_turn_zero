@@ -1184,15 +1184,71 @@ try {
       center: renewed.receipt.projected_hailing.charts[chart].own_two
     })
     const chartStage = await sourceStage(pupil, chart)
+    const registered = chartStage.stage.station_registration
+    assert.equal(registered.chart, chart)
+    assert.equal(registered.scope.registration, renewed.receipt.registration)
+    assert.equal(registered.scope.screen, chartStage.stage.center.screen)
+    assert.deepEqual(registered.scope.extent, shared.source.extent)
+    assert.equal(registered.scope.turn, 0)
+    assert.equal(registered.scope.office, "tf")
+    assert.equal(registered.ring.namespace, "cb:yt-pipe")
+    assert.deepEqual(registered.ring.regions.map(row => row.stations), [[20,24],[24,28],[28,32]])
+    assert.equal(registered.ring.stations.length, 13)
+    assert.equal(registered.ring.edges.length, 12)
+    assert.equal(registered.ring.faces.length, 96)
+    assert.ok(registered.ring.faces.every(face => face.inverse_residual < 1e-9))
+    assert.equal(registered.ring.physical_join, null)
+    assert.equal(registered.station_24.mounted_stanchion, null)
+    assert.deepEqual(registered.local_four.corners, chartStage.stage.center.corners)
+    assert.equal(registered.local_four.points.length, 5)
+    assert.equal(registered.w_m.ft.office, "W FROM HERE")
+    assert.equal(registered.w_m.tf.office, "M FROM approaching Standing")
+    assert.equal(registered.w_m.mounted_strokes, null)
+    assert.equal(registered.collar_sail.term, registered.scope.local_term)
+    for (const [i, point] of registered.collar_sail.valve_face.collarSection.entries()) {
+      const transported = registered.collar_sail.transport.transported[i]
+      assert.ok(Math.hypot(...point.map((n, j) => n - transported[j])) < 1e-9)
+    }
+    assert.equal(registered.head_tail.ft_disclosed_tail.turn, 1)
+    assert.equal(registered.head_tail.tf_prepared.interim_interim_tail.confirmation, null)
+    assert.equal(registered.head_tail.tf_acquired_tail, null)
+    const outReads = registered.out_readings
+    assert.equal(outReads.staged_advances.length, 3)
+    for (const [i, advanceRead] of outReads.staged_advances.entries()) {
+      assert.deepEqual(advanceRead.scope.station, ["cb:yt-pipe", 24+i, 25+i])
+      assert.deepEqual(advanceRead.return, advanceRead.before)
+      assert.equal(advanceRead.effect, "none")
+      assert.ok(advanceRead.offsets.every(offset => Math.abs(offset.extent - .13) < 1e-9))
+    }
+    assert.equal(outReads.filed_seventh.scope.filed_seventh.turn, 1)
+    assert.deepEqual(outReads.filed_seventh.return, outReads.filed_seventh.before)
+    assert.deepEqual(outReads.landinging.scope, registered.scope)
+    assert.deepEqual(outReads.landinging.return, registered.local_four.corners)
+    assert.equal(outReads.landinging.status, "refused")
+    assert.equal(outReads.landinging.after, null)
     const stageRef = {reference: chartStage.center_clip, chart}
     const signed = await clipEvent(pupil, {action:"reference", ...stageRef, target:"finished-table"})
     assert.equal(signed.reference_read.units, "EX-TENT")
     assert.equal(signed.reference_read.feet_per_extent, null)
     assert.ok(signed.reference_read.inverse < 1e-12)
+    assert.equal(signed.reference_read.out_reading.operation, "signed_regard")
+    assert.deepEqual(signed.reference_read.out_reading.return, [signed.reference_read.from])
     const replayDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"finished-table"})
     assert.deepEqual(replayDatum, signed)
     assert.match((await clipEvent(pupil, {action:"reference", ...stageRef, target:"unregistered"})).refusal,
       /Choose a registered datum/)
+    const ringPoint = await clipEvent(pupil, {action:"reference", ...stageRef, target:"cb:yt-pipe/station/24"})
+    assert.ok(Math.hypot(...ringPoint.reference_read.toward.map(
+      (n, i) => n - registered.ring.stations[4].point[i])) < 1e-9)
+    assert.equal(ringPoint.reference_read.out_reading.scope.revision, registered.ring.revision)
+    const stationFace = registered.ring.faces[32]
+    const ringFace = await clipEvent(pupil, {action:"reference", ...stageRef, target:stationFace.address})
+    assert.deepEqual(ringFace.reference_read.out_reading.scope.face_basis, stationFace.basis)
+    assert.ok(Math.hypot(...ringFace.reference_read.toward.map((n, i) => n - stationFace.center[i])) < 1e-9)
+    for (const target of ["24", "Gauge/station/24", "cb:yt-pipe/station/33"]) {
+      assert.match((await clipEvent(pupil, {action:"reference", ...stageRef, target})).refusal,
+        /Choose a registered datum/)
+    }
     const zeroDatum = await clipEvent(pupil, {action:"reference", ...stageRef, target:"four"})
     assert.ok(zeroDatum.reference_read.chord < 1e-12)
     assert.ok(chartStage.stage.interim_standing.selection?.available,
@@ -1247,6 +1303,11 @@ try {
     const localRead = await fiveAction(pupil, "read-five", sameRef)
     assert.equal(localRead.ordinary_five.receipt, electedId)
     const purchase = localRead.ordinary_five.purchase_section
+    const faceAtFive = purchase.station_registration
+    assert.equal(faceAtFive.receipt, electedId)
+    assert.equal(faceAtFive.scope.reference, registered.scope.reference)
+    assert.equal(faceAtFive.scope.seat_occasion, registered.scope.seat_occasion)
+    assert.equal(faceAtFive.first_missing, "material_point")
     const joined = purchase.engaging_menting
     assert.equal(joined.five.receipt, electedId)
     assert.equal(joined.gauge_stationing, currentStage.stage.oag_station.stationing.reference)
@@ -1310,6 +1371,10 @@ try {
     const oppositeRef = {reference:opposite.center_clip, chart:reciprocalChart}
     const oppositeRead = await fiveAction(pupil, "read-five", oppositeRef)
     assert.equal(oppositeRead.ordinary_five.receipt, electedId)
+    const oppositeRegistration = oppositeRead.ordinary_five.purchase_section.station_registration
+    assert.equal(oppositeRegistration.scope.reference, faceAtFive.scope.reference)
+    assert.equal(oppositeRegistration.chart, reciprocalChart)
+    assert.notDeepEqual(oppositeRegistration.local_four.corners, faceAtFive.local_four.corners)
     assert.equal(oppositeRead.ordinary_five.purchase_section.engaging_menting.reference, joined.reference)
     const reciprocalBridge = oppositeRead.ordinary_five.purchase_section.engaging_menting.seventh_bridge
     assert.equal(reciprocalBridge.chart, reciprocalChart)

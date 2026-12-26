@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     AtRestPurchaseComparison,
     AtRestOnOn,
     AtRestRegarding,
+    AtRestStationRegistration,
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
@@ -387,6 +388,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       purchase_section: %{
         zero_i: zero_i,
         engaging_menting: AtRestFiveAttachment.course(record, stage, mounting),
+        station_registration: station_at_five(stage[:station_registration], mounting),
         observationing_five: observationing_five(stage, record["id"]),
         structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
         comparison: profile,
@@ -406,6 +408,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       }
     }
   end
+
+  defp station_at_five(
+         %{
+           scope: %{
+             screen: screen,
+             registration: registration,
+             extent: extent,
+             seat_occasion: seat
+           }
+         } =
+           read,
+         %{
+           recipient: %{screen: screen, registration: registration},
+           seat: %{occasion: seat},
+           receipt: receipt,
+           extent: extent
+         }
+       ) do
+    read
+    |> Map.take([:scope, :chart, :local_four, :station_24, :w_m, :out_readings, :first_missing])
+    |> Map.put(:receipt, receipt)
+  end
+
+  defp station_at_five(_, _), do: nil
 
   defp observationing_five(
          %{center: %{point: center, corners: corners, screen: screen}} = stage,
@@ -443,7 +469,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   defp selected_surface(reading, _, _, _), do: reading
 
   @doc "Read a registered 3D datum in the already revalidated Harbor stage."
-  def signed_reference(%{chart: chart, center: center, receiving_here: here, path: path}, target) do
+  def signed_reference(
+        %{chart: chart, center: center, receiving_here: here, path: path} = stage,
+        target
+      ) do
     optics = Computatorium.registration().optics
 
     [[_, _, _] = low, [_, _, _] = high] =
@@ -460,10 +489,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       "camera" => {optics.invariant_camera, optics.source}
     }
 
-    with {native, source} <- references[target] do
+    addressed =
+      case references[target] do
+        {native, source} -> {native, source, %{}}
+        nil -> AtRestStationRegistration.datum(stage[:station_registration], target)
+      end
+
+    with {native, source, address} <- addressed do
       point = CardRelationings.point(native, chart)
       offset = sub(point, center.point)
-      zero = CardRelationings.point([0, 0, 0], chart)
+      affine = AtRestStationRegistration.chart_frame(chart)
+
+      scope =
+        Map.merge(address, %{
+          registration: stage.registration,
+          screen: center.screen,
+          term: path.term,
+          turn: stage.turn,
+          target: target,
+          source: source
+        })
 
       %{
         chart: chart,
@@ -473,12 +518,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         from: center.point,
         toward: point,
         vector: offset,
-        linear_columns:
-          Enum.map(
-            [[1, 0, 0], [0, 1, 0], [0, 0, 1]],
-            &sub(CardRelationings.point(&1, chart), zero)
-          ),
-        translation: zero,
+        linear_columns: affine.linear_columns,
+        translation: affine.translation,
+        out_reading:
+          AtRestStationRegistration.out_read(scope, chart, :signed_regard, [center.point], [point]),
         native_up: Enum.at(sub(native, center.native), 1),
         chord: norm(offset),
         inverse: norm(sub(CardRelationings.native_point(point, chart), native)),

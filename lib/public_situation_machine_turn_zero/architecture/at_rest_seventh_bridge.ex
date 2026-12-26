@@ -42,7 +42,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeventhBridge do
     with %{extent: count} <- SameMaterialSource.reserve(ledger),
          true <- last <= count,
          %{carried: fraction} <- AtRestStorybooking.phase(turn),
-         {:ok, %{"fraction" => ^fraction, "carried" => carried, "inverse" => residual}} <-
+         {:ok,
+          %{
+            "fraction" => ^fraction,
+            "source" => original,
+            "carried" => carried,
+            "inverse" => residual
+          }} <-
            AtRestStorybooking.replay(turn) do
       sign = &CardRelationings.point(&1, chart)
       span = Enum.slice(marks, first - 1, last - first + 1)
@@ -57,6 +63,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeventhBridge do
           preceding: preceding,
           turn: index,
           fraction: fraction,
+          original_four: Enum.map(original, sign),
           ordered_four: Enum.map(carried, sign),
           variance: AnchoredProjectioning.variance(developed, chord, fraction),
           inverse_residual: residual

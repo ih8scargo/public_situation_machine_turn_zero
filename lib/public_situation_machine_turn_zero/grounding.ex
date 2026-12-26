@@ -22,6 +22,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestRestep,
     AtRestOpening,
     AtRestReceivingCourse,
+    AtRestStationRegistration,
     AtRestPlaneRegister,
     AtRestPurchasingReferences,
     AtRestHairpin,
@@ -1252,6 +1253,23 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                     election =
                       AtRestReceivingCourse.incoming_selection(stage, four, meta, binding)
 
+                    advances =
+                      AtRestStagedAdvance.harbor(
+                        stage,
+                        relation,
+                        receipt,
+                        get_in(toward_saved, ["two", "digest"])
+                      )
+
+                    stage = Map.put(stage, :hairpin, hairpin)
+
+                    stage =
+                      Map.put(
+                        stage,
+                        :station_registration,
+                        AtRestStationRegistration.read(stage, relation, advances, visitor)
+                      )
+
                     if incoming in ~w(elect-five read-five) do
                       finish_incoming_selection(
                         incoming,
@@ -1282,7 +1300,6 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                          stage:
                            stage
                            |> Map.put(:groundward_registration, relation)
-                           |> Map.put(:hairpin, hairpin)
                            |> Map.put(:interim_standing, %{
                              prospective: interim,
                              four: four,
@@ -1294,15 +1311,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                                  get_in(toward_saved, ["harborSelections", binding["nonce"]])
                                )
                            })
-                           |> Map.put(
-                             :staged_advance,
-                             AtRestStagedAdvance.harbor(
-                               stage,
-                               relation,
-                               receipt,
-                               get_in(toward_saved, ["two", "digest"])
-                             )
-                           )
+                           |> Map.put(:staged_advance, advances)
                            |> Map.put(
                              :prepared_purchasing,
                              AtRestPurchasingReferences.staged(visitor, stage)

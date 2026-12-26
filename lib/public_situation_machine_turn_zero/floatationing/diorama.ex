@@ -35,7 +35,7 @@ defmodule PublicSituationMachineTurnZero.Floatationing.Diorama do
     zero_one = [inherited.zero, @foot, inherited.one]
     pipe = CoBuilding.selected(inherited, "cb:yt-pipe")
     stock = Enum.map(@stock, &stock(inherited, &1)) ++ [computer(source)]
-    facets = facets(pipe)
+    facets = outer_facets(pipe, 28..31)
     room = %{id: "room:SIX", bounds: @six, edges: box_edges(@six)}
     regions = for i <- 6..7, do: region(pipe, i)
     rail = source["rail"]
@@ -198,10 +198,11 @@ defmodule PublicSituationMachineTurnZero.Floatationing.Diorama do
     }
   end
 
-  defp facets(pipe) do
+  @doc "Read the filed circumferential sectors and their original frames on existing pipe segments."
+  def outer_facets(pipe, segments) do
     sections = G.pipe(pipe.points, pipe.outer_radius, pipe.inner_radius, 8).sections
 
-    for i <- 28..31, j <- 0..7 do
+    for i <- segments, j <- 0..7 do
       k = rem(j + 1, 8)
       a = Enum.at(sections, i)
       b = Enum.at(sections, i + 1)
