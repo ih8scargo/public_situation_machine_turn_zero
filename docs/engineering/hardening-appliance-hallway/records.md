@@ -1545,3 +1545,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-272 · Bill Green XXVI · A-first PITTONING through FIVE
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr272-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr272-source/entry.json). CR-271 sealed witness carried. Authorized original Purchasing Point, ordinary typed election and material fit retain their exact qualification boundaries.
+
+[CR-272 XXVI Worked Return and directed Head A H24](bill-xxii-janusite-atlas/cr272-pittoning-xxvi.md) · [Runnable comparison](bill-xxii-janusite-atlas/cr272-pittoning-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr272-source/return.json). Prepared Purchasing Point and exact authored occurrence remain separately identifiable in both charts. Coincident projection, wrong face and stale authoring controls passed. Native same-occurrence material point, live typed persistence and physical support remain held.
