@@ -1,0 +1,65 @@
+{
+  "entry": {
+    "commit": "3d01a5b4aea0858f7b1b1e43b287e5241952472f",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr274-conjoint-course.json"
+  },
+  "candidate": "46f37c9eca8c603432020ead180b84fcc4dbbd45",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-20",
+      "disposition": "continuing",
+      "account": "The existing received content-only Cartridge supplies the exact recipe to two distinct own Gallery Line bindings and their private determinations."
+    },
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The exact selected acquired range and reciprocal prepared section carry through elected FIVE. The same-occurrence Human-authored material point, fitted face and support, mounted E and actual acquisition and RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "24 focused ExUnit tests, 346 JavaScript checks and the local Invariants course passed with the signed SOUNDING refusal carried from the predecessor.",
+      "evidence": {
+        "commit": "ff561d53afea6672ee923a7869cd9130e8a1590d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr274-conjoint-course/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact connected Hailing and elected FIVE course in both independent owners and both charts. Exact retained marks, source inverse, stale/foreign refusal and same FOUR Return passed. Material point and mount remain held.",
+      "evidence": {
+        "commit": "ff561d53afea6672ee923a7869cd9130e8a1590d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr274-conjoint-course/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr274-conjoint-course",
+      "served": "46f37c9eca8c603432020ead180b84fcc4dbbd45",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact connected Cartridge recipe in two independent Gallery Frames. Preview and decline, own retained elections, fresh authentication, Exact Return and third-owner refusal passed. Native owner and control state matched its declared scopes.",
+      "evidence": {
+        "commit": "ff561d53afea6672ee923a7869cd9130e8a1590d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr274-conjoint-course/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr274-conjoint-course",
+      "served": "46f37c9eca8c603432020ead180b84fcc4dbbd45",
+      "check": "test/browser/cr274_cartridge_grocery.mjs",
+      "covers": [
+        "AC-20"
+      ],
+      "encompassing": false
+    }
+  ]
+}
