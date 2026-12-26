@@ -1541,3 +1541,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-271 · Receiving Return](gobbs-groundward-standing/cr271-gate-and-authored-line/receiving.md) · Human-delivered PRINT and exact scoped preflight.
 
 [Gobbs CR-271 · First Worked Return](gobbs-groundward-standing/cr271-gate-and-authored-line/interim.md) · Own authored grocery Line and retained private provision election. Same-occurrence TF Square and Gate engagement held.
+
+### CR-274 · Bill Green XXVI · A-first native course
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr274-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr274-source/entry.json). Re-anchored on Gobbs CR-271. Preserve the content-only Cartridge, private authored Grocery, original material point and each downstream physical or consequential hold at its separate scope.
