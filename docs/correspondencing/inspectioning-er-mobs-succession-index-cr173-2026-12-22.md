@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-282
+
+[CR-282 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/89a11b0e4809882a9643fae15923fec91d4880a3/docs/correspondencing/inspectioning-er-mobs-cr282-receiving.md) · Direct Human hand-delivery. The changed CR-281 executable enters independent replay. CR-282 appoints the whole EIGHT and two owner HALFs, distinct 0/O and 1/I offices, the finite Ribbon, + Crossing and the same-source Letter/Cage/Helix/Toe joint. CR-282 changed connected replay awaits its actual seal.
+
 ## Incoming Human Appointmenting · CR-281
 
 [Independent CR-280 changed-seal Worked Return for CR-281 entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5ca4bf1162e1232757179f38518caefd4c77fb44/docs/correspondencing/inspectioning-er-mobs-cr280-first-sealed-worked-return.md) · Exact `1ab49459` native and connected replay. Two authenticated Harbor directions at recipient TURN ZERO, exact prior FOUR, new HALF remainder and signed Monitor/SEAM references. Three ACTUAL elevation endpoints remain nil. The sampled 3.21 candidate matches the filed arithmetic and awaits the common Table occurrence. The inherited signed SOUNDING failure carries. A separate connected CR-281 replay awaits its changed seal. [Independent Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5ca4bf1162e1232757179f38518caefd4c77fb44/docs/architecture/constitutional-invariants/rounds/independent-cr280-cross-registration/return.json)
