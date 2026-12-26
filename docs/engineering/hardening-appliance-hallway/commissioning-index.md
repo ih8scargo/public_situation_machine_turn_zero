@@ -1,5 +1,9 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+## December 26 Pacific · [CR-284 · FIRST TOUCH, TWO HALFs, AXIAL Handle THROUGH Caging and Authoring Frame · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/08711195e07d2b2983206e67e57890c2ffbef9a5/docs/correspondencing/conjoint-cr284-first-touch-chaining-half-axial-handle-authoring-frame-hold-here-try-there-all-six-2026-12-26.md)
+
+**AT REST YELLOW · Human-appointed ONE PRINT, verified immutable link furnished before housekeeping.** §§ ONE–FOUR FIRST TOUCH/HALFs, axial Handle G/SIX/C and signed inverse, native authoring Frame/original point AND datum through own B58/FIVE, two independent .01 offices; § FIVE bounded ordinary Hold HERE/Try THERE/Show what follows/BACK HERE; §§ SIX–EIGHT earlier CR-283/282 and Independent joints, exact acceptance and six directed offices; § NINE Projectioning-er interim/final publication. See ONE authoritative PRINT, not duplicate Return. No inferred native change, receipt or release.
+
 ## December 26 Pacific · [CR-283 · Authored FIVE, TWO Leading Toes, FORE EDGE and Foot-Restinging Projectioning · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ba36c4eed9eb5aabb37029ae7172f7196ce71859/docs/correspondencing/conjoint-cr283-fore-edge-turn-zero-two-leading-toes-authored-five-foot-restinging-projectioning-all-six-2026-12-26.md)
 
 **AT REST YELLOW · Human-appointed conjoint PRINT FOR ALL SIX.** Exact full immutable readback verified and hand-delivery link furnished BEFORE housekeeping. §§ ONE–SIX register Human appointments, original authored point AND datum and both Leading Toes, Foot-Restinging faces, .94/two .06 Relationings, FORE EDGE/TURN ZERO, PRETEND 90° raising and exact offset, TWELVE and authored CENTER; §§ SEVEN–NINE carry inherited joints, acceptance and six offices. See ONE PRINT; no receipt or release inferred.
