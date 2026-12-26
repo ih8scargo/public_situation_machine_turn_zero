@@ -1535,3 +1535,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-270 · Receiving Return](gobbs-groundward-standing/cr270-grocery-read/receiving.md) · Exact Human PRINT and scoped preflight.
 
 [Gobbs CR-270 · First Worked Return](gobbs-groundward-standing/cr270-grocery-read/interim.md) · Deterministic prepared quantity read through the current own Gallery Line. Live typed appointments and disclosure held.
+
+### CR-271 · Bill Green XXVI · A-first elected face and authored Line
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr271-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr271-source/entry.json). Exact CR-270 executable and preserved holds carried into the CR-271 source round.
