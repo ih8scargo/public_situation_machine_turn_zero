@@ -1564,3 +1564,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-279 · Bill Green XXVI · Intervening exact changed CR-278 replay
 
 [Changed A-first Worked Return](bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr279-cr278-changed/return.json). The 104 newly eligible boundary faces, independent ancillary data, prepared Seat–Stanchion–24 and ordinary first missing material operand are verified on the exact changed executable.
+
+### CR-280 · Bill Green XXVI · A-first Monitor offset and Remainders
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr280-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr280-source/entry.json). Exact inherited cross-registration and CR-279 changed-scope H24 carry into the ordinary Remainder, reliable Monitor reference and signed W/M inquiry.
