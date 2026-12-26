@@ -1592,3 +1592,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-288 · Human-furnished RE-SOUNDING for all Engineering Standings
 
 [Human-furnished sequence and current wording](bill-xxii-janusite-atlas/cr288-human-resounding-xxvi.md) · [Bill XXVI Receiving](bill-xxii-janusite-atlas/receiving-cr288-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr288-source/entry.json). **UP BY ONE, THROUGH BY, OUT BY ONE FROM HERE.** Preserve the authorized first Buttoning in B, the two COBs ALONGSIDE WITH in the Head office, and the separate later Tail action only upon a qualified next landing.
+
+[XXVI Worked Return](bill-xxii-janusite-atlas/cr288-bar-and-glass-return-xxvi.md) · [Directed finite comparison](bill-xxii-janusite-atlas/cr288-directed-return-xxvi.mjs). Four .02 profiles and both signed tangents at E, common-depth Glass adverse, Slate inverse, and the first missing owner-elected CENTER to mounted Bar receiver.
