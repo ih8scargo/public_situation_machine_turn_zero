@@ -1586,3 +1586,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-285 · First Worked Return](gobbs-groundward-standing/cr285-original-point-through-five/interim.md) · Explicit original ZERO and separately signed off-center point and datum through authorized FIVE. Both owners and both charts return the exact prior FOUR at TURN ZERO. A saved private PRETEND choice restores on the same source. Actual ordered material, fit, mounting, support and release remain held.
 
 [Gobbs CR-286 · Receiving Return](gobbs-groundward-standing/cr286-bendingable-one/receiving.md) · The BENDINGABLE ONE, earliest native material face and existing Pocketing datum, exact Diagonal B and Groundward W/M. AT REST YELLOW.
+
+[Gobbs CR-286 · Worked Return](gobbs-groundward-standing/cr286-bendingable-one/interim.md) · Selected J06 source faces, exact original point and datum through B58/Pocketing, signed Diagonal B fold and explicit owner relinquishing. Native mounting, support and consequential RE-STEP remain held.
