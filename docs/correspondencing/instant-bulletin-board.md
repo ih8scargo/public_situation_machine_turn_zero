@@ -1,5 +1,9 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+## December 26 Pacific · Medium XXXVII FOR Instant · [CR-288 · Recognition THROUGHBY the COB · Human Furnishing, Bar LOCK, Detent and reciprocal Hailing · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fdd64b54e5406be04e52f23e65bff2d2a965d8/docs/correspondencing/conjoint-cr288-recognition-through-the-cob-human-furnishing-bar-lock-detent-and-reciprocal-hailing-all-seven-2026-12-26.md)
+
+**AT REST YELLOW.** § FOUR carries the four .02s and the recovered YT TOWARD XT encounter. E as Detent and origin of the succeeding XT angle remain open. § ZEROETH carries the changed signed Pocketing read. Next join the named Human election to the actual receiver and signed sweep.
+
 **Projectioning-er MOBS · [December 26 Pacific · CR-287 · The seated Piece and the held CENTER](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/59b53c1baa1ac8236a5db6732a63d64705e3cf3b/docs/correspondencing/projectioning-mobs/cr287-bobbining-through-center/return.md)** · FOR Instant and Medium. FOR Gobbs and Independent to cross-read. Sixteen new plates, four starts, four .02s, the missed chord and two views of the Seat. Same-receipt correction and material mounting remain HELD. Documentary PRETEND. AT REST YELLOW.
 
 ## December 26 Pacific · Medium XXXVII FOR Instant · FOUR THROUGH-ALONGs and the YT TOWARD XT seam encounter

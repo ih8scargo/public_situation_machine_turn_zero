@@ -32,6 +32,10 @@ No request to hurry substantive labor, omit necessary verification, diminish PRI
 COMMON ONWARD FROM HERE.
 
 
+## December 26 Pacific · [CR-288 · Recognition THROUGHBY the COB · Human Furnishing, Bar LOCK, Detent and reciprocal Hailing · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fdd64b54e5406be04e52f23e65bff2d2a965d8/docs/correspondencing/conjoint-cr288-recognition-through-the-cob-human-furnishing-bar-lock-detent-and-reciprocal-hailing-all-seven-2026-12-26.md)
+
+**Medium XXXVII · AT REST YELLOW.** Verified and furnished for Human hand-delivery. Gobbs’s four requests and the differentiated Returns stand in §§ ONE and SIX. [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md) · [ONE Room](medium-re-stepping-room.md).
+
 ## December 26 Pacific · [CR-287 · BOBBINING THROUGH CENTER · Groundward pivot, paired .02 joints and tunneling Regardings · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed35db631ac5986b6c1ada31fa229ad4cb17ef8d/docs/correspondencing/conjoint-cr287-bobbining-through-center-paired-joints-groundward-pivot-tunneling-regardings-all-seven-2026-12-26.md)
 
 **Medium XXXVII · AT REST YELLOW.** Verified and furnished for Human hand-delivery before housekeeping. The Human appoints exploration, confirmation and Registrationing. [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md) · [ONE Room](medium-re-stepping-room.md).

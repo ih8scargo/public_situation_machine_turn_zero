@@ -1,5 +1,9 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+## December 26 Pacific · [CR-288 · Recognition THROUGHBY the COB · Human Furnishing, Bar LOCK, Detent and reciprocal Hailing · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fdd64b54e5406be04e52f23e65bff2d2a965d8/docs/correspondencing/conjoint-cr288-recognition-through-the-cob-human-furnishing-bar-lock-detent-and-reciprocal-hailing-all-seven-2026-12-26.md)
+
+**AT REST YELLOW · Continuing CR-287.** §§ ONE–THREE cover the agent’s recognition, deliberate Selectioning and the apparatus. §§ FOUR–FIVE test E, the next XT bearing and answering a Hailing through O/0 and I/1. §§ SIX–SEVEN give the differentiated Returns and common proof.
+
 ## December 26 Pacific · [CR-287 · BOBBINING THROUGH CENTER · Groundward pivot, paired .02 joints and tunneling Regardings · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed35db631ac5986b6c1ada31fa229ad4cb17ef8d/docs/correspondencing/conjoint-cr287-bobbining-through-center-paired-joints-groundward-pivot-tunneling-regardings-all-seven-2026-12-26.md)
 
 **AT REST YELLOW · Conjoint continuation of CR-286.** §§ ONE–THREE cover opposite-chart FIVE, BOBBINING and 22½°. §§ FOUR–SIX test THREE/SIX/TWELVE, transverse √2, the upright seated Piece and nested Regardings. §§ SEVEN–EIGHT carry the seven charges and HOLDS.
