@@ -1584,3 +1584,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-285 · Receiving Return](gobbs-groundward-standing/cr285-original-point-through-five/receiving.md) · First Touch, original authored point and datum through the existing authorized FIVE and reciprocal Return. AT REST YELLOW.
 
 [Gobbs CR-285 · First Worked Return](gobbs-groundward-standing/cr285-original-point-through-five/interim.md) · Explicit original ZERO and separately signed off-center point and datum through authorized FIVE. Both owners and both charts return the exact prior FOUR at TURN ZERO. A saved private PRETEND choice restores on the same source. Actual ordered material, fit, mounting, support and release remain held.
+
+### CR-286 · Bill Green XXVI · A-first purchase and Diagonal B S-E-A-M
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr286-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr286-source/entry.json). Enter on exact Gobbs CR-285. Trace the two HALFs, paired finite section and signed tips, retained H and articulation, sixteen distinct finite cells and the material gap through own FIVE.
