@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "525ec5ef33433402c40b6dacb78833a23744f8ca",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr278-known-held.json"
+  },
+  "candidate": "eb0238fac0900a19111c92adc2eb149bad652105",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Ordinary CENTER and elected FIVE read the same authenticated Seat, authorized Screen, signed prepared registration and exact receipt. First missing is the original authored material point at that exact Hailing/Line and Placementing. Actual Seat/Stanchion mounting remains separately held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Native Stationings 20–32 and 576 face occurrences keep source and ordinary surface eligibility separate. Ring 24, reciprocal W/M, signed Cage comparisons, finite Collar and Valve reference, and prepared Gauge advances carry their own operands. Actual support, installed W/M, finite arrival, Landinging, receipt and consequential RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "49 focused ExUnit tests, 346 JavaScript checks, scoped formatting, warnings-as-errors compilation, asset build and local Invariants passed. The separate full ExUnit disposition is in the Worked Return.",
+      "evidence": {
+        "commit": "37e01d0160fe30148280e615f902d245f3574e61",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr278-known-held/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Chromium checks in both authenticated owner directions and both signed chart orders exercised current Seat and ring 24, known CENTER through elected FIVE, the separately unknown authored point, filed and further native face addresses, exact retained Return, reciprocal cage comparison, exterior refusal, reload, and owner and occurrence guards. Both recipients remained at TURN ZERO.",
+      "evidence": {
+        "commit": "37e01d0160fe30148280e615f902d245f3574e61",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr278-known-held/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr278-known-held",
+      "served": "eb0238fac0900a19111c92adc2eb149bad652105",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
