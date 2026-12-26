@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-289
 
+[CR-289 independent entering Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e7df4064cff7f262c25441761802ff4dbe6041ab/docs/correspondencing/inspectioning-er-mobs-cr289-entering-worked-return.md) · Native Door ONE recovered a nonzero signed OFFSET in A and B, with exact BACK HERE and distinct Cross custody. Finite Glass refused a same-depth lateral ray. Literal vertical projections of prepared Stations 25–27 all missed the filed Table. The Helical 17/16 and E controls keep their own scopes. The changed CR-289 ordinary course awaits its seal.
+
 [CR-289 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f114875fe1d0d46a6c824f5099aefc10968564a/docs/correspondencing/inspectioning-er-mobs-cr289-receiving.md) · Direct Human hand-delivery. Gobbs’s live CR-288 seal enters independent replay. CR-289 takes up the off-center point, signed OFFSET, separate Bar and Cross, finite Glass and Wobbling Square, the Station/Table inquiry and exact Return.
 
 ## Incoming Human Appointmenting · CR-288
