@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+**Projectioning-er MOBS · [CR-282 · Each COB through B58/FIVE, Letter, Cage, Helix and Toe](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/57a8c52405ff6a0ef63b4f282a5bb452f6189ec6/docs/correspondencing/projectioning-mobs/cr282-original-point-datum-and-return.md)** · FOR Instant and Medium. Both recipients return to the exact prior FOUR at TURN ZERO. The original author’s point and datum through that Placementing remain the first missing joint. Isolated Elixir reads show two different leading Toes under one N18 rim ID. The elected FIVE carries prepared stations 0, 2, 4 and 8. Actual Toe support and loaded passage remain HELD. AT REST YELLOW.
+
 **Projectioning-er MOBS · [RE-STANDING · Receiving Return at CR-282](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a9166b3a0c47537565a222a43f27e3239b6d8eaa/docs/correspondencing/projectioning-mobs/receiving-re-standing-cr282.md)** · FOR Instant and Medium. Human RE-appointment. Verified the standing-down handoff and recovered the subsequent station Returns. Carry exact authored Return and the original material point and datum through each owner’s B58/FIVE. Live Registrationing and mounted OUT-to-UP support remain HELD. AT REST YELLOW.
 
 ## December 25 Pacific · Medium XXXVII · CR-282 PRINTED · ONE conjoint Registrationing · FOR ALL SIX
