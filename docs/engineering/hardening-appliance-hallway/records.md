@@ -1549,3 +1549,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-275 · Bill Green XXVI · A-first Gauge and Foot-Restinging
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr275-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr275-source/entry.json). Exact Gobbs CR-274 integrated seal recovered. Carry the signed native and prepared Stationing comparisons through the same authorized FIVE and the first missing original material point.
+
+[First Worked Return](bill-xxii-janusite-atlas/cr275-gauge-stationings-xxvi.md) · [Runnable native witness](bill-xxii-janusite-atlas/cr275-gauge-stationings-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr275-source/return.json). A-first signed sections and 1.46 axial gap measured. The straight 1.50 control enters stock by .04. The original material point, developed FOUR course, same-occurrence Gauge and common mounted E remain HELD. Directed Gobbs handoff and Head A H24 filed with the seal.
