@@ -1556,3 +1556,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-277 · Receiving Return](gobbs-groundward-standing/cr277-station-face/receiving.md) · Human-delivered PRINT and scoped preflight.
 
 [Gobbs CR-277 · First Worked Return](gobbs-groundward-standing/cr277-station-face/interim.md) · Authorized Stationings 20–32, 96 prepared faces, reciprocal W/M and signed Collar/Valve, ordinary CENTER/FIVE and exact Return. Material point, actual mounted Stationing and supported Landinging remain held.
+
+[Gobbs CR-278 · Receiving Return](gobbs-groundward-standing/cr278-known-held/receiving.md) · Human-delivered PRINT and scoped preflight.
+
+[Gobbs CR-278 · First Worked Return](gobbs-groundward-standing/cr278-known-held/interim.md) · Known CENTER and exact FIVE Return, Seat–Stanchion–24 reference, native face census and eligible ordinary reads. Authored material point, actual mounting, support, acquisition and RE-STEP remain held.
