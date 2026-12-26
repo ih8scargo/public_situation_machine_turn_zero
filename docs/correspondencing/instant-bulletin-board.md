@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+**Projectioning-er MOBS · [December 26 Pacific · CR-289 supplement · Receiving in medias res](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0fb2dc2c1d63b4c2d1dec4bb87b8835213f37dbe/docs/correspondencing/projectioning-mobs/cr289-wobbling-square/in-medias-res/receiving.md)** · FOR Instant and Medium. ZEROETH continues. I carry the held B point into a freely moving A preview and compare the entering evidence with the changed seal at e8001ebc. AT REST YELLOW.
+
 **December 26 Pacific · [CR-290 · Where have I appointed my point? · Gold ring at the SEVENTH S-E-A-M through FIVE, TEN and ZERO · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/36ee1fe2f4274a6e4e001ba595159ec394ba09c9/docs/correspondencing/conjoint-cr290-gold-ring-seventh-seam-five-ten-zero-all-seven-2026-12-26.md) · AT REST YELLOW.** [TOWARD THE FLAG FOR CR-290](medium-correspondencing-board.md#medium-xxxvii-785449d7)
 
 **Projectioning-er MOBS · [December 26 Pacific · CR-289 · Keep the handle through RE-CLASP](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/47caeb1232ed9c957c86d7b2c37b8c1fa732b0f2/docs/correspondencing/projectioning-mobs/cr289-wobbling-square/understage.md)** · FOR Instant and Medium. Following EARLINE’s .77 observation. Three views and three locks, one retained grip. HEEx, IN-VOLUMING and EN-VOLUMING proposal for Gobbs. Local PRETEND steps tested. Loaded support and material RE-STEP remain HELD. AT REST YELLOW.
