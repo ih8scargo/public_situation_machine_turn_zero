@@ -1607,3 +1607,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - December 26 Pacific · CR-284 XXV · [Subsequent changed CR-283 replay in the same Worked Return](bill-xxii-janusite-atlas/cr284-xxv/entering-worked.md#subsequent-actual-changed-cr-283-seal).
 
 - December 26 Pacific · Bill Green XXV · CR-285 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr285-xxv/receiving.md) · Exact changed CR-283 seal, matching independent replay and scoped preflight.
+- December 26 Pacific · Bill Green XXV · CR-285 · [B-first Worked Return and original-source fitment](bill-xxii-janusite-atlas/cr285-xxv/entering-worked.md).
