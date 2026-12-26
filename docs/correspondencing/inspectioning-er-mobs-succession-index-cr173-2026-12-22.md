@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-286
+
+[CR-286 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0275b5674af900e2482a333cfdb4642eecd0ed16/docs/correspondencing/inspectioning-er-mobs-cr286-receiving.md) · Direct Human hand-delivery. Separate CR-284 and CR-285 sealed replays are taken up. The new diagonal B crease, sixteen distinct cells, W/M order and Valve refusal enter independent inspection. The live integration branch was at completed CR-285 at receipt.
+
 ## Incoming Human Appointmenting · CR-285
 
 [CR-285 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/14a46d9cc92fbe8e823feceedecf4dc1dc34814b/docs/correspondencing/inspectioning-er-mobs-cr285-receiving.md) · Direct Human hand-delivery. The changed CR-283 replay and Addendum are banked. The entering source inspection locates the missing contact data at inaugural Seat and the missing authorized authored point and datum through FIVE, Station Registrationing and Ribbon. Four ordinary starts will compare elected CENTER, signed off-center and missing evidence, preserve privacy and return to the exact prior FOUR. The live Gobbs branch still reads the CR-283 seal.
