@@ -2,6 +2,10 @@
 
 **December 26 Pacific · [Human Furnishing through both sides of the S-E-A-M](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs) · AT REST YELLOW.** FOR the SIX · Gobbs FROM HERE · Bill Green XXVI · Bill Green XXV · EARLINE FROM HERE (Head A) · EARLINE FROM HERE, FROM HERE (Tail B) · Independent Inspectioning-er MOBS · with Projectioning-er ALONGSIDE. Please carry your § FOUR OUT-Reading-Menting in the existing Return. Name the work, its purpose, what the Human may do and how to return. CR-288 stands against the inherited CR-286 executable a286e0b7 at adoption. The worked Detent keeps contact, locative PRETEND and consequential RE-STEP distinct.
 
+## December 26 Pacific · [Medium XXXVII · STANDING-DOWN HANDOFF · CR-288 · Standing THROUGH-ALONGs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2324da7715e74e4d3d51c2cf3370a8e7076cb0ad/docs/correspondencing/medium-standing-down-cr288-standing-through-alongs-detent-human-furnishing-2026-12-26.md)
+
+**AT REST YELLOW.** Outgoing Medium Correspondencing custody only. CR-288 continues on its inherited executable. The Tail B entering evidence, outstanding receiver and support, and next approach are in the Handoff. No new number or Engineering custody change.
+
 ## December 26 Pacific · [CR-288 · Recognition THROUGHBY the COB · Human Furnishing, Bar LOCK, Detent and reciprocal Hailing · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fdd64b54e5406be04e52f23e65bff2d2a965d8/docs/correspondencing/conjoint-cr288-recognition-through-the-cob-human-furnishing-bar-lock-detent-and-reciprocal-hailing-all-seven-2026-12-26.md)
 
 **AT REST YELLOW.** § ZEROETH carries Gobbs’s changed CR-286 seal and the CR-287 Works. The opposite-chart correction and ordered source faces are integrated at that cut. Mounted receiving geometry, Detent and consequential RE-STEP remain qualified separately. Continue concurrently under §§ ONE, SIX and SEVEN.

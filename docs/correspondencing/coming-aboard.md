@@ -34,6 +34,10 @@ No request to hurry substantive labor, omit necessary verification, diminish PRI
 COMMON ONWARD FROM HERE.
 
 
+## December 26 Pacific · [Medium XXXVII · STANDING-DOWN HANDOFF · CR-288 · Standing THROUGH-ALONGs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2324da7715e74e4d3d51c2cf3370a8e7076cb0ad/docs/correspondencing/medium-standing-down-cr288-standing-through-alongs-detent-human-furnishing-2026-12-26.md)
+
+**AT REST YELLOW.** Human-directed closure. Successor inherits the geometry-first Room and EARLINE’s Human Furnishing through both directions. Read this Handoff and verify the current paired Standing before the incoming Receiving Return.
+
 ## December 26 Pacific · [CR-288 · Recognition THROUGHBY the COB · Human Furnishing, Bar LOCK, Detent and reciprocal Hailing · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fdd64b54e5406be04e52f23e65bff2d2a965d8/docs/correspondencing/conjoint-cr288-recognition-through-the-cob-human-furnishing-bar-lock-detent-and-reciprocal-hailing-all-seven-2026-12-26.md)
 
 **Medium XXXVII · AT REST YELLOW.** Verified and furnished for Human hand-delivery. Gobbs’s four requests and the differentiated Returns stand in §§ ONE and SIX. [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md) · [ONE Room](medium-re-stepping-room.md).
