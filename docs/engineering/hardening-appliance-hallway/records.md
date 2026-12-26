@@ -1608,3 +1608,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-290 · Receiving](gobbs-groundward-standing/cr290-common-square/receiving.md) · Two gold rings through ONE common Square at Station #35.
 
 [Gobbs CR-290 · Worked Return](gobbs-groundward-standing/cr290-common-square/interim.md) · Open held ring and Find Cross, signed FIVE and separate TEN/ZERO, a locally calibrated Monitor target and bounded synthetic comparison. Mounted receiver and consequential RE-STEP remain held.
+
+[Bill XXVI · Five Stations through Sacral–Hip PITTONING](bill-xxii-janusite-atlas/cr290-two-gold-rings-return-xxvi.md#supplemental-return--five-stations-through-sacralhip-pittoning) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr290-five-stations/return.json). The signed body offsets, conditional SIX, directed U13 comparison and offering refusal are filed. Station 26 is the prepared maximum in both directions. The sealed Motor still loses its address. Mounted body support, independent held-Fold read and the offering’s explicit Transformationing remain open.
