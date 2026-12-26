@@ -6,6 +6,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-290
 
+[CR-290 Two Gold Rings · Independent entering Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/713606e6ac01c668d42b957c4c3c7d6a77405e19/docs/correspondencing/inspectioning-er-mobs-cr290-two-gold-rings-entering-worked-return.md) · Exact `b87c3a5a` kept the held diamond beside the moving dot in both charts at a 390 CSS-pixel viewport. Independent controls reproduced the finite inverse, refused false image equality, and traced the selected point to prepared FIVE. The physical size match, view-only Find Cross, common Square and same-occurrence TEN/ZERO remain open on the entering build. [Post-round Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/713606e6ac01c668d42b957c4c3c7d6a77405e19/docs/architecture/constitutional-invariants/rounds/independent-cr290-two-gold-rings-entering/return.json)
+
 [CR-290 and Two Gold Rings Supplement · Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b029c4c4024627a8879b75d07aa3db5129b4682/docs/correspondencing/inspectioning-er-mobs-cr290-supplement-receiving.md) · Human hand-delivery of the Supplement and exact recovery of the original CR-290. The entering executable is `b87c3a5a` at Gobbs seal `42124977`. The earlier held Cross/reopening replay carries. Physical matching, common Square calibration and the separate Find Cross and same-mark path await qualified witnesses.
 
 ## Incoming Human Appointmenting · CR-289
