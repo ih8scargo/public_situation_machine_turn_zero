@@ -1560,3 +1560,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-278 · Receiving Return](gobbs-groundward-standing/cr278-known-held/receiving.md) · Human-delivered PRINT and scoped preflight.
 
 [Gobbs CR-278 · First Worked Return](gobbs-groundward-standing/cr278-known-held/interim.md) · Known CENTER and exact FIVE Return, Seat–Stanchion–24 reference, native face census and eligible ordinary reads. Authored material point, actual mounting, support, acquisition and RE-STEP remain held.
+
+[Gobbs CR-280 · Receiving Return](gobbs-groundward-standing/cr280-cross-registration/receiving.md) · Exact Human PRINT, prior integrated seal and independent crosswalk recovered. Scoped preflight passed.
