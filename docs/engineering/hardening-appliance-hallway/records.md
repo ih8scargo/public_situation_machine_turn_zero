@@ -1654,3 +1654,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - **CR-284 · EARLINE FROM HERE, FROM HERE · Tail B.** [Reciprocal entering Worked Return](earline-tail-cr284-entering.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr284-entering/return.json).
 
 - **CR-283 · EARLINE FROM HERE, FROM HERE · Tail B.** [Independent changed Worked Return](earline-tail-cr283-changed-worked.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-tail-cr283-changed/return.json).
+
+- **CR-285 · EARLINE FROM HERE · Head A.** [Receiving Return](earline-head-cr285-receiving.md).
