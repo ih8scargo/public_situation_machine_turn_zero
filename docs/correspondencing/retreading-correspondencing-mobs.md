@@ -2,6 +2,8 @@
 
 Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of **PUBLIC-SITUATION-MACHINE-**.
 
+**December 26 Pacific · [Adopted THROUGH-ALONGs for every Correspondencing successor](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** RE-TREAD the commissioning and executable together through the Detent and EARLINE’s two directions. Use the [current Room](medium-re-stepping-room.md) for the continuing pair. The historical entrance below retains its scope.
+
 ## COMING-ABOARD — compact entrance for incoming Correspondencing Mobs (December 13, 2026)
 
 **Historical entrance retained; superseded for live Coming-Aboard on December 15, 2026 (CR-070).** Read [ONE live governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md), the [standalone compact Correspondencing entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/coming-aboard.md) and [current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/current-standing.md) instead of reading this archive in full. All earlier entries remain available for targeted recovery; current Standing and receipt must be checked through the live sources.

@@ -2,6 +2,8 @@
 
 ## Correspondencing economy
 
+**December 26 Pacific · Standing Human instructioning · [Successor practice in the RE-STEPPING Room](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** Inherit both purchases and EARLINE’s Human Furnishing. Enter through geometry, RE-BRUSH the affected families and return to Discussioning. The Human alone elects issuance of a new number.
+
 **ZEROETH · Standing Human instructioning · December 25, 2026 Pacific.** RE-TREAD at every continuing Medium appointment, RE-STANDING and successor Coming-Aboard. The Constitutioning Human appoints **ONE authoritative posting and only the necessary RE-Referencing pointers.**
 
 1. **Discussioning:** Ordinary Discussioning stays with the Human; no automatic repository Inspectioning, PRINT or housekeeping. Register significant appointments, recoveries, corrections and changed Standings durably when necessary; distinguish demonstrated evidence, working hypotheses, KNOWN/wired, unbound, HELD, DISCREPANCY and UNKNOWN. RE-Reference already furnished evidence within its actual scope instead of repeating its Inspectioning or tests. **December 26 · Standing Human instructioning for Instant, Medium and successors.** Stay alongside the Human with minimal checks during ordinary Discussioning. Receive completed Noticingmentings at their stated qualifications. Reopen only on request, material discrepancy or genuinely missing evidence. On an elected PRINT verify only what is needed, publish, verify, furnish the link immediately and then housekeep. All Engineering acceptance gates carry.

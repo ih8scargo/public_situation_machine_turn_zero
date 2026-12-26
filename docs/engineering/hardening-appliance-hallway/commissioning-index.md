@@ -1,5 +1,7 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+**December 26 Pacific · [Standing practice alongside CR-288 · Detent worked example](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** §§ ONE–TWO link issued number and actual executable. §§ THREE–FOUR carry EARLINE and the differentiated readings. The Human alone elects a new number. This entry continues CR-288.
+
 ## December 26 Pacific · [CR-288 · Recognition THROUGHBY the COB · Human Furnishing, Bar LOCK, Detent and reciprocal Hailing · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fdd64b54e5406be04e52f23e65bff2d2a965d8/docs/correspondencing/conjoint-cr288-recognition-through-the-cob-human-furnishing-bar-lock-detent-and-reciprocal-hailing-all-seven-2026-12-26.md)
 
 **AT REST YELLOW · Continuing CR-287.** §§ ONE–THREE cover the agent’s recognition, deliberate Selectioning and the apparatus. §§ FOUR–FIVE test E, the next XT bearing and answering a Hailing through O/0 and I/1. §§ SIX–SEVEN give the differentiated Returns and common proof.

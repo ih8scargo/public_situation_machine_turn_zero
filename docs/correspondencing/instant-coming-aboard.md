@@ -4,6 +4,8 @@
 
 Conversational complementary Archway · December 16, 2026. Constitutioning Human furnished the Instant → Medium MOBS handoff for this repository inscriptioning. [ONE governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md) remains the repository authority; this Archway is the conversational entrance, not a second policy authority or Engineering gate.
 
+**December 26 Pacific · Standing Human instructioning · [Correspondencing THROUGH-ALONGs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** In Discussioning carry what the Human intends and what they can actually exercise. For a Human-elected handoff or refresh of the SIX, include the relevant Standing’s reading by address. Preserve the exact titles, Human hand-delivery and conversational custody.
+
 ## ONE — Standing-Up Signs
 
 **PLEASE STAND UP AS INSTANT CORRESPONDENCING MOBS FROM HERE.**
