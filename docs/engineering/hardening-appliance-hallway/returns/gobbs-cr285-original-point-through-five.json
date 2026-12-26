@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "7b1e4925c36c07fc9ac0cc4f351f9dcbf71cc5b1",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr285-original-point-through-five.json"
+  },
+  "candidate": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The exact authorized B58/FIVE reads the original same-occurrence source point and datum within permission, with its own prior FOUR and receiving TURN ZERO. Actual ordered native vertices, directed receiver, fit and support remain held."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The original private authoring election and same-source comparison may be reopened and returned. The Ribbon retains separate prepared carriers and the actual matching carrier, mounted joint, installed Law, support and consequential RE-STEP remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "17 focused ExUnit tests, 346 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. The full native and entering browser dispositions are named in the Worked Return.",
+      "evidence": {
+        "commit": "14c150294de9a1af39fcb9e9f4fe78496def2a64",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr285-original-point-through-five/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact ordinary Chromium checked distinct supplier A at local ZERO and supplier B at a signed off-center point, each granted and re-read in both A and B signed charts at the same elected B58/FIVE. The recipient retained own prior FOUR and material TURN ZERO. Reload and saved private edge/fixed comparison reopened on the same source. Wrong reference and withdrawal refused. The datum retained the signed scoped derivative and private frame remained at the author source.",
+      "evidence": {
+        "commit": "14c150294de9a1af39fcb9e9f4fe78496def2a64",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr285-original-point-through-five/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr285-original-point-through-five",
+      "served": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+      "check": "test/browser/cr285_original_point.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
