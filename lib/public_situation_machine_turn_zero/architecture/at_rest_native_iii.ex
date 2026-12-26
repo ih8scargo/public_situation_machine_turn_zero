@@ -16,6 +16,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   def read(cards, local) do
     phase = InauguralComingAboard.phase(cards)
     room = InauguralComingAboard.elected_rooming(cards)
+    approach = InauguralComingAboard.approach(cards)
 
     successor = InauguralComingAboard.successor_candidate(cards)
     receipts = locative_receipts(cards)
@@ -25,7 +26,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       phase: if(phase == "within" && room, do: "rooming", else: phase),
       first_touch: get_in(cards, ["inaugural_coming_aboard", "firstTouch"]),
       preparation: preparation(phase),
-      approach: InauguralComingAboard.approach(cards),
+      approach: approach,
+      independent_pointer: %{
+        source: "HeldPurchase.pointer/2 · ResponsiveApproach.source/0",
+        reference_extent: ResponsiveApproach.source()["pointer"]["extent"],
+        first_touch_binding: nil
+      },
       gallery: if(phase in ["seated", "within"], do: gallery()),
       door: room && Map.take(room, ~w(id floorSource thresholdSource tableSource)),
       prospect:

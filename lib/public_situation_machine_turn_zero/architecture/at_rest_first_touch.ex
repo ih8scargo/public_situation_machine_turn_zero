@@ -52,6 +52,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFirstTouch do
          "turn" => 0,
          "extent" => 1,
          "halves" => halves,
+         "chaining" => chaining(halves, holding, cards["sequence"] + 1),
          "registeredMonitor" => monitor.source,
          "bodilyEye" => monitor.eye,
          "bodilyEyeTowardMonitor" => monitor.centerward,
@@ -65,6 +66,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFirstTouch do
 
   def capture(_, _, _),
     do: {:error, "Elect FIRST TOUCH from the current signed screen or accessible control."}
+
+  defp chaining([human, cob], holding, occasion) do
+    # These filed consecutive witnesses supply a prepared joint only. They do
+    # not bind the finger, Screen ray or original material purchase.
+    with [here, joint] <- human["preparedReference"]["A"],
+         [^joint, toward] <- cob["preparedReference"]["A"] do
+      %{
+        "holding" => holding,
+        "occasion" => occasion,
+        "office" => "Prepared ONE · two consecutive HALF offices",
+        "sourceOrder" => [human["id"], cob["id"]],
+        "A" => [here, joint, toward],
+        "B" => Enum.map([here, joint, toward], &CardRelationings.point(&1, "B")),
+        "return" => [here, joint, toward],
+        "actualJoint" => nil,
+        "actualEndpoints" => nil
+      }
+    end
+  end
 
   defp presentation(mode, input, _monitor) when mode in @controls do
     if Map.keys(input) == ["mode"] do

@@ -75,6 +75,10 @@ export function mountFivePocketing(data, get, on, request, chart) {
       " · margin " + point(read.footprint.margin) + " · inverse " + point(read.footprint.inverse) +
       " · Seat " + point(read.seat.point) + " · " + read.phase + " · TURN " + read.turn +
       (read.b58 ? " · B58 " + read.b58.receipt + " · Screen CENTER " + point(read.b58.center) : " · B58 held") +
+      (read.b58?.material_point && read.b58?.material_datum ?
+        " · original signed point " + point(read.b58.material_point) +
+        " · datum " + read.b58.material_datum.reference.slice(0,12) +
+        " · normal " + point(read.b58.material_datum.normal) : "") +
       (read.file?.revision ? " · File revision " + read.file.revision : " · File revision held") +
       (preview ? " · planar trial " + point(read.within.from) + " → " + point(read.within.toward) +
         " · signed return " + point(read.within.inverse) + " · margin " + point(read.within.margin) +

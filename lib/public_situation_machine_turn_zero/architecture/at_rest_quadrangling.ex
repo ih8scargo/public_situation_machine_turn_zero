@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestQuadrangling do
   @moduledoc "Lawful FOUR comparisons and finite NINTH Regarding for native Square addresses."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBendingableOne,
     CardRelationings,
     NinthPerch,
     ProjectioningManifold
@@ -135,7 +136,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestQuadrangling do
       two_cube: Enum.map(base ++ upper, sign),
       four_seam: Enum.map([ll, lr], sign),
       four_regarding_aperture_extent: 4,
-      material_half_endpoints: nil
+      material_half_endpoints: nil,
+      cr286_lattice: AtRestBendingableOne.fold(chart, 0)
     }
   end
 

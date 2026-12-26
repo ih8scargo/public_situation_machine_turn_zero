@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestStationRegistration,
     AtRestRibbonRegistration,
+    ProjectioningManifold,
     CardRelationings,
     DirectedHarbor,
     FirstXtLineage
@@ -119,6 +120,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       material_point: point,
       material_datum: datum,
       authored_occurrence: original && original.occurrence,
+      source_material_faces: if(point && datum, do: material_section(stage, extent)),
       ordered_vertices: nil,
       seat_transform: nil,
       support: nil
@@ -126,6 +128,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   end
 
   def read(_, _, _, _, _), do: nil
+
+  # J06 furnishes the selected outer faces in each owner's local frame. The
+  # receiving coordinates are already resolved and must not be signed again.
+  defp material_section(
+         %{
+           registration: registration,
+           path: %{
+             selected_section: %{
+               registration: registration,
+               authored_extent: extent,
+               source_order: order,
+               ordered_ends: %{near: near, far: far},
+               inverse_residual: residual
+             }
+           }
+         },
+         extent
+       )
+       when is_number(residual) and residual >= 0 and residual < 1.0e-9 do
+    near_points = Enum.map(near, & &1.receiving)
+    far_points = Enum.map(far, & &1.receiving)
+
+    with %{normal: near_normal} <- ProjectioningManifold.finite_basis(near_points),
+         %{normal: far_normal} <- ProjectioningManifold.finite_basis(far_points) do
+      %{
+        source: "SameMaterialCourse.selected_faces/5 · acquired J06 source section",
+        order: order,
+        extent: extent,
+        frame: :receiving_local,
+        faces: [
+          %{address: :near, vertices: near_points, normal: near_normal},
+          %{address: :far, vertices: far_points, normal: far_normal}
+        ],
+        inverse_residual: residual,
+        mounted_face: nil
+      }
+    end
+  end
+
+  defp material_section(_, _), do: nil
 
   @doc "Carry the exact accepted source section through the selected FIVE into the material refusal."
   def course(
@@ -183,6 +225,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       actual_datum: operand("material_datum", attachment[:material_datum]),
       material_point: attachment[:material_point],
       material_datum: attachment[:material_datum],
+      source_material_faces: attachment[:source_material_faces],
       mounted_e: nil,
       acquisition: nil,
       restep: :held

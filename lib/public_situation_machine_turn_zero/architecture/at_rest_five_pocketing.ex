@@ -146,14 +146,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFivePocketing do
          } <-
            FirstXtLineage.issuing_origin(cards, holding),
          %{} = footprint <- footprint(source, address, chart) do
-      receipt = receipt(purchasing, holding, registration.turn)
+      receipt = receipt(purchasing, holding, registration.turn, chart)
       road = registration.files.acquired
       file = road || registration.files.prepared
 
       binding =
         DirectedHarbor.seal(
           {@revision, occurrence, frame["identity"],
-           receipt && {receipt.receipt, receipt.provenance}, file, source["key"]}
+           receipt &&
+             {receipt.receipt, receipt.provenance, get_in(receipt, [:material_datum, :reference])},
+           file, source["key"]}
         )
 
       %{
@@ -339,9 +341,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFivePocketing do
   defp receipt(
          %{receipt: id, provenance: %{holding: holding, turn: turn} = provenance} = read,
          holding,
-         turn
+         turn,
+         chart
        )
        when is_binary(id) do
+    datum =
+      case read[:material_datum] do
+        %{chart: ^chart, reference: reference, normal: [_, _, _]} = value
+        when is_binary(reference) ->
+          value
+
+        _ ->
+          nil
+      end
+
+    point = if read[:chart] == chart, do: read[:material_point]
+
     Map.merge(
       Map.take(read, [
         :receipt,
@@ -350,19 +365,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFivePocketing do
         :seat,
         :seat_occasion,
         :first_missing,
-        :material_point,
         :ordered_vertices,
         :seat_transform,
         :support
       ]),
       %{
+        material_point: point,
+        material_datum: datum,
+        source_material_faces: if(point && datum, do: read[:source_material_faces]),
         provenance:
           Map.take(provenance, [:screen, :file, :file_revision, :term, :turn, :registration])
       }
     )
   end
 
-  defp receipt(_, _, _), do: nil
+  defp receipt(_, _, _, _), do: nil
 
   # A/B transport the axes only. The normalized model has its own origin,
   # and no map to physical spacing or the owner's first Pocketing.

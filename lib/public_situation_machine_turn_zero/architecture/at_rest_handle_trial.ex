@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
   @moduledoc "Private same-source Hold, Try There and Back Here on the signed ordinary Harbor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBendingableOne,
     AtRestGalleryHandle,
     AtRestNeedlePurchases,
     AtRestStationRegistration,
@@ -10,6 +11,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
     DirectedHarbor,
     FurnishingSurface
   }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2, unit: 1]
 
   @references ["free-edge", "fixed-post"]
 
@@ -158,6 +161,70 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
   defp step(
          current,
          stage,
+         %{"trial_action" => "fold", "trial_stamp" => stamp, "angle" => angle},
+         %{stamp: stamp} = held
+       )
+       when stamp == current.stamp do
+    with true <- get_in(stage, [:interim_standing, :selection, :elected]) == true,
+         %{} = geometry <- AtRestBendingableOne.fold(current.chart, angle) do
+      scope = %{
+        source: current.source,
+        screen: current.screen,
+        occurrence: held.mark["identity"],
+        registration: stage.registration,
+        fixed_purchase: held.original
+      }
+
+      h = held.original.actual_material_point || held.original.authoring_frame_center
+      r = Enum.at(geometry.after, 2)
+      delta = sub(r, h)
+      distance = norm(delta)
+
+      next =
+        held
+        |> Map.drop([:preview, :sweep])
+        |> Map.merge(%{
+          phase: :fold,
+          hinge: geometry,
+          relative: %{
+            h: h,
+            h_source:
+              if(held.original.actual_material_point,
+                do: :elected_original,
+                else: :prepared_frame_center
+              ),
+            r: r,
+            delta: delta,
+            distance: distance,
+            direction: if(distance > 1.0e-9, do: unit(delta)),
+            roll: nil,
+            mount: nil
+          },
+          references: AtRestBendingableOne.references(current.chart),
+          out_reading:
+            AtRestStationRegistration.out_read(
+              scope,
+              current.chart,
+              :diagonal_b_pretend,
+              geometry.before,
+              geometry.after
+            )
+        })
+
+      {%{trial: next}, next}
+    else
+      _ ->
+        refuse(
+          current,
+          held,
+          "Recover the owner's elected FIVE and a signed Diagonal B angle from −90° to +90°."
+        )
+    end
+  end
+
+  defp step(
+         current,
+         stage,
          %{
            "trial_action" => "try",
            "trial_stamp" => stamp,
@@ -183,7 +250,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
       scope = %{source: current.source, screen: current.screen, mark: original.mark}
 
       next =
-        Map.merge(held, %{
+        Map.merge(Map.drop(held, [:hinge, :references, :relative]), %{
           phase: :preview,
           follows: reference,
           notice: original.mark["mark"],

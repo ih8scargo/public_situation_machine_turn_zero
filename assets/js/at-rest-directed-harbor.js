@@ -250,7 +250,7 @@ export class DirectedHarbor {
     listen(this.part("center-return"), "click", () => this.regardCenter("return"))
     for (const action of ["elect", "read", "return"])
       listen(this.part("five-"+action), "click", () => this.incomingFive(action))
-    for (const action of ["read", "hold", "try", "back", "save", "reopen"])
+    for (const action of ["read", "hold", "try", "back", "save", "reopen", "fold"])
       listen(this.part("handle-"+action), "click", () => this.handleTrial(action))
     listen(this.part("reference-read"), "click", () => this.referenceDatum("preview"))
     for (const phase of ["hold", "regard", "return"])
@@ -420,12 +420,47 @@ export class DirectedHarbor {
     })
   }
 
+  drawHinge(hinge) {
+    const canvas = this.part("hinge-view")
+    canvas.hidden = !hinge
+    if (!hinge) return
+    const ink = canvas.getContext("2d")
+    if (!ink) return
+    const project = ([u, v, w]) => [canvas.width / 2 + 32 * (u - v), 172 - 13 * (u + v) - 35 * w]
+    const byId = new Map(hinge.vertices.map(vertex => [vertex.id, vertex.folded_local]))
+    const faces = hinge.cells.flatMap(cell => cell.faces.map(face => ({
+      side: face.side, points: face.ordered_vertices.map(id => byId.get(id))
+    })))
+    const depth = face => face.points.reduce((total, [u, v]) => total + u + v, 0) / face.points.length
+    ink.clearRect(0, 0, canvas.width, canvas.height)
+    ink.fillStyle = "#152930"
+    ink.fillRect(0, 0, canvas.width, canvas.height)
+    const path = points => {
+      ink.beginPath()
+      points.map(project).forEach(([x,y], i) => i ? ink.lineTo(x,y) : ink.moveTo(x,y))
+    }
+    for (const {side, points} of faces.sort((a, b) => depth(b) - depth(a))) {
+      path(points)
+      ink.closePath()
+      ink.fillStyle = side === "moving" ? "#86b9b3" : "#426b7c"
+      ink.strokeStyle = "#1b3440"
+      ink.lineWidth = 1
+      ink.fill()
+      ink.stroke()
+    }
+    path(hinge.diagonals.b.vertices.map(id => byId.get(id)))
+    ink.strokeStyle = "#f9bc79"
+    ink.lineWidth = 3
+    ink.stroke()
+  }
+
   clearHandleTrial() {
     this.handleTrialRequest = this.handleTrialState = null
     const {part} = this
     part("handle-mark").replaceChildren()
-    for (const control of ["mark", "hold", "try", "back", "save", "reopen"]) part("handle-"+control).disabled = true
+    for (const control of ["mark", "hold", "try", "back", "save", "reopen", "fold"]) part("handle-"+control).disabled = true
     part("handle-values").textContent = ""
+    this.drawHinge(null)
   }
 
   handleTrial(action) {
@@ -466,12 +501,21 @@ export class DirectedHarbor {
       mark.disabled = part("handle-hold").disabled = true
       part("handle-try").disabled = part("handle-back").disabled = false
       part("handle-reopen").disabled = true
+      part("handle-fold").disabled = false
       part("handle-save").disabled = !trial.preview
+      this.drawHinge(trial.hinge)
       output.textContent = [
         `HOLD HERE · mark ${trial.mark.address} · ${trial.mark.mark} · same original source · TURN ${trial.turn}`,
         trial.original.actual_material_point && trial.original.actual_material_datum ?
           `Original signed point ${point(trial.original.actual_material_point)} · original datum ${trial.original.actual_material_datum.slice(0, 12)}` :
           "Original material point and datum held.",
+        ...(trial.hinge ? [
+          `Diagonal B · ${trial.hinge.angle}° ${trial.hinge.phase === "rigid_regard" ? "rigid Regard" : "PRETEND fold"}`,
+          `${trial.hinge.cells.length} Squares · ${trial.hinge.vertices.length} vertices · ${trial.hinge.edges.length} unit edges · four split cells`,
+          `Fixed H and moving R · R − H ${point(trial.relative.delta)} · roll held`,
+          `Upper-right departure ${point(trial.hinge.upper_right.local_departure)} · inverse ${trial.hinge.inverse_residual.toExponential(3)}`,
+          `One shared crease · original purchase held · Valve before Cloth ${trial.references.valve_order.disposition === "refused_valve_before_rigid_cloth" ? "refused" : "unbound"}`
+        ] : []),
         ...(trial.preview ? [
           `TRY THERE · notice follows ${trial.follows.replaceAll("-", " ")} · ${trial.sweep.degrees}° PRETEND`,
           `Reference ${point(trial.preview.before)} → ${point(trial.preview.point)} · fixed Groundward origin ${point(trial.sweep.origin)}`,
@@ -536,6 +580,7 @@ export class DirectedHarbor {
         const sourceSection = engaging?.section
         const bridge = engaging?.seventh_bridge
         const registration = five.purchase_section.station_registration
+        const materialFaces = engaging?.source_material_faces
         const materialCourse = sourceSection ? [
           "THERE–HERE ENGAGING-MENTING · acquired source marks " + sourceSection.authored_extent.join("–"),
           "Prepared reciprocal frame inverse " + sourceSection.inverse_residual.toExponential(3),
@@ -558,6 +603,7 @@ export class DirectedHarbor {
           ...(engaging.bunting_reference ? [
             "U13 CENTER at .50 · dense sample 72 → prepared Helical TWO through FIVE · mount held"
           ] : []),
+          ...(materialFaces ? [`Ordered J06 ${materialFaces.faces.map(face => face.address).join(" / ")} in the receiving frame · mounted face held`] : []),
           "First missing " + engaging.first_missing.replaceAll("_", " ") + " · acquisition and RE-STEP held"
         ] : []
         renderZeroI(part("five-zero-i-reading"), five.purchase_section.zero_i, five.chart,

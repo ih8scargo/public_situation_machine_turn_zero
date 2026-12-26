@@ -131,6 +131,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDiorama do
     face = Enum.map(crossing.registration["corners"], &CardRelationings.point(&1, chart))
 
     %{
+      chart: chart,
       receipt: attachment.receipt,
       provenance: attachment.recipient,
       grant: attachment.grant,
@@ -142,8 +143,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDiorama do
       seat: if(attachment.seat, do: CardRelationings.point(attachment.seat.native, chart)),
       seat_occasion: attachment.seat && attachment.seat.occasion,
       inverse: surface.inverse,
-      material_point: attachment.material_point,
-      material_datum: attachment[:material_datum],
+      material_point: if(attachment.material_point, do: signed.(attachment.material_point)),
+      material_datum: purchasing_datum(attachment[:material_datum], from_chart, chart, signed),
+      source_material_faces: attachment[:source_material_faces],
       ordered_vertices: attachment.ordered_vertices,
       seat_transform: attachment.seat_transform,
       support: attachment.support,
@@ -153,6 +155,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointDiorama do
   end
 
   defp purchasing(_, _), do: nil
+
+  defp purchasing_datum(%{chart: from, normal: [_, _, _] = normal} = datum, from, chart, signed) do
+    if from == chart do
+      datum
+    else
+      Map.merge(datum, %{chart: chart, normal: sub(signed.(normal), signed.([0, 0, 0]))})
+    end
+  end
+
+  defp purchasing_datum(_, _, _, _), do: nil
 
   defp pointing(%{point: point} = address, sign, origin, face) do
     target = sign.(point)

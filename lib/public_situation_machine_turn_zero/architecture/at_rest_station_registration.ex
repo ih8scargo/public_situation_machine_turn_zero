@@ -28,7 +28,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @pipe_revision AtRestPipeFaces.revision()
   @stations AtRestPipeFaces.points()
@@ -515,6 +515,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
       wedge = AtRestWedgingNeedle.wedge()
       [a, b] = w = Enum.map(wedge.seam, &CardRelationings.point(&1, chart))
       waist = Enum.map(Computatorium.reference().seam, &CardRelationings.point(&1, chart))
+      m_axis = hd(tf.basis)
+
+      raise_m = fn point ->
+        relative = sub(point, tf.center)
+        add(tf.center, add(cross(m_axis, relative), scale(m_axis, dot(m_axis, relative))))
+      end
+
+      risen = Enum.map(tf.corners, raise_m)
+
+      inverse =
+        Enum.map(risen, fn point ->
+          relative = sub(point, tf.center)
+          add(tf.center, add(cross(relative, m_axis), scale(m_axis, dot(m_axis, relative))))
+        end)
 
       %{
         ft: ft,
@@ -523,6 +537,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
         from_sacral_to_reliable_w: offset(chart, sacral, scale(add(a, b), 0.5)),
         reliable_w: w,
         prepared_waistband: waist,
+        re_reference: %{
+          approach_w: %{
+            from: sacral,
+            toward: ft.center,
+            ordered_points: ft.corners,
+            axis: unit(sub(ft.center, sacral)),
+            normal: List.last(ft.basis)
+          },
+          raised_m: %{
+            from: ft.center,
+            toward: tf.center,
+            axis: m_axis,
+            degrees: 90,
+            source_order: tf.corners,
+            ordered_points: risen,
+            inverse_residual: Enum.max(Enum.zip_with(inverse, tf.corners, &norm(sub(&1, &2)))),
+            exact_return: tf.corners
+          },
+          disposition: :prepared_face_comparison,
+          mounted_strokes: nil
+        },
         disposition: known(:prepared_directed_faces, :held),
         mounted_strokes: nil,
         mounted_stroke_source: unknown_operand("same_occurrence_ordered_w_m_five_strokes", :held),

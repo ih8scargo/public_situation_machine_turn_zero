@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
   @moduledoc "Read-only Groundward-first corner, surveyed ROOMING and E comparison on an accepted Harbor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBendingableOne,
     AtRestQuadrangling,
     CardRelationings,
     CardThreshold,
@@ -60,6 +61,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGroundwardIncidence 
         choices: choices,
         ninth: ninth,
         quadrangling: AtRestQuadrangling.comparison(chart),
+        bendingable_references: AtRestBendingableOne.references(chart),
         diagonals: manifold.diagonals,
         resolution: ConjointZero.signed_resolution(),
         six_base: sign.(stock["landinging"]["base"]),
