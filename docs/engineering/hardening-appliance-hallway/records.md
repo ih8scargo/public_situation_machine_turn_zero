@@ -1553,3 +1553,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-276 · Bill Green XXVI · A-first SEVENTH bridge
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr276-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr276-source/entry.json). Exact CR-275 integrated and independent evidence recovered. Carry the signed SEVENTH source plate and corresponding bounded forward Furnishings through the same authorized course, with the first authored material point held.
+
+[First Worked Return](bill-xxii-janusite-atlas/cr276-seventh-bridge-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr276-seventh-bridge-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr276-source/return.json). Signed Hip/W, CUSHIONING/Table/Bar, SEVENTH reference and prepared Cage/helix comparisons carry with the exact Gauge/FIVE boundary and the first original material point HELD. The forward recipe, bounded lesson, adult invitation and public venue retain their own scopes. Directed Gobbs fitment and Head A H24 accompany the source seal.
