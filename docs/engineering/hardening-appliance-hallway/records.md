@@ -1537,3 +1537,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-270 · First Worked Return](gobbs-groundward-standing/cr270-grocery-read/interim.md) · Deterministic prepared quantity read through the current own Gallery Line. Live typed appointments and disclosure held.
 
 [Gobbs FROM HERE · Receiving Return after CR-270](gobbs-groundward-standing/receiving-after-cr270.md) · Human-confirmed sole integrated writing custody and exact CR-270 recovery. CR-271 awaits Human hand-delivery. [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-after-cr270/return.json)
+
+[Gobbs CR-271 · Receiving Return](gobbs-groundward-standing/cr271-gate-and-authored-line/receiving.md) · Human-delivered PRINT and exact scoped preflight.
+
+[Gobbs CR-271 · First Worked Return](gobbs-groundward-standing/cr271-gate-and-authored-line/interim.md) · Own authored grocery Line and retained private provision election. Same-occurrence TF Square and Gate engagement held.
