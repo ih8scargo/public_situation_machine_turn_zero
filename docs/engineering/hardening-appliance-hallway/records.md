@@ -1568,3 +1568,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-281 · Bill Green XXVI · A-first bilateral Table, Elevationings and Head/Tail
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr281-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr281-source/entry.json). Changed CR-280 is the exact entry. Recover the directed bilateral, finite, folded and signed source-local readings while preserving the same original material/receipt gates.
+
+[Worked Return](bill-xxii-janusite-atlas/cr281-bilateral-table-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr281-bilateral-table-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr281-source/return.json). Two bilateral sources, finite Near/Far, Table FOUR, folded and developed comparisons, and authenticated named datum and FOUR Return. The 3.21 sampled quarter candidate, signed Hip variation and prepared Head/Tail carry. Actual same-source incidence, mounting, pin Confirmationing and consequential RE-STEP remain held.
