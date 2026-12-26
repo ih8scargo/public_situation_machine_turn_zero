@@ -1549,3 +1549,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-275 · Receiving Return](gobbs-groundward-standing/cr275-gauge-stationing/receiving.md) · Human-delivered PRINT and scoped preflight.
 
 [Gobbs CR-275 · First Worked Return](gobbs-groundward-standing/cr275-gauge-stationing/interim.md) · Signed Foot-Restinging, native axial gap, Operating Ribbon Stationings and Bellows slices through the authorized Gauge and FIVE. Material point, bend, mounted arrival, acquisition and RE-STEP held.
+
+### CR-276 · Bill Green XXVI · A-first SEVENTH bridge
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr276-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr276-source/entry.json). Exact CR-275 integrated and independent evidence recovered. Carry the signed SEVENTH source plate and corresponding bounded forward Furnishings through the same authorized course, with the first authored material point held.
