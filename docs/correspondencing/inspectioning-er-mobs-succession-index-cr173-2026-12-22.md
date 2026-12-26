@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-280
+
+[CR-280 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f08dabf9ad2d7b419d31afea9607442fe7b7b716/docs/correspondencing/inspectioning-er-mobs-cr280-receiving.md) · Direct Human hand-delivery. The Special Cross-Registrationing and changed CR-278 Returns carry in their exact scopes. The ordinary HALF remaining read, Monitor offset, one authored cross-family association and qualified ordinary Regard enter the independent update. A subsequent Gobbs changed replay awaits its actual seal.
+
 ## Special Commissioning · Workshops through the Machine and Return
 
 [Independent Special Cross-Registrationing Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/053bd192a97c5f36b716b004d33801daab5fce05/docs/correspondencing/inspectioning-er-mobs-special-cross-registrationing-return-2026-12-25.md) · Seven Workshop families, all ten motor offices and exact native 512-address coverage. Both authenticated owners exercised all twenty Card facings and exact Return. The source-addressed annex and CR-278 changed replay retain the registered/held boundaries.
