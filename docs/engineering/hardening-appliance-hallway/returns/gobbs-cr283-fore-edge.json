@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "9b6671c8ead4ba587fc0fd826c9dcfb2e9fbcf18",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr283-fore-edge.json"
+  },
+  "candidate": "bf3b5b61ccab641cd436fcedb18f892918cb6906",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "CENTER and elected FIVE retain the exact bounded original Line and own signed FOUR and Seat, with known source preparation and held original author point and datum, ordered actual Toes and finite mounted guide."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Known occupied axle, directed FORE EDGE, exact +90 degree PRETEND and inverse, separate R58 refusal and .06 references, distinct N18 and prepared U13/TWO source joints are furnished. Actual original joints, mounting, installed Law, support and consequential re-step remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "12 focused ExUnit tests, 346 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. The full native and entering browser dispositions are named in the Worked Return.",
+      "evidence": {
+        "commit": "34eb0076801f8711e31bdbbb58f570bd45afb121",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr283-fore-edge/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Ordinary Chromium exercised both authenticated owner directions and signed chart views. It read the native FORE EDGE geometry, its strict interior refusal, exact oriented PRETEND projection and Return, owner-bound authored FIVE, held Point and Datum, independent N18 frames and Bunting U13/TWO plus the prior CR-282 scope. Both recipient material TURNs remained zero.",
+      "evidence": {
+        "commit": "34eb0076801f8711e31bdbbb58f570bd45afb121",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr283-fore-edge/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr283-fore-edge",
+      "served": "bf3b5b61ccab641cd436fcedb18f892918cb6906",
+      "check": "test/browser/cr224_staged_advance.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
