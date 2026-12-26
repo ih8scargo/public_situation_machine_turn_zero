@@ -4719,7 +4719,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         AtRestNativeIII.read(
           cards,
           socket.assigns.native_iii,
-          if(socket.assigns.identity == :recognized, do: socket.assigns.owner)
+          if(identity == :recognized, do: owner)
         ),
       restep: restep,
       mixing: %{
