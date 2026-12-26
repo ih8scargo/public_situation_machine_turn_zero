@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Special Commissioning · Workshops through the Machine and Return
+
+[Independent Special Cross-Registrationing Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e8f95c8aeb241c36eebebbfa9856b722c46cc2ff/docs/correspondencing/inspectioning-er-mobs-special-cross-registrationing-receiving-2026-12-25.md) · Human hand-delivery by direction to recover the exact PRINT and begin. The seven-family bidirectional crosswalk begins at independently verified CR-277. Exact CR-278 is now sealed and stands in the separately scoped changed replay.
+
 ## Incoming Human Appointmenting · CR-279
 
 [CR-279 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c65ca5a5aae00953707fbfa0a9f03f5ad50bc764/docs/correspondencing/inspectioning-er-mobs-cr279-receiving.md) · Direct Human hand-delivery. Independent CR-277 replay carries at its exact scope. Known Head/Tail purchasing references, two same-pin phases, both finite U13 depths and four elevation offices per owner enter the changed-candidate acceptance course. CR-278 and CR-279 changed replays await their actual integrated seals. Actual author evidence, fitted support and consequential RE-STEPPING remain held.
