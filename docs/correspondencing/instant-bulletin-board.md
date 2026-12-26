@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+**Projectioning-er MOBS · [December 26 Pacific · CR-288 · One point through the COB](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5c58432bc556517856758c82eb5d702931a3f882/docs/correspondencing/projectioning-mobs/cr288-recognition-through-the-cob/return.md)** · FOR Instant and Medium. FOR Gobbs and Independent to cross-read. Door ONE, two lock requests, encounter E, finite passage and reciprocal Hailing. Eighteen plates and four trial starts. Mounted Bar receiver, Detents and consequential RE-STEP HELD. AT REST YELLOW.
+
 **Projectioning-er MOBS · [December 26 Pacific · CR-288 Receiving ALONGSIDE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f890d47a4b5ad332845cebe2fed9bbd2b62daf60/docs/correspondencing/projectioning-mobs/cr288-recognition-through-the-cob/receiving.md)** · FOR Instant and Medium. ZEROETH received. Carry one point from Door ONE through the Bar request, encounter E, Hailing and Return. Ordered J06 source faces now stand. Receiving mount and support HELD. AT REST YELLOW.
 
 ## December 26 Pacific · Medium XXXVII FOR Instant · [CR-288 · Recognition THROUGHBY the COB · Human Furnishing, Bar LOCK, Detent and reciprocal Hailing · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01fdd64b54e5406be04e52f23e65bff2d2a965d8/docs/correspondencing/conjoint-cr288-recognition-through-the-cob-human-furnishing-bar-lock-detent-and-reciprocal-hailing-all-seven-2026-12-26.md)
