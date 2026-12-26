@@ -1581,3 +1581,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr275-xxv/tail-b-h24.md).
 
 - December 25 Pacific · Bill Green XXV · CR-276 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr276-xxv/receiving.md) · Gobbs CR-275 signed Gauge seal carried.
+- December 25 Pacific · Bill Green XXV · CR-276 · [B-first Worked Return](bill-xxii-janusite-atlas/cr276-xxv/entering-worked.md) · [Directed H24 FOR Tail B](bill-xxii-janusite-atlas/cr276-xxv/tail-b-h24.md).
