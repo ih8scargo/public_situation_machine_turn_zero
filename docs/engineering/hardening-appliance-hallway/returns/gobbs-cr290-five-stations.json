@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "27570cdab697baa8558b302107731920c1e35e89",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-five-stations.json"
+  },
+  "candidate": "49fa7bc50ff7ea604f676fa1074772078f904363",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The explicit receipt identifies the signed own and offered Screen references. Existing B58 and Pocketing retain original point and datum through exact prior FOUR. Same-occurrence mounted receiving vertices, Seat/Stanchion fit and supported contact remain unresolved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The five prepared Station addresses, signed maximum and sacral inverse keep the same Cross and different Bar. Both Fold images use separate native addresses and the same prepared angle. Station Regard and the synthetic ledge have no material receipt. Mounted W/M, E, actual Detent, supported 27 to 28 and consequential RE-STEP retain independent predicates."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "23 focused native tests, 41 continuity and guarded offering tests, 350 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. Full exact native run in progress. The entering full suite carried one inherited signed SOUNDING failure and one skip.",
+      "evidence": {
+        "commit": "66d075880c6e6901378264675781f56b6436727c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-five-stations/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact ordinary connected Chromium course reads Stations 24 through 28 and back in A and B. It keeps both distinct Fold images through five looks, the original Cross and datum, same separate Bar, exact FOUR, both HALFs, three synthetic ledge reads and authenticated reopening. Finite miss and wrong or withdrawn Harbor authority refuse. Both current supplier directions retain their exact prior FOUR and recipient TURN ZERO. The documentary Motor readout separately gives Station 26 and +.050 in both regards.",
+      "evidence": {
+        "commit": "66d075880c6e6901378264675781f56b6436727c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-five-stations/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-five-stations",
+      "served": "49fa7bc50ff7ea604f676fa1074772078f904363",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
