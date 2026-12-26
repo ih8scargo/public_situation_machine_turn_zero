@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540" role="img" aria-labelledby="plate-title plate-description">
+<title id="plate-title">A sign folds toward a landing. A separate section shows two profile hits.</title>
+<desc id="plate-description">The hinge H stays at the near bank. The free tip T swings toward the selected receiver R across a gap. A one-unit board is a quarter unit short of the far receiver. At right, one oblique ray crosses two finite profiles at different depths.</desc>
+<defs>
+ <pattern id="paper-grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.05" fill="#ced8d3"/></pattern>
+ <pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 11L11 0M9 13L13 9" stroke="#b6c6bf" stroke-width="1.4"/></pattern>
+</defs>
+<g font-family="DejaVu Sans, sans-serif" fill="#183c3d">
+ <rect width="1120" height="540" fill="#faf9f2"/>
+ <g id="bridge-diagram">
+  <path fill="url(#paper-grid)" d="M23 85H685V401H23Z"/>
+  <text x="36" y="42" font-weight="bold" font-size="18" letter-spacing="2.2" fill="#056e67">PRETEND  /  SIDE VIEW</text>
+  <path d="M36 65H199" stroke="#155d56" stroke-width="2"/>
+  <g id="arc-and-reference">
+   <path id="arc" d="M255 144A250 250 0 0 1 505 394" stroke="#76928c" stroke-width="2" fill="none" stroke-dasharray="5 7"/>
+   <path id="references" d="M255 144V394H505" fill="none" stroke="#678d88" stroke-width="3" stroke-dasharray="9 6"/>
+   <path id="sign-ref" d="M246 144H264V394H246Z" fill="#096c65" fill-opacity=".07"/>
+   <text x="229" y="171" font-size="18" text-anchor="end">Upright</text>
+   <text x="229" y="194" font-size="16" text-anchor="end" fill="#567473">0°</text>
+  </g>
+  <path d="M26 394H255V447H26Z" fill="url(#hatch)"/>
+  <path d="M26 394H255V448" fill="none" stroke="#153e40" stroke-width="5"/>
+  <g id="bank">
+   <path id="bank-fill" d="M567.5 394H680V447H567.5Z" fill="url(#hatch)"/>
+   <path id="bank-edge" d="M567.5 448V394H680" fill="none" stroke="#153e40" stroke-width="5"/>
+  </g>
+  <g id="wagon" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M157 365L193 316L208 316" stroke="#193d3e" stroke-width="5" fill="none"/>
+   <path d="M56 327H168L160 363H66Z" fill="#be4e33" stroke="#963921" stroke-width="2.5"/>
+   <path d="M54 326H170" stroke="#873322" stroke-width="6"/>
+   <path d="M73 335H135" stroke="#e88e66" stroke-width="3"/>
+   <path d="M74 365H152" stroke="#173e3e" stroke-width="7"/>
+   <g fill="#153e40"><circle cx="80" cy="377" r="16"/><circle cx="148" cy="377" r="16"/></g>
+   <g fill="#fffdf4"><circle cx="80" cy="377" r="6"/><circle cx="148" cy="377" r="6"/></g>
+  </g>
+  <path id="shortfall" d="M505 394H567.5" stroke="#bd4b32" stroke-width="5" stroke-dasharray="5 5"/>
+  <path id="swing" d="M255 332A62 62 0 0 1 298.84 350.16" fill="none" stroke="#c87b1c" stroke-width="3"/>
+  <g id="leaf" transform="translate(255 394) rotate(45)">
+   <rect id="plank" x="-10" y="-250" width="20" height="250" rx="4" fill="#0c766c" stroke="#0c4f4c" stroke-width="2"/>
+   <path id="grain" d="M-4 -14V-228" stroke="#78b8a8" stroke-width="3"/>
+   <g id="tip" transform="translate(0 -250)">
+    <circle r="14" fill="#f7b443" stroke="#704710" stroke-width="3"/>
+    <circle r="4" fill="#4d3818"/>
+   </g>
+  </g>
+  <circle cx="255" cy="394" r="15" fill="#153e40" stroke="#faf9f2" stroke-width="3"/>
+  <circle cx="255" cy="394" r="5" fill="#faf9f2"/>
+  <g id="receiver" transform="translate(567.5 394)">
+   <circle r="20" fill="none" stroke="#b04831" stroke-width="3" stroke-dasharray="5 4"/>
+   <circle r="5" fill="#b04831"/>
+  </g>
+  <text id="tip-caption" x="456" y="204" font-weight="bold" font-size="20" fill="#955509">T · Free tip</text>
+  <text x="255" y="477" text-anchor="middle" font-weight="bold" font-size="19">H · Hinge</text>
+  <text id="rec-caption" x="567.5" y="477" text-anchor="middle" font-weight="bold" font-size="19">R · Landing</text>
+  <text id="figure-reading" x="36" y="516" font-size="17.5" fill="#435d5b">At 90° the rigid board falls short by 0.25 unit.</text>
+ </g>
+ <g id="section-diagram">
+  <rect x="706" y="18" width="396" height="504" rx="9" fill="#153e40"/>
+  <text x="732" y="55" font-size="15" fill="#b0dcd0" letter-spacing="2" font-weight="bold">SEPARATE SECTION</text>
+  <text x="732" y="94" font-size="25" font-weight="bold" fill="#fffdf4">One aim, two hits</text>
+  <path d="M823 166V338M979 166V338" stroke="#8cdaca" stroke-width="9"/>
+  <path d="M901 155V354" stroke="#b7d9cf" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <text x="823" y="143" text-anchor="middle" font-size="18" fill="#fffdf4">−.01</text>
+  <text x="979" y="143" text-anchor="middle" font-size="18" fill="#fffdf4">+.01</text>
+  <path d="M740 319L1058 171" stroke="#fbd284" stroke-width="3.5"/>
+  <path d="M1058 171L1039 171L1046 185Z" fill="#fbd284"/>
+  <g fill="#ffbb45" stroke="#153e40" stroke-width="3"><circle cx="823" cy="280.37" r="10"/><circle cx="979" cy="207.76" r="10"/></g>
+  <g font-size="16" font-weight="bold" fill="#fcf5df"><text x="782" y="267">1</text><text x="997" y="236">2</text></g>
+  <path d="M823 352V374M823 363H979M979 352V374" fill="none" stroke="#b1dbd0" stroke-width="2"/>
+  <text x="901" y="400" font-size="19" font-weight="bold" fill="#fffdf4" text-anchor="middle">.020 EX-TENT</text>
+  <text x="901" y="425" font-size="16" fill="#b0dcd0" text-anchor="middle">normal separation</text>
+  <text x="732" y="469" font-size="17" fill="#fffdf4">Keep each face and depth.</text>
+  <text x="732" y="494" font-size="17" fill="#fffdf4">Return meets 2 before 1.</text>
+ </g>
+</g>
+</svg>
