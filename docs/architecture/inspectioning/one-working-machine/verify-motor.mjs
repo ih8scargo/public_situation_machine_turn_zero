@@ -132,9 +132,25 @@ for (const ref of new Set([...standing,...historic].map(t=>t[2]))) {
   }
 }
 
+// The filed motor-witness is protected archival geometry. Check the current Station
+// identities first, then compare only the original archive schema to that witness.
+for (const regard of [neutral.regard, yawed.regard]) {
+  assert.deepEqual(regard.arc.map(row => row.station), [24,25,26,27,28]);
+  assert.equal(regard.arcMaximum.station,26);
+  close(regard.arcMaximum.signedUp,.050);
+  assert.equal(regard.arcRefusal,null);
+}
+const {rows, maximum, refusal, ...archiveArc} = m.arc;
+const archiveRegard = ({arc, arcMaximum, arcRefusal, ...regard}) => ({
+  ...regard,
+  arc: arc.map(({station, signedUp, magnitude, ...row}, i) => ({station: archiveArc.stations[i], ...row}))
+});
 const witnessFile=new URL("motor-witness.json",import.meta.url);
-const exported=JSON.stringify({composition:m,neutral:neutral.regard,
-  swept:yawed.regard,sourceRevision:revision,sharedReadbacks:[witness.direction,reciprocal.direction]},null,1)+"\n";
+const asArchived = ({angles,c,n,u,v,corners,breadth,wedges,arc,ray,pivot,caps,projections}) =>
+  ({angles,c,n,u,v,corners,breadth,wedges,arc,ray,pivot,caps,projections});
+const exported=JSON.stringify({composition:{...m,arc:archiveArc},neutral:asArchived(archiveRegard(neutral.regard)),
+  swept:asArchived(archiveRegard(yawed.regard)),sourceRevision:revision,
+  sharedReadbacks:[witness.direction,reciprocal.direction]},null,1)+"\n";
 const pval=n=>n.toFixed(2);
 const svgPath=(pts,map)=>pts.map(p=>map(p).map(pval).join(",")).join(" ");
 const trace=(pts,map,stroke,closed=false)=>`<${closed?"polygon":"polyline"} points="${svgPath(pts,map)}" stroke="${stroke}"/>`;
