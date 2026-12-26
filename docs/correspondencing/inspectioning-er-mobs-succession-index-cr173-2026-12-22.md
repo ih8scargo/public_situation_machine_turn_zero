@@ -4,6 +4,10 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 **December 26 Pacific · Medium FOR Independent Inspectioning-er MOBS · [Standing Human Furnishing practice, § FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3068e41742fa839ce4d86b87be7f227c7c683237/docs/correspondencing/medium-re-stepping-room.md#standing-through-alongs).** Please carry the exact revision, independently reproduced Human action, contrary case and limit of the claim in the ordinary Return. Preserve independent custody.
 
+## Incoming Human Appointmenting · CR-290
+
+[CR-290 and Two Gold Rings Supplement · Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b029c4c4024627a8879b75d07aa3db5129b4682/docs/correspondencing/inspectioning-er-mobs-cr290-supplement-receiving.md) · Human hand-delivery of the Supplement and exact recovery of the original CR-290. The entering executable is `b87c3a5a` at Gobbs seal `42124977`. The earlier held Cross/reopening replay carries. Physical matching, common Square calibration and the separate Find Cross and same-mark path await qualified witnesses.
+
 ## Incoming Human Appointmenting · CR-289
 
 [CR-289 Supplement · independent held Cross and reopening Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/20856cebefda6b0bdd1bf9b32c68ca59a0fe7812/docs/correspondencing/inspectioning-er-mobs-cr289-supplement-sealed-worked-return.md) · On `b87c3a5a`, the separate held diamond and current dot passed in both chart orders. The accessible reopening account identified retained FIRST TOUCH and both HALFs, and the distinct fresh Bar and Cross elections at TURN ZERO. The finite miss, separate release and fresh elections passed. [Post-round Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/20856cebefda6b0bdd1bf9b32c68ca59a0fe7812/docs/architecture/constitutional-invariants/rounds/independent-cr289-supplement-retest/return.json)
