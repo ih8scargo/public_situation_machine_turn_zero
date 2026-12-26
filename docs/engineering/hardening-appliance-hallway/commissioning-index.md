@@ -1,5 +1,9 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+## December 25 Pacific · [CR-282 · ONE conjoint Registrationing · EIGHT Computatorium · ZERO FOR O / ONE FOR I · Ribbon Passageway · RE-STRINGING · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c3d2901350f3da9d0640679559bec4607feb5f7d/docs/correspondencing/conjoint-cr282-eight-computatorium-zero-one-ribbon-passageway-helical-re-stringing-registered-joints-all-six-2026-12-25.md)
+
+**AT REST YELLOW · Human-appointed conjoint PRINT, exact immutable link verified and furnished.** §§ ONE–SEVEN carry prior exact sources and all seven Independent families; § EIGHT native registration/Outreading-Menting acceptance; § NINE root protected morphology and scoped operative audit; § TEN six differentiated offices. See ONE PRINT; no new receipt or release inferred.
+
 ## December 25 Pacific · [CR-281 · TWO UN-VANISHING Points, FOUR Elevationings, Head/Tail and RE-STEPPING · ALL SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b45b757b962df6b71644a743afa954416678e61a/docs/correspondencing/conjoint-cr281-bilateral-un-vanishing-table-four-elevationings-head-tail-re-stepping-all-six-2026-12-25.md)
 
 **AT REST YELLOW · Human-appointed conjoint PRINT FOR ALL SIX.** § ZEROETH carries the changed CR-280 seal and prior charges; §§ ONE–SIX furnish the bilateral / Table / fold / SEVENTH / four-elevation / Hip / Head–Tail / two DOWN UNDER TOWARD / discrete-turn acceptance; §§ SEVENTH–EIGHTH assign the roles and native plus independent Returning. One immutable hand-delivery address as above; no inferred receipt.
