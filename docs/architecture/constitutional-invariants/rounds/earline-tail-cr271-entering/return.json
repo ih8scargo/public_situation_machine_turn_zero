@@ -1,0 +1,321 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr271-entering/entry.json",
+    "commit": "4b2acfc2b3d3e14d714bda345532fab5510b7bc9"
+  },
+  "candidate": "760c304c22e025f16700d409cc67e258e8c8b433",
+  "executable": {
+    "commit": "e4d7bbd6a149c6e703534268c54b4f3845de24b2",
+    "profile": "Documentary Inspectioning. Exact source f653318dac996460b695ebf550ec49c9637014f5 under Gobbs seal cbe04c61b740140ff52d0620970edc177d4c2ccc. No new executable witness in this round."
+  },
+  "register": {
+    "commit": "760c304c22e025f16700d409cc67e258e8c8b433",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr271-entering/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr271-entering.md",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr271-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Exact sealed source and existing registered authority inspected at the stated scope. The source Return records the remaining owner, source, geometry and entitlement holds."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Documentary Invariants preflight and source read on the exact sealed CR-270 executable. No native test was executed.",
+      "evidence": {
+        "commit": "760c304c22e025f16700d409cc67e258e8c8b433",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr271-entering.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No changed CR-271 executable had been filed at this cut. The exact CR-270 ordinary witness carries at the prepared input scope."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Traced the owner-local Gate, authored Line and provision, and both distinct entitlement boundaries to the pinned producers and consumers.",
+      "evidence": {
+        "commit": "760c304c22e025f16700d409cc67e258e8c8b433",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr271-entering.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "GitHub artifact, index and role pointer readback follows publication. No hosted qualification is claimed here."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The protected register and dependencies passed the documentary preflight, with prior holds retained.",
+      "evidence": {
+        "commit": "760c304c22e025f16700d409cc67e258e8c8b433",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr271-entering.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Rod last evidenced with Head A at S. No recorded release or Tail B receipt. ONE Flag with Bill Green XXVI.",
+    "Fixed-P and signed-XT directed YT pair, mounted PIN and support, material following and payout, carried SEVENTH and ordinary release remain held.",
+    "Preserve the earlier physical EYES, U13, OAG, Cloth and 27 TO 24 qualifications. No integration, deployment or Human acceptance.",
+    "Carry governing hip order and exact frame. No invented angle, mounted support, or confirmed further receiver.",
+    "No nonelected material TURN or installed Detent, occupied support, second PIN, release, acceptance or custody transfer.",
+    "Annex office through NINTH only. No new ordinal, mounted off-path geometry, Roller Feet operation, TURN or consequence.",
+    "CR-219 permits computational Wrist/FIVE and bounded PRETEND alongside AT REST Registrationing. Existing occupied support, mounted E, consequential release, material TURN/debit and acceptance remain held.",
+    "CR-220 reuses prior source appointments. Operative Sounding custody, actual support, signed material Bar reserve and physical U13/OAG receiving remain held.",
+    "Curved same-election cubical trajectory, coincident retained-point receipt and occupied RE-STEP require their specific native witness. Preserve fixed-frame locative receipt and exact prior source.",
+    "Do not infer peer lesson observation from a local Netting receipt. Reciprocal lesson-work visibility requires its own current explicitly authorized outcome and exact source. No real student data, consequential RE-STEP or custody movement.",
+    "Keep local .01 comparators, finite opposite-face purchasing support, ordered Cloth payout, physical loaded support and separately eligible RE-STEP distinct. No forced election, movement, or work authority.",
+    "Preserve arithmetic .13 advances as comparisons until the same-owner held Tail, ordered stage receipts, finite receiver, and independent RE-STEP or work authority qualify.",
+    "Preserve two Toe material joins, authorized conditioning, ordered independently eligible RE-STEPs, exact scoped work endpoint and Bell election as their own gates.",
+    "Preserve actual A04 lock, dual PINNING, curved Understage arrival, ordered Bunting and contextual Door/tool acquisition as independently qualified gates.",
+    "Preserve same-occurrence finite receiver, two signed .04 fold supports, actual OAG LOCK and independently eligible RE-STEP as separate held gates.",
+    "Preserve installed_crossing, common_square_binding, ordered_lines and same-occurrence physical course as distinct held outputs. No operator-independent authority or scheduling flows from this inspection.",
+    "Preserve actual signed owner-local Road/ordered FOUR selection and material consequence as independent. No substitute installed binding from prepared view and no custody change.",
+    "No production material TURN, deployed release, or bypass of held finite support. Preserve canonical local FT/A with independent custody and no invented three locking axes.",
+    "CR-230 retires the historical blanket CR-210 environment/preflight hold. Particular source, geometry, authority and consequential holds remain.",
+    "Actual ordered Toes/U13, opposite finite receiver, operative Crossing LOCK and same-occurrence particular refusal, both acquired HALF bindings and physical FOLD require their own evidence.",
+    "Keep HALF FOR HERE TOWARD CENTER and HALF FOR OVER ACROSS FROM CENTER distinct from actual acquired material endpoints and support. Keep conditional UP TWO and the sixteen optical routes distinct from physical passage.",
+    "Human-appointed conjoint Diorama relations carry. Documentary positions, point fractions, suspension, trajectories and unsupported geometry remain PRETEND; material attachment, privacy and consequential holds carry.",
+    "OUT and UP support must establish actual contact continuity and occupied clearance. No physical operation, material consequence, or loaded FOLD. Optical Common E and native material E remain separate.",
+    "Groundward bound panel, per-face office/seam/stitch and physical enclosure or passage require native evidence. Actual device trial requires Human election. No new XXV H24 outcome without actual packet.",
+    "Eight surveyed Bearings, actual ordered two-arm V, intermediate supported THROUGH-ALONG, voluntary real device and game participant authorization require their own native witnesses.",
+    "Keep actual owner appointment, physical Glass V, same-lesson mounted Bearing, material FIVE and loaded passage held without native evidence. No real source is appointed by fixture selection.",
+    "The deterministic offset and same-owner FIVE basis, two independent in-Glass paths, O/0 common U13 world-height and PLUS/I finite supported lay require their exact native appointments. Human TURN, material or issue never follow from viewing.",
+    "A native UP/INWARD source and separately elected own Conditioning, signed Line Placementing and visibility need their exact ordinary owner-local correspondence. No implicit public source authority or recipient acquisition through Regard.",
+    "CR-264 two physical panes and four finite Square identities, their paired registered frames/inverses, between-pane FIVE-to-Pocketing and actual COB standing require exact own-occurrence source. Native material FIVE retains its ordered material point, vertices, Seat transform and support gates. No consequential TURN, extra receipt or inferred optical passage.",
+    "Durable same-owner Notice/Needle-to-Pocketing with exact authorized source revision/range, bound own Conditioning and Lanterning, dual source/notice audience authority and separately reviewed common Revisioning require exact source and receipt. Private defaults and exact Return carry.",
+    "CR-266 lawful first-approach exact source and scope furnishing, session/provenance bridge, voluntary own HERE re-reference and ordinary exact Return require their joined native qualification; CR-266 directed H24 awaits actual delivery.",
+    "CR-267 joined same-occurrence FIVE, 180-degree RE-STATIONING, Rainbow planes, Caging/Projectioning Law/coiling, Hospitality and separately authorized EIGHTH release need exact witnessed fitments. Directed XXV H24 awaits actual delivery.",
+    "CR-268 selected Horse Stanchion Square, authorized first-arrival bridge and separately accepted successor signed consumer remain open. Preserve the current resource refusal and all custody.",
+    "CR-269 same-occurrence owner Seat/locative receipt to selected finite Square through directed Gate and native Tongue Closure Conditioning remains held with actual loaded swing, RE-STEP and signed SOUNDING successor.",
+    "CR-270 typed source-to-Line native grocery resolution, authorized own persistence and optional exact recipient derivative remain held pending their independent native joins.",
+    "CR-271 Gate selection and engagement, live typed recipe and persisted own provision election, exact Notice plus current referent authority and prospective first-arrival entitlement remain open. No change to HOLDING IN STANDING, invariant Seat, signed SOUNDING, Human Furnishing or release."
+  ]
+}
