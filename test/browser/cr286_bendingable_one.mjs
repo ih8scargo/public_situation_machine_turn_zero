@@ -194,6 +194,10 @@ async function checkPair(pair) {
     const hinge = folded.trial?.hinge
     assert.ok(hinge, folded.refusal)
     assert.deepEqual(folded.trial.original, elected.trial.original)
+    assert.equal(folded.trial.bound_five.scope.five_receipt, selected)
+    assert.equal(folded.trial.bound_five.authored_occurrence.identity, pair.original.mark.identity)
+    assert.deepEqual(folded.trial.bound_five.material_point, placement.material_point)
+    assert.deepEqual(folded.trial.bound_five.material_datum, placement.material_datum)
     assert.equal(hinge.source, "priv/grounding/twentieth/lawful-relationings.json#/squares/constitutional:HERE")
     assert.deepEqual([hinge.vertices.length, hinge.edges.length, hinge.cells.length], [25, 40, 16])
     assert.equal(hinge.cells.filter(cell => cell.faces.length === 2).length, 4)

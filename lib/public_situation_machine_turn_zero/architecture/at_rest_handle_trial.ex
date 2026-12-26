@@ -166,14 +166,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
          %{stamp: stamp} = held
        )
        when stamp == current.stamp do
-    with true <- get_in(stage, [:interim_standing, :selection, :elected]) == true,
+    with %{scope: %{five_receipt: receipt}, material_datum: %{chart: chart}} = original <-
+           stage[:fold_original],
+         true <- chart == current.chart,
          %{} = geometry <- AtRestBendingableOne.fold(current.chart, angle) do
       scope = %{
         source: current.source,
         screen: current.screen,
         occurrence: held.mark["identity"],
         registration: stage.registration,
-        fixed_purchase: held.original
+        fixed_purchase: held.original,
+        five_receipt: receipt,
+        material_datum: original.material_datum.reference
       }
 
       h = held.original.actual_material_point || held.original.authoring_frame_center
@@ -187,6 +191,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
         |> Map.merge(%{
           phase: :fold,
           hinge: geometry,
+          bound_five:
+            Map.take(original, [
+              :scope,
+              :material_point,
+              :material_datum,
+              :authored_occurrence,
+              :prepared_center
+            ]),
           relative: %{
             h: h,
             h_source:
@@ -218,7 +230,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
         refuse(
           current,
           held,
-          "Recover the owner's elected FIVE and a signed Diagonal B angle from −90° to +90°."
+          "Recover the original point and datum in the owner's elected FIVE. Choose a signed Diagonal B angle from −90° to +90°."
         )
     end
   end
@@ -251,7 +263,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHandleTrial do
       scope = %{source: current.source, screen: current.screen, mark: original.mark}
 
       next =
-        Map.merge(Map.drop(held, [:hinge, :references, :relative]), %{
+        Map.merge(Map.drop(held, [:hinge, :references, :relative, :bound_five]), %{
           phase: :preview,
           follows: reference,
           notice: original.mark["mark"],

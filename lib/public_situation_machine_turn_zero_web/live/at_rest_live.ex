@@ -2243,10 +2243,36 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                  socket}
             end
           else
+            trial_stage =
+              if params["trial_action"] == "fold" do
+                with {:ok, %{ordinary_five: five}} <-
+                       Grounding.harbor_center_read(
+                         owner,
+                         holding,
+                         Enum.take(context.receiver_revision, 3),
+                         staged_packet,
+                         "read-five"
+                       ),
+                     %{
+                       scope: %{five_receipt: receipt},
+                       material_point: [_, _, _],
+                       material_datum: %{}
+                     } =
+                       placement <-
+                       get_in(five, [:purchase_section, :engaging_menting, :authored_placement]),
+                     true <- receipt == five.receipt do
+                  Map.put(raw_stage, :fold_original, placement)
+                else
+                  _ -> raw_stage
+                end
+              else
+                raw_stage
+              end
+
             {reply, held} =
               AtRestHandleTrial.operate(
                 socket.assigns.cards,
-                raw_stage,
+                trial_stage,
                 {scope, reference},
                 params,
                 held
