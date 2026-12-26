@@ -8,6 +8,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-277
 
+[CR-277 independent sealed Stationing and face Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e610a82fecf094f92bb30d8c2fb22fe7e844ab5e/docs/correspondencing/inspectioning-er-mobs-cr277-first-sealed-worked-return.md) · Exact `fdb08108` replay passed its independent ordinary scope. Both owner directions resolved all 109 named Stationing and face targets, five optical targets and exact FOUR Return at recipient TURN ZERO. Known prepared CENTER and signed offsets stayed registered. The actual authored material point, mounted support and consequential RE-STEP remained held. Wider address and event coverage awaits the CR-278 changed seal. [Independent Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e610a82fecf094f92bb30d8c2fb22fe7e844ab5e/docs/architecture/constitutional-invariants/rounds/independent-cr277-station-face/return.json).
+
 [CR-277 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d2fcb406e938ecdb920177ffe3e57c4a905cea03/docs/correspondencing/inspectioning-er-mobs-cr277-receiving.md) · Direct Human hand-delivery. CR-276 sealed SEVENTH and private manual PRETEND geography enter independent replay. CR-277 Stationing and face registration, reciprocal W/M offsets and every event-linked OUT-Reading-Menting await their own integrated seal. The authored material point, Gauge arrival and physical support retain distinct holds.
 
 ## Incoming Human Appointmenting · CR-276
