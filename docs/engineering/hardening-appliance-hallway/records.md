@@ -1604,3 +1604,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-290 · Receiving](gobbs-groundward-standing/cr290-common-square/receiving.md) · Two gold rings through ONE common Square at Station #35.
 
 [Gobbs CR-290 · Worked Return](gobbs-groundward-standing/cr290-common-square/interim.md) · Open held ring and Find Cross, signed FIVE and separate TEN/ZERO, a locally calibrated Monitor target and bounded synthetic comparison. Mounted receiver and consequential RE-STEP remain held.
+
+[Gobbs CR-290 Five Stations · Worked Return](gobbs-groundward-standing/cr290-five-stations/interim.md) · All five prepared Station addresses, signed Sacral–Hip offsets and Station 26 maximum, two Fold images and a bounded shelf ledge. Gauge transfer, mounted receiver and consequential RE-STEP remain held.
