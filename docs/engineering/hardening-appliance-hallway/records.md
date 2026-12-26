@@ -1541,3 +1541,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-271 · Receiving Return](gobbs-groundward-standing/cr271-gate-and-authored-line/receiving.md) · Human-delivered PRINT and exact scoped preflight.
 
 [Gobbs CR-271 · First Worked Return](gobbs-groundward-standing/cr271-gate-and-authored-line/interim.md) · Own authored grocery Line and retained private provision election. Same-occurrence TF Square and Gate engagement held.
+
+[Gobbs CR-274 · Receiving Return](gobbs-groundward-standing/cr274-conjoint-course/receiving.md) · Human-delivered PRINT and scoped preflight.
+
+[Gobbs CR-274 · First Worked Return](gobbs-groundward-standing/cr274-conjoint-course/interim.md) · Exact authorized source section through selected FIVE and received Cartridge recipe through two separate private household courses. Material point, mount, acquisition and RE-STEP held.
