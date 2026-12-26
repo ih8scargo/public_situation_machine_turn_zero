@@ -75,6 +75,92 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert point == draft.bar.point
   end
 
+  test "the same off-center point is recovered through a pinch, independent Cross and reciprocal Regard" do
+    cards = standing()
+
+    act = fn state, name, extra ->
+      AtRestNativeIII.operate("owner", cards, state, Map.put(extra, "action", name), @door)
+    end
+
+    read = &AtRestNativeIII.read(cards, &1, "owner", @door)
+    proposal = %{"door" => @door, "chart" => "A", "address" => [0.4, 0]}
+
+    assert {:ok, trial} = act.(AtRestNativeIII.initial(), "bar-preview", proposal)
+    %{bar: original, token: nil} = read.(trial)
+    w = original.wobbling
+    assert w.five.reference != w.five.point
+    assert w.five.point == original.point
+    assert w.netting.pocketing.cut.finite
+    assert w.netting.eye_courses.forward.opaque_stop == :monitor_near
+    assert w.netting.eye_courses.reverse.opaque_stop == :monitor_far
+    assert :monitor_near in w.netting.lateral_miss.misses
+    assert Enum.map(w.halves.offices, & &1.extent) == [0.5, 0.5]
+    assert w.halves.extent == 1
+    assert length(w.seventh.bridge.points) == 5
+    assert length(w.seventh.bridge.segments) == 4
+
+    for {foot, expected} <-
+          Enum.zip(w.seventh.groundward_feet, [-2.839687817, -2.730990833, -2.590352108]) do
+      assert_in_delta foot.height, 0.58, 1.0e-9
+      assert_in_delta foot.rim_margin, expected, 1.0e-9
+      assert foot.support == nil
+    end
+
+    assert_in_delta w.seventh.bridge_landing.rim_margin, -2.420070824, 1.0e-9
+    assert_in_delta w.netting.offset_from_one.extent, :math.sqrt(2), 1.0e-9
+    assert w.netting.offset_from_one.segment_hits == []
+    assert Enum.any?(w.netting.offset_from_one.extension.hits, &(&1.face == :near))
+    assert :near in w.netting.level_eye.misses
+    assert length(w.seventh.helix.stations) == 17
+    assert w.seventh.helix.interval_count == 16
+
+    ticket = %{"ticket" => original.ticket}
+
+    assert {:ok, pinched} = act.(trial, "bar-fold", Map.put(ticket, "sense", 1))
+    changed = read.(pinched)
+    assert changed.bar.point == original.point
+    assert changed.bar.wobbling.square.particular != w.square.particular
+    assert changed.bar.wobbling.netting.projectioning != w.netting.projectioning
+    assert changed.bar.wobbling.netting.stationary_aim == w.netting.stationary_aim
+    assert_in_delta changed.bar.wobbling.square.pinch.span.extent, 0.02, 1.0e-9
+    assert changed.token == nil
+    assert changed.bar.wobbling.square.diagonal_a == w.square.diagonal_a
+
+    assert {:ok, locked} = act.(pinched, "bar-lock", ticket)
+    assert {:ok, crossed} = act.(locked, "bar-cross", ticket)
+    assert {:ok, lifted} = act.(crossed, "bar-fold", Map.put(ticket, "sense", 0))
+    assert read.(lifted).bar.wobbling.square == w.square
+    assert {:ok, back} = act.(lifted, "bar-return", ticket)
+    returned = read.(back)
+    assert returned.bar.wobbling.exact_return == w.exact_return
+    assert returned.bar_cross.point == original.point
+    assert returned.bar_cross.datum == original.datum.reference
+    assert returned.token == read.(crossed).token
+    assert returned.receipt == nil
+
+    assert {:ok, regarded} = act.(back, "bar-regard", ticket)
+    same = read.(regarded)
+    assert same.bar.point == original.point
+    assert same.bar.phase == :regarded
+    assert {:error, _} = act.(regarded, "bar-lock", ticket)
+    now = %{"ticket" => same.bar.ticket}
+
+    assert {:ok, reciprocal} = act.(regarded, "bar-chart", Map.put(now, "chart", "B"))
+    b = read.(reciprocal)
+    assert b.bar.native_inverse == original.native_inverse
+    assert b.bar.datum.reference == original.datum.reference
+    assert b.bar_cross.point == b.bar.point
+    assert {:ok, away} = act.(reciprocal, "unlock", %{})
+    assert %{bar: %{phase: :regarded}, bar_cross: nil, token: nil, receipt: nil} = read.(away)
+
+    assert {:ok, oblique} = act.(away, "bar-preview", %{proposal | "address" => [0.125, -0.1]})
+    oblique_bar = read.(oblique).bar
+    assert oblique_bar.wobbling.five.point == oblique_bar.point
+    assert oblique_bar.datum.line != original.datum.line
+    assert oblique_bar.wobbling.netting.pocketing.cut.finite
+    assert {:ok, _} = act.(oblique, "bar-fold", %{"ticket" => oblique_bar.ticket, "sense" => 1})
+  end
+
   test "signed .02 courses and the prepared E kink stay distinct from strict last-point passage" do
     a = AtRestCobRecognition.through_alongs("A")
     b = AtRestCobRecognition.through_alongs("B")

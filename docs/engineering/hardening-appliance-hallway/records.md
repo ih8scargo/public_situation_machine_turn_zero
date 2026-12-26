@@ -1598,3 +1598,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Human Noticingmenting](bill-xxii-janusite-atlas/cr289-human-noticingmenting-xxvi.md) · [Bill XXVI Receiving](bill-xxii-janusite-atlas/receiving-cr289-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr289-source/entry.json). Register the PRETEND Square so it can give through ONE, keep the Diagonal A return recognizable through a miss, and carry the SEVENTH Bell and Lanterning through the same authorized Human occurrence and profile permissions.
 
 [Bill XXVI A-first Return](bill-xxii-janusite-atlas/cr289-wobbling-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr289-source/return.json). Signed Glass, paired .010s, OFFSET FROM ONE and the three verticals are filed. The three projected feet reach the Table plane outside its finite rim. The prepared 27→28 transfer and the applied SEVENTH Bell remain held.
+
+[Gobbs CR-289 · Receiving](gobbs-groundward-standing/cr289-wobbling-square/receiving.md) · Station #35 continues from CR-288 into the off-center Door ONE Wobbling Square course.
+
+[Gobbs CR-289 · Worked Return](gobbs-groundward-standing/cr289-wobbling-square/interim.md) · Off-center Door ONE, signed FIVE and finite Netting, PRETEND Fold, separate Cross, reversible Regard and the adverse Table verticals. Mounted receiver and consequential RE-STEP remain held.

@@ -4,8 +4,9 @@ import {readFile} from "node:fs/promises"
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
+const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:4398\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -213,11 +214,44 @@ async function checkOwn(profile) {
   await page.locator("#at-rest-bar-reading").getByText(/PRETEND/).waitFor()
   const first = (await human.snapshot()).native.bar
   assert.equal(first.phase,"preview")
+  if (wobbling) {
+    assert.deepEqual(first.wobbling.five.reference, first.wobbling.five.point)
+    assert.equal(first.wobbling.seventh.bridge.points.length, 5)
+    await human.press(action("bar-return"))
+    await page.locator("#at-rest-bar-reading").getByText(/BACK HERE/).waitFor()
+    assert.equal(await action("bar-regard").count(), 0)
+    await page.locator("#at-rest-bar-u").fill("0.4")
+    await human.press(action("bar-preview"))
+    await page.locator("#at-rest-wobbling-point").getByText(/particular FIVE/).waitFor()
+    const trial = (await human.snapshot()).native
+    assert.notDeepEqual(trial.bar.wobbling.five.point, trial.bar.wobbling.five.reference)
+    const diagram = page.locator("#at-rest-wobbling-diagram")
+    await diagram.scrollIntoViewIfNeeded()
+    const area = await diagram.boundingBox()
+    await page.mouse.move(area.x + area.width / 2, area.y + area.height / 2)
+    await page.mouse.down()
+    await page.locator("#at-rest-wobbling-contact").getByText(/Contact on/).waitFor()
+    await page.mouse.up()
+    await page.locator("#at-rest-wobbling-contact").getByText(/Contact lifted/).waitFor()
+    assert.equal((await human.snapshot()).native.bar.phase, "preview")
+    assert.equal((await human.snapshot()).native.token, null)
+    await human.press(action("bar-return"))
+    await page.locator("#at-rest-bar-reading").getByText(/BACK HERE/).waitFor()
+    assert.deepEqual((await human.snapshot()).native.bar.exact_return, trial.bar.origin)
+    assert.equal(await action("bar-regard").count(), 0)
+    await page.locator("#at-rest-bar-u").fill("0.125")
+    await page.locator("#at-rest-bar-v").fill("-0.1")
+    await human.press(action("bar-preview"))
+    await page.locator("#at-rest-bar-reading").getByText(/PRETEND/).waitFor()
+  }
   await page.locator("#at-rest-bar-chart").selectOption("B")
   await human.press(action("bar-preview"))
   await page.locator("#at-rest-bar-reading").getByText(/Chart B/).waitFor()
   const reciprocal = (await human.snapshot()).native.bar
-  assert.deepEqual(reciprocal.native_inverse, first.point)
+  if (wobbling) {
+    assert.notDeepEqual(reciprocal.native_inverse, first.native_inverse)
+    assert.notDeepEqual(reciprocal.point, reciprocal.origin)
+  } else assert.deepEqual(reciprocal.native_inverse, first.point)
   assert.ok((await human.native("at-rest-native-iii", {
     action:"bar-lock", ticket:first.ticket
   })).refusal)
@@ -237,14 +271,70 @@ async function checkOwn(profile) {
   assert.ok(crossed.token)
   assert.deepEqual(crossed.bar_cross.point, reciprocal.point)
   assert.equal(crossed.receipt, null)
+  if (wobbling) {
+    const positive = action("bar-fold").and(page.locator('[data-fold-sense="1"]'))
+    await human.press(positive)
+    await page.locator('#at-rest-wobbling-square[data-fold="1"]').waitFor()
+    const moved = (await human.snapshot()).native
+    assert.notDeepEqual(moved.bar.wobbling.netting.projectioning, crossed.bar.wobbling.netting.projectioning)
+    assert.deepEqual(moved.bar.wobbling.netting.stationary_aim, crossed.bar.wobbling.netting.stationary_aim)
+    assert.deepEqual(moved.bar_cross, crossed.bar_cross)
+    const diagram = page.locator("#at-rest-wobbling-diagram")
+    await diagram.scrollIntoViewIfNeeded()
+    const area = await diagram.boundingBox()
+    await page.mouse.move(area.x + area.width / 2, area.y + area.height / 2)
+    await page.mouse.down()
+    await page.locator("#at-rest-wobbling-contact").getByText(/Contact on/).waitFor()
+    await page.mouse.up()
+    await page.locator("#at-rest-wobbling-contact").getByText(/Contact lifted/).waitFor()
+    assert.equal((await human.snapshot()).native.token, crossed.token)
+    assert.equal((await human.snapshot()).native.bar.phase, "locked")
+    await human.press(action("bar-fold").and(page.locator('[data-fold-sense="-1"]')))
+    await page.locator('#at-rest-wobbling-square[data-fold="-1"]').waitFor()
+    await human.press(action("bar-fold").and(page.locator('[data-fold-sense="0"]')))
+    await page.locator('#at-rest-wobbling-square[data-fold="0"]').waitFor()
+    assert.deepEqual((await human.snapshot()).native.bar.wobbling.square, crossed.bar.wobbling.square)
+  }
   await human.press(action("bar-return"))
   await page.locator("#at-rest-bar-reading").getByText(/BACK HERE/).waitFor()
   const returned = await human.snapshot()
   assert.equal(returned.native.bar.phase, "returned")
   assert.deepEqual(returned.native.bar.exact_return, reciprocal.origin)
   assert.equal(returned.native.token, crossed.token)
+  if (wobbling) {
+    assert.deepEqual(returned.native.bar.wobbling.exact_return.four, crossed.bar.datum.four)
+    await human.press(action("bar-regard"))
+    await page.locator("#at-rest-bar-reading").getByText(/Regard held point/).waitFor()
+    const same = (await human.snapshot()).native
+    assert.deepEqual(same.bar.point, crossed.bar.point)
+    assert.notEqual(same.bar.ticket, crossed.bar.ticket)
+    assert.equal(same.bar.datum.reference, crossed.bar.datum.reference)
+    assert.equal(same.token, crossed.token)
+    await page.locator("#at-rest-bar-chart").selectOption("A")
+    await human.press(action("bar-chart"))
+    await page.locator("#at-rest-bar-reading").getByText(/Chart A/).waitFor()
+    const signedA = (await human.snapshot()).native
+    assert.deepEqual(signedA.bar.native_point, crossed.bar.native_point)
+    assert.ok(signedA.bar.native_inverse.every((value, i) => Math.abs(value - crossed.bar.native_point[i]) < 1e-9))
+    assert.deepEqual(signedA.bar.point, signedA.bar_cross.point)
+    assert.equal(signedA.bar_cross.datum, signedA.bar.datum.reference)
+    await page.locator("#at-rest-bar-reading").getByText(/Cross LOCK references .* in Chart A/).waitFor()
+    assert.ok(signedA.bar.wobbling.seventh.groundward_feet.every(foot => foot.rim_margin < 0))
+    assert.deepEqual(signedA.bar.wobbling.netting.offset_from_one.segment_hits, [])
+    await page.locator("#at-rest-bar-chart").selectOption("B")
+    await human.press(action("bar-chart"))
+    await page.locator("#at-rest-bar-reading").getByText(/Chart B/).waitFor()
+    assert.deepEqual((await human.snapshot()).native.bar.point, crossed.bar.point)
+  }
   await human.press(action("unlock"))
   assert.equal(returned.standing.turn, 0)
+  if (wobbling) {
+    await page.locator("#at-rest-bar-reading").getByText(/Cross LOCK is a separate election/).waitFor()
+    const opened = (await human.snapshot()).native
+    assert.equal(opened.token, null)
+    assert.deepEqual(opened.bar.point, crossed.bar.point)
+    assert.deepEqual(opened.first_touch, seated.native.first_touch)
+  }
   await page.reload()
   await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
   const reopened = await human.snapshot()
@@ -252,7 +342,7 @@ async function checkOwn(profile) {
   assert.deepEqual(reopened.native.first_touch, seated.native.first_touch)
   await human.ctx.close()
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling}
 }
 
 async function checkHailing(pair) {

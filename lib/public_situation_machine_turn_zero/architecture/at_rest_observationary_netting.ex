@@ -6,6 +6,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
     AtRestNettingSweep,
     AtRestOnOn,
     AtRestPlaneRegister,
+    AtRestStagePlate,
+    AtRestStationRegistration,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -67,6 +69,112 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestObservationaryNettin
   end
 
   def reference(_, _), do: nil
+
+  @doc "Read the appointed Door ONE point and a reversible prepared Monitor comparison."
+  def door_one(%{chart: chart, datum: datum, point: point}, fold_delta) do
+    monitor = AtRestStagePlate.first_touch_monitor()
+    light = TraversalingPurchase.medium()["projectioning"]
+    sign = &CardRelationings.point(&1, chart)
+    {across, up, normal} = List.to_tuple(monitor.faces["A"].basis)
+    [u, v, _] = datum.ordinates
+    [du, dv, depth] = fold_delta
+
+    flat = add(monitor.center, add(scale(across, u), scale(up, v)))
+
+    projected =
+      flat
+      |> add(scale(across, du))
+      |> add(scale(up, dv))
+      |> add(scale(normal, depth))
+
+    source = monitor.source
+
+    apparatus =
+      ProjectioningManifold.aperture_widths(
+        %{source: source <> " · Eye", origin: monitor.eye, direction: monitor.centerward},
+        %{
+          source: "TraversalingPurchase.medium/0 · Projectioning",
+          origin: light,
+          direction: sub(projected, light)
+        },
+        chart
+      )
+
+    eye = apparatus.rays.eye.origin
+    lamp = apparatus.rays.light.origin
+    equal_depth_miss = add(monitor.center, scale(across, hd(monitor.dimensions)))
+    [from, toward] = [sign.(monitor.eye), point]
+    seat = TraversalingPurchase.medium()["seat"]
+    level = unit(sub(monitor.centerward, scale(up, dot(up, monitor.centerward))))
+    up_and_out = add(up, level)
+    offset = AtRestStationRegistration.offset(chart, sign.(seat), sign.(add(seat, up_and_out)))
+    extension = optical_course(apparatus.faces, offset.from, offset.vector)
+
+    %{
+      office: :prepared_observationary_netting,
+      source: source,
+      point: point,
+      pocketing: %{
+        ray: [from, toward],
+        cut: finite_cut(datum.four, from, sub(toward, from), &Function.identity/1),
+        return: [toward, from]
+      },
+      eye: eye,
+      light: lamp,
+      monitor_center: sign.(monitor.center),
+      flat_comparison: sign.(flat),
+      projectioning: sign.(projected),
+      stationary_aim: [eye, sign.(monitor.center)],
+      level_eye: optical_course(apparatus.faces, eye, sub(sign.(add(monitor.eye, level)), eye)),
+      offset_from_one:
+        Map.merge(offset, %{
+          source: "TraversalingPurchase.medium/0 · prepared one UP and one level OUT",
+          extension: extension,
+          segment_hits: Enum.filter(extension.hits, &(&1.cut.parameter <= 1))
+        }),
+      light_line: [lamp, sign.(projected)],
+      faces:
+        Map.new(apparatus.faces, fn {id, face} -> {id, Map.take(face, [:source, :corners])} end),
+      eye_courses: optical_pair(apparatus.faces, eye, sign.(monitor.center)),
+      light_courses: optical_pair(apparatus.faces, lamp, sign.(projected)),
+      lateral_miss: optical_course(apparatus.faces, eye, sub(sign.(equal_depth_miss), eye)),
+      mounted: nil
+    }
+  end
+
+  defp optical_pair(faces, origin, toward) do
+    direction = sub(toward, origin)
+
+    %{
+      forward: optical_course(faces, origin, direction),
+      reverse: optical_course(faces, add(toward, direction), scale(direction, -1))
+    }
+  end
+
+  defp optical_course(faces, origin, direction) do
+    rows =
+      faces
+      |> Enum.map(fn {id, face} ->
+        hit = ProjectioningManifold.finite_incidence(face.corners, origin, direction)
+        %{face: id, cut: hit, forward: match?(%{inside: true, parameter: t} when t > 0, hit)}
+      end)
+
+    ordered = rows |> Enum.filter(& &1.forward) |> Enum.sort_by(& &1.cut.parameter)
+    stop = Enum.find(ordered, &(&1.face in [:monitor_near, :monitor_far]))
+
+    %{
+      hits: ordered,
+      misses: for(row <- rows, !row.forward, do: row.face),
+      opaque_stop: stop && stop.face,
+      visible_glass:
+        for(
+          row <- ordered,
+          row.face in [:near, :far],
+          is_nil(stop) or row.cut.parameter < stop.cut.parameter,
+          do: row.face
+        )
+    }
+  end
 
   def preview(cards, restep, held, chart, move, table_turn, order \\ "forward")
 

@@ -373,7 +373,29 @@
             <button type="button" data-native-iii="bar-lock" hidden>LOCK the Bar at this point</button>
             <button type="button" data-native-iii="bar-cross" hidden>LOCK the Cross at the appointed point</button>
             <button type="button" data-native-iii="bar-return" hidden>BACK HERE · Bar</button>
+            <button type="button" data-native-iii="bar-regard" hidden>Regard the held point</button>
+            <button type="button" data-native-iii="bar-chart" hidden>Read this point in the selected chart</button>
             <output id="at-rest-bar-reading" aria-live="polite"></output>
+            <section id="at-rest-wobbling-square" hidden aria-labelledby="at-rest-wobbling-heading">
+              <h3 id="at-rest-wobbling-heading">Wobbling Square · Station 24</h3>
+              <p id="at-rest-wobbling-point" role="status"></p>
+              <button type="button" data-native-iii="bar-fold" data-fold-sense="1" hidden>Hold the positive pinch</button>
+              <button type="button" data-native-iii="bar-fold" data-fold-sense="-1" hidden>Hold the reciprocal pinch</button>
+              <button type="button" data-native-iii="bar-fold" data-fold-sense="0" hidden>Release the pinch</button>
+              <canvas
+                id="at-rest-wobbling-diagram"
+                width="552"
+                height="212"
+                class="max-w-full touch-none"
+                role="img"
+                aria-label="Prepared Monitor and oblique Square views. Coordinates are below."
+              ></canvas>
+              <p id="at-rest-wobbling-contact" role="status"></p>
+              <details>
+                <summary>Signed points, inverse and support</summary>
+                <pre id="at-rest-wobbling-values" class="whitespace-pre-wrap"></pre>
+              </details>
+            </section>
             <details id="at-rest-bar-course" hidden>
               <summary>Four THROUGH-ALONGs and E</summary>
               <pre id="at-rest-bar-course-values" class="whitespace-pre-wrap"></pre>

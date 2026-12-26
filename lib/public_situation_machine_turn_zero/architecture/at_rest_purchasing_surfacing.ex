@@ -26,6 +26,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPurchasingSurfacing 
   @extent 0.01
   @medium "TraversalingPurchase.medium/0"
 
+  @doc "The prepared own Door ONE Line at FIVE, in the same signed frame as the Bar."
+  def door_one(%{chart: chart, origin: center, point: point, datum: datum}) do
+    structural = FurnishingSurface.fifth_projection(chart)
+    delta = sub(point, center)
+
+    %{
+      source: datum.source,
+      office: :door_one_pittoning_comparison,
+      reference: center,
+      point: point,
+      offset: delta,
+      line: datum.line,
+      structural_five: structural.point,
+      displaced_five: add(structural.point, delta),
+      return: center,
+      mounted_contact: nil
+    }
+  end
+
   def read(cards, restep, crossing \\ nil, groundward \\ nil, netting \\ nil) do
     medium = TraversalingPurchase.medium()
     five = FurnishingSurface.fifth_projection("A")
