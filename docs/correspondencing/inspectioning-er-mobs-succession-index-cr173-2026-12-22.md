@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-271
+
+[CR-271 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf2473b6d51f9a37bb8c12b7f1a86adf1328b4a2/docs/correspondencing/inspectioning-er-mobs-cr271-receiving.md) · Direct Human hand-delivery. Same-occurrence Gate THROUGH the elected Square and separate authored Line to durable own grocery election received. CR-267 through CR-270 independent changed scopes carry. CR-271 exact changed witness remains open.
+
 ## Incoming Human Appointmenting · successor through CR-270
 
 [Verified successor Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d5a392a6dbf406d3c82eb8a592e0d5c89252a345/docs/correspondencing/inspectioning-er-mobs-successor-receiving-through-cr270.md) · Human-directed succession supersedes the intervening independent Office through CR-270. CR-264 through CR-266 banked, exact CR-267 through CR-270 candidates recovered. CR-271 awaits Human hand-delivery.
