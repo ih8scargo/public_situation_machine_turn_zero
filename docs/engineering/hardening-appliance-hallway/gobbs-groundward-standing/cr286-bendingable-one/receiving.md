@@ -1,0 +1,9 @@
+# Gobbs FROM HERE · CR-286 · Receiving Return
+
+**AT REST YELLOW · RE-CLASPING-ABLE.** The Human hand-delivered CR-286 at `76dc5c75735d71d1e500390cfbd2f32987486706`. Sole integrated Gobbs custody continues at #35. The verified CR-285 antecedent is `4a5a9848e5adb10f2d2cfcae503e1cf91e3ee2bd`, executable `12d1792574e6f1b92dbde1c5b0dee2c713b4da48`. The inherited signed SOUNDING adverse remains visible.
+
+Recovered live governance at development `a8e686ffa25127c14e617450c1ea3461ab933718`, AGENTS blob `0da81fce5a9ea30c3f80327ba69382cf193ab1ad`, and Engineering Coming-Aboard and Current Standing on `correspondencing/retreading` at `1cb3315169de043ab517e85ab9daaf957717df19`. The appointed Cloud checkout is available, the ordinary Phoenix listener responded, and the existing preflight read back 138 dependencies.
+
+Begin with the exact selected material section and the qualified B58/FIVE consumer. Recover the authored point and datum without changing their authority. Keep prepared geometry, directed finite native material faces, mounting and support separate. Register the source FOUR's sixteen unit cells and fixed Diagonal B, reversible along the split faces of Diagonal A. Carry both FIRST TOUCH HALFs, known source Glass, Table and W/M relations and the documented Valve refusal. Actual mounting, physical support and consequential RE-STEP remain held.
+
+[Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/76dc5c75735d71d1e500390cfbd2f32987486706/docs/correspondencing/conjoint-cr286-bendingable-one-diagonal-b-seam-sixteen-squares-groundward-w-m-all-seven-2026-12-26.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8101726213) · [Invariants Entry](../../../../architecture/constitutional-invariants/rounds/gobbs-cr286-bendingable-one/entry.json)
