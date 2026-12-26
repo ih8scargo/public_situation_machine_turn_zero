@@ -189,6 +189,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTransverseRegarding 
     }
   end
 
+  @doc "Resolve the independent filed Bellows working slices by their full assembly addresses."
+  def bellows_slices(sections) do
+    sections
+    |> ribbon_sections()
+    |> Enum.filter(&(&1.id in ["snail:coil/27", "snail:coil/28"]))
+  end
+
   defp ribbon_sections(sections) do
     {rows, _} =
       Enum.map_reduce(sections, {nil, 0.0}, fn row, {previous, length} ->

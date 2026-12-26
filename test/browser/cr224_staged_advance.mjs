@@ -784,6 +784,18 @@ try {
     assert.ok(station.gauge.inverse_residual < 1e-9)
     assert.equal(station.gauge.station_binding, null)
     assert.equal(station.gauge.station_arrival, null)
+    const gaugeSection = station.stationing
+    assert.deepEqual(gaugeSection.current.extent, shared.source.extent)
+    assert.deepEqual(gaugeSection.stationings.stations.map(row => row.address), ["/route/ribbon/27", "/route/ribbon/28"])
+    assert.deepEqual(gaugeSection.bellows.slices.map(row => row.id), ["snail:coil/27", "snail:coil/28"])
+    assert.deepEqual(gaugeSection.mixing.addresses, ["/route/ribbon/15", "/route/ribbon/16", "/route/ribbon/17"])
+    assert.ok(Math.abs(gaugeSection.mixing.developed - .55) < 1e-9)
+    assert.ok(Math.abs(gaugeSection.axial.wall.axial_gap - 1.46) < 1e-9)
+    assert.equal(gaugeSection.axial.wall.axle_intersections.length, 0)
+    assert.equal(gaugeSection.axial.wall.straight_trial.occupied_hits.length, 1)
+    assert.equal(gaugeSection.axial.wall.developed_same_source, null)
+    assert.equal(gaugeSection.station_arrival, null)
+    assert.equal(gaugeSection.stationings.finite_face_comparison.forward.crosses_both, false)
     await pupil.part("ex-status").filter({hasText: /YT TOWARD YT FROM HERE.*arrival held/}).waitFor()
     const incidence = staged.incidence_plate
     assert.equal(incidence.chart, chart)
@@ -1015,6 +1027,8 @@ try {
       assert.ok(Math.abs(sample.particular_depth - oppositeGlass.paired_depths[index].particular_depth) < 1e-9)
     })
     const otherStation = reciprocal.oag_station
+    assert.equal(otherStation.stationing.reference, gaugeSection.reference)
+    assert.notDeepEqual(otherStation.stationing.stationings.forward, gaugeSection.stationings.forward)
     assert.notDeepEqual(otherStation.gauge.point, station.gauge.point)
     otherStation.gauge.native.forEach((value, index) =>
       assert.ok(Math.abs(value - station.gauge.native[index]) < 1e-9))
@@ -1235,6 +1249,7 @@ try {
     const purchase = localRead.ordinary_five.purchase_section
     const joined = purchase.engaging_menting
     assert.equal(joined.five.receipt, electedId)
+    assert.equal(joined.gauge_stationing, currentStage.stage.oag_station.stationing.reference)
     assert.deepEqual(joined.section.authored_extent, shared.source.extent)
     assert.ok(joined.section.inverse_residual < 1e-9)
     assert.equal(joined.first_missing, "material_point")

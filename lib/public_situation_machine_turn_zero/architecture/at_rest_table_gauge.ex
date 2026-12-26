@@ -468,6 +468,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     }
   end
 
+  @doc "Compare an existing native segment with the two finite filed Seat-back faces."
+  def finite_station_course([_, _] = native, chart) when chart in ~w(A B) do
+    fixed = gauge()
+    sign = &CardRelationings.point(&1, chart)
+
+    read = fn course ->
+      comparison = seat_back_hits(fixed.stock, course)
+
+      Map.merge(comparison, %{
+        from: sign.(comparison.from),
+        toward: sign.(comparison.toward),
+        hits: Enum.map(comparison.hits, fn hit -> hit && %{hit | point: sign.(hit.point)} end)
+      })
+    end
+
+    %{
+      source: fixed.source,
+      forward: read.(native),
+      reciprocal: read.(Enum.reverse(native)),
+      station_binding: nil
+    }
+  end
+
   @wall_comparison "CR-227 §B · exact neutral Wall CENTER and Bill XXV false-LOCK witness"
   @wall_center [5.498361316135508, 1.63, -0.9558861958891294]
   @false_lock_road [5.039478625416741, 1.63, -1.3313356701135755]

@@ -172,9 +172,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAxleRegarding do
     balance = balance(helix, optical, chart)
     adjacent = adjacent(coil, chart)
     contact = return_contact(yt, axle.a_bounds, chart)
-    inscription = Enum.find(Computatorium.registration().inscriptions, &(&1.id == "yt-to-xt"))
-    [_, yt_terminal] = inscription.points
-    [_, [_, axle_top, _]] = axle.a_bounds
     axes = %{bar: axes.bar.course, inscriptions: axes.courses}
 
     axle_read = %{
@@ -192,13 +189,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAxleRegarding do
       return_source: "LayeringZero.model/0#/pieces/cob:return",
       yt_return: points(yt, chart),
       yt_axle_intersections: contact,
-      yt_to_xt: %{
-        source: inscription.source,
-        course: points(inscription.points, chart),
-        inverse: points(Enum.reverse(inscription.points), chart),
-        axial_gap: Enum.at(yt_terminal, 1) - axle_top,
-        axle_intersections: return_contact(inscription.points, axle.a_bounds, chart)
-      },
+      yt_to_xt: yt_to_xt(chart, axle.a_bounds),
       ribbon: optical.stock,
       same_occurrence_support: nil,
       mounted_passage: nil
@@ -560,6 +551,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestAxleRegarding do
       inverse_residual: inverse_residual(coil, chart),
       payout: nil,
       actual_progression: nil
+    }
+  end
+
+  @doc "Read the filed straight Wall reference and the occupied Foot-Restinging Thing."
+  def yt_to_xt(chart) do
+    world = Computatorium.native_world()
+    bounds = world["stock"]["cb:square-axle"]["bounds"]
+    read = yt_to_xt(chart, bounds)
+    [[left, bottom, near], [right, top, far]] = bounds
+    foot = [(left + right) / 2, bottom, (near + far) / 2]
+    axle_top = List.replace_at(foot, 1, top)
+    terminal = List.last(read.course) |> CardRelationings.native_point(chart)
+    signed_trial_end = add(terminal, scale(unit(sub(axle_top, terminal)), 1.50))
+    bore = AtRestAxleSection.read()
+
+    Map.merge(read, %{
+      occupied: %{
+        source: @world <> "#/stock/cb:square-axle",
+        axis: points([foot, axle_top], chart),
+        bounds_native: bounds
+      },
+      fixed_post: points(world["fixed"]["post"], chart),
+      bore: %{
+        source: bore.source,
+        interval_a: bore.axial_interval,
+        side_clearance: (bore.bore - bore.width) / 2
+      },
+      straight_trial: %{
+        extent: 1.50,
+        endpoint: CardRelationings.point(signed_trial_end, chart),
+        occupied_hits: return_contact([terminal, signed_trial_end], bounds, chart)
+      },
+      developed_same_source: nil
+    })
+  end
+
+  defp yt_to_xt(chart, [_, [_, top, _]] = bounds) do
+    inscription = Enum.find(Computatorium.registration().inscriptions, &(&1.id == "yt-to-xt"))
+    [_, terminal] = inscription.points
+
+    %{
+      source: inscription.source,
+      course: points(inscription.points, chart),
+      inverse: points(Enum.reverse(inscription.points), chart),
+      axial_gap: Enum.at(terminal, 1) - top,
+      axle_intersections: return_contact(inscription.points, bounds, chart)
     }
   end
 

@@ -219,6 +219,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
     }
   end
 
+  @doc "Read the two addressed Operating Ribbon sections in their filed order."
+  def operating_stationings(chart) do
+    with [%{"id" => "Above native Pan"} = first, %{"id" => "Far approach"} = last] <-
+           Enum.slice(@route["ribbon"], 27, 2) do
+      Enum.map([{27, first}, {28, last}], fn {index, row} ->
+        signed = section(row, chart)
+
+        Map.merge(signed, %{
+          address: "/route/ribbon/#{index}",
+          opposite_normal: scale(signed.onward, -1)
+        })
+      end)
+    else
+      _ -> []
+    end
+  end
+
   defp section(section, side) do
     %{
       id: section["id"],

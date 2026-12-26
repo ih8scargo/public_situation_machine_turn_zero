@@ -83,6 +83,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
 
     stage = %{
       registration: "current-hailing",
+      chart: "A",
+      oag_station: %{
+        stationing: %{
+          chart: "A",
+          reference: "exact-gauge-reading",
+          current: %{
+            registration: "current-hailing",
+            screen: "receiving-screen",
+            term: "supplying-term",
+            road: "supplying-road",
+            extent: [2, 4]
+          }
+        }
+      },
       center: %{screen: "receiving-screen"},
       path: %{
         term: "supplying-term",
@@ -105,12 +119,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
     assert %{
              section: ^section,
              content_receipt: "content-only",
+             gauge_stationing: "exact-gauge-reading",
              first_missing: "material_point",
              material_point: nil,
              mounted_e: nil,
              acquisition: nil,
              restep: :held
            } = AtRestFiveAttachment.course(record, stage, attachment)
+
+    foreign_gauge = put_in(stage.oag_station.stationing.current.extent, [1, 4])
+
+    assert %{gauge_stationing: nil, restep: :held} =
+             AtRestFiveAttachment.course(record, foreign_gauge, attachment)
 
     for changed <- [
           put_in(stage.path.selected_section.authored_extent, [3, 4]),

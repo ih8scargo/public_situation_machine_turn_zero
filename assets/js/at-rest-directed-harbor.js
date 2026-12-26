@@ -386,6 +386,7 @@ export class DirectedHarbor {
           "THERE–HERE ENGAGING-MENTING · acquired source marks " + sourceSection.authored_extent.join("–"),
           "Prepared reciprocal frame inverse " + sourceSection.inverse_residual.toExponential(3),
           engaging.content_receipt ? "Exact content-only Cartridge retained" : "No matching content-only Cartridge retained",
+          ...(engaging.gauge_stationing ? ["Same authorized Gauge Stationing read · " + engaging.gauge_stationing.slice(0, 12)] : []),
           "First missing " + engaging.first_missing.replaceAll("_", " ") + " · acquisition and RE-STEP held"
         ] : []
         renderZeroI(part("five-zero-i-reading"), five.purchase_section.zero_i, five.chart,
@@ -799,6 +800,10 @@ export class DirectedHarbor {
         if (stage.oag_station) {
           const station = stage.oag_station
           status.textContent += ` · ${station.appointment} · Gauge gap ${station.gauge.distance.toFixed(6)} EX-TENT · arrival held.`
+          const filed = station.stationing?.stationings
+          if (filed) {
+            status.textContent += ` · Operating Ribbon /27 → /28 · chord ${filed.extent.toFixed(6)} EX-TENT · axial gap ${station.stationing.axial.wall.axial_gap.toFixed(2)} EX-TENT.`
+          }
         }
         if (stage.incidence_plate) {
           status.textContent += " · Two Incidences · finite Monitor stock and reliable PRETEND Monitor."

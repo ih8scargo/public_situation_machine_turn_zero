@@ -253,7 +253,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     end
   end
 
-  defp ribbon_sections(chart) do
+  @doc "Read the existing assembly Ribbon and its ordered working strips in a signed chart."
+  def ribbon_sections(chart) do
     sections =
       Enum.map(@assembly_ribbon, fn row ->
         %{

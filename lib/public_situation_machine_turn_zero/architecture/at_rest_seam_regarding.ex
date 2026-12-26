@@ -205,6 +205,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamRegarding do
     }
   end
 
+  @doc "Read the filed full .04 PRETEND Monitor section against the existing Glass and opaque stock."
+  def prepared_monitor_entry do
+    center = midpoint(@stock["monitor"].bounds)
+    {near, far} = Enum.at(@stock["monitor"].bounds, 2)
+    z = Enum.at(center, 2)
+    half = 0.02
+
+    z
+    |> depth_comparison(half)
+    |> Map.merge(%{
+      extent: 2 * half,
+      monitor: @stock["monitor"].source,
+      opaque_overlap: max(0.0, min(far, z + half) - max(near, z - half)),
+      fitted_entry: nil
+    })
+  end
+
   defp depth_comparison(center_z, half) do
     {glass_low, glass_high} = Enum.at(@stock["glass"].bounds, 2)
     low = center_z - half

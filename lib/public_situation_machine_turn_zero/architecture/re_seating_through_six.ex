@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
+    AtRestGaugeStationing,
     AtRestIncidencePlate,
     AtRestTableGauge,
     AtRestStorybooking,
@@ -86,6 +87,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
         end
 
       gauge = AtRestTableGauge.station_reference(center, chart)
+      accepted_section = selected_section(receipt)
+
+      stationing =
+        AtRestGaugeStationing.read(chart, %{
+          registration: registration,
+          screen: screen.reference,
+          term: term,
+          road: road,
+          selected_section: accepted_section
+        })
 
       center_relation = %{
         from: u13.workshop.center,
@@ -121,7 +132,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
            folder: folder,
            term: term,
            material: material,
-           selected_section: selected_section(receipt),
+           selected_section: accepted_section,
            bearing: %{native: bearing, signed: if(chart == "A", do: bearing, else: -bearing)}
          },
          u13: Map.put(u13, :center_relation, center_relation),
@@ -142,6 +153,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
            pathway_receipt: pathway,
            bearing: %{from: bar.from, toward: center, vector: sub(center, bar.from)},
            gauge: gauge,
+           stationing: stationing,
            pretend_three: AtRestTableGauge.pretend_three(gauge, chart)
          },
          incidence_plate: AtRestIncidencePlate.read(cards, chart),

@@ -119,7 +119,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
                 source_order: order
               } = section
           }
-        },
+        } = stage,
         %{
           receipt: receipt,
           grant: grant,
@@ -134,6 +134,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       source: %{file: file, term: term, road: road, grant: grant, extent: extent},
       section: section,
       content_receipt: cartridge,
+      gauge_stationing: gauge_stationing(stage, registration, screen, term, road, extent),
       five: %{receipt: receipt, screen: screen, seat: attachment.seat},
       first_missing: missing,
       material_point: nil,
@@ -144,6 +145,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   end
 
   def course(_, _, _), do: %{first_missing: "selected_section_or_seat_binding", restep: :held}
+
+  defp gauge_stationing(
+         %{
+           chart: chart,
+           oag_station: %{
+             stationing: %{
+               chart: chart,
+               reference: reference,
+               current: %{
+                 registration: registration,
+                 screen: screen,
+                 term: term,
+                 road: road,
+                 extent: extent
+               }
+             }
+           }
+         },
+         registration,
+         screen,
+         term,
+         road,
+         extent
+       ),
+       do: reference
+
+  defp gauge_stationing(_, _, _, _, _, _), do: nil
 
   @doc "Join the optical read to its exact recipient attachment without admitting material evidence."
   def optical(
