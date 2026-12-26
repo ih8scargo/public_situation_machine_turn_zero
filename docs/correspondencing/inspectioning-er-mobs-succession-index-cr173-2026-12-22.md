@@ -8,6 +8,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-276
 
+[CR-276 independent sealed SEVENTH and geographical Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f09af7de8cd70aa0c2281a11c29c91a115c31b9/docs/correspondencing/inspectioning-er-mobs-cr276-first-sealed-worked-return.md) · Exact `1ce83277` replay passed for both authenticated Harbor directions and charts, own Seat, selected SEVENTH/Gauge and exact FOUR Return at recipient TURN ZERO. Independent private manual region, fixed public PRETEND venue and grocery elections reproduced. Signed SOUNDING resource refusal and separate material/Gauge holds carry. [Independent Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f09af7de8cd70aa0c2281a11c29c91a115c31b9/docs/architecture/constitutional-invariants/rounds/independent-cr276-seventh-bridge/return.json).
+
 [CR-276 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/484f540c85296b28d4a682626e7b9bb0d7fb947a/docs/correspondencing/inspectioning-er-mobs-cr276-receiving.md) · Direct Human hand-delivery. CR-275 changed seal recovered for independent replay. The same-occurrence authored material point and Gauge arrival remain distinct held operands. CR-276 W/M, SEVENTH and Furnishing Conditionings evidence awaits a changed seal.
 
 ## Incoming Human Appointmenting · CR-275
