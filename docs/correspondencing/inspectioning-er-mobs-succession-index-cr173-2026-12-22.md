@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-288
+
+[CR-288 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c5f5c69fa13ea55302dc236bc7df740706fb7c6/docs/correspondencing/inspectioning-er-mobs-cr288-receiving.md) · Direct Human hand-delivery. Gobbs’s exact changed CR-286 seal enters independent replay. CR-288 takes up the scoped recognition and Human controls, E versus Detent, finite Glass, and reciprocal Hailing/Head/Tail evidence.
+
 ## Incoming Human Appointmenting · CR-287
 
 [CR-287 independent entering Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e0c68de394a70f89fb42e222ccc3790b6e3c90dd/docs/correspondencing/inspectioning-er-mobs-cr287-entering-worked-return.md) · The exact CR-285 native fixture reproduced the same-receipt opposite-chart authored point and datum discrepancy in both directions. Six focused tests and the native, prepared optical and detached controls ran. The fold’s straight chord missed the retained CENTER by .732050808 EX-TENT. Separate interval, aperture, 22½° and √2 accounts stand at their own scope. Changed CR-286 and CR-287 ordinary replay await the matching seals.
