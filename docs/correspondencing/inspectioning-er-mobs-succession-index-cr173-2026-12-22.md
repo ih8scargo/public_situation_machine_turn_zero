@@ -4,6 +4,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-280
 
+[CR-280 Independent Source Crosswalk](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0cc2df2f3aaad6943ddcc622767d524a974932f0/docs/correspondencing/inspectioning-er-mobs-cr280-source-crosswalk.md) · Native HALF succession, sixth-HALF refusal and exact Return on THREE, FIVE and NINTH in both charts. The explicit remaining read is unbound. The existing prepared Monitor→Seat normal offset is +2 EX-TENT. The remembered .321–.322 still needs its own source endpoints. The inherited prepared authored Letter/Cage association and precise missing acquired helix/Toe receiver carry. Actual CR-279/280 changed replay awaits a Gobbs seal.
+
 [CR-280 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f08dabf9ad2d7b419d31afea9607442fe7b7b716/docs/correspondencing/inspectioning-er-mobs-cr280-receiving.md) · Direct Human hand-delivery. The Special Cross-Registrationing and changed CR-278 Returns carry in their exact scopes. The ordinary HALF remaining read, Monitor offset, one authored cross-family association and qualified ordinary Regard enter the independent update. A subsequent Gobbs changed replay awaits its actual seal.
 
 ## Special Commissioning · Workshops through the Machine and Return
@@ -14,7 +16,7 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-279
 
-[CR-279 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c65ca5a5aae00953707fbfa0a9f03f5ad50bc764/docs/correspondencing/inspectioning-er-mobs-cr279-receiving.md) · Direct Human hand-delivery. Independent CR-277 replay carries at its exact scope. Known Head/Tail purchasing references, two same-pin phases, both finite U13 depths and four elevation offices per owner enter the changed-candidate acceptance course. CR-278 and CR-279 changed replays await their actual integrated seals. Actual author evidence, fitted support and consequential RE-STEPPING remain held.
+[CR-279 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c65ca5a5aae00953707fbfa0a9f03f5ad50bc764/docs/correspondencing/inspectioning-er-mobs-cr279-receiving.md) · Direct Human hand-delivery. Independent CR-277 replay carries at its exact scope. Known Head/Tail purchasing references, two same-pin phases, both finite U13 depths and four elevation offices per owner enter the changed-candidate acceptance course. The separate CR-278 Worked Return is now filed below. CR-279 changed replay awaits its actual integrated seal. Actual author evidence, fitted support and consequential RE-STEPPING remain held.
 
 ## Incoming Human Appointmenting · CR-278
 
