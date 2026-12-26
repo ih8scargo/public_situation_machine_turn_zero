@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-287
+
+[CR-287 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bcf0b881543a5b8fdf382d2908a26afe3703113c/docs/correspondencing/inspectioning-er-mobs-cr287-receiving.md) · Direct Human hand-delivery. The live Gobbs branch at receipt remains at completed CR-285. The reciprocal authored pair, paired interval addresses, 22½° Regard, folded CENTER, Groundward circle, √2 and the competing aperture identities enter independent inspection.
+
 ## Incoming Human Appointmenting · CR-286
 
 [CR-286 independent entering Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8bb2545b1c1e53bcf0fd10170e5ba09a16fb2920/docs/correspondencing/inspectioning-er-mobs-cr286-entering-worked-return.md) · Detached source control counted 16 cells, 25 vertices, 40 edges and four split cells. Both signed inverse folds and the 1.245445291 Valve reach refusal reproduced. The narrower planar Pocketing consumer and pure opposite-winding adverse are addressed explicitly. The changed ordinary CR-286 course awaits its own seal.
