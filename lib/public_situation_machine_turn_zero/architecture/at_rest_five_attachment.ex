@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   @moduledoc "The recipient-local material evidence boundary for an existing authorized B58."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestStationRegistration,
     CardRelationings,
     DirectedHarbor,
     FirstXtLineage
@@ -78,8 +79,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
         ]),
       chart: chart,
       seat: seat,
+      prepared_center: %{
+        point: center,
+        screen: screen,
+        registration: registration,
+        disposition: AtRestStationRegistration.known(:authorized_prepared_geometry, :held)
+      },
       material_contract: %{
         status: "held",
+        disposition: AtRestStationRegistration.unknown_operand("material_point", :held),
         requirements: @requirements,
         first_missing: if(seat, do: "material_point", else: "authenticated_seat"),
         pointing: nil,
@@ -138,6 +146,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
       seventh_bridge: seventh_bridge(stage, attachment, registration, screen, term, road, extent),
       five: %{receipt: receipt, screen: screen, seat: attachment.seat},
       first_missing: missing,
+      prepared_center: attachment[:prepared_center],
+      actual_material: AtRestStationRegistration.unknown_operand("material_point", :held),
       material_point: nil,
       mounted_e: nil,
       acquisition: nil,

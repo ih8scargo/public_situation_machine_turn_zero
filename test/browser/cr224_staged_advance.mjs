@@ -434,6 +434,20 @@ try {
     await pupil.press(openDiorama)
     await diorama.waitFor()
     const dimension = JSON.parse(await diorama.getAttribute("data-dimensional"))
+    const cagePacket = {...dimension.access, action:"cage-regard", chart, revision:dimension.digest,
+      census:dimension.caging.summary.sourceDigest, address:"EIGHT/3/3/3",
+      face:"EIGHT/3/3/3/face/Y/1", direction:"reciprocal"}
+    const {cage: acrossCage} = await pupil.native("ninth-pivot-reference", cagePacket)
+    assert.equal(acrossCage.out_reading.operation, "cage_reciprocal")
+    assert.deepEqual(acrossCage.out_reading.before, acrossCage.out_reading.return)
+    assert.notDeepEqual(acrossCage.out_reading.scope.before_basis, acrossCage.out_reading.scope.after_basis)
+    assert.deepEqual((await foreign.native("ninth-pivot-reference", cagePacket)).cage,
+      {status:"unavailable"})
+    const {cage: edgeCage} = await pupil.native("ninth-pivot-reference", {...cagePacket,
+      address:"EIGHT/0/0/0", face:"EIGHT/0/0/0/face/X/-1"})
+    assert.equal(edgeCage.out_reading.disposition.knowledge, "known")
+    assert.equal(edgeCage.out_reading.status, "refused")
+    assert.deepEqual(edgeCage.out_reading.before, edgeCage.out_reading.return)
     const comparisonPacket = {...dimension.access, action:"five-comparison", chart, face:dimension.five_comparison.face,
       revision:dimension.digest, comparison_revision:dimension.five_comparison.workshop.revision}
     assert.equal((await pupil.native("ninth-pivot-reference", comparisonPacket)).admitted,true)
@@ -1196,9 +1210,17 @@ try {
     assert.equal(registered.ring.stations.length, 13)
     assert.equal(registered.ring.edges.length, 12)
     assert.equal(registered.ring.faces.length, 96)
+    assert.equal(registered.ring.cell_face_census.directed_occurrences, 576)
+    assert.equal(registered.ring.cell_face_census.emitted_boundary_occurrences, 200)
+    assert.equal(registered.ring.additional_face_addresses.length, 104)
     assert.ok(registered.ring.faces.every(face => face.inverse_residual < 1e-9))
     assert.equal(registered.ring.physical_join, null)
     assert.equal(registered.station_24.mounted_stanchion, null)
+    assert.equal(registered.station_24.horse_stanchion.disposition.knowledge, "known")
+    assert.equal(registered.station_24.mount.knowledge, "unknown")
+    const crosswalk = registered.station_24
+    assert.ok(Math.hypot(...crosswalk.seat_to_center.vector.map((n, i) =>
+      n - crosswalk.from_seat_to_ring.vector[i] - crosswalk.horse_stanchion.from_ring_to_center.vector[i])) < 1e-9)
     assert.deepEqual(registered.local_four.corners, chartStage.stage.center.corners)
     assert.equal(registered.local_four.points.length, 5)
     assert.equal(registered.w_m.ft.office, "W FROM HERE")
@@ -1245,6 +1267,19 @@ try {
     const ringFace = await clipEvent(pupil, {action:"reference", ...stageRef, target:stationFace.address})
     assert.deepEqual(ringFace.reference_read.out_reading.scope.face_basis, stationFace.basis)
     assert.ok(Math.hypot(...ringFace.reference_read.toward.map((n, i) => n - stationFace.center[i])) < 1e-9)
+    const additional = registered.ring.additional_face_addresses[0]
+    for (const target of [additional, "assembly:coil/station/8", "glass/c-pane-near",
+      "glass/c-pane-far", "horse-stanchion/reference/foot", "stage-floor/point/0"]) {
+      const {reference_read: datum} = await clipEvent(pupil, {action:"reference", ...stageRef, target})
+      assert.equal(datum.target, target)
+      assert.equal(datum.out_reading.disposition.knowledge, "known")
+      assert.ok(datum.inverse < 1e-9)
+    }
+    const internalFace = await clipEvent(pupil, {action:"reference", ...stageRef,
+      target:"cb:yt-pipe/cell/24/0/face/0"})
+    assert.equal(internalFace.disposition.knowledge, "known")
+    assert.equal(internalFace.disposition.consequence, "ineligible")
+    assert.deepEqual(internalFace.out_reading.return, [chartStage.stage.center.point])
     for (const target of ["24", "Gauge/station/24", "cb:yt-pipe/station/33"]) {
       assert.match((await clipEvent(pupil, {action:"reference", ...stageRef, target})).refusal,
         /Choose a registered datum/)
@@ -1308,6 +1343,9 @@ try {
     assert.equal(faceAtFive.scope.reference, registered.scope.reference)
     assert.equal(faceAtFive.scope.seat_occasion, registered.scope.seat_occasion)
     assert.equal(faceAtFive.first_missing, "material_point")
+    assert.equal(faceAtFive.local_four.disposition.knowledge, "known")
+    assert.equal(faceAtFive.actual_material.knowledge, "unknown")
+    assert.equal(faceAtFive.actual_material.consequence, "held")
     const joined = purchase.engaging_menting
     assert.equal(joined.five.receipt, electedId)
     assert.equal(joined.gauge_stationing, currentStage.stage.oag_station.stationing.reference)

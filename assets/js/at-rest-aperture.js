@@ -3266,6 +3266,7 @@ class Aperture {
       if (this.context !== context || this.architecture !== architecture || architecture.section !== "on-on") return
       if (reply.token) this.onOnToken = reply.token
       architecture.onOnRefusal = reply.refusal ?? null
+      architecture.closureOutReading = reply.out_reading ?? null
       architecture.scan = reply.scan ?? null
       if (reply.reading) {
         this.onOnPrior ??= view
@@ -3722,6 +3723,13 @@ class Aperture {
       `Registered widths · NEAR ${near.width.toFixed(2)} u · FAR ${far.width.toFixed(2)} u · ` +
       `Monitor stock at S-E-A-M at TWO ${monitor.width.toFixed(2)} u · reliable FOUR ${four.width.toFixed(2)} u · ${spanReading}. ` +
       `${piece.appointment} · signed loaded Needle–Collar–receiver purchase and successor receipt remain open.`
+    const read = this.architecture?.closureOutReading
+    if (read) {
+      const displacement = read.offsets?.map(row => formatValue(row.vector)).join(" / ")
+      this.element("closure-reading").textContent += read.status === "refused"
+        ? ` ${read.operation} held · unchanged Footing Return · ${read.reason}`
+        : ` ${read.operation} · registered chart ${read.chart} · signed Footing delta ${displacement} EX-TENTS · prepared only.`
+    }
   }
 
   closeArchitecture(restorePresentation = true) {

@@ -20,13 +20,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStanchion do
 
   def read(ground, cards, restep, chart) do
     sign = &CardRelationings.point(&1, chart)
-    medium = TraversalingPurchase.medium()
     seated = FirstXtLineage.issuing_origin(cards, ground.holding)
 
     %{
       apparatus: "Horse Stanchion and Aperture · common ordinary law",
       occurrence: ground.occurrence,
-      reference: Enum.map([medium["groundward"], medium["seat"]], sign),
+      reference: reference_line(chart),
       own_seat: if(seated, do: sign.(seated["seat"])),
       elected_door: get_in(ground, [:locative, :door]),
       acquired: acquired(ground, cards, chart),
@@ -35,6 +34,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStanchion do
       shared_aperture: nil,
       physical_pinnings: nil
     }
+  end
+
+  @doc "The fixed source line for the ordinary Horse Stanchion comparison."
+  def reference_line(chart) do
+    medium = TraversalingPurchase.medium()
+    Enum.map([medium["groundward"], medium["seat"]], &CardRelationings.point(&1, chart))
   end
 
   def prepared_source(

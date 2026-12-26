@@ -163,6 +163,7 @@ export function mountCageRegarding(data, get, on, request, camera) {
         : ""
       if (!reading || ground === null) return
       const {face: directed, signed} = reading
+      const out = reading.out_reading
       get("cage-source").textContent =
         directed.source + " · census " + summary.sourceDigest + " · " + directed.id +
         " · interface " + directed.interface + " · source indices " + point(reading.indices)
@@ -172,6 +173,10 @@ export function mountCageRegarding(data, get, on, request, camera) {
         " · inverse native origin " + point(signed.inverse_origin) +
         " · inverse native corners " + points(signed.inverse_corners) +
         " · interface forward " + matrix(directed.forward) + " · inverse " + matrix(directed.inverse)
+      if (out) get("cage-signed").textContent += out.status === "refused"
+        ? " · Known exterior face · " + out.reason + " · exact Return " + points(out.return)
+        : " · Registered signed offset " + point(out.offsets[0].vector) +
+          " EX-TENT · exact Return " + points(out.return)
     }
   }
 }

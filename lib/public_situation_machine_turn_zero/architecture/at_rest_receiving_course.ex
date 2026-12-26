@@ -427,11 +427,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
          }
        ) do
     read
-    |> Map.take([:scope, :chart, :local_four, :station_24, :w_m, :out_readings, :first_missing])
+    |> Map.take([
+      :scope,
+      :chart,
+      :local_four,
+      :station_24,
+      :w_m,
+      :out_readings,
+      :first_missing,
+      :actual_material
+    ])
     |> Map.put(:receipt, receipt)
   end
 
   defp station_at_five(_, _), do: nil
+
+  def signed_reference_refusal(
+        %{center: center, chart: chart, registration: registration} = stage,
+        target
+      ) do
+    reason = "Choose a registered datum in this signed Harbor stage."
+    scope = %{registration: registration, screen: center.screen, turn: stage.turn}
+
+    %{
+      refusal: reason,
+      disposition:
+        AtRestStationRegistration.datum_disposition(stage[:station_registration], target),
+      out_reading:
+        AtRestStationRegistration.held_read(scope, chart, :signed_regard, [center.point], reason)
+    }
+  end
 
   defp observationing_five(
          %{center: %{point: center, corners: corners, screen: screen}} = stage,

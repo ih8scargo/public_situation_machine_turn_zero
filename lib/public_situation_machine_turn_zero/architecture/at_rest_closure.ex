@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     AtRestEncompassing,
     AtRestFootings,
     AtRestSuccessor,
+    AtRestStationRegistration,
     AtRestStorybooking,
     CardRelationings,
     CardThreshold,
@@ -209,6 +210,72 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     |> Map.update!(:receiving_boundary, fn boundary ->
       Map.put(boundary, :carrier, get_in(state.fit, [:carriers, state.selected, :address]))
     end)
+  end
+
+  @doc "Read an existing authorized Footing operation or refusal against its own prior state."
+  def operation_read(before, result, action) do
+    chart = before.side
+
+    points = &operation_points(&1, action, chart)
+
+    scope =
+      Map.merge(before.held, %{
+        stations: before.relations,
+        settings_before: settings(before),
+        geometry_source:
+          if(action == "head",
+            do: "AtRestEncompassing · filed prepared Head Regard",
+            else: "AtRestFootings.read/1 · signed native Footing coordinates"
+          )
+      })
+
+    case result do
+      {:ok, after_state} ->
+        scope =
+          Map.merge(scope, %{
+            after_stations: after_state.relations,
+            settings_after: settings(after_state)
+          })
+
+        AtRestStationRegistration.out_read(
+          scope,
+          chart,
+          action,
+          points.(before),
+          points.(after_state)
+        )
+
+      {:error, reason} ->
+        AtRestStationRegistration.held_read(scope, chart, action, points.(before), reason)
+    end
+    |> Map.put(:operation_scope, :prepared_on_on)
+    |> Map.put(:settings_return, settings(before))
+  end
+
+  defp operation_points(state, "head", chart) do
+    pose = state.encompassing.body.regards[state.head_turn]
+    points = [pose["sacral"], pose["eye"]["origin"], pose["hips"]["left"], pose["hips"]["right"]]
+    Enum.map(points, &CardRelationings.point(&1, chart))
+  end
+
+  defp operation_points(state, _action, chart) do
+    Enum.map(state.relations, fn index ->
+      state.native |> Enum.at(index) |> Map.fetch!(:point) |> CardRelationings.point(chart)
+    end)
+  end
+
+  defp settings(state) do
+    Map.take(state, [
+      :arrangement,
+      :body_regard,
+      :facet_direction,
+      :half,
+      :head_turn,
+      :hold,
+      :letter,
+      :reclasp,
+      :selected
+    ])
   end
 
   defp held_cob(nil), do: nil

@@ -356,18 +356,24 @@ export class DirectedHarbor {
         "Signed offset " + point(row.vector) + " · " + row.units,
         "Native UP " + row.native_up.toFixed(6) + " · chord " + row.chord.toFixed(6),
         "Inverse residual " + row.inverse.toExponential(3) + " · physical feet uncalibrated"
-      ].join("\n") : reply.refusal
+      ].join("\n") : [
+        reply.disposition?.reason ?? reply.refusal,
+        ...(reply.out_reading ? ["Unchanged CENTER Return " + point(reply.out_reading.return[0])] : [])
+      ].join("\n")
     })
   }
 
-  referenceStations(ring) {
+  referenceStations(registration) {
     const select = this.part("reference-target")
     select.querySelectorAll("[data-registered-ring]").forEach(group => group.remove())
+    const ring = registration?.ring
     if (!ring) return
     for (const [label, rows] of [
       ["Outer ring Stationings", ring.stations.map(row => [row.id, "Ring " + row.address[1]])],
       ["Prepared outer faces", ring.faces.map(row => [row.address,
-        row.stations.join("–") + " · sector " + row.sectors.join("→")])]
+        row.stations.join("–") + " · sector " + row.sectors.join("→")])],
+      ["Other emitted pipe faces", ring.additional_face_addresses.map(id => [id, id.split("/cell/")[1]])],
+      ["Stanchion, Wall, helix and Card faces", registration.ancillary.map(row => [row.id, row.id])]
     ]) {
       const group = document.createElement("optgroup")
       group.label = label
@@ -454,7 +460,8 @@ export class DirectedHarbor {
           "Separate structural comparison · gap " + structural.magnitude.toFixed(12) + " EX-TENT",
           ...materialCourse,
           ...(registration ? [
-            "Own Seat occasion " + registration.scope.seat_occasion + " · Stationing 24 mount held",
+            "Known registered CENTER and own Seat occasion " + registration.scope.seat_occasion +
+              " · source of the actual authored point unknown · consequential RE-STEP held",
             "Registered ordered FOUR and separate CENTER · " +
               registration.out_readings.staged_advances.map(read =>
                 read.scope.station.slice(1).join("→")).join(" / ") + " prepared",
@@ -934,7 +941,7 @@ export class DirectedHarbor {
         part("five-elect").hidden = Boolean(selection?.elected)
         part("five-read").hidden = !selection?.elected
         part("reference-values").textContent = ""
-        this.referenceStations(registration?.ring)
+        this.referenceStations(registration)
         part("reference-target").value = "four"
         this.referenceRequest = null
         part("five-status").textContent = ""

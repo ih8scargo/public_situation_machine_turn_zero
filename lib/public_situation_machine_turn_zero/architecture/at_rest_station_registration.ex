@@ -4,27 +4,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
     AtRestCenterThrough,
+    AtRestOutreading,
+    AtRestPipeFaces,
+    AtRestStanchion,
+    AtRestWedgingNeedle,
     CardRelationings,
+    CardThreshold,
     ClaspedSections,
     CollarRegistration,
+    Computatorium,
     ConstitutionalAlignment,
     DirectedHarbor,
     FirstXtLineage,
     FurnishingSurface,
     ProjectioningManifold,
+    ResponsiveApproach,
+    RoundaboutPlan,
     TheatreStanding
   }
-
-  alias PublicSituationMachineTurnZero.Floatationing.Diorama
-  alias PublicSituationMachineTurnZero.Workshop.CoBuilding
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
-  @pipe CoBuilding.selected(CoBuilding.model(CoBuilding.new()), "cb:yt-pipe")
-  @pipe_revision @pipe.source_hash
-  @stations Enum.slice(@pipe.points, 20..32)
-  @facets Diorama.outer_facets(@pipe, 20..31)
+  @pipe_revision AtRestPipeFaces.revision()
+  @stations AtRestPipeFaces.points()
+  @facets AtRestPipeFaces.outer()
   @namespace "cb:yt-pipe"
   @epsilon 1.0e-9
 
@@ -84,30 +88,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
       seat = CardRelationings.point(native, chart)
       signed_sacral = CardRelationings.point(sacral, chart)
       locative = Map.take(origin, ~w(pocket address pocketSource))
+      own_24 = station_crosswalk(receiving, face, locative, seat, signed_sacral, chart)
 
       %{
         scope: scope,
         chart: chart,
         affine: frame,
-        station_24: %{
-          address: [@namespace, 24],
-          regime: :prepared,
-          own_locative: locative,
-          seat: seat,
-          sacral: signed_sacral,
-          seat_to_sacral: offset(chart, seat, signed_sacral),
-          from_seat_to_ring: offset(chart, seat, station(24, chart)),
-          mounted_stanchion: nil,
-          first_required: "Signed owner-local Seat/Stanchion-to-Stationing 24 attachment."
-        },
+        station_24: own_24,
         ring: ring(chart),
+        ancillary: ancillary(own_24, gauge, advance, chart),
         local_four:
-          Map.put(
-            face,
-            :points,
-            AtRestCenterThrough.five_targets(%{center: center, corners: corners})
-          ),
-        w_m: reciprocal_frames(regarding, chart),
+          Map.merge(face, %{
+            points: AtRestCenterThrough.five_targets(%{center: center, corners: corners}),
+            disposition: known(:authorized_prepared_geometry, :held)
+          }),
+        w_m: reciprocal_frames(regarding, signed_sacral, chart),
         bodies: body_references(stage[:seventh_bridge], gauge, seat, chart),
         collar_sail: collar_sail(cards, advance.current.term, chart),
         head_tail: %{
@@ -119,29 +114,143 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
         out_readings: %{
           staged_advances: advance_reads(stages, scope, chart),
           filed_seventh: seventh_read(stage[:seventh_bridge], scope, chart),
-          landinging: %{
-            scope: scope,
-            station: [@namespace, 27, 28],
-            operation: :landinging,
-            status: :refused,
-            reason: "Missing finite receiving face, same-occurrence support and eligible LOCK.",
-            before: face.corners,
-            after: nil,
-            return: face.corners,
-            effect: :none
-          }
+          landinging:
+            scope
+            |> held_read(
+              chart,
+              :landinging,
+              face.corners,
+              "Missing finite receiving face, same-occurrence support and eligible LOCK."
+            )
+            |> Map.put(:station, [@namespace, 27, 28])
         },
         material_point: nil,
+        actual_material: unknown_operand("material_point", :held),
         first_missing: "material_point"
       }
     else
-      {:seat, _} -> %{status: :held, first_missing: "authenticated_seat"}
-      {:locative, _} -> %{status: :held, first_missing: "same_seat_locative_receipt"}
-      {:face, _} -> %{status: :held, first_missing: "ordered_current_screen_face"}
+      {:seat, _} -> registration_held(screen, center, "authenticated_seat")
+      {:locative, _} -> registration_held(screen, center, "same_seat_locative_receipt")
+      {:face, _} -> registration_held(screen, center, "ordered_current_screen_face")
     end
   end
 
   def read(_, _, _, _), do: nil
+
+  defp registration_held(screen, center, first_missing) do
+    %{
+      status: :held,
+      known_center: %{
+        screen: screen,
+        point: center,
+        disposition: known(:authorized_prepared_geometry, :held)
+      },
+      first_missing: first_missing
+    }
+  end
+
+  defp station_crosswalk(receiving, face, locative, seat, sacral, chart) do
+    [foot, reference_seat] = line = AtRestStanchion.reference_line(chart)
+    ring_point = station(24, chart)
+    known_source = "AtRestStanchion.reference_line/1 · TraversalingPurchase.medium/0"
+
+    %{
+      address: [@namespace, 24],
+      regime: :prepared,
+      own_locative: locative,
+      own_groundward: receiving.grounded_here,
+      seat: seat,
+      sacral: sacral,
+      seat_to_sacral: offset(chart, seat, sacral),
+      seat_to_center: offset(chart, seat, face.center),
+      from_seat_to_ring: offset(chart, seat, ring_point),
+      horse_stanchion: %{
+        source: known_source,
+        source_points: line,
+        from_reference_seat_to_own_seat: offset(chart, reference_seat, seat),
+        from_reference_foot_to_ring: offset(chart, foot, ring_point),
+        from_ring_to_center: offset(chart, ring_point, face.center),
+        own_locative_receipt: receiving.locative,
+        disposition: known(:prepared_reference, :held)
+      },
+      mounted_stanchion: nil,
+      mount: unknown_operand("owner_local_seat_stanchion_to_station_24_attachment", :held),
+      first_required: "Signed owner-local Seat/Stanchion-to-Stationing 24 attachment."
+    }
+  end
+
+  defp ancillary(own_24, gauge, advance, chart) do
+    [foot, point] = own_24.horse_stanchion.source_points
+    [wall_foot, wall_toward] = gauge.axial.wall.course
+
+    markers = [
+      %{id: "horse-stanchion/reference/foot", point: foot, source: own_24.horse_stanchion.source},
+      %{
+        id: "horse-stanchion/reference/seat",
+        point: point,
+        source: own_24.horse_stanchion.source
+      },
+      %{id: "yt-to-xt/wall/from", point: wall_foot, source: gauge.axial.wall.source},
+      %{id: "yt-to-xt/wall/toward", point: wall_toward, source: gauge.axial.wall.source}
+    ]
+
+    helix =
+      Enum.map(advance.helix.stations, fn station ->
+        %{
+          id: "assembly:coil/station/#{station.index}",
+          point: station.point.regarded,
+          basis: station.basis,
+          source: advance.helix.source
+        }
+      end)
+
+    squares =
+      Enum.map(AtRestOutreading.face_references(chart), fn face ->
+        %{
+          id: "card-square/#{face.id}",
+          point: face.origin,
+          basis: face.basis,
+          corners: Enum.take(face.boundary, 4),
+          source: face.source
+        }
+      end)
+
+    markers ++ helix ++ squares ++ glazing(chart) ++ floor_and_rim(chart)
+  end
+
+  defp glazing(chart) do
+    paths = CardThreshold.source()["paths"]
+
+    for id <- ~w(c-slate c-pane-near c-pane-far),
+        corners =
+          paths[id] |> hd() |> Enum.take(4) |> Enum.map(&CardRelationings.point(&1, chart)),
+        %{u: u, v: v, normal: normal} <- [ProjectioningManifold.finite_basis(corners)] do
+      %{
+        id: "glass/#{id}",
+        point: corners |> Enum.reduce([0, 0, 0], &add/2) |> scale(0.25),
+        corners: corners,
+        basis: [u, v, normal],
+        source: "twentieth-c-relationings.json#/paths/#{id}"
+      }
+    end
+  end
+
+  defp floor_and_rim(chart) do
+    plan = RoundaboutPlan.read()
+
+    for {address, points, source} <- [
+          {"stage-floor", ResponsiveApproach.source()["floor"],
+           "ResponsiveApproach.source/0#/floor"},
+          {"gallery-rim", plan.rim, plan.source}
+        ],
+        {point, index} <- Enum.with_index(points) do
+      %{
+        id: "#{address}/point/#{index}",
+        point: CardRelationings.point(point, chart),
+        source: source
+      }
+    end
+  end
 
   @doc "Return common source rows for the three existing ring regions through signed charts."
   def ring(chart) when chart in ~w(A B) do
@@ -173,29 +282,88 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
           %{address: [@namespace, index, index + 1], offset: offset(chart, a, b)}
         end),
       faces: Enum.map(@facets, &pipe_face(&1, chart)),
+      cell_face_census: AtRestPipeFaces.census(),
+      additional_face_addresses: AtRestPipeFaces.additional_boundary_ids(),
       physical_join: nil
     }
   end
 
   @doc "Resolve only a namespaced Stationing or face already registered on this accepted read."
-  def datum(%{ring: ring, chart: chart, scope: %{reference: reference}}, id) do
-    found = Enum.find(ring.stations, &(&1.id == id)) || Enum.find(ring.faces, &(&1.address == id))
+  def datum(%{ring: ring, chart: chart, scope: %{reference: reference}} = current, id) do
+    found =
+      Enum.find(ring.stations, &(&1.id == id)) ||
+        Enum.find(ring.faces, &(&1.address == id)) ||
+        Enum.find(Map.get(current, :ancillary, []), &(&1.id == id))
+
+    scope = %{reference: reference}
 
     case found do
+      %{point: point, source: source} = ancillary ->
+        {CardRelationings.native_point(point, chart), source,
+         Map.merge(scope, Map.take(ancillary, [:basis, :corners]))}
+
       %{point: point} ->
         {CardRelationings.native_point(point, chart), id,
-         %{reference: reference, revision: ring.revision}}
+         Map.put(scope, :revision, ring.revision)}
 
       %{center: center, basis: basis} ->
+        native = AtRestPipeFaces.occurrence(id)
+
         {CardRelationings.native_point(center, chart), id,
-         %{reference: reference, revision: ring.revision, face_basis: basis, face: id}}
+         Map.merge(scope, %{
+           revision: ring.revision,
+           face_basis: basis,
+           face: id,
+           native_occurrence: native.id
+         })}
 
       _ ->
-        nil
+        boundary_datum(AtRestPipeFaces.occurrence(id), scope, chart)
     end
   end
 
   def datum(_, _), do: nil
+
+  defp boundary_datum(%{id: id, boundary: true} = occurrence, scope, chart) do
+    frame = AtRestPipeFaces.native_frame(occurrence)
+
+    {frame.center, id,
+     Map.merge(scope, %{
+       revision: @pipe_revision,
+       native_occurrence: id,
+       existing_outer_address: occurrence.outer_id,
+       face_basis: Enum.map(frame.basis, &ClaspedSections.vector(&1, chart)),
+       ordered_corners: Enum.map(frame.corners, &CardRelationings.point(&1, chart)),
+       ordered_edge_extents: frame.ordered_edge_extents,
+       planar_departure: frame.planar_departure
+     })}
+  end
+
+  defp boundary_datum(_, _, _), do: nil
+
+  def datum_disposition(%{scope: %{}}, target) do
+    case AtRestPipeFaces.occurrence(target) do
+      %{boundary: false} ->
+        %{
+          knowledge: :known,
+          registration: :native_only,
+          qualification: :internal_mesh_interface,
+          consequence: :ineligible,
+          reason:
+            "This native cell face is internal to the filed mesh and has no ordinary surface office."
+        }
+
+      _ ->
+        Map.put(
+          unknown_operand("registered_datum_address", :refused),
+          :reason,
+          "This address has no matching registration in the current authorized scope."
+        )
+    end
+  end
+
+  def datum_disposition(_, _),
+    do: %{knowledge: :unavailable, registration: :unavailable, consequence: :refused}
 
   defp station(index, chart), do: CardRelationings.point(Enum.at(@stations, index - 20), chart)
 
@@ -247,20 +415,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
 
   def finite_face(_, _, _, _), do: nil
 
-  defp reciprocal_frames(%{furnishing: furnishing, approaching: approaching}, chart) do
+  defp reciprocal_frames(%{furnishing: furnishing, approaching: approaching}, sacral, chart) do
     with %{} = ft <- directed_face(furnishing, chart),
          %{} = tf <- directed_face(approaching, chart) do
+      wedge = AtRestWedgingNeedle.wedge()
+      [a, b] = w = Enum.map(wedge.seam, &CardRelationings.point(&1, chart))
+      waist = Enum.map(Computatorium.reference().seam, &CardRelationings.point(&1, chart))
+
       %{
         ft: ft,
         tf: tf,
         from_ft_to_tf: offset(chart, ft.center, tf.center),
+        from_sacral_to_reliable_w: offset(chart, sacral, scale(add(a, b), 0.5)),
+        reliable_w: w,
+        prepared_waistband: waist,
+        disposition: known(:prepared_directed_faces, :held),
         mounted_strokes: nil,
+        mounted_stroke_source: unknown_operand("same_occurrence_ordered_w_m_five_strokes", :held),
         first_required: "Ordered same-source W/M stroke endpoints and supported common receiver."
       }
     else
       _ -> %{status: :held, first_required: "Ordered finite signed W and M source faces."}
     end
   end
+
+  defp reciprocal_frames(_, _, _), do: nil
 
   defp directed_face(%{corners: corners, source: source, normal: normal} = office, chart) do
     center = corners |> Enum.reduce([0, 0, 0], &add/2) |> scale(0.25)
@@ -296,7 +475,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
 
   defp collar_sail(cards, term, chart) when is_binary(term) do
     with %{"draftDigest" => ^term} = proposal <- FurnishingSurface.ordinary_proposal(cards),
-         %{"cupToCollar" => %{"transported" => transported} = transport} <-
+         %{"cupToCollar" => %{"transported" => transported} = transport, "valve" => valve} <-
            CollarRegistration.prospective(
              proposal,
              ConstitutionalAlignment.read(cards, chart),
@@ -314,7 +493,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
           "CollarRegistration.prospective/3 · current receiving draft and four Sail Cloth purchases",
         term: term,
         transport: transport,
+        native_through: valve["nativeThrough"],
         valve_face: CollarRegistration.ordered_comparison(native_collar, chart),
+        disposition: known(:prepared_finite_comparison, :held),
         mounted_support: nil
       }
     else
@@ -341,12 +522,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
 
   defp own_tail(cards, holding, chart) do
     with %{"ship" => ^holding} = turn <- TheatreStanding.current_turn(cards),
-         %{pin: pin, current: %{tail: tail}} <- AcquiredTail.course(cards, turn, chart) do
-      %{pin: pin, tail: tail, turn: turn["index"], source: "AcquiredTail.course/3"}
+         %{pin: pin, current: %{tail: tail}, roundabout: roundabout} <-
+           AcquiredTail.course(cards, turn, chart) do
+      %{
+        pin: pin,
+        tail: tail,
+        turn: turn["index"],
+        source: "AcquiredTail.course/3",
+        out_reading: tail_return(roundabout, pin, tail, chart)
+      }
     else
       _ -> nil
     end
   end
+
+  defp tail_return(
+         %{occurrence: occurrence, material: material, filed_return: returned},
+         pin,
+         tail,
+         chart
+       ) do
+    %{occurrence: occurrence, material: material, source: "AcquiredTail.course/3 · filed Return"}
+    |> out_read(chart, :filed_tail_return, [pin], [tail])
+    |> Map.put(:return, [returned])
+  end
+
+  defp tail_return(_, _, _, _), do: nil
 
   defp advance_reads(stages, scope, chart) do
     for [
@@ -393,8 +594,37 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStationRegistration 
       after: after_read,
       return: before,
       offsets: Enum.zip_with(before, after_read, &offset(chart, &1, &2)),
+      disposition: known(:source_bound_read, :none),
       effect: :none
     }
+  end
+
+  def held_read(scope, chart, operation, before, reason) do
+    %{
+      scope: scope,
+      chart: chart,
+      operation: operation,
+      status: :refused,
+      reason: reason,
+      before: before,
+      after: nil,
+      return: before,
+      disposition: known(:source_bound_return, :held),
+      effect: :none
+    }
+  end
+
+  def known(qualification, consequence) do
+    %{
+      knowledge: :known,
+      registration: :registered,
+      qualification: qualification,
+      consequence: consequence
+    }
+  end
+
+  def unknown_operand(id, consequence) do
+    %{knowledge: :unknown, registration: :unbound, first_missing: id, consequence: consequence}
   end
 
   def offset(chart, from, toward) do

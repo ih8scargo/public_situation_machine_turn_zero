@@ -517,22 +517,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
   def scan(_, _, _),
     do: {:error, "Recover the current ON-ON source before requesting its Light Scan."}
 
+  def closure(state, revision, cards, holding, params),
+    do: closure(state, revision, cards, holding, params, false)
+
   def closure(
         %{revision: revision, token: token, contact: [_ | _]} = state,
         revision,
         cards,
         holding,
-        %{"token" => token} = params
+        %{"token" => token} = params,
+        include_return
       ) do
     with :ok <- check_subject(cards, holding, state.subject),
-         :ok <- current_pose(state, cards),
-         {:ok, closure} <- closure_step(state, cards, holding, params) do
-      next = %{state | closure: closure, token: token()}
-      {:ok, next, %{token: next.token, closure: AtRestClosure.read(closure)}}
+         :ok <- current_pose(state, cards) do
+      action = params["action"]
+      result = closure_step(state, cards, holding, params)
+
+      case result do
+        {:ok, closure} ->
+          next = %{state | closure: closure, token: token()}
+          reply = %{token: next.token, closure: AtRestClosure.read(closure)}
+
+          reply =
+            if include_return,
+              do:
+                Map.put(
+                  reply,
+                  :out_reading,
+                  AtRestClosure.operation_read(state.closure || closure, result, action)
+                ),
+              else: reply
+
+          {:ok, next, reply}
+
+        {:error, reason} when include_return and is_map(state.closure) ->
+          reading = AtRestClosure.operation_read(state.closure, result, action)
+          {:ok, state, %{refusal: reason, out_reading: reading}}
+
+        error ->
+          error
+      end
     end
   end
 
-  def closure(_, _, _, _, _),
+  def closure(_, _, _, _, _, _),
     do: {:error, "Take the current signed ON-ON Purchase before re-referencing the Footings."}
 
   defp current_pose(state, cards) do

@@ -1525,7 +1525,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           end
 
         params["operation"] == "closure" ->
-          AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
+          AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params, true)
 
         params["operation"] in [
           "score-save",
@@ -1942,7 +1942,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            true <- params["source"] == source && params["revision"] == digest do
         case action do
           "cage-regard" ->
-            CageRegarding.read(params, caging)
+            reading = CageRegarding.read_with_return(params, caging)
+
+            if reading[:out_reading] do
+              update_in(reading.out_reading.scope, fn read_scope ->
+                Map.merge(read_scope, %{
+                  holding: holding,
+                  owner_scope: scope,
+                  ordinary_source: source,
+                  diorama_revision: digest
+                })
+              end)
+            else
+              reading
+            end
 
           "cage-appointment" ->
             cage = CageRegarding.read(params, caging)
@@ -2144,7 +2157,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
               {:reply, %{reference_read: reading}, socket}
 
             _ ->
-              {:reply, %{refusal: "Choose a registered datum in this signed Harbor stage."},
+              {:reply,
+               AtRestReceivingCourse.signed_reference_refusal(raw_stage, params["target"]),
                socket}
           end
 
