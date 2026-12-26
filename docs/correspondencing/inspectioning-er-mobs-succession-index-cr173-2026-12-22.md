@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-283
+
+[CR-283 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65e293885905ec71dce7044ac621949fb564434f/docs/correspondencing/inspectioning-er-mobs-cr283-receiving.md) · Direct Human hand-delivery. The exact changed CR-282 executable enters independent replay. CR-283 takes up the original point and datum, ordered owner-specific Leading Toes, Fore Edge at TURN ZERO and the Foot-Restinging signed passage, projection and HOLD distinctions. Actual changed CR-283 replay awaits its integrated seal.
+
 ## Incoming Human Appointmenting · CR-282
 
 [Independent CR-281 changed-seal Worked Return for CR-282 entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bad688ec86a4056fdc8e3bcba91eead0e00ee274/docs/correspondencing/inspectioning-er-mobs-cr281-first-sealed-worked-return.md) · Exact `bc8eca3a` authenticated Harbor replay in both directions and signed charts, exact FOUR and both recipient TURNs ZERO. Two original rays missed behind their origins, all ten prepared side arms retained exact Return, and three ACTUAL elevation endpoints stayed nil. CR-282 source audit records known EIGHT and helix references and the live legacy 0/I rows. Full 891 native tests had inherited SOUNDING and one Doorway timeout, which passed in isolation. Actual CR-282 changed replay awaits an integrated seal. [Independent Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bad688ec86a4056fdc8e3bcba91eead0e00ee274/docs/architecture/constitutional-invariants/rounds/independent-cr281-centered-course/return.json)
