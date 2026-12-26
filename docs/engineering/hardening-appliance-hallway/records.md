@@ -1541,3 +1541,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr271-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr271-source/entry.json). Exact CR-270 executable and preserved holds carried into the CR-271 source round.
 
 [CR-271 XXVI Worked Return and directed Head A H24](bill-xxii-janusite-atlas/cr271-gate-line-xxvi.md) · [Runnable comparison](bill-xxii-janusite-atlas/cr271-gate-line-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr271-source/return.json). Signed finite comparison in both chart orders, exact synthetic authored contribution and independent Notice guards passed. Live elected Square, authored provision persistence and first-arrival authority remain held.
+
+### CR-272 · Bill Green XXVI · A-first PITTONING through FIVE
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr272-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr272-source/entry.json). CR-271 sealed witness carried. Authorized original Purchasing Point, ordinary typed election and material fit retain their exact qualification boundaries.
