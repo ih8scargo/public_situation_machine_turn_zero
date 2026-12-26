@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Incoming Human Appointmenting · CR-272
+
+[CR-272 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7623141be646aeb4e97cfb360ab181c0a74072a0/docs/correspondencing/inspectioning-er-mobs-cr272-receiving.md) · Direct Human hand-delivery. PITTONING through Placementing UPON THE LINE ITSELF at the particular Purchasing Point through FIVE received. Exact reciprocal authored Line/point witness remains open. CR-267 CENTER half-turn banked.
+
 ## Incoming Human Appointmenting · CR-271
 
 [CR-271 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf2473b6d51f9a37bb8c12b7f1a86adf1328b4a2/docs/correspondencing/inspectioning-er-mobs-cr271-receiving.md) · Direct Human hand-delivery. Same-occurrence Gate THROUGH the elected Square and separate authored Line to durable own grocery election received. CR-267 through CR-270 independent changed scopes carry. CR-271 exact changed witness remains open.
