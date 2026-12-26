@@ -252,7 +252,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
   defp working_inscriptioning(_), do: nil
 
   @doc "Lay out a small protected specimen on the existing prepared helical course."
-  def cages(%{spatial: spatial}, chart) do
+  def cages(%{spatial: spatial}, chart, divisions \\ 4) when divisions in [4, 8] do
     # Transport the source order over the inherited occupied-course comparison.
     # This prepared band does not appoint a mount or permit N18/M19 passage.
     path = Enum.map(spatial, & &1.a)
@@ -262,7 +262,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
       |> Enum.chunk_every(2, 1, :discard)
       |> Enum.sum_by(fn [a, b] -> norm(sub(b, a)) end)
 
-    transported = InscriptionResolution.transport(path, developed, 4)
+    transported = InscriptionResolution.transport(path, developed, divisions)
 
     transported
     |> InscriptionResolution.cages(nil)
@@ -271,9 +271,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
   end
 
   @doc "Read the NINTH specimen through its own transported carrier and exact face registry."
-  def transported_cage(roundabout, chart, id) when chart in ~w(A B) and id in @glyphs do
+  def transported_cage(roundabout, chart, id, divisions \\ 4)
+      when chart in ~w(A B) and id in @glyphs do
     roundabout
-    |> cages(chart)
+    |> cages(chart, divisions)
     |> Enum.find(&(&1["id"] == id))
   end
 

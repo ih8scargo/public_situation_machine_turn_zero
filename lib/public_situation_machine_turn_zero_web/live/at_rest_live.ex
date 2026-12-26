@@ -43,6 +43,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestRecursive,
     AtRestReadiness,
     AtRestReceivingCourse,
+    AtRestHandleTrial,
     AtRestRestep,
     SeatedWedging,
     AtRestStorybooking,
@@ -2145,7 +2146,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             context.receiver_revision},
          {^scope, staged_packet, raw_stage, reference} <- socket.assigns[:harbor_center],
          true <- reference == params["reference"] and raw_stage.chart == params["chart"],
-         action when action in ["regard", "return", "reference"] <- params["action"],
+         action when action in ["regard", "return", "reference", "trial"] <- params["action"],
          {:ok, %{stage: ^raw_stage}} <-
            Grounding.harbor_center_read(
              owner,
@@ -2154,6 +2155,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              staged_packet
            ) do
       case action do
+        "trial" ->
+          {reply, held} =
+            AtRestHandleTrial.operate(
+              socket.assigns.cards,
+              raw_stage,
+              {scope, reference},
+              params,
+              socket.assigns[:harbor_handle_trial]
+            )
+
+          {:reply, reply, assign(socket, :harbor_handle_trial, held)}
+
         "reference" ->
           case AtRestReceivingCourse.signed_reference(raw_stage, params["target"]) do
             %{} = reading ->

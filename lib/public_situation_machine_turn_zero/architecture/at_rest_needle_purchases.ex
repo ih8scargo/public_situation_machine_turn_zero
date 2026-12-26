@@ -102,6 +102,55 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNeedlePurchases do
     }
   end
 
+  @doc "The received two-face control, independent of the filed Card and any mounted receiver."
+  def prepared_section(chart) when chart in ~w(A B) do
+    signed = &CardRelationings.point(&1, chart)
+
+    faces =
+      for {id, z} <- [{"one", -0.01}, {"two", 0.01}] do
+        corners = [[-0.5, -0.5, z], [0.5, -0.5, z], [0.5, 0.5, z], [-0.5, 0.5, z]]
+        %{id: id, corners: Enum.map(corners, signed)}
+      end
+
+    positive = section_control(faces, signed, 0.45)
+    adverse = section_control(faces, signed, 0.48)
+
+    %{
+      source: "CR-284 Tail B · separate ordered .01-face finite control",
+      chart: chart,
+      depth: 0.02,
+      degrees_from_normal: 60,
+      positive: positive,
+      adverse: adverse,
+      mounted_receiver: nil,
+      material_effect: :none
+    }
+  end
+
+  defp section_control(faces, signed, entry) do
+    lateral_per_depth = :math.tan(:math.pi() / 3)
+    from = signed.([entry - 0.01 * lateral_per_depth, 0, -0.02])
+    toward = signed.([entry + 0.03 * lateral_per_depth, 0, 0.02])
+
+    cuts =
+      Enum.map(faces, fn face ->
+        %{
+          face: face.id,
+          forward: ProjectioningManifold.finite_incidence(face.corners, from, sub(toward, from)),
+          reverse: ProjectioningManifold.finite_incidence(face.corners, toward, sub(from, toward))
+        }
+      end)
+
+    %{
+      entry: entry,
+      second_plane_lateral: entry + 0.02 * lateral_per_depth,
+      cuts: cuts,
+      pair: finite_pair(faces, from, toward),
+      reverse_pair: finite_pair(faces, toward, from),
+      exact_return: [from, toward]
+    }
+  end
+
   @doc "Read at most one finite reciprocal incidence for each of two filed planes."
   def finite_pair(
         [%{id: _, corners: _}, %{id: _, corners: _}] = faces,

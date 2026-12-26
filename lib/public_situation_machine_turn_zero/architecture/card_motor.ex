@@ -770,7 +770,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   defp open_surface(_, _), do: {:error, "The current FOUR prospect is required."}
 
-  defp inaugural(state, "inaugural_seat", _), do: InauguralComingAboard.seat(state)
+  defp inaugural(state, "inaugural_seat", data), do: InauguralComingAboard.seat(state, data)
 
   defp inaugural(state, "inaugural_within", %{"samples" => samples}),
     do: InauguralComingAboard.within_swirl(state, samples)

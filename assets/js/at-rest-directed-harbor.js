@@ -250,6 +250,8 @@ export class DirectedHarbor {
     listen(this.part("center-return"), "click", () => this.regardCenter("return"))
     for (const action of ["elect", "read", "return"])
       listen(this.part("five-"+action), "click", () => this.incomingFive(action))
+    for (const action of ["read", "hold", "try", "back"])
+      listen(this.part("handle-"+action), "click", () => this.handleTrial(action))
     listen(this.part("reference-read"), "click", () => this.referenceDatum("preview"))
     for (const phase of ["hold", "regard", "return"])
       listen(this.part("reference-"+phase), "click", () => this.referenceDatum(phase))
@@ -289,6 +291,7 @@ export class DirectedHarbor {
     this.control("stage-center").hidden = true
     this.centerReceipt = this.stagedCenter = this.clipRequest = this.fiveRequest = this.referenceRequest = null
     this.clearReference()
+    this.clearHandleTrial()
     this.referenceStations(null)
     this.part("reference-target").value = "four"
     this.part("incoming-five").hidden = true
@@ -413,6 +416,63 @@ export class DirectedHarbor {
       ].join("\n") : [
         reply.disposition?.reason ?? reply.refusal,
         ...(reply.out_reading ? ["Unchanged CENTER Return " + point(reply.out_reading.return[0])] : [])
+      ].join("\n")
+    })
+  }
+
+  clearHandleTrial() {
+    this.handleTrialRequest = this.handleTrialState = null
+    const {part} = this
+    part("handle-mark").replaceChildren()
+    for (const control of ["mark", "hold", "try", "back"]) part("handle-"+control).disabled = true
+    part("handle-values").textContent = ""
+  }
+
+  handleTrial(action) {
+    const {host, part, stagedCenter} = this
+    if (!stagedCenter || this.handleTrialRequest) return
+    const request = this.handleTrialRequest = Symbol()
+    const mark = part("handle-mark")
+    host.appliance.sendPreference("at-rest-center-clip", {
+      action: "trial", trial_action: action, trial_stamp: this.handleTrialState?.stamp,
+      reference: stagedCenter.reference, chart: stagedCenter.chart, source: host.source,
+      mark: mark.value, follows: part("handle-follows").value,
+      angle: Number(part("handle-angle").value)
+    }, reply => {
+      if (this.handleTrialRequest !== request || this.stagedCenter !== stagedCenter) return
+      this.handleTrialRequest = null
+      const output = part("handle-values")
+      if (reply.refusal) {
+        output.textContent = reply.refusal
+        return
+      }
+      const trial = reply.current ?? reply.trial
+      const point = p => "(" + p.map(n => n.toFixed(6)).join(", ") + ")"
+      if (trial.phase === "ready") {
+        mark.replaceChildren(...trial.marks.map(row => new Option(`Mark ${row.address} · ${row.mark}`, row.identity)))
+        this.handleTrialState = trial
+        mark.disabled = part("handle-hold").disabled = !trial.marks.length
+        output.textContent = trial.marks.length ? "Choose your authored occurrence to hold HERE." :
+          "No authored mark is available in your current source."
+        return
+      }
+      if (trial.phase === "returned") {
+        this.clearHandleTrial()
+        output.textContent = `BACK HERE · mark ${trial.original.mark.address} · same Authoring Frame and ordered FOUR · TURN ${trial.turn}`
+        return
+      }
+      this.handleTrialState = trial
+      mark.disabled = part("handle-hold").disabled = true
+      part("handle-try").disabled = part("handle-back").disabled = false
+      output.textContent = [
+        `HOLD HERE · mark ${trial.mark.address} · ${trial.mark.mark} · same original source · TURN ${trial.turn}`,
+        "Original material point and datum held.",
+        ...(trial.preview ? [
+          `TRY THERE · notice follows ${trial.follows.replaceAll("-", " ")} · ${trial.sweep.degrees}° PRETEND`,
+          `Reference ${point(trial.preview.before)} → ${point(trial.preview.point)} · fixed Groundward origin ${point(trial.sweep.origin)}`,
+          "Ordered face and inverse retained · physical support held.",
+          "Separate PRETEND Needle: two finite hits at +.45 · first hit and second-face miss at +.48."
+        ] : [])
       ].join("\n")
     })
   }
@@ -1096,6 +1156,7 @@ export class DirectedHarbor {
         part("five-elect").hidden = Boolean(selection?.elected)
         part("five-read").hidden = !selection?.elected
         this.clearReference()
+        this.clearHandleTrial()
         this.referenceStations(registration)
         part("reference-target").value = "four"
         this.referenceRequest = null

@@ -4,13 +4,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryHandle do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestRegarding,
     CardRelationings,
+    CardThreshold,
     ClaspedSections,
     ProjectioningManifold,
+    ReciprocalRegistration,
     ResponsiveApproach,
     TraversalingPurchase
   }
 
-  alias PublicSituationMachineTurnZero.Workshop.WedgingGeometry
+  alias PublicSituationMachineTurnZero.Workshop.{RoomRibbon, WedgingGeometry}
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
@@ -79,6 +81,65 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGalleryHandle do
       }
     }
   end
+
+  @doc "Sweep the filed crossing and ordered basis around the same stationary Groundward axis."
+  def axial_sweep(stock, chart, degrees)
+      when chart in ~w(A B) and is_number(degrees) and abs(degrees) <= 90 do
+    plane =
+      Enum.find(ReciprocalRegistration.source()["planes"], &(&1["id"] == "constitutional:HERE"))
+
+    [origin, cap] = stock.occupied_axis
+    axis = unit(sub(cap, origin))
+    center = CardRelationings.point(plane["center"], chart)
+    corners = Enum.map(Enum.take(plane["boundary"], 4), &CardRelationings.point(&1, chart))
+    basis = Enum.map(~w(u v normal), &ClaspedSections.vector(plane[&1], chart))
+    radians = degrees * :math.pi() / 180
+
+    rotate = fn point, angle ->
+      add(origin, RoomRibbon.rotate(sub(point, origin), axis, angle))
+    end
+
+    before = [center | corners]
+    after_read = Enum.map(before, &rotate.(&1, radians))
+    restored = Enum.map(after_read, &rotate.(&1, -radians))
+
+    table =
+      CardRelationings.point(
+        get_in(CardThreshold.source(), ~w(tongue cup centers tableSurface)),
+        chart
+      )
+
+    %{
+      source: "ReciprocalRegistration.source/0 · constitutional:HERE",
+      axis_source: stock.source,
+      chart: chart,
+      qualification: :pretend,
+      origin: origin,
+      cap: cap,
+      seat: List.last(stock.foot_to_seat),
+      axis: axis,
+      six: Enum.reverse(stock.yt_to_xt.course),
+      center: center,
+      corners: corners,
+      basis: basis,
+      current_basis: Enum.map(basis, &RoomRibbon.rotate(&1, axis, radians)),
+      current_center: hd(after_read),
+      current_corners: tl(after_read),
+      transverse_radius: norm(cross(sub(center, origin), axis)),
+      table_comparison: %{point: add(center, scale(unit(sub(table, center)), 1.5)), extent: 1.5},
+      degrees: degrees,
+      inverse_degrees: -degrees,
+      before: before,
+      after: after_read,
+      return: before,
+      inverse_residual: Enum.max(Enum.zip_with(before, restored, &norm(sub(&1, &2)))),
+      mounted_coupling: nil,
+      actual_clearance: nil,
+      material_effect: :none
+    }
+  end
+
+  def axial_sweep(_, _, _), do: nil
 
   defp body_model(reading, tuple) do
     chart = tuple.chart

@@ -23,6 +23,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
     %{
       phase: if(phase == "within" && room, do: "rooming", else: phase),
+      first_touch: get_in(cards, ["inaugural_coming_aboard", "firstTouch"]),
       preparation: preparation(phase),
       approach: InauguralComingAboard.approach(cards),
       gallery: if(phase in ["seated", "within"], do: gallery()),
@@ -83,10 +84,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
   defp preparation(_), do: nil
 
-  def operate(owner, cards, _local, %{"action" => "touch"}, _selected) do
+  def operate(owner, cards, _local, %{"action" => "touch"} = params, _selected) do
     with "rest" <- InauguralComingAboard.phase(cards),
          {:ok, %{"id" => holding}} <- Grounding.open_personal(owner, :ft),
-         {:ok, _} <- command(owner, cards, holding, "inaugural_seat", %{}) do
+         {:ok, _} <-
+           command(owner, cards, holding, "inaugural_seat", Map.take(params, ["firstTouchInput"])) do
       {:ok, initial()}
     else
       {:error, reason} when is_binary(reason) -> {:error, reason}

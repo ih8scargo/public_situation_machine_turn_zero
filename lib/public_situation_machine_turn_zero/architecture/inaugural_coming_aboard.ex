@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   @moduledoc "Inaugural locative occasions in the existing ordinary Holding and Card Motor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFirstTouch,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
@@ -42,12 +43,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
 
   def pockets(_), do: []
 
-  def seat(cards) do
+  def seat(cards, data \\ %{}) do
     if FurnishingSurface.ordinary?(cards) && phase(cards) == "rest" do
       next =
         cards |> SeatEqualization.command("take_seat") |> SeatEqualization.command("puff_seat")
 
-      record(next, "seated", "Inaugural PUFFING · Traversaling Seat", SeatEqualization.read(next))
+      with {:ok, touch} <-
+             AtRestFirstTouch.capture(
+               cards,
+               data["firstTouchInput"],
+               data["holding"] || data["expected_holding"]
+             ),
+           {:ok, addressed, office, evidence} <-
+             record(
+               next,
+               "seated",
+               "Inaugural PUFFING · Traversaling Seat",
+               SeatEqualization.read(next)
+             ) do
+        {:ok, put_in(addressed, ["inaugural_coming_aboard", "firstTouch"], touch), office,
+         evidence}
+      end
     else
       {:error, "The inaugural Seat has already been addressed in this Holding."}
     end
@@ -497,7 +513,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   defp record(cards, phase, office, evidence) do
     state =
       (cards["inaugural_coming_aboard"] || %{})
-      |> Map.take(["approach"])
+      |> Map.take(["approach", "firstTouch"])
       |> Map.merge(Map.take(evidence, ["approach"]))
       |> Map.merge(%{"phase" => phase, "evidence" => evidence})
 

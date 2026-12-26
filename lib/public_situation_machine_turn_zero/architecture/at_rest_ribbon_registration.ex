@@ -305,6 +305,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
     transported = AtRestInscriptioning.transported_cage(reference.roundabout, chart, original)
     transported_faces = transported.face_registration
     transported_toe = transported_faces.toes.leading
+    bunting = AtRestInscriptioning.transported_cage(reference.roundabout, chart, original, 8)
+    bunting_faces = bunting.face_registration
+    bunting_toe = bunting_faces.toes.leading
     inside = cage_face("EIGHT/0/0/0", "X/1", chart)
     other = cage_face(inside.neighbor, "X/-1", chart)
     outside = cage_face("EIGHT/0/0/0", "X/-1", chart)
@@ -329,6 +332,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRibbonRegistration d
         interval: transported["interval"],
         face: Enum.find(transported_faces.faces, &(&1.id == transported_toe.face)),
         ordered_toes: [transported_faces.toes.leading, transported_faces.toes.trailing],
+        eligible_as_eight_face: false
+      },
+      bunting_cage: %{
+        source: bunting.source,
+        carrier: bunting.carrier,
+        revision: "1196d15d06b3f5737da3b34137fed6743d51021d",
+        key: [:transported_bunting_cage, bunting.carrier, bunting_toe.face],
+        subdivisions: 8,
+        face: Enum.find(bunting_faces.faces, &(&1.id == bunting_toe.face)),
+        ordered_toes: [bunting_faces.toes.leading, bunting_faces.toes.trailing],
         eligible_as_eight_face: false
       },
       cage: Map.put(cage_return(inside, other), :exterior, outside),

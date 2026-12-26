@@ -1990,8 +1990,14 @@ class Aperture {
 
   renderFirstTouch(purchase) {
     const status = this.element("first-touch-purchase")
+    const retained = this.native?.first_touch
     if (!purchase) {
-      status.textContent = ""
+      status.textContent = retained ? [
+        "FIRST TOUCH Chaining · occasion " + retained.occasion + " · " + retained.mode.replaceAll("-", " "),
+        "COB .50 toward the Finger · Human .50 retained",
+        retained.presentation.standing,
+        "Seated HERE retained · later POOFING Cross LOCK is separately elected"
+      ].join(" · ") : ""
       return
     }
     const coordinates = values => values.map(value => value.toFixed(6)).join(", ")
@@ -2007,6 +2013,8 @@ class Aperture {
         : `${purchase.input} · native first TOUCH accepted.`,
       centerward,
       offset ?? "Screen ray and particular OFFSET unavailable for this control.",
+      ...(retained ? ["COB .50 toward the Finger · Human .50 retained · FIRST TOUCH occasion " +
+        retained.occasion] : []),
       "Physical finger angle remains unmeasured. No material TURN."
     ].join(" ")
   }
@@ -4177,6 +4185,17 @@ class Aperture {
     if (action === "touch") {
       this.renderFirstTouch(null)
       this.inauguralTouch = true
+      const mode = {
+        "Screen touch": "touch",
+        "Screen pointer": "pointer",
+        "Touch control": "touch-control",
+        "Pointer control": "pointer-control",
+        "Keyboard or assistive activation": "keyboard-or-assistive"
+      }[purchase?.input] ?? "unmeasured-command"
+      params.firstTouchInput = purchase?.monitor ? {
+        mode, viewport: purchase.monitor.display, monitor: purchase.monitor.source,
+        origin: purchase.origin, ray: purchase.direction
+      } : {mode}
     }
     if (action === "pocket") params.address = [0, 0]
     if (action === "successor" && this.native.successor) {
@@ -4278,6 +4297,8 @@ class Aperture {
   }
 
   renderNative() {
+    if (this.native?.first_touch && this.element("first-touch-purchase")?.textContent === "")
+      this.renderFirstTouch(null)
     this.renderInauguralPreparation()
     this.doorRegard?.render()
     const native = this.native
