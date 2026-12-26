@@ -1545,3 +1545,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-274 · Bill Green XXVI · A-first native course
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr274-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr274-source/entry.json). Re-anchored on Gobbs CR-271. Preserve the content-only Cartridge, private authored Grocery, original material point and each downstream physical or consequential hold at its separate scope.
+
+[CR-274 XXVI Worked Return, Gobbs fitment and directed Head A H24](bill-xxii-janusite-atlas/cr274-native-course-xxvi.md) · [Connected native witness](bill-xxii-janusite-atlas/cr274-native-course-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr274-source/return.json). The ordinary exact content receipt and fresh read stand. Native acquired-section, elected Gate, original material point and /02 load refusals retain their separate scope.
