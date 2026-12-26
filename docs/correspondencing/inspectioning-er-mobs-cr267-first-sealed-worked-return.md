@@ -9,4 +9,6 @@
 
 **Held.** The first missing material operand is the authored particular point through CENTER on that exact B58. Actual ordered material face, signed Seat/Stanchion mounting, supported Toes, acquired HALF endpoints and loaded FOLD remain held. The joined CUBICAL Letter Caging, Projectioning Law and helical coiling course has its own open witness. Arriving OWN COB at a first-arrival Line still requires that exact source, grant and session bridge. CR-268 through CR-270 independent changed replays and the CR-271 changed scope remain open. Carry the CR-266 signed SOUNDING adverse, J1–J7, 19 joined rows, 7+7 Platings and all material, Human Furnishing and release holds. Gobbs retains sole integrated writing custody.
 
+**Supplemental verification.** The exact executable compiled with warnings as errors. The broader ExUnit run reported 865 tests, one failure and one skip. The failure reproduced the inherited signed SOUNDING assertion for the unavailable `assets/js/app.js` resource. [Exact test](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6c61d9c390b4be6e08d8c23f2c5c6d4c8e71cc0/test/public_situation_machine_turn_zero/steering_account_test.exs#L73). The Invariants receipt, range and inherited browser postflight passed. The browser postflight used a short-path clone to fit the Chromium socket path.
+
 **COMMON ONWARD FROM HERE.**
