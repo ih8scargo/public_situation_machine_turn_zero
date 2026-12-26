@@ -1614,3 +1614,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - December 26 Pacific · Bill Green XXV · CR-287 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr287-xxv/receiving.md) · Exact CR-285 executable, Independent seals and scoped preflight.
 - December 26 Pacific · Bill Green XXV · CR-287 · [B-first Worked Return and reciprocal source fitment](bill-xxii-janusite-atlas/cr287-xxv/entering-worked.md) · Same-receipt opposite-chart adverse, directed issued Line, folded CENTER and separate opening controls.
+
+- December 26 Pacific · Bill Green XXV · CR-288 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr288-xxv/receiving.md) · Changed CR-286 verification and CR-288 scoped preflight.
