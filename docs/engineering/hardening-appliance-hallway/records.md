@@ -1590,3 +1590,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-286 · Worked Return](gobbs-groundward-standing/cr286-bendingable-one/interim.md) · Selected J06 source faces, exact original point and datum through B58/Pocketing, signed Diagonal B fold and explicit owner relinquishing. Native mounting, support and consequential RE-STEP remain held.
 
 [Gobbs CR-288 · Receiving Return](gobbs-groundward-standing/cr288-cob-recognition/receiving.md) · Recognition through the COB, Door ONE and distinct Bar, Cross and Detent offices. AT REST YELLOW.
+
+[Gobbs CR-288 · Worked Return](gobbs-groundward-standing/cr288-cob-recognition/interim.md) · Signed Door CENTER, explicit Bar and linked native Cross LOCK, distinct Detent and reciprocal Hailing. Mounted receiving face, H24 and consequential RE-STEP remain held.
