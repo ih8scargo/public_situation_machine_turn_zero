@@ -1566,3 +1566,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-279 · Bill Green XXVI · A-first RE-REFERENCING FROM HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr279-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr279-source/entry.json). The sealed CR-278 crosswalk carries into own original Head/Tail, both PINNING phases, both U13 purchases, support/refusal and the four elevation offices.
+
+[A-first entering Worked Return](bill-xxii-janusite-atlas/cr279-re-referencing-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr279-re-referencing-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr279-source/return.json). Original Head/Tail, own prepared PINNING precedent, both U13 depths and exact ordinary optical/FOUR Return on the entering executable. The two actual Down-Under endpoint bindings and material admission remain open.
