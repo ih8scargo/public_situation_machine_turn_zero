@@ -1588,3 +1588,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-286 · Bill Green XXVI · A-first purchase and Diagonal B S-E-A-M
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr286-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr286-source/entry.json). Enter on exact Gobbs CR-285. Trace the two HALFs, paired finite section and signed tips, retained H and articulation, sixteen distinct finite cells and the material gap through own FIVE.
+
+[Worked Return](bill-xxii-janusite-atlas/cr286-fold-return-xxvi.md) · [Sixteen finite registrations](bill-xxii-janusite-atlas/cr286-finite-registrations-xxvi.json). A-first comparison resolves the signed stock, Remainder and H/R, with 25 shared vertices, 40 edges, four split cells and exact original FOUR. The authenticated original pair through FIVE identifies ordered native material vertices and directed face as the first further material input.
