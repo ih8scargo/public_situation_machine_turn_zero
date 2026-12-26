@@ -6,7 +6,7 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -77,7 +77,8 @@ async function enter(profile, method, openHarbor = true) {
   const snapshot = () => page.locator("#at-rest-hook").evaluate(node => {
     const app = window.liveSocket.owner(node).getHook(node).appliance
     return {standing: app.context.standing, restep: app.context.restep, native: app.context.native_iii,
-      selected: app.context.selected, view: app.aperture.dataset.view}
+      selected: app.context.selected, view: app.aperture.dataset.view,
+      markers: ["door-one-current-regard", "door-one-held-cross"].map(name => Boolean(app.scene?.getObjectByName(name)))}
   })
   const fill = token => part("ex-invitation").fill(token)
   if (openHarbor) await open()
@@ -199,6 +200,8 @@ async function checkOwn(profile) {
   await human.reveal(controls, action("door"))
   await human.press(action("door"))
   const bar = page.locator("#at-rest-bar-appointment")
+  const crossReading = page.locator("#at-rest-bar-cross-reading")
+  const positions = page.locator("#at-rest-bar-points")
   await bar.waitFor()
   assert.equal((await human.snapshot()).native.bar, null)
   const bad = await human.native("at-rest-native-iii", {
@@ -208,7 +211,7 @@ async function checkOwn(profile) {
 
   await page.locator("#at-rest-bar-u").fill("10")
   await human.press(action("bar-preview"))
-  await page.locator("#at-rest-bar-reading").getByText(/inside its finite TWO footprint/).waitFor()
+  await page.locator("#at-rest-bar-refusal").getByText(/inside its finite TWO footprint/).waitFor()
   await page.locator("#at-rest-bar-u").fill("0")
   await human.press(action("bar-preview"))
   await page.locator("#at-rest-bar-reading").getByText(/PRETEND/).waitFor()
@@ -266,7 +269,7 @@ async function checkOwn(profile) {
   assert.equal(locked.bar.restep_inheritance, null)
   assert.equal(locked.bar.comparison.return_course.detent, null)
   await human.press(action("bar-cross"))
-  await page.locator("#at-rest-bar-reading").getByText(/Cross LOCK references/).waitFor()
+  await crossReading.getByText(/Elected in Chart B/).waitFor()
   const crossed = (await human.snapshot()).native
   assert.ok(crossed.token)
   assert.deepEqual(crossed.bar_cross.point, reciprocal.point)
@@ -318,7 +321,7 @@ async function checkOwn(profile) {
     assert.ok(signedA.bar.native_inverse.every((value, i) => Math.abs(value - crossed.bar.native_point[i]) < 1e-9))
     assert.deepEqual(signedA.bar.point, signedA.bar_cross.point)
     assert.equal(signedA.bar_cross.datum, signedA.bar.datum.reference)
-    await page.locator("#at-rest-bar-reading").getByText(/Cross LOCK references .* in Chart A/).waitFor()
+    await crossReading.getByText(/Elected in Chart B.*Chart A comparison/).waitFor()
     assert.ok(signedA.bar.wobbling.seventh.groundward_feet.every(foot => foot.rim_margin < 0))
     assert.deepEqual(signedA.bar.wobbling.netting.offset_from_one.segment_hits, [])
     await page.locator("#at-rest-bar-chart").selectOption("B")
@@ -326,23 +329,74 @@ async function checkOwn(profile) {
     await page.locator("#at-rest-bar-reading").getByText(/Chart B/).waitFor()
     assert.deepEqual((await human.snapshot()).native.bar.point, crossed.bar.point)
   }
-  await human.press(action("unlock"))
   assert.equal(returned.standing.turn, 0)
   if (wobbling) {
-    await page.locator("#at-rest-bar-reading").getByText(/Cross LOCK is a separate election/).waitFor()
-    const opened = (await human.snapshot()).native
-    assert.equal(opened.token, null)
-    assert.deepEqual(opened.bar.point, crossed.bar.point)
-    assert.deepEqual(opened.first_touch, seated.native.first_touch)
-  }
+    assert.deepEqual(returned.markers, [true, true])
+    await page.locator("#at-rest-bar-chart").selectOption("A")
+    await page.locator("#at-rest-bar-u").fill("0.25")
+    await page.locator("#at-rest-bar-v").fill("-0.125")
+    await human.press(action("bar-preview"))
+    await page.locator('#at-rest-bar-points[data-regard-address="0.25,-0.125"][data-cross-address="0.125,-0.1"][data-cross-chart="B"]').waitFor()
+    await crossReading.getByText(/Elected in Chart B.*Chart A comparison/).waitFor()
+    const trialA = await human.snapshot()
+    assert.deepEqual(trialA.markers, [true, true])
+    assert.equal(trialA.native.token, crossed.token)
+    assert.deepEqual(trialA.native.bar_cross.held, crossed.bar_cross.held)
+    assert.notDeepEqual(trialA.native.bar.point, trialA.native.bar_cross.point)
+    assert.ok(Math.abs(Math.hypot(...trialA.native.bar.wobbling.five.offset) - 0.079056941504) < 1e-9)
+    await page.locator("#at-rest-bar-u").fill("10")
+    await human.press(action("bar-preview"))
+    await page.locator("#at-rest-bar-refusal").getByText(/inside its finite TWO footprint/).waitFor()
+    assert.deepEqual((await human.snapshot()).native.bar_cross, trialA.native.bar_cross)
+    assert.equal(await positions.getAttribute("data-regard-address"), "0.25,-0.125")
+    await human.press(action("bar-return"))
+    await page.locator('#at-rest-bar-points[data-regard-address="0,0"][data-cross-address="0.125,-0.1"]').waitFor()
+    await human.press(action("bar-resume-cross"))
+    await page.locator('#at-rest-bar-points[data-regard-address="0.125,-0.1"][data-cross-address="0.125,-0.1"]').waitFor()
+    const recovered = await human.snapshot()
+    assert.deepEqual(recovered.native.bar.point, recovered.native.bar_cross.point)
+    assert.deepEqual(recovered.native.bar_cross.held, crossed.bar_cross.held)
+    await human.press(action("bar-release-cross"))
+    await crossReading.getByText(/Cross LOCK open/).waitFor()
+    const opened = await human.snapshot()
+    assert.equal(opened.native.token, null)
+    assert.deepEqual(opened.markers, [true, false])
+    assert.deepEqual(opened.native.bar.native_point, crossed.bar.native_point)
+    assert.deepEqual(opened.native.first_touch, seated.native.first_touch)
+
+    // Elect the second address A-first and recover the same Cross in B.
+    await page.locator("#at-rest-bar-u").fill("0.25")
+    await page.locator("#at-rest-bar-v").fill("-0.125")
+    await human.press(action("bar-preview"))
+    await page.locator('#at-rest-bar-points[data-regard-address="0.25,-0.125"]').waitFor()
+    await human.press(action("bar-lock"))
+    await human.press(action("bar-cross"))
+    await crossReading.getByText(/Elected in Chart A/).waitFor()
+    await human.press(action("bar-return"))
+    await page.locator("#at-rest-bar-chart").selectOption("B")
+    await human.press(action("bar-chart"))
+    await crossReading.getByText(/Elected in Chart A.*Chart B comparison/).waitFor()
+    assert.deepEqual((await human.snapshot()).markers, [true, true])
+    await page.locator("#at-rest-wobbling-reststanding").getByText(/no qualified RE-STANDING/).waitFor()
+    // Keep this Cross through reload to witness exactly what reopens.
+  } else await human.press(action("unlock"))
   await page.reload()
   await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
   const reopened = await human.snapshot()
   assert.equal(reopened.native.bar, null)
+  assert.equal(reopened.native.bar_cross, null)
+  assert.equal(reopened.native.token, null)
   assert.deepEqual(reopened.native.first_touch, seated.native.first_touch)
+  if (wobbling) {
+    await human.reveal(page.locator("#at-rest-things"), door)
+    await human.press(door)
+    await human.reveal(controls, action("bar-preview"))
+    await page.locator("#at-rest-bar-reading").getByText(/no Bar election.*FIRST TOUCH keeps both HALFs/).waitFor()
+    await crossReading.getByText(/Cross LOCK open/).waitFor()
+  }
   await human.ctx.close()
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling}
 }
 
 async function checkHailing(pair) {

@@ -4173,6 +4173,13 @@ class Aperture {
   }
 
   nativeAction(action, data = {}, purchase = null) {
+    if (action === "bar-release-cross") return this.nativeAction("unlock")
+    if (action === "bar-resume-cross") {
+      const held = this.native.bar_cross
+      if (!held || held.door !== this.selected || this.native.bar?.phase === "locked") return
+      for (const [i, input] of ["bar-u", "bar-v"].entries()) this.element(input).value = held.address[i]
+      return this.nativeAction("bar-preview")
+    }
     if (action === "touch" && (!this.context || this.inauguralTouch)) return
     if (action === "approach-roundabout") {
       this.regardInauguralRoundabout()
@@ -4238,7 +4245,7 @@ class Aperture {
     if (action === "bar-preview") {
       const address = ["bar-u", "bar-v"].map(id => this.element(id).valueAsNumber)
       if (!address.every(Number.isFinite)) {
-        this.element("bar-reading").textContent = "Enter both signed coordinates."
+        this.element("bar-refusal").textContent = "Enter both signed coordinates."
         return
       }
       Object.assign(params, {address, chart: this.element("bar-chart").value, door: this.selected})
@@ -4291,8 +4298,9 @@ class Aperture {
         showDetent(this.element("detent"),claspReceipt(entering,params,reply,this.context))
         this.doorRegard?.render()
       }
-      if (reply.refusal) {
-        const target = action.startsWith("bar-") ? "bar-reading" :
+      if (action.startsWith("bar-")) this.element("bar-refusal").textContent = reply.refusal ?? ""
+      else if (reply.refusal) {
+        const target =
           action.startsWith("material-") || action === "restep-sweep" ? "restep-status" : "native-status"
         this.element(target).textContent = reply.refusal
       }
@@ -4391,6 +4399,8 @@ class Aperture {
       "bar-return": ["preview", "locked", "regarded"].includes(native.bar?.phase),
       "bar-regard": native.bar?.phase === "returned" && native.bar.appointed,
       "bar-chart": Boolean(native.bar),
+      "bar-resume-cross": native.bar_available && Boolean(native.bar_cross) && native.bar?.phase !== "locked",
+      "bar-release-cross": native.bar_available && Boolean(native.bar_cross),
       "bar-fold": Boolean(native.bar?.wobbling) && native.bar.phase !== "returned",
       return: native.phase !== "rest"}
     const restep = this.context?.restep
@@ -4552,21 +4562,24 @@ class Aperture {
 
   renderBar(bar, available) {
     this.element("bar-appointment").hidden = !available
+    if (!available) this.element("bar-refusal").textContent = ""
     const locked = bar?.phase === "locked"
     for (const id of ["bar-u", "bar-v"]) this.element(id).disabled = locked
-    const point = values => "(" + values.map(value => Number(value.toFixed(6))).join(", ") + ")"
+    const point = values => "(" + values.map(value => Number(value.toFixed(9))).join(", ") + ")"
+    const address = values => "[" + values.join(", ") + "]"
     const reading = this.element("bar-reading")
+    const crossReading = this.element("bar-cross-reading")
     const course = this.element("bar-course")
     course.hidden = !bar
+    const cross = available ? this.native.bar_cross : null
+    const returned = bar?.phase === "returned"
 
     if (bar) {
       const phase = {preview: "PRETEND", locked: "Bar LOCK · your appointment", returned: "BACK HERE",
         regarded: "Regard held point"}
-      const viewed = bar.phase === "returned" ? bar.exact_return : bar.point
-      reading.textContent = `${phase[bar.phase]} · ${bar.door} · ${bar.pocket} · Chart ${bar.chart} ${point(viewed)}. ` +
-        (this.native.bar_cross ? `Cross LOCK references ${point(this.native.bar_cross.point)} in Chart ${this.native.bar_cross.chart}. ` :
-          "Cross LOCK is a separate election. ") +
-        `Detent, mounted receiver and material RE-STEP held. TURN ${bar.turn}.`
+      const viewed = returned ? bar.exact_return : bar.point
+      reading.textContent = `Current Regard · ${phase[bar.phase]} · ${bar.door} · ${bar.pocket} · ` +
+        `Chart ${bar.chart} ${point(viewed)} at ${address(returned ? [0, 0] : bar.address)}. TURN ${bar.turn}.`
       const {courses, return_course: path} = bar.comparison
       this.element("bar-course-values").textContent = [
         ...courses.map(row => `${row.id} · ${point(row.from)} → ${point(row.to)} · ${row.office.replaceAll("_", " ")}`),
@@ -4576,22 +4589,93 @@ class Aperture {
         `Filed upright axle · ${bar.comparison.upright_axle.endpoints.map(point).join(" → ")} · ${bar.comparison.upright_axle.extent.toFixed(2)} EX-TENT.`,
         "E is a prepared crease. Detent, inherited pin and succeeding XT require separate evidence."
       ].join("\n")
-    } else reading.textContent = available ? "Try a signed point in this Door’s first Pocketing." : ""
+    } else {
+      reading.textContent = available ?
+        "Current Regard · no Bar election. FIRST TOUCH keeps both HALFs. Try a point to elect a fresh Bar and Cross." : ""
+    }
+    crossReading.textContent = cross ?
+      `Cross LOCK · ${cross.door} · ${cross.pocket} · address ${address(cross.address)}. ` +
+      `Elected in Chart ${cross.held.chart} at ${point(cross.held.point)}. ` +
+      `Chart ${cross.chart} comparison ${point(cross.point)} from CENTER ${point(cross.center)}. ` +
+      `OFFSET ${point(cross.offset)} · ${Number(cross.extent.toFixed(12))} EX-TENT.` :
+      (available ? "Cross LOCK open. The Cross needs its own election." : "")
 
     this.renderWobblingSquare(bar, point)
-    const markerKey = bar && bar.phase !== "returned" ? `${bar.ticket}/${bar.phase}` : null
-    if (this.barMarkerKey === markerKey) return
+    this.drawBarPoints(bar, cross)
+    const markerKey = bar ? `${bar.ticket}/${bar.phase}` : null
+    const crossKey = cross ? this.native.token : null
+    if (this.barMarkerKey === markerKey && this.barCrossMarkerKey === crossKey) return
+
     this.barMarkerKey = markerKey
-    if (this.barMarker) {
-      this.barMarker.removeFromParent()
-      discard(this.barMarker)
-      this.barMarker = null
+    this.barCrossMarkerKey = crossKey
+    for (const key of ["barMarker", "barCrossMarker"]) {
+      if (!this[key]) continue
+      this[key].removeFromParent()
+      discard(this[key])
+      this[key] = null
     }
-    if (markerKey && this.scene) {
-      this.barMarker = marker(bar.native_inverse, locked ? 0xffc782 : 0x86bab5, .045)
+    if (bar && this.scene) {
+      this.barMarker = marker(returned ? bar.native_return : bar.native_point, locked ? 0xffc782 : 0x86bab5, .016)
+      this.barMarker.name = "door-one-current-regard"
       this.scene.add(this.barMarker)
     }
+    if (cross && this.scene) {
+      const [along, across] = cross.native_basis.map(vector)
+      const center = vector(cross.native_point)
+      const corners = [[along, 1], [across, 1], [along, -1], [across, -1]].map(
+        ([axis, sense]) => center.clone().addScaledVector(axis, sense * .024).toArray()
+      )
+      this.barCrossMarker = stroke(corners, 0xffc782, {closed: true})
+      this.barCrossMarker.name = "door-one-held-cross"
+      this.scene.add(this.barCrossMarker)
+    }
     this.invalidate()
+  }
+
+  drawBarPoints(bar, cross) {
+    const canvas = this.element("bar-points")
+    canvas.hidden = !bar && !cross
+    if (canvas.hidden) return
+    const ink = canvas.getContext("2d")
+    if (!ink) return
+    const locate = ([u, v]) => [134 + u * 230, 65 - v * 90]
+    canvas.dataset.regardAddress = bar ? (bar.phase === "returned" ? "0,0" : bar.address.join(",")) : ""
+    canvas.dataset.crossAddress = cross ? cross.address.join(",") : ""
+    canvas.dataset.crossChart = cross?.held.chart ?? ""
+    ink.fillStyle = "#142327"
+    ink.fillRect(0, 0, 268, 142)
+    ink.strokeStyle = "#9baeb0"
+    ink.strokeRect(19, 20, 230, 90)
+    ink.beginPath()
+    ink.moveTo(128, 65)
+    ink.lineTo(140, 65)
+    ink.moveTo(134, 59)
+    ink.lineTo(134, 71)
+    ink.stroke()
+
+    if (bar) {
+      const [x, y] = locate(bar.phase === "returned" ? [0, 0] : bar.address)
+      ink.beginPath()
+      ink.arc(x, y, 4, 0, Math.PI * 2)
+      ink.fillStyle = "#98e5d3"
+      ink.fill()
+    }
+    if (cross) {
+      const [x, y] = locate(cross.address)
+      ink.beginPath()
+      ink.moveTo(x, y - 8)
+      ink.lineTo(x + 8, y)
+      ink.lineTo(x, y + 8)
+      ink.lineTo(x - 8, y)
+      ink.closePath()
+      ink.strokeStyle = "#ffd18e"
+      ink.lineWidth = 2
+      ink.stroke()
+      ink.lineWidth = 1
+    }
+    ink.font = "13px system-ui"
+    ink.fillStyle = "#fff4e2"
+    ink.fillText("● Current Regard     ◇ Cross LOCK", 26, 130)
   }
 
   bindWobblingContact() {
@@ -4625,6 +4709,7 @@ class Aperture {
     }
 
     const {five, square, netting, body, cup, seventh, halves} = w
+    this.element("wobbling-reststanding").textContent = seventh.re_standing.refusal
     const line = values => values.map(point).join(" → ")
     const displace = five.offset.map(value => Number(value.toFixed(6)))
     const held = bar.phase === "returned"
@@ -4666,13 +4751,16 @@ class Aperture {
       `135° Projectioning and 180° RE-SOUNDING · ${line(cup.mixing)} · prepared separate orientations.`,
       `SEVENTH ${seventh.bridge.points.map(row => row.address).join(" → ")} · inverse ${seventh.bridge.return_order.join(" → ")}.`,
       ...seventh.groundward_feet.map(row => `Station ${row.station} · Water Table foot ${point(row.from)} → ${point(row.up)} · ` +
-        `rise ${row.height.toFixed(6)} · rim margin ${row.rim_margin.toFixed(9)}.`),
+        `rise ${row.height.toFixed(6)} · structural left-edge margin ${row.left_edge_margin.toFixed(9)} · ` +
+        `circular Water Table rim margin ${row.rim_margin.toFixed(9)}.`),
+      `Structural left edge ${line(seventh.table.structural_left_edge)} · circular rim from ${point(seventh.table.center)}.`,
       `Table references ${line(seventh.table_references)}. ${seventh.first_missing}`,
       `Table order ${seventh.prepared_orders.furnishing.join(" → ")} · reciprocal ${seventh.prepared_orders.traversaling.join(" → ")}.`,
       `Station 28 projected rim margin ${seventh.bridge_landing.rim_margin.toFixed(9)}. ` +
         "27 → 28 needs the directed mounted receiver and same-occurrence support.",
       `Helix ${seventh.helix.stations.length} points / ${seventh.helix.interval_count} intervals · ` +
-        `pitch ${point(seventh.helix.pitch)} · radius ${seventh.helix.radius.toFixed(6)}. ${seventh.helix.first_missing}`
+        `pitch ${point(seventh.helix.pitch)} · radius ${seventh.helix.radius.toFixed(6)}. ${seventh.helix.first_missing}`,
+      `Helix return ${seventh.helix.reverse.map(row => row.index).join(" → ")}.`
     ].filter(Boolean).join("\n")
 
     this.drawWobblingSquare(square, netting, held)

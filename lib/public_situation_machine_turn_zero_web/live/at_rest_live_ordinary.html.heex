@@ -375,7 +375,20 @@
             <button type="button" data-native-iii="bar-return" hidden>BACK HERE · Bar</button>
             <button type="button" data-native-iii="bar-regard" hidden>Regard the held point</button>
             <button type="button" data-native-iii="bar-chart" hidden>Read this point in the selected chart</button>
+            <button type="button" data-native-iii="bar-resume-cross" hidden>Regard the Cross point</button>
+            <button type="button" data-native-iii="bar-release-cross" hidden>Release the Cross LOCK</button>
             <output id="at-rest-bar-reading" aria-live="polite"></output>
+            <p id="at-rest-bar-cross-reading" role="status"></p>
+            <p id="at-rest-bar-refusal" role="status"></p>
+            <canvas
+              id="at-rest-bar-points"
+              width="268"
+              height="142"
+              class="max-w-full"
+              role="img"
+              aria-label="Pocketing ONE. A dot marks current Regard. A diamond marks the Cross LOCK."
+              hidden
+            ></canvas>
             <section id="at-rest-wobbling-square" hidden aria-labelledby="at-rest-wobbling-heading">
               <h3 id="at-rest-wobbling-heading">Wobbling Square · Station 24</h3>
               <p id="at-rest-wobbling-point" role="status"></p>
@@ -391,6 +404,7 @@
                 aria-label="Prepared Monitor and oblique Square views. Coordinates are below."
               ></canvas>
               <p id="at-rest-wobbling-contact" role="status"></p>
+              <p id="at-rest-wobbling-reststanding"></p>
               <details>
                 <summary>Signed points, inverse and support</summary>
                 <pre id="at-rest-wobbling-values" class="whitespace-pre-wrap"></pre>

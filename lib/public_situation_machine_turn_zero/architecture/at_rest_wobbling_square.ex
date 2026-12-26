@@ -190,6 +190,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     ordered = Enum.map(helix.stations, &Map.take(&1, [:index, :sample, :degrees, :point, :basis]))
     table = ClaspedSections.table("A")
     table_center = List.replace_at(table.center, 1, table.top)
+    [[left, _, near], [_, _, far]] = Computatorium.native_world()["stock"]["cb:table"]["bounds"]
+    left_edge = [[left, table.top, near], [left, table.top, far]]
 
     feet =
       for %{address: index, native: point} <- frame.points, index in 25..28 do
@@ -203,6 +205,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
           up: sign.(point),
           height: height,
           reverse: [sign.(point), sign.(foot)],
+          left_edge_margin: hd(foot) - left,
           rim_margin: table.radius - radius,
           bore_margin: radius - table.bore,
           table_detent: nil,
@@ -216,7 +219,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
       bridge: frame,
       groundward_feet: intermediate,
       bridge_landing: landing,
-      table: %{center: sign.(table_center), radius: table.radius, bore: table.bore},
+      table: %{
+        center: sign.(table_center),
+        radius: table.radius,
+        bore: table.bore,
+        structural_left_edge: Enum.map(left_edge, sign),
+        structural_source: "Computatorium.native_world/0#/stock/cb:table",
+        rim_source: "ClaspedSections.table/1"
+      },
       table_source: "ClaspedSections.table/1 and Computatorium.table_support_marks/0",
       calibration: GroundwardUpstanding.calibration(),
       prepared_orders: %{
@@ -228,6 +238,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
         "Ordered LARGE, MEDIUM and LITTLE Table detent binding to these Station feet.",
       unsupported_transfer: [27, 28],
       native_receipt_slots: [nil, nil],
+      re_standing: %{
+        bell: nil,
+        lanterning: nil,
+        refusal:
+          "This PRETEND trial has no qualified RE-STANDING occurrence for THREE/FOUR, the Bell or a permissioned Lanterning."
+      },
       tail_pin: nil,
       succeeding_xt: nil,
       helix: %{

@@ -106,6 +106,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
       assert foot.support == nil
     end
 
+    for {foot, expected} <-
+          Enum.zip(w.seventh.groundward_feet, [2.775020865, 2.701043392, 2.580910496]) do
+      assert_in_delta foot.left_edge_margin, -expected, 1.0e-9
+    end
+
+    assert %{bell: nil, lanterning: nil} = w.seventh.re_standing
     assert_in_delta w.seventh.bridge_landing.rim_margin, -2.420070824, 1.0e-9
     assert_in_delta w.netting.offset_from_one.extent, :math.sqrt(2), 1.0e-9
     assert w.netting.offset_from_one.segment_hits == []
@@ -150,6 +156,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCobRecognitionTest d
     assert b.bar.native_inverse == original.native_inverse
     assert b.bar.datum.reference == original.datum.reference
     assert b.bar_cross.point == b.bar.point
+    assert b.bar_cross.held == %{chart: "A", point: original.point}
+    assert b.bar_cross.chart == "B"
+    assert b.bar_cross.center == b.bar.origin
+    assert b.bar_cross.native_point == original.native_point
+
+    assert %{bar: nil, bar_cross: nil, token: nil} =
+             AtRestNativeIII.read(cards, reciprocal, "someone-else", @door)
+
+    assert {:error, _} =
+             AtRestNativeIII.operate(
+               "someone-else",
+               cards,
+               reciprocal,
+               %{"action" => "unlock"},
+               @door
+             )
+
+    assert {:ok, different} =
+             act.(reciprocal, "bar-preview", %{proposal | "address" => [0.25, -0.125]})
+
+    during = read.(different)
+    assert during.bar.point != during.bar_cross.point
+    assert during.bar_cross.point == original.point
+    assert during.bar_cross.held == b.bar_cross.held
+    assert during.token == b.token
+
+    assert {:error, _} =
+             act.(different, "bar-preview", %{proposal | "address" => [10, 0]})
+
     assert {:ok, away} = act.(reciprocal, "unlock", %{})
     assert %{bar: %{phase: :regarded}, bar_cross: nil, token: nil, receipt: nil} = read.(away)
 
