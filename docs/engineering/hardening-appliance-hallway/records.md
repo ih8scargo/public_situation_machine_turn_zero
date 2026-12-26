@@ -1591,3 +1591,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - December 25 Pacific · Bill Green XXV · CR-279 · [Changed-scope Worked Return and source handoff to Gobbs](bill-xxii-janusite-atlas/cr279-xxv/changed-worked.md) · [Changed-scope directed H24 FOR Tail B](bill-xxii-janusite-atlas/cr279-xxv/tail-b-h24.md).
 - December 25 Pacific · Bill Green XXV · CR-280 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr280-xxv/receiving.md) · Exact changed CR-278 seal and evaluated XXV CR-279 H24 carried.
 - December 25 Pacific · Bill Green XXV · CR-280 · [B-first Worked Return and source fitment FOR Gobbs](bill-xxii-janusite-atlas/cr280-xxv/entering-worked.md) · Exact CR-278 seal and prior evaluated H24 carried separately.
+
+- December 25 Pacific · Bill Green XXV · CR-281 B-first reciprocal Closure TOWARD HERE · [Receiving Return](bill-xxii-janusite-atlas/cr281-xxv/receiving.md) · Exact changed CR-280 seal and scoped Invariants preflight.
