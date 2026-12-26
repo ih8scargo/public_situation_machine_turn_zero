@@ -1594,3 +1594,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-288 · Worked Return](gobbs-groundward-standing/cr288-cob-recognition/interim.md) · Signed Door CENTER, explicit Bar and linked native Cross LOCK, distinct Detent and reciprocal Hailing. Mounted receiving face, H24 and consequential RE-STEP remain held.
 
 [Gobbs CR-289 · Receiving](gobbs-groundward-standing/cr289-wobbling-square/receiving.md) · Station #35 continues from CR-288 into the off-center Door ONE Wobbling Square course.
+
+[Gobbs CR-289 · Worked Return](gobbs-groundward-standing/cr289-wobbling-square/interim.md) · Off-center Door ONE, signed FIVE and finite Netting, PRETEND Fold, separate Cross, reversible Regard and the adverse Table verticals. Mounted receiver and consequential RE-STEP remain held.
