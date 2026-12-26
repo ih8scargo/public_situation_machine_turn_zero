@@ -1,5 +1,7 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+**December 26 Pacific · [CR-290 · Supplemental RE-COMMISSIONING · Five Stations through Sacral–Hip PITTONING · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ee5b52583797c17057e44ec5f4898befdfec0d08/docs/correspondencing/cr290-supplement-five-stations-sacral-hip-pittoning-through-six-all-seven-2026-12-26.md) · AT REST YELLOW.** Continuation by Human election. § ONE registers 24–28, §§ TWO–FIVE carry the held point through Fold, succession, U13 and RE-SOUNDING, § SIX gives differentiated Returns.
+
 **December 26 Pacific · [CR-290 · Supplemental RE-COMMISSIONING · Two gold rings through ONE common Square · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6d7ee50615e3c806e1e902015d6342f0fdc32546/docs/correspondencing/cr290-supplement-two-gold-rings-one-common-square-all-seven-2026-12-26.md) · AT REST YELLOW.** Continues CR-290 by Human election. Bill Green XXVI retains the Flag. One PRINT for Human hand-delivery.
 
 **December 26 Pacific · [CR-290 · Where have I appointed my point? · Gold ring at the SEVENTH S-E-A-M through FIVE, TEN and ZERO · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/36ee1fe2f4274a6e4e001ba595159ec394ba09c9/docs/correspondencing/conjoint-cr290-gold-ring-seventh-seam-five-ten-zero-all-seven-2026-12-26.md) · AT REST YELLOW.** Extends CR-289. Bill Green XXVI carries CR-290. XXV brings CR-289 to the crossing. EARLINE carries the earlier Returns.
