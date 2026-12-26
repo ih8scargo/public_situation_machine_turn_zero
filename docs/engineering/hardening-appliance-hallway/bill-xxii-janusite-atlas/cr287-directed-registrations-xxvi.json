@@ -1,0 +1,1055 @@
+{
+  "scope": "CR-287 A-first detached references on the sealed CR-285 executable",
+  "source": {
+    "executable": "12d1792574e6f1b92dbde1c5b0dee2c713b4da48",
+    "lawful": "priv/grounding/twentieth/lawful-relationings.json",
+    "monitor": "priv/grounding/eighteenth/direct-arrival.json#/monitor",
+    "stock": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+    "inheritedLattice": "79e2ad77f5c37e48571e1df1b541e106591e8e4c:docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr286-finite-registrations-xxvi.json"
+  },
+  "section": {
+    "intervals": [
+      {
+        "id": "XT:1",
+        "station": "face-originated Monitor depth comparison",
+        "status": "PRETEND axial profile",
+        "source": "CR-287 § TWO; CR-286 § TWO; filed Monitor facing datum",
+        "owner": "the source owner's continuing course when qualified",
+        "course": "XT",
+        "elevation": "actual Elevationing reference",
+        "neighbor": "YT:1",
+        "length": 0.02,
+        "datumOffsets": [
+          0,
+          0.02
+        ],
+        "faceDepths": [
+          -1.01,
+          -0.99
+        ],
+        "byChart": {
+          "A": {
+            "from": [
+              3,
+              2.4,
+              -1.01
+            ],
+            "toward": [
+              3,
+              2.4,
+              -0.99
+            ],
+            "offset": [
+              0,
+              0,
+              0.020000000000000018
+            ],
+            "reciprocal": [
+              0,
+              0,
+              -0.020000000000000018
+            ],
+            "signedBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                2.4,
+                -0.99
+              ],
+              [
+                3,
+                2.4,
+                -1.01
+              ]
+            ]
+          },
+          "B": {
+            "from": [
+              6,
+              4.01,
+              -2
+            ],
+            "toward": [
+              6,
+              4.029999999999999,
+              -2
+            ],
+            "offset": [
+              0,
+              0.019999999999999574,
+              0
+            ],
+            "reciprocal": [
+              0,
+              -0.019999999999999574,
+              0
+            ],
+            "signedBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                2.4,
+                -0.9900000000000002
+              ],
+              [
+                3,
+                2.4,
+                -1.0099999999999998
+              ]
+            ]
+          }
+        },
+        "adjoiningWithinProfile": "XT:joint",
+        "actualJoint": null,
+        "lateralAddress": null,
+        "spacing": null,
+        "remainder": "independent lateral position, owner-local joint and mount"
+      },
+      {
+        "id": "XT:2",
+        "station": "face-originated Monitor depth comparison",
+        "status": "PRETEND axial profile",
+        "source": "CR-287 § TWO; CR-286 § TWO; filed Monitor facing datum",
+        "owner": "the source owner's continuing course when qualified",
+        "course": "XT",
+        "elevation": "RE-Referenced toward actual Elevationing",
+        "neighbor": "YT:2",
+        "length": 0.02,
+        "datumOffsets": [
+          0.02,
+          0.04
+        ],
+        "faceDepths": [
+          -0.99,
+          -0.97
+        ],
+        "byChart": {
+          "A": {
+            "from": [
+              3,
+              2.4,
+              -0.99
+            ],
+            "toward": [
+              3,
+              2.4,
+              -0.97
+            ],
+            "offset": [
+              0,
+              0,
+              0.020000000000000018
+            ],
+            "reciprocal": [
+              0,
+              0,
+              -0.020000000000000018
+            ],
+            "signedBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                2.4,
+                -0.97
+              ],
+              [
+                3,
+                2.4,
+                -0.99
+              ]
+            ]
+          },
+          "B": {
+            "from": [
+              6,
+              4.029999999999999,
+              -2
+            ],
+            "toward": [
+              6,
+              4.05,
+              -2
+            ],
+            "offset": [
+              0,
+              0.020000000000000462,
+              0
+            ],
+            "reciprocal": [
+              0,
+              -0.020000000000000462,
+              0
+            ],
+            "signedBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                2.4,
+                -0.9699999999999998
+              ],
+              [
+                3,
+                2.4,
+                -0.9900000000000002
+              ]
+            ]
+          }
+        },
+        "adjoiningWithinProfile": "XT:joint",
+        "actualJoint": null,
+        "lateralAddress": null,
+        "spacing": null,
+        "remainder": "independent lateral position, owner-local joint and mount"
+      },
+      {
+        "id": "YT:1",
+        "station": "face-originated Monitor depth comparison",
+        "status": "PRETEND axial profile",
+        "source": "CR-287 § TWO; CR-286 § TWO; filed Monitor facing datum",
+        "owner": "the source owner's continuing course when qualified",
+        "course": "YT",
+        "elevation": "resolves toward actual Elevationing",
+        "neighbor": "XT:1",
+        "length": 0.02,
+        "datumOffsets": [
+          0,
+          0.02
+        ],
+        "faceDepths": [
+          -1.01,
+          -0.99
+        ],
+        "byChart": {
+          "A": {
+            "from": [
+              3,
+              2.4,
+              -1.01
+            ],
+            "toward": [
+              3,
+              2.4,
+              -0.99
+            ],
+            "offset": [
+              0,
+              0,
+              0.020000000000000018
+            ],
+            "reciprocal": [
+              0,
+              0,
+              -0.020000000000000018
+            ],
+            "signedBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                2.4,
+                -0.99
+              ],
+              [
+                3,
+                2.4,
+                -1.01
+              ]
+            ]
+          },
+          "B": {
+            "from": [
+              6,
+              4.01,
+              -2
+            ],
+            "toward": [
+              6,
+              4.029999999999999,
+              -2
+            ],
+            "offset": [
+              0,
+              0.019999999999999574,
+              0
+            ],
+            "reciprocal": [
+              0,
+              -0.019999999999999574,
+              0
+            ],
+            "signedBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                2.4,
+                -0.9900000000000002
+              ],
+              [
+                3,
+                2.4,
+                -1.0099999999999998
+              ]
+            ]
+          }
+        },
+        "adjoiningWithinProfile": "YT:joint",
+        "actualJoint": null,
+        "lateralAddress": null,
+        "spacing": null,
+        "remainder": "independent lateral position, owner-local joint and mount"
+      },
+      {
+        "id": "YT:2",
+        "station": "face-originated Monitor depth comparison",
+        "status": "PRETEND axial profile",
+        "source": "CR-287 § TWO; CR-286 § TWO; filed Monitor facing datum",
+        "owner": "the source owner's continuing course when qualified",
+        "course": "YT",
+        "elevation": "PRETENDING Elevationing",
+        "neighbor": "XT:2",
+        "length": 0.02,
+        "datumOffsets": [
+          0.02,
+          0.04
+        ],
+        "faceDepths": [
+          -0.99,
+          -0.97
+        ],
+        "byChart": {
+          "A": {
+            "from": [
+              3,
+              2.4,
+              -0.99
+            ],
+            "toward": [
+              3,
+              2.4,
+              -0.97
+            ],
+            "offset": [
+              0,
+              0,
+              0.020000000000000018
+            ],
+            "reciprocal": [
+              0,
+              0,
+              -0.020000000000000018
+            ],
+            "signedBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                2.4,
+                -0.97
+              ],
+              [
+                3,
+                2.4,
+                -0.99
+              ]
+            ]
+          },
+          "B": {
+            "from": [
+              6,
+              4.029999999999999,
+              -2
+            ],
+            "toward": [
+              6,
+              4.05,
+              -2
+            ],
+            "offset": [
+              0,
+              0.020000000000000462,
+              0
+            ],
+            "reciprocal": [
+              0,
+              -0.020000000000000462,
+              0
+            ],
+            "signedBasis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "inverse": [
+              [
+                3,
+                2.4,
+                -0.9699999999999998
+              ],
+              [
+                3,
+                2.4,
+                -0.9900000000000002
+              ]
+            ]
+          }
+        },
+        "adjoiningWithinProfile": "YT:joint",
+        "actualJoint": null,
+        "lateralAddress": null,
+        "spacing": null,
+        "remainder": "independent lateral position, owner-local joint and mount"
+      }
+    ],
+    "stock": {
+      "glassDepth": [
+        -1.034,
+        -1.025
+      ],
+      "monitorDepth": [
+        -1.01,
+        -0.99
+      ],
+      "tableDepth": [
+        2.98,
+        3.02
+      ]
+    },
+    "shift": {
+      "A": [
+        0,
+        0,
+        0.01
+      ],
+      "B": [
+        0,
+        0.01,
+        0
+      ]
+    },
+    "actualSideSpacing": null
+  },
+  "tips": {
+    "comparisons": [
+      {
+        "extent": 0.01,
+        "orderedOffsets": [
+          [
+            0.0070710678118654745,
+            0.0070710678118654745,
+            0
+          ],
+          [
+            0.0070710678118654745,
+            0.005,
+            0.004999999999999999
+          ]
+        ],
+        "A": [
+          0,
+          -0.0020710678118654744,
+          0.004999999999999999
+        ],
+        "B": [
+          0,
+          0.004999999999999999,
+          0.0020710678118654744
+        ],
+        "reverseA": [
+          0,
+          0.0020710678118654744,
+          -0.004999999999999999
+        ],
+        "reverseB": [
+          0,
+          -0.004999999999999999,
+          -0.0020710678118654744
+        ],
+        "separation": 0.005411961001461968
+      },
+      {
+        "extent": 0.02,
+        "orderedOffsets": [
+          [
+            0.014142135623730949,
+            0.014142135623730949,
+            0
+          ],
+          [
+            0.014142135623730949,
+            0.01,
+            0.009999999999999998
+          ]
+        ],
+        "A": [
+          0,
+          -0.004142135623730949,
+          0.009999999999999998
+        ],
+        "B": [
+          0,
+          0.009999999999999998,
+          0.004142135623730949
+        ],
+        "reverseA": [
+          0,
+          0.004142135623730949,
+          -0.009999999999999998
+        ],
+        "reverseB": [
+          0,
+          -0.009999999999999998,
+          -0.004142135623730949
+        ],
+        "separation": 0.010823922002923937
+      }
+    ],
+    "direction": {
+      "A": [
+        0,
+        -0.3826834323650897,
+        0.923879532511287
+      ],
+      "B": [
+        0,
+        0.923879532511287,
+        0.3826834323650897
+      ]
+    },
+    "frontOpticalDirection": [
+      0,
+      -0.3826834323650898,
+      0.9238795325112867
+    ],
+    "reciprocalOpticalDirection": [
+      0,
+      0.3826834323650898,
+      -0.9238795325112867
+    ],
+    "filedFlatNormal": [
+      0,
+      0,
+      1
+    ],
+    "pitchedOpticalNormal": [
+      0,
+      -0.3826834323650898,
+      0.9238795325112867
+    ],
+    "angleDegrees": 22.500000000000004
+  },
+  "pivots": [
+    {
+      "role": "flat comparison",
+      "origin": [
+        3,
+        3.3,
+        -1
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "source": "priv/floatationing/corrective-inspection-sources.json#/flat_to_gallery",
+      "reciprocal": {
+        "origin": [
+          6,
+          4.02,
+          -2.9
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ]
+      },
+      "coupled": null
+    },
+    {
+      "role": "Groundward axial Handle",
+      "origin": [
+        3,
+        0,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "source": "priv/grounding/twentieth/lawful-relationings.json#/groundward and AtRestGalleryHandle.axial_sweep",
+      "reciprocal": {
+        "origin": [
+          6,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "axis": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "coupled": null
+    },
+    {
+      "role": "Sacral gimbal",
+      "origin": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "source": "priv/grounding/twentieth/continuing-relationings.json#/pivot/lower",
+      "reciprocal": {
+        "origin": [
+          6,
+          1.8449999999999998,
+          -0.7
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ]
+      },
+      "coupled": null
+    },
+    {
+      "role": "reliable Diagonal B",
+      "origin": [
+        1,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      "axis": [
+        0.7071067811865476,
+        -0.3627769638146073,
+        -0.6069537663821314
+      ],
+      "source": "priv/grounding/twentieth/lawful-relationings.json#/diagonal",
+      "reciprocal": {
+        "origin": [
+          4,
+          4.649224496302082,
+          -2.3760882046863023
+        ],
+        "axis": [
+          0.7071067811865476,
+          -0.6069537663821314,
+          0.3627769638146073
+        ]
+      },
+      "coupled": null
+    }
+  ],
+  "center": {
+    "localInvariant": [
+      3,
+      1.75,
+      -2.0875
+    ],
+    "maximumCenterMotion": 1.2904698756654494,
+    "sampledAngles": 721,
+    "inverseMaximum": 6.280369834735101e-16,
+    "fold": {
+      "twoLegs": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3.732050807568877,
+          3.7320508075688776,
+          1.4142135623730947
+        ]
+      ],
+      "footOnChord": [
+        1.8660254037844386,
+        1.8660254037844388,
+        0.7071067811865474
+      ],
+      "chordMiss": 0.7320508075688771,
+      "exactFour": [
+        [
+          1,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ]
+      ],
+      "registrationSource": "priv/grounding/twentieth/lawful-relationings.json#/squares/1"
+    }
+  },
+  "YT": {
+    "profileIssue": [
+      3,
+      2.4,
+      -0.99
+    ],
+    "liftCharts": {
+      "A": {
+        "origin": [
+          3,
+          2.4,
+          -0.99
+        ],
+        "before": [
+          3,
+          2.4,
+          -0.97
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "after": [
+          3,
+          2.42,
+          -0.99
+        ],
+        "returned": [
+          3,
+          2.4,
+          -0.97
+        ],
+        "beforeDirection": [
+          0,
+          0,
+          1
+        ],
+        "afterDirection": [
+          0,
+          1,
+          0
+        ]
+      },
+      "B": {
+        "origin": [
+          6,
+          4.029999999999999,
+          -2
+        ],
+        "before": [
+          6,
+          4.05,
+          -2
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "after": [
+          6,
+          4.029999999999999,
+          -2.0200000000000005
+        ],
+        "returned": [
+          6,
+          4.05,
+          -2
+        ],
+        "beforeDirection": [
+          0,
+          1,
+          0
+        ],
+        "afterDirection": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    "contraryPositiveFlatAxis": [
+      3,
+      2.38,
+      -0.99
+    ],
+    "nativeIssue": null,
+    "actualMaterialLift": null
+  },
+  "rootTwo": {
+    "units": "unit-CUBICAL comparison EX-TENT",
+    "start": [
+      3,
+      2.4,
+      -0.99
+    ],
+    "flatEnd": [
+      4,
+      2.4,
+      0.010000000000000009
+    ],
+    "raisedEnd": [
+      4,
+      3.4,
+      -0.9899999999999999
+    ],
+    "A": [
+      1,
+      1,
+      6.123233995736766e-17
+    ],
+    "B": [
+      1,
+      6.123233995736766e-17,
+      -1
+    ],
+    "projectedComponents": [
+      1,
+      1
+    ],
+    "secondSpatialLengthAtSameScreen": 1.7320508075688772,
+    "actualLineLength": null,
+    "nativePocketComparison": {
+      "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets/0",
+      "elevationPlaneNormal": [
+        -0.773957299203321,
+        0,
+        -0.6332377902572627
+      ],
+      "A": {
+        "from": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "toward": [
+          4.794173739062244,
+          0.6299999999999999,
+          -2.8241006138174267
+        ],
+        "offset": [
+          0.6332377902572627,
+          -1,
+          -0.773957299203321
+        ]
+      },
+      "B": {
+        "from": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "toward": [
+          7.794173739062244,
+          2.195899386182573,
+          -0.22999999999999998
+        ],
+        "offset": [
+          0.6332377902572627,
+          -0.773957299203321,
+          1
+        ]
+      },
+      "faceOnLength": 1.183634275868142,
+      "fullLength": 1.4142135623730951,
+      "dotWithFrontNormal": -0.773957299203321
+    }
+  },
+  "openings": {
+    "registeredTable": {
+      "source": "docs/architecture/inspectioning/one-working-machine/composition.json#table-bore",
+      "profile": "registered bore, compared independently of the YT joint",
+      "topBottom": [
+        [
+          6,
+          3.02,
+          -2
+        ],
+        [
+          6,
+          2.98,
+          -2
+        ]
+      ],
+      "radius": 0.3200000000000003,
+      "cobThroughSource": "docs/architecture/inspectioning/one-working-machine/composition.json#cob-table-through",
+      "cobThrough": [
+        [
+          4.5,
+          4,
+          -2
+        ],
+        [
+          6,
+          4,
+          -2
+        ],
+        [
+          7.5,
+          4,
+          -2
+        ]
+      ]
+    },
+    "sameAsYT": null
+  },
+  "groundward": {
+    "ground": [
+      3,
+      0,
+      -3
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "twelve": null
+  }
+}
