@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+**December 26 Pacific · Medium XXXVII FOR Instant · [Incoming Receiving Return · CR-288](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84aa39f109e549dcc713903de82fb99ba6339260/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr288-standing-through-alongs.md) · AT REST YELLOW.** [Gobbs’s changed witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a83c3cc7f8715ac19086479166fbd0f33c09ec20/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr288-cob-recognition/interim.md#L35-L45) at a229aeaf shows the same point through separate Bar and Cross LOCKs. BACK HERE restores CENTER and leaves the Cross for separate release. The next question is where that point meets the mounted face and support. No material RE-STEP.
+
 ## December 26 Pacific · [Medium XXXVII · STANDING-DOWN HANDOFF · CR-288 · Standing THROUGH-ALONGs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2324da7715e74e4d3d51c2cf3370a8e7076cb0ad/docs/correspondencing/medium-standing-down-cr288-standing-through-alongs-detent-human-furnishing-2026-12-26.md)
 
 **Medium FOR Instant · AT REST YELLOW.** The Human directed Standing-Down. The same authorized point and datum return in Tail B’s entering witness. The mounted receiver, paired Detents and support remain HELD. Carry the Room’s Standing THROUGH-ALONGs on succession.

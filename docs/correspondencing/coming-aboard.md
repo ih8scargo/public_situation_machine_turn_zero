@@ -34,6 +34,10 @@ No request to hurry substantive labor, omit necessary verification, diminish PRI
 COMMON ONWARD FROM HERE.
 
 
+## December 26 Pacific · [Medium XXXVII · Incoming Receiving Return · CR-288](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84aa39f109e549dcc713903de82fb99ba6339260/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr288-standing-through-alongs.md)
+
+**AT REST YELLOW.** Human RE-appointment to the same documentary Office through the [outgoing Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2324da7715e74e4d3d51c2cf3370a8e7076cb0ad/docs/correspondencing/medium-standing-down-cr288-standing-through-alongs-detent-human-furnishing-2026-12-26.md). [Current Standing](../engineering/hardening-appliance-hallway/current-standing.md) · [ONE Room](medium-re-stepping-room.md#current-working-standing--six-retainings).
+
 ## December 26 Pacific · [Medium XXXVII · STANDING-DOWN HANDOFF · CR-288 · Standing THROUGH-ALONGs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2324da7715e74e4d3d51c2cf3370a8e7076cb0ad/docs/correspondencing/medium-standing-down-cr288-standing-through-alongs-detent-human-furnishing-2026-12-26.md)
 
 **AT REST YELLOW.** Human-directed closure. Successor inherits the geometry-first Room and EARLINE’s Human Furnishing through both directions. Read this Handoff and verify the current paired Standing before the incoming Receiving Return.
