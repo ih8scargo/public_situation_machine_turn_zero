@@ -1560,3 +1560,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-278 · Receiving Return](gobbs-groundward-standing/cr278-known-held/receiving.md) · Human-delivered PRINT and scoped preflight.
 
 [Gobbs CR-278 · First Worked Return](gobbs-groundward-standing/cr278-known-held/interim.md) · Known CENTER and exact FIVE Return, Seat–Stanchion–24 reference, native face census and eligible ordinary reads. Authored material point, actual mounting, support, acquisition and RE-STEP remain held.
+
+### CR-279 · Bill Green XXVI · Intervening exact changed CR-278 replay
+
+[Changed A-first Worked Return](bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr279-cr278-changed-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr279-cr278-changed/return.json). The 104 newly eligible boundary faces, independent ancillary data, prepared Seat–Stanchion–24 and ordinary first missing material operand are verified on the exact changed executable.
