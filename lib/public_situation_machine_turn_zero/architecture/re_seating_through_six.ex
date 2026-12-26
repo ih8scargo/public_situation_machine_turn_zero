@@ -121,6 +121,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
            folder: folder,
            term: term,
            material: material,
+           selected_section: selected_section(receipt),
            bearing: %{native: bearing, signed: if(chart == "A", do: bearing, else: -bearing)}
          },
          u13: Map.put(u13, :center_relation, center_relation),
@@ -154,6 +155,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReSeatingThroughSix do
   end
 
   def stage(_, _, _, _, _), do: {:error, :unauthorized_pathway}
+
+  # The accepted Hailing carries one finite run in the two prepared frames.
+  defp selected_section(%{
+         bounds: [first, last],
+         order: order,
+         registration: registration,
+         correspondence: %{offered_endpoints: [_, _, _, _, _, _, _, _] = points}
+       })
+       when is_integer(first) and is_integer(last) and first >= 0 and last > first and
+              is_binary(order) and is_binary(registration) do
+    residuals = Enum.flat_map(points, &[&1.forward_residual, &1.reverse_residual])
+
+    if Enum.all?(residuals, &(is_number(&1) and &1 >= 0 and &1 < @epsilon)) do
+      %{
+        registration: registration,
+        source_order: order,
+        authored_extent: [first + 1, last],
+        ordered_ends: %{near: Enum.take(points, 4), far: Enum.drop(points, 4)},
+        inverse_residual: Enum.max(residuals),
+        scope: :prepared_frame_correspondence
+      }
+    end
+  end
+
+  defp selected_section(_), do: nil
 
   defp prospective_succession(cards, chart, sign) do
     proposal = FurnishingSurface.ordinary_proposal(cards)

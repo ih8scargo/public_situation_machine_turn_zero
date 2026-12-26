@@ -309,7 +309,13 @@ defmodule PublicSituationMachineTurnZeroWeb.DioramaAtRestLive do
               </div>
               <details data-gallery-grocery hidden>
                 <summary>Food and Grocery Furnishing 0.1</summary>
-                <button type="button" data-gallery-grocery-own-read>Read my authored grocery Line</button>
+                <label data-gallery-grocery-cartridge-choice hidden>
+                  Recipe source
+                  <select data-gallery-grocery-cartridge>
+                    <option value="">My authored Line</option>
+                  </select>
+                </label>
+                <button type="button" data-gallery-grocery-own-read>Read grocery Line</button>
                 <div data-gallery-grocery-own-controls hidden>
                   <label>Authored recipe <select data-gallery-grocery-recipe></select></label>
                   <button type="button" data-gallery-grocery-prepare>Elect one preparation</button>

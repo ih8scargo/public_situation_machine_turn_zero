@@ -370,6 +370,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   # The selected marks are read again from the live grant. No text is copied into the receipt.
   def incoming_read(record, stage, meta, cards) do
     profile = AtRestNeedlePurchases.profile(cards, stage.chart)
+    zero_i = selected_surface(stage[:zero_i], record, stage, cards)
+    mounting = get_in(zero_i, [:purchasing_surface, :five_mounting])
 
     %{
       receipt: record["id"],
@@ -383,7 +385,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       cob: stage.paired_cob,
       receiving_turn: stage.turn,
       purchase_section: %{
-        zero_i: selected_surface(stage[:zero_i], record, stage, cards),
+        zero_i: zero_i,
+        engaging_menting: AtRestFiveAttachment.course(record, stage, mounting),
         observationing_five: observationing_five(stage, record["id"]),
         structural: AtRestCenterThrough.fifth_endpoint_comparison(stage.chart),
         comparison: profile,

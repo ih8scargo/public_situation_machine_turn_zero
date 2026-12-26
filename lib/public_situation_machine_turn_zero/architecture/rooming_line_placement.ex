@@ -90,29 +90,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingLinePlacement do
     {:ok, saved, read(source, records(source, saved))}
   end
 
-  def apply(source, saved, %{"election" => "grocery-own-read"}) do
-    current = records(source, saved)
-    {:ok, saved, grocery_read(source, current)}
+  def apply(source, saved, %{"election" => election} = request)
+      when election in ~w(grocery-own-read grocery-prepare grocery-preview grocery-elect) do
+    receipts = saved["pathwayReceipts"] || %{}
+
+    with {:ok, selected} <- grocery_source(source, receipts, request["cartridge"]),
+         {:ok, next, reading} <- grocery(selected, saved, request) do
+      {:ok, next, Map.put(reading, :cartridges, cartridge_options(source, receipts))}
+    end
   end
 
   def apply(%{binding: binding} = source, saved, %{"binding" => binding} = params) do
     current = records(source, saved)
 
-    case params["election"] do
-      "durable-inquire" ->
-        inquire(source, saved, current, params)
-
-      "grocery-preview" ->
-        with {:ok, draft} <- GroceryLine.preview(source, current, params) do
-          {:ok, saved, Map.put(grocery_read(source, current), :preview, draft)}
-        end
-
-      _ ->
-        elect(source, saved, current, params)
-    end
+    if params["election"] == "durable-inquire",
+      do: inquire(source, saved, current, params),
+      else: elect(source, saved, current, params)
   end
 
   def apply(_, _, _), do: {:error, :line_source_held}
+
+  defp grocery_source(source, _, nil), do: {:ok, source}
+
+  defp grocery_source(source, receipts, id) when is_binary(id) and byte_size(id) == 64 do
+    with %{"id" => ^id} = receipt <- receipts[id],
+         %{} = selected <- GroceryLine.cartridge(source, receipt) do
+      {:ok, selected}
+    else
+      _ -> {:error, :authored_line_held}
+    end
+  end
+
+  defp grocery_source(_, _, _), do: {:error, :authored_line_held}
+
+  defp cartridge_options(source, receipts) do
+    for {id, %{"id" => id} = receipt} <- Enum.sort(receipts),
+        %{text_source: %{recipes: recipes}} <- [GroceryLine.cartridge(source, receipt)] do
+      %{id: id, recipes: recipes |> Map.keys() |> Enum.sort()}
+    end
+  end
+
+  defp grocery(source, saved, %{"election" => "grocery-own-read"}),
+    do: {:ok, saved, grocery_read(source, records(source, saved))}
+
+  defp grocery(%{binding: binding} = source, saved, %{"binding" => binding} = request) do
+    current = records(source, saved)
+
+    if request["election"] == "grocery-preview" do
+      with {:ok, draft} <- GroceryLine.preview(source, current, request) do
+        {:ok, saved, Map.put(grocery_read(source, current), :preview, draft)}
+      end
+    else
+      elect(source, saved, current, request)
+    end
+  end
+
+  defp grocery(_, _, _), do: {:error, :line_source_held}
 
   defp records(source, saved) do
     get_in(saved, ["ownLinePlacement", source.binding]) ||

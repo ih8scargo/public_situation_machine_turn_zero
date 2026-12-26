@@ -63,4 +63,63 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachmentTest d
              )
     end
   end
+
+  test "accepted finite section reaches FIVE only with the corresponding extent and Screen" do
+    record = %{
+      "id" => "selected-five",
+      "grant" => "exact-range",
+      "extent" => [2, 4],
+      "screen" => "receiving-screen",
+      "road" => "supplying-road",
+      "binding" => %{"term" => "supplying-term"}
+    }
+
+    section = %{
+      registration: "current-hailing",
+      authored_extent: [2, 4],
+      source_order: "original-ordered-marks",
+      inverse_residual: 0.0
+    }
+
+    stage = %{
+      registration: "current-hailing",
+      center: %{screen: "receiving-screen"},
+      path: %{
+        term: "supplying-term",
+        road: "supplying-road",
+        receipt: "content-only",
+        file: "authored-file",
+        selected_section: section
+      }
+    }
+
+    attachment = %{
+      receipt: "selected-five",
+      grant: "exact-range",
+      extent: [2, 4],
+      recipient: %{screen: "receiving-screen", registration: "current-hailing"},
+      material_contract: %{first_missing: "material_point"},
+      seat: %{occasion: 1}
+    }
+
+    assert %{
+             section: ^section,
+             content_receipt: "content-only",
+             first_missing: "material_point",
+             material_point: nil,
+             mounted_e: nil,
+             acquisition: nil,
+             restep: :held
+           } = AtRestFiveAttachment.course(record, stage, attachment)
+
+    for changed <- [
+          put_in(stage.path.selected_section.authored_extent, [3, 4]),
+          put_in(stage.path.selected_section.registration, "stale-hailing"),
+          put_in(stage.path.term, "different-original"),
+          put_in(stage.center.screen, "another-screen")
+        ] do
+      assert %{first_missing: "selected_section_or_seat_binding", restep: :held} =
+               AtRestFiveAttachment.course(record, changed, attachment)
+    end
+  end
 end

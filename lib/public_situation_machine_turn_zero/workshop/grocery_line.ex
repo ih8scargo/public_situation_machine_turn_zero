@@ -36,6 +36,47 @@ defmodule PublicSituationMachineTurnZero.Workshop.GroceryLine do
 
   def source(_, _), do: nil
 
+  @doc "Resolve only content already received in this exact ROOMING."
+  def cartridge(
+        %{binding: own_binding, author: %{"frame" => receiving}} = own,
+        %{
+          "id" => occurrence,
+          "toward" => receiving,
+          "from" => issuing,
+          "text" => text,
+          "digest" => term,
+          "file" => %{"revision" => file_revision}
+        } = receipt
+      )
+      when is_binary(occurrence) and byte_size(occurrence) == 64 and
+             is_binary(issuing) and issuing != receiving and
+             is_binary(text) and byte_size(text) in 1..16_384 and
+             is_binary(file_revision) do
+    with true <- is_nil(receipt["condition"]),
+         true <- FurnishingSurface.digest(text) == term,
+         %{} = typed <- source(%{own | binding: occurrence}, text) do
+      content = DirectedHarbor.seal({:cartridge_recipe, issuing, occurrence, term, file_revision})
+
+      text_source =
+        typed
+        |> Map.merge(%{
+          reference: content,
+          file_revision: file_revision,
+          file_occurrence: occurrence,
+          selection_occurrence: occurrence,
+          mode: :received_cartridge
+        })
+
+      %{
+        own
+        | binding: DirectedHarbor.seal({own_binding, :received_cartridge, content}),
+          text_source: text_source
+      }
+    end
+  end
+
+  def cartridge(_, _), do: nil
+
   defp typed_line(source, line, start) do
     count = String.length(line)
 

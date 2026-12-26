@@ -380,7 +380,14 @@ export class DirectedHarbor {
       if (five) {
         part("five-elect").hidden = true
         part("five-read").hidden = false
-        const {comparison, structural, first_missing, independent} = five.purchase_section
+        const {comparison, structural, first_missing, independent, engaging_menting: engaging} = five.purchase_section
+        const sourceSection = engaging?.section
+        const materialCourse = sourceSection ? [
+          "THERE–HERE ENGAGING-MENTING · acquired source marks " + sourceSection.authored_extent.join("–"),
+          "Prepared reciprocal frame inverse " + sourceSection.inverse_residual.toExponential(3),
+          engaging.content_receipt ? "Exact content-only Cartridge retained" : "No matching content-only Cartridge retained",
+          "First missing " + engaging.first_missing.replaceAll("_", " ") + " · acquisition and RE-STEP held"
+        ] : []
         renderZeroI(part("five-zero-i-reading"), five.purchase_section.zero_i, five.chart,
           sameStage ? registeredFive : null)
         mountFiveComparison(part("five-comparison"), independent, (chart, admit) => {
@@ -406,6 +413,7 @@ export class DirectedHarbor {
           "Separation " + comparison.separation.toFixed(6) + " EX-TENT",
           ...contacts.map(contact => contact.face + " · " + point(contact.forward.point)),
           "Separate structural comparison · gap " + structural.magnitude.toFixed(12) + " EX-TENT",
+          ...materialCourse,
           first_missing
         ].join("\n")
         part("five-cob").textContent = [five.cob.ft, five.cob.tf]

@@ -1233,6 +1233,15 @@ try {
     const localRead = await fiveAction(pupil, "read-five", sameRef)
     assert.equal(localRead.ordinary_five.receipt, electedId)
     const purchase = localRead.ordinary_five.purchase_section
+    const joined = purchase.engaging_menting
+    assert.equal(joined.five.receipt, electedId)
+    assert.deepEqual(joined.section.authored_extent, shared.source.extent)
+    assert.ok(joined.section.inverse_residual < 1e-9)
+    assert.equal(joined.first_missing, "material_point")
+    assert.equal(joined.material_point, null)
+    assert.equal(joined.mounted_e, null)
+    assert.equal(joined.acquisition, null)
+    assert.equal(joined.restep, "held")
     assert.equal(purchase.zero_i.occurrence.screen,localRead.ordinary_five.screen)
     assert.equal(purchase.zero_i.occurrence.turn,0)
     assert.equal(purchase.zero_i.particular_refusal,null)
@@ -1265,6 +1274,7 @@ try {
     const oppositeRef = {reference:opposite.center_clip, chart:reciprocalChart}
     const oppositeRead = await fiveAction(pupil, "read-five", oppositeRef)
     assert.equal(oppositeRead.ordinary_five.receipt, electedId)
+    assert.equal(oppositeRead.ordinary_five.purchase_section.engaging_menting.reference, joined.reference)
     assert.equal(oppositeRead.ordinary_five.source.particular, shared.source.particular)
     assert.notDeepEqual(oppositeRead.ordinary_five.retained_four.corners, exactReturn.returned.corners)
 

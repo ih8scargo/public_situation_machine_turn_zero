@@ -103,6 +103,122 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     assert cards(pupil.token) == before
   end
 
+  test "one received recipe affords separate private household elections" do
+    teacher = profile("breakfast-author")
+    a = profile("breakfast-a")
+    b = profile("breakfast-b")
+    other = profile("breakfast-other")
+    recipe = "breakfast tomatoes 300 g\nbreakfast spinach 100 g"
+    save_source(teacher.token, recipe)
+
+    for owner <- [a, b, other] do
+      save_source(owner.token, "Own household Line")
+    end
+
+    revoked = offer(teacher.token, other.name)
+    assert {:ok, %{revoked: true}} = operate(teacher.token, "revoke", revoked)
+    assert {:error, :unauthorized_pathway} = operate(other.token, "receive", revoked)
+    invitation_a = offer(teacher.token, a.name)
+    invitation_b = offer(teacher.token, b.name)
+    assert {:error, :unauthorized_pathway} = operate(other.token, "receive", invitation_a)
+
+    assert {:ok, %{received: source_a}} = operate(a.token, "receive", invitation_a)
+    assert {:ok, %{received: source_b}} = operate(b.token, "receive", invitation_b)
+    assert source_a["text"] == source_b["text"] and source_a["text"] == recipe
+    assert source_a["toward"] != source_b["toward"]
+
+    teacher_before = standing(teacher)
+    other_before = standing(other)
+    a_before = cards(a.token)
+    b_before = cards(b.token)
+    assert {:error, :authored_line_held} = grocery(other.token, "A", source_a["id"])
+    assert {:ok, %{status: :authored_line_held, cartridges: []}} = grocery(other.token, "A", nil)
+    assert {:ok, %{status: :authored_line_held, cartridges: [_]}} = grocery(a.token, "A", nil)
+
+    assert {:ok, first_a} = grocery(a.token, "A", source_a["id"])
+    assert {:ok, first_b} = grocery(b.token, "B", source_b["id"])
+    assert first_a.authored.reference == first_b.authored.reference
+    assert first_a.authored.mode == :received_cartridge
+    refute first_a.binding == first_b.binding
+
+    assert {:error, :line_source_held} =
+             grocery(b.token, "B", source_b["id"], "grocery-prepare", %{
+               "binding" => first_a.binding,
+               "expected" => first_a.revision,
+               "recipe" => "breakfast"
+             })
+
+    selected_a = prepare_breakfast(a.token, "A", source_a["id"], first_a)
+    selected_b = prepare_breakfast(b.token, "B", source_b["id"], first_b)
+    a200 = elect_tomatoes(a.token, "B", source_a["id"], selected_a, 200)
+    b400 = elect_tomatoes(b.token, "A", source_b["id"], selected_b, 400)
+
+    assert tomatoes(a200).unmet == 100_000
+    assert tomatoes(b400).unmet == 0
+    assert hd(tomatoes(a200).preparations).source == hd(tomatoes(b400).preparations).source
+
+    assert {:ok, renewed} =
+             CoStewardingProfile.authenticate(a.name, "synthetic-private-passphrase",
+               preserve_standing: true
+             )
+
+    assert {:ok, exact_a} = grocery(renewed, "B", source_a["id"])
+    assert exact_a.rows == a200.rows and exact_a.history == a200.history
+    assert {:ok, %{rows: [_, _]}} = grocery(b.token, "A", source_b["id"])
+    assert cards(renewed) == a_before and cards(b.token) == b_before
+    assert standing(teacher) == teacher_before and standing(other) == other_before
+  end
+
+  defp grocery(token, chart, id, action \\ "grocery-own-read", fields \\ %{}) do
+    source = %{
+      "chart" => chart,
+      "election" => action,
+      "cartridge" => id,
+      "level" => 0,
+      "room" => "ROOMING/01",
+      "kind" => "door",
+      "visibility" => "own"
+    }
+
+    Grounding.rooming_line_placement(token, "personal", guard(token), Map.merge(source, fields))
+  end
+
+  defp prepare_breakfast(token, chart, id, read) do
+    assert {:ok, elected} =
+             grocery(token, chart, id, "grocery-prepare", %{
+               "binding" => read.binding,
+               "expected" => read.revision,
+               "recipe" => "breakfast"
+             })
+
+    elected
+  end
+
+  defp elect_tomatoes(token, chart, id, read, available) do
+    request = %{
+      "binding" => read.binding,
+      "expected" => read.revision,
+      "ingredient" => "tomatoes",
+      "amount" => available,
+      "unit" => "g"
+    }
+
+    assert {:ok, %{preview: preview}} = grocery(token, chart, id, "grocery-preview", request)
+
+    assert {:ok, elected} =
+             grocery(
+               token,
+               chart,
+               id,
+               "grocery-elect",
+               Map.put(request, "preview", preview.reference)
+             )
+
+    elected
+  end
+
+  defp tomatoes(read), do: Enum.find(read.rows, &(&1.ingredient == "tomatoes"))
+
   test "Conditioning and Hailing are scoped reads and leave the native invitation for an optional response" do
     teacher = profile("conditioning-teacher")
     pupil = profile("conditioning-pupil")

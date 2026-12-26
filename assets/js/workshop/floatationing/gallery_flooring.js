@@ -16,7 +16,7 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
   const text = field("text")
   let depth = 0, sequence = 0, authorized = null, answer = ""
   let grocery = null, groceryRequest = 0
-  let groceryDraft = null, groceryBusy = false
+  let groceryDraft = null, groceryBusy = false, cartridges = []
   const durableField = name => field("durable-" + name)
   const durableText = durableField("text")
   const durableRefusal = {
@@ -176,6 +176,8 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     grocery = null
     groceryDraft = null
     groceryBusy = false
+    cartridges = []
+    if (field("grocery-cartridge")) field("grocery-cartridge").value = ""
     if (field("grocery-amount")) field("grocery-amount").value = ""
   }
 
@@ -197,6 +199,19 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
     const draft = field("grocery-draft")
     draft.hidden = !groceryDraft
     field("grocery-own-read").disabled = groceryBusy
+    const choice = field("grocery-cartridge")
+    if (choice) {
+      const selected = choice.value
+      field("grocery-cartridge-choice").hidden = cartridges.length === 0
+      choice.disabled = groceryBusy
+      const options = JSON.stringify(cartridges)
+      if (choice.dataset.options !== options) {
+        choice.dataset.options = options
+        choice.replaceChildren(new Option("My authored Line", ""), ...cartridges.map(({id, recipes}) =>
+          new Option(`Received Cartridge · ${recipes.join(", ")} · ${id.slice(0, 8)}`, id)))
+        if (cartridges.some(({id}) => id === selected)) choice.value = selected
+      }
+    }
 
     if (authored) {
       groceryOptions(field("grocery-recipe"), grocery.recipes)
@@ -225,8 +240,10 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
 
     let status = ""
     if (authored) {
-      status = "Own HERE · authored File revision " + grocery.authored.file_revision +
-        " · selection occurrence " + grocery.authored.selection_occurrence +
+      const source = grocery.authored.mode === "received_cartridge" ?
+        "received Cartridge · source revision " : "authored File revision "
+      status = "Own HERE · " + source + grocery.authored.file_revision +
+        " · source occurrence " + grocery.authored.selection_occurrence +
         " · local revision " + grocery.revision +
         (grocery.demand === "none" ? " · no appointed demand" : "") +
         (grocery.election_receipt ? " · own election retained" : "")
@@ -265,12 +282,14 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
       level: Number(level.value), room: gallery.rooms[Number(room.value)].id, chart: chart.value,
       kind: field("kind").value, visibility: "own",
       binding: prepared ? authorized.binding : grocery?.binding, expected: grocery?.revision,
+      cartridge: prepared ? undefined : field("grocery-cartridge")?.value || undefined,
       election, ...fields},
     response => {
       if (ticket !== groceryRequest) return
       groceryBusy = false
       grocery = (prepared ? response?.gallery?.grocery : response?.grocery_line) ?? {status: "source_held"}
       groceryDraft = grocery.preview ?? null
+      if (Array.isArray(grocery.cartridges)) cartridges = grocery.cartridges
       camera.paint()
       if (groceryDraft) field("grocery-elect").focus()
     })
@@ -286,6 +305,10 @@ export function mountGalleryFlooring(data, get, on, request, camera) {
       groceryDraft = null
       camera.paint()
     }
+    on(field("grocery-cartridge"), "change", () => {
+      grocery = null
+      clearDraft()
+    })
     on(field("grocery-own-read"), "click", () => requestGrocery("grocery-own-read"))
     on(field("grocery-prepare"), "click", () =>
       requestGrocery("grocery-prepare", {recipe: field("grocery-recipe").value}))

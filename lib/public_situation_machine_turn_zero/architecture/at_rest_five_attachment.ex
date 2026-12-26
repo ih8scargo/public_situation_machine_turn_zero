@@ -1,7 +1,11 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   @moduledoc "The recipient-local material evidence boundary for an existing authorized B58."
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, FirstXtLineage}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    DirectedHarbor,
+    FirstXtLineage
+  }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
 
@@ -89,6 +93,57 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
   end
 
   def read(_, _, _, _, _), do: nil
+
+  @doc "Carry the exact accepted source section through the selected FIVE into the material refusal."
+  def course(
+        %{
+          "id" => receipt,
+          "grant" => grant,
+          "screen" => screen,
+          "extent" => extent,
+          "road" => road,
+          "binding" => %{"term" => term}
+        },
+        %{
+          registration: registration,
+          center: %{screen: screen},
+          path: %{
+            term: term,
+            road: road,
+            file: file,
+            receipt: cartridge,
+            selected_section:
+              %{
+                registration: registration,
+                authored_extent: extent,
+                source_order: order
+              } = section
+          }
+        },
+        %{
+          receipt: receipt,
+          grant: grant,
+          extent: extent,
+          recipient: %{screen: screen, registration: registration},
+          material_contract: %{first_missing: missing}
+        } = attachment
+      ) do
+    %{
+      reference: DirectedHarbor.seal({receipt, grant, registration, extent, term, road, order}),
+      scope: :prepared_frame_correspondence,
+      source: %{file: file, term: term, road: road, grant: grant, extent: extent},
+      section: section,
+      content_receipt: cartridge,
+      five: %{receipt: receipt, screen: screen, seat: attachment.seat},
+      first_missing: missing,
+      material_point: nil,
+      mounted_e: nil,
+      acquisition: nil,
+      restep: :held
+    }
+  end
+
+  def course(_, _, _), do: %{first_missing: "selected_section_or_seat_binding", restep: :held}
 
   @doc "Join the optical read to its exact recipient attachment without admitting material evidence."
   def optical(
