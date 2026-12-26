@@ -1,5 +1,9 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+## December 26 Pacific · [CR-287 · BOBBINING THROUGH CENTER · Groundward pivot, paired .02 joints and tunneling Regardings · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed35db631ac5986b6c1ada31fa229ad4cb17ef8d/docs/correspondencing/conjoint-cr287-bobbining-through-center-paired-joints-groundward-pivot-tunneling-regardings-all-seven-2026-12-26.md)
+
+**AT REST YELLOW · Conjoint continuation of CR-286.** §§ ONE–THREE cover opposite-chart FIVE, BOBBINING and 22½°. §§ FOUR–SIX test THREE/SIX/TWELVE, transverse √2, the upright seated Piece and nested Regardings. §§ SEVEN–EIGHT carry the seven charges and HOLDS.
+
 ## December 26 Pacific · [CR-286 · The BENDINGABLE ONE · Diagonal B S-E-A-M · SIXTEEN Squares · Groundward W/M · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/76dc5c75735d71d1e500390cfbd2f32987486706/docs/correspondencing/conjoint-cr286-bendingable-one-diagonal-b-seam-sixteen-squares-groundward-w-m-all-seven-2026-12-26.md)
 
 **AT REST YELLOW · Conjoint PRINT carrying CR-284 and CR-285.** §§ ONE–FOUR cover continuing purchase, paired courses and fold. §§ FIVE–EIGHT cover Gauge, W/M, Valve and THROUGH-ALONG. §§ NINE–TWELVE cover Return, assignments and HOLDS.

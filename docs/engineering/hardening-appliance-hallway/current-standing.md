@@ -1,5 +1,9 @@
 # Current Standing — compact second Lanterning
 
+## December 26 Pacific · [CR-287 · BOBBINING THROUGH CENTER · Groundward pivot, paired .02 joints and tunneling Regardings · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed35db631ac5986b6c1ada31fa229ad4cb17ef8d/docs/correspondencing/conjoint-cr287-bobbining-through-center-paired-joints-groundward-pivot-tunneling-regardings-all-seven-2026-12-26.md)
+
+**AT REST YELLOW.** § ONE addresses the opposite-chart discrepancy reported by both EARLINEs. Preserve the prepared preview and correct any mismatched authored pair before oriented use. See § ZEROETH for source Returns and the independent CR-284/285 seals. § SEVEN continues all seven Standings under existing custody.
+
 ## December 26 Pacific · [CR-286 · The BENDINGABLE ONE · Diagonal B S-E-A-M · SIXTEEN Squares · Groundward W/M · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/76dc5c75735d71d1e500390cfbd2f32987486706/docs/correspondencing/conjoint-cr286-bendingable-one-diagonal-b-seam-sixteen-squares-groundward-w-m-all-seven-2026-12-26.md)
 
 **AT REST YELLOW.** § ZEROETH carries the CR-284 and CR-285 integrated Returns. The authorized original pair stands at the qualified FIVE read. Next recover ordered material vertices and the directed finite face. §§ NINE–TWELVE give the common checks, six Standings, special Projectioning-er remit and publication course. Gobbs retains sole integration.
