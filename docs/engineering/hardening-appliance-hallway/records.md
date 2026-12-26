@@ -1571,3 +1571,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Bill Green XXV · CR-274
 
 - [Receiving Return](bill-xxii-janusite-atlas/cr274-xxv/receiving.md).
+- [B-first entering Worked Return](bill-xxii-janusite-atlas/cr274-xxv/entering-worked.md) and [runnable native and connected LiveView witness](bill-xxii-janusite-atlas/cr274-xxv/source_witness.exs). Same authorized Cartridge into signed CENTER/B58, exact Return and both ordinary RE-STEP refusals. Material point, Gate, mounted E and loaded support remain HELD.
+- [Directed H24 for Tail B](bill-xxii-janusite-atlas/cr274-xxv/tail-b-h24.md).
