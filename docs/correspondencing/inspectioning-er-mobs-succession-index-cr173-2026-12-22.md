@@ -8,6 +8,8 @@ December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
 ## Incoming Human Appointmenting · CR-275
 
+[CR-275 independent sealed Gauge and Stationing Worked Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09330354dafc8fde8873d010a324cad881814ee0/docs/correspondencing/inspectioning-er-mobs-cr275-first-sealed-worked-return.md) · Exact `a62487d9` replay passed in both authorized Harbor directions and charts. Filed axial clearance, the straight-stock adverse, finite Gauge controls and distinct Bellows sources reproduced. Exact FOUR Return and recipient TURN ZERO verified. The material point and Gauge arrival remain held. [Independent Invariants Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09330354dafc8fde8873d010a324cad881814ee0/docs/architecture/constitutional-invariants/rounds/independent-cr275-gauge-stationing/return.json).
+
 [CR-275 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f854dc3cc7ffb3744598361c01e814fcec2bc14d/docs/correspondencing/inspectioning-er-mobs-cr275-receiving.md) · Direct Human hand-delivery. The CR-274 changed seal is recovered for independent replay. Preserve the distinct axial and developed extents, Stationing and Bellows sources. The changed CR-275 native Gauge/Wall/Ribbon witness awaits its own seal.
 
 ## Independent Worked Return · CR-274 exact sealed conjoint course
