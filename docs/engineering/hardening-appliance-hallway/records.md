@@ -1560,3 +1560,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ### CR-278 · Bill Green XXVI · A-first registration and held consequence
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr278-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr278-source/entry.json). Changed CR-277 registered CENTER and its signed offsets carry. Reconcile the existing source and ordinary address families, and retain the first missing actual source and each independent hold.
+
+[A-first Worked Return](bill-xxii-janusite-atlas/cr278-known-held-xxvi.md) · [Runnable witness](bill-xxii-janusite-atlas/cr278-known-held-xxvi.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr278-source/return.json). Changed CR-277 census and authorized both-direction replay distinguish reusable registered geometry, unbound source families, and the held actual authored point and support.
