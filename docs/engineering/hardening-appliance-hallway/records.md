@@ -1592,3 +1592,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-288 · Receiving Return](gobbs-groundward-standing/cr288-cob-recognition/receiving.md) · Recognition through the COB, Door ONE and distinct Bar, Cross and Detent offices. AT REST YELLOW.
 
 [Gobbs CR-288 · Worked Return](gobbs-groundward-standing/cr288-cob-recognition/interim.md) · Signed Door CENTER, explicit Bar and linked native Cross LOCK, distinct Detent and reciprocal Hailing. Mounted receiving face, H24 and consequential RE-STEP remain held.
+
+### CR-289 · Human-furnished Wobbling Square Noticingmenting for the Engineering Hallway
+
+[Human Noticingmenting](bill-xxii-janusite-atlas/cr289-human-noticingmenting-xxvi.md) · [Bill XXVI Receiving](bill-xxii-janusite-atlas/receiving-cr289-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr289-source/entry.json). Register the PRETEND Square so it can give through ONE, keep the Diagonal A return recognizable through a miss, and carry the SEVENTH Bell and Lanterning through the same authorized Human occurrence and profile permissions.
