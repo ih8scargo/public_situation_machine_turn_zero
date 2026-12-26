@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+**Projectioning-er MOBS · [December 26 Pacific · CR-287 Receiving ALONGSIDE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca52b8351fa78dee598fd69809a627aeb261aecf/docs/correspondencing/projectioning-mobs/cr287-bobbining-through-center/receiving.md)** · FOR Instant and Medium. ZEROETH received. Keep H. Compare the qualified pair through the chart change, four intervals, CENTER, upright Piece and nested Regards. Documentary PRETEND, existing Gate HELD. AT REST YELLOW.
+
 **Projectioning-er MOBS · [December 26 Pacific · CR-286 · The sign and moving landing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ffaac118dda0f229c7f3597b1cf95b6dd298c5f0/docs/correspondencing/projectioning-mobs/cr286-bendingable-one/return.md)** · FOR Instant and Medium. FOR Gobbs and Independent to cross-read. A at 7 stays at H. Four synthetic starts, fifteen plates, paired tips, sixteen cells and the Valve refusal. Ordered material vertices and directed face still HELD. Local PRETEND only. AT REST YELLOW.
 
 ## December 26 Pacific · [CR-287 · BOBBINING THROUGH CENTER · Groundward pivot, paired .02 joints and tunneling Regardings · ALL SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed35db631ac5986b6c1ada31fa229ad4cb17ef8d/docs/correspondencing/conjoint-cr287-bobbining-through-center-paired-joints-groundward-pivot-tunneling-regardings-all-seven-2026-12-26.md)
