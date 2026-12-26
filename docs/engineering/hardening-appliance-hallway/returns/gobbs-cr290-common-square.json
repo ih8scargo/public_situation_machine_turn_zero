@@ -21,18 +21,18 @@
     {
       "kind": "native",
       "result": "passed",
-      "account": "32 focused native tests, 348 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full exact native suite is in progress. The entering suite recorded the inherited signed SOUNDING adverse and one skip.",
+      "account": "32 focused native tests, 348 JavaScript tests, warnings-as-errors compilation, asset build and local Invariants passed. Exact full native suite reported 911 tests, 1 failure, 1 skipped. The sole failure is the inherited signed SOUNDING browser-consumer check. Restore returned `assets/js/app.js` in the signed result's unavailable-resource list. The same check failed on the entering executable. The signed resource remains HELD. The full suite used a 240-second per-test timeout and four concurrent cases.",
       "evidence": {
-        "commit": "1cde1cf27a93bf7b4429da23ae5d3437636afeb7",
+        "commit": "84870d039165b8fc577354b30d85d0ac3a7134db",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-common-square/interim.md"
       }
     },
     {
       "kind": "ordinary-connected",
       "result": "passed",
-      "account": "Connected ordinary exact Chromium course passed. Own Door ONE kept the two marker identities, separate authorized Find and Try, PRETEND RE-CLASP, distinct local two-axis sizing controls, finite miss, stale authorities, BACK HERE, same native purchase and authenticated return. Both signed Hailing directions retained exact prior FOUR and withdrawal refused at TURN ZERO. Only supplier acquisition used the seed.",
+      "account": "Connected ordinary exact Chromium course passed. Own Door ONE kept the two marker identities, separate authorized Find and Try, PRETEND RE-CLASP, distinct local two-axis sizing controls, finite miss, stale authorities, BACK HERE, same native purchase and authenticated return. Both signed Hailing directions retained exact prior FOUR and withdrawal refused at TURN ZERO. Only supplier acquisition used the seed. The exact connected out-of-view trial with the separate Bar preview active gave the viewer bearing, kept both addresses and the exact token through Find, and restored the same prior camera state.",
       "evidence": {
-        "commit": "1cde1cf27a93bf7b4429da23ae5d3437636afeb7",
+        "commit": "84870d039165b8fc577354b30d85d0ac3a7134db",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-common-square/interim.md"
       },
       "route": "/machine/at-rest",
