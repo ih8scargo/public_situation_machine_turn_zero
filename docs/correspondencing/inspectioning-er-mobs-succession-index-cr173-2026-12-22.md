@@ -2,6 +2,10 @@
 
 December 22, 2026 Pacific · XXXVI · Round ONE · Correspondencing
 
+## Independent Worked Return · CR-272 entering reconciliation
+
+[CR-272 entering Line-to-point source read and inherited replay Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/159ea43e10de22e004687e956da78a279c1947d9/docs/correspondencing/inspectioning-er-mobs-cr272-entering-reconciliation.md) · Exact CR-268 and CR-269 served/held courses and CR-270 prepared Grocery reads independently replayed in both owner/chart orders. CR-271 changed seal recovered. The reciprocal authored Line and particular FIVE point still need their same-occurrence binding.
+
 ## Incoming Human Appointmenting · CR-272
 
 [CR-272 Independent Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7623141be646aeb4e97cfb360ab181c0a74072a0/docs/correspondencing/inspectioning-er-mobs-cr272-receiving.md) · Direct Human hand-delivery. PITTONING through Placementing UPON THE LINE ITSELF at the particular Purchasing Point through FIVE received. Exact reciprocal authored Line/point witness remains open. CR-267 CENTER half-turn banked.
