@@ -1,0 +1,47 @@
+:root{color-scheme:light;--paper:#f5f1e6;--sheet:#fffefa;--ink:#182d33;--muted:#526468;--teal:#08736c;--rule:#c7d4cf;--red:#a13247;--amber:#92550c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,sans-serif}
+a{color:#075b56;text-underline-offset:.2em}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+.skip{position:absolute;left:12px;top:-70px;background:white;padding:.55rem}
+.skip:focus{top:8px;z-index:3}
+header{background:#183237;color:#f5f2e8}
+.mast,.hero,main,nav{max-width:1250px;margin:auto;padding-inline:clamp(16px,5vw,54px)}
+.mast{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #46626a;font-size:.83rem;letter-spacing:.11em}
+.mast a,.hero a{color:#eff7ec}
+.mast a{font-weight:750;text-decoration:none}
+.hero{display:grid;grid-template-columns:3fr 1fr;gap:32px;padding-top:32px;padding-bottom:38px;align-items:end}
+.eyebrow{margin:0 0 8px;color:#97d6c5;letter-spacing:.12em;text-transform:uppercase;font-size:.76rem;font-weight:720}
+h1,h2,h3{line-height:1.16;letter-spacing:-.025em;margin:.25em 0}
+h1{font-size:clamp(2.15rem,6vw,4.5rem);font-family:"Instrument Serif",Georgia,serif;font-weight:500}
+.hero p:not(.eyebrow){max-width:56ch;color:#d5e2de;margin-bottom:0}
+.actions,.links{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem}
+.actions{flex-direction:column;align-items:flex-start}
+.actions .button{background:#a3ddcc;color:#123c38;text-decoration:none;padding:.55rem .85rem;border-radius:3px;font-weight:700}
+nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;border-bottom:1px solid #c9c8ba}
+nav a{min-width:22px;font-weight:650}
+main{padding-top:22px}
+.plate{margin:0 0 38px;background:var(--sheet);border:1px solid var(--rule);padding:clamp(13px,2.6vw,28px);border-radius:6px;scroll-margin-top:16px}
+.plate-head,.joint-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}
+.plate h2{font-size:clamp(1.45rem,3vw,2rem)}
+figure{margin:14px 0}
+img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+figcaption,.ends{color:var(--muted);font-size:.93rem;margin-top:.65rem}
+.pose-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,247px),1fr));gap:8px}
+.pose-links a{border:1px solid var(--rule);padding:.5rem .65rem;border-radius:3px}
+.pose-links strong{margin-right:5px}
+.joint{margin-top:20px;padding-top:12px;border-top:1px solid var(--rule);scroll-margin-top:13px}
+.joint h3{font-size:1.13rem}
+.joint p{margin:.35rem 0}
+.joint-head span{border:1px solid currentColor;padding:.08rem .46rem;border-radius:3px;font-size:.74rem;font-weight:700}
+.joint-head .open{color:var(--red)}.joint-head .prepared{color:var(--amber)}.joint-head .connected{color:var(--teal)}
+.links{font-size:.88rem;margin-top:.55rem}
+summary{cursor:pointer;font-weight:650;margin:.85rem 0 .4rem}
+table{border-collapse:collapse;width:100%;font-size:.87rem}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--rule);padding:.35rem .45rem}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:5px 0 24px;color:var(--muted);font-size:.85rem}
+code{overflow-wrap:anywhere}
+@media(max-width:620px){.hero{grid-template-columns:1fr;gap:18px}.mast{letter-spacing:.035em}.actions{flex-direction:row;align-items:center}td,th{padding:.35rem .25rem}}
+@page{size:A4 landscape;margin:10mm}
+@media print{body{font-size:9pt;background:white}.mast,.hero,nav,footer,.skip,.actions,.links,.pose-links{display:none!important}main{padding:0}.plate{border:0;padding:0;margin:0;break-after:page}.plate:last-of-type{break-after:auto}.plate h2{font-size:17pt}.plate-head>a{display:none}figure{margin:3mm 0}figure img{width:auto;max-width:100%;height:107mm;object-fit:contain}.joint{padding-top:1mm;margin-top:2mm;break-inside:avoid}.joint h3{font-size:11pt}.joint p{margin:1mm 0}.plate details{break-before:page}.joint-head span,table{font-size:8pt}}

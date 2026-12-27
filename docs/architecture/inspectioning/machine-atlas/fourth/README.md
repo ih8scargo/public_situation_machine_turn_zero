@@ -1,5 +1,7 @@
 # The Machine Atlas · Fourth Inspectioning
 
+[CR-290 refresh of the A–G families and two dedicated studies](../cr290/index.html#pose-a) · [Current printable text equivalents](../cr290/README.md). This Fourth edition retains its original source poses.
+
 [Open the Atlas](index.html) · [Current appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7e2c3430f04be2e80c3f2b7d09aa76bb1e416aea/docs/correspondencing/conjoint-cr234-fourth-machine-atlas-navigable-platings-yellow-joints-three-point-thirteen-up-down-2026-12-24.md) · [Banked Registrationings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f332641e0186b2021bc35de3e5cc3ff30ae6f6ee/docs/correspondencing/medium-banked-registrationings-register.md)
 
 | Printable Plating | Focus |

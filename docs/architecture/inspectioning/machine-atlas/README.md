@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [Current CR-290 engineering Platings · start at A0](cr290/index.html#pose-a) · [Text equivalents, source and print guide](cr290/README.md). The historical editions and source poses remain below.
+
 > [Fourth Inspectioning · navigable Platings and held joints](fourth/index.html) · [Printable register](fourth/README.md).
 
 > [Second Inspectioning · FROM SIX INWARD AND FROM SIX OUTWARD](second/README.md) carries forward this Atlas. Its Human appointment of NINE's INNER FACE and conditional OUTER FACE supersedes the narrower readings in this historical return. The original geometry, measurements and two-TURN witness remain in custody.
