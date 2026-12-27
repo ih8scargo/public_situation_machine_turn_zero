@@ -21,7 +21,10 @@ async function enter(name, touch = false) {
   page.on("pageerror", error => errors.push(error.message))
   await page.route("**/phoenix/live_reload/**", route => route.abort())
   await page.routeWebSocket(/\/phoenix\/live_reload\//, socket => socket.close())
-  const press = locator => touch ? locator.tap() : locator.press("Enter")
+  const press = async locator => {
+    await locator.waitFor({state: "visible"})
+    return touch ? locator.tap() : locator.press("Enter")
+  }
   const open = async details => {
     if (await details.getAttribute("open") === null) await press(details.locator(":scope > summary"))
   }
@@ -66,8 +69,14 @@ try {
   const initial = await state()
   const groundStatus = rug.locator("[data-rs-ground-status]")
   const groundRead = rug.locator("[data-rs-ground-reading]")
+  await press(rug.locator('[data-rs-pose="seated"]'))
+  await groundStatus.filter({hasText: /COB stands seated/}).waitFor()
   await press(rug.locator('[data-rs-pose="standing"]'))
-  assert.match(await groundRead.textContent(), /Circle meets side middles at 2 and corners.*FORE EDGE/)
+  assert.match(await groundRead.textContent(), /radius 1.5 EX-TENTS at G. Circle comparisons reach side middles at 2 and corners.*FORE EDGE/)
+  await press(rug.locator('[data-rs-pose="table"]'))
+  await groundStatus.filter({hasText: /COB stands UP BY ONE/}).waitFor()
+  await press(rug.locator('[data-rs-pose="underside"]'))
+  await groundStatus.filter({hasText: /REAL PRETEND TERRESTRIAL COMPUTER/}).waitFor()
   await press(rug.locator('[data-rs-pose="seated"]'))
   await rug.locator("[data-rs-quarter]").selectOption("1")
   await groundStatus.filter({hasText: /Quarter 1/}).waitFor()

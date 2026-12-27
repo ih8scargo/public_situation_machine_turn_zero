@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
     ClaspedSections,
     Computatorium,
     EighteenthFiling,
+    GroundwardUpstanding,
     NinthPerch,
     ProjectioningLaw,
     ProjectioningManifold,
@@ -52,6 +53,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
     up = Computatorium.axes().up
     square = square("grounded-HERE")
     [a, b, c, d] = Enum.take(square["boundary"], 4)
+    foot_circle = GroundwardUpstanding.plate("A").circle
     landing = CapClosure.ninth_reference().landing
     %{fore_edge: edge} = AtRestAxleRegarding.foot_restinging("A")
     perch = NinthPerch.read()
@@ -85,6 +87,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
         basis: [square["u"], square["v"], square["normal"]],
         midpoints: midpoints,
         corners: [a, b, c, d],
+        foot_circle: foot_circle,
         radius: landing.radius,
         corner_radius: norm(sub(a, ground)),
         fore_edge: edge.forward,
@@ -98,6 +101,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
         contacts: Enum.map(midpoints, transform),
         basis: [[1, 0, 0], up, [0, 0, 1]],
         inverse_residual: planar_error(midpoints, ground, landing.center, transform),
+        foot_to_upright_scale: landing.radius / foot_circle.radius,
+        parent_clipping: upright_clipping(landing, wheel.parent_corners, perch.readable.corners),
         supported_mount: nil
       },
       body: body,
@@ -109,7 +114,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
         native_underside: underside,
         panel: "Groundward cabinet · native underside",
         cabinet: cabinet,
-        rugging_contacts: circle_cuts(ground, landing.radius, cabinet),
+        rugging_contacts: circle_cuts(foot_circle.center, foot_circle.radius, cabinet),
+        side_middle_trial: circle_cuts(ground, landing.radius, cabinet),
         first_missing: :groundward_rugging_to_computer_fore_four
       },
       charts:
@@ -207,6 +213,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
     }
   end
 
+  defp upright_clipping(landing, parent, readable) do
+    [x, y, z] = landing.center
+    cut = parent |> Enum.map(&Enum.at(&1, 1)) |> Enum.min()
+    flat_bottom = readable |> Enum.map(&Enum.at(&1, 1)) |> Enum.min()
+    half_chord = :math.sqrt(landing.radius * landing.radius - (cut - y) ** 2)
+    upper = y + landing.radius
+    lower = y - landing.radius
+
+    %{
+      parent_lower_hits: [[x - half_chord, cut, z], [x + half_chord, cut, z]],
+      below_parent: cut - lower,
+      below_flat: flat_bottom - upper
+    }
+  end
+
   defp tenth do
     four = [[0, 0], [4, 0], [4, 4], [0, 4]]
     reverse = fn [x, y] -> [8 - x, 4 - y] end
@@ -230,11 +251,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
         projection = dot(v, d),
         discriminant = projection * projection - length_squared * (dot(v, v) - radius * radius),
         discriminant >= 0,
-        root <- [-:math.sqrt(discriminant), :math.sqrt(discriminant)],
+        root <- circle_roots(discriminant),
         portion = (root - projection) / length_squared,
         portion >= 0 and portion <= 1 do
       %{edge: [a, b], parameter: portion, point: add(a, scale(d, portion))}
     end
+  end
+
+  defp circle_roots(discriminant) when discriminant == 0, do: [0]
+
+  defp circle_roots(discriminant) do
+    root = :math.sqrt(discriminant)
+    [-root, root]
   end
 
   defp body(sacral, seat, eye, table, ground, world) do

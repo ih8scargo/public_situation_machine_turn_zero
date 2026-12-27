@@ -197,6 +197,7 @@ export class RuggingSteering {
         this.circle(pen, 160, 120, radius * 34, "#7bbce9")
       }
       pen.setLineDash([])
+      this.circle(pen, 160, 120, ground.foot_circle.radius * 34, "#b6dfd5")
       for (const point of [...ground.midpoints, ...ground.corners]) this.circle(pen, ...plot(point), 3, "#f8cb8a")
       if (this.pose === "seated") this.circle(pen, ...plot(selected.point), 5, "#ffb18b")
     }
@@ -207,21 +208,21 @@ export class RuggingSteering {
     this.note(this.ground, `${title}${poseRead} View ${chart} · TURN ${this.appliance.context?.standing.turn ?? "held"}.`)
     this.field(this.ground, "ground-reading").textContent = [
       `View ${chart} · G ${xyz(frame.ground)} · ordered FOUR ${frame.four.map(xyz).join(" → ")} · UP ${xyz(frame.up)}.`,
-      `Circle meets side middles at ${ground.radius} and corners in the extended trial at ${ground.corner_radius} EX-TENTS. FORE EDGE ${ground.fore_edge.map(xyz).join(" → ")} in A.`,
-      `Upright comparison center ${xyz(upright.center)} · returned planar residual ${upright.inverse_residual} EX-TENT. Groundward-to-upright mounting held.`,
+      `The filed Groundward circle has radius ${ground.foot_circle.radius} EX-TENTS at G. Circle comparisons reach side middles at ${ground.radius} and corners in the extended trial at ${ground.corner_radius} EX-TENTS. FORE EDGE ${ground.fore_edge.map(xyz).join(" → ")} in A.`,
+      `Upright comparison center ${xyz(upright.center)} · returned planar residual ${upright.inverse_residual} EX-TENT. Rigid folding preserves the filed radius. An upright radius of ${upright.radius} would require separate projection authority or scale ${upright.foot_to_upright_scale}. Groundward-to-upright mounting held.`,
       `Unrolling A ${[ground.unrolling.start, ground.unrolling.monitor_plane, ground.unrolling.floor_trial].map(xyz).join(" → ")}. The Floor trial crosses the registered plane below the physical Monitor. Mounted passage through the opening remains held. Rugging furnishes the prepared substration; the Road retains its own source and re-rolling.`,
       `Seat ${xyz(frame.seat)} · eye ${xyz(frame.eye)} · sacral ${xyz(frame.sacral)}. PRETEND sacral orbit radius ${body.radius}, diameter ${body.diameter} EX-TENT. ${body.orbit.map(row => `Q${row.quarter} ${xyz(row.point)} · ${row.stock.join(", ") || "clear stock"}`).join(" / ")}.`,
       `COB UP BY ONE from TABLE ${xyz(body.table)} to ${xyz(body.table_up)} in A. The calibrated FIVE .01 OUT has its separate signed bearing.`,
       `Eye Bar trial ${bar.ordered_bar.map(xyz).join(" → ")} · Monitor offset ${xyz(bar.offset)} in A · signed Ribbon joint held.`,
       `One LONGHOUSE Wall, center ${xyz(wall.center)} · gallery N ${xyz(wall.gallery[2])} · RE-STEP N ${xyz(wall.restep[2])}.`,
       computer.offices.real_pretend ? `${computer.offices.real_pretend.office} ${xyz(computer.offices.real_pretend.point.native)} · native cabinet underside ${computer.cabinet.map(xyz).join(" → ")}.` : computer.offices.refusal,
-      `Rugging circle cuts the filed cabinet FOUR at ${computer.rugging_contacts.map(hit => xyz(hit.point)).join(" and ")} in A. Screen-down follows the selected camera; native underside is at Y ${computer.native_underside[1]}.`,
+      `The filed Groundward circle touches the cabinet FOUR at ${computer.rugging_contacts.map(hit => xyz(hit.point)).join(" and ")} in A. The side-middle trial cuts at ${computer.side_middle_trial.map(hit => xyz(hit.point)).join(" and ")}. Screen-down follows the selected camera. Native underside is at Y ${computer.native_underside[1]}.`,
       "THE COB STANDS UP OVER ACROSS FROM THERE TOWARD HERE, FROM MY REGARDING FROM HERE OVER ACROSS TOWARD THERE."
     ].join("\n")
   }
 
   drawWheel() {
-    const {wheel, targets, charts} = this.reference
+    const {wheel, targets, charts, upright} = this.reference
     const row = targets.find(row => row.id === this.target)
     const chart = this.wheelChart.value
     const canvas = this.field(this.wheel, "dial")
@@ -237,6 +238,7 @@ export class RuggingSteering {
       `View ${chart} · Cylinder projection ${xyz(charts[chart].wheel)} · native bore radius ${wheel.radius} EX-TENT. The dial enlarges the rim for Regarding.`,
       `NINTH parent Square ${wheel.parent_hit.inside ? "receives the projection" : "miss"} · readable Flat ${wheel.readable.hit.inside ? "hit" : "miss"}. Two separate aperture hits ${wheel.openings.map(face => face.hit.inside ? "inside" : "outside").join(" / ")}.`,
       `Rim samples inside · parent ${wheel.parent_rim_hits}/32 · readable Flat ${wheel.readable.rim_hits}/32 · aperture front and back ${wheel.openings.map(face => `${face.rim_hits}/32`).join(" / ")}.`,
+      `The separate upright circle meets the lower parent edge at ${upright.parent_clipping.parent_lower_hits.map(xyz).join(" and ")} in A. Its upper edge stops ${upright.parent_clipping.below_flat} EX-TENT below the readable Flat.`,
       `Native Wheel inverse ${xyz(wheel.inverse)}. Current target ${xyz(row.target)} in A. Viewing holds the invariant TABLE Camera and both ZEROETH bearings separately.`,
       "The finite parent comparison is available. The Cylinder mounting, actual INPUT and OUTPUT assignments and outgoing course remain held."
     ].join("\n")
