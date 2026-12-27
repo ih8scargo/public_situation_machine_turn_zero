@@ -658,7 +658,7 @@ async function checkHailing(pair) {
     const fromPupil = pupil.part("lesson")
     const lessonStatus = pupil.part("lesson-status")
     const established = pupil.part("lesson-private")
-    const click = action => pupil.press(established.locator(`[data-lesson-decision="${action}"]`))
+    const click = action => pupil.press(established.locator(`[data-lesson-decision="${action}"]:enabled`))
     const revealLesson = async chart => {
       await pupil.part("harbor-chart").selectOption(chart)
       await pupil.fill(pair.invitation)
@@ -677,6 +677,17 @@ async function checkHailing(pair) {
     await click("start")
     await click("help")
     await lessonStatus.getByText(/asked for the comparison/).waitFor()
+    await click("enter")
+    await click("resume")
+    await click("continue")
+    await lessonStatus.getByText(/came back to that mark.*You reached ‘C follows B’/).waitFor()
+    await click("start")
+    await click("help")
+    await click("decline")
+    await click("continue")
+    await lessonStatus.getByText(/You declined the comparison.*You reached ‘C follows B’/).waitFor()
+    await click("start")
+    await click("help")
     await click("decline")
     await lessonStatus.getByText(/You declined the comparison/).waitFor()
     await click("help")
@@ -686,9 +697,11 @@ async function checkHailing(pair) {
     await lessonStatus.getByText(/came back to that mark/).waitFor()
     await click("continue")
     await lessonStatus.getByText(/You reached ‘C follows B’/).waitFor()
-    let routes = await pupil.part("lesson-routes").locator("li").allTextContents()
+    const routes = await pupil.part("lesson-routes").locator("li").allTextContents()
     assert.deepEqual(routes, [
       "A precedes B → C follows B",
+      "A precedes B → Requested comparison → Entered comparison → Returned to A precedes B → C follows B",
+      "A precedes B → Requested comparison → Declined comparison → C follows B",
       "A precedes B → Requested comparison → Declined comparison → Requested comparison → Entered comparison → Returned to A precedes B → C follows B"
     ])
     assert.equal((await outcome()).elected_lesson_result, null)

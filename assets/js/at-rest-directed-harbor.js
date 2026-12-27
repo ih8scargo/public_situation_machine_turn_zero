@@ -637,7 +637,8 @@ export class DirectedHarbor {
     part("lesson-source").textContent =
       `Garden Notes · source TURN ${reference.turn} · file revision ${reference.file.revision} · receiving chart ${lesson.chart}.`
     part("lesson-reference").textContent = `${mark(reference.first)} → ${mark(reference.second)}.`
-    part("lesson-offer-reading").textContent = lesson.actions.includes("enter") ?
+    const asked = lesson.courses.some(events => events.some(event => event.decision === "help"))
+    part("lesson-offer-reading").textContent = asked ?
       `IF you ask at “${reference.first.words}”, THEN this comparison is available: ${reference.condition.then}` : ""
     const names = {start:reference.first.words, help:"Requested comparison", enter:"Entered comparison",
       decline:"Declined comparison", cancel:"Cancelled help", resume:`Returned to ${reference.first.words}`, continue:reference.second.words}
@@ -653,7 +654,8 @@ export class DirectedHarbor {
       `Signed source bearing ${receiving.purchasing_angle.signed.toFixed(6)}°.`,
       receiving.authored_point ?
         `Original source mark at (${receiving.authored_point.map(n => n.toFixed(6)).join(", ")}) · Chart ${lesson.chart}.` :
-        "An authored fifthPoint for this lesson encounter remains held.",
+        "The offered source has no authored point in this receiving read.",
+      "The authored fifthPoint for the held Door ONE and this comparison encounter remains held.",
       filed && `Prepared SEVENTH · prior TURN ${filed.turn} · source fraction retained with this FIVE.`,
       receiving.prepared_u13 && "Prepared U13 retains sample 72 and its own TWO. The installed transfer remains held.",
       lesson.comparison

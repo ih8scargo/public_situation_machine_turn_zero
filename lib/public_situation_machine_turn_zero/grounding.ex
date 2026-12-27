@@ -1146,6 +1146,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
           "outcome" ->
             study = outgoing_study(stored, selection, meta, source, {frame, cards}, receiving)
+            five = if study, do: outgoing_five(stored, source, meta, receiving)
 
             {:ok,
              %{
@@ -1164,9 +1165,10 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                    }
                  ),
                shared_study: study,
-               ordinary_five: if(study, do: outgoing_five(stored, source, meta, receiving)),
+               ordinary_five: five,
                hailingReceived: is_binary(stored["acceptance"]),
-               elected_lesson_result: HarborLesson.public_result(grant, toward_saved, visitor)
+               elected_lesson_result:
+                 if(five, do: HarborLesson.public_result(grant, toward_saved, visitor))
              }}
 
           incoming
