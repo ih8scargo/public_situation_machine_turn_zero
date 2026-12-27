@@ -850,6 +850,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           reading
         end
 
+      reading =
+        if identity == :recognized do
+          EncompassingCards.localities(
+            reading,
+            params,
+            socket.assigns.context.native_iii,
+            socket.assigns.operative_stock
+          )
+        else
+          reading
+        end
+
       socket = select_bar_face(socket, {reading.ordinal, reading.chart})
       {:reply, %{reading: reading}, socket}
     else

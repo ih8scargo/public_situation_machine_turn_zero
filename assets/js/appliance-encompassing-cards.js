@@ -8,6 +8,18 @@ const point = values => `[${values.map(value => Number(value.toFixed(6))).join("
 const extent = value => value.toFixed(9)
 const ordinals = ["ZERO", "ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX", "SEVENTH", "EIGHT", "NINTH"]
 const measures = ["spatial", "projected", "developed"]
+const localControls = {
+  "rail": ["#at-rest-choice-rail", "Find the Groundward Rail"],
+  "seat": ["#at-rest-choice-seat", "Find the Seat and Stanchion"],
+  "projectioning-cross": ["#at-rest-bar-appointment", "Find the Door Cross controls"],
+  "working-seam": ["#at-rest-choice-working-seam", "Find the finite S-E-A-M"],
+  "here-square": ["#at-rest-choice-here", "Find the HERE Square"],
+  "purchase-surface-five": ["#ninth-course-bilateral-five", "Find the two FIVE approaches"],
+  "six": ["#at-rest-choice-six", "Find the registered SIX"],
+  "particular-deformationing": ["#ninth-course-signed-winding", "Find the winding Return"],
+  "bow-string": ["#ninth-course-cage-face", "Find the signed Cage face"],
+  "ninth-perch": ["#at-rest-choice-ninth-perch", "Find the NINTH Perch"]
+}
 const pressTime = 550
 const pressTravel = 9
 
@@ -99,6 +111,22 @@ export class EncompassingCards {
       if (this.reading?.conjoint) showStation(this.item,this.reading.conjoint)
     })
     on("card", "change", () => this.elect({ordinal: Number(this.item("card").value)}))
+    on("local-reading", "click", () => this.focusLocalReading())
+    for (const key of ["bilateral-side", "bilateral-target"])
+      on(key, "change", () => this.showBilateral(this.reading?.door_bilateral))
+    for (const key of ["cage-cell", "cage-normal"]) on(key, "input", () => {
+      this.cageRequest = null
+      this.showCage(this.reading?.cage_addressing, null)
+    })
+    on("cage-read", "click", () => this.electCage("selected"))
+    on("cage-opposite", "click", () => this.electCage("reciprocal"))
+    on("winding-start", "click", () => this.electWinding(0))
+    on("winding-back", "click", () =>
+      this.electWinding(this.reading?.winding_addressing?.signed?.adjacent.prior?.toward))
+    on("winding-next", "click", () =>
+      this.electWinding(this.reading?.winding_addressing?.signed?.adjacent.next?.toward))
+    for (const name of ["prepared-station", "hip-pitch"])
+      on(name, "change", () => this.showStations(this.reading?.prepared_stations))
     for (const name of measures) on(name, "click", () => { this.restoreApproach(); this.measure(name) })
     for (const name of ["datum", "fifth", "inquiry"]) on(name, "toggle", () => this.regardReference(name))
     if (view) {
@@ -151,8 +179,18 @@ export class EncompassingCards {
     const main = root.closest("main")
     const revisions = new MutationObserver(() => {
       if (!this.entry || !this.reading) return
-      const current = JSON.stringify(JSON.parse(main.dataset.encompassingContext || "null"))
+      const signed = JSON.parse(main.dataset.encompassingContext || "null")
+      const current = JSON.stringify(signed)
       if (current === this.comparisonScope) return
+      const prior = JSON.parse(this.comparisonScope ?? "null")
+      const sameReceiver = signed && prior && ["owner_scope", "scope", "geometry_revision",
+        "receiver_revision", "turn", "draft_digest", "draft_order"].every(name =>
+        JSON.stringify(signed[name]) === JSON.stringify(prior[name]))
+      if (sameReceiver && this.reading.door_bilateral?.held) {
+        this.elect()
+        return
+      }
+      this.priorCorrection = null
       this.roadNav = null
       this.invalidate()
       this.resetConjoint()
@@ -198,6 +236,10 @@ export class EncompassingCards {
     this.item("operative-seam").open = false
     for (const name of ["datum", "fifth", "inquiry"]) this.item(name).open = false
     this.referenceElection = null
+    this.cageRequest = null
+    this.windingStation = null
+    this.priorCorrection = null
+    this.correctionChange = null
     this.clearReading()
     const {focus, top, left, view} = this.entry
     if (view) this.view.restore(view)
@@ -361,6 +403,9 @@ export class EncompassingCards {
     if (!this.item("conjoint").open || state.ordinal !== 9) this.resetConjoint()
     if (state.ordinal !== this.state.ordinal) {
       this.item("conjoint").open = false
+      this.cageRequest = null
+      this.windingStation = null
+      for (const name of ["bilateral-five", "cage-face", "signed-winding", "prepared-stations"]) this.item(name).open = false
       for (const name of ["fifth", "inquiry"]) this.item(name).open = false
       if (this.referenceElection !== "datum") this.referenceElection = null
     }
@@ -383,6 +428,8 @@ export class EncompassingCards {
     }
     const token = ++this.token
     const signed = {...context, ...state, source: card.charts[state.chart], elected: true}
+    if (this.cageRequest) signed.cage = this.cageRequest
+    if (Number.isInteger(this.windingStation)) signed.winding = this.windingStation
     if (!this.item("line").open) this.follow = false
     if (this.follow) signed.line = {from:signed.source, return:card.charts[state.chart === "A" ? "B" : "A"]}
     if (this.conjoint) signed.conjoint = this.conjoint
@@ -489,6 +536,14 @@ export class EncompassingCards {
     this.item("reading").hidden = false
     this.item("office").textContent = reading.office
     this.item("standing").textContent = reading.standing
+    this.compareDoorMovement(reading)
+    this.showBilateral(reading.door_bilateral)
+    this.showCage(reading.cage_addressing)
+    this.showWindingAddress(reading.winding_addressing)
+    this.showStations(reading.prepared_stations)
+    const target = this.localReadingTarget()
+    this.item("local-reading").hidden = !target
+    if (target) this.item("local-reading").textContent = localControls[reading.thing][1]
     const seat = reading.shared_seat
     this.item("shared-seat").hidden = !seat
     if (seat) {
@@ -546,6 +601,172 @@ export class EncompassingCards {
       return row
     }))
     this.measure(this.electedMeasure)
+  }
+
+  compareDoorMovement(reading) {
+    const door = reading.held_door
+    const correction = door?.trial?.toward_held
+    this.correctionChange = null
+    if (!correction) {
+      this.priorCorrection = null
+      return
+    }
+    const key = JSON.stringify([reading.chart, door.door, door.datum, door.occasion, door.point])
+    const prior = this.priorCorrection
+    if (prior?.key === key && correction.some((value, axis) => value !== prior.correction[axis])) {
+      this.correctionChange = correction.map((value, axis) => value - prior.correction[axis])
+    }
+    this.priorCorrection = {key, correction}
+  }
+
+  showBilateral(read) {
+    this.item("bilateral-five").hidden = !read
+    if (!read) return
+    const target = this.item("bilateral-target")
+    const choice = target.value
+    const selected = read.targets?.find(row => row.id === choice) ?? read.targets?.[0]
+    target.replaceChildren(...(read.targets ?? []).map(({id}) => new Option(id.replaceAll("-", " "), id)))
+    if (selected) target.value = selected.id
+    const side = read.sides?.find(row => row.id === this.item("bilateral-side").value)
+    const arm = side?.arms.find(row => row.target === selected?.id)
+    if (!arm) {
+      this.item("bilateral-status").textContent = "Find your current Door ONE Cross before comparing the two approaches."
+      this.localityValues("bilateral-values", [])
+      return
+    }
+    const cut = result => result.status.replaceAll("_", " ")
+    const label = this.item("bilateral-side").selectedOptions[0].textContent
+    const limit = read.door_limit
+    const wrap = read.prepared_wrap
+    this.item("bilateral-status").textContent =
+      `${label} toward ${selected.id.replaceAll("-", " ")}. Forward ${cut(arm.forward)}. Reciprocal ${cut(arm.reciprocal)}. Your held Door point stays ${point(read.held)}.`
+    this.localityValues("bilateral-values", [
+      `Origin ${point(side.from)} · ${side.point_source}.`,
+      `Face ${side.face.source} · center ${point(side.face.center)} · basis ${side.face.basis.map(point).join(" / ")}.`,
+      `Same prepared FIVE CENTER ${point(read.center)} · selected target ${point(selected.point)}.`,
+      `Retained FOUR ${read.four.map(point).join(" → ")} · return through ${point(arm.return)}.`,
+      this.correctionChange &&
+        `Change since the preceding comparable trial ${point(this.correctionChange)} EX-TENT in the signed chart axes.`,
+      `Eye ${point(side.original_through_alongs.regarding.from)} · ${cut(side.original_through_alongs.regarding.forward)}. Independent Light ${point(side.original_through_alongs.projectioning.from)} · ${cut(side.original_through_alongs.projectioning.forward)}.`,
+      limit && `Prepared Door ray · ${extent(limit.maximum)} EX-TENT for ONE · ${extent(limit.appointed)} held · ${extent(limit.available)} available. Boundary ${point(limit.boundary)}. The authorized Wall limit remains held.`,
+      `Last-to-first prepared gap ${extent(wrap.extent)} EX-TENT · signed displacement ${point(wrap.gap)}. The directed TEN wrap has no authorized terminal mate.`,
+      `Filed ZERO ${point(read.filed_zero.point)} · ${read.filed_zero.source}. The receiving registration for this Door remains held.`
+    ])
+  }
+
+  electCage(direction) {
+    const census = this.reading?.cage_addressing?.census
+    if (!census) return
+    const address = this.item("cage-cell").value.trim()
+    this.cageRequest = {address, face: address + "/face/" + this.item("cage-normal").value,
+      direction, census:census.sourceDigest}
+    this.elect()
+  }
+
+  localReadingTarget() {
+    const target = localControls[this.reading?.thing]?.[0]
+    const main = this.root.closest("main")
+    if (!target || main.id !== "at-rest") return null
+    const element = main.querySelector(target)
+    return element && !element.hidden ? element : null
+  }
+
+  focusLocalReading() {
+    const target = this.localReadingTarget()
+    if (!target) return
+    const details = target.matches("details") ? target : target.closest("details")
+    for (let current = details; current; current = current.parentElement?.closest("details"))
+      current.open = true
+    const focus = target.matches("details") ? target.querySelector(":scope > summary") : target
+    if (focus.tabIndex < 0) focus.tabIndex = -1
+    focus.focus()
+  }
+
+  showCage(read, selected = read?.registered) {
+    this.item("cage-face").hidden = !read
+    this.item("cage-opposite").disabled = !selected || !["ok", "boundary"].includes(selected.status)
+    if (!read) return
+    const counts = read.census
+    const census = `${counts.addresses} EIGHT cells · ${counts.localFaces} directed faces · ${counts.interiorInterfaces} interior interfaces · ${counts.boundaryFaces} boundary faces.`
+    const valid = selected && ["ok", "boundary"].includes(selected.status)
+    this.item("cage-status").textContent = valid ?
+      `${selected.face.id} · View ${selected.chart} · origin ${point(selected.signed.origin)}.` +
+        (selected.status === "boundary" ? " This exterior face has no neighboring Cage." : "") :
+      selected ? "Recover a current native Cage and one of its filed faces." : census
+    const letter = read.prepared_letter
+    this.localityValues("cage-values", [census,
+      `Separate pipe census · ${read.pipe.emitted_boundary_occurrences} registered boundary faces.`,
+      ...(valid ? [
+        `Signed cell center ${point(selected.signed.center)} · basis ${selected.signed.basis.map(point).join(" / ")}.`,
+        `Ordered corners ${selected.signed.corners.map(point).join(" → ")}.`,
+        `Native inverse ${point(selected.signed.inverse_origin)} · native corners ${selected.signed.inverse_corners.map(point).join(" → ")}.`,
+        selected.face.opposite ? `Reciprocal face ${selected.face.opposite} on ${selected.face.interface}.` : "Exterior Return retains the selected face."
+      ] : []),
+      letter && `Separate prepared Letter ${letter.occurrence} · ${letter.glyph} in ${letter.word} at position ${letter.index} · ${letter.source} · leading Toe ${point(letter.toes.leading.point)} · trailing Toe ${point(letter.toes.trailing.point)}.`,
+      `The native FOR inscription has ${read.inscriptions.for} Letters and the FOUR inscription has ${read.inscriptions.four}. Numeric ZERO and ONE retain their separate addresses.`,
+      "The same authored Letter, signed face office, seam, Stitch and receiving Toe still require a common occurrence."
+    ])
+  }
+
+  electWinding(station) {
+    if (!this.reading?.winding_addressing || !Number.isInteger(station)) return
+    this.windingStation = station
+    this.elect()
+  }
+
+  showWindingAddress(read) {
+    this.item("signed-winding").hidden = !read
+    const signed = read?.signed
+    this.item("winding-back").disabled = !signed?.adjacent.prior
+    this.item("winding-next").disabled = !signed?.adjacent.next
+    if (!read) return
+    this.item("winding-status").textContent = signed ?
+      `Station ${signed.station.index} · winding ${signed.station.winding} · sample ${signed.station.sample} · ${signed.station.degrees}°.` :
+      "Regard the filed origin of the two prepared windings."
+    if (!signed) return this.localityValues("winding-values", [])
+    const {station, adjacent} = signed
+    const passage = row => row &&
+      `${row.from} → ${row.toward} · step ${row.sample_step} samples · ${row.degrees}° · offset ${point(row.offset)} · inverse ${point(row.inverse)} · residual ${row.residual.toExponential(3)} EX-TENT.`
+    this.localityValues("winding-values", [
+      `${signed.samples_per_winding} samples · ${signed.steps_per_winding} steps per winding · prepared range ${read.range.join(" through ")}.`,
+      `Source ${signed.source} · axis ${point(signed.axis)} · pitch ${point(signed.pitch)} · radius ${extent(signed.radius)} EX-TENT.`,
+      `Signed point ${point(station.point.regarded)} · native inverse ${point(station.point.inverse)} · basis ${station.basis.map(point).join(" / ")}.`,
+      passage(adjacent.prior), passage(adjacent.next),
+      "Transfer of the same authored FIVE through the installed axis, phase, pitch, Gauge and finite receiver remains held."
+    ])
+  }
+
+  showStations(read) {
+    this.item("prepared-stations").hidden = !read
+    if (!read) return
+    const control = this.item("prepared-station")
+    const chosen = read.rows?.find(row => String(row.station) === control.value) ?? read.rows?.[0]
+    control.replaceChildren(...(read.rows ?? []).map(row => new Option(`Station ${row.station}`, row.station)))
+    if (!chosen) {
+      this.item("prepared-station-status").textContent = read.refusal
+      this.localityValues("prepared-station-values", [])
+      return
+    }
+    control.value = String(chosen.station)
+    const pitch = read.hip_pitches.find(row => row.pitch === Number(this.item("hip-pitch").value))
+    this.item("prepared-station-status").textContent =
+      `Station ${chosen.station} · prepared UP ${extent(chosen.signed_up)} EX-TENT · hip pitch ${pitch.pitch}°. The registered pipe reference stays fixed.`
+    this.localityValues("prepared-station-values", [
+      `${chosen.id} · revision ${read.source_revision} · View ${read.chart}.`,
+      `Pipe reference ${point(chosen.reference)} · trial ${point(chosen.trial)} · signed UP ${point(read.body.up)}.`,
+      `Native inverse ${point(chosen.native_inverse)} · prepared maximum at Station ${read.maximum} · source ${read.trial_source}.`,
+      `Left XT ${point(read.body.left_xt)} · sacral ${point(pitch.sacral)} · right YT ${point(read.body.right_yt)} · pitch axis ${point(pitch.axis)}.`,
+      `Hip Return ${pitch.returned.map(point).join(" → ")} · Station Return ${read.return_order.join(" → ")}.`,
+      read.first_missing + " " + read.w_m_first_missing
+    ])
+  }
+
+  localityValues(id, rows) {
+    this.item(id).replaceChildren(...rows.filter(Boolean).map(value => {
+      const row = document.createElement("li")
+      row.textContent = value
+      return row
+    }))
   }
 
   regardReference(name) {

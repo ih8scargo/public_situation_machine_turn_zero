@@ -2,7 +2,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
   @moduledoc "The common read-only NINTH crosswalk for native Things and their authored Cards."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBilateralPurchasing,
+    AtRestCenterThrough,
+    AtRestFiveStations,
+    AtRestGoldRing,
     AtRestHarbor,
+    AtRestPipeFaces,
     AtRestRegarding,
     AtRestTableGauge,
     CardMotor,
@@ -13,14 +18,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     Computatorium,
     ConjointRegard,
     ContinuityProduction,
+    CubicalFaceRegistration,
     GroundwardUpstanding,
+    HelicalNext,
     OperativeStringing,
     ProjectioningManifold,
     ReciprocalBearings,
     RoundaboutRegarding,
+    SeventhReference,
     TransverseRegarding,
     TraversalingPurchase
   }
+
+  alias PublicSituationMachineTurnZero.Floatationing.CageRegarding
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
@@ -237,6 +247,111 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         end
     end
   end
+
+  @doc "Connect prepared readers through the authenticated ordinary Card election."
+  def localities(reading, request, native, %{census: census, invariant_basis: basis}) do
+    reading
+    |> bilateral_read(native)
+    |> cage_read(request["cage"], census, basis.letter)
+    |> winding_read(request["winding"], basis.helical)
+    |> station_read()
+  end
+
+  def localities(reading, _, _, _), do: reading
+
+  defp bilateral_read(%{thing: thing, chart: chart, card: card} = reading, native)
+       when thing in ["projectioning-cross", "purchase-surface-five", "ninth-perch"] do
+    held = reading[:held_door] || AtRestGoldRing.card_purchase(native, chart)
+
+    comparison =
+      case held do
+        %{state: :held, face: %{four: four}, reference: center, datum: datum, line: line} ->
+          targets = AtRestCenterThrough.five_targets(%{center: center, corners: four})
+          scope = %{card: card, datum: datum, line: line, door: held.door, occasion: held.occasion}
+          comparison = AtRestBilateralPurchasing.centered(center, targets, scope, chart)
+          [within, across] = comparison.sides
+          last_target = List.last(across.arms).return
+          wrap = sub(within.from, last_target)
+          [zero | _] = Computatorium.native_world()["fixed"]["zero_one"]
+
+          Map.merge(comparison, %{
+            targets: targets,
+            four: four,
+            held: held.point,
+            door_limit:
+              AtRestBilateralPurchasing.door_limit(
+                four,
+                center,
+                held.point,
+                native.bar_cross.native_ordinates
+              ),
+            prepared_wrap: %{from: last_target, toward: within.from, gap: wrap, extent: norm(wrap)},
+            first_missing: :same_occurrence_ordered_transfer_to_ten,
+            filed_zero: %{
+              point: CardRelationings.point(zero, chart),
+              source: "source-world.json#/fixed/zero_one/0"
+            },
+            filed_zero_receiving: nil
+          })
+
+        _ ->
+          %{first_missing: :held_door_cross}
+      end
+
+    Map.put(reading, :door_bilateral, comparison)
+  end
+
+  defp bilateral_read(reading, _), do: reading
+
+  defp cage_read(%{thing: thing, chart: chart} = reading, request, census, letter)
+       when thing in ["bow-string", "ninth-perch"] do
+    registered =
+      if is_map(request) do
+        request
+        |> Map.put("chart", chart)
+        |> CageRegarding.read_with_return(%{summary: census})
+      end
+
+    [three, four] = SeventhReference.inscription_references()
+    length_of = &String.length(String.replace(&1["text"], " ", ""))
+    prepared_letter = CubicalFaceRegistration.read(letter, chart)
+
+    Map.put(reading, :cage_addressing, %{
+      census: census,
+      pipe: AtRestPipeFaces.census(),
+      prepared_letter:
+        Map.merge(Map.take(prepared_letter, [:occurrence, :source, :toes]), %{
+          glyph: letter["letter"],
+          word: letter["word"],
+          index: letter["index"]
+        }),
+      inscriptions: %{for: length_of.(three), four: length_of.(four)},
+      registered: registered,
+      first_missing: :same_occurrence_letter_face_seam_stitch_and_carrier
+    })
+  end
+
+  defp cage_read(reading, _, _, _), do: reading
+
+  defp winding_read(%{thing: thing, chart: chart} = reading, station, coil)
+       when thing in ["particular-deformationing", "bow-string", "ninth-perch"] do
+    Map.put(reading, :winding_addressing, %{
+      range: coil.courses.prepared.indices,
+      signed: HelicalNext.regarding_station(coil, chart, station)
+    })
+  end
+
+  defp winding_read(reading, _, _), do: reading
+
+  defp station_read(%{thing: thing, chart: chart, card: card, shared_seat: seat} = reading)
+       when thing in ["rail", "purchase-surface-five", "particular-deformationing"] do
+    hip = %{points: [seat.hips["left"], seat.hips["right"]], sacral: seat.sacral}
+    four = get_in(reading, [:held_door, :face, :four])
+    stations = AtRestFiveStations.read(chart, hip, %{card: card, turn: seat.turn}, four)
+    Map.put(reading, :prepared_stations, stations)
+  end
+
+  defp station_read(reading), do: reading
 
   @doc "The approved owner-local Seat relation for the elected Card."
   def shared_seat(ordinal, chart, turn) when ordinal in 0..9 and chart in ["A", "B"] do

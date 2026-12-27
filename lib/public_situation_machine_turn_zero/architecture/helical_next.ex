@@ -15,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, sub: 2, scale: 2, cross: 2, unit: 1]
+    only: [add: 2, sub: 2, scale: 2, cross: 2, norm: 1, unit: 1]
 
   @source "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
   @path Path.expand("../../../" <> @source, __DIR__)
@@ -101,8 +101,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
         station: present_station(station, chart),
         stations: Enum.map(reference.stations, & &1.index),
         source: reference.source,
-        fixed_eye: signed(reference.eye, chart)
+        fixed_eye: signed(reference.eye, chart),
+        adjacent: %{
+          prior: interval(reference.stations, station, index - 1, chart),
+          next: interval(reference.stations, station, index + 1, chart)
+        },
+        step_degrees: reference.station_step.degrees,
+        steps_per_winding: @stations_per_winding,
+        samples_per_winding: @samples_per_winding,
+        pitch: direction(reference.next_pitch, chart),
+        axis: direction(unit(reference.next_pitch), chart),
+        radius: reference.radius,
+        first_missing: :common_authored_five_installed_axis_phase_pitch_gauge_and_receiver
       }
+    end
+  end
+
+  defp interval(stations, from, index, chart) do
+    case Enum.find(stations, &(&1.index == index)) do
+      nil ->
+        nil
+
+      toward ->
+        origin = CardRelationings.point(from.point, chart)
+        arrival = CardRelationings.point(toward.point, chart)
+        offset = sub(arrival, origin)
+        inverse = sub(arrival, offset)
+
+        %{
+          from: from.index,
+          toward: toward.index,
+          offset: offset,
+          inverse: inverse,
+          residual: norm(sub(inverse, origin)),
+          degrees: toward.degrees - from.degrees,
+          sample_step:
+            (from.index - toward.index) * div(@samples_per_winding, @stations_per_winding)
+        }
     end
   end
 
@@ -191,6 +226,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
       index: index,
       ordinal: ordinal,
       sample: sample,
+      winding: level,
       degrees: index * 45,
       point: point,
       basis: basis,
