@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteeringTest do
     assert ground.center == [3, 0, -3]
     assert ground.foot_circle.radius == 1.5
     assert ground.foot_circle.center == ground.center
+    assert ground.opening_circle["radius"] == 1.15
     assert ground.radius == 2
     assert_in_delta ground.corner_radius, 2 * :math.sqrt(2), 1.0e-12
     assert ground.midpoints == [[3, 0, -1], [5, 0, -3], [3, 0, -5], [1, 0, -3]]
@@ -23,6 +24,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteeringTest do
     assert [tangent] = reading.computer.rugging_contacts
     assert tangent.point == [4.5, 0, -3]
     assert length(reading.computer.side_middle_trial) == 2
+    assert reading.computer.real_pretend_underside.lowest_y == 0.12
+    assert_in_delta reading.computer.real_pretend_underside.projected_maximum, 0.565685425, 1.0e-9
     assert_in_delta reading.upright.foot_to_upright_scale, 4 / 3, 1.0e-12
     assert_in_delta reading.upright.parent_clipping.below_parent, 1.30, 1.0e-12
     assert_in_delta reading.upright.parent_clipping.below_flat, 0.44, 1.0e-12
@@ -37,6 +40,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteeringTest do
     assert Enum.map(body.orbit, & &1.quarter) == [0, 1, 2, 3, 4]
     assert Enum.all?(body.orbit, &(&1.residual < 1.0e-9 and "cb:seat" in &1.stock))
     assert body.eye == [3, 1.63, -3]
+    assert body.table == [6, 3, -2]
+    assert body.table_up == [6, 4, -2]
+    assert body.finished_table == [6, 3.02, -2]
+    assert reading.eye_bar.eye == body.eye
+    assert_in_delta reading.eye_bar.finite_head_miss, 1.138165426, 1.0e-9
     assert [dx, dy, dz] = Enum.zip_with(body.table_up, body.table, &-/2)
     assert_in_delta dx, 0, 1.0e-12
     assert_in_delta dy, 1, 1.0e-12

@@ -1,7 +1,10 @@
 defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
   @moduledoc "Filed Groundward and NINTH bearings for reversible ordinary Regarding."
 
+  alias PublicSituationMachineTurnZero.Architecture
+
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBodilySection,
     AtRestAxleRegarding,
     AtRestRibbonRegistration,
     CapClosure,
@@ -14,6 +17,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
     ProjectioningLaw,
     ProjectioningManifold,
     ResponsiveApproach,
+    RibbonSection,
+    Rugging,
     TheatreStanding,
     TwoZeroLocalities
   }
@@ -59,10 +64,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
     perch = NinthPerch.read()
     eye = perch.groundward.eye
     sacral = landing.sacral
-    table = TheatreStanding.referent("table")
     monitor = ProjectioningManifold.reliable()["monitor"]
     field = square("field-side")
-    width = norm(sub(b, a))
     midpoints = Enum.zip_with([a, b, c, d], [b, c, d, a], &mid/2)
 
     transform = fn p ->
@@ -72,11 +75,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
 
     unroll = unrolling(ground, monitor, world)
     wheel = wheel(perch, eye)
-    body = body(sacral, seat, eye, table, ground, world)
-    computers = TwoZeroLocalities.computering("A", EighteenthFiling.fetch())
+    body = body(sacral, seat, eye, ground, world)
+    filed = EighteenthFiling.fetch()
+    computers = TwoZeroLocalities.computering("A", filed)
     cabinet = Enum.at(ResponsiveApproach.source()["screens"]["cabinet"], 4)
     underside = mid(hd(cabinet), Enum.at(cabinet, 2))
-    bar = eye_bar(eye, monitor, width)
+    bar = eye_bar(eye, monitor, world, filed)
+    opening = Rugging.presentation(Architecture.new())
+    rp_underside = computer_clearance(filed, ground, foot_circle.radius)
     points = %{"ground" => ground, "seat" => seat, "ninth" => perch.origin}
 
     %{
@@ -88,6 +94,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
         midpoints: midpoints,
         corners: [a, b, c, d],
         foot_circle: foot_circle,
+        opening_circle: Map.take(opening, ~w(pivot radius source circle_identity)),
         radius: landing.radius,
         corner_radius: norm(sub(a, ground)),
         fore_edge: edge.forward,
@@ -114,6 +121,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
         native_underside: underside,
         panel: "Groundward cabinet · native underside",
         cabinet: cabinet,
+        real_pretend_underside: rp_underside,
         rugging_contacts: circle_cuts(foot_circle.center, foot_circle.radius, cabinet),
         side_middle_trial: circle_cuts(ground, landing.radius, cabinet),
         first_missing: :groundward_rugging_to_computer_fore_four
@@ -265,7 +273,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
     [-root, root]
   end
 
-  defp body(sacral, seat, eye, table, ground, world) do
+  defp body(sacral, seat, eye, ground, world) do
+    [table, cob] = AtRestBodilySection.read().chord
     up = [0, 1, 0]
     offset = sub(sacral, seat)
     axial = [0, Enum.at(offset, 1), 0]
@@ -298,25 +307,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.RuggingSteering do
       radius: norm(radial),
       diameter: 2 * norm(radial),
       table: table,
-      table_up: add(table, up),
+      table_up: cob,
+      finished_table: TheatreStanding.referent("table"),
       seated_mount: nil
     }
   end
 
-  defp eye_bar([x, y, z] = eye, monitor, width) do
-    [_, _, monitor_z] = monitor["center"]
-    at_monitor = [x, y, monitor_z]
+  defp computer_clearance({:ok, file}, ground, radius) do
+    points = Enum.concat(file["things"]["rp-computer"]["paths"])
+    lowest = points |> Enum.map(&Enum.at(&1, 1)) |> Enum.min()
+    [_, ground_y, _] = ground
+
+    maximum =
+      points
+      |> Enum.map(fn [x, _, z] -> norm(sub([x, ground_y, z], ground)) end)
+      |> Enum.max()
 
     %{
-      head: eye,
-      eye_level: y,
+      source: "configurationings.json#/things/rp-computer/paths",
+      lowest_y: lowest,
+      projected_maximum: maximum,
+      rim_clearance: radius - maximum
+    }
+  end
+
+  defp computer_clearance(_, _, _), do: nil
+
+  defp eye_bar([x, y, z] = eye, monitor, world, {:ok, filed}) do
+    [_, _, monitor_z] = monitor["center"]
+    [[_, _, stock_z], _] = world["stock"]["cb:monitor"]["bounds"]
+    at_monitor = [x, y, monitor_z]
+    at_stock = [x, y, stock_z]
+    half_width = filed["optical"]["barLength"] / 2
+    [left, right] = ordered = [[x - half_width, y, z], [x + half_width, y, z]]
+
+    head =
+      RibbonSection.head(AtRestRibbonRegistration.crossing("A").point, nil)["needle"]["point"]
+
+    run = sub(right, left)
+    at_head = dot(sub(head, left), run) / dot(run, run)
+    nearest = add(left, scale(run, min(1, max(0, at_head))))
+
+    %{
+      head: head,
+      eye: eye,
       from_monitor: at_monitor,
+      from_stock: at_stock,
       offset: sub(eye, at_monitor),
-      ordered_bar: [[x - width / 2, y, z], [x + width / 2, y, z]],
-      source: "Reliable Monitor plane, retained seated Eye and FOUR span",
+      stock_offset: sub(eye, at_stock),
+      ordered_bar: ordered,
+      finite_head_miss: norm(sub(head, nearest)),
+      source: "Reliable Monitor, native stock, Eighteenth bar width and prepared Ribbon Head",
       mounted_ribbon_joint: nil
     }
   end
+
+  defp eye_bar(_, _, _, _), do: nil
 
   defp wall do
     [u, v, n] = Enum.map(~w(u v n), &Map.fetch!(@wall, &1))
