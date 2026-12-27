@@ -1702,3 +1702,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · original E A-first crosswalk · CR-292
 
 [Receiving](bill-xxii-janusite-atlas/cr292-original-e-receiving-xxvi.md) · [Worked Return](bill-xxii-janusite-atlas/cr292-original-e-forward-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-original-e-forward-crosswalk/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). Changed Gobbs executable `2ac4ea9c`, 20 focused native passes. Original FOUR, the same-occurrence Door mate, three distinct elevations and Detent/Road–Gauge first missing operands accounted.
+
+## Bill Green XXVI · Door ONE THROUGH CENTER · CR-292
+
+[Receiving](bill-xxii-janusite-atlas/cr292-door-one-through-center-receiving-xxvi.md) · [A-first Worked Return](bill-xxii-janusite-atlas/cr292-door-one-through-center-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-door-one-through-center/return.json). Exact `425c4705`, 20 focused native passes. Prepared four-corner inverse, mounted FOUR/Door refusals, independent YT gap and finite SIX/Pan/Axle readback TOWARD 28 and 32.
