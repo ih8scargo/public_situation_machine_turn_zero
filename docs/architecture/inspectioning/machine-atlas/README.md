@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [CR-290 · Eight Door Bearings and the four HALFs](cr290/gallery-bearings.html). K-03 links the native Horse Stanchion, centered EIGHT plan, Door TWO and exact frame checks.
+
 > [CR-290 · PRETENDING ledge, GAP and UP OVER](cr290/ledge-gap.html). K-02 joins both Regardings on one landscape sheet with an exact reciprocal and swept-envelope witness.
 
 > [CR-290 Camera THREE UP · K-01](cr290/camera.html). Navigate from A0 to the plan, section, Station 26 and reciprocal Camera reach.

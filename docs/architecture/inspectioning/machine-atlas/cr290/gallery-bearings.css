@@ -1,0 +1,10 @@
+#bearing-move{display:block;margin:.85rem 0;border:1px solid #c7d4cf;background:#eff5ee;width:100%;max-height:285px}
+#bearing-move text{font:650 12px system-ui,sans-serif;fill:#182d33}
+#bearing-detail{display:grid;grid-template-columns:minmax(105px,1fr) minmax(0,4fr);gap:.32rem .65rem}
+#bearing-detail dt{font-weight:650}
+#bearing-detail dd{margin:0;overflow-wrap:anywhere}
+#bearing-status{font-weight:700}
+.camera-text th{vertical-align:top}
+@media(max-width:540px){.camera-text td:first-child{min-width:6rem}}
+.camera-fields label{min-width:0}
+.camera-fields select{width:100%}

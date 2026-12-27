@@ -2,6 +2,8 @@
 
 [Open the whole Machine at A0](index.html#pose-a) · [Retained Fourth Inspectioning](../fourth/index.html) · [Machine Atlas index](../README.md)
 
+[K-03 · Eight Door Bearings and HALF through CENTER of EIGHT](gallery-bearings.html) pairs the native offset approach and centered construction. Read all eight first cuts, four HALFs, sixteen Pocketings, both charts and the ordinary render handoff. [Source ledger](gallery-bearings-evidence.json).
+
 [K-02 · PRETENDING ledge, GAP and UP OVER](ledge-gap.html) pairs the two Regardings at the same scale, with a common plan, enlarged historical throat and the separate UP OVER course. [Public measures](ledge-gap-evidence.json) · [Reproduce](ledge-gap-evidence.mjs).
 
 [K-01 · Camera THREE UP, Door TWO and Station 26](camera.html) adds the three-view engineering sheet, Camera reach matrix and return to A0. [Native capture](camera-capture.exs) · [Public measurements](camera-evidence.json) · [Verification](camera-verify.py).

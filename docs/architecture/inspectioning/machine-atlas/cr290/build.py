@@ -365,7 +365,7 @@ page = ['<!doctype html><html lang="en"><head><meta charset="utf-8">'
 for key,title,_ in names:
     page.append(f'<a href="#pose-a">{key.upper()}</a>' if key == "a"
                 else f'<a href="#plate-{key}">{escape(title.split(" · ")[0])}</a>')
-page.append('<a href="camera.html">Camera THREE UP</a><a href="ledge-gap.html">Ledge and GAP</a></nav><main>')
+page.append('<a href="camera.html">Camera THREE UP</a><a href="ledge-gap.html">Ledge and GAP</a><a href="gallery-bearings.html">Eight Door Bearings</a></nav><main>')
 for key,title,caption in names:
     section = "pose-a" if key == "a" else "plate-"+key
     prior = prior_links.get(key, f"../fourth/plates/{key}.html")
@@ -385,7 +385,8 @@ for key,title,caption in names:
             j=row["id"]
             page.append(f'<a id="overview-{j}" href="#joint-{j}"><strong>{j}</strong> {escape(row["title"])}</a>')
         page.append('<a id="overview-K-01" href="camera.html"><strong>K-01</strong> Camera THREE UP and Door TWO</a>'
-                    '<a id="overview-K-02" href="ledge-gap.html"><strong>K-02</strong> PRETENDING ledge, GAP and UP OVER</a></div>')
+                    '<a id="overview-K-02" href="ledge-gap.html"><strong>K-02</strong> PRETENDING ledge, GAP and UP OVER</a>'
+                    '<a id="overview-K-03" href="gallery-bearings.html"><strong>K-03</strong> Eight Door Bearings and the four HALFs</a></div>')
     else:
         for row in (r for r in joint_rows if r["plate"] == key):
             j=row["id"]
@@ -398,6 +399,7 @@ for key,title,caption in names:
                         f'<a href="{standing_appliance}">Standing Appliance access</a>'
                         f'<a href="#overview-{j}">Return to A · {j}</a></div></section>')
         if key == "c":
+            page.append('<div class="links"><a href="gallery-bearings.html">K-03 · Native H and centered M Gallery bearings</a></div>')
             page.append('<details open><summary>Sixteen surveyed Pocketings</summary>'
                         '<table><thead><tr><th>Door</th><th>Pocketing 1</th><th>Pocketing 2</th></tr></thead><tbody>')
             for door in D["gallery"]:
@@ -665,3 +667,113 @@ source_html,count=re.subn(r'(<script type="application/json" id="ledge-gap-evide
     lambda m:m[1]+payload+m[2],source_html,flags=re.S)
 assert count==1
 ledge_html.write_text(source_html)
+
+# K-03: the centered construction, offset approach and rendered bearings.
+gallery = json.loads((ROOT / "gallery-bearings-evidence.json").read_text())
+gn = gallery["native"]
+world_min,world_max = gn["eight"]
+gl = panel(26,113,616,418,"Native plan · eight cuts and four HALFs",
+           "A · X across, Z onward · solid H rays / dashed M rays")
+# Use a single scale on the two plan axes.
+gallery_plan = lambda x,z:(153+39.5*x,232-39.5*z)
+
+
+def outline(bounds, trace):
+    a,b=bounds
+    return [trace(a[0],a[2]),trace(b[0],a[2]),trace(b[0],b[2]),trace(a[0],b[2]),trace(a[0],a[2])]
+
+
+gl += line(outline(gn["eight"],gallery_plan),TEAL,2.5)
+gl += line(outline(gn["six"],gallery_plan),SOFT,1,"5 4")
+H,M,C = [gallery_plan(*gallery[n]) for n in ("H","M","C")]
+tag_offsets=[(6,-7),(9,-7),(-25,-7),(-34,4),(-28,18),(-5,18),(5,18),(9,4)]
+for i,(metric,row) in enumerate(zip(gallery["metrics"],gn["arcs"])):
+    q=gallery_plan(*metric["q"])
+    finite=gallery_plan(row["center"][0],row["center"][2])
+    lo,hi,v,w=row["ordered"]
+    gl += line([H,q],TEAL,1.6)
+    gl += line([M,q],AMBER,1,"5 4")
+    gl += line([gallery_plan(lo[0],lo[2]),gallery_plan(hi[0],hi[2])],
+               RED if metric["delta"]<0 else SOFT,3)
+    gl += dot(finite,RED if metric["delta"]<0 else SOFT,3)
+    dx,dy=tag_offsets[i]
+    gl += dot(q,TEAL,5,f"Q{i+1}",dx,dy)
+gl += line([H,M,C],INK,2.5)
+for label,position,dx,dy in [("H",H,-17,18),("M",M,5,-13),("C",C,8,-8)]:
+    gl += dot(position,INK,5,label,dx,dy)
+gl += callout_rows(51,210,["EIGHT solid", "SIX dotted", "Q = first cut", "FACE = finite FOUR"],22)
+gl += line([(50,354),(117,354)],TEAL,2)+text(48,373,"H · native Post",12,TEAL,650)
+gl += line([(50,392),(117,392)],AMBER,2,"5 4")+text(48,411,"M · plan center",12,AMBER,650)
+gl += text(48,439,"H→M = M→C",13,INK,650)
+gl += text(48,460,"√2.5 EX-TENT each",12,SOFT)
+gl += text(48,487,"Red Door faces lie past",12,RED,650)
+gl += text(48,506,"their own EIGHT cut.",12,RED,650)
+gl += panel(658,113,436,256,"Door TWO · linked vertical section",
+            "Z / UP · Eye, Light and TABLE Camera have separate origins")
+side = lambda p:(870+60*p[2],345-25*p[1])
+door_two=gn["arcs"][1]
+eye=gn["fixed"]["eye"]["origin"]
+light=gn["fixed"]["light"]["origin"]
+cam=gn["fixed"]["table_camera"]["invariant_camera"]
+opening=door_two["center"]
+post=gn["fixed"]["post"]
+gl += line([side(p) for p in post],SOFT,1.6)
+gl += line([side(cam),side(opening)],TEAL,2,None,True)
+gl += line([side(eye),side(door_two["chart"]["A"]["hit"])],AMBER,2,"5 4",True)
+for q in door_two["pockets"]:
+    gl += line([side(light),side(q["center"])],RED if q["ordinal"]==1 else AMBER,1.3,"2 4",True)
+for p,label,dx,dy in [(eye,"Eye",6,-5),(light,"Light",7,-3),(cam,"Camera",7,-7),(opening,"Door center",9,3)]:
+    gl += dot(side(p),TEAL,4,label,dx,dy)
+for i,q in enumerate(door_two["pockets"]):
+    gl += dot(side(q["center"]),AMBER,3,f"P{i+1}",5,17)
+gl += text(934,190,"Eye 4.600000",12,AMBER,650)
+gl += text(934,209,"TABLE aim 6.201198",12,TEAL,650)
+gl += text(934,227,"TABLE down ∥ face",12,SOFT)
+gl += panel(658,384,436,147,"FOUR–SIX · which boundary comes first?",
+            "One ruler per H bearing · red beyond the EIGHT intersection")
+for j,i in enumerate([3,4,5]):
+    metric=gallery["metrics"][i]
+    y=449+24*j
+    start,end=779,971
+    stop=start+(end-start)*metric["cut"]/4.6
+    gl += text(678,y+5,metric["name"],13,INK,650)
+    gl += line([(start,y),(stop,y)],TEAL,2)
+    gl += line([(stop,y),(end,y)],RED,2,"4 4")
+    gl += dot((stop,y),TEAL,4)+dot((end,y),RED,4)
+    gl += text(981,y+5,f'{metric["delta"]:.6f}',12,RED,650)
+write("gallery-bearings","Eight Door Bearings · HALF through EIGHT",
+      "K-03 · the fixed Horse Stanchion, centered construction and own finite Door targets",
+      gl,"Exact entering build 67a515ca")
+
+
+def browser_arc(row, metric):
+    a = row["chart"]["A"]
+    pockets = [{"index":p["ordinal"],"center":p["center"],"ordered":p["ordered"],
+                "shell":p["shell"],"directed":p["optics"]["A"]["directed"],
+                "signedLight":p["optics"]["A"]["light"]["receiving"]["signed"],
+                "transport":{"t":p["transported_two"]["parameter"],
+                             "hit":p["transported_two"]["finite_hit"]}}
+               for p in row["pockets"]]
+    return {**metric, "index":row["index"],"source":row["source"],"center":row["center"],
+            "ordered":row["ordered"],"eyeHit":a["hit"],"eyeRange":row["door_cut"]["parameter"],
+            "cameraRange":row["table_aim"]["A"]["aimed"]["ray"]["cut"]["parameter"],
+            "receipts":row["receipts"],"pockets":pockets,
+            "outside":[p.count("outside")
+                       for p in [metric["finiteCorners"],*metric["finitePockets"]]]}
+
+
+browser_gallery = {
+    "H":gallery["H"],"M":gallery["M"],"shell":[world_min[::2],world_max[::2]],
+    "fixed":{"eye":gn["fixed"]["eye"]["origin"],"light":gn["fixed"]["light"]["origin"],
+             "camera":gn["fixed"]["table_camera"]["invariant_camera"],
+             "seat":gn["fixed"]["seat"],"post":gn["fixed"]["post"]},
+    "twoBearing":gn["arcs"][1]["bearing"],"pixels":gallery["pixels"]["A"],
+    "metrics":[browser_arc(row,metric) for row,metric in zip(gn["arcs"],gallery["metrics"])]
+}
+browser_path=ROOT/"gallery-bearings.html"
+source_html=browser_path.read_text()
+payload=json.dumps(browser_gallery,ensure_ascii=False,separators=(",", ":")).replace("<","\\u003c")
+source_html,count=re.subn(r'(<script type="application/json" id="gallery-bearings-evidence">).*?(</script>)',
+    lambda m:m[1]+payload+m[2],source_html,flags=re.S)
+assert count==1
+browser_path.write_text(source_html)
