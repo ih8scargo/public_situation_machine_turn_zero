@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "20ca8c4ffaab67760d416d932ada74c84b783f02",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr291-eight-bearing-inspectioning.json"
+  },
+  "candidate": "7eb2a580983dc0df7077f9f7fe8946b1c00381ec",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "Both authenticated arcs retain the authorized original and the held Door Cross. Cards TWO and FIVE give the two ends of the still-missing signed forward placement and inverse. The two Door ONE locative receipts and fourteen refusals retain their own eligibility."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Gallery returns the virtual viewpoint and signed obstruction comparison to the same registered pose. Its axis distinguishes shell and Door plane. The existing native Crossing, independently mounted TABLE reference and signed Return retain their scopes."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "30 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The preceding exact CR-291 executable recorded 926 tests, one inherited signed SOUNDING failure involving assets/js/app.js and one skip. This subsequent round adds the scoped witnesses above.",
+      "evidence": {
+        "commit": "ffe06cf4b609929a72ab66a64f37855eb443f9c9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-eight-bearing-inspectioning/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact ordinary pointer, touch and keyboard replays retained the eight Doors, both Pocketings, held original and both chart directions. The new Gallery pointer replay exercised the two axis endpoints, an elevated virtual view, live signed B reading and exact registered pose and focus Return. Both Harbor directions and four Head/Tail viewport cases passed.",
+      "evidence": {
+        "commit": "ffe06cf4b609929a72ab66a64f37855eb443f9c9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr291-eight-bearing-inspectioning/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr291-eight-bearing-inspectioning",
+      "served": "7eb2a580983dc0df7077f9f7fe8946b1c00381ec",
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
