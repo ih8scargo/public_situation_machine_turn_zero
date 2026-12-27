@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 690" role="img" aria-labelledby="title desc">
+<title id="title">CR-292 · Groundward Rugging, Seat, TABLE and NINTH Steering Wheel</title>
+<desc id="desc">The Groundward Square keeps one reference across two radius contact trials. A separate section places the underlying computer, Seat, prepared COB on the TABLE and the Wheel on the NINTH face. The footer preserves the Eye Bar, U13 and signed receiving limits.</desc>
+<style>
+  text{font-family:system-ui,sans-serif;fill:#17342d}.title{font-size:27px;font-weight:750}.heading{font-size:17px;font-weight:730}.small{font-size:13px}.panel{stroke:#a9b9b3;fill:#fff}.frame,.guide,.circle,.inside,.ray,.other{fill:none;stroke:#17342d;stroke-width:2}.guide{stroke-dasharray:3 4;stroke:#657870}.circle{stroke:#006774}.inside{stroke:#945821;stroke-dasharray:6 4}.other{stroke:#426051;stroke-dasharray:2 4}.ray{stroke:#006774;marker-end:url(#arrow)}.occupied{fill:#547a69;stroke:#244f40}.trial{fill:#f9f6ec;stroke:#945821}.point{fill:#006774}
+</style>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#006774"/></marker></defs>
+<rect width="1120" height="690" fill="#edf1ed"/>
+<text x="25" y="39" class="title">CR-292 · Groundward HERE HERE to the Steering Wheel</text>
+<text x="27" y="63" class="small">Bill Green XXVI · A-first · paired signed PRETEND readings · EX-TENT · TURN ZERO</text>
+<rect x="26" y="81" width="500" height="293" rx="8" class="panel"/><text x="43" y="109" class="heading">Here is the ground beneath your feet</text>
+<polyline points="201,291 341,291 341,151 201,151 201,291" class="frame"/>
+<circle cx="271" cy="221" r="70" class="circle"/><circle cx="271" cy="221" r="98.99494936611666" class="guide"/><circle cx="271" cy="221" r="40.25" class="inside"/><circle cx="271" cy="221" r="52.5" class="other"/>
+<circle cx="271" cy="221" r="4" class="point"/><text x="249" y="242" class="small">G</text>
+<circle cx="271" cy="291" r="3" class="point"/><circle cx="341" cy="221" r="3" class="point"/><circle cx="271" cy="151" r="3" class="point"/><circle cx="201" cy="221" r="3" class="point"/>
+<polyline points="268.9,223.1 273.1,223.1" class="frame"/>
+<polyline points="271,221 271,288" class="ray"/>
+<text x="46" y="343" class="small">Rugging r 1.15 · filed Groundward r 1.5 · r 2 side / r 2√2 corners</text>
+<text x="46" y="362" class="small">FORE remains its own finite segment. The bearing points toward the Monitor.</text>
+<rect x="540" y="81" width="554" height="293" rx="8" class="panel"/><text x="557" y="109" class="heading">Seat, DOWN UNDER, TABLE and one COB</text>
+<polyline points="589.5,307.76 607.9000000000001,307.76 637.5,288.05 619.0999999999999,288.05 589.5,307.76" class="inside"/>
+<polyline points="613.5,311 613.5,284" class="frame"/>
+<polyline points="719.5,230 719.5,203" class="frame"/>
+<circle cx="613.5" cy="278.87" r="7" class="trial"/><circle cx="719.5" cy="203" r="7" class="occupied"/>
+<circle cx="607.025" cy="281.3" r="4" class="point"/><circle cx="613.5" cy="266.99" r="3" class="point"/>
+<polyline points="664,229.45999999999998 775,229.45999999999998" class="frame"/><polyline points="919.15,221.89999999999998 939.85,221.89999999999998 963.3966558135121,204.71730521716688 942.696655813512,204.71730521716688 919.15,221.89999999999998" class="inside"/>
+<text x="623.5" y="259.99" class="small">Eye</text><text x="790" y="236" class="small">TABLE</text>
+<text x="565" y="334" class="small">Below · REAL PRETEND computer and its authored source</text>
+<text x="565" y="356" class="small">Seat · PRETEND one COB here    /    TABLE · same COB UP BY ONE</text>
+<text x="625.5" y="273.87" class="small">Seat</text><text x="730.5" y="195" class="small">COB</text>
+<text x="894" y="249" class="small">Two sides · one Wall</text>
+<text x="565" y="130" class="small">Signed UP is A +Y / B −Z. Structural TABLE 3.00; finished 3.02.</text>
+<rect x="26" y="390" width="500" height="212" rx="8" class="panel"/><text x="43" y="418" class="heading">Same reference · independent Regarding</text>
+<text x="46" y="443" class="small">Four Seat quarter turns · P radius .175, diameter .35.</text>
+<text x="46" y="467" class="small">The Eye position stays fixed. Its direction can turn or counter-turn.</text>
+<text x="46" y="493" class="small">The common Wall reverses U and N and keeps V.</text>
+<text x="46" y="519" class="small">TENTH plan · (u,v) ↔ (8−u,4−v). Center (4,2) stays.</text>
+<text x="46" y="545" class="small">EYE BAR toward HERE · nominal 2.00 · stock 1.99.</text>
+<text x="46" y="576" class="small">The prepared Head misses the finite Eye-level Bar by 1.138165426.</text>
+<rect x="540" y="390" width="554" height="212" rx="8" class="panel"/><text x="557" y="418" class="heading">Turn the Wheel to Regard this piece</text>
+<polyline points="798,559 914,559 914,443 798,443 798,559" class="frame"/>
+<polyline points="850.78,467.94 801.48,467.94 801.48,446.48 850.78,446.48 850.78,467.94" class="inside"/>
+<polyline points="854.26,467.94 903.56,467.94 903.56,446.48 854.26,446.48 854.26,467.94" class="other"/>
+<circle cx="826.13" cy="457.21" r="10.730000000000004" class="circle"/>
+<circle cx="856" cy="527.1" r="3" class="point"/>
+<text x="558" y="440" class="small">Native column · bore .04.</text>
+<text x="558" y="465" class="small">Flat receiver preview · rim .37.</text>
+<text x="558" y="490" class="small">The front and back apertures</text>
+<text x="558" y="508" class="small">retain their own roles.</text>
+<text x="929" y="513" class="small">Parent Square</text>
+<text x="929" y="540" class="small">Native hub projected</text>
+<text x="929" y="563" class="small">Actual mount HELD</text>
+<rect x="26" y="618" width="1068" height="52" rx="8" class="panel"/><text x="43" y="646" class="heading">Fixed Groundward HERE · same Line · available .01 · AT REST YELLOW</text>
+</svg>

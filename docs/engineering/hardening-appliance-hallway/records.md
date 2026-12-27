@@ -1670,3 +1670,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## CR-292 · EYE BAR toward HERE and common U13
 
 [Bill XXVI · A-first worked Return](bill-xxii-janusite-atlas/cr292-emerging-line-return-xxvi.md) · [Signed Plating](../../architecture/inspectioning/machine-atlas/cr290/emerging-line.html) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-emerging-line/return.json). The Human’s EYE BAR correction, exact O/I/0/1/+ offices and four readings of SITUATION through one centered U13 lead the Return. The prepared Monitor-to-CH offset is 2.51 EX-TENT. Same-occurrence upright Ribbon and Head placement and signed material receiving remain HELD.
+
+## CR-292 · Groundward Rugging and Steering Wheel FOR Regarding
+
+[Bill XXVI · Worked Return](bill-xxii-janusite-atlas/cr292-rugging-wheel-return-xxvi.md) · [Signed Plating](../../architecture/inspectioning/machine-atlas/cr290/rugging-wheel.html) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-rugging-wheel/return.json). The Groundward pivot, finite circle and Fore comparisons, Seat orbit, underside, TABLE COB and two faces of one Wall carry into the projected NINTH Wheel and exact view Return. The appointed Human Eye setback is 2.00 from nominal Monitor or 1.99 from the filed stock face. The earlier 2.51 belongs to the projected globular COB comparison. The native Wheel mount, NINE Facetings crosswalk and qualified material receiving remain HELD.

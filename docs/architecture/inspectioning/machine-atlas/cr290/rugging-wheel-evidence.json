@@ -1,0 +1,1917 @@
+{
+  "executable": "67f9d3e75a43572a151ff26c9389d3db45102619",
+  "ground": {
+    "boundary": [
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        5,
+        0,
+        -1
+      ],
+      [
+        5,
+        0,
+        -5
+      ],
+      [
+        1,
+        0,
+        -5
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ],
+    "center": [
+      3,
+      0,
+      -3
+    ],
+    "id": "grounded-HERE",
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "office": "FROM OUT OF THE GROUND FROM HERE",
+    "u": [
+      1,
+      0,
+      0
+    ],
+    "v": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "S": [
+    3,
+    1,
+    -3
+  ],
+  "P": [
+    3,
+    1.0999999999999999,
+    -3.175
+  ],
+  "E": [
+    3,
+    1.63,
+    -3
+  ],
+  "worldZero": [
+    3,
+    0,
+    -2
+  ],
+  "stock": {
+    "cb:glass": {
+      "bounds": [
+        [
+          2.2,
+          1.75,
+          -1.034
+        ],
+        [
+          3.8,
+          3.05,
+          -1.025
+        ]
+      ],
+      "revision": "1dd53ea42ab3f767e0e6f38792650cb482a76be725e3db564d0d07c8f60d6161"
+    },
+    "cb:monitor": {
+      "bounds": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          3.3,
+          -0.99
+        ]
+      ],
+      "revision": "a88eb119656f5fcb96f46c367ea7b78d5ee647c39a72c56f709ded42e622bc6a"
+    },
+    "cb:seat": {
+      "bounds": [
+        [
+          2.65,
+          1.04,
+          -3.35
+        ],
+        [
+          3.35,
+          1.1,
+          -2.65
+        ]
+      ],
+      "revision": "78efce1f32e6dd30ec8d5f756f8d8e473a6a4e7879fccb570eb31fd6399efe9a"
+    },
+    "cb:seat-back": {
+      "bounds": [
+        [
+          2.65,
+          1.1,
+          -3.4
+        ],
+        [
+          3.35,
+          1.75,
+          -3.34
+        ]
+      ],
+      "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+    },
+    "cb:square-axle": {
+      "bounds": [
+        [
+          2.94,
+          0,
+          -3.06
+        ],
+        [
+          3.06,
+          0.94,
+          -2.94
+        ]
+      ],
+      "revision": "8fafe992bf9f7abd76c28dc3227d74f3058b50c5cb57d2ab4bc588c503cdcc2a"
+    },
+    "cb:table": {
+      "bounds": [
+        [
+          4.5,
+          2.98,
+          -3.5
+        ],
+        [
+          7.5,
+          3.02,
+          -0.5
+        ]
+      ],
+      "revision": "9fbdd69c6e0a11e359936e74255daa6718e92f8a2ab532a48bdaa037a831457a"
+    }
+  },
+  "opening": {
+    "open": {
+      "aperture_reference": "aperture-available",
+      "ceiling_y": 1.2,
+      "circle_identity": "opening-circle-available",
+      "far": 2.4,
+      "field_available": true,
+      "floor_y": -1.2,
+      "gallery_available": false,
+      "ground_start": [
+        0,
+        -1.2,
+        -3.2
+      ],
+      "near": 0,
+      "pivot": [
+        0,
+        -1.2,
+        1.2
+      ],
+      "radius": 1.15,
+      "responsibility": "THIS ONE CONSTITUTIONING HUMAN'S STANDINGING LANDINGING FROM HERE",
+      "seating_available": false,
+      "source": "opening-accomplished",
+      "status": "provisional geometric rehearsal; no new FROM"
+    },
+    "initial": {
+      "aperture_reference": "aperture-available",
+      "ceiling_y": 1.2,
+      "circle_identity": "opening-circle-available",
+      "far": 2.4,
+      "field_available": false,
+      "floor_y": -1.2,
+      "gallery_available": false,
+      "ground_start": [
+        0,
+        -1.2,
+        -3.2
+      ],
+      "near": 0,
+      "pivot": [
+        0,
+        -1.2,
+        1.2
+      ],
+      "radius": 1.15,
+      "responsibility": "THIS ONE CONSTITUTIONING HUMAN'S STANDINGING LANDINGING FROM HERE",
+      "seating_available": false,
+      "source": "human-standing",
+      "status": "provisional geometric rehearsal; no new FROM"
+    },
+    "seated": {
+      "aperture_reference": "aperture-available",
+      "ceiling_y": 1.2,
+      "circle_identity": "opening-circle-available",
+      "far": 2.4,
+      "field_available": true,
+      "floor_y": -1.2,
+      "gallery_available": false,
+      "ground_start": [
+        0,
+        -1.2,
+        -3.2
+      ],
+      "near": 0,
+      "pivot": [
+        0,
+        -1.2,
+        1.2
+      ],
+      "radius": 1.15,
+      "responsibility": "THIS ONE CONSTITUTIONING HUMAN'S STANDINGING LANDINGING FROM HERE",
+      "seating_available": true,
+      "source": "opening-accomplished",
+      "status": "provisional geometric rehearsal; no new FROM"
+    },
+    "restore": {
+      "aperture_reference": "aperture-available",
+      "ceiling_y": 1.2,
+      "circle_identity": "opening-circle-available",
+      "far": 2.4,
+      "field_available": true,
+      "floor_y": -1.2,
+      "gallery_available": false,
+      "ground_start": [
+        0,
+        -1.2,
+        -3.2
+      ],
+      "near": 0,
+      "pivot": [
+        0,
+        -1.2,
+        1.2
+      ],
+      "radius": 1.15,
+      "responsibility": "THIS ONE CONSTITUTIONING HUMAN'S STANDINGING LANDINGING FROM HERE",
+      "seating_available": true,
+      "source": "opening-accomplished",
+      "status": "provisional geometric rehearsal; no new FROM"
+    },
+    "fixed_before": {
+      "basis": "human-standing",
+      "here": "here",
+      "human": "human"
+    },
+    "fixed_after": {
+      "basis": "human-standing",
+      "here": "here",
+      "human": "human"
+    },
+    "aperture": {
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "half_size": 0.35,
+      "relation": "aperture-available"
+    },
+    "floorClearance": 0.85,
+    "direction": [
+      0,
+      0,
+      1
+    ],
+    "groundToOpening": [
+      [
+        0,
+        -1.2,
+        -3.2
+      ],
+      [
+        0,
+        -1.2,
+        0
+      ]
+    ],
+    "fieldContinuation": [
+      [
+        0,
+        -1.2,
+        0
+      ],
+      [
+        0,
+        -1.2,
+        2.4
+      ]
+    ]
+  },
+  "landCircle": {
+    "title": "THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE",
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b28a795b77b0c7df6f57478b6804eb451603c780/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/registrations.json#landinging",
+    "center": [
+      3,
+      0,
+      -3
+    ],
+    "radius": 1.5,
+    "segments": 8
+  },
+  "middles": [
+    [
+      3,
+      0,
+      -1
+    ],
+    [
+      5,
+      0,
+      -3
+    ],
+    [
+      3,
+      0,
+      -5
+    ],
+    [
+      1,
+      0,
+      -3
+    ]
+  ],
+  "corners": [
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      5,
+      0,
+      -1
+    ],
+    [
+      5,
+      0,
+      -5
+    ],
+    [
+      1,
+      0,
+      -5
+    ]
+  ],
+  "upright": {
+    "center": [
+      3,
+      1.0999999999999999,
+      -1
+    ],
+    "radius": 2
+  },
+  "fore": {
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "id": "square-axle/fore-edge",
+    "source": "source-world.json#/stock/cb:square-axle",
+    "forward": [
+      [
+        2.94,
+        0,
+        -2.94
+      ],
+      [
+        3.06,
+        0,
+        -2.94
+      ]
+    ],
+    "turn": 0,
+    "face": "upper",
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "reciprocal": [
+      [
+        3.06,
+        0,
+        -2.94
+      ],
+      [
+        2.94,
+        0,
+        -2.94
+      ]
+    ],
+    "order": [
+      1,
+      2
+    ],
+    "native_return": [
+      [
+        2.94,
+        0,
+        -2.94
+      ],
+      [
+        3.06,
+        0,
+        -2.94
+      ]
+    ]
+  },
+  "six": {
+    "axisA": [
+      0,
+      1,
+      0
+    ],
+    "axisB": [
+      0,
+      0,
+      -1
+    ],
+    "base": [
+      4.5,
+      0,
+      -2.5
+    ],
+    "diameter": 6,
+    "height": 6,
+    "mountedGroundwardBinding": null,
+    "top": [
+      4.5,
+      6,
+      -2.5
+    ]
+  },
+  "cabinet": {
+    "point": [
+      3,
+      0.46199999999999986,
+      -3.051999999999999
+    ],
+    "b": [
+      6,
+      1.9680000000000004,
+      -0.06199999999999983
+    ],
+    "atNine": [
+      6,
+      1.5,
+      -2
+    ],
+    "boundaries": [
+      [
+        2.6,
+        3.4
+      ],
+      [
+        0.12,
+        0.85
+      ],
+      [
+        -3.4,
+        -2.6
+      ]
+    ],
+    "radiusMax": 0.5656854249492379
+  },
+  "bodied": {
+    "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications",
+    "foot": [
+      3,
+      0,
+      -3
+    ],
+    "chord": [
+      [
+        6,
+        3,
+        -2
+      ],
+      [
+        6,
+        4,
+        -2
+      ]
+    ],
+    "axial_comparison": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3
+      ]
+    ]
+  },
+  "cob": {
+    "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications",
+    "point": [
+      6,
+      4,
+      -2
+    ],
+    "filed_center": [
+      3,
+      6.13,
+      1.5
+    ],
+    "material_identity": "cob"
+  },
+  "table": {
+    "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+    "structural_table": [
+      6,
+      3,
+      -2
+    ],
+    "displacement": [
+      0,
+      3,
+      0
+    ],
+    "finished_table": [
+      6,
+      3.02,
+      -2
+    ],
+    "invariant_camera": [
+      6,
+      6,
+      -2
+    ]
+  },
+  "orbit": [
+    {
+      "degrees": 0,
+      "point": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "b": [
+        6,
+        1.8449999999999998,
+        -0.6999999999999998
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "aimed": [
+        0,
+        0,
+        1
+      ],
+      "counter": [
+        0,
+        0,
+        1
+      ],
+      "onPan": true,
+      "backClearance": 0.16500000000000004
+    },
+    {
+      "degrees": 90,
+      "point": [
+        2.825,
+        1.0999999999999999,
+        -3
+      ],
+      "b": [
+        5.825,
+        2.0199999999999996,
+        -0.6999999999999998
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "aimed": [
+        1,
+        0,
+        6.123233995736766e-17
+      ],
+      "counter": [
+        0,
+        0,
+        1
+      ],
+      "onPan": true,
+      "backClearance": 0.33999999999999986
+    },
+    {
+      "degrees": 180,
+      "point": [
+        3,
+        1.0999999999999999,
+        -2.825
+      ],
+      "b": [
+        6,
+        2.1949999999999994,
+        -0.6999999999999998
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "aimed": [
+        1.2246467991473532e-16,
+        0,
+        -1
+      ],
+      "counter": [
+        0,
+        0,
+        1
+      ],
+      "onPan": true,
+      "backClearance": 0.5149999999999997
+    },
+    {
+      "degrees": 270,
+      "point": [
+        3.175,
+        1.0999999999999999,
+        -3
+      ],
+      "b": [
+        6.175,
+        2.0199999999999996,
+        -0.6999999999999998
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "aimed": [
+        -1,
+        0,
+        -1.8369701987210297e-16
+      ],
+      "counter": [
+        0,
+        0,
+        1
+      ],
+      "onPan": true,
+      "backClearance": 0.33999999999999986
+    },
+    {
+      "degrees": 360,
+      "point": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "b": [
+        6,
+        1.8449999999999998,
+        -0.6999999999999998
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "aimed": [
+        -2.4492935982947064e-16,
+        0,
+        1
+      ],
+      "counter": [
+        0,
+        0,
+        1
+      ],
+      "onPan": true,
+      "backClearance": 0.16500000000000004
+    }
+  ],
+  "squareOrbit": [
+    {
+      "degrees": 0,
+      "corners": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -5
+        ]
+      ],
+      "chartB": [
+        [
+          4,
+          4.02,
+          0.4
+        ],
+        [
+          8,
+          4.02,
+          0.4
+        ],
+        [
+          8,
+          0.019999999999999574,
+          0.4
+        ],
+        [
+          4,
+          0.019999999999999574,
+          0.4
+        ]
+      ],
+      "returnResidual": 0
+    },
+    {
+      "degrees": 90,
+      "corners": [
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1.0000000000000002,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -1.0000000000000002
+        ]
+      ],
+      "chartB": [
+        [
+          8,
+          4.02,
+          0.4
+        ],
+        [
+          8,
+          0.019999999999999574,
+          0.4
+        ],
+        [
+          4,
+          0.019999999999999574,
+          0.4
+        ],
+        [
+          4,
+          4.02,
+          0.4
+        ]
+      ],
+      "returnResidual": 2.220446049250313e-16
+    },
+    {
+      "degrees": 180,
+      "corners": [
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1.0000000000000002,
+          0,
+          -5
+        ],
+        [
+          0.9999999999999996,
+          0,
+          -1.0000000000000002
+        ],
+        [
+          5,
+          0,
+          -0.9999999999999996
+        ]
+      ],
+      "chartB": [
+        [
+          8,
+          0.019999999999999574,
+          0.4
+        ],
+        [
+          4,
+          0.019999999999999574,
+          0.4
+        ],
+        [
+          3.9999999999999996,
+          4.02,
+          0.4
+        ],
+        [
+          8,
+          4.02,
+          0.4
+        ]
+      ],
+      "returnResidual": 4.965068306494546e-16
+    },
+    {
+      "degrees": 270,
+      "corners": [
+        [
+          1.0000000000000004,
+          0,
+          -5
+        ],
+        [
+          0.9999999999999996,
+          0,
+          -1.0000000000000004
+        ],
+        [
+          5,
+          0,
+          -0.9999999999999996
+        ],
+        [
+          5,
+          0,
+          -5
+        ]
+      ],
+      "chartB": [
+        [
+          4,
+          0.019999999999999574,
+          0.4
+        ],
+        [
+          3.9999999999999996,
+          4.02,
+          0.4
+        ],
+        [
+          8,
+          4.02,
+          0.4
+        ],
+        [
+          8,
+          0.019999999999999574,
+          0.4
+        ]
+      ],
+      "returnResidual": 4.440892098500626e-16
+    }
+  ],
+  "wall": {
+    "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+    "face": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0.7071067811865475,
+          0.7071067811865475
+        ],
+        [
+          0,
+          -0.7071067811865475,
+          0.7071067811865475
+        ]
+      ],
+      "center": [
+        3,
+        3.6181980515339465,
+        -0.6818019484660536
+      ],
+      "corners": [
+        [
+          2.55,
+          3.3000000000000003,
+          -1
+        ],
+        [
+          3.45,
+          3.3000000000000003,
+          -1
+        ],
+        [
+          3.45,
+          3.9363961030678927,
+          -0.3636038969321072
+        ],
+        [
+          2.55,
+          3.9363961030678927,
+          -0.3636038969321072
+        ]
+      ],
+      "extent": 0.9
+    },
+    "opposite": [
+      [
+        3.45,
+        3.3000000000000003,
+        -1
+      ],
+      [
+        2.55,
+        3.3000000000000003,
+        -1
+      ],
+      [
+        2.55,
+        3.9363961030678927,
+        -0.3636038969321072
+      ],
+      [
+        3.45,
+        3.9363961030678927,
+        -0.3636038969321072
+      ]
+    ],
+    "oppBasis": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      [
+        0,
+        0.7071067811865475,
+        -0.7071067811865475
+      ]
+    ],
+    "centerB": [
+      6,
+      4.338198051533946,
+      -3.2181980515339466
+    ],
+    "normalB": [
+      0,
+      0.7071067811865475,
+      0.7071067811865475
+    ]
+  },
+  "half": {
+    "from": [
+      0.5,
+      0,
+      -6.5
+    ],
+    "other": [
+      0.5,
+      0,
+      -2.5
+    ],
+    "seam": -2.5,
+    "localFour": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "otherFour": [
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "center": [
+      4,
+      2
+    ]
+  },
+  "wheel": {
+    "source": "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json",
+    "mount": null,
+    "endpoints": [
+      [
+        3,
+        1.5,
+        -2.48
+      ],
+      [
+        3,
+        1.5,
+        -2.36
+      ]
+    ],
+    "bore_radius": 0.04,
+    "signed_ribbon_to_column": null,
+    "flatCenter": [
+      1.97,
+      3.91,
+      -1
+    ],
+    "candidateRadius": 0.3700000000000001,
+    "hubProjection": [
+      3,
+      1.5,
+      -1
+    ],
+    "axis": [
+      0,
+      0,
+      0.1200000000000001
+    ],
+    "gapToOpening": 0.5999999999999999,
+    "candidateReceiverDelta": [
+      -1.03,
+      2.41,
+      0
+    ],
+    "uprightMaxY": 3.0999999999999996,
+    "uprightClip": 1.3,
+    "uprightToFlatGap": 0.4400000000000004,
+    "widthFit": {
+      "radius": 0.8499999999999999,
+      "overrun": 0.47999999999999976,
+      "fraction": 0.28671122794850995,
+      "edgeX": [
+        1.2047549412116405,
+        2.7352450587883594
+      ]
+    }
+  },
+  "ninth": {
+    "parent": [
+      [
+        1,
+        0.3999999999999999,
+        -1
+      ],
+      [
+        5,
+        0.3999999999999999,
+        -1
+      ],
+      [
+        5,
+        4.4,
+        -1
+      ],
+      [
+        1,
+        4.4,
+        -1
+      ]
+    ],
+    "flat": {
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "id": "ninth-flat",
+      "corners": [
+        [
+          2.82,
+          3.54,
+          -1
+        ],
+        [
+          1.12,
+          3.54,
+          -1
+        ],
+        [
+          1.12,
+          4.28,
+          -1
+        ],
+        [
+          2.82,
+          4.28,
+          -1
+        ]
+      ],
+      "basis": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "thickness": 0.02
+    },
+    "aperture": [
+      [
+        [
+          2.94,
+          3.54,
+          -1
+        ],
+        [
+          4.64,
+          3.54,
+          -1
+        ],
+        [
+          4.64,
+          4.28,
+          -1
+        ],
+        [
+          2.94,
+          4.28,
+          -1
+        ]
+      ],
+      [
+        [
+          2.94,
+          3.54,
+          -0.88
+        ],
+        [
+          4.64,
+          3.54,
+          -0.88
+        ],
+        [
+          4.64,
+          4.28,
+          -0.88
+        ],
+        [
+          2.94,
+          4.28,
+          -0.88
+        ]
+      ]
+    ]
+  },
+  "bank": {
+    "rows": [
+      {
+        "bank": 0.39878148133715247,
+        "distance": 1.931563941073692,
+        "issue": 0,
+        "point": [
+          -0.3622780919709212,
+          0.3440297708904742,
+          3.8826220572529615
+        ],
+        "tangent": [
+          -0.936412946240532,
+          -0.1793202707438853,
+          0.30162068001625175
+        ],
+        "up": [
+          -0.038244007954466294,
+          0.9065974356083897,
+          0.42026002141991875
+        ]
+      },
+      {
+        "bank": 0.4266934398308256,
+        "distance": 2.0642326531100674,
+        "issue": 0,
+        "point": [
+          -0.48668145748839486,
+          0.320226843893217,
+          3.922096231945788
+        ],
+        "tangent": [
+          -0.9387474613422028,
+          -0.1795992414143058,
+          0.2941042609466506
+        ],
+        "up": [
+          -0.03228780701204363,
+          0.8955369440750742,
+          0.4438142396487864
+        ]
+      },
+      {
+        "bank": 0.45489112430917256,
+        "distance": 2.2001898540072053,
+        "issue": 0,
+        "point": [
+          -0.6143993059005504,
+          0.2957599598539773,
+          3.961768429492241
+        ],
+        "tangent": [
+          -0.9398518183134033,
+          -0.18040496166609243,
+          0.2900562176876154
+        ],
+        "up": [
+          -0.025286278287800695,
+          0.8835697954881966,
+          0.4676163177555916
+        ]
+      }
+    ],
+    "source": "docs/visual-witnesses/appliance-cutaway-nav/shared-course.json"
+  },
+  "doors": [
+    {
+      "id": "ROOMING/01",
+      "pivot": [
+        3,
+        1,
+        -3
+      ],
+      "inverse": 0,
+      "targets": [
+        {
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "ordinal": 1
+        },
+        {
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "ordinal": 2
+        }
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "angle": 0,
+      "camera": [
+        6,
+        6,
+        -2
+      ]
+    },
+    {
+      "id": "ROOMING/02",
+      "pivot": [
+        3,
+        1,
+        -3
+      ],
+      "inverse": 0,
+      "targets": [
+        {
+          "center": [
+            3.4743416490252566,
+            1.63,
+            -1.576975052924229
+          ],
+          "ordinal": 1
+        },
+        {
+          "center": [
+            4.020794323559794,
+            1.63,
+            0.06238297067938037
+          ],
+          "ordinal": 2
+        }
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "angle": -32.27564431457763,
+      "camera": [
+        6,
+        6,
+        -2
+      ]
+    },
+    {
+      "id": "ROOMING/03",
+      "pivot": [
+        3,
+        1,
+        -3
+      ],
+      "inverse": 0,
+      "targets": [
+        {
+          "center": [
+            2.2715356032320515,
+            1.63,
+            -1.6887640858176935
+          ],
+          "ordinal": 1
+        },
+        {
+          "center": [
+            1.4323275793635057,
+            1.63,
+            -0.17818964285431171
+          ],
+          "ordinal": 2
+        }
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "angle": -79.7651972365768,
+      "camera": [
+        6,
+        6,
+        -2
+      ]
+    },
+    {
+      "id": "ROOMING/04",
+      "pivot": [
+        3,
+        1,
+        -3
+      ],
+      "inverse": 0,
+      "targets": [
+        {
+          "center": [
+            1.5291289864636197,
+            1.63,
+            -2.705825797292724
+          ],
+          "ordinal": 1
+        },
+        {
+          "center": [
+            -0.16534882482273883,
+            1.63,
+            -2.3669302350354524
+          ],
+          "ordinal": 2
+        }
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "angle": -129.40066066347944,
+      "camera": [
+        6,
+        6,
+        -2
+      ]
+    },
+    {
+      "id": "ROOMING/05",
+      "pivot": [
+        3,
+        1,
+        -3
+      ],
+      "inverse": 1.7763568394002505e-15,
+      "targets": [
+        {
+          "center": [
+            2.128142709421355,
+            1.63,
+            -4.2206002068101025
+          ],
+          "ordinal": 1
+        },
+        {
+          "center": [
+            1.1237427179212052,
+            1.63,
+            -5.626760194910311
+          ],
+          "ordinal": 2
+        }
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "angle": 164.82708465447476,
+      "camera": [
+        6,
+        6,
+        -2
+      ]
+    },
+    {
+      "id": "ROOMING/06",
+      "pivot": [
+        3,
+        1,
+        -3
+      ],
+      "inverse": 1.7763568394002505e-15,
+      "targets": [
+        {
+          "center": [
+            3.590878947868752,
+            1.63,
+            -4.3787175450270865
+          ],
+          "ordinal": 1
+        },
+        {
+          "center": [
+            4.271585316479955,
+            1.63,
+            -5.967032405119893
+          ],
+          "ordinal": 2
+        }
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "angle": 106.09081634885217,
+      "camera": [
+        6,
+        6,
+        -2
+      ]
+    },
+    {
+      "id": "ROOMING/07",
+      "pivot": [
+        3,
+        1,
+        -3
+      ],
+      "inverse": 0,
+      "targets": [
+        {
+          "center": [
+            4.265492231598161,
+            1.63,
+            -3.805313238289739
+          ],
+          "ordinal": 1
+        },
+        {
+          "center": [
+            5.723368882279267,
+            1.63,
+            -4.733052925086806
+          ],
+          "ordinal": 2
+        }
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "angle": 71.76059915334885,
+      "camera": [
+        6,
+        6,
+        -2
+      ]
+    },
+    {
+      "id": "ROOMING/08",
+      "pivot": [
+        3,
+        1,
+        -3
+      ],
+      "inverse": 0,
+      "targets": [
+        {
+          "center": [
+            4.493839809701556,
+            1.63,
+            -2.864196380936222
+          ],
+          "ordinal": 1
+        },
+        {
+          "center": [
+            6.214778211410643,
+            1.63,
+            -2.707747435326305
+          ],
+          "ordinal": 2
+        }
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "angle": 34.09497795476556,
+      "camera": [
+        6,
+        6,
+        -2
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "Groundward and originating Needle",
+      "ordinal": 0,
+      "charts": {
+        "A": "eighteenth:configuration/here/0",
+        "B": "eighteenth:configuration/across/0"
+      }
+    },
+    {
+      "title": "Traversaling Seat",
+      "ordinal": 1,
+      "charts": {
+        "A": "eighteenth:configuration/here/1",
+        "B": "eighteenth:configuration/across/1"
+      }
+    },
+    {
+      "title": "Projectioning Crossing",
+      "ordinal": 2,
+      "charts": {
+        "A": "eighteenth:configuration/here/2",
+        "B": "eighteenth:configuration/across/2"
+      }
+    },
+    {
+      "title": "Table and S-E-A-M",
+      "ordinal": 3,
+      "charts": {
+        "A": "eighteenth:configuration/here/3",
+        "B": "eighteenth:configuration/across/3"
+      }
+    },
+    {
+      "title": "HERE Square and WEDGING",
+      "ordinal": 4,
+      "charts": {
+        "A": "eighteenth:configuration/here/4",
+        "B": "eighteenth:configuration/across/4"
+      }
+    },
+    {
+      "title": "FIFTH Purchasing Surfacing",
+      "ordinal": 5,
+      "charts": {
+        "A": "eighteenth:configuration/here/5",
+        "B": "eighteenth:configuration/across/5"
+      }
+    },
+    {
+      "title": "Reliable AT REST",
+      "ordinal": 6,
+      "charts": {
+        "A": "eighteenth:configuration/here/6",
+        "B": "eighteenth:configuration/across/6"
+      }
+    },
+    {
+      "title": "Particular Deformationing",
+      "ordinal": 7,
+      "charts": {
+        "A": "eighteenth:configuration/here/7",
+        "B": "eighteenth:configuration/across/7"
+      }
+    },
+    {
+      "title": "Bow String",
+      "ordinal": 8,
+      "charts": {
+        "A": "eighteenth:configuration/here/8",
+        "B": "eighteenth:configuration/across/8"
+      }
+    },
+    {
+      "title": "NINTH Flat and Perch",
+      "ordinal": 9,
+      "charts": {
+        "A": "eighteenth:configuration/here/9",
+        "B": "eighteenth:configuration/across/9"
+      }
+    }
+  ],
+  "courses": [
+    {
+      "office": "XT first",
+      "from": [
+        3,
+        2.4,
+        -1.01
+      ],
+      "toward": [
+        3,
+        2.4,
+        -0.99
+      ],
+      "b": [
+        [
+          6,
+          4.01,
+          -2
+        ],
+        [
+          6,
+          4.029999999999999,
+          -2
+        ]
+      ]
+    },
+    {
+      "office": "XT second",
+      "from": [
+        3,
+        2.4,
+        -0.99
+      ],
+      "toward": [
+        3,
+        2.4,
+        -0.97
+      ],
+      "b": [
+        [
+          6,
+          4.029999999999999,
+          -2
+        ],
+        [
+          6,
+          4.05,
+          -2
+        ]
+      ]
+    },
+    {
+      "office": "YT first",
+      "from": [
+        3,
+        2.4,
+        -1.01
+      ],
+      "toward": [
+        3,
+        2.4,
+        -0.99
+      ],
+      "b": [
+        [
+          6,
+          4.01,
+          -2
+        ],
+        [
+          6,
+          4.029999999999999,
+          -2
+        ]
+      ]
+    },
+    {
+      "office": "YT second",
+      "from": [
+        3,
+        2.4,
+        -0.99
+      ],
+      "toward": [
+        3,
+        2.4,
+        -0.97
+      ],
+      "b": [
+        [
+          6,
+          4.029999999999999,
+          -2
+        ],
+        [
+          6,
+          4.05,
+          -2
+        ]
+      ]
+    }
+  ],
+  "inputStops": {
+    "keyboard_source": null,
+    "tick": null,
+    "inverse": null,
+    "firstMissing": "Bind the actual authoring control and its accepted semantic edit to the released backward airplane tick under the same TERM."
+  },
+  "eye": {
+    "nominal": [
+      3,
+      1.63,
+      -1
+    ],
+    "stock": [
+      3,
+      1.63,
+      -1.01
+    ],
+    "eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "setback": [
+      0,
+      0,
+      -2
+    ],
+    "stockSetback": [
+      0,
+      0,
+      -1.99
+    ],
+    "bSetback": [
+      0,
+      -2,
+      0
+    ],
+    "rim": [
+      [
+        1.8,
+        1.63,
+        -3
+      ],
+      [
+        4.2,
+        1.63,
+        -3
+      ]
+    ],
+    "head": [
+      4.27512825676143,
+      0.4955521660321313,
+      -2.9470434749072902
+    ],
+    "lineMiss": 1.1356831783311239,
+    "finiteMiss": 1.1381654258095766,
+    "olderCHProjection": [
+      0,
+      0,
+      2.51
+    ],
+    "closestPoint": [
+      4.2,
+      1.63,
+      -3
+    ]
+  },
+  "foreRoots": [
+    1.0009002025911764,
+    4.999099797408824
+  ],
+  "wheelClip": [
+    1.1265006004804805,
+    4.8734993995195195
+  ],
+  "fixed": {
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "zero": [
+      3,
+      0,
+      -2
+    ]
+  }
+}

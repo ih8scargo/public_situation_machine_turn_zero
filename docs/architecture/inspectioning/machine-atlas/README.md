@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [CR-292 · Groundward Rugging and Steering Wheel](cr290/rugging-wheel.html). Signed feet-to-Wheel Plating and exact local view Return.
+
 > [CR-292 · EYE BAR toward HERE and common U13](cr290/emerging-line.html). Signed CH reference, Ribbon and Head, four SITUATION readings and the measured receiving limits.
 
 > [CR-291 · Sacral .175 and CAP 1.75](cr290/sacral-wm.html). The A-first Plating carries signed Hip and CAP comparisons, Station 26 and U13 toward NINTH.
