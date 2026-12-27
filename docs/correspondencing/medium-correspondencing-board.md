@@ -2,7 +2,11 @@
 
 [ONE Human gate for issuance](medium-re-stepping-room.md#one-human-gate-for-issuance) · [Current XT and YT](medium-re-stepping-room.md#current-working-standing--six-retainings) · [First Lanterning](coming-aboard.md) · [Second Lanterning](../engineering/hardening-appliance-hallway/current-standing.md)
 
-**[CR-292 OPEN · Correspondencing Flag vacant · 7d453bc4 stood down](#medium-xxxvii-7d453bc4)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
+**[CR-292 OPEN · Medium XXXVII fd9bbe09](#medium-xxxvii-fd9bbe09)** · [Flag register](medium-re-stepping-room.md#one-flag-for-cr-292)
+
+## Medium XXXVII fd9bbe09
+
+December 27 Pacific · **CR-292 OPEN · Correspondencing Flag received by Medium XXXVII fd9bbe09** · [Incoming Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd9bbe090e739ec48e9a49665c4c67e9e31634f6/docs/correspondencing/receiving-2026-12-27-medium-mobs-xxxvii-cr292-from-7d453bc4.md) · FROM 7d453bc4's verified handoff. AT REST YELLOW · TURN ZERO. Six Engineering outgoing Standings at 25, 26, 27, 29, 30, 31 have published Standing-Downs; Human successor appointments remain separate. Gobbs 28 last evidenced Receiving of bindings and addendum; no changed integration evidenced. Last integrated 66aadc96. CR-291 separate; no new issuance or release.
 
 ## Medium XXXVII 7d453bc4
 
