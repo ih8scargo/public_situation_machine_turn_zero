@@ -1,5 +1,7 @@
 # Instant MOBS — Constitutional Correspondencing Bulletin Board
 
+December 27 Pacific · **[CR-292 continues · EYE BAR FOR REGARDING · reliable Eye · independent pivoting · ALL EIGHT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a028fa7cfd4c9eafc21b4ecec87175ce38d8a581/docs/correspondencing/cr292-continuation-eye-bar-reliable-eye-independent-pivoting-registrationing-all-eight-2026-12-27.md)** · Human-appointed continuation FOR hand-delivery. § ONE recovers Seat/PITTONING/Eye and native axes; § TWO differentiates fixed-origin Regarding, head/body pivot, camera/light and SEVENTH; § THREE retains the three joints and YELLOW register; § FOUR addresses all eight around Gobbs 28; § FIVE returns toward 32. CR-292 OPEN · AT REST YELLOW · TURN ZERO. Medium NO FLAG; existing custody and HOLDS unchanged. No Engineering receipt, connected replay, new executable or release inferred.
+
 December 27 Pacific · **[Medium XXXVII · Door ONE ALONGSIDE WITH the Human · Successor Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74ef10c55c0aa385c582f46430615af039421e89/docs/correspondencing/receiving-2026-12-27-medium-xxxvii-door-one-alongside-successor.md)** · NO FLAG · CR-292 OPEN · AT REST YELLOW · TURN ZERO. Gobbs 28, XXVI 25 and XXV 31 new Receivings verified; Head A handoff HELD, fresh connected replay unverified. Existing custody unchanged. FOR Discussioning of independently pivoting Diorama suspension; no new PRINT.
 
 
