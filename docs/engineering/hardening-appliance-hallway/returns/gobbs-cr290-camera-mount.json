@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "a692fc876561df4db32264c5785b7c446fc354fa",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-camera-mount.json"
+  },
+  "candidate": "0867a9e3311ed2c454c8e446707e083516b7dce0",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The authorized authored source and held Door Cross retain their verified reads. The registered computational Camera supplies its own finite target comparison. Door TWO’s directed receiver, the original-to-Door transform and physical installation require their own qualifying evidence."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The Crossing, seated Gallery and existing TWO and FIVE observations all consume the signed registration, with the earlier local corner, Eye and issued Purchase retained and available for Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "19 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The carried full native baseline recorded 914 tests, one inherited signed SOUNDING failure involving `assets/js/app.js`, and one skip. This increment changes only the ordinary JavaScript reading and its browser check.",
+      "evidence": {
+        "commit": "d5c81e6c15affc7926eed7372f59f8b4f35ad383",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-camera-mount/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact connected pointer, touch and keyboard replay took Door TWO first, selected the rendered TABLE Camera, returned to the seated Eye and exercised all sixteen signed Pocketings. Four Crossing entries were tested in each chart with actual Camera pose, return and adverse event checks. Authenticated TWO and FIVE showed the registered source. Separate Teacher–Student courses in both directions recovered and withdrew the authorized original with no material election or private history disclosure. The two Door ONE locative receipts reopened and fourteen other receiver attempts refused.",
+      "evidence": {
+        "commit": "d5c81e6c15affc7926eed7372f59f8b4f35ad383",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-camera-mount/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-camera-mount",
+      "served": "0867a9e3311ed2c454c8e446707e083516b7dce0",
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
