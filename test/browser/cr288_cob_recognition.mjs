@@ -702,6 +702,35 @@ async function checkHailing(pair) {
     assert.deepEqual((await five("return-five",chart,signed.center_clip)).returned, course.retained_four)
   }
   const other = side === "A" ? "B" : "A"
+  if (motorCards) {
+    const door = pupil.page.locator('[id="at-rest-choice-ROOMING/01"]')
+    await pupil.reveal(pupil.page.locator("#at-rest-things"), door)
+    await pupil.press(door)
+    await pupil.page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
+    const preview = await pupil.native("at-rest-native-iii", {
+      action:"bar-preview", door:"ROOMING/01", chart:side, address:[0.125,-0.1]
+    })
+    const ticket = preview.context?.native_iii?.bar?.ticket
+    assert.ok(ticket, preview.refusal)
+    const locked = await pupil.native("at-rest-native-iii", {action:"bar-lock",ticket})
+    assert.equal(locked.context?.native_iii?.bar?.phase,"locked",locked.refusal)
+    const crossed = await pupil.native("at-rest-native-iii", {action:"bar-cross",ticket})
+    const held = crossed.context?.native_iii?.bar_cross
+    assert.ok(held, crossed.refusal)
+    await pupil.open()
+    for (const chart of [side, other]) {
+      const current = await stage(chart)
+      assert.ok(current.center_clip,current.refusal)
+      const reply = await five("read-five",chart,current.center_clip)
+      assert.equal(reply.ordinary_five?.receipt,selected,reply.refusal)
+      const join = reply.ordinary_five.door_join
+      assert.equal(join.held.datum,held.datum)
+      assert.equal(join.seat_occasion,held.occasion)
+      assert.equal(join.source.mark.identity,pair.original.mark.identity)
+      assert.equal(join.first_missing,"signed_door_receiving_transform")
+      assert.equal(join.fifth_point,null)
+    }
+  }
   await pupil.page.reload()
   await pupil.open()
   const restored = await stage(other)
