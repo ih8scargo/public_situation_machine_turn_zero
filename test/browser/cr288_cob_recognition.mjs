@@ -8,6 +8,7 @@ const wobbling = process.env.PSM_CR289_WOBBLING === "1"
 const fiveStations = process.env.PSM_CR290_STATIONS === "1"
 const lessons = process.env.PSM_CR290_COB === "1"
 const motorCards = process.env.PSM_CR290_MOTOR === "1"
+const toeReading = process.env.PSM_CR290_TOES === "1"
 const motorOffices = process.env.PSM_CR290_MOTOR_OFFICES === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
@@ -791,6 +792,37 @@ async function checkHailing(pair) {
     assert.deepEqual((await five("return-five",chart,signed.center_clip)).returned, course.retained_four)
   }
   const other = side === "A" ? "B" : "A"
+  if (toeReading) {
+    const beforeToe = await pupil.snapshot()
+    const signedKeys = []
+    for (const chart of [side, other, side]) {
+      await pupil.part("harbor-chart").selectOption(chart)
+      await pupil.fill(pair.invitation)
+      await pupil.act("metadata", /Receipt of Hailing/)
+      await pupil.act("stage-center", /Staged toward my TWO CENTER/)
+      await pupil.press(pupil.part("ex-center-regard"))
+      const reading = pupil.part("ex-center-reading")
+      await reading.getByText(/same placed CENTER difference 0\.000000000 EX-TENT/).waitFor()
+      const account = await reading.textContent()
+      const rows = account.split("\n").filter(line => line.startsWith("N18 carrier "))
+      assert.equal(rows.length,3)
+      assert.ok(rows.some(line => line.includes("curved_civic") && line.includes("curved civic source")))
+      assert.ok(rows.some(line => line.includes("transported_coil") && line.includes("4 subdivisions")))
+      assert.ok(rows.some(line => line.includes("transported_bunting_cage") && line.includes("8 subdivisions")))
+      assert.match(account,/separation 0\.022277572 EX-TENT/)
+      assert.match(account,/Authorized attachment held/)
+      signedKeys.push(rows.map(line => line.split(" · revision ")[0]))
+      await pupil.press(pupil.part("ex-center-return"))
+      await pupil.part("ex-center-status").getByText(/Returned to the same accepted CENTER/).waitFor()
+    }
+    assert.deepEqual(signedKeys[0],signedKeys[1])
+    assert.deepEqual(signedKeys[0],signedKeys[2])
+    const final = await pupil.snapshot()
+    assert.equal(final.standing.turn,beforeToe.standing.turn)
+    assert.deepEqual(final.restep?.acquired,beforeToe.restep?.acquired)
+    await pupil.ctx.close()
+    return {supplier:pair.supplier, charts, turn:0, toeGap:0.022277572, exactReturn:true, signedKeys}
+  }
   if (motorCards) {
     const door = pupil.page.locator('[id="at-rest-choice-ROOMING/01"]')
     await pupil.reveal(pupil.page.locator("#at-rest-things"), door)
@@ -989,8 +1021,10 @@ async function checkHailing(pair) {
 }
 
 try {
-  const own = await checkOwn(JSON.parse(await readFile(process.env.PSM_CR288_OWN_FILE,"utf8")))
-  console.log(JSON.stringify({build,own}))
+  if (!toeReading) {
+    const own = await checkOwn(JSON.parse(await readFile(process.env.PSM_CR288_OWN_FILE,"utf8")))
+    console.log(JSON.stringify({build,own}))
+  }
   for (const pair of fixture) {
     const hailing = await checkHailing(pair)
     console.log(JSON.stringify({build,hailing}))

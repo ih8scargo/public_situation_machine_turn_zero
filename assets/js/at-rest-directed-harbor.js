@@ -1054,6 +1054,19 @@ export class DirectedHarbor {
   ribbonRegistrationRead(read, point) {
     if (!read) return []
     const {floor, passage, crossing, diagonal, helix, joint, bunting} = read
+    const n18Carriers = [joint.civic, joint.transported, joint.bunting_cage]
+    const carrierRows = n18Carriers.map(carrier => {
+      const [leading, trailing] = carrier.ordered_toes
+      const resolution = carrier.subdivisions ? `${carrier.subdivisions} subdivisions` : "curved civic source"
+      return `N18 carrier ${carrier.key.join(" / ")} · revision ${carrier.revision} · ${resolution} · ` +
+        `leading Toe ${point(leading.point)} and normal ${point(leading.ribbon_normal)} · ` +
+        `trailing face ${trailing.face}, Toe ${point(trailing.point)}.`
+    })
+    const [coil] = joint.transported.ordered_toes
+    const [cage] = joint.bunting_cage.ordered_toes
+    const delta = cage.point.map((coordinate,i) => coordinate - coil.point[i])
+    const centerGap = Math.hypot(...cage.rim_center.map((coordinate,i) => coordinate - coil.rim_center[i]))
+    const toeGap = Math.hypot(...delta)
     const line = points => points.map(point).join(" → ")
     return [
       "EIGHT × EIGHT × EIGHT · full EIGHT × EIGHT floor · two 8 × 4 halves · local FOUR retained",
@@ -1075,6 +1088,10 @@ export class DirectedHarbor {
         `Bunting U13 CENTER · .50 · dense sample ${bunting.u13.prepared_next.dense_sample} → Helical TWO · ${point(bunting.u13.point)}`,
         `N18 .68 → .72 · M19 shares the prepared centerline seam · civic and transported Toes retain their own frames`
       ] : []),
+      ...carrierRows,
+      `N18 · View ${read.chart} · same placed CENTER difference ${centerGap.toFixed(9)} EX-TENT · ` +
+        `leading Toe, eight minus four ${point(delta)} · separation ${toeGap.toFixed(9)} EX-TENT. ` +
+        "The selected carriers retain their own faces and Return. Authorized attachment held.",
       joint.first_missing
     ]
   }
