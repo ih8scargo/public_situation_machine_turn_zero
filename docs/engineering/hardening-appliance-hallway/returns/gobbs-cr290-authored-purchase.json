@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "1b706826185999b1e49cd577ef19916635d4757f",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-authored-purchase.json"
+  },
+  "candidate": "d8525758aec7e8f7b7941be5b3a7505ff3a3f986",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The Card recovers the verified authored point, signed datum and native chart inverse at the same Seat beside the prepared Cross. The Door receiving transform, original numbered Wall and installed support remain unresolved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Door TWO first reads its own signed opening. Each Gallery Pocketing retains its own finite comparison, native locative receipt or refusal. The Machine Atlas plate links both verified ordinary producers and exact open joints."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "72 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The carried full-suite baseline covers the preceding numbered Wall executable and recorded 914 native tests, one inherited signed SOUNDING failure for unavailable `assets/js/app.js`, and one skip.",
+      "evidence": {
+        "commit": "90dc0076ed6617b20ba1f911799ffe5926ccdc59",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-authored-purchase/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The recognized recipient recovered the live authorized original through TWO and FIVE in both chart orders beside the same held Cross. Authenticated reopen preserved the signed receiving point, chart inverse and refusal. Withdrawal removed the Card’s prior original. Door TWO’s own opening hit preceded comparison and remained separate from the prepared Pocketing 1 optical miss and missing directed receiver. All sixteen Gallery Pocketings were read in pointer, touch and keyboard runs. Both locative Door ONE receipts recovered at TURN ZERO. Supplier acquisition was seeded in an isolated fixture.",
+      "evidence": {
+        "commit": "90dc0076ed6617b20ba1f911799ffe5926ccdc59",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-authored-purchase/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-authored-purchase",
+      "served": "d8525758aec7e8f7b7941be5b3a7505ff3a3f986",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
