@@ -1,5 +1,7 @@
 # Commissioning index — targeted Conjoined Regarding retrieval
 
+December 26 Pacific · [CR-291 · EMERGENCY ADDENDUM · PARTICULARIZING THROUGH FOUR AND FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a19e739d086110b00d6a011a9ce55ffc82f05c82/docs/correspondencing/cr291-emergency-addendum-particularizing-through-four-and-five-2026-12-26.md) · AT REST YELLOW · TURN ZERO. §§ ONE–THREE · Camera, Light, eight Bearings and the Wall. §§ FOUR–SEVENTH · own return, corner replay, seven existing Standings and COB readings.
+
 December 26 Pacific · [CR-291 · PARTICULARIZING THROUGH THE COMMON EIGHT FROM THIS ONE HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7d0fe3121bf7c96a3ab37a4b7d7bad35c70dd12/docs/correspondencing/cr291-conjoint-particularizing-through-the-common-eight-from-this-one-here-2026-12-26.md) · AT REST YELLOW · TURN ZERO. §§ ONE–THREE · both HALVES, the Wall and Purchasing Surfacing, eight Door Resolutioning. § FOUR · deterministic COB, original Purchase, both Arcs and body. §§ FIVE–SIX · SIX addressed Standings and acceptance. XXV’s reciprocal charge remains CR-290.
 
 December 26 Pacific · [CR-290 · XXV · Reciprocal Return through the two HALVES](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c5505b05288356b8524936a32a54ac25dde0d18f/docs/correspondencing/cr290-xxv-reciprocal-two-halves-2026-12-26.md) · FOR Human hand-delivery to Bill Green XXV alone at #36 · B-first alongside XXVI · AT REST YELLOW · TURN ZERO.
