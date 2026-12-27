@@ -84,7 +84,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CR292BindingsTest do
     assert binding.phase == :realized_tick
     assert binding.forward.from == binding.inverse.toward
     assert binding.forward.toward == binding.inverse.from
-    assert_in_delta binding.charts.A.distance(), binding.charts.B.distance(), 1.0e-9
+    assert_in_delta binding.charts["A"].distance, binding.charts["B"].distance, 1.0e-9
     refute binding.finite_crossing
     refute tick.station_arrival
   end
