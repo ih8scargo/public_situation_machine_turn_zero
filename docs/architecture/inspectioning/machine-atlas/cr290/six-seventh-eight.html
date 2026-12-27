@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CR-292 · SIX fixed, SEVENTH pivot</title>
+<style>
+:root { color-scheme:dark; --paper:#131f21; --panel:#1b292b; --ink:#f5eedb; --muted:#c5cec0; --line:#54686a; --fixed:#9dd9d7; --trial:#f5bd78; --refuse:#ffa695; --field:#10191a }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.48 system-ui,sans-serif }
+main { max-width:1320px; margin:auto; padding:clamp(1rem,4vw,3rem) }
+h1,h2,h3,p { margin-top:0 }
+h1 { font:clamp(2rem,5vw,4.15rem)/1.03 Georgia,serif; letter-spacing:-.04em; max-width:19ch; margin-bottom:.6rem }
+h2 { font:1.6rem/1.15 Georgia,serif }
+h3 { font-size:1rem; margin:0 }
+p { max-width:75ch; margin-bottom:.7rem }
+a { color:var(--fixed) }
+header small { display:block; color:var(--fixed); margin-bottom:.5rem }
+header { border-bottom:1px solid var(--line); padding-bottom:1rem; margin-bottom:1rem }
+.controls { display:flex; flex-wrap:wrap; align-items:center; gap:.45rem 1rem; margin:0 0 .8rem }
+.controls label { display:flex; align-items:center; gap:.55rem }
+button,select,input { font:inherit }
+button,select,input[type="text"] { min-height:2.65rem; border:1px solid var(--line); border-radius:.3rem; padding:.36rem .72rem; color:var(--ink); background:var(--panel) }
+#precise { width:11.5rem; max-width:100% }
+button:hover { border-color:var(--trial) }
+button[aria-pressed="true"] { background:var(--fixed); color:var(--field) }
+:focus-visible { outline:3px solid var(--trial); outline-offset:2px }
+input[type="range"] { accent-color:var(--trial); width:clamp(105px,19vw,215px); min-height:2.55rem }
+#angle-output { min-width:3.4ch; font-variant-numeric:tabular-nums }
+#announcement { margin:0 0 1rem; min-height:1.5em; color:var(--trial) }
+.graphs { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); gap:.8rem; align-items:start }
+figure { margin:0; border:1px solid var(--line); background:var(--field); border-radius:.35rem; overflow:hidden }
+figcaption { padding:.45rem .7rem; color:var(--muted); border-top:1px solid var(--line); font-size:.87rem }
+svg { width:100%; display:block; height:auto }
+#roundabout { cursor:grab; touch-action:none }
+#roundabout:active { cursor:grabbing }
+.aside { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem }
+.aside figure:last-child { grid-column:1/-1 }
+.graph-label { fill:var(--ink); font:14px system-ui,sans-serif; paint-order:stroke; stroke:var(--field); stroke-width:4.5; stroke-linejoin:round }
+.station-label { fill:var(--ink); font:12px system-ui,sans-serif; paint-order:stroke; stroke:var(--field); stroke-width:4; stroke-linejoin:round }
+.muted { stroke:var(--muted); fill:none; opacity:.7 }
+.fixed { stroke:var(--fixed); fill:none }
+.trial { stroke:var(--trial); fill:none }
+.displacement { stroke:var(--refuse); fill:none }
+.guide { stroke-dasharray:5 5; opacity:.7 }
+.marker-fixed { fill:var(--fixed) }
+.marker-trial { fill:var(--trial) }
+.gridline { stroke:var(--line); opacity:.55 }
+.key { display:flex; flex-wrap:wrap; gap:.35rem 1rem; padding:.65rem 0 }
+.key b { font-weight:600 }
+.key .k-fixed { color:var(--fixed) }
+.key .k-trial { color:var(--trial) }
+.key .k-half { color:var(--refuse) }
+.details { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:1rem; margin-top:1rem }
+details, .readings { background:var(--panel); border:1px solid var(--line); padding:.7rem .9rem; border-radius:.35rem; margin-bottom:.75rem }
+summary { cursor:pointer; font-weight:650; padding:.2rem 0 }
+.table-wrap { overflow:auto; max-width:100%; margin-top:.45rem }
+table { border-collapse:collapse; width:100%; font-size:.9rem }
+th,td { padding:.35rem .6rem .35rem 0; text-align:left; border-bottom:1px solid var(--line) }
+td { font-variant-numeric:tabular-nums }
+pre { margin:.5rem 0; white-space:pre-wrap; overflow-wrap:anywhere; font-size:.8rem }
+.note { color:var(--muted); font-size:.9rem }
+footer { margin:1rem 0 0; border-top:1px solid var(--line); padding-top:.75rem }
+@media(max-width:860px) { .graphs,.details { grid-template-columns:minmax(0,1fr) } .aside { grid-template-columns:repeat(3,minmax(0,1fr)) } .aside figure:last-child { grid-column:auto } }
+@media(max-width:540px) { .aside { grid-template-columns:repeat(2,minmax(0,1fr)) } .aside figure:last-child { grid-column:1/-1 } }
+@media print {
+ :root { color-scheme:light; --paper:#fff; --panel:#fff; --ink:#172124; --muted:#31494b; --line:#a8b6b5; --fixed:#146569; --trial:#8d3e0b; --refuse:#a12e24; --field:#fff }
+ @page { size:A4 landscape; margin:9mm }
+ body { font-size:10pt } main { max-width:none; padding:0 }
+ header { margin-bottom:.5rem; padding-bottom:.45rem }
+ h1 { font-size:26pt }
+ .controls,.details,footer,#stock-reading { display:none }
+ .graphs { grid-template-columns:1.55fr 1fr; gap:5mm }
+ .aside { grid-template-columns:repeat(2,minmax(0,1fr)) }
+ .aside figure:last-child { grid-column:1/-1 }
+ .aside figure:last-child svg { max-height:45mm }
+ #roundabout { max-height:105mm }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<small>Bill Green XXVI · ONE Engineering Flag OVER ACROSS · CR-292</small>
+<h1>SIX fixed. SEVENTH toward EIGHT.</h1>
+<p>Pivot the prepared 24–28 stock around radial X. Compare it with fixed SIX and the original Station 28. This Plating exercises PRETEND only.</p>
+</header>
+<div class="controls" aria-label="Pivot controls">
+<label>Chart <select id="chart"><option>A</option><option>B</option></select></label>
+<label>Axis <select id="axis"><option value="radial">Radial X</option><option value="tangent">Tangent at 24</option></select></label>
+<label>Pivot <input id="angle" type="range" min="0" max="90" step="1" value="0"><span id="angle-output" aria-hidden="true">0°</span></label>
+<button id="zero" type="button">0°</button><button id="half" type="button">45°</button><button id="quarter" type="button">90°</button>
+<button id="cancel" type="button">Cancel pivot</button>
+</div>
+<div class="controls" aria-label="Precise trial">
+<label>Exact trial angle <input id="precise" type="text" inputmode="decimal" value="0" maxlength="80"></label>
+<button id="apply-precise" type="button">Apply angle</button>
+</div>
+<div class="controls" aria-label="Regarding controls">
+<button id="left" type="button">Turn left</button><button id="right" type="button">Turn right</button>
+<button id="above" type="button">Raise view</button><button id="below" type="button">Lower view</button>
+<button id="near" type="button">Zoom in</button><button id="far" type="button">Zoom out</button>
+<label>Target <select id="target"><option value="24">Pivot 24</option><option value="26">SEVENTH 26</option><option value="28">Original 28</option><option value="cage">Cage</option></select></label>
+<button id="keep" type="button">Keep Regard</button><button id="return" type="button">Return to kept Regard</button>
+</div>
+<p id="announcement" role="status" aria-atomic="true"></p>
+<div class="graphs">
+<figure>
+<svg id="roundabout" viewBox="0 0 700 455" role="img" tabindex="0" aria-label="Roundabout view. Drag to turn, Shift-drag to pan, wheel to magnify. Arrow keys turn or raise the view."></svg>
+<figcaption>Roundabout · drag to turn · Shift-drag to pan · wheel or pinch to magnify</figcaption>
+</figure>
+<div class="aside">
+<figure><svg id="plan" viewBox="0 0 300 250" role="img" aria-label="Plan stock comparison in the active chart"></svg><figcaption>Plan</figcaption></figure>
+<figure><svg id="upright" viewBox="0 0 300 250" role="img" aria-label="Upright stock comparison in the active chart"></svg><figcaption>Upright</figcaption></figure>
+<figure><svg id="end" viewBox="0 0 370 190" role="img" aria-label="End section of the active chart"></svg><figcaption>End section</figcaption></figure>
+</div>
+</div>
+<div class="key">
+<b class="k-fixed">Fixed SIX, original EIGHT and filed stock</b>
+<b class="k-trial">Moving SEVENTH and trial 28</b>
+<b class="k-half">From original 28 to trial 28</b>
+</div>
+<p id="stock-reading"></p>
+<div class="details">
+<section aria-label="Signed source and pose readings">
+<div class="readings">
+<h2>Pivot ledger</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Station source</th><th>Original</th><th>Trial</th></tr></thead>
+<tbody id="station-rows"></tbody>
+</table></div>
+<pre id="pose-reading"></pre>
+</div>
+<details>
+<summary>Fixed SIX, Eye, HERE, Camera and Return Arc</summary>
+<pre id="fixed-reading"></pre>
+</details>
+<details open>
+<summary>Where the .005 stands</summary>
+<pre id="half-reading"></pre>
+<p class="note">P, Q and their opposite HALF are shown at their actual positions. The points share the same receiver question even where their .005 separation is too small to read at drawing scale.</p>
+</details>
+</section>
+<section aria-label="Full-precision comparisons">
+<details open>
+<summary>From Floor and Cage</summary>
+<pre id="cage-reading"></pre>
+</details>
+<details open>
+<summary>Thirteen scissors addresses</summary>
+<p class="note">The .0375 increment is scalar. The ring’s 11.25° addresses and the .005 HALF require their own sources.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Station</th><th>FROM HERE</th><th>FROM OVER ACROSS</th><th>Length²</th></tr></thead>
+<tbody id="scissors-rows"></tbody>
+</table></div>
+</details>
+<details>
+<summary>Recorded native stock and full precision</summary>
+<p><a href="six-seventh-eight-evidence.json">Open the numeric ledger</a>. Every one-degree native stock sample is preserved with both exact chart sweeps and their measured errors.</p>
+</details>
+</section>
+</div>
+<footer><p>.01 available FOR Particularizing · AT REST YELLOW · TURN ZERO</p></footer>
+</main>
+<script type="module" src="./six-seventh-eight.mjs"></script>
+</body>
+</html>
