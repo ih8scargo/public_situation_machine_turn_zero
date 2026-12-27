@@ -1,0 +1,15 @@
+#closure-sheet figure img{display:block;width:100%;height:auto}
+.camera-fields label{min-width:0}
+.closure-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin:.65rem 0}
+.closure-actions button{border:1px solid #08736c;background:#08736c;color:#fff;padding:.4rem .65rem;border-radius:.22rem;font:inherit}
+.closure-actions #closure-reset,.closure-actions #closure-cancel{background:#fff;color:#075951}
+#closure-status{font-weight:700}
+#closure-detail,#closure-screen-reading{display:grid;grid-template-columns:minmax(6.6rem,1fr) minmax(0,3fr);gap:.28rem .7rem}
+#closure-detail dt,#closure-screen-reading dt{font-weight:650}
+#closure-detail dd,#closure-screen-reading dd{margin:0;overflow-wrap:anywhere}
+.closure-screen{display:grid;grid-template-columns:minmax(230px,340px) minmax(0,1fr);gap:1.1rem;align-items:center;margin:1rem 0}
+#closure-screen{display:block;width:100%;height:auto;background:#eef5ed;border:1px solid #c7d4cf}
+#closure-screen text{font:650 13px system-ui,sans-serif;fill:#163133}
+@media(max-width:645px){.closure-screen{display:block}}
+@media print{#closure-sheet > :not(figure){display:none}#closure-sheet figure{break-after:auto;margin:0}#closure-sheet figure img{height:164mm}.skip{display:none}}
+@page{size:A4 landscape;margin:9mm}

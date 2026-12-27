@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [CR-291 · From .39 back to .38](cr290/cap-closure.html). The K-05 continuation carries the signed depth, finite FORE EDGE, two Landinging references and NINTH preview.
+
 > [CR-291 · THROUGH SIX TOWARD FIVE](cr290/six-toward-five.html). K-05 places both Seat-back cuts, the transverse Return phases and Station 26 → sample 42 → I8 on one Plating.
 
 > [CR-291 · Both HALVES from the same HERE](cr290/common-eight.html). K-04 extends K-03 with freely aimed PRETEND, matched plan and elevation, the seven historical inspections and the directed FOUR→FIVE comparison.
