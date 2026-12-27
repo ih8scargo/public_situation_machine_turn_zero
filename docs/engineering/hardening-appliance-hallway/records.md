@@ -1614,3 +1614,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-290 Motor Card purchase · Worked Return](gobbs-groundward-standing/cr290-motor-card-purchase/interim.md) · Current own Door ONE Cross, independent Bar and signed native inverse read through the Cross and FIVE Cards. The authorized original mark and receiving Seat retain the first unbound Door transform.
 
 [Gobbs CR-290 Motor Card offices · Worked Return](gobbs-groundward-standing/cr290-motor-offices/interim.md) · Prepared bilateral FIVE, Cage, winding and Station controls recover their own signed references and Return. The native Door receiving transform, TEN, Wall/PITON and installed support remain held.
+
+[Gobbs CR-290 numbered Wall · Worked Return](gobbs-groundward-standing/cr290-numbered-wall/interim.md) · Numbered PRETEND Fold, Head–Tail interpolation in native and canvas units, and each Gallery receiver checked separately. The installed Wall and Door joins retain their first missing inputs.
