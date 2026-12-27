@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     AtRestBendingableOne,
     AtRestCenterRegarding,
     AtRestGoldRing,
+    AtRestFiveStations,
     AtRestCenteredCourse,
     AtRestObservationaryNetting,
     AtRestPurchasingSurfacing,
@@ -55,6 +56,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
       square: Map.put(square, :structural_tips, prepared.sections.tip.first),
       netting: AtRestObservationaryNetting.door_one(bar, square.delta),
       body: body(chart, prepared.hips, scope),
+      five_stations:
+        AtRestFiveStations.read(
+          chart,
+          prepared.hips,
+          Map.put(scope, :datum, datum.reference),
+          datum.four
+        ),
       body_from_one: AtRestGoldRing.body(chart),
       scissoring: AtRestGoldRing.scissoring(),
       cup: cup(chart, prepared.valve_order),
@@ -93,6 +101,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     }
   end
 
+  def fold_image([along, across, _], chart, sense), do: square(along, across, chart, sense, nil)
+
   defp square(along, across, chart, sense, e_course) do
     filed = AtRestBendingableOne.filed_square("constitutional:HERE")
     origin = hd(filed["boundary"])
@@ -103,6 +113,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     # at the reference bend. Positive and negative trials start from the same FOUR.
     native = [2 + along, 2 + across, 0]
     angle = sense * @bend
+    fixed = ClaspedSections.vector(filed["normal"], chart)
+    moving_basis = RoomRibbon.rotate([0, 0, 1], @axis, angle)
+    moving = sub(sign.(moving_basis), sign.([0, 0, 0]))
+
+    side =
+      cond do
+        abs(along + across) < 1.0e-9 -> :crease
+        along + across > 0 -> :moving
+        true -> :fixed
+      end
 
     before = [[0, 0, 0], [4, 0, 0], [4, 4, 0], [0, 4, 0]]
     after_fold = Enum.map(before, &fold(&1, angle))
@@ -124,6 +144,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
       particular: sign.(same_point),
       delta: sub(same_point, native),
       angle_degrees: angle * 180 / :math.pi(),
+      sense: sense,
+      face: side,
+      normals: %{fixed: fixed, moving: moving, elected: nil},
+      reference_marks:
+        Enum.map(
+          [near_tip: @upper_right, hinge: @center, stationary: hd(before)],
+          fn {office, position} ->
+            restored = fold(position, angle)
+
+            %{
+              office: office,
+              original: sign.(position),
+              image: sign.(restored),
+              inverse: sign.(fold(restored, -angle))
+            }
+          end
+        ),
       diagonal_a: diagonal_a,
       diagonal_a_reverse: Enum.reverse(diagonal_a),
       diagonal_b: diagonal_b,
@@ -193,6 +230,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
     reference = HelicalNext.reference()
     helix = HelicalNext.regarding(reference, chart)
     caging = AtRestCenterRegarding.caging_return(reference, chart)
+    gauge = AtRestFiveStations.gauge(chart, frame, reference, caging)
     ordered = Enum.map(helix.stations, &Map.take(&1, [:index, :sample, :degrees, :point, :basis]))
     table = ClaspedSections.table("A")
     table_center = List.replace_at(table.center, 1, table.top)
@@ -223,6 +261,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWobblingSquare do
 
     %{
       bridge: frame,
+      gauge: gauge,
       groundward_feet: intermediate,
       bridge_landing: landing,
       table: %{

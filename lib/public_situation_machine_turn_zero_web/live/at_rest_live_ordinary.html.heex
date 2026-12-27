@@ -396,6 +396,17 @@
             <details id="at-rest-ring-locality" hidden>
               <summary>Signed Square, FIVE, TEN and ZERO</summary>
               <pre id="at-rest-ring-locality-values" class="whitespace-pre-wrap"></pre>
+              <fieldset>
+                <legend>Synthetic shelf ledge</legend>
+                <button type="button" data-ring-ledge="2">Draw toward the fingertip</button>
+                <button type="button" data-ring-ledge="-2">Push away</button>
+                <button type="button" data-ring-ledge="0">Return the ledge to zero</button>
+                <p id="at-rest-ring-ledge-status" role="status"></p>
+                <details>
+                  <summary>Ordered Squares and inverse</summary>
+                  <pre id="at-rest-ring-ledge-values" class="whitespace-pre-wrap"></pre>
+                </details>
+              </fieldset>
             </details>
             <details id="at-rest-ring-calibration">
               <summary>Measure a Monitor ring</summary>
@@ -436,7 +447,26 @@
               <output data-ring-status aria-live="polite">No physical sizes measured.</output>
             </details>
             <section id="at-rest-wobbling-square" hidden aria-labelledby="at-rest-wobbling-heading">
-              <h3 id="at-rest-wobbling-heading">Wobbling Square · Station 24</h3>
+              <h3 id="at-rest-wobbling-heading">Wobbling Square</h3>
+              <fieldset id="at-rest-five-stations">
+                <legend>Regard Stations 24–28 in PRETEND</legend>
+                <button type="button" data-station-regard="24">Start at Station 24</button>
+                <button type="button" data-station-regard="-1">Previous Station</button>
+                <button type="button" data-station-regard="1">Next Station</button>
+                <button type="button" data-station-regard="28">Read back from Station 28</button>
+                <p id="at-rest-five-stations-status" role="status"></p>
+                <div class="overflow-x-auto">
+                  <table class="text-left">
+                    <caption>Prepared reference and trial departures</caption>
+                    <thead><tr><th scope="col">Station</th><th scope="col">Signed reference</th><th scope="col">Trial UP (EX-TENT)</th></tr></thead>
+                    <tbody id="at-rest-five-stations-rows"></tbody>
+                  </table>
+                </div>
+                <details>
+                  <summary>Selected Station’s signed offsets and return</summary>
+                  <pre id="at-rest-five-stations-values" class="whitespace-pre-wrap"></pre>
+                </details>
+              </fieldset>
               <p id="at-rest-wobbling-point" role="status"></p>
               <button type="button" data-native-iii="bar-fold" data-fold-sense="1" hidden>Hold the positive pinch</button>
               <button type="button" data-native-iii="bar-fold" data-fold-sense="-1" hidden>Hold the reciprocal pinch</button>

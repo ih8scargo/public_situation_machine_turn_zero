@@ -181,14 +181,14 @@ function regardingAt(m,yaw,pitch) {
     const a=breadth[i];
     return xy.flatMap((_,j)=>{const k=(j+1)%4;return quad([a[j],a[k],b[k],b[j]]);});
   });
-  const arc=m.arc.points.map((point,i)=>{
-    const actual=m.arc.trial[i], displacement=sub(actual,point);
+  const arc=m.arc.rows.map(({station,reference:point,particular:actual,displacement,signedUp,magnitude})=>{
     const first=local({origin:c,axes:[u,v,n]},point), second=local({origin:c,axes:[u,v,n]},actual);
-    return {station:m.arc.stations[i],reference:point,particular:actual,
+    return {station,reference:point,particular:actual,signedUp,magnitude,
       localReference:first,localParticular:second,delta:[u,v,n].map(a=>dot(displacement,a)),
       inside:second.slice(0,2).every(value=>Math.abs(value)<=m.side/2)};
   });
-  return {angles:[yaw,pitch],c,n,u,v,corners,breadth,wedges,arc,ray:[eye,c],pivot:m.voice.neck,
+  return {angles:[yaw,pitch],c,n,u,v,corners,breadth,wedges,arc,arcMaximum:arc.find(row=>row.station===m.arc.maximum?.station) ?? null,
+    arcRefusal:m.arc.refusal,ray:[eye,c],pivot:m.voice.neck,
     caps:[breadth[0],corners],
     projections:{along:n,face:[m.side,m.side],edgeDirection:u,edge:[m.side,0],centerlineEndOn:[0,0]}};
 }

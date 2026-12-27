@@ -5,8 +5,9 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const wobbling = process.env.PSM_CR289_WOBBLING === "1"
+const fiveStations = process.env.PSM_CR290_STATIONS === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR288_FIXTURE_FILE, "utf8"))
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(?:4398|4400|4402|4404|4406|4408)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const browser = await chromium.launch({
@@ -327,9 +328,33 @@ async function checkOwn(profile) {
     assert.notEqual(same.bar.ticket, crossed.bar.ticket)
     assert.equal(same.bar.datum.reference, crossed.bar.datum.reference)
     assert.equal(same.token, crossed.token)
+    const readStations = async chart => {
+      const controls = page.locator("#at-rest-five-stations")
+      const status = page.locator("#at-rest-five-stations-status")
+      const click = label => human.press(controls.getByRole("button", {name:label, exact:true}))
+      const prior = (await human.snapshot()).native
+      await click("Start at Station 24")
+      for (let n = 24; n <= 28; n++) {
+        await status.getByText(new RegExp(`Station ${n}\\. Your point is still held.*Chart ${chart}`)).waitFor()
+        if (n === 26) await status.getByText(/\+0.0500 EX-TENT UP. Greatest departure/).waitFor()
+        if (n < 28) await click("Next Station")
+      }
+      await status.getByText(/mounted receiver/).waitFor()
+      await click("Read back from Station 28")
+      for (let n = 28; n >= 24; n--) {
+        await status.getByText(new RegExp(`Station ${n}\\. Your point is still held.*Chart ${chart}`)).waitFor()
+        if (n > 24) await click("Previous Station")
+      }
+      const restored = (await human.snapshot()).native
+      assert.deepEqual(restored.bar, prior.bar)
+      assert.deepEqual(restored.bar_cross, prior.bar_cross)
+      assert.equal(restored.token, prior.token)
+    }
+    if (fiveStations) await readStations("B")
     await page.locator("#at-rest-bar-chart").selectOption("A")
     await human.press(action("bar-chart"))
     await page.locator("#at-rest-bar-reading").getByText(/Chart A/).waitFor()
+    if (fiveStations) await readStations("A")
     const signedA = (await human.snapshot()).native
     assert.deepEqual(signedA.bar.native_point, crossed.bar.native_point)
     assert.ok(signedA.bar.native_inverse.every((value, i) => Math.abs(value - crossed.bar.native_point[i]) < 1e-9))
@@ -353,6 +378,32 @@ async function checkOwn(profile) {
     await page.locator('#at-rest-bar-points[data-regard-address="0.25,-0.125"][data-cross-address="0.125,-0.1"][data-cross-chart="B"]').waitFor()
     await crossReading.getByText(/Elected in Chart B.*Chart A comparison/).waitFor()
     const trialA = await human.snapshot()
+    if (fiveStations) {
+      const ring = page.locator("#at-rest-ring-locality")
+      await human.reveal(ring, ring.locator("[data-ring-ledge='2']"))
+      const ledgeStatus = page.locator("#at-rest-ring-ledge-status")
+      for (const [offset, pattern] of [[2, /Ledge \+2 mm/], [-2, /Ledge -2 mm/], [0, /Ledge 0 mm/]]) {
+        await human.press(ring.locator(`[data-ring-ledge="${offset}"]`))
+        await ledgeStatus.getByText(pattern).waitFor()
+        const stayed = (await human.snapshot()).native
+        assert.equal(stayed.token, trialA.native.token)
+        assert.deepEqual(stayed.bar, trialA.native.bar)
+        assert.deepEqual(stayed.bar_cross, trialA.native.bar_cross)
+      }
+      let fold = trialA.native.bar_cross.locality.fold
+      for (const sense of [1, 0, -1, 0]) {
+        await human.press(action("bar-fold").and(page.locator(`[data-fold-sense="${sense}"]`)))
+        await page.locator(`#at-rest-wobbling-square[data-fold="${sense}"]`).waitFor()
+        const changed = (await human.snapshot()).native
+        assert.equal(changed.token, trialA.native.token)
+        assert.equal(changed.bar.ticket, trialA.native.bar.ticket)
+        assert.deepEqual(changed.bar_cross.held, trialA.native.bar_cross.held)
+        assert.notDeepEqual(changed.bar_cross.locality.fold.image, changed.bar.wobbling.square.particular)
+        assert.notDeepEqual(changed.bar_cross.locality.fold.image, fold.image)
+        fold = changed.bar_cross.locality.fold
+      }
+      assert.deepEqual(fold, trialA.native.bar_cross.locality.fold)
+    }
     assert.deepEqual(trialA.markers, [true, true])
     assert.equal(trialA.native.token, crossed.token)
     assert.deepEqual(trialA.native.bar_cross.held, crossed.bar_cross.held)
@@ -448,7 +499,7 @@ async function checkOwn(profile) {
   }
   await human.ctx.close()
   return {door:first.door, charts:["A","B"], turn:0, explicitLock:true, distinctCross:true, exactReturn:true,
-    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling}
+    reentry:true, galleryPressControls:true, waistbandPress:true, wobbling, heldBesidePreview:wobbling, commonSquare:wobbling, fiveStations}
 }
 
 async function checkHailing(pair) {
@@ -458,11 +509,17 @@ async function checkHailing(pair) {
   await pupil.fill(pair.invitation)
   await pupil.act("metadata", /Private Regard/)
   const invite = {invitation:pair.invitation}
+  const recipientBefore = await pupil.snapshot()
   const before = await pupil.send({action:"metadata", ...invite})
   assert.equal(before.receipt,null)
   const preview = before.review.projected_hailing
   assert.ok((await pupil.send({action:"stage-center", ...invite, chart:side,
     registration:preview.registration, center:preview.charts[side].own_two})).refusal)
+  if (fiveStations) {
+    const withheld = await pupil.snapshot()
+    assert.equal(withheld.standing.turn, recipientBefore.standing.turn)
+    assert.deepEqual(withheld.restep?.acquired, recipientBefore.restep?.acquired)
+  }
   await pupil.act("metadata", /Private Regard/)
   await pupil.act("receive-hailing", /Receipt of Hailing/)
   const {receipt} = await pupil.send({action:"metadata", ...invite})
@@ -517,6 +574,11 @@ async function checkHailing(pair) {
   assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
   assert.ok((await five("read-five",other,restored.center_clip)).refusal)
   assert.ok((await stage(other)).refusal)
+  if (fiveStations) {
+    const withdrawn = await pupil.snapshot()
+    assert.equal(withdrawn.standing.turn, recipientBefore.standing.turn)
+    assert.deepEqual(withdrawn.restep?.acquired, recipientBefore.restep?.acquired)
+  }
   await teacher.ctx.close()
   await pupil.ctx.close()
   return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true}

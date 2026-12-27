@@ -160,9 +160,10 @@ export function motorView(data,register,inherited,readback,showToy) {
       ["Selected occupied address",current.section?.id ?? "AT REST"],
       ["Receipt · payout · acquired Standing","None"]
     ];
-    const arc=current.regard.arc.reduce((largest,item)=>
-      Math.hypot(...item.delta)>Math.hypot(...largest.delta) ? item : largest);
-    rows.push(["Reference arc correspondence","/"+arc.station+" · "+point(arc.delta)+" in Square basis"]);
+    const arc = current.regard.arcMaximum;
+    rows.push(["Reference arc correspondence", arc ?
+      "Station "+arc.station+" · "+point(arc.delta)+" in Square basis · "+(arc.signedUp >= 0 ? "+" : "")+
+        arc.signedUp.toFixed(3)+" EX-TENT along prepared UP" : current.regard.arcRefusal]);
     if (current.closure) rows.push(["Signed Bowstring / adopted bow roll",point(current.closure.varianceInHeldFrame)+" / curvature unappointed · prior −90° fitting choice"]);
     if (current.eligible) rows.push(["Finite route and stock",motor.tube.selected+" · "+state.stock],
       ["Outcome",current.solved?"Bounded representative envelope and supported Ribbon · handoff YELLOW":current.status]);

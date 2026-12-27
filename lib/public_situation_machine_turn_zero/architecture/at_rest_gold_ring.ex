@@ -3,10 +3,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBodilySection,
+    AtRestObservationaryNetting,
+    AtRestWobblingSquare,
     AtRestPurchasingSurfacing,
     AtRestStagePlate,
     CardRelationings,
     CardThreshold,
+    ClaspedSections,
     Computatorium,
     ProjectioningManifold,
     TraversalingPurchase
@@ -26,6 +29,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
   def locality(appointment, chart, bar) do
     sign = &CardRelationings.point(&1, chart)
     point = sign.(appointment.native_point)
+
+    ordinates =
+      appointment[:native_ordinates] ||
+        CardThreshold.chart(
+          appointment.native_point,
+          appointment.native_center,
+          appointment.native_basis
+        )
+
     [origin | _] = corners = Enum.map(appointment.native_four, sign)
     %{u: u, v: v, normal: normal} = ProjectioningManifold.finite_basis(corners)
     basis = [u, v, normal]
@@ -82,25 +94,118 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGoldRing do
         first_missing:
           "The receiving registration from this marked Line to the separately filed ZERO."
       },
-      fold: held_image(bar, appointment.native_point),
+      fold: held_image(ordinates, chart, point, corners, bar),
+      ledge: ledge(),
+      line_comparison: line_comparison(ordinates, bar),
+      conditional_six: conditional_six(chart, point),
       synthetic: synthetic(),
       authority: :retained_owner_locative,
       material_receipt: nil
     }
   end
 
-  defp held_image(%{native_point: native, wobbling: %{square: square, netting: netting}}, native) do
+  defp held_image(ordinates, chart, point, corners, bar) do
+    sense = get_in(bar || %{}, [:wobbling, :square, :sense]) || 0
+    square = AtRestWobblingSquare.fold_image(ordinates, chart, sense)
+
+    netting =
+      AtRestObservationaryNetting.door_one(
+        %{chart: chart, point: point, datum: %{ordinates: ordinates, four: corners}},
+        square.delta
+      )
+
     %{
       fixed: square.before,
       bent: square.after,
+      local: square.local,
       image: square.particular,
       inverse: square.inverse,
+      face: square.face,
+      normals: square.normals,
       incidence: netting.pocketing.cut,
       projected: netting.projectioning
     }
   end
 
-  defp held_image(_, _), do: nil
+  defp conditional_six(chart, point) do
+    up = ClaspedSections.vector([0, 1, 0], chart)
+    endpoint = add(point, scale(up, 6))
+
+    %{
+      from: point,
+      along: up,
+      toward: endpoint,
+      inverse: sub(endpoint, scale(up, 6)),
+      first_missing:
+        "This point must be the verified preceding terminal and the received YT must be this signed UP before the calculated SIX can qualify."
+    }
+  end
+
+  defp line_comparison([u, v, 0], %{datum: %{ordinates: [x, y, 0]}})
+       when u > 0 and x > 0 and (u != x or v != y) do
+    edge = 0.15
+    from = :math.atan2(-v, u) * 180 / :math.pi()
+    toward = :math.atan2(-y, x) * 180 / :math.pi()
+    signed_change = :math.atan2(-y + v, x - u) * 180 / :math.pi() - from
+    bisector = (from + toward) / 2
+
+    %{
+      edge: edge,
+      held: edge * v / u,
+      preview: edge * y / x,
+      held_bearing: from,
+      preview_bearing: toward,
+      angle_from_center: toward - from,
+      angle_through_held: signed_change,
+      bisector: bisector,
+      bisector_from_two: bisector - 22.5
+    }
+  end
+
+  defp line_comparison(_, _), do: nil
+
+  defp ledge do
+    angle = :math.pi() / 6
+    along = [:math.cos(angle), 0, -:math.sin(angle)]
+    across = [0, 1, 0]
+    normal = [:math.sin(angle), 0, :math.cos(angle)]
+    finger = [12, -8, 120]
+    grip = [1, -0.5, 2]
+    worn_center = CardThreshold.resolve(grip, finger, [along, across, normal])
+
+    fingertip =
+      Enum.map([[-10, -10, 0], [10, -10, 0], [10, 10, 0], [-10, 10, 0]], fn coordinates ->
+        CardThreshold.resolve(coordinates, finger, [along, across, normal])
+      end)
+
+    %{
+      units: "synthetic mm",
+      grip: grip,
+      worn_center: worn_center,
+      fingertip: fingertip,
+      poses: Enum.map([-2, 0, 2], &ledge_pose(&1, worn_center)),
+      physical_pose: nil
+    }
+  end
+
+  defp ledge_pose(travel, worn_center) do
+    distance = [0, 0, travel]
+    face = Enum.map(@monitor, &add(&1, distance))
+    ray = [0, 0, -1]
+    cut = ProjectioningManifold.finite_incidence(face, worn_center, ray)
+
+    %{
+      travel: travel,
+      face: face,
+      ray: ray,
+      gap: dot(sub(worn_center, hd(face)), [0, 0, 1]),
+      hit: cut.point,
+      uv: cut.uv,
+      inside: cut.inside,
+      return_face: Enum.map(face, &sub(&1, distance)),
+      return_center: sub(cut.point, scale(ray, cut.parameter))
+    }
+  end
 
   def body(chart) do
     sign = &CardRelationings.point(&1, chart)
