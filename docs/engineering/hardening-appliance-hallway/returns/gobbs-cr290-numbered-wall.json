@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "ba41e16f7ff3cbd1e4dd0a6a5f3886fb50d72f86",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr290-numbered-wall.json"
+  },
+  "candidate": "354af692b9d176e7eec9e6d35a519aaee59e8993",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-29",
+      "disposition": "unresolved",
+      "account": "The prepared numbered Fold preserves its native crease and directed faces. The held Cross and two distinct distance measures read through TWO and FIVE. The authorized receiving transform, original numbered Wall and operative receiving support remain unresolved."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "The prepared interpolation and Gallery each preserve exact ordinary Return. Local readings and confirmed locative receipts remain separate from newly authorized material transfer."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "native",
+      "result": "passed",
+      "account": "70 focused native and continuity tests, 355 JavaScript tests, warnings-as-errors compilation, signed motion and receipt checks, asset build and local Invariants passed. The full native suite recorded 914 tests, 1 failure, 1 skipped. The sole failure reproduced the inherited signed SOUNDING assertion for the unavailable sensory resource `assets/js/app.js`.",
+      "evidence": {
+        "commit": "c561db0c2fd7f9fde1f54eaa7e54dfde03c1cc88",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-numbered-wall/interim.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Connected Chromium recovered the prepared numbered native Fold and original FOUR in both directions, the held Door ONE position and prepared Head comparison through TWO and FIVE in both chart starts, the finite edge refusal, and the all-eight-Door Gallery survey. The actual native Door ONE successor retained its own receipt and the signed predecessor after reopening. Independent author correspondence and installed passage retain their gates.",
+      "evidence": {
+        "commit": "c561db0c2fd7f9fde1f54eaa7e54dfde03c1cc88",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr290-numbered-wall/interim.md"
+      },
+      "route": "/machine/at-rest",
+      "profile": "cr290-numbered-wall",
+      "served": "354af692b9d176e7eec9e6d35a519aaee59e8993",
+      "check": "test/browser/cr288_cob_recognition.mjs",
+      "covers": [
+        "AC-29",
+        "AC-31"
+      ],
+      "encompassing": false
+    }
+  ]
+}
