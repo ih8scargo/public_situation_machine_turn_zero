@@ -1632,3 +1632,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-291 · Receiving Return](gobbs-groundward-standing/cr291-both-halves/receiving.md) · Both HALFs from the fixed Seat and the first evidenced limit through FIVE.
 
 [Gobbs CR-291 Both HALFs and the first directed limit through FIVE · Worked Return](gobbs-groundward-standing/cr291-both-halves/interim.md) · Ordinary comparison from the same Seat with both Camera targets and the first missing signed original-to-Door placement.
+
+[Gobbs CR-291 Eight-Bearing Inspectioning · Receiving Return](gobbs-groundward-standing/cr291-eight-bearing-inspectioning/receiving.md) · Continue the existing Gallery and COB on the verified Both HALFs build.

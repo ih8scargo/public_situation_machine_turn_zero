@@ -1,0 +1,9 @@
+# Gobbs FROM HERE · CR-291 Eight-Bearing Inspectioning Receiving Return
+
+**Station #35 · AT REST YELLOW · TURN ZERO.** The Human continued CR-291 at this Standing. [Recommissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3f787282380da9d38a09ba38113219477c500901/docs/correspondencing/cr291-recommissioning-eight-bearing-inspectioning-and-the-freedom-of-particularizing-all-seven-2026-12-26.md) · [ZEROETH readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8112886030).
+
+The appointed Public Situation Machine Cloud checkout furnishes baseline `b257d08100badad49894cf8e28b0b3c1b9bee77f` and executable `8bcf1b3e474f8ead2acf349864f8c96710e7d55b`. The first connection carries both HALFs, both Camera targets, the native A/B Crossing and the authenticated original. [Station Return and hosted readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-8112933116).
+
+The live governing AGENTS.md blob is `220b4c7a7a92d9bf66a88cfcf9f6d8d61d8806a8`. This round enters the existing Gallery with two H–M–C endpoints, the signed extension behind H, a reversible virtual viewpoint, elevation and the eight named present-consumer inspections. [Governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9db39424e8be5c3dd64c3a1059cd484e58a990c4/AGENTS.md) · [Engineering entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7d2f664ffff1696651c1812d1b0c5a94fa3dcf7/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md).
+
+Applicable preflight read back 138 dependencies. The missing original-to-Door signed transform, directed receiving, actual support and material HOLDS carry. PRETENDING and REGARDING retain the owner-local reference and TURN ZERO.
