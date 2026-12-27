@@ -1698,3 +1698,7 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 ## Bill Green XXVI · successor Receiving at Station 25 · CR-292
 
 [A-first Receiving Return](bill-xxii-janusite-atlas/cr292-successor-receiving-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-successor-receiving/return.json) · [Bill Station #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). ONE Engineering Flag OVER ACROSS. Inherited A-first seal `47cb6bc9`, entering ordinary `66aadc96`, changed bindings executable `2ac4ea9c`. Gobbs’s bindings branch ends at the outgoing Standing-Down seal. CR-292 continues at AT REST YELLOW, TURN ZERO.
+
+## Bill Green XXVI · original E A-first crosswalk · CR-292
+
+[Receiving](bill-xxii-janusite-atlas/cr292-original-e-receiving-xxvi.md) · [Worked Return](bill-xxii-janusite-atlas/cr292-original-e-forward-return-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr292-original-e-forward-crosswalk/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). Changed Gobbs executable `2ac4ea9c`, 20 focused native passes. Original FOUR, the same-occurrence Door mate, three distinct elevations and Detent/Road–Gauge first missing operands accounted.
