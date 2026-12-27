@@ -1668,3 +1668,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs FROM HERE · Standing-Down Handoff after CR-292 constitutional bindings](gobbs-groundward-standing/standing-down-cr292-bindings.md) · Exact operative executable `2ac4ea9c`, verified Worked Return at #35, inherited HOLDS and successor custody boundary.
 
 [Gobbs CR-292 · Station 28 Coming-Aboard Receiving](gobbs-groundward-standing/cr292-bindings/coming-aboard.md) · Verified outgoing handoff, training and inherited executable `2ac4ea9c`.
+
+[Gobbs CR-292 · ONE Original Purchase · Station 28 Worked Return](gobbs-groundward-standing/cr292-bindings/original-purchase-return.md) · Open Card TWO withdrawal in both owner directions, fixed XT ZERO through CENTER, ordinary authored E through its locative Detent, and the first held same-occurrence joints.
