@@ -1630,3 +1630,5 @@ Recognized NINTH and the existing signed FOUR/FIVE course furnish the corrected 
 [Gobbs CR-290 Eight Door bearings and Horse Stanchion · Worked Return](gobbs-groundward-standing/cr290-eight-door-bearings/interim.md) · The Gallery reads the eight plan marks and the four centered HALFs with a fixed Horse Stanchion. The ordinary Crossing renders its native pair from either signed chart.
 
 [Gobbs CR-291 · Receiving Return](gobbs-groundward-standing/cr291-both-halves/receiving.md) · Both HALFs from the fixed Seat and the first evidenced limit through FIVE.
+
+[Gobbs CR-291 Both HALFs and the first directed limit through FIVE · Worked Return](gobbs-groundward-standing/cr291-both-halves/interim.md) · Ordinary comparison from the same Seat with both Camera targets and the first missing signed original-to-Door placement.
