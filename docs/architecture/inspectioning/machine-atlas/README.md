@@ -1,6 +1,8 @@
 # THE MACHINE ATLAS
 ## Engineering Bill Ten · Bearingings, Inscriptionings and the architecture of approaching · 28 November 2026
 
+> [CR-290 Engineering plate · Purchase through FIVE and Door TWO](cr290-purchase-gallery.md) · [Printable plate](cr290-purchase-gallery.svg). Connects the whole-Machine overview to the current Cards and Gallery, with exact controls and first missing joints.
+
 > [Fourth Inspectioning · navigable Platings and held joints](fourth/index.html) · [Printable register](fourth/README.md).
 
 > [Second Inspectioning · FROM SIX INWARD AND FROM SIX OUTWARD](second/README.md) carries forward this Atlas. Its Human appointment of NINE's INNER FACE and conditional OUTER FACE supersedes the narrower readings in this historical return. The original geometry, measurements and two-TURN witness remain in custody.

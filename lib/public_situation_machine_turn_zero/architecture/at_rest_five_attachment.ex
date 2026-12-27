@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
     AtRestGoldRing,
     AtRestStationRegistration,
     AtRestRibbonRegistration,
+    ClaspedSections,
     ProjectioningManifold,
     CardRelationings,
     DirectedHarbor,
@@ -278,6 +279,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveAttachment do
           first_missing: if(held.state == :held, do: :same_seat_occasion, else: :held_door_cross)
         }
     end
+  end
+
+  @doc "Display the authorized original beside, and separate from, the held Door purchase."
+  def door_card_read(%{chart: source_chart} = five, native, chart) do
+    join = door_read(five, native)
+
+    source =
+      if join.source do
+        %{point: point, datum: datum, mark: mark} = join.source
+        original = CardRelationings.native_point(point, source_chart)
+        signed = CardRelationings.point(original, chart)
+
+        native_normal =
+          sub(
+            CardRelationings.native_point(datum.normal, source_chart),
+            CardRelationings.native_point([0, 0, 0], source_chart)
+          )
+
+        %{
+          mark: mark,
+          point: signed,
+          normal: ClaspedSections.vector(native_normal, chart),
+          datum: datum.reference,
+          inverse: CardRelationings.native_point(signed, chart),
+          returned_point: point
+        }
+      end
+
+    %{
+      chart: chart,
+      source_chart: source_chart,
+      original: source,
+      receiving_five: five.receipt,
+      seat_matches: Map.has_key?(join, :seat_occasion),
+      fifth_point: join.fifth_point,
+      first_missing: join.first_missing
+    }
   end
 
   defp authored_placement(

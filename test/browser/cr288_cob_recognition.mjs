@@ -758,6 +758,16 @@ async function checkHailing(pair) {
   await pupil.page.locator("#at-rest-conjoint:not([open])").waitFor()
 
   const five = (action, chart, reference) => pupil.native("at-rest-incoming-five", {action,chart,reference})
+  const authoredCards = process.env.PSM_CR290_AUTHORED === "1"
+  const card = name => pupil.page.locator(`#ninth-course-${name}`)
+  const readReceivedCard = async (ordinal, present) => {
+    await card("card").selectOption(String(ordinal))
+    await pupil.page.waitForFunction(({ordinal,present}) => {
+      const read = JSON.parse(document.getElementById("ninth-course").dataset.reading || "null")
+      return read?.ordinal === ordinal && Object.hasOwn(read,"door_received") && Boolean(read.door_received) === present
+    }, {ordinal,present})
+    return JSON.parse(await pupil.page.locator("[data-ninth-course]").getAttribute("data-reading"))
+  }
   const charts = [side, side === "A" ? "B" : "A", side]
   let selected
   for (const chart of charts) {
@@ -812,12 +822,45 @@ async function checkHailing(pair) {
       assert.equal(join.source.mark.identity,pair.original.mark.identity)
       assert.equal(join.first_missing,"signed_door_receiving_transform")
       assert.equal(join.fifth_point,null)
+      if (authoredCards) {
+        await pupil.press(card("open"))
+        for (const ordinal of [2,5]) {
+          const entry = await readReceivedCard(ordinal,true)
+          assert.equal(entry.door_received.original.mark.identity,pair.original.mark.identity)
+          assert.equal(entry.door_received.original.datum,pair.original.datum)
+          assert.equal(entry.door_received.source_chart,chart)
+          assert.equal(entry.door_received.receiving_five,selected)
+          assert.equal(entry.door_received.seat_matches,true)
+          assert.equal(entry.door_received.first_missing,"signed_door_receiving_transform")
+          assert.equal(entry.door_received.fifth_point,null)
+          await pupil.press(card("reciprocal"))
+          await pupil.page.waitForFunction(from => {
+            const read = JSON.parse(document.getElementById("ninth-course").dataset.reading || "null")
+            return read?.door_received && read.chart !== from
+          }, entry.chart)
+          const reciprocal = JSON.parse(await pupil.page.locator("[data-ninth-course]").getAttribute("data-reading"))
+          assert.ok(Math.hypot(...reciprocal.door_received.original.inverse.map((coordinate,i) =>
+            coordinate - entry.door_received.original.inverse[i])) < 1e-9)
+          assert.equal(reciprocal.held_door.datum,held.datum)
+        }
+        const summary = card("door-received").locator(":scope > summary")
+        if (await card("door-received").getAttribute("open") === null) await pupil.press(summary)
+        await card("door-received-status").getByText(/verified mark.*cannot yet verify the authored point/).waitFor()
+        await pupil.press(card("return"))
+      }
     }
   }
   await pupil.page.reload()
   await pupil.open()
   const restored = await stage(other)
   assert.equal((await five("read-five",other,restored.center_clip)).ordinary_five?.receipt, selected)
+  if (authoredCards) {
+    await pupil.press(card("open"))
+    const reopened = await readReceivedCard(2,true)
+    assert.equal(reopened.door_received.first_missing,"held_door_cross")
+    assert.equal(reopened.door_received.original.datum,pair.original.datum)
+    await pupil.press(card("return"))
+  }
   const teacher = await enter(pair.teacher,"pointer")
   if (lessons) {
     const outcome = () => teacher.send({action:"outcome", outgoing:pair.outgoing})
@@ -920,6 +963,12 @@ async function checkHailing(pair) {
     assert.equal(await pupil.part("ex-lesson-furnish").isDisabled(),true)
   }
   assert.equal((await teacher.send({action:"withdraw", outgoing:pair.outgoing})).withdrawn, true)
+  if (authoredCards) {
+    await pupil.press(card("open"))
+    assert.equal((await readReceivedCard(5,false)).door_received,null)
+    await card("door-received").waitFor({state:"hidden"})
+    await pupil.press(card("return"))
+  }
   assert.ok((await five("read-five",other,restored.center_clip)).refusal)
   assert.ok((await stage(other)).refusal)
   if (lessons) {
@@ -934,7 +983,8 @@ async function checkHailing(pair) {
   }
   await teacher.ctx.close()
   await pupil.ctx.close()
-  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true, privateLesson:lessons}
+  return {supplier:pair.supplier, charts, reloadedFirst:other, turn:0, sameReceipt:true, withdrawal:true,
+    privateLesson:lessons, authoredCards}
 }
 
 try {

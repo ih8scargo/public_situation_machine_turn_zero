@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 614" width="1120" height="614" role="img" aria-labelledby="title description">
+  <title id="title">CR-290 engineering plate · Purchase through FIVE and Door TWO</title>
+  <desc id="description">At left, the authorized original reaches receiving FIVE at the same Seat as the held Door ONE Cross. A dashed gap marks the missing signed transform between the two. At right, an XZ plan of Door TWO shows the seated Eye ray entering its own finite opening after 4.6 EX-TENT. The separate prepared Pocketing One optical comparison misses. Rooming Two has no directed receiving structure for ordinary election.</desc>
+  <defs>
+    <style>
+      text { font-family: system-ui, sans-serif; fill: #173534 }
+      .heading { font-size: 29px; font-weight: 750 }
+      .sub { font-size: 17px; font-weight: 700 }
+      .body { font-size: 15px }
+      .small { font-size: 13px }
+      .label { font-size: 14px; font-weight: 700 }
+      .card { fill: #fff; stroke: #315f67; stroke-width: 1.5 }
+      .held { fill: #fff7e2; stroke: #986000; stroke-width: 2; stroke-dasharray: 7 5 }
+      .connected { fill: none; stroke: #236e67; stroke-width: 2.5 }
+      .gap { fill: none; stroke: #986000; stroke-width: 2.5; stroke-dasharray: 8 6 }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#236e67"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="614" fill="#f6f8f4"/>
+  <text x="42" y="55" class="heading">CR-290 · Purchase through FIVE and Door TWO</text>
+  <text x="43" y="86" class="body">Machine AT REST · A, Purchase detail · B, Gallery detail · Signed source and prepared survey</text>
+  <path d="M42 107H1078 M567 124V545" stroke="#b1c2bc"/>
+  <text x="43" y="142" class="sub">A · CR290-PURCHASE-DOOR</text>
+  <rect x="43" y="170" width="470" height="63" rx="7" class="card"/>
+  <text x="62" y="194" class="label">Authorized original · author’s own frame</text>
+  <text x="62" y="215" class="small">FIRST TOUCH and two HALFs stay with the source · signed mark and datum</text>
+  <path d="M278 234V258" class="connected" marker-end="url(#arrow)"/>
+  <rect x="43" y="266" width="470" height="63" rx="7" class="card"/>
+  <text x="62" y="291" class="label">Receiving FIVE · retained FOUR and named Seat</text>
+  <text x="62" y="312" class="small">Live grant revalidates the original point for native Cards TWO and FIVE.</text>
+  <path d="M164 330V364 M164 410V435" class="gap"/>
+  <text x="192" y="364" class="label">YELLOW · signed Door receiving transform due</text>
+  <text x="192" y="388" class="small">First end · authorized point, datum and section</text>
+  <text x="192" y="410" class="small">Second end · this held Door election and its signed basis</text>
+  <rect x="43" y="443" width="470" height="74" rx="7" class="held"/>
+  <text x="62" y="469" class="label">Held Door ONE Cross, its Line and separate Bar</text>
+  <text x="62" y="491" class="small">Next proof · qualify signed forward placement and inverse into this Cross.</text>
+  <text x="62" y="510" class="small">XXVI and XXV trace both frames · Gobbs wires · Independent replays.</text>
+  <text x="608" y="142" class="sub">B · CR290-DOOR-TWO-RECEIVER</text>
+  <text x="608" y="164" class="small">XZ plan · file A · signed Eye height +1.63 EX-TENT</text>
+  <g transform="translate(656 405) scale(50 -50)" vector-effect="non-scaling-stroke">
+    <path d="M-.3 0H5.9 M0 -.18V4.8" fill="none" stroke="#81938d" stroke-width=".02"/>
+    <path d="M0 0L1.454648 4.363943" class="connected" style="stroke-width:.045" marker-end="url(#arrow)"/>
+    <path d="M1.056201 4.496759L1.853095 4.231128" fill="none" stroke="#173534" stroke-width=".085"/>
+    <path d="M1.454648 4.363943L1.82 4.75" class="gap" style="stroke-width:.042;stroke-dasharray:.10 .08"/>
+    <circle cx="0" cy="0" r=".08" fill="#236e67"/>
+    <circle cx="1.454648" cy="4.363943" r=".075" fill="#fff" stroke="#173534" stroke-width=".035"/>
+  </g>
+  <text x="665" y="430" class="small">Eye (3, 1.63, −3)</text>
+  <text x="962" y="411" class="small">+X</text>
+  <text x="635" y="176" class="small">+Z</text>
+  <text x="754" y="195" class="label">Own opening hit at 4.6 EX-TENT</text>
+  <text x="754" y="218" class="small">A (4.454648, 1.63, 1.363943)</text>
+  <text x="754" y="238" class="small">Face UV (0.5, 0.795122)</text>
+  <text x="754" y="263" class="label">Directed receiver due</text>
+  <text x="754" y="285" class="small">First end · independently filed opening and face</text>
+  <text x="754" y="306" class="small">Second end · Door TWO’s own receiving structure</text>
+  <text x="654" y="463" class="small">Pocketing 1 · separate optical miss</text>
+  <text x="654" y="486" class="small">Pocketing 2 · prepared finite survey</text>
+  <text x="654" y="509" class="small">Next proof · trace a directed receiver · XXVI leads, XXV reverses.</text>
+  <path d="M42 546H1078" stroke="#b1c2bc"/>
+  <text x="43" y="574" class="small">Solid · connected reading or signed source geometry</text>
+  <text x="609" y="574" class="small">Dashed · missing operative joint</text>
+</svg>

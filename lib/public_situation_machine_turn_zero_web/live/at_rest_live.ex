@@ -780,11 +780,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
       reading =
         if identity == :recognized and reading.ordinal in [2, 5] do
-          Map.put(
-            reading,
-            :held_door,
-            AtRestGoldRing.card_purchase(socket.assigns.context.native_iii, reading.chart)
-          )
+          Map.merge(reading, %{
+            held_door:
+              AtRestGoldRing.card_purchase(socket.assigns.context.native_iii, reading.chart),
+            door_received: door_received_for_card(socket, reading.chart)
+          })
         else
           reading
         end
@@ -4859,6 +4859,29 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       )
 
     if previous == context, do: socket, else: refresh_originating_bar(socket)
+  end
+
+  defp door_received_for_card(socket, chart) do
+    %{context: context, owner: owner, holding: holding} = socket.assigns
+
+    with true <- socket.assigns.succession,
+         %{id: "ninth-perch", source: source} <- context.selected,
+         scope <-
+           {owner, holding, source, context.scope, context.geometry_revision,
+            context.receiver_revision},
+         {^scope, packet, _stage, _reference} <- socket.assigns[:harbor_center],
+         {:ok, %{ordinary_five: five}} <-
+           Grounding.harbor_center_read(
+             owner,
+             holding,
+             Enum.take(context.receiver_revision, 3),
+             packet,
+             "read-five"
+           ) do
+      AtRestFiveAttachment.door_card_read(five, context.native_iii, chart)
+    else
+      _ -> nil
+    end
   end
 
   defp select_bar_face(%{assigns: %{bar_face: face}} = socket, face), do: socket

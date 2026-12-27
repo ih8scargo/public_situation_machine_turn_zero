@@ -380,6 +380,7 @@ export class EncompassingCards {
     this.item("stations").hidden = true
     this.item("reading").hidden = true
     this.showHeldDoor(null)
+    this.showDoorReceived(null)
     for (const name of ["shared-approval", "shared-turn", "shared-support", "shared-standing", "shared-course", "operative-roots"]) {
       this.item(name).replaceChildren()
     }
@@ -573,6 +574,7 @@ export class EncompassingCards {
       reading.purchase_reading].filter(Boolean).join(" ")
     this.item("identities").textContent = `Thing ${reading.thing} · Card ${reading.card} · ${reading.height_station} · Native return ${reading.native_return_to}`
     this.showHeldDoor(reading.held_door)
+    this.showDoorReceived(reading.door_received)
     const {from, toward, tangent} = reading.direction
     if (this.view) this.item("move").replaceChildren(...reading.motor.moves.map(move =>
       new Option(move.label)))
@@ -821,6 +823,23 @@ export class EncompassingCards {
       row.textContent = value
       return row
     }))
+  }
+
+  showDoorReceived(received) {
+    this.item("door-received").hidden = !received
+    const status = this.item("door-received-status")
+    const frame = this.item("door-received-frame")
+    const original = received?.original
+    const account = !received ? "" : !original ?
+      "The receiving FIVE still needs the authorized original mark and placement datum." :
+      `The receiving FIVE verified mark ${original.mark.address}. ` + (received.seat_matches ?
+        "Your prepared Cross is held. I cannot yet verify the authored point for this Door. The signed receiving transform is still needed." :
+        "Recover the current Door ONE Cross at this receiving Seat to compare it.")
+    if (status.textContent !== account) status.textContent = account
+    frame.textContent = original ?
+      `Authored point in View ${received.chart} ${point(original.point)} · signed normal ${point(original.normal)} · ` +
+      `datum ${original.datum.slice(0, 12)} · original frame ${point(original.inverse)} · ` +
+      `Return to the authorized ${received.source_chart} reading ${point(original.returned_point)}.` : ""
   }
 
   showHeadTail(course) {
