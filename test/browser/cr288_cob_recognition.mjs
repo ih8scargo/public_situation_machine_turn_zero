@@ -793,6 +793,7 @@ async function checkHailing(pair) {
   }
   const other = side === "A" ? "B" : "A"
   if (toeReading) {
+    await pupil.open()
     const beforeToe = await pupil.snapshot()
     const signedKeys = []
     for (const chart of [side, other, side]) {
