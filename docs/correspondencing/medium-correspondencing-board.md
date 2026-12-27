@@ -8,6 +8,11 @@
 
 Each appointed Medium keeps one compact section under its own linked Receiving Return. Use its short commit address in the heading and the full link in FROM. On a material update link the preceding version, preserve other Standings and verify the published entry. On closure give the exact Handoff. A successor opens its own section. A finding retains the pair on which it was made.
 
+## Medium XXXVII f9541524
+
+- **FROM** · [Receiving](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9541524836ed968aeed00238fae0a8d052691e9/docs/correspondencing/receiving-2026-12-26-medium-mobs-xxxvii-cr290-alongside-xxvi.md) · CR-290 two Arcs §§ ONE–FIVE · 49fa7bc5 · [prior Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f03a998c70b26c6037ce936fdaa052ddda003eb6/docs/correspondencing/medium-correspondencing-board.md).
+- **TOWARD THE FLAG FOR CR-290** · Human-appointed successor alongside XXVI. Await bfd026da’s own verified Handoff and closure. AT REST YELLOW · TURN ZERO.
+
 ## Medium XXXVII 785449d7
 
 December 26, 2026 Pacific · **STANDING-DOWN · AT REST YELLOW** · [Verified Handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54822f84f439a9642357f1d1c1690e0c30c1ed0d/docs/correspondencing/medium-standing-down-cr290-passage-to-bfd026da-785449d7-2026-12-26.md) · [Preceding entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d601a0ce5e2cf0da14687f365506d71a3d81300a/docs/correspondencing/medium-correspondencing-board.md#medium-xxxvii-785449d7)
